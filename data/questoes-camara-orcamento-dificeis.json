@@ -17,14 +17,14 @@
     "mechanism": "caso-integrado-compatibilidade-e-autorizacao-anual",
     "questionType": "situacao-contextualizada",
     "cognitiveOperation": "Integração",
-    "statement": "Para executar investimento cuja duração ultrapassará um exercício financeiro, a ação deve estar previamente incluída no plano plurianual ou autorizada por lei, e cada exercício precisa de dotação na LOA correspondente; a previsão plurianual, isoladamente, não autoriza a despesa anual.",
+    "statement": "Uma unidade da Câmara inicia em 2026 a construção de um centro de dados que, por sua duração, alcançará os exercícios de 2027 e 2028. O investimento está previamente incluído no PPA e há dotações específicas nas LOAs de 2026, 2027 e 2028; os recursos de cada exercício respeitam os limites da respectiva autorização. Para iniciar a obra e empenhar as parcelas anuais, a unidade deve observar tanto a condição plurianual quanto a autorização orçamentária de cada exercício, sem tratar o PPA como substituto das dotações anuais.",
     "correctAnswer": "C",
-    "explanation": "O item está correto. A Constituição, art. 167, § 1º, exige inclusão prévia no PPA ou lei autorizadora para iniciar investimento plurianual; a dotação anual continua necessária porque a LOA autoriza a despesa de cada exercício (art. 165). São requisitos cumulativos. Se o investimento terminasse no mesmo exercício, a exigência específica do § 1º não incidiria, embora a dotação anual continuasse necessária.",
+    "explanation": "O item separa planejamento plurianual de autorização anual de despesa. Pela Constituição, art. 167, § 1º, investimento cuja execução ultrapassa um exercício financeiro só pode ser iniciado se estiver previamente incluído no Plano Plurianual (PPA) ou autorizado por lei. A inclusão no PPA satisfaz essa condição para começar a obra. Ela não substitui, porém, as dotações das Leis Orçamentárias Anuais (LOAs): cada parcela deve caber na autorização do exercício correspondente, como ocorre no caso. Se faltasse a dotação de 2027, o PPA sozinho não permitiria empenhar a parcela daquele ano.",
     "sourceNote": "CF, arts. 165 e 167, § 1º.",
     "theoryRefs": [
       "article:art-c301f2c741504403#PPA e investimento plurianual"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. A operação é separar autorização plurianual para iniciar o investimento (CF, art. 167, § 1º) da dotação anual de cada exercício (art. 165). Não foi localizado, no recorte oficial da prova da Câmara 2025/Cargo 1 consultado para esta auditoria, item diretamente equivalente; a comparação individual permanece pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -51,7 +51,7 @@
     "theoryRefs": [
       "article:art-c301f2c741504403#Princípio da exclusividade na LOA"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O mecanismo examinado é excecao-constitucional-e-especie-de-credito, com fundamento em art-c301f2c741504403 e na seção teórica indicada. Não foi localizada comparação oficial individual equivalente no recorte da Câmara 2025/Cargo 1 consultado; a calibração competitiva item a item permanece pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -78,7 +78,7 @@
     "theoryRefs": [
       "article:art-d8f21b70c49e563a#Regras constitucionais para emendas ao orçamento anual"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf A semelhança temática com o item 126 não o torna prova de dificuldade: aquele item oficial foi anulado; a cobrança desta questão autoral foi cotejada diretamente com CF, art. 166, § 3º."
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O item exige combinar compatibilidade PPA/LDO, finalidade admitida da emenda e fonte por anulação com as exclusões do art. 166, § 3º, I e II, da CF. O item 126 da P2 oficial CEBRASPE/Câmara, edital 2025, Cargo 1, é apenas referência temática sobre emendas à LOA: foi anulado e não fundamenta gabarito nem dificuldade. A comparação individual de transferência permanece pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -105,7 +105,7 @@
     "theoryRefs": [
       "article:art-87b69e1d4ac54f20#Autorização × abertura"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O mecanismo examinado é autorizacao-abertura-e-fonte-cumulativas, com fundamento em art-87b69e1d4ac54f20 e na seção teórica indicada. Não foi localizada comparação oficial individual equivalente no recorte da Câmara 2025/Cargo 1 consultado; a calibração competitiva item a item permanece pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -132,7 +132,7 @@
     "theoryRefs": [
       "article:art-87b69e1d4ac54f20#Urgência extraordinária × pressa administrativa"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O mecanismo examinado é distincao-fato-gerador-e-especie-de-credito, com fundamento em art-87b69e1d4ac54f20 e na seção teórica indicada. Não foi localizada comparação oficial individual equivalente no recorte da Câmara 2025/Cargo 1 consultado; a calibração competitiva item a item permanece pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -159,7 +159,7 @@
     "theoryRefs": [
       "article:art-87b69e1d4ac54f20#Cálculo de recursos disponíveis: duas provas diferentes"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O mecanismo examinado é calculo-legal-da-fonte-e-vedacao-de-dupla-contagem, com fundamento em art-87b69e1d4ac54f20 e na seção teórica indicada. Não foi localizada comparação oficial individual equivalente no recorte da Câmara 2025/Cargo 1 consultado; a calibração competitiva item a item permanece pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -186,7 +186,7 @@
     "theoryRefs": [
       "article:art-a2f47c0d6e184e93#Regra de ouro: limite e ressalva"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O mecanismo examinado é limite-global-e-excecao-qualificada, com fundamento em art-a2f47c0d6e184e93 e na seção teórica indicada. Não foi localizada comparação oficial individual equivalente no recorte da Câmara 2025/Cargo 1 consultado; a calibração competitiva item a item permanece pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -213,7 +213,7 @@
     "theoryRefs": [
       "article:art-a2f47c0d6e184e93#Remanejamento, transposição e transferência"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O mecanismo examinado é vedacao-de-movimentacao-entre-programacoes, com fundamento em art-a2f47c0d6e184e93 e na seção teórica indicada. Não foi localizada comparação oficial individual equivalente no recorte da Câmara 2025/Cargo 1 consultado; a calibração competitiva item a item permanece pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -240,7 +240,7 @@
     "theoryRefs": [
       "article:art-87b69e1d4ac54f20#Vigência e reabertura"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O mecanismo examinado é vigencia-exercicio-e-excecao-de-reabertura, com fundamento em art-87b69e1d4ac54f20 e na seção teórica indicada. Não foi localizada comparação oficial individual equivalente no recorte da Câmara 2025/Cargo 1 consultado; a calibração competitiva item a item permanece pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -267,7 +267,7 @@
     "theoryRefs": [
       "article:art-4677cfa327ce43bb#Regime orçamentário × competência patrimonial"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O mecanismo examinado é separacao-regimes-e-corte-de-exercicio, com fundamento em art-4677cfa327ce43bb e na seção teórica indicada. Não foi localizada comparação oficial individual equivalente no recorte da Câmara 2025/Cargo 1 consultado; a calibração competitiva item a item permanece pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -294,7 +294,7 @@
     "theoryRefs": [
       "article:art-67167e9c18284c4c#Liquidação: verificar o direito do credor"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O mecanismo examinado é quantificacao-do-direito-pelo-objeto-efetivamente-entregue, com fundamento em art-67167e9c18284c4c e na seção teórica indicada. Não foi localizada comparação oficial individual equivalente no recorte da Câmara 2025/Cargo 1 consultado; a calibração competitiva item a item permanece pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -314,14 +314,14 @@
     "mechanism": "classificacao-por-empenho-no-exercicio",
     "questionType": "situacao-contextualizada",
     "cognitiveOperation": "Distinção entre institutos",
-    "statement": "Uma despesa foi empenhada regularmente em dezembro e permaneceu sem pagamento em 31 de dezembro, mas a administração cancelou o empenho antes da inscrição em restos a pagar. No ano seguinte, reconhecida a obrigação e mantida a disponibilidade legal, o pagamento será feito à conta do orçamento corrente. Como houve empenho no exercício de origem, a despesa permanece sendo resto a pagar, mesmo após o cancelamento da inscrição.",
+    "statement": "Em dezembro, uma unidade empenhou regularmente despesa para fornecimento, mas anulou o empenho antes do encerramento do exercício; não houve inscrição em restos a pagar. Depois de 31 de dezembro, a autoridade competente confirmou que a obrigação continua válida e que o orçamento de origem tinha crédito próprio com saldo suficiente, embora a despesa não tenha sido processada na época. Como existiu empenho inicial, o pagamento no exercício corrente deve ser classificado como resto a pagar não processado.",
     "correctAnswer": "E",
-    "explanation": "A Lei nº 4.320/1964, arts. 36 e 37, distingue restos a pagar — despesas empenhadas e não pagas até 31 de dezembro — de despesas de exercícios anteriores (DEA), que podem incluir compromisso reconhecido após o encerramento e não inscrito em restos a pagar por motivo legal. Cancelada a inscrição e rompida a continuidade orçamentária, o pagamento posterior pode exigir classificação como DEA, conforme o caso e o reconhecimento da obrigação. Se o empenho permanecesse válido e fosse inscrito, seria resto a pagar.",
+    "explanation": "Restos a pagar (RP) são despesas empenhadas e não pagas até 31 de dezembro (Lei nº 4.320/1964, art. 36). No caso, o empenho foi anulado antes do encerramento e não havia inscrição válida; por isso, o empenho inicial não mantém a despesa como RP não processado. Isso não apaga um direito material comprovado do fornecedor. Como a autoridade confirmou crédito próprio com saldo suficiente no orçamento de origem e que a despesa não se processou na época, o pagamento pode ser feito como Despesa de Exercício Anterior (DEA), observados o reconhecimento formal, a dotação específica atual e o art. 37 da mesma lei. Se o empenho tivesse permanecido válido e a despesa fosse inscrita no encerramento, o tratamento poderia ser RP; a inscrição cancelada ou inexistente não deve ser confundida com esse cenário.",
     "sourceNote": "Lei nº 4.320/1964, arts. 36 e 37.",
     "theoryRefs": [
       "article:art-6e4e79c7f4bb4aa3#RP × DEA: onde se rompe a continuidade"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. A decisão depende de seguir a continuidade do empenho até 31/12 e separar RP (Lei nº 4.320/1964, art. 36) de DEA (art. 37). Não foi localizado item diretamente equivalente no recorte oficial da Câmara 2025/Cargo 1 consultado; comparação individual pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -348,7 +348,7 @@
     "theoryRefs": [
       "article:art-0fb9b88e4d6c4151#Gatilho, prazo, sujeitos e alcance"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Comparação direta limitada ao mecanismo: o item 125 da P2 oficial CEBRASPE/Câmara, edital 2025, Cargo 1, também apresenta cenário de execução bimestral para julgar gatilho, sujeito, prazo e alcance da limitação fiscal; gabarito definitivo E. Este item autoral desloca o foco para a autonomia de cada Poder e do Ministério Público no art. 9º da LRF. A semelhança sustenta comparação de operação, não previsão de dificuldade."
   },
   {
     "concursoId": "camara-2026",
@@ -375,7 +375,7 @@
     "theoryRefs": [
       "article:art-91ab320cdfb64b8a#Riscos, limitação de empenho e final de mandato"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O mecanismo examinado é obrigacao-final-mandato-e-disponibilidade-liquida, com fundamento em art-91ab320cdfb64b8a e na seção teórica indicada. Não foi localizada comparação oficial individual equivalente no recorte da Câmara 2025/Cargo 1 consultado; a calibração competitiva item a item permanece pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -397,12 +397,12 @@
     "cognitiveOperation": "Integração",
     "statement": "Uma sociedade é controlada pela União e recebe recursos do Tesouro para custear despesas com pessoal e custeio geral. Por isso, a equipe concluiu que suas despesas devem aparecer no orçamento de investimento, pois esse orçamento abrange toda empresa controlada, independentemente da origem dos recursos. O controle societário é suficiente para essa classificação.",
     "correctAnswer": "E",
-    "explanation": "A estatal descrita é dependente: além de controlada pela União, recebe recursos para pessoal e custeio em geral, hipótese da LRF, art. 2º, III. Sua programação integra, em regra, o orçamento fiscal ou o da seguridade social conforme a área; o orçamento de investimento das estatais se destina, em regra, aos investimentos de empresas não dependentes. O art. 165, § 5º, da Constituição e o critério de dependência devem ser lidos em conjunto. Se a empresa não recebesse recursos para pessoal, custeio ou capital (salva a exceção de aumento de participação acionária), seria preciso reavaliar a dependência e o enquadramento.",
+    "explanation": "O controle societário responde quem detém a maioria do capital votante; não basta para definir a esfera orçamentária de todas as despesas. Como a sociedade controlada recebe recursos da União para pessoal e custeio geral, ela preenche a definição de empresa estatal dependente da LRF, art. 2º, II e III. Em regra, sua programação fica nos orçamentos fiscal ou da seguridade social, conforme a finalidade, e o orçamento de investimento não abrange indistintamente toda empresa controlada. Há regimes transitórios específicos em que uma estatal juridicamente dependente pode adotar regras orçamentárias próprias das não dependentes, conforme os requisitos da LDO e do Decreto nº 12.500/2025; o caso não informa contrato de gestão ou outro requisito desse regime. Logo, controle isolado não sustenta a conclusão da equipe. Se a empresa fosse não dependente, ainda seria necessário distinguir o orçamento de investimento das demais despesas operacionais.",
     "sourceNote": "CF, art. 165, § 5º; LC nº 101/2000, art. 2º, II e III.",
     "theoryRefs": [
       "article:art-74d90e9fa1b3452c#Três orçamentos em uma lei"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O item combina o teste de dependência da LRF (finalidade do recurso) com o critério de esfera da LOA (CF, art. 165, § 5º) e reconhece a ressalva dos regimes transitórios da LDO federal. Não foi localizada comparação item a item com prova oficial da Câmara 2025/Cargo 1; a transferência competitiva permanece pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -422,14 +422,14 @@
     "mechanism": "competencia-da-comissao-versus-deliberacao-plenaria",
     "questionType": "situacao-contextualizada",
     "cognitiveOperation": "Integração",
-    "statement": "Na análise de projeto de crédito especial, a CMO examinou a proposta e emitiu parecer favorável a uma emenda, recomendando sua aprovação. A comissão registrou que sua atribuição constitucional de examinar projetos orçamentários e emitir parecer não elimina a etapa seguinte: a emenda ainda deve ser apreciada pelo Plenário das duas Casas do Congresso, na forma regimental. Essa descrição distingue corretamente a função da comissão da deliberação legislativa.",
+    "statement": "Na tramitação de projeto de crédito especial, a Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO) examinou uma emenda e emitiu parecer favorável. Em seguida, a matéria foi submetida à apreciação do Plenário das duas Casas, na forma regimental, e a emenda foi aprovada antes de sua incorporação ao texto final. Quanto à sequência de análise e deliberação da emenda, o parecer da CMO e a apreciação plenária desempenharam etapas distintas do processo orçamentário.",
     "correctAnswer": "C",
-    "explanation": "O item está correto. A Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO) examina projetos orçamentários e emite parecer (Constituição Federal, art. 166, § 1º), mas o parecer não é a decisão final do Congresso. O § 2º determina que as emendas sejam apresentadas à comissão mista, que sobre elas emitirá parecer, e sejam apreciadas pelo Plenário das duas Casas, segundo o regimento comum. Portanto, a CMO recomenda e organiza a análise; deputados e senadores deliberam. Se a questão dissesse que o parecer da CMO, sozinho, incorpora a emenda à lei, estaria errada.",
+    "explanation": "A Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO) examina projetos orçamentários e emite parecer, conforme a Constituição, art. 166, § 1º. Esse parecer instrui a decisão, mas não substitui a deliberação: o § 2º determina que as emendas sejam apresentadas à comissão, que sobre elas opina, e apreciadas pelo Plenário das duas Casas do Congresso Nacional, na forma regimental. No caso, primeiro houve parecer e depois apreciação plenária; a incorporação ocorreu após a aprovação. Se a emenda tivesse sido incorporada apenas com base no parecer, sem a etapa plenária, a sequência não atenderia ao dispositivo.",
     "sourceNote": "Constituição Federal, art. 166, §§ 1º e 2º.",
     "theoryRefs": [
       "article:art-d8f21b70c49e563a#Quem faz o quê: competências e limites"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O caso testa a fronteira entre competência de exame e parecer da CMO (CF, art. 166, § 1º) e deliberação plenária obrigatória das emendas (§ 2º). Não foi localizado item de orçamento com a mesma sequência processual no recorte oficial da Câmara 2025/Cargo 1 consultado; comparação individual pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -449,14 +449,14 @@
     "mechanism": "requisitos-temporais-fonte-e-finalidade",
     "questionType": "situacao-contextualizada",
     "cognitiveOperation": "Integração normativa",
-    "statement": "No exercício corrente, o resultado primário do exercício anterior superou o limite inferior da meta. O Executivo, porém, não adotou no ano anterior as medidas adicionais de limitação previstas na legislação fiscal. A unidade propôs abrir crédito adicional para investimento estruturante, alegando que o resultado anterior favorável basta para autorizar a operação e que o valor pode superar o contingenciamento anterior se a meta atual for preservada.",
+    "statement": "Na apuração oficial do resultado primário do exercício anterior, feita nos termos da Lei Complementar nº 200/2023 e computadas as eventuais deduções à meta, o resultado superou o limite inferior do intervalo de tolerância. Naquele exercício, porém, o Executivo não adotou as medidas de limitação previstas no art. 6º-C da mesma lei. Ainda assim, propôs crédito adicional para investimento estruturante, sustentando que o resultado favorável basta e que o valor pode superar o contingenciamento anterior, desde que a meta do exercício corrente seja preservada.",
     "correctAnswer": "E",
-    "explanation": "A LC nº 239/2026, art. 12, condiciona a abertura de crédito adicional federal para investimento estruturante ao resultado primário do exercício anterior acima do limite inferior e à adoção, naquele exercício, das medidas do art. 6º-C. O crédito fica limitado ao montante do contingenciamento adicional realizado, além de dever ser compatível com a meta do ano corrente. As condições são cumulativas. Se as medidas adicionais tivessem sido adotadas no exercício anterior e o crédito não ultrapassasse o limite legal, esse impedimento específico poderia ser removido, ainda sujeito às demais regras orçamentárias.",
+    "explanation": "A Lei Complementar nº 239/2026, art. 12, exige cumulativamente que o resultado primário do exercício anterior, apurado segundo a LC nº 200/2023 e consideradas eventuais deduções à meta, supere o limite inferior do intervalo de tolerância e que, naquele exercício, tenham sido adotadas as medidas do art. 6º-C. A ausência dessas medidas impede a abertura autorizada por essa regra, apesar do resultado favorável. Além disso, o parágrafo único limita o crédito ao montante do contingenciamento de despesas resultante da adoção das medidas do art. 6º-C; esse crédito não é contabilizado no limite do art. 3º da LC nº 200, mas deve observar a meta de resultado primário do exercício de abertura. Logo, preservar a meta corrente não substitui os requisitos anteriores nem permite exceder o limite legal.",
     "sourceNote": "LC nº 239/2026, arts. 6º-C e 12.",
     "theoryRefs": [
       "article:art-87b69e1d4ac54f20#Crédito adicional federal para investimento estruturante: LC nº 239/2026"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O item combina apuração do resultado após deduções, adoção prévia das medidas do art. 6º-C e teto vinculado ao contingenciamento resultante dessas medidas (LC nº 239/2026, art. 12). A lei é superveniente à prova da Câmara 2025/Cargo 1; a calibração pelo exame anterior não pode validar o conteúdo novo. Comparação direta com prova posterior ainda indisponível."
   },
   {
     "concursoId": "camara-2026",
@@ -483,6 +483,6 @@
     "theoryRefs": [
       "article:art-6e4e79c7f4bb4aa3#Regra transitória da LC nº 239/2026 para certos restos a pagar"
     ],
-    "calibrationNote": "Item autoral; nível difícil é estimativa editorial, não dificuldade estatística. A estrutura foi comparada com a prova objetiva oficial CEBRASPE da Câmara dos Deputados, edital 2025, Cargo 1 (Analista Legislativo – Processo Legislativo e Gestão), aplicada em 08/03/2026, P2: itens 119–126. O item 125 apresenta cenário de execução bimestral e exige julgar agente, prazo e critério da limitação fiscal; gabarito definitivo E. O item 126, sobre emendas à LOA, foi anulado e não é usado como referência de gabarito. Amostra limitada: não comprova dificuldade medida nem prevê a prova de 2026. Caderno: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/B2488E2CFFA8DFA75CFAE86B83860AACDF488497CC3A9C4E33E11FF7121A8490.pdf ; gabarito definitivo: https://cdn.cebraspe.org.br/concursos/CD_25_NS/arquivos/E01DCB982BAA0FA752C2FEA22CBFB4A0F40965D309F70984B1E43BDAE0C78BDA.pdf"
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O mecanismo examinado é limite-material-da-regra-transitoria, com fundamento em art-6e4e79c7f4bb4aa3 e na seção teórica indicada. Não foi localizada comparação oficial individual equivalente no recorte da Câmara 2025/Cargo 1 consultado; a calibração competitiva item a item permanece pendente."
   }
 ]

@@ -688,6 +688,35 @@ if (!capitulosNoPercurso.length || new Set(capitulosNoPercurso.map(x => x.articl
     capitulosNoPercurso.some(ch => !artigosOrcamentoCamara.includes(ch.articleId) || !artigosPorIdOrcamento.has(ch.articleId))) {
   throw Error('O percurso de Orçamento da Câmara contém artigos sem identidade pública no catálogo.');
 }
+
+
+// Questões difíceis autorais de Orçamento da Câmara: treino competitivo com correção.
+// Ficam fora do banco básico de Aprendizagem e dos IDs reservados à avaliação independente.
+const orcamentoDificeis=JSON.parse(fs.readFileSync(path.join(rootDir,'data/questoes-camara-orcamento-dificeis.json'),'utf8'));
+const artigosOrcamentoSet=new Set(artigosOrcamentoCamara);
+const idsBancoAntesOrcamento=new Set(questoesPublicas.map(q=>q.id));
+const idsOrcamento=new Set();
+const gabaritoOrcamento={C:0,E:0};
+if(!Array.isArray(orcamentoDificeis)||orcamentoDificeis.length<15||orcamentoDificeis.length>30)
+  throw Error('Lote difícil de Orçamento fora do intervalo aprovado.');
+for(const q of orcamentoDificeis){
+ const required=['id','concursoId','subjectId','subjectName','unitId','unitName','examPart','editalRef','articleId','section','conceptId','mechanism','format','origin','estimatedDifficulty','questionType','cognitiveOperation','statement','correctAnswer','explanation','sourceNote'];
+ const officialEditalCode=officialCodeByReference.get(referenceKey(q.unitId,q.editalRef));
+ const sourcePath=arquivosPublicosPorId.get(q.articleId);
+ const sectionExists=conteudosPorPath.get(sourcePath)?.split(/\r?\n/).some(linha=>linha.replace(/^#{1,6} /,'')===q.section);
+ if(!required.every(k=>typeof q[k]==='string'&&q[k].trim())||
+   q.concursoId!=='camara-2026'||q.subjectId!=='orcamento-publico'||q.unitId!=='processo-orcamentario'||q.examPart!=='P2'||
+   q.format!=='CE'||q.origin!=='inedita'||q.estimatedDifficulty!=='dificil'||!['C','E'].includes(q.correctAnswer)||
+   !artigosOrcamentoSet.has(q.articleId)||!officialEditalCode||!sectionExists||
+   !Array.isArray(q.theoryRefs)||!q.theoryRefs.includes('article:'+q.articleId+'#'+q.section)||
+   q.statement.length<180||q.explanation.length<180||idsBancoAntesOrcamento.has(q.id)||idsOrcamento.has(q.id)||reservedQuestionIds.has(q.id))
+   throw Error('Questão difícil de Orçamento inválida: '+q.id);
+ idsOrcamento.add(q.id);gabaritoOrcamento[q.correctAnswer]++;
+ questoesPublicas.push({...Object.fromEntries(['id','concursoId','subjectId','subjectName','unitId','unitName','examPart','editalRef','articleId','section','theoryRefs','conceptId','mechanism','format','origin','estimatedDifficulty','questionType','cognitiveOperation','statement','correctAnswer','explanation'].map(k=>[k,q[k]])),officialEditalCode});
+}
+if(Math.abs(gabaritoOrcamento.C-gabaritoOrcamento.E)>1)throw Error('Gabarito do lote difícil de Orçamento desequilibrado.');
+console.log(`✓ ${orcamentoDificeis.length} questões difíceis de Orçamento integradas ao treino competitivo.`);
+
 const catalogoCamaraFlashcards = catalogoMaterias.contests.find(contest => contest.concursoId === 'camara-2026');
 const trilhasCapitulosFlashcards = buildCamaraFlashcardChapterTracks(rootDir, catalogoCamaraFlashcards, manifesto);
 const rotulosMateriasCamara = Object.fromEntries(catalogoCamaraFlashcards.subjects.map(subject => [subject.subjectId, subject.rotulo]));

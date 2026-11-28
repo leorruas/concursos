@@ -3,12 +3,14 @@ title: "Câmara dos Deputados 2026 — Analista Legislativo — Divulgação Ins
 type: "edital"
 status: "ativo"
 created: 2026-10-02
-updated: 2026-11-05
+updated: 2026-11-28
 ---
 
 # Câmara dos Deputados 2026 — Divulgação Institucional
 
-Fonte: Edital nº 1 — Câmara dos Deputados — Analista Legislativo, de 2 de outubro de 2026, executado pelo Cebraspe.
+Fonte primária: [Edital nº 1 — Câmara dos Deputados — Analista Legislativo, de 2 de outubro de 2026, versão consolidada até o Edital nº 7, de 18 de novembro de 2026 (PDF oficial do Cebraspe)](https://cdn.cebraspe.org.br/concursos/CD_26_ANALISTA/arquivos/560D92CE673D575FC9D1F95DF564F68524BC7CA9146A6E113C2F0C04313D67EB.pdf). Conferir também a [página oficial do concurso no Cebraspe](https://www.cebraspe.org.br/concursos/cd_26_analista) para comunicados posteriores.
+
+**Versão deste resumo:** conferida em 28/11/2026; contempla a retificação nº 7. Foram verificadas no texto consolidado as regras de prova, o programa e as retificações que afetam o Cargo 1. O resumo tem finalidade de navegação; o PDF oficial prevalece em caso de divergência.
 
 ## Cargo-alvo
 
@@ -50,6 +52,8 @@ Valor total: **60 pontos**.
 - 1 peça técnica sobre conhecimentos específicos, até 50 linhas, valendo 30 pontos.
 
 Aprovação: nota final da discursiva igual ou superior a 30 pontos.
+
+A prova objetiva tem 180 pontos no total, divididos igualmente entre P1 e P2. Cada item poderá contemplar mais de um objeto de avaliação (edital, itens 8.1 e 14.2.2). Para a meta de 95% líquida, conservar a fórmula +1/−1/0 já registrada no plano de preparação e calcular 171/180; a nota líquida de treino não se confunde com os mínimos eliminatórios por prova.
 
 ## Cronograma essencial
 
@@ -112,6 +116,11 @@ Procedimentos legislativos; etapas; comissões; pareceres; deliberação; votaç
 ## Ciência Política
 
 Ciência Política e teoria política; regimes; sistemas e formas de governo; representação; relações entre Poderes; sistemas eleitorais; partidos políticos; organização política brasileira; política internacional contemporânea; teoria e formação do Estado; formação do Estado brasileiro; história do voto e dos partidos no Brasil.
+
+## Retificações incorporadas no resumo
+
+- **Edital nº 5 (15/10/2026):** requisito profissional do Cargo 1 retificado para registro no Ministério do Trabalho e Emprego; mantido acima.
+- **Versão consolidada até o Edital nº 7 (18/11/2026):** usada como fonte para a estrutura objetiva, cronograma e objetos do Cargo 1 resumidos nesta nota. Consultar o PDF vinculado acima para o teor integral de cada retificação; não inferir que retificação de outro cargo se aplica ao Cargo 1.
 
 ## Projeto de preparação
 

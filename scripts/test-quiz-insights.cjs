@@ -271,6 +271,36 @@ for(const caseId of ['autotutela-vantagem-mensal','fiscalizacao-limpeza-dedicaca
   items.map(q=>q.id));
  assert.equal(sharedCasePracticeIds(camaraPool,new Set([...otherSeenIds,items[0].id])).length,0);
 }
+const weekStartInStudyZone=getFunction(quizSource,'weekStartInStudyZone','cumulativeWeeklySelection');
+assert.equal(weekStartInStudyZone('2026-11-28'),'2026-11-23','semana começa na segunda-feira do fuso de estudo');
+const cumulativeStart=quizSource.indexOf('function cumulativeWeeklySelection(');
+const cumulativeEnd=quizSource.indexOf('async function startAssessment(',cumulativeStart);
+const cumulativeWeeklySelection=vm.runInNewContext('('+quizSource.slice(cumulativeStart,cumulativeEnd).trim()+')',{
+ Map,Set,Array,Boolean,Number,
+ data:{questions:Array.from({length:80},(_,index)=>({
+  id:'weekly-q-'+index,concursoId:'camara-2026',format:'CE',
+  subjectId:index%4<2?'s1':'s2',unitId:['u1','u2','u3','u4'][index%4]
+ }))},
+ seenByContest:new Map([['camara-2026',new Set(['weekly-q-0'])]]),
+ reservedQuestionIds:new Set(),loggedIn:true,shuffle:items=>items.slice(),storeRead:()=>[],
+ answeredQuestionIds:()=>new Set(['weekly-q-1']),
+ weekStartInStudyZone:()=> '2026-11-23'
+});
+const weeklySelection=cumulativeWeeklySelection({asOf:'2026-11-28',completedWeeklySimulationWeeks:[],coverage:{units:[
+ {subjectId:'s1',unitId:'u1',studyStatus:'evaluated'},
+ {subjectId:'s1',unitId:'u2',studyStatus:'studied-unassessed'},
+ {subjectId:'s2',unitId:'u3',studyStatus:'evaluated'},
+ {subjectId:'s2',unitId:'u4',studyStatus:'studied-unassessed'},
+ {subjectId:'s2',unitId:'unseen',studyStatus:'confirmed-not-studied'}
+ ]}},'camara-2026');
+assert.equal(weeklySelection.ids.length,20);
+assert.equal(weeklySelection.subjectCount,2);
+assert.equal(weeklySelection.unitCount,4);
+assert.ok(!weeklySelection.ids.includes('weekly-q-0')&&!weeklySelection.ids.includes('weekly-q-1'));
+assert.equal(cumulativeWeeklySelection({asOf:'2026-11-28',completedWeeklySimulationWeeks:['2026-11-23'],coverage:{units:[]}},'camara-2026'),null,
+ 'não oferece outra bateria depois de concluir a semana');
+assert.equal(cumulativeWeeklySelection({asOf:'2026-11-28',coverage:{units:[{subjectId:'s1',unitId:'u1',studyStatus:'unknown'}]}},'camara-2026'),null,
+ 'unidade sem evidência de estudo fica fora da seleção');
 for (const [contestId, caseId] of [
  ['camara-2026','orcamento-camara-auditorio-e-veto'],
  ['cgu-2026','orcamento-cgu-oficina-e-fechamento'],

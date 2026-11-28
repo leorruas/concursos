@@ -103,6 +103,9 @@ O change set deve declarar `ingestionFingerprint` igual ao fingerprint produzido
 
 O próprio `ingest-safe.js` acrescenta à transação o registro em `data/ingestoes-processadas.json` e, quando a entrada é a inbox canônica, a limpeza de `00 inbox/00 ingestão.md`. Assim, dados, ledger e housekeeping são efetivados ou revertidos juntos.
 
+
+**Árvore pública sem sobreposição privada:** em `leorruas/concursos`, use `node scripts/apply-changeset.js --file caminho/change-set.json --public-only`. Esse perfil mantém as precondições e o rollback transacional e executa `node scripts/preflight-vault.js` após a escrita, incluindo invariantes públicas, testes específicos, build e privacidade. O perfil padrão permanece obrigatório para a árvore completa com os dados privados; o modo público não substitui validações nem acessa/grava o cofre.
+
 ## Critério de conclusão
 
 Uma operação multi-arquivo só pode ser descrita como concluída quando:

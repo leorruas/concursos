@@ -129,6 +129,12 @@ A competência do Tribunal de Contas da União (TCU) varia conforme o objeto e a
 
 **Objeto e iniciativa da fiscalização:** o Tribunal pode auditar unidades administrativas dos três Poderes por iniciativa própria, de uma Casa do Congresso ou de comissão técnica ou de inquérito. A auditoria operacional sobre órgão do Judiciário avalia sua atuação administrativa, sem rever o mérito de decisões jurisdicionais. Recursos repassados pela União por convênio permanecem sujeitos à fiscalização quanto à aplicação. Qualquer Casa ou comissão pode requisitar informações sobre a fiscalização e seus resultados (Constituição Federal, art. 71, IV, VI e VII).
 
+### 3.3 Relatórios de atividades ao Congresso (CF, art. 71, § 4º)
+
+Além de exercer o controle externo, o Tribunal de Contas da União (TCU) deve encaminhar ao Congresso Nacional relatórios sobre **suas próprias atividades em duas periodicidades cumulativas: trimestral e anual**. O relatório anual não substitui os trimestrais: enviar apenas um relatório no fim do ano deixa de cumprir a obrigação periódica prevista no art. 71, § 4º, da Constituição.
+
+Essa obrigação não se confunde com o **parecer prévio sobre as contas anuais do Presidente da República**, previsto no art. 71, I. O parecer subsidia o Congresso no julgamento das contas presidenciais; os relatórios do § 4º informam o Congresso sobre a atividade do próprio TCU. Assim, o envio do parecer sobre as contas não dispensa os relatórios trimestrais e anual, e o relatório anual de atividades não substitui o parecer prévio. [Constituição Federal, art. 71, I e § 4º](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm).
+
 ---
 
 ## 4. Julgamento das contas do Presidente da República (CF, art. 49, IX e art. 71, I)

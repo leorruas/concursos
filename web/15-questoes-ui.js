@@ -308,14 +308,14 @@ function sharedCasePracticeIds(pool,seen){
  }
  return [...cases.values()].find(ids=>ids.length>=2&&ids.every(id=>!seen.has(id)))||[];
 }
-function renderSuggestions(review,repeat){
+function renderSuggestions(review,repeat,weekly){
  const list=$('qs-suggestion-list'), exam=contest();
  list.replaceChildren();
  if(!exam || exam.id==='dataprev-2026'){toggle('qs-suggestions',false);return;}
  const pool=available().filter(q=>!q.annulled);
  const seen=new Set([...(seenByContest.get(exam.id)||[]), ...storeRead()
   .filter(s=>s.concursoId===exam.id).flatMap(s=>s.answers.map(a=>a.questionId))]);
- function offer(title, reason, ids, mode='aprendizagem'){
+ function offer(title, reason, ids, mode='aprendizagem',sessionMeta={}){
   if(!ids.length)return;
   const quantity=ids.length+' '+(ids.length===1?'questão':'questões');
   const button=elem('button'), count=elem('span',quantity), description=elem('span',reason);
@@ -325,11 +325,15 @@ function renderSuggestions(review,repeat){
   button.setAttribute('aria-describedby',description.id);
   count.className='qs-meta';description.className='qs-suggestion-reason';
   button.append(elem('strong',title),count,description);
-  button.addEventListener('click',()=>start(ids,mode));
+  button.addEventListener('click',()=>start(ids,mode,sessionMeta));
   list.append(button);
  }
  if(review)offer('Reteste de conceitos vencidos',review.title,review.questionIds,'reteste');
  else if(repeat)offer('Refazer questão anterior',repeat.title,[repeat.repeatQuestionId]);
+ if(weekly)offer('Simulado cumulativo da semana',
+  weekly.ids.length+' questões inéditas entre '+weekly.subjectCount+' matéria(s) e '+weekly.unitCount+
+  ' unidade(s) já estudadas; correção somente ao final.',weekly.ids,'simulado',
+  {weeklyCumulative:true,weekStart:weekly.weekStart});
  offer('Diagnóstico misto','Questões distribuídas entre matérias de '+exam.nome+'.',choose(10,pool));
  const official=loggedIn?pool.filter(q=>q.officialSource&&!seen.has(q.id)):[];
  if(official.length&&(!loggedIn||seenByContest.has(exam.id))){
@@ -388,6 +392,7 @@ async function updateSuggestions(){
    title:includedTopics.size===1?[...includedTopics][0].title:
     'Questões inéditas de '+includedTopics.size+' temas da sua fila de revisão.'
   }:null;
+  const weekly=cumulativeWeeklySelection(adaptive,exam);
   const retests=new Map();
   for(const id of questionIds){
    const q=data.map.get(id);if(!q)continue;
@@ -397,11 +402,54 @@ async function updateSuggestions(){
   retestsByContest.set(exam,retests);
   reviewQueueLoaded.add(exam);
   const repeat=(adaptive?.recommendations||[]).find(item=>item.state==='review-pending'&&valid(item.repeatQuestionId));
-  renderSuggestions(review,repeat);
+  renderSuggestions(review,repeat,weekly);
   availability();
  }catch{
   if(request===suggestionRequest){renderSuggestions();availability();}
  }
+}
+function weekStartInStudyZone(date){
+ if(typeof date!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(date))return null;
+ const value=new Date(date+'T12:00:00Z');
+ if(!Number.isFinite(value.getTime()))return null;
+ value.setUTCDate(value.getUTCDate()-((value.getUTCDay()+6)%7));
+ return value.toISOString().slice(0,10);
+}
+function cumulativeWeeklySelection(adaptive,examId){
+ if(examId!=='camara-2026'||!Array.isArray(adaptive?.coverage?.units))return null;
+ const weekStart=weekStartInStudyZone(adaptive.asOf);
+ if(!weekStart)return null;
+ const completedThisWeek=(adaptive.completedWeeklySimulationWeeks||[]).includes(weekStart)||
+  storeRead().some(saved=>saved.concursoId===examId&&saved.weeklyCumulative===true&&
+   saved.weekStart===weekStart&&Boolean(saved.finishedAt));
+ if(completedThisWeek)return null;
+ const studied=new Set(adaptive.coverage.units
+  .filter(unit=>['evaluated','studied-unassessed'].includes(unit.studyStatus)&&unit.subjectId&&unit.unitId)
+  .map(unit=>unit.subjectId+'::'+unit.unitId));
+ if(!studied.size)return null;
+ const seen=new Set([...(seenByContest.get(examId)||[]),...answeredQuestionIds(examId)]);
+ const questions=(data?.questions||[]).filter(q=>q.concursoId===examId&&q.format==='CE'&&q.unitId&&
+  studied.has(q.subjectId+'::'+q.unitId)&&!reservedQuestionIds.has(q.id)&&!seen.has(q.id)&&
+  (!q.officialSource||loggedIn)&&!q.annulled);
+ const groups=new Map();
+ for(const q of shuffle(questions)){
+  const key=q.subjectId+'::'+q.unitId;
+  if(!groups.has(key))groups.set(key,[]);
+  groups.get(key).push(q);
+ }
+ const order=shuffle([...groups.keys()]),ids=[],subjects=new Set(),units=new Set();
+ for(let round=0;ids.length<20;round++){
+  let added=false;
+  for(const key of order){
+   const q=groups.get(key)?.[round];
+   if(!q)continue;
+   ids.push(q.id);subjects.add(q.subjectId);units.add(q.unitId);added=true;
+   if(ids.length===20)break;
+  }
+  if(!added)break;
+ }
+ if(ids.length<10)return null;
+ return {ids,weekStart,subjectCount:subjects.size,unitCount:units.size};
 }
 async function startAssessment(){
  if(!privateOrigin||!loggedIn||contest()?.id!=='camara-2026'){status('Entre na versão autenticada e selecione Câmara dos Deputados.');return;}
@@ -424,7 +472,7 @@ async function startAssessment(){
   availability();
  }
 }
-function start(recommended, directedMode='aprendizagem'){
+function start(recommended, directedMode='aprendizagem',sessionMeta={}){
  const directed=Array.isArray(recommended);
  if(!directed&&selected('qs-mode')==='avaliacao'){void startAssessment();return;}
  const n=directed?recommended.length:Number($('qs-count').value);if(!Number.isInteger(n)||n<1||n>100){status('Escolha entre 1 e 100 questões.');return;}
@@ -436,7 +484,9 @@ function start(recommended, directedMode='aprendizagem'){
  if(!directed&&availableCount<n&&!window.confirm('Há '+availableCount+' questões para esta seleção. Iniciar com essa quantidade?'))return;
  const selection=$('qs-unidade').value;
  const unitId=scope==='single'&&!directed?(singleSubjectRanges.get(selection)?.unitId??null):null;
- const c=contest();session={version:1,id:id(),concursoId:c.id,concursoName:c.nome,directed,mode:directed?directedMode:selected('qs-mode'),scope:directed||custom?'mixed':scope,subjectId:!directed&&selected('qs-scope')==='single'?$('qs-materia').value:null,unitId,questionSelection:!directed&&scope==='single'?(selected('qs-content-filter')||'algorithm'):'algorithm',startedAt:new Date().toISOString(),finishedAt:null,ids:directed?recommended:choose(Math.min(n,availableCount),pool),answers:[]};
+ const c=contest(),sessionId=sessionMeta.weeklyCumulative
+  ?'simulado-cumulativo-'+sessionMeta.weekStart+'-'+recommended.length+'-'+id():id();
+ session={version:1,id:sessionId,concursoId:c.id,concursoName:c.nome,directed,mode:directed?directedMode:selected('qs-mode'),scope:directed||custom?'mixed':scope,subjectId:!directed&&selected('qs-scope')==='single'?$('qs-materia').value:null,unitId,questionSelection:!directed&&scope==='single'?(selected('qs-content-filter')||'algorithm'):'algorithm',...sessionMeta,startedAt:new Date().toISOString(),finishedAt:null,ids:directed?recommended:choose(Math.min(n,availableCount),pool),answers:[]};
  storeWrite();toggle('qs-config',false);toggle('qs-play',true);toggle('qs-summary',false);playing(true);render();readingStart();status('Bateria iniciada. Respostas registradas após cada envio.');
 }
 function question(){return session?.mode==='avaliacao'?session.questions?.[session.answers.length]:data.map.get(session.ids[session.answers.length]);}
@@ -577,7 +627,7 @@ async function finish(){
  if(!session.finishedAt){session.finishedAt=new Date().toISOString();storeWrite();}
  localStorage.removeItem(ACTIVE);toggle('qs-play',false);toggle('qs-config',false);toggle('qs-summary',true);playing(false);
  window.scrollTo({top:0,behavior:'instant'});
- $('qs-result-context').textContent=session.concursoName+' / '+({aprendizagem:'aprendizagem',reteste:'reteste espaçado',avaliacao:'avaliação independente',simulado:'bateria histórica'}[session.mode]||session.mode);
+ $('qs-result-context').textContent=session.concursoName+' / '+(session.weeklyCumulative?'simulado cumulativo semanal':({aprendizagem:'aprendizagem',reteste:'reteste espaçado',avaliacao:'avaliação independente',simulado:'bateria histórica'}[session.mode]||session.mode));
  const correct=session.answers.filter(a=>a.result==='correct').length;
  const wrong=session.answers.filter(a=>a.result==='incorrect').length;
  const blank=session.answers.filter(a=>a.result==='blank').length;

@@ -5,6 +5,7 @@ import { assertCamaraTiQuestionAllowed } from './camara-ti-question-guard.js';
 // Sessões pequenas são entradas; ledger e blocos marcados são projeções reproduzíveis.
 import fs from 'node:fs';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { buildSubjectContexts, validateLearning, examProfile } from './study-context.js';
 import { aplicarChangeSet, fileSha256 } from './changeset-transaction.js';
@@ -104,7 +105,7 @@ export function validateSession(s, filename, root, concursos) {
     assert(!q.discipline.includes('/') && !q.discipline.includes('..') && (s.schemaVersion >= 2 || fs.existsSync(path.join(root, avancos))), `${s.id}: criar/indexar avanços da disciplina antes: ${avancos}`);
   }
 }
-export function mergeSessions(legacy, sessions) {
+export function mergeSessions(legacy, sessions, questionBank = []) {
   const ledger = structuredClone(legacy);
   ledger.questions = ledger.questions.filter(q => !q.sessionFile);
   ledger.simulations = ledger.simulations.filter(s => !s.sessionFile);
@@ -112,6 +113,13 @@ export function mergeSessions(legacy, sessions) {
   const sources = new Set(ledger.simulations.map(s => s.id));
   const camaraStatements = new Map();
   const statementKey = q => q.statement.normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
+  const bankByStatement = new Map();
+  for (const q of questionBank) {
+    if (!text(q?.id) || !text(q?.statement)) continue;
+    const key = statementKey(q);
+    if (!bankByStatement.has(key)) bankByStatement.set(key, new Set());
+    bankByStatement.get(key).add(q.id);
+  }
   for (const q of ledger.questions.filter(q => q.concursoId === 'camara-2026' && text(q.statement))) {
     camaraStatements.set(statementKey(q), q.id);
   }
@@ -131,7 +139,12 @@ export function mergeSessions(legacy, sessions) {
         camaraStatements.set(key, id);
       }
       assert(!ids.has(id), `Questão duplicada: ${id}`); ids.add(id);
-      return { ...q, id, sourceId: s.id, sessionFile, sourcePath: sessionFile, date: s.date, startedAt: s.startedAt, concursoId: s.concursoId, banca: s.banca,
+      const bankMatches = bankByStatement.get(statementKey(q));
+      const questionId = q.bankQuestionId || q.questionId ||
+        (bankMatches?.size === 1 ? [...bankMatches][0] : `chat-text-${createHash('sha256').update(statementKey(q)).digest('hex')}`);
+      const questionIdentitySource = q.bankQuestionId || q.questionId ? 'session-explicit-id' :
+        bankMatches?.size === 1 ? 'public-catalog-exact-statement' : 'normalized-statement-fingerprint';
+      return { ...q, id, questionId, questionIdentitySource, sourceId: s.id, sessionFile, sourcePath: sessionFile, date: s.date, startedAt: s.startedAt, concursoId: s.concursoId, banca: s.banca,
         checkpointSchema: s.schemaVersion, sessionScope: scope, subjectId: scope==='mixed' ? (q.subjectId || null) : s.subjectId, unitId: scope==='mixed' ? (q.unitId || null) : (q.unitId || s.unitId), trainingMode: s.trainingMode, result: q.annulled ? 'annulled' : q.userAnswer === null ? 'blank' : q.userAnswer === q.correctAnswer ? 'correct' : 'incorrect', errorType: q.errorType ? errors[q.errorType] : null };
     });
     const counts = {new:0,thematic:0,mechanical:0,exact:0};
@@ -223,7 +236,11 @@ export function prepare(root = ROOT, asOf) {
     const session = sessions.find(s => `data/sessoes/${s.id}.json` === q.sessionFile);
     assert(session?.questions.some(item => item.number === q.number), `Questão removida: ${q.id}. Preserve a resposta e anule com motivo.`);
   }
-  const ledger = mergeSessions(legacy, sessions);
+  const questionBankPath = path.join(root, 'data/questoes-camara.json');
+  const questionBank = fs.existsSync(questionBankPath)
+    ? JSON.parse(fs.readFileSync(questionBankPath, 'utf8')).expansao || []
+    : [];
+  const ledger = mergeSessions(legacy, sessions, questionBank);
   const source = new Map(ledger.simulations.map(s => [s.id, s]));
   const qs = ledger.questions;
   // Corte reproduzível: último dia documentado, sem churn a cada build.

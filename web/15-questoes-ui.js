@@ -9,6 +9,7 @@ let cguCatalogLoaded=false;
 let data=null,session=null,loggedIn=false,manifest=new Map(),chapterCatalog=null,shownAt=null;
 let seenByContest=new Map(), retestsByContest=new Map(), reviewQueueLoaded=new Set(), suggestionRequest=0;
 let reservedQuestionIds=new Set();
+const assessmentAvailabilityCache=new Map(),assessmentAvailabilityRequests=new Map();
 const singleSubjectRanges=new Map();
 const contentOrder=new Intl.Collator('pt-BR',{numeric:true});
 const elem=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=String(text);return e;};
@@ -204,6 +205,24 @@ function updateUnits(){
  else $('qs-capitulo-description').textContent='Não há sequência de capítulos para esta matéria no catálogo.';
  availability();
 }
+function localAssessmentExposureIds(){
+ return [...new Set(storeRead().flatMap(saved=>saved.ids||[]))].filter(questionId=>reservedQuestionIds.has(questionId));
+}
+function requestAssessmentAvailability(poolId){
+ if(assessmentAvailabilityRequests.has(poolId))return assessmentAvailabilityRequests.get(poolId);
+ const request=fetch('/v1/study/assessment/availability',{method:'POST',credentials:'same-origin',cache:'no-store',
+  headers:{'Content-Type':'application/json','X-Quiz-Sync':'1'},body:JSON.stringify({poolId,localExposureIds:localAssessmentExposureIds()})})
+  .then(async response=>{
+   const payload=await response.json();
+   if(!response.ok||payload.poolId!==poolId||typeof payload.available!=='boolean')throw Error('Estado da bateria indisponível.');
+   assessmentAvailabilityCache.set(poolId,{available:payload.available,itemCount:payload.itemCount,reason:payload.reason,checkedAt:Date.now()});
+  }).catch(()=>assessmentAvailabilityCache.set(poolId,{available:false,itemCount:0,reason:'pool-unavailable',checkedAt:Date.now()}))
+  .finally(()=>{
+   assessmentAvailabilityRequests.delete(poolId);
+   if(selected('qs-mode')==='avaliacao'&&$('qs-assessment-pool').value===poolId)availability();
+  });
+ assessmentAvailabilityRequests.set(poolId,request);return request;
+}
 function availability(){
  const focused=selected('qs-scope')==='single', custom=selected('qs-scope')==='custom', scopedSelection=focused||custom;
  const mode=selected('qs-mode'),assessmentMode=mode==='avaliacao',retestMode=mode==='reteste';
@@ -221,12 +240,22 @@ function availability(){
   :retestMode?'Questões inéditas do mesmo conceito, liberadas quando o ciclo de revisão vence.'
   :'Resolva e veja a explicação após cada resposta.';
  if(assessmentMode){
-  const canStart=privateOrigin&&loggedIn&&contest()?.id==='camara-2026';
+  const canCheck=privateOrigin&&loggedIn&&contest()?.id==='camara-2026';
   $('qs-availability').textContent=!privateOrigin?'Avaliação independente disponível somente na versão autenticada do estudo.'
    :!loggedIn?'Entre com GitHub para iniciar uma avaliação independente.'
    :contest()?.id!=='camara-2026'?'Selecione Câmara dos Deputados para esta bateria reservada.'
-   :'100 questões inéditas reservadas para esta bateria.';
-  $('qs-start').disabled=!canStart;
+   :'Verificando a elegibilidade e a exposição anterior da bateria…';
+  $('qs-start').disabled=true;
+  if(canCheck){
+   const poolId=$('qs-assessment-pool').value;
+   const state=assessmentAvailabilityCache.get(poolId);
+   if(state&&Date.now()-state.checkedAt<30000){
+    $('qs-availability').textContent=state.available
+     ?state.itemCount+' questões inéditas elegíveis para esta bateria.'
+     :state.reason==='previously-exposed'?'A bateria já teve exposição anterior e não pode medir desempenho independente.':'A bateria está indisponível enquanto sua elegibilidade não for confirmada.';
+    $('qs-start').disabled=!state.available;
+   }else void requestAssessmentAvailability(poolId);
+  }
   return;
  }
  toggle('qs-custom-wrap',custom);
@@ -377,7 +406,7 @@ async function updateSuggestions(){
 async function startAssessment(){
  if(!privateOrigin||!loggedIn||contest()?.id!=='camara-2026'){status('Entre na versão autenticada e selecione Câmara dos Deputados.');return;}
  const poolId=$('qs-assessment-pool').value;
- const localExposureIds=[...new Set(storeRead().flatMap(saved=>saved.ids||[]))].filter(questionId=>reservedQuestionIds.has(questionId));
+ const localExposureIds=localAssessmentExposureIds();
  status('Reservando a bateria inédita…');$('qs-start').disabled=true;
  try{
   const response=await fetch('/v1/study/assessment',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-Quiz-Sync':'1'},
@@ -391,6 +420,7 @@ async function startAssessment(){
   status('Avaliação independente iniciada. A correção e o gabarito ficam indisponíveis até o envio final.');
  }catch(error){
   status('Não foi possível iniciar a avaliação: '+error.message);
+  assessmentAvailabilityCache.delete(poolId);
   availability();
  }
 }
@@ -692,6 +722,7 @@ async function init(){
  $('qs-pool').addEventListener('change',()=>{if(selected('qs-pool')==='aprendizagem'){$('qs-concurso').value='camara-2026';document.querySelector('input[name="qs-scope"][value="single"]').checked=true;}updateSubjects();updateSuggestions();});
  $('qs-concurso').addEventListener('change',()=>{updateSubjects();updateSuggestions();});$('qs-materia').addEventListener('change',updateUnits);
  document.querySelectorAll('input[name="qs-mode"]').forEach(input=>input.addEventListener('change',availability));
+ $('qs-assessment-pool').addEventListener('change',availability);
  $('qs-capitulo').addEventListener('input',()=>{updateChapterDisplay();availability();});
  $('qs-capitulo-prev').addEventListener('click',()=>{$('qs-capitulo').value=String(Math.max(Number($('qs-capitulo').min),Number($('qs-capitulo').value)-1));updateChapterDisplay();availability();});
  $('qs-capitulo-next').addEventListener('click',()=>{$('qs-capitulo').value=String(Math.min(Number($('qs-capitulo').max),Number($('qs-capitulo').value)+1));updateChapterDisplay();availability();});

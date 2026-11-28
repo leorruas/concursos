@@ -79,6 +79,12 @@ assert.equal(learning(signalRows,'camara-2026','direito-constitucional',now).all
 assert.ok(fs.readFileSync(path.join(root,'resultados.html'),'utf8').includes('id="results-quiz-learning"'),'relatório presente');
 const quizHtml=fs.readFileSync(path.join(root,'questoes.html'),'utf8');
 const quizSource=fs.readFileSync(path.join(root,'web/15-questoes-ui.js'),'utf8');
+assert.ok(!quizHtml.includes('Arquivo da Dataprev')&&!quizHtml.includes('qs-archive'),'arquivo Dataprev removido da interface de questões');
+assert.ok(quizHtml.indexOf('id="qs-login"')>quizHtml.indexOf('<footer class="qs-footer">'),'link de login fica fora do painel que some durante a bateria');
+assert.ok(quizHtml.includes('id="qs-sync-retry"'),'há controle visível para repetir uma sincronização pendente');
+assert.ok(quizSource.includes('function showSyncLogin(')&&quizSource.includes('Entrar novamente para sincronizar'),'sessão expirada oferece novo login');
+assert.ok(quizSource.includes("answer.mode!=='avaliacao'"),'retentativas não enviam itens de avaliação antes do encerramento');
+assert.ok(quizSource.includes('pending.slice(i,i+50)'),'pendências são enviadas em lotes limitados');
 const chapterIds=getFunction(quizSource,'quizChapterIds','updateChapterDisplay');
 const editorial=JSON.parse(fs.readFileSync(path.join(root,'data/catalogo-materias-por-concurso.json'),'utf8'));
 const admin=chapterIds(editorial,'camara-2026','direito-administrativo');

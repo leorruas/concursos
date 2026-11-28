@@ -3,6 +3,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
 const {chromium}=require('playwright');
+const baseUrl=process.env.QUIZ_TEST_BASE_URL||'http://127.0.0.1:8765';
 const {questions,editalUnits}=JSON.parse(fs.readFileSync(path.join(__dirname,'../_site/data/questoes-publicas.json'),'utf8'));
 const manifest=new Map(JSON.parse(fs.readFileSync(path.join(__dirname,'../_site/manifest.json'),'utf8'))
  .map(article=>[article.articleId,article]));
@@ -18,7 +19,7 @@ fs.mkdirSync(evidence,{recursive:true});
    const context=await browser.newContext({viewport:{width:preset.width,height:preset.height}});
    // A home usa a cor do texto para titulos editoriais, mesmo em links visitados.
    const home=await context.newPage();
-   await home.goto('http://127.0.0.1:8765/index.html',{waitUntil:'domcontentloaded',timeout:45000});
+   await home.goto(baseUrl+'/index.html',{waitUntil:'domcontentloaded',timeout:45000});
    await home.locator('.disciplina-card').first().waitFor({state:'visible',timeout:25000});
    // A transicao de cor dos cards nao deve interferir na assercao semantica.
    await home.addStyleTag({content:'*,*::before,*::after{transition:none!important;animation:none!important}'});
@@ -74,10 +75,13 @@ fs.mkdirSync(evidence,{recursive:true});
    const page=await context.newPage();
    const errors=[];
    page.on('pageerror',err=>errors.push(err.message));
-   await page.goto('http://127.0.0.1:8765/questoes.html',{waitUntil:'networkidle',timeout:45000});
+   await page.goto(baseUrl+'/questoes.html',{waitUntil:'networkidle',timeout:45000});
    await page.locator('#qs-config').waitFor({state:'attached',timeout:10000});
    await page.locator('#qs-config').evaluate(el=>el.hidden=false);
    await page.locator('#qs-config').waitFor({state:'visible',timeout:10000});
+   assert.equal(await page.locator('.qs-archive').count(),0,'arquivo da Dataprev não aparece na interface de questões');
+   assert.equal(await page.locator('#qs-concurso option[value="dataprev-2026"]').count(),0,'Dataprev não aparece entre os concursos disponíveis na interface de questões');
+   assert.equal(await page.locator('#qs-login').evaluate(el=>el.closest('#qs-config')===null),true,'login fica acessível fora da configuração durante uma bateria');
    assert.equal(await page.locator('#qs-start').isEnabled(),true,'questões precisam carregar');
    await page.screenshot({path:path.join(evidence,preset.name+'-setup.png'),fullPage:true});
    assert.ok(await page.locator('#qs-concurso option[value="cgu-2026"]').count());
@@ -325,7 +329,7 @@ fs.mkdirSync(evidence,{recursive:true});
     return route.fulfill({status:200,contentType:'application/json',body:JSON.stringify(fake)});
    });
    await page.clock.install({time:new Date('2026-11-19T02:59:30Z')});
-   await page.goto('http://127.0.0.1:8765/resultados.html?concurso=camara-2026',{waitUntil:'networkidle'});
+   await page.goto(baseUrl+'/resultados.html?concurso=camara-2026',{waitUntil:'networkidle'});
    await page.locator('#results-content').waitFor({state:'visible',timeout:15000});
    const summary=page.locator('#results-unified-method');
    assert.match(await summary.innerText(), /3 tentativas válidas/);
@@ -526,7 +530,7 @@ fs.mkdirSync(evidence,{recursive:true});
      return route.fulfill({status:401,contentType:'application/json',body:'{}'});
     const pathname=new RegExp('^/resultados-(?:resumo|revisoes|materias|historico)[.]html$').test(requested.pathname)
      ? '/resultados.html':requested.pathname;
-    const upstream=await fetch('http://127.0.0.1:8765'+pathname);
+    const upstream=await fetch(baseUrl+pathname);
     return route.fulfill({status:upstream.status,
      contentType:upstream.headers.get('content-type')||'text/plain',
      body:Buffer.from(await upstream.arrayBuffer())});

@@ -87319,7 +87319,7 @@
       "estimatedDifficulty": "media",
       "statement": "Após a publicação da lei orçamentária anual, uma comissão temática federal deliberou sobre propostas de indicação no 12º dia do prazo aplicável. A ata das indicações aprovadas foi publicada e encaminhada aos órgãos executores no sexto dia após a aprovação. A presidência sustentou que havia observado o prazo de quinze dias de deliberação.\n\nJulgue o item a seguir, considerando a situação apresentada.\n\nA deliberação no 12º dia ocorreu dentro do prazo de quinze dias aplicável à escolha de beneficiários após a publicação da lei anual.",
       "correctAnswer": "C",
-      "explanation": "Após a publicação da lei, as propostas de indicação recebidas pelas comissões são deliberadas em até quinze dias. A deliberação respeitou esse prazo. Uma indicação no 16º dia excederia esse primeiro marco, ainda que sua ata fosse imediatamente publicada. Lei Complementar nº 210/2024, art. 5º, I.",
+      "explanation": "Após a publicação da lei orçamentária anual, cada comissão delibera, em até 15 dias, sobre as propostas de indicação que recebeu dos líderes partidários. Depois da aprovação, seu presidente deve registrar as indicações em ata, publicá-la e encaminhá-la aos órgãos executores em até cinco dias (Lei Complementar nº 210/2024, art. 5º, I e II). No caso, deliberar no 12º dia respeitou o primeiro prazo, portanto a afirmação sobre a deliberação está certa. A ata, contudo, foi publicada e encaminhada no sexto dia, descumprindo o segundo prazo. Esse atraso não muda a resposta porque a proposição julgada trata somente do prazo da deliberação, e não afirma que todo o rito ocorreu tempestivamente. Se afirmasse que as duas etapas observaram os limites, seria errada.",
       "cognitiveOperation": "aplicação",
       "questionType": "aplicacao",
       "calibration": {
@@ -87334,7 +87334,7 @@
       "theoryRefs": [
         "article:art-9d42c1f68a7be053#Cinco decisões sucessivas: proposta, admissibilidade, mérito, indicação, execução"
       ],
-      "reviewEvidence": "Calibração com stj 88. Votação da matéria específica, na comissão mista, é o marco que encerra a possibilidade O comentário identifica a regra aplicável e o fato decisivo.",
+      "reviewEvidence": "Regra conferida diretamente na Lei Complementar nº 210/2024, art. 5º, I e II, e na seção teórica vinculada: deliberação em até 15 dias e publicação/encaminhamento da ata em até cinco dias. No caso, a deliberação no 12º dia é tempestiva e a ata no sexto dia é tardia; como o item afirma apenas que a primeira etapa respeitou seu limite, o gabarito C permanece. O item 88 do caderno 018_STJ_007_01 do Cebraspe/STJ 2024 é referência de estrutura para julgamento contextualizado de prazo em processo orçamentário, não fonte da regra nem item equivalente: ele trata da alteração do PLOA até o início da votação da matéria na comissão mista.",
       "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Cinco decisões sucessivas: proposta, admissibilidade, mérito, indicação, execução",
       "source": {
         "path": "3 - Materias/Orcamento Publico/15 - emendas parlamentares deliberacao e rastreabilidade.md",

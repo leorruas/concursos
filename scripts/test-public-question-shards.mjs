@@ -10,13 +10,21 @@ const bank={version:1,contests:[{id:'camara-2026',dataProva:'2026-01-01'}],
   {id:'cam-02',concursoId:'camara-2026',subjectId:'constitucional',unitId:'processo',format:'CE',estimatedDifficulty:'media',statement:'Caso dois',correctAnswer:'E'},
   {id:'cam-01',concursoId:'camara-2026',subjectId:'constitucional',unitId:'processo',format:'CE',estimatedDifficulty:'facil',statement:'Caso um',correctAnswer:'C'},
   {id:'cgu-01',concursoId:'cgu-2026',subjectId:'auditoria',unitId:'evidencias',format:'CE',statement:'Caso CGU',correctAnswer:'C'}]};
-const built=buildPublicQuestionShards(bank),index=JSON.parse(built.indexText);
+const built=buildPublicQuestionShards(bank),index=JSON.parse(built.indexText),analysis=JSON.parse(built.analysisText);
 assert.equal(index.version,1);
 assert.equal(index.questions.length,bank.questions.length);
 assert.equal(index.catalogVersion,built.catalogVersion);
 assert.equal(index.catalogVersion,'sha256:'+createHash('sha256').update(JSON.stringify(bank)).digest('hex'));
 assert.equal(index.contests[0].dataProva,bank.contests[0].dataProva);
 assert.equal(index.editalUnits.length,1);
+assert.equal(analysis.catalogVersion,index.catalogVersion);
+assert.equal(analysis.analysisSchema,1);
+assert.equal(analysis.questions.length,bank.questions.length);
+assert.equal(analysis.questions[0].statement,undefined,'analysis index excludes question bodies');
+assert.match(analysis.questions[0].z,/^[0-9a-f]{64}$/);
+assert.equal(analysis.questions[0].i,'cam-02');
+assert.equal(analysis.questions[0].h,index.questions[0].shardId);
+assert.ok(Buffer.byteLength(built.analysisText)<2500000,'analysis index fits Worker response limit');
 assert.ok(index.questions.every(q=>q.id&&q.shardId&&q.concursoId&&q.subjectId&&q.unitId));
 assert.equal(new Set(index.questions.map(q=>q.id)).size,bank.questions.length);
 const found=new Map();
@@ -32,6 +40,9 @@ try{
  const written=writePublicQuestionShards(bank,dir);
  assert.equal(written.catalogVersion,index.catalogVersion);
  assert.equal(JSON.parse(readFileSync(path.join(dir,'questoes-publicas-index.json'),'utf8')).questions.length,3);
+ const analysisWritten=JSON.parse(readFileSync(path.join(dir,'questoes-publicas-analysis.json'),'utf8'));
+ assert.equal(analysisWritten.questions.length,3);
+ assert.equal(analysisWritten.analysisSchema,1);
  assert.equal(readFileSync(path.join(dir,'questoes-publicas-shards',index.catalogVersion.slice(7),built.shards[0].shardId+'.json'),'utf8'),built.shards[0].text);
 }finally{rmSync(dir,{recursive:true,force:true});}
 console.log('OK: índice e fragmentos cobrem o banco sem perder ou trocar itens; versão SHA identifica o catálogo integral.');
@@ -41,7 +52,23 @@ const generatedBankPath=path.join(generatedRoot,'data/questoes-publicas.json');
 if(existsSync(generatedBankPath)){
  const fullText=readFileSync(generatedBankPath,'utf8'),fullBank=JSON.parse(fullText);
  const generatedIndex=JSON.parse(readFileSync(path.join(generatedRoot,'data/questoes-publicas-index.json'),'utf8'));
+ const generatedAnalysisText=readFileSync(path.join(generatedRoot,'data/questoes-publicas-analysis.json'),'utf8');
+ const generatedAnalysis=JSON.parse(generatedAnalysisText);
+ assert.equal(generatedAnalysis.analysisSchema,1);
+ assert.ok(Buffer.byteLength(generatedAnalysisText)<2500000,'generated Worker analysis index fits safe limit');
  assert.equal(generatedIndex.catalogVersion,'sha256:'+createHash('sha256').update(fullText,'utf8').digest('hex'));
+ assert.equal(generatedAnalysis.catalogVersion,generatedIndex.catalogVersion);
+ assert.equal(generatedAnalysis.questions.length,fullBank.questions.length);
+ const analysisById=new Map(generatedAnalysis.questions.map(q=>[q.i,q]));
+ const indexById=new Map(generatedIndex.questions.map(q=>[q.id,q]));
+ for(const question of fullBank.questions){
+  const item=analysisById.get(question.id);
+  assert.ok(item,`Analysis metadata exists for ${question.id}`);
+  assert.equal(item.statement,undefined,'analysis index contains no question body');
+  assert.equal(item.h,indexById.get(question.id).shardId);
+  const fingerprint=createHash('sha256').update(question.statement.normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim(),'utf8').digest('hex');
+  assert.equal(item.z,fingerprint,`Statement fingerprint matches ${question.id}`);
+ }
  const generatedItems=new Map();
  for(const meta of generatedIndex.questions){
   const file=path.join(generatedRoot,'data/questoes-publicas-shards',generatedIndex.catalogVersion.slice(7),meta.shardId+'.json');

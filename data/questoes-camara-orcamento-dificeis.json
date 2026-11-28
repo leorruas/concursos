@@ -37,16 +37,16 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "id": "cam-orc-dificil-2026-nov28-02",
+    "id": "cam-orc-dificil-2026-nov28-02-autorizacao-especial-lei",
     "articleId": "art-c301f2c741504403",
     "section": "Princípio da exclusividade na LOA",
     "conceptId": "loa-autorizacao-suplementar-nao-especial",
     "mechanism": "excecao-constitucional-e-especie-de-credito",
     "questionType": "situacao-contextualizada",
     "cognitiveOperation": "Análise",
-    "statement": "A LOA de determinado exercício autorizou previamente o Poder Executivo a abrir créditos suplementares até certo limite. No curso da execução, surgiu despesa sem dotação específica, e a equipe sustentou que a autorização genérica da LOA também permitiria abrir crédito especial, desde que respeitado o mesmo limite e indicada uma fonte disponível. A autorização constante da LOA basta para essa abertura.",
-    "correctAnswer": "E",
-    "explanation": "A Constituição, art. 165, § 8º, admite que a LOA contenha autorização para abertura de créditos suplementares, como exceção ao princípio da exclusividade. Crédito especial atende despesa sem dotação específica e depende de autorização legislativa própria; a autorização genérica para suplementares não se estende a ele. A existência de fonte disponível é requisito adicional, não substituto da autorização. Se a despesa já tivesse dotação específica insuficiente, poderia ser suplementar e a autorização da LOA seria pertinente, dentro dos limites legais.",
+    "statement": "A LOA de determinado exercício autorizou o Executivo a abrir créditos suplementares dentro de certo limite. Durante a execução, surgiu uma ação sem dotação específica; após demonstrar recursos disponíveis e justificar a medida, o Congresso aprovou lei própria autorizando crédito especial, que o Executivo abriu por decreto. Considerados esses fatos e os demais requisitos orçamentários, o caminho adotado atende às exigências centrais de autorização e abertura do crédito especial.",
+    "correctAnswer": "C",
+    "explanation": "Crédito especial cria autorização para despesa sem dotação específica; crédito suplementar apenas reforça dotação existente. A Constituição, art. 165, § 8º, permite que a LOA autorize previamente a abertura de créditos suplementares, mas essa autorização não se estende a crédito especial. No caso, uma lei própria autorizou o crédito especial; o Executivo o abriu por decreto, como prevê a Lei nº 4.320/1964, art. 42, e foram indicados recursos disponíveis e justificativa, conforme o art. 43. O conjunto atende às etapas centrais descritas. Se houvesse apenas a autorização genérica da LOA, a fonte disponível não supriria a falta de autorização legislativa própria para o crédito especial.",
     "sourceNote": "CF, art. 165, § 8º; Lei nº 4.320/1964, arts. 42 e 43.",
     "theoryRefs": [
       "article:art-c301f2c741504403#Princípio da exclusividade na LOA"
@@ -64,21 +64,21 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "id": "cam-orc-dificil-2026-nov28-03",
+    "id": "cam-orc-dificil-2026-nov28-03-fonte-protegida",
     "articleId": "art-d8f21b70c49e563a",
     "section": "Regras constitucionais para emendas ao orçamento anual",
     "conceptId": "emenda-loa-fonte-proibida-e-compatibilidade",
     "mechanism": "compatibilidade-constitucional-e-fonte-de-recursos",
     "questionType": "situacao-contextualizada",
     "cognitiveOperation": "Integração",
-    "statement": "Durante a análise do projeto de LOA, uma emenda aumentou recursos para programa compatível com PPA e LDO, ligada à correção de omissão do projeto, e indicou anulação de dotação não protegida de outra programação. Satisfeitos os demais requisitos, a compatibilidade e a fonte indicadas atendem às condições constitucionais descritas.",
-    "correctAnswer": "C",
-    "explanation": "O item está correto no recorte apresentado: a Constituição, art. 166, § 3º, I e II, exige compatibilidade com PPA e LDO, indicação de recursos por anulação de despesas — ressalvadas pessoal e encargos, serviço da dívida e transferências tributárias constitucionais — e relação com correção de erros/omissões ou dispositivos do projeto. Se o cancelamento atingisse uma dessas dotações protegidas, a emenda não atenderia ao requisito de fonte.",
+    "statement": "Durante a análise do projeto de Lei Orçamentária Anual (LOA), uma emenda compatível com o Plano Plurianual (PPA) e a Lei de Diretrizes Orçamentárias (LDO) buscou corrigir uma omissão do projeto. Para financiá-la, indicou a anulação de dotação destinada ao serviço da dívida. A equipe sustentou que a compatibilidade e a correção da omissão tornam válida essa fonte, ainda que a dotação cancelada esteja entre as protegidas pela Constituição. Satisfeitos esses dois requisitos, a emenda atende às condições constitucionais para aprovação.",
+    "correctAnswer": "E",
+    "explanation": "A Constituição, art. 166, § 3º, exige requisitos cumulativos para emendas ao projeto de LOA. A compatibilidade com PPA e LDO e a finalidade de corrigir erro ou omissão (ou dispositivo do projeto) não dispensam uma fonte constitucionalmente permitida. O inciso II, alínea b, exclui da anulação, entre outras, dotações para serviço da dívida. Como a emenda usa justamente essa dotação, a fonte é vedada e os demais requisitos não salvam a proposta. Se a anulação recaísse sobre dotação não protegida, ainda seria necessário verificar a compatibilidade e a finalidade admitida.",
     "sourceNote": "CF, art. 166, § 3º, I e II.",
     "theoryRefs": [
       "article:art-d8f21b70c49e563a#Regras constitucionais para emendas ao orçamento anual"
     ],
-    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O item exige combinar compatibilidade PPA/LDO, finalidade admitida da emenda e fonte por anulação com as exclusões do art. 166, § 3º, I e II, da CF. O item 126 da P2 oficial CEBRASPE/Câmara, edital 2025, Cargo 1, é apenas referência temática sobre emendas à LOA: foi anulado e não fundamenta gabarito nem dificuldade. A comparação individual de transferência permanece pendente."
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O julgamento combina as condições do art. 166, § 3º, I e II, da CF: compatibilidade e finalidade não neutralizam as fontes expressamente protegidas contra anulação. O item 126 da P2 oficial CEBRASPE/Câmara, edital 2025, Cargo 1, é apenas referência temática sobre emenda à LOA e foi anulado; não fundamenta gabarito nem dificuldade. Comparação individual de transferência permanece pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -253,21 +253,21 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "id": "cam-orc-dificil-2026-nov28-10",
+    "id": "cam-orc-dificil-2026-nov28-10-regime-orcamentario-marcos",
     "articleId": "art-4677cfa327ce43bb",
     "section": "Regime orçamentário × competência patrimonial",
     "conceptId": "regime-receita-arrecadacao-e-despesa-empenho",
     "mechanism": "separacao-regimes-e-corte-de-exercicio",
     "questionType": "situacao-contextualizada",
     "cognitiveOperation": "Integração",
-    "statement": "Um tributo foi lançado em dezembro, mas arrecadado em janeiro do ano seguinte; no mesmo caso, um serviço foi recebido em dezembro, porém empenhado apenas em janeiro. Para fins do regime orçamentário da Lei nº 4.320/1964, tanto a receita quanto a despesa pertencem ao exercício de dezembro, pois os fatos econômicos ocorreram naquele ano.",
-    "correctAnswer": "E",
-    "explanation": "A Lei nº 4.320/1964, art. 35, adota marcos orçamentários próprios: pertencem ao exercício as receitas nele arrecadadas e as despesas nele legalmente empenhadas. O lançamento tributário não substitui a arrecadação para esse recorte, assim como a entrega do serviço, sem empenho no exercício, não desloca automaticamente a despesa orçamentária para dezembro. O regime patrimonial pode reconhecer fatos por competência em momento diverso. Se o tributo tivesse sido arrecadado em dezembro e a despesa empenhada naquele ano, os dois registros orçamentários seriam atribuídos a dezembro.",
+    "statement": "Um tributo federal foi arrecadado em dezembro, embora seu lançamento tivesse ocorrido em novembro. No mesmo exercício, o órgão empenhou legalmente em dezembro a despesa contratada para um serviço que só seria prestado e liquidado em janeiro. Para fins do regime orçamentário da Lei nº 4.320/1964, tanto a receita quanto a despesa pertencem ao exercício de dezembro, ainda que o reconhecimento patrimonial de um dos fatos ocorra no ano seguinte.",
+    "correctAnswer": "C",
+    "explanation": "A Lei nº 4.320/1964, art. 35, usa marcos orçamentários próprios: pertencem ao exercício as receitas nele arrecadadas (inciso I) e as despesas nele legalmente empenhadas (inciso II). Neste caso, a arrecadação e o empenho ocorreram em dezembro; por isso, ambos os registros orçamentários pertencem a esse exercício. Lançamento tributário não substitui arrecadação, e a prestação posterior do serviço não muda o exercício do empenho regularmente feito. O regime patrimonial pode reconhecer o crédito ou a obrigação em momento diferente. Se o tributo fosse apenas lançado em dezembro e arrecadado em janeiro, sua receita orçamentária pertenceria ao exercício de janeiro.",
     "sourceNote": "Lei nº 4.320/1964, art. 35.",
     "theoryRefs": [
       "article:art-4677cfa327ce43bb#Regime orçamentário × competência patrimonial"
     ],
-    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O mecanismo examinado é separacao-regimes-e-corte-de-exercicio, com fundamento em art-4677cfa327ce43bb e na seção teórica indicada. Não foi localizada comparação oficial individual equivalente no recorte da Câmara 2025/Cargo 1 consultado; a calibração competitiva item a item permanece pendente."
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. A aplicação exige distinguir dois marcos do art. 35 da Lei nº 4.320/1964 (arrecadação da receita e empenho legal da despesa) e não os substituir pelo fato gerador patrimonial. Não foi localizada comparação oficial item a item equivalente no recorte da Câmara 2025/Cargo 1 consultado; transferência competitiva pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -395,14 +395,14 @@
     "mechanism": "classificacao-por-controle-e-teste-de-dependencia",
     "questionType": "situacao-contextualizada",
     "cognitiveOperation": "Integração",
-    "statement": "Uma sociedade é controlada pela União e recebe recursos do Tesouro para custear despesas com pessoal e custeio geral. Por isso, a equipe concluiu que suas despesas devem aparecer no orçamento de investimento, pois esse orçamento abrange toda empresa controlada, independentemente da origem dos recursos. O controle societário é suficiente para essa classificação.",
+    "statement": "Uma empresa controlada pela União integrou o Orçamento de Investimento na LOA de 2025. Em 2026, recebeu recursos do Tesouro para pagar pessoal e custeio geral, mas não possui plano de reequilíbrio econômico-financeiro aprovado e vigente, nem ato do Executivo que autorize sua permanência no Orçamento de Investimento nos termos da LDO. A equipe sustenta que o controle da União e a presença no orçamento anterior bastam para mantê-la nessa esfera, apesar dos repasses. À luz da LRF e da LDO de 2026, essa justificativa é suficiente.",
     "correctAnswer": "E",
-    "explanation": "O controle societário responde quem detém a maioria do capital votante; não basta para definir a esfera orçamentária de todas as despesas. Como a sociedade controlada recebe recursos da União para pessoal e custeio geral, ela preenche a definição de empresa estatal dependente da LRF, art. 2º, II e III. Em regra, sua programação fica nos orçamentos fiscal ou da seguridade social, conforme a finalidade, e o orçamento de investimento não abrange indistintamente toda empresa controlada. Há regimes transitórios específicos em que uma estatal juridicamente dependente pode adotar regras orçamentárias próprias das não dependentes, conforme os requisitos da LDO e do Decreto nº 12.500/2025; o caso não informa contrato de gestão ou outro requisito desse regime. Logo, controle isolado não sustenta a conclusão da equipe. Se a empresa fosse não dependente, ainda seria necessário distinguir o orçamento de investimento das demais despesas operacionais.",
-    "sourceNote": "CF, art. 165, § 5º; LC nº 101/2000, art. 2º, II e III.",
+    "explanation": "O controle societário e a dependência financeira são testes diferentes. A maioria do capital votante torna a empresa controlada (Lei Complementar nº 101/2000, art. 2º, II); receber recursos do controlador para pessoal ou custeio geral preenche a definição de estatal dependente (art. 2º, III). A LDO de 2026 inclui, em regra, empresas controladas que recebem recursos do Tesouro nos Orçamentos Fiscal e da Seguridade Social (Lei nº 15.321/2025, art. 6º). Há exceções específicas. O art. 52, § 7º, da LDO prevê regras orçamentárias de não dependentes para estatais com contrato de gestão; o § 9º permite a permanência no Orçamento de Investimento, apesar do recebimento desses recursos, apenas se forem cumpridos cumulativamente ato do Executivo, presença no Orçamento de Investimento do exercício anterior, plano de reequilíbrio aprovado e vigente e observância do art. 37, § 9º, da Constituição. O caso informa apenas a presença no orçamento anterior e exclui o plano e o ato necessários; controle e histórico, sozinhos, não bastam. Se os requisitos da exceção fossem atendidos, a classificação orçamentária precisaria ser reavaliada, sem que isso apagasse automaticamente a definição jurídica de dependência da LRF.",
+    "sourceNote": "LRF, art. 2º, II e III; Constituição Federal, arts. 37, § 9º, e 165, § 5º; Lei nº 15.321/2025 (LDO 2026), arts. 6º e 52, §§ 7º e 9º; Decreto nº 12.500/2025.",
     "theoryRefs": [
       "article:art-74d90e9fa1b3452c#Três orçamentos em uma lei"
     ],
-    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O item combina o teste de dependência da LRF (finalidade do recurso) com o critério de esfera da LOA (CF, art. 165, § 5º) e reconhece a ressalva dos regimes transitórios da LDO federal. Não foi localizada comparação item a item com prova oficial da Câmara 2025/Cargo 1; a transferência competitiva permanece pendente."
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O caso combina definição de dependência (LRF, art. 2º, III) com exceção anual de permanência no Orçamento de Investimento (LDO 2026, art. 52, § 9º), que exige requisitos cumulativos além do controle e da presença no orçamento anterior. Não foi localizada comparação oficial item a item equivalente na prova da Câmara 2025/Cargo 1; transferência competitiva pendente."
   },
   {
     "concursoId": "camara-2026",
@@ -415,21 +415,21 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "id": "cam-orc-dificil-2026-nov28-16-cmo-parecer-deliberacao",
+    "id": "cam-orc-dificil-2026-nov28-16-parecer-veto-plenario",
     "articleId": "art-d8f21b70c49e563a",
     "section": "Quem faz o quê: competências e limites",
     "conceptId": "cmo-parecer-nao-substitui-deliberacao",
     "mechanism": "competencia-da-comissao-versus-deliberacao-plenaria",
     "questionType": "situacao-contextualizada",
     "cognitiveOperation": "Integração",
-    "statement": "Na tramitação de projeto de crédito especial, a Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO) examinou uma emenda e emitiu parecer favorável. Em seguida, a matéria foi submetida à apreciação do Plenário das duas Casas, na forma regimental, e a emenda foi aprovada antes de sua incorporação ao texto final. Quanto à sequência de análise e deliberação da emenda, o parecer da CMO e a apreciação plenária desempenharam etapas distintas do processo orçamentário.",
-    "correctAnswer": "C",
-    "explanation": "A Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO) examina projetos orçamentários e emite parecer, conforme a Constituição, art. 166, § 1º. Esse parecer instrui a decisão, mas não substitui a deliberação: o § 2º determina que as emendas sejam apresentadas à comissão, que sobre elas opina, e apreciadas pelo Plenário das duas Casas do Congresso Nacional, na forma regimental. No caso, primeiro houve parecer e depois apreciação plenária; a incorporação ocorreu após a aprovação. Se a emenda tivesse sido incorporada apenas com base no parecer, sem a etapa plenária, a sequência não atenderia ao dispositivo.",
+    "statement": "A Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO) emitiu parecer favorável a uma emenda apresentada a projeto de crédito especial. Na apreciação pelo Plenário das duas Casas, a emenda foi rejeitada, embora o projeto de crédito tenha sido aprovado sem ela. A secretaria incorporou a emenda ao autógrafo, alegando que o parecer favorável da CMO produziu efeito vinculante. Essa providência é válida porque o parecer integra a etapa de apreciação orçamentária.",
+    "correctAnswer": "E",
+    "explanation": "A CMO examina projetos orçamentários e emite parecer (Constituição, art. 166, § 1º); sua manifestação instrui a decisão, mas não vincula o Plenário. Pelo § 2º, as emendas são apresentadas à comissão para parecer e depois apreciadas pelo Plenário das duas Casas do Congresso Nacional, na forma regimental. Aqui, os Plenários rejeitaram a emenda; a secretaria não pode incorporá-la com fundamento no parecer favorável. Se a emenda tivesse sido aprovada na deliberação plenária, poderia ser incorporada ao texto aprovado, observadas as demais regras.",
     "sourceNote": "Constituição Federal, art. 166, §§ 1º e 2º.",
     "theoryRefs": [
       "article:art-d8f21b70c49e563a#Quem faz o quê: competências e limites"
     ],
-    "calibrationNote": "Estimativa editorial, não dificuldade estatística. O caso testa a fronteira entre competência de exame e parecer da CMO (CF, art. 166, § 1º) e deliberação plenária obrigatória das emendas (§ 2º). Não foi localizado item de orçamento com a mesma sequência processual no recorte oficial da Câmara 2025/Cargo 1 consultado; comparação individual pendente."
+    "calibrationNote": "Estimativa editorial, não dificuldade estatística. A variação testa o efeito jurídico de parecer favorável da CMO versus rejeição posterior da emenda pelo Plenário (CF, art. 166, §§ 1º e 2º), em contraste com itens de aprendizagem que perguntam apenas se o parecer substitui a deliberação. Não foi localizada comparação oficial individual com a mesma sequência no recorte da Câmara 2025/Cargo 1 consultado; transferência pendente."
   },
   {
     "concursoId": "camara-2026",

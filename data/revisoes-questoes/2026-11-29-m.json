@@ -1,0 +1,246 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Reescrita como caso Cebraspe de itens ainda não respondidos (IDs conferidos no D1); ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-calibrada-const-diretor-do-banco-central-arguicao-publica-e-voto-secreto",
+      "correctAnswer": "C",
+      "statement": "O Senado Federal examina a indicação de uma pessoa para a diretoria do Banco Central.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Constituição exige, nessa aprovação prévia, arguição pública e voto secreto no Senado Federal.",
+      "explanationAppend": "No caso, o art. 52, III, d, da Constituição exige arguição pública e voto secreto para aprovar a escolha de diretores do Banco Central."
+    },
+    {
+      "id": "cam-revisao-unanimidade-da-cpi-nao-substitui-autorizacao-judicial",
+      "correctAnswer": "E",
+      "statement": "Uma comissão parlamentar de inquérito aprovou por unanimidade a interceptação do conteúdo de chamadas telefônicas de um investigado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA comissão pode ordenar diretamente essa interceptação, pois a unanimidade da deliberação supre a ordem judicial.",
+      "explanationAppend": "No caso, a interceptação do conteúdo de comunicações depende de ordem judicial, que nem a unanimidade da comissão substitui."
+    },
+    {
+      "id": "cam-revisao-greve-em-servico-essencial-pode-exigir-atendimento-minimo",
+      "correctAnswer": "C",
+      "statement": "Os empregados de um serviço essencial entraram em greve.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO exercício do direito de greve é compatível com a observância das regras legais de atendimento das necessidades inadiáveis da comunidade.",
+      "explanationAppend": "No caso, a greve em atividade essencial convive com a manutenção do atendimento das necessidades inadiáveis, definido em lei."
+    },
+    {
+      "id": "cam-revisao-vigencia-nacional-da-ordinaria-nao-supre-reserva-tributaria",
+      "correctAnswer": "E",
+      "statement": "Um projeto de lei ordinária pretende estabelecer normas gerais sobre crédito tributário e declara expressamente que se aplicará em todo o território nacional.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA lei ordinária pode instituir essas normas gerais, desde que declare sua aplicação nacional.",
+      "explanationAppend": "No caso, normas gerais em matéria tributária, como o crédito tributário, dependem de lei complementar, e declarar vigência nacional não supre a reserva."
+    },
+    {
+      "id": "cam-revisao-assistir-a-sessao-nao-autoriza-enviado-a-permanecer-na-mesa",
+      "correctAnswer": "E",
+      "statement": "Na inauguração dos trabalhos do Congresso, o enviado do Presidente da República entregou a mensagem presidencial e deseja acompanhar a sessão.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO enviado deve permanecer na Mesa para acompanhar os trabalhos.",
+      "explanationAppend": "No caso, depois de entregar a mensagem, o enviado é conduzido ao lugar reservado, e não permanece na Mesa."
+    },
+    {
+      "id": "cam-revisao-reabertura-nao-exige-segunda-comissao-de-posse",
+      "correctAnswer": "E",
+      "statement": "A sessão de posse do Presidente e do Vice-Presidente foi suspensa e depois reaberta.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa reabertura, deve ser designada outra comissão para introduzir os eleitos no Plenário, pois o encargo da primeira termina no Salão de Honra.",
+      "explanationAppend": "No caso, a mesma comissão que recebeu os eleitos os introduz no Plenário, sem necessidade de nova designação."
+    },
+    {
+      "id": "cam-revisao-orientacao-da-lideranca-nao-retifica-voto-valido",
+      "correctAnswer": "E",
+      "statement": "Em votação nominal, um deputado registrou regularmente voto diferente da orientação de sua liderança.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Mesa pode alterar o voto individual registrado para ajustá-lo à orientação da liderança.",
+      "explanationAppend": "No caso, o voto individual regularmente registrado é computado conforme foi dado, e a Mesa não o retifica."
+    },
+    {
+      "id": "cam-revisao-preferencia-partidaria-nao-e-condicao-de-validade",
+      "correctAnswer": "E",
+      "statement": "Em sessão solene do Congresso, os oradores designados pelas duas Casas, um senador e um deputado, pertencem ao mesmo partido.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA sessão solene só pode ter o pronunciamento de um senador e de um deputado se eles pertencerem a partidos distintos.",
+      "explanationAppend": "No caso, o Regimento Comum apenas prefere, quando possível, partidos distintos, e essa preferência não é condição de validade."
+    },
+    {
+      "id": "cam-revisao-retorno-com-emendas-nao-reinicia-prazo-de-45-dias",
+      "correctAnswer": "E",
+      "statement": "Um projeto sob urgência constitucional retornou à Câmara dos Deputados com emendas aprovadas pelo Senado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara apreciar essas emendas, começa a correr novo prazo de quarenta e cinco dias.",
+      "explanationAppend": "No caso, o prazo constitucional para a Câmara apreciar as emendas do Senado é de dez dias, e não se reinicia o de quarenta e cinco."
+    },
+    {
+      "id": "cam-revisao-comunicacao-de-sustacao-de-ato-nao-se-esgota-no-senado",
+      "correctAnswer": "E",
+      "statement": "O Tribunal de Contas da União sustou a execução de ato administrativo depois de descumprida a determinação corretiva.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO Tribunal deve comunicar sua decisão apenas ao Senado Federal.",
+      "explanationAppend": "No caso, a comunicação da sustação deve ser dirigida à Câmara dos Deputados e ao Senado Federal."
+    },
+    {
+      "id": "cam-revisao-voto-facultativo-para-eleitor-de-74-anos",
+      "correctAnswer": "C",
+      "statement": "Uma eleitora alfabetizada tem setenta e quatro anos de idade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO voto dela é facultativo nas eleições.",
+      "explanationAppend": "No caso, o voto é facultativo para os maiores de setenta anos, para os analfabetos e para os maiores de dezesseis e menores de dezoito."
+    },
+    {
+      "id": "cam-revisao-votar-anteriormente-nao-torna-obrigatorio-voto-apos-setenta",
+      "correctAnswer": "E",
+      "statement": "Uma pessoa de setenta e três anos votou em todas as eleições anteriores e continua alistada.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEla continua obrigada a votar, por já estar alistada.",
+      "explanationAppend": "No caso, depois dos setenta anos o voto é facultativo, ainda que a pessoa já tenha votado em todas as eleições anteriores."
+    },
+    {
+      "id": "cam-revisao-deliberacao-legislativa-nao-torna-delegavel-materia-orcamentaria-vedada",
+      "correctAnswer": "E",
+      "statement": "O Congresso Nacional pretende autorizar o Presidente da República, por resolução, a editar lei delegada sobre diretrizes orçamentárias, condicionando a produção de efeitos à sua aprovação posterior.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA delegação é admitida, desde que seus efeitos fiquem condicionados à aprovação do Congresso.",
+      "explanationAppend": "No caso, a Constituição veda a delegação sobre planos plurianuais, diretrizes orçamentárias e orçamentos, e a condição não afasta a vedação."
+    },
+    {
+      "id": "cam-revisao-asilo-politico-e-principio-de-relacoes-internacionais",
+      "correctAnswer": "C",
+      "statement": "Em exposição sobre os princípios que regem as relações internacionais do Brasil, citou-se a concessão de asilo político.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA concessão de asilo político pode ser apontada como exemplo expresso desses princípios.",
+      "explanationAppend": "No caso, o art. 4º, X, da Constituição prevê a concessão de asilo político entre os princípios das relações internacionais."
+    },
+    {
+      "id": "cam-revisao-norma-geral-de-educacao-permite-suplementacao-estadual",
+      "correctAnswer": "C",
+      "statement": "A União editou normas gerais sobre educação, e um estado pretende editar lei complementar a elas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO estado pode suplementar as normas gerais em sua esfera de competência, respeitando as diretrizes federais.",
+      "explanationAppend": "No caso, a União edita normas gerais, e os estados e o Distrito Federal exercem a competência suplementar."
+    },
+    {
+      "id": "cam-revisao-essencialidade-nao-reserva-transporte-ao-estado",
+      "correctAnswer": "E",
+      "statement": "Discute-se quem deve organizar o transporte coletivo de interesse exclusivamente local, serviço que a Constituição considera essencial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPor ser essencial, ele deve ser organizado pelo estado, cabendo ao município apenas fiscalizá-lo.",
+      "explanationAppend": "No caso, compete ao município organizar e prestar, diretamente ou sob concessão, os serviços de interesse local, incluindo o transporte coletivo."
+    },
+    {
+      "id": "cam-revisao-senado-nao-aplica-pena-privativa-de-liberdade-no-julgamento-politico",
+      "correctAnswer": "E",
+      "statement": "O Senado Federal condenou um ministro do Supremo Tribunal Federal por crime de responsabilidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNesse mesmo julgamento, o Senado pode impor pena de prisão, além da perda do cargo.",
+      "explanationAppend": "No caso, a condenação limita-se à perda do cargo, com inabilitação, sem prejuízo das demais sanções judiciais cabíveis."
+    },
+    {
+      "id": "cam-revisao-crescimento-populacional-nao-amplia-tamanho-da-bancada-no-senado",
+      "correctAnswer": "E",
+      "statement": "A população de um estado dobrou, e discute-se o tamanho de sua bancada no Senado Federal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA bancada poderá passar de três a seis senadores, pela aplicação do critério da proporcionalidade populacional.",
+      "explanationAppend": "No caso, cada estado elege três senadores, independentemente da população, e o critério proporcional vale para a Câmara dos Deputados."
+    },
+    {
+      "id": "cam-revisao-fim-do-exercicio-nao-dispara-prazo-de-parecer-previo",
+      "correctAnswer": "E",
+      "statement": "O Tribunal de Contas da União examina as contas anuais do Presidente da República, ainda não recebidas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO prazo de sessenta dias para o parecer prévio começa no encerramento do exercício financeiro, mesmo antes de o Tribunal receber as contas.",
+      "explanationAppend": "No caso, o prazo de sessenta dias conta-se a partir do recebimento das contas pelo Tribunal."
+    },
+    {
+      "id": "cam-revisao-voto-municipal-nao-cria-excecao-para-estrangeiro-residente",
+      "correctAnswer": "E",
+      "statement": "Uma pessoa estrangeira reside permanentemente no Brasil, sem nacionalidade brasileira nem estatuto de igualdade de direitos políticos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEla pode alistar-se para votar apenas nas eleições municipais.",
+      "explanationAppend": "No caso, a vedação ao alistamento de estrangeiros não se limita às eleições federais e alcança também as municipais."
+    },
+    {
+      "id": "cam-revisao-recesso-nao-adia-para-proxima-sessao-ordinaria",
+      "correctAnswer": "E",
+      "statement": "Foi decretada, durante o recesso, intervenção federal sujeita à apreciação do Congresso Nacional.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO Executivo pode aguardar a abertura da sessão legislativa ordinária para submeter o ato ao controle parlamentar.",
+      "explanationAppend": "No caso, quando a intervenção depende de apreciação legislativa, o recesso aciona a convocação extraordinária do Congresso em vinte e quatro horas."
+    },
+    {
+      "id": "cam-revisao-combate-a-discriminacao-etaria-promove-objetivo-fundamental",
+      "correctAnswer": "C",
+      "statement": "Um governo instituiu política voltada a remover barreiras discriminatórias baseadas na idade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEssa política se relaciona ao objetivo fundamental de promover o bem de todos.",
+      "explanationAppend": "No caso, o art. 3º, IV, inclui entre os objetivos fundamentais promover o bem de todos, sem preconceito de idade ou outras formas de discriminação."
+    },
+    {
+      "id": "cam-revisao-pauta-preanunciada-na-primeira-sessao-anual",
+      "correctAnswer": "E",
+      "statement": "A Presidência da Câmara pretende designar Ordem do Dia para a primeira sessão plenária de uma sessão legislativa, anunciando os projetos antecipadamente às lideranças.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA designação é possível, desde que o anúncio antecipado seja feito às lideranças.",
+      "explanationAppend": "No caso, o parágrafo único do art. 85 do RICD proíbe designar Ordem do Dia para a primeira sessão plenária da sessão legislativa, mesmo com anúncio prévio."
+    },
+    {
+      "id": "cam-revisao-aviso-ao-lider-depois-do-retorno-nao-basta",
+      "correctAnswer": "E",
+      "statement": "Um deputado fez uma viagem particular ao exterior e deu ciência do afastamento apenas ao líder do partido, depois do retorno, indicando a duração efetiva da viagem.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA comunicação feita dessa forma é suficiente.",
+      "explanationAppend": "No caso, dar ciência apenas ao líder do partido, depois do retorno, não atende ao que o Regimento exige para a comunicação do afastamento."
+    },
+    {
+      "id": "cam-revisao-prestigio-do-visitante-nao-inverte-sequencia",
+      "correctAnswer": "E",
+      "statement": "Na sessão de recepção a chefe de Estado estrangeiro, o cerimonial pediu que o visitante fosse o primeiro a falar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA pedido do cerimonial, o visitante pode falar antes dos oradores da sessão de recepção, conforme a sequência prevista no Regimento Comum.",
+      "explanationAppend": "No caso, o Regimento Comum prevê que primeiro falam os oradores da sessão, e só depois o visitante."
+    },
+    {
+      "id": "cam-revisao-alinea-integral-nao-exige-vetar-inciso-pai",
+      "correctAnswer": "E",
+      "statement": "O Presidente da República vetou parcialmente um projeto, atingindo apenas uma alínea ligada a determinado inciso.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO veto parcial só será válido quanto à sua extensão se alcançar também o inciso inteiro.",
+      "explanationAppend": "No caso, o veto parcial pode alcançar texto integral de artigo, de parágrafo, de inciso ou de alínea, sem exigir o veto do inciso."
+    },
+    {
+      "id": "cam-revisao-autonomia-da-frase-nao-permite-veto-de-trecho",
+      "correctAnswer": "E",
+      "statement": "O Presidente da República quer vetar apenas uma das frases de um inciso, que representa comando autônomo, e a parte restante preservaria a coerência gramatical.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO veto de apenas essa frase é admitido.",
+      "explanationAppend": "No caso, o veto parcial só alcança o texto integral de artigo, parágrafo, inciso ou alínea, não frases ou palavras isoladas."
+    },
+    {
+      "id": "cam-revisao-saldo-financeiro-nao-substitui-dotacao",
+      "correctAnswer": "E",
+      "statement": "Uma unidade orçamentária tem saldo disponível em caixa, mas o saldo de sua dotação é inferior à despesa que pretende empenhar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA unidade pode empenhar acima do saldo da dotação, desde que reserve dinheiro suficiente para o pagamento.",
+      "explanationAppend": "No caso, o caixa cobre a dimensão financeira, mas o empenho continua limitado ao saldo da dotação."
+    },
+    {
+      "id": "cam-revisao-emenda-da-revisora-nao-cria-segundo-turno-na-mesma-casa",
+      "correctAnswer": "E",
+      "statement": "A Casa revisora aprovou emendas a um projeto de lei ordinária em revisão.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEla deve realizar obrigatoriamente um segundo turno no próprio colegiado antes de devolver o texto à Casa iniciadora.",
+      "explanationAppend": "No caso, a Casa revisora que emenda o projeto o devolve à iniciadora, sem a exigência de segundo turno na própria Casa."
+    },
+    {
+      "id": "cam-revisao-territorio-nao-se-equipara-a-estado-autonomo",
+      "correctAnswer": "E",
+      "statement": "Foi criado um território federal, e discute-se sua posição constitucional.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nDesde sua criação, o território tem a mesma posição constitucional de um estado autônomo e deixa de integrar a União.",
+      "explanationAppend": "No caso, o território federal integra a União, conforme o art. 18, § 2º, e não é ente federativo autônomo."
+    },
+    {
+      "id": "cam-revisao-multa-e-debito-nao-sao-cumulativos",
+      "correctAnswer": "E",
+      "statement": "O Tribunal de Contas da União imputou débito a um gestor, sem aplicar multa na mesma decisão.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA decisão só passa a ter eficácia de título executivo se também impuser multa no mesmo ato.",
+      "explanationAppend": "No caso, a decisão que imputa débito ou multa tem eficácia de título executivo, independentemente de impor as duas medidas."
+    },
+    {
+      "id": "cam-revisao-recurso-nao-substitui-decisao-inicial-da-comissao",
+      "correctAnswer": "E",
+      "statement": "Em reunião de comissão da Câmara, foi formulada uma reclamação a respeito dos trabalhos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA reclamação precisa ser encaminhada de imediato ao Presidente da Câmara, para decisão originária, sem pronunciamento do presidente da comissão.",
+      "explanationAppend": "No caso, o presidente da comissão decide primeiro, e só depois cabe o recurso ao Presidente da Câmara."
+    },
+    {
+      "id": "cam-revisao-regularidade-da-convocacao-nao-dispensa-exame-da-justificativa",
+      "correctAnswer": "E",
+      "statement": "Um ministro de Estado, regularmente convocado a comparecer ao Congresso, faltou e apresentou justificativa adequada.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA regularidade formal da convocação basta para caracterizar crime de responsabilidade, mesmo com a ausência adequadamente justificada.",
+      "explanationAppend": "No caso, a ausência sem justificação adequada é que caracteriza crime de responsabilidade (art. 50, § 2º)."
+    },
+    {
+      "id": "cam-revisao-intervencao-sem-interventor-ainda-especifica-prazo",
+      "correctAnswer": "C",
+      "statement": "O Presidente da República decretou intervenção federal que não requer a nomeação de interventor.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO decreto continua obrigado a indicar o prazo, a amplitude e as condições de execução.",
+      "explanationAppend": "No caso, o decreto de intervenção especifica sempre amplitude, prazo e condições, ainda que não nomeie interventor."
+    },
+    {
+      "id": "cam-revisao-ausencia-dezesseis-dias-alcanca-licenca",
+      "correctAnswer": "E",
+      "statement": "O Presidente da República planeja ausentar-se do País por dezesseis dias, sem licença do Congresso Nacional, sob o argumento de que a exigência só começa após vinte dias.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO argumento está correto.",
+      "explanationAppend": "No caso, a ausência por mais de quinze dias exige licença do Congresso, e dezesseis dias já ultrapassam esse limite."
+    },
+    {
+      "id": "cam-revisao-nao-intervencao-nao-suprime-principio-da-cooperacao",
+      "correctAnswer": "E",
+      "statement": "Um assessor afirma que, como a Constituição adota a não intervenção, ela exclui a cooperação entre os povos do rol de princípios das relações internacionais.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do assessor está correta.",
+      "explanationAppend": "No caso, a não intervenção e a cooperação entre os povos aparecem em incisos distintos do art. 4º, e ambas integram o rol."
+    },
+    {
+      "id": "cam-revisao-sindicato-nao-depende-de-partido-para-denunciar",
+      "correctAnswer": "E",
+      "statement": "Um sindicato pretende denunciar irregularidade ao Tribunal de Contas da União.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEle só tem legitimidade para isso se um partido político subscrever a denúncia em conjunto.",
+      "explanationAppend": "No caso, qualquer cidadão, partido, associação ou sindicato é parte legítima para denunciar ao TCU, sem necessidade de subscrição conjunta."
+    },
+    {
+      "id": "cam-revisao-fim-da-conscricao-encerra-impedimento-especifico",
+      "correctAnswer": "E",
+      "statement": "Um jovem concluiu o serviço militar obrigatório e deseja alistar-se como eleitor.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO impedimento constitucional ao alistamento, previsto para o conscrito, permanece indefinidamente.",
+      "explanationAppend": "No caso, o impedimento vale durante o serviço militar obrigatório e cessa com o seu término."
+    },
+    {
+      "id": "cam-revisao-edicao-executiva-nao-retira-mp-do-rol",
+      "correctAnswer": "E",
+      "statement": "Um assessor sustenta que a medida provisória, por ser editada pelo Presidente da República, não pode ser classificada entre as espécies do processo legislativo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do assessor está correta.",
+      "explanationAppend": "No caso, a medida provisória integra o rol de espécies normativas do art. 59, ainda que editada pelo Executivo."
+    },
+    {
+      "id": "cam-revisao-emenda-aprovada-nao-admite-veto-presidencial",
+      "correctAnswer": "E",
+      "statement": "Uma proposta de emenda constitucional foi aprovada nas duas Casas do Congresso Nacional e aguarda promulgação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO Presidente da República pode vetá-la parcialmente antes da promulgação, como faz com o projeto de lei ordinária.",
+      "explanationAppend": "No caso, a emenda é promulgada pelas Mesas da Câmara e do Senado, sem sanção nem veto."
+    }
+  ]
+}

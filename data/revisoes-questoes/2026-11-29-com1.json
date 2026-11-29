@@ -1,0 +1,246 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Reescrita como caso Cebraspe de itens de Comunicação ainda não respondidos (IDs conferidos no D1); ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-di-pre-producao",
+      "correctAnswer": "C",
+      "statement": "A equipe de uma campanha em vídeo da Câmara organiza as etapas anteriores ao início das gravações.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nReservar a locação, confirmar a disponibilidade dos participantes e aprovar o roteiro antes de gravar são atividades da etapa de pré-produção.",
+      "explanationAppend": "No caso, as providências anteriores à gravação pertencem à pré-produção."
+    },
+    {
+      "id": "cam-di-qualidade-tecnica-e-mensagem",
+      "correctAnswer": "E",
+      "statement": "Os arquivos de áudio de um spot institucional atendem às especificações técnicas do veículo de rádio.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO atendimento às especificações técnicas do veículo comprova a qualidade comunicacional do spot, abrangendo a clareza e a adequação da mensagem ao público.",
+      "explanationAppend": "No caso, a conformidade técnica não comprova a qualidade da mensagem."
+    },
+    {
+      "id": "cam-di-nome-de-arquivo-e-identidade",
+      "correctAnswer": "E",
+      "statement": "Uma equipe guarda duas versões de uma peça com o mesmo nome de arquivo, e o conteúdo de uma delas foi modificado depois da aprovação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO fato de os dois arquivos terem o mesmo nome preserva a identidade da versão aprovada, mesmo tendo sido modificado o conteúdo de um deles.",
+      "explanationAppend": "No caso, o nome de arquivo não garante a identidade da versão."
+    },
+    {
+      "id": "cam-di-monitoramento-recorrente",
+      "correctAnswer": "C",
+      "statement": "Durante uma campanha digital, a equipe verifica todos os dias os erros de carregamento das páginas de destino.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAcompanhar diariamente os erros de carregamento durante a campanha, para detectar falhas e corrigi-las, é atividade de monitoramento.",
+      "explanationAppend": "No caso, o acompanhamento recorrente para detectar falhas é monitoramento."
+    },
+    {
+      "id": "cam-di-producao-e-out-take",
+      "correctAnswer": "E",
+      "statement": "Uma campanha publicou quarenta vídeos em redes sociais ao longo de um mês.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA contagem dos vídeos publicados na campanha constitui um out-take, resultado que mede a reação do público às publicações.",
+      "explanationAppend": "No caso, os vídeos publicados são produto da equipe (output), e não reação do público."
+    },
+    {
+      "id": "cam-di-percepcao-entre-publicos",
+      "correctAnswer": "C",
+      "statement": "Usuários de serviços diferentes prestados pela mesma instituição têm contatos distintos com ela.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nImagens diferentes da instituição podem coexistir entre esses usuários, e a imagem de cada grupo está ligada à experiência que ele tem com a instituição.",
+      "explanationAppend": "No caso, a imagem é uma percepção, e públicos diferentes podem ter percepções distintas."
+    },
+    {
+      "id": "cam-di-objetivo-de-publico-interno",
+      "correctAnswer": "C",
+      "statement": "Um órgão lança programa de endomarketing para fortalecer o pertencimento de seus servidores.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO programa de endomarketing tem o público interno como destinatário direto de suas ações e busca alinhar os servidores aos valores e objetivos do órgão.",
+      "explanationAppend": "No caso, o endomarketing se dirige ao público interno."
+    },
+    {
+      "id": "cam-di-demanda-com-restricao-de-compra",
+      "correctAnswer": "E",
+      "statement": "Uma pessoa deseja determinado produto, mas não dispõe de renda para comprá-lo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEm marketing, o desejo manifestado pelo produto já constitui demanda, mesmo na ausência de capacidade de compra.",
+      "explanationAppend": "No caso, a demanda exige desejo acompanhado de capacidade de compra; sem esta, há apenas necessidade ou desejo."
+    },
+    {
+      "id": "cam-di-reconhecimento-assistido-e-espontaneo",
+      "correctAnswer": "E",
+      "statement": "Em uma pesquisa de marca, a equipe de campo exibe o logotipo ao entrevistado e só depois pergunta se ele conhece a marca.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNesse procedimento, a resposta do entrevistado mede a lembrança espontânea da marca.",
+      "explanationAppend": "No caso, a exibição prévia do logotipo configura reconhecimento assistido, e não lembrança espontânea."
+    },
+    {
+      "id": "cam-di-observacao-versus-relato",
+      "correctAnswer": "E",
+      "statement": "Em um teste de usabilidade, perguntou-se ao usuário, ao final da tarefa, se ele encontrou facilmente um documento no portal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEssa pergunta equivale, como método, à observação do tempo que o usuário leva para localizar o documento.",
+      "explanationAppend": "No caso, a pergunta colhe um relato do usuário, e a medição do tempo é observação do comportamento."
+    },
+    {
+      "id": "cam-di-projecao-com-painel",
+      "correctAnswer": "C",
+      "statement": "Um instituto mantém um painel de domicílios selecionados para acompanhar o consumo de mídia ao longo dos meses.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO painel de audiência acompanha unidades selecionadas, o que permite observar padrões de consumo de mídia ao longo do tempo nas mesmas unidades.",
+      "explanationAppend": "No caso, o painel acompanha as mesmas unidades em vários períodos."
+    },
+    {
+      "id": "cam-di-quantificar-tempo-de-tarefa",
+      "correctAnswer": "C",
+      "statement": "Em um teste de usabilidade, o tempo de execução de cada tarefa foi registrado em segundos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO registro da duração em segundos permite tratar o tempo como variável quantitativa e calcular medidas como a média e a mediana entre os participantes.",
+      "explanationAppend": "No caso, o tempo em segundos é variável quantitativa."
+    },
+    {
+      "id": "cam-di-populacao-de-referencia-por-periodo",
+      "correctAnswer": "E",
+      "statement": "Uma pesquisa de opinião foi aplicada somente a moradores da capital de um estado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs resultados da pesquisa produzem, por definição, uma estimativa válida para todos os moradores do estado.",
+      "explanationAppend": "No caso, a população de referência é a da capital, e a generalização para o estado extrapola a delimitação."
+    },
+    {
+      "id": "cam-di-imagem-como-percepcao",
+      "correctAnswer": "C",
+      "statement": "Uma pesquisa institucional pediu a servidores e cidadãos que avaliassem a imagem de um órgão público.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA avaliação de imagem obtida na pesquisa expressa uma percepção do público sobre a instituição, e não um fato objetivo sobre sua atuação.",
+      "explanationAppend": "No caso, a imagem é percepção do público."
+    },
+    {
+      "id": "cam-di-visualizacoes-na-mesma-visita",
+      "correctAnswer": "C",
+      "statement": "O relatório de acessos de um portal contabilizou três mil visualizações de página e mil e duzentas sessões.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nUma mesma pessoa pode gerar várias visualizações de página durante uma única sessão, de modo que o número de visualizações seja maior que o de sessões.",
+      "explanationAppend": "No caso, visualizações e sessões são métricas distintas."
+    },
+    {
+      "id": "cam-di-efeito-incremental-definicao",
+      "correctAnswer": "E",
+      "statement": "Uma campanha registrou dez mil inscrições durante a veiculação, e parte delas ocorreria mesmo sem a campanha.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO efeito incremental da campanha corresponde ao total bruto de inscrições observadas durante a veiculação.",
+      "explanationAppend": "No caso, o efeito incremental é a parcela atribuível à campanha, descontado o que ocorreria sem ela."
+    },
+    {
+      "id": "cam-di-governanca-com-responsabilidades",
+      "correctAnswer": "C",
+      "statement": "Um órgão define regras de uso de sua marca e precisa estabelecer quem decide sobre os casos excepcionais.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nDefinir quem pode aprovar exceções e quem monitora seu uso faz parte da governança de marca, ao lado das regras de aplicação da identidade.",
+      "explanationAppend": "No caso, responsabilidades e monitoramento integram a governança de marca."
+    },
+    {
+      "id": "cam-di-elemento-sonoro-de-marca",
+      "correctAnswer": "E",
+      "statement": "Uma rádio institucional considera adotar um jingle como assinatura sonora de sua marca.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nTodo elemento de identificação de marca precisa ser visual para funcionar como sinal de reconhecimento, o que excluiria o jingle.",
+      "explanationAppend": "No caso, elementos sonoros também podem identificar uma marca."
+    },
+    {
+      "id": "cam-di-identidade-e-reputacao-em-transicao",
+      "correctAnswer": "C",
+      "statement": "Uma instituição adotou nova identidade visual, mas foi avaliada por muitos anos sob a identidade anterior.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA instituição pode adotar nova identidade visual e ainda carregar avaliações consolidadas formadas sob a identidade anterior, o que distingue identidade de reputação.",
+      "explanationAppend": "No caso, a reputação consolidada persiste após a mudança visual."
+    },
+    {
+      "id": "cam-di-notoriedade-e-associacao-separadas",
+      "correctAnswer": "C",
+      "statement": "Em pesquisa, muitos entrevistados identificaram o nome de uma marca institucional, mas poucos a ligaram a algum atributo específico.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nUma pessoa pode identificar o nome de uma marca sem conseguir associá-la a um atributo específico, o que separa a notoriedade da associação.",
+      "explanationAppend": "No caso, notoriedade e associação são dimensões diferentes."
+    },
+    {
+      "id": "cam-di-logotipo-como-sinal",
+      "correctAnswer": "C",
+      "statement": "Uma equipe lista os elementos que identificam visualmente uma instituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO logotipo pode ser um dos elementos de identificação da marca, assim como o nome, as cores e a tipografia adotada.",
+      "explanationAppend": "No caso, o logotipo é elemento de identificação da marca."
+    },
+    {
+      "id": "cam-di-cor-como-sinal-unico-de-prazo",
+      "correctAnswer": "E",
+      "statement": "Em um aviso de inscrições, as vagas encerradas foram identificadas apenas pela cor institucional da marca.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEssa solução garante que todo usuário consiga distinguir os prazos, inclusive os que não percebem diferenças de cor.",
+      "explanationAppend": "No caso, a cor como único sinal exclui pessoas com dificuldade de percepção de cores."
+    },
+    {
+      "id": "cam-di-ressonancia-e-vinculo",
+      "correctAnswer": "C",
+      "statement": "Ao analisar a marca de uma instituição pelo modelo de Keller, a equipe examina o nível mais alto da pirâmide.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA ressonância, nesse modelo, diz respeito à natureza do vínculo do consumidor com a marca e ao grau de lealdade e de engajamento.",
+      "explanationAppend": "No caso, a ressonância descreve o vínculo do consumidor com a marca."
+    },
+    {
+      "id": "cam-di-submarca-e-vinculo-explicito",
+      "correctAnswer": "C",
+      "statement": "Um órgão cria uma identidade para um programa específico, ligada à identidade principal do órgão.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA submarca pode ter nome próprio e manter vínculo explícito com a marca principal, de modo que a relação entre as duas fique evidente ao público.",
+      "explanationAppend": "No caso, a submarca preserva o vínculo com a marca principal."
+    },
+    {
+      "id": "cam-di-pauta-versus-criterio-permanente",
+      "correctAnswer": "E",
+      "statement": "Uma revista institucional decide pautar, na próxima edição, uma entrevista sobre a audiência pública.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA escolha dessa entrevista define a linha editorial de toda a publicação, e não apenas o conteúdo da edição.",
+      "explanationAppend": "No caso, a pauta de uma edição não equivale ao critério permanente da linha editorial."
+    },
+    {
+      "id": "cam-di-corpo-e-altura-x",
+      "correctAnswer": "E",
+      "statement": "Duas fontes tipográficas foram especificadas no mesmo corpo em uma peça gráfica.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs duas fontes, especificadas no mesmo corpo, têm a mesma altura visual das letras minúsculas.",
+      "explanationAppend": "No caso, o corpo igual não implica altura x igual, pois cada fonte tem proporções próprias."
+    },
+    {
+      "id": "cam-di-foco-e-balanco",
+      "correctAnswer": "E",
+      "statement": "Durante a gravação de um vídeo, um texto na tela ficou fora de foco.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO ajuste do balanço de branco recupera os detalhes do texto que ficou fora de foco na gravação.",
+      "explanationAppend": "No caso, o balanço de branco corrige a cor, e não o foco."
+    },
+    {
+      "id": "cam-di-entrega-editorial-e-compreensao",
+      "correctAnswer": "E",
+      "statement": "Uma revista institucional entregou as quatro edições previstas no ano.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA entrega das quatro edições previstas comprova que os leitores passaram a compreender melhor o tema tratado.",
+      "explanationAppend": "No caso, a entrega é produto editorial e não prova resultado de compreensão."
+    },
+    {
+      "id": "cam-di-download-sem-leitura",
+      "correctAnswer": "E",
+      "statement": "A edição original de uma publicação teve cem downloads, e a edição corrigida, cinquenta.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA soma de cem downloads da edição original e cinquenta da corrigida identifica cento e cinquenta leitores que receberam a correção.",
+      "explanationAppend": "No caso, downloads não identificam leitores nem a recepção da correção."
+    },
+    {
+      "id": "cam-di-vinco-e-corte",
+      "correctAnswer": "C",
+      "statement": "Uma peça impressa terá uma dobra planejada.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO vinco pode facilitar uma dobra planejada da peça sem separar a folha em duas partes, ao contrário do corte.",
+      "explanationAppend": "No caso, o vinco marca a dobra, e o corte separa o papel."
+    },
+    {
+      "id": "cam-di-niveis-de-audio-e-inteligibilidade",
+      "correctAnswer": "E",
+      "statement": "Em um spot, a trilha musical encobre algumas palavras do locutor.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNesse caso, elevar o volume de toda a mixagem melhora a inteligibilidade da fala do locutor.",
+      "explanationAppend": "No caso, a inteligibilidade depende do equilíbrio entre voz e trilha, e não do volume geral."
+    },
+    {
+      "id": "cam-di-mancha-e-formato-da-pagina",
+      "correctAnswer": "E",
+      "statement": "O projeto gráfico de uma revista define o formato da página e as margens.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA mancha gráfica é idêntica ao formato total da página, incluindo as margens externas.",
+      "explanationAppend": "No caso, a mancha é a área ocupada pelo conteúdo, dentro das margens."
+    },
+    {
+      "id": "cam-di-corroboracao-com-fonte-comum",
+      "correctAnswer": "E",
+      "statement": "Duas matérias de portais diferentes repetem o mesmo dado, ambas citando o mesmo relatório.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs duas matérias fornecem duas verificações independentes do dado, e a repetição fortalece a confirmação.",
+      "explanationAppend": "No caso, a fonte comum reduz a independência das verificações."
+    },
+    {
+      "id": "cam-di-cdc-discriminacao-com-dados-corretos",
+      "correctAnswer": "C",
+      "statement": "Uma peça comercial anuncia preços verdadeiros, mas seu conteúdo é discriminatório.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA peça pode ser considerada abusiva à luz do Código de Defesa do Consumidor, ainda que os preços anunciados sejam verdadeiros.",
+      "explanationAppend": "No caso, o caráter discriminatório basta para a abusividade, mesmo com dados corretos."
+    },
+    {
+      "id": "cam-di-responsabilidade-na-opiniao-assinada",
+      "correctAnswer": "E",
+      "statement": "Um jornal publica coluna classificada como opinativa e assinada.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA classificação da coluna como opinativa elimina o dever de exercer com responsabilidade a opinião nela manifestada.",
+      "explanationAppend": "No caso, a opinião também exige responsabilidade."
+    },
+    {
+      "id": "cam-di-distincao-investigacao-e-condenacao",
+      "correctAnswer": "C",
+      "statement": "Um veículo noticia a investigação de um servidor.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA presunção de inocência integra os fundamentos da atividade jornalística, segundo o Código de Ética dos Jornalistas Brasileiros, e obriga a distinguir investigação de condenação.",
+      "explanationAppend": "No caso, noticiar investigação não equivale a noticiar condenação."
+    },
+    {
+      "id": "cam-di-autonomia-e-criterio-comum",
+      "correctAnswer": "E",
+      "statement": "Uma coordenação define critérios comuns de qualidade para todas as equipes de produção.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA definição prévia de critérios comuns impede que cada equipe escolha de forma autônoma como realizar o trabalho.",
+      "explanationAppend": "No caso, critérios comuns convivem com autonomia sobre o modo de executar."
+    },
+    {
+      "id": "cam-di-midia-e-producao",
+      "correctAnswer": "E",
+      "statement": "Em uma agência, um profissional reserva espaço de veiculação e outro adapta o arquivo ao formato contratado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs duas atividades constituem a mesma responsabilidade profissional, de modo que um só profissional responde por ambas.",
+      "explanationAppend": "No caso, mídia e produção são funções distintas."
+    },
+    {
+      "id": "cam-di-raci-execucao-compartilhada",
+      "correctAnswer": "C",
+      "statement": "Em um projeto de comunicação, duas pessoas executam partes de uma entrega, e uma autoridade responde pelo aceite.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPela matriz RACI, duas pessoas podem executar partes da entrega enquanto uma autoridade definida responde pelo aceite.",
+      "explanationAppend": "No caso, a matriz distingue quem executa de quem responde pelo resultado."
+    },
+    {
+      "id": "cam-di-volume-sem-qualidade-de-entrega",
+      "correctAnswer": "E",
+      "statement": "Em uma semana, uma equipe produziu mais versões de uma peça do que nas semanas anteriores.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO aumento do número de versões produzidas comprova que a equipe melhorou a qualidade da entrega.",
+      "explanationAppend": "No caso, o volume não prova qualidade."
+    }
+  ]
+}

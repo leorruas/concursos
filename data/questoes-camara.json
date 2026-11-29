@@ -31079,10 +31079,12 @@
         "path": "3 - Materias/Comunicacao/92 - producao de campanha fluxo aprovacao e controle.md",
         "section": "Etapas: do planejamento à entrega verificável"
       },
-      "statement": "Reservar a locação e confirmar a disponibilidade dos participantes antes de gravar são atividades de pré-produção.",
+      "statement": "A equipe de uma campanha em vídeo da Câmara organiza as etapas anteriores ao início das gravações.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nReservar a locação, confirmar a disponibilidade dos participantes e aprovar o roteiro antes de gravar são atividades da etapa de pré-produção.",
       "correctAnswer": "C",
-      "explanation": "As duas ações preparam os recursos e as condições da gravação.",
-      "reviewEvidence": "Cotejo editorial com Etapas: do planejamento à entrega verificável do artigo 92 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "As duas ações preparam os recursos e as condições da gravação. No caso, as providências anteriores à gravação pertencem à pré-produção.",
+      "reviewEvidence": "Cotejo editorial com Etapas: do planejamento à entrega verificável do artigo 92 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Reservar a locação e confirmar a disponibilidade dos participantes antes de gravar são atividades de pré-produção.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-qualidade-tecnica-e-mensagem",
@@ -31107,10 +31109,12 @@
         "path": "3 - Materias/Comunicacao/92 - producao de campanha fluxo aprovacao e controle.md",
         "section": "Três qualidades diferentes: técnica, comunicacional e institucional"
       },
-      "statement": "Se os arquivos de áudio atendem às especificações do veículo, a qualidade comunicacional da peça está comprovada.",
+      "statement": "Os arquivos de áudio de um spot institucional atendem às especificações técnicas do veículo de rádio.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO atendimento às especificações técnicas do veículo comprova a qualidade comunicacional do spot, abrangendo a clareza e a adequação da mensagem ao público.",
       "correctAnswer": "E",
-      "explanation": "A conformidade de áudio é técnica. É necessário verificar se a mensagem é inteligível e adequada ao público e ao objetivo.",
-      "reviewEvidence": "Cotejo editorial com Três qualidades diferentes: técnica, comunicacional e institucional do artigo 92 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "A conformidade de áudio é técnica. É necessário verificar se a mensagem é inteligível e adequada ao público e ao objetivo. No caso, a conformidade técnica não comprova a qualidade da mensagem.",
+      "reviewEvidence": "Cotejo editorial com Três qualidades diferentes: técnica, comunicacional e institucional do artigo 92 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Se os arquivos de áudio atendem às especificações do veículo, a qualidade comunicacional da peça está comprovada.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-legenda-sinal-sonoro",
@@ -31163,10 +31167,12 @@
         "path": "3 - Materias/Comunicacao/92 - producao de campanha fluxo aprovacao e controle.md",
         "section": "Controle de versões e alterações"
       },
-      "statement": "Dois arquivos com o mesmo nome preservam automaticamente a identidade da versão, mesmo que seus conteúdos tenham sido modificados.",
+      "statement": "Uma equipe guarda duas versões de uma peça com o mesmo nome de arquivo, e o conteúdo de uma delas foi modificado depois da aprovação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO fato de os dois arquivos terem o mesmo nome preserva a identidade da versão aprovada, mesmo tendo sido modificado o conteúdo de um deles.",
       "correctAnswer": "E",
-      "explanation": "O nome pode permanecer após a edição. A equipe precisa controlar a revisão efetiva do conteúdo e a respectiva aprovação.",
-      "reviewEvidence": "Cotejo editorial com Controle de versões e alterações do artigo 92 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "O nome pode permanecer após a edição. A equipe precisa controlar a revisão efetiva do conteúdo e a respectiva aprovação. No caso, o nome de arquivo não garante a identidade da versão.",
+      "reviewEvidence": "Cotejo editorial com Controle de versões e alterações do artigo 92 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Dois arquivos com o mesmo nome preservam automaticamente a identidade da versão, mesmo que seus conteúdos tenham sido modificados.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-revalidacao-por-tipo-de-mudanca",
@@ -31527,10 +31533,12 @@
         "path": "3 - Materias/Comunicacao/94 - monitoramento dados e avaliacao de campanhas.md",
         "section": "Núcleo do conceito"
       },
-      "statement": "Acompanhar diariamente erros de carregamento durante uma campanha para detectar falhas é uma atividade de monitoramento.",
+      "statement": "Durante uma campanha digital, a equipe verifica todos os dias os erros de carregamento das páginas de destino.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAcompanhar diariamente os erros de carregamento durante a campanha, para detectar falhas e corrigi-las, é atividade de monitoramento.",
       "correctAnswer": "C",
-      "explanation": "O acompanhamento repetido fornece alertas durante a execução.",
-      "reviewEvidence": "Cotejo editorial com Núcleo do conceito do artigo 94 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "O acompanhamento repetido fornece alertas durante a execução. No caso, o acompanhamento recorrente para detectar falhas é monitoramento.",
+      "reviewEvidence": "Cotejo editorial com Núcleo do conceito do artigo 94 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Acompanhar diariamente erros de carregamento durante uma campanha para detectar falhas é uma atividade de monitoramento.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-producao-e-out-take",
@@ -31555,10 +31563,12 @@
         "path": "3 - Materias/Comunicacao/94 - monitoramento dados e avaliacao de campanhas.md",
         "section": "AMEC: estrutura interna do modelo integrado"
       },
-      "statement": "A contagem de vídeos publicados em uma campanha é um out-take, pois cada publicação representa uma reação do público.",
+      "statement": "Uma campanha publicou quarenta vídeos em redes sociais ao longo de um mês.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA contagem dos vídeos publicados na campanha constitui um out-take, resultado que mede a reação do público às publicações.",
       "correctAnswer": "E",
-      "explanation": "Publicações são entregas da campanha. Uma reação exige observar o público, por exemplo, pela lembrança da mensagem.",
-      "reviewEvidence": "Cotejo editorial com AMEC: estrutura interna do modelo integrado do artigo 94 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "Publicações são entregas da campanha. Uma reação exige observar o público, por exemplo, pela lembrança da mensagem. No caso, os vídeos publicados são produto da equipe (output), e não reação do público.",
+      "reviewEvidence": "Cotejo editorial com AMEC: estrutura interna do modelo integrado do artigo 94 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "A contagem de vídeos publicados em uma campanha é um out-take, pois cada publicação representa uma reação do público.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-comparabilidade-do-instrumento",
@@ -32367,10 +32377,12 @@
         "path": "3 - Materias/Comunicacao/97 - marketing institucional no setor publico valor legitimidade e limites.md",
         "section": "Identidade, imagem, reputação e legitimidade"
       },
-      "statement": "Imagens diferentes de uma instituição podem coexistir entre pessoas que usam serviços distintos prestados por ela.",
+      "statement": "Usuários de serviços diferentes prestados pela mesma instituição têm contatos distintos com ela.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nImagens diferentes da instituição podem coexistir entre esses usuários, e a imagem de cada grupo está ligada à experiência que ele tem com a instituição.",
       "correctAnswer": "C",
-      "explanation": "Imagem descreve percepções de públicos. Experiências diferentes podem produzir avaliações distintas da mesma organização.",
-      "reviewEvidence": "Cotejo editorial com Identidade, imagem, reputação e legitimidade do artigo 97, considerando as distinções conceituais e os exercícios da nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3."
+      "explanation": "Imagem descreve percepções de públicos. Experiências diferentes podem produzir avaliações distintas da mesma organização. No caso, a imagem é uma percepção, e públicos diferentes podem ter percepções distintas.",
+      "reviewEvidence": "Cotejo editorial com Identidade, imagem, reputação e legitimidade do artigo 97, considerando as distinções conceituais e os exercícios da nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Imagens diferentes de uma instituição podem coexistir entre pessoas que usam serviços distintos prestados por ela.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-valor-e-distribuicao",
@@ -32423,10 +32435,12 @@
         "path": "3 - Materias/Comunicacao/98 - endomarketing marketing interno e comunicacao interna.md",
         "section": "Fronteiras entre conceitos"
       },
-      "statement": "Um programa de endomarketing tem o público interno como destinatário direto de suas ações.",
+      "statement": "Um órgão lança programa de endomarketing para fortalecer o pertencimento de seus servidores.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO programa de endomarketing tem o público interno como destinatário direto de suas ações e busca alinhar os servidores aos valores e objetivos do órgão.",
       "correctAnswer": "C",
-      "explanation": "O programa organiza ações para quem atua na instituição e pode contribuir indiretamente para a experiência externa.",
-      "reviewEvidence": "Cotejo editorial com Fronteiras entre conceitos do artigo 98, considerando as distinções conceituais e os exercícios da nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3."
+      "explanation": "O programa organiza ações para quem atua na instituição e pode contribuir indiretamente para a experiência externa. No caso, o endomarketing se dirige ao público interno.",
+      "reviewEvidence": "Cotejo editorial com Fronteiras entre conceitos do artigo 98, considerando as distinções conceituais e os exercícios da nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Um programa de endomarketing tem o público interno como destinatário direto de suas ações.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-avaliacao-de-intervencao-interna",
@@ -32759,10 +32773,12 @@
         "path": "3 - Materias/Comunicacao/95 - marketing troca valor necessidades e publicos.md",
         "section": "Necessidade, desejo e demanda: três níveis diferentes"
       },
-      "statement": "Em marketing, todo desejo manifestado por um produto já constitui demanda, mesmo quando falta capacidade de compra.",
+      "statement": "Uma pessoa deseja determinado produto, mas não dispõe de renda para comprá-lo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEm marketing, o desejo manifestado pelo produto já constitui demanda, mesmo na ausência de capacidade de compra.",
       "correctAnswer": "E",
-      "explanation": "A demanda pressupõe desejo acompanhado de capacidade de compra. O desejo pode existir sem se converter em demanda.",
-      "reviewEvidence": "Cotejo editorial com Necessidade, desejo e demanda: três níveis diferentes do artigo 95 e verificação do mecanismo frente aos exercícios publicados na mesma nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3."
+      "explanation": "A demanda pressupõe desejo acompanhado de capacidade de compra. O desejo pode existir sem se converter em demanda. No caso, a demanda exige desejo acompanhado de capacidade de compra; sem esta, há apenas necessidade ou desejo.",
+      "reviewEvidence": "Cotejo editorial com Necessidade, desejo e demanda: três níveis diferentes do artigo 95 e verificação do mecanismo frente aos exercícios publicados na mesma nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Em marketing, todo desejo manifestado por um produto já constitui demanda, mesmo quando falta capacidade de compra.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-controle-com-meta-intermediaria",
@@ -33319,10 +33335,12 @@
         "path": "3 - Materias/Comunicacao/105 - pesquisa de imagem e reputacao indicadores e vieses.md",
         "section": "Indicadores: reconhecimento, associações, avaliação e experiência"
       },
-      "statement": "Quando a equipe exibe uma marca antes de perguntar se a pessoa a conhece, a resposta mede lembrança espontânea.",
+      "statement": "Em uma pesquisa de marca, a equipe de campo exibe o logotipo ao entrevistado e só depois pergunta se ele conhece a marca.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNesse procedimento, a resposta do entrevistado mede a lembrança espontânea da marca.",
       "correctAnswer": "E",
-      "explanation": "A exibição fornece uma pista e caracteriza medida assistida. A lembrança espontânea exige recuperar a marca sem apresentá-la.",
-      "reviewEvidence": "Cotejo editorial com Indicadores: reconhecimento, associações, avaliação e experiência em 3 - Materias/Comunicacao/105 - pesquisa de imagem e reputacao indicadores e vieses.md, com conferência do gabarito e da operação cognitiva. Lote 003: verificação editorial de mecanismos e gabaritos, triagem lexical no banco e nos exercícios numerados e testes de integridade e de sessão v3."
+      "explanation": "A exibição fornece uma pista e caracteriza medida assistida. A lembrança espontânea exige recuperar a marca sem apresentá-la. No caso, a exibição prévia do logotipo configura reconhecimento assistido, e não lembrança espontânea.",
+      "reviewEvidence": "Cotejo editorial com Indicadores: reconhecimento, associações, avaliação e experiência em 3 - Materias/Comunicacao/105 - pesquisa de imagem e reputacao indicadores e vieses.md, com conferência do gabarito e da operação cognitiva. Lote 003: verificação editorial de mecanismos e gabaritos, triagem lexical no banco e nos exercícios numerados e testes de integridade e de sessão v3.",
+      "enunciadoAnterior": "Quando a equipe exibe uma marca antes de perguntar se a pessoa a conhece, a resposta mede lembrança espontânea.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-atributo-vs-experiencia-direta",
@@ -33515,10 +33533,12 @@
         "path": "3 - Materias/Comunicacao/102 - perguntas de pesquisa abordagens e metodos mistos.md",
         "section": "Qualidade da pergunta: entrevistas, questionários e observação"
       },
-      "statement": "Perguntar se o usuário encontrou facilmente um documento equivale a observar quanto tempo ele leva para localizá-lo.",
+      "statement": "Em um teste de usabilidade, perguntou-se ao usuário, ao final da tarefa, se ele encontrou facilmente um documento no portal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEssa pergunta equivale, como método, à observação do tempo que o usuário leva para localizar o documento.",
       "correctAnswer": "E",
-      "explanation": "A pergunta coleta uma avaliação declarada. A observação mede o comportamento durante a tarefa, como duração e erros.",
-      "reviewEvidence": "Cotejo editorial com Qualidade da pergunta: entrevistas, questionários e observação em 3 - Materias/Comunicacao/102 - perguntas de pesquisa abordagens e metodos mistos.md, com conferência do gabarito e da operação cognitiva. Lote 003: verificação editorial de mecanismos e gabaritos, triagem lexical no banco e nos exercícios numerados e testes de integridade e de sessão v3."
+      "explanation": "A pergunta coleta uma avaliação declarada. A observação mede o comportamento durante a tarefa, como duração e erros. No caso, a pergunta colhe um relato do usuário, e a medição do tempo é observação do comportamento.",
+      "reviewEvidence": "Cotejo editorial com Qualidade da pergunta: entrevistas, questionários e observação em 3 - Materias/Comunicacao/102 - perguntas de pesquisa abordagens e metodos mistos.md, com conferência do gabarito e da operação cognitiva. Lote 003: verificação editorial de mecanismos e gabaritos, triagem lexical no banco e nos exercícios numerados e testes de integridade e de sessão v3.",
+      "enunciadoAnterior": "Perguntar se o usuário encontrou facilmente um documento equivale a observar quanto tempo ele leva para localizá-lo.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-censo-da-base-e-populacao-alvo",
@@ -33711,10 +33731,12 @@
         "path": "3 - Materias/Comunicacao/106 - pesquisa de midia audiencia alcance e metodos.md",
         "section": "Painel de audiência: amostra, observação e projeção"
       },
-      "statement": "Um painel de audiência acompanha unidades selecionadas para observar padrões de consumo de mídia ao longo do tempo.",
+      "statement": "Um instituto mantém um painel de domicílios selecionados para acompanhar o consumo de mídia ao longo dos meses.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO painel de audiência acompanha unidades selecionadas, o que permite observar padrões de consumo de mídia ao longo do tempo nas mesmas unidades.",
       "correctAnswer": "C",
-      "explanation": "O painel fornece observações repetidas de uma amostra. A projeção ao universo depende do desenho e dos ajustes adotados.",
-      "reviewEvidence": "Cotejo editorial com Painel de audiência: amostra, observação e projeção em 3 - Materias/Comunicacao/106 - pesquisa de midia audiencia alcance e metodos.md, com conferência do gabarito e da operação cognitiva. Lote 003: verificação editorial de mecanismos e gabaritos, triagem lexical no banco e nos exercícios numerados e testes de integridade e de sessão v3."
+      "explanation": "O painel fornece observações repetidas de uma amostra. A projeção ao universo depende do desenho e dos ajustes adotados. No caso, o painel acompanha as mesmas unidades em vários períodos.",
+      "reviewEvidence": "Cotejo editorial com Painel de audiência: amostra, observação e projeção em 3 - Materias/Comunicacao/106 - pesquisa de midia audiencia alcance e metodos.md, com conferência do gabarito e da operação cognitiva. Lote 003: verificação editorial de mecanismos e gabaritos, triagem lexical no banco e nos exercícios numerados e testes de integridade e de sessão v3.",
+      "enunciadoAnterior": "Um painel de audiência acompanha unidades selecionadas para observar padrões de consumo de mídia ao longo do tempo.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-clique-sem-sessao-carregada",
@@ -33823,10 +33845,12 @@
         "path": "3 - Materias/Comunicacao/102 - perguntas de pesquisa abordagens e metodos mistos.md",
         "section": "Abordagem quantitativa: definir variáveis e comparar medidas"
       },
-      "statement": "Registrar em segundos o tempo de execução de uma tarefa permite tratar a duração como variável quantitativa.",
+      "statement": "Em um teste de usabilidade, o tempo de execução de cada tarefa foi registrado em segundos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO registro da duração em segundos permite tratar o tempo como variável quantitativa e calcular medidas como a média e a mediana entre os participantes.",
       "correctAnswer": "C",
-      "explanation": "A medida expressa uma quantidade e permite comparar tempos entre observações.",
-      "reviewEvidence": "Cotejo editorial com Abordagem quantitativa: definir variáveis e comparar medidas em 3 - Materias/Comunicacao/102 - perguntas de pesquisa abordagens e metodos mistos.md, com conferência do gabarito e da operação cognitiva. Lote 003: verificação editorial de mecanismos e gabaritos, triagem lexical no banco e nos exercícios numerados e testes de integridade e de sessão v3."
+      "explanation": "A medida expressa uma quantidade e permite comparar tempos entre observações. No caso, o tempo em segundos é variável quantitativa.",
+      "reviewEvidence": "Cotejo editorial com Abordagem quantitativa: definir variáveis e comparar medidas em 3 - Materias/Comunicacao/102 - perguntas de pesquisa abordagens e metodos mistos.md, com conferência do gabarito e da operação cognitiva. Lote 003: verificação editorial de mecanismos e gabaritos, triagem lexical no banco e nos exercícios numerados e testes de integridade e de sessão v3.",
+      "enunciadoAnterior": "Registrar em segundos o tempo de execução de uma tarefa permite tratar a duração como variável quantitativa.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-populacao-de-referencia-por-periodo",
@@ -33851,10 +33875,12 @@
         "path": "3 - Materias/Comunicacao/104 - pesquisa de opiniao publica objeto perguntas e limites.md",
         "section": "População, período e objeto: o que uma porcentagem realmente significa"
       },
-      "statement": "Uma pesquisa delimitada a moradores da capital produz, por definição, uma estimativa para todos os moradores do estado.",
+      "statement": "Uma pesquisa de opinião foi aplicada somente a moradores da capital de um estado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs resultados da pesquisa produzem, por definição, uma estimativa válida para todos os moradores do estado.",
       "correctAnswer": "E",
-      "explanation": "O universo declarado é a capital. Uma conclusão estadual exige cobertura compatível com a população do estado.",
-      "reviewEvidence": "Cotejo editorial com População, período e objeto: o que uma porcentagem realmente significa em 3 - Materias/Comunicacao/104 - pesquisa de opiniao publica objeto perguntas e limites.md, com conferência do gabarito e da operação cognitiva. Lote 003: verificação editorial de mecanismos e gabaritos, triagem lexical no banco e nos exercícios numerados e testes de integridade e de sessão v3."
+      "explanation": "O universo declarado é a capital. Uma conclusão estadual exige cobertura compatível com a população do estado. No caso, a população de referência é a da capital, e a generalização para o estado extrapola a delimitação.",
+      "reviewEvidence": "Cotejo editorial com População, período e objeto: o que uma porcentagem realmente significa em 3 - Materias/Comunicacao/104 - pesquisa de opiniao publica objeto perguntas e limites.md, com conferência do gabarito e da operação cognitiva. Lote 003: verificação editorial de mecanismos e gabaritos, triagem lexical no banco e nos exercícios numerados e testes de integridade e de sessão v3.",
+      "enunciadoAnterior": "Uma pesquisa delimitada a moradores da capital produz, por definição, uma estimativa para todos os moradores do estado.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-imagem-como-percepcao",
@@ -33879,10 +33905,12 @@
         "path": "3 - Materias/Comunicacao/105 - pesquisa de imagem e reputacao indicadores e vieses.md",
         "section": "Da teoria à variável: o que a pesquisa realmente mede"
       },
-      "statement": "Em pesquisa institucional, uma avaliação de imagem expressa uma percepção do público sobre a instituição.",
+      "statement": "Uma pesquisa institucional pediu a servidores e cidadãos que avaliassem a imagem de um órgão público.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA avaliação de imagem obtida na pesquisa expressa uma percepção do público sobre a instituição, e não um fato objetivo sobre sua atuação.",
       "correctAnswer": "C",
-      "explanation": "A percepção pode ser medida por atributos, associações ou avaliações. Ela pode divergir dos atributos que a instituição procura comunicar.",
-      "reviewEvidence": "Cotejo editorial com Da teoria à variável: o que a pesquisa realmente mede em 3 - Materias/Comunicacao/105 - pesquisa de imagem e reputacao indicadores e vieses.md, com conferência do gabarito e da operação cognitiva. Lote 003: verificação editorial de mecanismos e gabaritos, triagem lexical no banco e nos exercícios numerados e testes de integridade e de sessão v3."
+      "explanation": "A percepção pode ser medida por atributos, associações ou avaliações. Ela pode divergir dos atributos que a instituição procura comunicar. No caso, a imagem é percepção do público.",
+      "reviewEvidence": "Cotejo editorial com Da teoria à variável: o que a pesquisa realmente mede em 3 - Materias/Comunicacao/105 - pesquisa de imagem e reputacao indicadores e vieses.md, com conferência do gabarito e da operação cognitiva. Lote 003: verificação editorial de mecanismos e gabaritos, triagem lexical no banco e nos exercícios numerados e testes de integridade e de sessão v3.",
+      "enunciadoAnterior": "Em pesquisa institucional, uma avaliação de imagem expressa uma percepção do público sobre a instituição.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-alcance-acumulado-com-repeticao",
@@ -33935,10 +33963,12 @@
         "path": "3 - Materias/Comunicacao/107 - metricas digitais impressao clique conversao e interpretacao.md",
         "section": "Tráfego: clique, sessão, usuário e visualização de página"
       },
-      "statement": "Uma pessoa pode gerar várias visualizações de página durante uma única sessão no portal.",
+      "statement": "O relatório de acessos de um portal contabilizou três mil visualizações de página e mil e duzentas sessões.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nUma mesma pessoa pode gerar várias visualizações de página durante uma única sessão, de modo que o número de visualizações seja maior que o de sessões.",
       "correctAnswer": "C",
-      "explanation": "Uma sessão reúne interações em uma visita segundo a regra de mensuração. Cada página carregada pode registrar uma visualização.",
-      "reviewEvidence": "Cotejo editorial com Tráfego: clique, sessão, usuário e visualização de página em 3 - Materias/Comunicacao/107 - metricas digitais impressao clique conversao e interpretacao.md, com conferência do gabarito e da operação cognitiva. Lote 003: verificação editorial de mecanismos e gabaritos, triagem lexical no banco e nos exercícios numerados e testes de integridade e de sessão v3."
+      "explanation": "Uma sessão reúne interações em uma visita segundo a regra de mensuração. Cada página carregada pode registrar uma visualização. No caso, visualizações e sessões são métricas distintas.",
+      "reviewEvidence": "Cotejo editorial com Tráfego: clique, sessão, usuário e visualização de página em 3 - Materias/Comunicacao/107 - metricas digitais impressao clique conversao e interpretacao.md, com conferência do gabarito e da operação cognitiva. Lote 003: verificação editorial de mecanismos e gabaritos, triagem lexical no banco e nos exercícios numerados e testes de integridade e de sessão v3.",
+      "enunciadoAnterior": "Uma pessoa pode gerar várias visualizações de página durante uma única sessão no portal.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-efeito-incremental-definicao",
@@ -33963,10 +33993,12 @@
         "path": "3 - Materias/Comunicacao/108 - indicadores de publicidade eficacia eficiencia e causalidade.md",
         "section": "Atribuição, contribuição e efeito incremental"
       },
-      "statement": "O efeito incremental de uma campanha é definido como o total bruto de resultados observados durante a veiculação.",
+      "statement": "Uma campanha registrou dez mil inscrições durante a veiculação, e parte delas ocorreria mesmo sem a campanha.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO efeito incremental da campanha corresponde ao total bruto de inscrições observadas durante a veiculação.",
       "correctAnswer": "E",
-      "explanation": "O efeito incremental é a diferença em relação ao que ocorreria sem a campanha. O total bruto inclui resultados que poderiam ocorrer independentemente dela.",
-      "reviewEvidence": "Cotejo editorial com Atribuição, contribuição e efeito incremental em 3 - Materias/Comunicacao/108 - indicadores de publicidade eficacia eficiencia e causalidade.md, com conferência do gabarito e da operação cognitiva. Lote 003: verificação editorial de mecanismos e gabaritos, triagem lexical no banco e nos exercícios numerados e testes de integridade e de sessão v3."
+      "explanation": "O efeito incremental é a diferença em relação ao que ocorreria sem a campanha. O total bruto inclui resultados que poderiam ocorrer independentemente dela. No caso, o efeito incremental é a parcela atribuível à campanha, descontado o que ocorreria sem ela.",
+      "reviewEvidence": "Cotejo editorial com Atribuição, contribuição e efeito incremental em 3 - Materias/Comunicacao/108 - indicadores de publicidade eficacia eficiencia e causalidade.md, com conferência do gabarito e da operação cognitiva. Lote 003: verificação editorial de mecanismos e gabaritos, triagem lexical no banco e nos exercícios numerados e testes de integridade e de sessão v3.",
+      "enunciadoAnterior": "O efeito incremental de uma campanha é definido como o total bruto de resultados observados durante a veiculação.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-consistencia-por-regras-de-aplicacao",
@@ -34159,10 +34191,12 @@
         "path": "3 - Materias/Comunicacao/111 - gerenciamento de marca arquitetura consistencia e avaliacao.md",
         "section": "Estrutura de governança: decidir, executar e verificar"
       },
-      "statement": "Definir quem pode aprovar exceções e quem monitora seu uso faz parte da governança de marca.",
+      "statement": "Um órgão define regras de uso de sua marca e precisa estabelecer quem decide sobre os casos excepcionais.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nDefinir quem pode aprovar exceções e quem monitora seu uso faz parte da governança de marca, ao lado das regras de aplicação da identidade.",
       "correctAnswer": "C",
-      "explanation": "A governança distribui competências de decisão, execução e verificação. O manual pode apoiar esse processo, mas não substitui a atribuição de responsabilidades.",
-      "reviewEvidence": "Cotejo editorial do gabarito, comentário e mecanismo com Estrutura de governança: decidir, executar e verificar em 3 - Materias/Comunicacao/111 - gerenciamento de marca arquitetura consistencia e avaliacao.md. Lote 004: cotejo com os exercícios dos artigos 109 a 111, triagem lexical com avaliação editorial dos pares sinalizados e testes de integridade e sessão v3."
+      "explanation": "A governança distribui competências de decisão, execução e verificação. O manual pode apoiar esse processo, mas não substitui a atribuição de responsabilidades. No caso, responsabilidades e monitoramento integram a governança de marca.",
+      "reviewEvidence": "Cotejo editorial do gabarito, comentário e mecanismo com Estrutura de governança: decidir, executar e verificar em 3 - Materias/Comunicacao/111 - gerenciamento de marca arquitetura consistencia e avaliacao.md. Lote 004: cotejo com os exercícios dos artigos 109 a 111, triagem lexical com avaliação editorial dos pares sinalizados e testes de integridade e sessão v3.",
+      "enunciadoAnterior": "Definir quem pode aprovar exceções e quem monitora seu uso faz parte da governança de marca.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-conformidade-sem-reconhecimento-da-origem",
@@ -34243,10 +34277,12 @@
         "path": "3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual.md",
         "section": "Elementos de marca: reconhecimento, associação e aplicação"
       },
-      "statement": "Todo elemento de identificação de marca precisa ser visual para funcionar como sinal de reconhecimento.",
+      "statement": "Uma rádio institucional considera adotar um jingle como assinatura sonora de sua marca.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nTodo elemento de identificação de marca precisa ser visual para funcionar como sinal de reconhecimento, o que excluiria o jingle.",
       "correctAnswer": "E",
-      "explanation": "Uma assinatura sonora também pode ajudar o público a reconhecer a origem da comunicação.",
-      "reviewEvidence": "Cotejo editorial do gabarito, comentário e mecanismo com Elementos de marca: reconhecimento, associação e aplicação em 3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual.md. Lote 004: cotejo com os exercícios dos artigos 109 a 111, triagem lexical com avaliação editorial dos pares sinalizados e testes de integridade e sessão v3."
+      "explanation": "Uma assinatura sonora também pode ajudar o público a reconhecer a origem da comunicação. No caso, elementos sonoros também podem identificar uma marca.",
+      "reviewEvidence": "Cotejo editorial do gabarito, comentário e mecanismo com Elementos de marca: reconhecimento, associação e aplicação em 3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual.md. Lote 004: cotejo com os exercícios dos artigos 109 a 111, triagem lexical com avaliação editorial dos pares sinalizados e testes de integridade e sessão v3.",
+      "enunciadoAnterior": "Todo elemento de identificação de marca precisa ser visual para funcionar como sinal de reconhecimento.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-coerencia-com-informacao-hierarquizada",
@@ -34495,10 +34531,12 @@
         "path": "3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual.md",
         "section": "Seis objetos distintos: evitar troca de categoria"
       },
-      "statement": "Uma instituição pode adotar uma nova identidade visual e ainda carregar avaliações consolidadas formadas sob a identidade anterior.",
+      "statement": "Uma instituição adotou nova identidade visual, mas foi avaliada por muitos anos sob a identidade anterior.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA instituição pode adotar nova identidade visual e ainda carregar avaliações consolidadas formadas sob a identidade anterior, o que distingue identidade de reputação.",
       "correctAnswer": "C",
-      "explanation": "A identidade reúne sinais geridos pela organização. A reputação decorre de avaliações acumuladas e pode persistir após a troca desses sinais.",
-      "reviewEvidence": "Cotejo editorial do gabarito, comentário e mecanismo com Seis objetos distintos: evitar troca de categoria em 3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual.md. Lote 004: cotejo com os exercícios dos artigos 109 a 111, triagem lexical com avaliação editorial dos pares sinalizados e testes de integridade e sessão v3."
+      "explanation": "A identidade reúne sinais geridos pela organização. A reputação decorre de avaliações acumuladas e pode persistir após a troca desses sinais. No caso, a reputação consolidada persiste após a mudança visual.",
+      "reviewEvidence": "Cotejo editorial do gabarito, comentário e mecanismo com Seis objetos distintos: evitar troca de categoria em 3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual.md. Lote 004: cotejo com os exercícios dos artigos 109 a 111, triagem lexical com avaliação editorial dos pares sinalizados e testes de integridade e sessão v3.",
+      "enunciadoAnterior": "Uma instituição pode adotar uma nova identidade visual e ainda carregar avaliações consolidadas formadas sob a identidade anterior.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-ordem-de-assinatura-e-papel",
@@ -34551,10 +34589,12 @@
         "path": "3 - Materias/Comunicacao/110 - branding significados experiencia e valor de marca.md",
         "section": "Aaker: dimensões do valor de marca e suas fronteiras"
       },
-      "statement": "Uma pessoa pode identificar o nome de uma marca sem conseguir associá-la a um atributo específico.",
+      "statement": "Em pesquisa, muitos entrevistados identificaram o nome de uma marca institucional, mas poucos a ligaram a algum atributo específico.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nUma pessoa pode identificar o nome de uma marca sem conseguir associá-la a um atributo específico, o que separa a notoriedade da associação.",
       "correctAnswer": "C",
-      "explanation": "Notoriedade mede o conhecimento do nome. Associações dizem respeito aos significados vinculados a ele.",
-      "reviewEvidence": "Cotejo editorial do gabarito, comentário e mecanismo com Aaker: dimensões do valor de marca e suas fronteiras em 3 - Materias/Comunicacao/110 - branding significados experiencia e valor de marca.md. Lote 004: cotejo com os exercícios dos artigos 109 a 111, triagem lexical com avaliação editorial dos pares sinalizados e testes de integridade e sessão v3."
+      "explanation": "Notoriedade mede o conhecimento do nome. Associações dizem respeito aos significados vinculados a ele. No caso, notoriedade e associação são dimensões diferentes.",
+      "reviewEvidence": "Cotejo editorial do gabarito, comentário e mecanismo com Aaker: dimensões do valor de marca e suas fronteiras em 3 - Materias/Comunicacao/110 - branding significados experiencia e valor de marca.md. Lote 004: cotejo com os exercícios dos artigos 109 a 111, triagem lexical com avaliação editorial dos pares sinalizados e testes de integridade e sessão v3.",
+      "enunciadoAnterior": "Uma pessoa pode identificar o nome de uma marca sem conseguir associá-la a um atributo específico.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-saliencia-na-ocasiao-de-uso",
@@ -34775,10 +34815,12 @@
         "path": "3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual.md",
         "section": "Seis objetos distintos: evitar troca de categoria"
       },
-      "statement": "Um logotipo pode ser um elemento de identificação de marca.",
+      "statement": "Uma equipe lista os elementos que identificam visualmente uma instituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO logotipo pode ser um dos elementos de identificação da marca, assim como o nome, as cores e a tipografia adotada.",
       "correctAnswer": "C",
-      "explanation": "O logotipo é um sinal visual. A marca também envolve outros sinais e significados associados.",
-      "reviewEvidence": "Cotejo editorial do gabarito, comentário e mecanismo com Seis objetos distintos: evitar troca de categoria em 3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual.md. Lote 004: cotejo com os exercícios dos artigos 109 a 111, triagem lexical com avaliação editorial dos pares sinalizados e testes de integridade e sessão v3."
+      "explanation": "O logotipo é um sinal visual. A marca também envolve outros sinais e significados associados. No caso, o logotipo é elemento de identificação da marca.",
+      "reviewEvidence": "Cotejo editorial do gabarito, comentário e mecanismo com Seis objetos distintos: evitar troca de categoria em 3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual.md. Lote 004: cotejo com os exercícios dos artigos 109 a 111, triagem lexical com avaliação editorial dos pares sinalizados e testes de integridade e sessão v3.",
+      "enunciadoAnterior": "Um logotipo pode ser um elemento de identificação de marca.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-cor-como-sinal-unico-de-prazo",
@@ -34803,10 +34845,12 @@
         "path": "3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual.md",
         "section": "Acessibilidade: marca reconhecível e mensagem utilizável"
       },
-      "statement": "Em um aviso, identificar inscrições encerradas apenas pela cor da marca garante que todo usuário consiga distinguir os prazos.",
+      "statement": "Em um aviso de inscrições, as vagas encerradas foram identificadas apenas pela cor institucional da marca.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEssa solução garante que todo usuário consiga distinguir os prazos, inclusive os que não percebem diferenças de cor.",
       "correctAnswer": "E",
-      "explanation": "Se a cor for o único sinal, parte do público pode não distinguir os estados. Um rótulo explícito oferece outro meio de identificação.",
-      "reviewEvidence": "Cotejo editorial do gabarito, comentário e mecanismo com Acessibilidade: marca reconhecível e mensagem utilizável em 3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual.md. Lote 004: cotejo com os exercícios dos artigos 109 a 111, triagem lexical com avaliação editorial dos pares sinalizados e testes de integridade e sessão v3."
+      "explanation": "Se a cor for o único sinal, parte do público pode não distinguir os estados. Um rótulo explícito oferece outro meio de identificação. No caso, a cor como único sinal exclui pessoas com dificuldade de percepção de cores.",
+      "reviewEvidence": "Cotejo editorial do gabarito, comentário e mecanismo com Acessibilidade: marca reconhecível e mensagem utilizável em 3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual.md. Lote 004: cotejo com os exercícios dos artigos 109 a 111, triagem lexical com avaliação editorial dos pares sinalizados e testes de integridade e sessão v3.",
+      "enunciadoAnterior": "Em um aviso, identificar inscrições encerradas apenas pela cor da marca garante que todo usuário consiga distinguir os prazos.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-reconhecimento-de-nome-e-simbolo",
@@ -34887,10 +34931,12 @@
         "path": "3 - Materias/Comunicacao/110 - branding significados experiencia e valor de marca.md",
         "section": "Keller: modelo de valor de marca baseado no consumidor"
       },
-      "statement": "A ressonância, no modelo de Keller, diz respeito à natureza do vínculo do consumidor com a marca.",
+      "statement": "Ao analisar a marca de uma instituição pelo modelo de Keller, a equipe examina o nível mais alto da pirâmide.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA ressonância, nesse modelo, diz respeito à natureza do vínculo do consumidor com a marca e ao grau de lealdade e de engajamento.",
       "correctAnswer": "C",
-      "explanation": "A ressonância trata da relação com a marca e inclui a intensidade e a atividade do vínculo.",
-      "reviewEvidence": "Cotejo editorial do gabarito, comentário e mecanismo com Keller: modelo de valor de marca baseado no consumidor em 3 - Materias/Comunicacao/110 - branding significados experiencia e valor de marca.md. Lote 004: cotejo com os exercícios dos artigos 109 a 111, triagem lexical com avaliação editorial dos pares sinalizados e testes de integridade e sessão v3."
+      "explanation": "A ressonância trata da relação com a marca e inclui a intensidade e a atividade do vínculo. No caso, a ressonância descreve o vínculo do consumidor com a marca.",
+      "reviewEvidence": "Cotejo editorial do gabarito, comentário e mecanismo com Keller: modelo de valor de marca baseado no consumidor em 3 - Materias/Comunicacao/110 - branding significados experiencia e valor de marca.md. Lote 004: cotejo com os exercícios dos artigos 109 a 111, triagem lexical com avaliação editorial dos pares sinalizados e testes de integridade e sessão v3.",
+      "enunciadoAnterior": "A ressonância, no modelo de Keller, diz respeito à natureza do vínculo do consumidor com a marca.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-medida-comportamental-e-restricao",
@@ -35027,10 +35073,12 @@
         "path": "3 - Materias/Comunicacao/111 - gerenciamento de marca arquitetura consistencia e avaliacao.md",
         "section": "Extensão de marca, submarca, co-branding e licenciamento"
       },
-      "statement": "Uma submarca pode ter nome próprio e manter vínculo explícito com a marca principal.",
+      "statement": "Um órgão cria uma identidade para um programa específico, ligada à identidade principal do órgão.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA submarca pode ter nome próprio e manter vínculo explícito com a marca principal, de modo que a relação entre as duas fique evidente ao público.",
       "correctAnswer": "C",
-      "explanation": "A submarca distingue uma oferta e preserva sua associação com a marca principal.",
-      "reviewEvidence": "Cotejo editorial do gabarito, comentário e mecanismo com Extensão de marca, submarca, co-branding e licenciamento em 3 - Materias/Comunicacao/111 - gerenciamento de marca arquitetura consistencia e avaliacao.md. Lote 004: cotejo com os exercícios dos artigos 109 a 111, triagem lexical com avaliação editorial dos pares sinalizados e testes de integridade e sessão v3."
+      "explanation": "A submarca distingue uma oferta e preserva sua associação com a marca principal. No caso, a submarca preserva o vínculo com a marca principal.",
+      "reviewEvidence": "Cotejo editorial do gabarito, comentário e mecanismo com Extensão de marca, submarca, co-branding e licenciamento em 3 - Materias/Comunicacao/111 - gerenciamento de marca arquitetura consistencia e avaliacao.md. Lote 004: cotejo com os exercícios dos artigos 109 a 111, triagem lexical com avaliação editorial dos pares sinalizados e testes de integridade e sessão v3.",
+      "enunciadoAnterior": "Uma submarca pode ter nome próprio e manter vínculo explícito com a marca principal.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-amostra-com-aplicacoes-fora-do-modelo",
@@ -35531,10 +35579,12 @@
         "path": "3 - Materias/Comunicacao/118 - producao editorial objetivos publicos linha e identidade.md",
         "section": "Linha editorial, política editorial, projeto editorial e pauta"
       },
-      "statement": "Escolher uma entrevista sobre a próxima audiência define por si só a linha editorial de toda a publicação.",
+      "statement": "Uma revista institucional decide pautar, na próxima edição, uma entrevista sobre a audiência pública.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA escolha dessa entrevista define a linha editorial de toda a publicação, e não apenas o conteúdo da edição.",
       "correctAnswer": "E",
-      "explanation": "A entrevista é uma decisão de pauta. A linha editorial orienta de modo mais duradouro a seleção e o tratamento dos conteúdos.",
-      "reviewEvidence": "Cotejo editorial com Linha editorial, política editorial, projeto editorial e pauta em 3 - Materias/Comunicacao/118 - producao editorial objetivos publicos linha e identidade.md. Conferência de gabarito e dificuldade no lote 005. Lote 005: comparação com exercícios dos artigos 112 a 119, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "A entrevista é uma decisão de pauta. A linha editorial orienta de modo mais duradouro a seleção e o tratamento dos conteúdos. No caso, a pauta de uma edição não equivale ao critério permanente da linha editorial.",
+      "reviewEvidence": "Cotejo editorial com Linha editorial, política editorial, projeto editorial e pauta em 3 - Materias/Comunicacao/118 - producao editorial objetivos publicos linha e identidade.md. Conferência de gabarito e dificuldade no lote 005. Lote 005: comparação com exercícios dos artigos 112 a 119, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "Escolher uma entrevista sobre a próxima audiência define por si só a linha editorial de toda a publicação.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-edicao-fechada-e-atualizacao",
@@ -35615,10 +35665,12 @@
         "path": "3 - Materias/Comunicacao/112 - design grafico hierarquia composicao e legibilidade.md",
         "section": "Tipografia: anatomia, medidas e combinação"
       },
-      "statement": "Duas fontes especificadas no mesmo corpo têm necessariamente a mesma altura visual das letras minúsculas.",
+      "statement": "Duas fontes tipográficas foram especificadas no mesmo corpo em uma peça gráfica.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs duas fontes, especificadas no mesmo corpo, têm a mesma altura visual das letras minúsculas.",
       "correctAnswer": "E",
-      "explanation": "A altura-x varia entre famílias tipográficas de mesmo corpo.",
-      "reviewEvidence": "Cotejo editorial com Tipografia: anatomia, medidas e combinação em 3 - Materias/Comunicacao/112 - design grafico hierarquia composicao e legibilidade.md. Conferência de gabarito e dificuldade no lote 005. Lote 005: comparação com exercícios dos artigos 112 a 119, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "A altura-x varia entre famílias tipográficas de mesmo corpo. No caso, o corpo igual não implica altura x igual, pois cada fonte tem proporções próprias.",
+      "reviewEvidence": "Cotejo editorial com Tipografia: anatomia, medidas e combinação em 3 - Materias/Comunicacao/112 - design grafico hierarquia composicao e legibilidade.md. Conferência de gabarito e dificuldade no lote 005. Lote 005: comparação com exercícios dos artigos 112 a 119, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "Duas fontes especificadas no mesmo corpo têm necessariamente a mesma altura visual das letras minúsculas.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-gramatura-e-espessura",
@@ -35727,10 +35779,12 @@
         "path": "3 - Materias/Comunicacao/115 - producao para radio televisao e redes sociais.md",
         "section": "Captação: exposição, foco, balanço de branco e movimento"
       },
-      "statement": "Ajustar o balanço de branco recupera os detalhes de um texto que ficou fora de foco durante a gravação.",
+      "statement": "Durante a gravação de um vídeo, um texto na tela ficou fora de foco.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO ajuste do balanço de branco recupera os detalhes do texto que ficou fora de foco na gravação.",
       "correctAnswer": "E",
-      "explanation": "O balanço de branco corrige a interpretação das cores da iluminação. A perda de nitidez por foco tem outra causa.",
-      "reviewEvidence": "Cotejo editorial com Captação: exposição, foco, balanço de branco e movimento em 3 - Materias/Comunicacao/115 - producao para radio televisao e redes sociais.md. Conferência de gabarito e dificuldade no lote 005. Lote 005: comparação com exercícios dos artigos 112 a 119, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "O balanço de branco corrige a interpretação das cores da iluminação. A perda de nitidez por foco tem outra causa. No caso, o balanço de branco corrige a cor, e não o foco.",
+      "reviewEvidence": "Cotejo editorial com Captação: exposição, foco, balanço de branco e movimento em 3 - Materias/Comunicacao/115 - producao para radio televisao e redes sociais.md. Conferência de gabarito e dificuldade no lote 005. Lote 005: comparação com exercícios dos artigos 112 a 119, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "Ajustar o balanço de branco recupera os detalhes de um texto que ficou fora de foco durante a gravação.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-tabela-para-consulta-exata",
@@ -35811,10 +35865,12 @@
         "path": "3 - Materias/Comunicacao/118 - producao editorial objetivos publicos linha e identidade.md",
         "section": "Objetivo editorial, objetivo institucional e entregas"
       },
-      "statement": "Entregar quatro edições previstas comprova que os leitores passaram a compreender melhor o tema tratado.",
+      "statement": "Uma revista institucional entregou as quatro edições previstas no ano.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA entrega das quatro edições previstas comprova que os leitores passaram a compreender melhor o tema tratado.",
       "correctAnswer": "E",
-      "explanation": "A entrega mede execução editorial. A compreensão exige evidência sobre os leitores.",
-      "reviewEvidence": "Cotejo editorial com Objetivo editorial, objetivo institucional e entregas em 3 - Materias/Comunicacao/118 - producao editorial objetivos publicos linha e identidade.md. Conferência de gabarito e dificuldade no lote 005. Lote 005: comparação com exercícios dos artigos 112 a 119, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "A entrega mede execução editorial. A compreensão exige evidência sobre os leitores. No caso, a entrega é produto editorial e não prova resultado de compreensão.",
+      "reviewEvidence": "Cotejo editorial com Objetivo editorial, objetivo institucional e entregas em 3 - Materias/Comunicacao/118 - producao editorial objetivos publicos linha e identidade.md. Conferência de gabarito e dificuldade no lote 005. Lote 005: comparação com exercícios dos artigos 112 a 119, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "Entregar quatro edições previstas comprova que os leitores passaram a compreender melhor o tema tratado.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-download-sem-leitura",
@@ -35839,10 +35895,12 @@
         "path": "3 - Materias/Comunicacao/119 - distribuicao e avaliacao de publicacoes.md",
         "section": "Distribuição digital: eventos, pessoas e conteúdo"
       },
-      "statement": "Somar 100 downloads da edição original e 50 da corrigida identifica 150 leitores que receberam a correção.",
+      "statement": "A edição original de uma publicação teve cem downloads, e a edição corrigida, cinquenta.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA soma de cem downloads da edição original e cinquenta da corrigida identifica cento e cinquenta leitores que receberam a correção.",
       "correctAnswer": "E",
-      "explanation": "A soma mistura versões e conta eventos. Para verificar alcance da correção, é necessário observar a edição corrigida e distinguir eventos de pessoas.",
-      "reviewEvidence": "Reformulação após cotejo com os exercícios do artigo e conferência do novo gabarito. Conferência de gabarito e dificuldade no lote 005. Lote 005: comparação com exercícios dos artigos 112 a 119, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "A soma mistura versões e conta eventos. Para verificar alcance da correção, é necessário observar a edição corrigida e distinguir eventos de pessoas. No caso, downloads não identificam leitores nem a recepção da correção.",
+      "reviewEvidence": "Reformulação após cotejo com os exercícios do artigo e conferência do novo gabarito. Conferência de gabarito e dificuldade no lote 005. Lote 005: comparação com exercícios dos artigos 112 a 119, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "Somar 100 downloads da edição original e 50 da corrigida identifica 150 leitores que receberam a correção.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-enquete-de-leitores-vs-nao-leitores",
@@ -35951,10 +36009,12 @@
         "path": "3 - Materias/Comunicacao/113 - producao grafica pre impressao formatos e materiais.md",
         "section": "Acabamentos: distinguir função e mecanismo"
       },
-      "statement": "O vinco pode facilitar uma dobra planejada sem separar a folha em duas peças.",
+      "statement": "Uma peça impressa terá uma dobra planejada.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO vinco pode facilitar uma dobra planejada da peça sem separar a folha em duas partes, ao contrário do corte.",
       "correctAnswer": "C",
-      "explanation": "O vinco prepara a linha de dobra. A separação é função de uma operação de corte.",
-      "reviewEvidence": "Cotejo editorial com Acabamentos: distinguir função e mecanismo em 3 - Materias/Comunicacao/113 - producao grafica pre impressao formatos e materiais.md. Conferência de gabarito e dificuldade no lote 005. Lote 005: comparação com exercícios dos artigos 112 a 119, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "O vinco prepara a linha de dobra. A separação é função de uma operação de corte. No caso, o vinco marca a dobra, e o corte separa o papel.",
+      "reviewEvidence": "Cotejo editorial com Acabamentos: distinguir função e mecanismo em 3 - Materias/Comunicacao/113 - producao grafica pre impressao formatos e materiais.md. Conferência de gabarito e dificuldade no lote 005. Lote 005: comparação com exercícios dos artigos 112 a 119, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "O vinco pode facilitar uma dobra planejada sem separar a folha em duas peças.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-imagem-leve-sem-cortar-conteudo",
@@ -36035,10 +36095,12 @@
         "path": "3 - Materias/Comunicacao/115 - producao para radio televisao e redes sociais.md",
         "section": "Edição, pós-produção e entrega: escolhas distintas"
       },
-      "statement": "Quando a música encobre palavras do locutor, elevar o volume da mixagem inteira melhora necessariamente a inteligibilidade da fala.",
+      "statement": "Em um spot, a trilha musical encobre algumas palavras do locutor.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNesse caso, elevar o volume de toda a mixagem melhora a inteligibilidade da fala do locutor.",
       "correctAnswer": "E",
-      "explanation": "Elevar a mixagem mantém aproximadamente a relação entre as fontes. Ajustar o nível relativo da música e da locução aborda o mascaramento.",
-      "reviewEvidence": "Cotejo editorial com Edição, pós-produção e entrega: escolhas distintas em 3 - Materias/Comunicacao/115 - producao para radio televisao e redes sociais.md. Conferência de gabarito e dificuldade no lote 005. Lote 005: comparação com exercícios dos artigos 112 a 119, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "Elevar a mixagem mantém aproximadamente a relação entre as fontes. Ajustar o nível relativo da música e da locução aborda o mascaramento. No caso, a inteligibilidade depende do equilíbrio entre voz e trilha, e não do volume geral.",
+      "reviewEvidence": "Cotejo editorial com Edição, pós-produção e entrega: escolhas distintas em 3 - Materias/Comunicacao/115 - producao para radio televisao e redes sociais.md. Conferência de gabarito e dificuldade no lote 005. Lote 005: comparação com exercícios dos artigos 112 a 119, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "Quando a música encobre palavras do locutor, elevar o volume da mixagem inteira melhora necessariamente a inteligibilidade da fala.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-mancha-e-formato-da-pagina",
@@ -36063,10 +36125,12 @@
         "path": "3 - Materias/Comunicacao/116 - projeto grafico conceito sistema e execucao.md",
         "section": "Estrutura do sistema: formato, mancha, grid e margens"
       },
-      "statement": "A mancha gráfica é sempre idêntica ao formato total da página, incluindo as margens externas.",
+      "statement": "O projeto gráfico de uma revista define o formato da página e as margens.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA mancha gráfica é idêntica ao formato total da página, incluindo as margens externas.",
       "correctAnswer": "E",
-      "explanation": "A mancha delimita a área ocupada pelo conteúdo. O formato descreve as dimensões totais da página.",
-      "reviewEvidence": "Cotejo editorial com Estrutura do sistema: formato, mancha, grid e margens em 3 - Materias/Comunicacao/116 - projeto grafico conceito sistema e execucao.md. Conferência de gabarito e dificuldade no lote 005. Lote 005: comparação com exercícios dos artigos 112 a 119, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "A mancha delimita a área ocupada pelo conteúdo. O formato descreve as dimensões totais da página. No caso, a mancha é a área ocupada pelo conteúdo, dentro das margens.",
+      "reviewEvidence": "Cotejo editorial com Estrutura do sistema: formato, mancha, grid e margens em 3 - Materias/Comunicacao/116 - projeto grafico conceito sistema e execucao.md. Conferência de gabarito e dificuldade no lote 005. Lote 005: comparação com exercícios dos artigos 112 a 119, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "A mancha gráfica é sempre idêntica ao formato total da página, incluindo as margens externas.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-plano-alternativo-sem-dependencia",
@@ -36455,10 +36519,12 @@
         "path": "3 - Materias/Comunicacao/11 - etica em comunicacao.md",
         "section": "Núcleo do Código de Ética dos Jornalistas"
       },
-      "statement": "Duas fontes que repetem o mesmo dado, ambas citando o mesmo relatório, fornecem duas verificações independentes do dado.",
+      "statement": "Duas matérias de portais diferentes repetem o mesmo dado, ambas citando o mesmo relatório.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs duas matérias fornecem duas verificações independentes do dado, e a repetição fortalece a confirmação.",
       "correctAnswer": "E",
-      "explanation": "As duas declarações compartilham a mesma origem. A independência requer evidência que não derive apenas desse relatório.",
-      "reviewEvidence": "Cotejo editorial com Núcleo do Código de Ética dos Jornalistas em 3 - Materias/Comunicacao/11 - etica em comunicacao.md. Lote 006: cotejo editorial, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "As duas declarações compartilham a mesma origem. A independência requer evidência que não derive apenas desse relatório. No caso, a fonte comum reduz a independência das verificações.",
+      "reviewEvidence": "Cotejo editorial com Núcleo do Código de Ética dos Jornalistas em 3 - Materias/Comunicacao/11 - etica em comunicacao.md. Lote 006: cotejo editorial, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "Duas fontes que repetem o mesmo dado, ambas citando o mesmo relatório, fornecem duas verificações independentes do dado.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-precisao-com-denominador-omitido",
@@ -36771,10 +36837,12 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
         "locator": "art. 37, § 2º"
       },
-      "statement": "Uma peça comercial com preços verdadeiros pode ser abusiva se seu conteúdo for discriminatório.",
+      "statement": "Uma peça comercial anuncia preços verdadeiros, mas seu conteúdo é discriminatório.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA peça pode ser considerada abusiva à luz do Código de Defesa do Consumidor, ainda que os preços anunciados sejam verdadeiros.",
       "correctAnswer": "C",
-      "explanation": "A proibição de publicidade abusiva tem fundamento distinto da veracidade dos preços. O art. 37 inclui a discriminação entre as hipóteses de abusividade.",
-      "reviewEvidence": "Cotejo editorial com art. 37, § 2º da fonte primária https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm e com o artigo de referência. Lote 006: cotejo editorial, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "A proibição de publicidade abusiva tem fundamento distinto da veracidade dos preços. O art. 37 inclui a discriminação entre as hipóteses de abusividade. No caso, o caráter discriminatório basta para a abusividade, mesmo com dados corretos.",
+      "reviewEvidence": "Cotejo editorial com art. 37, § 2º da fonte primária https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm e com o artigo de referência. Lote 006: cotejo editorial, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "Uma peça comercial com preços verdadeiros pode ser abusiva se seu conteúdo for discriminatório.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-alteracao-editorial-por-terceiro",
@@ -36921,10 +36989,12 @@
         "url": "https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/",
         "locator": "art. 10"
       },
-      "statement": "Classificar uma coluna como opinativa elimina o dever de exercer com responsabilidade a opinião ali manifestada.",
+      "statement": "Um jornal publica coluna classificada como opinativa e assinada.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA classificação da coluna como opinativa elimina o dever de exercer com responsabilidade a opinião nela manifestada.",
       "correctAnswer": "E",
-      "explanation": "O art. 10 trata especificamente da opinião em meios de informação e exige responsabilidade em seu exercício.",
-      "reviewEvidence": "Cotejo editorial com art. 10 da fonte primária https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/ e com o artigo de referência. Lote 006: cotejo editorial, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "O art. 10 trata especificamente da opinião em meios de informação e exige responsabilidade em seu exercício. No caso, a opinião também exige responsabilidade.",
+      "reviewEvidence": "Cotejo editorial com art. 10 da fonte primária https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/ e com o artigo de referência. Lote 006: cotejo editorial, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "Classificar uma coluna como opinativa elimina o dever de exercer com responsabilidade a opinião ali manifestada.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-beneficio-pessoal-por-credencial",
@@ -37269,10 +37339,12 @@
         "url": "https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/",
         "locator": "art. 9º"
       },
-      "statement": "A presunção de inocência integra os fundamentos da atividade jornalística segundo o Código de Ética dos Jornalistas Brasileiros.",
+      "statement": "Um veículo noticia a investigação de um servidor.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA presunção de inocência integra os fundamentos da atividade jornalística, segundo o Código de Ética dos Jornalistas Brasileiros, e obriga a distinguir investigação de condenação.",
       "correctAnswer": "C",
-      "explanation": "O art. 9º estabelece esse fundamento.",
-      "reviewEvidence": "Cotejo editorial com art. 9º da fonte primária https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/ e com o artigo de referência. Lote 006: cotejo editorial, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "O art. 9º estabelece esse fundamento. No caso, noticiar investigação não equivale a noticiar condenação.",
+      "reviewEvidence": "Cotejo editorial com art. 9º da fonte primária https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/ e com o artigo de referência. Lote 006: cotejo editorial, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "A presunção de inocência integra os fundamentos da atividade jornalística segundo o Código de Ética dos Jornalistas Brasileiros.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-vantagem-para-terceiro-e-ganho-proprio",
@@ -37919,10 +37991,12 @@
         "path": "3 - Materias/Comunicacao/121 - gestao de equipes publicitarias papeis trabalho e avaliacao.md",
         "section": "Liderança, coordenação e autonomia profissional"
       },
-      "statement": "Definir previamente critérios comuns de qualidade impede que uma equipe escolha de forma autônoma como realizar o trabalho.",
+      "statement": "Uma coordenação define critérios comuns de qualidade para todas as equipes de produção.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA definição prévia de critérios comuns impede que cada equipe escolha de forma autônoma como realizar o trabalho.",
       "correctAnswer": "E",
-      "explanation": "Critérios delimitam o resultado esperado. A equipe pode escolher os meios dentro dos limites definidos.",
-      "reviewEvidence": "Cotejo editorial do gabarito e do mecanismo com a seção Liderança, coordenação e autonomia profissional do artigo 121. Lote 007: comparação com exercícios do artigo 121, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "Critérios delimitam o resultado esperado. A equipe pode escolher os meios dentro dos limites definidos. No caso, critérios comuns convivem com autonomia sobre o modo de executar.",
+      "reviewEvidence": "Cotejo editorial do gabarito e do mecanismo com a seção Liderança, coordenação e autonomia profissional do artigo 121. Lote 007: comparação com exercícios do artigo 121, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "Definir previamente critérios comuns de qualidade impede que uma equipe escolha de forma autônoma como realizar o trabalho.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-planejamento-e-criacao",
@@ -37975,10 +38049,12 @@
         "path": "3 - Materias/Comunicacao/121 - gestao de equipes publicitarias papeis trabalho e avaliacao.md",
         "section": "Papéis profissionais: especialização não é exclusividade"
       },
-      "statement": "Reservar espaço de veiculação e adaptar um arquivo ao formato contratado constituem a mesma responsabilidade profissional.",
+      "statement": "Em uma agência, um profissional reserva espaço de veiculação e outro adapta o arquivo ao formato contratado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs duas atividades constituem a mesma responsabilidade profissional, de modo que um só profissional responde por ambas.",
       "correctAnswer": "E",
-      "explanation": "A reserva é uma decisão de mídia. A adaptação é uma atividade de produção, ainda que as duas funções precisem se coordenar.",
-      "reviewEvidence": "Cotejo editorial do gabarito e do mecanismo com a seção Papéis profissionais: especialização não é exclusividade do artigo 121. Lote 007: comparação com exercícios do artigo 121, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "A reserva é uma decisão de mídia. A adaptação é uma atividade de produção, ainda que as duas funções precisem se coordenar. No caso, mídia e produção são funções distintas.",
+      "reviewEvidence": "Cotejo editorial do gabarito e do mecanismo com a seção Papéis profissionais: especialização não é exclusividade do artigo 121. Lote 007: comparação com exercícios do artigo 121, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "Reservar espaço de veiculação e adaptar um arquivo ao formato contratado constituem a mesma responsabilidade profissional.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-raci-execucao-compartilhada",
@@ -38003,10 +38079,12 @@
         "path": "3 - Materias/Comunicacao/121 - gestao de equipes publicitarias papeis trabalho e avaliacao.md",
         "section": "RACI: responsabilizar sem confundir execução e aceite"
       },
-      "statement": "Duas pessoas podem executar partes de uma entrega enquanto uma autoridade definida responde pelo aceite.",
+      "statement": "Em um projeto de comunicação, duas pessoas executam partes de uma entrega, e uma autoridade responde pelo aceite.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPela matriz RACI, duas pessoas podem executar partes da entrega enquanto uma autoridade definida responde pelo aceite.",
       "correctAnswer": "C",
-      "explanation": "A matriz distingue quem executa de quem responde pelo resultado e decide sobre o aceite.",
-      "reviewEvidence": "Cotejo editorial do gabarito e do mecanismo com a seção RACI: responsabilizar sem confundir execução e aceite do artigo 121. Lote 007: comparação com exercícios do artigo 121, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "A matriz distingue quem executa de quem responde pelo resultado e decide sobre o aceite. No caso, a matriz distingue quem executa de quem responde pelo resultado.",
+      "reviewEvidence": "Cotejo editorial do gabarito e do mecanismo com a seção RACI: responsabilizar sem confundir execução e aceite do artigo 121. Lote 007: comparação com exercícios do artigo 121, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "Duas pessoas podem executar partes de uma entrega enquanto uma autoridade definida responde pelo aceite.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-repasse-com-hipotese-pendente",
@@ -38087,10 +38165,12 @@
         "path": "3 - Materias/Comunicacao/121 - gestao de equipes publicitarias papeis trabalho e avaliacao.md",
         "section": "Avaliação de equipe: atividade, entrega, processo e resultado"
       },
-      "statement": "Contar mais versões de uma peça produzidas em uma semana comprova que a equipe melhorou a qualidade da entrega.",
+      "statement": "Em uma semana, uma equipe produziu mais versões de uma peça do que nas semanas anteriores.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO aumento do número de versões produzidas comprova que a equipe melhorou a qualidade da entrega.",
       "correctAnswer": "E",
-      "explanation": "A contagem mede atividade. Qualidade exige verificar critérios de aceite e, quando pertinente, observar resultados com o público.",
-      "reviewEvidence": "Cotejo editorial do gabarito e do mecanismo com a seção Avaliação de equipe: atividade, entrega, processo e resultado do artigo 121. Lote 007: comparação com exercícios do artigo 121, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "A contagem mede atividade. Qualidade exige verificar critérios de aceite e, quando pertinente, observar resultados com o público. No caso, o volume não prova qualidade.",
+      "reviewEvidence": "Cotejo editorial do gabarito e do mecanismo com a seção Avaliação de equipe: atividade, entrega, processo e resultado do artigo 121. Lote 007: comparação com exercícios do artigo 121, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "Contar mais versões de uma peça produzidas em uma semana comprova que a equipe melhorou a qualidade da entrega.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-aprovacao-tecnica-e-editorial",

@@ -5,7 +5,7 @@ title: "Resultados fiscais, NFSP e dívida"
 type: "artigo"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-11-29
 ---
 
 # Resultados fiscais, NFSP e dívida
@@ -35,6 +35,18 @@ As **Necessidades de Financiamento do Setor Público (NFSP)**, nas estatísticas
 **Déficit é fluxo, dívida é estoque.** A trajetória dívida/PIB depende dos saldos primários, juros, crescimento, câmbio, operações financeiras e diferenças metodológicas. Mesmo com dívida nominal crescente, a razão dívida/PIB pode cair se o denominador crescer mais rapidamente. **Sustentabilidade fiscal** requer examinar capacidade de financiamento ao longo do tempo, riscos, prazo e composição da dívida, não apenas um superávit mensal isolado.
 
 O **Governo Central** do Tesouro não tem necessariamente o mesmo recorte do **setor público consolidado** do BCB. Para leitura atualizada de estatísticas, identificar **setor, período, método, saldo e base** na [[3 - Materias/Atualidades/06 - politica fiscal resultado primario e divida publica|nota de política fiscal]]. As classificações orçamentárias e limites legais são assuntos de [[3 - Materias/Orcamento Publico/07 - receitas publicas e estagios|Receitas Públicas]] e [[3 - Materias/Orcamento Publico/11 - responsabilidade fiscal e controle orcamentario|LRF e controle]].
+
+### Superávit primário estabilizador da razão dívida/PIB
+
+Em um modelo simplificado, com estoques e fluxos do mesmo agregado e período, a dívida final é `D1 = D0 + J − S + A`. D0 é a dívida inicial, J são os juros nominais líquidos pertinentes ao estoque, S é o saldo primário (positivo para superávit) e A reúne ajustes que aumentam ou reduzem a dívida fora do resultado fiscal. Não se deve usar essa identidade indiscriminadamente para reconciliar séries de dívida bruta e resultado do setor público consolidado.
+
+Se o PIB nominal inicial é Y0 e cresce à taxa g, o PIB final é `Y1 = Y0 × (1 + g)`. Para manter a razão inicial D0/Y0, a dívida final precisa ser `D0 × (1 + g)`. Igualando esse estoque à identidade anterior, obtém-se o saldo primário estabilizador em unidades monetárias:
+
+**S* = J + A − D0 × g.**
+
+Exemplo: dívida inicial de 400 bilhões, PIB inicial de 800 bilhões, juros de 32 bilhões, crescimento nominal do PIB de 5% e ajuste positivo de 4 bilhões. O superávit estabilizador é 32 + 4 − 400 × 0,05 = 16 bilhões. A dívida final será 420 bilhões e o PIB final 840 bilhões: a razão permanece em 50%. Para manter o estoque nominal em 400 bilhões, seriam necessários 36 bilhões de superávit. Se o superávit fosse de 12 bilhões, a dívida final seria 424 bilhões e a razão subiria para aproximadamente 50,48%.
+
+Se J = i × D0, em que i é a taxa efetiva nominal de juros sobre o estoque inicial, a expressão também pode ser escrita como `S* = (i − g) × D0 + A`. Um valor negativo de S* indica que, nas hipóteses do modelo, um déficit primário de magnitude correspondente estabilizaria a razão. Estabilizar a razão em um exercício não demonstra solvência de longo prazo nem capacidade de refinanciar vencimentos: é preciso avaliar trajetórias futuras, riscos, liquidez e composição da dívida.
 
 
 ## Como a Cebraspe cobra

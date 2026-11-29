@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29dlb-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-8c7b2f4d50a963e1",
+    "section": "Competência material da comissão e limites do parecer",
+    "theoryRefs": [
+      "article:art-8c7b2f4d50a963e1#Competência material da comissão e limites do parecer"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/24 - regimento camara deliberacao fiscalizacao e sessoes artigos 55 a 80.md",
+      "section": "Competência material da comissão e limites do parecer"
+    },
+    "conceptId": "sistemas-eleitorais-art-55-reclamacao",
+    "mechanism": "art-55-reclamacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de deliberação das comissões e apreciação conclusiva na Câmara (RICD, arts. 55 a 59), julgue os itens a seguir.\n\nO parecer de comissão sobre assunto estranho à sua atribuição específica pode ser considerado não escrito, desde que seja provida reclamação apresentada antes da aprovação definitiva da matéria.",
+    "correctAnswer": "C",
+    "explanation": "Art. 55: a comissão não pode se manifestar sobre assunto fora de sua competência. A consequência depende de reclamação tempestiva, apresentada antes da aprovação definitiva, e provida. A afirmação respeita as duas condições.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29dlb-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29dlb-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-8c7b2f4d50a963e1",
+    "section": "Competência material da comissão e limites do parecer",
+    "theoryRefs": [
+      "article:art-8c7b2f4d50a963e1#Competência material da comissão e limites do parecer"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/24 - regimento camara deliberacao fiscalizacao e sessoes artigos 55 a 80.md",
+      "section": "Competência material da comissão e limites do parecer"
+    },
+    "conceptId": "sistemas-eleitorais-relator-nao-decide",
+    "mechanism": "relator-nao-decide",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de deliberação das comissões e apreciação conclusiva na Câmara (RICD, arts. 55 a 59), julgue os itens a seguir.\n\nO exame preliminar cabe ao relator, e a discussão e votação do parecer pertencem ao Plenário da comissão, salvo norma constitucional diversa, por maioria absoluta dos membros presentes, com voto de desempate sempre do relator.",
+    "correctAnswer": "E",
+    "explanation": "O art. 56 atribui o exame preliminar ao relator e a deliberação ao Plenário da comissão, por maioria de votos, presente a maioria absoluta dos membros. O erro está em chamar o quórum de maioria absoluta dos presentes e em atribuir o desempate ao relator; o voto de qualidade, em empate, cabe ao presidente da comissão.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29dlb-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29dlb-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-8c7b2f4d50a963e1",
+    "section": "Como o voto individual se converte em decisão colegiada",
+    "theoryRefs": [
+      "article:art-8c7b2f4d50a963e1#Como o voto individual se converte em decisão colegiada"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/24 - regimento camara deliberacao fiscalizacao e sessoes artigos 55 a 80.md",
+      "section": "Como o voto individual se converte em decisão colegiada"
+    },
+    "conceptId": "sistemas-eleitorais-parecer-unico-apensos",
+    "mechanism": "parecer-unico-apensos",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de deliberação das comissões e apreciação conclusiva na Câmara (RICD, arts. 55 a 59), julgue os itens a seguir.\n\nHavendo proposições apensadas, o parecer da comissão abrange todas as matérias em tramitação conjunta, e, se o estudo for dividido entre relatores parciais, será enviado à Mesa um só parecer, elaborado com a atuação de relator-geral.",
+    "correctAnswer": "C",
+    "explanation": "Art. 57, I e II: parecer sobre todas as matérias apensadas e um só parecer, mesmo com relatores parciais e relator-geral. As duas partes estão corretas e evitam tratar cada relatório parcial como parecer autônomo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29dlb-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29dlb-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-8c7b2f4d50a963e1",
+    "section": "Como o voto individual se converte em decisão colegiada",
+    "theoryRefs": [
+      "article:art-8c7b2f4d50a963e1#Como o voto individual se converte em decisão colegiada"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/24 - regimento camara deliberacao fiscalizacao e sessoes artigos 55 a 80.md",
+      "section": "Como o voto individual se converte em decisão colegiada"
+    },
+    "conceptId": "sistemas-eleitorais-tempos-discussao",
+    "mechanism": "tempos-discussao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de deliberação das comissões e apreciação conclusiva na Câmara (RICD, arts. 55 a 59), julgue os itens a seguir.\n\nNa discussão do parecer, o autor, o relator, os membros da comissão e o líder dispõem de até quinze minutos e o deputado não integrante da comissão dispõe do mesmo tempo, podendo o relator, encerrada a discussão, falar por dez minutos em réplica.",
+    "correctAnswer": "E",
+    "explanation": "Os membros falam por até 15 minutos e o deputado não integrante da comissão por 10; a réplica do relator é de 20 minutos (art. 57, VII e IX). O item iguala os tempos e inverte a réplica.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29dlb-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29dlb-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-8c7b2f4d50a963e1",
+    "section": "Como o voto individual se converte em decisão colegiada",
+    "theoryRefs": [
+      "article:art-8c7b2f4d50a963e1#Como o voto individual se converte em decisão colegiada"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/24 - regimento camara deliberacao fiscalizacao e sessoes artigos 55 a 80.md",
+      "section": "Como o voto individual se converte em decisão colegiada"
+    },
+    "conceptId": "sistemas-eleitorais-voto-restricao",
+    "mechanism": "voto-restricao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de deliberação das comissões e apreciação conclusiva na Câmara (RICD, arts. 55 a 59), julgue os itens a seguir.\n\nQuem vota com restrição às conclusões deve explicar sua divergência, sob pena de ter o voto considerado integralmente favorável, e o voto em separado não divergente das conclusões é contado como favorável.",
+    "correctAnswer": "C",
+    "explanation": "Art. 57, XIV e XV: favoráveis são os votos pelas conclusões, com restrições e em separado não divergentes; contrários são os vencidos e em separado divergentes. Sem explicação da restrição, o voto é integralmente favorável. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29dlb-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29dlb-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-8c7b2f4d50a963e1",
+    "section": "Como o voto individual se converte em decisão colegiada",
+    "theoryRefs": [
+      "article:art-8c7b2f4d50a963e1#Como o voto individual se converte em decisão colegiada"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/24 - regimento camara deliberacao fiscalizacao e sessoes artigos 55 a 80.md",
+      "section": "Como o voto individual se converte em decisão colegiada"
+    },
+    "conceptId": "sistemas-eleitorais-vista-urgencia",
+    "mechanism": "vista-urgencia",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de deliberação das comissões e apreciação conclusiva na Câmara (RICD, arts. 55 a 59), julgue os itens a seguir.\n\nO membro da comissão tem direito de examinar o processo por duas sessões, inclusive nas matérias em regime de urgência, e, se vários membros pedirem vista ao mesmo tempo, os pedidos serão sucessivos.",
+    "correctAnswer": "E",
+    "explanation": "A vista de duas sessões não é assegurada quando a matéria está em regime de urgência, e, em pedidos simultâneos, a vista é conjunta e na própria comissão, sem sucessão (art. 57, XVI). A primeira parte do item, quanto ao prazo de duas sessões, é a regra geral.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29dlb-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29dlb-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-8c7b2f4d50a963e1",
+    "section": "2. Conclusivo, Plenário e recurso: arts. 58 e 59",
+    "theoryRefs": [
+      "article:art-8c7b2f4d50a963e1#2. Conclusivo, Plenário e recurso: arts. 58 e 59"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/24 - regimento camara deliberacao fiscalizacao e sessoes artigos 55 a 80.md",
+      "section": "2. Conclusivo, Plenário e recurso: arts. 58 e 59"
+    },
+    "conceptId": "sistemas-eleitorais-recurso-um-decimo",
+    "mechanism": "recurso-um-decimo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de deliberação das comissões e apreciação conclusiva na Câmara (RICD, arts. 55 a 59), julgue os itens a seguir.\n\nO recurso contra apreciação conclusiva das comissões deve ser dirigido ao Presidente da Câmara, subscrito por pelo menos um décimo dos membros da Casa e indicar expressamente a parte da matéria a ser apreciada no Plenário, no prazo de cinco sessões da publicação.",
+    "correctAnswer": "C",
+    "explanation": "Art. 58, §§ 1º e 3º: cinco sessões desde a publicação; recurso ao Presidente da Câmara, com assinatura de um décimo dos membros (52, num total de 513) e indicação da parte da matéria. As exigências estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29dlb-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29dlb-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-8c7b2f4d50a963e1",
+    "section": "2. Conclusivo, Plenário e recurso: arts. 58 e 59",
+    "theoryRefs": [
+      "article:art-8c7b2f4d50a963e1#2. Conclusivo, Plenário e recurso: arts. 58 e 59"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/24 - regimento camara deliberacao fiscalizacao e sessoes artigos 55 a 80.md",
+      "section": "2. Conclusivo, Plenário e recurso: arts. 58 e 59"
+    },
+    "conceptId": "sistemas-eleitorais-conclusivo-nao-e-lei",
+    "mechanism": "conclusivo-nao-e-lei",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de deliberação das comissões e apreciação conclusiva na Câmara (RICD, arts. 55 a 59), julgue os itens a seguir.\n\nAprovada a redação final pela comissão competente na apreciação conclusiva, o projeto de lei é enviado ao Senado ou à Presidência da República em até quarenta e oito horas, o que torna a apreciação conclusiva equivalente à sanção do projeto.",
+    "correctAnswer": "E",
+    "explanation": "O envio ao Senado ou à Presidência da República se dá em até 72 horas (art. 58, § 5º), e apreciação conclusiva não é sanção: é uma forma de apreciar a proposição nas comissões, e a conversão em lei exige as demais etapas do processo legislativo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29dlb-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29dlb-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-8c7b2f4d50a963e1",
+    "section": "2. Conclusivo, Plenário e recurso: arts. 58 e 59",
+    "theoryRefs": [
+      "article:art-8c7b2f4d50a963e1#2. Conclusivo, Plenário e recurso: arts. 58 e 59"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/24 - regimento camara deliberacao fiscalizacao e sessoes artigos 55 a 80.md",
+      "section": "2. Conclusivo, Plenário e recurso: arts. 58 e 59"
+    },
+    "conceptId": "sistemas-eleitorais-art-59-plenario",
+    "mechanism": "art-59-plenario",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de deliberação das comissões e apreciação conclusiva na Câmara (RICD, arts. 55 a 59), julgue os itens a seguir.\n\nQuando a matéria está sujeita à decisão do Plenário, ou quando o recurso do art. 58 é provido, a proposição segue à Mesa e aguarda inclusão na Ordem do Dia, de modo que o critério distintivo é o órgão competente para apreciá-la, e não o fato de o projeto ser aceito ou rejeitado.",
+    "correctAnswer": "C",
+    "explanation": "Art. 59: o outro percurso é o da apreciação em Plenário, com inclusão na Ordem do Dia depois das comissões. A diferença está no órgão competente para apreciar a proposição, não no resultado da deliberação. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29dlb-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

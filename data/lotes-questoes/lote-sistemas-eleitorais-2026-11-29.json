@@ -1,0 +1,352 @@
+[
+  {
+    "id": "cam-nov29z-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2e96b7d14a53c80f",
+    "section": "1. Quociente eleitoral (QE)",
+    "theoryRefs": [
+      "article:art-2e96b7d14a53c80f#1. Quociente eleitoral (QE)"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/24 - sistema eleitoral proporcional quocientes listas e efeitos.md",
+      "section": "1. Quociente eleitoral (QE)"
+    },
+    "conceptId": "sistemas-eleitorais-qe-fracao",
+    "mechanism": "qe-fracao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca dos sistemas eleitorais majoritário e proporcional, julgue os itens a seguir.\n\nNo sistema proporcional brasileiro, o quociente eleitoral resulta da divisão dos votos válidos, nominais e de legenda, pelo número de cadeiras, com arredondamento para cima apenas quando a fração for superior a 0,5, e os votos em branco e nulos não entram no cálculo.",
+    "correctAnswer": "C",
+    "explanation": "O QE usa votos válidos (nominais + legenda) ÷ cadeiras; a fração igual ou inferior a 0,5 é desprezada e a maior que 0,5 sobe à unidade superior (CE, art. 106). Brancos e nulos ficam fora. As três partes estão corretas. Exemplo: 11.458 ÷ 11 ≈ 1.041,64 gera QE 1.042; 11.455 gera 1.041.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29z-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29z-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2e96b7d14a53c80f",
+    "section": "2. Quociente partidário (QP)",
+    "theoryRefs": [
+      "article:art-2e96b7d14a53c80f#2. Quociente partidário (QP)"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/24 - sistema eleitoral proporcional quocientes listas e efeitos.md",
+      "section": "2. Quociente partidário (QP)"
+    },
+    "conceptId": "sistemas-eleitorais-qp-fracao",
+    "mechanism": "qp-fracao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca dos sistemas eleitorais majoritário e proporcional, julgue os itens a seguir.\n\nEm disputa para dez cadeiras com quociente eleitoral de 10.000 votos, a federação que obtém 47.000 votos alcança quociente partidário 5, porque a fração 0,7 é arredondada para cima, regra idêntica à aplicada ao cálculo do próprio quociente eleitoral.",
+    "correctAnswer": "E",
+    "explanation": "Para o QP a fração é desprezada qualquer que seja seu valor: 47.000 ÷ 10.000 = 4,7 gera QP 4, não 5. A afirmação erra duas vezes ao igualar a regra do QP à do QE, que só arredonda para cima quando a fração supera 0,5. Quem tem 4,7 pode disputar a quinta vaga apenas nas sobras, pela maior média.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29z-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29z-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2e96b7d14a53c80f",
+    "section": "2. Quociente partidário (QP)",
+    "theoryRefs": [
+      "article:art-2e96b7d14a53c80f#2. Quociente partidário (QP)"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/24 - sistema eleitoral proporcional quocientes listas e efeitos.md",
+      "section": "2. Quociente partidário (QP)"
+    },
+    "conceptId": "sistemas-eleitorais-dez-por-cento-do-qe",
+    "mechanism": "dez-por-cento-do-qe",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca dos sistemas eleitorais majoritário e proporcional, julgue os itens a seguir.\n\nNa distribuição inicial das vagas, a candidatura precisa ter votação nominal de pelo menos 10% do quociente eleitoral para ser eleita pelo quociente partidário; se o partido conquistou quatro vagas e só três candidaturas atingem esse mínimo, a vaga não ocupada passa às sobras.",
+    "correctAnswer": "C",
+    "explanation": "O art. 108 do Código Eleitoral exige 10% do QE em votos nominais da candidatura eleita na distribuição inicial. Com QE de 10.000, são 1.000 votos pessoais. Se faltar candidatura apta, a vaga não preenchida entra na distribuição de sobras. Votação alta de uma só candidatura não elimina a exigência para as demais.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29z-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29z-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2e96b7d14a53c80f",
+    "section": "3. Distribuição de sobras: maiores médias",
+    "theoryRefs": [
+      "article:art-2e96b7d14a53c80f#3. Distribuição de sobras: maiores médias"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/24 - sistema eleitoral proporcional quocientes listas e efeitos.md",
+      "section": "3. Distribuição de sobras: maiores médias"
+    },
+    "conceptId": "sistemas-eleitorais-media-denominador",
+    "mechanism": "media-denominador",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca dos sistemas eleitorais majoritário e proporcional, julgue os itens a seguir.\n\nNas sobras, a média de cada legenda é obtida dividindo-se seus votos válidos pelo número de cadeiras já conquistadas, e, atribuída uma cadeira à legenda A, o denominador de A só é alterado ao final de toda a distribuição, não a cada rodada.",
+    "correctAnswer": "E",
+    "explanation": "A média é votos ÷ (cadeiras já atribuídas + 1). A primeira parte erra o denominador, pois o correto soma um às cadeiras já obtidas; a segunda erra ao dizer que o denominador só muda no fim. A média é recalculada a cada atribuição, e a legenda que recebe a vaga passa a ter denominador maior na rodada seguinte.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29z-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29z-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2e96b7d14a53c80f",
+    "section": "3. Distribuição de sobras: maiores médias",
+    "theoryRefs": [
+      "article:art-2e96b7d14a53c80f#3. Distribuição de sobras: maiores médias"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/24 - sistema eleitoral proporcional quocientes listas e efeitos.md",
+      "section": "3. Distribuição de sobras: maiores médias"
+    },
+    "conceptId": "sistemas-eleitorais-oitenta-vinte",
+    "mechanism": "oitenta-vinte",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca dos sistemas eleitorais majoritário e proporcional, julgue os itens a seguir.\n\nCom quociente eleitoral de 10.000, a primeira etapa das sobras exige que a legenda alcance pelo menos 8.000 votos e tenha candidatura apta com ao menos 2.000 votos nominais, requisitos distintos do mínimo de 1.000 votos exigido para a eleição pelo quociente partidário.",
+    "correctAnswer": "C",
+    "explanation": "As exigências são 80% do QE para a legenda (8.000) e 20% do QE para a candidatura (2.000) na primeira fase das sobras, diferentes dos 10% (1.000) da distribuição inicial. O erro comum é aplicar 10% ou 80% à pessoa candidata. As três cifras estão corretas e corretamente atribuídas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29z-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29z-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2e96b7d14a53c80f",
+    "section": "3. Distribuição de sobras: maiores médias",
+    "theoryRefs": [
+      "article:art-2e96b7d14a53c80f#3. Distribuição de sobras: maiores médias"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/24 - sistema eleitoral proporcional quocientes listas e efeitos.md",
+      "section": "3. Distribuição de sobras: maiores médias"
+    },
+    "conceptId": "sistemas-eleitorais-etapa-aberta",
+    "mechanism": "etapa-aberta",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca dos sistemas eleitorais majoritário e proporcional, julgue os itens a seguir.\n\nSe restarem cadeiras e nenhuma legenda dispuser de candidatura que atenda aos requisitos de 80% e 20% do quociente eleitoral, as cadeiras remanescentes são atribuídas aos candidatos mais votados do território, sem considerar legendas, e o partido com votação inferior a 80% do quociente jamais participa das sobras.",
+    "correctAnswer": "E",
+    "explanation": "Esgotada a fase 80/20, todas as legendas e federações disputam as cadeiras restantes pelas maiores médias, sem os requisitos (Res. TSE 23.677, art. 11, § 4º). Declarar eleitos os mais votados sem considerar legendas contraria a lógica proporcional, e partido com menos de 80% do QE pode participar da etapa aberta; afirmar que jamais participa é o erro.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29z-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29z-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2e96b7d14a53c80f",
+    "section": "Quem ocupa as vagas e quem fica como suplente",
+    "theoryRefs": [
+      "article:art-2e96b7d14a53c80f#Quem ocupa as vagas e quem fica como suplente"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/24 - sistema eleitoral proporcional quocientes listas e efeitos.md",
+      "section": "Quem ocupa as vagas e quem fica como suplente"
+    },
+    "conceptId": "sistemas-eleitorais-suplencia-sem-dez-por-cento",
+    "mechanism": "suplencia-sem-dez-por-cento",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca dos sistemas eleitorais majoritário e proporcional, julgue os itens a seguir.\n\nNa eleição proporcional brasileira, são suplentes as candidaturas não eleitas da legenda ou federação que conquistou cadeira, ordenadas pela votação nominal, sem exigência do mínimo de 10% do quociente eleitoral, diferentemente do Senado, em que os suplentes são vinculados à candidatura.",
+    "correctAnswer": "C",
+    "explanation": "A suplência proporcional segue a ordem de votação nominal dentro da legenda que obteve cadeira, e o mínimo de 10% do QE não se aplica a ela (CE, arts. 111 e 112; Res. 23.677, art. 14). No Senado, eleição majoritária, cada senador é eleito com suplentes ligados à sua candidatura. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29z-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29z-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b3e8d1c74f209a65",
+    "section": "Regras brasileiras: cargos e condições",
+    "theoryRefs": [
+      "article:art-b3e8d1c74f209a65#Regras brasileiras: cargos e condições"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/23 - sistema eleitoral majoritario funcionamento e efeitos.md",
+      "section": "Regras brasileiras: cargos e condições"
+    },
+    "conceptId": "sistemas-eleitorais-duzentos-mil",
+    "mechanism": "duzentos-mil",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca dos sistemas eleitorais majoritário e proporcional, julgue os itens a seguir.\n\nEm município com exatamente duzentos mil eleitores, o prefeito é eleito por maioria absoluta dos votos válidos, com segundo turno se necessário, e o critério que define esse regime é a população estimada do município e não o eleitorado.",
+    "correctAnswer": "E",
+    "explanation": "O segundo turno municipal exige município com mais de 200 mil eleitores (CF, art. 29, II); com exatamente 200.000 não se satisfaz a condição e vale a maioria relativa. O critério é eleitorado, não população. A afirmação erra o enquadramento do município e o critério, ainda que a regra de maioria absoluta seja a correta para o grupo acima do limite.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29z-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29z-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b3e8d1c74f209a65",
+    "section": "Regras brasileiras: cargos e condições",
+    "theoryRefs": [
+      "article:art-b3e8d1c74f209a65#Regras brasileiras: cargos e condições"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/23 - sistema eleitoral majoritario funcionamento e efeitos.md",
+      "section": "Regras brasileiras: cargos e condições"
+    },
+    "conceptId": "sistemas-eleitorais-senado-renovacao",
+    "mechanism": "senado-renovacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca dos sistemas eleitorais majoritário e proporcional, julgue os itens a seguir.\n\nA representação de cada estado no Senado Federal é renovada de quatro em quatro anos, alternadamente, por um e por dois terços, e, na renovação de dois terços, o eleitor escolhe dois nomes distintos, sendo eleitos por maioria relativa os mais votados para as vagas em disputa.",
+    "correctAnswer": "C",
+    "explanation": "Cada estado elege três senadores com mandato de oito anos, e a renovação alterna um e dois terços (CF, art. 46). Na de dois terços há duas vagas e dois votos, preenchidas pelos mais votados, sem quociente eleitoral nem segundo turno. Todas as partes são corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29z-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29z-g1-10",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b3e8d1c74f209a65",
+    "section": "Comparação entre desenhos majoritários",
+    "theoryRefs": [
+      "article:art-b3e8d1c74f209a65#Comparação entre desenhos majoritários"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/23 - sistema eleitoral majoritario funcionamento e efeitos.md",
+      "section": "Comparação entre desenhos majoritários"
+    },
+    "conceptId": "sistemas-eleitorais-dois-turnos-nao-soma",
+    "mechanism": "dois-turnos-nao-soma",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca dos sistemas eleitorais majoritário e proporcional, julgue os itens a seguir.\n\nNo sistema majoritário de dois turnos, os votos obtidos pelas duas candidaturas na segunda votação são somados aos do primeiro turno, de modo que a candidatura mais votada na primeira etapa só perde se a soma final lhe for desfavorável.",
+    "correctAnswer": "E",
+    "explanation": "Os votos do segundo turno são contados novamente, não somados aos do primeiro. A candidatura em segundo lugar na primeira etapa pode vencer por mudança de preferências e comparecimento. A primeira parte, sobre a soma, é o erro; confundir turnos com rodadas de apuração do voto alternativo é a variante dele.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29z-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

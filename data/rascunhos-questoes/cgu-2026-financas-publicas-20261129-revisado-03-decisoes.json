@@ -1,0 +1,297 @@
+{
+  "sourceBlob": "19ca7367bfa36e492d0aa5b3c8232e7a950ee7e0",
+  "sourceCommit": "d593723e1407591457d767093198a9475fbc2a8d",
+  "revisedCommit": "ff472caa74650c6c33454bd98059eade1a29ced4",
+  "status": "rascunho revisado, sem calibração documental",
+  "coverage": {
+    "items": 200,
+    "answerAgreement": 200,
+    "difficultyChanges": 88,
+    "operationChanges": 26,
+    "textCorrections": 18
+  },
+  "distribution": {
+    "before": {
+      "difficulty": {
+        "media": 90,
+        "facil": 40,
+        "dificil": 70
+      },
+      "operation": {
+        "A": 30,
+        "D": 24,
+        "I": 39,
+        "Q": 80,
+        "R": 27
+      }
+    },
+    "after": {
+      "difficulty": {
+        "media": 117,
+        "facil": 74,
+        "dificil": 9
+      },
+      "operation": {
+        "A": 28,
+        "D": 39,
+        "I": 27,
+        "Q": 88,
+        "R": 18
+      },
+      "answer": {
+        "C": 102,
+        "E": 98
+      }
+    }
+  },
+  "sources": [
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-auditoria-individual-001-020.json",
+      "blob": "0dbf25590acfcc3234190c2e9dd10c725b0b9190"
+    },
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-auditoria-individual-021-040.json",
+      "blob": "89f6f738052500ebe4b730a32e0b9caddf38e97a"
+    },
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-auditoria-individual-041-080.json",
+      "blob": "172ed15dfe40fcedee0a2c0c88827493cd9c29c1"
+    },
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-auditoria-individual-081-120.json",
+      "blob": "787d0171fcdec3f7b4dce05d3eb52ce91fa132d8"
+    },
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-auditoria-individual-121-160.json",
+      "blob": "eee01f601c38d41beb207e16b155a9a7baddc398"
+    },
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-auditoria-individual-161-200.json",
+      "blob": "9ed3b9e65a54ebcb2fe253af4fff0a75b7787144"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "cgu26-fin-nov29-001",
+      "reason": "Distingue finalidade declarada e efeito econômico.",
+      "before": {
+        "statement": "Durante uma recessão, o governo antecipa a construção de escolas já previstas, justificando a medida pela necessidade de reduzir o desemprego. A finalidade estabilizadora da antecipação é compatível com a função alocativa da oferta de infraestrutura educacional.",
+        "explanation": "A classificação de Musgrave considera finalidades. A infraestrutura atende à alocação de recursos e a antecipação busca sustentar a demanda agregada. Se a antecipação fosse motivada exclusivamente pela correção de desigualdade de acesso, a justificativa estabilizadora deixaria de estar demonstrada."
+      },
+      "after": {
+        "statement": "Durante uma recessão, o governo antecipa a construção de escolas já previstas, justificando a medida pela necessidade de reduzir o desemprego. A finalidade estabilizadora da antecipação é compatível com a função alocativa da oferta de infraestrutura educacional.",
+        "explanation": "A classificação de Musgrave considera finalidades. A oferta de infraestrutura educacional atende à função alocativa; antecipar obras para reduzir desemprego em uma recessão atende à finalidade estabilizadora. Se a antecipação fosse motivada exclusivamente pela correção de desigualdade de acesso, sua finalidade declarada seria distributiva, embora ainda pudesse produzir efeitos estabilizadores. Finalidade e efeito não são necessariamente idênticos."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-005",
+      "reason": "Delimita comparação de incidência.",
+      "before": {
+        "statement": "Um imposto específico de R$ 8 reduz as vendas mensais de 10 mil para 7 mil unidades. O preço ao consumidor passa de R$ 50 para R$ 55. Nesse mês, a arrecadação é de R$ 56 mil e o ônus tributário sobre as unidades comercializadas suportado pelos vendedores é de R$ 21 mil.",
+        "explanation": "A arrecadação usa a quantidade posterior: 8 × 7.000 = 56.000. O consumidor suporta R$ 5 por unidade, restando R$ 3 para o vendedor, ou 21.000 nas vendas realizadas. Isso não mede a perda de excedente das transações eliminadas. Com 8 mil unidades vendidas, ambos os valores seriam diferentes."
+      },
+      "after": {
+        "statement": "Em mercado competitivo, um imposto específico de R$ 8 reduz as vendas mensais de 10 mil para 7 mil unidades. Sem mudanças simultâneas nas condições de oferta e demanda, o preço comum anterior de R$ 50 passa a R$ 55 para o consumidor. Nesse mês, a arrecadação é de R$ 56 mil e o ônus tributário sobre as unidades comercializadas suportado pelos vendedores é de R$ 21 mil.",
+        "explanation": "A arrecadação usa a quantidade posterior: 8 × 7.000 = 56.000. O consumidor suporta R$ 5 por unidade, restando R$ 3 para o vendedor, ou 21.000 nas vendas realizadas. Isso não mede a perda de excedente das transações eliminadas. Com 8 mil unidades vendidas, ambos os valores seriam diferentes."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-008",
+      "reason": "Restringe inferência ao recorte.",
+      "before": {
+        "statement": "Em duas famílias com rendas de R$ 2 mil e R$ 10 mil, o ônus de um imposto é, respectivamente, R$ 200 e R$ 600. A primeira recebe transferência de R$ 300 financiada pela arrecadação e a segunda não recebe benefício. A incidência líquida do conjunto é regressiva em relação às rendas iniciais.",
+        "explanation": "O imposto isolado é regressivo: 10% contra 6%. Descontada a transferência, os ônus líquidos são −100 e 600, ou −5% e 6%. A taxa líquida aumenta com a renda. Sem a transferência, a conclusão de regressividade seria correta."
+      },
+      "after": {
+        "statement": "Em duas famílias com rendas de R$ 2 mil e R$ 10 mil, o ônus de um imposto é, respectivamente, R$ 200 e R$ 600. A primeira recebe transferência de R$ 300 financiada pela arrecadação e a segunda não recebe benefício. Entre essas duas famílias, a incidência líquida do conjunto é regressiva em relação às rendas iniciais.",
+        "explanation": "O imposto isolado é regressivo: 10% contra 6%. Descontada a transferência, os ônus líquidos são −100 e 600, ou −5% e 6%. A taxa líquida aumenta com a renda. Sem a transferência, a conclusão de regressividade seria correta."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-009",
+      "reason": "Uniformiza convenção de sinais.",
+      "before": {
+        "statement": "Em determinado período, um agregado público registra receitas primárias de R$ 240 milhões, despesas primárias de R$ 225 milhões e juros nominais líquidos de R$ 28 milhões. Na convenção de necessidade de financiamento positiva para déficit, o resultado nominal é de R$ 13 milhões positivos.",
+        "explanation": "O superávit primário é 15 milhões. Os juros de 28 milhões superam esse saldo em 13 milhões, gerando déficit nominal e NFSP positiva, sob o mesmo universo e critério. Se os juros fossem 10 milhões, haveria superávit nominal de 5 milhões."
+      },
+      "after": {
+        "statement": "Em determinado período, um agregado público registra receitas primárias de R$ 240 milhões, despesas primárias de R$ 225 milhões e juros nominais líquidos de R$ 28 milhões. Na convenção de necessidade de financiamento positiva para déficit, a necessidade nominal de financiamento é de R$ 13 milhões positivos.",
+        "explanation": "O superávit primário é 15 milhões. Os juros de 28 milhões superam esse saldo em 13 milhões, gerando déficit nominal e NFSP positiva, sob o mesmo universo e critério. Se os juros fossem 10 milhões, haveria superávit nominal de 5 milhões."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-018",
+      "reason": "Explicita aditividade.",
+      "before": {
+        "statement": "Um município estuda instalar um alerta coletivo não rival e não excludível. O custo de instalação é de R$ 90 mil e os benefícios monetários totais estimados para três grupos são R$ 35 mil, R$ 40 mil e R$ 25 mil. Considerando apenas esses valores, o benefício social líquido é de R$ 10 mil.",
+        "explanation": "Os benefícios simultâneos dos grupos somam 100 mil. Deduzido o custo de 90 mil, restam 10 mil. Se o terceiro grupo obtivesse benefício de 5 mil, o saldo seria negativo em 10 mil. A conclusão restringe-se aos valores informados."
+      },
+      "after": {
+        "statement": "Um município estuda instalar um alerta coletivo não rival e não excludível. O custo de instalação é de R$ 90 mil e os benefícios monetários totais estimados para três grupos distintos, sem dupla contagem, são R$ 35 mil, R$ 40 mil e R$ 25 mil. Considerando apenas esses valores, o benefício social líquido é de R$ 10 mil.",
+        "explanation": "Os benefícios simultâneos dos grupos somam 100 mil. Deduzido o custo de 90 mil, restam 10 mil. Se o terceiro grupo obtivesse benefício de 5 mil, o saldo seria negativo em 10 mil. A conclusão restringe-se aos valores informados."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-022",
+      "reason": "Define margens.",
+      "before": {
+        "statement": "A demanda privada inversa de um serviço é P = 80 − Q, seu custo marginal é 20 e cada unidade gera benefício externo de 10. Sob concorrência e sem outras distorções, um subsídio unitário de 10 elevaria a quantidade de equilíbrio de 60 para 70.",
+        "explanation": "Sem subsídio, 80 − Q = 20, então Q = 60. Com benefício externo de 10, a condição social é 90 − Q = 20, então Q = 70. O subsídio igual ao benefício marginal externo reproduz esse resultado. Se o benefício fosse 5, a quantidade eficiente seria 65."
+      },
+      "after": {
+        "statement": "A demanda privada inversa de um serviço é P = 80 − Q, seu custo marginal privado é 20 e seu benefício marginal externo é constante e igual a 10. Sob concorrência e sem outras distorções, um subsídio unitário de 10 elevaria a quantidade de equilíbrio de 60 para 70.",
+        "explanation": "Sem subsídio, 80 − Q = 20, então Q = 60. Com benefício externo de 10, a condição social é 90 − Q = 20, então Q = 70. O subsídio igual ao benefício marginal externo reproduz esse resultado. Se o benefício fosse 5, a quantidade eficiente seria 65."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-026",
+      "reason": "Corrige unidade de medida.",
+      "before": {
+        "statement": "Uma rede atende 400 consumidores com custo total C(q) = 600 + 3q. Caso duas empresas instalem redes independentes com a mesma função de custo e dividam igualmente a demanda, o custo agregado aumentará em 600 unidades monetárias.",
+        "explanation": "Uma rede custa 600 + 1.200 = 1.800. Duas redes custam 2 × (600 + 600) = 2.400. A diferença de 600 decorre da duplicação do custo fixo. Se o custo fixo fosse zero, a divisão não elevaria o custo nesse modelo."
+      },
+      "after": {
+        "statement": "Uma rede fornece 400 unidades de serviço com custo total C(q) = 600 + 3q, em que q é a quantidade fornecida. Caso duas empresas instalem redes independentes com a mesma função de custo e dividam igualmente a demanda, o custo agregado aumentará em 600 unidades monetárias.",
+        "explanation": "Uma rede custa 600 + 1.200 = 1.800. Duas redes custam 2 × (600 + 600) = 2.400. A diferença de 600 decorre da duplicação do custo fixo. Se o custo fixo fosse zero, a divisão não elevaria o custo nesse modelo."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-027",
+      "reason": "Evita ambiguidade de déficit operacional.",
+      "before": {
+        "statement": "Uma rede tem custo total C(q) = 900 + 4q e fornece 300 unidades mensais. Uma tarifa uniforme igual ao custo marginal, sem receita fixa adicional, produz déficit operacional total de 300 unidades monetárias.",
+        "explanation": "A tarifa marginal é 4, e a receita é 1.200. O custo total é 2.100; o déficit é 900, exatamente o custo fixo. Se o custo fixo fosse 300, mantendo o custo marginal e a quantidade, a afirmação seria verdadeira."
+      },
+      "after": {
+        "statement": "Uma rede tem custo total C(q) = 900 + 4q e fornece 300 unidades mensais. Uma tarifa uniforme igual ao custo marginal, sem receita fixa adicional, gera receita inferior ao custo total em 300 unidades monetárias.",
+        "explanation": "A tarifa marginal é 4, e a receita é 1.200. O custo total é 2.100; a insuficiência de receita é 900, exatamente o custo fixo. Se o custo fixo fosse 300, mantendo o custo marginal e a quantidade, a afirmação seria verdadeira."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-036",
+      "reason": "Mantém necessidade constante.",
+      "before": {
+        "statement": "Um fundo transfere a cada município a diferença entre necessidade padronizada e arrecadação própria efetiva, enquanto essa diferença for positiva. Nesse intervalo, um aumento de R$ 1 na arrecadação própria aumenta em R$ 1 os recursos totais disponíveis após a transferência.",
+        "explanation": "O aumento reduz a transferência no mesmo valor, mantendo os recursos totais constantes enquanto o hiato for positivo. Se a fórmula usasse capacidade potencial fixa e não arrecadação efetiva, o incremento poderia elevar o total."
+      },
+      "after": {
+        "statement": "Um fundo transfere a cada município a diferença entre necessidade padronizada e arrecadação própria efetiva, enquanto essa diferença for positiva. Mantida a necessidade padronizada, um aumento de R$ 1 na arrecadação própria aumenta em R$ 1 os recursos totais disponíveis após a transferência.",
+        "explanation": "O aumento reduz a transferência no mesmo valor, mantendo os recursos totais constantes enquanto o hiato for positivo. Se a fórmula usasse capacidade potencial fixa e não arrecadação efetiva, o incremento poderia elevar o total."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-047",
+      "reason": "Explicita tratamento da arrecadação.",
+      "before": {
+        "statement": "Uma atividade gera dano externo não incorporado ao preço. A redução da quantidade após um tributo corretivo melhora o bem-estar social se o dano evitado superar a perda de excedente privado associada às transações suprimidas.",
+        "explanation": "A análise inclui o dano externo evitado, além de custos e benefícios privados. Sem externalidade ou outra distorção, a redução de transações eficientes tende a gerar perda de excedente. O ganho não é garantido para qualquer alíquota."
+      },
+      "after": {
+        "statement": "Uma atividade em mercado competitivo gera dano externo não incorporado ao preço. A redução da quantidade após um tributo corretivo melhora o bem-estar social se o dano evitado superar a perda dos ganhos privados das transações suprimidas, calculados antes do tributo e sem outras distorções.",
+        "explanation": "A comparação social inclui os ganhos das transações eliminadas, o dano externo evitado e a arrecadação como transferência. Não se deve contar a receita tributária como perda social adicional. Se o dano evitado for inferior ao excedente privado perdido nas transações suprimidas, a redução da produção diminui o bem-estar social, nas condições dadas."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-088",
+      "reason": "Distingue renda inicial de recursos líquidos.",
+      "before": {
+        "statement": "Situação hipotética: Um governo avalia o impacto distributivo de um programa financiado por tributos. As famílias A, B e C recebem rendas mensais de R$ 2.500, R$ 5.000 e R$ 10.000. Suas despesas com produtos tributados, medidas antes do imposto, são de R$ 2.000, R$ 3.000 e R$ 4.000, respectivamente. O tributo corresponde a 10% dessas despesas e é integralmente suportado pelos consumidores. Um benefício mensal de R$ 250 é destinado exclusivamente à família A.\n\nJulgue o item: Considerados conjuntamente imposto e benefício, a renda da família A aumenta R$ 50, e os ônus líquidos das famílias B e C correspondem a 6% e 4% de suas rendas iniciais.",
+        "explanation": "A recebe 250 e suporta 200, ganho líquido de 50. B suporta 300/5.000=6%; C, 400/10.000=4%. Se o benefício de A fosse 150, sua renda diminuiria 50."
+      },
+      "after": {
+        "statement": "Situação hipotética: Um governo avalia o impacto distributivo de um programa financiado por tributos. As famílias A, B e C recebem rendas mensais de R$ 2.500, R$ 5.000 e R$ 10.000. Suas despesas com produtos tributados, medidas antes do imposto, são de R$ 2.000, R$ 3.000 e R$ 4.000, respectivamente. O tributo corresponde a 10% dessas despesas e é integralmente suportado pelos consumidores. Um benefício mensal de R$ 250 é destinado exclusivamente à família A.\n\nJulgue o item: Considerados conjuntamente imposto e benefício, os recursos da família A após imposto e benefício aumentam R$ 50, e os ônus líquidos das famílias B e C correspondem a 6% e 4% de suas rendas iniciais.",
+        "explanation": "A recebe 250 e suporta 200, ganho líquido de 50. B suporta 300/5.000=6%; C, 400/10.000=4%. Se o benefício de A fosse 150, sua renda diminuiria 50."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-137",
+      "reason": "Completa dados do contrafactual.",
+      "before": {
+        "statement": "A quantidade comercializada diminui após a elevação da alíquota específica. O conhecimento da nova alíquota, sem informação sobre a nova quantidade, é insuficiente para determinar a variação da arrecadação.",
+        "explanation": "A arrecadação é o produto do tributo unitário pela quantidade tributada. Uma alíquota maior pode ter efeito compensado pela redução da base. Se a quantidade fosse conhecida e fixa, o cálculo seria determinado."
+      },
+      "after": {
+        "statement": "A quantidade comercializada diminui após a elevação da alíquota específica. O conhecimento da nova alíquota, sem informação sobre a nova quantidade, é insuficiente para determinar a variação da arrecadação.",
+        "explanation": "A arrecadação é o produto do tributo unitário pela quantidade tributada. Uma elevação do tributo pode ser compensada pela redução da base. Se a arrecadação anterior e a nova quantidade fossem conhecidas, a nova alíquota permitiria calcular a variação."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-141",
+      "reason": "Corrige quantidade contrafactual.",
+      "before": {
+        "statement": "Em mercado competitivo sem outras distorções, uma atividade apresenta efeito externo marginal líquido de 30−Q, benefício privado marginal de 90−Q e custo marginal privado de 40. A quantidade eficiente é 40. Sob essas hipóteses, o regulador pode implementar esse resultado mediante subsídio positivo de 10 por unidade.",
+        "explanation": "O efeito marginal líquido soma benefícios externos e subtrai danos externos. A condição social é 90−Q+30−Q=40, logo Q=40. Nessa quantidade o efeito externo é −10: o incentivo corretivo é tributo de 10, não subsídio. Se o efeito externo fosse constante em +10, um subsídio de 10 seria adequado."
+      },
+      "after": {
+        "statement": "Em mercado competitivo sem outras distorções, uma atividade apresenta efeito externo marginal líquido de 30−Q, benefício privado marginal de 90−Q e custo marginal privado de 40. A quantidade eficiente é 40. Sob essas hipóteses, o regulador pode implementar esse resultado mediante subsídio positivo de 10 por unidade.",
+        "explanation": "O efeito marginal líquido soma benefícios externos e subtrai danos externos. A condição social é 90−Q+30−Q=40, logo Q=40. Nessa quantidade o efeito externo é −10: o incentivo corretivo é tributo de 10, não subsídio. Se o efeito externo fosse constante em +10, o ótimo passaria a Q=60 e um subsídio de 10 o implementaria; não seria o mesmo ótimo."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-153",
+      "reason": "Explicita hipótese mantida.",
+      "before": {
+        "statement": "Após a introdução de um imposto unitário de R$ 6 em mercado competitivo, o preço pago pelo consumidor aumenta de R$ 24 para R$ 28. O preço líquido recebido pelo vendedor passa a R$ 22.",
+        "explanation": "A cunha tributária é 6, de modo que 28−6=22. O vendedor suporta 2 e o consumidor 4 por unidade. Se o tributo fosse 4, o preço líquido seria 24."
+      },
+      "after": {
+        "statement": "Após a introdução de um imposto unitário de R$ 6 em mercado competitivo, o preço pago pelo consumidor aumenta de R$ 24 para R$ 28. O preço líquido recebido pelo vendedor passa a R$ 22.",
+        "explanation": "A cunha tributária é 6, de modo que 28−6=22. O vendedor suporta 2 e o consumidor 4 por unidade. Se o tributo fosse 4 e o preço pago pelo comprador permanecesse 28, o preço líquido seria 24."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-163",
+      "reason": "Contrafactual com duas mudanças explicitadas.",
+      "before": {
+        "statement": "O benefício marginal privado de uma atividade é 120−2Q e seu custo marginal privado é 20+Q. Cada unidade produz dano externo marginal constante de 10. A quantidade eficiente é 30 e a quantidade competitiva sem intervenção é 40.",
+        "explanation": "O equilíbrio privado resolve 120−2Q=20+Q, logo Q=100/3. O dano marginal externo de 10 é um custo adicional, não um benefício: a condição social é 120−2Q=30+Q, logo Q=30. A segunda quantidade indicada é incorreta. Se o intercepto do benefício privado fosse 140, a quantidade privada seria 40, embora a eficiente também mudasse."
+      },
+      "after": {
+        "statement": "O benefício marginal privado de uma atividade é 120−2Q e seu custo marginal privado é 20+Q. Cada unidade produz dano externo marginal constante de 10. A quantidade eficiente é 30 e a quantidade competitiva sem intervenção é 40.",
+        "explanation": "O equilíbrio privado resolve 120−2Q=20+Q, logo Q=100/3. O dano marginal externo de 10 é um custo adicional: a condição social é 120−2Q=30+Q, logo Q=30. A segunda quantidade indicada é incorreta. Se o intercepto do benefício privado fosse 140 e o dano marginal externo fosse 30, as quantidades privada e social seriam respectivamente 40 e 30, tornando verdadeiros os dois valores indicados."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-174",
+      "reason": "Isola efeito direto do tributo.",
+      "before": {
+        "statement": "Em um modelo estático, um tributo de valor fixo independente da quantidade trabalhada mantém a remuneração líquida marginal de uma hora adicional de trabalho. Isso implica que a renda disponível do contribuinte também permanece inalterada.",
+        "explanation": "O tributo fixo preserva a remuneração marginal, mas reduz a renda disponível pelo valor cobrado. Se seu valor fosse zero, a renda disponível não sofreria essa redução."
+      },
+      "after": {
+        "statement": "Em um modelo estático, um tributo positivo de valor fixo independente da quantidade trabalhada mantém a remuneração líquida marginal de uma hora adicional de trabalho. Isso implica que, mantidas as horas trabalhadas e as demais fontes de renda, a renda disponível do contribuinte também permanece inalterada.",
+        "explanation": "O tributo fixo preserva a remuneração marginal, mas reduz a renda disponível pelo valor cobrado. Se seu valor fosse zero, a renda disponível não sofreria essa redução."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-182",
+      "reason": "Contrafactual inverte julgamento.",
+      "before": {
+        "statement": "Em um mercado competitivo, o benefício marginal é 100−Q, o custo marginal privado é 20 e o dano marginal externo constante é 20. A perda de bem-estar decorrente da produção competitiva sem correção, em relação ao ótimo social, é de 400 unidades monetárias.",
+        "explanation": "A quantidade privada é 80 e a social é 60. Entre elas, a diferença entre custo social e benefício cresce linearmente de zero a 20. A área é 20×20/2=200. Se o dano constante fosse 40, a perda seria 800."
+      },
+      "after": {
+        "statement": "Em um mercado competitivo, o benefício marginal é 100−Q, o custo marginal privado é 20 e o dano marginal externo constante é 20. A perda de bem-estar decorrente da produção competitiva sem correção, em relação ao ótimo social, é de 400 unidades monetárias.",
+        "explanation": "A quantidade privada é 80 e a social é 60. Entre elas, a diferença entre custo social e benefício cresce linearmente de zero a 20. A área é 20×20/2=200. Se o dano marginal externo constante fosse 20√2, mantidas as demais condições, a perda seria (20√2)²/2=400."
+      }
+    },
+    {
+      "id": "cgu26-fin-nov29-194",
+      "reason": "Contrafactual inverte julgamento.",
+      "before": {
+        "statement": "Uma empresa pode reduzir uma unidade de emissão a custo marginal constante de 12, e outra a custo marginal constante de 20. Cada empresa emite inicialmente 10 unidades e pode eliminar até 10. Para reduzir a emissão total em 12 unidades, a imposição de redução uniforme de 6 unidades a cada empresa é mais barata que uma distribuição que concentre 10 unidades de redução na primeira empresa.",
+        "explanation": "A redução uniforme custa 6×12+6×20=192. A alternativa custa 10×12+2×20=160. Se os custos marginais fossem iguais, a diferença desapareceria."
+      },
+      "after": {
+        "statement": "Uma empresa pode reduzir uma unidade de emissão a custo marginal constante de 12, e outra a custo marginal constante de 20. Cada empresa emite inicialmente 10 unidades e pode eliminar até 10. Para reduzir a emissão total em 12 unidades, a imposição de redução uniforme de 6 unidades a cada empresa é mais barata que uma distribuição que concentre 10 unidades de redução na primeira empresa.",
+        "explanation": "A redução uniforme custa 6×12+6×20=192. A alternativa custa 10×12+2×20=160. Se os custos marginais fossem trocados, a redução uniforme continuaria custando 192, mas concentrar dez unidades na primeira empresa custaria 10×20+2×12=224; nesse caso a afirmação seria verdadeira."
+      }
+    }
+  ],
+  "limitations": [
+    "Primeira rodada com gabaritos visíveis; demais separaram leitura e comparação, sem independência plena.",
+    "Correções pontuais selecionadas; demais recomendações e redundâncias ainda pendentes.",
+    "Sem confronto individual com artigos, edital e cadernos oficiais.",
+    "Validadores oficiais não executados."
+  ]
+}

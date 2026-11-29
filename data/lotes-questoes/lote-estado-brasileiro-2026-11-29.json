@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29ebr-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7c24b910e6f3d58a",
+    "section": "Colônia: instituições portuguesas, território, escravidão e extração",
+    "theoryRefs": [
+      "article:art-7c24b910e6f3d58a#Colônia: instituições portuguesas, território, escravidão e extração"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/15 - formacao historica do estado brasileiro.md",
+      "section": "Colônia: instituições portuguesas, território, escravidão e extração"
+    },
+    "conceptId": "sistemas-eleitorais-capitanias-governo-geral",
+    "mechanism": "capitanias-governo-geral",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de formação histórica do Estado brasileiro, julgue os itens a seguir.\n\nAs capitanias hereditárias, instituídas a partir de 1534, representaram a transferência da soberania da Coroa a donatários independentes, e o governo-geral, criado em 1549 com Tomé de Sousa, substituiu de imediato toda a autoridade local por uma burocracia homogênea.",
+    "correctAnswer": "E",
+    "explanation": "A delegação a donatários não era transferência de soberania para um Estado independente, e as capitanias e o governo-geral coexistiram. O governo-geral estabeleceu instância mais centralizada, com Salvador como centro, mas sem substituição instantânea da autoridade local.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ebr-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ebr-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7c24b910e6f3d58a",
+    "section": "Caio Prado Júnior: o sentido da colonização",
+    "theoryRefs": [
+      "article:art-7c24b910e6f3d58a#Caio Prado Júnior: o sentido da colonização"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/15 - formacao historica do estado brasileiro.md",
+      "section": "Caio Prado Júnior: o sentido da colonização"
+    },
+    "conceptId": "sistemas-eleitorais-sentido-colonizacao",
+    "mechanism": "sentido-colonizacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de formação histórica do Estado brasileiro, julgue os itens a seguir.\n\nPara Caio Prado Júnior, o sentido da colonização é a orientação da economia colonial à produção para mercados externos, apoiada no trabalho escravizado e em grandes unidades, sem que isso negue a existência de mercado interno, pequenas atividades ou economias regionais.",
+    "correctAnswer": "C",
+    "explanation": "Em Formação do Brasil Contemporâneo (1942), o sentido da colonização é uma orientação estruturante do processo, e não a negação de toda diversidade da vida colonial, de pequenas atividades ou de economias regionais. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ebr-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ebr-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7c24b910e6f3d58a",
+    "section": "Raymundo Faoro: patrimonialismo e estamento burocrático",
+    "theoryRefs": [
+      "article:art-7c24b910e6f3d58a#Raymundo Faoro: patrimonialismo e estamento burocrático"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/15 - formacao historica do estado brasileiro.md",
+      "section": "Raymundo Faoro: patrimonialismo e estamento burocrático"
+    },
+    "conceptId": "sistemas-eleitorais-faoro-weber",
+    "mechanism": "faoro-weber",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de formação histórica do Estado brasileiro, julgue os itens a seguir.\n\nFaoro, em Os donos do poder, interpreta a formação política brasileira pelo patrimonialismo e pelo estamento burocrático, de modo que a recorrência de padrões patrimonialistas implica que nenhuma burocracia brasileira tenha se profissionalizado.",
+    "correctAnswer": "E",
+    "explanation": "A primeira parte está correta. Permanência histórica não equivale a imutabilidade: interpretar recorrências patrimonialistas não é afirmar que nenhuma burocracia se profissionalizou ou que as instituições atuais são idênticas às coloniais.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ebr-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ebr-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7c24b910e6f3d58a",
+    "section": "Sérgio Buarque de Holanda: homem cordial e confusão entre público e privado",
+    "theoryRefs": [
+      "article:art-7c24b910e6f3d58a#Sérgio Buarque de Holanda: homem cordial e confusão entre público e privado"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/15 - formacao historica do estado brasileiro.md",
+      "section": "Sérgio Buarque de Holanda: homem cordial e confusão entre público e privado"
+    },
+    "conceptId": "sistemas-eleitorais-homem-cordial",
+    "mechanism": "homem-cordial",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de formação histórica do Estado brasileiro, julgue os itens a seguir.\n\nEm Sérgio Buarque de Holanda, o homem cordial é aquele necessariamente bondoso, pacífico e incapaz de violência, e a cordialidade designa a predominância de relações impessoais na ordem institucional.",
+    "correctAnswer": "E",
+    "explanation": "A cordialidade se refere à predominância de vínculos afetivos, familiares e pessoais em contraste com a impessoalidade formal, e pode envolver tanto afetos positivos quanto hostilidade. Não significa bondade, paz ou ausência de violência.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ebr-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ebr-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7c24b910e6f3d58a",
+    "section": "1808–1822: Corte, Reino Unido e Independência",
+    "theoryRefs": [
+      "article:art-7c24b910e6f3d58a#1808–1822: Corte, Reino Unido e Independência"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/15 - formacao historica do estado brasileiro.md",
+      "section": "1808–1822: Corte, Reino Unido e Independência"
+    },
+    "conceptId": "sistemas-eleitorais-1815-reino-unido",
+    "mechanism": "1815-reino-unido",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de formação histórica do Estado brasileiro, julgue os itens a seguir.\n\nA elevação do Brasil a parte do Reino Unido de Portugal, Brasil e Algarves, em 1815, alterou o status do território no interior da monarquia, mas não equivale à soberania estatal brasileira separada, que só surge com o processo de Independência.",
+    "correctAnswer": "C",
+    "explanation": "A elevação de 1815 é alteração de status no interior da monarquia portuguesa, e não soberania brasileira separada. A independência política vem em 1822, com o marco simbólico de 7 de setembro. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ebr-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ebr-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7c24b910e6f3d58a",
+    "section": "1808–1822: Corte, Reino Unido e Independência",
+    "theoryRefs": [
+      "article:art-7c24b910e6f3d58a#1808–1822: Corte, Reino Unido e Independência"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/15 - formacao historica do estado brasileiro.md",
+      "section": "1808–1822: Corte, Reino Unido e Independência"
+    },
+    "conceptId": "sistemas-eleitorais-independencia-ruptura",
+    "mechanism": "independencia-ruptura",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de formação histórica do Estado brasileiro, julgue os itens a seguir.\n\nA Independência de 1822 extinguiu a escravidão, implantou imediatamente a república e a federação e produziu ruptura econômica e social integral, sem efeito sobre as possibilidades de criar instituições nacionais.",
+    "correctAnswer": "E",
+    "explanation": "Constituir um Estado independente não extinguiu a escravidão nem implantou de imediato república ou federação; houve permanência monárquica e de elites proprietárias. Também seria incorreto considerá-la sem efeitos: a separação reconfigurou as possibilidades de criar instituições nacionais.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ebr-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ebr-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7c24b910e6f3d58a",
+    "section": "Constituição de 1824: centralização e Poder Moderador",
+    "theoryRefs": [
+      "article:art-7c24b910e6f3d58a#Constituição de 1824: centralização e Poder Moderador"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/15 - formacao historica do estado brasileiro.md",
+      "section": "Constituição de 1824: centralização e Poder Moderador"
+    },
+    "conceptId": "sistemas-eleitorais-constituicao-1824",
+    "mechanism": "constituicao-1824",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de formação histórica do Estado brasileiro, julgue os itens a seguir.\n\nA Constituição de 1824 foi outorgada e instituiu monarquia constitucional e hereditária, Estado unitário e eleições indiretas e censitárias em seu desenho original, com o Poder Moderador atribuído ao imperador, que não corresponde a um tribunal constitucional independente.",
+    "correctAnswer": "C",
+    "explanation": "As províncias estavam submetidas a autoridade central e não eram estados federados autônomos como os da República de 1891. O Poder Moderador não integra a separação tripartite do art. 2º da Constituição de 1988. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ebr-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ebr-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7c24b910e6f3d58a",
+    "section": "Regências (1831–1840): descentralização parcial e reação centralizadora",
+    "theoryRefs": [
+      "article:art-7c24b910e6f3d58a#Regências (1831–1840): descentralização parcial e reação centralizadora"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/15 - formacao historica do estado brasileiro.md",
+      "section": "Regências (1831–1840): descentralização parcial e reação centralizadora"
+    },
+    "conceptId": "sistemas-eleitorais-ato-adicional-1834",
+    "mechanism": "ato-adicional-1834",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de formação histórica do Estado brasileiro, julgue os itens a seguir.\n\nO Ato Adicional de 1834 instituiu a federação de estados soberanos e extinguiu o caráter unitário do Império, e a Lei de Interpretação de 1840 ampliou as competências das assembleias provinciais criadas por ele.",
+    "correctAnswer": "E",
+    "explanation": "O Ato Adicional criou as Assembleias Legislativas Provinciais, com competências próprias, mas a descentralização foi parcial e não instituiu federação nem extinguiu o caráter unitário. A Lei de Interpretação de 1840, no regresso conservador, delimitou os poderes provinciais, reforçando a centralização.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ebr-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ebr-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7c24b910e6f3d58a",
+    "section": "Segundo Reinado (1840–1889): equilíbrio político relativo e escravidão",
+    "theoryRefs": [
+      "article:art-7c24b910e6f3d58a#Segundo Reinado (1840–1889): equilíbrio político relativo e escravidão"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/15 - formacao historica do estado brasileiro.md",
+      "section": "Segundo Reinado (1840–1889): equilíbrio político relativo e escravidão"
+    },
+    "conceptId": "sistemas-eleitorais-abolicao-gradual",
+    "mechanism": "abolicao-gradual",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de formação histórica do Estado brasileiro, julgue os itens a seguir.\n\nA Lei Eusébio de Queirós, de 1850, reprimiu o tráfico transatlântico de escravizados, a Lei do Ventre Livre, de 1871, e a Lei dos Sexagenários, de 1885, integraram o gradualismo abolicionista, e a Lei Áurea, de 1888, extinguiu juridicamente a escravidão.",
+    "correctAnswer": "C",
+    "explanation": "A sequência correta é 1850 (tráfico), 1871 (ventre livre), 1885 (sexagenários) e 1888 (Lei Áurea). Extinguir juridicamente a escravidão não equivale a inclusão social e política dos libertos. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ebr-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

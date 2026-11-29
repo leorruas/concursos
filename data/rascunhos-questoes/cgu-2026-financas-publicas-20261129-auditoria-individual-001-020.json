@@ -1,0 +1,193 @@
+{
+  "sourceBlob": "19ca7367bfa36e492d0aa5b3c8232e7a950ee7e0",
+  "sourceCommit": "acf34781c355314e0f87880319304b4ac72afc95",
+  "status": "parecer econômico preliminar; sem calibração individual",
+  "limitations": [
+    "Gabaritos estavam visíveis durante a leitura; resolução não cega.",
+    "Catálogo confirma associação dos articleIds à matéria, mas seções e conteúdo teórico não foram confrontados.",
+    "Sem confronto com cadernos e gabaritos definitivos nesta rodada.",
+    "Rótulos sugeridos não foram aplicados ao lote; sem validação empírica."
+  ],
+  "items": [
+    {
+      "id": "cgu26-fin-nov29-001",
+      "answer": "C",
+      "operation": "A",
+      "difficulty": "media",
+      "decisiveFact": "Finalidade estabilizadora coexistente com alocação de infraestrutura.",
+      "counterfactual": "Contrafactual aceitável, mas perder uma motivação declarada não exclui efeito estabilizador.",
+      "action": "Distinguir finalidade e efeito na correção."
+    },
+    {
+      "id": "cgu26-fin-nov29-002",
+      "answer": "C",
+      "operation": "D",
+      "difficulty": "facil",
+      "decisiveFact": "Eficiência de Pareto não exige igualdade.",
+      "counterfactual": "Mudança que beneficie alguém sem prejudicar outros refuta eficiência.",
+      "action": "Sem ajuste imediato."
+    },
+    {
+      "id": "cgu26-fin-nov29-003",
+      "answer": "E",
+      "operation": "I",
+      "difficulty": "media",
+      "decisiveFact": "Falha de mercado não demonstra benefício líquido da estatização.",
+      "counterfactual": "Comparação de alternativas com ganho líquido sustenta conclusão.",
+      "action": "Sem ajuste imediato."
+    },
+    {
+      "id": "cgu26-fin-nov29-004",
+      "answer": "E",
+      "operation": "Q",
+      "difficulty": "media",
+      "decisiveFact": "6/15=40%, não 60%.",
+      "counterfactual": "Preços 89 e 74 preservam cunha de 15 e dão 60%.",
+      "action": "Sem ajuste imediato."
+    },
+    {
+      "id": "cgu26-fin-nov29-005",
+      "answer": "C",
+      "operation": "Q",
+      "difficulty": "media",
+      "decisiveFact": "8×7000=56000; (8−5)×7000=21000.",
+      "counterfactual": "Quantidade alternativa altera ambos os valores, mantida incidência unitária.",
+      "action": "Explicitar preço inicial comum, ausência de mudanças simultâneas e incidência sobre unidades vendidas."
+    },
+    {
+      "id": "cgu26-fin-nov29-006",
+      "answer": "E",
+      "operation": "D",
+      "difficulty": "media",
+      "decisiveFact": "Desequilíbrio entre municípios é horizontal; transferência é vertical.",
+      "counterfactual": "Descompasso entre níveis é vertical.",
+      "action": "Sem ajuste imediato."
+    },
+    {
+      "id": "cgu26-fin-nov29-007",
+      "answer": "C",
+      "operation": "Q",
+      "difficulty": "facil",
+      "decisiveFact": "8% versus 6% da renda.",
+      "counterfactual": "1600/16000=10% inverte a comparação.",
+      "action": "Rebaixar dificuldade sugerida."
+    },
+    {
+      "id": "cgu26-fin-nov29-008",
+      "answer": "E",
+      "operation": "Q",
+      "difficulty": "media",
+      "decisiveFact": "−5% versus 6% após transferência.",
+      "counterfactual": "Sem transferência, 10% versus 6%.",
+      "action": "Operação dominante cálculo; delimitar às duas famílias."
+    },
+    {
+      "id": "cgu26-fin-nov29-009",
+      "answer": "C",
+      "operation": "Q",
+      "difficulty": "media",
+      "decisiveFact": "225−240+28=13 de déficit nominal.",
+      "counterfactual": "Juros de 10 implicam −5 na convenção de financiamento.",
+      "action": "Definir resultado nominal como NFSP nominal."
+    },
+    {
+      "id": "cgu26-fin-nov29-010",
+      "answer": "E",
+      "operation": "Q",
+      "difficulty": "facil",
+      "decisiveFact": "60% para 54%, queda de 6 pontos percentuais.",
+      "counterfactual": "PIB constante implica 64,8%, aumento de 4,8 pontos.",
+      "action": "Rebaixar dificuldade sugerida."
+    },
+    {
+      "id": "cgu26-fin-nov29-011",
+      "answer": "C",
+      "operation": "D",
+      "difficulty": "facil",
+      "decisiveFact": "Fluxos versus financiamento com ajustes.",
+      "counterfactual": "Receita menos despesa descreve acima da linha.",
+      "action": "Sem ajuste imediato."
+    },
+    {
+      "id": "cgu26-fin-nov29-012",
+      "answer": "E",
+      "operation": "I",
+      "difficulty": "media",
+      "decisiveFact": "Agregados distintos inviabilizam reconciliação.",
+      "counterfactual": "Mesmo agregado, período e metodologia implicam 42.",
+      "action": "Rebaixar dificuldade sugerida."
+    },
+    {
+      "id": "cgu26-fin-nov29-013",
+      "answer": "E",
+      "operation": "D",
+      "difficulty": "facil",
+      "decisiveFact": "Refeições rivais e entrada controlada.",
+      "counterfactual": "Alerta não rival e não excludível é outro caso.",
+      "action": "Contraexemplo válido; para inverter o item seria necessário alterar ambas as propriedades."
+    },
+    {
+      "id": "cgu26-fin-nov29-014",
+      "answer": "C",
+      "operation": "A",
+      "difficulty": "media",
+      "decisiveFact": "Pedágio e capacidade ociosa implicam exclusão e ausência de rivalidade.",
+      "counterfactual": "Congestionamento altera rivalidade.",
+      "action": "Sem ajuste imediato."
+    },
+    {
+      "id": "cgu26-fin-nov29-015",
+      "answer": "C",
+      "operation": "A",
+      "difficulty": "media",
+      "decisiveFact": "Acesso independente da contribuição incentiva carona.",
+      "counterfactual": "Acesso condicionado ao pagamento reduz incentivo.",
+      "action": "Sem ajuste imediato."
+    },
+    {
+      "id": "cgu26-fin-nov29-016",
+      "answer": "E",
+      "operation": "D",
+      "difficulty": "media",
+      "decisiveFact": "Captação reduz disponibilidade: sobreuso de recurso comum.",
+      "counterfactual": "Alerta coletivo financiado voluntariamente muda mecanismo.",
+      "action": "Operação dominante discriminação."
+    },
+    {
+      "id": "cgu26-fin-nov29-017",
+      "answer": "C",
+      "operation": "D",
+      "difficulty": "facil",
+      "decisiveFact": "Custos fixos e marginais de acesso são distintos.",
+      "counterfactual": "Equipamento dedicado pode elevar custo marginal.",
+      "action": "Sem ajuste imediato."
+    },
+    {
+      "id": "cgu26-fin-nov29-018",
+      "answer": "C",
+      "operation": "Q",
+      "difficulty": "facil",
+      "decisiveFact": "35+40+25−90=10 mil.",
+      "counterfactual": "35+40+5−90=−10 mil.",
+      "action": "Rebaixar dificuldade sugerida; indicar que benefícios são aditivos e não sobrepostos."
+    },
+    {
+      "id": "cgu26-fin-nov29-019",
+      "answer": "C",
+      "operation": "D",
+      "difficulty": "facil",
+      "decisiveFact": "Benefício não remunerado a terceiros decorrente da produção.",
+      "counterfactual": "Dano não compensado muda sinal da externalidade.",
+      "action": "Sem ajuste imediato."
+    },
+    {
+      "id": "cgu26-fin-nov29-020",
+      "answer": "E",
+      "operation": "Q",
+      "difficulty": "facil",
+      "decisiveFact": "75+20=95.",
+      "counterfactual": "Benefício externo de 20 permite custo social líquido de 55.",
+      "action": "Rebaixar dificuldade sugerida; distinguir custo social bruto de custo líquido."
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 Este arquivo é a entrada obrigatória para **qualquer tarefa no repositório**. Antes de editar, ler este arquivo e abrir os guias indicados abaixo; não confiar apenas no resumo de conversas anteriores.
 
+**Regras permanentes do concurso:** consultar [[1 - Planejamento/Regras que nunca mudam]] antes do trabalho. Em cada lote novo de questões, rodar `node scripts/test-lexical-cues.js <arquivo-do-lote>` em modo estrito; a varredura do banco histórico fica em aviso (`--warn`) enquanto os itens legados são revisados.
+
 ## Repositórios e privacidade
 
 - `leorruas/concursos`: site e conteúdo **públicos**. Não registrar respostas, tentativas, desempenho, sessões, credenciais ou outros dados pessoais aqui.

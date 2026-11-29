@@ -59,9 +59,10 @@ for(const file of files){
 }
 const resultsSource=fs.readFileSync(path.join(root,'web/13-results-ui.js'),'utf8');
 const resultsHtml=fs.readFileSync(path.join(root,'resultados.html'),'utf8');
-assert.ok(resultsHtml.includes('id="results-nav-login"'),'atalho de login fica permanente na barra superior de Meus Resultados');
-assert.ok(resultsSource.includes('function updateStudyLoginNav()')&&resultsSource.includes("link.textContent=location.origin===WORKER?'Renovar sessão GitHub':'Entrar com GitHub'"),
- 'atalho superior oferece login coerente nas origens pública e autenticada');
+assert.ok(!resultsHtml.includes('id="results-nav-login"'),'Meus Resultados não duplica o botão de login na barra superior');
+assert.ok(resultsHtml.includes('id="results-login"'),'o botão único de login permanece nos controles inferiores');
+assert.ok(resultsSource.includes("$('results-login').textContent='Entrar ou renovar sessão GitHub'"),
+ 'o botão inferior permite renovar a sessão no ambiente autenticado');
 const learning=getFunction(resultsSource,'quizLearningSignals','renderQuizLearning');
 const signalRows=[
  {...attempt('ind','c-1','correct','secure'),consulted:false,feedbackBefore:false},

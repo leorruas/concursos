@@ -1,0 +1,282 @@
+[
+  {
+    "id": "cam-nov29reg-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-73a4cb2e1d964085",
+    "section": "Núcleo do conceito",
+    "theoryRefs": [
+      "article:art-73a4cb2e1d964085#Núcleo do conceito"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/09 - estado regulacao e modelos de desenvolvimento.md",
+      "section": "Núcleo do conceito"
+    },
+    "conceptId": "sistemas-eleitorais-propriedade-resultado",
+    "mechanism": "propriedade-resultado",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado, regulação e modelos de desenvolvimento, julgue os itens a seguir.\n\nNão há equivalência automática entre a forma de propriedade e os resultados, pois uma empresa estatal pode ser estratégica e mal governada, e um serviço concedido pode ser bem regulado, de modo que o desenvolvimento combina mercado, planejamento, regulação e investimento estatal em arranjos distintos.",
+    "correctAnswer": "C",
+    "explanation": "O desenvolvimento pode combinar mercado, planejamento, regulação, provisão pública, investimento e empresas estatais. Propriedade, sozinha, não prevê resultado. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29reg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29reg-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-73a4cb2e1d964085",
+    "section": "Estrutura constitucional da atuação econômica",
+    "theoryRefs": [
+      "article:art-73a4cb2e1d964085#Estrutura constitucional da atuação econômica"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/09 - estado regulacao e modelos de desenvolvimento.md",
+      "section": "Estrutura constitucional da atuação econômica"
+    },
+    "conceptId": "sistemas-eleitorais-art-173",
+    "mechanism": "art-173",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado, regulação e modelos de desenvolvimento, julgue os itens a seguir.\n\nO art. 173 da Constituição proíbe de forma absoluta a exploração direta de atividade econômica pelo Estado, de modo que as empresas estatais só podem existir para a prestação de serviços públicos.",
+    "correctAnswer": "E",
+    "explanation": "O art. 173 admite a exploração direta, ressalvados os casos previstos na Constituição, quando necessária aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei. Não é proibição absoluta de empresas estatais.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29reg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29reg-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-73a4cb2e1d964085",
+    "section": "Estrutura constitucional da atuação econômica",
+    "theoryRefs": [
+      "article:art-73a4cb2e1d964085#Estrutura constitucional da atuação econômica"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/09 - estado regulacao e modelos de desenvolvimento.md",
+      "section": "Estrutura constitucional da atuação econômica"
+    },
+    "conceptId": "sistemas-eleitorais-art-174",
+    "mechanism": "art-174",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado, regulação e modelos de desenvolvimento, julgue os itens a seguir.\n\nComo agente normativo e regulador da atividade econômica, o Estado exerce as funções de fiscalização, incentivo e planejamento, sendo este determinante para o setor privado e meramente indicativo para o setor público.",
+    "correctAnswer": "E",
+    "explanation": "Os papéis estão invertidos. O art. 174 prevê que o planejamento é determinante para o setor público e indicativo para o setor privado. Não se conclui que todo planejamento estatal obriga empresas privadas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29reg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29reg-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-73a4cb2e1d964085",
+    "section": "Estrutura constitucional da atuação econômica",
+    "theoryRefs": [
+      "article:art-73a4cb2e1d964085#Estrutura constitucional da atuação econômica"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/09 - estado regulacao e modelos de desenvolvimento.md",
+      "section": "Estrutura constitucional da atuação econômica"
+    },
+    "conceptId": "sistemas-eleitorais-art-175",
+    "mechanism": "art-175",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado, regulação e modelos de desenvolvimento, julgue os itens a seguir.\n\nIncumbe ao poder público prestar serviços públicos diretamente ou por concessão ou permissão, sempre mediante licitação, e a prestação por particular não extingue o dever estatal de regulação e controle.",
+    "correctAnswer": "C",
+    "explanation": "Art. 175: prestação direta ou por concessão/permissão, mediante licitação. Art. 175: prestação direta ou por concessão/permissão, sempre mediante licitação. A prestação por particular mantém o dever de regulação e de controle público sobre o serviço. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29reg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29reg-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-73a4cb2e1d964085",
+    "section": "Estrutura constitucional da atuação econômica",
+    "theoryRefs": [
+      "article:art-73a4cb2e1d964085#Estrutura constitucional da atuação econômica"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/09 - estado regulacao e modelos de desenvolvimento.md",
+      "section": "Estrutura constitucional da atuação econômica"
+    },
+    "conceptId": "sistemas-eleitorais-estatuto-13303",
+    "mechanism": "estatuto-13303",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado, regulação e modelos de desenvolvimento, julgue os itens a seguir.\n\nA Lei nº 13.303/2016 estabelece o estatuto jurídico das empresas públicas, das sociedades de economia mista e de suas subsidiárias, mas a forma empresarial não decide, sozinha, se o objeto é explorado em concorrência ou qual regime de prestação se aplica.",
+    "correctAnswer": "C",
+    "explanation": "A lei trata do estatuto jurídico dessas empresas. A atividade econômica em sentido estrito e o serviço público têm regimes distintos, e a forma empresarial não define a natureza do objeto. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29reg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29reg-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-73a4cb2e1d964085",
+    "section": "Alternativas, falhas de mercado e instrumentos",
+    "theoryRefs": [
+      "article:art-73a4cb2e1d964085#Alternativas, falhas de mercado e instrumentos"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/09 - estado regulacao e modelos de desenvolvimento.md",
+      "section": "Alternativas, falhas de mercado e instrumentos"
+    },
+    "conceptId": "sistemas-eleitorais-falhas-instrumentos",
+    "mechanism": "falhas-instrumentos",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado, regulação e modelos de desenvolvimento, julgue os itens a seguir.\n\nDiante de uma externalidade negativa, o instrumento possível é a regulação, o tributo ou o incentivo de mitigação, e, diante de um monopólio natural, a solução necessária é sempre a prestação pública direta, vedada a concessão.",
+    "correctAnswer": "E",
+    "explanation": "A primeira parte, sobre externalidades, está correta. No monopólio natural, as alternativas incluem regulação de preço e qualidade, prestação pública ou concessão adequada, e a concessão não é vedada. Cabe assegurar universalização e controlar abuso.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29reg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29reg-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-73a4cb2e1d964085",
+    "section": "Alternativas, falhas de mercado e instrumentos",
+    "theoryRefs": [
+      "article:art-73a4cb2e1d964085#Alternativas, falhas de mercado e instrumentos"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/09 - estado regulacao e modelos de desenvolvimento.md",
+      "section": "Alternativas, falhas de mercado e instrumentos"
+    },
+    "conceptId": "sistemas-eleitorais-funcoes-economicas",
+    "mechanism": "funcoes-economicas",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado, regulação e modelos de desenvolvimento, julgue os itens a seguir.\n\nA função alocativa do Estado refere-se à provisão e ao uso de recursos, a distributiva à distribuição de renda e oportunidades e a estabilizadora à redução de oscilações macroeconômicas, e uma mesma medida pode cumprir mais de uma delas.",
+    "correctAnswer": "C",
+    "explanation": "As funções alocativa, distributiva e estabilizadora são classificação analítica e não são excludentes entre si: uma medida pode cumprir mais de uma. A afirmação descreve corretamente as três funções e sua possível sobreposição.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29reg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29reg-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-73a4cb2e1d964085",
+    "section": "Finalidade pública e sustentabilidade",
+    "theoryRefs": [
+      "article:art-73a4cb2e1d964085#Finalidade pública e sustentabilidade"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/09 - estado regulacao e modelos de desenvolvimento.md",
+      "section": "Finalidade pública e sustentabilidade"
+    },
+    "conceptId": "sistemas-eleitorais-universalizacao-concorrencia",
+    "mechanism": "universalizacao-concorrencia",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado, regulação e modelos de desenvolvimento, julgue os itens a seguir.\n\nA universalização busca disciplinar preços e escolhas por meio da concorrência, e a sustentabilidade fiscal e econômico-financeira examina os impactos socioambientais distribuídos entre grupos e gerações.",
+    "correctAnswer": "E",
+    "explanation": "As definições estão trocadas. Universalização busca alcançar destinatários, inclusive em áreas pouco rentáveis; a concorrência disciplina preços e escolhas; a sustentabilidade fiscal examina a capacidade de manter operações e investimentos; a socioambiental considera custos e impactos distribuídos.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29reg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

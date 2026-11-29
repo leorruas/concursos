@@ -717,6 +717,32 @@ for(const q of orcamentoDificeis){
 if(Math.abs(gabaritoOrcamentoLote.C-gabaritoOrcamentoLote.E)>2)throw Error('Gabarito do lote difícil de Orçamento desequilibrado.');
 console.log(`✓ ${orcamentoDificeis.length} questões difíceis de Orçamento integradas ao treino competitivo.`);
 
+// Lotes autorais genéricos: todo arquivo data/lotes-questoes/*.json entra no banco de treino após validação.
+// Regra: pedido de questões => lote nesta pasta (ver "Regras que nunca mudam.md").
+const nomesMateriasLotes={'direito-constitucional':'Direito Constitucional','orcamento-publico':'Orçamento Público','etica-publica':'Ética Pública','direito-administrativo':'Direito Administrativo','comunicacao':'Comunicação Social'};
+const dirLotes=path.join(rootDir,'data/lotes-questoes');
+let totalLotes=0;
+for(const arq of (fs.existsSync(dirLotes)?fs.readdirSync(dirLotes).filter(f=>f.endsWith('.json')).sort():[])){
+ const lote=JSON.parse(fs.readFileSync(path.join(dirLotes,arq),'utf8'));
+ if(!Array.isArray(lote))throw Error('Lote de questões deve ser uma lista: '+arq);
+ const idsAntes=new Set(questoesPublicas.map(q=>q.id));
+ for(const q of lote){
+  const required=['id','concursoId','subjectId','unitId','examPart','editalRef','articleId','section','conceptId','mechanism','questionType','cognitiveOperation','estimatedDifficulty','statement','correctAnswer','explanation'];
+  const officialEditalCode=officialCodeByReference.get(referenceKey(q.unitId,q.editalRef));
+  const sourcePath=arquivosPublicosPorId.get(q.articleId);
+  const sectionExists=conteudosPorPath.get(sourcePath)?.split(/\r?\n/).some(linha=>linha.replace(/^#{1,6} /,'')===q.section);
+  if(!required.every(k=>typeof q[k]==='string'&&q[k].trim())||q.concursoId!=='camara-2026'||q.format!=='CE'||q.origin!=='inedita'||
+    !['C','E'].includes(q.correctAnswer)||!officialEditalCode||!sectionExists||!nomesUnidades[q.unitId]||
+    !Array.isArray(q.theoryRefs)||!q.theoryRefs.includes('article:'+q.articleId+'#'+q.section)||
+    q.statement.length<180||q.explanation.length<180||idsAntes.has(q.id)||reservedQuestionIds.has(q.id))
+    throw Error('Questão de lote inválida ('+arq+'): '+q.id);
+  const campos=['id','concursoId','subjectId','unitId','examPart','editalRef','articleId','section','theoryRefs','conceptId','mechanism','format','origin','estimatedDifficulty','questionType','cognitiveOperation','statement','correctAnswer','explanation'];
+  questoesPublicas.push({...Object.fromEntries(campos.map(k=>[k,q[k]])),subjectName:q.subjectName||nomesMateriasLotes[q.subjectId]||materiasQuestoes[q.subjectId],unitName:nomesUnidades[q.unitId],officialEditalCode});
+  totalLotes++;
+ }
+}
+if(totalLotes)console.log(`✓ ${totalLotes} questões de lotes autorais (data/lotes-questoes) integradas ao banco de treino.`);
+
 const catalogoCamaraFlashcards = catalogoMaterias.contests.find(contest => contest.concursoId === 'camara-2026');
 const trilhasCapitulosFlashcards = buildCamaraFlashcardChapterTracks(rootDir, catalogoCamaraFlashcards, manifesto);
 const rotulosMateriasCamara = Object.fromEntries(catalogoCamaraFlashcards.subjects.map(subject => [subject.subjectId, subject.rotulo]));

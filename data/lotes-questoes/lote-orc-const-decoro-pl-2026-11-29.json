@@ -1,0 +1,662 @@
+[
+  {
+    "id": "cam-nov29-veto-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-51c7e2f904a68db3",
+    "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias",
+    "theoryRefs": [
+      "article:art-51c7e2f904a68db3#Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
+    },
+    "conceptId": "rejeicao-maioria-em-cada-casa",
+    "mechanism": "soma-de-votos-nao-basta",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um projeto de lei ordinária aprovado pelas duas Casas foi recebido pelo Presidente da República, que, dentro do prazo constitucional, vetou integralmente o art. 4º, por considerá-lo contrário ao interesse público, e sancionou os demais dispositivos. O Presidente comunicou os motivos do veto ao Presidente do Senado Federal no prazo legal. Na sessão conjunta do Congresso Nacional, 270 deputados e 38 senadores votaram pela rejeição do veto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO veto foi mantido, pois, embora a quantidade total de votos pela rejeição seja elevada, o número de senadores não alcançou a maioria absoluta da respectiva Casa.",
+    "correctAnswer": "C",
+    "explanation": "Para rejeitar o veto exige-se maioria absoluta dos deputados (257) e, separadamente, maioria absoluta dos senadores (41), em sessão conjunta (CF, art. 66, § 4º). Aqui os deputados alcançaram 257, mas os 38 senadores ficaram abaixo de 41. Como uma das maiorias falhou, o veto permanece. Variação: com 43 senadores, o veto seria rejeitado.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-veto"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-veto-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-51c7e2f904a68db3",
+    "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias",
+    "theoryRefs": [
+      "article:art-51c7e2f904a68db3#Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
+    },
+    "conceptId": "soma-de-votos-contra-o-veto",
+    "mechanism": "soma-de-votos-nao-basta",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um projeto de lei ordinária aprovado pelas duas Casas foi recebido pelo Presidente da República, que, dentro do prazo constitucional, vetou integralmente o art. 4º, por considerá-lo contrário ao interesse público, e sancionou os demais dispositivos. O Presidente comunicou os motivos do veto ao Presidente do Senado Federal no prazo legal. Na sessão conjunta do Congresso Nacional, 270 deputados e 38 senadores votaram pela rejeição do veto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a soma dos votos pela rejeição (308) supera a maioria absoluta do total de 594 parlamentares do Congresso Nacional, o veto foi derrubado.",
+    "correctAnswer": "E",
+    "explanation": "A rejeição do veto não se mede pelo total agregado de congressistas, mas pela maioria absoluta de cada Casa, computada separadamente (CF, art. 66, § 4º). A soma de 308 votos supera 298, mas isso é irrelevante porque os senadores não chegaram a 41. A confusão provável é tratar a sessão conjunta como colegiado único. Com 270 deputados e 43 senadores, a conclusão mudaria.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-veto"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-veto-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-51c7e2f904a68db3",
+    "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias",
+    "theoryRefs": [
+      "article:art-51c7e2f904a68db3#Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
+    },
+    "conceptId": "veto-nao-apreciado-30-dias",
+    "mechanism": "consequencia-do-silencio-do-congresso",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um projeto de lei ordinária aprovado pelas duas Casas foi recebido pelo Presidente da República, que, dentro do prazo constitucional, vetou integralmente o art. 4º, por considerá-lo contrário ao interesse público, e sancionou os demais dispositivos. O Presidente comunicou os motivos do veto ao Presidente do Senado Federal no prazo legal. Na sessão conjunta do Congresso Nacional, 270 deputados e 38 senadores votaram pela rejeição do veto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe, em hipótese distinta, o Congresso Nacional não tivesse apreciado o veto em trinta dias, o veto não seria considerado nem mantido nem rejeitado: a matéria seria incluída na ordem do dia da sessão conjunta imediata, sobrestadas as demais proposições até sua votação final.",
+    "correctAnswer": "C",
+    "explanation": "Quem fica inerte determina a consequência. O silêncio do Presidente em 15 dias úteis gera sanção tácita (art. 66, § 3º). O silêncio do Congresso em 30 dias, contados do recebimento do veto, não decide o veto: o § 6º manda inclui-lo na ordem do dia da sessão imediata, com sobrestamento das demais proposições, até votação final. Contraexemplo: tratar a inércia do Congresso como manutenção automática do veto.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-veto"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-veto-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-51c7e2f904a68db3",
+    "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias",
+    "theoryRefs": [
+      "article:art-51c7e2f904a68db3#Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
+    },
+    "conceptId": "promulgacao-apos-rejeicao",
+    "mechanism": "promulgacao-apos-rejeicao-do-veto",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um projeto de lei ordinária aprovado pelas duas Casas foi recebido pelo Presidente da República, que, dentro do prazo constitucional, vetou integralmente o art. 4º, por considerá-lo contrário ao interesse público, e sancionou os demais dispositivos. O Presidente comunicou os motivos do veto ao Presidente do Senado Federal no prazo legal. Na sessão conjunta do Congresso Nacional, 270 deputados e 38 senadores votaram pela rejeição do veto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nRejeitado o veto, o art. 4º deveria ser promulgado diretamente pelo Presidente do Senado Federal, no prazo de quarenta e oito horas.",
+    "correctAnswer": "E",
+    "explanation": "Após a rejeição do veto, o trecho restabelecido é enviado ao Presidente da República, que tem 48 horas para promulgar. Somente se ele não o fizer o Presidente do Senado tem igual prazo, e, na omissão deste, o Vice-Presidente do Senado (art. 66, § 7º). A afirmação inverte a ordem dos promulgadores. Se fosse PEC, a promulgação seria das Mesas da Câmara e do Senado.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-veto"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-censura-01",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "O que acontece depois de uma censura verbal ou escrita?",
+    "theoryRefs": [
+      "article:art-5b41764164052519#O que acontece depois de uma censura verbal ou escrita?"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "O que acontece depois de uma censura verbal ou escrita?"
+    },
+    "conceptId": "censura-verbal-recurso-plenario-comissao",
+    "mechanism": "recurso-da-censura-verbal",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O deputado federal Ricardo ofendeu gravemente uma colega durante reunião de comissão, e o presidente do colegiado lhe aplicou censura verbal. Meses depois, em nova reunião de comissão, Ricardo reincidiu em conduta punível com censura verbal. O presidente da comissão solicitou a aplicação de censura escrita, e a Mesa da Câmara dos Deputados, depois de assegurar a defesa, aplicou-a.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAo receber a censura verbal, Ricardo poderia recorrer ao Plenário da comissão no prazo de dois dias úteis.",
+    "correctAnswer": "C",
+    "explanation": "A censura verbal é aplicada pelo Presidente da Câmara, em sessão, ou pelo presidente da comissão, em reunião, e admite recurso ao respectivo Plenário em 2 dias úteis (Código de Ética, art. 11, parágrafo único). Ricardo foi punido em reunião de comissão; o recurso vai ao Plenário da comissão. Se fosse censura escrita, o recurso iria ao Plenário da Câmara.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-censura"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-censura-02",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "O que acontece depois de uma censura verbal ou escrita?",
+    "theoryRefs": [
+      "article:art-5b41764164052519#O que acontece depois de uma censura verbal ou escrita?"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "O que acontece depois de uma censura verbal ou escrita?"
+    },
+    "conceptId": "censura-escrita-competencia-mesa",
+    "mechanism": "competencia-da-censura-escrita",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O deputado federal Ricardo ofendeu gravemente uma colega durante reunião de comissão, e o presidente do colegiado lhe aplicou censura verbal. Meses depois, em nova reunião de comissão, Ricardo reincidiu em conduta punível com censura verbal. O presidente da comissão solicitou a aplicação de censura escrita, e a Mesa da Câmara dos Deputados, depois de assegurar a defesa, aplicou-a.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA censura escrita por reincidência poderia ter sido aplicada pelo próprio presidente da comissão, que a solicitou, dispensada a atuação da Mesa.",
+    "correctAnswer": "E",
+    "explanation": "A reincidência em hipótese de censura verbal pode fundamentar censura escrita, mas por solicitação do presidente da Câmara ou da comissão: quem solicita não decide. A censura escrita é aplicada pela Mesa, com defesa em 5 dias úteis e recurso ao Plenário da Câmara em 2 dias úteis (art. 12). Alteração que mudaria o gabarito: dizer que o presidente solicita e a Mesa aplica.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-censura"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-censura-03",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "O que acontece depois de uma censura verbal ou escrita?",
+    "theoryRefs": [
+      "article:art-5b41764164052519#O que acontece depois de uma censura verbal ou escrita?"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "O que acontece depois de uma censura verbal ou escrita?"
+    },
+    "conceptId": "censura-nao-impede-conselho",
+    "mechanism": "censura-nao-gera-impedimento-no-conselho",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O deputado federal Ricardo ofendeu gravemente uma colega durante reunião de comissão, e o presidente do colegiado lhe aplicou censura verbal. Meses depois, em nova reunião de comissão, Ricardo reincidiu em conduta punível com censura verbal. O presidente da comissão solicitou a aplicação de censura escrita, e a Mesa da Câmara dos Deputados, depois de assegurar a defesa, aplicou-a.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEm razão da censura escrita recebida, Ricardo ficaria impedido de integrar o Conselho de Ética e Decoro Parlamentar na legislatura.",
+    "correctAnswer": "E",
+    "explanation": "O impedimento de compor o Conselho (art. 7º, § 2º, II) decorre de penalidade de suspensão de prerrogativas ou de suspensão do exercício do mandato, não de censura isolada. A censura é sanção mais branda e não suspende mandato nem prerrogativas. Contraexemplo: um deputado que tenha sofrido suspensão de prerrogativas na legislatura ficaria impedido.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-censura"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-censura-04",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "O que acontece depois de uma censura verbal ou escrita?",
+    "theoryRefs": [
+      "article:art-5b41764164052519#O que acontece depois de uma censura verbal ou escrita?"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "O que acontece depois de uma censura verbal ou escrita?"
+    },
+    "conceptId": "censura-antecedentes-dosimetria",
+    "mechanism": "antecedentes-na-dosimetria",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O deputado federal Ricardo ofendeu gravemente uma colega durante reunião de comissão, e o presidente do colegiado lhe aplicou censura verbal. Meses depois, em nova reunião de comissão, Ricardo reincidiu em conduta punível com censura verbal. O presidente da comissão solicitou a aplicação de censura escrita, e a Mesa da Câmara dos Deputados, depois de assegurar a defesa, aplicou-a.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs censuras já aplicadas a Ricardo poderiam ser consideradas como antecedentes na dosimetria de penalidade disciplinar futura.",
+    "correctAnswer": "C",
+    "explanation": "A dosimetria considera natureza e gravidade da infração, danos à Câmara e ao Congresso, agravantes e atenuantes e antecedentes do infrator (art. 10, § 1º). Os antecedentes são critério de graduação, não efeito automático: não obrigam a pena mais grave. Variação: sem antecedentes, o julgador teria um fator a menos para agravar.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-censura"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-suspensao-01",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "Matriz comparativa de penalidades, autoridades e infrações",
+    "theoryRefs": [
+      "article:art-5b41764164052519#Matriz comparativa de penalidades, autoridades e infrações"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "Matriz comparativa de penalidades, autoridades e infrações"
+    },
+    "conceptId": "suspensao-mandato-suplente-120-dias",
+    "mechanism": "suplente-so-acima-de-120-dias",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O Conselho de Ética e Decoro Parlamentar concluiu pela procedência de representação contra o deputado Paulo e propôs ao Plenário da Câmara dos Deputados a suspensão do exercício do seu mandato por noventa dias. O processo seguiu o rito do art. 14 do Código de Ética.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a suspensão proposta não supera cento e vinte dias, não haveria convocação de suplente durante o seu cumprimento.",
+    "correctAnswer": "C",
+    "explanation": "A suspensão do exercício do mandato pode chegar a 6 meses, mas o suplente só é convocado se ela superar 120 dias, imediatamente após a publicação da resolução (art. 14, § 2º). Noventa dias não alcançam esse marco. Variação: com cinco meses de suspensão, o suplente seria convocado.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-suspensao"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-suspensao-02",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "Matriz comparativa de penalidades, autoridades e infrações",
+    "theoryRefs": [
+      "article:art-5b41764164052519#Matriz comparativa de penalidades, autoridades e infrações"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "Matriz comparativa de penalidades, autoridades e infrações"
+    },
+    "conceptId": "suspensao-mandato-quorum",
+    "mechanism": "maioria-absoluta-ostensiva",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O Conselho de Ética e Decoro Parlamentar concluiu pela procedência de representação contra o deputado Paulo e propôs ao Plenário da Câmara dos Deputados a suspensão do exercício do seu mandato por noventa dias. O processo seguiu o rito do art. 14 do Código de Ética.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara aprovar a suspensão do exercício do mandato, bastaria a maioria simples dos deputados presentes, em votação secreta.",
+    "correctAnswer": "E",
+    "explanation": "A decisão do Plenário sobre suspensão do exercício do mandato exige maioria absoluta dos membros (257 votos), em votação ostensiva (art. 14). Maioria simples e voto secreto estão ambos errados. Confusão provável: tratar a sanção como deliberação ordinária.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-suspensao"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-suspensao-03",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "Matriz comparativa de penalidades, autoridades e infrações",
+    "theoryRefs": [
+      "article:art-5b41764164052519#Matriz comparativa de penalidades, autoridades e infrações"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "Matriz comparativa de penalidades, autoridades e infrações"
+    },
+    "conceptId": "suspensao-mandato-prerrogativas",
+    "mechanism": "suspensao-do-mandato-abrange-prerrogativas",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O Conselho de Ética e Decoro Parlamentar concluiu pela procedência de representação contra o deputado Paulo e propôs ao Plenário da Câmara dos Deputados a suspensão do exercício do seu mandato por noventa dias. O processo seguiu o rito do art. 14 do Código de Ética.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nDurante o período de suspensão do exercício do mandato, ficariam também suspensas todas as prerrogativas regimentais de Paulo.",
+    "correctAnswer": "C",
+    "explanation": "A suspensão do exercício do mandato alcança o mandato e todas as prerrogativas regimentais (art. 14, § 1º). Difere da suspensão de prerrogativas do art. 13, na qual o Conselho pode escolher suspender todas ou apenas algumas, por até 6 meses, sem retirar o deputado da votação em Plenário.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-suspensao"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-suspensao-04",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "Matriz comparativa de penalidades, autoridades e infrações",
+    "theoryRefs": [
+      "article:art-5b41764164052519#Matriz comparativa de penalidades, autoridades e infrações"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "Matriz comparativa de penalidades, autoridades e infrações"
+    },
+    "conceptId": "suspensao-mandato-instrucao-improrrogavel",
+    "mechanism": "instrucao-improrrogavel-30-dias",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O Conselho de Ética e Decoro Parlamentar concluiu pela procedência de representação contra o deputado Paulo e propôs ao Plenário da Câmara dos Deputados a suspensão do exercício do seu mandato por noventa dias. O processo seguiu o rito do art. 14 do Código de Ética.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPor se tratar de suspensão do exercício do mandato, a fase de instrução no Conselho de Ética, fixada em trinta dias úteis, poderia ser prorrogada uma vez por igual período.",
+    "correctAnswer": "E",
+    "explanation": "No rito do art. 14, a instrução é improrrogável: 30 dias úteis na suspensão do mandato e 40 na perda do mandato. A prorrogação única por igual período pertence às diligências da suspensão de prerrogativas (art. 13: 15 dias úteis, prorrogáveis uma vez). A banca troca os ritos para criar a pegadinha.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-suspensao"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-credito-01",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / orçamento público e créditos adicionais",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-87b69e1d4ac54f20",
+    "section": "Suplementar, especial e extraordinário",
+    "theoryRefs": [
+      "article:art-87b69e1d4ac54f20#Suplementar, especial e extraordinário"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md",
+      "section": "Suplementar, especial e extraordinário"
+    },
+    "conceptId": "suplementar-dotacao-insuficiente",
+    "mechanism": "suplementar-versus-especial",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A Lei Orçamentária Anual (LOA) da União para o exercício corrente fixou R$ 300 mil para a ação A, cuja execução exige agora R$ 400 mil. Para a ação B, planejável desde o início do ano, mas esquecida na proposta orçamentária, não há dotação específica. Surgiu, ainda, uma despesa imprevisível e urgente decorrente de calamidade pública.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO reforço de R$ 100 mil para a ação A, que já tem dotação específica insuficiente, enquadra-se como crédito suplementar.",
+    "correctAnswer": "C",
+    "explanation": "Crédito suplementar reforça dotação que já existe, mas é insuficiente. A ação A já tem R$ 300 mil na LOA e falta valor, o que a identifica como suplementar. Seria especial se a ação não tivesse dotação específica. Ainda é preciso autorização legislativa e indicação de recursos (CF, art. 167, V).",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-credito"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-credito-02",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / orçamento público e créditos adicionais",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-87b69e1d4ac54f20",
+    "section": "Suplementar, especial e extraordinário",
+    "theoryRefs": [
+      "article:art-87b69e1d4ac54f20#Suplementar, especial e extraordinário"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md",
+      "section": "Suplementar, especial e extraordinário"
+    },
+    "conceptId": "esquecimento-nao-e-extraordinario",
+    "mechanism": "previsivel-nao-e-extraordinario",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A Lei Orçamentária Anual (LOA) da União para o exercício corrente fixou R$ 300 mil para a ação A, cuja execução exige agora R$ 400 mil. Para a ação B, planejável desde o início do ano, mas esquecida na proposta orçamentária, não há dotação específica. Surgiu, ainda, uma despesa imprevisível e urgente decorrente de calamidade pública.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara a ação B, por não haver dotação específica e a despesa ter sido omitida na proposta, o crédito adequado é o extraordinário.",
+    "correctAnswer": "E",
+    "explanation": "A ausência de dotação não prova imprevisibilidade e urgência. Despesa previsível e simplesmente esquecida exige crédito especial. O extraordinário é restrito a despesa imprevisível e urgente, como guerra, comoção interna ou calamidade pública (art. 167, § 3º), o que descreve a despesa da calamidade, não a ação B.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-credito"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-credito-03",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / orçamento público e créditos adicionais",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-87b69e1d4ac54f20",
+    "section": "Suplementar, especial e extraordinário",
+    "theoryRefs": [
+      "article:art-87b69e1d4ac54f20#Suplementar, especial e extraordinário"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md",
+      "section": "Suplementar, especial e extraordinário"
+    },
+    "conceptId": "exclusividade-loa-autoriza-suplementar",
+    "mechanism": "loa-autoriza-so-suplementar",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A Lei Orçamentária Anual (LOA) da União para o exercício corrente fixou R$ 300 mil para a ação A, cuja execução exige agora R$ 400 mil. Para a ação B, planejável desde o início do ano, mas esquecida na proposta orçamentária, não há dotação específica. Surgiu, ainda, uma despesa imprevisível e urgente decorrente de calamidade pública.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA própria LOA poderia conter autorização genérica para a abertura tanto de créditos suplementares quanto de créditos especiais, em exceção ao princípio da exclusividade.",
+    "correctAnswer": "E",
+    "explanation": "O art. 165, § 8º, permite que a LOA autorize a abertura de créditos suplementares, exceção ao princípio da exclusividade. Essa exceção não vale para créditos especiais, que dependem de lei própria. Variação: se o item mencionasse apenas suplementares, estaria certo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-credito"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-credito-04",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / orçamento público e créditos adicionais",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-87b69e1d4ac54f20",
+    "section": "Suplementar, especial e extraordinário",
+    "theoryRefs": [
+      "article:art-87b69e1d4ac54f20#Suplementar, especial e extraordinário"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md",
+      "section": "Suplementar, especial e extraordinário"
+    },
+    "conceptId": "extraordinario-medida-provisoria",
+    "mechanism": "abertura-do-credito-extraordinario",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A Lei Orçamentária Anual (LOA) da União para o exercício corrente fixou R$ 300 mil para a ação A, cuja execução exige agora R$ 400 mil. Para a ação B, planejável desde o início do ano, mas esquecida na proposta orçamentária, não há dotação específica. Surgiu, ainda, uma despesa imprevisível e urgente decorrente de calamidade pública.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa União, o crédito extraordinário para a despesa decorrente da calamidade pública seria aberto por medida provisória.",
+    "correctAnswer": "C",
+    "explanation": "Na União, o crédito extraordinário é aberto por medida provisória, observados os requisitos de imprevisibilidade e urgência (CF, arts. 167, § 3º, e 62). A regra geral de abertura por decreto (Lei nº 4.320/1964, art. 44) cede à regra constitucional específica. Suplementares e especiais, ao contrário, são autorizados por lei e abertos por decreto.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-credito"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-reabertura-01",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / orçamento público e créditos adicionais",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-87b69e1d4ac54f20",
+    "section": "Vigência e reabertura",
+    "theoryRefs": [
+      "article:art-87b69e1d4ac54f20#Vigência e reabertura"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md",
+      "section": "Vigência e reabertura"
+    },
+    "conceptId": "reabertura-especial-ultimos-quatro-meses",
+    "mechanism": "reabertura-limite-do-saldo",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A União autorizou em outubro um crédito especial, do qual sobrou saldo ao fim do exercício. Havia também um crédito suplementar autorizado em novembro, igualmente com saldo, e um crédito especial autorizado em maio, com saldo remanescente. O Poder Executivo encaminhou ao Congresso Nacional um projeto de lei (PLN) para abrir outro crédito especial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO saldo do crédito especial autorizado em outubro poderá ser reaberto no exercício seguinte, nos limites do saldo.",
+    "correctAnswer": "C",
+    "explanation": "Créditos especiais e extraordinários autorizados nos últimos quatro meses do exercício podem ser reabertos nos limites dos saldos e incorporados ao orçamento do exercício seguinte (CF, art. 167, § 2º). Outubro está na janela. A reabertura não é pagamento nem autoriza exceder o saldo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-reabertura"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-reabertura-02",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / orçamento público e créditos adicionais",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-87b69e1d4ac54f20",
+    "section": "Vigência e reabertura",
+    "theoryRefs": [
+      "article:art-87b69e1d4ac54f20#Vigência e reabertura"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md",
+      "section": "Vigência e reabertura"
+    },
+    "conceptId": "reabertura-suplementar-excluido",
+    "mechanism": "reabertura-nao-vale-para-suplementar",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A União autorizou em outubro um crédito especial, do qual sobrou saldo ao fim do exercício. Havia também um crédito suplementar autorizado em novembro, igualmente com saldo, e um crédito especial autorizado em maio, com saldo remanescente. O Poder Executivo encaminhou ao Congresso Nacional um projeto de lei (PLN) para abrir outro crédito especial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPor ter sido autorizado nos últimos quatro meses, o crédito suplementar de novembro também poderia ser reaberto no exercício seguinte.",
+    "correctAnswer": "E",
+    "explanation": "A exceção do art. 167, § 2º, alcança apenas créditos especiais e extraordinários. Os suplementares não estão incluídos, ainda que autorizados nos últimos quatro meses. A banca troca a espécie para obter assertiva parcialmente verdadeira. Alteração: se o crédito de novembro fosse especial, estaria certo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-reabertura"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-reabertura-03",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / orçamento público e créditos adicionais",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-87b69e1d4ac54f20",
+    "section": "Vigência e reabertura",
+    "theoryRefs": [
+      "article:art-87b69e1d4ac54f20#Vigência e reabertura"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md",
+      "section": "Vigência e reabertura"
+    },
+    "conceptId": "reabertura-especial-fora-da-janela",
+    "mechanism": "janela-dos-quatro-meses",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A União autorizou em outubro um crédito especial, do qual sobrou saldo ao fim do exercício. Havia também um crédito suplementar autorizado em novembro, igualmente com saldo, e um crédito especial autorizado em maio, com saldo remanescente. O Poder Executivo encaminhou ao Congresso Nacional um projeto de lei (PLN) para abrir outro crédito especial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO saldo do crédito especial autorizado em maio também poderia ser reaberto no exercício seguinte, pois a reabertura depende apenas de ele ser especial.",
+    "correctAnswer": "E",
+    "explanation": "Ser especial não basta: o ato de autorização deve ter sido promulgado nos últimos quatro meses do exercício. Maio está fora da janela, então o saldo não pode ser reaberto. É preciso unir espécie (especial ou extraordinário) e momento (últimos quatro meses).",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-reabertura"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  },
+  {
+    "id": "cam-nov29-reabertura-04",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / orçamento público e créditos adicionais",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-87b69e1d4ac54f20",
+    "section": "Vigência e reabertura",
+    "theoryRefs": [
+      "article:art-87b69e1d4ac54f20#Vigência e reabertura"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md",
+      "section": "Vigência e reabertura"
+    },
+    "conceptId": "pln-nao-e-abertura",
+    "mechanism": "pln-versus-abertura",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A União autorizou em outubro um crédito especial, do qual sobrou saldo ao fim do exercício. Havia também um crédito suplementar autorizado em novembro, igualmente com saldo, e um crédito especial autorizado em maio, com saldo remanescente. O Poder Executivo encaminhou ao Congresso Nacional um projeto de lei (PLN) para abrir outro crédito especial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO envio do PLN ao Congresso Nacional equivale à abertura do crédito especial, de modo que, protocolado o projeto, a despesa já poderia ser empenhada.",
+    "correctAnswer": "E",
+    "explanation": "PLN é projeto de lei do Congresso Nacional: depende de apreciação (na União, com exame da Comissão Mista de Orçamento) e de lei autorizativa. Só depois ocorre a abertura, ato que torna o crédito operacional (Lei nº 4.320/1964, arts. 42 e 46; CF, art. 167, V). Autorização e abertura são etapas distintas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29-reabertura"
+    },
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+  }
+]

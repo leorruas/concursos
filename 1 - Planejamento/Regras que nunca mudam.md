@@ -8,6 +8,8 @@
 6. **Divisão de trabalho.** Claude: questões, correções e código local. Codex: publicação e deploy. Nenhum edita arquivo que o outro está alterando sem avisar.
 7. **Pista lexical.** Cada lote novo deve passar em `node scripts/test-lexical-cues.js <arquivo-do-lote>` sem `--warn` (palavra-gatilho com <30% ou >70% de Certo, amostra ≥15). A varredura do banco histórico roda com `--warn` até os itens antigos serem revisados; não bloquear lotes novos por causa desse legado. Depois da revisão, tornar a varredura global estrita.
 8. **Distribuição por peso.** Antes de montar um lote, rodar `node scripts/report-bank-status.js` e priorizar a matéria mais distante da meta (Comunicação Social: 8 de 795 itens respondidos).
+9. **Questões pedidas entram no site.** Quando o Léo pedir questões, criar o lote em `data/lotes-questoes/*.json` (carregado e validado por `scripts/build-site.js`; `editalRef` e `section` precisam existir nos vínculos e na teoria) e integrá-lo ao banco de treino na mesma tarefa, sem esperar nova ordem. Não deixar lote só em rascunho nem só no chat. Continuar produzindo mais lotes dos temas que ele está estudando.
+10. **Publicar e deixar disponível.** Depois de testes e preflight locais, enviar o lote ao GitHub pelo fluxo do AGENTS.md (`codex/preflight/<nome>`, check **Preflight público**, fast-forward na `main`, sem force) e confirmar o deploy no Pages. Isso vale para lotes de questões e prevalece sobre as regras 4 e 6 quanto a quem publica. Itens ainda `revisada-ia-aguarda-conferencia-humana` entram identificados como tal.
 
 ## Modelo de questão (a adotar em itens novos)
 `topicId` (seção da teoria) → `conceptId` (regra/instituto) → `mechanism` (exceção, prazo, quórum, competência de outro ator).

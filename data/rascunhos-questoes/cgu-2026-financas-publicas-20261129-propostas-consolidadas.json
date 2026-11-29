@@ -1,0 +1,398 @@
+{
+  "sourceBlob": "fceb7d6d5cea46c7954b0a409da67715030c91d6",
+  "status": "propostas consolidadas, não incorporadas; preservar originais",
+  "proposals": [
+    {
+      "id": "cgu26-fin-nov29-129",
+      "statement": "Uma emissora pública que transmitia conteúdo aberto passa a utilizar autenticação individual, mantendo capacidade suficiente para novos acessos sem perda de qualidade. A mudança introduz exclusão sem introduzir rivalidade no consumo.",
+      "answer": "C",
+      "reason": "Explicita a hipótese de capacidade e substitui possibilidade genérica por aplicação determinada."
+    },
+    {
+      "id": "cgu26-fin-nov29-169",
+      "statement": "Se o estoque nominal de dívida e o PIB nominal aumentam na mesma proporção durante um exercício, a razão dívida/PIB permanece constante.",
+      "answer": "C",
+      "reason": "Condição matemática suficiente, sem modalizador."
+    },
+    {
+      "id": "cgu26-fin-nov29-159",
+      "statement": "No mesmo período e agregado, um déficit primário menor que o do exercício anterior, combinado com juros nominais líquidos positivos, resulta em déficit nominal se o saldo primário continuar deficitário.",
+      "answer": "C",
+      "reason": "Explicita sinais e universo da comparação."
+    },
+    {
+      "id": "cgu26-fin-nov29-147",
+      "statement": "Diferenças de capacidade arrecadatória e de necessidades de despesa entre entes do mesmo nível de governo são fontes de desequilíbrio fiscal horizontal.",
+      "answer": "C",
+      "reason": "Recuperação conceitual direta."
+    },
+    {
+      "id": "cgu26-fin-nov29-190",
+      "statement": "Uma cobrança fixa positiva por contribuinte, independente do rendimento adicional, preserva a remuneração marginal do trabalho no modelo estático e representa fração maior da renda dos contribuintes de menor renda positiva.",
+      "answer": "C",
+      "reason": "Explicita modelo e domínio da renda."
+    },
+    {
+      "id": "cgu26-fin-nov29-040",
+      "statement": "A obrigatoriedade legal de um repasse é compatível com a vinculação de sua destinação: a primeira diz respeito ao dever de transferir e a segunda ao emprego dos recursos.",
+      "answer": "C",
+      "reason": "Distingue dimensões sem modalizador."
+    },
+    {
+      "id": "cgu26-fin-nov29-057",
+      "statement": "Nos estabilizadores fiscais automáticos, a resposta das receitas ou despesas à atividade econômica decorre de regras preexistentes, sem exigir nova medida a cada fase do ciclo.",
+      "answer": "C",
+      "reason": "Define o mecanismo diretamente."
+    },
+    {
+      "id": "cgu26-fin-nov29-128",
+      "statement": "A captura de um regulador por interesses dos agentes regulados constitui falha de governo quando desvia a intervenção de sua finalidade pública.",
+      "answer": "C",
+      "reason": "Acrescenta condição decisiva."
+    },
+    {
+      "id": "cgu26-fin-nov29-187",
+      "statement": "Em mercado competitivo sem outras distorções, uma compensação por unidade produzida igual ao dano marginal externo constante, incorporada às decisões do produtor, internaliza esse dano.",
+      "answer": "C",
+      "reason": "Conclusão condicionada ao modelo explícito."
+    },
+    {
+      "id": "cgu26-fin-nov29-141",
+      "statement": "Uma atividade apresenta efeito externo marginal líquido de 30−Q, benefício privado marginal de 90−Q e custo marginal de 40. A quantidade eficiente é 40. Sob essas hipóteses, o regulador pode implementar esse resultado mediante subsídio positivo de 10 por unidade.",
+      "answer": "E",
+      "reason": "A condição marginal exige tributo de 10, não subsídio; substitui a proposta anterior."
+    },
+    {
+      "id": "cgu26-fin-nov29-002",
+      "statement": "Uma distribuição de recursos é eficiente no sentido de Pareto quando inexiste mudança viável que melhore a situação de alguém sem piorar a de outra pessoa. A concentração de renda é compatível com essa condição.",
+      "answer": "C",
+      "reason": "Define o critério de eficiência e mantém a distinção distributiva.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-015",
+      "statement": "A contribuição voluntária para um sistema de alerta de enchentes cuja transmissão alcança toda a comunidade cria incentivo à subdeclaração da disposição de pagar, pois o recebimento do alerta independe da contribuição individual.",
+      "answer": "C",
+      "reason": "Explicita a relação entre não exclusão e incentivo.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-019",
+      "statement": "Uma empresa desenvolve um processo produtivo cujo conhecimento outras empresas aproveitam gratuitamente, sem remuneração à desenvolvedora. O benefício recebido por terceiros constitui externalidade positiva de produção.",
+      "answer": "C",
+      "reason": "Converte possibilidade em ocorrência descrita.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-025",
+      "statement": "Um programa fixa teto agregado de emissões e permite negociação de licenças entre empresas. Mantido o teto e assegurada a fiscalização, a demanda por direitos de emissão integra a formação do preço das licenças.",
+      "answer": "C",
+      "reason": "Mantém o mecanismo de formação de preços sem supor variação efetiva.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-053",
+      "statement": "Um tributo destinado a internalizar danos ambientais altera a escolha de tecnologia das empresas. A alteração de comportamento, considerada isoladamente, é insuficiente para concluir que houve redução da eficiência econômica.",
+      "answer": "C",
+      "reason": "Fixa o evento e mantém a insuficiência da evidência.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-078",
+      "statement": "Dois governos possuem dívida de mesmo valor, mas um concentra passivos com taxas prefixadas e o outro passivos cuja remuneração acompanha taxas de curto prazo. A transmissão imediata de uma alta dessas taxas aos encargos contratuais dos estoques existentes depende dessa diferença de composição.",
+      "answer": "C",
+      "reason": "Delimita os encargos contratuais e o horizonte imediato.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-101",
+      "statement": "Situação hipotética: Um município oferece gratuitamente acesso a uma plataforma de dados meteorológicos cuja capacidade permite novos acessos sem perda de qualidade. O mesmo município administra uma piscina pública com entrada controlada e capacidade física de 80 usuários simultâneos. Por fim, existe na região um estoque de peixes de acesso aberto, cuja exploração por um pescador reduz a quantidade disponível aos demais.\n\nJulgue o item: O estoque de peixes está sujeito à tragédia dos comuns quando cada pescador considera seu benefício privado sem internalizar integralmente a redução do recurso disponível aos demais.",
+      "answer": "C",
+      "reason": "Mantém a condição causal e o caso compartilhado.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-137",
+      "statement": "A quantidade comercializada diminui após a elevação da alíquota específica. O conhecimento da nova alíquota, sem informação sobre a nova quantidade, é insuficiente para determinar a variação da arrecadação.",
+      "answer": "C",
+      "reason": "Mantém a indeterminação com resposta comportamental explícita.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-157",
+      "statement": "Um padrão de emissão e um tributo por unidade emitida são instrumentos de política ambiental: o primeiro estabelece uma restrição de comportamento e o segundo altera o custo privado da emissão.",
+      "answer": "C",
+      "reason": "Distingue mecanismos diretamente.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-167",
+      "statement": "Quando parte do ônus econômico de um tributo é repassada a outros agentes, a obrigação legal de recolhê-lo não coincide com a distribuição integral de seu encargo econômico.",
+      "answer": "C",
+      "reason": "Explicita condição de repasse.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-044",
+      "statement": "Em um mercado com demanda inversa Pc=120−2Q e oferta inversa Pp=20+2Q, um imposto unitário de 20 reduz a quantidade de equilíbrio de 25 para 20. Nessas condições, o governo pode arrecadar 500 unidades monetárias com esse imposto.",
+      "answer": "E",
+      "reason": "A possibilidade é falsa sob as condições fixadas: arrecadação de 400."
+    },
+    {
+      "id": "cgu26-fin-nov29-075",
+      "statement": "Um país inicia o exercício com dívida de 500 bilhões e PIB de 1.000 bilhões. Os juros nominais somam 25 bilhões, o déficit primário é de 5 bilhões e o PIB nominal cresce 8%. Na ausência de outros ajustes, esses fluxos elevam a razão dívida/PIB.",
+      "answer": "E",
+      "reason": "Revisão de pista residual e precisão da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-164",
+      "statement": "Em um agregado simplificado, passivos financeiros sobem de 700 para 750 e ativos dedutíveis de 180 para 200. Do aumento da dívida líquida, 8 decorrem de ajuste patrimonial positivo alheio ao resultado fiscal. Sem outros ajustes, a variação observada autoriza registrar necessidade nominal de financiamento de 30, com déficit positivo.",
+      "answer": "E",
+      "reason": "Revisão de pista residual e precisão da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-180",
+      "statement": "Em mercado competitivo com demanda inversa Pc=90−Q e oferta inversa Pp=10+3Q, um imposto unitário de 20 reduz o equilíbrio de 20 para 15 unidades. A diferença de preços antes e depois do imposto indica que os compradores suportam três quartos do ônus unitário.",
+      "answer": "E",
+      "reason": "Revisão de pista residual e precisão da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-197",
+      "statement": "Em um mercado com demanda inversa Pc=100−q e oferta inversa Pp=20+q, o imposto específico t gera quantidade de equilíbrio q=40−t/2. O governo pode obter arrecadação maior elevando o imposto de 20 para 60, mantidas essas curvas.",
+      "answer": "E",
+      "reason": "As duas arrecadações são iguais a 600."
+    },
+    {
+      "id": "cgu26-fin-nov29-199",
+      "statement": "Um país inicia o ano com dívida de 600 bilhões e PIB de 1.000 bilhões. Os juros são 48 bilhões, o superávit primário é 18 bilhões e o PIB final é 1.050 bilhões. Com ajuste patrimonial adicional positivo de 10 bilhões e sem outros fatores, o superávit de 18 bilhões é suficiente para manter a razão dívida/PIB inicial.",
+      "answer": "E",
+      "reason": "Revisão de pista residual e precisão da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-184",
+      "statement": "Uma estatística de financiamento registra aumento de 50 bilhões na dívida líquida, dos quais 14 decorrem de ajuste de avaliação positivo. Os juros nominais líquidos são 21 bilhões. Sem outros ajustes, a diferença entre a variação da dívida líquida e os juros é suficiente para apurar a necessidade primária de financiamento.",
+      "answer": "E",
+      "reason": "Revisão de pista residual e precisão da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-017",
+      "statement": "A transmissão de um sinal de emergência tem capacidade para alcançar ouvintes adicionais sem aumento do custo de operação. A existência de despesas de instalação e manutenção é compatível com custo marginal nulo de recepção.",
+      "answer": "C",
+      "reason": "Revisão de pista residual e precisão da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-047",
+      "statement": "Uma atividade gera dano externo não incorporado ao preço. A redução da quantidade após um tributo corretivo melhora o bem-estar social se o dano evitado superar a perda de excedente privado associada às transações suprimidas.",
+      "answer": "C",
+      "reason": "Revisão de pista residual e precisão da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-085",
+      "statement": "Situação hipotética: Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, acessível a todos os moradores sem controle de acesso e sem redução do sinal recebido pelos demais.\n\nJulgue o item: As propriedades de bem público puro do sistema de alerta independem da decisão dos municípios de financiar sua instalação com receitas tributárias.",
+      "answer": "C",
+      "reason": "Revisão de pista residual e precisão da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-122",
+      "statement": "Em um mercado no qual consumidores não conseguem avaliar a qualidade de produtos antes da compra, a exigência de informação verificável constitui instrumento de combate à assimetria informacional. Sua aplicação não exige mudança no número de fornecedores.",
+      "answer": "C",
+      "reason": "Revisão de pista residual e precisão da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-142",
+      "statement": "Em uma negociação sem custos de transação, a eficiência da solução alcançada sob as hipóteses do teorema de Coase é compatível com diferenças nos pagamentos de compensação decorrentes da titularidade inicial do direito de emitir ruído.",
+      "answer": "C",
+      "reason": "Revisão de pista residual e precisão da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-155",
+      "statement": "Dois investimentos de risco e retorno bruto equivalentes recebem tratamentos tributários distintos, alterando seus retornos líquidos relativos. A arrecadação total constante é compatível com a existência de incentivo tributário à escolha de um investimento em detrimento do outro.",
+      "answer": "C",
+      "reason": "Revisão de pista residual e precisão da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-161",
+      "statement": "Dois mercados competitivos sem externalidades recebem o mesmo tributo unitário. As curvas são lineares e as reduções de quantidade são de 30 e 10 unidades, respectivamente. A perda de excedente do primeiro será três vezes a do segundo, independentemente da proporção entre suas arrecadações.",
+      "answer": "C",
+      "reason": "Revisão de pista residual e precisão da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-165",
+      "statement": "Um sistema coletivo de comunicação requer recursos para sua instalação e manutenção. A existência de custo fixo positivo é compatível com custo incremental desprezível para atender um ouvinte adicional.",
+      "answer": "C",
+      "reason": "Revisão de pista residual e precisão da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-171",
+      "statement": "Uma comunidade estabelece limites de retirada de água de um aquífero e fiscaliza o cumprimento das regras. A cobrança individual de todos os beneficiários não é condição necessária para que essas medidas reduzam a sobreexploração.",
+      "answer": "C",
+      "reason": "Revisão de pista residual e precisão da proposição."
+    }
+  ],
+  "simulation": {
+    "before": [
+      {
+        "k": "necessariamente",
+        "n": 1,
+        "c": 0,
+        "rate": 0,
+        "flag": false
+      },
+      {
+        "k": "sempre",
+        "n": 0,
+        "c": 0,
+        "rate": null,
+        "flag": false
+      },
+      {
+        "k": "apenas/somente/exclusivamente",
+        "n": 13,
+        "c": 6,
+        "rate": 0.46153846153846156,
+        "flag": false
+      },
+      {
+        "k": "basta/dispensa/prescinde",
+        "n": 3,
+        "c": 1,
+        "rate": 0.3333333333333333,
+        "flag": false
+      },
+      {
+        "k": "nunca/jamais",
+        "n": 0,
+        "c": 0,
+        "rate": null,
+        "flag": false
+      },
+      {
+        "k": "qualquer",
+        "n": 1,
+        "c": 0,
+        "rate": 0,
+        "flag": false
+      },
+      {
+        "k": "todo/todos/todas",
+        "n": 17,
+        "c": 9,
+        "rate": 0.5294117647058824,
+        "flag": false
+      },
+      {
+        "k": "pode/poderá",
+        "n": 35,
+        "c": 33,
+        "rate": 0.9428571428571428,
+        "flag": true
+      },
+      {
+        "k": "deve/deverá",
+        "n": 3,
+        "c": 0,
+        "rate": 0,
+        "flag": false
+      },
+      {
+        "k": "ainda que/mesmo que",
+        "n": 14,
+        "c": 12,
+        "rate": 0.8571428571428571,
+        "flag": false
+      },
+      {
+        "k": "pode-se",
+        "n": 0,
+        "c": 0,
+        "rate": null,
+        "flag": false
+      }
+    ],
+    "after": [
+      {
+        "k": "necessariamente",
+        "n": 1,
+        "c": 0,
+        "rate": 0,
+        "flag": false
+      },
+      {
+        "k": "sempre",
+        "n": 0,
+        "c": 0,
+        "rate": null,
+        "flag": false
+      },
+      {
+        "k": "apenas/somente/exclusivamente",
+        "n": 12,
+        "c": 5,
+        "rate": 0.4166666666666667,
+        "flag": false
+      },
+      {
+        "k": "basta/dispensa/prescinde",
+        "n": 2,
+        "c": 0,
+        "rate": 0,
+        "flag": false
+      },
+      {
+        "k": "nunca/jamais",
+        "n": 0,
+        "c": 0,
+        "rate": null,
+        "flag": false
+      },
+      {
+        "k": "qualquer",
+        "n": 1,
+        "c": 0,
+        "rate": 0,
+        "flag": false
+      },
+      {
+        "k": "todo/todos/todas",
+        "n": 17,
+        "c": 9,
+        "rate": 0.5294117647058824,
+        "flag": false
+      },
+      {
+        "k": "pode/poderá",
+        "n": 12,
+        "c": 7,
+        "rate": 0.5833333333333334,
+        "flag": false
+      },
+      {
+        "k": "deve/deverá",
+        "n": 3,
+        "c": 0,
+        "rate": 0,
+        "flag": false
+      },
+      {
+        "k": "ainda que/mesmo que",
+        "n": 2,
+        "c": 0,
+        "rate": 0,
+        "flag": false
+      },
+      {
+        "k": "pode-se",
+        "n": 0,
+        "c": 0,
+        "rate": null,
+        "flag": false
+      }
+    ]
+  },
+  "limitations": [
+    "A retirada de modalizadores pode reduzir a amostra abaixo do limiar, sem demonstrar equilíbrio.",
+    "Questões 017 e 165 e 024 e 142 continuam candidatas a substituição por redundância.",
+    "As justificativas devem ser revistas antes da incorporação; especialmente 184.",
+    "Não executado CLI nem calibração oficial."
+  ]
+}

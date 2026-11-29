@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29par-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-4a6d2f90b18e753c",
+    "section": "As três perguntas: autoridade, participação e justificação",
+    "theoryRefs": [
+      "article:art-4a6d2f90b18e753c#As três perguntas: autoridade, participação e justificação"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/20 - democracia representativa participativa e deliberativa.md",
+      "section": "As três perguntas: autoridade, participação e justificação"
+    },
+    "conceptId": "sistemas-eleitorais-enquete-nao-delibera",
+    "mechanism": "enquete-nao-delibera",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de democracia representativa, participativa e deliberativa, julgue os itens a seguir.\n\nUma votação escolhe ou autoriza uma alternativa e uma consulta coleta posições, mas a enquete, por registrar preferências, equivale a uma deliberação, pois a quantidade de participantes assegura a qualidade deliberativa.",
+    "correctAnswer": "E",
+    "explanation": "A deliberação permite confrontar razões, ouvir objeções e rever entendimentos; a enquete registra preferências sem intercâmbio de argumentos. Número de participantes não equivale a qualidade deliberativa. A primeira parte, sobre votação e consulta, está correta.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29par-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29par-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-4a6d2f90b18e753c",
+    "section": "As três perguntas: autoridade, participação e justificação",
+    "theoryRefs": [
+      "article:art-4a6d2f90b18e753c#As três perguntas: autoridade, participação e justificação"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/20 - democracia representativa participativa e deliberativa.md",
+      "section": "As três perguntas: autoridade, participação e justificação"
+    },
+    "conceptId": "sistemas-eleitorais-direta-participativa",
+    "mechanism": "direta-participativa",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de democracia representativa, participativa e deliberativa, julgue os itens a seguir.\n\nA democracia direta permite ao eleitorado decidir certas matérias por voto, como plebiscito e referendo nas hipóteses legais, ao passo que a participação é categoria mais ampla, que inclui informar, consultar, propor, fiscalizar, negociar e, em alguns arranjos, decidir.",
+    "correctAnswer": "C",
+    "explanation": "Democracia direta e participativa não se confundem: a participação abrange mais formas de envolvimento do que o voto direto, e toda manifestação pública ou consulta também não equivale a decisão popular. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29par-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29par-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-4a6d2f90b18e753c",
+    "section": "As três perguntas: autoridade, participação e justificação",
+    "theoryRefs": [
+      "article:art-4a6d2f90b18e753c#As três perguntas: autoridade, participação e justificação"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/20 - democracia representativa participativa e deliberativa.md",
+      "section": "As três perguntas: autoridade, participação e justificação"
+    },
+    "conceptId": "sistemas-eleitorais-deliberacao-negociacao",
+    "mechanism": "deliberacao-negociacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de democracia representativa, participativa e deliberativa, julgue os itens a seguir.\n\nA deliberação enfatiza razões justificáveis publicamente e a negociação envolve trocas estratégicas entre interesses, de modo que um acordo obtido por barganha comprova, por si, que as razões foram examinadas em condições de igualdade.",
+    "correctAnswer": "E",
+    "explanation": "A primeira parte distingue corretamente deliberação e negociação. Acordo por barganha não comprova, isoladamente, que razões foram examinadas em condições de igualdade; um processo real pode combinar as duas lógicas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29par-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29par-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-4a6d2f90b18e753c",
+    "section": "Carole Pateman: participação como formação de capacidades democráticas",
+    "theoryRefs": [
+      "article:art-4a6d2f90b18e753c#Carole Pateman: participação como formação de capacidades democráticas"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/20 - democracia representativa participativa e deliberativa.md",
+      "section": "Carole Pateman: participação como formação de capacidades democráticas"
+    },
+    "conceptId": "sistemas-eleitorais-pateman-educativa",
+    "mechanism": "pateman-educativa",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de democracia representativa, participativa e deliberativa, julgue os itens a seguir.\n\nPara Carole Pateman, a participação possui função educativa, pois pode desenvolver a compreensão dos problemas coletivos e a eficácia política, estendendo-se também a locais de trabalho e organizações, sem que isso substitua eleições, direitos e instituições políticas nacionais.",
+    "correctAnswer": "C",
+    "explanation": "Pateman critica a redução da democracia à escolha periódica de governantes. A educação política é hipótese sobre efeitos da experiência participativa, não garantia automática, e a democratização do trabalho não substitui as instituições nacionais.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29par-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29par-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-4a6d2f90b18e753c",
+    "section": "Benjamin Barber e democracia forte",
+    "theoryRefs": [
+      "article:art-4a6d2f90b18e753c#Benjamin Barber e democracia forte"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/20 - democracia representativa participativa e deliberativa.md",
+      "section": "Benjamin Barber e democracia forte"
+    },
+    "conceptId": "sistemas-eleitorais-barber-plebiscitarismo",
+    "mechanism": "barber-plebiscitarismo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de democracia representativa, participativa e deliberativa, julgue os itens a seguir.\n\nA democracia forte de Benjamin Barber exige que os cidadãos votem diretamente, todos os dias, em todas as decisões técnicas, administrativas e legislativas, e foi formulada por Pateman em 1970.",
+    "correctAnswer": "E",
+    "explanation": "Barber, em Strong Democracy (1984), associa a democracia forte ao autogoverno e à prática pública, sem plebiscitarismo permanente; o desenho considera escala, custos, direitos e capacidade de execução. Pateman é autora distinta, de Participation and Democratic Theory (1970).",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29par-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29par-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-4a6d2f90b18e753c",
+    "section": "Sherry Arnstein: oito degraus e três faixas de poder",
+    "theoryRefs": [
+      "article:art-4a6d2f90b18e753c#Sherry Arnstein: oito degraus e três faixas de poder"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/20 - democracia representativa participativa e deliberativa.md",
+      "section": "Sherry Arnstein: oito degraus e três faixas de poder"
+    },
+    "conceptId": "sistemas-eleitorais-arnstein-tokenismo",
+    "mechanism": "arnstein-tokenismo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de democracia representativa, participativa e deliberativa, julgue os itens a seguir.\n\nNa escada de Arnstein, informação, consulta e apaziguamento integram o tokenismo, pois dar voz sem assegurar influência ou poder não caracteriza redistribuição, ao passo que parceria, poder delegado e controle cidadão integram o poder cidadão.",
+    "correctAnswer": "C",
+    "explanation": "A escada tem oito degraus em três faixas: não participação (manipulação e terapia), tokenismo (informação, consulta e apaziguamento) e poder cidadão (parceria, poder delegado e controle cidadão). As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29par-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29par-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-4a6d2f90b18e753c",
+    "section": "Sherry Arnstein: oito degraus e três faixas de poder",
+    "theoryRefs": [
+      "article:art-4a6d2f90b18e753c#Sherry Arnstein: oito degraus e três faixas de poder"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/20 - democracia representativa participativa e deliberativa.md",
+      "section": "Sherry Arnstein: oito degraus e três faixas de poder"
+    },
+    "conceptId": "sistemas-eleitorais-placation-parceria",
+    "mechanism": "placation-parceria",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de democracia representativa, participativa e deliberativa, julgue os itens a seguir.\n\nNo degrau do apaziguamento, de Arnstein, há negociação e compartilhamento efetivo de poder, e o poder delegado equivale à liberdade para ignorar leis e direitos fundamentais na área delegada.",
+    "correctAnswer": "E",
+    "explanation": "No apaziguamento os cidadãos podem aconselhar, mas os detentores de poder preservam o controle; a negociação e o compartilhamento efetivo caracterizam a parceria. O poder delegado não é liberdade para ignorar leis ou direitos fundamentais.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29par-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29par-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-4a6d2f90b18e753c",
+    "section": "IAP2: espectro de participação e promessa ao público",
+    "theoryRefs": [
+      "article:art-4a6d2f90b18e753c#IAP2: espectro de participação e promessa ao público"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/20 - democracia representativa participativa e deliberativa.md",
+      "section": "IAP2: espectro de participação e promessa ao público"
+    },
+    "conceptId": "sistemas-eleitorais-iap2-cinco-niveis",
+    "mechanism": "iap2-cinco-niveis",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de democracia representativa, participativa e deliberativa, julgue os itens a seguir.\n\nO espectro da IAP2 possui cinco níveis, informar, consultar, envolver, colaborar e empoderar, e é ferramenta de planejamento e comunicação pública, não lei brasileira que obrigue os órgãos a delegar toda decisão final ao público.",
+    "correctAnswer": "C",
+    "explanation": "A IAP2 tem cinco níveis e promessas institucionais, ao passo que Arnstein tem oito degraus. O nível anunciado deve corresponder às competências reais do mecanismo. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29par-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29par-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-4a6d2f90b18e753c",
+    "section": "IAP2: espectro de participação e promessa ao público",
+    "theoryRefs": [
+      "article:art-4a6d2f90b18e753c#IAP2: espectro de participação e promessa ao público"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/20 - democracia representativa participativa e deliberativa.md",
+      "section": "IAP2: espectro de participação e promessa ao público"
+    },
+    "conceptId": "sistemas-eleitorais-consulta-iap2-arnstein",
+    "mechanism": "consulta-iap2-arnstein",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de democracia representativa, participativa e deliberativa, julgue os itens a seguir.\n\nComo a palavra consulta aparece tanto no espectro da IAP2 quanto na escada de Arnstein, as duas taxonomias são idênticas, e a escuta dos participantes assegura a adoção de suas contribuições na decisão final.",
+    "correctAnswer": "E",
+    "explanation": "As duas estruturas têm elementos em comum, mas diferem: cinco níveis e promessa institucional de um lado, oito degraus agrupados em três faixas de outro. Escuta não assegura adoção das contribuições.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29par-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

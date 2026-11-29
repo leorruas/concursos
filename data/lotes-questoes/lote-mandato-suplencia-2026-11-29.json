@@ -1,0 +1,352 @@
+[
+  {
+    "id": "cam-nov29mand-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-1de8b5094cf736a2",
+    "section": "1. Exercício, presença e transparência do mandato: arts. 226 a 230",
+    "theoryRefs": [
+      "article:art-1de8b5094cf736a2#1. Exercício, presença e transparência do mandato: arts. 226 a 230"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/26 - deputados mandato licencas vacancia e suplencia artigos 226 a 251.md",
+      "section": "1. Exercício, presença e transparência do mandato: arts. 226 a 230"
+    },
+    "conceptId": "sistemas-eleitorais-gestante-remota",
+    "mechanism": "gestante-remota",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mandato, licenças, vacância e suplência de deputados (RICD, arts. 226 a 251), julgue os itens a seguir.\n\nA deputada gestante tem direito, a partir da trigésima semana de gestação ou mediante atestado médico, à participação plena por áudio e vídeo nas reuniões e sessões, com registro de presença e voto remotos, direito que não se confunde com a licença-gestante prevista no art. 235, § 1º.",
+    "correctAnswer": "C",
+    "explanation": "O art. 227-A (Resolução 2/2023) assegura participação remota e registro de presença e voto; o art. 235, § 1º, trata da licença. São direitos distintos. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29mand-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29mand-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-1de8b5094cf736a2",
+    "section": "1. Exercício, presença e transparência do mandato: arts. 226 a 230",
+    "theoryRefs": [
+      "article:art-1de8b5094cf736a2#1. Exercício, presença e transparência do mandato: arts. 226 a 230"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/26 - deputados mandato licencas vacancia e suplencia artigos 226 a 251.md",
+      "section": "1. Exercício, presença e transparência do mandato: arts. 226 a 230"
+    },
+    "conceptId": "sistemas-eleitorais-cargo-art-56",
+    "mechanism": "cargo-art-56",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mandato, licenças, vacância e suplência de deputados (RICD, arts. 226 a 251), julgue os itens a seguir.\n\nO deputado investido em cargo de ministro de Estado comunica o afastamento e o retorno verbalmente à Mesa e, exonerado, tem trinta dias para reassumir o mandato, sob risco de falta de decoro.",
+    "correctAnswer": "E",
+    "explanation": "O art. 230 exige comunicação por escrito, com nomeação e posse no afastamento e ato de exoneração no retorno, e o prazo para reassumir é de 15 dias, não de 30. A referência ao risco de falta de decoro está correta.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29mand-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29mand-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-1de8b5094cf736a2",
+    "section": "2. Imunidades e incompatibilidades: arts. 231 a 234",
+    "theoryRefs": [
+      "article:art-1de8b5094cf736a2#2. Imunidades e incompatibilidades: arts. 231 a 234"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/26 - deputados mandato licencas vacancia e suplencia artigos 226 a 251.md",
+      "section": "2. Imunidades e incompatibilidades: arts. 231 a 234"
+    },
+    "conceptId": "sistemas-eleitorais-flagrante-inafiancavel",
+    "mechanism": "flagrante-inafiancavel",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mandato, licenças, vacância e suplência de deputados (RICD, arts. 226 a 251), julgue os itens a seguir.\n\nDesde a expedição do diploma, o deputado só pode ser preso em flagrante de crime inafiançável, hipótese em que os autos são enviados à Casa em vinte e quatro horas para que ela, pelo voto da maioria de seus membros, resolva sobre a prisão.",
+    "correctAnswer": "C",
+    "explanation": "CF, art. 53, § 2º: imunidade formal desde a diplomação, com remessa em 24 horas e deliberação por maioria dos membros. As três partes estão corretas, inclusive o quórum de maioria dos membros.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29mand-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29mand-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-1de8b5094cf736a2",
+    "section": "2. Imunidades e incompatibilidades: arts. 231 a 234",
+    "theoryRefs": [
+      "article:art-1de8b5094cf736a2#2. Imunidades e incompatibilidades: arts. 231 a 234"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/26 - deputados mandato licencas vacancia e suplencia artigos 226 a 251.md",
+      "section": "2. Imunidades e incompatibilidades: arts. 231 a 234"
+    },
+    "conceptId": "sistemas-eleitorais-processo-criminal-ec35",
+    "mechanism": "processo-criminal-ec35",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mandato, licenças, vacância e suplência de deputados (RICD, arts. 226 a 251), julgue os itens a seguir.\n\nEmbora a imunidade material proteja opiniões, palavras e votos dos deputados, a denúncia criminal contra deputado só pode ser recebida pelo STF depois de licença prévia da Câmara, conforme o art. 249 do Regimento Interno.",
+    "correctAnswer": "E",
+    "explanation": "A primeira parte está correta. Desde a EC 35/2001, a denúncia pode ser recebida sem licença prévia; o art. 249 do RICD é histórico. A Casa pode, nos termos constitucionais, sustar o andamento da ação, o que é diferente de exigir licença.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29mand-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29mand-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-1de8b5094cf736a2",
+    "section": "2. Imunidades e incompatibilidades: arts. 231 a 234",
+    "theoryRefs": [
+      "article:art-1de8b5094cf736a2#2. Imunidades e incompatibilidades: arts. 231 a 234"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/26 - deputados mandato licencas vacancia e suplencia artigos 226 a 251.md",
+      "section": "2. Imunidades e incompatibilidades: arts. 231 a 234"
+    },
+    "conceptId": "sistemas-eleitorais-mudanca-bancada",
+    "mechanism": "mudanca-bancada",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mandato, licenças, vacância e suplência de deputados (RICD, arts. 226 a 251), julgue os itens a seguir.\n\nO deputado que se desvincula de sua bancada perde o mandato eletivo, por força do art. 232 do Regimento Interno, em razão da fidelidade partidária.",
+    "correctAnswer": "E",
+    "explanation": "O art. 232 trata de perda de cargos e funções ocupados em razão da bancada, para efeitos regimentais. Isso não equivale à perda do mandato, que tem regime constitucional e jurisprudencial próprio. A afirmação confunde cargos internos com mandato.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29mand-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29mand-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-1de8b5094cf736a2",
+    "section": "2. Imunidades e incompatibilidades: arts. 231 a 234",
+    "theoryRefs": [
+      "article:art-1de8b5094cf736a2#2. Imunidades e incompatibilidades: arts. 231 a 234"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/26 - deputados mandato licencas vacancia e suplencia artigos 226 a 251.md",
+      "section": "2. Imunidades e incompatibilidades: arts. 231 a 234"
+    },
+    "conceptId": "sistemas-eleitorais-estado-de-sitio",
+    "mechanism": "estado-de-sitio",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mandato, licenças, vacância e suplência de deputados (RICD, arts. 226 a 251), julgue os itens a seguir.\n\nNo estado de sítio, as imunidades dos parlamentares subsistem, mas podem ser suspensas pelo voto de dois terços dos membros da Casa, apenas quanto a atos praticados fora do Congresso e incompatíveis com a execução da medida.",
+    "correctAnswer": "C",
+    "explanation": "CF, art. 53, § 8º, e RICD, art. 233. O sítio não suspende por si as imunidades; a suspensão exige dois terços e alcança atos fora do Congresso incompatíveis com a medida. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29mand-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29mand-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-1de8b5094cf736a2",
+    "section": "3. Licenças: arts. 235 a 237",
+    "theoryRefs": [
+      "article:art-1de8b5094cf736a2#3. Licenças: arts. 235 a 237"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/26 - deputados mandato licencas vacancia e suplencia artigos 226 a 251.md",
+      "section": "3. Licenças: arts. 235 a 237"
+    },
+    "conceptId": "sistemas-eleitorais-licenca-interesse-particular",
+    "mechanism": "licenca-interesse-particular",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mandato, licenças, vacância e suplência de deputados (RICD, arts. 226 a 251), julgue os itens a seguir.\n\nA licença para tratar de interesse particular é concedida com remuneração integral e por até cento e vinte dias por legislatura, podendo ser somada à licença para tratamento de saúde para efeito de convocação de suplente.",
+    "correctAnswer": "E",
+    "explanation": "A licença de interesse particular é sem remuneração e vai até 120 dias por sessão legislativa, não por legislatura. Para convocar suplente por licença médica, o prazo original deve ser superior a 120 dias, vedada soma de períodos (art. 241, III).",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29mand-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29mand-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-1de8b5094cf736a2",
+    "section": "3. Licenças: arts. 235 a 237",
+    "theoryRefs": [
+      "article:art-1de8b5094cf736a2#3. Licenças: arts. 235 a 237"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/26 - deputados mandato licencas vacancia e suplencia artigos 226 a 251.md",
+      "section": "3. Licenças: arts. 235 a 237"
+    },
+    "conceptId": "sistemas-eleitorais-incapacidade-civil",
+    "mechanism": "incapacidade-civil",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mandato, licenças, vacância e suplência de deputados (RICD, arts. 226 a 251), julgue os itens a seguir.\n\nA incapacidade civil absoluta, reconhecida por interdição judicial ou por laudo de junta médica nomeada pela Mesa, suspende o exercício do mandato sem perda da remuneração, e essa suspensão não equivale a declarar vacância.",
+    "correctAnswer": "C",
+    "explanation": "Art. 237: o exercício fica suspenso enquanto persistir a incapacidade, sem perda de remuneração. Vacância é outra figura (art. 238): decorre de falecimento, renúncia ou perda do mandato. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29mand-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29mand-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-1de8b5094cf736a2",
+    "section": "4. Vacância, perda do mandato e suplência: arts. 238 a 243",
+    "theoryRefs": [
+      "article:art-1de8b5094cf736a2#4. Vacância, perda do mandato e suplência: arts. 238 a 243"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/26 - deputados mandato licencas vacancia e suplencia artigos 226 a 251.md",
+      "section": "4. Vacância, perda do mandato e suplência: arts. 238 a 243"
+    },
+    "conceptId": "sistemas-eleitorais-renuncia-efetiva",
+    "mechanism": "renuncia-efetiva",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mandato, licenças, vacância e suplência de deputados (RICD, arts. 226 a 251), julgue os itens a seguir.\n\nA renúncia de deputado, apresentada por escrito à Mesa, depende de aprovação do Plenário e passa a produzir efeitos desde o protocolo, tornando-se irretratável a partir do momento em que o suplente é convocado.",
+    "correctAnswer": "E",
+    "explanation": "A renúncia independe de aprovação da Câmara. Torna-se efetiva e irretratável quando lida no expediente ou disponibilizada no Diário da Câmara, o que ocorrer primeiro (art. 239), e não pelo protocolo nem pela convocação do suplente. A forma escrita à Mesa está correta.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29mand-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29mand-g1-10",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-1de8b5094cf736a2",
+    "section": "4. Vacância, perda do mandato e suplência: arts. 238 a 243",
+    "theoryRefs": [
+      "article:art-1de8b5094cf736a2#4. Vacância, perda do mandato e suplência: arts. 238 a 243"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/26 - deputados mandato licencas vacancia e suplencia artigos 226 a 251.md",
+      "section": "4. Vacância, perda do mandato e suplência: arts. 238 a 243"
+    },
+    "conceptId": "sistemas-eleitorais-vaga-sem-suplente",
+    "mechanism": "vaga-sem-suplente",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mandato, licenças, vacância e suplência de deputados (RICD, arts. 226 a 251), julgue os itens a seguir.\n\nSe a vaga surge sem suplente e faltam mais de quinze meses para o fim do mandato, o presidente da Câmara comunica a vaga à Justiça Eleitoral, e a existência de suplente conduz à convocação pela Mesa em até quarenta e oito horas.",
+    "correctAnswer": "C",
+    "explanation": "Art. 242: mais de 15 meses restantes sem suplente aciona a Justiça Eleitoral (CF, art. 56, § 2º). Havendo suplente, a Mesa convoca em até 48 horas (art. 241). O marco de 15 meses não é espera antes de convocar suplente.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29mand-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

@@ -4030,5 +4030,501 @@
       "type": "pendente",
       "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
     }
+  },
+  {
+    "id": "cgu26-fin-nov29-129",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3fe90c1472b84e6a",
+    "section": "Bens privados, públicos, de clube e recursos comuns",
+    "theoryRefs": [
+      "article:art-3fe90c1472b84e6a#Bens privados, públicos, de clube e recursos comuns"
+    ],
+    "conceptId": "exclusao-tecnologica",
+    "mechanism": "mudanca-institucional",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma emissora pública que transmitia conteúdo aberto passa a utilizar autenticação individual, sem alterar a capacidade de transmissão. A mudança pode tornar o acesso excludível sem produzir rivalidade no consumo.",
+    "correctAnswer": "C",
+    "explanation": "Exclusão e rivalidade são independentes. A autenticação permite impedir o acesso, enquanto o sinal pode continuar disponível aos demais. Se a capacidade se tornasse limitada, poderia surgir rivalidade.",
+    "difficultyRationale": "Avaliar a alteração de uma propriedade mantendo a outra.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-130",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3fe90c1472b84e6a",
+    "section": "Bens privados, públicos, de clube e recursos comuns",
+    "theoryRefs": [
+      "article:art-3fe90c1472b84e6a#Bens privados, públicos, de clube e recursos comuns"
+    ],
+    "conceptId": "rivalidade",
+    "mechanism": "custo-congestionamento",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma biblioteca digital permite acesso simultâneo a um arquivo, mas a licença limita a leitura a cinco pessoas por vez. A possibilidade técnica de copiar o arquivo basta para excluir rivalidade nas condições efetivas de acesso.",
+    "correctAnswer": "E",
+    "explanation": "A licença cria uma restrição de capacidade de acesso: quando as cinco vagas estão ocupadas, outro leitor precisa esperar. Sem esse limite, o acesso simultâneo poderia ser não rival.",
+    "difficultyRationale": "Distinguir propriedade tecnológica de capacidade efetivamente disponível.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-131",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-6591a0f3bc2748ed",
+    "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+    "theoryRefs": [
+      "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+    ],
+    "conceptId": "transferencia",
+    "mechanism": "contrapartida",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um programa federal paga R$ 2 para cada R$ 1 aplicado pelo município em saneamento, até o teto de R$ 6 milhões de repasse. Se o município elevar sua aplicação própria de R$ 2 milhões para R$ 4 milhões, os recursos totais do programa aumentarão em R$ 6 milhões.",
+    "correctAnswer": "E",
+    "explanation": "Inicialmente, o total é 2+4=6. Depois, o teto limita o repasse a 6, e o total é 4+6=10. O aumento é 4, não 6. Sem teto, o aumento seria 6.",
+    "difficultyRationale": "Aplicar uma fórmula de financiamento com limite e comparar dois regimes.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-132",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-6591a0f3bc2748ed",
+    "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+    "theoryRefs": [
+      "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+    ],
+    "conceptId": "equalizacao",
+    "mechanism": "necessidade-per-capita",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Dois municípios têm populações de 50 mil e 100 mil habitantes. A capacidade fiscal total é de R$ 40 milhões no primeiro e R$ 70 milhões no segundo. Se o fundo adotar capacidade fiscal por habitante como critério exclusivo, o segundo município apresenta menor capacidade.",
+    "correctAnswer": "C",
+    "explanation": "As capacidades por habitante são R$ 800 e R$ 700. A ordem se inverte em relação aos valores totais. Se o segundo arrecadasse potencialmente 90 milhões, sua capacidade per capita seria maior.",
+    "difficultyRationale": "Normalizar dados populacionais para avaliar capacidade fiscal.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-133",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-6591a0f3bc2748ed",
+    "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+    "theoryRefs": [
+      "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+    ],
+    "conceptId": "descentralizacao",
+    "mechanism": "escala-prestacao",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma região decide manter a escolha das prioridades de saúde em cada município, mas compartilhar a aquisição de insumos em escala regional. O arranjo permite combinar adaptação local das decisões com economias de escala nas compras.",
+    "correctAnswer": "C",
+    "explanation": "A descentralização de decisões não exige fragmentação de todas as atividades produtivas. Compras compartilhadas podem aproveitar escala. Se a escolha local também fosse eliminada, esse mecanismo de adaptação desapareceria.",
+    "difficultyRationale": "Distinguir descentralização decisória de organização da produção.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-134",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-6591a0f3bc2748ed",
+    "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+    "theoryRefs": [
+      "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+    ],
+    "conceptId": "federalismo",
+    "mechanism": "externalidade-interjurisdicional",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um município a montante investe em tratamento de esgoto, beneficiando principalmente localidades a jusante. A equalização de capacidade fiscal entre municípios, baseada exclusivamente em receitas potenciais, assegura que o investimento local incorpore todos os benefícios ambientais externos.",
+    "correctAnswer": "E",
+    "explanation": "Equalização de capacidade e internalização de externalidades são objetivos diferentes. Uma fórmula baseada só em receitas não remunera necessariamente os benefícios a terceiros. Um repasse vinculado ao benefício externo poderia corrigir esse incentivo.",
+    "difficultyRationale": "Separar dois problemas federativos que exigem instrumentos distintos.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-135",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-c0e4f8a2356b4d12",
+    "section": "Incidência econômica e elasticidades",
+    "theoryRefs": [
+      "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+    ],
+    "conceptId": "elasticidade",
+    "mechanism": "horizonte-temporal",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A demanda por combustível pode responder pouco ao preço no curto prazo e mais no longo prazo, quando consumidores conseguem substituir veículos. Mantida a elasticidade da oferta, a incidência econômica de um tributo pode mudar entre os horizontes.",
+    "correctAnswer": "C",
+    "explanation": "A incidência depende das elasticidades relativas. Maior capacidade de substituição altera a divisão do ônus. Se ambas as elasticidades relativas permanecessem constantes, esse mecanismo não explicaria mudança.",
+    "difficultyRationale": "Relacionar ajuste temporal de quantidades à incidência.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-136",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-c0e4f8a2356b4d12",
+    "section": "Incidência econômica e elasticidades",
+    "theoryRefs": [
+      "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+    ],
+    "conceptId": "incidencia",
+    "mechanism": "elasticidades-relativas",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em uma aproximação marginal de mercado competitivo, a elasticidade da oferta é 2 e o valor absoluto da elasticidade da demanda é 0,5. A parcela do tributo suportada pelos consumidores é de 20%.",
+    "correctAnswer": "E",
+    "explanation": "A parcela dos consumidores é 2/(2+0,5)=80%. O lado menos elástico suporta mais. Se as elasticidades fossem trocadas, a parcela dos consumidores seria 20%.",
+    "difficultyRationale": "Selecionar a elasticidade correta na fórmula de incidência marginal.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-137",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-c0e4f8a2356b4d12",
+    "section": "Incidência econômica e elasticidades",
+    "theoryRefs": [
+      "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+    ],
+    "conceptId": "tributo",
+    "mechanism": "efeito-receita",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma elevação da alíquota específica pode reduzir a quantidade comercializada. Por esse motivo, conhecer a nova alíquota sem estimar a nova quantidade não basta para determinar a variação da arrecadação.",
+    "correctAnswer": "C",
+    "explanation": "A arrecadação é o produto do tributo unitário pela quantidade tributada. Uma alíquota maior pode ter efeito compensado pela redução da base. Se a quantidade fosse conhecida e fixa, o cálculo seria determinado.",
+    "difficultyRationale": "Relacionar mudança de alíquota e resposta da base tributável.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-138",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Progressividade, proporcionalidade e regressividade",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Progressividade, proporcionalidade e regressividade"
+    ],
+    "conceptId": "progressividade",
+    "mechanism": "deducao-fixa",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um tributo cobra 15% da renda e concede crédito não reembolsável de R$ 300. Para rendas de R$ 4 mil e R$ 8 mil, as taxas médias efetivas são iguais, pois a alíquota nominal é a mesma.",
+    "correctAnswer": "E",
+    "explanation": "Os valores líquidos são 600−300=300 e 1.200−300=900, equivalentes a 7,5% e 11,25%. O crédito fixo altera a taxa média. Sem o crédito, ambas seriam 15%.",
+    "difficultyRationale": "Calcular a carga efetiva depois de benefício fixo e comparar denominadores.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-139",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Progressividade, proporcionalidade e regressividade",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Progressividade, proporcionalidade e regressividade"
+    ],
+    "conceptId": "progressividade",
+    "mechanism": "limite-beneficio",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma política concede restituição de R$ 100 sobre um tributo de R$ 250 a uma família de renda de R$ 2 mil. O ônus líquido equivale a 7,5% da renda inicial.",
+    "correctAnswer": "C",
+    "explanation": "O ônus líquido é 150 e 150/2.000=7,5%. Se a restituição fosse 50, a carga seria 10%.",
+    "difficultyRationale": "Calcular incidência líquida com uma compensação.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-140",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Equidade horizontal, vertical e neutralidade",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Equidade horizontal, vertical e neutralidade"
+    ],
+    "conceptId": "equidade",
+    "mechanism": "criterio-comparacao",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Dois contribuintes de renda idêntica possuem despesas essenciais distintas em razão de necessidades de saúde. A renda igual é suficiente para demonstrar que qualquer diferença de tratamento tributário viola a equidade horizontal, independentemente do critério de capacidade adotado.",
+    "correctAnswer": "E",
+    "explanation": "A equivalência depende do critério pertinente de capacidade econômica. Necessidades distintas podem justificar tratamento diferente. Se a equivalência fosse demonstrada segundo o critério adotado e faltasse justificativa, a questão horizontal seria pertinente.",
+    "difficultyRationale": "Avaliar a suficiência do critério de equivalência.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-141",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "externalidade",
+    "mechanism": "beneficio-marginal",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma atividade gera benefício externo marginal de 30−Q, benefício privado marginal de 90−Q e custo marginal de 40. A quantidade eficiente é 40, e um subsídio positivo de 10 por unidade implementaria esse resultado.",
+    "correctAnswer": "E",
+    "explanation": "A condição social é 120−2Q=40, logo Q=40. Nessa quantidade, o efeito marginal externo é −10, portanto um tributo de 10, e não subsídio, implementaria Q=40. Se o efeito externo fosse constante em +10, um subsídio seria apropriado.",
+    "difficultyRationale": "Resolver a condição social e reconhecer a mudança de sinal do efeito externo.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-142",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "coase",
+    "mechanism": "direitos-distribuicao",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em uma negociação sem custos de transação, a atribuição inicial do direito de emitir ruído pode afetar quem paga compensação, mesmo que a solução eficiente seja alcançada sob hipóteses adequadas.",
+    "correctAnswer": "C",
+    "explanation": "A distribuição de direitos afeta os pagamentos e ganhos. A eficiência negociada não torna a distribuição indiferente. Se a titularidade fosse invertida, o sentido da compensação poderia mudar.",
+    "difficultyRationale": "Aplicar a distinção entre eficiência e distribuição.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-143",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Monopólio natural: escala, custo médio e regulação",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+    ],
+    "conceptId": "cost-plus",
+    "mechanism": "incentivo",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um contrato regulatório que reembolsa custos comprovados acrescidos de remuneração pode reduzir o incentivo à economia de custos, em comparação com um regime que permita ao prestador reter ganhos de eficiência.",
+    "correctAnswer": "C",
+    "explanation": "O reembolso reduz o benefício privado de economizar, enquanto a retenção de ganhos pode reforçá-lo. Se o contrato incluísse incentivos adicionais de produtividade, a comparação dependeria deles.",
+    "difficultyRationale": "Comparar incentivos de dois regimes regulatórios.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-144",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Monopólio natural: escala, custo médio e regulação",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+    ],
+    "conceptId": "monopolio-natural",
+    "mechanism": "escopo-cadeia",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A existência de economias de escala na rede de distribuição elétrica permite concluir que a geração de energia no mesmo mercado também deve ser realizada por um único fornecedor.",
+    "correctAnswer": "E",
+    "explanation": "As condições de custo devem ser examinadas por atividade. A distribuição pode ser monopólio natural sem que a geração o seja. Se a geração também apresentasse subaditividade de custos na demanda relevante, haveria fundamento específico.",
+    "difficultyRationale": "Delimitar a falha de mercado à etapa econômica pertinente.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
   }
 ]

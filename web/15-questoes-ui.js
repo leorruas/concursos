@@ -728,9 +728,13 @@ async function finish(){
    else if(a?.result==='blank')stat.blank++;
    bySubject.set(key,stat);
   }
-  const root=$('qs-score'),details=elem('div');
+  const root=$('qs-score'),details=elem('span');
+  details.style.display='block';
   details.append(elem('strong','Resultado por matéria'));
-  for(const stat of bySubject.values())details.append(elem('p',stat.name+': '+stat.correct+' acertos, '+stat.wrong+' erros, '+stat.blank+' brancos, '+(stat.total-stat.correct-stat.wrong-stat.blank)+' pendentes; saldo '+stat.net+'.'));
+  for(const stat of bySubject.values()){
+   const line=elem('span',stat.name+': '+stat.correct+' acertos, '+stat.wrong+' erros, '+stat.blank+' brancos, '+(stat.total-stat.correct-stat.wrong-stat.blank)+' pendentes; saldo '+stat.net+'.');
+   line.style.display='block';details.append(line);
+  }
   root.append(details);
  }
  const difficultyGroups=new Map();

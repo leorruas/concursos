@@ -1,0 +1,72 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Reescrita como caso Cebraspe de itens ainda não respondidos (IDs conferidos no D1); ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-revisao-mp-eleitoral-nao-se-convalida-por-validade-curta",
+      "correctAnswer": "E",
+      "statement": "Em ano eleitoral, o Presidente da República editou medida provisória que alterava regras da eleição em curso, mas que, segundo o governo, valeria apenas durante o período da campanha.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA vedação constitucional de medida provisória sobre direito eleitoral pode ser afastada, porque a norma teria validade curta, restrita à campanha.",
+      "explanationAppend": "No caso, a vedação do art. 62, § 1º, I, a, independe da duração da norma, e a validade curta não a afasta."
+    },
+    {
+      "id": "cam-const-decreto-legislativo-veto",
+      "correctAnswer": "E",
+      "statement": "O Congresso Nacional aprovou projeto de decreto legislativo para regular as relações jurídicas decorrentes de medida provisória rejeitada.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO projeto aprovado segue ao Presidente da República para sanção ou veto, como ocorre com o projeto de lei ordinária.",
+      "explanationAppend": "No caso, o decreto legislativo não passa por sanção nem veto, que se aplicam a projetos de lei enviados à sanção pelo art. 66."
+    },
+    {
+      "id": "cam-revisao-reintegracao-de-territorio-nao-se-faz-por-ordinaria",
+      "correctAnswer": "E",
+      "statement": "Pretende-se reintegrar um território federal ao estado de origem, e discute-se a espécie normativa adequada. Um parlamentar propõe projeto de lei ordinária, argumentando que a lei complementar só é exigida para a transformação do território em estado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA proposta está correta, pois a reintegração pode ser disciplinada por lei ordinária federal.",
+      "explanationAppend": "No caso, a lei complementar é exigida para criação, transformação em estado ou reintegração de território federal ao estado de origem."
+    },
+    {
+      "id": "cam-revisao-camara-resolucao-interna-nao-fixa-remuneracao",
+      "correctAnswer": "E",
+      "statement": "A Câmara dos Deputados editou resolução interna para organizar seus serviços e, no mesmo ato, fixou a remuneração dos cargos de uma nova unidade administrativa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA competência privativa da Câmara para organizar seus serviços permite fixar a remuneração desses cargos apenas por resolução interna.",
+      "explanationAppend": "No caso, a Câmara pode organizar seus serviços por ato interno, mas a remuneração de cargos públicos exige lei específica (CF, art. 37, X)."
+    },
+    {
+      "id": "cam-revisao-simetria-com-tcu-nao-permite-nove-conselheiros",
+      "correctAnswer": "E",
+      "statement": "Um estado pretende ampliar seu Tribunal de Contas para nove conselheiros, invocando a simetria com o Tribunal de Contas da União.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA simetria com o TCU autoriza o estado a adotar a composição de nove conselheiros.",
+      "explanationAppend": "No caso, a simetria orienta a organização dos tribunais de contas estaduais, mas não autoriza afastar a composição fixada para esses tribunais."
+    },
+    {
+      "id": "cam-orc-l027-032-ato-abertura-classificacao",
+      "correctAnswer": "E",
+      "statement": "O Poder Legislativo aprovou lei que autoriza crédito especial. No ato de abertura do crédito, o gestor deixou de identificar a classificação da despesa, argumentando que ela só seria necessária no momento do empenho.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO gestor agiu corretamente, pois a lei que autoriza crédito especial dispensa que o ato de abertura identifique a classificação da despesa.",
+      "explanationAppend": "No caso, o art. 46 da Lei nº 4.320/1964 determina que o ato de abertura indique a importância, a espécie e a classificação da despesa, até onde for possível."
+    },
+    {
+      "id": "cam-revisao-regimento-comum-nao-substitui-regimento-proprio",
+      "correctAnswer": "E",
+      "statement": "As duas Casas do Congresso Nacional aprovaram um Regimento Comum para disciplinar as sessões conjuntas. Um deputado sustenta que, por isso, a Câmara perdeu a competência para elaborar seu Regimento Interno.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese do deputado está correta, pois a aprovação de um Regimento Comum retira da Câmara a competência para elaborar seu Regimento Interno.",
+      "explanationAppend": "No caso, o Regimento Comum organiza os trabalhos conjuntos, e cada Casa continua competente para elaborar seu próprio regimento."
+    },
+    {
+      "id": "cam-revisao-falta-de-lei-federal-nao-libera-propaganda-comercial",
+      "correctAnswer": "E",
+      "statement": "Não há lei federal disciplinando determinada forma de propaganda comercial. Uma assembleia legislativa estadual aprovou lei sobre o tema, sob o argumento de que o silêncio federal lhe transferiu a competência.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO argumento procede, pois o silêncio da legislação federal transfere, por si só, a competência legislativa aos estados.",
+      "explanationAppend": "No caso, a matéria é de competência privativa da União, e o silêncio do Congresso não libera automaticamente a legislação estadual."
+    },
+    {
+      "id": "cam-dad-casos-2026-11-1",
+      "correctAnswer": "C",
+      "statement": "Um órgão federal revogou, por conveniência administrativa, um ato válido que concedia autorização, e outro órgão anulou ato ilegal que concedia vantagem.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA revogação do primeiro ato, quando juridicamente cabível, não se confunde com a anulação do segundo, que decorre de ilegalidade.",
+      "explanationAppend": "No caso, a revogação retira ato válido por conveniência e oportunidade, respeitados direitos adquiridos, e a anulação corrige vício de legalidade."
+    },
+    {
+      "id": "cam-const-soberania-como-fundamento",
+      "correctAnswer": "C",
+      "statement": "Um parecer da Câmara dos Deputados relacionou a soberania e a cidadania entre os fundamentos do Estado Democrático de Direito brasileiro.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSoberania e cidadania figuram entre os fundamentos previstos no art. 1º da Constituição.",
+      "explanationAppend": "No caso, o art. 1º apresenta os fundamentos da República, entre eles a soberania (inciso I) e a cidadania (inciso II)."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-22-01",
+      "correctAnswer": "C",
+      "statement": "Em processo administrativo federal, a autoridade competente decidiu recurso interposto pelo interessado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa decisão, a autoridade deve observar os critérios legais de motivação.",
+      "explanationAppend": "No caso, a Lei nº 9.784/1999 exige motivação nas hipóteses previstas, incluindo as decisões de recursos administrativos."
+    }
+  ]
+}

@@ -1166,10 +1166,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "A autoridade administrativa deve observar os critérios legais de motivação ao decidir recurso em processo federal.",
+    "statement": "Em processo administrativo federal, a autoridade competente decidiu recurso interposto pelo interessado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa decisão, a autoridade deve observar os critérios legais de motivação.",
     "correctAnswer": "C",
-    "explanation": "A Lei 9.784/1999 exige motivação dos atos nas hipóteses previstas, incluindo decisões de recursos administrativos.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 22, com contraste distinto para reteste."
+    "explanation": "A Lei 9.784/1999 exige motivação dos atos nas hipóteses previstas, incluindo decisões de recursos administrativos. No caso, a Lei nº 9.784/1999 exige motivação nas hipóteses previstas, incluindo as decisões de recursos administrativos.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 22, com contraste distinto para reteste.",
+    "enunciadoAnterior": "A autoridade administrativa deve observar os critérios legais de motivação ao decidir recurso em processo federal.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-22-02",

@@ -11207,10 +11207,12 @@
         "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
         "section": "Atualização normativa: EC 139/2026 e o art. 75"
       },
-      "statement": "O estado pode ampliar seu Tribunal de Contas para nove conselheiros invocando simetria com a composição do Tribunal de Contas da União.",
+      "statement": "Um estado pretende ampliar seu Tribunal de Contas para nove conselheiros, invocando a simetria com o Tribunal de Contas da União.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA simetria com o TCU autoriza o estado a adotar a composição de nove conselheiros.",
       "correctAnswer": "E",
-      "explanation": "A simetria orienta aspectos da organização dos tribunais de contas estaduais a partir do modelo federal, mas não autoriza afastar uma regra constitucional expressa. O art. 73 prevê nove ministros no TCU; já o art. 75, parágrafo único, determina sete conselheiros para os tribunais estaduais. Assim, o item está errado: o estado não pode elevar a composição para nove invocando simetria, pois a própria Constituição especifica o número aplicável.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 73 e 75. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "A simetria orienta aspectos da organização dos tribunais de contas estaduais a partir do modelo federal, mas não autoriza afastar uma regra constitucional expressa. O art. 73 prevê nove ministros no TCU; já o art. 75, parágrafo único, determina sete conselheiros para os tribunais estaduais. Assim, o item está errado: o estado não pode elevar a composição para nove invocando simetria, pois a própria Constituição especifica o número aplicável. No caso, a simetria orienta a organização dos tribunais de contas estaduais, mas não autoriza afastar a composição fixada para esses tribunais.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 73 e 75. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "O estado pode ampliar seu Tribunal de Contas para nove conselheiros invocando simetria com a composição do Tribunal de Contas da União.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -19873,10 +19875,12 @@
         "path": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
         "section": "Formação e alteração dos entes"
       },
-      "statement": "A reintegração de território federal ao estado de origem pode ser disciplinada por lei ordinária federal, pois a lei complementar só é exigida para transformação em estado.",
+      "statement": "Pretende-se reintegrar um território federal ao estado de origem, e discute-se a espécie normativa adequada. Um parlamentar propõe projeto de lei ordinária, argumentando que a lei complementar só é exigida para a transformação do território em estado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA proposta está correta, pois a reintegração pode ser disciplinada por lei ordinária federal.",
       "correctAnswer": "E",
-      "explanation": "**Regra:** lei complementar é exigida para criação, transformação em estado ou reintegração de território federal ao estado de origem. **Aplicação:** a reintegração não pode ser disciplinada apenas por lei ordinária; a reserva constitucional abrange esse caminho também. **Distinção:** lei ordinária não supre o quórum e o procedimento legislativo de lei complementar. O tipo de lei é requisito formal da decisão sobre a organização territorial. (Constituição, art. 18, § 2º.)",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 18, § 2º. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "**Regra:** lei complementar é exigida para criação, transformação em estado ou reintegração de território federal ao estado de origem. **Aplicação:** a reintegração não pode ser disciplinada apenas por lei ordinária; a reserva constitucional abrange esse caminho também. **Distinção:** lei ordinária não supre o quórum e o procedimento legislativo de lei complementar. O tipo de lei é requisito formal da decisão sobre a organização territorial. (Constituição, art. 18, § 2º.) No caso, a lei complementar é exigida para criação, transformação em estado ou reintegração de território federal ao estado de origem.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 18, § 2º. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "A reintegração de território federal ao estado de origem pode ser disciplinada por lei ordinária federal, pois a lei complementar só é exigida para transformação em estado.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -20489,10 +20493,12 @@
         "path": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
         "section": "União: arts. 21 e 22"
       },
-      "statement": "O silêncio da legislação federal sobre determinada forma de propaganda comercial transfere, por si só, a competência legislativa aos estados.",
+      "statement": "Não há lei federal disciplinando determinada forma de propaganda comercial. Uma assembleia legislativa estadual aprovou lei sobre o tema, sob o argumento de que o silêncio federal lhe transferiu a competência.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO argumento procede, pois o silêncio da legislação federal transfere, por si só, a competência legislativa aos estados.",
       "correctAnswer": "E",
-      "explanation": "O silêncio do Congresso sobre propaganda comercial não libera automaticamente a legislação estadual. Como a matéria é privativa da União, a atuação estadual nesse campo depende da autorização por lei complementar prevista no art. 22, parágrafo único, e fica restrita às questões específicas que essa lei indicar. Ausência de norma federal não substitui essa autorização.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 22, XXIX e parágrafo único. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "O silêncio do Congresso sobre propaganda comercial não libera automaticamente a legislação estadual. Como a matéria é privativa da União, a atuação estadual nesse campo depende da autorização por lei complementar prevista no art. 22, parágrafo único, e fica restrita às questões específicas que essa lei indicar. Ausência de norma federal não substitui essa autorização. No caso, a matéria é de competência privativa da União, e o silêncio do Congresso não libera automaticamente a legislação estadual.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 22, XXIX e parágrafo único. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "O silêncio da legislação federal sobre determinada forma de propaganda comercial transfere, por si só, a competência legislativa aos estados.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -22253,10 +22259,12 @@
         "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
         "section": "Competências do Congresso e das duas Casas: arts. 48 a 52"
       },
-      "statement": "A aprovação de um Regimento Comum pelas duas Casas retira da Câmara a competência para elaborar seu Regimento Interno.",
+      "statement": "As duas Casas do Congresso Nacional aprovaram um Regimento Comum para disciplinar as sessões conjuntas. Um deputado sustenta que, por isso, a Câmara perdeu a competência para elaborar seu Regimento Interno.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese do deputado está correta, pois a aprovação de um Regimento Comum retira da Câmara a competência para elaborar seu Regimento Interno.",
       "correctAnswer": "E",
-      "explanation": "O Regimento Comum organiza as sessões e os trabalhos conjuntos do Congresso Nacional. Cada Casa, porém, continua competente para elaborar o próprio Regimento Interno, que disciplina sua organização e suas sessões separadas. Um instrumento rege o funcionamento conjunto; o outro, a vida interna da Câmara ou do Senado.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 51, III, 52, XII, e 57, § 3º, II. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "O Regimento Comum organiza as sessões e os trabalhos conjuntos do Congresso Nacional. Cada Casa, porém, continua competente para elaborar o próprio Regimento Interno, que disciplina sua organização e suas sessões separadas. Um instrumento rege o funcionamento conjunto; o outro, a vida interna da Câmara ou do Senado. No caso, o Regimento Comum organiza os trabalhos conjuntos, e cada Casa continua competente para elaborar seu próprio regimento.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 51, III, 52, XII, e 57, § 3º, II. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "A aprovação de um Regimento Comum pelas duas Casas retira da Câmara a competência para elaborar seu Regimento Interno.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -22309,10 +22317,12 @@
         "path": "3 - Materias/Direito Constitucional/22 - projetos de decreto legislativo e resolucao.md",
         "section": "Resolução: três órgãos e três espécies de projeto"
       },
-      "statement": "A competência privativa da Câmara para organizar seus serviços permite fixar a remuneração dos respectivos cargos apenas por resolução interna.",
+      "statement": "A Câmara dos Deputados editou resolução interna para organizar seus serviços e, no mesmo ato, fixou a remuneração dos cargos de uma nova unidade administrativa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA competência privativa da Câmara para organizar seus serviços permite fixar a remuneração desses cargos apenas por resolução interna.",
       "correctAnswer": "E",
-      "explanation": "A Câmara pode organizar seus serviços por ato interno, mas remuneração de cargos públicos exige lei específica, conforme art. 37, X, da Constituição. A autonomia administrativa da Casa não elimina a reserva legal para fixar ou alterar vencimentos.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 37, X, e 51, IV. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "A Câmara pode organizar seus serviços por ato interno, mas remuneração de cargos públicos exige lei específica, conforme art. 37, X, da Constituição. A autonomia administrativa da Casa não elimina a reserva legal para fixar ou alterar vencimentos. No caso, a Câmara pode organizar seus serviços por ato interno, mas a remuneração de cargos públicos exige lei específica (CF, art. 37, X).",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 37, X, e 51, IV. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "A competência privativa da Câmara para organizar seus serviços permite fixar a remuneração dos respectivos cargos apenas por resolução interna.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -24305,10 +24315,12 @@
         "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
         "section": "Matérias constitucionalmente vedadas: art. 62, § 1º"
       },
-      "statement": "A vedação constitucional de medida provisória sobre direito eleitoral pode ser afastada se a norma alterar regras da eleição apenas durante uma campanha.",
+      "statement": "Em ano eleitoral, o Presidente da República editou medida provisória que alterava regras da eleição em curso, mas que, segundo o governo, valeria apenas durante o período da campanha.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA vedação constitucional de medida provisória sobre direito eleitoral pode ser afastada, porque a norma teria validade curta, restrita à campanha.",
       "correctAnswer": "E",
-      "explanation": "O art. 62, § 1º, I, a, da Constituição impede medida provisória sobre direito eleitoral, dentro da vedação relativa a nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral. A restrição é material: limitar a regra a uma campanha ou eleição não cria exceção temporal.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 62, § 1º, I, a. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "O art. 62, § 1º, I, a, da Constituição impede medida provisória sobre direito eleitoral, dentro da vedação relativa a nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral. A restrição é material: limitar a regra a uma campanha ou eleição não cria exceção temporal. No caso, a vedação do art. 62, § 1º, I, a, independe da duração da norma, e a validade curta não a afasta.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 62, § 1º, I, a. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "A vedação constitucional de medida provisória sobre direito eleitoral pode ser afastada se a norma alterar regras da eleição apenas durante uma campanha.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -58161,10 +58173,12 @@
         "path": "3 - Materias/Direito Constitucional/01 - principios fundamentais.md",
         "section": "Art. 1º — Estado Democrático de Direito e fundamentos"
       },
-      "statement": "A soberania e a cidadania figuram entre os fundamentos do Estado Democrático de Direito brasileiro previstos no art. 1º da Constituição.",
+      "statement": "Um parecer da Câmara dos Deputados relacionou a soberania e a cidadania entre os fundamentos do Estado Democrático de Direito brasileiro.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSoberania e cidadania figuram entre os fundamentos previstos no art. 1º da Constituição.",
       "correctAnswer": "C",
-      "explanation": "O art. 1º apresenta os fundamentos que sustentam a organização política do Brasil. Entre eles estão a soberania, que expressa a autoridade do Estado brasileiro para se organizar sem subordinação a outro Estado, e a cidadania, que reconhece a participação da pessoa na vida política e seus direitos e deveres. Ambas aparecem nesse rol. Não se devem confundir os fundamentos do art. 1º com os objetivos da República, enumerados no art. 3º. Fundamento: Constituição Federal, arts. 1º, I e II, e 3º.",
-      "reviewEvidence": "Lote 025: item cotejado com art. 1º a 69 ou dispositivo correlato da Constituição Federal atualizada e artigo 3 - Materias/Direito Constitucional/01 - principios fundamentais.md / Art. 1º — Estado Democrático de Direito e fundamentos; CI obrigatório antes de integrar."
+      "explanation": "O art. 1º apresenta os fundamentos que sustentam a organização política do Brasil. Entre eles estão a soberania, que expressa a autoridade do Estado brasileiro para se organizar sem subordinação a outro Estado, e a cidadania, que reconhece a participação da pessoa na vida política e seus direitos e deveres. Ambas aparecem nesse rol. Não se devem confundir os fundamentos do art. 1º com os objetivos da República, enumerados no art. 3º. Fundamento: Constituição Federal, arts. 1º, I e II, e 3º. No caso, o art. 1º apresenta os fundamentos da República, entre eles a soberania (inciso I) e a cidadania (inciso II).",
+      "reviewEvidence": "Lote 025: item cotejado com art. 1º a 69 ou dispositivo correlato da Constituição Federal atualizada e artigo 3 - Materias/Direito Constitucional/01 - principios fundamentais.md / Art. 1º — Estado Democrático de Direito e fundamentos; CI obrigatório antes de integrar.",
+      "enunciadoAnterior": "A soberania e a cidadania figuram entre os fundamentos do Estado Democrático de Direito brasileiro previstos no art. 1º da Constituição.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-nacionalidade-estrangeiro-a-servico",
@@ -58357,10 +58371,12 @@
         "path": "3 - Materias/Direito Constitucional/36 - especies legislativas comparacao por iniciativa quorum e efeito.md",
         "section": "4. O critério da Sanção e Veto Presidencial: o que vai e o que não vai ao Executivo"
       },
-      "statement": "Projeto de decreto legislativo aprovado pelo Congresso segue ao Presidente da República para sanção ou veto, assim como um projeto de lei ordinária.",
+      "statement": "O Congresso Nacional aprovou projeto de decreto legislativo para regular as relações jurídicas decorrentes de medida provisória rejeitada.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO projeto aprovado segue ao Presidente da República para sanção ou veto, como ocorre com o projeto de lei ordinária.",
       "correctAnswer": "E",
-      "explanation": "O veto presidencial se aplica a projetos de lei enviados à sanção, conforme o procedimento do art. 66 da Constituição. O decreto legislativo, porém, é ato normativo de competência exclusiva do Congresso Nacional, usado em matérias que a Constituição reserva ao próprio Legislativo; por isso, não é enviado ao Presidente para sanção ou veto (Constituição, arts. 49 e 59, VI). O item está errado justamente ao colocar projeto de decreto legislativo no mesmo fluxo do projeto de lei ordinária. A semelhança entre os nomes “projeto” não muda a espécie normativa nem cria participação presidencial.",
-      "reviewEvidence": "Lote 025: item cotejado com art. 1º a 69 ou dispositivo correlato da Constituição Federal atualizada e artigo 3 - Materias/Direito Constitucional/36 - especies legislativas comparacao por iniciativa quorum e efeito.md / 4. O critério da Sanção e Veto Presidencial: o que vai e o que não vai ao Executivo; CI obrigatório antes de integrar."
+      "explanation": "O veto presidencial se aplica a projetos de lei enviados à sanção, conforme o procedimento do art. 66 da Constituição. O decreto legislativo, porém, é ato normativo de competência exclusiva do Congresso Nacional, usado em matérias que a Constituição reserva ao próprio Legislativo; por isso, não é enviado ao Presidente para sanção ou veto (Constituição, arts. 49 e 59, VI). O item está errado justamente ao colocar projeto de decreto legislativo no mesmo fluxo do projeto de lei ordinária. A semelhança entre os nomes “projeto” não muda a espécie normativa nem cria participação presidencial. No caso, o decreto legislativo não passa por sanção nem veto, que se aplicam a projetos de lei enviados à sanção pelo art. 66.",
+      "reviewEvidence": "Lote 025: item cotejado com art. 1º a 69 ou dispositivo correlato da Constituição Federal atualizada e artigo 3 - Materias/Direito Constitucional/36 - especies legislativas comparacao por iniciativa quorum e efeito.md / 4. O critério da Sanção e Veto Presidencial: o que vai e o que não vai ao Executivo; CI obrigatório antes de integrar.",
+      "enunciadoAnterior": "Projeto de decreto legislativo aprovado pelo Congresso segue ao Presidente da República para sanção ou veto, assim como um projeto de lei ordinária.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-mandato-senador-oito-anos",
@@ -60685,10 +60701,12 @@
         "path": "3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md",
         "section": "Autorização × abertura"
       },
-      "statement": "A lei que autoriza crédito especial dispensa que o ato de abertura identifique a classificação da despesa, pois essa informação só será necessária no momento do empenho.",
+      "statement": "O Poder Legislativo aprovou lei que autoriza crédito especial. No ato de abertura do crédito, o gestor deixou de identificar a classificação da despesa, argumentando que ela só seria necessária no momento do empenho.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO gestor agiu corretamente, pois a lei que autoriza crédito especial dispensa que o ato de abertura identifique a classificação da despesa.",
       "correctAnswer": "E",
-      "explanation": "A Lei nº 4.320/1964, art. 46, determina que o ato que abre o crédito adicional indique a importância, a espécie e a classificação da despesa, até onde possível. A classificação não é postergada automaticamente para o empenho.",
-      "reviewEvidence": "Lote 027, revisão editorial técnica final por IA em 13/11/2026: ID cam-orc-l027-032-ato-abertura-classificacao, gabarito E, mecanismo exigir-identificacao-montante-especie-classificacao. Relidos enunciado e explicação; verificados fundamento e critérios no artigo canônico 3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md, articleId art-87b69e1d4ac54f20, heading literal 'Autorização × abertura' (theoryRef conforme nota). Normas/fontes principais: Lei nº 4.320/1964 arts. 40 a 46; Constituição Federal arts. 62 e 167, conforme a questão. Triagem de novidade: revisão de 40 mecanismos distintos, comparação lexical do banco com 1.040 questões de expansão e 389 itens do piloto, seguida de inspeção dos pares de maior semelhança. Reformuladas duplicações demonstradas nos itens 001, 005, 006, 007, 008, 009, 014, 021 e 029; outras semelhanças temáticas têm critérios ou operações de julgamento diferentes. Verificadas integridade do JSON, IDs/conceitos/mecanismos únicos, fonte, seção, parte e gabarito. Revisão realizada por IA, NÃO homologação humana; gates automatizados devem ser confirmados no SHA final deste commit antes de integrar. Evidência das etapas anteriores: Lote 027, item 032 reformulado em 12/11/2026 para eliminar sobreposição com 008. Revisão técnica preliminar apoiada no artigo canônico art-87b69e1d4ac54f20, heading literal 'Autorização × abertura', e Lei 4.320/1964 art. 46. Verificação independente da norma vigente, similaridade integral e CI do novo SHA pendentes. Não homologado. Revisão de nomenclatura: slug atualizado para corresponder ao conceito efetivamente cobrado (ato de abertura e classificação), sem novo item ou alteração de gabarito."
+      "explanation": "A Lei nº 4.320/1964, art. 46, determina que o ato que abre o crédito adicional indique a importância, a espécie e a classificação da despesa, até onde possível. A classificação não é postergada automaticamente para o empenho. No caso, o art. 46 da Lei nº 4.320/1964 determina que o ato de abertura indique a importância, a espécie e a classificação da despesa, até onde for possível.",
+      "reviewEvidence": "Lote 027, revisão editorial técnica final por IA em 13/11/2026: ID cam-orc-l027-032-ato-abertura-classificacao, gabarito E, mecanismo exigir-identificacao-montante-especie-classificacao. Relidos enunciado e explicação; verificados fundamento e critérios no artigo canônico 3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md, articleId art-87b69e1d4ac54f20, heading literal 'Autorização × abertura' (theoryRef conforme nota). Normas/fontes principais: Lei nº 4.320/1964 arts. 40 a 46; Constituição Federal arts. 62 e 167, conforme a questão. Triagem de novidade: revisão de 40 mecanismos distintos, comparação lexical do banco com 1.040 questões de expansão e 389 itens do piloto, seguida de inspeção dos pares de maior semelhança. Reformuladas duplicações demonstradas nos itens 001, 005, 006, 007, 008, 009, 014, 021 e 029; outras semelhanças temáticas têm critérios ou operações de julgamento diferentes. Verificadas integridade do JSON, IDs/conceitos/mecanismos únicos, fonte, seção, parte e gabarito. Revisão realizada por IA, NÃO homologação humana; gates automatizados devem ser confirmados no SHA final deste commit antes de integrar. Evidência das etapas anteriores: Lote 027, item 032 reformulado em 12/11/2026 para eliminar sobreposição com 008. Revisão técnica preliminar apoiada no artigo canônico art-87b69e1d4ac54f20, heading literal 'Autorização × abertura', e Lei 4.320/1964 art. 46. Verificação independente da norma vigente, similaridade integral e CI do novo SHA pendentes. Não homologado. Revisão de nomenclatura: slug atualizado para corresponder ao conceito efetivamente cobrado (ato de abertura e classificação), sem novo item ou alteração de gabarito.",
+      "enunciadoAnterior": "A lei que autoriza crédito especial dispensa que o ato de abertura identifique a classificação da despesa, pois essa informação só será necessária no momento do empenho.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-orc-l027-033-excesso-arrecadacao-tendencia",

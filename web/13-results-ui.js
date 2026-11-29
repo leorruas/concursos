@@ -874,7 +874,7 @@ function renderSubjectPeriod(){
   const judged=sub.correct+sub.incorrect,uncertain=all?(difficultyBySubject.get(sub.id)?.uncertain||0):null;
   copy.append(el('strong','results-subject-name',title(sub.id)),el('small','results-subject-detail',sub.correct+' acertos · '+sub.incorrect+' erros'+(sub.blank?' · '+sub.blank+' em branco':'')+(uncertain?' · '+uncertain+' respostas inseguras':'')));
   const figures=el('div','results-subject-figures');
-  figures.append(el('span','results-subject-total',sub.total+' '+(sub.total===1?'resposta':'respostas')),el('strong','results-subject-percentage',judged?Math.round(1000*sub.correct/judged)/10+'% de acerto':'Sem amostra'),el('small','results-subject-recommendations',(articleCounts.get(sub.id)||0)+' artigos · '+(conceptCounts.get(sub.id)||0)+' conceitos para revisar (histórico)'));
+  figures.append(el('span','results-subject-total',sub.total+' '+(sub.total===1?'resposta':'respostas')),el('strong','results-subject-percentage',judged?Math.round(1000*sub.correct/judged)/10+'% de acerto':'Sem amostra'),el('small','results-subject-recommendations',(articleCounts.get(sub.id)||0)+' artigos com erro ou insegurança · '+(conceptCounts.get(sub.id)||0)+' conceitos para revisar (histórico)'));
   row.append(copy,figures);return row;
  }));
  if(!root.children.length)root.append(el('p','results-caption',report.available?'Nenhuma resposta registrada neste período e matéria.':'Desempenho no período indisponível.'));

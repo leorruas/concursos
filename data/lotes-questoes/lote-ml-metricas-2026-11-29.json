@@ -1,0 +1,274 @@
+[
+  {
+    "id": "cam-nov29s-metricas-01",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "subjectName": "Tecnologia da Informação e Dados",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / inteligência artificial e aprendizagem de máquina",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5cb51089c289b098",
+    "section": "1.3 Avaliação de Modelos Supervisionados e Métricas",
+    "theoryRefs": [
+      "article:art-5cb51089c289b098#1.3 Avaliação de Modelos Supervisionados e Métricas"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/19 - aprendizagem supervisionada e nao supervisionada algoritmos e metricas.md",
+      "section": "1.3 Avaliação de Modelos Supervisionados e Métricas"
+    },
+    "conceptId": "ml-acuracia-desbalanceada",
+    "mechanism": "noventa-e-sete-por-cento",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A equipe de comunicação da Câmara treinou um modelo supervisionado para detectar notícias fraudulentas sobre votações legislativas. Em uma amostra de teste com mil notícias, cinquenta eram realmente fraudulentas. O modelo classificou quarenta notícias como fraudulentas, das quais trinta eram de fato fraudes, e classificou as demais como legítimas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA acurácia do modelo é de 97%, valor que pode mascarar o desempenho em conjunto desbalanceado, no qual as fraudes representam apenas 5% das notícias analisadas.",
+    "correctAnswer": "C",
+    "explanation": "Há 30 verdadeiros positivos, 10 falsos positivos, 20 falsos negativos e 940 verdadeiros negativos. A acurácia é (30 + 940) / 1.000 = 97%. Em conjuntos desbalanceados, a acurácia pode enganar, pois um modelo que dissesse sempre legítimo teria 95% e não pegaria nenhuma fraude.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29s-metricas"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29s-metricas-02",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "subjectName": "Tecnologia da Informação e Dados",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / inteligência artificial e aprendizagem de máquina",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5cb51089c289b098",
+    "section": "1.3 Avaliação de Modelos Supervisionados e Métricas",
+    "theoryRefs": [
+      "article:art-5cb51089c289b098#1.3 Avaliação de Modelos Supervisionados e Métricas"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/19 - aprendizagem supervisionada e nao supervisionada algoritmos e metricas.md",
+      "section": "1.3 Avaliação de Modelos Supervisionados e Métricas"
+    },
+    "conceptId": "ml-precisao-do-modelo",
+    "mechanism": "vp-sobre-vp-mais-fp",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A equipe de comunicação da Câmara treinou um modelo supervisionado para detectar notícias fraudulentas sobre votações legislativas. Em uma amostra de teste com mil notícias, cinquenta eram realmente fraudulentas. O modelo classificou quarenta notícias como fraudulentas, das quais trinta eram de fato fraudes, e classificou as demais como legítimas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA precisão do modelo é de 60%, calculada sobre os quarenta alertas de fraude emitidos, dos quais vinte e quatro correspondiam realmente a notícias fraudulentas.",
+    "correctAnswer": "E",
+    "explanation": "A precisão é VP / (VP + FP) = 30 / 40 = 75%. Dos 40 alertas emitidos, 30 eram fraudes reais e 10 eram falsos positivos, e não 24 e 16. O valor de 60% corresponde à revocação (30 / 50). O item troca uma métrica pela outra e inventa os números do alerta.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29s-metricas"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29s-metricas-03",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "subjectName": "Tecnologia da Informação e Dados",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / inteligência artificial e aprendizagem de máquina",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5cb51089c289b098",
+    "section": "1.3 Avaliação de Modelos Supervisionados e Métricas",
+    "theoryRefs": [
+      "article:art-5cb51089c289b098#1.3 Avaliação de Modelos Supervisionados e Métricas"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/19 - aprendizagem supervisionada e nao supervisionada algoritmos e metricas.md",
+      "section": "1.3 Avaliação de Modelos Supervisionados e Métricas"
+    },
+    "conceptId": "ml-revocacao-do-modelo",
+    "mechanism": "vp-sobre-vp-mais-fn",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A equipe de comunicação da Câmara treinou um modelo supervisionado para detectar notícias fraudulentas sobre votações legislativas. Em uma amostra de teste com mil notícias, cinquenta eram realmente fraudulentas. O modelo classificou quarenta notícias como fraudulentas, das quais trinta eram de fato fraudes, e classificou as demais como legítimas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA revocação do modelo é de 60%, o que indica que ele deixou de capturar vinte das cinquenta notícias realmente fraudulentas da amostra.",
+    "correctAnswer": "C",
+    "explanation": "A revocação é VP / (VP + FN) = 30 / 50 = 60%. Os 20 falsos negativos são as fraudes que o modelo classificou como legítimas. Revocação mede quantos positivos reais o modelo conseguiu capturar.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29s-metricas"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29s-metricas-04",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "subjectName": "Tecnologia da Informação e Dados",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / inteligência artificial e aprendizagem de máquina",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5cb51089c289b098",
+    "section": "1.3 Avaliação de Modelos Supervisionados e Métricas",
+    "theoryRefs": [
+      "article:art-5cb51089c289b098#1.3 Avaliação de Modelos Supervisionados e Métricas"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/19 - aprendizagem supervisionada e nao supervisionada algoritmos e metricas.md",
+      "section": "1.3 Avaliação de Modelos Supervisionados e Métricas"
+    },
+    "conceptId": "ml-modelo-ingenuo",
+    "mechanism": "sempre-legitima",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A equipe de comunicação da Câmara treinou um modelo supervisionado para detectar notícias fraudulentas sobre votações legislativas. Em uma amostra de teste com mil notícias, cinquenta eram realmente fraudulentas. O modelo classificou quarenta notícias como fraudulentas, das quais trinta eram de fato fraudes, e classificou as demais como legítimas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nUm modelo ingênuo que classificasse todas as notícias da amostra como legítimas teria acurácia de 95% e revocação também de 95%, o que o tornaria igualmente útil para detectar fraudes.",
+    "correctAnswer": "E",
+    "explanation": "Esse modelo acertaria as 950 notícias legítimas (acurácia de 95%), mas não capturaria nenhuma das 50 fraudes, e a revocação seria de 0%. A acurácia isolada engana em conjuntos desbalanceados.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29s-metricas"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29s-nao_supervisionada-01",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "subjectName": "Tecnologia da Informação e Dados",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / inteligência artificial e aprendizagem de máquina",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5cb51089c289b098",
+    "section": "2.1 Definição e Mecânica Operacional",
+    "theoryRefs": [
+      "article:art-5cb51089c289b098#2.1 Definição e Mecânica Operacional"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/19 - aprendizagem supervisionada e nao supervisionada algoritmos e metricas.md",
+      "section": "2.1 Definição e Mecânica Operacional"
+    },
+    "conceptId": "ml-agrupar-sem-rotulos",
+    "mechanism": "aprendizagem-nao-supervisionada",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Para entender como os cidadãos usam o portal da Câmara, uma equipe dispõe de dados de navegação sem qualquer rótulo prévio e pretende identificar perfis de engajamento. Em outra frente, a equipe quer estimar o valor que seria arrecadado por uma taxa pública, a partir de dados históricos, e reduzir o número de variáveis de um conjunto com centenas de colunas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nIdentificar perfis de engajamento a partir de dados sem rótulos prévios é tarefa de aprendizagem não supervisionada, que pode ser realizada por algoritmos de agrupamento (clustering).",
+    "correctAnswer": "C",
+    "explanation": "Na aprendizagem não supervisionada, o algoritmo explora a estrutura dos dados sem usar rótulos como sinais de supervisão, e o agrupamento reúne amostras por similaridade. Com rótulos de perfil já conhecidos, o problema seria de classificação supervisionada.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29s-nao_supervisionada"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29s-nao_supervisionada-02",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "subjectName": "Tecnologia da Informação e Dados",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / inteligência artificial e aprendizagem de máquina",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5cb51089c289b098",
+    "section": "2.2 Principais Tarefas e Algoritmos Não Supervisionados",
+    "theoryRefs": [
+      "article:art-5cb51089c289b098#2.2 Principais Tarefas e Algoritmos Não Supervisionados"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/19 - aprendizagem supervisionada e nao supervisionada algoritmos e metricas.md",
+      "section": "2.2 Principais Tarefas e Algoritmos Não Supervisionados"
+    },
+    "conceptId": "ml-kmeans-versus-dbscan",
+    "mechanism": "k-definido-previamente",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Para entender como os cidadãos usam o portal da Câmara, uma equipe dispõe de dados de navegação sem qualquer rótulo prévio e pretende identificar perfis de engajamento. Em outra frente, a equipe quer estimar o valor que seria arrecadado por uma taxa pública, a partir de dados históricos, e reduzir o número de variáveis de um conjunto com centenas de colunas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO algoritmo K-Means dispensa a definição prévia do número de grupos e identifica pontos de ruído (outliers), além de encontrar grupos de formato arbitrário, não esférico.",
+    "correctAnswer": "E",
+    "explanation": "Essas vantagens descrevem o DBSCAN. O K-Means exige que o usuário defina previamente o número k de clusters e tende a formar grupos esféricos em torno de centroides. O item atribui a um algoritmo as propriedades do outro.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29s-nao_supervisionada"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29s-nao_supervisionada-03",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "subjectName": "Tecnologia da Informação e Dados",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / inteligência artificial e aprendizagem de máquina",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5cb51089c289b098",
+    "section": "2.2 Principais Tarefas e Algoritmos Não Supervisionados",
+    "theoryRefs": [
+      "article:art-5cb51089c289b098#2.2 Principais Tarefas e Algoritmos Não Supervisionados"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/19 - aprendizagem supervisionada e nao supervisionada algoritmos e metricas.md",
+      "section": "2.2 Principais Tarefas e Algoritmos Não Supervisionados"
+    },
+    "conceptId": "ml-pca",
+    "mechanism": "componentes-ortogonais",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Para entender como os cidadãos usam o portal da Câmara, uma equipe dispõe de dados de navegação sem qualquer rótulo prévio e pretende identificar perfis de engajamento. Em outra frente, a equipe quer estimar o valor que seria arrecadado por uma taxa pública, a partir de dados históricos, e reduzir o número de variáveis de um conjunto com centenas de colunas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA análise de componentes principais projeta os dados em eixos ortogonais não correlacionados, reduzindo a dimensionalidade do conjunto e preservando a maior parte possível da variância original.",
+    "correctAnswer": "C",
+    "explanation": "O PCA é técnica linear de redução de dimensionalidade que projeta os dados em componentes principais ortogonais, preservando a máxima variância. Serve para acelerar o treinamento, eliminar multicolinearidade e viabilizar a visualização em 2D ou 3D.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29s-nao_supervisionada"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29s-nao_supervisionada-04",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "subjectName": "Tecnologia da Informação e Dados",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / inteligência artificial e aprendizagem de máquina",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5cb51089c289b098",
+    "section": "1.2 As Duas Grandes Tarefas Supervisionadas",
+    "theoryRefs": [
+      "article:art-5cb51089c289b098#1.2 As Duas Grandes Tarefas Supervisionadas"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/19 - aprendizagem supervisionada e nao supervisionada algoritmos e metricas.md",
+      "section": "1.2 As Duas Grandes Tarefas Supervisionadas"
+    },
+    "conceptId": "ml-regressao-versus-classificacao",
+    "mechanism": "alvo-continuo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Para entender como os cidadãos usam o portal da Câmara, uma equipe dispõe de dados de navegação sem qualquer rótulo prévio e pretende identificar perfis de engajamento. Em outra frente, a equipe quer estimar o valor que seria arrecadado por uma taxa pública, a partir de dados históricos, e reduzir o número de variáveis de um conjunto com centenas de colunas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEstimar o valor monetário que seria arrecadado pela taxa, a partir dos dados históricos, é uma tarefa de classificação supervisionada, pois a variável-alvo é discreta.",
+    "correctAnswer": "E",
+    "explanation": "Quando a variável-alvo é um valor numérico contínuo, como o montante arrecadado, a tarefa é de regressão. A classificação prevê categorias discretas, como spam ou não spam. A aprendizagem é supervisionada nos dois casos, mas a tarefa muda.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29s-nao_supervisionada"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  }
+]

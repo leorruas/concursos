@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29sin-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Estrutura do sistema: níveis de análise e polaridade",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Estrutura do sistema: níveis de análise e polaridade"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Estrutura do sistema: níveis de análise e polaridade"
+    },
+    "conceptId": "sistemas-eleitorais-anarquia-polaridade",
+    "mechanism": "anarquia-polaridade",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistema internacional, soberania, cooperação e conflito, julgue os itens a seguir.\n\nA anarquia internacional significa a ausência total de normas entre os Estados, e a polaridade do sistema é determinada pela contagem dos Estados soberanos membros da ONU, sendo multipolar o sistema com mais de duas dezenas de Estados.",
+    "correctAnswer": "E",
+    "explanation": "Anarquia significa ausência de autoridade política central superior aos Estados, não de normas. Polaridade descreve como as capacidades de grandes potências se distribuem, e não a contagem de Estados soberanos.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sin-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Estrutura do sistema: níveis de análise e polaridade",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Estrutura do sistema: níveis de análise e polaridade"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Estrutura do sistema: níveis de análise e polaridade"
+    },
+    "conceptId": "sistemas-eleitorais-multipolaridade-multilateralismo",
+    "mechanism": "multipolaridade-multilateralismo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistema internacional, soberania, cooperação e conflito, julgue os itens a seguir.\n\nA multipolaridade descreve a distribuição de poder entre vários polos relevantes, ao passo que o multilateralismo é um modo de coordenação entre atores, de modo que pode haver instituições multilaterais em uma ordem bipolar.",
+    "correctAnswer": "C",
+    "explanation": "A distinção é entre distribuição de poder (polaridade) e modo de coordenação de atores (multilateralismo). Pode haver instituições multilaterais em ordem bipolar, e vários polos podem competir sem coordenação multilateral eficiente. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sin-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Realismo clássico: Hans Morgenthau",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Realismo clássico: Hans Morgenthau"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Realismo clássico: Hans Morgenthau"
+    },
+    "conceptId": "sistemas-eleitorais-morgenthau",
+    "mechanism": "morgenthau",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistema internacional, soberania, cooperação e conflito, julgue os itens a seguir.\n\nPara Morgenthau, o interesse definido em termos de poder é a chave analítica da política externa, e o realismo clássico sustenta que toda guerra é inevitável, descartando a diplomacia, a escolha e o julgamento político.",
+    "correctAnswer": "E",
+    "explanation": "A primeira parte está correta. A prudência é categoria importante da abordagem, e reduzir o realismo clássico à inevitabilidade da guerra ignora escolha, diplomacia e julgamento político.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sin-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Neorrealismo: Kenneth Waltz",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Neorrealismo: Kenneth Waltz"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Neorrealismo: Kenneth Waltz"
+    },
+    "conceptId": "sistemas-eleitorais-waltz-estrutura",
+    "mechanism": "waltz-estrutura",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistema internacional, soberania, cooperação e conflito, julgue os itens a seguir.\n\nWaltz enfatiza a estrutura anárquica e a distribuição de capacidades entre as unidades do sistema, e a explicação estrutural não precisa pressupor que todos os dirigentes desejam a guerra, pois os Estados enfrentam incentivos para preservar sua segurança em ambiente sem governo mundial.",
+    "correctAnswer": "C",
+    "explanation": "Waltz separa níveis de análise: indivíduos e líderes, características domésticas dos Estados e propriedades do sistema. A explicação estrutural não é temperamental. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sin-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Dilema de segurança: John Herz e Robert Jervis",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Dilema de segurança: John Herz e Robert Jervis"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Dilema de segurança: John Herz e Robert Jervis"
+    },
+    "conceptId": "sistemas-eleitorais-dilema-seguranca",
+    "mechanism": "dilema-seguranca",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistema internacional, soberania, cooperação e conflito, julgue os itens a seguir.\n\nO dilema de segurança, formulado por Herz e aprofundado por Jervis, só se configura quando o Estado que amplia sua capacidade militar tem intenção expansionista comprovada, de modo que toda expansão militar é intencionalmente agressiva.",
+    "correctAnswer": "E",
+    "explanation": "No dilema de segurança, medidas voltadas à defesa podem levar outros atores a se sentirem ameaçados e a ampliar seus armamentos, mesmo quando nenhum deles buscava a guerra. É mecanismo de percepções e incentivos, que não exige intenção agressiva comprovada.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sin-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Liberalismo institucional: Robert Keohane",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Liberalismo institucional: Robert Keohane"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Liberalismo institucional: Robert Keohane"
+    },
+    "conceptId": "sistemas-eleitorais-keohane-instituicoes",
+    "mechanism": "keohane-instituicoes",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistema internacional, soberania, cooperação e conflito, julgue os itens a seguir.\n\nPara Keohane, a cooperação pode ocorrer sem hegemon ou autoridade mundial única, mediante instituições que fornecem informação, reduzem custos de transação, permitem monitoramento e criam expectativas de reciprocidade, sem supor um governo mundial central.",
+    "correctAnswer": "C",
+    "explanation": "As instituições facilitam a coordenação sob certas condições, ao dar informação, monitoramento e reciprocidade, sem pressupor autoridade central. A afirmação evita o distrator que supõe governo mundial. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sin-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Interdependência e poder: Keohane e Joseph Nye",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Interdependência e poder: Keohane e Joseph Nye"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Interdependência e poder: Keohane e Joseph Nye"
+    },
+    "conceptId": "sistemas-eleitorais-interdependencia-poder",
+    "mechanism": "interdependencia-poder",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistema internacional, soberania, cooperação e conflito, julgue os itens a seguir.\n\nNa interdependência complexa, de Keohane e Nye, a interdependência elimina as relações de poder, a força militar domina todas as relações entre os atores e o poder brando consiste na coerção econômica.",
+    "correctAnswer": "E",
+    "explanation": "A interdependência complexa envolve múltiplos canais e temas, com contextos em que a força militar não domina toda relação. A interdependência não elimina o poder, e o poder brando (Nye) é a capacidade de obter resultados por atração e persuasão, não por coerção econômica.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sin-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Construtivismo: Alexander Wendt",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Construtivismo: Alexander Wendt"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Construtivismo: Alexander Wendt"
+    },
+    "conceptId": "sistemas-eleitorais-wendt-anarquia",
+    "mechanism": "wendt-anarquia",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistema internacional, soberania, cooperação e conflito, julgue os itens a seguir.\n\nPara Wendt, identidades, expectativas e normas socialmente construídas fazem com que a anarquia não determine, por si, uma única relação de hostilidade ou cooperação, e o construtivismo não nega a existência de armas ou da economia.",
+    "correctAnswer": "C",
+    "explanation": "Os Estados podem se reconhecer como inimigos, rivais ou amigos, conforme identidades e expectativas. O construtivismo não nega armas ou economia: analisa como as estruturas materiais adquirem significado social. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sin-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Escola Inglesa: Hedley Bull",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Escola Inglesa: Hedley Bull"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Escola Inglesa: Hedley Bull"
+    },
+    "conceptId": "sistemas-eleitorais-bull-sociedade",
+    "mechanism": "bull-sociedade",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistema internacional, soberania, cooperação e conflito, julgue os itens a seguir.\n\nHedley Bull equipara a sociedade internacional à Organização das Nações Unidas, pois só existe sociedade internacional quando há governo mundial.",
+    "correctAnswer": "E",
+    "explanation": "Bull distingue sistema de Estados e sociedade internacional: nesta, os Estados reconhecem interesses, regras e instituições comuns apesar da ausência de governo mundial. Diplomacia, Direito Internacional e equilíbrio de poder são instituições; a ONU não equivale à sociedade internacional.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

@@ -372,10 +372,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "O objeto do ato administrativo corresponde sempre ao relato dos fatos que motivaram sua edição, sem relação com seu efeito jurídico imediato.",
+    "statement": "Um analista, ao examinar um ato administrativo, identificou como seu objeto o relato dos fatos que motivaram sua edição, sem considerar o efeito jurídico imediato produzido.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA identificação feita pelo analista está correta, pois o objeto do ato corresponde sempre ao relato dos fatos que o motivaram.",
     "correctAnswer": "E",
-    "explanation": "Objeto é o efeito jurídico imediato ou conteúdo da decisão; os pressupostos de fato e de direito integram o motivo.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 6, com contraste distinto para reteste."
+    "explanation": "Objeto é o efeito jurídico imediato ou conteúdo da decisão; os pressupostos de fato e de direito integram o motivo. No caso, o objeto é o efeito jurídico imediato ou o conteúdo da decisão, e os pressupostos de fato e de direito integram o motivo.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 6, com contraste distinto para reteste.",
+    "enunciadoAnterior": "O objeto do ato administrativo corresponde sempre ao relato dos fatos que motivaram sua edição, sem relação com seu efeito jurídico imediato.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-06-03",
@@ -1100,10 +1102,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A culpa exclusiva da vítima nunca pode afetar a responsabilidade objetiva do Estado, pois o art. 37, § 6º, torna dispensável examinar o nexo causal.",
+    "statement": "Um particular atravessou imprudentemente, contra o semáforo, via em que passava viatura pública, e sofreu danos na colisão. Ele pretende ser indenizado com base na responsabilidade objetiva do Estado, e a Administração alega culpa exclusiva da vítima.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo o art. 37, § 6º, da Constituição torna dispensável examinar o nexo causal, a culpa exclusiva da vítima nunca pode afetar a responsabilidade objetiva do Estado.",
     "correctAnswer": "E",
-    "explanation": "A culpa exclusiva da vítima pode afastar o nexo causal e, portanto, a obrigação de indenizar.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 20, com contraste distinto para reteste."
+    "explanation": "A culpa exclusiva da vítima pode afastar o nexo causal e, portanto, a obrigação de indenizar. No caso, a culpa exclusiva da vítima pode afastar o nexo causal e, portanto, a obrigação de indenizar.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 20, com contraste distinto para reteste.",
+    "enunciadoAnterior": "A culpa exclusiva da vítima nunca pode afetar a responsabilidade objetiva do Estado, pois o art. 37, § 6º, torna dispensável examinar o nexo causal.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-21-01",

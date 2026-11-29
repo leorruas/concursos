@@ -214,12 +214,14 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "A existência de vários campi em um instituto federal não basta para afirmar que houve descentralização administrativa, caso as unidades componham a mesma pessoa jurídica.",
+    "statement": "Um instituto federal possui vários campi em cidades diferentes, todos integrantes da mesma pessoa jurídica.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA existência de vários campi não basta para afirmar que houve descentralização administrativa.",
     "correctAnswer": "C",
-    "explanation": "Os campi podem ser órgãos internos de um único instituto. A existência de várias unidades ou sedes não basta para identificar descentralização. É necessário saber se a execução foi atribuída a pessoa jurídica distinta.",
+    "explanation": "Os campi podem ser órgãos internos de um único instituto. A existência de várias unidades ou sedes não basta para identificar descentralização. É necessário saber se a execução foi atribuída a pessoa jurídica distinta. No caso, os campi são órgãos internos de uma só entidade, de modo que várias unidades não significam, por si, entidades distintas.",
     "sourceNote": "Lei nº 9.784/1999, art. 1º, § 2º, I e II. https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
     "cognitiveOperation": "aplicação",
-    "questionType": "aplicacao"
+    "questionType": "aplicacao",
+    "enunciadoAnterior": "A existência de vários campi em um instituto federal não basta para afirmar que houve descentralização administrativa, caso as unidades componham a mesma pessoa jurídica.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-04-2",
@@ -1194,10 +1196,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A Lei 9.784/1999 admite que formalidade prescrita expressamente em lei seja ignorada sempre que a autoridade alegar preferência por procedimento menos burocrático.",
+    "statement": "Uma autoridade federal deixou de cumprir formalidade prescrita expressamente em lei para determinado processo, alegando preferência por um procedimento menos burocrático.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Lei nº 9.784/1999 admite que formalidade prescrita expressamente em lei seja ignorada sempre que a autoridade alegar essa preferência.",
     "correctAnswer": "E",
-    "explanation": "O formalismo moderado não afasta exigências de forma determinadas pela lei.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 22; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "O formalismo moderado não afasta exigências de forma determinadas pela lei. No caso, o formalismo moderado dispensa formalidades não exigidas, mas não afasta exigência de forma determinada em lei.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 22; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "A Lei 9.784/1999 admite que formalidade prescrita expressamente em lei seja ignorada sempre que a autoridade alegar preferência por procedimento menos burocrático.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-23-1",
@@ -1372,10 +1376,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "O Tribunal de Contas da União só pode examinar legalidade contábil e é impedido de verificar legitimidade e economicidade de atos sujeitos à fiscalização constitucional.",
+    "statement": "Um auditor sustentou que o Tribunal de Contas da União só pode examinar a legalidade contábil dos atos sujeitos à fiscalização constitucional, estando impedido de verificar sua legitimidade e economicidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do auditor está correta.",
     "correctAnswer": "E",
-    "explanation": "O art. 70 constitucional contempla legalidade, legitimidade e economicidade na fiscalização.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 26; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "O art. 70 constitucional contempla legalidade, legitimidade e economicidade na fiscalização. No caso, o art. 70 da Constituição contempla a fiscalização de legalidade, legitimidade e economicidade.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 26; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "O Tribunal de Contas da União só pode examinar legalidade contábil e é impedido de verificar legitimidade e economicidade de atos sujeitos à fiscalização constitucional.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-27-1",

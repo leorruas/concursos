@@ -550,10 +550,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "A presunção de legitimidade dos atos administrativos é relativa e admite prova em contrário.",
+    "statement": "Um particular foi multado por ato administrativo e pretende demonstrar que os fatos descritos pela Administração são falsos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEmbora os atos administrativos gozem de presunção de legitimidade, essa presunção é relativa e admite prova em contrário.",
     "correctAnswer": "C",
-    "explanation": "Trata-se de presunção relativa, submetida ao controle jurídico.",
-    "sourceNote": "Questão original associada ao capítulo 9 do catálogo editorial."
+    "explanation": "Trata-se de presunção relativa, submetida ao controle jurídico. No caso, a presunção de legitimidade é relativa e submetida ao controle jurídico, o que permite ao interessado produzir prova em sentido contrário.",
+    "sourceNote": "Questão original associada ao capítulo 9 do catálogo editorial.",
+    "enunciadoAnterior": "A presunção de legitimidade dos atos administrativos é relativa e admite prova em contrário.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-ampl-2026-09-02",
@@ -926,10 +928,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "O servidor público estatutário tem direito ao adicional constitucional de um terço nas férias.",
+    "statement": "Um servidor público estatutário federal entrou em gozo de suas férias anuais.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEle tem direito ao adicional constitucional de um terço sobre a remuneração das férias.",
     "correctAnswer": "C",
-    "explanation": "A garantia constitucional de férias com adicional mínimo de um terço alcança servidores.",
-    "sourceNote": "Questão original associada ao capítulo 16 do catálogo editorial."
+    "explanation": "A garantia constitucional de férias com adicional mínimo de um terço alcança servidores. No caso, a garantia constitucional de férias com adicional mínimo de um terço alcança os servidores públicos.",
+    "sourceNote": "Questão original associada ao capítulo 16 do catálogo editorial.",
+    "enunciadoAnterior": "O servidor público estatutário tem direito ao adicional constitucional de um terço nas férias.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-ampl-2026-17-01",
@@ -970,10 +974,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "Absolvição penal por insuficiência de provas impede necessariamente sanção administrativa pelo mesmo fato.",
+    "statement": "Um servidor foi absolvido na esfera penal por insuficiência de provas, e a Administração pretende sancioná-lo administrativamente pelo mesmo fato.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA absolvição penal por insuficiência de provas impede necessariamente a sanção administrativa pelo mesmo fato.",
     "correctAnswer": "E",
-    "explanation": "Nem toda absolvição penal vincula a esfera administrativa; têm relevância especial inexistência do fato ou negativa de autoria.",
-    "sourceNote": "Questão original associada ao capítulo 17 do catálogo editorial."
+    "explanation": "Nem toda absolvição penal vincula a esfera administrativa; têm relevância especial inexistência do fato ou negativa de autoria. No caso, nem toda absolvição penal vincula a esfera administrativa; têm relevância especial a inexistência do fato e a negativa de autoria.",
+    "sourceNote": "Questão original associada ao capítulo 17 do catálogo editorial.",
+    "enunciadoAnterior": "Absolvição penal por insuficiência de provas impede necessariamente sanção administrativa pelo mesmo fato.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-ampl-2026-18-01",
@@ -1102,10 +1108,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "O direito de regresso contra o agente causador do dano independe de culpa ou dolo.",
+    "statement": "O Estado indenizou um terceiro por dano causado por agente público no exercício da função e pretende acionar o agente regressivamente.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO direito de regresso contra o agente causador do dano independe de culpa ou dolo.",
     "correctAnswer": "E",
-    "explanation": "A Constituição condiciona o regresso à existência de dolo ou culpa do agente.",
-    "sourceNote": "Questão original associada ao capítulo 20 do catálogo editorial."
+    "explanation": "A Constituição condiciona o regresso à existência de dolo ou culpa do agente. No caso, a Constituição condiciona o regresso à existência de dolo ou culpa do agente.",
+    "sourceNote": "Questão original associada ao capítulo 20 do catálogo editorial.",
+    "enunciadoAnterior": "O direito de regresso contra o agente causador do dano independe de culpa ou dolo.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-ampl-2026-21-01",
@@ -1124,10 +1132,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "A concessão delega a execução do serviço público, mantendo com o poder concedente deveres de fiscalização.",
+    "statement": "Um estado concedeu a uma empresa privada a execução de determinado serviço público, mantendo atividade de fiscalização sobre a prestação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA concessão delega a execução do serviço público, e o poder concedente mantém deveres de fiscalização.",
     "correctAnswer": "C",
-    "explanation": "Titularidade e prestação delegada são dimensões diferentes.",
-    "sourceNote": "Questão original associada ao capítulo 21 do catálogo editorial."
+    "explanation": "Titularidade e prestação delegada são dimensões diferentes. No caso, titularidade e prestação delegada são dimensões diferentes: o poder concedente conserva a titularidade e o dever de fiscalizar.",
+    "sourceNote": "Questão original associada ao capítulo 21 do catálogo editorial.",
+    "enunciadoAnterior": "A concessão delega a execução do serviço público, mantendo com o poder concedente deveres de fiscalização.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-ampl-2026-21-02",
@@ -1280,10 +1290,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "Amizade íntima com o interessado jamais pode fundamentar arguição de suspeição em processo administrativo federal.",
+    "statement": "Em processo administrativo federal, o interessado alegou a suspeição de um servidor por manter amizade íntima com o outro interessado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA amizade íntima jamais pode fundamentar arguição de suspeição em processo administrativo federal.",
     "correctAnswer": "E",
-    "explanation": "A lei admite suspeição fundada em amizade íntima ou inimizade notória.",
-    "sourceNote": "Questão original associada ao capítulo 24 do catálogo editorial."
+    "explanation": "A lei admite suspeição fundada em amizade íntima ou inimizade notória. No caso, o art. 20 da Lei nº 9.784/1999 admite a arguição de suspeição por amizade íntima ou inimizade notória.",
+    "sourceNote": "Questão original associada ao capítulo 24 do catálogo editorial.",
+    "enunciadoAnterior": "Amizade íntima com o interessado jamais pode fundamentar arguição de suspeição em processo administrativo federal.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-ampl-2026-25-01",

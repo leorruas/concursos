@@ -1,0 +1,90 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Reescrita como caso Cebraspe de itens ainda não respondidos (IDs conferidos no D1); ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-da-l033-004-suspeicao-indeferida-recurso",
+      "correctAnswer": "C",
+      "statement": "Em processo administrativo federal, o interessado alegou a suspeição de um servidor por inimizade notória, e a autoridade indeferiu a alegação. O interessado interpôs recurso.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO recurso contra o indeferimento é cabível, mas sua interposição não suspende o andamento do processo administrativo.",
+      "explanationAppend": "No caso, o art. 21 da Lei nº 9.784/1999 prevê o recurso e retira expressamente seu efeito suspensivo."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-06-02",
+      "correctAnswer": "E",
+      "statement": "Um analista, ao examinar um ato administrativo, identificou como seu objeto o relato dos fatos que motivaram sua edição, sem considerar o efeito jurídico imediato produzido.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA identificação feita pelo analista está correta, pois o objeto do ato corresponde sempre ao relato dos fatos que o motivaram.",
+      "explanationAppend": "No caso, o objeto é o efeito jurídico imediato ou o conteúdo da decisão, e os pressupostos de fato e de direito integram o motivo."
+    },
+    {
+      "id": "cam-revisao-pedido-de-licenca-nao-torna-decisao-bilateral",
+      "correctAnswer": "C",
+      "statement": "Um cidadão requereu licença à autoridade competente, que a concedeu. Discute-se se a concessão seria decisão bilateral, por ter sido provocada pelo interessado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEmbora a licença seja requerida pelo interessado, sua concessão pela autoridade competente é manifestação unilateral da Administração.",
+      "explanationAppend": "No caso, o requerimento inicia o procedimento, mas a decisão jurídica de conceder a licença decorre da manifestação unilateral da Administração."
+    },
+    {
+      "id": "cam-da-l072-003-registro-cancelamento-retroativo",
+      "correctAnswer": "E",
+      "statement": "Um servidor federal recebeu advertência e, depois de três anos de efetivo exercício sem nova infração disciplinar, requereu o cancelamento do registro da penalidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nCumpridas as condições, o cancelamento do registro retroage à data em que a penalidade foi aplicada.",
+      "explanationAppend": "No caso, o cancelamento é admitido depois do período de efetivo exercício sem nova infração, mas não surte efeitos retroativos."
+    },
+    {
+      "id": "cam-dad-ampl-2026-16-02",
+      "correctAnswer": "C",
+      "statement": "Um servidor público estatutário federal entrou em gozo de suas férias anuais.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEle tem direito ao adicional constitucional de um terço sobre a remuneração das férias.",
+      "explanationAppend": "No caso, a garantia constitucional de férias com adicional mínimo de um terço alcança os servidores públicos."
+    },
+    {
+      "id": "cam-dad-ampl-2026-21-01",
+      "correctAnswer": "C",
+      "statement": "Um estado concedeu a uma empresa privada a execução de determinado serviço público, mantendo atividade de fiscalização sobre a prestação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA concessão delega a execução do serviço público, e o poder concedente mantém deveres de fiscalização.",
+      "explanationAppend": "No caso, titularidade e prestação delegada são dimensões diferentes: o poder concedente conserva a titularidade e o dever de fiscalizar."
+    },
+    {
+      "id": "cam-dad-casos-2026-26-2",
+      "correctAnswer": "E",
+      "statement": "Um auditor sustentou que o Tribunal de Contas da União só pode examinar a legalidade contábil dos atos sujeitos à fiscalização constitucional, estando impedido de verificar sua legitimidade e economicidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do auditor está correta.",
+      "explanationAppend": "No caso, o art. 70 da Constituição contempla a fiscalização de legalidade, legitimidade e economicidade."
+    },
+    {
+      "id": "cam-dad-ampl-2026-09-01",
+      "correctAnswer": "C",
+      "statement": "Um particular foi multado por ato administrativo e pretende demonstrar que os fatos descritos pela Administração são falsos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEmbora os atos administrativos gozem de presunção de legitimidade, essa presunção é relativa e admite prova em contrário.",
+      "explanationAppend": "No caso, a presunção de legitimidade é relativa e submetida ao controle jurídico, o que permite ao interessado produzir prova em sentido contrário."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-20-02",
+      "correctAnswer": "E",
+      "statement": "Um particular atravessou imprudentemente, contra o semáforo, via em que passava viatura pública, e sofreu danos na colisão. Ele pretende ser indenizado com base na responsabilidade objetiva do Estado, e a Administração alega culpa exclusiva da vítima.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo o art. 37, § 6º, da Constituição torna dispensável examinar o nexo causal, a culpa exclusiva da vítima nunca pode afetar a responsabilidade objetiva do Estado.",
+      "explanationAppend": "No caso, a culpa exclusiva da vítima pode afastar o nexo causal e, portanto, a obrigação de indenizar."
+    },
+    {
+      "id": "cam-dad-casos-2026-04-1",
+      "correctAnswer": "C",
+      "statement": "Um instituto federal possui vários campi em cidades diferentes, todos integrantes da mesma pessoa jurídica.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA existência de vários campi não basta para afirmar que houve descentralização administrativa.",
+      "explanationAppend": "No caso, os campi são órgãos internos de uma só entidade, de modo que várias unidades não significam, por si, entidades distintas."
+    },
+    {
+      "id": "cam-dad-casos-2026-22-2",
+      "correctAnswer": "E",
+      "statement": "Uma autoridade federal deixou de cumprir formalidade prescrita expressamente em lei para determinado processo, alegando preferência por um procedimento menos burocrático.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Lei nº 9.784/1999 admite que formalidade prescrita expressamente em lei seja ignorada sempre que a autoridade alegar essa preferência.",
+      "explanationAppend": "No caso, o formalismo moderado dispensa formalidades não exigidas, mas não afasta exigência de forma determinada em lei."
+    },
+    {
+      "id": "cam-dad-ampl-2026-17-02",
+      "correctAnswer": "E",
+      "statement": "Um servidor foi absolvido na esfera penal por insuficiência de provas, e a Administração pretende sancioná-lo administrativamente pelo mesmo fato.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA absolvição penal por insuficiência de provas impede necessariamente a sanção administrativa pelo mesmo fato.",
+      "explanationAppend": "No caso, nem toda absolvição penal vincula a esfera administrativa; têm relevância especial a inexistência do fato e a negativa de autoria."
+    },
+    {
+      "id": "cam-dad-ampl-2026-20-02",
+      "correctAnswer": "E",
+      "statement": "O Estado indenizou um terceiro por dano causado por agente público no exercício da função e pretende acionar o agente regressivamente.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO direito de regresso contra o agente causador do dano independe de culpa ou dolo.",
+      "explanationAppend": "No caso, a Constituição condiciona o regresso à existência de dolo ou culpa do agente."
+    },
+    {
+      "id": "cam-dad-ampl-2026-24-02",
+      "correctAnswer": "E",
+      "statement": "Em processo administrativo federal, o interessado alegou a suspeição de um servidor por manter amizade íntima com o outro interessado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA amizade íntima jamais pode fundamentar arguição de suspeição em processo administrativo federal.",
+      "explanationAppend": "No caso, o art. 20 da Lei nº 9.784/1999 admite a arguição de suspeição por amizade íntima ou inimizade notória."
+    }
+  ]
+}

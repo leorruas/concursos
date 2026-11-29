@@ -11633,10 +11633,12 @@
         "path": "3 - Materias/Direito Administrativo/14 - ato administrativo conceito e distincao de fato administrativo.md",
         "section": "1. Conceito Dogmático de Ato Administrativo"
       },
-      "statement": "Embora a licença seja requerida pelo interessado, sua concessão pela autoridade competente é manifestação unilateral da Administração.",
+      "statement": "Um cidadão requereu licença à autoridade competente, que a concedeu. Discute-se se a concessão seria decisão bilateral, por ter sido provocada pelo interessado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEmbora a licença seja requerida pelo interessado, sua concessão pela autoridade competente é manifestação unilateral da Administração.",
       "correctAnswer": "C",
-      "explanation": "O requerimento inicia o procedimento. A decisão jurídica de conceder a licença decorre da manifestação da autoridade.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre conceito de ato administrativo. "
+      "explanation": "O requerimento inicia o procedimento. A decisão jurídica de conceder a licença decorre da manifestação da autoridade. No caso, o requerimento inicia o procedimento, mas a decisão jurídica de conceder a licença decorre da manifestação unilateral da Administração.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre conceito de ato administrativo. ",
+      "enunciadoAnterior": "Embora a licença seja requerida pelo interessado, sua concessão pela autoridade competente é manifestação unilateral da Administração.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -62513,10 +62515,12 @@
         "path": "3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md",
         "section": "1. Imparcialidade processual: impedimento versus suspeição"
       },
-      "statement": "O interessado pode recorrer contra o indeferimento de sua alegação de suspeição, mas a interposição desse recurso não suspende o processo administrativo.",
+      "statement": "Em processo administrativo federal, o interessado alegou a suspeição de um servidor por inimizade notória, e a autoridade indeferiu a alegação. O interessado interpôs recurso.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO recurso contra o indeferimento é cabível, mas sua interposição não suspende o andamento do processo administrativo.",
       "correctAnswer": "C",
-      "explanation": "O art. 21 prevê possibilidade de recurso e expressamente lhe retira efeito suspensivo.",
-      "reviewEvidence": "Revisão editorial por IA em 14/11/2026. Lei 9.784/1999, art. 21. Critério: O art. 21 prevê possibilidade de recurso e expressamente lhe retira efeito suspensivo. Conferência com a seção canônica, o piloto e a expansão. Dificuldade estimada."
+      "explanation": "O art. 21 prevê possibilidade de recurso e expressamente lhe retira efeito suspensivo. No caso, o art. 21 da Lei nº 9.784/1999 prevê o recurso e retira expressamente seu efeito suspensivo.",
+      "reviewEvidence": "Revisão editorial por IA em 14/11/2026. Lei 9.784/1999, art. 21. Critério: O art. 21 prevê possibilidade de recurso e expressamente lhe retira efeito suspensivo. Conferência com a seção canônica, o piloto e a expansão. Dificuldade estimada.",
+      "enunciadoAnterior": "O interessado pode recorrer contra o indeferimento de sua alegação de suspeição, mas a interposição desse recurso não suspende o processo administrativo.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-da-l033-005-motivacao-modelo-e-defesa",
@@ -67109,10 +67113,12 @@
         "path": "3 - Materias/Direito Administrativo/22 - lei 8112 responsabilidades e penalidades disciplinares.md",
         "section": "2. Quadro analítico das penalidades disciplinares"
       },
-      "statement": "Cumpridas as condições para cancelar o registro de uma advertência funcional, o cancelamento retroage à data em que a penalidade foi aplicada.",
+      "statement": "Um servidor federal recebeu advertência e, depois de três anos de efetivo exercício sem nova infração disciplinar, requereu o cancelamento do registro da penalidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nCumpridas as condições, o cancelamento do registro retroage à data em que a penalidade foi aplicada.",
       "correctAnswer": "E",
-      "explanation": "A lei admite cancelamento após o período de efetivo exercício sem nova infração, mas exclui efeito retroativo.",
-      "reviewEvidence": "Revisão editorial por IA. Lei nº 8.112/1990, art. 131. A lei admite cancelamento após o período de efetivo exercício sem nova infração, mas exclui efeito retroativo. Dificuldade estimada."
+      "explanation": "A lei admite cancelamento após o período de efetivo exercício sem nova infração, mas exclui efeito retroativo. No caso, o cancelamento é admitido depois do período de efetivo exercício sem nova infração, mas não surte efeitos retroativos.",
+      "reviewEvidence": "Revisão editorial por IA. Lei nº 8.112/1990, art. 131. A lei admite cancelamento após o período de efetivo exercício sem nova infração, mas exclui efeito retroativo. Dificuldade estimada.",
+      "enunciadoAnterior": "Cumpridas as condições para cancelar o registro de uma advertência funcional, o cancelamento retroage à data em que a penalidade foi aplicada.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-et-l073-001-etica-consulta-sem-edicao",

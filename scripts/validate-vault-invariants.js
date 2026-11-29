@@ -162,7 +162,7 @@ if (faltantes.length === 0 && duplicados.length === 0) ok(publicOnly ? 'Wikilink
 
 console.log('\n=== INVARIANTE 7: HIGIENE DE WORKFLOWS ===');
 const workflowsDir = path.join(rootDir, '.github/workflows');
-if (!fs.existsSync(workflowsDir)) fail('.github/workflows não existe.');
+if (!fs.existsSync(workflowsDir)) ok('Sem GitHub Actions por decisão de 29/11/2026; publicação por scripts/publicar.sh.');
 else {
   const workflows = fs.readdirSync(workflowsDir).filter((f) => /\.ya?ml$/i.test(f));
   const temporarios = workflows.filter((f) => /^tmp[-_]/i.test(f) || /^temp[-_]/i.test(f) || /append-log-once/i.test(f) || /ingest-avancos-\d{4}-\d{2}-\d{2}/i.test(f) || /tmp-ingest-/i.test(f));

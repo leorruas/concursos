@@ -86,12 +86,8 @@ assert.equal(scrollToTopOptions.block, 'start');
 ctx.window.matchMedia = () => ({matches:true});
 mockListeners.get('glossario-voltar-topo:click')();
 assert.equal(scrollToTopOptions.behavior, 'auto', 'Respeitar preferência por movimento reduzido');
-const workflowText = fs.readFileSync(path.join(root,'.github/workflows/pages.yml'),'utf8');
-assert(workflowText.includes('uses: actions/upload-pages-artifact@v3') &&
-       workflowText.includes('uses: actions/deploy-pages@v4') &&
-       workflowText.includes('name: github-pages-${{ github.run_attempt }}') &&
-       workflowText.includes('artifact_name: github-pages-${{ github.run_attempt }}'),
-  'Upload e deploy devem usar o mesmo artefato especifico da tentativa atual');
+assert(!fs.existsSync(path.join(root,'.github/workflows')),'Publicação é local (scripts/publicar.sh); não deve haver workflows.');
+assert(fs.existsSync(path.join(root,'scripts/publicar.sh')),'scripts/publicar.sh deve existir.');
 const termos = JSON.parse(JSON.stringify(published.terms));
 const match = (query, block = '', subject = '', article = '') => ctx.filtrarTermosGlossario(termos, query, block, subject, article);
 

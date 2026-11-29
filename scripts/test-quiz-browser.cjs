@@ -335,11 +335,9 @@ fs.mkdirSync(evidence,{recursive:true});
    await page.clock.install({time:new Date('2026-11-19T02:59:30Z')});
    await page.goto(baseUrl+'/resultados.html?concurso=camara-2026',{waitUntil:'networkidle'});
    await page.locator('#results-content').waitFor({state:'visible',timeout:15000});
-   assert.equal(await page.locator('#results-nav-login').isVisible(),true,'login fica sempre visivel no topo dos resultados públicos');
-   assert.match(await page.locator('#results-nav-login').textContent(),/Entrar com GitHub/);
-   const publicResultsLogin=new URL(await page.locator('#results-nav-login').getAttribute('href'));
-   assert.equal(publicResultsLogin.origin,'https://concurso-estudo.leoruas.workers.dev');
-   assert.equal(publicResultsLogin.searchParams.get('return'),'/resultados.html?concurso=camara-2026');
+   assert.equal(await page.locator('#results-nav-login').count(),0,'atalho duplicado de login não aparece nos resultados públicos');
+   assert.equal(await page.locator('#results-login').isVisible(),false,
+    'login pessoal não aparece na cópia pública dos resultados');
    const summary=page.locator('#results-unified-method');
    assert.match(await summary.innerText(), /3 tentativas válidas/);
    fake.summary.valid=4;
@@ -547,12 +545,11 @@ fs.mkdirSync(evidence,{recursive:true});
    await workerPage.goto('https://concurso-estudo.leoruas.workers.dev/resultados-resumo.html?concurso=camara-2026',
     {waitUntil:'networkidle'});
    await workerPage.locator('#results-content').waitFor({state:'visible',timeout:15000});
-   assert.equal(await workerPage.locator('#results-nav-login').isVisible(),true,'login permanece acessivel no topo mesmo com sessao válida');
    assert.equal(await workerPage.locator('#results-nav-login').count(),0,
     'Meus Resultados tem um único botão de login, abaixo da barra superior');
    assert.match(await workerPage.locator('#results-login').textContent(),/Entrar ou renovar sessão GitHub/,
     'o botão principal permite iniciar ou renovar a sessão');
-   const workerResultsLogin=new URL(await workerPage.locator('#results-nav-login').getAttribute('href'));
+   const workerResultsLogin=new URL(await workerPage.locator('#results-login').getAttribute('href'));
    assert.equal(workerResultsLogin.searchParams.get('return'),'/resultados-resumo.html?concurso=camara-2026');
    assert.ok(await workerPage.getByRole('heading',{name:'Visão geral',exact:true}).isVisible());
    assert.equal(new URL(workerPage.url()).pathname,'/resultados-resumo.html');
@@ -580,8 +577,6 @@ fs.mkdirSync(evidence,{recursive:true});
    await workerPage.locator('#results-login').waitFor({state:'visible',timeout:15000});
    assert.match(await workerPage.locator('#results-login').textContent(),/Entrar novamente/,
     'HTTP 401 identifica explicitamente a necessidade de entrar novamente');
-   assert.match(await workerPage.locator('#results-nav-login').textContent(),/Entrar novamente/,
-    'HTTP 401 também atualiza o botão persistente da navegação superior');
    const authLink=new URL(await workerPage.locator('#results-login').getAttribute('href'));
    assert.equal(authLink.searchParams.get('return'),
     '/resultados-historico.html?concurso=camara-2026&materia=direito-constitucional',

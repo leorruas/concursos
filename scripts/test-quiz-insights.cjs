@@ -291,9 +291,10 @@ const cumulativeStart=quizSource.indexOf('function cumulativeWeeklySelection(');
 const cumulativeEnd=quizSource.indexOf('async function startAssessment(',cumulativeStart);
 const cumulativeWeeklySelection=vm.runInNewContext('('+quizSource.slice(cumulativeStart,cumulativeEnd).trim()+')',{
  Map,Set,Array,Boolean,Number,
+ QuestionVariety:require('../web/15a-question-variety.js'),
  data:{questions:Array.from({length:80},(_,index)=>({
   id:'weekly-q-'+index,concursoId:'camara-2026',format:'CE',
-  subjectId:index%4<2?'s1':'s2',unitId:['u1','u2','u3','u4'][index%4]
+  subjectId:index%4<2?'s1':'s2',unitId:['u1','u2','u3','u4'][index%4],conceptId:'concept-'+(index%4)
  }))},
  seenByContest:new Map([['camara-2026',new Set(['weekly-q-0'])]]),
  reservedQuestionIds:new Set(),loggedIn:true,shuffle:items=>items.slice(),storeRead:()=>[],

@@ -298,12 +298,9 @@ function availability(){
  $('qs-start').disabled=n<1||(custom&&(subjects.size<2||amounts.size<subjects.size));
 }
 function choose(n, pool=eligible()){
- const old=new Set(storeRead().filter(s=>s.concursoId===contest().id).flatMap(s=>s.answers.map(a=>a.questionId))),groups=new Map();
- shuffle(pool).forEach(q=>{if(!groups.has(q.subjectId))groups.set(q.subjectId,[]);groups.get(q.subjectId).push(q);});
- for(const g of groups.values())g.sort((a,b)=>Number(old.has(a.id))-Number(old.has(b.id)));
- const result=[];
- const order=shuffle([...groups.keys()]);while(result.length<n){let found=false;for(const key of order){const q=groups.get(key).shift();if(q){result.push(q.id);found=true;}if(result.length===n)break;}if(!found)break;}
- return result;
+ const examId=contest().id;
+ const seenIds=new Set([...answeredQuestionIds(examId),...(seenByContest.get(examId)||[])]);
+ return QuestionVariety.pickVaried(pool,n,{seenIds,catalog:available()});
 }
 function sharedCasePracticeIds(pool,seen){
  const cases=new Map();
@@ -448,9 +445,15 @@ function cumulativeWeeklySelection(adaptive,examId){
  for(let round=0;ids.length<20;round++){
   let added=false;
   for(const key of order){
-   const q=groups.get(key)?.[round];
-   if(!q)continue;
-   ids.push(q.id);subjects.add(q.subjectId);units.add(q.unitId);added=true;
+   const group=groups.get(key);
+   if(!group?.length)continue;
+   const picked=QuestionVariety.pickVaried(group,1,{seenIds:new Set([...seen,...ids]),catalog:questions});
+   const id=picked[0];
+   if(!id)continue;
+   const index=group.findIndex(item=>item.id===id);
+   if(index>=0)group.splice(index,1);
+   const q=questions.find(item=>item.id===id);
+   ids.push(id);subjects.add(q.subjectId);units.add(q.unitId);added=true;
    if(ids.length===20)break;
   }
   if(!added)break;

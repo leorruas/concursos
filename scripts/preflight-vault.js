@@ -36,7 +36,8 @@ const checks = [
   ['Build do site público', 'scripts/build-site.js'],
   ['Privacidade do artefato público', 'scripts/test-public-privacy.js'],
   ['Publicação dos flashcards', 'scripts/validate-flashcards.js', '--site'],
-  ['Recomendações e filtros das questões', 'scripts/test-quiz-insights.cjs']
+  ['Recomendações e filtros das questões', 'scripts/test-quiz-insights.cjs'],
+  ['Variedade de conceitos no sorteio', 'scripts/test-question-variety.js']
 ];
 
 console.log('=== PREFLIGHT DO VAULT ===');

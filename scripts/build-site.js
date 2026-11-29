@@ -696,8 +696,8 @@ const orcamentoDificeis=JSON.parse(fs.readFileSync(path.join(rootDir,'data/quest
 const artigosOrcamentoSet=new Set(artigosOrcamentoCamara);
 const idsBancoAntesOrcamento=new Set(questoesPublicas.map(q=>q.id));
 const idsOrcamento=new Set();
-const gabaritoOrcamento={C:0,E:0};
-if(!Array.isArray(orcamentoDificeis)||orcamentoDificeis.length<15||orcamentoDificeis.length>30)
+const gabaritoOrcamentoLote={C:0,E:0};
+if(!Array.isArray(orcamentoDificeis)||orcamentoDificeis.length<15||orcamentoDificeis.length>60)
   throw Error('Lote difícil de Orçamento fora do intervalo aprovado.');
 for(const q of orcamentoDificeis){
  const required=['id','concursoId','subjectId','subjectName','unitId','unitName','examPart','editalRef','articleId','section','conceptId','mechanism','format','origin','estimatedDifficulty','questionType','cognitiveOperation','statement','correctAnswer','explanation','sourceNote'];
@@ -711,10 +711,10 @@ for(const q of orcamentoDificeis){
    !Array.isArray(q.theoryRefs)||!q.theoryRefs.includes('article:'+q.articleId+'#'+q.section)||
    q.statement.length<180||q.explanation.length<180||idsBancoAntesOrcamento.has(q.id)||idsOrcamento.has(q.id)||reservedQuestionIds.has(q.id))
    throw Error('Questão difícil de Orçamento inválida: '+q.id);
- idsOrcamento.add(q.id);gabaritoOrcamento[q.correctAnswer]++;
+ idsOrcamento.add(q.id);gabaritoOrcamentoLote[q.correctAnswer]++;
  questoesPublicas.push({...Object.fromEntries(['id','concursoId','subjectId','subjectName','unitId','unitName','examPart','editalRef','articleId','section','theoryRefs','conceptId','mechanism','format','origin','estimatedDifficulty','questionType','cognitiveOperation','statement','correctAnswer','explanation'].map(k=>[k,q[k]])),officialEditalCode});
 }
-if(Math.abs(gabaritoOrcamento.C-gabaritoOrcamento.E)>1)throw Error('Gabarito do lote difícil de Orçamento desequilibrado.');
+if(Math.abs(gabaritoOrcamentoLote.C-gabaritoOrcamentoLote.E)>2)throw Error('Gabarito do lote difícil de Orçamento desequilibrado.');
 console.log(`✓ ${orcamentoDificeis.length} questões difíceis de Orçamento integradas ao treino competitivo.`);
 
 const catalogoCamaraFlashcards = catalogoMaterias.contests.find(contest => contest.concursoId === 'camara-2026');

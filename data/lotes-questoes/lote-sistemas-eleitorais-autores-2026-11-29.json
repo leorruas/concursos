@@ -1,0 +1,352 @@
+[
+  {
+    "id": "cam-nov29sis2-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b3e8d1c74f209a65",
+    "section": "Autores, mecanismos e limites das hipóteses",
+    "theoryRefs": [
+      "article:art-b3e8d1c74f209a65#Autores, mecanismos e limites das hipóteses"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/23 - sistema eleitoral majoritario funcionamento e efeitos.md",
+      "section": "Autores, mecanismos e limites das hipóteses"
+    },
+    "conceptId": "sistemas-eleitorais-duverger-tendencia",
+    "mechanism": "duverger-tendencia",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mecanismos, autores e efeitos dos sistemas eleitorais, julgue os itens a seguir.\n\nSegundo Duverger, a pluralidade em distritos uninominais tende a favorecer a competição entre dois grandes partidos por efeitos mecânico e psicológico, e essa tendência se verifica necessariamente em toda eleição majoritária, de modo que a presença de três partidos relevantes em tal sistema refuta a hipótese.",
+    "correctAnswer": "E",
+    "explanation": "O efeito mecânico (votos de legendas menores viram poucas cadeiras) e o psicológico (eleitores e elites antecipam e coordenam) estão corretos na primeira parte. O erro é tratar a tendência como regra necessária: é condicionada, não destino universal, e um caso divergente não a refuta automaticamente.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sis2-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sis2-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b3e8d1c74f209a65",
+    "section": "Autores, mecanismos e limites das hipóteses",
+    "theoryRefs": [
+      "article:art-b3e8d1c74f209a65#Autores, mecanismos e limites das hipóteses"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/23 - sistema eleitoral majoritario funcionamento e efeitos.md",
+      "section": "Autores, mecanismos e limites das hipóteses"
+    },
+    "conceptId": "sistemas-eleitorais-cox-m-mais-um",
+    "mechanism": "cox-m-mais-um",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mecanismos, autores e efeitos dos sistemas eleitorais, julgue os itens a seguir.\n\nA regra M + 1, associada a Gary Cox, indica que, em distritos de magnitude M, tende a haver no máximo M + 1 concorrentes viáveis em determinado equilíbrio de coordenação, não sendo fórmula para contar o número de partidos de um país inteiro.",
+    "correctAnswer": "C",
+    "explanation": "Cox trabalha coordenação estratégica de candidatos, partidos e eleitores conforme a magnitude do distrito. M + 1 é limite teórico por distrito, em condições específicas de informação e coordenação, e não uma previsão do total de partidos nacionais.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sis2-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sis2-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b3e8d1c74f209a65",
+    "section": "Autores, mecanismos e limites das hipóteses",
+    "theoryRefs": [
+      "article:art-b3e8d1c74f209a65#Autores, mecanismos e limites das hipóteses"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/23 - sistema eleitoral majoritario funcionamento e efeitos.md",
+      "section": "Autores, mecanismos e limites das hipóteses"
+    },
+    "conceptId": "sistemas-eleitorais-lijphart-democracia-majoritaria",
+    "mechanism": "lijphart-democracia-majoritaria",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mecanismos, autores e efeitos dos sistemas eleitorais, julgue os itens a seguir.\n\nPara Lijphart, a expressão democracia majoritária designa exclusivamente o uso da maioria relativa ou absoluta na eleição presidencial, em contraste com a democracia consensual, que se define pelo uso de sistema eleitoral proporcional e se confunde com ele.",
+    "correctAnswer": "E",
+    "explanation": "Em Lijphart, democracia majoritária descreve um conjunto amplo de instituições, e não apenas a regra de vitória em uma eleição. Proporcionalidade e democracia consensual se relacionam em seus modelos, mas não são sinônimos; a afirmação reduz ambos ao desenho eleitoral.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sis2-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sis2-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b3e8d1c74f209a65",
+    "section": "Efeitos: expectativas, não equivalências lógicas",
+    "theoryRefs": [
+      "article:art-b3e8d1c74f209a65#Efeitos: expectativas, não equivalências lógicas"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/23 - sistema eleitoral majoritario funcionamento e efeitos.md",
+      "section": "Efeitos: expectativas, não equivalências lógicas"
+    },
+    "conceptId": "sistemas-eleitorais-voto-estrategico",
+    "mechanism": "voto-estrategico",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mecanismos, autores e efeitos dos sistemas eleitorais, julgue os itens a seguir.\n\nO eleitor que prefere a candidatura C, mas, por crer que só A e B são competitivas, vota em B para evitar a vitória de A pratica voto estratégico, distinto do voto sincero na primeira preferência, e a regra eleitoral afeta esse incentivo sem determiná-lo isoladamente.",
+    "correctAnswer": "C",
+    "explanation": "O voto estratégico depende de expectativas sobre candidaturas viáveis; o voto sincero recai na primeira preferência. A regra eleitoral cria incentivos, mas sondagens e contexto também pesam. As três partes são corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sis2-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sis2-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b3e8d1c74f209a65",
+    "section": "Efeitos: expectativas, não equivalências lógicas",
+    "theoryRefs": [
+      "article:art-b3e8d1c74f209a65#Efeitos: expectativas, não equivalências lógicas"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/23 - sistema eleitoral majoritario funcionamento e efeitos.md",
+      "section": "Efeitos: expectativas, não equivalências lógicas"
+    },
+    "conceptId": "sistemas-eleitorais-segundo-turno-transferencia",
+    "mechanism": "segundo-turno-transferencia",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mecanismos, autores e efeitos dos sistemas eleitorais, julgue os itens a seguir.\n\nA realização de segundo turno favorece acordos e reorganização de campanhas, e os votos da candidatura eliminada se transferem automaticamente, em termos matemáticos, para a candidatura com quem ela formou aliança, desde que todos os eleitores compareçam novamente.",
+    "correctAnswer": "E",
+    "explanation": "A primeira parte é correta: segunda votação favorece acordos e transferências de apoio. O erro é supor transferência automática ou obrigação de comparecimento; não há transferência matemática de votos e o comparecimento pode variar entre os turnos.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sis2-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sis2-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b3e8d1c74f209a65",
+    "section": "Efeitos: expectativas, não equivalências lógicas",
+    "theoryRefs": [
+      "article:art-b3e8d1c74f209a65#Efeitos: expectativas, não equivalências lógicas"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/23 - sistema eleitoral majoritario funcionamento e efeitos.md",
+      "section": "Efeitos: expectativas, não equivalências lógicas"
+    },
+    "conceptId": "sistemas-eleitorais-senado-igualdade-federativa",
+    "mechanism": "senado-igualdade-federativa",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mecanismos, autores e efeitos dos sistemas eleitorais, julgue os itens a seguir.\n\nA igualdade de três cadeiras por estado no Senado decorre da representação federativa prevista na Constituição, e não de característica necessária dos sistemas majoritários, pois a regra de maioria não determina sozinha como repartir cadeiras entre unidades territoriais.",
+    "correctAnswer": "C",
+    "explanation": "A isonomia federativa no Senado é escolha constitucional (CF, art. 46). Um sistema majoritário define como se vence, não quantas cadeiras cada território recebe; por isso as duas partes se sustentam.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sis2-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sis2-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2e96b7d14a53c80f",
+    "section": "Comparação teórica: fórmula, magnitude e efeitos",
+    "theoryRefs": [
+      "article:art-2e96b7d14a53c80f#Comparação teórica: fórmula, magnitude e efeitos"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/24 - sistema eleitoral proporcional quocientes listas e efeitos.md",
+      "section": "Comparação teórica: fórmula, magnitude e efeitos"
+    },
+    "conceptId": "sistemas-eleitorais-magnitude-ceteris",
+    "mechanism": "magnitude-ceteris",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mecanismos, autores e efeitos dos sistemas eleitorais, julgue os itens a seguir.\n\nDistritos de maior magnitude sempre produzem a presença de partidos menores no Legislativo, pois a magnitude distrital, isoladamente, basta para explicar a representação partidária, sendo irrelevantes a fórmula de cálculo, os limiares e a distribuição territorial dos votos.",
+    "correctAnswer": "E",
+    "explanation": "Magnitude é o número de cadeiras do distrito e, mantidas as outras condições, maior magnitude pode abrir espaço a partidos menores. O erro é tratar o efeito como automático e isolado: fórmula, limiares, regras de sobras e distribuição territorial dos votos também condicionam o resultado.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sis2-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sis2-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2e96b7d14a53c80f",
+    "section": "Comparação teórica: fórmula, magnitude e efeitos",
+    "theoryRefs": [
+      "article:art-2e96b7d14a53c80f#Comparação teórica: fórmula, magnitude e efeitos"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/24 - sistema eleitoral proporcional quocientes listas e efeitos.md",
+      "section": "Comparação teórica: fórmula, magnitude e efeitos"
+    },
+    "conceptId": "sistemas-eleitorais-descritiva-versus-partidaria",
+    "mechanism": "descritiva-versus-partidaria",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mecanismos, autores e efeitos dos sistemas eleitorais, julgue os itens a seguir.\n\nUm sistema pode converter votos em cadeiras de modo proporcional entre os partidos e, ainda assim, produzir sub-representação de grupos sociais, como mulheres e minorias raciais, entre os eleitos, pois a proporcionalidade partidária não garante representação descritiva.",
+    "correctAnswer": "C",
+    "explanation": "Proporcionalidade partidária mede a relação entre votos e cadeiras de cada legenda; representação descritiva trata da presença de grupos sociais. Uma não implica a outra, de modo que as duas afirmações se confirmam.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sis2-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sis2-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2e96b7d14a53c80f",
+    "section": "Quem ocupa as vagas e quem fica como suplente",
+    "theoryRefs": [
+      "article:art-2e96b7d14a53c80f#Quem ocupa as vagas e quem fica como suplente"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/24 - sistema eleitoral proporcional quocientes listas e efeitos.md",
+      "section": "Quem ocupa as vagas e quem fica como suplente"
+    },
+    "conceptId": "sistemas-eleitorais-lista-aberta-mais-votado",
+    "mechanism": "lista-aberta-mais-votado",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mecanismos, autores e efeitos dos sistemas eleitorais, julgue os itens a seguir.\n\nNa lista aberta brasileira, a candidatura mais votada em todo o estado é necessariamente eleita, e a definição prévia da ordem dos candidatos pelo partido é característica desse modelo, não da lista fechada.",
+    "correctAnswer": "E",
+    "explanation": "Na lista aberta a ordem se define pela votação nominal dentro da legenda, e a candidatura mais votada pode não se eleger se seu partido ou federação não conquistar cadeira. A ordem previamente definida pelo partido caracteriza a lista fechada, não a aberta: as duas partes estão invertidas ou incorretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sis2-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sis2-g1-10",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2e96b7d14a53c80f",
+    "section": "Quem ocupa as vagas e quem fica como suplente",
+    "theoryRefs": [
+      "article:art-2e96b7d14a53c80f#Quem ocupa as vagas e quem fica como suplente"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/24 - sistema eleitoral proporcional quocientes listas e efeitos.md",
+      "section": "Quem ocupa as vagas e quem fica como suplente"
+    },
+    "conceptId": "sistemas-eleitorais-lista-fechada-flexivel",
+    "mechanism": "lista-fechada-flexivel",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de mecanismos, autores e efeitos dos sistemas eleitorais, julgue os itens a seguir.\n\nA lista fechada, em que o partido determina previamente a ordem dos candidatos, não é o modelo brasileiro para deputado e vereador, e o fato de um sistema ser proporcional não define, por si só, se a lista é aberta, fechada ou flexível.",
+    "correctAnswer": "C",
+    "explanation": "A proporcionalidade diz respeito à conversão de votos em cadeiras; a lista é outro eixo, que trata de quem ocupa as vagas. A lista flexível permite ao eleitor afetar uma ordem predefinida. O modelo brasileiro para deputado e vereador é de lista aberta.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sis2-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

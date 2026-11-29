@@ -2,6 +2,8 @@
 
 > Conteúdo transferido do AGENTS.md em 22/11/2026. Em caso de conflito, prevalecem as regras da raiz, seguidas da regra específica mais recente.
 
+> **Desde 29/11/2026 não há GitHub Actions neste repositório.** Testes, preflight e deploy rodam localmente por `scripts/publicar.sh` (modos `testar`, `site` e o padrão, que envia a `main` por fast-forward e publica o `_site` na branch gerada `gh-pages`). O Pages serve a branch `gh-pages`. Onde este texto fala em workflow, check "Preflight público", `pages.yml` ou `codex/preflight/<nome>`, vale o `publicar.sh`: o portão é o script local e o "main vermelho" é uma falha dele ou de `scripts/verify-live-pages.js`. Um hook de pre-push (`.githooks`, ativado por `scripts/publicar.sh --instalar-hooks`) bloqueia push direto na `main`.
+
 ## Política de execução direta no repositório público (20/11/2026)
 
 **Preferência expressa do usuário:** em `leorruas/concursos`, implementar e concluir correções e edições editoriais rotineiras **diretamente na `main`**, com commits pequenos, leitura do SHA atual, verificações disponíveis, confirmação do workflow e publicação. **Não abrir PRs rotineiros nem deixar o usuário com a tarefa pendente de integração.** Não converter uma única solicitação em múltiplas etapas de PR e merge, nem pedir autorização adicional para concluir uma correção já solicitada. Se houver falha, reparar antes de declarar conclusão.

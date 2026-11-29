@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Bloqueia push direto para a main: a publicação passa por scripts/publicar.sh (testes locais + deploy).
+while read -r local_ref local_sha remote_ref remote_sha; do
+  if [ "$remote_ref" = "refs/heads/main" ] && [ "${PUBLICAR_OK:-}" != "1" ]; then
+    echo "Push para a main bloqueado. Use: scripts/publicar.sh" >&2
+    exit 1
+  fi
+done
+exit 0

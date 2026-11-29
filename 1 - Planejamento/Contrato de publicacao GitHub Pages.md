@@ -8,6 +8,8 @@ updated: 2026-10-09
 
 # Contrato de publicação — GitHub Pages
 
+> **Desde 29/11/2026 não há GitHub Actions neste repositório.** Testes, preflight e deploy rodam localmente por `scripts/publicar.sh` (modos `testar`, `site` e o padrão, que envia a `main` por fast-forward e publica o `_site` na branch gerada `gh-pages`). O Pages serve a branch `gh-pages`. Onde este texto fala em workflow, check "Preflight público", `pages.yml` ou `codex/preflight/<nome>`, vale o `publicar.sh`: o portão é o script local e o "main vermelho" é uma falha dele ou de `scripts/verify-live-pages.js`. Um hook de pre-push (`.githooks`, ativado por `scripts/publicar.sh --instalar-hooks`) bloqueia push direto na `main`.
+
 Este documento define quando uma criação ou alteração de conteúdo público pode ser considerada concluída. O repositório GitHub é a fonte de conteúdo; o GitHub Pages é a superfície pública de estudo. **Commit realizado não é sinônimo de publicação concluída.**
 
 ## Escopo público

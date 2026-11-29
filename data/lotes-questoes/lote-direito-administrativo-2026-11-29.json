@@ -1,0 +1,431 @@
+[
+  {
+    "id": "cam-nov29c-atos-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / 2.1",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-61c7724cba33648a",
+    "section": "Limites à anulação: prazo decadencial de 5 anos (art. 54 da Lei nº 9.784/1999)",
+    "theoryRefs": [
+      "article:art-61c7724cba33648a#Limites à anulação: prazo decadencial de 5 anos (art. 54 da Lei nº 9.784/1999)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/17 - anulacao revogacao convalidacao e extincao de atos administrativos.md",
+      "section": "Limites à anulação: prazo decadencial de 5 anos (art. 54 da Lei nº 9.784/1999)"
+    },
+    "conceptId": "anulacao-decadencia-5-anos",
+    "mechanism": "primeiro-pagamento-e-boa-fe",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em março de 2019, uma chefia de unidade de órgão federal, sem a competência para a decisão, mas em matéria não exclusiva de autoridade determinada, concedeu a uma servidora uma vantagem pecuniária mensal. O primeiro pagamento ocorreu em março de 2019, e a servidora recebeu os valores de boa-fé. Em novembro de 2026, a autoridade competente do órgão pretende anular o ato por vício de competência.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO direito de a Administração anular o ato decaiu, porque transcorreram mais de cinco anos do primeiro pagamento sem que haja má-fé comprovada da beneficiária.",
+    "correctAnswer": "C",
+    "explanation": "O ato gerou efeito favorável à servidora. O direito de anular esses atos decai em cinco anos, e nas prestações patrimoniais periódicas o prazo conta-se do primeiro pagamento (Lei nº 9.784/1999, art. 54, caput e § 1º), salvo má-fé comprovada. De março de 2019 a novembro de 2026 passaram mais de sete anos, e a boa-fé está no enunciado. Se houvesse má-fé comprovada, a decadência seria afastada.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29c-atos"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29c-atos-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / 2.1",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-61c7724cba33648a",
+    "section": "Limites à anulação: prazo decadencial de 5 anos (art. 54 da Lei nº 9.784/1999)",
+    "theoryRefs": [
+      "article:art-61c7724cba33648a#Limites à anulação: prazo decadencial de 5 anos (art. 54 da Lei nº 9.784/1999)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/17 - anulacao revogacao convalidacao e extincao de atos administrativos.md",
+      "section": "Limites à anulação: prazo decadencial de 5 anos (art. 54 da Lei nº 9.784/1999)"
+    },
+    "conceptId": "anulacao-ma-fe-comprovada",
+    "mechanism": "mera-alegacao-nao-afasta-decadencia",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em março de 2019, uma chefia de unidade de órgão federal, sem a competência para a decisão, mas em matéria não exclusiva de autoridade determinada, concedeu a uma servidora uma vantagem pecuniária mensal. O primeiro pagamento ocorreu em março de 2019, e a servidora recebeu os valores de boa-fé. Em novembro de 2026, a autoridade competente do órgão pretende anular o ato por vício de competência.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEm hipótese distinta, o simples despacho da autoridade afirmando que a servidora agiu de má-fé, sem prova, bastaria para afastar o prazo decadencial de cinco anos.",
+    "correctAnswer": "E",
+    "explanation": "A exceção do art. 54 exige má-fé comprovada. A afirmação da autoridade, sem demonstração no processo, não afasta o prazo: a decadência protege o destinatário contra a revisão indefinida de atos favoráveis. A confusão provável é tratar a suspeita como prova. Alteração que mudaria o julgamento: se a má-fé estivesse demonstrada com garantia de defesa.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29c-atos"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29c-atos-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / 2.1",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-61c7724cba33648a",
+    "section": "Conceito e pressupostos dogmáticos",
+    "theoryRefs": [
+      "article:art-61c7724cba33648a#Conceito e pressupostos dogmáticos"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/17 - anulacao revogacao convalidacao e extincao de atos administrativos.md",
+      "section": "Conceito e pressupostos dogmáticos"
+    },
+    "conceptId": "convalidacao-requisitos-art55",
+    "mechanism": "defeito-sanavel-sem-lesao-nem-prejuizo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em março de 2019, uma chefia de unidade de órgão federal, sem a competência para a decisão, mas em matéria não exclusiva de autoridade determinada, concedeu a uma servidora uma vantagem pecuniária mensal. O primeiro pagamento ocorreu em março de 2019, e a servidora recebeu os valores de boa-fé. Em novembro de 2026, a autoridade competente do órgão pretende anular o ato por vício de competência.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe o ato fosse recente e o vício de competência não exclusiva fosse sanável, sem lesão ao interesse público nem prejuízo a terceiros, a autoridade competente poderia convalidá-lo.",
+    "correctAnswer": "C",
+    "explanation": "A convalidação corrige defeito sanável e preserva os efeitos do ato quando não há lesão ao interesse público nem prejuízo a terceiros (Lei nº 9.784/1999, art. 55). Vício de competência em matéria não exclusiva é o exemplo clássico: a autoridade competente ratifica o ato. Se a competência fosse exclusiva, ou se houvesse prejuízo a terceiros, o caminho seria a anulação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29c-atos"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29c-atos-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / 2.1",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-61c7724cba33648a",
+    "section": "Efeitos temporais: eficácia prospectiva (*ex nunc*)",
+    "theoryRefs": [
+      "article:art-61c7724cba33648a#Efeitos temporais: eficácia prospectiva (*ex nunc*)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/17 - anulacao revogacao convalidacao e extincao de atos administrativos.md",
+      "section": "Efeitos temporais: eficácia prospectiva (*ex nunc*)"
+    },
+    "conceptId": "revogacao-efeitos-ex-nunc",
+    "mechanism": "revogacao-nao-apaga-o-passado",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em março de 2019, uma chefia de unidade de órgão federal, sem a competência para a decisão, mas em matéria não exclusiva de autoridade determinada, concedeu a uma servidora uma vantagem pecuniária mensal. O primeiro pagamento ocorreu em março de 2019, e a servidora recebeu os valores de boa-fé. Em novembro de 2026, a autoridade competente do órgão pretende anular o ato por vício de competência.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe o ato fosse válido e a Administração o retirasse por razões de conveniência e oportunidade, a revogação teria efeitos retroativos, apagando os pagamentos já realizados.",
+    "correctAnswer": "E",
+    "explanation": "Revogar é retirar ato válido por motivo de conveniência e oportunidade, e os efeitos são em regra prospectivos (ex nunc), respeitados os direitos adquiridos. Quem tem efeito retroativo (ex tunc) é a anulação, que ataca vício de legalidade, e mesmo assim com ressalvas para terceiros de boa-fé. A afirmação troca os efeitos de um instituto pelos do outro.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29c-atos"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29c-deleg-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / 4.4",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c61cca38ed36e424",
+    "section": "4.2 As vedações absolutas à delegação: o mnemônico NO-RE-EX (art. 13)",
+    "theoryRefs": [
+      "article:art-c61cca38ed36e424#4.2 As vedações absolutas à delegação: o mnemônico NO-RE-EX (art. 13)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md",
+      "section": "4.2 As vedações absolutas à delegação: o mnemônico NO-RE-EX (art. 13)"
+    },
+    "conceptId": "delegacao-recurso-administrativo-vedado",
+    "mechanism": "no-re-ex",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O superintendente de uma autarquia federal, por razões técnicas e territoriais, delegou por ato publicado em meio oficial duas competências a gerente regional vinculado a outro órgão, sem subordinação hierárquica ao superintendente: a decisão sobre pedidos individuais de autorização de funcionamento e o julgamento dos recursos administrativos contra multas. Em outra situação, avocou, sem justificativa e sem prazo, a competência que a lei atribuía exclusivamente a um coordenador subordinado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA delegação do julgamento dos recursos administrativos é válida, pois o gerente regional pode receber competências mesmo sem subordinação ao delegante.",
+    "correctAnswer": "E",
+    "explanation": "Delegar não exige hierarquia (Lei nº 9.784/1999, art. 12), mas o art. 13 proíbe delegar a decisão de recursos administrativos, a edição de atos normativos e as matérias de competência exclusiva. O gerente poderia receber os pedidos individuais; o julgamento dos recursos, não. A diferença está no objeto da competência, não no vínculo entre as autoridades.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29c-deleg"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29c-deleg-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / 4.4",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c61cca38ed36e424",
+    "section": "4.1 Pressupostos e características da delegação (arts. 12 e 14)",
+    "theoryRefs": [
+      "article:art-c61cca38ed36e424#4.1 Pressupostos e características da delegação (arts. 12 e 14)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md",
+      "section": "4.1 Pressupostos e características da delegação (arts. 12 e 14)"
+    },
+    "conceptId": "delegacao-sem-hierarquia",
+    "mechanism": "razoes-tecnicas-territoriais",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O superintendente de uma autarquia federal, por razões técnicas e territoriais, delegou por ato publicado em meio oficial duas competências a gerente regional vinculado a outro órgão, sem subordinação hierárquica ao superintendente: a decisão sobre pedidos individuais de autorização de funcionamento e o julgamento dos recursos administrativos contra multas. Em outra situação, avocou, sem justificativa e sem prazo, a competência que a lei atribuía exclusivamente a um coordenador subordinado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA delegação da decisão sobre os pedidos individuais de autorização pôde ser feita a gerente de órgão não subordinado, por motivos técnicos e territoriais, desde que o ato fixasse matérias, limites e duração e fosse publicado.",
+    "correctAnswer": "C",
+    "explanation": "O art. 12 permite delegar parte da competência a órgão ou titular, ainda que não subordinado, se não houver impedimento legal e houver conveniência técnica, social, econômica, jurídica ou territorial. O art. 14 exige que o ato indique matérias, poderes, limites, duração e objetivos e seja publicado em meio oficial. A hierarquia só é exigida na avocação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29c-deleg"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29c-deleg-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / 4.4",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c61cca38ed36e424",
+    "section": "5.1 Requisitos legais cumulativos da avocação (art. 15)",
+    "theoryRefs": [
+      "article:art-c61cca38ed36e424#5.1 Requisitos legais cumulativos da avocação (art. 15)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md",
+      "section": "5.1 Requisitos legais cumulativos da avocação (art. 15)"
+    },
+    "conceptId": "avocacao-requisitos-cumulativos",
+    "mechanism": "excepcional-justificada-temporaria",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O superintendente de uma autarquia federal, por razões técnicas e territoriais, delegou por ato publicado em meio oficial duas competências a gerente regional vinculado a outro órgão, sem subordinação hierárquica ao superintendente: a decisão sobre pedidos individuais de autorização de funcionamento e o julgamento dos recursos administrativos contra multas. Em outra situação, avocou, sem justificativa e sem prazo, a competência que a lei atribuía exclusivamente a um coordenador subordinado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA avocação foi legítima, pois o superintendente é hierarquicamente superior ao coordenador e pode atrair as competências dele quando entender conveniente.",
+    "correctAnswer": "E",
+    "explanation": "A hierarquia é requisito, mas não o único. A avocação do art. 15 é excepcional, exige motivos relevantes devidamente justificados e é temporária, e não alcança competência exclusiva do subordinado. A chefia tentou uma avocação permanente, sem justificativa, de competência exclusiva. Se a autoridade justificasse motivo relevante, por tempo limitado, e a competência não fosse exclusiva, a avocação seria possível.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29c-deleg"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29c-deleg-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / 4.4",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c61cca38ed36e424",
+    "section": "4.1 Pressupostos e características da delegação (arts. 12 e 14)",
+    "theoryRefs": [
+      "article:art-c61cca38ed36e424#4.1 Pressupostos e características da delegação (arts. 12 e 14)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md",
+      "section": "4.1 Pressupostos e características da delegação (arts. 12 e 14)"
+    },
+    "conceptId": "delegacao-autoria-da-decisao",
+    "mechanism": "decisao-editada-pelo-delegado",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O superintendente de uma autarquia federal, por razões técnicas e territoriais, delegou por ato publicado em meio oficial duas competências a gerente regional vinculado a outro órgão, sem subordinação hierárquica ao superintendente: a decisão sobre pedidos individuais de autorização de funcionamento e o julgamento dos recursos administrativos contra multas. Em outra situação, avocou, sem justificativa e sem prazo, a competência que a lei atribuía exclusivamente a um coordenador subordinado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAo decidir os pedidos individuais, o gerente regional deve mencionar expressamente que atua por delegação, e a decisão será considerada editada por ele, e não pelo superintendente.",
+    "correctAnswer": "C",
+    "explanation": "Na delegação, o ato decisório deve mencionar essa qualidade e é considerado editado pela autoridade delegada (Lei nº 9.784/1999, art. 14, § 3º). Isso identifica quem responde pela decisão e quem pode ser acionado em recurso. Contraexemplo: tratar a decisão como do delegante só porque ele pode revogar a delegação a qualquer tempo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29c-deleg"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29c-proc-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / 4.4",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-bc65879a85f5b5d8",
+    "section": "1.1 Impedimento (art. 18): presunção absoluta e dever de abstenção",
+    "theoryRefs": [
+      "article:art-bc65879a85f5b5d8#1.1 Impedimento (art. 18): presunção absoluta e dever de abstenção"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md",
+      "section": "1.1 Impedimento (art. 18): presunção absoluta e dever de abstenção"
+    },
+    "conceptId": "impedimento-litigio-com-interessado",
+    "mechanism": "dever-de-comunicar-e-abster-se",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nCarlos está impedido de atuar no processo e, se não comunicar o fato à autoridade competente, comete falta grave para efeitos disciplinares.",
+    "correctAnswer": "C",
+    "explanation": "O servidor que litiga, judicial ou administrativamente, com o interessado está impedido (Lei nº 9.784/1999, art. 18, III). Deve comunicar o fato à autoridade competente e abster-se de atuar, e a omissão é falta grave para efeitos disciplinares (art. 19). O impedimento é objetivo: não depende de prova de que Carlos favoreceria alguém.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29c-proc"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29c-proc-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / 4.4",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-bc65879a85f5b5d8",
+    "section": "1.2 Suspeição (art. 20): presunção relativa e arguição",
+    "theoryRefs": [
+      "article:art-bc65879a85f5b5d8#1.2 Suspeição (art. 20): presunção relativa e arguição"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md",
+      "section": "1.2 Suspeição (art. 20): presunção relativa e arguição"
+    },
+    "conceptId": "suspeicao-depende-de-arguicao",
+    "mechanism": "arguir-e-examinar",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAssim como no impedimento, a inimizade notória afasta automaticamente a servidora, sem necessidade de arguição pelo interessado.",
+    "correctAnswer": "E",
+    "explanation": "A suspeição por amizade íntima ou inimizade notória pode ser arguida pelo interessado e é examinada no caso concreto (art. 20). Já o impedimento decorre das hipóteses objetivas do art. 18. Por isso a alegação foi apreciada e pôde ser indeferida. A afirmação trata a suspeição como se fosse automática.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29c-proc"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29c-proc-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / 4.4",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-bc65879a85f5b5d8",
+    "section": "1.2 Suspeição (art. 20): presunção relativa e arguição",
+    "theoryRefs": [
+      "article:art-bc65879a85f5b5d8#1.2 Suspeição (art. 20): presunção relativa e arguição"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md",
+      "section": "1.2 Suspeição (art. 20): presunção relativa e arguição"
+    },
+    "conceptId": "suspeicao-recurso-sem-efeito-suspensivo",
+    "mechanism": "art21",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO recurso do interessado contra o indeferimento da arguição de suspeição suspende o andamento do processo até o julgamento.",
+    "correctAnswer": "E",
+    "explanation": "O indeferimento da alegação de suspeição pode ser recorrido, mas sem efeito suspensivo (art. 21). O processo segue enquanto o recurso é analisado. A regra geral do art. 61 também é a ausência de efeito suspensivo. Se a lei dissesse o contrário, a conclusão mudaria, mas ela diz que o recurso não paralisa o processo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29c-proc"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29c-proc-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / 4.4",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-bc65879a85f5b5d8",
+    "section": "4. Confronto crucial: *reformatio in pejus* no recurso versus vedação na revisão",
+    "theoryRefs": [
+      "article:art-bc65879a85f5b5d8#4. Confronto crucial: *reformatio in pejus* no recurso versus vedação na revisão"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md",
+      "section": "4. Confronto crucial: *reformatio in pejus* no recurso versus vedação na revisão"
+    },
+    "conceptId": "reformatio-in-pejus-no-recurso",
+    "mechanism": "ciencia-previa-do-recorrente",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo julgamento do recurso, a autoridade pode agravar a multa, desde que cientifique o recorrente para que formule alegações antes da decisão final.",
+    "correctAnswer": "C",
+    "explanation": "Ao decidir o recurso, o órgão pode confirmar, modificar, anular ou revogar a decisão, inclusive agravando a situação do recorrente, desde que o cientifique para manifestação (Lei nº 9.784/1999, art. 64). Pedir a redução da multa não impede a autoridade de aumentá-la, desde que respeite o contraditório. O recorrente tem o risco, mas também a chance de se defender.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29c-proc"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29c-proc-05",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / 4.4",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-bc65879a85f5b5d8",
+    "section": "4. Confronto crucial: *reformatio in pejus* no recurso versus vedação na revisão",
+    "theoryRefs": [
+      "article:art-bc65879a85f5b5d8#4. Confronto crucial: *reformatio in pejus* no recurso versus vedação na revisão"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md",
+      "section": "4. Confronto crucial: *reformatio in pejus* no recurso versus vedação na revisão"
+    },
+    "conceptId": "revisao-proibe-agravamento",
+    "mechanism": "art65-paragrafo-unico",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPosteriormente, se surgissem fatos novos que justificassem a revisão do processo sancionador, a autoridade poderia aproveitá-la para elevar a multa já aplicada.",
+    "correctAnswer": "E",
+    "explanation": "A revisão do processo sancionador, a qualquer tempo e diante de fatos novos ou circunstâncias relevantes, serve para adequar a sanção, e dela não pode resultar agravamento (art. 65, parágrafo único). A piora é admitida no recurso (art. 64), com ciência prévia, mas vedada na revisão. Alteração que mudaria o julgamento: se a discussão fosse sobre o recurso e não a revisão.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29c-proc"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  }
+]

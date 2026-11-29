@@ -1,0 +1,114 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Itens curtos de comunicação ainda não respondidos (IDs conferidos no D1) reescritos com regra e aplicação no mesmo enunciado; ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-di-chamada-acionavel",
+      "correctAnswer": "C",
+      "statement": "Uma chamada para ação explicita uma ação que o destinatário pode realizar e indica onde executá-la. Assim, em uma peça informativa, a frase “Consulte a pauta da próxima reunião no portal” exerce essa função.",
+      "explanationAppend": "A frase indica a ação (consultar a pauta) e o lugar (o portal)."
+    },
+    {
+      "id": "cam-di-referencia-auditiva",
+      "correctAnswer": "C",
+      "statement": "A referência espacial depende de um elemento visual ausente no rádio, e o caminho precisa ser recuperável pelo canal auditivo. Por isso, ao transformar uma instrução de cartaz em spot de rádio, convém substituir “acesse pelo código ao lado” por um caminho que o ouvinte possa identificar pela fala.",
+      "explanationAppend": "O canal auditivo exige referência recuperável pela fala."
+    },
+    {
+      "id": "cam-di-teste-de-execucao",
+      "correctAnswer": "C",
+      "statement": "Preferência declarada e sucesso observado na tarefa medem aspectos distintos, e o objetivo da chamada orienta qual evidência priorizar. Assim, em um teste de duas chamadas, maior preferência declarada pela primeira e maior taxa de localização correta do formulário pela segunda sustentam conclusões diferentes sobre as peças.",
+      "explanationAppend": "Preferência e desempenho medem coisas diferentes."
+    },
+    {
+      "id": "cam-di-expressividade-e-promessa",
+      "correctAnswer": "E",
+      "statement": "Em uma peça para promover o acompanhamento de audiências, a frase “sua sugestão será incorporada ao relatório” promete um resultado que não decorre do procedimento. Por isso, ela é apenas um apelo persuasivo quando o procedimento garante a análise, mas não a incorporação.",
+      "explanationAppend": "A promessa vai além da garantia efetivamente prevista, a análise, e por isso não é mero apelo persuasivo."
+    },
+    {
+      "id": "cam-di-comparabilidade-do-instrumento",
+      "correctAnswer": "C",
+      "statement": "Reconhecer uma alternativa e formular espontaneamente uma resposta são tarefas distintas. Assim, comparar uma pesquisa de múltipla escolha na linha de base com uma pergunta aberta na medição final pode confundir mudança de conhecimento com mudança no instrumento.",
+      "explanationAppend": "A comparação exige medidas suficientemente equivalentes."
+    },
+    {
+      "id": "cam-di-pico-e-diagnostico",
+      "correctAnswer": "E",
+      "statement": "Uma atualização da etiqueta de medição pode interromper o registro sem alterar o tráfego real, de modo que é preciso verificar a coleta e fontes de comparação. Por isso, se o painel acusa queda de tráfego logo após a atualização, o primeiro alerta basta para concluir que as visitas reais diminuíram.",
+      "explanationAppend": "A queda pode ser falha de coleta, e não de visitas."
+    },
+    {
+      "id": "cam-di-representatividade-e-autoselecao",
+      "correctAnswer": "E",
+      "statement": "Em uma enquete voluntária respondida apenas por quem concluiu uma inscrição, há seleção por conclusão e autosseleção. Por isso, ela estima a taxa de compreensão entre todos os visitantes, desde que obtenha milhares de respostas.",
+      "explanationAppend": "Uma amostra numerosa não elimina a exclusão de quem abandonou nem a autosseleção."
+    },
+    {
+      "id": "cam-di-custo-nao-monetario",
+      "correctAnswer": "C",
+      "statement": "O valor percebido considera benefícios e custos percebidos, como deslocamento e tempo, e o preço zero elimina apenas o desembolso pela entrada. Assim, mesmo com entrada gratuita em duas exposições, a distância até o local pode reduzir o valor percebido de uma delas para um visitante.",
+      "explanationAppend": "Custo não monetário também reduz o valor percebido."
+    },
+    {
+      "id": "cam-di-satisfacao-e-expectativa",
+      "correctAnswer": "E",
+      "statement": "A satisfação depende da comparação com expectativas, de modo que a mesma qualidade percebida pode confirmar uma expectativa e frustrar outra. Por isso, quando dois visitantes avaliam a qualidade de uma exposição com a mesma nota, o que esperava uma experiência melhor necessariamente fica tão satisfeito quanto o outro.",
+      "explanationAppend": "Mesma nota de qualidade não implica mesma satisfação."
+    },
+    {
+      "id": "cam-di-efeito-imediato-e-reputacao",
+      "correctAnswer": "E",
+      "statement": "Uma pesquisa realizada logo após um evento descreve a imagem entre os entrevistados naquele momento, enquanto a reputação acumulada exige evidência sobre percepções formadas ao longo do tempo. Por isso, essa pesquisa basta para medir a reputação acumulada da instituição ao longo dos anos.",
+      "explanationAppend": "A medida pontual não mede reputação acumulada."
+    },
+    {
+      "id": "cam-di-comunicado-interno-isolado",
+      "correctAnswer": "E",
+      "statement": "Um aviso interno sobre manutenção predial cumpre função informativa, e a existência de um programa de endomarketing exigiria ações articuladas com objetivos voltados ao público interno. Por isso, o envio isolado desse aviso demonstra, por si, a existência de programa de endomarketing.",
+      "explanationAppend": "Um comunicado isolado não evidencia programa."
+    },
+    {
+      "id": "cam-di-coerencia-entre-incentivos-e-mensagem",
+      "correctAnswer": "C",
+      "statement": "Mensagens e incentivos podem passar sinais divergentes sobre a conduta esperada, e a adesão depende também das práticas de gestão percebidas pelos empregados. Assim, uma campanha interna que incentiva a cooperação entre áreas pode perder credibilidade se a avaliação premiar apenas resultados individuais obtidos em competição com colegas.",
+      "explanationAppend": "A incoerência entre discurso e incentivo reduz a credibilidade."
+    },
+    {
+      "id": "cam-di-influencia-sem-autoridade-de-compra",
+      "correctAnswer": "C",
+      "statement": "Definir requisitos técnicos afeta as alternativas consideradas, e a aprovação pode permanecer com outro integrante do centro de compras. Assim, quem define os requisitos técnicos de um equipamento pode atuar como influenciador da compra organizacional mesmo sem autoridade para aprovar a aquisição.",
+      "explanationAppend": "Influenciar não é aprovar."
+    },
+    {
+      "id": "cam-di-demanda-e-capacidade-de-atendimento",
+      "correctAnswer": "C",
+      "statement": "A segmentação de comunicação adapta a mensagem às necessidades de cada grupo, mas a elegibilidade depende das condições do serviço, que podem ser comuns a todos. Assim, ao preparar orientações diferentes para organizações pequenas e grandes sobre o mesmo serviço, a adequação das mensagens não altera, por si, as condições de elegibilidade.",
+      "explanationAppend": "Adaptar a mensagem não muda as condições do serviço."
+    },
+    {
+      "id": "cam-di-pagamento-e-controle-editorial",
+      "correctAnswer": "C",
+      "statement": "O anúncio comprado em rede social usa distribuição paga, e o portal institucional é canal sob controle editorial próprio. Assim, uma campanha pode divulgar a mesma mensagem nas duas modalidades, combinando mídia paga e própria.",
+      "explanationAppend": "O conteúdo pode ser igual em ambas as modalidades."
+    },
+    {
+      "id": "cam-di-avaliacao-por-criterios",
+      "correctAnswer": "C",
+      "statement": "A coleta de informações forma o conjunto de opções, e a ordenação aplica critérios a esse conjunto antes da escolha. Assim, a pessoa que já reuniu informações sobre três assinaturas e as ordena pelo custo e pela flexibilidade de cancelamento está na etapa de avaliação das alternativas.",
+      "explanationAppend": "Coletar é uma etapa; avaliar por critérios é a seguinte."
+    },
+    {
+      "id": "cam-di-variedade-e-insatisfacao",
+      "correctAnswer": "E",
+      "statement": "O modelo admite a troca motivada pelo desejo de variar quando há diferenças percebidas e baixo envolvimento, sem que a troca implique avaliação negativa da marca anterior. Por isso, o comprador de baixo envolvimento que percebe diferenças entre sabores e alterna marcas, mesmo satisfeito com a anterior, age de modo incompatível com a busca de variedade, que pressupõe insatisfação.",
+      "explanationAppend": "A busca de variedade não pressupõe insatisfação."
+    },
+    {
+      "id": "cam-di-nao-uso-e-preferencia",
+      "correctAnswer": "E",
+      "statement": "O abandono de um pedido de serviço público ao descobrir que não se preenche um requisito de acesso tem uma barreira de elegibilidade identificada. Por isso, essa pessoa demonstrou preferência por um serviço concorrente.",
+      "explanationAppend": "Para inferir preferência por alternativa concorrente, seria necessário observar a existência da alternativa e evidência da escolha."
+    }
+  ]
+}

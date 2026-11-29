@@ -31467,10 +31467,12 @@
         "path": "3 - Materias/Comunicacao/93 - redacao publicitaria textos formatos e adequacao ao meio.md",
         "section": "Anatomia de uma peça: funções textuais diferentes"
       },
-      "statement": "Em uma peça informativa, a frase “Consulte a pauta da próxima reunião no portal” exerce função de chamada para ação.",
+      "statement": "Uma chamada para ação explicita uma ação que o destinatário pode realizar e indica onde executá-la. Assim, em uma peça informativa, a frase “Consulte a pauta da próxima reunião no portal” exerce essa função.",
       "correctAnswer": "C",
-      "explanation": "A frase explicita uma ação que o destinatário pode realizar e indica onde executá-la.",
-      "reviewEvidence": "Cotejo editorial com Anatomia de uma peça: funções textuais diferentes do artigo 93 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "A frase explicita uma ação que o destinatário pode realizar e indica onde executá-la. A frase indica a ação (consultar a pauta) e o lugar (o portal).",
+      "reviewEvidence": "Cotejo editorial com Anatomia de uma peça: funções textuais diferentes do artigo 93 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Em uma peça informativa, a frase “Consulte a pauta da próxima reunião no portal” exerce função de chamada para ação.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-precisao-da-condicao",
@@ -31525,10 +31527,12 @@
         "path": "3 - Materias/Comunicacao/93 - redacao publicitaria textos formatos e adequacao ao meio.md",
         "section": "Adaptação por suporte: o mesmo objetivo, textos diferentes"
       },
-      "statement": "Ao transformar uma instrução de cartaz em spot de rádio, convém substituir “acesse pelo código ao lado” por um caminho que o ouvinte possa identificar pela fala.",
+      "statement": "A referência espacial depende de um elemento visual ausente no rádio, e o caminho precisa ser recuperável pelo canal auditivo. Por isso, ao transformar uma instrução de cartaz em spot de rádio, convém substituir “acesse pelo código ao lado” por um caminho que o ouvinte possa identificar pela fala.",
       "correctAnswer": "C",
-      "explanation": "A referência espacial depende de um elemento visual ausente no rádio. O caminho precisa ser recuperável pelo canal auditivo.",
-      "reviewEvidence": "Cotejo editorial com Adaptação por suporte: o mesmo objetivo, textos diferentes do artigo 93 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "A referência espacial depende de um elemento visual ausente no rádio. O caminho precisa ser recuperável pelo canal auditivo. O canal auditivo exige referência recuperável pela fala.",
+      "reviewEvidence": "Cotejo editorial com Adaptação por suporte: o mesmo objetivo, textos diferentes do artigo 93 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Ao transformar uma instrução de cartaz em spot de rádio, convém substituir “acesse pelo código ao lado” por um caminho que o ouvinte possa identificar pela fala.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-adaptacao-e-elegibilidade",
@@ -31583,10 +31587,12 @@
         "path": "3 - Materias/Comunicacao/93 - redacao publicitaria textos formatos e adequacao ao meio.md",
         "section": "Critérios de revisão e teste redacional"
       },
-      "statement": "Em um teste de duas chamadas, maior preferência declarada pela primeira e maior taxa de localização correta do formulário pela segunda sustentam conclusões diferentes sobre as peças.",
+      "statement": "Preferência declarada e sucesso observado na tarefa medem aspectos distintos, e o objetivo da chamada orienta qual evidência priorizar. Assim, em um teste de duas chamadas, maior preferência declarada pela primeira e maior taxa de localização correta do formulário pela segunda sustentam conclusões diferentes sobre as peças.",
       "correctAnswer": "C",
-      "explanation": "Preferência declarada e sucesso observado na tarefa medem aspectos distintos. O objetivo da chamada orienta qual evidência priorizar.",
-      "reviewEvidence": "Cotejo editorial com Critérios de revisão e teste redacional do artigo 93 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "Preferência declarada e sucesso observado na tarefa medem aspectos distintos. O objetivo da chamada orienta qual evidência priorizar. Preferência e desempenho medem coisas diferentes.",
+      "reviewEvidence": "Cotejo editorial com Critérios de revisão e teste redacional do artigo 93 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Em um teste de duas chamadas, maior preferência declarada pela primeira e maior taxa de localização correta do formulário pela segunda sustentam conclusões diferentes sobre as peças.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-expressividade-e-promessa",
@@ -31611,10 +31617,12 @@
         "path": "3 - Materias/Comunicacao/93 - redacao publicitaria textos formatos e adequacao ao meio.md",
         "section": "Funções das frases e dos recursos retóricos"
       },
-      "statement": "Para promover o acompanhamento de audiências, afirmar “sua sugestão será incorporada ao relatório” é apenas um apelo persuasivo quando o procedimento garante a análise, mas não a incorporação.",
+      "statement": "Em uma peça para promover o acompanhamento de audiências, a frase “sua sugestão será incorporada ao relatório” promete um resultado que não decorre do procedimento. Por isso, ela é apenas um apelo persuasivo quando o procedimento garante a análise, mas não a incorporação.",
       "correctAnswer": "E",
-      "explanation": "A frase promete um resultado que não decorre do procedimento. Seria possível convidar ao envio com a garantia efetivamente prevista de análise.",
-      "reviewEvidence": "Cotejo editorial com Funções das frases e dos recursos retóricos do artigo 93 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "A frase promete um resultado que não decorre do procedimento. Seria possível convidar ao envio com a garantia efetivamente prevista de análise. A promessa vai além da garantia efetivamente prevista, a análise, e por isso não é mero apelo persuasivo.",
+      "reviewEvidence": "Cotejo editorial com Funções das frases e dos recursos retóricos do artigo 93 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Para promover o acompanhamento de audiências, afirmar “sua sugestão será incorporada ao relatório” é apenas um apelo persuasivo quando o procedimento garante a análise, mas não a incorporação.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-hierarquia-e-risco-de-erro",
@@ -31755,10 +31763,12 @@
         "path": "3 - Materias/Comunicacao/94 - monitoramento dados e avaliacao de campanhas.md",
         "section": "Linhas de base, metas e comparação"
       },
-      "statement": "Comparar uma pesquisa de múltipla escolha na linha de base com uma pergunta aberta na medição final pode confundir mudança de conhecimento com mudança no instrumento.",
+      "statement": "Reconhecer uma alternativa e formular espontaneamente uma resposta são tarefas distintas. Assim, comparar uma pesquisa de múltipla escolha na linha de base com uma pergunta aberta na medição final pode confundir mudança de conhecimento com mudança no instrumento.",
       "correctAnswer": "C",
-      "explanation": "Reconhecer uma alternativa e formular espontaneamente uma resposta são tarefas distintas. A comparação exige medidas suficientemente equivalentes.",
-      "reviewEvidence": "Cotejo editorial com Linhas de base, metas e comparação do artigo 94 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "Reconhecer uma alternativa e formular espontaneamente uma resposta são tarefas distintas. A comparação exige medidas suficientemente equivalentes. A comparação exige medidas suficientemente equivalentes.",
+      "reviewEvidence": "Cotejo editorial com Linhas de base, metas e comparação do artigo 94 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Comparar uma pesquisa de múltipla escolha na linha de base com uma pergunta aberta na medição final pode confundir mudança de conhecimento com mudança no instrumento.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-pico-e-diagnostico",
@@ -31783,10 +31793,12 @@
         "path": "3 - Materias/Comunicacao/94 - monitoramento dados e avaliacao de campanhas.md",
         "section": "Monitoramento operacional: do alerta à decisão"
       },
-      "statement": "Se o painel acusa queda de tráfego logo após uma atualização da etiqueta de medição, o primeiro alerta basta para concluir que as visitas reais diminuíram.",
+      "statement": "Uma atualização da etiqueta de medição pode interromper o registro sem alterar o tráfego real, de modo que é preciso verificar a coleta e fontes de comparação. Por isso, se o painel acusa queda de tráfego logo após a atualização, o primeiro alerta basta para concluir que as visitas reais diminuíram.",
       "correctAnswer": "E",
-      "explanation": "A alteração pode ter interrompido o registro sem alterar o tráfego. É preciso verificar a coleta e fontes de comparação.",
-      "reviewEvidence": "Cotejo editorial com Monitoramento operacional: do alerta à decisão do artigo 94 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "A alteração pode ter interrompido o registro sem alterar o tráfego. É preciso verificar a coleta e fontes de comparação. A queda pode ser falha de coleta, e não de visitas.",
+      "reviewEvidence": "Cotejo editorial com Monitoramento operacional: do alerta à decisão do artigo 94 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Se o painel acusa queda de tráfego logo após uma atualização da etiqueta de medição, o primeiro alerta basta para concluir que as visitas reais diminuíram.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-custo-unitario-e-meta",
@@ -31839,10 +31851,12 @@
         "path": "3 - Materias/Comunicacao/94 - monitoramento dados e avaliacao de campanhas.md",
         "section": "Pesquisa de recepção: métodos e fronteiras"
       },
-      "statement": "Uma enquete voluntária respondida apenas por quem concluiu uma inscrição estima a taxa de compreensão entre todos os visitantes, desde que obtenha milhares de respostas.",
+      "statement": "Em uma enquete voluntária respondida apenas por quem concluiu uma inscrição, há seleção por conclusão e autosseleção. Por isso, ela estima a taxa de compreensão entre todos os visitantes, desde que obtenha milhares de respostas.",
       "correctAnswer": "E",
-      "explanation": "Há seleção por conclusão e pela decisão de responder. Uma amostra numerosa não elimina a exclusão de quem abandonou nem a autoseleção.",
-      "reviewEvidence": "Cotejo editorial com Pesquisa de recepção: métodos e fronteiras do artigo 94 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "Há seleção por conclusão e pela decisão de responder. Uma amostra numerosa não elimina a exclusão de quem abandonou nem a autoseleção. Uma amostra numerosa não elimina a exclusão de quem abandonou nem a autosseleção.",
+      "reviewEvidence": "Cotejo editorial com Pesquisa de recepção: métodos e fronteiras do artigo 94 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Uma enquete voluntária respondida apenas por quem concluiu uma inscrição estima a taxa de compreensão entre todos os visitantes, desde que obtenha milhares de respostas.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-taxa-e-denominador",
@@ -31923,10 +31937,12 @@
         "path": "3 - Materias/Comunicacao/95 - marketing troca valor necessidades e publicos.md",
         "section": "Valor percebido: benefício, custo e utilidade"
       },
-      "statement": "Mesmo com entrada gratuita em duas exposições, a distância até o local pode reduzir o valor percebido de uma delas para um visitante.",
+      "statement": "O valor percebido considera benefícios e custos percebidos, como deslocamento e tempo, e o preço zero elimina apenas o desembolso pela entrada. Assim, mesmo com entrada gratuita em duas exposições, a distância até o local pode reduzir o valor percebido de uma delas para um visitante.",
       "correctAnswer": "C",
-      "explanation": "O valor percebido considera benefícios e custos percebidos, como deslocamento e tempo. Preço zero elimina apenas o desembolso pela entrada.",
-      "reviewEvidence": "Cotejo editorial com Valor percebido: benefício, custo e utilidade do artigo 95 e verificação do mecanismo frente aos exercícios publicados na mesma nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3."
+      "explanation": "O valor percebido considera benefícios e custos percebidos, como deslocamento e tempo. Preço zero elimina apenas o desembolso pela entrada. Custo não monetário também reduz o valor percebido.",
+      "reviewEvidence": "Cotejo editorial com Valor percebido: benefício, custo e utilidade do artigo 95 e verificação do mecanismo frente aos exercícios publicados na mesma nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Mesmo com entrada gratuita em duas exposições, a distância até o local pode reduzir o valor percebido de uma delas para um visitante.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-satisfacao-e-expectativa",
@@ -31951,10 +31967,12 @@
         "path": "3 - Materias/Comunicacao/95 - marketing troca valor necessidades e publicos.md",
         "section": "Satisfação, expectativa, qualidade e lealdade"
       },
-      "statement": "Dois visitantes avaliam a qualidade percebida de uma exposição com a mesma nota. O visitante que esperava uma experiência melhor necessariamente fica tão satisfeito quanto o outro.",
+      "statement": "A satisfação depende da comparação com expectativas, de modo que a mesma qualidade percebida pode confirmar uma expectativa e frustrar outra. Por isso, quando dois visitantes avaliam a qualidade de uma exposição com a mesma nota, o que esperava uma experiência melhor necessariamente fica tão satisfeito quanto o outro.",
       "correctAnswer": "E",
-      "explanation": "A satisfação depende da comparação com expectativas. A mesma qualidade percebida pode confirmar uma expectativa e frustrar outra.",
-      "reviewEvidence": "Cotejo editorial com Satisfação, expectativa, qualidade e lealdade do artigo 95 e verificação do mecanismo frente aos exercícios publicados na mesma nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3."
+      "explanation": "A satisfação depende da comparação com expectativas. A mesma qualidade percebida pode confirmar uma expectativa e frustrar outra. Mesma nota de qualidade não implica mesma satisfação.",
+      "reviewEvidence": "Cotejo editorial com Satisfação, expectativa, qualidade e lealdade do artigo 95 e verificação do mecanismo frente aos exercícios publicados na mesma nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Dois visitantes avaliam a qualidade percebida de uma exposição com a mesma nota. O visitante que esperava uma experiência melhor necessariamente fica tão satisfeito quanto o outro.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-ansoff-oferta-nova-mercado-atual",
@@ -32035,10 +32053,12 @@
         "path": "3 - Materias/Comunicacao/97 - marketing institucional no setor publico valor legitimidade e limites.md",
         "section": "Identidade, imagem, reputação e legitimidade"
       },
-      "statement": "Uma pesquisa realizada logo após um evento e voltada à percepção dos visitantes naquele dia basta para medir a reputação acumulada da instituição ao longo dos anos.",
+      "statement": "Uma pesquisa realizada logo após um evento descreve a imagem entre os entrevistados naquele momento, enquanto a reputação acumulada exige evidência sobre percepções formadas ao longo do tempo. Por isso, essa pesquisa basta para medir a reputação acumulada da instituição ao longo dos anos.",
       "correctAnswer": "E",
-      "explanation": "A medida pontual descreve a imagem entre os entrevistados naquele momento. Avaliar reputação acumulada exige evidência sobre percepções formadas ao longo do tempo.",
-      "reviewEvidence": "Cotejo editorial com Identidade, imagem, reputação e legitimidade do artigo 97, considerando as distinções conceituais e os exercícios da nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3."
+      "explanation": "A medida pontual descreve a imagem entre os entrevistados naquele momento. Avaliar reputação acumulada exige evidência sobre percepções formadas ao longo do tempo. A medida pontual não mede reputação acumulada.",
+      "reviewEvidence": "Cotejo editorial com Identidade, imagem, reputação e legitimidade do artigo 97, considerando as distinções conceituais e os exercícios da nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Uma pesquisa realizada logo após um evento e voltada à percepção dos visitantes naquele dia basta para medir a reputação acumulada da instituição ao longo dos anos.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-uso-e-valor-publico",
@@ -32091,10 +32111,12 @@
         "path": "3 - Materias/Comunicacao/98 - endomarketing marketing interno e comunicacao interna.md",
         "section": "Fronteiras entre conceitos"
       },
-      "statement": "O envio isolado de um aviso interno sobre manutenção predial demonstra, por si, a existência de um programa de endomarketing.",
+      "statement": "Um aviso interno sobre manutenção predial cumpre função informativa, e a existência de um programa de endomarketing exigiria ações articuladas com objetivos voltados ao público interno. Por isso, o envio isolado desse aviso demonstra, por si, a existência de programa de endomarketing.",
       "correctAnswer": "E",
-      "explanation": "O aviso cumpre uma função informativa. A existência de programa exigiria evidência de ações articuladas com objetivos voltados ao público interno.",
-      "reviewEvidence": "Cotejo editorial com Fronteiras entre conceitos do artigo 98, considerando as distinções conceituais e os exercícios da nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3."
+      "explanation": "O aviso cumpre uma função informativa. A existência de programa exigiria evidência de ações articuladas com objetivos voltados ao público interno. Um comunicado isolado não evidencia programa.",
+      "reviewEvidence": "Cotejo editorial com Fronteiras entre conceitos do artigo 98, considerando as distinções conceituais e os exercícios da nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "O envio isolado de um aviso interno sobre manutenção predial demonstra, por si, a existência de um programa de endomarketing.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-coerencia-entre-incentivos-e-mensagem",
@@ -32119,10 +32141,12 @@
         "path": "3 - Materias/Comunicacao/98 - endomarketing marketing interno e comunicacao interna.md",
         "section": "Comunicação e cultura"
       },
-      "statement": "Uma campanha interna que incentiva a cooperação entre áreas pode perder credibilidade se a avaliação dos empregados premiar apenas resultados individuais obtidos em competição com colegas.",
+      "statement": "Mensagens e incentivos podem passar sinais divergentes sobre a conduta esperada, e a adesão depende também das práticas de gestão percebidas pelos empregados. Assim, uma campanha interna que incentiva a cooperação entre áreas pode perder credibilidade se a avaliação premiar apenas resultados individuais obtidos em competição com colegas.",
       "correctAnswer": "C",
-      "explanation": "Mensagens e incentivos passam sinais divergentes sobre a conduta esperada. A adesão depende também de práticas de gestão percebidas pelos empregados.",
-      "reviewEvidence": "Cotejo editorial com Comunicação e cultura do artigo 98, considerando as distinções conceituais e os exercícios da nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3."
+      "explanation": "Mensagens e incentivos passam sinais divergentes sobre a conduta esperada. A adesão depende também de práticas de gestão percebidas pelos empregados. A incoerência entre discurso e incentivo reduz a credibilidade.",
+      "reviewEvidence": "Cotejo editorial com Comunicação e cultura do artigo 98, considerando as distinções conceituais e os exercícios da nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Uma campanha interna que incentiva a cooperação entre áreas pode perder credibilidade se a avaliação dos empregados premiar apenas resultados individuais obtidos em competição com colegas.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-influencia-sem-autoridade-de-compra",
@@ -32147,10 +32171,12 @@
         "path": "3 - Materias/Comunicacao/99 - segmentacao de mercado b2b atratividade e decisao.md",
         "section": "Centro de compras e papéis decisórios"
       },
-      "statement": "Quem define os requisitos técnicos de um equipamento pode atuar como influenciador da compra organizacional mesmo sem autoridade para aprovar a aquisição.",
+      "statement": "Definir requisitos técnicos afeta as alternativas consideradas, e a aprovação pode permanecer com outro integrante do centro de compras. Assim, quem define os requisitos técnicos de um equipamento pode atuar como influenciador da compra organizacional mesmo sem autoridade para aprovar a aquisição.",
       "correctAnswer": "C",
-      "explanation": "Definir requisitos afeta as alternativas consideradas. A aprovação pode permanecer com outro integrante do centro de compras.",
-      "reviewEvidence": "Cotejo editorial com Centro de compras e papéis decisórios do artigo 99, considerando as distinções conceituais e os exercícios da nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3."
+      "explanation": "Definir requisitos afeta as alternativas consideradas. A aprovação pode permanecer com outro integrante do centro de compras. Influenciar não é aprovar.",
+      "reviewEvidence": "Cotejo editorial com Centro de compras e papéis decisórios do artigo 99, considerando as distinções conceituais e os exercícios da nota. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Quem define os requisitos técnicos de um equipamento pode atuar como influenciador da compra organizacional mesmo sem autoridade para aprovar a aquisição.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-demanda-e-capacidade-de-atendimento",
@@ -32175,10 +32201,12 @@
         "path": "3 - Materias/Comunicacao/99 - segmentacao de mercado b2b atratividade e decisao.md",
         "section": "Segmentação do serviço versus segmentação da publicidade"
       },
-      "statement": "Uma equipe prepara orientações diferentes para organizações pequenas e grandes sobre o mesmo serviço. A adequação das mensagens não altera, por si, as condições de elegibilidade do serviço.",
+      "statement": "A segmentação de comunicação adapta a mensagem às necessidades de cada grupo, mas a elegibilidade depende das condições do serviço, que podem ser comuns a todos. Assim, ao preparar orientações diferentes para organizações pequenas e grandes sobre o mesmo serviço, a adequação das mensagens não altera, por si, as condições de elegibilidade.",
       "correctAnswer": "C",
-      "explanation": "A segmentação de comunicação adapta a mensagem às necessidades de cada grupo. A elegibilidade depende das condições do serviço, que podem ser comuns a todos.",
-      "reviewEvidence": "Cotejo editorial do enunciado, gabarito e comentário com a seção Segmentação do serviço versus segmentação da publicidade e substituição de mecanismo próximo a exercício do artigo. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3."
+      "explanation": "A segmentação de comunicação adapta a mensagem às necessidades de cada grupo. A elegibilidade depende das condições do serviço, que podem ser comuns a todos. Adaptar a mensagem não muda as condições do serviço.",
+      "reviewEvidence": "Cotejo editorial do enunciado, gabarito e comentário com a seção Segmentação do serviço versus segmentação da publicidade e substituição de mecanismo próximo a exercício do artigo. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Uma equipe prepara orientações diferentes para organizações pequenas e grandes sobre o mesmo serviço. A adequação das mensagens não altera, por si, as condições de elegibilidade do serviço.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-pagamento-e-controle-editorial",
@@ -32203,10 +32231,12 @@
         "path": "3 - Materias/Comunicacao/100 - marketing digital canais jornadas e integracao.md",
         "section": "Canais e meios: categorias que se cruzam"
       },
-      "statement": "Uma campanha pode divulgar a mesma mensagem por anúncio comprado em uma rede social e por publicação no portal institucional, combinando mídia paga e própria.",
+      "statement": "O anúncio comprado em rede social usa distribuição paga, e o portal institucional é canal sob controle editorial próprio. Assim, uma campanha pode divulgar a mesma mensagem nas duas modalidades, combinando mídia paga e própria.",
       "correctAnswer": "C",
-      "explanation": "O anúncio usa distribuição comprada. O portal é um canal sob controle editorial institucional. O conteúdo pode ser igual em ambas as modalidades.",
-      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com Canais e meios: categorias que se cruzam em 3 - Materias/Comunicacao/100 - marketing digital canais jornadas e integracao.md. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3."
+      "explanation": "O anúncio usa distribuição comprada. O portal é um canal sob controle editorial institucional. O conteúdo pode ser igual em ambas as modalidades. O conteúdo pode ser igual em ambas as modalidades.",
+      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com Canais e meios: categorias que se cruzam em 3 - Materias/Comunicacao/100 - marketing digital canais jornadas e integracao.md. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Uma campanha pode divulgar a mesma mensagem por anúncio comprado em uma rede social e por publicação no portal institucional, combinando mídia paga e própria.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-percurso-com-retorno",
@@ -32315,10 +32345,12 @@
         "path": "3 - Materias/Comunicacao/101 - comportamento do consumidor decisao e influencias.md",
         "section": "Processo de decisão de compra: cinco etapas clássicas"
       },
-      "statement": "Uma pessoa que já reuniu informações sobre três assinaturas e agora as ordena pelo custo e pela flexibilidade de cancelamento está avaliando alternativas.",
+      "statement": "A coleta de informações forma o conjunto de opções, e a ordenação aplica critérios a esse conjunto antes da escolha. Assim, a pessoa que já reuniu informações sobre três assinaturas e as ordena pelo custo e pela flexibilidade de cancelamento está na etapa de avaliação das alternativas.",
       "correctAnswer": "C",
-      "explanation": "A coleta formou o conjunto de opções. A ordenação aplica critérios a esse conjunto antes da escolha.",
-      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com Processo de decisão de compra: cinco etapas clássicas em 3 - Materias/Comunicacao/101 - comportamento do consumidor decisao e influencias.md. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3."
+      "explanation": "A coleta formou o conjunto de opções. A ordenação aplica critérios a esse conjunto antes da escolha. Coletar é uma etapa; avaliar por critérios é a seguinte.",
+      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com Processo de decisão de compra: cinco etapas clássicas em 3 - Materias/Comunicacao/101 - comportamento do consumidor decisao e influencias.md. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Uma pessoa que já reuniu informações sobre três assinaturas e agora as ordena pelo custo e pela flexibilidade de cancelamento está avaliando alternativas.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-variedade-e-insatisfacao",
@@ -32343,10 +32375,12 @@
         "path": "3 - Materias/Comunicacao/101 - comportamento do consumidor decisao e influencias.md",
         "section": "Quatro tipos de comportamento de compra: duas dimensões"
       },
-      "statement": "Um comprador de baixo envolvimento percebe diferenças entre sabores e alterna marcas mesmo satisfeito com a anterior. Essa conduta é incompatível com a busca de variedade, que pressupõe insatisfação.",
+      "statement": "O modelo admite a troca motivada pelo desejo de variar quando há diferenças percebidas e baixo envolvimento, sem que a troca implique avaliação negativa da marca anterior. Por isso, o comprador de baixo envolvimento que percebe diferenças entre sabores e alterna marcas, mesmo satisfeito com a anterior, age de modo incompatível com a busca de variedade, que pressupõe insatisfação.",
       "correctAnswer": "E",
-      "explanation": "O modelo admite troca motivada pelo desejo de variar quando há diferenças percebidas e baixo envolvimento. A troca não implica avaliação negativa da marca anterior.",
-      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com Quatro tipos de comportamento de compra: duas dimensões em 3 - Materias/Comunicacao/101 - comportamento do consumidor decisao e influencias.md. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3."
+      "explanation": "O modelo admite troca motivada pelo desejo de variar quando há diferenças percebidas e baixo envolvimento. A troca não implica avaliação negativa da marca anterior. A busca de variedade não pressupõe insatisfação.",
+      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com Quatro tipos de comportamento de compra: duas dimensões em 3 - Materias/Comunicacao/101 - comportamento do consumidor decisao e influencias.md. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Um comprador de baixo envolvimento percebe diferenças entre sabores e alterna marcas mesmo satisfeito com a anterior. Essa conduta é incompatível com a busca de variedade, que pressupõe insatisfação.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-duvida-apos-escolha",
@@ -32399,10 +32433,12 @@
         "path": "3 - Materias/Comunicacao/101 - comportamento do consumidor decisao e influencias.md",
         "section": "Da compra ao acesso a serviços públicos: analogia com limites"
       },
-      "statement": "Uma pessoa que inicia o pedido de um serviço público, mas abandona ao descobrir que não preenche um requisito de acesso, demonstrou preferência por um serviço concorrente.",
+      "statement": "O abandono de um pedido de serviço público ao descobrir que não se preenche um requisito de acesso tem uma barreira de elegibilidade identificada. Por isso, essa pessoa demonstrou preferência por um serviço concorrente.",
       "correctAnswer": "E",
-      "explanation": "O abandono tem uma barreira de elegibilidade identificada. Para inferir preferência por alternativa concorrente seria necessário observar a existência da alternativa e evidência da escolha.",
-      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com Da compra ao acesso a serviços públicos: analogia com limites em 3 - Materias/Comunicacao/101 - comportamento do consumidor decisao e influencias.md. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3."
+      "explanation": "O abandono tem uma barreira de elegibilidade identificada. Para inferir preferência por alternativa concorrente seria necessário observar a existência da alternativa e evidência da escolha. Para inferir preferência por alternativa concorrente, seria necessário observar a existência da alternativa e evidência da escolha.",
+      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com Da compra ao acesso a serviços públicos: analogia com limites em 3 - Materias/Comunicacao/101 - comportamento do consumidor decisao e influencias.md. Lote 002: comparação editorial de mecanismos, triagem lexical e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Uma pessoa que inicia o pedido de um serviço público, mas abandona ao descobrir que não preenche um requisito de acesso, demonstrou preferência por um serviço concorrente.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-troca-de-beneficio-e-custo",

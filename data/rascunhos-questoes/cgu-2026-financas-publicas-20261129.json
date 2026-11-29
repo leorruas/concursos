@@ -1,0 +1,374 @@
+[
+  {
+    "id": "cgu26-fin-nov29-001",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-a17c0a4f9de14b3e",
+    "section": "Musgrave: três funções, três perguntas",
+    "theoryRefs": [
+      "article:art-a17c0a4f9de14b3e#Musgrave: três funções, três perguntas"
+    ],
+    "conceptId": "funcoes-musgrave",
+    "mechanism": "aplicacao",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Durante uma recessão, o governo antecipa a construção de escolas já previstas, justificando a medida pela necessidade de reduzir o desemprego. A finalidade estabilizadora da antecipação é compatível com a função alocativa da oferta de infraestrutura educacional.",
+    "correctAnswer": "C",
+    "explanation": "A classificação de Musgrave considera finalidades. A infraestrutura atende à alocação de recursos e a antecipação busca sustentar a demanda agregada. Se a antecipação fosse motivada exclusivamente pela correção de desigualdade de acesso, a justificativa estabilizadora deixaria de estar demonstrada.",
+    "difficultyRationale": "Aplicação da regra ao fato decisivo ou cálculo com uma base.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-002",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-a17c0a4f9de14b3e",
+    "section": "Eficiência e falhas de mercado",
+    "theoryRefs": [
+      "article:art-a17c0a4f9de14b3e#Eficiência e falhas de mercado"
+    ],
+    "conceptId": "pareto",
+    "mechanism": "distincao",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "facil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma distribuição de recursos em que nenhuma pessoa pode melhorar sua situação sem piorar a de outra pode ser eficiente no sentido de Pareto, mesmo que a renda esteja concentrada.",
+    "correctAnswer": "C",
+    "explanation": "Eficiência de Pareto descreve possibilidades de melhoria sem prejuízo a terceiros, e não justiça distributiva. A concentração de renda é compatível com esse critério. Se existisse uma mudança viável que beneficiasse alguém sem prejudicar ninguém, a distribuição não seria eficiente.",
+    "difficultyRationale": "Recuperação ou discriminação direta de uma regra.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-003",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-a17c0a4f9de14b3e",
+    "section": "Eficiência e falhas de mercado",
+    "theoryRefs": [
+      "article:art-a17c0a4f9de14b3e#Eficiência e falhas de mercado"
+    ],
+    "conceptId": "falha-governo",
+    "mechanism": "inferencia",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma auditoria constatou que a prestação privada de um serviço sofre com assimetria de informação. A constatação, por si, permite concluir que a substituição dos fornecedores privados por um prestador estatal produzirá ganho líquido de bem-estar.",
+    "correctAnswer": "E",
+    "explanation": "A falha de mercado justifica examinar alternativas de intervenção, mas o ganho líquido depende de seus custos, incentivos e resultados. A assimetria pode persistir sob gestão estatal. Uma comparação demonstrando benefícios superiores aos custos permitiria sustentar a conclusão de ganho líquido.",
+    "difficultyRationale": "Aplicação da regra ao fato decisivo ou cálculo com uma base.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-004",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-c0e4f8a2356b4d12",
+    "section": "Incidência econômica e elasticidades",
+    "theoryRefs": [
+      "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+    ],
+    "conceptId": "incidencia-precos",
+    "mechanism": "calculo",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em um mercado competitivo, o preço anterior ao tributo era R$ 80. Depois da introdução de um tributo unitário de R$ 15, compradores pagam R$ 86 e vendedores recebem R$ 71 líquidos. Os compradores suportam 60% do ônus econômico unitário.",
+    "correctAnswer": "E",
+    "explanation": "O comprador suporta 86 menos 80, ou R$ 6; o vendedor suporta 80 menos 71, ou R$ 9. A participação do comprador é 6/15 = 40%. Se o preço pago fosse R$ 89 e o recebido R$ 74, a parcela do comprador seria 60%.",
+    "difficultyRationale": "Aplicação da regra ao fato decisivo ou cálculo com uma base.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-005",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-c0e4f8a2356b4d12",
+    "section": "Incidência econômica e elasticidades",
+    "theoryRefs": [
+      "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+    ],
+    "conceptId": "incidencia-arrecadacao",
+    "mechanism": "calculo",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um imposto específico de R$ 8 reduz as vendas mensais de 10 mil para 7 mil unidades. O preço ao consumidor passa de R$ 50 para R$ 55. Nesse mês, a arrecadação é de R$ 56 mil e o ônus tributário sobre as unidades comercializadas suportado pelos vendedores é de R$ 21 mil.",
+    "correctAnswer": "C",
+    "explanation": "A arrecadação usa a quantidade posterior: 8 × 7.000 = 56.000. O consumidor suporta R$ 5 por unidade, restando R$ 3 para o vendedor, ou 21.000 nas vendas realizadas. Isso não mede a perda de excedente das transações eliminadas. Com 8 mil unidades vendidas, ambos os valores seriam diferentes.",
+    "difficultyRationale": "Integração de condições ou cálculos com bases distintas.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-006",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-6591a0f3bc2748ed",
+    "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+    "theoryRefs": [
+      "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+    ],
+    "conceptId": "equalizacao",
+    "mechanism": "distincao",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Dois municípios têm responsabilidades semelhantes, mas capacidades distintas de arrecadação. A União transfere recursos ao município de menor capacidade para aproximar sua oferta de serviços da do outro. A origem federal dos recursos torna vertical o desequilíbrio que se pretende corrigir.",
+    "correctAnswer": "E",
+    "explanation": "O desequilíbrio corrigido é horizontal, pois se manifesta entre municípios. O fluxo financeiro é vertical, pois parte da União. Se a questão tratasse do descompasso entre receitas e atribuições dos níveis federal e municipal, o desequilíbrio seria vertical.",
+    "difficultyRationale": "Aplicação da regra ao fato decisivo ou cálculo com uma base.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-007",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Progressividade, proporcionalidade e regressividade",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Progressividade, proporcionalidade e regressividade"
+    ],
+    "conceptId": "taxa-media",
+    "mechanism": "calculo",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma família com renda mensal de R$ 4 mil suporta R$ 320 de imposto sobre consumo; outra, com renda de R$ 16 mil, suporta R$ 960. Embora a segunda pague mais em reais, a incidência observada é regressiva em relação à renda.",
+    "correctAnswer": "C",
+    "explanation": "As taxas médias são 320/4.000 = 8% e 960/16.000 = 6%. A taxa cai com a renda, caracterizando regressividade nesse recorte. Se a segunda suportasse R$ 1.600, sua taxa seria 10%, superior à da primeira.",
+    "difficultyRationale": "Aplicação da regra ao fato decisivo ou cálculo com uma base.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-008",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Progressividade, proporcionalidade e regressividade",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Progressividade, proporcionalidade e regressividade"
+    ],
+    "conceptId": "tributacao-liquida",
+    "mechanism": "integracao",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em duas famílias com rendas de R$ 2 mil e R$ 10 mil, o ônus de um imposto é, respectivamente, R$ 200 e R$ 600. A primeira recebe transferência de R$ 300 financiada pela arrecadação e a segunda não recebe benefício. A incidência líquida do conjunto é regressiva em relação às rendas iniciais.",
+    "correctAnswer": "E",
+    "explanation": "O imposto isolado é regressivo: 10% contra 6%. Descontada a transferência, os ônus líquidos são −100 e 600, ou −5% e 6%. A taxa líquida aumenta com a renda. Sem a transferência, a conclusão de regressividade seria correta.",
+    "difficultyRationale": "Integração de condições ou cálculos com bases distintas.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-009",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-59e3c20b6d784a1f",
+    "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+    "theoryRefs": [
+      "article:art-59e3c20b6d784a1f#Resultado fiscal e necessidades de financiamento: conexão indispensável"
+    ],
+    "conceptId": "nfsp",
+    "mechanism": "calculo",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em determinado período, um agregado público registra receitas primárias de R$ 240 milhões, despesas primárias de R$ 225 milhões e juros nominais líquidos de R$ 28 milhões. Na convenção de necessidade de financiamento positiva para déficit, o resultado nominal é de R$ 13 milhões positivos.",
+    "correctAnswer": "C",
+    "explanation": "O superávit primário é 15 milhões. Os juros de 28 milhões superam esse saldo em 13 milhões, gerando déficit nominal e NFSP positiva, sob o mesmo universo e critério. Se os juros fossem 10 milhões, haveria superávit nominal de 5 milhões.",
+    "difficultyRationale": "Aplicação da regra ao fato decisivo ou cálculo com uma base.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-010",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-59e3c20b6d784a1f",
+    "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+    "theoryRefs": [
+      "article:art-59e3c20b6d784a1f#Resultado fiscal e necessidades de financiamento: conexão indispensável"
+    ],
+    "conceptId": "divida-pib",
+    "mechanism": "calculo",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A dívida de um agregado público cresce de R$ 600 bilhões para R$ 648 bilhões, enquanto seu PIB nominal aumenta de R$ 1 trilhão para R$ 1,2 trilhão. A elevação do estoque implica aumento da razão dívida/PIB em 4,8 pontos percentuais.",
+    "correctAnswer": "E",
+    "explanation": "A razão inicial é 60%; a final é 648/1.200 = 54%. Houve redução de 6 pontos percentuais apesar do crescimento nominal do estoque. Se o PIB permanecesse em 1 trilhão, a razão subiria 4,8 pontos percentuais.",
+    "difficultyRationale": "Integração de condições ou cálculos com bases distintas.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-011",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-59e3c20b6d784a1f",
+    "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+    "theoryRefs": [
+      "article:art-59e3c20b6d784a1f#Resultado fiscal e necessidades de financiamento: conexão indispensável"
+    ],
+    "conceptId": "acima-abaixo-linha",
+    "mechanism": "distincao",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "facil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A apuração fiscal acima da linha utiliza fluxos de receitas e despesas, enquanto a apuração abaixo da linha parte da ótica do financiamento, considerando a evolução da dívida líquida e os ajustes metodológicos pertinentes.",
+    "correctAnswer": "C",
+    "explanation": "Os métodos observam o resultado por perspectivas distintas. Acima da linha examina fluxos; abaixo da linha, financiamento. Se a segunda apuração fosse feita diretamente pela diferença entre receitas e despesas, estaria sendo descrito o método acima da linha.",
+    "difficultyRationale": "Recuperação ou discriminação direta de uma regra.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-012",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-9be1a39d536a47ea",
+    "section": "Como interpretar uma notícia",
+    "theoryRefs": [
+      "article:art-9be1a39d536a47ea#Como interpretar uma notícia"
+    ],
+    "conceptId": "agregados-fiscais",
+    "mechanism": "integracao",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "O Tesouro informa superávit primário do Governo Central de R$ 12 bilhões, e o Banco Central divulga déficit nominal do setor público consolidado de R$ 30 bilhões no mesmo mês. A diferença entre os valores permite apurar juros nominais líquidos de R$ 42 bilhões do Governo Central.",
+    "correctAnswer": "E",
+    "explanation": "Os dados têm universos institucionais e conceitos distintos. Não é possível obter os juros do Governo Central subtraindo resultados de agregados diferentes. Se ambos fossem resultados primário e nominal do mesmo agregado, período e metodologia compatível, os juros líquidos seriam 42 bilhões.",
+    "difficultyRationale": "Integração de condições ou cálculos com bases distintas.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  }
+]

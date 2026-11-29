@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29coal-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-71d4e9b30c86a25f",
+    "section": "Núcleo do conceito",
+    "theoryRefs": [
+      "article:art-71d4e9b30c86a25f#Núcleo do conceito"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/22 - relacoes executivo legislativo e coalizoes.md",
+      "section": "Núcleo do conceito"
+    },
+    "conceptId": "sistemas-eleitorais-abranches-categoria-analitica",
+    "mechanism": "abranches-categoria-analitica",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de relações Executivo-Legislativo e coalizões, julgue os itens a seguir.\n\nSegundo Sérgio Abranches, o presidencialismo de coalizão designa uma nova forma constitucional de governo, distinta do presidencialismo, e decorre exclusivamente do multipartidarismo, pois a presidência forte e o federalismo pouco influem na necessidade de alianças.",
+    "correctAnswer": "E",
+    "explanation": "Abranches (1988) combina presidência forte, multipartidarismo, representação proporcional, federalismo e alianças heterogêneas. A expressão é categoria analítica de funcionamento político, não forma constitucional de governo, e não decorre apenas do multipartidarismo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29coal-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29coal-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-71d4e9b30c86a25f",
+    "section": "Núcleo do conceito",
+    "theoryRefs": [
+      "article:art-71d4e9b30c86a25f#Núcleo do conceito"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/22 - relacoes executivo legislativo e coalizoes.md",
+      "section": "Núcleo do conceito"
+    },
+    "conceptId": "sistemas-eleitorais-coalizao-governamental-legislativa",
+    "mechanism": "coalizao-governamental-legislativa",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de relações Executivo-Legislativo e coalizões, julgue os itens a seguir.\n\nCoalizão governamental é a aliança de partidos que participam do apoio e, frequentemente, da composição de um governo, ao passo que a coalizão legislativa é a composição de votos e compromissos para sustentar determinadas decisões parlamentares.",
+    "correctAnswer": "C",
+    "explanation": "As duas definições estão corretas e distinguem a participação no governo da sustentação de votos. Uma não implica a outra: partidos podem apoiar projetos sem ocupar ministérios, e a coalizão legislativa pode variar de uma votação para outra, enquanto a governamental se liga à composição do governo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29coal-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29coal-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-71d4e9b30c86a25f",
+    "section": "Estrutura: instituições, recursos e resultados",
+    "theoryRefs": [
+      "article:art-71d4e9b30c86a25f#Estrutura: instituições, recursos e resultados"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/22 - relacoes executivo legislativo e coalizoes.md",
+      "section": "Estrutura: instituições, recursos e resultados"
+    },
+    "conceptId": "sistemas-eleitorais-maioria-numerica-efetiva",
+    "mechanism": "maioria-numerica-efetiva",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de relações Executivo-Legislativo e coalizões, julgue os itens a seguir.\n\nUma coalizão formalmente majoritária garante a aprovação de qualquer projeto, pois a soma de cadeiras equivale à maioria efetiva na deliberação concreta, e a disciplina da bancada dispensa o cumprimento do quórum exigido para a matéria.",
+    "correctAnswer": "E",
+    "explanation": "A soma formal de cadeiras pode não se traduzir em votos na deliberação concreta (maioria numérica × efetiva). Mesmo a bancada disciplinada precisa de votos suficientes para o quórum exigido; disciplina e quórum são conceitos distintos.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29coal-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29coal-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-71d4e9b30c86a25f",
+    "section": "Estrutura: instituições, recursos e resultados",
+    "theoryRefs": [
+      "article:art-71d4e9b30c86a25f#Estrutura: instituições, recursos e resultados"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/22 - relacoes executivo legislativo e coalizoes.md",
+      "section": "Estrutura: instituições, recursos e resultados"
+    },
+    "conceptId": "sistemas-eleitorais-apoio-participacao-gabinete",
+    "mechanism": "apoio-participacao-gabinete",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de relações Executivo-Legislativo e coalizões, julgue os itens a seguir.\n\nPartidos podem apoiar projetos do governo sem ocupar ministérios, e integrantes formais da coalizão podem divergir em temas específicos, de modo que a disciplina observada nas votações não prova convicção idêntica entre os parlamentares.",
+    "correctAnswer": "C",
+    "explanation": "A estrutura de análise distingue apoio de participação no gabinete e disciplina observada de convicção idêntica. Filiação não determina cada voto, e votar conforme a liderança não prova que todos pensam igual. As três afirmações são corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29coal-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29coal-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-71d4e9b30c86a25f",
+    "section": "Autores e explicações concorrentes",
+    "theoryRefs": [
+      "article:art-71d4e9b30c86a25f#Autores e explicações concorrentes"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/22 - relacoes executivo legislativo e coalizoes.md",
+      "section": "Autores e explicações concorrentes"
+    },
+    "conceptId": "sistemas-eleitorais-figueiredo-limongi",
+    "mechanism": "figueiredo-limongi",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de relações Executivo-Legislativo e coalizões, julgue os itens a seguir.\n\nFigueiredo e Limongi sustentam que a fragmentação eleitoral gera sempre indisciplina no Congresso, razão pela qual os poderes de agenda do Executivo e o controle dos líderes sobre recursos legislativos têm importância secundária para explicar o processo decisório.",
+    "correctAnswer": "E",
+    "explanation": "Os autores valorizam as instituições internas do Congresso, os poderes de agenda do Executivo e o controle dos líderes sobre recursos legislativos, o que questiona a ideia de que multipartidarismo e presidencialismo implicam, por si, ingovernabilidade. O item inverte a tese.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29coal-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29coal-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-71d4e9b30c86a25f",
+    "section": "Autores e explicações concorrentes",
+    "theoryRefs": [
+      "article:art-71d4e9b30c86a25f#Autores e explicações concorrentes"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/22 - relacoes executivo legislativo e coalizoes.md",
+      "section": "Autores e explicações concorrentes"
+    },
+    "conceptId": "sistemas-eleitorais-tsebelis-veto-players",
+    "mechanism": "tsebelis-veto-players",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de relações Executivo-Legislativo e coalizões, julgue os itens a seguir.\n\nNa teoria dos atores com poder de veto, de Tsebelis, a possibilidade de alterar o status quo depende dos atores cujo consentimento é necessário e da distância entre suas preferências, de modo que a simples contagem de partidos não permite calcular a estabilidade das políticas.",
+    "correctAnswer": "C",
+    "explanation": "Tsebelis relaciona mudança de política ao número de atores de veto e à distância entre suas preferências, sob um conjunto de regras. Contar partidos sem identificar poder real de veto é o distrator típico.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29coal-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29coal-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-71d4e9b30c86a25f",
+    "section": "Autores e explicações concorrentes",
+    "theoryRefs": [
+      "article:art-71d4e9b30c86a25f#Autores e explicações concorrentes"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/22 - relacoes executivo legislativo e coalizoes.md",
+      "section": "Autores e explicações concorrentes"
+    },
+    "conceptId": "sistemas-eleitorais-linz-cheibub",
+    "mechanism": "linz-cheibub",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de relações Executivo-Legislativo e coalizões, julgue os itens a seguir.\n\nPara Linz, o presidencialismo produz necessariamente crise democrática pela dupla legitimidade e pela rigidez dos mandatos, e Cheibub concorda, pois atribui a ruptura democrática exclusivamente ao desenho presidencial.",
+    "correctAnswer": "E",
+    "explanation": "Linz aponta riscos possíveis da dupla legitimidade e da rigidez dos mandatos; Cheibub questiona atribuir automaticamente ao presidencialismo, isolado de condições históricas e institucionais, maior risco de ruptura. Risco institucional não é destino necessário.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29coal-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29coal-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-71d4e9b30c86a25f",
+    "section": "Poderes de agenda: três mecanismos constitucionais diferentes",
+    "theoryRefs": [
+      "article:art-71d4e9b30c86a25f#Poderes de agenda: três mecanismos constitucionais diferentes"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/22 - relacoes executivo legislativo e coalizoes.md",
+      "section": "Poderes de agenda: três mecanismos constitucionais diferentes"
+    },
+    "conceptId": "sistemas-eleitorais-urgencia-45-dias",
+    "mechanism": "urgencia-45-dias",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de relações Executivo-Legislativo e coalizões, julgue os itens a seguir.\n\nA urgência constitucional pode ser solicitada pelo presidente em projetos de sua iniciativa e, esgotado o prazo de quarenta e cinco dias por Casa, produz o sobrestamento das deliberações legislativas dessa Casa, ressalvadas as matérias com prazo constitucional determinado, sem se confundir com o regime das medidas provisórias.",
+    "correctAnswer": "C",
+    "explanation": "Art. 64, §§ 1º e 2º: urgência em projetos de iniciativa presidencial, 45 dias por Casa e sobrestamento, ressalvadas as matérias com prazo constitucional. O prazo e o regime diferem dos da medida provisória.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29coal-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29coal-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-71d4e9b30c86a25f",
+    "section": "Poderes de agenda: três mecanismos constitucionais diferentes",
+    "theoryRefs": [
+      "article:art-71d4e9b30c86a25f#Poderes de agenda: três mecanismos constitucionais diferentes"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/22 - relacoes executivo legislativo e coalizoes.md",
+      "section": "Poderes de agenda: três mecanismos constitucionais diferentes"
+    },
+    "conceptId": "sistemas-eleitorais-iniciativa-nao-garante",
+    "mechanism": "iniciativa-nao-garante",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de relações Executivo-Legislativo e coalizões, julgue os itens a seguir.\n\nA iniciativa privativa do presidente da República, prevista no art. 61, § 1º, da Constituição, assegura a aprovação do projeto, e abrange todas as leis de interesse do Executivo.",
+    "correctAnswer": "E",
+    "explanation": "Ter iniciativa não garante aprovação, e a iniciativa privativa do art. 61, § 1º, cobre só as hipóteses ali listadas, não todas as leis de interesse do Executivo: poder de agenda não é poder de aprovar sozinho. Os dois erros estão em prometer aprovação e em ampliar o alcance da iniciativa privativa.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29coal-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

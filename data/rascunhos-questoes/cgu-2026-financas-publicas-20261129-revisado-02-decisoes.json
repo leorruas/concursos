@@ -1,0 +1,38 @@
+{
+  "sourceBlob": "e817a6b38d98b0b3b96e51e190c3c4a31ed230ac",
+  "sourceCommit": "d38ac60d89a91e2a2b69805bddf4e8f4a81208d4",
+  "status": "rascunho; substituições editoriais, sem calibração oficial",
+  "changes": [
+    {
+      "oldId": "cgu26-fin-nov29-091",
+      "newId": "cgu26-fin-nov29-091r2",
+      "reason": "Substitui duplicação de redes; evita repetir tarifa em duas partes já cobrada em 093.",
+      "previousStatement": "Situação hipotética: Uma concessionária distribui água em uma região com demanda mensal de 600 unidades. Cada rede independente tem custo total C(q)=1.800+3q, com custos em reais. O regulador considera uma tarifa uniforme e, alternativamente, uma cobrança em duas partes, composta por parcela fixa por usuário e preço por unidade consumida. Há 100 usuários, todos permanecendo atendidos nas alternativas examinadas.\n\nJulgue o item: Caso duas redes independentes dividam igualmente a produção, o custo total de atender a demanda será de R$ 5.400, superior ao custo de uma única rede."
+    },
+    {
+      "oldId": "cgu26-fin-nov29-165",
+      "newId": "cgu26-fin-nov29-165r2",
+      "reason": "Troca a repetição de custo marginal por uma distinção conceitual direta; preserva operação R.",
+      "previousStatement": "Um sistema coletivo de comunicação requer recursos para sua instalação e manutenção. A existência de custo fixo positivo é compatível com custo incremental desprezível para atender um ouvinte adicional."
+    },
+    {
+      "oldId": "cgu26-fin-nov29-195",
+      "newId": "cgu26-fin-nov29-195r2",
+      "reason": "Muda o cálculo de tributo ótimo para a perda social de uma intervenção excessiva, distinta de 021 e 182.",
+      "previousStatement": "Em mercado competitivo, o benefício marginal privado é 100−2q, o custo marginal privado é 10+q e o dano marginal externo é q. A quantidade socialmente eficiente é 22,5 e um tributo unitário de 22,5 reproduz essa quantidade."
+    },
+    {
+      "oldId": "cgu26-fin-nov29-142",
+      "newId": "cgu26-fin-nov29-142r2",
+      "reason": "Transforma uma paráfrase do item 024 em cálculo de ganhos da negociação.",
+      "previousStatement": "Dois vizinhos negociam a redução do ruído de uma oficina. Os direitos estão definidos, os custos de transação são nulos e as partes chegam a um acordo eficiente. Se o direito inicial de emitir ruído pertencer à oficina, os pagamentos de compensação podem ser diferentes dos que ocorreriam se o direito ao silêncio pertencesse ao vizinho."
+    }
+  ],
+  "limitations": [
+    "091 e 177 ainda compartilham cálculo de custo médio; conferir valor pedagógico na revisão integral.",
+    "Validadores oficiais não executados.",
+    "Referências teóricas e oficiais ainda não verificadas individualmente."
+  ],
+  "operationChange": "142: A para Q",
+  "revisedCommit": "a10ce93170d89b90d79c2901bd40f9acaab0db08"
+}

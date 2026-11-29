@@ -1,0 +1,274 @@
+[
+  {
+    "id": "cam-nov29u-a-01",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-fbfeb9a2a7fcf639",
+    "section": "2. A matriz de três camadas: Fato Explícito, Inferência Válida e Suposição/Extrapolação",
+    "theoryRefs": [
+      "article:art-fbfeb9a2a7fcf639#2. A matriz de três camadas: Fato Explícito, Inferência Válida e Suposição/Extrapolação"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/08 - informacoes explicitas inferencias e limites da deducao.md",
+      "section": "2. A matriz de três camadas: Fato Explícito, Inferência Válida e Suposição/Extrapolação"
+    },
+    "conceptId": "en-explicito",
+    "mechanism": "disponibilidade-nao-garante-compreensao",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nPublic institutions increasingly publish legislative data online. However, availability alone does not guarantee understanding: citizens who face long tables and technical jargon often give up before finding what they need. Some parliaments have therefore started to publish short summaries written in plain language, which are meant to help readers grasp the main points quickly. Critics argue that summaries may oversimplify complex rules, yet supporters reply that a simplified version is better than no version at all.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nO texto afirma expressamente que a mera disponibilidade dos dados legislativos online não garante que os cidadãos os compreendam.",
+    "correctAnswer": "C",
+    "explanation": "O texto diz que availability alone does not guarantee understanding, o que é informação explícita. Não se trata de inferência, e o item apenas reformula o que está escrito. A forma negativa (does not guarantee) é preservada na tradução, sem acrescentar certeza que o texto não contém.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29u-a"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29u-a-02",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-fbfeb9a2a7fcf639",
+    "section": "4.1. Como o Cebraspe fabrica distratores mudando o *Hedging*",
+    "theoryRefs": [
+      "article:art-fbfeb9a2a7fcf639#4.1. Como o Cebraspe fabrica distratores mudando o *Hedging*"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/08 - informacoes explicitas inferencias e limites da deducao.md",
+      "section": "4.1. Como o Cebraspe fabrica distratores mudando o *Hedging*"
+    },
+    "conceptId": "en-hedging-some-all",
+    "mechanism": "some-parliaments-nao-todos",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nPublic institutions increasingly publish legislative data online. However, availability alone does not guarantee understanding: citizens who face long tables and technical jargon often give up before finding what they need. Some parliaments have therefore started to publish short summaries written in plain language, which are meant to help readers grasp the main points quickly. Critics argue that summaries may oversimplify complex rules, yet supporters reply that a simplified version is better than no version at all.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nSegundo o texto, todos os parlamentos já passaram a publicar resumos curtos redigidos em linguagem simples, com o objetivo de ajudar os leitores a compreender os pontos principais.",
+    "correctAnswer": "E",
+    "explanation": "O texto diz que some parliaments começaram a publicar resumos, e não todos. A troca de some por todos altera a quantificação e transforma um fato parcial em geral, distrator típico de hedging.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29u-a"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29u-a-03",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-fbfeb9a2a7fcf639",
+    "section": "2. A matriz de três camadas: Fato Explícito, Inferência Válida e Suposição/Extrapolação",
+    "theoryRefs": [
+      "article:art-fbfeb9a2a7fcf639#2. A matriz de três camadas: Fato Explícito, Inferência Válida e Suposição/Extrapolação"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/08 - informacoes explicitas inferencias e limites da deducao.md",
+      "section": "2. A matriz de três camadas: Fato Explícito, Inferência Válida e Suposição/Extrapolação"
+    },
+    "conceptId": "en-criticos",
+    "mechanism": "oversimplify",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nPublic institutions increasingly publish legislative data online. However, availability alone does not guarantee understanding: citizens who face long tables and technical jargon often give up before finding what they need. Some parliaments have therefore started to publish short summaries written in plain language, which are meant to help readers grasp the main points quickly. Critics argue that summaries may oversimplify complex rules, yet supporters reply that a simplified version is better than no version at all.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nDe acordo com o texto, os críticos sustentam que os resumos podem simplificar em excesso regras complexas, enquanto os defensores consideram uma versão simplificada preferível a nenhuma versão.",
+    "correctAnswer": "C",
+    "explanation": "O texto atribui aos críticos a ideia de que os resumos podem oversimplify complex rules e aos defensores a de que a simplified version is better than no version. Ambas as posições estão escritas no texto.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29u-a"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29u-a-04",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-fbfeb9a2a7fcf639",
+    "section": "2.1. A regra de ouro da inferência no Cebraspe",
+    "theoryRefs": [
+      "article:art-fbfeb9a2a7fcf639#2.1. A regra de ouro da inferência no Cebraspe"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/08 - informacoes explicitas inferencias e limites da deducao.md",
+      "section": "2.1. A regra de ouro da inferência no Cebraspe"
+    },
+    "conceptId": "en-posicao-dos-defensores",
+    "mechanism": "melhor-do-que-nenhuma",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nPublic institutions increasingly publish legislative data online. However, availability alone does not guarantee understanding: citizens who face long tables and technical jargon often give up before finding what they need. Some parliaments have therefore started to publish short summaries written in plain language, which are meant to help readers grasp the main points quickly. Critics argue that summaries may oversimplify complex rules, yet supporters reply that a simplified version is better than no version at all.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nOs defensores dos resumos, citados no último período do texto, afirmam que uma versão simplificada é pior do que a ausência de qualquer versão, por comprometer a precisão das regras.",
+    "correctAnswer": "E",
+    "explanation": "Os defensores dizem o contrário: a simplified version is better than no version at all. O item inverte a posição citada e acrescenta uma justificativa que o texto não traz. Na leitura, preserve a direção do argumento de cada grupo e confira se o item não atribui a um grupo a tese do outro.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29u-a"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29u-b-01",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-014af4c94d2ec2bb",
+    "section": "5. Pronomes relativos e o *Sentential WHICH*",
+    "theoryRefs": [
+      "article:art-014af4c94d2ec2bb#5. Pronomes relativos e o *Sentential WHICH*"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/09 - coesao referencial e referentes de pronomes.md",
+      "section": "5. Pronomes relativos e o *Sentential WHICH*"
+    },
+    "conceptId": "en-which-referente",
+    "mechanism": "which-retoma-summaries",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nPublic institutions increasingly publish legislative data online. However, availability alone does not guarantee understanding: citizens who face long tables and technical jargon often give up before finding what they need. Some parliaments have therefore started to publish short summaries written in plain language, which are meant to help readers grasp the main points quickly. Critics argue that summaries may oversimplify complex rules, yet supporters reply that a simplified version is better than no version at all.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nNo terceiro período, o pronome relativo “which” retoma “short summaries written in plain language”, e a oração que ele introduz informa a finalidade desses resumos.",
+    "correctAnswer": "C",
+    "explanation": "A oração “which are meant to help readers grasp the main points quickly” se refere a “short summaries written in plain language”, e descreve sua finalidade (are meant to help). O verbo are, no plural, concorda com summaries.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29u-b"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29u-c-01",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-730e432a862d8770",
+    "section": "1.3. Consequência, Conclusão e Dedução",
+    "theoryRefs": [
+      "article:art-730e432a862d8770#1.3. Consequência, Conclusão e Dedução"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/10 - conectivos relacoes logicas e sequenciacao discursiva em ingles.md",
+      "section": "1.3. Consequência, Conclusão e Dedução"
+    },
+    "conceptId": "en-therefore-consequencia",
+    "mechanism": "therefore-consequencia",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nPublic institutions increasingly publish legislative data online. However, availability alone does not guarantee understanding: citizens who face long tables and technical jargon often give up before finding what they need. Some parliaments have therefore started to publish short summaries written in plain language, which are meant to help readers grasp the main points quickly. Critics argue that summaries may oversimplify complex rules, yet supporters reply that a simplified version is better than no version at all.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nO advérbio “therefore”, no terceiro período, indica relação de consequência entre as dificuldades enfrentadas pelos cidadãos, descritas no período anterior, e a decisão de alguns parlamentos de publicar resumos.",
+    "correctAnswer": "C",
+    "explanation": "Therefore é conector de consequência ou conclusão: as dificuldades do período anterior (tabelas longas e jargão) levaram alguns parlamentos a publicar resumos. A relação é de causa e efeito, e não de oposição.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29u-c"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29u-c-02",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-730e432a862d8770",
+    "section": "1.1. Concessão e Oposição/Contraste",
+    "theoryRefs": [
+      "article:art-730e432a862d8770#1.1. Concessão e Oposição/Contraste"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/10 - conectivos relacoes logicas e sequenciacao discursiva em ingles.md",
+      "section": "1.1. Concessão e Oposição/Contraste"
+    },
+    "conceptId": "en-yet-contraste",
+    "mechanism": "yet-e-moreover",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nPublic institutions increasingly publish legislative data online. However, availability alone does not guarantee understanding: citizens who face long tables and technical jargon often give up before finding what they need. Some parliaments have therefore started to publish short summaries written in plain language, which are meant to help readers grasp the main points quickly. Critics argue that summaries may oversimplify complex rules, yet supporters reply that a simplified version is better than no version at all.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nNo último período, a conjunção “yet” tem valor aditivo e poderia ser substituída por “moreover” sem alteração do sentido da relação entre a posição dos críticos e a dos defensores.",
+    "correctAnswer": "E",
+    "explanation": "Yet é conjunção coordenativa adversativa e opõe a posição dos críticos à dos defensores. Moreover é aditivo, e a troca mudaria a relação lógica de oposição para adição. A diferença é decisiva: o conector adversativo mantém a tensão entre as duas posições, e o aditivo as colocaria como se fossem complementares.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29u-c"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29u-d-01",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-82b46bb07081dff1",
+    "section": "1. Polissemia no Domínio Legislativo e Institucional",
+    "theoryRefs": [
+      "article:art-82b46bb07081dff1#1. Polissemia no Domínio Legislativo e Institucional"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/11 - vocabulario contextual polissemia e falsos cognatos em ingles.md",
+      "section": "1. Polissemia no Domínio Legislativo e Institucional"
+    },
+    "conceptId": "en-jargon-contexto",
+    "mechanism": "jargon-linguagem-tecnica",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nPublic institutions increasingly publish legislative data online. However, availability alone does not guarantee understanding: citizens who face long tables and technical jargon often give up before finding what they need. Some parliaments have therefore started to publish short summaries written in plain language, which are meant to help readers grasp the main points quickly. Critics argue that summaries may oversimplify complex rules, yet supporters reply that a simplified version is better than no version at all.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nNo texto, o termo “jargon” se refere a uma linguagem técnica, de difícil compreensão para leigos, e é apontada como uma das barreiras que levam os cidadãos a desistir da busca pelas informações.",
+    "correctAnswer": "C",
+    "explanation": "Jargon designa vocabulário técnico próprio de um grupo, de difícil compreensão para quem é de fora. No texto, aparece ao lado de long tables como barreira que faz o cidadão give up antes de encontrar o que busca.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29u-d"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  }
+]

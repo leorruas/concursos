@@ -1,0 +1,54 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Reescrita como caso Cebraspe de itens ainda não respondidos (IDs conferidos no D1); ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-dad-ampl-2026-07-03",
+      "correctAnswer": "C",
+      "statement": "Duas autoridades de um mesmo órgão federal praticaram atos distintos. A primeira, competente apenas para aplicar advertência, aplicou suspensão a um servidor. A segunda, competente para remover servidores, removeu um deles com o único propósito de puni-lo por críticas, sem interesse do serviço.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO primeiro ato configura excesso de poder, e o segundo, desvio de finalidade, que são modalidades distintas de abuso de poder.",
+      "explanationAppend": "No caso, o primeiro agente ultrapassou os limites da competência, e o segundo usou o poder para fim indevido."
+    },
+    {
+      "id": "cam-dad-casos-2026-11-2",
+      "correctAnswer": "E",
+      "statement": "Um servidor foi removido por perseguição pessoal da chefia. Ao ser questionado, o órgão pretende convalidar o ato apenas substituindo a motivação original por “necessidade do serviço”, sem reexaminar a finalidade real da atuação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Administração pode convalidar o desvio de finalidade dessa forma, pois a troca da motivação corrige o vício.",
+      "explanationAppend": "No caso, o vício de finalidade não é sanável por convalidação, e trocar a justificativa não corrige a finalidade indevida."
+    },
+    {
+      "id": "cam-dad-casos-2026-08-2",
+      "correctAnswer": "E",
+      "statement": "Uma concessionária de serviço público descumpriu cláusula contratual e foi sancionada pelo poder concedente. A empresa sustenta que só poderia ser sancionada se estivesse subordinada hierarquicamente ao órgão concedente.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese da concessionária procede, pois a sanção administrativa por infração contratual pressupõe necessariamente poder hierárquico entre o órgão concedente e a pessoa jurídica particular.",
+      "explanationAppend": "No caso, o poder sancionador decorre do vínculo contratual e do regime jurídico aplicável, e não de hierarquia geral."
+    },
+    {
+      "id": "cam-dad-variantes-2026-25-2",
+      "correctAnswer": "E",
+      "statement": "Um agente público praticou conduta que causou lesão ao erário por mera culpa, sem dolo, e o ato se enquadraria em hipótese prevista na Lei nº 8.429/1992.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nApós a Lei nº 14.230/2021, a mera culpa do agente é suficiente para configurar o ato de improbidade.",
+      "explanationAppend": "No caso, sem dolo não há improbidade, pois a reforma passou a exigir conduta dolosa."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-14-01",
+      "correctAnswer": "C",
+      "statement": "Um servidor do órgão A foi cedido ao órgão B, onde passou a exercer suas funções, observadas as regras específicas de cessão.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA cessão para exercício em outro órgão exige observância de regras específicas, mas não extingue necessariamente o vínculo do servidor com o órgão de origem.",
+      "explanationAppend": "No caso, a cessão desloca o exercício funcional, sem equivaler a exoneração ou vacância automática."
+    },
+    {
+      "id": "cam-dad-variantes-2026-21-2",
+      "correctAnswer": "E",
+      "statement": "Uma concessionária presta serviço público mediante tarifa paga pelos usuários. Ela afirma que, por receber a tarifa, tornou-se titular definitiva do serviço e que o poder concedente não poderia mais retomá-lo nas hipóteses previstas em lei.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese da concessionária está correta, pois a tarifa paga pelo usuário a transforma em titular definitiva do serviço e afasta o poder de retomada nas hipóteses legais.",
+      "explanationAppend": "No caso, a tarifa remunera a prestação do serviço, mas não transfere a titularidade nem elimina as hipóteses legais de extinção da concessão."
+    },
+    {
+      "id": "cam-dad-ampl-2026-24-01",
+      "correctAnswer": "C",
+      "statement": "Um servidor integrante de comissão processante tem interesse indireto no assunto de processo administrativo federal em curso.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEle deve comunicar o impedimento à autoridade competente e abster-se de atuar no processo.",
+      "explanationAppend": "No caso, o interesse direto ou indireto na matéria é hipótese de impedimento prevista na Lei nº 9.784/1999."
+    },
+    {
+      "id": "cam-dad-variantes-2026-27-1",
+      "correctAnswer": "C",
+      "statement": "Um órgão federal pretende contratar diretamente determinado serviço por inexigibilidade de licitação, alegando que a competição seria inviável.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA inviabilidade de competição deve ser demonstrada conforme a hipótese legal, e a contratação continua sujeita aos requisitos legais, inclusive à instrução do processo.",
+      "explanationAppend": "No caso, a inexigibilidade não afasta a instrução do processo nem as demais exigências da Lei nº 14.133/2021."
+    }
+  ]
+}

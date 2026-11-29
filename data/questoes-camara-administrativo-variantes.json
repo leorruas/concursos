@@ -924,10 +924,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A tarifa paga pelo usuário transforma a concessionária em titular definitiva do serviço público, afastando o poder de retomada nas hipóteses legais.",
+    "statement": "Uma concessionária presta serviço público mediante tarifa paga pelos usuários. Ela afirma que, por receber a tarifa, tornou-se titular definitiva do serviço e que o poder concedente não poderia mais retomá-lo nas hipóteses previstas em lei.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese da concessionária está correta, pois a tarifa paga pelo usuário a transforma em titular definitiva do serviço e afasta o poder de retomada nas hipóteses legais.",
     "correctAnswer": "E",
-    "explanation": "O recebimento de tarifa remunera a prestação, mas não transfere titularidade do serviço nem elimina hipóteses legais de extinção.",
-    "sourceNote": "Variação de aplicação do capítulo 21; adequada a treino de transferência, sem substituir a repetição literal do item."
+    "explanation": "O recebimento de tarifa remunera a prestação, mas não transfere titularidade do serviço nem elimina hipóteses legais de extinção. No caso, a tarifa remunera a prestação do serviço, mas não transfere a titularidade nem elimina as hipóteses legais de extinção da concessão.",
+    "sourceNote": "Variação de aplicação do capítulo 21; adequada a treino de transferência, sem substituir a repetição literal do item.",
+    "enunciadoAnterior": "A tarifa paga pelo usuário transforma a concessionária em titular definitiva do serviço público, afastando o poder de retomada nas hipóteses legais.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-variantes-2026-22-1",
@@ -1100,10 +1102,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A mera culpa do agente, sem dolo, é suficiente para configurar ato de improbidade previsto na Lei 8.429/1992 após a Lei 14.230/2021.",
+    "statement": "Um agente público praticou conduta que causou lesão ao erário por mera culpa, sem dolo, e o ato se enquadraria em hipótese prevista na Lei nº 8.429/1992.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nApós a Lei nº 14.230/2021, a mera culpa do agente é suficiente para configurar o ato de improbidade.",
     "correctAnswer": "E",
-    "explanation": "A reforma passou a exigir conduta dolosa para os atos de improbidade, afastando a modalidade culposa.",
-    "sourceNote": "Variação de aplicação do capítulo 25; adequada a treino de transferência, sem substituir a repetição literal do item."
+    "explanation": "A reforma passou a exigir conduta dolosa para os atos de improbidade, afastando a modalidade culposa. No caso, sem dolo não há improbidade, pois a reforma passou a exigir conduta dolosa.",
+    "sourceNote": "Variação de aplicação do capítulo 25; adequada a treino de transferência, sem substituir a repetição literal do item.",
+    "enunciadoAnterior": "A mera culpa do agente, sem dolo, é suficiente para configurar ato de improbidade previsto na Lei 8.429/1992 após a Lei 14.230/2021.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-variantes-2026-26-1",
@@ -1166,10 +1170,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "Na contratação por inexigibilidade, a inviabilidade de competição deve ser demonstrada conforme a hipótese legal, e a contratação continua sujeita a requisitos legais.",
+    "statement": "Um órgão federal pretende contratar diretamente determinado serviço por inexigibilidade de licitação, alegando que a competição seria inviável.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA inviabilidade de competição deve ser demonstrada conforme a hipótese legal, e a contratação continua sujeita aos requisitos legais, inclusive à instrução do processo.",
     "correctAnswer": "C",
-    "explanation": "A contratação direta por inexigibilidade não afasta instrução do processo e demais exigências da Lei 14.133.",
-    "sourceNote": "Variação de aplicação do capítulo 27; adequada a treino de transferência, sem substituir a repetição literal do item."
+    "explanation": "A contratação direta por inexigibilidade não afasta instrução do processo e demais exigências da Lei 14.133. No caso, a inexigibilidade não afasta a instrução do processo nem as demais exigências da Lei nº 14.133/2021.",
+    "sourceNote": "Variação de aplicação do capítulo 27; adequada a treino de transferência, sem substituir a repetição literal do item.",
+    "enunciadoAnterior": "Na contratação por inexigibilidade, a inviabilidade de competição deve ser demonstrada conforme a hipótese legal, e a contratação continua sujeita a requisitos legais.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-variantes-2026-27-2",

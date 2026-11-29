@@ -504,10 +504,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A sanção administrativa de uma concessionária por infração contratual pressupõe necessariamente poder hierárquico entre o órgão concedente e a pessoa jurídica particular.",
+    "statement": "Uma concessionária de serviço público descumpriu cláusula contratual e foi sancionada pelo poder concedente. A empresa sustenta que só poderia ser sancionada se estivesse subordinada hierarquicamente ao órgão concedente.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese da concessionária procede, pois a sanção administrativa por infração contratual pressupõe necessariamente poder hierárquico entre o órgão concedente e a pessoa jurídica particular.",
     "correctAnswer": "E",
-    "explanation": "O contratado não se torna subordinado hierárquico geral: o poder sancionador decorre do vínculo contratual e do regime jurídico aplicável.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 8; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "O contratado não se torna subordinado hierárquico geral: o poder sancionador decorre do vínculo contratual e do regime jurídico aplicável. No caso, o poder sancionador decorre do vínculo contratual e do regime jurídico aplicável, e não de hierarquia geral.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 8; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "A sanção administrativa de uma concessionária por infração contratual pressupõe necessariamente poder hierárquico entre o órgão concedente e a pessoa jurídica particular.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-08-3",
@@ -704,10 +706,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A administração pode convalidar desvio de finalidade simplesmente substituindo a motivação original, sem reexaminar a finalidade real da atuação.",
+    "statement": "Um servidor foi removido por perseguição pessoal da chefia. Ao ser questionado, o órgão pretende convalidar o ato apenas substituindo a motivação original por “necessidade do serviço”, sem reexaminar a finalidade real da atuação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Administração pode convalidar o desvio de finalidade dessa forma, pois a troca da motivação corrige o vício.",
     "correctAnswer": "E",
-    "explanation": "O vício de finalidade não é, em regra, sanável por convalidação; trocar a justificativa não corrige finalidade indevida.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 11; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "O vício de finalidade não é, em regra, sanável por convalidação; trocar a justificativa não corrige finalidade indevida. No caso, o vício de finalidade não é sanável por convalidação, e trocar a justificativa não corrige a finalidade indevida.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 11; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "A administração pode convalidar desvio de finalidade simplesmente substituindo a motivação original, sem reexaminar a finalidade real da atuação.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-12-1",

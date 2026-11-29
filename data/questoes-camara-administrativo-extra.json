@@ -460,10 +460,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "Excesso de poder e desvio de finalidade são modalidades distintas de abuso de poder.",
+    "statement": "Duas autoridades de um mesmo órgão federal praticaram atos distintos. A primeira, competente apenas para aplicar advertência, aplicou suspensão a um servidor. A segunda, competente para remover servidores, removeu um deles com o único propósito de puni-lo por críticas, sem interesse do serviço.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO primeiro ato configura excesso de poder, e o segundo, desvio de finalidade, que são modalidades distintas de abuso de poder.",
     "correctAnswer": "C",
-    "explanation": "Excesso ultrapassa os limites da competência; desvio utiliza o poder para fim indevido.",
-    "sourceNote": "Questão original associada ao capítulo 7 do catálogo editorial."
+    "explanation": "Excesso ultrapassa os limites da competência; desvio utiliza o poder para fim indevido. No caso, o primeiro agente ultrapassou os limites da competência, e o segundo usou o poder para fim indevido.",
+    "sourceNote": "Questão original associada ao capítulo 7 do catálogo editorial.",
+    "enunciadoAnterior": "Excesso de poder e desvio de finalidade são modalidades distintas de abuso de poder.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-ampl-2026-08-01",
@@ -1254,10 +1256,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "Servidor com interesse direto ou indireto no assunto deve comunicar impedimento e abster-se de atuar no processo administrativo federal.",
+    "statement": "Um servidor integrante de comissão processante tem interesse indireto no assunto de processo administrativo federal em curso.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEle deve comunicar o impedimento à autoridade competente e abster-se de atuar no processo.",
     "correctAnswer": "C",
-    "explanation": "Interesse direto ou indireto constitui hipótese de impedimento prevista na Lei 9.784.",
-    "sourceNote": "Questão original associada ao capítulo 24 do catálogo editorial."
+    "explanation": "Interesse direto ou indireto constitui hipótese de impedimento prevista na Lei 9.784. No caso, o interesse direto ou indireto na matéria é hipótese de impedimento prevista na Lei nº 9.784/1999.",
+    "sourceNote": "Questão original associada ao capítulo 24 do catálogo editorial.",
+    "enunciadoAnterior": "Servidor com interesse direto ou indireto no assunto deve comunicar impedimento e abster-se de atuar no processo administrativo federal.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-ampl-2026-24-02",

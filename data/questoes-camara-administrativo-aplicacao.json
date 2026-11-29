@@ -812,10 +812,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "A cessão de servidor para exercício em outro órgão exige observância de regras específicas, sem extinguir necessariamente o vínculo com o órgão de origem.",
+    "statement": "Um servidor do órgão A foi cedido ao órgão B, onde passou a exercer suas funções, observadas as regras específicas de cessão.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA cessão para exercício em outro órgão exige observância de regras específicas, mas não extingue necessariamente o vínculo do servidor com o órgão de origem.",
     "correctAnswer": "C",
-    "explanation": "A cessão desloca o exercício funcional conforme disciplina legal, sem equivaler a exoneração ou vacância automática.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 14, com contraste distinto para reteste."
+    "explanation": "A cessão desloca o exercício funcional conforme disciplina legal, sem equivaler a exoneração ou vacância automática. No caso, a cessão desloca o exercício funcional, sem equivaler a exoneração ou vacância automática.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 14, com contraste distinto para reteste.",
+    "enunciadoAnterior": "A cessão de servidor para exercício em outro órgão exige observância de regras específicas, sem extinguir necessariamente o vínculo com o órgão de origem.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-14-02",

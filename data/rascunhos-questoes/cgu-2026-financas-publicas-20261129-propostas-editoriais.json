@@ -1,0 +1,185 @@
+{
+  "sourceBlob": "fceb7d6d5cea46c7954b0a409da67715030c91d6",
+  "status": "propostas editoriais; enunciados originais preservados",
+  "findings": [
+    {
+      "ids": [
+        21,
+        195
+      ],
+      "decision": "substituir um mecanismo repetido de cálculo de tributo corretivo"
+    },
+    {
+      "ids": [
+        26,
+        91
+      ],
+      "decision": "substituir item isolado 026, preservar caso compartilhado"
+    },
+    {
+      "ids": [
+        17,
+        165
+      ],
+      "decision": "rever redundância sobre custo marginal de acesso"
+    },
+    {
+      "ids": [
+        24,
+        142
+      ],
+      "decision": "rever redundância sobre distribuição de ganhos em negociação"
+    },
+    {
+      "ids": [
+        141,
+        163
+      ],
+      "decision": "rever terminologia do efeito externo de sinal variável no item 141"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "cgu26-fin-nov29-129",
+      "statement": "Uma emissora pública que transmitia conteúdo aberto passa a utilizar autenticação individual, mantendo capacidade suficiente para novos acessos sem perda de qualidade. A mudança introduz exclusão sem introduzir rivalidade no consumo.",
+      "answer": "C",
+      "reason": "Explicita a hipótese de capacidade e substitui possibilidade genérica por aplicação determinada."
+    },
+    {
+      "id": "cgu26-fin-nov29-169",
+      "statement": "Se o estoque nominal de dívida e o PIB nominal aumentam na mesma proporção durante um exercício, a razão dívida/PIB permanece constante.",
+      "answer": "C",
+      "reason": "Condição matemática suficiente, sem modalizador."
+    },
+    {
+      "id": "cgu26-fin-nov29-159",
+      "statement": "No mesmo período e agregado, um déficit primário menor que o do exercício anterior, combinado com juros nominais líquidos positivos, resulta em déficit nominal se o saldo primário continuar deficitário.",
+      "answer": "C",
+      "reason": "Explicita sinais e universo da comparação."
+    },
+    {
+      "id": "cgu26-fin-nov29-147",
+      "statement": "Diferenças de capacidade arrecadatória e de necessidades de despesa entre entes do mesmo nível de governo são fontes de desequilíbrio fiscal horizontal.",
+      "answer": "C",
+      "reason": "Recuperação conceitual direta."
+    },
+    {
+      "id": "cgu26-fin-nov29-190",
+      "statement": "Uma cobrança fixa positiva por contribuinte, independente do rendimento adicional, preserva a remuneração marginal do trabalho no modelo estático e representa fração maior da renda dos contribuintes de menor renda positiva.",
+      "answer": "C",
+      "reason": "Explicita modelo e domínio da renda."
+    },
+    {
+      "id": "cgu26-fin-nov29-040",
+      "statement": "A obrigatoriedade legal de um repasse é compatível com a vinculação de sua destinação: a primeira diz respeito ao dever de transferir e a segunda ao emprego dos recursos.",
+      "answer": "C",
+      "reason": "Distingue dimensões sem modalizador."
+    },
+    {
+      "id": "cgu26-fin-nov29-057",
+      "statement": "Nos estabilizadores fiscais automáticos, a resposta das receitas ou despesas à atividade econômica decorre de regras preexistentes, sem exigir nova medida a cada fase do ciclo.",
+      "answer": "C",
+      "reason": "Define o mecanismo diretamente."
+    },
+    {
+      "id": "cgu26-fin-nov29-128",
+      "statement": "A captura de um regulador por interesses dos agentes regulados constitui falha de governo quando desvia a intervenção de sua finalidade pública.",
+      "answer": "C",
+      "reason": "Acrescenta condição decisiva."
+    },
+    {
+      "id": "cgu26-fin-nov29-187",
+      "statement": "Em mercado competitivo sem outras distorções, uma compensação por unidade produzida igual ao dano marginal externo constante, incorporada às decisões do produtor, internaliza esse dano.",
+      "answer": "C",
+      "reason": "Conclusão condicionada ao modelo explícito."
+    },
+    {
+      "id": "cgu26-fin-nov29-141",
+      "statement": "Uma atividade apresenta efeito externo marginal líquido de 30−Q, benefício privado marginal de 90−Q e custo marginal de 40. A quantidade eficiente é 40, e um subsídio positivo de 10 por unidade implementaria esse resultado.",
+      "answer": "E",
+      "reason": "Efeito externo líquido admite sinal negativo; mantém cálculo e gabarito."
+    }
+  ],
+  "inspected": [
+    {
+      "id": "cgu26-fin-nov29-017",
+      "statement": "A transmissão de um sinal de emergência pode ter custo marginal nulo para alcançar um ouvinte adicional, mesmo quando a instalação e a manutenção do sistema exigem recursos públicos.",
+      "answer": "C",
+      "operation": "D",
+      "difficulty": "facil"
+    },
+    {
+      "id": "cgu26-fin-nov29-021",
+      "statement": "Em mercado competitivo, a demanda inversa é P = 100 − Q, o custo marginal privado é 20 e o dano marginal externo é 0,5Q. Na ausência de outras falhas, um tributo corretivo unitário de 40 induziria a quantidade socialmente eficiente.",
+      "answer": "E",
+      "operation": "Q",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "cgu26-fin-nov29-024",
+      "statement": "Em um modelo com direitos bem definidos e custos de transação desprezíveis, a negociação entre poluidor e afetado pode alcançar uma alocação eficiente. A titularidade inicial dos direitos ainda pode alterar a distribuição dos ganhos da negociação.",
+      "answer": "C",
+      "operation": "I",
+      "difficulty": "media"
+    },
+    {
+      "id": "cgu26-fin-nov29-026",
+      "statement": "Uma rede atende 400 consumidores com custo total C(q) = 600 + 3q. Caso duas empresas instalem redes independentes com a mesma função de custo e dividam igualmente a demanda, o custo agregado aumentará em 600 unidades monetárias.",
+      "answer": "C",
+      "operation": "Q",
+      "difficulty": "media"
+    },
+    {
+      "id": "cgu26-fin-nov29-091",
+      "statement": "Situação hipotética: Uma concessionária distribui água em uma região com demanda mensal de 600 unidades. Cada rede independente tem custo total C(q)=1.800+3q, com custos em reais. O regulador considera uma tarifa uniforme e, alternativamente, uma cobrança em duas partes, composta por parcela fixa por usuário e preço por unidade consumida. Há 100 usuários, todos permanecendo atendidos nas alternativas examinadas.\n\nJulgue o item: Caso duas redes independentes dividam igualmente a produção, o custo total de atender a demanda será de R$ 5.400, superior ao custo de uma única rede.",
+      "answer": "C",
+      "operation": "Q",
+      "difficulty": "media"
+    },
+    {
+      "id": "cgu26-fin-nov29-141",
+      "statement": "Uma atividade gera benefício externo marginal de 30−Q, benefício privado marginal de 90−Q e custo marginal de 40. A quantidade eficiente é 40, e um subsídio positivo de 10 por unidade implementaria esse resultado.",
+      "answer": "E",
+      "operation": "Q",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "cgu26-fin-nov29-142",
+      "statement": "Em uma negociação sem custos de transação, a atribuição inicial do direito de emitir ruído pode afetar quem paga compensação, mesmo que a solução eficiente seja alcançada sob hipóteses adequadas.",
+      "answer": "C",
+      "operation": "A",
+      "difficulty": "media"
+    },
+    {
+      "id": "cgu26-fin-nov29-163",
+      "statement": "O benefício marginal privado de uma atividade é 120−2Q e seu custo marginal privado é 20+Q. Cada unidade produz dano externo marginal constante de 10. A quantidade eficiente é 30 e a quantidade competitiva sem intervenção é 40.",
+      "answer": "E",
+      "operation": "Q",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "cgu26-fin-nov29-165",
+      "statement": "O custo total de instalação de um sistema coletivo de comunicação pode ser elevado mesmo que o custo de permitir sua recepção por um usuário adicional seja desprezível.",
+      "answer": "C",
+      "operation": "R",
+      "difficulty": "facil"
+    },
+    {
+      "id": "cgu26-fin-nov29-195",
+      "statement": "Em mercado competitivo, o benefício marginal privado é 100−2q, o custo marginal privado é 10+q e o dano marginal externo é q. A quantidade socialmente eficiente é 22,5 e um tributo unitário de 22,5 reproduz essa quantidade.",
+      "answer": "C",
+      "operation": "Q",
+      "difficulty": "dificil"
+    }
+  ],
+  "modalCue": {
+    "before": {
+      "n": 35,
+      "c": 33
+    },
+    "afterSimulation": {
+      "n": 26,
+      "c": 24
+    }
+  }
+}

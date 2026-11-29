@@ -770,10 +770,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "A autoridade deve examinar a gravidade e as circunstâncias da infração funcional ao aplicar sanção, conforme os critérios do regime disciplinar aplicável.",
+    "statement": "Ao aplicar penalidade a um servidor por infração funcional, a autoridade competente avaliou a gravidade e as circunstâncias do fato.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA autoridade deve examinar a gravidade e as circunstâncias da infração ao aplicar a sanção, conforme os critérios do regime disciplinar aplicável.",
     "correctAnswer": "C",
-    "explanation": "A dosimetria não pode ignorar critérios legais e proporcionalidade; a decisão precisa respeitar a disciplina normativa.",
-    "sourceNote": "Variação de aplicação do capítulo 18; adequada a treino de transferência, sem substituir a repetição literal do item."
+    "explanation": "A dosimetria não pode ignorar critérios legais e proporcionalidade; a decisão precisa respeitar a disciplina normativa. No caso, a dosimetria não pode ignorar os critérios legais nem a proporcionalidade, e a decisão precisa ser motivada.",
+    "sourceNote": "Variação de aplicação do capítulo 18; adequada a treino de transferência, sem substituir a repetição literal do item.",
+    "enunciadoAnterior": "A autoridade deve examinar a gravidade e as circunstâncias da infração funcional ao aplicar sanção, conforme os critérios do regime disciplinar aplicável.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-variantes-2026-18-2",
@@ -792,10 +794,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A ampla defesa em processo disciplinar autoriza o servidor a impedir qualquer diligência necessária à apuração, ainda que regularmente determinada.",
+    "statement": "Em processo disciplinar, o servidor tentou impedir uma diligência necessária à apuração, regularmente determinada, invocando a ampla defesa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA ampla defesa autoriza o servidor a impedir qualquer diligência necessária à apuração, ainda que regularmente determinada.",
     "correctAnswer": "E",
-    "explanation": "As garantias de defesa permitem contestar provas e atos, mas não conferem veto irrestrito a diligências legais.",
-    "sourceNote": "Variação de aplicação do capítulo 18; adequada a treino de transferência, sem substituir a repetição literal do item."
+    "explanation": "As garantias de defesa permitem contestar provas e atos, mas não conferem veto irrestrito a diligências legais. No caso, as garantias de defesa permitem contestar provas e atos, mas não conferem veto irrestrito às diligências regulares.",
+    "sourceNote": "Variação de aplicação do capítulo 18; adequada a treino de transferência, sem substituir a repetição literal do item.",
+    "enunciadoAnterior": "A ampla defesa em processo disciplinar autoriza o servidor a impedir qualquer diligência necessária à apuração, ainda que regularmente determinada.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-variantes-2026-19-1",
@@ -1058,10 +1062,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A existência de interesse direto de servidor na matéria deve ser tratada apenas como suspeição facultativa, sem dever de comunicar à administração.",
+    "statement": "Um servidor tem interesse direto na matéria de processo administrativo federal em que atua e sustenta tratar-se de mera suspeição facultativa, sem dever de comunicar o fato à Administração.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese do servidor está correta.",
     "correctAnswer": "E",
-    "explanation": "Interesse direto ou indireto configura impedimento legal e impõe ao agente comunicar essa condição.",
-    "sourceNote": "Variação de aplicação do capítulo 24; adequada a treino de transferência, sem substituir a repetição literal do item."
+    "explanation": "Interesse direto ou indireto configura impedimento legal e impõe ao agente comunicar essa condição. No caso, o interesse direto ou indireto configura impedimento legal e impõe ao agente comunicar o fato e abster-se de atuar.",
+    "sourceNote": "Variação de aplicação do capítulo 24; adequada a treino de transferência, sem substituir a repetição literal do item.",
+    "enunciadoAnterior": "A existência de interesse direto de servidor na matéria deve ser tratada apenas como suspeição facultativa, sem dever de comunicar à administração.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-variantes-2026-25-1",

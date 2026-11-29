@@ -708,10 +708,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "O desvio de finalidade pode ser corrigido por convalidação sempre que houver economia administrativa.",
+    "statement": "Um ato foi praticado com desvio de finalidade, e a Administração sustenta que poderia convalidá-lo porque isso geraria economia administrativa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO desvio de finalidade pode ser corrigido por convalidação sempre que houver economia administrativa.",
     "correctAnswer": "E",
-    "explanation": "Vício de finalidade em regra não é convalidável; a Lei 9.784 também impõe requisitos de proteção do interesse público e de terceiros.",
-    "sourceNote": "Questão original associada ao capítulo 11 do catálogo editorial."
+    "explanation": "Vício de finalidade em regra não é convalidável; a Lei 9.784 também impõe requisitos de proteção do interesse público e de terceiros. No caso, o vício de finalidade, em regra, não é convalidável, e a Lei nº 9.784/1999 impõe requisitos próprios à convalidação.",
+    "sourceNote": "Questão original associada ao capítulo 11 do catálogo editorial.",
+    "enunciadoAnterior": "O desvio de finalidade pode ser corrigido por convalidação sempre que houver economia administrativa.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-ampl-2026-12-01",

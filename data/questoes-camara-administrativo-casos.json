@@ -104,10 +104,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "O princípio da publicidade impõe publicação irrestrita de toda informação mantida pela administração, mesmo quando a legislação protege dados pessoais e informações sigilosas.",
+    "statement": "Um cidadão pediu acesso a documento que contém dados pessoais e informações sigilosas protegidos por lei, sob o argumento de que o princípio da publicidade impõe a publicação irrestrita de tudo o que a Administração mantém.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO argumento procede, pois a publicidade impõe publicação irrestrita de toda informação, mesmo quando a legislação protege dados pessoais e informações sigilosas.",
     "correctAnswer": "E",
-    "explanation": "Publicidade é regra, mas convive com proteção da intimidade, dados pessoais e hipóteses legais de sigilo.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 2; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "Publicidade é regra, mas convive com proteção da intimidade, dados pessoais e hipóteses legais de sigilo. No caso, a publicidade é a regra, mas convive com a proteção da intimidade, dos dados pessoais e das hipóteses legais de sigilo.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 2; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "O princípio da publicidade impõe publicação irrestrita de toda informação mantida pela administração, mesmo quando a legislação protege dados pessoais e informações sigilosas.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-02-3",
@@ -574,10 +576,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A autoexecutoriedade dos atos administrativos sempre abrange a cobrança direta de multas em dinheiro, pois toda sanção pública pode ser executada materialmente sem intervenção judicial.",
+    "statement": "Um órgão aplicou multa em dinheiro a um particular e pretende cobrá-la diretamente, por meios materiais e sem intervenção judicial, sob o argumento de que a autoexecutoriedade sempre abrange a cobrança de multas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO argumento do órgão está correto, pois toda sanção pública pode ser executada materialmente sem intervenção judicial.",
     "correctAnswer": "E",
-    "explanation": "A cobrança coercitiva de multas pecuniárias, em regra, exige os procedimentos legais próprios e não decorre de autoexecutoriedade genérica.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 9; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "A cobrança coercitiva de multas pecuniárias, em regra, exige os procedimentos legais próprios e não decorre de autoexecutoriedade genérica. No caso, a cobrança coercitiva de multa pecuniária, em regra, exige os procedimentos legais próprios, não sendo autoexecutória.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 9; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "A autoexecutoriedade dos atos administrativos sempre abrange a cobrança direta de multas em dinheiro, pois toda sanção pública pode ser executada materialmente sem intervenção judicial.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-09-3",
@@ -800,10 +804,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A contratação temporária para excepcional interesse público é forma de aquisição automática de estabilidade constitucional após três anos de serviço.",
+    "statement": "Um órgão contratou servidores temporariamente para atender a necessidade de excepcional interesse público, e eles completaram três anos de serviço.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA contratação temporária prevista no art. 37, IX, da Constituição é forma de aquisição automática de estabilidade constitucional após três anos de serviço.",
     "correctAnswer": "E",
-    "explanation": "A contratação do art. 37, IX, tem regime próprio e não configura provimento de cargo efetivo com estabilidade.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 13; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "A contratação do art. 37, IX, tem regime próprio e não configura provimento de cargo efetivo com estabilidade. No caso, a contratação temporária tem regime próprio e não configura provimento de cargo efetivo, de modo que não gera estabilidade.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 13; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "A contratação temporária para excepcional interesse público é forma de aquisição automática de estabilidade constitucional após três anos de serviço.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-14-1",
@@ -954,10 +960,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "A absolvição criminal que reconhece que o servidor não foi autor do fato pode produzir repercussão na esfera administrativa em relação aos mesmos fatos.",
+    "statement": "Um servidor foi absolvido na esfera criminal, e a sentença reconheceu que ele não foi o autor do fato. A Administração apura os mesmos fatos em processo disciplinar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA absolvição criminal que reconhece que o servidor não foi autor do fato pode produzir repercussão na esfera administrativa em relação aos mesmos fatos.",
     "correctAnswer": "C",
-    "explanation": "A independência das instâncias admite repercussão quando a decisão penal afasta autoria ou existência do fato.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 17; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "A independência das instâncias admite repercussão quando a decisão penal afasta autoria ou existência do fato. No caso, as instâncias são independentes, mas a decisão penal que afasta a autoria ou a existência do fato repercute na esfera administrativa.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 17; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "A absolvição criminal que reconhece que o servidor não foi autor do fato pode produzir repercussão na esfera administrativa em relação aos mesmos fatos.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-17-2",
@@ -1400,10 +1408,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "O edital de licitação vincula a administração e os participantes, respeitadas as possibilidades de alteração formal admitidas pela legislação.",
+    "statement": "Em uma licitação, o edital foi publicado, e um licitante pediu a aplicação de condição diferente da nele prevista.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO edital vincula a Administração e os participantes, respeitadas as possibilidades de alteração formal admitidas pela legislação.",
     "correctAnswer": "C",
-    "explanation": "A vinculação ao instrumento convocatório integra os princípios da Lei 14.133/2021 e mudanças devem observar requisitos legais.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 27; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "A vinculação ao instrumento convocatório integra os princípios da Lei 14.133/2021 e mudanças devem observar requisitos legais. No caso, a vinculação ao instrumento convocatório integra os princípios da Lei nº 14.133/2021, e a mudança de regras depende de alteração formal.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 27; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "O edital de licitação vincula a administração e os participantes, respeitadas as possibilidades de alteração formal admitidas pela legislação.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-27-2",

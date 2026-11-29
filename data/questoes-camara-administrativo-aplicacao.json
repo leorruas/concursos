@@ -792,10 +792,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A estabilidade do art. 41 da Constituição decorre automaticamente da aprovação em seleção para emprego público em empresa estatal.",
+    "statement": "Um candidato foi aprovado em seleção para emprego público em uma empresa estatal e sustenta ter adquirido automaticamente a estabilidade do art. 41 da Constituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese do empregado procede, pois a estabilidade do art. 41 decorre automaticamente da aprovação em seleção para emprego público em empresa estatal.",
     "correctAnswer": "E",
-    "explanation": "Estabilidade do art. 41 se refere, em regra, a servidor nomeado para cargo de provimento efetivo, com os demais requisitos constitucionais.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 13, com contraste distinto para reteste."
+    "explanation": "Estabilidade do art. 41 se refere, em regra, a servidor nomeado para cargo de provimento efetivo, com os demais requisitos constitucionais. No caso, a estabilidade do art. 41 se refere, em regra, ao servidor nomeado para cargo de provimento efetivo, e não a empregado de empresa estatal.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 13, com contraste distinto para reteste.",
+    "enunciadoAnterior": "A estabilidade do art. 41 da Constituição decorre automaticamente da aprovação em seleção para emprego público em empresa estatal.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-14-01",
@@ -1058,10 +1060,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A abertura de processo disciplinar faz desaparecer o direito do servidor de conhecer as acusações e de se manifestar sobre as provas.",
+    "statement": "Instaurado processo disciplinar contra um servidor, a autoridade sustenta que a abertura do processo faz desaparecer o direito de o servidor conhecer as acusações e de se manifestar sobre as provas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese da autoridade está correta.",
     "correctAnswer": "E",
-    "explanation": "Contraditório e ampla defesa continuam garantidos no processo disciplinar.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 19, com contraste distinto para reteste."
+    "explanation": "Contraditório e ampla defesa continuam garantidos no processo disciplinar. No caso, o contraditório e a ampla defesa continuam garantidos no processo disciplinar.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 19, com contraste distinto para reteste.",
+    "enunciadoAnterior": "A abertura de processo disciplinar faz desaparecer o direito do servidor de conhecer as acusações e de se manifestar sobre as provas.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-20-01",
@@ -1348,10 +1352,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "O Tribunal de Contas da União auxilia o Congresso Nacional no controle externo, mas exerce competências constitucionais próprias.",
+    "statement": "Discute-se a natureza da atuação do Tribunal de Contas da União no controle externo da Administração Pública federal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO Tribunal de Contas da União auxilia o Congresso Nacional no controle externo, mas exerce competências constitucionais próprias.",
     "correctAnswer": "C",
-    "explanation": "A função de auxílio ao controle externo convive com competências próprias previstas no art. 71 da Constituição.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 26, com contraste distinto para reteste."
+    "explanation": "A função de auxílio ao controle externo convive com competências próprias previstas no art. 71 da Constituição. No caso, a função de auxílio ao controle externo convive com competências próprias previstas no art. 71 da Constituição.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 26, com contraste distinto para reteste.",
+    "enunciadoAnterior": "O Tribunal de Contas da União auxilia o Congresso Nacional no controle externo, mas exerce competências constitucionais próprias.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-26-02",

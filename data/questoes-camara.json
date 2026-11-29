@@ -53743,10 +53743,12 @@
         "path": "3 - Materias/Direito Administrativo/18 - parecer administrativo natureza tipos e responsabilidade do parecerista.md",
         "section": "2.2. Parecer obrigatório"
       },
-      "statement": "A obrigatoriedade de solicitar parecer significa, por si só, que a autoridade deve sempre seguir integralmente sua conclusão.",
+      "statement": "Uma norma exige que a autoridade solicite parecer jurídico antes de decidir determinada matéria.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA obrigatoriedade de solicitar o parecer significa, por si só, que a autoridade deve sempre seguir integralmente sua conclusão.",
       "correctAnswer": "E",
-      "explanation": "Consulta obrigatória não equivale necessariamente a parecer vinculante; é preciso distinguir exigência de consulta e força vinculante da conclusão.",
-      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/18 - parecer administrativo natureza tipos e responsabilidade do parecerista.md na seção '2.2. Parecer obrigatório'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada."
+      "explanation": "Consulta obrigatória não equivale necessariamente a parecer vinculante; é preciso distinguir exigência de consulta e força vinculante da conclusão. No caso, a consulta obrigatória não equivale necessariamente a parecer vinculante, e é preciso distinguir o parecer obrigatório do vinculante.",
+      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/18 - parecer administrativo natureza tipos e responsabilidade do parecerista.md na seção '2.2. Parecer obrigatório'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada.",
+      "enunciadoAnterior": "A obrigatoriedade de solicitar parecer significa, por si só, que a autoridade deve sempre seguir integralmente sua conclusão.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-adm-responsabilidade-parecerista-criterios",
@@ -54053,10 +54055,12 @@
         "path": "3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md",
         "section": "4.2 As vedações absolutas à delegação: o mnemônico NO-RE-EX (art. 13)"
       },
-      "statement": "A edição de atos de caráter normativo está entre as matérias cuja delegação de competência é vedada pela Lei nº 9.784/1999.",
+      "statement": "Uma autoridade federal pretende delegar a outra a competência para editar ato de caráter normativo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA edição de atos de caráter normativo está entre as matérias cuja delegação é vedada pela Lei nº 9.784/1999.",
       "correctAnswer": "C",
-      "explanation": "O art. 13, I, veda a delegação da edição de atos normativos.",
-      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md na seção '4.2 As vedações absolutas à delegação: o mnemônico NO-RE-EX (art. 13)'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada."
+      "explanation": "O art. 13, I, veda a delegação da edição de atos normativos. No caso, o art. 13, I, da Lei nº 9.784/1999 veda a delegação da edição de atos normativos.",
+      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md na seção '4.2 As vedações absolutas à delegação: o mnemônico NO-RE-EX (art. 13)'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada.",
+      "enunciadoAnterior": "A edição de atos de caráter normativo está entre as matérias cuja delegação de competência é vedada pela Lei nº 9.784/1999.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-adm-impedimento-testemunha",

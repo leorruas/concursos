@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29l-recurso-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / lei 9784 impedimento suspeicao motivacao e recursos",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-bc65879a85f5b5d8",
+    "section": "3.1 Prazos e regras gerais de tramitação",
+    "theoryRefs": [
+      "article:art-bc65879a85f5b5d8#3.1 Prazos e regras gerais de tramitação"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md",
+      "section": "3.1 Prazos e regras gerais de tramitação"
+    },
+    "conceptId": "recurso-reconsideracao-cinco-dias",
+    "mechanism": "autoridade-recorrida-reconsidera-antes",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Um ministério federal contratou diretamente, por inexigibilidade de licitação, a empresa Alfa para prestar serviço técnico especializado. Durante a execução, Alfa descumpriu cláusula contratual, e a autoridade competente do ministério, depois de assegurada a defesa prévia, aplicou-lhe multa de R$ 40 mil. Alfa recorreu à própria autoridade que aplicou a multa, alegando desproporção do valor. A autoridade manteve a decisão e encaminhou o recurso ao ministro, que, ao julgá-lo, entendeu que o valor deveria ser maior. Alfa sustenta, ainda, que o simples recurso suspende a exigibilidade da penalidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo o recurso foi dirigido à autoridade que aplicou a multa, esta deveria dispor de cinco dias para reconsiderar a decisão e, se a mantivesse, encaminhar o recurso à autoridade superior.",
+    "correctAnswer": "C",
+    "explanation": "Na Lei nº 9.784/1999, o recurso é dirigido à autoridade que proferiu a decisão, que, se não a reconsiderar no prazo de cinco dias, o encaminha à autoridade superior (art. 56, § 1º). O prazo de dez dias do art. 59 é o de interposição pelo interessado, e não o da reconsideração.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29l-recurso",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29l-recurso-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / lei 9784 impedimento suspeicao motivacao e recursos",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-bc65879a85f5b5d8",
+    "section": "4. Confronto crucial: *reformatio in pejus* no recurso versus vedação na revisão",
+    "theoryRefs": [
+      "article:art-bc65879a85f5b5d8#4. Confronto crucial: *reformatio in pejus* no recurso versus vedação na revisão"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md",
+      "section": "4. Confronto crucial: *reformatio in pejus* no recurso versus vedação na revisão"
+    },
+    "conceptId": "recurso-agravamento-com-ciencia",
+    "mechanism": "reformatio-in-pejus-condicionada",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Um ministério federal contratou diretamente, por inexigibilidade de licitação, a empresa Alfa para prestar serviço técnico especializado. Durante a execução, Alfa descumpriu cláusula contratual, e a autoridade competente do ministério, depois de assegurada a defesa prévia, aplicou-lhe multa de R$ 40 mil. Alfa recorreu à própria autoridade que aplicou a multa, alegando desproporção do valor. A autoridade manteve a decisão e encaminhou o recurso ao ministro, que, ao julgá-lo, entendeu que o valor deveria ser maior. Alfa sustenta, ainda, que o simples recurso suspende a exigibilidade da penalidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAo julgar o recurso, o ministro poderia agravar a multa sem qualquer manifestação prévia de Alfa, pois a Lei nº 9.784/1999 admite a reformatio in pejus de forma irrestrita no recurso administrativo.",
+    "correctAnswer": "E",
+    "explanation": "O art. 64 permite que o órgão competente modifique a decisão, inclusive com agravamento, mas, se da decisão puder decorrer gravame à situação do recorrente, ele deve ser cientificado para que formule alegações antes da decisão final. A admissão do agravamento não é irrestrita. Na revisão do art. 65, o agravamento é vedado.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29l-recurso",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29l-recurso-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / lei 9784 impedimento suspeicao motivacao e recursos",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-bc65879a85f5b5d8",
+    "section": "3.2 Efeitos do recurso e a garantia da ampla defesa",
+    "theoryRefs": [
+      "article:art-bc65879a85f5b5d8#3.2 Efeitos do recurso e a garantia da ampla defesa"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md",
+      "section": "3.2 Efeitos do recurso e a garantia da ampla defesa"
+    },
+    "conceptId": "recurso-sem-efeito-suspensivo",
+    "mechanism": "regra-geral-devolutivo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Um ministério federal contratou diretamente, por inexigibilidade de licitação, a empresa Alfa para prestar serviço técnico especializado. Durante a execução, Alfa descumpriu cláusula contratual, e a autoridade competente do ministério, depois de assegurada a defesa prévia, aplicou-lhe multa de R$ 40 mil. Alfa recorreu à própria autoridade que aplicou a multa, alegando desproporção do valor. A autoridade manteve a decisão e encaminhou o recurso ao ministro, que, ao julgá-lo, entendeu que o valor deveria ser maior. Alfa sustenta, ainda, que o simples recurso suspende a exigibilidade da penalidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA interposição do recurso suspende automaticamente a exigibilidade da multa, de modo que a Administração não pode executá-la até o julgamento final.",
+    "correctAnswer": "E",
+    "explanation": "Pela regra do art. 61, o recurso administrativo não tem efeito suspensivo automático, e a decisão continua produzindo efeitos. O efeito suspensivo é exceção, concedido quando houver justo receio de prejuízo de difícil ou incerta reparação, e não decorre da simples interposição.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29l-recurso",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29l-recurso-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / lei 9784 impedimento suspeicao motivacao e recursos",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-bc65879a85f5b5d8",
+    "section": "3.2 Efeitos do recurso e a garantia da ampla defesa",
+    "theoryRefs": [
+      "article:art-bc65879a85f5b5d8#3.2 Efeitos do recurso e a garantia da ampla defesa"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md",
+      "section": "3.2 Efeitos do recurso e a garantia da ampla defesa"
+    },
+    "conceptId": "recurso-suspensivo-justo-receio",
+    "mechanism": "concessao-de-oficio-ou-a-pedido",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Um ministério federal contratou diretamente, por inexigibilidade de licitação, a empresa Alfa para prestar serviço técnico especializado. Durante a execução, Alfa descumpriu cláusula contratual, e a autoridade competente do ministério, depois de assegurada a defesa prévia, aplicou-lhe multa de R$ 40 mil. Alfa recorreu à própria autoridade que aplicou a multa, alegando desproporção do valor. A autoridade manteve a decisão e encaminhou o recurso ao ministro, que, ao julgá-lo, entendeu que o valor deveria ser maior. Alfa sustenta, ainda, que o simples recurso suspende a exigibilidade da penalidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe houvesse justo receio de prejuízo de difícil ou incerta reparação decorrente da execução imediata da multa, a autoridade recorrida ou a imediatamente superior poderia, de ofício ou a pedido, atribuir efeito suspensivo ao recurso.",
+    "correctAnswer": "C",
+    "explanation": "O parágrafo único do art. 61 admite que a autoridade recorrida ou a imediatamente superior, havendo justo receio de prejuízo de difícil ou incerta reparação, dê efeito suspensivo ao recurso, de ofício ou a pedido. Sem esse receio, vale a regra geral de ausência de efeito suspensivo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29l-recurso",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29l-recurso-05",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / lei 9784 impedimento suspeicao motivacao e recursos",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-bc65879a85f5b5d8",
+    "section": "3.1 Prazos e regras gerais de tramitação",
+    "theoryRefs": [
+      "article:art-bc65879a85f5b5d8#3.1 Prazos e regras gerais de tramitação"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md",
+      "section": "3.1 Prazos e regras gerais de tramitação"
+    },
+    "conceptId": "recurso-limite-de-instancias",
+    "mechanism": "maximo-de-tres-instancias",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Um ministério federal contratou diretamente, por inexigibilidade de licitação, a empresa Alfa para prestar serviço técnico especializado. Durante a execução, Alfa descumpriu cláusula contratual, e a autoridade competente do ministério, depois de assegurada a defesa prévia, aplicou-lhe multa de R$ 40 mil. Alfa recorreu à própria autoridade que aplicou a multa, alegando desproporção do valor. A autoridade manteve a decisão e encaminhou o recurso ao ministro, que, ao julgá-lo, entendeu que o valor deveria ser maior. Alfa sustenta, ainda, que o simples recurso suspende a exigibilidade da penalidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe a legislação específica nada dispusesse sobre o tema, o recurso de Alfa poderia tramitar por até cinco instâncias administrativas, pois a Lei nº 9.784/1999 limita o número de instâncias apenas para os recursos de natureza disciplinar.",
+    "correctAnswer": "E",
+    "explanation": "O art. 57 da Lei nº 9.784/1999 limita o recurso a, no máximo, três instâncias administrativas, salvo disposição legal diversa. O limite não se restringe aos recursos disciplinares, e a afirmação cria uma distinção que a lei não faz.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29l-recurso",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29l-pessoal-01",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei de Responsabilidade Fiscal, despesa com pessoal",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-91ab320cdfb64b8a",
+    "section": "Limite de alerta × prudencial × máximo",
+    "theoryRefs": [
+      "article:art-91ab320cdfb64b8a#Limite de alerta × prudencial × máximo"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/11 - responsabilidade fiscal e controle orcamentario.md",
+      "section": "Limite de alerta × prudencial × máximo"
+    },
+    "conceptId": "lrf-art22-vedacoes-prudencial",
+    "mechanism": "acima-de-95-por-cento-do-limite",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Em um quadrimestre, a despesa total com pessoal de um Poder da União atingiu 97% do limite máximo que a Lei de Responsabilidade Fiscal lhe fixa. Dois quadrimestres depois, após novo crescimento, passou a exceder o limite máximo em três pontos percentuais. O Poder pretende, no primeiro momento, repor vaga aberta pela aposentadoria de um servidor da área de saúde e conceder uma vantagem geral a seus servidores.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nCom a despesa em 97% do limite máximo, o Poder já está sujeito às vedações do art. 22 da LRF, entre elas a de conceder vantagem ou aumento de remuneração, ressalvados os casos legais, mesmo sem ter superado o limite máximo.",
+    "correctAnswer": "C",
+    "explanation": "As restrições do art. 22 são acionadas quando a despesa excede 95% do limite (limite prudencial), sem que seja preciso superar o máximo. Entre elas está a vedação a conceder vantagem, aumento, reajuste ou adequação de remuneração, ressalvados os casos legais e judiciais. O art. 23 trata da superação do máximo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29l-pessoal",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29l-pessoal-02",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei de Responsabilidade Fiscal, despesa com pessoal",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-91ab320cdfb64b8a",
+    "section": "Limite de alerta × prudencial × máximo",
+    "theoryRefs": [
+      "article:art-91ab320cdfb64b8a#Limite de alerta × prudencial × máximo"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/11 - responsabilidade fiscal e controle orcamentario.md",
+      "section": "Limite de alerta × prudencial × máximo"
+    },
+    "conceptId": "lrf-art22-reposicao-saude",
+    "mechanism": "excecao-educacao-saude-seguranca",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Em um quadrimestre, a despesa total com pessoal de um Poder da União atingiu 97% do limite máximo que a Lei de Responsabilidade Fiscal lhe fixa. Dois quadrimestres depois, após novo crescimento, passou a exceder o limite máximo em três pontos percentuais. O Poder pretende, no primeiro momento, repor vaga aberta pela aposentadoria de um servidor da área de saúde e conceder uma vantagem geral a seus servidores.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA reposição da vaga decorrente de aposentadoria na área de saúde é ressalvada das vedações do art. 22 da LRF, que alcançam outras formas de admissão e contratação de pessoal.",
+    "correctAnswer": "C",
+    "explanation": "O art. 22, parágrafo único, veda a admissão ou contratação de pessoal a qualquer título, ressalvada a reposição decorrente de aposentadoria ou falecimento de servidores das áreas de educação, saúde e segurança. A exceção é específica dessas áreas. Se a vaga fosse de outra área, a vedação incidiria.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29l-pessoal",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29l-pessoal-03",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei de Responsabilidade Fiscal, despesa com pessoal",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-91ab320cdfb64b8a",
+    "section": "Recondução após ultrapassar o máximo",
+    "theoryRefs": [
+      "article:art-91ab320cdfb64b8a#Recondução após ultrapassar o máximo"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/11 - responsabilidade fiscal e controle orcamentario.md",
+      "section": "Recondução após ultrapassar o máximo"
+    },
+    "conceptId": "lrf-art23-eliminacao-integral",
+    "mechanism": "um-terco-no-primeiro-quadrimestre",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Em um quadrimestre, a despesa total com pessoal de um Poder da União atingiu 97% do limite máximo que a Lei de Responsabilidade Fiscal lhe fixa. Dois quadrimestres depois, após novo crescimento, passou a exceder o limite máximo em três pontos percentuais. O Poder pretende, no primeiro momento, repor vaga aberta pela aposentadoria de um servidor da área de saúde e conceder uma vantagem geral a seus servidores.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nExcedido o limite máximo, o Poder deverá eliminar o excesso integralmente no primeiro quadrimestre seguinte, sob pena de sofrer as sanções previstas na LRF.",
+    "correctAnswer": "E",
+    "explanation": "O art. 23 dá prazo de dois quadrimestres seguintes para eliminar o excesso, devendo ser eliminado ao menos um terço do excedente já no primeiro quadrimestre. A exigência de eliminação integral no primeiro quadrimestre cria um prazo mais curto que o da lei.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29l-pessoal",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29l-pessoal-04",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei de Responsabilidade Fiscal, despesa com pessoal",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-91ab320cdfb64b8a",
+    "section": "Recondução após ultrapassar o máximo",
+    "theoryRefs": [
+      "article:art-91ab320cdfb64b8a#Recondução após ultrapassar o máximo"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/11 - responsabilidade fiscal e controle orcamentario.md",
+      "section": "Recondução após ultrapassar o máximo"
+    },
+    "conceptId": "lrf-art23-um-ponto-percentual",
+    "mechanism": "um-terco-do-excedente",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Em um quadrimestre, a despesa total com pessoal de um Poder da União atingiu 97% do limite máximo que a Lei de Responsabilidade Fiscal lhe fixa. Dois quadrimestres depois, após novo crescimento, passou a exceder o limite máximo em três pontos percentuais. O Poder pretende, no primeiro momento, repor vaga aberta pela aposentadoria de um servidor da área de saúde e conceder uma vantagem geral a seus servidores.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo o limite máximo foi superado em três pontos percentuais, o Poder deverá eliminar, no primeiro quadrimestre seguinte, ao menos um ponto percentual, que corresponde a um terço do excedente.",
+    "correctAnswer": "C",
+    "explanation": "O art. 23 exige eliminar, no primeiro quadrimestre, pelo menos um terço do excedente. O excesso é de três pontos percentuais, e um terço é um ponto percentual. O restante pode ser eliminado no quadrimestre seguinte.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29l-pessoal",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  }
+]

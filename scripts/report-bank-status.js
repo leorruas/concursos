@@ -2,7 +2,7 @@
 // Relatório: itens por matéria e estado de revisão; seções de teoria (topicId) com mais/menos itens.
 const fs = require('fs'), path = require('path');
 const dir = path.join(__dirname, '..', 'data');
-const files = fs.readdirSync(dir).filter(f => /^questoes-(camara|cgu)/.test(f) && f.endsWith('.json') && !/ 2\.json$/.test(f));
+const files = fs.readdirSync(dir).filter(f => /^questoes-(camara|cgu)/.test(f) && f.endsWith('.json') && !/ 2\.json$/.test(f) && !/-rascunho-/.test(f));
 const all = [];
 for (const f of files) { const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')); const a = Array.isArray(d) ? d : [].concat(d.expansao || [], d.pilotoDidatico || [], d.questoes || []); a.forEach(q => q && q.id && all.push([f, q])); }
 const by = {};

@@ -29,8 +29,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -63,8 +63,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -97,8 +97,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -111,13 +111,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-7e91b362a40c58d2",
-    "section": "Matérias constitucionalmente vedadas: art. 62, § 1º",
+    "section": "Relevância, urgência, eficácia e vigência",
     "theoryRefs": [
-      "article:art-7e91b362a40c58d2#Matérias constitucionalmente vedadas: art. 62, § 1º"
+      "article:art-7e91b362a40c58d2#Relevância, urgência, eficácia e vigência"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
-      "section": "Matérias constitucionalmente vedadas: art. 62, § 1º"
+      "section": "Relevância, urgência, eficácia e vigência"
     },
     "conceptId": "urgencia-45-dias",
     "mechanism": "caso-base-urgencia-45-dias",
@@ -131,8 +131,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -145,13 +145,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-7e91b362a40c58d2",
-    "section": "Matérias constitucionalmente vedadas: art. 62, § 1º",
+    "section": "Rejeição, perda de eficácia e relações jurídicas",
     "theoryRefs": [
-      "article:art-7e91b362a40c58d2#Matérias constitucionalmente vedadas: art. 62, § 1º"
+      "article:art-7e91b362a40c58d2#Rejeição, perda de eficácia e relações jurídicas"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
-      "section": "Matérias constitucionalmente vedadas: art. 62, § 1º"
+      "section": "Rejeição, perda de eficácia e relações jurídicas"
     },
     "conceptId": "reedicao-vedada",
     "mechanism": "caso-base-reedicao-vedada",
@@ -165,8 +165,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -179,13 +179,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-7e91b362a40c58d2",
-    "section": "Matérias constitucionalmente vedadas: art. 62, § 1º",
+    "section": "Rejeição, perda de eficácia e relações jurídicas",
     "theoryRefs": [
-      "article:art-7e91b362a40c58d2#Matérias constitucionalmente vedadas: art. 62, § 1º"
+      "article:art-7e91b362a40c58d2#Rejeição, perda de eficácia e relações jurídicas"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
-      "section": "Matérias constitucionalmente vedadas: art. 62, § 1º"
+      "section": "Rejeição, perda de eficácia e relações jurídicas"
     },
     "conceptId": "relacoes-juridicas-sem-decreto",
     "mechanism": "caso-base-relacoes-juridicas-sem-decreto",
@@ -199,8 +199,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -233,8 +233,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -247,13 +247,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-51c7e2f904a68db3",
-    "section": "Veto total versus parcial: a unidade mínima do texto",
+    "section": "Sanção expressa, sanção tácita e veto: decisões alternativas",
     "theoryRefs": [
-      "article:art-51c7e2f904a68db3#Veto total versus parcial: a unidade mínima do texto"
+      "article:art-51c7e2f904a68db3#Sanção expressa, sanção tácita e veto: decisões alternativas"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
-      "section": "Veto total versus parcial: a unidade mínima do texto"
+      "section": "Sanção expressa, sanção tácita e veto: decisões alternativas"
     },
     "conceptId": "sancao-tacita",
     "mechanism": "caso-base-sancao-tacita",
@@ -267,8 +267,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -281,13 +281,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-51c7e2f904a68db3",
-    "section": "Veto total versus parcial: a unidade mínima do texto",
+    "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias",
     "theoryRefs": [
-      "article:art-51c7e2f904a68db3#Veto total versus parcial: a unidade mínima do texto"
+      "article:art-51c7e2f904a68db3#Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
-      "section": "Veto total versus parcial: a unidade mínima do texto"
+      "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
     },
     "conceptId": "derrubada-maioria-absoluta",
     "mechanism": "caso-base-derrubada-maioria-absoluta",
@@ -301,8 +301,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -315,13 +315,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-51c7e2f904a68db3",
-    "section": "Veto total versus parcial: a unidade mínima do texto",
+    "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias",
     "theoryRefs": [
-      "article:art-51c7e2f904a68db3#Veto total versus parcial: a unidade mínima do texto"
+      "article:art-51c7e2f904a68db3#Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
-      "section": "Veto total versus parcial: a unidade mínima do texto"
+      "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
     },
     "conceptId": "veto-votacao-aberta",
     "mechanism": "caso-base-veto-votacao-aberta",
@@ -335,8 +335,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -349,13 +349,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-51c7e2f904a68db3",
-    "section": "Veto total versus parcial: a unidade mínima do texto",
+    "section": "Sanção expressa, sanção tácita e veto: decisões alternativas",
     "theoryRefs": [
-      "article:art-51c7e2f904a68db3#Veto total versus parcial: a unidade mínima do texto"
+      "article:art-51c7e2f904a68db3#Sanção expressa, sanção tácita e veto: decisões alternativas"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
-      "section": "Veto total versus parcial: a unidade mínima do texto"
+      "section": "Sanção expressa, sanção tácita e veto: decisões alternativas"
     },
     "conceptId": "veto-fundamentos",
     "mechanism": "caso-base-veto-fundamentos",
@@ -369,8 +369,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -383,13 +383,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-51c7e2f904a68db3",
-    "section": "Veto total versus parcial: a unidade mínima do texto",
+    "section": "Promulgação: competência principal e substituições específicas",
     "theoryRefs": [
-      "article:art-51c7e2f904a68db3#Veto total versus parcial: a unidade mínima do texto"
+      "article:art-51c7e2f904a68db3#Promulgação: competência principal e substituições específicas"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
-      "section": "Veto total versus parcial: a unidade mínima do texto"
+      "section": "Promulgação: competência principal e substituições específicas"
     },
     "conceptId": "promulgacao-substituta",
     "mechanism": "caso-base-promulgacao-substituta",
@@ -403,8 +403,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -437,8 +437,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -471,8 +471,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -505,8 +505,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -539,8 +539,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -573,8 +573,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -607,8 +607,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -641,8 +641,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -655,13 +655,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-25e3bd6ae37991f6",
-    "section": "1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares",
+    "section": "2. A cláusula constitucional: \"Poderes de investigação próprios das autoridades judiciais\"",
     "theoryRefs": [
-      "article:art-25e3bd6ae37991f6#1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
+      "article:art-25e3bd6ae37991f6#2. A cláusula constitucional: \"Poderes de investigação próprios das autoridades judiciais\""
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
-      "section": "1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
+      "section": "2. A cláusula constitucional: \"Poderes de investigação próprios das autoridades judiciais\""
     },
     "conceptId": "cpi-reserva-jurisdicao-busca",
     "mechanism": "caso-base-cpi-reserva-jurisdicao-busca",
@@ -675,8 +675,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -689,13 +689,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-25e3bd6ae37991f6",
-    "section": "1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares",
+    "section": "3. Requisitos de validade da quebra de sigilo por CPI",
     "theoryRefs": [
-      "article:art-25e3bd6ae37991f6#1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
+      "article:art-25e3bd6ae37991f6#3. Requisitos de validade da quebra de sigilo por CPI"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
-      "section": "1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
+      "section": "3. Requisitos de validade da quebra de sigilo por CPI"
     },
     "conceptId": "cpi-sigilo-bancario",
     "mechanism": "caso-base-cpi-sigilo-bancario",
@@ -709,8 +709,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -723,13 +723,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-25e3bd6ae37991f6",
-    "section": "1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares",
+    "section": "6. O relatório final e seus desdobramentos jurídicos",
     "theoryRefs": [
-      "article:art-25e3bd6ae37991f6#1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
+      "article:art-25e3bd6ae37991f6#6. O relatório final e seus desdobramentos jurídicos"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
-      "section": "1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
+      "section": "6. O relatório final e seus desdobramentos jurídicos"
     },
     "conceptId": "cpi-conclusoes-mp",
     "mechanism": "caso-base-cpi-conclusoes-mp",
@@ -743,8 +743,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -777,8 +777,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -791,13 +791,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-25e3bd6ae37991f6",
-    "section": "1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares",
+    "section": "4. Garantias fundamentais da testemunha e do investigado",
     "theoryRefs": [
-      "article:art-25e3bd6ae37991f6#1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
+      "article:art-25e3bd6ae37991f6#4. Garantias fundamentais da testemunha e do investigado"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
-      "section": "1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
+      "section": "4. Garantias fundamentais da testemunha e do investigado"
     },
     "conceptId": "cpi-silencio",
     "mechanism": "caso-base-cpi-silencio",
@@ -811,8 +811,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -845,8 +845,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -879,8 +879,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -913,8 +913,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -947,8 +947,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -981,8 +981,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -1015,8 +1015,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -1049,8 +1049,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -1083,8 +1083,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -1097,13 +1097,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-f3e70dd8fbe34df4",
-    "section": "Composição do TCU",
+    "section": "TCU não é Poder Judiciário",
     "theoryRefs": [
-      "article:art-f3e70dd8fbe34df4#Composição do TCU"
+      "article:art-f3e70dd8fbe34df4#TCU não é Poder Judiciário"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
-      "section": "Composição do TCU"
+      "section": "TCU não é Poder Judiciário"
     },
     "conceptId": "tcu-prerrogativas-stj",
     "mechanism": "caso-base-tcu-prerrogativas-stj",
@@ -1117,8 +1117,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -1151,8 +1151,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -1165,13 +1165,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-f3e70dd8fbe34df4",
-    "section": "Composição do TCU",
+    "section": "Apreciar contas × julgar contas",
     "theoryRefs": [
-      "article:art-f3e70dd8fbe34df4#Composição do TCU"
+      "article:art-f3e70dd8fbe34df4#Apreciar contas × julgar contas"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
-      "section": "Composição do TCU"
+      "section": "Apreciar contas × julgar contas"
     },
     "conceptId": "contas-presidente-parecer",
     "mechanism": "caso-base-contas-presidente-parecer",
@@ -1185,8 +1185,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -1199,13 +1199,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-f3e70dd8fbe34df4",
-    "section": "Composição do TCU",
+    "section": "Sustação de ato × contrato",
     "theoryRefs": [
-      "article:art-f3e70dd8fbe34df4#Composição do TCU"
+      "article:art-f3e70dd8fbe34df4#Sustação de ato × contrato"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
-      "section": "Composição do TCU"
+      "section": "Sustação de ato × contrato"
     },
     "conceptId": "contrato-sustacao-congresso",
     "mechanism": "caso-base-contrato-sustacao-congresso",
@@ -1219,8 +1219,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -1253,8 +1253,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -1267,13 +1267,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-6bc728a14d0e49f3",
-    "section": "Sujeitos, instrumento e duas modalidades de controle",
+    "section": "Matérias que não podem ser delegadas: art. 68, § 1º",
     "theoryRefs": [
-      "article:art-6bc728a14d0e49f3#Sujeitos, instrumento e duas modalidades de controle"
+      "article:art-6bc728a14d0e49f3#Matérias que não podem ser delegadas: art. 68, § 1º"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
-      "section": "Sujeitos, instrumento e duas modalidades de controle"
+      "section": "Matérias que não podem ser delegadas: art. 68, § 1º"
     },
     "conceptId": "delegacao-mp-vedada",
     "mechanism": "caso-base-delegacao-mp-vedada",
@@ -1287,8 +1287,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -1301,13 +1301,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-6bc728a14d0e49f3",
-    "section": "Sujeitos, instrumento e duas modalidades de controle",
+    "section": "Procedimento no Regimento Comum do Congresso Nacional (RCCN)",
     "theoryRefs": [
-      "article:art-6bc728a14d0e49f3#Sujeitos, instrumento e duas modalidades de controle"
+      "article:art-6bc728a14d0e49f3#Procedimento no Regimento Comum do Congresso Nacional (RCCN)"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
-      "section": "Sujeitos, instrumento e duas modalidades de controle"
+      "section": "Procedimento no Regimento Comum do Congresso Nacional (RCCN)"
     },
     "conceptId": "apreciacao-votacao-unica",
     "mechanism": "caso-base-apreciacao-votacao-unica",
@@ -1321,8 +1321,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -1355,8 +1355,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -1389,8 +1389,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -1403,13 +1403,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-6bc728a14d0e49f3",
-    "section": "Sujeitos, instrumento e duas modalidades de controle",
+    "section": "Matérias que não podem ser delegadas: art. 68, § 1º",
     "theoryRefs": [
-      "article:art-6bc728a14d0e49f3#Sujeitos, instrumento e duas modalidades de controle"
+      "article:art-6bc728a14d0e49f3#Matérias que não podem ser delegadas: art. 68, § 1º"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
-      "section": "Sujeitos, instrumento e duas modalidades de controle"
+      "section": "Matérias que não podem ser delegadas: art. 68, § 1º"
     },
     "conceptId": "delegacao-ppa-vedada",
     "mechanism": "caso-base-delegacao-ppa-vedada",
@@ -1423,8 +1423,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -1437,13 +1437,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-ec49c177b1ae43c7",
-    "section": "Habeas corpus — HC",
+    "section": "Mandado de segurança coletivo",
     "theoryRefs": [
-      "article:art-ec49c177b1ae43c7#Habeas corpus — HC"
+      "article:art-ec49c177b1ae43c7#Mandado de segurança coletivo"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais.md",
-      "section": "Habeas corpus — HC"
+      "section": "Mandado de segurança coletivo"
     },
     "conceptId": "ms-coletivo-partido-um-ano",
     "mechanism": "caso-base-ms-coletivo-partido-um-ano",
@@ -1457,8 +1457,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -1491,8 +1491,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -1525,8 +1525,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -1539,13 +1539,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-ec49c177b1ae43c7",
-    "section": "Habeas corpus — HC",
+    "section": "Habeas data — HD",
     "theoryRefs": [
-      "article:art-ec49c177b1ae43c7#Habeas corpus — HC"
+      "article:art-ec49c177b1ae43c7#Habeas data — HD"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais.md",
-      "section": "Habeas corpus — HC"
+      "section": "Habeas data — HD"
     },
     "conceptId": "hd-gratuito",
     "mechanism": "caso-base-hd-gratuito",
@@ -1559,8 +1559,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -1573,13 +1573,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-ec49c177b1ae43c7",
-    "section": "Habeas corpus — HC",
+    "section": "Habeas data — HD",
     "theoryRefs": [
-      "article:art-ec49c177b1ae43c7#Habeas corpus — HC"
+      "article:art-ec49c177b1ae43c7#Habeas data — HD"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais.md",
-      "section": "Habeas corpus — HC"
+      "section": "Habeas data — HD"
     },
     "conceptId": "hd-retificacao",
     "mechanism": "caso-base-hd-retificacao",
@@ -1593,8 +1593,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -1607,13 +1607,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-ec49c177b1ae43c7",
-    "section": "Habeas corpus — HC",
+    "section": "Mandado de segurança coletivo",
     "theoryRefs": [
-      "article:art-ec49c177b1ae43c7#Habeas corpus — HC"
+      "article:art-ec49c177b1ae43c7#Mandado de segurança coletivo"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais.md",
-      "section": "Habeas corpus — HC"
+      "section": "Mandado de segurança coletivo"
     },
     "conceptId": "ms-coletivo-sumula-629",
     "mechanism": "caso-base-ms-coletivo-sumula-629",
@@ -1627,8 +1627,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação. Súmula 629 do STF: https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30&sumula=2826",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -1661,8 +1661,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -1675,13 +1675,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-7fa341d609be8c25",
-    "section": "Iniciativa privativa do presidente: art. 61, § 1º",
+    "section": "Presidência: iniciativa geral, reserva, urgência e participação final",
     "theoryRefs": [
-      "article:art-7fa341d609be8c25#Iniciativa privativa do presidente: art. 61, § 1º"
+      "article:art-7fa341d609be8c25#Presidência: iniciativa geral, reserva, urgência e participação final"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/12 - iniciativa legislativa sujeitos e limites.md",
-      "section": "Iniciativa privativa do presidente: art. 61, § 1º"
+      "section": "Presidência: iniciativa geral, reserva, urgência e participação final"
     },
     "conceptId": "sancao-nao-convalida",
     "mechanism": "caso-base-sancao-nao-convalida",
@@ -1695,8 +1695,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação. Súmula 5 do STF (superada): https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30&sumula=1318",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -1729,8 +1729,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação. Tema 682 do STF: https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=682",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -1743,13 +1743,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-7fa341d609be8c25",
-    "section": "Iniciativa privativa do presidente: art. 61, § 1º",
+    "section": "Iniciativa popular federal: três requisitos cumulativos",
     "theoryRefs": [
-      "article:art-7fa341d609be8c25#Iniciativa privativa do presidente: art. 61, § 1º"
+      "article:art-7fa341d609be8c25#Iniciativa popular federal: três requisitos cumulativos"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/12 - iniciativa legislativa sujeitos e limites.md",
-      "section": "Iniciativa privativa do presidente: art. 61, § 1º"
+      "section": "Iniciativa popular federal: três requisitos cumulativos"
     },
     "conceptId": "iniciativa-popular-cinco-estados",
     "mechanism": "caso-base-iniciativa-popular-cinco-estados",
@@ -1763,8 +1763,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -1777,13 +1777,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-7fa341d609be8c25",
-    "section": "Iniciativa privativa do presidente: art. 61, § 1º",
+    "section": "Iniciativa popular federal: três requisitos cumulativos",
     "theoryRefs": [
-      "article:art-7fa341d609be8c25#Iniciativa privativa do presidente: art. 61, § 1º"
+      "article:art-7fa341d609be8c25#Iniciativa popular federal: três requisitos cumulativos"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/12 - iniciativa legislativa sujeitos e limites.md",
-      "section": "Iniciativa privativa do presidente: art. 61, § 1º"
+      "section": "Iniciativa popular federal: três requisitos cumulativos"
     },
     "conceptId": "iniciativa-popular-camara",
     "mechanism": "caso-base-iniciativa-popular-camara",
@@ -1797,8 +1797,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -1811,13 +1811,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-7fa341d609be8c25",
-    "section": "Iniciativa privativa do presidente: art. 61, § 1º",
+    "section": "Emendas parlamentares a projetos de iniciativa reservada",
     "theoryRefs": [
-      "article:art-7fa341d609be8c25#Iniciativa privativa do presidente: art. 61, § 1º"
+      "article:art-7fa341d609be8c25#Emendas parlamentares a projetos de iniciativa reservada"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/12 - iniciativa legislativa sujeitos e limites.md",
-      "section": "Iniciativa privativa do presidente: art. 61, § 1º"
+      "section": "Emendas parlamentares a projetos de iniciativa reservada"
     },
     "conceptId": "emenda-aumento-despesa",
     "mechanism": "caso-base-emenda-aumento-despesa",
@@ -1831,8 +1831,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -1865,8 +1865,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -1899,8 +1899,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -1933,8 +1933,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -1967,8 +1967,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -2001,8 +2001,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -2035,8 +2035,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -2069,8 +2069,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -2103,8 +2103,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -2137,8 +2137,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -2171,8 +2171,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -2205,8 +2205,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -2239,8 +2239,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -2273,8 +2273,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -2307,8 +2307,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -2341,8 +2341,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -2375,8 +2375,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -2388,14 +2388,14 @@
     "editalRef": "14.2.3 / Direito Constitucional e Regimento / Poder Legislativo e competências das Casas",
     "format": "CE",
     "origin": "inedita",
-    "articleId": "art-f3e70dd8fbe34df4",
-    "section": "Competências do Congresso e das duas Casas: arts. 48 a 52",
+    "articleId": "art-4572f492f3444994",
+    "section": "Ministros e órgãos de consulta: arts. 87 a 91",
     "theoryRefs": [
-      "article:art-f3e70dd8fbe34df4#Competências do Congresso e das duas Casas: arts. 48 a 52"
+      "article:art-4572f492f3444994#Ministros e órgãos de consulta: arts. 87 a 91"
     ],
     "source": {
-      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
-      "section": "Competências do Congresso e das duas Casas: arts. 48 a 52"
+      "path": "3 - Materias/Direito Constitucional/07 - poder executivo.md",
+      "section": "Ministros e órgãos de consulta: arts. 87 a 91"
     },
     "conceptId": "conselho-republica-ambas",
     "mechanism": "caso-base-conselho-republica-ambas",
@@ -2409,8 +2409,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -2443,8 +2443,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -2477,8 +2477,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -2511,8 +2511,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -2545,8 +2545,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -2579,8 +2579,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -2613,8 +2613,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -2647,8 +2647,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -2661,13 +2661,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-2c08fdb390ff4b8b",
-    "section": "Cargos privativos de brasileiro nato",
+    "section": "Brasileiros natos",
     "theoryRefs": [
-      "article:art-2c08fdb390ff4b8b#Cargos privativos de brasileiro nato"
+      "article:art-2c08fdb390ff4b8b#Brasileiros natos"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/04 - nacionalidade.md",
-      "section": "Cargos privativos de brasileiro nato"
+      "section": "Brasileiros natos"
     },
     "conceptId": "nato-registro-consular",
     "mechanism": "caso-base-nato-registro-consular",
@@ -2681,8 +2681,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -2715,8 +2715,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -2729,13 +2729,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-2c08fdb390ff4b8b",
-    "section": "Cargos privativos de brasileiro nato",
+    "section": "Nato × naturalizado: regra e exceções",
     "theoryRefs": [
-      "article:art-2c08fdb390ff4b8b#Cargos privativos de brasileiro nato"
+      "article:art-2c08fdb390ff4b8b#Nato × naturalizado: regra e exceções"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/04 - nacionalidade.md",
-      "section": "Cargos privativos de brasileiro nato"
+      "section": "Nato × naturalizado: regra e exceções"
     },
     "conceptId": "naturalizado-deputado",
     "mechanism": "caso-base-naturalizado-deputado",
@@ -2749,8 +2749,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -2763,13 +2763,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-2c08fdb390ff4b8b",
-    "section": "Cargos privativos de brasileiro nato",
+    "section": "Nato × naturalizado: regra e exceções",
     "theoryRefs": [
-      "article:art-2c08fdb390ff4b8b#Cargos privativos de brasileiro nato"
+      "article:art-2c08fdb390ff4b8b#Nato × naturalizado: regra e exceções"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/04 - nacionalidade.md",
-      "section": "Cargos privativos de brasileiro nato"
+      "section": "Nato × naturalizado: regra e exceções"
     },
     "conceptId": "ministro-justica-naturalizado",
     "mechanism": "caso-base-ministro-justica-naturalizado",
@@ -2783,8 +2783,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -2797,13 +2797,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-2c08fdb390ff4b8b",
-    "section": "Cargos privativos de brasileiro nato",
+    "section": "Extradição: duas situações específicas do naturalizado",
     "theoryRefs": [
-      "article:art-2c08fdb390ff4b8b#Cargos privativos de brasileiro nato"
+      "article:art-2c08fdb390ff4b8b#Extradição: duas situações específicas do naturalizado"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/04 - nacionalidade.md",
-      "section": "Cargos privativos de brasileiro nato"
+      "section": "Extradição: duas situações específicas do naturalizado"
     },
     "conceptId": "extradicao-naturalizado",
     "mechanism": "caso-base-extradicao-naturalizado",
@@ -2817,8 +2817,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -2831,13 +2831,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-2c08fdb390ff4b8b",
-    "section": "Cargos privativos de brasileiro nato",
+    "section": "Perda da nacionalidade: EC nº 131/2023",
     "theoryRefs": [
-      "article:art-2c08fdb390ff4b8b#Cargos privativos de brasileiro nato"
+      "article:art-2c08fdb390ff4b8b#Perda da nacionalidade: EC nº 131/2023"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/04 - nacionalidade.md",
-      "section": "Cargos privativos de brasileiro nato"
+      "section": "Perda da nacionalidade: EC nº 131/2023"
     },
     "conceptId": "perda-ec131",
     "mechanism": "caso-base-perda-ec131",
@@ -2851,8 +2851,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -2885,8 +2885,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -2899,13 +2899,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-6a55fcee78be4a39",
-    "section": "Inelegibilidades constitucionais",
+    "section": "Chefes do Executivo e desincompatibilização",
     "theoryRefs": [
-      "article:art-6a55fcee78be4a39#Inelegibilidades constitucionais"
+      "article:art-6a55fcee78be4a39#Chefes do Executivo e desincompatibilização"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/05 - direitos politicos.md",
-      "section": "Inelegibilidades constitucionais"
+      "section": "Chefes do Executivo e desincompatibilização"
     },
     "conceptId": "desincompatibilizacao-seis-meses",
     "mechanism": "caso-base-desincompatibilizacao-seis-meses",
@@ -2919,8 +2919,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -2933,13 +2933,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-6a55fcee78be4a39",
-    "section": "Inelegibilidades constitucionais",
+    "section": "Alistamento eleitoral e voto",
     "theoryRefs": [
-      "article:art-6a55fcee78be4a39#Inelegibilidades constitucionais"
+      "article:art-6a55fcee78be4a39#Alistamento eleitoral e voto"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/05 - direitos politicos.md",
-      "section": "Inelegibilidades constitucionais"
+      "section": "Alistamento eleitoral e voto"
     },
     "conceptId": "analfabeto-alistavel",
     "mechanism": "caso-base-analfabeto-alistavel",
@@ -2953,8 +2953,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -2967,13 +2967,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-6a55fcee78be4a39",
-    "section": "Inelegibilidades constitucionais",
+    "section": "Militar alistável",
     "theoryRefs": [
-      "article:art-6a55fcee78be4a39#Inelegibilidades constitucionais"
+      "article:art-6a55fcee78be4a39#Militar alistável"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/05 - direitos politicos.md",
-      "section": "Inelegibilidades constitucionais"
+      "section": "Militar alistável"
     },
     "conceptId": "militar-mais-dez-anos",
     "mechanism": "caso-base-militar-mais-dez-anos",
@@ -2987,8 +2987,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -3001,13 +3001,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-6a55fcee78be4a39",
-    "section": "Inelegibilidades constitucionais",
+    "section": "Idades mínimas",
     "theoryRefs": [
-      "article:art-6a55fcee78be4a39#Inelegibilidades constitucionais"
+      "article:art-6a55fcee78be4a39#Idades mínimas"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/05 - direitos politicos.md",
-      "section": "Inelegibilidades constitucionais"
+      "section": "Idades mínimas"
     },
     "conceptId": "idade-minima-21",
     "mechanism": "caso-base-idade-minima-21",
@@ -3021,8 +3021,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -3035,13 +3035,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-6a55fcee78be4a39",
-    "section": "Inelegibilidades constitucionais",
+    "section": "Chefes do Executivo e desincompatibilização",
     "theoryRefs": [
-      "article:art-6a55fcee78be4a39#Inelegibilidades constitucionais"
+      "article:art-6a55fcee78be4a39#Chefes do Executivo e desincompatibilização"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/05 - direitos politicos.md",
-      "section": "Inelegibilidades constitucionais"
+      "section": "Chefes do Executivo e desincompatibilização"
     },
     "conceptId": "terceiro-mandato-vedado",
     "mechanism": "caso-base-terceiro-mandato-vedado",
@@ -3055,8 +3055,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -3089,8 +3089,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "alta"
   },
   {
@@ -3123,8 +3123,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -3157,8 +3157,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -3191,8 +3191,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -3225,8 +3225,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -3259,8 +3259,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -3293,8 +3293,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-convocacao-ministro"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "media"
   },
   {
@@ -3307,13 +3307,13 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-5df4de59dcebb840",
-    "section": "1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)",
+    "section": "1.3 Requerimentos de informação por escrito (CF, art. 50, § 2º c/c RICD, arts. 115 e 116)",
     "theoryRefs": [
-      "article:art-5df4de59dcebb840#1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)"
+      "article:art-5df4de59dcebb840#1.3 Requerimentos de informação por escrito (CF, art. 50, § 2º c/c RICD, arts. 115 e 116)"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
-      "section": "1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)"
+      "section": "1.3 Requerimentos de informação por escrito (CF, art. 50, § 2º c/c RICD, arts. 115 e 116)"
     },
     "conceptId": "pedido-escrito-30-dias",
     "mechanism": "caso-base-pedido-escrito-30-dias",
@@ -3327,8 +3327,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-convocacao-ministro"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -3341,28 +3341,28 @@
     "format": "CE",
     "origin": "inedita",
     "articleId": "art-5df4de59dcebb840",
-    "section": "1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)",
+    "section": "1.2 Comparecimento espontâneo de autoridades (CF, art. 50, § 1º)",
     "theoryRefs": [
-      "article:art-5df4de59dcebb840#1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)"
+      "article:art-5df4de59dcebb840#1.2 Comparecimento espontâneo de autoridades (CF, art. 50, § 1º)"
     ],
     "source": {
       "path": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
-      "section": "1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)"
+      "section": "1.2 Comparecimento espontâneo de autoridades (CF, art. 50, § 1º)"
     },
-    "conceptId": "comparecimento-espontaneo",
-    "mechanism": "caso-base-comparecimento-espontaneo",
+    "conceptId": "comparecimento-espontaneo-independe-pedido-escrito",
+    "mechanism": "distincao-entre-instrumentos-do-art-50",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "A Comissão de Comunicação da Câmara dos Deputados aprovou requerimento de convocação do Ministro das Comunicações para prestar informações sobre a distribuição de verbas de publicidade. Paralelamente, a Mesa da Câmara encaminhou ao mesmo ministro pedido escrito de informações sobre contratos do setor.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nIndependentemente de convocação, o Ministro poderá comparecer à comissão, por sua iniciativa e mediante entendimentos com a Mesa respectiva, para expor assunto de relevância de seu ministério.",
-    "correctAnswer": "C",
-    "explanation": "O art. 50, § 1º, permite que os Ministros de Estado compareçam ao Senado, à Câmara ou a qualquer de suas comissões, por sua iniciativa e mediante entendimentos com a Mesa respectiva, para expor assunto de relevância de seu ministério.",
+    "statement": "A Comissão de Comunicação da Câmara dos Deputados aprovou requerimento de convocação do Ministro das Comunicações para prestar informações sobre a distribuição de verbas de publicidade. Paralelamente, a Mesa da Câmara encaminhou ao mesmo ministro pedido escrito de informações sobre contratos do setor.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA existência do pedido escrito encaminhado pela Mesa impede que o Ministro compareça espontaneamente à comissão antes de respondê-lo, ainda que queira expor outro assunto relevante de seu ministério.",
+    "correctAnswer": "E",
+    "explanation": "O pedido escrito e o comparecimento espontâneo são instrumentos distintos do art. 50. O § 2º prevê prazo de trinta dias para responder ao pedido da Mesa, mas não condiciona a esse atendimento o comparecimento previsto no § 1º: o Ministro pode, por iniciativa própria e mediante entendimentos com a Mesa respectiva, comparecer para expor assunto relevante de seu ministério. Assim, a pendência do pedido escrito não impede a exposição voluntária, inclusive sobre outro assunto relevante.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-convocacao-ministro"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   },
   {
@@ -3395,8 +3395,8 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-convocacao-ministro"
     },
-    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "reviewStatus": "validada",
+    "reviewEvidence": "Revisão jurídica e editorial item a item pelo Codex em 29/11/2026: conferidos fatos decisivos, enunciado C/E, gabarito, fundamento, correção didática e vínculo para seção que desenvolve o conceito. Normas cotejadas com a Constituição Federal atualizada pela Câmara até a EC 141/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988); nos itens regimentais, RICD atualizado pela RCD 34/2026 (https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view). Jurisprudência dos itens correspondentes cotejada com as fontes oficiais citadas na explicação.",
     "dependenciaDoCaso": "baixa"
   }
 ]

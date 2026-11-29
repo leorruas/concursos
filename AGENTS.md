@@ -56,7 +56,7 @@ Tarefas podem exigir **vários guias**. Sempre abrir o guia 04 antes de uma alte
 
 ## Portas técnicas obrigatórias
 
-- Ingestão de questões: usar `scripts/ingest-safe.js` e conferir `data/questoes-ledger.json` como ledger canônico; ler o guia 03.
+- Ingestão de exercícios resolvidos, baterias e desempenho: usar `scripts/ingest-safe.js` e conferir `data/questoes-ledger.json` como ledger canônico; ler o guia 03. Questões autorais para o banco público entram em `data/questoes-camara.json > expansao`, com revisão/evidência e change set via `scripts/apply-changeset.js --public-only`; não registrar itens ainda não respondidos no ledger privado.
 - Busca: ler `1 - Planejamento/Governanca da busca.md` antes de mudar indexação, ranking, filtros ou scripts.
 - Publicação: ler `1 - Planejamento/Contrato de publicacao GitHub Pages.md` e executar os controles do guia 04.
 - Mudanças de vários arquivos: ler `1 - Planejamento/Contrato transacional de mudancas.md`, validar o conjunto e sua recuperação.

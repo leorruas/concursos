@@ -704,6 +704,10 @@ function showSyncFailure(error,count){
   return;
  }
  $('qs-sync').textContent=count+' resposta(s) continuam salvas neste navegador. Sincronização pendente: '+error.message+'.';
+ const link=$('qs-login'),returnPath=location.pathname+location.search||'/questoes.html';
+ link.href='/v1/login/github?return='+encodeURIComponent(returnPath);
+ link.textContent='Entrar com GitHub';
+ toggle('qs-login',true);
  toggle('qs-sync-retry',true);
 }
 async function postQuizAttempts(attempts){

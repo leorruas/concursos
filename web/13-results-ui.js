@@ -1442,6 +1442,7 @@ async function load({keepCurrent = false} = {}){
  if (!keepCurrent) {
   current=null;retests=null;coverageData=null;transferData=null;transferCombined=false;quizLearningAttempts=null;root.hidden=true;
   $('results-login').hidden=true;
+  $('results-retry').hidden=true;
   $('results-logout').hidden=true;
   status.textContent='Consultando histórico do chat e do site…';
  }
@@ -1455,6 +1456,7 @@ async function load({keepCurrent = false} = {}){
    root.hidden=true;
    $('results-logout').hidden=true;
    $('results-login').hidden=false;
+   $('results-retry').hidden=false;
    const safeContest=[...select.options].some(o=>o.value===select.value)?select.value:'camara-2026';
    const returnQuery=new URLSearchParams({concurso:safeContest});
    if(/^[a-z0-9-]{1,100}$/.test(selectedSubject))returnQuery.set('materia',selectedSubject);
@@ -1478,6 +1480,8 @@ async function load({keepCurrent = false} = {}){
    ?'Combina questões do ChatGPT e do site, com identificador de conceito e enunciados diferentes em dias distintos. Não apresenta textos nem respostas individuais nesta seção. A comparação indica tendência e não comprova domínio.'
    :'A API ainda não fornece evolução conjunta. Exibimos temporariamente apenas as baterias do site, quando disponíveis.';
   $('results-logout').hidden=false;
+  $('results-login').hidden=true;
+  $('results-retry').hidden=true;
   render();
   window.dispatchEvent(new CustomEvent('results:data',{detail:{data,version}}));
   void loadRetests(examId,version);
@@ -1485,12 +1489,21 @@ async function load({keepCurrent = false} = {}){
   if(version!==loadVersion)return;
   if (keepCurrent && current) {
    status.textContent='Atualização indisponível. Exibindo a última consulta bem-sucedida.';
+   $('results-login').hidden=false;
+   $('results-login').href=WORKER+'/v1/login/github?return='+encodeURIComponent(location.pathname+location.search);
+   $('results-login').textContent='Entrar novamente com GitHub';
+   $('results-retry').hidden=false;
    return;
   }
   status.textContent=location.origin===WORKER
    ?'Não foi possível carregar o histórico unificado: '+e.message+' As respostas originais continuam preservadas.'
    :'O diagnóstico privado fica disponível após login no ambiente de estudos.';
-  if(location.origin!==WORKER){$('results-login').hidden=false;$('results-login').href=WORKER+'/resultados.html?concurso='+encodeURIComponent(examId);}
+  $('results-login').hidden=false;
+  $('results-login').href=location.origin===WORKER
+   ?WORKER+'/v1/login/github?return='+encodeURIComponent(location.pathname+location.search)
+   :WORKER+'/resultados.html?concurso='+encodeURIComponent(examId);
+  $('results-login').textContent=location.origin===WORKER?'Entrar novamente com GitHub':'Abrir ambiente e entrar com GitHub';
+  $('results-retry').hidden=false;
  } finally {
   if (version === loadVersion) {
    loading = false;
@@ -1498,6 +1511,7 @@ async function load({keepCurrent = false} = {}){
   }
  }
 }
+$('results-retry').addEventListener('click',()=>void load({keepCurrent:Boolean(current)}));
 const themeButton=$('results-theme');
 function setResultsTheme(theme){
  document.documentElement.setAttribute('data-theme',theme);

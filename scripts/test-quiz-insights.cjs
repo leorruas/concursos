@@ -58,6 +58,10 @@ for(const file of files){
  assert.equal(rank([{...consulted,consulted:false,feedbackBefore:false}],qs,'camara-2026',0).length,0,'acerto independente seguro não vira prioridade');
 }
 const resultsSource=fs.readFileSync(path.join(root,'web/13-results-ui.js'),'utf8');
+const resultsHtml=fs.readFileSync(path.join(root,'resultados.html'),'utf8');
+assert.ok(resultsHtml.includes('id="results-nav-login"'),'atalho de login fica permanente na barra superior de Meus Resultados');
+assert.ok(resultsSource.includes('function updateStudyLoginNav()')&&resultsSource.includes("link.textContent=location.origin===WORKER?'Renovar sessão GitHub':'Entrar com GitHub'"),
+ 'atalho superior oferece login coerente nas origens pública e autenticada');
 const learning=getFunction(resultsSource,'quizLearningSignals','renderQuizLearning');
 const signalRows=[
  {...attempt('ind','c-1','correct','secure'),consulted:false,feedbackBefore:false},
@@ -114,7 +118,6 @@ assert.ok(quizSource.includes('data.questions=data.questions.filter(q=>!reserved
 const assessmentReserve=JSON.parse(fs.readFileSync(path.join(root,'data/avaliacao-reservada-camara-2026.json'),'utf8'));
 assert.equal(assessmentReserve.reservedQuestionIds.length,183,'100 itens C/PL e 83 itens de decoro ficam reservados na interface pública');
 assert.equal(new Set(assessmentReserve.reservedQuestionIds).size,183,'IDs reservados são únicos');
-const resultsHtml=fs.readFileSync(path.join(root,'resultados.html'),'utf8');
 for(const id of ['qs-priorities','qs-unidade','qs-capitulo','qs-capitulo-value','qs-capitulo-description','qs-result-percent','qs-results-link'])
  assert.ok(quizHtml.includes('id="'+id+'"'),'campo ausente: '+id);
 for(const id of ['results-quiz-priorities','results-legacy','results-quiz-stats'])

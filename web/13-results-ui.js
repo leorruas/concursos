@@ -16,6 +16,18 @@ let retestLoadFailed=false;
 let selectedSubject='',retests=null,coverageData=null,transferData=null,transferCombined=false,quizLearningAttempts=null;
 let subjectPeriod='total';
 const el=(tag,cls,text)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(text!==undefined)x.textContent=String(text);return x;};
+function updateStudyLoginNav(){
+ const link=$('results-nav-login');
+ if(!link)return;
+ const safeContest=[...select.options].some(option=>option.value===select.value)?select.value:'camara-2026';
+ const returnQuery=new URLSearchParams({concurso:safeContest});
+ if(/^[a-z0-9-]{1,100}$/.test(selectedSubject))returnQuery.set('materia',selectedSubject);
+ const workerPath=/^\/resultados(?:-(?:resumo|aprendizagem|revisoes|materias|historico))?\.html$/.test(location.pathname)
+  ?location.pathname:'/resultados.html';
+ const returnPath=(location.origin===WORKER?workerPath:'/resultados.html')+'?'+returnQuery.toString();
+ link.href=WORKER+'/v1/login/github?return='+encodeURIComponent(returnPath);
+ link.textContent=location.origin===WORKER?'Renovar sessão GitHub':'Entrar com GitHub';
+}
 function fmtDate(s){if(!/^\d{4}-\d{2}-\d{2}$/.test(String(s||'')))return 'data não registrada';const [y,m,d]=s.split('-');return d+'/'+m+'/'+y;}
 function title(subject){return DISPLAY[subject]||subject||'Matéria sem classificação';}
 function articleLink(article,section=''){
@@ -1535,6 +1547,7 @@ const initialParams=new URLSearchParams(location.search);
 const requestedContest=initialParams.get('concurso');
 if([...select.options].some(x=>x.value===requestedContest))select.value=requestedContest;
 selectedSubject=initialParams.get('materia')||'';
+updateStudyLoginNav();
 subjectPeriod=['30','60'].includes(initialParams.get('periodo'))?initialParams.get('periodo'):'total';
 const subjectPeriodControl=$('results-subject-period');
 if(subjectPeriodControl){subjectPeriodControl.value=subjectPeriod;subjectPeriodControl.addEventListener('change',()=>{subjectPeriod=['30','60'].includes(subjectPeriodControl.value)?subjectPeriodControl.value:'total';syncResultsFilters();renderSubjectPeriod();showCoverage();});}
@@ -1544,6 +1557,7 @@ function syncResultsFilters(){
  else url.searchParams.delete('materia');
  if(subjectPeriod!=='total')url.searchParams.set('periodo',subjectPeriod);else url.searchParams.delete('periodo');
  history.replaceState(history.state,'',url);
+ updateStudyLoginNav();
  for(const a of document.querySelectorAll('.results-views-nav a,#results-review-concept-link')){
   const target=new URL(a.href);target.searchParams.set('concurso',select.value);
   if(selectedSubject)target.searchParams.set('materia',selectedSubject);

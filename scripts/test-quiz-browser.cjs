@@ -548,7 +548,10 @@ fs.mkdirSync(evidence,{recursive:true});
     {waitUntil:'networkidle'});
    await workerPage.locator('#results-content').waitFor({state:'visible',timeout:15000});
    assert.equal(await workerPage.locator('#results-nav-login').isVisible(),true,'login permanece acessivel no topo mesmo com sessao válida');
-   assert.match(await workerPage.locator('#results-nav-login').textContent(),/Renovar sessão GitHub/);
+   assert.equal(await workerPage.locator('#results-nav-login').count(),0,
+    'Meus Resultados tem um único botão de login, abaixo da barra superior');
+   assert.match(await workerPage.locator('#results-login').textContent(),/Entrar ou renovar sessão GitHub/,
+    'o botão principal permite iniciar ou renovar a sessão');
    const workerResultsLogin=new URL(await workerPage.locator('#results-nav-login').getAttribute('href'));
    assert.equal(workerResultsLogin.searchParams.get('return'),'/resultados-resumo.html?concurso=camara-2026');
    assert.ok(await workerPage.getByRole('heading',{name:'Visão geral',exact:true}).isVisible());

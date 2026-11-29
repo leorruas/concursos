@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29rcc-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-91d84ac6f2b70e35",
+    "section": "1. Organização: lideranças do Congresso (arts. 4º a 8º)",
+    "theoryRefs": [
+      "article:art-91d84ac6f2b70e35#1. Organização: lideranças do Congresso (arts. 4º a 8º)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52.md",
+      "section": "1. Organização: lideranças do Congresso (arts. 4º a 8º)"
+    },
+    "conceptId": "sistemas-eleitorais-liderancas-oposicao",
+    "mechanism": "liderancas-oposicao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lideranças, comissões mistas e votação no Regimento Comum (arts. 4º a 52), julgue os itens a seguir.\n\nA Liderança da Oposição, incluída no art. 4º do Regimento Comum pela Resolução nº 3/2025-CN, é indicada pelo maior bloco ou representação oposicionista, com alternância a cada dois anos entre senadores e deputados, e as lideranças partidárias permanecem assentadas nas representações de cada Casa.",
+    "correctAnswer": "C",
+    "explanation": "As lideranças não se tornam bancada única do Congresso: continuam assentadas nas representações da Câmara e do Senado. A alternância bienal entre senadores e deputados também vale para a Liderança da Minoria (Resolução nº 1/2024-CN). As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rcc-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rcc-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-91d84ac6f2b70e35",
+    "section": "2. Comissões mistas: designação, composição e exceções (arts. 9º a 10-B)",
+    "theoryRefs": [
+      "article:art-91d84ac6f2b70e35#2. Comissões mistas: designação, composição e exceções (arts. 9º a 10-B)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52.md",
+      "section": "2. Comissões mistas: designação, composição e exceções (arts. 9º a 10-B)"
+    },
+    "conceptId": "sistemas-eleitorais-art-9-designa",
+    "mechanism": "art-9-designa",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lideranças, comissões mistas e votação no Regimento Comum (arts. 4º a 52), julgue os itens a seguir.\n\nOs líderes designam os membros das comissões mistas, e, se não indicarem, a escolha cabe ao Presidente da Câmara dos Deputados, sendo o calendário do exame divulgado somente na Ordem do Dia do Senado.",
+    "correctAnswer": "E",
+    "explanation": "Pelo art. 9º, os líderes indicam, e o Presidente do Senado designa; se os líderes não indicam, a escolha cabe ao Presidente do Senado. O calendário figura nas Ordens do Dia de ambas as Casas. O item troca o designador e restringe a divulgação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rcc-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rcc-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-91d84ac6f2b70e35",
+    "section": "2. Comissões mistas: designação, composição e exceções (arts. 9º a 10-B)",
+    "theoryRefs": [
+      "article:art-91d84ac6f2b70e35#2. Comissões mistas: designação, composição e exceções (arts. 9º a 10-B)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52.md",
+      "section": "2. Comissões mistas: designação, composição e exceções (arts. 9º a 10-B)"
+    },
+    "conceptId": "sistemas-eleitorais-art-10-11-11",
+    "mechanism": "art-10-11-11",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lideranças, comissões mistas e votação no Regimento Comum (arts. 4º a 52), julgue os itens a seguir.\n\nA regra geral do art. 10 prevê comissão mista com onze senadores e onze deputados, com proporcionalidade e representação da Minoria, ressalvados expressamente o art. 21, da CPMI, e o art. 90, do orçamento, e a comissão se reúne em até quarenta e oito horas da constituição, sob a presidência do membro mais idoso.",
+    "correctAnswer": "C",
+    "explanation": "O cálculo 11 + 11 não se aplica a todos os colegiados mistos por analogia. A sequência é designação, instalação em 48 horas e eleição do Presidente e do Vice-Presidente; o Presidente eleito designa o relator (art. 10, §§ 2º e 3º). As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rcc-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rcc-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-91d84ac6f2b70e35",
+    "section": "2. Comissões mistas: designação, composição e exceções (arts. 9º a 10-B)",
+    "theoryRefs": [
+      "article:art-91d84ac6f2b70e35#2. Comissões mistas: designação, composição e exceções (arts. 9º a 10-B)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52.md",
+      "section": "2. Comissões mistas: designação, composição e exceções (arts. 9º a 10-B)"
+    },
+    "conceptId": "sistemas-eleitorais-cpmi-art-21",
+    "mechanism": "cpmi-art-21",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lideranças, comissões mistas e votação no Regimento Comum (arts. 4º a 52), julgue os itens a seguir.\n\nA CPMI é criada por deliberação da maioria absoluta do Senado, quando requerida por um terço dos senadores, e o ato de criação fixa número desigual de deputados e senadores.",
+    "correctAnswer": "E",
+    "explanation": "Pelo art. 21, a CPMI é instituída automaticamente quando requerida por um terço dos membros da Câmara e um terço dos membros do Senado, em sessão conjunta, com igual participação de deputados e senadores e proporcionalidade partidária.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rcc-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rcc-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-91d84ac6f2b70e35",
+    "section": "Três colegiados que não devem ser confundidos",
+    "theoryRefs": [
+      "article:art-91d84ac6f2b70e35#Três colegiados que não devem ser confundidos"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52.md",
+      "section": "Três colegiados que não devem ser confundidos"
+    },
+    "conceptId": "sistemas-eleitorais-tres-colegiados-prazos",
+    "mechanism": "tres-colegiados-prazos",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lideranças, comissões mistas e votação no Regimento Comum (arts. 4º a 52), julgue os itens a seguir.\n\nComissão mista de medida provisória tem doze senadores e doze deputados, a Comissão Representativa do Congresso no recesso tem sete senadores e dezesseis deputados, e as quarenta e oito, vinte e quatro e doze horas dos três colegiados têm marcos de contagem diferentes.",
+    "correctAnswer": "C",
+    "explanation": "As 48 horas do RCCN contam da constituição; as 24 horas da Resolução 1/2002-CN, da designação; as 12 horas da Resolução 3/1990-CN, da antecedência da comunicação. As composições são as da tabela. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rcc-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rcc-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-91d84ac6f2b70e35",
+    "section": "3. Funcionamento da comissão mista: emendas, quórum e parecer (arts. 11 a 20)",
+    "theoryRefs": [
+      "article:art-91d84ac6f2b70e35#3. Funcionamento da comissão mista: emendas, quórum e parecer (arts. 11 a 20)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52.md",
+      "section": "3. Funcionamento da comissão mista: emendas, quórum e parecer (arts. 11 a 20)"
+    },
+    "conceptId": "sistemas-eleitorais-quorum-abertura-deliberacao",
+    "mechanism": "quorum-abertura-deliberacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lideranças, comissões mistas e votação no Regimento Comum (arts. 4º a 52), julgue os itens a seguir.\n\nNuma comissão mista de onze senadores e onze deputados, o quórum para deliberar é de um terço da composição, ou oito presentes, e o Presidente da comissão vota sempre que houver empate e também nas votações em geral.",
+    "correctAnswer": "E",
+    "explanation": "Um terço de 22 corresponde a oito presentes e basta para iniciar os trabalhos (art. 12). A deliberação exige maioria de votos, presente a maioria dos membros (12 de 22), e o Presidente vota somente em caso de desempate (art. 14).",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rcc-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rcc-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-91d84ac6f2b70e35",
+    "section": "4. Sessões conjuntas em geral: rito, abertura e pauta (arts. 22 a 35)",
+    "theoryRefs": [
+      "article:art-91d84ac6f2b70e35#4. Sessões conjuntas em geral: rito, abertura e pauta (arts. 22 a 35)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52.md",
+      "section": "4. Sessões conjuntas em geral: rito, abertura e pauta (arts. 22 a 35)"
+    },
+    "conceptId": "sistemas-eleitorais-quorum-art-28",
+    "mechanism": "quorum-art-28",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lideranças, comissões mistas e votação no Regimento Comum (arts. 4º a 52), julgue os itens a seguir.\n\nO quórum de abertura da sessão conjunta exige um sexto da composição de cada Casa, o que corresponde a oitenta e seis deputados e catorze senadores, e, se faltar quórum, o Presidente aguarda até trinta minutos antes de declarar que a sessão não se realiza.",
+    "correctAnswer": "C",
+    "explanation": "O art. 28 exige um sexto de cada Casa, e não um sexto do total de 594 congressistas. Para 513 deputados e 81 senadores, 86 e 14, com arredondamento para cima. O art. 29, § 1º, prevê os trinta minutos. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rcc-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rcc-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-91d84ac6f2b70e35",
+    "section": "5. Debates, votação e publicação (arts. 36 a 52)",
+    "theoryRefs": [
+      "article:art-91d84ac6f2b70e35#5. Debates, votação e publicação (arts. 36 a 52)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52.md",
+      "section": "5. Debates, votação e publicação (arts. 36 a 52)"
+    },
+    "conceptId": "sistemas-eleitorais-art-43-votacao-separada",
+    "mechanism": "art-43-votacao-separada",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lideranças, comissões mistas e votação no Regimento Comum (arts. 4º a 52), julgue os itens a seguir.\n\nNa deliberação conjunta, os votos de deputados e senadores são somados em um único cômputo, de modo que a aprovação pela maioria global dispensa a aprovação em cada Casa, e a votação começa sempre no Senado.",
+    "correctAnswer": "E",
+    "explanation": "O art. 43 determina cômputo separado por Casa, e o voto contrário de uma das Casas rejeita a matéria. Como regra, a votação começa na Câmara, exceto projeto de lei vetado de iniciativa de senadores, que começa no Senado.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rcc-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rcc-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-91d84ac6f2b70e35",
+    "section": "5. Debates, votação e publicação (arts. 36 a 52)",
+    "theoryRefs": [
+      "article:art-91d84ac6f2b70e35#5. Debates, votação e publicação (arts. 36 a 52)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52.md",
+      "section": "5. Debates, votação e publicação (arts. 36 a 52)"
+    },
+    "conceptId": "sistemas-eleitorais-art-45-verificacao",
+    "mechanism": "art-45-verificacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lideranças, comissões mistas e votação no Regimento Comum (arts. 4º a 52), julgue os itens a seguir.\n\nProclamado o resultado simbólico de cada Casa, um líder, cinco senadores ou vinte deputados podem requerer a verificação, e a votação permanece apurada separadamente por Casa.",
+    "correctAnswer": "C",
+    "explanation": "A conferência é feita por bancada (art. 45, § 2º). A verificação não une as Casas num cômputo único, e o requerimento pode exigir votação nominal imediata. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rcc-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

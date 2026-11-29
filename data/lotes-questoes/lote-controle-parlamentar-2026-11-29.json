@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29ctl-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5df4de59dcebb840",
+    "section": "1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)",
+    "theoryRefs": [
+      "article:art-5df4de59dcebb840#1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
+      "section": "1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)"
+    },
+    "conceptId": "sistemas-eleitorais-convocacao-vedada",
+    "mechanism": "convocacao-vedada",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de controle parlamentar, fiscalização e prestação de contas, julgue os itens a seguir.\n\nO Presidente da República e o Vice-Presidente podem ser convocados pelas Comissões da Câmara para depoimento pessoal sobre assunto previamente determinado, e o não comparecimento sem justificação adequada de ministro convocado importa crime de responsabilidade.",
+    "correctAnswer": "E",
+    "explanation": "A segunda parte está correta, mas o Presidente e o Vice-Presidente da República não podem ser convocados para prestar depoimento pessoal; a fiscalização do Chefe do Executivo se faz por outros instrumentos, como as contas anuais.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ctl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ctl-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5df4de59dcebb840",
+    "section": "1.3 Requerimentos de informação por escrito (CF, art. 50, § 2º c/c RICD, arts. 115 e 116)",
+    "theoryRefs": [
+      "article:art-5df4de59dcebb840#1.3 Requerimentos de informação por escrito (CF, art. 50, § 2º c/c RICD, arts. 115 e 116)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
+      "section": "1.3 Requerimentos de informação por escrito (CF, art. 50, § 2º c/c RICD, arts. 115 e 116)"
+    },
+    "conceptId": "sistemas-eleitorais-requerimento-30-dias",
+    "mechanism": "requerimento-30-dias",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de controle parlamentar, fiscalização e prestação de contas, julgue os itens a seguir.\n\nO pedido de informação por escrito do art. 50, § 2º, é encaminhado pela Mesa à autoridade do art. 50, com prazo constitucional de trinta dias, e a recusa, o não atendimento no prazo ou a prestação de informações falsas configuram crime de responsabilidade.",
+    "correctAnswer": "C",
+    "explanation": "A expedição formal decorre de ato da Mesa Diretora, e não de ofício direto de deputado ou de comissão com força coercitiva. O prazo constitucional é distinto da convocação para comparecimento pessoal. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ctl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ctl-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5df4de59dcebb840",
+    "section": "2. Fiscalização parlamentar: PFC, CFFC e planejamento anual",
+    "theoryRefs": [
+      "article:art-5df4de59dcebb840#2. Fiscalização parlamentar: PFC, CFFC e planejamento anual"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
+      "section": "2. Fiscalização parlamentar: PFC, CFFC e planejamento anual"
+    },
+    "conceptId": "sistemas-eleitorais-pfc-pafc",
+    "mechanism": "pfc-pafc",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de controle parlamentar, fiscalização e prestação de contas, julgue os itens a seguir.\n\nA Proposta de Fiscalização e Controle só pode ser apresentada por deputado integrante da comissão competente, e o Plano Anual de Fiscalização e Controle da CFFC é o mesmo documento que a PFC, aprovado até o fim da sessão legislativa.",
+    "correctAnswer": "E",
+    "explanation": "A PFC pode ser apresentada por qualquer deputado, mesmo que não integre a comissão. A PFC trata de fiscalização específica e o PAFC é o plano anual da CFFC, aprovado em até cinco sessões após a reinstalação da comissão; o RAFC é que é aprovado até o fim da sessão legislativa.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ctl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ctl-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5df4de59dcebb840",
+    "section": "2. Fiscalização parlamentar: PFC, CFFC e planejamento anual",
+    "theoryRefs": [
+      "article:art-5df4de59dcebb840#2. Fiscalização parlamentar: PFC, CFFC e planejamento anual"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
+      "section": "2. Fiscalização parlamentar: PFC, CFFC e planejamento anual"
+    },
+    "conceptId": "sistemas-eleitorais-cffc-cmo",
+    "mechanism": "cffc-cmo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de controle parlamentar, fiscalização e prestação de contas, julgue os itens a seguir.\n\nA Comissão de Fiscalização Financeira e Controle é comissão permanente da Câmara dos Deputados, e não se confunde com a Comissão Mista de Planos, Orçamentos Públicos e Fiscalização, comissão mista do Congresso Nacional.",
+    "correctAnswer": "C",
+    "explanation": "A CFFC é permanente da Câmara e implementa o PAFC; a CMO é mista e atua no ciclo orçamentário e na instrução das contas do Presidente. A distinção é cobrada pela banca. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ctl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ctl-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5df4de59dcebb840",
+    "section": "3.2 Competências do TCU: atos de julgamento versus parecer prévio consultivo",
+    "theoryRefs": [
+      "article:art-5df4de59dcebb840#3.2 Competências do TCU: atos de julgamento versus parecer prévio consultivo"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
+      "section": "3.2 Competências do TCU: atos de julgamento versus parecer prévio consultivo"
+    },
+    "conceptId": "sistemas-eleitorais-contas-governo-gestao",
+    "mechanism": "contas-governo-gestao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de controle parlamentar, fiscalização e prestação de contas, julgue os itens a seguir.\n\nNas contas anuais do Presidente da República, o TCU julga em definitivo, com eficácia de título executivo, e, nas contas de gestão dos demais administradores, emite apenas parecer prévio consultivo ao Congresso.",
+    "correctAnswer": "E",
+    "explanation": "As competências estão invertidas. Nas contas do Presidente, o TCU emite parecer prévio e o Congresso julga (art. 49, IX); nas contas de gestão dos demais responsáveis, o TCU julga (art. 71, II), e a decisão que imputa débito ou multa tem eficácia de título executivo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ctl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ctl-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5df4de59dcebb840",
+    "section": "3.3 Relatórios de atividades ao Congresso (CF, art. 71, § 4º)",
+    "theoryRefs": [
+      "article:art-5df4de59dcebb840#3.3 Relatórios de atividades ao Congresso (CF, art. 71, § 4º)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
+      "section": "3.3 Relatórios de atividades ao Congresso (CF, art. 71, § 4º)"
+    },
+    "conceptId": "sistemas-eleitorais-relatorios-trimestral-anual",
+    "mechanism": "relatorios-trimestral-anual",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de controle parlamentar, fiscalização e prestação de contas, julgue os itens a seguir.\n\nO TCU deve encaminhar ao Congresso Nacional relatórios de suas próprias atividades em duas periodicidades cumulativas, trimestral e anual, obrigação que não se confunde com o parecer prévio sobre as contas anuais do Presidente da República.",
+    "correctAnswer": "C",
+    "explanation": "O relatório anual não substitui os trimestrais (art. 71, § 4º). O parecer prévio do art. 71, I, subsidia o Congresso no julgamento das contas presidenciais, e os relatórios informam sobre a atividade do próprio TCU. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ctl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ctl-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5df4de59dcebb840",
+    "section": "4. Julgamento das contas do Presidente da República (CF, art. 49, IX e art. 71, I)",
+    "theoryRefs": [
+      "article:art-5df4de59dcebb840#4. Julgamento das contas do Presidente da República (CF, art. 49, IX e art. 71, I)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
+      "section": "4. Julgamento das contas do Presidente da República (CF, art. 49, IX e art. 71, I)"
+    },
+    "conceptId": "sistemas-eleitorais-rito-contas-presidente",
+    "mechanism": "rito-contas-presidente",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de controle parlamentar, fiscalização e prestação de contas, julgue os itens a seguir.\n\nAs contas do Presidente da República são prestadas em sessenta dias após a abertura da sessão legislativa, e, na omissão, o Senado Federal procede à tomada de contas, sendo o parecer prévio do TCU emitido em noventa dias.",
+    "correctAnswer": "E",
+    "explanation": "A prestação é em 60 dias após a abertura da sessão legislativa (art. 84, XXIV), mas, na omissão, a Câmara dos Deputados procede à tomada de contas (art. 51, II), e o parecer do TCU é emitido em 60 dias do recebimento (art. 71, I), não em noventa.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ctl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ctl-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5df4de59dcebb840",
+    "section": "5.1 Sustação de atos normativos que exorbitem o poder regulamentar (CF, art. 49, V)",
+    "theoryRefs": [
+      "article:art-5df4de59dcebb840#5.1 Sustação de atos normativos que exorbitem o poder regulamentar (CF, art. 49, V)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
+      "section": "5.1 Sustação de atos normativos que exorbitem o poder regulamentar (CF, art. 49, V)"
+    },
+    "conceptId": "sistemas-eleitorais-sustacao-pdl",
+    "mechanism": "sustacao-pdl",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de controle parlamentar, fiscalização e prestação de contas, julgue os itens a seguir.\n\nA sustação de atos normativos do Executivo que exorbitem o poder regulamentar é competência exclusiva do Congresso Nacional e se faz por decreto legislativo, aprovado por maioria simples das duas Casas, sem sanção ou veto presidencial.",
+    "correctAnswer": "C",
+    "explanation": "Art. 49, V. O decreto legislativo não passa por sanção nem veto do presidente. O objeto são decretos regulamentares e resoluções que ultrapassem a autorização legal ou os limites da delegação. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ctl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ctl-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5df4de59dcebb840",
+    "section": "5.2 Sustação de contrato administrativo irregular e poder cautelar do TCU (CF, art. 71, IX, X e §§ 1º e 2º)",
+    "theoryRefs": [
+      "article:art-5df4de59dcebb840#5.2 Sustação de contrato administrativo irregular e poder cautelar do TCU (CF, art. 71, IX, X e §§ 1º e 2º)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
+      "section": "5.2 Sustação de contrato administrativo irregular e poder cautelar do TCU (CF, art. 71, IX, X e §§ 1º e 2º)"
+    },
+    "conceptId": "sistemas-eleitorais-sustacao-contrato-90-dias",
+    "mechanism": "sustacao-contrato-90-dias",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de controle parlamentar, fiscalização e prestação de contas, julgue os itens a seguir.\n\nA sustação constitucional de contrato administrativo cabe inicialmente ao TCU, que, se o Congresso ou o Executivo não efetivar as medidas em noventa dias, decidirá a respeito, e a medida cautelar do TCU equivale à sustação definitiva do contrato.",
+    "correctAnswer": "E",
+    "explanation": "A sustação constitucional cabe inicialmente ao Congresso Nacional, que solicita as medidas ao Executivo; se em 90 dias não forem efetivadas, o TCU decide (art. 71, §§ 1º e 2º). A cautela do TCU para preservar o erário não se confunde com a sustação definitiva nem com a anulação do contrato.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ctl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

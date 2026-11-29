@@ -562,6 +562,8 @@ fs.mkdirSync(evidence,{recursive:true});
    await workerPage.goto('https://concurso-estudo.leoruas.workers.dev/resultados-historico.html?concurso=camara-2026&materia=direito-constitucional',
     {waitUntil:'networkidle'});
    await workerPage.locator('#results-login').waitFor({state:'visible',timeout:15000});
+   assert.match(await workerPage.locator('#results-login').textContent(),/Entrar novamente/,
+    'HTTP 401 identifica explicitamente a necessidade de entrar novamente');
    const authLink=new URL(await workerPage.locator('#results-login').getAttribute('href'));
    assert.equal(authLink.searchParams.get('return'),
     '/resultados-historico.html?concurso=camara-2026&materia=direito-constitucional',
@@ -589,13 +591,32 @@ fs.mkdirSync(evidence,{recursive:true});
    await recoveryPage.locator('#results-login').waitFor({state:'visible',timeout:15000});
    assert.equal(await recoveryPage.locator('#results-retry').isVisible(),true,
     'HTTP 503 em Resultados oferece nova tentativa');
-   assert.match(await recoveryPage.locator('#results-login').textContent(),/Entrar novamente/,
+   assert.match(await recoveryPage.locator('#results-login').textContent(),/Tentar login/,
     'HTTP 503 em Resultados mantém caminho de login sem presumir sessão expirada');
    await recoveryPage.locator('#results-retry').click();
    await recoveryPage.waitForFunction(()=>document.getElementById('results-retry')?.hidden===false&&
     document.getElementById('results-status')?.textContent.includes('HTTP 503'));
    assert.equal(unified503Calls,2,'nova tentativa consulta novamente o histórico');
    await recoveryPage.close();
+
+   // A ação de renovar login permanece acessível mesmo com sessão ainda válida.
+   const persistentLoginPage=await context.newPage();
+   await persistentLoginPage.route('https://concurso-estudo.leoruas.workers.dev/**',async route=>{
+    const requested=new URL(route.request().url());
+    if(requested.pathname==='/v1/session')
+     return route.fulfill({status:200,contentType:'application/json',body:'{}'});
+    if(requested.pathname.startsWith('/v1/'))
+     return route.fulfill({status:404,contentType:'application/json',body:'{}'});
+    const upstream=await fetch(baseUrl+requested.pathname+requested.search);
+    return route.fulfill({status:upstream.status,
+     contentType:upstream.headers.get('content-type')||'text/plain',
+     body:Buffer.from(await upstream.arrayBuffer())});
+   });
+   await persistentLoginPage.goto('https://concurso-estudo.leoruas.workers.dev/questoes.html',{waitUntil:'networkidle'});
+   await persistentLoginPage.locator('#qs-login').waitFor({state:'visible',timeout:15000});
+   assert.match(await persistentLoginPage.locator('#qs-login').textContent(),/Renovar sessão GitHub/,
+    'a sessão válida mantém uma ação explícita para renová-la');
+   await persistentLoginPage.close();
 
    // Simular sessão autenticada e fila local pendente; 503 não pode apagá-la.
    const syncPage=await context.newPage();
@@ -621,6 +642,10 @@ fs.mkdirSync(evidence,{recursive:true});
      body:Buffer.from(await upstream.arrayBuffer())});
    });
    await syncPage.goto('https://concurso-estudo.leoruas.workers.dev/questoes.html',{waitUntil:'networkidle'});
+   assert.equal(await syncPage.locator('#qs-login').isVisible(),true,
+    'ambiente autenticado mantém ação de renovar login mesmo com sessão válida');
+   assert.match(await syncPage.locator('#qs-login').textContent(),/Tentar login GitHub/,
+    'a falha temporária mantém disponível uma tentativa de login independente do retry');
    await syncPage.locator('#qs-sync-retry').waitFor({state:'visible',timeout:15000});
    assert.equal(await syncPage.locator('#qs-login').isVisible(),true,
     'HTTP 503 em Questões oferece caminho para login');

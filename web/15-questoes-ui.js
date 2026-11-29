@@ -706,7 +706,7 @@ function showSyncFailure(error,count){
  $('qs-sync').textContent=count+' resposta(s) continuam salvas neste navegador. Sincronização pendente: '+error.message+'.';
  const link=$('qs-login'),returnPath=location.pathname+location.search||'/questoes.html';
  link.href='/v1/login/github?return='+encodeURIComponent(returnPath);
- link.textContent='Entrar com GitHub';
+ link.textContent='Tentar login GitHub';
  toggle('qs-login',true);
  toggle('qs-sync-retry',true);
 }
@@ -718,6 +718,9 @@ async function postQuizAttempts(attempts){
  try{localStorage.setItem('concursos-quiz-sincronizado',String(Date.now()));}catch{}
 }
 async function auth(){
+ const link=$('qs-login'),returnPath=location.pathname+location.search||'/questoes.html';
+ link.href='/v1/login/github?return='+encodeURIComponent(returnPath);
+ link.textContent='Renovar sessão GitHub';
  toggle('qs-login',!privateOrigin);
  if(!privateOrigin){$('qs-sync').textContent='GitHub Pages: gravação somente neste navegador. Use o ambiente autenticado para sincronizar.';return;}
  try{const r=await fetch('/v1/session',{credentials:'same-origin',cache:'no-store'});loggedIn=r.ok;}catch{loggedIn=false;}
@@ -725,7 +728,7 @@ async function auth(){
   const pending=pendingQuizAnswers().length;
   showSyncLogin(pending?'Sessão GitHub necessária. '+pending+' resposta(s) continuam salvas neste navegador e aguardam envio.':'Sem login, respostas ficam apenas neste navegador.');return;
  }
- toggle('qs-login',false);toggle('qs-sync-retry',false);
+ toggle('qs-login',true);toggle('qs-sync-retry',false);
  $('qs-sync').textContent='GitHub conectado. As respostas serão gravadas no banco privado.';
  await Promise.all([
   loadAuthenticatedCatalog('/v1/study/cgu-catalog','cgu-2026').then(()=>{cguCatalogLoaded=true;})

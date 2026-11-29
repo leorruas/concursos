@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29onu-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Soberania, autodeterminação e Direito Internacional",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Soberania, autodeterminação e Direito Internacional"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Soberania, autodeterminação e Direito Internacional"
+    },
+    "conceptId": "sistemas-eleitorais-art-2-carta",
+    "mechanism": "art-2-carta",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Carta da ONU, uso da força, segurança e cooperação internacional, julgue os itens a seguir.\n\nO art. 2º da Carta da ONU reúne a igualdade soberana, a solução pacífica de controvérsias, a proibição da ameaça ou do uso da força e o princípio de não intervenção em matérias essencialmente domésticas, que não prejudica as medidas coercitivas do Capítulo VII, e a igualdade soberana não significa capacidades equivalentes.",
+    "correctAnswer": "C",
+    "explanation": "A igualdade soberana é princípio jurídico, não equivalência de recursos econômicos, militares ou de influência. A não intervenção não afasta o Capítulo VII. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29onu-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29onu-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Soberania, autodeterminação e Direito Internacional",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Soberania, autodeterminação e Direito Internacional"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Soberania, autodeterminação e Direito Internacional"
+    },
+    "conceptId": "sistemas-eleitorais-autodeterminacao",
+    "mechanism": "autodeterminacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Carta da ONU, uso da força, segurança e cooperação internacional, julgue os itens a seguir.\n\nA autodeterminação dos povos assegura a cada região o direito automático de declarar independência e obter reconhecimento universal, e a soberania dos Estados os isenta de responsabilização internacional.",
+    "correctAnswer": "E",
+    "explanation": "A autodeterminação exige análise específica, que envolve direito internacional, integridade territorial e descolonização. Soberania não é impunidade: o Estado assume obrigações por tratados e costume e pode ser responsabilizado internacionalmente.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29onu-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29onu-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Fontes de Direito Internacional e o art. 38 do Estatuto da CIJ",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Fontes de Direito Internacional e o art. 38 do Estatuto da CIJ"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Fontes de Direito Internacional e o art. 38 do Estatuto da CIJ"
+    },
+    "conceptId": "sistemas-eleitorais-art-38-cij",
+    "mechanism": "art-38-cij",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Carta da ONU, uso da força, segurança e cooperação internacional, julgue os itens a seguir.\n\nO art. 38 do Estatuto da CIJ enumera as convenções, o costume e os princípios gerais de direito em hierarquia rígida e universal, em que todo tratado supera necessariamente qualquer norma costumeira, e a resolução de organização internacional converte-se automaticamente em dever jurídico universal.",
+    "correctAnswer": "E",
+    "explanation": "A enumeração do art. 38 não é hierarquia rígida e universal. O costume exige prática geral aceita como direito (opinio juris). A resolução de organização internacional exige identificar órgão, competência e regra de produção de efeitos; recomendações não se convertem automaticamente em dever universal.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29onu-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29onu-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Proibição da força e exceções: fronteiras normativas",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Proibição da força e exceções: fronteiras normativas"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Proibição da força e exceções: fronteiras normativas"
+    },
+    "conceptId": "sistemas-eleitorais-legitima-defesa-51",
+    "mechanism": "legitima-defesa-51",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Carta da ONU, uso da força, segurança e cooperação internacional, julgue os itens a seguir.\n\nA legítima defesa individual ou coletiva, prevista no art. 51 da Carta, é reconhecida em caso de ataque armado até que o Conselho de Segurança tome as medidas necessárias, devendo estas ser imediatamente comunicadas ao Conselho, e não é licença para guerra preventiva em qualquer cenário de risco especulativo.",
+    "correctAnswer": "C",
+    "explanation": "O art. 51 reconhece a legítima defesa em caso de ataque armado, com comunicação imediata ao Conselho. A análise de necessidade e proporcionalidade continua relevante, e a defesa não é poder ilimitado de retaliar nem licença para guerra preventiva em qualquer risco especulativo. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29onu-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29onu-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Proibição da força e exceções: fronteiras normativas",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Proibição da força e exceções: fronteiras normativas"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Proibição da força e exceções: fronteiras normativas"
+    },
+    "conceptId": "sistemas-eleitorais-capitulo-vii",
+    "mechanism": "capitulo-vii",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Carta da ONU, uso da força, segurança e cooperação internacional, julgue os itens a seguir.\n\nSegundo o Capítulo VII da Carta, o art. 41 prevê medidas com forças aéreas, navais ou terrestres, e o art. 42 prevê medidas sem o uso da força armada, como a interrupção de relações econômicas, de modo que toda sanção econômica equivale a intervenção militar.",
+    "correctAnswer": "E",
+    "explanation": "Os artigos estão trocados: o art. 41 prevê medidas sem força armada, como a interrupção de relações econômicas ou comunicações; o art. 42, medidas com forças aéreas, navais ou terrestres, se as do art. 41 forem inadequadas ou insuficientes. Sanção econômica não é intervenção militar.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29onu-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29onu-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Proibição da força e exceções: fronteiras normativas",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Proibição da força e exceções: fronteiras normativas"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Proibição da força e exceções: fronteiras normativas"
+    },
+    "conceptId": "sistemas-eleitorais-capitulo-viii-veto",
+    "mechanism": "capitulo-viii-veto",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Carta da ONU, uso da força, segurança e cooperação internacional, julgue os itens a seguir.\n\nAs ações coercitivas de organizações regionais, nos termos do art. 53, requerem autorização do Conselho de Segurança, e a abstenção de membro permanente não equivale a veto na prática consolidada, de modo que a decisão pode ser aprovada se os demais requisitos estiverem atendidos.",
+    "correctAnswer": "C",
+    "explanation": "Mediação regional, legítima defesa e ação coercitiva autorizada são situações distintas. A abstenção não bloqueia a decisão, ao passo que o voto contrário de membro permanente bloqueia as decisões substantivas. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29onu-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29onu-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Segurança: alianças, equilíbrio, dissuasão e conflito",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Segurança: alianças, equilíbrio, dissuasão e conflito"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Segurança: alianças, equilíbrio, dissuasão e conflito"
+    },
+    "conceptId": "sistemas-eleitorais-dissuasao-compellence",
+    "mechanism": "dissuasao-compellence",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Carta da ONU, uso da força, segurança e cooperação internacional, julgue os itens a seguir.\n\nA dissuasão procura levar o oponente a alterar um comportamento já em curso, frequentemente por ação positiva, e a compellence procura impedir uma ação adversária pela expectativa de custos inaceitáveis.",
+    "correctAnswer": "E",
+    "explanation": "Os conceitos estão trocados. Dissuasão busca impedir a ação pela expectativa de custos inaceitáveis; compellence busca levar o oponente a alterar o comportamento em curso. A ameaça de custos pode ter papel em ambos, mas a finalidade temporal e comportamental os distingue.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29onu-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29onu-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Segurança: alianças, equilíbrio, dissuasão e conflito",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Segurança: alianças, equilíbrio, dissuasão e conflito"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Segurança: alianças, equilíbrio, dissuasão e conflito"
+    },
+    "conceptId": "sistemas-eleitorais-paz-galtung",
+    "mechanism": "paz-galtung",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Carta da ONU, uso da força, segurança e cooperação internacional, julgue os itens a seguir.\n\nJohan Galtung associa a paz negativa à ausência de violência direta e a paz positiva à transformação de estruturas e relações que sustentam a violência e a injustiça, de modo que a ausência de combate não prova a ausência de violência estrutural.",
+    "correctAnswer": "C",
+    "explanation": "A guerra é forma intensa de conflito armado, e o conflito pode existir sem violência. A distinção de Galtung amplia o conceito de paz, ao incluir estruturas que sustentam injustiça, e a ausência de combate não basta. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29onu-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29onu-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7b42e9f0a316c85d",
+    "section": "Cooperação: jogos, instituições, ganhos e compromissos",
+    "theoryRefs": [
+      "article:art-7b42e9f0a316c85d#Cooperação: jogos, instituições, ganhos e compromissos"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito.md",
+      "section": "Cooperação: jogos, instituições, ganhos e compromissos"
+    },
+    "conceptId": "sistemas-eleitorais-ganhos-relativos",
+    "mechanism": "ganhos-relativos",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Carta da ONU, uso da força, segurança e cooperação internacional, julgue os itens a seguir.\n\nA preocupação com ganhos relativos, ao considerar como os benefícios se distribuem entre os parceiros, exige que uma perspectiva rejeite sempre os ganhos absolutos, e o dilema de segurança é sinônimo matemático obrigatório do dilema do prisioneiro.",
+    "correctAnswer": "E",
+    "explanation": "A preocupação com ganhos relativos pode dificultar a cooperação quando a vantagem do outro vira capacidade futura de ameaça, mas não exige rejeitar sempre os ganhos absolutos. O dilema de segurança é um mecanismo político de insegurança recíproca, e não sinônimo matemático do dilema do prisioneiro.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29onu-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

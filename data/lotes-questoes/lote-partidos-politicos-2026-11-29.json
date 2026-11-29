@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29part-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-83d47f1a6c902be5",
+    "section": "Formação histórica: expansão do sufrágio e clivagens",
+    "theoryRefs": [
+      "article:art-83d47f1a6c902be5#Formação histórica: expansão do sufrágio e clivagens"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/25 - partidos politicos origem funcoes e organizacao.md",
+      "section": "Formação histórica: expansão do sufrágio e clivagens"
+    },
+    "conceptId": "sistemas-eleitorais-origem-parlamentar-extraparlamentar",
+    "mechanism": "origem-parlamentar-extraparlamentar",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de partidos políticos: origem, funções e organização, julgue os itens a seguir.\n\nNa classificação associada a Duverger, os partidos de origem extraparlamentar podem nascer de sindicatos, igrejas, associações ou movimentos e depois ingressar na disputa parlamentar, e essa distinção histórica não coincide automaticamente com a de partidos de quadros e de massas.",
+    "correctAnswer": "C",
+    "explanation": "Os partidos de origem parlamentar ou eleitoral surgem da coordenação de elites e comitês; os de origem extraparlamentar, de organizações sociais. A distinção de origem não se confunde com a taxonomia de quadros e massas. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29part-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29part-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-83d47f1a6c902be5",
+    "section": "Formação histórica: expansão do sufrágio e clivagens",
+    "theoryRefs": [
+      "article:art-83d47f1a6c902be5#Formação histórica: expansão do sufrágio e clivagens"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/25 - partidos politicos origem funcoes e organizacao.md",
+      "section": "Formação histórica: expansão do sufrágio e clivagens"
+    },
+    "conceptId": "sistemas-eleitorais-lipset-rokkan-clivagens",
+    "mechanism": "lipset-rokkan-clivagens",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de partidos políticos: origem, funções e organização, julgue os itens a seguir.\n\nPara Lipset e Rokkan, as clivagens que moldaram os sistemas partidários europeus são apenas diferenças de opinião sobre políticas, sem relação com divisão social, identidade ou organização política, e vinculam-se exclusivamente à revolução industrial.",
+    "correctAnswer": "E",
+    "explanation": "As quatro clivagens (centro × periferia, Estado × Igreja, campo × cidade e capital × trabalho) ligam-se às revoluções nacional e industrial. A clivagem política envolve divisão social, identidade e organização, e vai além de uma divergência isolada de opinião.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29part-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29part-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-83d47f1a6c902be5",
+    "section": "Duverger: quadros e massas",
+    "theoryRefs": [
+      "article:art-83d47f1a6c902be5#Duverger: quadros e massas"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/25 - partidos politicos origem funcoes e organizacao.md",
+      "section": "Duverger: quadros e massas"
+    },
+    "conceptId": "sistemas-eleitorais-quadros-nao-e-direita",
+    "mechanism": "quadros-nao-e-direita",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de partidos políticos: origem, funções e organização, julgue os itens a seguir.\n\nO partido de quadros, na tipologia de Duverger, caracteriza-se pela ideologia de direita, e o partido de massas é governado diretamente pelos filiados, de modo que o tamanho medido por votos ou cadeiras define o tipo de organização.",
+    "correctAnswer": "E",
+    "explanation": "Quadros e massas são tipos ideais de organização e base de apoio, não ideologias. Partido de massas não é necessariamente governado diretamente pelos filiados, e o tamanho, por votos ou cadeiras, não determina sozinho o tipo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29part-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29part-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-83d47f1a6c902be5",
+    "section": "Michels: organização e poder interno",
+    "theoryRefs": [
+      "article:art-83d47f1a6c902be5#Michels: organização e poder interno"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/25 - partidos politicos origem funcoes e organizacao.md",
+      "section": "Michels: organização e poder interno"
+    },
+    "conceptId": "sistemas-eleitorais-lei-de-ferro",
+    "mechanism": "lei-de-ferro",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de partidos políticos: origem, funções e organização, julgue os itens a seguir.\n\nA lei de ferro da oligarquia, de Michels, sustenta que organizações amplas e complexas tendem a concentrar conhecimento, capacidade decisória e recursos em dirigentes, mas essa tendência sociológica pode ser contestada por regras de alternância, fiscalização e participação.",
+    "correctAnswer": "C",
+    "explanation": "Michels aponta delegação, especialização e assimetria informacional como mecanismos. Oligarquização é tendência, não impossibilidade jurídica absoluta de competição interna. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29part-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29part-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-83d47f1a6c902be5",
+    "section": "Kirchheimer: catch-all",
+    "theoryRefs": [
+      "article:art-83d47f1a6c902be5#Kirchheimer: catch-all"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/25 - partidos politicos origem funcoes e organizacao.md",
+      "section": "Kirchheimer: catch-all"
+    },
+    "conceptId": "sistemas-eleitorais-catch-all-programa",
+    "mechanism": "catch-all-programa",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de partidos políticos: origem, funções e organização, julgue os itens a seguir.\n\nO partido catch-all, de Kirchheimer, é aquele que abandona totalmente o programa e a identidade, pois a ampliação do apelo eleitoral equivale ao fim da ideologia e à ausência de conflito.",
+    "correctAnswer": "E",
+    "explanation": "O catch-all tenta atrair grupos sociais diversos e reduz a dependência de uma clientela estreita, mas pode manter programa e identidade. Aumentar o apelo não é sinônimo de fim da ideologia nem de ausência de conflito.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29part-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29part-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-83d47f1a6c902be5",
+    "section": "Panebianco: transformações da organização",
+    "theoryRefs": [
+      "article:art-83d47f1a6c902be5#Panebianco: transformações da organização"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/25 - partidos politicos origem funcoes e organizacao.md",
+      "section": "Panebianco: transformações da organização"
+    },
+    "conceptId": "sistemas-eleitorais-panebianco-profissional-eleitoral",
+    "mechanism": "panebianco-profissional-eleitoral",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de partidos políticos: origem, funções e organização, julgue os itens a seguir.\n\nNa análise de Panebianco, o partido profissional-eleitoral dá destaque a especialistas em pesquisa, comunicação e campanhas e tende a depender menos dos laços de filiação, e a categoria não se iguala ao catch-all, pois cada uma parte de critérios distintos.",
+    "correctAnswer": "C",
+    "explanation": "Panebianco observa recursos organizacionais, incentivos e relações de poder; o catch-all de Kirchheimer observa estratégia de competição e apelo. As categorias são correlatas, mas não idênticas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29part-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29part-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-83d47f1a6c902be5",
+    "section": "Panebianco: transformações da organização",
+    "theoryRefs": [
+      "article:art-83d47f1a6c902be5#Panebianco: transformações da organização"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/25 - partidos politicos origem funcoes e organizacao.md",
+      "section": "Panebianco: transformações da organização"
+    },
+    "conceptId": "sistemas-eleitorais-poder-formal-controle-real",
+    "mechanism": "poder-formal-controle-real",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de partidos políticos: origem, funções e organização, julgue os itens a seguir.\n\nPara Panebianco, o poder dentro do partido corresponde sempre à posição formal no organograma, e os atores que controlam recursos como comunicação, regras internas, financiamento e recrutamento não podem superar os dirigentes formais.",
+    "correctAnswer": "E",
+    "explanation": "Panebianco trata de zonas de incerteza: quem controla recursos fundamentais pode exercer poder superior à sua posição formal. Poder formal não equivale a controle real dos recursos.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29part-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29part-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-83d47f1a6c902be5",
+    "section": "Katz e Mair: partido-cartel",
+    "theoryRefs": [
+      "article:art-83d47f1a6c902be5#Katz e Mair: partido-cartel"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/25 - partidos politicos origem funcoes e organizacao.md",
+      "section": "Katz e Mair: partido-cartel"
+    },
+    "conceptId": "sistemas-eleitorais-partido-cartel",
+    "mechanism": "partido-cartel",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de partidos políticos: origem, funções e organização, julgue os itens a seguir.\n\nO modelo de partido-cartel, de Katz e Mair, enfatiza o vínculo dos partidos estabelecidos com recursos, acesso e regras do Estado, e a cooperação que protege suas posições diante de novos concorrentes, sem que isso signifique que cada acordo entre legendas seja corrupção.",
+    "correctAnswer": "C",
+    "explanation": "Katz e Mair tratam da relação entre partidos e Estado e da cooperação entre partidos estabelecidos em torno das regras do jogo. O cartel é categoria analítica, não prova de conluio ilegal. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29part-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29part-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-83d47f1a6c902be5",
+    "section": "Taxonomias: autor, critério e fronteira",
+    "theoryRefs": [
+      "article:art-83d47f1a6c902be5#Taxonomias: autor, critério e fronteira"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/25 - partidos politicos origem funcoes e organizacao.md",
+      "section": "Taxonomias: autor, critério e fronteira"
+    },
+    "conceptId": "sistemas-eleitorais-gunther-diamond-multidimensional",
+    "mechanism": "gunther-diamond-multidimensional",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de partidos políticos: origem, funções e organização, julgue os itens a seguir.\n\nA tipologia de Gunther e Diamond classifica os partidos por um único eixo, o do tamanho do eleitorado, e por isso se confunde com a distinção entre quadros e massas de Duverger.",
+    "correctAnswer": "E",
+    "explanation": "Gunther e Diamond propõem tipologia multidimensional, combinando organização, ideologia, base social e estratégia. Supor que toda tipologia usa um único eixo é o erro; tamanho do eleitorado não é seu critério.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29part-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

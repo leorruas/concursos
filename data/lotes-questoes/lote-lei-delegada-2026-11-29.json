@@ -1,0 +1,352 @@
+[
+  {
+    "id": "cam-nov29delg-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6bc728a14d0e49f3",
+    "section": "Sujeitos, instrumento e duas modalidades de controle",
+    "theoryRefs": [
+      "article:art-6bc728a14d0e49f3#Sujeitos, instrumento e duas modalidades de controle"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
+      "section": "Sujeitos, instrumento e duas modalidades de controle"
+    },
+    "conceptId": "sistemas-eleitorais-resolucao-e-autorizacao",
+    "mechanism": "resolucao-e-autorizacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lei delegada e delegação legislativa (CF, art. 68 e Regimento Comum), julgue os itens a seguir.\n\nA delegação legislativa ao presidente da República é concedida por resolução do Congresso Nacional, que especifica o conteúdo e os termos do exercício, e a mera solicitação presidencial já autoriza a elaboração da lei delegada, cabendo à resolução apenas fixar eventual prazo.",
+    "correctAnswer": "E",
+    "explanation": "A resolução de delegação é a autorização e especifica conteúdo e termos (CF, art. 68, § 2º). O pedido presidencial, sozinho, não autoriza a elaboração. O erro está em dispensar a aprovação da resolução e reduzir sua função a mero prazo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29delg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29delg-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6bc728a14d0e49f3",
+    "section": "Sujeitos, instrumento e duas modalidades de controle",
+    "theoryRefs": [
+      "article:art-6bc728a14d0e49f3#Sujeitos, instrumento e duas modalidades de controle"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
+      "section": "Sujeitos, instrumento e duas modalidades de controle"
+    },
+    "conceptId": "sistemas-eleitorais-retorno-votacao-unica",
+    "mechanism": "retorno-votacao-unica",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lei delegada e delegação legislativa (CF, art. 68 e Regimento Comum), julgue os itens a seguir.\n\nQuando a resolução de delegação determina a apreciação do projeto pelo Congresso, esta se dá em votação única, vedada qualquer emenda, e essa regra refere-se à análise do projeto de lei delegada, e não à votação da própria resolução autorizativa.",
+    "correctAnswer": "C",
+    "explanation": "O art. 68, § 3º, aplica-se ao projeto elaborado pelo presidente após o retorno. A resolução, como proposição autônoma, pode receber emendas na tramitação regimental. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29delg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29delg-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6bc728a14d0e49f3",
+    "section": "Sujeitos, instrumento e duas modalidades de controle",
+    "theoryRefs": [
+      "article:art-6bc728a14d0e49f3#Sujeitos, instrumento e duas modalidades de controle"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
+      "section": "Sujeitos, instrumento e duas modalidades de controle"
+    },
+    "conceptId": "sistemas-eleitorais-delegada-nao-e-mp",
+    "mechanism": "delegada-nao-e-mp",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lei delegada e delegação legislativa (CF, art. 68 e Regimento Comum), julgue os itens a seguir.\n\nA lei delegada exige os mesmos pressupostos de relevância e urgência da medida provisória e se submete aos prazos do art. 62 da Constituição, diferindo daquela apenas por depender de conversão em lei pelo Congresso Nacional.",
+    "correctAnswer": "E",
+    "explanation": "A medida provisória pressupõe relevância e urgência e se sujeita ao rito do art. 62. A lei delegada pressupõe autorização legislativa anterior (art. 68). Transportar pressupostos e prazos de um instrumento ao outro é o erro; a lei delegada nem depende de conversão.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29delg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29delg-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6bc728a14d0e49f3",
+    "section": "Matérias que não podem ser delegadas: art. 68, § 1º",
+    "theoryRefs": [
+      "article:art-6bc728a14d0e49f3#Matérias que não podem ser delegadas: art. 68, § 1º"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
+      "section": "Matérias que não podem ser delegadas: art. 68, § 1º"
+    },
+    "conceptId": "sistemas-eleitorais-vedacoes-primeiro-conjunto",
+    "mechanism": "vedacoes-primeiro-conjunto",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lei delegada e delegação legislativa (CF, art. 68 e Regimento Comum), julgue os itens a seguir.\n\nNão podem ser objeto de delegação os atos de competência exclusiva do Congresso Nacional, os de competência privativa da Câmara dos Deputados ou do Senado Federal e a matéria reservada à lei complementar, sendo esta última vedação definida pela reserva constitucional do objeto.",
+    "correctAnswer": "C",
+    "explanation": "O art. 68, § 1º, veda a delegação de atos dos arts. 49, 51 e 52 e de matéria reservada à lei complementar. A reserva depende do que a Constituição exige para o objeto, e não apenas do nome de uma lei anterior. As três partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29delg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29delg-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6bc728a14d0e49f3",
+    "section": "Matérias que não podem ser delegadas: art. 68, § 1º",
+    "theoryRefs": [
+      "article:art-6bc728a14d0e49f3#Matérias que não podem ser delegadas: art. 68, § 1º"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
+      "section": "Matérias que não podem ser delegadas: art. 68, § 1º"
+    },
+    "conceptId": "sistemas-eleitorais-vedacoes-segundo-conjunto",
+    "mechanism": "vedacoes-segundo-conjunto",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lei delegada e delegação legislativa (CF, art. 68 e Regimento Comum), julgue os itens a seguir.\n\nEntre os assuntos que a Constituição veda delegar estão a organização do Poder Judiciário e do Ministério Público, a nacionalidade e os direitos individuais, políticos e eleitorais, bem como a legislação sobre normas gerais de contratação pública e sobre o sistema monetário.",
+    "correctAnswer": "E",
+    "explanation": "A primeira parte reproduz o art. 68, § 1º, incisos I e II. O inciso III veda planos plurianuais, diretrizes orçamentárias e orçamentos; normas gerais de contratação pública e sistema monetário não constam como vedações. O sistema monetário é menção de regimento anterior a 1988.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29delg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29delg-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6bc728a14d0e49f3",
+    "section": "Matérias que não podem ser delegadas: art. 68, § 1º",
+    "theoryRefs": [
+      "article:art-6bc728a14d0e49f3#Matérias que não podem ser delegadas: art. 68, § 1º"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
+      "section": "Matérias que não podem ser delegadas: art. 68, § 1º"
+    },
+    "conceptId": "sistemas-eleitorais-fronteira-despesa-orcamento",
+    "mechanism": "fronteira-despesa-orcamento",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lei delegada e delegação legislativa (CF, art. 68 e Regimento Comum), julgue os itens a seguir.\n\nO fato de uma lei delegada ter impacto sobre despesas não a torna, por si só, matéria orçamentária indelegável, mas a alteração da lei orçamentária anual por esse instrumento ultrapassa a delegação, por incidir na vedação relativa a orçamentos.",
+    "correctAnswer": "C",
+    "explanation": "A vedação do art. 68, § 1º, III, alcança PPA, LDO e orçamentos. Impacto financeiro de uma política não equivale a legislar sobre orçamento, mas alterar a LOA é matéria indelegável. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29delg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29delg-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6bc728a14d0e49f3",
+    "section": "Procedimento no Regimento Comum do Congresso Nacional (RCCN)",
+    "theoryRefs": [
+      "article:art-6bc728a14d0e49f3#Procedimento no Regimento Comum do Congresso Nacional (RCCN)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
+      "section": "Procedimento no Regimento Comum do Congresso Nacional (RCCN)"
+    },
+    "conceptId": "sistemas-eleitorais-rccn-prazos",
+    "mechanism": "rccn-prazos",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lei delegada e delegação legislativa (CF, art. 68 e Regimento Comum), julgue os itens a seguir.\n\nSegundo o Regimento Comum, o presidente do Senado convoca, em até setenta e duas horas, sessão conjunta para o Congresso tomar conhecimento da solicitação presidencial, e o prazo de até quarenta e cinco dias fixado no ato autorizativo corresponde à urgência constitucional do art. 64.",
+    "correctAnswer": "E",
+    "explanation": "As 72 horas estão corretas (RCCN, art. 119). O erro está em identificar o prazo de até 45 dias do ato autorizativo com os 45 dias da urgência do art. 64: são prazos regimentais e constitucionais distintos, com objetos diferentes.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29delg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29delg-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6bc728a14d0e49f3",
+    "section": "Sessão conjunta, votos separados e autorização que não equivale à lei",
+    "theoryRefs": [
+      "article:art-6bc728a14d0e49f3#Sessão conjunta, votos separados e autorização que não equivale à lei"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
+      "section": "Sessão conjunta, votos separados e autorização que não equivale à lei"
+    },
+    "conceptId": "sistemas-eleitorais-votos-separados-delegacao",
+    "mechanism": "votos-separados-delegacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lei delegada e delegação legislativa (CF, art. 68 e Regimento Comum), julgue os itens a seguir.\n\nA resolução que concede a delegação é votada em sessão conjunta, mas, pelo art. 43 do Regimento Comum, os votos de deputados e senadores são computados separadamente, de modo que a rejeição por uma das Casas impede a concessão da delegação, mesmo que a soma global seja favorável.",
+    "correctAnswer": "C",
+    "explanation": "A reunião conjunta não afasta o cômputo separado. Se os deputados aprovam e o Senado rejeita, a delegação não foi concedida. Somar votos globais é o equívoco que o item evita, e a conclusão está correta.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29delg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29delg-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6bc728a14d0e49f3",
+    "section": "Procedimento no Regimento Comum do Congresso Nacional (RCCN)",
+    "theoryRefs": [
+      "article:art-6bc728a14d0e49f3#Procedimento no Regimento Comum do Congresso Nacional (RCCN)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
+      "section": "Procedimento no Regimento Comum do Congresso Nacional (RCCN)"
+    },
+    "conceptId": "sistemas-eleitorais-insubsistencia-delegacao",
+    "mechanism": "insubsistencia-delegacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lei delegada e delegação legislativa (CF, art. 68 e Regimento Comum), julgue os itens a seguir.\n\nSe, dentro do prazo estipulado na resolução, o presidente da República não promulgar a lei delegada ou não remeter o projeto ao Congresso, a delegação permanece vigente até nova deliberação, equiparando-se à rejeição de um projeto de lei ordinário.",
+    "correctAnswer": "E",
+    "explanation": "Esgotado o prazo sem o ato final previsto, a delegação torna-se insubsistente (RCCN, art. 127). Expiração da autorização não é rejeição de projeto ordinário, e ela não permanece vigente: a afirmação erra nos dois pontos.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29delg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29delg-g1-10",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6bc728a14d0e49f3",
+    "section": "Hierarquia interpretativa: armadilhas do texto regimental antigo",
+    "theoryRefs": [
+      "article:art-6bc728a14d0e49f3#Hierarquia interpretativa: armadilhas do texto regimental antigo"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
+      "section": "Hierarquia interpretativa: armadilhas do texto regimental antigo"
+    },
+    "conceptId": "sistemas-eleitorais-hierarquia-regimento-antigo",
+    "mechanism": "hierarquia-regimento-antigo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de lei delegada e delegação legislativa (CF, art. 68 e Regimento Comum), julgue os itens a seguir.\n\nO rol de vedações do art. 117 do Regimento Comum, formulado antes de 1988, não substitui o art. 68, § 1º, da Constituição, que é a fonte vigente, de modo que a transcrição isolada de dispositivo regimental anterior não prevalece sobre o texto constitucional.",
+    "correctAnswer": "C",
+    "explanation": "A Constituição prevalece sobre o regimento. O art. 117 do RCCN conserva formulações antigas, como o sistema monetário, e seu rol não substitui o art. 68, § 1º. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29delg-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

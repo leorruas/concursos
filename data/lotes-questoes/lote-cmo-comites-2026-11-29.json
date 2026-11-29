@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29y-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c917e4a2d63b508f",
+    "section": "Composição e instalação: números e sujeitos",
+    "theoryRefs": [
+      "article:art-c917e4a2d63b508f#Composição e instalação: números e sujeitos"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/14 - comissao mista de orcamento composicao comites e competencias.md",
+      "section": "Composição e instalação: números e sujeitos"
+    },
+    "conceptId": "mh-cmo-composicao",
+    "mechanism": "trinta-deputados-dez-senadores",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca da Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), julgue os itens a seguir.\n\nA composição-base da CMO é de quarenta membros titulares, sendo trinta deputados federais e dez senadores, com igual número de suplentes, e sua instalação ocorre até a última terça-feira de março de cada ano.",
+    "correctAnswer": "C",
+    "explanation": "O art. 5º da Resolução nº 1/2006-CN fixa 40 titulares, 30 deputados e 10 senadores, com igual número de suplentes, e a instalação ocorre até a última terça-feira de março, quando termina o mandato da comissão anterior.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29y-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29y-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c917e4a2d63b508f",
+    "section": "Composição e instalação: números e sujeitos",
+    "theoryRefs": [
+      "article:art-c917e4a2d63b508f#Composição e instalação: números e sujeitos"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/14 - comissao mista de orcamento composicao comites e competencias.md",
+      "section": "Composição e instalação: números e sujeitos"
+    },
+    "conceptId": "mh-cmo-mesa",
+    "mechanism": "mandato-anual",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca da Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), julgue os itens a seguir.\n\nA CMO tem um presidente e três vice-presidentes, eleitos para mandato correspondente a uma legislatura, vedada a reeleição, com alternância entre representantes do Senado e da Câmara.",
+    "correctAnswer": "E",
+    "explanation": "A primeira e a terceira partes estão corretas quanto à estrutura e à alternância. O mandato da Mesa é anual, e não de uma legislatura, e a reeleição é vedada. A presidência da CMO também não se confunde com a do Congresso nem com o relator-geral.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29y-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29y-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c917e4a2d63b508f",
+    "section": "Os quatro comitês permanentes",
+    "theoryRefs": [
+      "article:art-c917e4a2d63b508f#Os quatro comitês permanentes"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/14 - comissao mista de orcamento composicao comites e competencias.md",
+      "section": "Os quatro comitês permanentes"
+    },
+    "conceptId": "mh-cmo-comites-quorum",
+    "mechanism": "maioria-absoluta-dos-membros",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca da Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), julgue os itens a seguir.\n\nOs comitês permanentes da CMO reúnem, em regra, de cinco a dez parlamentares, e a aprovação de seus relatórios exige a maioria absoluta dos membros do comitê, e não apenas dos presentes à reunião.",
+    "correctAnswer": "C",
+    "explanation": "Cada comitê reúne em regra de 5 a 10 parlamentares, e o art. 20 exige maioria absoluta dos membros para aprovar os relatórios, ou seja, mais da metade do total. Em um comitê de oito membros, são necessários cinco votos. O relatório aprovado ainda segue à CMO.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29y-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29y-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c917e4a2d63b508f",
+    "section": "Os quatro comitês permanentes",
+    "theoryRefs": [
+      "article:art-c917e4a2d63b508f#Os quatro comitês permanentes"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/14 - comissao mista de orcamento composicao comites e competencias.md",
+      "section": "Os quatro comitês permanentes"
+    },
+    "conceptId": "mh-cmo-relatores-nos-comites",
+    "mechanism": "relator-da-receita-coordena-o-car",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca da Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), julgue os itens a seguir.\n\nO relator da receita integra o Comitê de Avaliação da Receita e o coordena, e os relatores setoriais e o relator-geral do PLOA integram o comitê de acompanhamento da execução, sem serem computados na contagem básica de cinco a dez membros.",
+    "correctAnswer": "C",
+    "explanation": "O art. 18, § 5º, determina que o relator da receita integre o CAR e seja seu coordenador, e o § 4º determina que os relatores setoriais e o relator-geral integrem o CFIS, sem entrar na contagem básica de 5 a 10 membros.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29y-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29y-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c917e4a2d63b508f",
+    "section": "Os quatro comitês permanentes",
+    "theoryRefs": [
+      "article:art-c917e4a2d63b508f#Os quatro comitês permanentes"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/14 - comissao mista de orcamento composicao comites e competencias.md",
+      "section": "Os quatro comitês permanentes"
+    },
+    "conceptId": "mh-cmo-cae-versus-merito",
+    "mechanism": "admissibilidade-nao-e-merito",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca da Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), julgue os itens a seguir.\n\nO Comitê de Exame da Admissibilidade de Emendas decide o mérito político das emendas apresentadas, cabendo à CMO apenas referendar sua deliberação, sem poder alterá-la.",
+    "correctAnswer": "E",
+    "explanation": "O CAE examina se a emenda atende a condições jurídicas e regimentais para ser apreciada (admissibilidade), e não decide seu mérito político. O relatório do comitê segue à CMO, que faz sua própria apreciação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29y-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29y-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c917e4a2d63b508f",
+    "section": "Competências constitucionais e regimentais",
+    "theoryRefs": [
+      "article:art-c917e4a2d63b508f#Competências constitucionais e regimentais"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/14 - comissao mista de orcamento composicao comites e competencias.md",
+      "section": "Competências constitucionais e regimentais"
+    },
+    "conceptId": "mh-cmo-parecer-nao-e-aprovacao",
+    "mechanism": "cmo-nao-e-cft",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca da Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), julgue os itens a seguir.\n\nO parecer da CMO sobre o projeto de lei orçamentária não equivale à aprovação final pelo Congresso Nacional, e a CMO, que integra o Congresso, não se confunde com a Comissão de Finanças e Tributação da Câmara dos Deputados.",
+    "correctAnswer": "C",
+    "explanation": "O parecer da CMO é etapa de apreciação e não aprova o projeto, que depende da deliberação do Congresso. A CMO é comissão mista do Congresso, com atribuições próprias na tramitação orçamentária, e a CFT é comissão da Câmara com competência sobre adequação financeira e orçamentária.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29y-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29y-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c917e4a2d63b508f",
+    "section": "CFIS: acompanhamento da execução",
+    "theoryRefs": [
+      "article:art-c917e4a2d63b508f#CFIS: acompanhamento da execução"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/14 - comissao mista de orcamento composicao comites e competencias.md",
+      "section": "CFIS: acompanhamento da execução"
+    },
+    "conceptId": "mh-cmo-cfis-nao-executa",
+    "mechanism": "acompanhar-nao-e-executar",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca da Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), julgue os itens a seguir.\n\nAo acompanhar os decretos de limitação de empenho e pagamento, o comitê de avaliação da execução orçamentária executa as despesas diretamente e pode cancelar dotações por ato próprio.",
+    "correctAnswer": "E",
+    "explanation": "O CFIS acompanha, avalia e fiscaliza a execução orçamentária e financeira, inclusive os decretos de limitação de empenho e pagamento, mas não executa nem paga despesas e não cancela dotações por ato próprio. A limitação de empenho não elimina automaticamente a autorização orçamentária.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29y-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29y-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c917e4a2d63b508f",
+    "section": "Composição e instalação: números e sujeitos",
+    "theoryRefs": [
+      "article:art-c917e4a2d63b508f#Composição e instalação: números e sujeitos"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/14 - comissao mista de orcamento composicao comites e competencias.md",
+      "section": "Composição e instalação: números e sujeitos"
+    },
+    "conceptId": "mh-cmo-proporcionalidade",
+    "mechanism": "nao-e-quociente-eleitoral",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca da Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), julgue os itens a seguir.\n\nA distribuição das vagas na CMO obedece à proporcionalidade partidária e dos blocos, e não ao quociente eleitoral, sendo as representações dos partidos fixadas pela Mesa do Congresso na segunda quinzena de fevereiro.",
+    "correctAnswer": "C",
+    "explanation": "A proporcionalidade da CMO trata da representação parlamentar na comissão, e não do resultado eleitoral. A Mesa do Congresso fixa as representações dos partidos e blocos na segunda quinzena de fevereiro, e as lideranças indicam titulares e suplentes.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29y-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29y-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c917e4a2d63b508f",
+    "section": "Os quatro comitês permanentes",
+    "theoryRefs": [
+      "article:art-c917e4a2d63b508f#Os quatro comitês permanentes"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/14 - comissao mista de orcamento composicao comites e competencias.md",
+      "section": "Os quatro comitês permanentes"
+    },
+    "conceptId": "mh-cmo-coi-versus-car",
+    "mechanism": "indicio-nao-e-condenacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca da Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), julgue os itens a seguir.\n\nO comitê de obras e serviços com indícios graves de irregularidades decide, em caráter definitivo, a condenação dos responsáveis, enquanto o comitê de avaliação da receita examina a admissibilidade das emendas.",
+    "correctAnswer": "E",
+    "explanation": "O comitê de obras e serviços (COI) examina providências diante de indícios graves, e indício de irregularidade não é condenação definitiva. A admissibilidade das emendas é função do CAE, e o CAR avalia as estimativas de receita. Os dois comitês foram trocados.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29y-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

@@ -4526,5 +4526,625 @@
       "type": "pendente",
       "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
     }
+  },
+  {
+    "id": "cgu26-fin-nov29-145",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3fe90c1472b84e6a",
+    "section": "Bens privados, públicos, de clube e recursos comuns",
+    "theoryRefs": [
+      "article:art-3fe90c1472b84e6a#Bens privados, públicos, de clube e recursos comuns"
+    ],
+    "conceptId": "bem-clube",
+    "mechanism": "recuperacao",
+    "cognitiveOperation": "R",
+    "estimatedDifficulty": "facil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A possibilidade de restringir o acesso é compatível com a ausência de rivalidade no consumo de um bem de clube enquanto sua capacidade não estiver congestionada.",
+    "correctAnswer": "C",
+    "explanation": "Exclusão e rivalidade são propriedades independentes. Uma assinatura pode limitar acesso sem que um usuário adicional prejudique os demais. Com congestionamento, a rivalidade pode surgir.",
+    "difficultyRationale": "Recuperar as propriedades do bem de clube.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-146",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3fe90c1472b84e6a",
+    "section": "Bens privados, públicos, de clube e recursos comuns",
+    "theoryRefs": [
+      "article:art-3fe90c1472b84e6a#Bens privados, públicos, de clube e recursos comuns"
+    ],
+    "conceptId": "recurso-comum",
+    "mechanism": "recuperacao",
+    "cognitiveOperation": "R",
+    "estimatedDifficulty": "facil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A dificuldade de excluir usuários de um recurso natural implica que seu consumo por uma pessoa não reduz a quantidade disponível para as demais.",
+    "correctAnswer": "E",
+    "explanation": "A não exclusão não implica não rivalidade. Recursos comuns, como estoques pesqueiros de acesso aberto, são rivais. Se o objeto fosse um sinal coletivo não rival, a redução de disponibilidade não ocorreria.",
+    "difficultyRationale": "Distinguir propriedades independentes.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-147",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-6591a0f3bc2748ed",
+    "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+    "theoryRefs": [
+      "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+    ],
+    "conceptId": "federalismo",
+    "mechanism": "recuperacao",
+    "cognitiveOperation": "R",
+    "estimatedDifficulty": "facil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "O desequilíbrio fiscal horizontal pode decorrer tanto de diferenças de capacidade arrecadatória quanto de diferenças nas necessidades de despesa entre entes do mesmo nível de governo.",
+    "correctAnswer": "C",
+    "explanation": "A equalização pode considerar capacidade e necessidade. Se a comparação envolvesse atribuições e receitas de níveis distintos, o desequilíbrio seria vertical.",
+    "difficultyRationale": "Recuperar os componentes do desequilíbrio horizontal.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-148",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Progressividade, proporcionalidade e regressividade",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Progressividade, proporcionalidade e regressividade"
+    ],
+    "conceptId": "progressividade",
+    "mechanism": "recuperacao",
+    "cognitiveOperation": "R",
+    "estimatedDifficulty": "facil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma tributação é proporcional à renda quando sua taxa média efetiva diminui à medida que aumenta a renda dos contribuintes.",
+    "correctAnswer": "E",
+    "explanation": "Uma taxa média decrescente caracteriza regressividade. A proporcionalidade exige taxa média constante. Se a taxa fosse de 8% em todas as faixas, seria proporcional.",
+    "difficultyRationale": "Recuperar o critério de classificação.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-149",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "externalidade",
+    "mechanism": "recuperacao",
+    "cognitiveOperation": "R",
+    "estimatedDifficulty": "facil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma externalidade positiva de consumo pode justificar subsídio corretivo quando o benefício marginal social excede o benefício marginal privado e a quantidade de mercado é insuficiente.",
+    "correctAnswer": "C",
+    "explanation": "O subsídio pode internalizar o benefício externo. Se houvesse dano marginal externo em vez de benefício, um tributo corretivo poderia ser adequado.",
+    "difficultyRationale": "Recuperar o instrumento associado ao sinal do efeito externo.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-150",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3fe90c1472b84e6a",
+    "section": "Bens privados, públicos, de clube e recursos comuns",
+    "theoryRefs": [
+      "article:art-3fe90c1472b84e6a#Bens privados, públicos, de clube e recursos comuns"
+    ],
+    "conceptId": "bem-publico",
+    "mechanism": "mudanca-acesso",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um sistema de alerta por rádio é substituído por mensagens individuais cujo recebimento depende de cadastro pago. Se a capacidade de envio continuar suficiente para atender novos usuários sem prejuízo aos anteriores, a mudança aproxima o serviço de um bem de clube.",
+    "correctAnswer": "C",
+    "explanation": "A exigência de cadastro pago torna a exclusão viável, enquanto a não rivalidade permanece na faixa de capacidade indicada. Se houvesse disputa por capacidade de envio, a classificação exigiria considerar rivalidade.",
+    "difficultyRationale": "Aplicar simultaneamente exclusão e capacidade.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-151",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-6591a0f3bc2748ed",
+    "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+    "theoryRefs": [
+      "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+    ],
+    "conceptId": "transferencias",
+    "mechanism": "criterio-necessidade",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Dois estados têm capacidade fiscal por habitante idêntica, mas um possui maior custo de prestação de serviços devido à dispersão territorial. Um fundo baseado exclusivamente na capacidade fiscal por habitante pode deixar de corrigir essa diferença de necessidade.",
+    "correctAnswer": "C",
+    "explanation": "A igualdade de capacidade não elimina diferenças de custo. Um critério que incluísse necessidades padronizadas poderia considerar a dispersão. Se os custos também fossem iguais, essa lacuna específica desapareceria.",
+    "difficultyRationale": "Identificar a dimensão omitida pela fórmula.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-152",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-6591a0f3bc2748ed",
+    "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+    "theoryRefs": [
+      "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+    ],
+    "conceptId": "transferencias",
+    "mechanism": "condicionalidade",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um repasse condicionado à aplicação em educação e outro de livre destinação apresentam necessariamente obrigações legais distintas quanto à realização da transferência.",
+    "correctAnswer": "E",
+    "explanation": "A destinação e a obrigatoriedade do repasse são dimensões separadas. Ambos podem ser obrigatórios ou voluntários conforme seus regimes. Se a norma de um impusesse o repasse e a do outro o deixasse facultativo, haveria diferença nesse aspecto.",
+    "difficultyRationale": "Separar finalidade do recurso e dever de repassar.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-153",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-c0e4f8a2356b4d12",
+    "section": "Incidência econômica e elasticidades",
+    "theoryRefs": [
+      "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+    ],
+    "conceptId": "incidencia",
+    "mechanism": "preco-liquido",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Após a introdução de um imposto unitário de R$ 6 em mercado competitivo, o preço pago pelo consumidor aumenta de R$ 24 para R$ 28. O preço líquido recebido pelo vendedor passa a R$ 22.",
+    "correctAnswer": "C",
+    "explanation": "A cunha tributária é 6, de modo que 28−6=22. O vendedor suporta 2 e o consumidor 4 por unidade. Se o tributo fosse 4, o preço líquido seria 24.",
+    "difficultyRationale": "Reconciliar preço bruto, tributo e preço líquido.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-154",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-c0e4f8a2356b4d12",
+    "section": "Incidência econômica e elasticidades",
+    "theoryRefs": [
+      "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+    ],
+    "conceptId": "incidencia",
+    "mechanism": "oferta-inelastica",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "No modelo competitivo, uma restrição que torne a oferta perfeitamente inelástica, mantendo demanda sensível ao preço, transfere integralmente aos consumidores o ônus econômico de um pequeno imposto unitário.",
+    "correctAnswer": "E",
+    "explanation": "Com oferta perfeitamente inelástica, a quantidade permanece fixa e o ônus recai sobre ofertantes. Se a demanda fosse perfeitamente inelástica e a oferta responsiva, o ônus recairia sobre consumidores.",
+    "difficultyRationale": "Aplicar a condição-limite ao lado correto do mercado.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-155",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Equidade horizontal, vertical e neutralidade",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Equidade horizontal, vertical e neutralidade"
+    ],
+    "conceptId": "neutralidade",
+    "mechanism": "tratamento-setorial",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Dois investimentos de risco e retorno bruto equivalentes recebem tratamentos tributários distintos, alterando seus retornos líquidos relativos. Essa diferença pode induzir escolhas motivadas pela tributação, ainda que a arrecadação total permaneça inalterada.",
+    "correctAnswer": "C",
+    "explanation": "A neutralidade se refere aos incentivos entre alternativas. Arrecadação total constante não impede distorção na escolha. Se os retornos líquidos relativos permanecessem iguais, esse canal de distorção não estaria demonstrado.",
+    "difficultyRationale": "Separar efeito alocativo de efeito arrecadatório.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-156",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Progressividade, proporcionalidade e regressividade",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Progressividade, proporcionalidade e regressividade"
+    ],
+    "conceptId": "aliquota-marginal",
+    "mechanism": "limite-faixa",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um imposto hipotético cobra 10% sobre os primeiros R$ 3 mil de renda e 20% sobre o excedente. Para renda de R$ 4 mil, o imposto total é de R$ 800.",
+    "correctAnswer": "E",
+    "explanation": "São 300 na primeira faixa e 200 na segunda, total de 500. Aplicar a alíquota superior a toda a renda seria outro regime, no qual o valor seria 800.",
+    "difficultyRationale": "Aplicar alíquotas por faixa sem tributar retroativamente a base inferior.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-157",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "externalidade",
+    "mechanism": "instrumentos",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um padrão de emissão e um tributo por unidade emitida podem ter finalidade ambiental semelhante, embora o primeiro estabeleça uma restrição de comportamento e o segundo altere o custo privado da emissão.",
+    "correctAnswer": "C",
+    "explanation": "Os instrumentos diferem no mecanismo. Um tributo cria incentivo de preço; um padrão impõe condição ou limite. Se o primeiro fosse convertido em cobrança monetária por emissão, o mecanismo descrito mudaria.",
+    "difficultyRationale": "Distinguir instrumentos que perseguem finalidade semelhante.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-158",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "externalidade",
+    "mechanism": "beneficio-privado",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma vacinação beneficia diretamente quem recebe a dose e reduz o risco de transmissão a terceiros. O benefício direto do próprio vacinado constitui, por essa razão, externalidade positiva.",
+    "correctAnswer": "E",
+    "explanation": "O benefício do próprio vacinado é privado; o benefício não incorporado recebido por terceiros é externo. Se a proposição se referisse à redução de transmissão aos demais, estaria correta.",
+    "difficultyRationale": "Identificar o destinatário do efeito que define externalidade.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-159",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-59e3c20b6d784a1f",
+    "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+    "theoryRefs": [
+      "article:art-59e3c20b6d784a1f#Resultado fiscal e necessidades de financiamento: conexão indispensável"
+    ],
+    "conceptId": "sustentabilidade",
+    "mechanism": "estoque-fluxo",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um governo reduz seu déficit primário sem atingir superávit e apresenta juros nominais positivos. Essa melhora pode coexistir com déficit nominal, mesmo quando comparada com um período anterior de resultado primário pior.",
+    "correctAnswer": "C",
+    "explanation": "A redução do déficit não transforma o saldo em superávit. Juros positivos ampliam o déficit nominal, no mesmo universo. Se o saldo primário superavitário ultrapassasse os juros, o nominal seria superavitário.",
+    "difficultyRationale": "Combinar sinal do primário e efeito dos juros.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-160",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-6591a0f3bc2748ed",
+    "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+    "theoryRefs": [
+      "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+    ],
+    "conceptId": "equalizacao",
+    "mechanism": "incentivo-marginal",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um fundo cobre 75% do hiato positivo entre necessidade de gasto e arrecadação efetiva. Um município com necessidade de 100 e arrecadação de 60 eleva sua arrecadação para 80. Os recursos totais disponíveis crescem 20 unidades.",
+    "correctAnswer": "E",
+    "explanation": "Inicialmente, recebe 30 e dispõe de 90. Depois, recebe 15 e dispõe de 95. O ganho líquido é 5, pois o repasse cai 15. Com transferência fixa, o ganho seria 20.",
+    "difficultyRationale": "Calcular efeitos de uma fórmula de equalização sobre esforço fiscal.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-161",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-c0e4f8a2356b4d12",
+    "section": "Incidência econômica e elasticidades",
+    "theoryRefs": [
+      "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+    ],
+    "conceptId": "peso-morto",
+    "mechanism": "elasticidade-comparada",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Dois mercados competitivos sem externalidades recebem o mesmo tributo unitário. As curvas são lineares e as reduções de quantidade são de 30 e 10 unidades, respectivamente. A perda de excedente do primeiro será três vezes a do segundo, ainda que suas arrecadações não guardem essa proporção.",
+    "correctAnswer": "C",
+    "explanation": "A perda triangular é metade do tributo multiplicada pela redução de quantidade. Com tributo igual, a razão é 30/10=3. A arrecadação depende das quantidades posteriores. Se as reduções fossem iguais, as perdas seriam iguais.",
+    "difficultyRationale": "Relacionar variação de quantidade à perda social e separar base arrecadatória.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-162",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Progressividade, proporcionalidade e regressividade",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Progressividade, proporcionalidade e regressividade"
+    ],
+    "conceptId": "progressividade",
+    "mechanism": "faixas-e-credito",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um imposto isenta renda até 2 mil, cobra 10% sobre a parcela de 2 mil a 5 mil e 20% sobre o excedente. Um crédito não reembolsável de 100 é deduzido do imposto apurado. Para renda de 8 mil, a taxa média efetiva é de 10%.",
+    "correctAnswer": "C",
+    "explanation": "O imposto bruto é 300+600=900; deduzido o crédito, 800. A taxa média é 800/8.000=10%. Sem crédito seria 11,25%.",
+    "difficultyRationale": "Integrar faixas marginais, crédito e denominador.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-163",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "externalidade",
+    "mechanism": "quantidade-social",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "O benefício marginal privado de uma atividade é 120−2Q e seu custo marginal privado é 20+Q. Cada unidade produz dano externo marginal constante de 10. A quantidade eficiente é 30 e a quantidade competitiva sem intervenção é 40.",
+    "correctAnswer": "E",
+    "explanation": "O equilíbrio privado resolve 120−2Q=20+Q, logo Q=100/3. O social resolve 120−2Q=30+Q, logo Q=30. A primeira quantidade indicada está correta, mas a segunda não. Se a demanda interceptasse 140, a quantidade privada seria 40.",
+    "difficultyRationale": "Resolver dois equilíbrios e conferir ambas as conclusões.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-164",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-59e3c20b6d784a1f",
+    "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+    "theoryRefs": [
+      "article:art-59e3c20b6d784a1f#Resultado fiscal e necessidades de financiamento: conexão indispensável"
+    ],
+    "conceptId": "divida-liquida",
+    "mechanism": "reconciliacao",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em um agregado simplificado, passivos financeiros sobem de 700 para 750 e ativos dedutíveis de 180 para 200. Do aumento da dívida líquida, 8 decorrem de ajuste patrimonial positivo alheio ao resultado fiscal. A necessidade nominal de financiamento, sem outros ajustes e com déficit positivo, é 30.",
+    "correctAnswer": "E",
+    "explanation": "A dívida líquida passa de 520 para 550, aumento de 30. Deduzido o ajuste de 8, a necessidade nominal é 22. Sem ajuste, seria 30.",
+    "difficultyRationale": "Reconciliar ativos, passivos e ajuste fora do resultado.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
   }
 ]

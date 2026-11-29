@@ -1,0 +1,444 @@
+[
+  {
+    "id": "cam-nov29i-virgula-01",
+    "concursoId": "camara-2026",
+    "subjectId": "portugues",
+    "subjectName": "Língua Portuguesa",
+    "unitId": "lingua-portuguesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Portuguesa / domínio da estrutura morfossintática do período e reescrita",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-1008794d803c4eff",
+    "section": "2.1. As Três Proibições Inegociáveis (Ordem Direta S-V-C)",
+    "theoryRefs": [
+      "article:art-1008794d803c4eff#2.1. As Três Proibições Inegociáveis (Ordem Direta S-V-C)"
+    ],
+    "source": {
+      "path": "3 - Materias/Portugues/26 - pontuacao e efeitos na estrutura e no sentido.md",
+      "section": "2.1. As Três Proibições Inegociáveis (Ordem Direta S-V-C)"
+    },
+    "conceptId": "virgula-sujeito-posposto",
+    "mechanism": "sujeito-posposto-nao-se-separa",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Texto:\nO presidente da comissão, atendendo a requerimento das lideranças, convocou sessão extraordinária. Compareceram à audiência pública os ministros de Estado. A Mesa Diretora informou aos líderes que a pauta estava trancada.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nSeria gramaticalmente correto inserir uma vírgula depois de “Compareceram à audiência pública”, isolando “os ministros de Estado”.",
+    "correctAnswer": "E",
+    "explanation": "Na ordem direta, é proibida a vírgula entre o verbo e o sujeito, inclusive quando o sujeito vem posposto: “Compareceram à audiência pública os ministros de Estado”. Os ministros são o sujeito de “compareceram”. Se houvesse um termo intercalado entre duas vírgulas, a pontuação seria possível.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29i-virgula"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29i-virgula-02",
+    "concursoId": "camara-2026",
+    "subjectId": "portugues",
+    "subjectName": "Língua Portuguesa",
+    "unitId": "lingua-portuguesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Portuguesa / domínio da estrutura morfossintática do período e reescrita",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-1008794d803c4eff",
+    "section": "2.1. As Três Proibições Inegociáveis (Ordem Direta S-V-C)",
+    "theoryRefs": [
+      "article:art-1008794d803c4eff#2.1. As Três Proibições Inegociáveis (Ordem Direta S-V-C)"
+    ],
+    "source": {
+      "path": "3 - Materias/Portugues/26 - pontuacao e efeitos na estrutura e no sentido.md",
+      "section": "2.1. As Três Proibições Inegociáveis (Ordem Direta S-V-C)"
+    },
+    "conceptId": "virgula-verbo-e-complemento",
+    "mechanism": "oracao-objetiva-direta-sem-virgula",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Texto:\nO presidente da comissão, atendendo a requerimento das lideranças, convocou sessão extraordinária. Compareceram à audiência pública os ministros de Estado. A Mesa Diretora informou aos líderes que a pauta estava trancada.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA inserção de uma vírgula depois de “informou aos líderes” manteria a correção do período.",
+    "correctAnswer": "E",
+    "explanation": "A oração “que a pauta estava trancada” é o complemento (objeto direto) de “informou”. É proibida a vírgula entre o verbo e seus complementos, de modo que a inserção gera erro gramatical.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29i-virgula"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29i-virgula-03",
+    "concursoId": "camara-2026",
+    "subjectId": "portugues",
+    "subjectName": "Língua Portuguesa",
+    "unitId": "lingua-portuguesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Portuguesa / domínio da estrutura morfossintática do período e reescrita",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-1008794d803c4eff",
+    "section": "3.1. A Equivalência entre Vírgulas Duplas, Travessões Duplos e Parênteses",
+    "theoryRefs": [
+      "article:art-1008794d803c4eff#3.1. A Equivalência entre Vírgulas Duplas, Travessões Duplos e Parênteses"
+    ],
+    "source": {
+      "path": "3 - Materias/Portugues/26 - pontuacao e efeitos na estrutura e no sentido.md",
+      "section": "3.1. A Equivalência entre Vírgulas Duplas, Travessões Duplos e Parênteses"
+    },
+    "conceptId": "pontuacao-intercalacao-equivalencia",
+    "mechanism": "virgulas-travessoes-parenteses",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Texto:\nO presidente da comissão, atendendo a requerimento das lideranças, convocou sessão extraordinária. Compareceram à audiência pública os ministros de Estado. A Mesa Diretora informou aos líderes que a pauta estava trancada.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nAs vírgulas que isolam “atendendo a requerimento das lideranças” podem ser substituídas por travessões duplos, sem prejuízo da correção gramatical.",
+    "correctAnswer": "C",
+    "explanation": "Vírgulas duplas, travessões duplos e parênteses podem isolar um termo intercalado e, em regra, substituem-se entre si. A troca mantém a correção, embora altere o grau de destaque da informação. Misturar um travessão com uma vírgula, abrindo e fechando a intercalação, seria incorreto.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29i-virgula"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29i-virgula-04",
+    "concursoId": "camara-2026",
+    "subjectId": "portugues",
+    "subjectName": "Língua Portuguesa",
+    "unitId": "lingua-portuguesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Portuguesa / domínio da estrutura morfossintática do período e reescrita",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-1008794d803c4eff",
+    "section": "Caso 1: Retirada de Uma Única Vírgula de Termo Intercalado",
+    "theoryRefs": [
+      "article:art-1008794d803c4eff#Caso 1: Retirada de Uma Única Vírgula de Termo Intercalado"
+    ],
+    "source": {
+      "path": "3 - Materias/Portugues/26 - pontuacao e efeitos na estrutura e no sentido.md",
+      "section": "Caso 1: Retirada de Uma Única Vírgula de Termo Intercalado"
+    },
+    "conceptId": "pontuacao-intercalacao-vigula-unica",
+    "mechanism": "retirada-de-uma-so-virgula",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Texto:\nO presidente da comissão, atendendo a requerimento das lideranças, convocou sessão extraordinária. Compareceram à audiência pública os ministros de Estado. A Mesa Diretora informou aos líderes que a pauta estava trancada.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA retirada apenas da vírgula posterior a “lideranças”, mantida a vírgula anterior a “atendendo”, preservaria a correção do primeiro período.",
+    "correctAnswer": "E",
+    "explanation": "O termo intercalado entre sujeito e verbo exige as duas vírgulas, que o isolam. Retirar só a segunda deixa uma vírgula separando o sujeito do verbo, erro que a Cebraspe cobra. Retirar as duas simultaneamente, ao contrário, geraria um período correto, ainda que sem o isolamento.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29i-virgula"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29i-voz-01",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-818a6bdff1647253",
+    "section": "2. Tabela de Transposição de Tempos Verbais para a Voz Passiva",
+    "theoryRefs": [
+      "article:art-818a6bdff1647253#2. Tabela de Transposição de Tempos Verbais para a Voz Passiva"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/14 - voz ativa passiva e foco informacional em ingles.md",
+      "section": "2. Tabela de Transposição de Tempos Verbais para a Voz Passiva"
+    },
+    "conceptId": "ingles-passiva-aspecto-continuo",
+    "mechanism": "present-continuous-na-passiva",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nThe committee is reviewing the bill. The Presidency granted the rapporteur an extension. The ethical allegations were dealt with by the committee.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA transposição de “The committee is reviewing the bill” para “The bill is reviewed by the committee” preservaria o tempo e o aspecto da frase original.",
+    "correctAnswer": "E",
+    "explanation": "O present continuous na passiva é is being + particípio (“The bill is being reviewed by the committee”). Escrever “is reviewed” é o simple present passivo e elimina o aspecto progressivo, alterando o sentido. A transposição correta mantém o tempo e o aspecto.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29i-voz"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29i-voz-02",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-818a6bdff1647253",
+    "section": "2. Tabela de Transposição de Tempos Verbais para a Voz Passiva",
+    "theoryRefs": [
+      "article:art-818a6bdff1647253#2. Tabela de Transposição de Tempos Verbais para a Voz Passiva"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/14 - voz ativa passiva e foco informacional em ingles.md",
+      "section": "2. Tabela de Transposição de Tempos Verbais para a Voz Passiva"
+    },
+    "conceptId": "ingles-passiva-continuo-correta",
+    "mechanism": "is-being-reviewed",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nThe committee is reviewing the bill. The Presidency granted the rapporteur an extension. The ethical allegations were dealt with by the committee.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA frase “The bill is being reviewed by the committee” é a transposição correta para a voz passiva de “The committee is reviewing the bill”, mantendo tempo e aspecto.",
+    "correctAnswer": "C",
+    "explanation": "Na passiva, o auxiliar be assume o tempo da ativa e o aspecto contínuo se registra com being: is being reviewed. A frase conserva o presente progressivo, por isso é a passiva legítima.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29i-voz"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29i-voz-03",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-818a6bdff1647253",
+    "section": "3.1. Verbos Ditransitivos (Dois Objetos: Direto e Indireto)",
+    "theoryRefs": [
+      "article:art-818a6bdff1647253#3.1. Verbos Ditransitivos (Dois Objetos: Direto e Indireto)"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/14 - voz ativa passiva e foco informacional em ingles.md",
+      "section": "3.1. Verbos Ditransitivos (Dois Objetos: Direto e Indireto)"
+    },
+    "conceptId": "ingles-passiva-ditransitivo",
+    "mechanism": "objeto-indireto-como-sujeito",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nThe committee is reviewing the bill. The Presidency granted the rapporteur an extension. The ethical allegations were dealt with by the committee.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA frase “The rapporteur was granted an extension by the Presidency” é uma voz passiva correta de “The Presidency granted the rapporteur an extension”.",
+    "correctAnswer": "C",
+    "explanation": "Em inglês, nos verbos ditransitivos, o objeto indireto de pessoa pode virar sujeito da passiva (The rapporteur was granted an extension). Também seria correta “An extension was granted to the rapporteur by the Presidency”. O tempo passado se mantém em was granted.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29i-voz"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29i-voz-04",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-818a6bdff1647253",
+    "section": "3.2. Passiva Preposicionada (*Prepositional Passive*)",
+    "theoryRefs": [
+      "article:art-818a6bdff1647253#3.2. Passiva Preposicionada (*Prepositional Passive*)"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/14 - voz ativa passiva e foco informacional em ingles.md",
+      "section": "3.2. Passiva Preposicionada (*Prepositional Passive*)"
+    },
+    "conceptId": "ingles-passiva-preposicionada",
+    "mechanism": "preposicao-fica-apos-o-participio",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nThe committee is reviewing the bill. The Presidency granted the rapporteur an extension. The ethical allegations were dealt with by the committee.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA frase “The ethical allegations were dealt by the committee” é uma passiva correta de “The committee dealt with the ethical allegations”, pois a preposição se perde na passiva.",
+    "correctAnswer": "E",
+    "explanation": "Na passiva preposicionada, a preposição fica logo depois do particípio: were dealt with by the committee. Suprimir o with torna a frase agramatical. A banca costuma propor justamente essa supressão.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29i-voz"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29i-malware-01",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "subjectName": "Tecnologia da Informação e Dados",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / ferramentas digitais, segurança da informação e análise de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e66153c7ca90b06b",
+    "section": "1.2 Worm (Verme)",
+    "theoryRefs": [
+      "article:art-e66153c7ca90b06b#1.2 Worm (Verme)"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/14 - malware virus worm trojan ransomware spyware e rootkit.md",
+      "section": "1.2 Worm (Verme)"
+    },
+    "conceptId": "malware-worm-caracteristicas",
+    "mechanism": "sem-hospedeiro-e-sem-acao-do-usuario",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em uma rede interna de um órgão público, houve lentidão severa causada por programa que se propagava sozinho pelas conexões de rede, sem arquivo hospedeiro e sem ação dos usuários. Em outro computador, um aplicativo apresentado como utilitário de otimização instalou um backdoor. Em um terceiro incidente, arquivos foram cifrados e exigiu-se resgate, com ameaça de vazar dados antes copiados.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nO programa responsável pela lentidão na rede caracteriza-se como worm, pois se propaga de forma autônoma, sem depender de arquivo hospedeiro nem de ação do usuário.",
+    "correctAnswer": "C",
+    "explanation": "O worm é um programa autônomo que se propaga explorando vulnerabilidades de rede, sem hospedeiro nem ação do usuário, e costuma causar lentidão por esgotar banda e memória. Já o vírus precisa de um hospedeiro. Se o programa dependesse de infectar arquivos, seria vírus.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29i-malware"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29i-malware-02",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "subjectName": "Tecnologia da Informação e Dados",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / ferramentas digitais, segurança da informação e análise de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e66153c7ca90b06b",
+    "section": "1.3 Cavalo de Troia (Trojan Horse)",
+    "theoryRefs": [
+      "article:art-e66153c7ca90b06b#1.3 Cavalo de Troia (Trojan Horse)"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/14 - malware virus worm trojan ransomware spyware e rootkit.md",
+      "section": "1.3 Cavalo de Troia (Trojan Horse)"
+    },
+    "conceptId": "malware-trojan-nao-se-replica",
+    "mechanism": "disfarce-e-instalacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em uma rede interna de um órgão público, houve lentidão severa causada por programa que se propagava sozinho pelas conexões de rede, sem arquivo hospedeiro e sem ação dos usuários. Em outro computador, um aplicativo apresentado como utilitário de otimização instalou um backdoor. Em um terceiro incidente, arquivos foram cifrados e exigiu-se resgate, com ameaça de vazar dados antes copiados.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nO aplicativo que se apresentava como utilitário e instalou o backdoor caracteriza um vírus, pois se propaga infectando outros arquivos do computador.",
+    "correctAnswer": "E",
+    "explanation": "O aplicativo disfarçado de utilitário legítimo é um cavalo de Troia. O trojan tradicional induz o usuário a instalá-lo, mas não se propaga infectando outros arquivos, como o vírus, nem se replica pela rede, como o worm.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29i-malware"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29i-malware-03",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "subjectName": "Tecnologia da Informação e Dados",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / ferramentas digitais, segurança da informação e análise de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e66153c7ca90b06b",
+    "section": "1.4 Ransomware",
+    "theoryRefs": [
+      "article:art-e66153c7ca90b06b#1.4 Ransomware"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/14 - malware virus worm trojan ransomware spyware e rootkit.md",
+      "section": "1.4 Ransomware"
+    },
+    "conceptId": "malware-ransomware-dupla-extorsao",
+    "mechanism": "exfiltracao-antes-da-cifragem",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em uma rede interna de um órgão público, houve lentidão severa causada por programa que se propagava sozinho pelas conexões de rede, sem arquivo hospedeiro e sem ação dos usuários. Em outro computador, um aplicativo apresentado como utilitário de otimização instalou um backdoor. Em um terceiro incidente, arquivos foram cifrados e exigiu-se resgate, com ameaça de vazar dados antes copiados.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nO terceiro incidente, com cifragem de arquivos, resgate e ameaça de vazamento de dados previamente copiados, caracteriza ransomware com dupla extorsão.",
+    "correctAnswer": "C",
+    "explanation": "O ransomware torna os dados inacessíveis, em geral por criptografia, e exige resgate. Na dupla extorsão, os criminosos antes exfiltram os dados e ameaçam vazá-los se o resgate não for pago. Se não houvesse a ameaça de vazamento, seria o crypto-ransomware comum.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29i-malware"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29i-malware-04",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "subjectName": "Tecnologia da Informação e Dados",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / ferramentas digitais, segurança da informação e análise de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e66153c7ca90b06b",
+    "section": "1.1 Vírus",
+    "theoryRefs": [
+      "article:art-e66153c7ca90b06b#1.1 Vírus"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/14 - malware virus worm trojan ransomware spyware e rootkit.md",
+      "section": "1.1 Vírus"
+    },
+    "conceptId": "malware-virus-hospedeiro",
+    "mechanism": "virus-precisa-de-hospedeiro",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em uma rede interna de um órgão público, houve lentidão severa causada por programa que se propagava sozinho pelas conexões de rede, sem arquivo hospedeiro e sem ação dos usuários. Em outro computador, um aplicativo apresentado como utilitário de otimização instalou um backdoor. Em um terceiro incidente, arquivos foram cifrados e exigiu-se resgate, com ameaça de vazar dados antes copiados.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nDiferentemente do worm que causou a lentidão, o vírus dispensa arquivo hospedeiro para se propagar.",
+    "correctAnswer": "E",
+    "explanation": "O vírus insere cópias de si em outros programas ou arquivos e precisa de um hospedeiro e da execução do código infectado. É o worm que dispensa hospedeiro. A afirmação inverte a distinção entre os dois.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29i-malware"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29i-malware-05",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "subjectName": "Tecnologia da Informação e Dados",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / ferramentas digitais, segurança da informação e análise de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e66153c7ca90b06b",
+    "section": "1.6 Rootkit",
+    "theoryRefs": [
+      "article:art-e66153c7ca90b06b#1.6 Rootkit"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/14 - malware virus worm trojan ransomware spyware e rootkit.md",
+      "section": "1.6 Rootkit"
+    },
+    "conceptId": "malware-rootkit-ocultacao",
+    "mechanism": "manter-acesso-ocultando-presenca",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em uma rede interna de um órgão público, houve lentidão severa causada por programa que se propagava sozinho pelas conexões de rede, sem arquivo hospedeiro e sem ação dos usuários. Em outro computador, um aplicativo apresentado como utilitário de otimização instalou um backdoor. Em um terceiro incidente, arquivos foram cifrados e exigiu-se resgate, com ameaça de vazar dados antes copiados.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nSe, em um quarto incidente, ficasse comprovado que um invasor mantinha acesso privilegiado ao sistema ocultando a própria presença e a de outros códigos maliciosos, a descrição corresponderia a um rootkit.",
+    "correctAnswer": "C",
+    "explanation": "O rootkit é um conjunto de ferramentas que assegura e mantém o acesso privilegiado de um invasor e se define pela capacidade de ocultar a própria presença e a de outros malwares. A ocultação pode ocorrer em modo usuário, kernel, inicialização ou firmware.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29i-malware"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  }
+]

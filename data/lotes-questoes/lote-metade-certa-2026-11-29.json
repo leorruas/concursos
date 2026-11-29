@@ -1,0 +1,352 @@
+[
+  {
+    "id": "cam-nov29v-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / orçamento público e créditos adicionais",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-87b69e1d4ac54f20",
+    "section": "Autorização × abertura",
+    "theoryRefs": [
+      "article:art-87b69e1d4ac54f20#Autorização × abertura"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md",
+      "section": "Autorização × abertura"
+    },
+    "conceptId": "mh-credito-especial-loa",
+    "mechanism": "autorizacao-da-loa-so-suplementar",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca dos créditos adicionais, julgue os itens a seguir.\n\nPara a abertura de crédito especial, exigem-se autorização legislativa prévia e indicação dos recursos, podendo a lei orçamentária anual conter autorização genérica para essa espécie de crédito, em exceção ao princípio da exclusividade.",
+    "correctAnswer": "E",
+    "explanation": "A primeira parte está correta, e a segunda, não: a exceção do art. 165, § 8º, permite que a LOA autorize créditos suplementares, e não especiais, que dependem de lei própria. O item mistura as duas espécies.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29v-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29v-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / orçamento público e créditos adicionais",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-87b69e1d4ac54f20",
+    "section": "Autorização × abertura",
+    "theoryRefs": [
+      "article:art-87b69e1d4ac54f20#Autorização × abertura"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md",
+      "section": "Autorização × abertura"
+    },
+    "conceptId": "mh-credito-suplementar-extraordinario",
+    "mechanism": "autorizacao-e-medida-provisoria",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca dos créditos adicionais, julgue os itens a seguir.\n\nO crédito suplementar exige autorização legislativa e indicação dos recursos, podendo a própria lei orçamentária anual autorizá-lo, e o crédito extraordinário, na União, é aberto por medida provisória.",
+    "correctAnswer": "C",
+    "explanation": "A LOA pode autorizar a abertura de créditos suplementares (CF, art. 165, § 8º), e a abertura depende de recursos indicados (art. 167, V). O crédito extraordinário exige imprevisibilidade e urgência e, na União, é aberto por medida provisória (art. 167, § 3º, e art. 62).",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29v-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29v-g2-01",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei nº 4.320/1964, execução da despesa",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6e4e79c7f4bb4aa3",
+    "section": "Restos a pagar: condição e espécie",
+    "theoryRefs": [
+      "article:art-6e4e79c7f4bb4aa3#Restos a pagar: condição e espécie"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos.md",
+      "section": "Restos a pagar: condição e espécie"
+    },
+    "conceptId": "mh-restos-processados",
+    "mechanism": "nao-processado-pressupoe-empenho",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "A respeito de restos a pagar e de despesas de exercícios anteriores, julgue os itens a seguir.\n\nOs restos a pagar processados são as despesas empenhadas e liquidadas até 31 de dezembro e não pagas, enquanto os não processados dispensam o empenho prévio, bastando que exista dotação para a despesa.",
+    "correctAnswer": "E",
+    "explanation": "A primeira parte está correta. Os restos a pagar não processados também pressupõem empenho, e a diferença está na liquidação: os não processados são empenhados e não liquidados. A expressão não processado não significa ausência de empenho.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29v-g2",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29v-g2-02",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei nº 4.320/1964, execução da despesa",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6e4e79c7f4bb4aa3",
+    "section": "Suprimento de fundos × pagamento normal × DEA",
+    "theoryRefs": [
+      "article:art-6e4e79c7f4bb4aa3#Suprimento de fundos × pagamento normal × DEA"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos.md",
+      "section": "Suprimento de fundos × pagamento normal × DEA"
+    },
+    "conceptId": "mh-dea-e-suprimento",
+    "mechanism": "ordem-cronologica-e-empenho-previo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "A respeito de restos a pagar e de despesas de exercícios anteriores, julgue os itens a seguir.\n\nAs despesas de exercícios anteriores podem ser pagas à conta de dotação específica do exercício atual, observada a ordem cronológica quando possível, e o suprimento de fundos exige empenho prévio em dotação própria.",
+    "correctAnswer": "C",
+    "explanation": "O art. 37 da Lei nº 4.320/1964 trata das despesas de exercícios anteriores, pagas com dotação do exercício atual, e o art. 68 exige empenho em dotação própria antes da entrega do numerário ao servidor, no regime de adiantamento.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29v-g2",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29v-g3-01",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei de Responsabilidade Fiscal, despesa com pessoal",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-91ab320cdfb64b8a",
+    "section": "Recondução após ultrapassar o máximo",
+    "theoryRefs": [
+      "article:art-91ab320cdfb64b8a#Recondução após ultrapassar o máximo"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/11 - responsabilidade fiscal e controle orcamentario.md",
+      "section": "Recondução após ultrapassar o máximo"
+    },
+    "conceptId": "mh-lrf-prudencial-e-maximo",
+    "mechanism": "um-terco-do-excedente",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Considerando as regras da Lei de Responsabilidade Fiscal sobre a despesa com pessoal, julgue o item a seguir.\n\nO limite prudencial corresponde a 95% do limite máximo, e o Poder que superar o limite máximo deve eliminar todo o excedente no primeiro quadrimestre seguinte.",
+    "correctAnswer": "E",
+    "explanation": "A primeira parte está correta. Superado o máximo, o art. 23 exige eliminar ao menos um terço do excedente no primeiro quadrimestre e o restante no seguinte, e não todo o excedente de uma vez.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29v-g3",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29v-g4-01",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei de Responsabilidade Fiscal",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-0fb9b88e4d6c4151",
+    "section": "Gatilho, prazo, sujeitos e alcance",
+    "theoryRefs": [
+      "article:art-0fb9b88e4d6c4151#Gatilho, prazo, sujeitos e alcance"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/06 - programacao orcamentaria e contingenciamento.md",
+      "section": "Gatilho, prazo, sujeitos e alcance"
+    },
+    "conceptId": "mh-lrf-limitacao-de-empenho",
+    "mechanism": "ato-proprio-e-servico-da-divida",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "No que se refere à limitação de empenho prevista no art. 9º da Lei de Responsabilidade Fiscal, julgue o item a seguir.\n\nA limitação de empenho é promovida por ato próprio de cada Poder e do Ministério Público, nos trinta dias seguintes à verificação bimestral, e não alcança as despesas com o serviço da dívida.",
+    "correctAnswer": "C",
+    "explanation": "O art. 9º atribui a cada Poder e ao Ministério Público a limitação, por ato próprio, em 30 dias contados da verificação bimestral, e o § 2º ressalva as obrigações constitucionais e legais, como o serviço da dívida.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29v-g4",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29v-g5-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-51c7e2f904a68db3",
+    "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias",
+    "theoryRefs": [
+      "article:art-51c7e2f904a68db3#Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
+    },
+    "conceptId": "mh-veto-parcial-e-quorum",
+    "mechanism": "maioria-absoluta-de-cada-casa",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Com relação ao veto presidencial a projeto de lei, julgue os itens a seguir.\n\nO veto parcial só pode alcançar o texto integral de artigo, de parágrafo, de inciso ou de alínea, e sua apreciação pelo Congresso Nacional, em sessão conjunta, exige a maioria simples dos parlamentares presentes para rejeitá-lo.",
+    "correctAnswer": "E",
+    "explanation": "A primeira parte está correta. A rejeição do veto exige a maioria absoluta dos deputados (257) e a dos senadores (41), computadas separadamente, e não a maioria simples dos presentes. A afirmação correta na primeira parte esconde o erro na segunda.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29v-g5",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29v-g5-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-51c7e2f904a68db3",
+    "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias",
+    "theoryRefs": [
+      "article:art-51c7e2f904a68db3#Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
+    },
+    "conceptId": "mh-veto-promulgacao",
+    "mechanism": "sequencia-de-promulgadores",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Com relação ao veto presidencial a projeto de lei, julgue os itens a seguir.\n\nRejeitado o veto, o Presidente da República promulga a parte restabelecida em quarenta e oito horas e, se não o fizer, o Presidente do Senado Federal tem igual prazo, passando ao Vice-Presidente do Senado na omissão deste.",
+    "correctAnswer": "C",
+    "explanation": "O art. 66, § 7º, estabelece a sequência: Presidente da República, Presidente do Senado e Vice-Presidente do Senado, cada um com 48 horas. A afirmação respeita a ordem e os prazos, sem pular nenhuma autoridade.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29v-g5",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29v-g6-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Medidas provisórias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7e91b362a40c58d2",
+    "section": "Relevância, urgência, eficácia e vigência",
+    "theoryRefs": [
+      "article:art-7e91b362a40c58d2#Relevância, urgência, eficácia e vigência"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
+      "section": "Relevância, urgência, eficácia e vigência"
+    },
+    "conceptId": "mh-mp-prazo-e-decreto",
+    "mechanism": "sessenta-mais-sessenta",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca das medidas provisórias, julgue o item a seguir.\n\nA medida provisória perde a eficácia se não for convertida em lei em sessenta dias, prorrogáveis uma única vez por igual período, e o Congresso Nacional deve disciplinar por decreto legislativo as relações jurídicas dela decorrentes.",
+    "correctAnswer": "C",
+    "explanation": "O art. 62 prevê vigência de 60 dias, prorrogável uma vez, e a perda de eficácia se não houver conversão, com a disciplina das relações por decreto legislativo (§ 3º). O recesso suspende a contagem do prazo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29v-g6",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29v-g7-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Fiscalização e controle",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-25e3bd6ae37991f6",
+    "section": "Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer",
+    "theoryRefs": [
+      "article:art-25e3bd6ae37991f6#Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
+      "section": "Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer"
+    },
+    "conceptId": "mh-cpi-criacao-e-busca",
+    "mechanism": "busca-domiciliar-reserva-de-jurisdicao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Em relação às comissões parlamentares de inquérito, julgue o item a seguir.\n\nA comissão parlamentar de inquérito é criada por requerimento de um terço dos membros da Casa, para apurar fato determinado e por prazo certo, e pode determinar a busca e apreensão domiciliar por deliberação do colegiado.",
+    "correctAnswer": "E",
+    "explanation": "A criação por um terço, com fato determinado e prazo certo, está correta. A busca em domicílio integra a reserva de jurisdição e exige ordem judicial, ainda que haja deliberação do colegiado.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29v-g7",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "cam-nov29fed-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e7a140c692bd438f",
+    "section": "Núcleo do conceito",
+    "theoryRefs": [
+      "article:art-e7a140c692bd438f#Núcleo do conceito"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/03 - federalismo e capacidades estatais.md",
+      "section": "Núcleo do conceito"
+    },
+    "conceptId": "sistemas-eleitorais-autonomia-soberania",
+    "mechanism": "autonomia-soberania",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de federalismo e capacidades estatais, julgue os itens a seguir.\n\nA federação brasileira reúne União, estados, Distrito Federal e municípios autônomos, nos termos do art. 18 da Constituição, e a autonomia desses entes se exerce nos limites constitucionais, sem soberania internacional separada.",
+    "correctAnswer": "C",
+    "explanation": "O art. 18 reconhece a autonomia dos entes dentro da federação. Autonomia não é soberania: os entes têm competências e auto-organização nos limites constitucionais, mas a soberania internacional pertence à República Federativa do Brasil.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29fed-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29fed-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e7a140c692bd438f",
+    "section": "Núcleo do conceito",
+    "theoryRefs": [
+      "article:art-e7a140c692bd438f#Núcleo do conceito"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/03 - federalismo e capacidades estatais.md",
+      "section": "Núcleo do conceito"
+    },
+    "conceptId": "sistemas-eleitorais-competencia-capacidade",
+    "mechanism": "competencia-capacidade",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de federalismo e capacidades estatais, julgue os itens a seguir.\n\nMunicípios que possuem a mesma competência jurídica para prestar um serviço necessariamente o entregarão com a mesma qualidade, pois a competência formal garante a existência de equipes, financiamento, dados e infraestrutura equivalentes.",
+    "correctAnswer": "E",
+    "explanation": "Competência jurídica indica o que o ente pode ou deve fazer; capacidade de implementação indica se ele consegue fazê-lo adequadamente. Desigualdades de equipe, financiamento, dados e infraestrutura produzem entregas diferentes.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29fed-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29fed-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e7a140c692bd438f",
+    "section": "Estrutura e fronteiras",
+    "theoryRefs": [
+      "article:art-e7a140c692bd438f#Estrutura e fronteiras"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/03 - federalismo e capacidades estatais.md",
+      "section": "Estrutura e fronteiras"
+    },
+    "conceptId": "sistemas-eleitorais-art-23-art-24",
+    "mechanism": "art-23-art-24",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de federalismo e capacidades estatais, julgue os itens a seguir.\n\nA competência comum do art. 23 refere-se à atuação legislativa compartilhada entre os entes, e a competência concorrente do art. 24 é de atuação material e administrativa, de modo que a lista do art. 24 pertence automaticamente ao município.",
+    "correctAnswer": "E",
+    "explanation": "As categorias estão invertidas: o art. 23 trata da atuação material ou administrativa comum, e o art. 24 da competência legislativa concorrente de União, estados e DF. A lista do art. 24 não se atribui automaticamente ao município, cuja competência está no art. 30.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29fed-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29fed-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e7a140c692bd438f",
+    "section": "Estrutura e fronteiras",
+    "theoryRefs": [
+      "article:art-e7a140c692bd438f#Estrutura e fronteiras"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/03 - federalismo e capacidades estatais.md",
+      "section": "Estrutura e fronteiras"
+    },
+    "conceptId": "sistemas-eleitorais-art-30-interesse-local",
+    "mechanism": "art-30-interesse-local",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de federalismo e capacidades estatais, julgue os itens a seguir.\n\nCompete ao município legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber, mas o interesse local não é poder sem limites, pois se exerce nos termos da Constituição.",
+    "correctAnswer": "C",
+    "explanation": "O art. 30 atribui ao município o interesse local e a suplementação da legislação federal e estadual no que couber. A afirmação respeita os limites constitucionais do interesse local.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29fed-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29fed-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e7a140c692bd438f",
+    "section": "Estrutura e fronteiras",
+    "theoryRefs": [
+      "article:art-e7a140c692bd438f#Estrutura e fronteiras"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/03 - federalismo e capacidades estatais.md",
+      "section": "Estrutura e fronteiras"
+    },
+    "conceptId": "sistemas-eleitorais-cooperacao-subordinacao",
+    "mechanism": "cooperacao-subordinacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de federalismo e capacidades estatais, julgue os itens a seguir.\n\nUm ministério pode coordenar e financiar uma política executada por municípios sem converter os prefeitos em subordinados hierárquicos da União, pois o arranjo cooperativo exige normas, instrumentos, atribuições e prestação de contas próprios.",
+    "correctAnswer": "C",
+    "explanation": "Cooperação e coordenação não equivalem a hierarquia geral entre entes autônomos. O arranjo depende de normas, instrumentos, atribuições definidas e prestação de contas, e o ministério coordena sem comandar hierarquicamente entes autônomos. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29fed-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29fed-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e7a140c692bd438f",
+    "section": "Estrutura e fronteiras",
+    "theoryRefs": [
+      "article:art-e7a140c692bd438f#Estrutura e fronteiras"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/03 - federalismo e capacidades estatais.md",
+      "section": "Estrutura e fronteiras"
+    },
+    "conceptId": "sistemas-eleitorais-capacidade-formal-efetiva",
+    "mechanism": "capacidade-formal-efetiva",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de federalismo e capacidades estatais, julgue os itens a seguir.\n\nA estrutura formal de um órgão, com cargos e rotinas previstos em lei, equivale ao seu desempenho efetivo, e o apoio político dos aliados do governo substitui a exigência de legalidade da atuação.",
+    "correctAnswer": "E",
+    "explanation": "Capacidade técnico-administrativa envolve pessoal, rotinas, orçamento, sistemas e instrumentos, e estrutura formal não é desempenho efetivo. A capacidade político-relacional envolve articulação e legitimidade, e apoio político não substitui a legalidade.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29fed-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29fed-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e7a140c692bd438f",
+    "section": "Burocracia e discricionariedade",
+    "theoryRefs": [
+      "article:art-e7a140c692bd438f#Burocracia e discricionariedade"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/03 - federalismo e capacidades estatais.md",
+      "section": "Burocracia e discricionariedade"
+    },
+    "conceptId": "sistemas-eleitorais-lipsky",
+    "mechanism": "lipsky",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de federalismo e capacidades estatais, julgue os itens a seguir.\n\nNa abordagem de Lipsky, servidores de atendimento direto interpretam regras e fazem escolhas práticas diante de recursos escassos e demandas heterogêneas, e essa discricionariedade pode influenciar a execução real de direitos e programas sem se confundir com arbitrariedade.",
+    "correctAnswer": "C",
+    "explanation": "Lipsky (Street-Level Bureaucracy) destaca o papel do burocrata de nível de rua na implementação de políticas. A discricionariedade, exercida dentro de regras e recursos escassos, não é arbitrariedade. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29fed-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29fed-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e7a140c692bd438f",
+    "section": "Exemplo comentado",
+    "theoryRefs": [
+      "article:art-e7a140c692bd438f#Exemplo comentado"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/03 - federalismo e capacidades estatais.md",
+      "section": "Exemplo comentado"
+    },
+    "conceptId": "sistemas-eleitorais-plataforma-desigual",
+    "mechanism": "plataforma-desigual",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de federalismo e capacidades estatais, julgue os itens a seguir.\n\nQuando uma plataforma digital única é ofertada a municípios com capacidades técnicas diferentes, o menor número de registros nos municípios com conexão instável prova que a demanda local é menor ou que há dolo dos gestores.",
+    "correctAnswer": "E",
+    "explanation": "O menor número de registros pode refletir falha de implementação (conexão, equipe, canais alternativos), não menor demanda nem corrupção. Antes de concluir, é preciso examinar as condições de acesso; a falha, por si, não prova dolo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29fed-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

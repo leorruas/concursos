@@ -1,0 +1,282 @@
+[
+  {
+    "id": "cam-nov29voto-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-582db94e1ac730f6",
+    "section": "Cinco fronteiras para interpretar a história",
+    "theoryRefs": [
+      "article:art-582db94e1ac730f6#Cinco fronteiras para interpretar a história"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/28 - historia do voto no brasil expansao restricoes e direitos.md",
+      "section": "Cinco fronteiras para interpretar a história"
+    },
+    "conceptId": "sistemas-eleitorais-direto-nao-e-secreto",
+    "mechanism": "direto-nao-e-secreto",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história do voto no Brasil, julgue os itens a seguir.\n\nEleição direta e voto secreto representam a mesma inovação, de modo que a adoção do voto direto em determinado período indica, por si só, a universalização do sufrágio e a proteção contra a coerção do eleitor.",
+    "correctAnswer": "E",
+    "explanation": "Direto e secreto são dimensões distintas (modalidade da escolha e sigilo), e nenhuma delas implica sufrágio universal. A realização de eleições diretas não garante amplitude do eleitorado nem integridade do voto.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29voto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29voto-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-582db94e1ac730f6",
+    "section": "Cinco fronteiras para interpretar a história",
+    "theoryRefs": [
+      "article:art-582db94e1ac730f6#Cinco fronteiras para interpretar a história"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/28 - historia do voto no brasil expansao restricoes e direitos.md",
+      "section": "Cinco fronteiras para interpretar a história"
+    },
+    "conceptId": "sistemas-eleitorais-alistavel-elegivel",
+    "mechanism": "alistavel-elegivel",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história do voto no Brasil, julgue os itens a seguir.\n\nSer alistável não equivale a ser elegível, de modo que todo eleitor não é necessariamente elegível, e a ampliação jurídica do eleitorado não elimina automaticamente a coerção econômica e a dominação local sobre o exercício do voto.",
+    "correctAnswer": "C",
+    "explanation": "As fronteiras distinguem capacidade eleitoral ativa e passiva, e direito formal de exercício efetivo. Por exemplo, os analfabetos são alistáveis, mas inelegíveis. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29voto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29voto-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-582db94e1ac730f6",
+    "section": "Império: voto censitário e eleições em graus",
+    "theoryRefs": [
+      "article:art-582db94e1ac730f6#Império: voto censitário e eleições em graus"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/28 - historia do voto no brasil expansao restricoes e direitos.md",
+      "section": "Império: voto censitário e eleições em graus"
+    },
+    "conceptId": "sistemas-eleitorais-censitario-indireto",
+    "mechanism": "censitario-indireto",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história do voto no Brasil, julgue os itens a seguir.\n\nO voto censitário é aquele em que o eleitor escolhe intermediários, que depois escolhem os ocupantes dos cargos, e todo sistema censitário é necessariamente indireto, sendo as duas classificações dependentes entre si.",
+    "correctAnswer": "E",
+    "explanation": "O voto censitário é condicionado por renda ou qualificação econômica; o indireto é a escolha por intermediários. São critérios independentes: um sistema pode ser censitário e direto, ou censitário e indireto.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29voto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29voto-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-582db94e1ac730f6",
+    "section": "Império: voto censitário e eleições em graus",
+    "theoryRefs": [
+      "article:art-582db94e1ac730f6#Império: voto censitário e eleições em graus"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/28 - historia do voto no brasil expansao restricoes e direitos.md",
+      "section": "Império: voto censitário e eleições em graus"
+    },
+    "conceptId": "sistemas-eleitorais-imperio-analfabetos",
+    "mechanism": "imperio-analfabetos",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história do voto no Brasil, julgue os itens a seguir.\n\nA alfabetização foi requisito universal de acesso ao voto desde a Constituição de 1824 e durante todo o período imperial, e a eleição legislativa se fazia em um único grau, pelo voto direto dos cidadãos.",
+    "correctAnswer": "E",
+    "explanation": "A eleição legislativa imperial ocorria em dois graus, entre votantes nas assembleias primárias e eleitores. O voto imperial, embora limitado por renda e status, não excluía genericamente todos os analfabetos durante todo o período; a exclusão veio com a Lei Saraiva.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29voto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29voto-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-582db94e1ac730f6",
+    "section": "Lei Saraiva de 1881: modernização e exclusão simultâneas",
+    "theoryRefs": [
+      "article:art-582db94e1ac730f6#Lei Saraiva de 1881: modernização e exclusão simultâneas"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/28 - historia do voto no brasil expansao restricoes e direitos.md",
+      "section": "Lei Saraiva de 1881: modernização e exclusão simultâneas"
+    },
+    "conceptId": "sistemas-eleitorais-saraiva-dupla",
+    "mechanism": "saraiva-dupla",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história do voto no Brasil, julgue os itens a seguir.\n\nA Lei Saraiva, de 1881, instituiu o voto direto e ampliou o eleitorado ao eliminar o requisito de alfabetização, o que constitui o principal avanço democrático do período.",
+    "correctAnswer": "E",
+    "explanation": "A primeira parte é verdadeira: o voto direto e o cadastro mais estruturado. A segunda inverte a consequência: a lei retirou do eleitorado os analfabetos, com exigências de comprovação de alfabetização, reduzindo fortemente a base de participação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29voto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29voto-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-582db94e1ac730f6",
+    "section": "Linha do tempo analítica",
+    "theoryRefs": [
+      "article:art-582db94e1ac730f6#Linha do tempo analítica"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/28 - historia do voto no brasil expansao restricoes e direitos.md",
+      "section": "Linha do tempo analítica"
+    },
+    "conceptId": "sistemas-eleitorais-1932-codigo",
+    "mechanism": "1932-codigo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história do voto no Brasil, julgue os itens a seguir.\n\nO primeiro Código Eleitoral, de 1932, instituiu a Justiça Eleitoral, o voto secreto e o sufrágio feminino em âmbito nacional, o que não eliminou de imediato as exclusões de renda, escolaridade e a prática política, ao passo que a Constituição de 1934 assentou constitucionalmente o voto feminino.",
+    "correctAnswer": "C",
+    "explanation": "O marco de 1932 e o de 1934 se complementam: o primeiro cria a Justiça Eleitoral e o sigilo, o segundo assenta o voto feminino na Constituição. Analfabetos permaneciam excluídos. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29voto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29voto-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-582db94e1ac730f6",
+    "section": "Linha do tempo analítica",
+    "theoryRefs": [
+      "article:art-582db94e1ac730f6#Linha do tempo analítica"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/28 - historia do voto no brasil expansao restricoes e direitos.md",
+      "section": "Linha do tempo analítica"
+    },
+    "conceptId": "sistemas-eleitorais-1985-1988",
+    "mechanism": "1985-1988",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história do voto no Brasil, julgue os itens a seguir.\n\nA Emenda Constitucional nº 25, de 1985, reconheceu o voto facultativo dos analfabetos, abertura anterior à Constituição de 1988, que universalizou amplamente o sufrágio, mas manteve os analfabetos inelegíveis e certos grupos inalistáveis.",
+    "correctAnswer": "C",
+    "explanation": "A EC 25/1985 antecede a Constituição de 1988. O texto de 1988 prevê voto facultativo para analfabetos, maiores de 70 e jovens de 16 e 17 anos, mas os analfabetos continuam inelegíveis. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29voto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29voto-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-582db94e1ac730f6",
+    "section": "Linha do tempo analítica",
+    "theoryRefs": [
+      "article:art-582db94e1ac730f6#Linha do tempo analítica"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/28 - historia do voto no brasil expansao restricoes e direitos.md",
+      "section": "Linha do tempo analítica"
+    },
+    "conceptId": "sistemas-eleitorais-1989-primeira-direta",
+    "mechanism": "1989-primeira-direta",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história do voto no Brasil, julgue os itens a seguir.\n\nA eleição presidencial de 1989 foi a primeira realizada em âmbito nacional desde a proclamação da República, e a urna eletrônica, introduzida de forma gradual entre 1996 e 2000, criou originalmente o voto secreto e o sufrágio feminino.",
+    "correctAnswer": "E",
+    "explanation": "A eleição de 1989 foi a primeira presidencial direta depois do regime militar, não a primeira desde 1889. A urna eletrônica é uma modernização tecnológica e não criou originalmente o voto secreto nem o sufrágio feminino.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29voto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

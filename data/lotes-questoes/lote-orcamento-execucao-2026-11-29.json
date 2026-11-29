@@ -1,0 +1,580 @@
+[
+  {
+    "id": "cam-nov29h-contingenciamento-01",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei de Responsabilidade Fiscal",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-0fb9b88e4d6c4151",
+    "section": "Gatilho, prazo, sujeitos e alcance",
+    "theoryRefs": [
+      "article:art-0fb9b88e4d6c4151#Gatilho, prazo, sujeitos e alcance"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/06 - programacao orcamentaria e contingenciamento.md",
+      "section": "Gatilho, prazo, sujeitos e alcance"
+    },
+    "conceptId": "lrf-art9-prazo-versus-art8",
+    "mechanism": "trinta-dias-da-verificacao-bimestral",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Ao final do segundo bimestre, verificou-se que a realização da receita poderá não comportar o cumprimento das metas de resultado primário do Anexo de Metas Fiscais. Dois órgãos do Poder Executivo, A e B, tiveram os empenhos limitados em R$ 6 milhões e R$ 12 milhões, respectivamente. Depois, a arrecadação melhorou e permitiu recompor R$ 9 milhões do total limitado. O Poder Judiciário, por sua vez, deixou de limitar seus próprios empenhos no prazo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO prazo de trinta dias para os Poderes promoverem a limitação de empenho conta-se da publicação da lei orçamentária anual, e não da verificação bimestral que indicou o risco à meta.",
+    "correctAnswer": "E",
+    "explanation": "No art. 9º, os trinta dias contam-se da verificação, ao final do bimestre, de que a receita pode não comportar as metas. Os trinta dias do art. 8º contam-se da publicação do orçamento e dizem respeito à programação financeira. A coincidência do número leva à transposição errada de uma regra para a outra.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-contingenciamento"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29h-contingenciamento-02",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei de Responsabilidade Fiscal",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-0fb9b88e4d6c4151",
+    "section": "Vedação de limitação pelo Executivo e calamidade: limites da exceção",
+    "theoryRefs": [
+      "article:art-0fb9b88e4d6c4151#Vedação de limitação pelo Executivo e calamidade: limites da exceção"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/06 - programacao orcamentaria e contingenciamento.md",
+      "section": "Vedação de limitação pelo Executivo e calamidade: limites da exceção"
+    },
+    "conceptId": "lrf-art9-par3-inconstitucional",
+    "mechanism": "executivo-nao-limita-outro-poder",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Ao final do segundo bimestre, verificou-se que a realização da receita poderá não comportar o cumprimento das metas de resultado primário do Anexo de Metas Fiscais. Dois órgãos do Poder Executivo, A e B, tiveram os empenhos limitados em R$ 6 milhões e R$ 12 milhões, respectivamente. Depois, a arrecadação melhorou e permitiu recompor R$ 9 milhões do total limitado. O Poder Judiciário, por sua vez, deixou de limitar seus próprios empenhos no prazo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo o Judiciário deixou de limitar seus empenhos no prazo, o Poder Executivo pode, nos termos do art. 9º, § 3º, da LRF, efetivar a limitação financeira em seu lugar.",
+    "correctAnswer": "E",
+    "explanation": "O STF declarou inconstitucional, na ADI 2.238, o art. 9º, § 3º, da LRF, que autorizava o Executivo a limitar valores dos demais Poderes. A limitação do caput cabe a cada Poder e ao Ministério Público por ato próprio. A literalidade remanescente em textos anotados não é regra vigente.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-contingenciamento"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29h-contingenciamento-03",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei de Responsabilidade Fiscal",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-0fb9b88e4d6c4151",
+    "section": "Recomposição proporcional",
+    "theoryRefs": [
+      "article:art-0fb9b88e4d6c4151#Recomposição proporcional"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/06 - programacao orcamentaria e contingenciamento.md",
+      "section": "Recomposição proporcional"
+    },
+    "conceptId": "lrf-art9-recomposicao-proporcional",
+    "mechanism": "proporcional-as-reducoes",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Ao final do segundo bimestre, verificou-se que a realização da receita poderá não comportar o cumprimento das metas de resultado primário do Anexo de Metas Fiscais. Dois órgãos do Poder Executivo, A e B, tiveram os empenhos limitados em R$ 6 milhões e R$ 12 milhões, respectivamente. Depois, a arrecadação melhorou e permitiu recompor R$ 9 milhões do total limitado. O Poder Judiciário, por sua vez, deixou de limitar seus próprios empenhos no prazo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA recomposição de R$ 9 milhões, feita de forma proporcional às reduções, restabelece R$ 3 milhões ao órgão A e R$ 6 milhões ao órgão B.",
+    "correctAnswer": "C",
+    "explanation": "Se a receita é restabelecida, ainda que em parte, a recomposição das dotações limitadas é proporcional às reduções (LRF, art. 9º, § 1º). O total limitado foi R$ 18 milhões e a recomposição, R$ 9 milhões, ou seja, metade: A recupera metade de R$ 6 milhões (R$ 3 milhões) e B, metade de R$ 12 milhões (R$ 6 milhões).",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-contingenciamento"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29h-contingenciamento-04",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei de Responsabilidade Fiscal",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-0fb9b88e4d6c4151",
+    "section": "Despesas não sujeitas à limitação",
+    "theoryRefs": [
+      "article:art-0fb9b88e4d6c4151#Despesas não sujeitas à limitação"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/06 - programacao orcamentaria e contingenciamento.md",
+      "section": "Despesas não sujeitas à limitação"
+    },
+    "conceptId": "lrf-art9-despesas-ressalvadas",
+    "mechanism": "servico-da-divida-nao-e-limitado",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Ao final do segundo bimestre, verificou-se que a realização da receita poderá não comportar o cumprimento das metas de resultado primário do Anexo de Metas Fiscais. Dois órgãos do Poder Executivo, A e B, tiveram os empenhos limitados em R$ 6 milhões e R$ 12 milhões, respectivamente. Depois, a arrecadação melhorou e permitiu recompor R$ 9 milhões do total limitado. O Poder Judiciário, por sua vez, deixou de limitar seus próprios empenhos no prazo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA limitação de empenho do art. 9º alcança também as despesas com o serviço da dívida do órgão B.",
+    "correctAnswer": "E",
+    "explanation": "O § 2º do art. 9º ressalva da limitação as obrigações constitucionais e legais, incluindo o serviço da dívida, além das ressalvadas pela LDO. Estar protegido da limitação não dispensa empenho regular nem controle. Se a despesa fosse discricionária, sem ressalva, poderia ser limitada.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-contingenciamento"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29h-contingenciamento-05",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei de Responsabilidade Fiscal",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-0fb9b88e4d6c4151",
+    "section": "Critérios da LDO × atos de limitação",
+    "theoryRefs": [
+      "article:art-0fb9b88e4d6c4151#Critérios da LDO × atos de limitação"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/06 - programacao orcamentaria e contingenciamento.md",
+      "section": "Critérios da LDO × atos de limitação"
+    },
+    "conceptId": "contingenciamento-versus-anulacao",
+    "mechanism": "limitacao-nao-e-anulacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Ao final do segundo bimestre, verificou-se que a realização da receita poderá não comportar o cumprimento das metas de resultado primário do Anexo de Metas Fiscais. Dois órgãos do Poder Executivo, A e B, tiveram os empenhos limitados em R$ 6 milhões e R$ 12 milhões, respectivamente. Depois, a arrecadação melhorou e permitiu recompor R$ 9 milhões do total limitado. O Poder Judiciário, por sua vez, deixou de limitar seus próprios empenhos no prazo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA limitação de empenho de A e de B equivale à anulação das dotações, de modo que os valores limitados ficam automaticamente disponíveis como fonte para abrir créditos adicionais.",
+    "correctAnswer": "E",
+    "explanation": "O contingenciamento restringe novos comprometimentos e a movimentação financeira, mas não é, automaticamente, anulação da dotação. A anulação altera a autorização orçamentária e pode fornecer recursos a créditos adicionais, o que depende de procedimento próprio. A limitação pode ser revertida pela recomposição.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-contingenciamento"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29h-restos-01",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei nº 4.320/1964, execução da despesa",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6e4e79c7f4bb4aa3",
+    "section": "Restos a pagar: condição e espécie",
+    "theoryRefs": [
+      "article:art-6e4e79c7f4bb4aa3#Restos a pagar: condição e espécie"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos.md",
+      "section": "Restos a pagar: condição e espécie"
+    },
+    "conceptId": "restos-a-pagar-processados",
+    "mechanism": "empenhado-liquidado-nao-pago",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em 31 de dezembro, um órgão federal tinha as seguintes despesas empenhadas e ainda não pagas: R$ 70 mil já liquidadas; R$ 40 mil de bens ainda não entregues; e R$ 20 mil de serviço já prestado, mas com a documentação de liquidação ainda incompleta. Havia condições legais para a inscrição em restos a pagar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs R$ 70 mil, empenhados e liquidados, mas não pagos até 31 de dezembro, são restos a pagar processados.",
+    "correctAnswer": "C",
+    "explanation": "Restos a pagar são as despesas empenhadas e não pagas até 31 de dezembro (Lei nº 4.320/1964, art. 36). Se já liquidadas, são processados, e resta o pagamento. Se o empenho não tivesse sido liquidado, seriam não processados.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-restos"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29h-restos-02",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei nº 4.320/1964, execução da despesa",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6e4e79c7f4bb4aa3",
+    "section": "Restos a pagar: condição e espécie",
+    "theoryRefs": [
+      "article:art-6e4e79c7f4bb4aa3#Restos a pagar: condição e espécie"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos.md",
+      "section": "Restos a pagar: condição e espécie"
+    },
+    "conceptId": "restos-a-pagar-nao-processados-pressupoem-empenho",
+    "mechanism": "nao-processado-nao-significa-sem-empenho",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em 31 de dezembro, um órgão federal tinha as seguintes despesas empenhadas e ainda não pagas: R$ 70 mil já liquidadas; R$ 40 mil de bens ainda não entregues; e R$ 20 mil de serviço já prestado, mas com a documentação de liquidação ainda incompleta. Havia condições legais para a inscrição em restos a pagar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs R$ 40 mil de bens ainda não entregues não podem ser inscritos em restos a pagar, pois estes pressupõem despesa já liquidada.",
+    "correctAnswer": "E",
+    "explanation": "Restos a pagar pressupõem empenho, e não liquidação: as despesas empenhadas e não liquidadas são restos a pagar não processados. A expressão não processado não significa ausência de empenho, e sim ausência de liquidação. A afirmação confunde os dois tipos.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-restos"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29h-restos-03",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei nº 4.320/1964, execução da despesa",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6e4e79c7f4bb4aa3",
+    "section": "Não processados: a liquidar × em liquidação",
+    "theoryRefs": [
+      "article:art-6e4e79c7f4bb4aa3#Não processados: a liquidar × em liquidação"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos.md",
+      "section": "Não processados: a liquidar × em liquidação"
+    },
+    "conceptId": "restos-a-pagar-em-liquidacao",
+    "mechanism": "fato-gerador-ocorreu-liquidacao-nao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em 31 de dezembro, um órgão federal tinha as seguintes despesas empenhadas e ainda não pagas: R$ 70 mil já liquidadas; R$ 40 mil de bens ainda não entregues; e R$ 20 mil de serviço já prestado, mas com a documentação de liquidação ainda incompleta. Havia condições legais para a inscrição em restos a pagar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs R$ 20 mil de serviço já prestado, com liquidação incompleta, são restos a pagar não processados na situação de em liquidação.",
+    "correctAnswer": "C",
+    "explanation": "No RP não processado em liquidação, a entrega ou o serviço já aconteceu (fato gerador), mas a conferência formal não terminou. No a liquidar, falta o próprio fato gerador, como os bens não entregues. Ambos continuam não processados até a liquidação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-restos"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29h-restos-04",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei nº 4.320/1964, execução da despesa",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6e4e79c7f4bb4aa3",
+    "section": "Crédito com vigência plurianual: exceção literal do art. 36",
+    "theoryRefs": [
+      "article:art-6e4e79c7f4bb4aa3#Crédito com vigência plurianual: exceção literal do art. 36"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos.md",
+      "section": "Crédito com vigência plurianual: exceção literal do art. 36"
+    },
+    "conceptId": "restos-a-pagar-credito-plurianual",
+    "mechanism": "ultimo-ano-de-vigencia",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em 31 de dezembro, um órgão federal tinha as seguintes despesas empenhadas e ainda não pagas: R$ 70 mil já liquidadas; R$ 40 mil de bens ainda não entregues; e R$ 20 mil de serviço já prestado, mas com a documentação de liquidação ainda incompleta. Havia condições legais para a inscrição em restos a pagar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe o empenho não liquidado estivesse vinculado a crédito de vigência plurianual, ele deveria ser inscrito em restos a pagar no encerramento de cada um dos anos de vigência do crédito.",
+    "correctAnswer": "E",
+    "explanation": "Pelo art. 36, parágrafo único, da Lei nº 4.320/1964, os empenhos não liquidados de crédito com vigência plurianual só são computados como restos a pagar no último ano de vigência do crédito. A afirmação estende a regra comum a todos os anos.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-restos"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29h-dea-01",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei nº 4.320/1964, execução da despesa",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6e4e79c7f4bb4aa3",
+    "section": "RP × DEA: onde se rompe a continuidade",
+    "theoryRefs": [
+      "article:art-6e4e79c7f4bb4aa3#RP × DEA: onde se rompe a continuidade"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos.md",
+      "section": "RP × DEA: onde se rompe a continuidade"
+    },
+    "conceptId": "dea-art37-sem-rp-valido",
+    "mechanism": "dotacao-do-exercicio-atual",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em dezembro de 2026, uma unidade recebeu um serviço, mas só reconheceu formalmente a obrigação em fevereiro de 2027, sem que houvesse restos a pagar válidos que a sustentassem. Em outra unidade, um servidor precisou de adiantamento para uma despesa eventual de pronto pagamento, que não podia seguir o fluxo ordinário.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA primeira unidade deve verificar se a obrigação se enquadra no art. 37 da Lei nº 4.320/1964 e, se for o caso, pagá-la como despesa de exercícios anteriores, com dotação específica do exercício atual.",
+    "correctAnswer": "C",
+    "explanation": "Sem restos a pagar válidos, a obrigação antiga reconhecida depois do encerramento pode ser tratada como DEA, se preenchidas as hipóteses do art. 37, com identificação do credor e documentação, usando dotação do ano atual. DEA não é sinônimo de toda despesa paga em ano diferente.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-dea"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29h-dea-02",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei nº 4.320/1964, execução da despesa",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6e4e79c7f4bb4aa3",
+    "section": "RP × DEA: onde se rompe a continuidade",
+    "theoryRefs": [
+      "article:art-6e4e79c7f4bb4aa3#RP × DEA: onde se rompe a continuidade"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos.md",
+      "section": "RP × DEA: onde se rompe a continuidade"
+    },
+    "conceptId": "rp-nao-exige-novo-empenho",
+    "mechanism": "empenho-original-vincula",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em dezembro de 2026, uma unidade recebeu um serviço, mas só reconheceu formalmente a obrigação em fevereiro de 2027, sem que houvesse restos a pagar válidos que a sustentassem. Em outra unidade, um servidor precisou de adiantamento para uma despesa eventual de pronto pagamento, que não podia seguir o fluxo ordinário.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe houvesse empenho válido inscrito em restos a pagar, o pagamento da obrigação exigiria novo empenho ordinário no orçamento de 2027.",
+    "correctAnswer": "E",
+    "explanation": "Havendo empenho válido inscrito em RP, a liquidação e o pagamento seguem a execução de restos a pagar, sem novo empenho ordinário no orçamento atual. O exercício de origem fica vinculado ao empenho original. O novo empenho do ano atual é característica do tratamento da DEA.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-dea"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29h-dea-03",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei nº 4.320/1964, execução da despesa",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6e4e79c7f4bb4aa3",
+    "section": "Suprimento de fundos: adiantamento excepcional",
+    "theoryRefs": [
+      "article:art-6e4e79c7f4bb4aa3#Suprimento de fundos: adiantamento excepcional"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos.md",
+      "section": "Suprimento de fundos: adiantamento excepcional"
+    },
+    "conceptId": "suprimento-de-fundos-empenho-previo",
+    "mechanism": "adiantamento-exige-empenho-e-prestacao",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em dezembro de 2026, uma unidade recebeu um serviço, mas só reconheceu formalmente a obrigação em fevereiro de 2027, sem que houvesse restos a pagar válidos que a sustentassem. Em outra unidade, um servidor precisou de adiantamento para uma despesa eventual de pronto pagamento, que não podia seguir o fluxo ordinário.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa segunda unidade, o suprimento de fundos exige empenho em dotação própria antes da entrega do recurso ao servidor, e o servidor deve prestar contas depois.",
+    "correctAnswer": "C",
+    "explanation": "O regime de adiantamento (Lei nº 4.320/1964, art. 68) exige empenho prévio em dotação própria, identificação do servidor responsável, comprovantes e prestação de contas. É medida excepcional para despesas que não seguem o pagamento habitual ao fornecedor.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-dea"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29h-dea-04",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei nº 4.320/1964, execução da despesa",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6e4e79c7f4bb4aa3",
+    "section": "Suprimento de fundos × pagamento normal × DEA",
+    "theoryRefs": [
+      "article:art-6e4e79c7f4bb4aa3#Suprimento de fundos × pagamento normal × DEA"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos.md",
+      "section": "Suprimento de fundos × pagamento normal × DEA"
+    },
+    "conceptId": "suprimento-versus-dea",
+    "mechanism": "adiantamento-nao-e-obrigacao-de-ano-anterior",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em dezembro de 2026, uma unidade recebeu um serviço, mas só reconheceu formalmente a obrigação em fevereiro de 2027, sem que houvesse restos a pagar válidos que a sustentassem. Em outra unidade, um servidor precisou de adiantamento para uma despesa eventual de pronto pagamento, que não podia seguir o fluxo ordinário.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO suprimento de fundos concedido na segunda unidade é um tratamento orçamentário de obrigação referente a exercício anterior, pago com dotação do ano atual.",
+    "correctAnswer": "E",
+    "explanation": "Isso descreve a DEA. O suprimento de fundos é adiantamento operacional para despesa excepcional, com posterior comprovação. Restos a pagar, DEA e suprimento respondem a perguntas diferentes: continuidade de empenho antes do encerramento, obrigação de exercício anterior e adiantamento.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-dea"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29h-estagios-01",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei nº 4.320/1964, execução da despesa",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-67167e9c18284c4c",
+    "section": "Nota fiscal × entrega efetiva",
+    "theoryRefs": [
+      "article:art-67167e9c18284c4c#Nota fiscal × entrega efetiva"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/08 - despesas publicas e estagios.md",
+      "section": "Nota fiscal × entrega efetiva"
+    },
+    "conceptId": "liquidacao-parcial-entrega",
+    "mechanism": "liquidar-o-que-foi-entregue",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um órgão empenhou R$ 80 mil para comprar 40 equipamentos de mesmo preço. O fornecedor emitiu nota fiscal do valor total, mas entregou e teve aceitos, com a documentação necessária, apenas 20 equipamentos. O mesmo órgão empenhou R$ 20 mil por estimativa para consumo de energia, cuja despesa prevista passou a R$ 24 mil.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEm regra, o órgão pode liquidar R$ 40 mil, mantendo o restante do empenho para a execução pendente.",
+    "correctAnswer": "C",
+    "explanation": "A liquidação verifica o direito adquirido pelo credor com base nos documentos e no comprovante de entrega (Lei nº 4.320/1964, art. 63). Foram entregues e aceitos 20 dos 40 equipamentos, ou metade do empenho, e liquidar R$ 40 mil é liquidação parcial, não antecipada. A nota fiscal do total não prova a entrega.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-estagios"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29h-estagios-02",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei nº 4.320/1964, execução da despesa",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-67167e9c18284c4c",
+    "section": "Nota fiscal × entrega efetiva",
+    "theoryRefs": [
+      "article:art-67167e9c18284c4c#Nota fiscal × entrega efetiva"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/08 - despesas publicas e estagios.md",
+      "section": "Nota fiscal × entrega efetiva"
+    },
+    "conceptId": "liquidacao-nota-fiscal-nao-prova-entrega",
+    "mechanism": "nota-fiscal-nao-basta",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um órgão empenhou R$ 80 mil para comprar 40 equipamentos de mesmo preço. O fornecedor emitiu nota fiscal do valor total, mas entregou e teve aceitos, com a documentação necessária, apenas 20 equipamentos. O mesmo órgão empenhou R$ 20 mil por estimativa para consumo de energia, cuja despesa prevista passou a R$ 24 mil.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo o fornecedor emitiu nota fiscal do total de R$ 80 mil, o órgão pode liquidar integralmente esse valor, pois a nota fiscal comprova a entrega dos equipamentos.",
+    "correctAnswer": "E",
+    "explanation": "A nota fiscal não prova, por si, que os produtos foram entregues e aceitos. A liquidação não é carimbo mecânico sobre a nota: exige comprovantes de entrega ou de prestação efetiva do serviço. Como só metade foi entregue, só a parte correspondente pode ser liquidada.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-estagios"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29h-estagios-03",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei nº 4.320/1964, execução da despesa",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-67167e9c18284c4c",
+    "section": "Reforço e anulação",
+    "theoryRefs": [
+      "article:art-67167e9c18284c4c#Reforço e anulação"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/08 - despesas publicas e estagios.md",
+      "section": "Reforço e anulação"
+    },
+    "conceptId": "empenho-estimativo-reforco",
+    "mechanism": "valor-indeterminado-e-reforco",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um órgão empenhou R$ 80 mil para comprar 40 equipamentos de mesmo preço. O fornecedor emitiu nota fiscal do valor total, mas entregou e teve aceitos, com a documentação necessária, apenas 20 equipamentos. O mesmo órgão empenhou R$ 20 mil por estimativa para consumo de energia, cuja despesa prevista passou a R$ 24 mil.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPor não ser possível determinar previamente o consumo de energia, o empenho é por estimativa, e o aumento da previsão para R$ 24 mil pode exigir reforço de R$ 4 mil, se houver crédito disponível.",
+    "correctAnswer": "C",
+    "explanation": "O empenho por estimativa é o das despesas de valor não determinável antes da execução, como energia (Lei nº 4.320/1964, art. 60, § 2º). Se a previsão passar de R$ 20 mil para R$ 24 mil, o reforço do empenho em R$ 4 mil depende de crédito disponível e dos procedimentos cabíveis.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-estagios"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29h-estagios-04",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / Lei nº 4.320/1964, execução da despesa",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-67167e9c18284c4c",
+    "section": "Pagamento e ordem de pagamento",
+    "theoryRefs": [
+      "article:art-67167e9c18284c4c#Pagamento e ordem de pagamento"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/08 - despesas publicas e estagios.md",
+      "section": "Pagamento e ordem de pagamento"
+    },
+    "conceptId": "ordem-de-pagamento-nao-e-estagio",
+    "mechanism": "ordem-integra-o-pagamento",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um órgão empenhou R$ 80 mil para comprar 40 equipamentos de mesmo preço. O fornecedor emitiu nota fiscal do valor total, mas entregou e teve aceitos, com a documentação necessária, apenas 20 equipamentos. O mesmo órgão empenhou R$ 20 mil por estimativa para consumo de energia, cuja despesa prevista passou a R$ 24 mil.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA ordem de pagamento constitui um quarto estágio autônomo da despesa, posterior ao pagamento.",
+    "correctAnswer": "E",
+    "explanation": "Na apresentação clássica, os estágios são empenho, liquidação e pagamento. A ordem de pagamento (art. 64) é expedida depois da liquidação e integra o procedimento do pagamento. Não é um quarto estágio autônomo, e muito menos posterior ao pagamento.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29h-estagios"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  }
+]

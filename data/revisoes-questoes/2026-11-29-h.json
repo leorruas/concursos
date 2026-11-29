@@ -1,0 +1,96 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Reescrita como caso Cebraspe de itens ainda não respondidos (IDs conferidos no D1); ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-const-competencia-residual-estados",
+      "correctAnswer": "C",
+      "statement": "A Constituição de determinado estado disciplinou matéria que a Constituição Federal não vedou aos estados nem atribuiu expressamente a outro ente.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs estados detêm competência sobre as matérias que não lhes sejam vedadas pela Constituição, o que é usualmente descrito como competência remanescente.",
+      "explanationAppend": "No caso, a competência dos estados é residual: abrange o que não foi vedado a eles nem reservado a outro ente."
+    },
+    {
+      "id": "cam-const-200-assistencia-religiosa-internacao-militar",
+      "correctAnswer": "C",
+      "statement": "Um hospital de uma entidade militar mantém pacientes em regime de internação coletiva, e alguns deles solicitaram assistência religiosa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA garantia constitucional de assistência religiosa alcança, nos termos da lei, as entidades militares de internação coletiva.",
+      "explanationAppend": "No caso, o inciso VII do art. 5º abrange entidades civis e militares de internação coletiva."
+    },
+    {
+      "id": "cam-const-naturalizado-pode-deputado",
+      "correctAnswer": "C",
+      "statement": "Um brasileiro naturalizado pretende candidatar-se ao cargo de deputado federal e atende a todas as condições de elegibilidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA condição de brasileiro naturalizado não impede, por si só, a candidatura ao cargo de deputado federal.",
+      "explanationAppend": "No caso, a Constituição reserva a brasileiros natos uma lista específica de cargos (art. 12, § 3º), e a de deputado federal não consta dela."
+    },
+    {
+      "id": "cam-const-200-comissao-audiencia-sociedade",
+      "correctAnswer": "C",
+      "statement": "Uma comissão permanente da Câmara dos Deputados convidou entidades da sociedade civil para se manifestarem sobre projeto em exame.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs comissões da Câmara podem realizar audiências públicas com entidades da sociedade civil.",
+      "explanationAppend": "No caso, o Regimento atribui essa competência às comissões, e a audiência permite ouvir entidades interessadas."
+    },
+    {
+      "id": "cam-const-200-sustacao-prazo-conta-mesa",
+      "correctAnswer": "C",
+      "statement": "Contra um deputado foi recebida denúncia pelo Supremo Tribunal Federal por crime ocorrido após a diplomação, e um partido apresentou à Mesa da Câmara pedido de sustação da ação penal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO prazo improrrogável de quarenta e cinco dias para a Casa apreciar o pedido conta-se do recebimento do pedido pela Mesa Diretora.",
+      "explanationAppend": "No caso, a contagem começa quando a Mesa recebe o pedido de sustação, e não quando a denúncia é recebida pelo tribunal."
+    },
+    {
+      "id": "cam-const-200-repudio-racismo-interno-so",
+      "correctAnswer": "E",
+      "statement": "Ao comentar os princípios que regem as relações internacionais do Brasil, um assessor afirmou que o repúdio ao racismo, embora tratado na ordem interna, não integra o rol desses princípios.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do assessor está correta.",
+      "explanationAppend": "No caso, a Constituição inclui o repúdio ao terrorismo e ao racismo entre os princípios das relações internacionais (art. 4º, VIII)."
+    },
+    {
+      "id": "cam-const-200-ministro-exposicao-iniciativa-propria",
+      "correctAnswer": "C",
+      "statement": "Um ministro de Estado deseja expor, por iniciativa própria, assunto relevante de seu ministério a uma comissão da Câmara dos Deputados, depois de entendimento prévio com a Mesa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO comparecimento por iniciativa própria é admitido pela Constituição.",
+      "explanationAppend": "No caso, a Constituição admite o comparecimento espontâneo, e o entendimento com a Mesa organiza a exposição sem depender de convocação da comissão."
+    },
+    {
+      "id": "cam-const-200-residencia-quinze-anos-exatos",
+      "correctAnswer": "E",
+      "statement": "Um estrangeiro reside no Brasil há exatos quinze anos ininterruptos, sem condenação penal, e requer a naturalização extraordinária.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEle já satisfaz o requisito temporal da naturalização extraordinária prevista na Constituição.",
+      "explanationAppend": "No caso, a via extraordinária exige residência por mais de quinze anos ininterruptos, de modo que quinze anos completos não bastam."
+    },
+    {
+      "id": "cam-const-200-recurso-conclusivo-parte-indicada",
+      "correctAnswer": "C",
+      "statement": "Um recurso contra apreciação conclusiva de uma comissão indicou expressamente apenas uma parte do projeto, e o recurso foi aprovado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAprovado o recurso, apenas a parte indicada é submetida ao Plenário, sem atrair automaticamente toda a matéria.",
+      "explanationAppend": "No caso, o recurso deve indicar expressamente a parte da matéria a ser apreciada pelo Plenário, e só ela é atraída."
+    },
+    {
+      "id": "cam-revisao-impedimento-legal-pode-obstar-retorno-apos-intervencao",
+      "correctAnswer": "E",
+      "statement": "Cessados os motivos de intervenção federal em um estado, constatou-se impedimento legal para que determinada autoridade afastada reassumisse o cargo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO retorno da autoridade afastada é obrigatório, ainda que exista impedimento legal para que ela reassuma o cargo.",
+      "explanationAppend": "No caso, a regra é o retorno das autoridades afastadas, salvo se houver impedimento legal."
+    },
+    {
+      "id": "cam-const-200-mp-parecer-misto-sessao-conjunta",
+      "correctAnswer": "E",
+      "statement": "Uma medida provisória foi examinada por comissão mista composta por deputados e senadores. Um assessor afirma que, por isso, sua apreciação pelos plenários deve ocorrer em uma única sessão conjunta do Congresso.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do assessor está correta.",
+      "explanationAppend": "No caso, o parecer é da comissão mista, mas a apreciação ocorre em sessões separadas dos plenários da Câmara e do Senado."
+    },
+    {
+      "id": "cam-revisao-hc-registro-civil-condicoes-distintas",
+      "correctAnswer": "E",
+      "statement": "Em parecer, um assessor sustentou que a Constituição condiciona à mesma demonstração de pobreza a gratuidade do habeas corpus e a gratuidade do registro civil de nascimento prevista no art. 5º, LXXVI.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do assessor está correta.",
+      "explanationAppend": "No caso, as gratuidades estão em incisos distintos: o registro civil de nascimento é gratuito aos reconhecidamente pobres, e as ações de habeas corpus e habeas data são gratuitas, sem a mesma condição."
+    },
+    {
+      "id": "cam-const-200-tce-extincao-transferencia-funcoes",
+      "correctAnswer": "E",
+      "statement": "Um estado pretende extinguir seu tribunal de contas e transferir a fiscalização a outro órgão estadual, que garantiria a continuidade do controle externo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Constituição permite essa extinção, desde que a continuidade do controle externo seja assegurada.",
+      "explanationAppend": "No caso, a transferência das atividades não elimina a vedação, pois a Constituição reconhece a permanência dos tribunais de contas estaduais."
+    },
+    {
+      "id": "cam-const-200-uniao-inspecao-trabalho",
+      "correctAnswer": "C",
+      "statement": "Um estado pretende assumir a execução da inspeção do trabalho em seu território.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA execução da inspeção do trabalho é atribuição constitucional da União.",
+      "explanationAppend": "No caso, a Constituição atribui à União a organização, a manutenção e a execução da inspeção do trabalho."
+    },
+    {
+      "id": "cam-const-200-municipio-sem-contas-competencia-uniao",
+      "correctAnswer": "E",
+      "statement": "Um município integrante de um estado deixou de prestar as contas legalmente devidas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEssa falta autoriza a União a decretar intervenção diretamente nesse município.",
+      "explanationAppend": "No caso, a falta de contas é hipótese constitucional de intervenção, mas em município de estado a competência é do estado, e a União intervém apenas em municípios de território federal."
+    }
+  ]
+}

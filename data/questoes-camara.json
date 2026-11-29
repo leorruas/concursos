@@ -13407,10 +13407,12 @@
         "path": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
         "section": "Como funciona uma intervenção: iniciativa, decreto e controle"
       },
-      "statement": "Cessados os motivos da intervenção, o retorno da autoridade afastada é obrigatório, ainda que exista impedimento legal para que reassuma o cargo.",
+      "statement": "Cessados os motivos de intervenção federal em um estado, constatou-se impedimento legal para que determinada autoridade afastada reassumisse o cargo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO retorno da autoridade afastada é obrigatório, ainda que exista impedimento legal para que ela reassuma o cargo.",
       "correctAnswer": "E",
-      "explanation": "Quando cessam os motivos da intervenção, a regra é que as autoridades afastadas voltem aos cargos. Há uma condição expressa: o retorno depende de inexistir impedimento legal. A questão pressupõe que esse impedimento existe e mesmo assim declara o retorno obrigatório. Se o impedimento não existisse, cessada a intervenção, valeria a regra do retorno. Fundamento: Constituição Federal, art. 36, § 4º.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 36, § 4º. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "Quando cessam os motivos da intervenção, a regra é que as autoridades afastadas voltem aos cargos. Há uma condição expressa: o retorno depende de inexistir impedimento legal. A questão pressupõe que esse impedimento existe e mesmo assim declara o retorno obrigatório. Se o impedimento não existisse, cessada a intervenção, valeria a regra do retorno. Fundamento: Constituição Federal, art. 36, § 4º. No caso, a regra é o retorno das autoridades afastadas, salvo se houver impedimento legal.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 36, § 4º. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "Cessados os motivos da intervenção, o retorno da autoridade afastada é obrigatório, ainda que exista impedimento legal para que reassuma o cargo.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -24755,10 +24757,12 @@
         "path": "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais.md",
         "section": "Habeas corpus — HC"
       },
-      "statement": "A Constituição condiciona a gratuidade do habeas corpus e a gratuidade do registro civil de nascimento prevista no art. 5º, LXXVI, à mesma demonstração de pobreza.",
+      "statement": "Em parecer, um assessor sustentou que a Constituição condiciona à mesma demonstração de pobreza a gratuidade do habeas corpus e a gratuidade do registro civil de nascimento prevista no art. 5º, LXXVI.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do assessor está correta.",
       "correctAnswer": "E",
-      "explanation": "A Constituição trata de gratuidades diferentes em incisos distintos. O art. 5º, LXXVI, garante registros de nascimento e óbito aos reconhecidamente pobres, na forma da lei; o inciso LXXVII declara gratuitos o habeas corpus e o habeas data. Portanto, não se deve transportar automaticamente para esses remédios a condição de pobreza prevista para os registros.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 5º, LXXVI e LXXVII. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "A Constituição trata de gratuidades diferentes em incisos distintos. O art. 5º, LXXVI, garante registros de nascimento e óbito aos reconhecidamente pobres, na forma da lei; o inciso LXXVII declara gratuitos o habeas corpus e o habeas data. Portanto, não se deve transportar automaticamente para esses remédios a condição de pobreza prevista para os registros. No caso, as gratuidades estão em incisos distintos: o registro civil de nascimento é gratuito aos reconhecidamente pobres, e as ações de habeas corpus e habeas data são gratuitas, sem a mesma condição.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 5º, LXXVI e LXXVII. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "A Constituição condiciona a gratuidade do habeas corpus e a gratuidade do registro civil de nascimento prevista no art. 5º, LXXVI, à mesma demonstração de pobreza.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -58165,10 +58169,12 @@
         "path": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
         "section": "Estados: competência remanescente"
       },
-      "statement": "A competência dos estados inclui matérias que não lhes sejam vedadas pela Constituição, o que é usualmente descrito como competência remanescente.",
+      "statement": "A Constituição de determinado estado disciplinou matéria que a Constituição Federal não vedou aos estados nem atribuiu expressamente a outro ente.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs estados detêm competência sobre as matérias que não lhes sejam vedadas pela Constituição, o que é usualmente descrito como competência remanescente.",
       "correctAnswer": "C",
-      "explanation": "A Constituição distribui competências entre União, estados, Distrito Federal e municípios. Para os estados, o art. 25, § 1º, adota a competência remanescente: eles podem tratar das matérias que a Constituição não lhes proíbe e que não foram atribuídas expressamente a outro ente. Por isso, o item está certo ao dizer que a competência estadual abrange matérias não vedadas pela Constituição. “Remanescente” não quer dizer que o estado possa contrariar uma competência expressa da União ou ignorar uma proibição constitucional; a regra vale depois de respeitados os limites e as atribuições já definidos no texto constitucional.",
-      "reviewEvidence": "Lote 025: item cotejado com art. 1º a 69 ou dispositivo correlato da Constituição Federal atualizada e artigo 3 - Materias/Direito Constitucional/11 - organizacao do estado.md / Estados: competência remanescente; CI obrigatório antes de integrar."
+      "explanation": "A Constituição distribui competências entre União, estados, Distrito Federal e municípios. Para os estados, o art. 25, § 1º, adota a competência remanescente: eles podem tratar das matérias que a Constituição não lhes proíbe e que não foram atribuídas expressamente a outro ente. Por isso, o item está certo ao dizer que a competência estadual abrange matérias não vedadas pela Constituição. “Remanescente” não quer dizer que o estado possa contrariar uma competência expressa da União ou ignorar uma proibição constitucional; a regra vale depois de respeitados os limites e as atribuições já definidos no texto constitucional. No caso, a competência dos estados é residual: abrange o que não foi vedado a eles nem reservado a outro ente.",
+      "reviewEvidence": "Lote 025: item cotejado com art. 1º a 69 ou dispositivo correlato da Constituição Federal atualizada e artigo 3 - Materias/Direito Constitucional/11 - organizacao do estado.md / Estados: competência remanescente; CI obrigatório antes de integrar.",
+      "enunciadoAnterior": "A competência dos estados inclui matérias que não lhes sejam vedadas pela Constituição, o que é usualmente descrito como competência remanescente.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-soberania-como-fundamento",
@@ -58701,10 +58707,12 @@
         "path": "3 - Materias/Direito Constitucional/04 - nacionalidade.md",
         "section": "Nato × naturalizado: regra e exceções"
       },
-      "statement": "A condição de brasileiro naturalizado não impede, por si só, a candidatura ao cargo de deputado federal, atendidas as condições de elegibilidade.",
+      "statement": "Um brasileiro naturalizado pretende candidatar-se ao cargo de deputado federal e atende a todas as condições de elegibilidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA condição de brasileiro naturalizado não impede, por si só, a candidatura ao cargo de deputado federal.",
       "correctAnswer": "C",
-      "explanation": "A Constituição reserva alguns cargos a brasileiros natos em uma lista específica (art. 12, § 3º), e deputado federal não está nela. Portanto, a nacionalidade naturalizada, por si só, não impede a candidatura; ainda precisam ser atendidas as demais condições constitucionais de elegibilidade.",
-      "reviewEvidence": "Lote 025: item cotejado com art. 1º a 69 ou dispositivo correlato da Constituição Federal atualizada e artigo 3 - Materias/Direito Constitucional/04 - nacionalidade.md / Nato × naturalizado: regra e exceções; CI obrigatório antes de integrar."
+      "explanation": "A Constituição reserva alguns cargos a brasileiros natos em uma lista específica (art. 12, § 3º), e deputado federal não está nela. Portanto, a nacionalidade naturalizada, por si só, não impede a candidatura; ainda precisam ser atendidas as demais condições constitucionais de elegibilidade. No caso, a Constituição reserva a brasileiros natos uma lista específica de cargos (art. 12, § 3º), e a de deputado federal não consta dela.",
+      "reviewEvidence": "Lote 025: item cotejado com art. 1º a 69 ou dispositivo correlato da Constituição Federal atualizada e artigo 3 - Materias/Direito Constitucional/04 - nacionalidade.md / Nato × naturalizado: regra e exceções; CI obrigatório antes de integrar.",
+      "enunciadoAnterior": "A condição de brasileiro naturalizado não impede, por si só, a candidatura ao cargo de deputado federal, atendidas as condições de elegibilidade.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-ti-l026-001-exclusao-offline-propagacao",
@@ -74797,10 +74805,12 @@
         "path": "3 - Materias/Direito Constitucional/04 - nacionalidade.md",
         "section": "Naturalização extraordinária"
       },
-      "statement": "Estrangeiro residente no Brasil há exatos quinze anos ininterruptos e sem condenação penal já satisfaz o requisito temporal da naturalização extraordinária prevista na Constituição.",
+      "statement": "Um estrangeiro reside no Brasil há exatos quinze anos ininterruptos, sem condenação penal, e requer a naturalização extraordinária.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEle já satisfaz o requisito temporal da naturalização extraordinária prevista na Constituição.",
       "correctAnswer": "E",
-      "explanation": "O problema está em equiparar quinze anos completos a mais de quinze anos. A via extraordinária exige residência ininterrupta por período superior a quinze anos, ausência de condenação penal e requerimento. (Constituição Federal, art. 12, II, b.)",
-      "reviewEvidence": "Constituição Federal, art. 12, II, b — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Distingue atingir o limite de ultrapassá-lo e aplica o requisito à via específica."
+      "explanation": "O problema está em equiparar quinze anos completos a mais de quinze anos. A via extraordinária exige residência ininterrupta por período superior a quinze anos, ausência de condenação penal e requerimento. (Constituição Federal, art. 12, II, b.) No caso, a via extraordinária exige residência por mais de quinze anos ininterruptos, de modo que quinze anos completos não bastam.",
+      "reviewEvidence": "Constituição Federal, art. 12, II, b — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Distingue atingir o limite de ultrapassá-lo e aplica o requisito à via específica.",
+      "enunciadoAnterior": "Estrangeiro residente no Brasil há exatos quinze anos ininterruptos e sem condenação penal já satisfaz o requisito temporal da naturalização extraordinária prevista na Constituição.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-perda-pedido-apatridia",
@@ -75021,10 +75031,12 @@
         "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
         "section": "Rito na Resolução nº 1/2002 do Congresso Nacional"
       },
-      "statement": "Como o parecer sobre medida provisória é emitido por comissão mista de deputados e senadores, sua apreciação pelos plenários deve ocorrer em uma única sessão conjunta do Congresso.",
+      "statement": "Uma medida provisória foi examinada por comissão mista composta por deputados e senadores. Um assessor afirma que, por isso, sua apreciação pelos plenários deve ocorrer em uma única sessão conjunta do Congresso.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do assessor está correta.",
       "correctAnswer": "E",
-      "explanation": "A conclusão sobre a sessão conjunta está errada. A comissão tem integrantes das duas Casas, mas a apreciação ocorre em sessão separada pelo plenário de cada Casa. (Constituição Federal, art. 62, § 9º.)",
-      "reviewEvidence": "Constituição Federal, art. 62, § 9º — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Separa a composição da comissão do formato de deliberação dos plenários."
+      "explanation": "A conclusão sobre a sessão conjunta está errada. A comissão tem integrantes das duas Casas, mas a apreciação ocorre em sessão separada pelo plenário de cada Casa. (Constituição Federal, art. 62, § 9º.) No caso, o parecer é da comissão mista, mas a apreciação ocorre em sessões separadas dos plenários da Câmara e do Senado.",
+      "reviewEvidence": "Constituição Federal, art. 62, § 9º — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Separa a composição da comissão do formato de deliberação dos plenários.",
+      "enunciadoAnterior": "Como o parecer sobre medida provisória é emitido por comissão mista de deputados e senadores, sua apreciação pelos plenários deve ocorrer em uma única sessão conjunta do Congresso.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-delegacao-delimita-conteudo",
@@ -75665,10 +75677,12 @@
         "path": "3 - Materias/Direito Constitucional/23 - regimento da camara organizacao e orgaos artigos 1 a 24.md",
         "section": "Comissões: arts. 22 a 24"
       },
-      "statement": "As comissões da Câmara podem realizar audiências públicas com entidades da sociedade civil.",
+      "statement": "Uma comissão permanente da Câmara dos Deputados convidou entidades da sociedade civil para se manifestarem sobre projeto em exame.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs comissões da Câmara podem realizar audiências públicas com entidades da sociedade civil.",
       "correctAnswer": "C",
-      "explanation": "O Regimento atribui essa competência às comissões. A audiência permite ouvir entidades da sociedade civil sobre matéria pertinente às atividades da comissão. (Regimento Interno, art. 24, III.)",
-      "reviewEvidence": "Regimento Interno da Câmara dos Deputados, art. 24, III — https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html | Critério de dificuldade: Reconhece competência regimental expressa."
+      "explanation": "O Regimento atribui essa competência às comissões. A audiência permite ouvir entidades da sociedade civil sobre matéria pertinente às atividades da comissão. (Regimento Interno, art. 24, III.) No caso, o Regimento atribui essa competência às comissões, e a audiência permite ouvir entidades interessadas.",
+      "reviewEvidence": "Regimento Interno da Câmara dos Deputados, art. 24, III — https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html | Critério de dificuldade: Reconhece competência regimental expressa.",
+      "enunciadoAnterior": "As comissões da Câmara podem realizar audiências públicas com entidades da sociedade civil.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-conscrito-impedimento-temporario",
@@ -76115,10 +76129,12 @@
         "path": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
         "section": "Intervenção: autonomia com exceção constitucional"
       },
-      "statement": "A falta de prestação das contas legalmente devidas por município situado em um estado autoriza a União a decretar intervenção diretamente nesse município.",
+      "statement": "Um município integrante de um estado deixou de prestar as contas legalmente devidas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEssa falta autoriza a União a decretar intervenção diretamente nesse município.",
       "correctAnswer": "E",
-      "explanation": "A falta das contas é hipótese constitucional de intervenção, mas a competência, nessa localização, é do estado. O art. 35 reserva a intervenção federal em município à hipótese de município situado em território federal. (Constituição Federal, art. 35, caput e II.)",
-      "reviewEvidence": "Constituição Federal, art. 35, caput e II — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Combina motivo para intervir e localização federativa do município."
+      "explanation": "A falta das contas é hipótese constitucional de intervenção, mas a competência, nessa localização, é do estado. O art. 35 reserva a intervenção federal em município à hipótese de município situado em território federal. (Constituição Federal, art. 35, caput e II.) No caso, a falta de contas é hipótese constitucional de intervenção, mas em município de estado a competência é do estado, e a União intervém apenas em municípios de território federal.",
+      "reviewEvidence": "Constituição Federal, art. 35, caput e II — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Combina motivo para intervir e localização federativa do município.",
+      "enunciadoAnterior": "A falta de prestação das contas legalmente devidas por município situado em um estado autoriza a União a decretar intervenção diretamente nesse município.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-intervencao-judiciario-pedido-assembleia",
@@ -76255,10 +76271,12 @@
         "path": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
         "section": "1.2 Comparecimento espontâneo de autoridades (CF, art. 50, § 1º)"
       },
-      "statement": "Mediante entendimento prévio com a Mesa da Câmara, um ministro de Estado pode comparecer por iniciativa própria a comissão da Casa para expor assunto relevante de seu ministério.",
+      "statement": "Um ministro de Estado deseja expor, por iniciativa própria, assunto relevante de seu ministério a uma comissão da Câmara dos Deputados, depois de entendimento prévio com a Mesa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO comparecimento por iniciativa própria é admitido pela Constituição.",
       "correctAnswer": "C",
-      "explanation": "A Constituição admite o comparecimento espontâneo para essa finalidade. O entendimento com a Mesa permite organizar a exposição sem depender de convocação da comissão. (Constituição Federal, art. 50, § 1º.)",
-      "reviewEvidence": "Constituição Federal, art. 50, § 1º — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Distingue iniciativa do ministro de convocação parlamentar."
+      "explanation": "A Constituição admite o comparecimento espontâneo para essa finalidade. O entendimento com a Mesa permite organizar a exposição sem depender de convocação da comissão. (Constituição Federal, art. 50, § 1º.) No caso, a Constituição admite o comparecimento espontâneo, e o entendimento com a Mesa organiza a exposição sem depender de convocação da comissão.",
+      "reviewEvidence": "Constituição Federal, art. 50, § 1º — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Distingue iniciativa do ministro de convocação parlamentar.",
+      "enunciadoAnterior": "Mediante entendimento prévio com a Mesa da Câmara, um ministro de Estado pode comparecer por iniciativa própria a comissão da Casa para expor assunto relevante de seu ministério.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-convocacao-ministro-falta-justificada",
@@ -76623,10 +76641,12 @@
         "path": "3 - Materias/Direito Constitucional/26 - deputados mandato licencas vacancia e suplencia artigos 226 a 251.md",
         "section": "2. Imunidades e incompatibilidades: arts. 231 a 234"
       },
-      "statement": "O prazo improrrogável de quarenta e cinco dias para a Casa apreciar pedido de sustação de ação penal conta do recebimento do pedido pela Mesa Diretora.",
+      "statement": "Contra um deputado foi recebida denúncia pelo Supremo Tribunal Federal por crime ocorrido após a diplomação, e um partido apresentou à Mesa da Câmara pedido de sustação da ação penal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO prazo improrrogável de quarenta e cinco dias para a Casa apreciar o pedido conta-se do recebimento do pedido pela Mesa Diretora.",
       "correctAnswer": "C",
-      "explanation": "A contagem começa quando a Mesa recebe o pedido de sustação. O momento em que a denúncia é recebida integra outra etapa e não dá início a esse prazo. (Constituição Federal, art. 53, § 4º.)",
-      "reviewEvidence": "Constituição Federal, art. 53, § 4º — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Distingue recebimento da denúncia e recebimento do pedido pela Mesa."
+      "explanation": "A contagem começa quando a Mesa recebe o pedido de sustação. O momento em que a denúncia é recebida integra outra etapa e não dá início a esse prazo. (Constituição Federal, art. 53, § 4º.) No caso, a contagem começa quando a Mesa recebe o pedido de sustação, e não quando a denúncia é recebida pelo tribunal.",
+      "reviewEvidence": "Constituição Federal, art. 53, § 4º — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Distingue recebimento da denúncia e recebimento do pedido pela Mesa.",
+      "enunciadoAnterior": "O prazo improrrogável de quarenta e cinco dias para a Casa apreciar pedido de sustação de ação penal conta do recebimento do pedido pela Mesa Diretora.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-gestante-atestado-antes-semana-trinta",
@@ -77017,10 +77037,12 @@
         "path": "3 - Materias/Direito Constitucional/18 - procedimentos abreviado e sumario.md",
         "section": "Procedimento abreviado: o projeto pode ser decidido nas comissões"
       },
-      "statement": "A aprovação do recurso contra apreciação conclusiva que indica apenas parte da proposição submete essa parte ao Plenário, sem atrair automaticamente toda a matéria.",
+      "statement": "Um recurso contra apreciação conclusiva de uma comissão indicou expressamente apenas uma parte do projeto, e o recurso foi aprovado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAprovado o recurso, apenas a parte indicada é submetida ao Plenário, sem atrair automaticamente toda a matéria.",
       "correctAnswer": "C",
-      "explanation": "**Regra:** o recurso contra decisão conclusiva deve indicar expressamente qual parte da matéria será submetida ao Plenário (RICD, art. 58, § 3º). Se provido, a deliberação plenária alcança o objeto indicado, não automaticamente todos os pontos do projeto. **Aplicação:** como o recurso delimitou apenas um trecho, o Plenário examina esse trecho; o restante não é atraído só por estar no mesmo projeto. **Pegadinha:** o provimento do recurso não apaga a delimitação feita pelos recorrentes. (RICD, art. 58, §§ 3º e 4º.)",
-      "reviewEvidence": "Regimento Interno, art. 132, § 2º — https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html | Critério de dificuldade: Identifica o objeto delimitado do recurso e o efeito do provimento."
+      "explanation": "**Regra:** o recurso contra decisão conclusiva deve indicar expressamente qual parte da matéria será submetida ao Plenário (RICD, art. 58, § 3º). Se provido, a deliberação plenária alcança o objeto indicado, não automaticamente todos os pontos do projeto. **Aplicação:** como o recurso delimitou apenas um trecho, o Plenário examina esse trecho; o restante não é atraído só por estar no mesmo projeto. **Pegadinha:** o provimento do recurso não apaga a delimitação feita pelos recorrentes. (RICD, art. 58, §§ 3º e 4º.) No caso, o recurso deve indicar expressamente a parte da matéria a ser apreciada pelo Plenário, e só ela é atraída.",
+      "reviewEvidence": "Regimento Interno, art. 132, § 2º — https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html | Critério de dificuldade: Identifica o objeto delimitado do recurso e o efeito do provimento.",
+      "enunciadoAnterior": "A aprovação do recurso contra apreciação conclusiva que indica apenas parte da proposição submete essa parte ao Plenário, sem atrair automaticamente toda a matéria.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-redacao-conclusiva-prazo-antes-aprovacao",
@@ -77129,10 +77151,12 @@
         "path": "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais.md",
         "section": "Liberdade de consciência e crença"
       },
-      "statement": "A garantia constitucional de assistência religiosa alcança, nos termos da lei, as entidades militares de internação coletiva.",
+      "statement": "Um hospital de uma entidade militar mantém pacientes em regime de internação coletiva, e alguns deles solicitaram assistência religiosa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA garantia constitucional de assistência religiosa alcança, nos termos da lei, as entidades militares de internação coletiva.",
       "correctAnswer": "C",
-      "explanation": "O inciso VII abrange entidades civis e militares de internação coletiva. A prestação da assistência observa os termos da lei. (Constituição Federal, art. 5º, VII.)",
-      "reviewEvidence": "Constituição Federal, art. 5º, VII — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Verifica a abrangência institucional expressa da garantia."
+      "explanation": "O inciso VII abrange entidades civis e militares de internação coletiva. A prestação da assistência observa os termos da lei. (Constituição Federal, art. 5º, VII.) No caso, o inciso VII do art. 5º abrange entidades civis e militares de internação coletiva.",
+      "reviewEvidence": "Constituição Federal, art. 5º, VII — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Verifica a abrangência institucional expressa da garantia.",
+      "enunciadoAnterior": "A garantia constitucional de assistência religiosa alcança, nos termos da lei, as entidades militares de internação coletiva.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-domicilio-socorro-noturno",
@@ -78117,10 +78141,12 @@
         "path": "3 - Materias/Direito Constitucional/01 - principios fundamentais.md",
         "section": "Art. 4º — relações internacionais"
       },
-      "statement": "Embora o racismo receba tratamento na ordem interna, seu repúdio não integra o rol de princípios constitucionais que orientam as relações internacionais do Brasil.",
+      "statement": "Ao comentar os princípios que regem as relações internacionais do Brasil, um assessor afirmou que o repúdio ao racismo, embora tratado na ordem interna, não integra o rol desses princípios.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do assessor está correta.",
       "correctAnswer": "E",
-      "explanation": "O erro está em excluir o repúdio ao racismo do rol internacional. A Constituição o inclui expressamente ao lado do repúdio ao terrorismo. (Constituição Federal, art. 4º, VIII.)",
-      "reviewEvidence": "Constituição Federal, art. 4º, VIII — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Distingue o alcance externo expresso de outras regras internas sobre racismo."
+      "explanation": "O erro está em excluir o repúdio ao racismo do rol internacional. A Constituição o inclui expressamente ao lado do repúdio ao terrorismo. (Constituição Federal, art. 4º, VIII.) No caso, a Constituição inclui o repúdio ao terrorismo e ao racismo entre os princípios das relações internacionais (art. 4º, VIII).",
+      "reviewEvidence": "Constituição Federal, art. 4º, VIII — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Distingue o alcance externo expresso de outras regras internas sobre racismo.",
+      "enunciadoAnterior": "Embora o racismo receba tratamento na ordem interna, seu repúdio não integra o rol de princípios constitucionais que orientam as relações internacionais do Brasil.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-solucao-pacifica-norma-exclusiva-guerra",
@@ -79015,10 +79041,12 @@
         "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
         "section": "Atualização normativa: EC 139/2026 e o art. 75"
       },
-      "statement": "A Constituição permite que um estado extinga seu tribunal de contas se transferir a fiscalização a outro órgão estadual que garanta continuidade do controle externo.",
+      "statement": "Um estado pretende extinguir seu tribunal de contas e transferir a fiscalização a outro órgão estadual, que garantiria a continuidade do controle externo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Constituição permite essa extinção, desde que a continuidade do controle externo seja assegurada.",
       "correctAnswer": "E",
-      "explanation": "A transferência das atividades não elimina a vedação. A Constituição reconhece a permanência dos tribunais de contas e veda expressamente sua extinção. (Constituição Federal, art. 75, caput.)",
-      "reviewEvidence": "Constituição Federal, art. 75, caput — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Distingue redistribuição de funções da vedação expressa de extinção."
+      "explanation": "A transferência das atividades não elimina a vedação. A Constituição reconhece a permanência dos tribunais de contas e veda expressamente sua extinção. (Constituição Federal, art. 75, caput.) No caso, a transferência das atividades não elimina a vedação, pois a Constituição reconhece a permanência dos tribunais de contas estaduais.",
+      "reviewEvidence": "Constituição Federal, art. 75, caput — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Distingue redistribuição de funções da vedação expressa de extinção.",
+      "enunciadoAnterior": "A Constituição permite que um estado extinga seu tribunal de contas se transferir a fiscalização a outro órgão estadual que garanta continuidade do controle externo.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-interno-metas-ppa-tres-poderes",
@@ -79073,10 +79101,12 @@
         "path": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
         "section": "União: arts. 21 e 22"
       },
-      "statement": "A execução da inspeção do trabalho é atribuição constitucional da União.",
+      "statement": "Um estado pretende assumir a execução da inspeção do trabalho em seu território.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA execução da inspeção do trabalho é atribuição constitucional da União.",
       "correctAnswer": "C",
-      "explanation": "A Constituição atribui à União a organização, a manutenção e a execução da inspeção do trabalho. (Constituição Federal, art. 21, XXIV.)",
-      "reviewEvidence": "Constituição Federal, art. 21, XXIV — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Reconhece atribuição administrativa expressa."
+      "explanation": "A Constituição atribui à União a organização, a manutenção e a execução da inspeção do trabalho. (Constituição Federal, art. 21, XXIV.) No caso, a Constituição atribui à União a organização, a manutenção e a execução da inspeção do trabalho.",
+      "reviewEvidence": "Constituição Federal, art. 21, XXIV — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Reconhece atribuição administrativa expressa.",
+      "enunciadoAnterior": "A execução da inspeção do trabalho é atribuição constitucional da União.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-propaganda-comercial-legislacao-estadual",

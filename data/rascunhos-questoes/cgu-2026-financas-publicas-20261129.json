@@ -5766,5 +5766,501 @@
       "type": "pendente",
       "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
     }
+  },
+  {
+    "id": "cgu26-fin-nov29-185",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-6591a0f3bc2748ed",
+    "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+    "theoryRefs": [
+      "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+    ],
+    "conceptId": "federalismo",
+    "mechanism": "capacidade-potencial",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um fundo de equalização utiliza arrecadação efetiva para medir capacidade fiscal. Dois municípios têm bases tributáveis equivalentes, mas um concede descontos amplos em seus tributos. A fórmula permite distinguir, sem informação adicional, baixa capacidade potencial de baixo esforço arrecadatório.",
+    "correctAnswer": "E",
+    "explanation": "A receita efetiva combina capacidade, política tributária e esforço de cobrança. Bases equivalentes podem gerar receitas diferentes. Uma estimativa padronizada do potencial, combinada com dados de arrecadação, permitiria separar melhor essas dimensões.",
+    "difficultyRationale": "Identificar a insuficiência de uma medida para distinguir duas causas.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-186",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3fe90c1472b84e6a",
+    "section": "Bens privados, públicos, de clube e recursos comuns",
+    "theoryRefs": [
+      "article:art-3fe90c1472b84e6a#Bens privados, públicos, de clube e recursos comuns"
+    ],
+    "conceptId": "bem-publico",
+    "mechanism": "exclusao-custo",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma cidade consegue identificar os moradores protegidos por uma barreira contra inundações, mas não consegue retirar a proteção das casas de quem deixa de contribuir. A identificação dos beneficiários torna a proteção economicamente excludível.",
+    "correctAnswer": "E",
+    "explanation": "Identificar usuários não equivale a impedir o benefício. A barreira protege as casas abrangidas independentemente do pagamento. Se fosse tecnicamente possível interromper a proteção individual a custo razoável, a exclusão poderia existir.",
+    "difficultyRationale": "Distinguir identificação cadastral e capacidade efetiva de exclusão.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-187",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "externalidade",
+    "mechanism": "compensacao",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma atividade produz ruído que afeta terceiros. O produtor paga compensação por unidade produzida exatamente igual ao dano marginal externo constante, e considera esse pagamento em suas decisões. Sob concorrência e sem outras distorções, o pagamento pode internalizar o dano.",
+    "correctAnswer": "C",
+    "explanation": "O pagamento acrescenta ao custo marginal privado o valor do dano marginal. Se fosse uma compensação fixa independente da produção, não alteraria o incentivo marginal da mesma maneira.",
+    "difficultyRationale": "Aplicar o critério marginal a um instrumento compensatório.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-188",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Monopólio natural: escala, custo médio e regulação",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+    ],
+    "conceptId": "regulacao",
+    "mechanism": "informacao-custos",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma agência fixa a tarifa com base nos custos declarados pela empresa regulada, sem comparar tais custos com referências independentes. A recuperação integral dos custos declarados constitui evidência suficiente de eficiência produtiva.",
+    "correctAnswer": "E",
+    "explanation": "Recuperar custos não demonstra que os recursos foram utilizados de forma eficiente. É preciso examinar custos necessários e alternativas comparáveis. Se uma avaliação demonstrasse custo mínimo para a qualidade exigida, haveria evidência de eficiência.",
+    "difficultyRationale": "Separar equilíbrio financeiro de evidência sobre eficiência.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-189",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-c0e4f8a2356b4d12",
+    "section": "Incidência econômica e elasticidades",
+    "theoryRefs": [
+      "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+    ],
+    "conceptId": "incidencia",
+    "mechanism": "quantidade-base",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em um mercado, a quantidade tributada cai de 900 para 750 unidades após a elevação de um tributo específico de 4 para 6 reais. O aumento de arrecadação é de 1.800 reais.",
+    "correctAnswer": "E",
+    "explanation": "A arrecadação inicial é 3.600 e a final 4.500. A diferença é 900. O valor 1.800 resulta de aplicar o aumento de 2 à quantidade anterior. Se a quantidade permanecesse em 900, a diferença seria 1.800.",
+    "difficultyRationale": "Comparar a arrecadação usando a base de cada período.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-190",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Equidade horizontal, vertical e neutralidade",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Equidade horizontal, vertical e neutralidade"
+    ],
+    "conceptId": "equidade",
+    "mechanism": "neutralidade-distributiva",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma cobrança fixa por contribuinte, independente do rendimento adicional, pode preservar a remuneração marginal do trabalho e, simultaneamente, representar fração maior da renda dos contribuintes mais pobres.",
+    "correctAnswer": "C",
+    "explanation": "O valor fixo não incide sobre a unidade adicional de renda, mas seu peso relativo diminui à medida que a renda aumenta. Se o tributo fosse proporcional à renda, o perfil relativo seria constante e a remuneração marginal líquida poderia mudar.",
+    "difficultyRationale": "Discriminar efeito marginal e distribuição relativa.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-191",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-59e3c20b6d784a1f",
+    "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+    "theoryRefs": [
+      "article:art-59e3c20b6d784a1f#Resultado fiscal e necessidades de financiamento: conexão indispensável"
+    ],
+    "conceptId": "resultado-fiscal",
+    "mechanism": "comparabilidade",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Duas estatísticas registram resultados primários para o mesmo período, uma expressa em moeda corrente e outra em porcentagem do PIB. A diferença entre os números comprova divergência de metodologia fiscal.",
+    "correctAnswer": "E",
+    "explanation": "As unidades são distintas. É preciso converter os valores para uma base comum antes de investigar diferenças metodológicas. Se os números convertidos ainda divergissem sob igual universo, seria pertinente investigar a causa.",
+    "difficultyRationale": "Identificar incompatibilidade de unidade antes de comparar resultados.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-192",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-6591a0f3bc2748ed",
+    "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+    "theoryRefs": [
+      "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+    ],
+    "conceptId": "transferencia",
+    "mechanism": "contrapartida-equalizacao",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um município dispõe de 40 milhões de receita própria e recebe transferência de equalização equivalente à metade da diferença positiva entre 80 milhões e sua receita própria. Outro programa oferece contrapartida federal de 1 real por real municipal aplicado em saneamento, até 10 milhões. Se o município aumentar a receita própria em 8 milhões e aplicar integralmente esse incremento em saneamento, sem aplicação anterior, seus recursos totais antes da despesa aumentarão 12 milhões.",
+    "correctAnswer": "C",
+    "explanation": "Antes, dispõe de 40+20=60. Depois, a receita é 48, a equalização 16 e a contrapartida 8, total 72. O ganho é 12. Se a contrapartida fosse limitada a 4, o ganho seria 8.",
+    "difficultyRationale": "Combinar duas fórmulas de transferência com variação da receita própria.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-193",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3fe90c1472b84e6a",
+    "section": "Bens privados, públicos, de clube e recursos comuns",
+    "theoryRefs": [
+      "article:art-3fe90c1472b84e6a#Bens privados, públicos, de clube e recursos comuns"
+    ],
+    "conceptId": "bem-publico",
+    "mechanism": "beneficio-marginal-agregado",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um bem público puro tem quantidade coletiva q, custo marginal constante de 60 e benefícios marginais individuais de 50−q e 40−q para dois beneficiários. Para quantidades em que ambos os benefícios sejam positivos, a provisão eficiente é de 30 unidades.",
+    "correctAnswer": "E",
+    "explanation": "Para bem não rival, somam-se benefícios marginais: 90−2q=60, logo q=15. Se o custo marginal fosse zero, a solução exigiria examinar a faixa em que cada benefício permanece positivo; com custo marginal de 30, q=30.",
+    "difficultyRationale": "Somar verticalmente benefícios marginais e resolver a condição eficiente.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-194",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "externalidade",
+    "mechanism": "comparacao-instrumentos",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma empresa pode reduzir uma unidade de emissão a custo marginal constante de 12, e outra a custo marginal constante de 20. Cada empresa emite inicialmente 10 unidades e pode eliminar até 10. Para reduzir a emissão total em 12 unidades, a imposição de redução uniforme de 6 unidades a cada empresa é mais barata que uma distribuição que concentre 10 unidades de redução na primeira empresa.",
+    "correctAnswer": "E",
+    "explanation": "A redução uniforme custa 6×12+6×20=192. A alternativa custa 10×12+2×20=160. Se os custos marginais fossem iguais, a diferença desapareceria.",
+    "difficultyRationale": "Comparar alocações de redução sob restrições de capacidade.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-195",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "externalidade",
+    "mechanism": "tributo-otimo",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em mercado competitivo, o benefício marginal privado é 100−2q, o custo marginal privado é 10+q e o dano marginal externo é q. A quantidade socialmente eficiente é 22,5 e um tributo unitário de 22,5 reproduz essa quantidade.",
+    "correctAnswer": "C",
+    "explanation": "A condição social é 100−2q=10+2q, logo q=22,5. O dano marginal nessa quantidade é 22,5; adicioná-lo ao custo privado reproduz a condição. Se o tributo fosse 30, a quantidade privada após tributação seria 20.",
+    "difficultyRationale": "Derivar quantidade eficiente e instrumento que descentraliza o ótimo.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-196",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Monopólio natural: escala, custo médio e regulação",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+    ],
+    "conceptId": "monopolio-natural",
+    "mechanism": "tarifa-media-equilibrio",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma rede possui custo total C(q)=100+q e demanda inversa P=21−q. Uma tarifa uniforme de 6, com demanda atendida conforme essa curva, permite recuperar integralmente o custo total.",
+    "correctAnswer": "E",
+    "explanation": "A tarifa 6 implica q=15, receita 90 e custo 115. Há déficit de 25. Uma tarifa 11 implica q=10, receita 110 e custo 110. O preço de equilíbrio financeiro deve considerar a quantidade demandada.",
+    "difficultyRationale": "Determinar a demanda induzida pela tarifa e testar cobertura de custos.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-197",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-c0e4f8a2356b4d12",
+    "section": "Incidência econômica e elasticidades",
+    "theoryRefs": [
+      "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+    ],
+    "conceptId": "incidencia",
+    "mechanism": "receita-otimo",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em um mercado com demanda inversa Pc=100−q e oferta inversa Pp=20+q, o imposto específico t gera quantidade de equilíbrio q=40−t/2. Entre os impostos de 20 e 60, o de 60 produz arrecadação maior.",
+    "correctAnswer": "E",
+    "explanation": "Para t=20, q=30 e receita 600. Para t=60, q=10 e receita também 600. Com t=40, q=20 e receita 800. Uma alíquota maior não garante receita maior.",
+    "difficultyRationale": "Aplicar uma função de quantidade dependente da alíquota e comparar receitas.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-198",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-59e3c20b6d784a1f",
+    "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+    "theoryRefs": [
+      "article:art-59e3c20b6d784a1f#Resultado fiscal e necessidades de financiamento: conexão indispensável"
+    ],
+    "conceptId": "nfsp",
+    "mechanism": "resultado-primario-ajustes",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A dívida líquida inicial de um agregado é 300 bilhões e a final 345 bilhões. Um ajuste de avaliação negativo de 5 bilhões reduz o estoque sem integrar o resultado fiscal, e os juros nominais líquidos somam 35 bilhões. Sem outros ajustes, a necessidade primária de financiamento é de 15 bilhões, com déficit positivo.",
+    "correctAnswer": "C",
+    "explanation": "A variação observada é 45. Retirando o ajuste negativo, o nominal é 45−(−5)=50. O primário é 50−35=15. Se o ajuste fosse positivo em 5, seria 5.",
+    "difficultyRationale": "Interpretar ajuste negativo e recuperar o saldo primário.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-199",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-9be1a39d536a47ea",
+    "section": "Estrutura interna",
+    "theoryRefs": [
+      "article:art-9be1a39d536a47ea#Estrutura interna"
+    ],
+    "conceptId": "divida-pib",
+    "mechanism": "cenario-choque",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um país inicia o ano com dívida de 600 bilhões e PIB de 1.000 bilhões. Os juros são 48 bilhões, o superávit primário é 18 bilhões e o PIB final é 1.050 bilhões. Um ajuste patrimonial adicional positivo de 10 bilhões ainda permite manter a razão dívida/PIB inicial.",
+    "correctAnswer": "E",
+    "explanation": "Sem ajuste, o estoque é 630, exatamente 60% do PIB final. Com ajuste, chega a 640, ou 60,95%. Para estabilizar a razão após o ajuste, o superávit deveria ser 28 bilhões.",
+    "difficultyRationale": "Avaliar uma mudança de cenário sobre uma condição de estabilização.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-200",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-59e3c20b6d784a1f",
+    "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+    "theoryRefs": [
+      "article:art-59e3c20b6d784a1f#Resultado fiscal e necessidades de financiamento: conexão indispensável"
+    ],
+    "conceptId": "sustentabilidade",
+    "mechanism": "liquidez-estoque",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um governo deve amortizar 100 bilhões em títulos no próximo mês e possui disponibilidades de 70 bilhões. No mês, prevê superávit primário de 20 bilhões e juros de 10 bilhões, todos com efeito imediato no caixa. Sem outros fluxos ou reservas, precisa obter 10 bilhões adicionais para realizar todos os pagamentos.",
+    "correctAnswer": "E",
+    "explanation": "As disponibilidades após receitas e despesas primárias e juros são 70+20−10=80. Para amortizar 100, faltam 20. Se os juros fossem nulos, faltariam 10. Amortização do principal é necessidade de caixa distinta do resultado primário.",
+    "difficultyRationale": "Combinar caixa, resultado primário, juros e amortização.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
   }
 ]

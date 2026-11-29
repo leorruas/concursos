@@ -38,6 +38,8 @@
     .results-button.primary{background:var(--accent-blue);color:var(--bg);border-color:var(--accent-blue);font-weight:600}
     .results-controls button:hover,.results-button:hover{background:var(--accent-blue-alpha-15)}
     .results-button.primary:hover{background:var(--accent-blue-hover)}
+    .study-topbar__links #results-nav-login,.study-topbar__links #results-nav-login:visited{color:var(--bg);background:var(--accent-blue);border-color:var(--accent-blue);font-weight:700;text-transform:none}
+    .study-topbar__links #results-nav-login:hover{color:var(--bg);background:var(--accent-blue-hover);border-color:var(--accent-blue-hover)}
     .results-status{min-height:1.5em;color:var(--muted);font-size:13px;line-height:1.5;margin-bottom:28px}
     .results-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid color-mix(in srgb,var(--text) 40%,transparent);margin:35px 0 75px}
     .results-stat{padding:20px 12px 18px 0;background:transparent;border:0;border-bottom:1px solid color-mix(in srgb,var(--text) 20%,transparent);min-width:0}
@@ -179,7 +181,7 @@
 </head>
 <body>
   <main class="results-layout">
-    <nav class="study-topbar" data-active="results" aria-label="Ferramentas de estudo"><a class="study-topbar__brand" data-study-nav="library" href="index.html">concursos <span>• leorruas</span></a><div class="study-topbar__links"><a data-study-nav="library" href="index.html">biblioteca</a><a data-study-nav="glossary" href="index.html#/glossario?concurso=camara-2026">glossário</a><a data-study-nav="flashcards" href="flashcards.html">flashcards</a><a data-study-nav="questions" href="questoes.html">questões</a><a data-study-nav="results" href="resultados.html">meus resultados</a><button type="button" id="results-theme">modo claro</button></div></nav>
+    <nav class="study-topbar" data-active="results" aria-label="Ferramentas de estudo"><a class="study-topbar__brand" data-study-nav="library" href="index.html">concursos <span>• leorruas</span></a><div class="study-topbar__links"><a data-study-nav="library" href="index.html">biblioteca</a><a data-study-nav="glossary" href="index.html#/glossario?concurso=camara-2026">glossário</a><a data-study-nav="flashcards" href="flashcards.html">flashcards</a><a data-study-nav="questions" href="questoes.html">questões</a><a data-study-nav="results" href="resultados.html">meus resultados</a><a id="results-nav-login" href="https://concurso-estudo.leoruas.workers.dev/v1/login/github?return=%2Fresultados.html">Entrar com GitHub</a><button type="button" id="results-theme">modo claro</button></div></nav>
     <p class="results-kicker">acompanhamento privado de estudo</p>
     <h1 class="results-title">meus resultados</h1>
     <p class="results-explain">Seu próximo estudo, suas revisões e seu progresso.</p>

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29sep-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-9f63c2e71a4b508d",
+    "section": "Origem teórica e diferenças entre autores",
+    "theoryRefs": [
+      "article:art-9f63c2e71a4b508d#Origem teórica e diferenças entre autores"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/21 - separacao de poderes freios e contrapesos.md",
+      "section": "Origem teórica e diferenças entre autores"
+    },
+    "conceptId": "sistemas-eleitorais-locke-federativo",
+    "mechanism": "locke-federativo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de separação de Poderes e freios e contrapesos, julgue os itens a seguir.\n\nPara Locke, o poder federativo corresponde ao Poder Judiciário e se identifica com o federalismo territorial contemporâneo, sendo o Legislativo e o Executivo os dois outros poderes que ele distingue.",
+    "correctAnswer": "E",
+    "explanation": "Locke distingue o poder legislativo, o executivo e o federativo, este relacionado à condução de relações externas, guerra e paz. O federativo não é Judiciário nem equivale ao federalismo territorial contemporâneo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sep-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-9f63c2e71a4b508d",
+    "section": "Origem teórica e diferenças entre autores",
+    "theoryRefs": [
+      "article:art-9f63c2e71a4b508d#Origem teórica e diferenças entre autores"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/21 - separacao de poderes freios e contrapesos.md",
+      "section": "Origem teórica e diferenças entre autores"
+    },
+    "conceptId": "sistemas-eleitorais-montesquieu-isolamento",
+    "mechanism": "montesquieu-isolamento",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de separação de Poderes e freios e contrapesos, julgue os itens a seguir.\n\nEm Montesquieu, a prevenção do arbítrio exige que os três órgãos sejam hermeticamente isolados, sem qualquer controle recíproco, e o argumento é de natureza institucional, voltado a organizar o poder de modo a conter a concentração.",
+    "correctAnswer": "E",
+    "explanation": "A segunda parte está correta: o argumento é institucional e busca prevenir o arbítrio pela contenção do poder. O erro é ler a separação como isolamento absoluto: a organização permite contenção recíproca.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sep-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-9f63c2e71a4b508d",
+    "section": "Origem teórica e diferenças entre autores",
+    "theoryRefs": [
+      "article:art-9f63c2e71a4b508d#Origem teórica e diferenças entre autores"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/21 - separacao de poderes freios e contrapesos.md",
+      "section": "Origem teórica e diferenças entre autores"
+    },
+    "conceptId": "sistemas-eleitorais-madison-federalistas",
+    "mechanism": "madison-federalistas",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de separação de Poderes e freios e contrapesos, julgue os itens a seguir.\n\nNos textos nº 47, 48 e 51 de O Federalista, a separação não exige departamentos absolutamente desconectados, pois o nº 48 ressalta a necessidade de controle constitucional recíproco e o nº 51 propõe mecanismos internos de limitação, sem equiparar freios e contrapesos a comando hierárquico.",
+    "correctAnswer": "C",
+    "explanation": "Madison e os Federalistas projetam controles internos entre departamentos, com conexão regulada. Freios e contrapesos não são comando hierárquico, e sim limites mútuos entre instituições que mantêm interesses próprios de contenção. As afirmações estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sep-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-9f63c2e71a4b508d",
+    "section": "Função típica, função atípica e competência constitucional",
+    "theoryRefs": [
+      "article:art-9f63c2e71a4b508d#Função típica, função atípica e competência constitucional"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/21 - separacao de poderes freios e contrapesos.md",
+      "section": "Função típica, função atípica e competência constitucional"
+    },
+    "conceptId": "sistemas-eleitorais-funcao-tipica-atipica",
+    "mechanism": "funcao-tipica-atipica",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de separação de Poderes e freios e contrapesos, julgue os itens a seguir.\n\nFunção atípica é a atividade de natureza semelhante à típica de outro Poder, exercida em hipóteses constitucionalmente admitidas, como a administração de pessoal e serviços pelos tribunais, e a caracterização das funções típicas não substitui a enumeração constitucional de competências.",
+    "correctAnswer": "C",
+    "explanation": "As funções típicas são caracterização pedagógica; a competência é a enumerada na Constituição. Os tribunais administram pessoal e serviços e elaboram regimentos, nos termos constitucionais. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sep-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-9f63c2e71a4b508d",
+    "section": "Função típica, função atípica e competência constitucional",
+    "theoryRefs": [
+      "article:art-9f63c2e71a4b508d#Função típica, função atípica e competência constitucional"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/21 - separacao de poderes freios e contrapesos.md",
+      "section": "Função típica, função atípica e competência constitucional"
+    },
+    "conceptId": "sistemas-eleitorais-harmonia-autonomia",
+    "mechanism": "harmonia-autonomia",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de separação de Poderes e freios e contrapesos, julgue os itens a seguir.\n\nIndependência orgânica implica exclusividade material das funções de cada Poder, a harmonia pressupõe concordância permanente entre eles, e a autonomia assegura imunidade a controles de fiscalização, motivação e revisão.",
+    "correctAnswer": "E",
+    "explanation": "As competências se cruzam de maneira regulada, a divergência sobre orçamento, veto ou constitucionalidade pode fazer parte do funcionamento normal e a autonomia não é imunidade a controles. Os três equívocos estão na afirmação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sep-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-9f63c2e71a4b508d",
+    "section": "Função típica, função atípica e competência constitucional",
+    "theoryRefs": [
+      "article:art-9f63c2e71a4b508d#Função típica, função atípica e competência constitucional"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/21 - separacao de poderes freios e contrapesos.md",
+      "section": "Função típica, função atípica e competência constitucional"
+    },
+    "conceptId": "sistemas-eleitorais-art-49-v-sustar",
+    "mechanism": "art-49-v-sustar",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de separação de Poderes e freios e contrapesos, julgue os itens a seguir.\n\nCompete ao Congresso Nacional, e não somente a uma de suas Casas, sustar os atos normativos do Executivo que exorbitem do poder regulamentar ou dos limites da delegação legislativa, hipótese de controle político-normativo prevista no art. 49, V, da Constituição.",
+    "correctAnswer": "C",
+    "explanation": "O art. 49 trata das competências exclusivas do Congresso Nacional; a Câmara tem competências privativas no art. 51 e o Senado no art. 52. Trocar o órgão é o distrator típico, e o item atribui o ato ao órgão correto.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sep-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-9f63c2e71a4b508d",
+    "section": "Função típica, função atípica e competência constitucional",
+    "theoryRefs": [
+      "article:art-9f63c2e71a4b508d#Função típica, função atípica e competência constitucional"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/21 - separacao de poderes freios e contrapesos.md",
+      "section": "Função típica, função atípica e competência constitucional"
+    },
+    "conceptId": "sistemas-eleitorais-crime-responsabilidade",
+    "mechanism": "crime-responsabilidade",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de separação de Poderes e freios e contrapesos, julgue os itens a seguir.\n\nO presidente da República é julgado por crime de responsabilidade pela Câmara dos Deputados, após autorização do Senado Federal, procedimento que se confunde com o voto de desconfiança do sistema parlamentarista.",
+    "correctAnswer": "E",
+    "explanation": "A Câmara autoriza a instauração e o Senado julga (arts. 51, I; 52, I; 85 e 86). O item inverte os papéis, e o procedimento de responsabilização político-jurídica não se confunde com simples voto de desconfiança.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sep-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-9f63c2e71a4b508d",
+    "section": "Freios e contrapesos: mecanismo, iniciativa, objeto e efeito",
+    "theoryRefs": [
+      "article:art-9f63c2e71a4b508d#Freios e contrapesos: mecanismo, iniciativa, objeto e efeito"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/21 - separacao de poderes freios e contrapesos.md",
+      "section": "Freios e contrapesos: mecanismo, iniciativa, objeto e efeito"
+    },
+    "conceptId": "sistemas-eleitorais-veto-nao-anulacao",
+    "mechanism": "veto-nao-anulacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de separação de Poderes e freios e contrapesos, julgue os itens a seguir.\n\nO veto é recusa presidencial à aprovação do projeto, submetida à apreciação legislativa, e não anulação judicial da lei, ao passo que a sanção é concordância com o projeto, não declaração de sua constitucionalidade.",
+    "correctAnswer": "C",
+    "explanation": "O veto integra a relação institucional entre Executivo e Legislativo e pode ser apreciado pelo Congresso. A sanção não substitui o controle de constitucionalidade. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sep-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-9f63c2e71a4b508d",
+    "section": "Freios e contrapesos: mecanismo, iniciativa, objeto e efeito",
+    "theoryRefs": [
+      "article:art-9f63c2e71a4b508d#Freios e contrapesos: mecanismo, iniciativa, objeto e efeito"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/21 - separacao de poderes freios e contrapesos.md",
+      "section": "Freios e contrapesos: mecanismo, iniciativa, objeto e efeito"
+    },
+    "conceptId": "sistemas-eleitorais-judiciario-nao-legisla",
+    "mechanism": "judiciario-nao-legisla",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de separação de Poderes e freios e contrapesos, julgue os itens a seguir.\n\nO controle de constitucionalidade, por proteger a supremacia constitucional, autoriza o Judiciário a formular políticas públicas e a legislar em lugar dos agentes eleitos, e a escolha dos ministros do STF independe do presidente e do Senado.",
+    "correctAnswer": "E",
+    "explanation": "O controle de constitucionalidade pode invalidar atos normativos, mas não autoriza o Judiciário a formular políticas ou legislar em lugar dos agentes eleitos. Para os ministros do STF, o art. 101 prevê participação do presidente e do Senado na escolha.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

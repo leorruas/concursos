@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29sp-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6c29a5f8d0317be4",
+    "section": "Estrutura: seis dimensões que não são sinônimas",
+    "theoryRefs": [
+      "article:art-6c29a5f8d0317be4#Estrutura: seis dimensões que não são sinônimas"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/26 - sistemas partidarios competicao e fragmentacao.md",
+      "section": "Estrutura: seis dimensões que não são sinônimas"
+    },
+    "conceptId": "sistemas-eleitorais-fragmentacao-polarizacao",
+    "mechanism": "fragmentacao-polarizacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistemas partidários, fragmentação e institucionalização, julgue os itens a seguir.\n\nFragmentação descreve a dispersão relativa de votos ou cadeiras entre os partidos, enquanto polarização descreve a distância e o conflito entre os competidores, de modo que um sistema de dois blocos pode ser pouco fragmentado e muito polarizado.",
+    "correctAnswer": "C",
+    "explanation": "As dimensões não são sinônimas. Dois blocos muito distantes entre si geram polarização alta com fragmentação baixa; várias legendas próximas no programa geram o inverso. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sp-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6c29a5f8d0317be4",
+    "section": "Principais tipos e limites",
+    "theoryRefs": [
+      "article:art-6c29a5f8d0317be4#Principais tipos e limites"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/26 - sistemas partidarios competicao e fragmentacao.md",
+      "section": "Principais tipos e limites"
+    },
+    "conceptId": "sistemas-eleitorais-predominante-hegemonico",
+    "mechanism": "predominante-hegemonico",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistemas partidários, fragmentação e institucionalização, julgue os itens a seguir.\n\nEm Sartori, o sistema de partido predominante se caracteriza por uma legenda que vence repetidamente sob competição limitada estruturalmente, razão pela qual a permanência prolongada no governo basta, isoladamente, para classificar o sistema como hegemônico.",
+    "correctAnswer": "E",
+    "explanation": "No partido predominante a legenda obtém maiorias repetidas sob competição efetiva, e derrotá-la continua possível. No hegemônico a competição está estruturalmente limitada. A permanência é indício insuficiente sem análise das condições da disputa.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sp-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6c29a5f8d0317be4",
+    "section": "Giovanni Sartori: partidos relevantes, formato e mecânica da competição",
+    "theoryRefs": [
+      "article:art-6c29a5f8d0317be4#Giovanni Sartori: partidos relevantes, formato e mecânica da competição"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/26 - sistemas partidarios competicao e fragmentacao.md",
+      "section": "Giovanni Sartori: partidos relevantes, formato e mecânica da competição"
+    },
+    "conceptId": "sistemas-eleitorais-relevancia-chantagem",
+    "mechanism": "relevancia-chantagem",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistemas partidários, fragmentação e institucionalização, julgue os itens a seguir.\n\nUm partido pode ser relevante, na análise de Sartori, por potencial de coalizão, ao ser necessário ou plausível para compor maioria governamental, ou por potencial de pressão, quando sua presença altera estratégias e direção da competição de outras legendas, ainda que fique fora do governo.",
+    "correctAnswer": "C",
+    "explanation": "Sartori não parte da contagem de todas as siglas, mas dos partidos relevantes. As duas fontes de relevância, coalizão e pressão (blackmail potential), estão corretamente descritas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sp-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6c29a5f8d0317be4",
+    "section": "Principais tipos e limites",
+    "theoryRefs": [
+      "article:art-6c29a5f8d0317be4#Principais tipos e limites"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/26 - sistemas partidarios competicao e fragmentacao.md",
+      "section": "Principais tipos e limites"
+    },
+    "conceptId": "sistemas-eleitorais-pluralismo-polarizado",
+    "mechanism": "pluralismo-polarizado",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistemas partidários, fragmentação e institucionalização, julgue os itens a seguir.\n\nO pluralismo polarizado define-se pela presença de seis ou mais partidos, valor que funciona como limiar matemático suficiente para a classificação, dispensando a análise da distância ideológica e da mecânica da disputa.",
+    "correctAnswer": "E",
+    "explanation": "Seis ou mais partidos relevantes é orientação histórica, não limiar matemático. O pluralismo polarizado combina multiplicidade relevante com alta distância ideológica, oposições bilaterais e competição centrífuga, e pode haver partidos antissistema.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sp-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6c29a5f8d0317be4",
+    "section": "Giovanni Sartori: partidos relevantes, formato e mecânica da competição",
+    "theoryRefs": [
+      "article:art-6c29a5f8d0317be4#Giovanni Sartori: partidos relevantes, formato e mecânica da competição"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/26 - sistemas partidarios competicao e fragmentacao.md",
+      "section": "Giovanni Sartori: partidos relevantes, formato e mecânica da competição"
+    },
+    "conceptId": "sistemas-eleitorais-antissistema-oposicao",
+    "mechanism": "antissistema-oposicao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistemas partidários, fragmentação e institucionalização, julgue os itens a seguir.\n\nUm partido pode opor-se fortemente ao governo e continuar reconhecendo a legitimidade do regime democrático, pois a categoria antissistema, em Sartori, refere-se a questionar a legitimidade da ordem política, e não ao mero voto contrário a um projeto.",
+    "correctAnswer": "C",
+    "explanation": "Oposição não é o mesmo que antissistema. A categoria de Sartori diz respeito à legitimidade da ordem política e do regime, e não ao voto contrário a um projeto ou à crítica severa ao governo de plantão. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sp-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6c29a5f8d0317be4",
+    "section": "Laakso e Taagepera: número efetivo de partidos",
+    "theoryRefs": [
+      "article:art-6c29a5f8d0317be4#Laakso e Taagepera: número efetivo de partidos"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/26 - sistemas partidarios competicao e fragmentacao.md",
+      "section": "Laakso e Taagepera: número efetivo de partidos"
+    },
+    "conceptId": "sistemas-eleitorais-nep-calculo",
+    "mechanism": "nep-calculo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistemas partidários, fragmentação e institucionalização, julgue os itens a seguir.\n\nNo cálculo do número efetivo de partidos, as proporções são elevadas ao quadrado e somadas, e o NEP é o inverso dessa soma; assim, quatro legendas com 70%, 10%, 10% e 10% dos votos geram NEP de aproximadamente 1,92, valor que não indica a existência de 1,92 partidos físicos.",
+    "correctAnswer": "C",
+    "explanation": "NEP = 1/Σp². Com 0,70² + 3×0,10² = 0,52, o NEP é cerca de 1,92: o peso agregado equivale a menos de dois partidos de mesmo tamanho. O número não representa partidos físicos. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sp-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6c29a5f8d0317be4",
+    "section": "Dispersão eleitoral e parlamentar podem divergir",
+    "theoryRefs": [
+      "article:art-6c29a5f8d0317be4#Dispersão eleitoral e parlamentar podem divergir"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/26 - sistemas partidarios competicao e fragmentacao.md",
+      "section": "Dispersão eleitoral e parlamentar podem divergir"
+    },
+    "conceptId": "sistemas-eleitorais-nep-eleitoral-parlamentar",
+    "mechanism": "nep-eleitoral-parlamentar",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistemas partidários, fragmentação e institucionalização, julgue os itens a seguir.\n\nO número efetivo de partidos calculado com base nos votos é sempre igual ao calculado com base nas cadeiras, pois a conversão de votos em cadeiras não altera a dispersão, razão pela qual dispensa informar a base de cálculo.",
+    "correctAnswer": "E",
+    "explanation": "Informar a base é obrigatório: com votos de 40%, 30%, 20% e 10%, o NEP eleitoral é cerca de 3,33; com cadeiras de 60%, 30%, 10% e 0%, o NEP parlamentar é cerca de 2,17. A conversão pode reduzir a fragmentação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sp-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6c29a5f8d0317be4",
+    "section": "Pedersen: volatilidade e mudança entre eleições",
+    "theoryRefs": [
+      "article:art-6c29a5f8d0317be4#Pedersen: volatilidade e mudança entre eleições"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/26 - sistemas partidarios competicao e fragmentacao.md",
+      "section": "Pedersen: volatilidade e mudança entre eleições"
+    },
+    "conceptId": "sistemas-eleitorais-volatilidade-agregada",
+    "mechanism": "volatilidade-agregada",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistemas partidários, fragmentação e institucionalização, julgue os itens a seguir.\n\nPelo índice de Pedersen, se um partido passa de 50% para 40% dos votos, outro de 30% para 35% e outro de 20% para 25%, a volatilidade é de 10 pontos percentuais, e esse resultado agregado não permite saber qual eleitor individual mudou de partido.",
+    "correctAnswer": "C",
+    "explanation": "V é a metade da soma das diferenças absolutas: (10+5+5)/2 = 10 pontos. O índice mostra mudança agregada, não troca individual. Volatilidade nula não prova fidelidade individual, pois mudanças podem se compensar.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29sp-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6c29a5f8d0317be4",
+    "section": "Mainwaring e Scully: institucionalização do sistema partidário",
+    "theoryRefs": [
+      "article:art-6c29a5f8d0317be4#Mainwaring e Scully: institucionalização do sistema partidário"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/26 - sistemas partidarios competicao e fragmentacao.md",
+      "section": "Mainwaring e Scully: institucionalização do sistema partidário"
+    },
+    "conceptId": "sistemas-eleitorais-institucionalizacao-quatro",
+    "mechanism": "institucionalizacao-quatro",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sistemas partidários, fragmentação e institucionalização, julgue os itens a seguir.\n\nPara Mainwaring e Scully, a institucionalização do sistema partidário exige ausência de alternância no poder, e a estabilidade da competição eleitoral basta, por si só, para diagnosticar um sistema institucionalizado e democrático.",
+    "correctAnswer": "E",
+    "explanation": "A institucionalização tem quatro dimensões: estabilidade da competição, raízes na sociedade, legitimidade e solidez das organizações. Não significa ausência de alternância, e estabilidade não equivale a democracia; pode haver competição estável com fraco enraizamento social.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29sp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

@@ -1,0 +1,202 @@
+{
+  "sourceBlob": "fceb7d6d5cea46c7954b0a409da67715030c91d6",
+  "status": "propostas não incorporadas",
+  "proposals": [
+    {
+      "id": "cgu26-fin-nov29-044",
+      "statement": "Em um mercado com demanda inversa Pc=120−2Q e oferta inversa Pp=20+2Q, um imposto unitário de 20 reduz a quantidade de equilíbrio de 25 para 20. Nessas condições, o governo pode arrecadar 500 unidades monetárias com esse imposto.",
+      "answer": "E",
+      "reason": "A possibilidade é falsa sob as condições fixadas: arrecadação de 400."
+    },
+    {
+      "id": "cgu26-fin-nov29-075",
+      "statement": "Um país inicia o exercício com dívida de 500 bilhões e PIB de 1.000 bilhões. Os juros nominais somam 25 bilhões, o déficit primário é de 5 bilhões e o PIB nominal cresce 8%. Na ausência de outros ajustes, pode-se concluir que a razão dívida/PIB aumenta.",
+      "answer": "E",
+      "reason": "A inferência é falsa: a razão cai para 49,07%."
+    },
+    {
+      "id": "cgu26-fin-nov29-141",
+      "statement": "Uma atividade apresenta efeito externo marginal líquido de 30−Q, benefício privado marginal de 90−Q e custo marginal de 40. A quantidade eficiente é 40. Sob essas hipóteses, o regulador pode implementar esse resultado mediante subsídio positivo de 10 por unidade.",
+      "answer": "E",
+      "reason": "A condição marginal exige tributo de 10, não subsídio; substitui a proposta anterior."
+    },
+    {
+      "id": "cgu26-fin-nov29-164",
+      "statement": "Em um agregado simplificado, passivos financeiros sobem de 700 para 750 e ativos dedutíveis de 180 para 200. Do aumento da dívida líquida, 8 decorrem de ajuste patrimonial positivo alheio ao resultado fiscal. Sem outros ajustes, pode-se apurar necessidade nominal de financiamento de 30, com déficit positivo.",
+      "answer": "E",
+      "reason": "A apuração correta é 22."
+    },
+    {
+      "id": "cgu26-fin-nov29-180",
+      "statement": "Em mercado competitivo com demanda inversa Pc=90−Q e oferta inversa Pp=10+3Q, um imposto unitário de 20 reduz o equilíbrio de 20 para 15 unidades. Com esses dados, pode-se atribuir aos compradores três quartos do ônus unitário.",
+      "answer": "E",
+      "reason": "A parcela dos compradores é um quarto."
+    },
+    {
+      "id": "cgu26-fin-nov29-197",
+      "statement": "Em um mercado com demanda inversa Pc=100−q e oferta inversa Pp=20+q, o imposto específico t gera quantidade de equilíbrio q=40−t/2. O governo pode obter arrecadação maior elevando o imposto de 20 para 60, mantidas essas curvas.",
+      "answer": "E",
+      "reason": "As duas arrecadações são iguais a 600."
+    },
+    {
+      "id": "cgu26-fin-nov29-199",
+      "statement": "Um país inicia o ano com dívida de 600 bilhões e PIB de 1.000 bilhões. Os juros são 48 bilhões, o superávit primário é 18 bilhões e o PIB final é 1.050 bilhões. Com ajuste patrimonial adicional positivo de 10 bilhões e sem outros fatores, pode-se manter a razão dívida/PIB inicial sem alterar o superávit.",
+      "answer": "E",
+      "reason": "A razão sobe para 60,95%; exige superávit de 28."
+    },
+    {
+      "id": "cgu26-fin-nov29-184",
+      "statement": "Uma estatística de financiamento registra aumento de 50 bilhões na dívida líquida, dos quais 14 decorrem de ajuste de avaliação positivo. Os juros nominais líquidos são 21 bilhões. Sem outros ajustes, pode-se apurar necessidade primária de financiamento de 29 bilhões, com déficit positivo.",
+      "answer": "E",
+      "reason": "A necessidade primária é 15."
+    }
+  ],
+  "simulation": {
+    "before": [
+      {
+        "k": "necessariamente",
+        "n": 1,
+        "c": 0,
+        "rate": 0,
+        "flag": false
+      },
+      {
+        "k": "sempre",
+        "n": 0,
+        "c": 0,
+        "rate": null,
+        "flag": false
+      },
+      {
+        "k": "apenas/somente/exclusivamente",
+        "n": 13,
+        "c": 6,
+        "rate": 0.46153846153846156,
+        "flag": false
+      },
+      {
+        "k": "basta/dispensa/prescinde",
+        "n": 3,
+        "c": 1,
+        "rate": 0.3333333333333333,
+        "flag": false
+      },
+      {
+        "k": "nunca/jamais",
+        "n": 0,
+        "c": 0,
+        "rate": null,
+        "flag": false
+      },
+      {
+        "k": "qualquer",
+        "n": 1,
+        "c": 0,
+        "rate": 0,
+        "flag": false
+      },
+      {
+        "k": "todo/todos/todas",
+        "n": 17,
+        "c": 9,
+        "rate": 0.5294117647058824,
+        "flag": false
+      },
+      {
+        "k": "pode/poderá",
+        "n": 35,
+        "c": 33,
+        "rate": 0.9428571428571428,
+        "flag": true
+      },
+      {
+        "k": "deve/deverá",
+        "n": 3,
+        "c": 0,
+        "rate": 0,
+        "flag": false
+      },
+      {
+        "k": "ainda que/mesmo que",
+        "n": 14,
+        "c": 12,
+        "rate": 0.8571428571428571,
+        "flag": false
+      }
+    ],
+    "after": [
+      {
+        "k": "necessariamente",
+        "n": 1,
+        "c": 0,
+        "rate": 0,
+        "flag": false
+      },
+      {
+        "k": "sempre",
+        "n": 0,
+        "c": 0,
+        "rate": null,
+        "flag": false
+      },
+      {
+        "k": "apenas/somente/exclusivamente",
+        "n": 12,
+        "c": 5,
+        "rate": 0.4166666666666667,
+        "flag": false
+      },
+      {
+        "k": "basta/dispensa/prescinde",
+        "n": 2,
+        "c": 0,
+        "rate": 0,
+        "flag": false
+      },
+      {
+        "k": "nunca/jamais",
+        "n": 0,
+        "c": 0,
+        "rate": null,
+        "flag": false
+      },
+      {
+        "k": "qualquer",
+        "n": 1,
+        "c": 0,
+        "rate": 0,
+        "flag": false
+      },
+      {
+        "k": "todo/todos/todas",
+        "n": 17,
+        "c": 9,
+        "rate": 0.5294117647058824,
+        "flag": false
+      },
+      {
+        "k": "pode/poderá",
+        "n": 24,
+        "c": 14,
+        "rate": 0.5833333333333334,
+        "flag": false
+      },
+      {
+        "k": "deve/deverá",
+        "n": 3,
+        "c": 0,
+        "rate": 0,
+        "flag": false
+      },
+      {
+        "k": "ainda que/mesmo que",
+        "n": 11,
+        "c": 9,
+        "rate": 0.8181818181818182,
+        "flag": false
+      }
+    ]
+  },
+  "uniqueProposalsSimulated": 27,
+  "warning": "A aprovação do limiar não demonstra validade didática. A fórmula repetida pode-se apurar/concluir deve ser revista para evitar nova pista; não executado CLI."
+}

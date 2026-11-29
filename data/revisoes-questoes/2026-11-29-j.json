@@ -1,0 +1,66 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Reescrita como caso Cebraspe de itens ainda não respondidos (IDs conferidos no D1); ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-revisao-prestacao-de-saude-requer-estrutura-e-politicas",
+      "correctAnswer": "C",
+      "statement": "Discute-se, em audiência pública, como o poder público deve implementar o direito à saúde previsto na Constituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO direito à saúde gera deveres para o poder público cuja implementação exige políticas, serviços e organização dos recursos.",
+      "explanationAppend": "No caso, o direito à saúde não se concretiza apenas com a ausência de interferência estatal, e exige ações positivas do Estado."
+    },
+    {
+      "id": "cam-revisao-direito-prestacional-nao-pressupoe-recursos-ilimitados",
+      "correctAnswer": "E",
+      "statement": "Em ação judicial sobre direito social, o autor sustentou que, por terem caráter prestacional, os meios materiais necessários à execução dos direitos sociais são, por definição, ilimitados.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese do autor está correta.",
+      "explanationAppend": "No caso, os direitos sociais geram deveres positivos para o Estado, mas isso não significa que os recursos para cumpri-los sejam ilimitados."
+    },
+    {
+      "id": "cam-revisao-autonomia-do-mp-coexiste-com-tres-poderes",
+      "correctAnswer": "C",
+      "statement": "Um jurista afirmou que a autonomia funcional e administrativa do Ministério Público compromete a organização do Estado em três Poderes.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA autonomia do Ministério Público é compatível com a organização constitucional em Legislativo, Executivo e Judiciário.",
+      "explanationAppend": "No caso, o art. 2º enumera os três Poderes da União, e a autonomia do Ministério Público coexiste com essa organização."
+    },
+    {
+      "id": "cam-revisao-autonomia-do-mp-nao-cria-quarto-poder",
+      "correctAnswer": "E",
+      "statement": "Um comentarista afirmou que a autonomia funcional e administrativa do Ministério Público faz dele o quarto Poder da União.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação está de acordo com a classificação da Constituição.",
+      "explanationAppend": "No caso, a Constituição mantém três Poderes, e o Ministério Público é instituição autônoma, mas não é um quarto Poder."
+    },
+    {
+      "id": "cam-revisao-sigilo-do-voto-nao-torna-secreta-arguicao-do-diretor",
+      "correctAnswer": "E",
+      "statement": "O Senado Federal examina a indicação de um diretor do Banco Central e a de um chefe de missão diplomática de caráter permanente.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA arguição do indicado a diretor do Banco Central deve ocorrer em sessão secreta, assim como a do chefe de missão diplomática permanente.",
+      "explanationAppend": "No caso, a indicação de diretor do Banco Central é examinada após arguição pública, e o sigilo do voto não torna secreta a arguição."
+    },
+    {
+      "id": "cam-revisao-julgamento-presidencial-no-senado-presidido-pelo-stf",
+      "correctAnswer": "C",
+      "statement": "Foi instaurado processo por crime de responsabilidade contra o Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO julgamento cabe ao Senado Federal, sob a presidência do Presidente do Supremo Tribunal Federal.",
+      "explanationAppend": "No caso, nos crimes de responsabilidade do Presidente da República, o Senado julga, e o Presidente do STF preside a sessão."
+    },
+    {
+      "id": "cam-revisao-presidir-julgamento-nao-transfere-competencia-ao-stf",
+      "correctAnswer": "E",
+      "statement": "Em processo por crime de responsabilidade contra o Presidente da República, o Presidente do Supremo Tribunal Federal preside a sessão do Senado. Um assessor conclui que, por isso, o julgamento é de competência do plenário do STF.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA conclusão do assessor está correta.",
+      "explanationAppend": "No caso, presidir a sessão não transfere a competência de julgar, que permanece com o Senado Federal."
+    },
+    {
+      "id": "cam-revisao-pluralismo-no-artigo-quarto-em-vez-do-primeiro",
+      "correctAnswer": "E",
+      "statement": "Um parecer afirma que o pluralismo político aparece na Constituição apenas como princípio das relações internacionais, previsto no art. 4º, sem integrar os fundamentos do art. 1º.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do parecer está correta.",
+      "explanationAppend": "No caso, o pluralismo político é fundamento da República, previsto no art. 1º, V, e o art. 4º trata de outros princípios das relações internacionais."
+    },
+    {
+      "id": "cam-revisao-piso-de-oito-nao-padroniza-todas-as-bancadas",
+      "correctAnswer": "E",
+      "statement": "Um parecer sustenta que o piso constitucional de oito deputados por estado e pelo Distrito Federal determina que todas essas bancadas tenham exatamente oito deputados.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do parecer está correta.",
+      "explanationAppend": "No caso, o art. 45, § 1º, distribui as cadeiras proporcionalmente à população, respeitado o mínimo de oito e o máximo de setenta por unidade."
+    },
+    {
+      "id": "cam-revisao-vontade-expressa-nao-remove-ressalva-de-apatridia",
+      "correctAnswer": "E",
+      "statement": "Uma pessoa que possui apenas a nacionalidade brasileira requereu a perda dessa nacionalidade, aceitando expressamente tornar-se apátrida.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA autoridade pode declarar a perda a pedido, desde que a pessoa aceite expressamente ficar apátrida.",
+      "explanationAppend": "No caso, a perda a pedido expresso não pode ser declarada quando deixaria a pessoa sem qualquer nacionalidade."
+    }
+  ]
+}

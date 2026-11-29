@@ -11125,10 +11125,12 @@
         "path": "3 - Materias/Direito Constitucional/03 - direitos sociais.md",
         "section": "2. Caráter Prestacional (Prestações Positivas)"
       },
-      "statement": "A previsão constitucional do direito à saúde gera deveres para o poder público cuja implementação exige políticas, serviços e organização dos recursos.",
+      "statement": "Discute-se, em audiência pública, como o poder público deve implementar o direito à saúde previsto na Constituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO direito à saúde gera deveres para o poder público cuja implementação exige políticas, serviços e organização dos recursos.",
       "correctAnswer": "C",
-      "explanation": "O direito à saúde não se concretiza apenas com a ausência de interferência estatal: exige políticas públicas, estrutura e serviços capazes de reduzir riscos e permitir acesso às ações de saúde (Constituição, art. 196). Por isso, o item está certo ao associar a garantia à implementação de políticas sociais e econômicas. A regra não promete risco zero nem atendimento de qualquer demanda sem critérios; exige atuação pública organizada para promover, proteger e recuperar a saúde, com acesso universal e igualitário.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 6º e 196. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "O direito à saúde não se concretiza apenas com a ausência de interferência estatal: exige políticas públicas, estrutura e serviços capazes de reduzir riscos e permitir acesso às ações de saúde (Constituição, art. 196). Por isso, o item está certo ao associar a garantia à implementação de políticas sociais e econômicas. A regra não promete risco zero nem atendimento de qualquer demanda sem critérios; exige atuação pública organizada para promover, proteger e recuperar a saúde, com acesso universal e igualitário. No caso, o direito à saúde não se concretiza apenas com a ausência de interferência estatal, e exige ações positivas do Estado.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 6º e 196. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "A previsão constitucional do direito à saúde gera deveres para o poder público cuja implementação exige políticas, serviços e organização dos recursos.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -11153,10 +11155,12 @@
         "path": "3 - Materias/Direito Constitucional/03 - direitos sociais.md",
         "section": "2. Caráter Prestacional (Prestações Positivas)"
       },
-      "statement": "O reconhecimento constitucional do caráter prestacional dos direitos sociais permite concluir que os meios materiais necessários à sua execução são, por definição, ilimitados.",
+      "statement": "Em ação judicial sobre direito social, o autor sustentou que, por terem caráter prestacional, os meios materiais necessários à execução dos direitos sociais são, por definição, ilimitados.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese do autor está correta.",
       "correctAnswer": "E",
-      "explanation": "Direitos sociais, como saúde, geram deveres positivos para o Estado: é preciso organizar políticas, serviços e ações para torná-los acessíveis. Isso não significa que os recursos públicos sejam ilimitados, nem permite concluir que qualquer pedido individual será atendido sem considerar as regras aplicáveis. O art. 196, por exemplo, garante a saúde por meio de políticas sociais e econômicas e de acesso universal e igualitário. O item está errado porque transforma a existência de deveres de implementação em afirmação de recursos materiais sem limite.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 6º e 196. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "Direitos sociais, como saúde, geram deveres positivos para o Estado: é preciso organizar políticas, serviços e ações para torná-los acessíveis. Isso não significa que os recursos públicos sejam ilimitados, nem permite concluir que qualquer pedido individual será atendido sem considerar as regras aplicáveis. O art. 196, por exemplo, garante a saúde por meio de políticas sociais e econômicas e de acesso universal e igualitário. O item está errado porque transforma a existência de deveres de implementação em afirmação de recursos materiais sem limite. No caso, os direitos sociais geram deveres positivos para o Estado, mas isso não significa que os recursos para cumpri-los sejam ilimitados.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 6º e 196. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "O reconhecimento constitucional do caráter prestacional dos direitos sociais permite concluir que os meios materiais necessários à sua execução são, por definição, ilimitados.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -13321,10 +13325,12 @@
         "path": "3 - Materias/Direito Constitucional/01 - principios fundamentais.md",
         "section": "Art. 2º — separação dos Poderes"
       },
-      "statement": "A autonomia do Ministério Público é compatível com a organização constitucional em Legislativo, Executivo e Judiciário.",
+      "statement": "Um jurista afirmou que a autonomia funcional e administrativa do Ministério Público compromete a organização do Estado em três Poderes.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA autonomia do Ministério Público é compatível com a organização constitucional em Legislativo, Executivo e Judiciário.",
       "correctAnswer": "C",
-      "explanation": "**Regra:** o art. 2º enumera Legislativo, Executivo e Judiciário como Poderes da União. O Ministério Público tem autonomia e funções constitucionais próprias, mas não aparece como um quarto Poder nessa enumeração. **Aplicação:** reconhecer sua autonomia institucional não altera a estrutura expressamente descrita no art. 2º. **Distinção:** autonomia funcional e administrativa significa capacidade de exercer suas atribuições sem subordinação indevida; não equivale a integrar um Poder adicional. (Constituição, arts. 2º e 127, § 2º.)",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 2º e 127. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "**Regra:** o art. 2º enumera Legislativo, Executivo e Judiciário como Poderes da União. O Ministério Público tem autonomia e funções constitucionais próprias, mas não aparece como um quarto Poder nessa enumeração. **Aplicação:** reconhecer sua autonomia institucional não altera a estrutura expressamente descrita no art. 2º. **Distinção:** autonomia funcional e administrativa significa capacidade de exercer suas atribuições sem subordinação indevida; não equivale a integrar um Poder adicional. (Constituição, arts. 2º e 127, § 2º.) No caso, o art. 2º enumera os três Poderes da União, e a autonomia do Ministério Público coexiste com essa organização.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 2º e 127. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "A autonomia do Ministério Público é compatível com a organização constitucional em Legislativo, Executivo e Judiciário.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -13349,10 +13355,12 @@
         "path": "3 - Materias/Direito Constitucional/01 - principios fundamentais.md",
         "section": "Art. 2º — separação dos Poderes"
       },
-      "statement": "A autonomia funcional e administrativa do Ministério Público faz com que a Constituição o classifique como o quarto Poder da União.",
+      "statement": "Um comentarista afirmou que a autonomia funcional e administrativa do Ministério Público faz dele o quarto Poder da União.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação está de acordo com a classificação da Constituição.",
       "correctAnswer": "E",
-      "explanation": "A Constituição mantém três Poderes: Legislativo, Executivo e Judiciário. O Ministério Público é uma instituição permanente, autônoma e essencial à função jurisdicional, com atribuições próprias de defesa da ordem jurídica e dos direitos. Essa autonomia protege sua atuação institucional, mas não altera a lista do art. 2º nem cria um quarto Poder. Fundamento: Constituição Federal, arts. 2º e 127.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 2º e 127. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "A Constituição mantém três Poderes: Legislativo, Executivo e Judiciário. O Ministério Público é uma instituição permanente, autônoma e essencial à função jurisdicional, com atribuições próprias de defesa da ordem jurídica e dos direitos. Essa autonomia protege sua atuação institucional, mas não altera a lista do art. 2º nem cria um quarto Poder. Fundamento: Constituição Federal, arts. 2º e 127. No caso, a Constituição mantém três Poderes, e o Ministério Público é instituição autônoma, mas não é um quarto Poder.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 2º e 127. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "A autonomia funcional e administrativa do Ministério Público faz com que a Constituição o classifique como o quarto Poder da União.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -14867,10 +14875,12 @@
         "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
         "section": "Competências do Congresso e das duas Casas: arts. 48 a 52"
       },
-      "statement": "Instaurado processo por crime de responsabilidade contra o Presidente da República, o julgamento cabe ao Senado, sob a presidência do Presidente do Supremo Tribunal Federal.",
+      "statement": "Foi instaurado processo por crime de responsabilidade contra o Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO julgamento cabe ao Senado Federal, sob a presidência do Presidente do Supremo Tribunal Federal.",
       "correctAnswer": "C",
-      "explanation": "No processo por crime de responsabilidade do Presidente da República, o Senado Federal mantém a competência para processar e julgar (Constituição, art. 52, I). O Presidente do Supremo Tribunal Federal preside a sessão de julgamento, conforme o parágrafo único do mesmo artigo. Presidir os trabalhos não significa ser o órgão julgador: o julgamento e a decisão continuam sendo do Senado. Portanto, o item está certo. A banca tenta trocar a função de quem conduz a sessão pela competência de quem decide o caso.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 52, I e parágrafo único. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "No processo por crime de responsabilidade do Presidente da República, o Senado Federal mantém a competência para processar e julgar (Constituição, art. 52, I). O Presidente do Supremo Tribunal Federal preside a sessão de julgamento, conforme o parágrafo único do mesmo artigo. Presidir os trabalhos não significa ser o órgão julgador: o julgamento e a decisão continuam sendo do Senado. Portanto, o item está certo. A banca tenta trocar a função de quem conduz a sessão pela competência de quem decide o caso. No caso, nos crimes de responsabilidade do Presidente da República, o Senado julga, e o Presidente do STF preside a sessão.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 52, I e parágrafo único. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "Instaurado processo por crime de responsabilidade contra o Presidente da República, o julgamento cabe ao Senado, sob a presidência do Presidente do Supremo Tribunal Federal.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -14895,10 +14905,12 @@
         "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
         "section": "Competências do Congresso e das duas Casas: arts. 48 a 52"
       },
-      "statement": "Como o Presidente do Supremo Tribunal Federal preside o julgamento do Presidente da República por crime de responsabilidade, o julgamento é de competência do plenário do STF.",
+      "statement": "Em processo por crime de responsabilidade contra o Presidente da República, o Presidente do Supremo Tribunal Federal preside a sessão do Senado. Um assessor conclui que, por isso, o julgamento é de competência do plenário do STF.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA conclusão do assessor está correta.",
       "correctAnswer": "E",
-      "explanation": "**Regra:** nos crimes de responsabilidade do Presidente da República, quem processa e julga é o Senado Federal. **Aplicação:** o Presidente do STF preside a sessão de julgamento, mas essa função de conduzir os trabalhos não transforma o STF em órgão julgador. **Distinção:** competência para julgar é diferente de presidência da sessão; a Constituição atribui a primeira ao Senado e a segunda ao Presidente do STF. A condenação depende de dois terços dos votos do Senado (Constituição, art. 52, I e parágrafo único).",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 52, I e parágrafo único. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "**Regra:** nos crimes de responsabilidade do Presidente da República, quem processa e julga é o Senado Federal. **Aplicação:** o Presidente do STF preside a sessão de julgamento, mas essa função de conduzir os trabalhos não transforma o STF em órgão julgador. **Distinção:** competência para julgar é diferente de presidência da sessão; a Constituição atribui a primeira ao Senado e a segunda ao Presidente do STF. A condenação depende de dois terços dos votos do Senado (Constituição, art. 52, I e parágrafo único). No caso, presidir a sessão não transfere a competência de julgar, que permanece com o Senado Federal.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 52, I e parágrafo único. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "Como o Presidente do Supremo Tribunal Federal preside o julgamento do Presidente da República por crime de responsabilidade, o julgamento é de competência do plenário do STF.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -15063,10 +15075,12 @@
         "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
         "section": "Competências do Congresso e das duas Casas: arts. 48 a 52"
       },
-      "statement": "A arguição de indicado a diretor do Banco Central deve ocorrer em sessão secreta, assim como a arguição de chefe de missão diplomática permanente.",
+      "statement": "O Senado Federal examina a indicação de um diretor do Banco Central e a de um chefe de missão diplomática de caráter permanente.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA arguição do indicado a diretor do Banco Central deve ocorrer em sessão secreta, assim como a do chefe de missão diplomática permanente.",
       "correctAnswer": "E",
-      "explanation": "**Regra:** a indicação de diretor do Banco Central é examinada após arguição pública, embora o voto dos senadores seja secreto. **Por que o item está errado:** ele transporta para esse cargo a regra de arguição secreta aplicável a chefe de missão diplomática permanente. **Distinção:** compare o cargo indicado; o formato da arguição muda, embora o voto permaneça secreto em ambos. (Constituição, art. 52, III, d, e IV.)",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 52, III, d, e IV. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "**Regra:** a indicação de diretor do Banco Central é examinada após arguição pública, embora o voto dos senadores seja secreto. **Por que o item está errado:** ele transporta para esse cargo a regra de arguição secreta aplicável a chefe de missão diplomática permanente. **Distinção:** compare o cargo indicado; o formato da arguição muda, embora o voto permaneça secreto em ambos. (Constituição, art. 52, III, d, e IV.) No caso, a indicação de diretor do Banco Central é examinada após arguição pública, e o sigilo do voto não torna secreta a arguição.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 52, III, d, e IV. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "A arguição de indicado a diretor do Banco Central deve ocorrer em sessão secreta, assim como a arguição de chefe de missão diplomática permanente.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -16887,10 +16901,12 @@
         "path": "3 - Materias/Direito Constitucional/04 - nacionalidade.md",
         "section": "Perda da nacionalidade: EC nº 131/2023"
       },
-      "statement": "A autoridade pode declarar a perda a pedido da única nacionalidade da pessoa, desde que ela aceite expressamente ficar apátrida.",
+      "statement": "Uma pessoa que possui apenas a nacionalidade brasileira requereu a perda dessa nacionalidade, aceitando expressamente tornar-se apátrida.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA autoridade pode declarar a perda a pedido, desde que a pessoa aceite expressamente ficar apátrida.",
       "correctAnswer": "E",
-      "explanation": "**Regra:** a autoridade pode declarar a perda a pedido expresso, mas não quando isso provocar apatridia. **Aplicação:** o consentimento da pessoa não afasta a vedação; aceitar ficar sem nacionalidade não torna o resultado admissível. **Distinção:** a Constituição trata a proteção contra apatridia como limite à hipótese de perda, e não como direito que a pessoa possa dispensar por vontade própria. Também não se deve confundir essa hipótese atual com a antiga perda automática por aquisição voluntária de outra nacionalidade, alterada pela EC nº 131/2023. (Constituição, art. 12, § 4º, II, e § 5º.)",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 12, § 4º, II. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "**Regra:** a autoridade pode declarar a perda a pedido expresso, mas não quando isso provocar apatridia. **Aplicação:** o consentimento da pessoa não afasta a vedação; aceitar ficar sem nacionalidade não torna o resultado admissível. **Distinção:** a Constituição trata a proteção contra apatridia como limite à hipótese de perda, e não como direito que a pessoa possa dispensar por vontade própria. Também não se deve confundir essa hipótese atual com a antiga perda automática por aquisição voluntária de outra nacionalidade, alterada pela EC nº 131/2023. (Constituição, art. 12, § 4º, II, e § 5º.) No caso, a perda a pedido expresso não pode ser declarada quando deixaria a pessoa sem qualquer nacionalidade.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 12, § 4º, II. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "A autoridade pode declarar a perda a pedido da única nacionalidade da pessoa, desde que ela aceite expressamente ficar apátrida.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -20341,10 +20357,12 @@
         "path": "3 - Materias/Direito Constitucional/01 - principios fundamentais.md",
         "section": "Art. 1º — Estado Democrático de Direito e fundamentos"
       },
-      "statement": "O pluralismo político aparece expressamente no rol do art. 4º como princípio das relações internacionais, sem integrar o rol de fundamentos do art. 1º.",
+      "statement": "Um parecer afirma que o pluralismo político aparece na Constituição apenas como princípio das relações internacionais, previsto no art. 4º, sem integrar os fundamentos do art. 1º.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do parecer está correta.",
       "correctAnswer": "E",
-      "explanation": "Pluralismo político é fundamento da República, previsto no art. 1º, V. O art. 4º trata dos princípios que orientam as relações internacionais do Brasil. A questão desloca o conceito de uma lista constitucional para outra; o tema poder aparecer em debates internacionais não muda sua classificação textual.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 1º, V. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "Pluralismo político é fundamento da República, previsto no art. 1º, V. O art. 4º trata dos princípios que orientam as relações internacionais do Brasil. A questão desloca o conceito de uma lista constitucional para outra; o tema poder aparecer em debates internacionais não muda sua classificação textual. No caso, o pluralismo político é fundamento da República, previsto no art. 1º, V, e o art. 4º trata de outros princípios das relações internacionais.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 1º, V. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "O pluralismo político aparece expressamente no rol do art. 4º como princípio das relações internacionais, sem integrar o rol de fundamentos do art. 1º.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -22051,10 +22069,12 @@
         "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
         "section": "Câmara dos Deputados"
       },
-      "statement": "O piso constitucional de oito deputados por estado e pelo Distrito Federal determina que todas essas bancadas tenham exatamente oito deputados.",
+      "statement": "Um parecer sustenta que o piso constitucional de oito deputados por estado e pelo Distrito Federal determina que todas essas bancadas tenham exatamente oito deputados.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do parecer está correta.",
       "correctAnswer": "E",
-      "explanation": "O art. 45, § 1º, determina distribuição das cadeiras proporcional à população, respeitados um mínimo de 8 e um máximo de 70 deputados por unidade da Federação. O número oito é um piso para estados e Distrito Federal, não o tamanho fixo de todas as bancadas.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 45, § 1º, e 46, § 1º. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "O art. 45, § 1º, determina distribuição das cadeiras proporcional à população, respeitados um mínimo de 8 e um máximo de 70 deputados por unidade da Federação. O número oito é um piso para estados e Distrito Federal, não o tamanho fixo de todas as bancadas. No caso, o art. 45, § 1º, distribui as cadeiras proporcionalmente à população, respeitado o mínimo de oito e o máximo de setenta por unidade.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 45, § 1º, e 46, § 1º. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "O piso constitucional de oito deputados por estado e pelo Distrito Federal determina que todas essas bancadas tenham exatamente oito deputados.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",

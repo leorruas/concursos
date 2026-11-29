@@ -41,6 +41,8 @@ Revise a distribuição de gabaritos em conjunto com a redação, sem impor prop
 
 ## Fórmula de elaboração de questões contextualizadas Cebraspe (24/11/2026)
 
+> **Complemento (29/11/2026):** a estrutura de comandos, o tamanho dos itens e os mecanismos de erro observados em cadernos reais estão em [[1 - Planejamento/Como a Cebraspe monta os itens - analise de provas reais|Como a Cebraspe monta os itens]]. Ler junto com esta seção.
+
 **Aplica-se ao banco público, às questões criadas no chat, às expansões, aos retestes e aos simulados Cebraspe.** O alvo é reproduzir a tarefa de leitura e julgamento, com extensão e complexidade compatíveis com itens reais *do cargo, da disciplina e do formato*. Nem toda questão da Cebraspe tem enunciado longo: consultar provas-espelho antes de afirmar que uma estrutura é típica. Uma frase curta continua válida em sondagens rápidas de memória, explicitamente classificadas como **aprendizagem**, mas não deve dominar baterias de aplicação ou `para valer`.
 
 **Sequência para escrever cada item contextualizado:**

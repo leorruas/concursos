@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 14094)
+Total output lines: 881
+
 /* Baterias de concurso; a fonte pública contém apenas enunciados revisados. */
 (function(){
 'use strict';
@@ -47,7 +50,14 @@ function playing(on){document.body.classList.toggle('qs-is-playing',on);}
 const status=t=>{$('qs-status').textContent=t;};
 const selected=name=>document.querySelector('input[name="'+name+'"]:checked')?.value||$(name)?.value||'';
 function storeRead(){try{const x=JSON.parse(localStorage.getItem(STORE)||'[]');return Array.isArray(x)?x:[];}catch{return [];}}
-function storeWrite(){if(!session)return;const a=storeRead().filter(x=>x.id!==session.id);a.push(session);localStorage.setItem(STORE,JSON.stringify(a.slice(-50)));localStorage.setItem(ACTIVE,session.id);}
+function storeWrite(){
+ if(!session)return;
+ const all=storeRead(),previous=all.find(x=>x.id===session.id);
+ const synced=new Set((previous?.answers||[]).filter(a=>a.synced).map(a=>a.id));
+ for(const answer of session.answers||[])if(synced.has(answer.id))answer.synced=true;
+ const next=all.filter(x=>x.id!==session.id);next.push(session);
+ localStorage.setItem(STORE,JSON.stringify(next.slice(-50)));localStorage.setItem(ACTIVE,session.id);
+}
 function id(){return crypto.randomUUID();}
 
 /* Ordenação editorial de leituras: não é índice de retenção. */
@@ -89,11 +99,11 @@ function quizArticleLink(articleId,section,contestId){
 function quizArticleName(articleId){
  const m=manifest.get(articleId);return m?.tituloExibicao||m?.titulo||'Artigo de estudo';
 }
-function markSynced(attemptId){
- const all=storeRead();let matched=false;
- for(const row of all)for(const a of row.answers||[])if(a.id===attemptId){a.synced=true;matched=true;}
+function markSynced(attemptIds){
+ const ids=new Set(attemptIds),all=storeRead();let matched=false;
+ for(const row of all)for(const a of row.answers||[])if(ids.has(a.id)){a.synced=true;matched=true;}
  if(matched)localStorage.setItem(STORE,JSON.stringify(all.slice(-50)));
- if(session)for(const a of session.answers)if(a.id===attemptId)a.synced=true;
+ if(session)for(const a of session.answers||[])if(ids.has(a.id))a.synced=true;
 }
 
 function shuffle(a){let x=a.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
@@ -393,137 +403,7 @@ async function updateSuggestions(){
     'Questões inéditas de '+includedTopics.size+' temas da sua fila de revisão.'
   }:null;
   const weekly=cumulativeWeeklySelection(adaptive,exam);
-  const retests=new Map();
-  for(const id of questionIds){
-   const q=data.map.get(id);if(!q)continue;
-   if(!retests.has(q.subjectId))retests.set(q.subjectId,new Set());
-   retests.get(q.subjectId).add(q.id);
-  }
-  retestsByContest.set(exam,retests);
-  reviewQueueLoaded.add(exam);
-  const repeat=(adaptive?.recommendations||[]).find(item=>item.state==='review-pending'&&valid(item.repeatQuestionId));
-  renderSuggestions(review,repeat,weekly);
-  availability();
- }catch{
-  if(request===suggestionRequest){renderSuggestions();availability();}
- }
-}
-function weekStartInStudyZone(date){
- if(typeof date!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(date))return null;
- const value=new Date(date+'T12:00:00Z');
- if(!Number.isFinite(value.getTime()))return null;
- value.setUTCDate(value.getUTCDate()-((value.getUTCDay()+6)%7));
- return value.toISOString().slice(0,10);
-}
-function cumulativeWeeklySelection(adaptive,examId){
- if(examId!=='camara-2026'||!Array.isArray(adaptive?.coverage?.units))return null;
- const weekStart=weekStartInStudyZone(adaptive.asOf);
- if(!weekStart)return null;
- const completedThisWeek=(adaptive.completedWeeklySimulationWeeks||[]).includes(weekStart)||
-  storeRead().some(saved=>saved.concursoId===examId&&saved.weeklyCumulative===true&&
-   saved.weekStart===weekStart&&Boolean(saved.finishedAt));
- if(completedThisWeek)return null;
- const studied=new Set(adaptive.coverage.units
-  .filter(unit=>['evaluated','studied-unassessed'].includes(unit.studyStatus)&&unit.subjectId&&unit.unitId)
-  .map(unit=>unit.subjectId+'::'+unit.unitId));
- if(!studied.size)return null;
- const seen=new Set([...(seenByContest.get(examId)||[]),...answeredQuestionIds(examId)]);
- const questions=(data?.questions||[]).filter(q=>q.concursoId===examId&&q.format==='CE'&&q.unitId&&
-  studied.has(q.subjectId+'::'+q.unitId)&&!reservedQuestionIds.has(q.id)&&!seen.has(q.id)&&
-  (!q.officialSource||loggedIn)&&!q.annulled);
- const groups=new Map();
- for(const q of shuffle(questions)){
-  const key=q.subjectId+'::'+q.unitId;
-  if(!groups.has(key))groups.set(key,[]);
-  groups.get(key).push(q);
- }
- const order=shuffle([...groups.keys()]),ids=[],subjects=new Set(),units=new Set();
- for(let round=0;ids.length<20;round++){
-  let added=false;
-  for(const key of order){
-   const q=groups.get(key)?.[round];
-   if(!q)continue;
-   ids.push(q.id);subjects.add(q.subjectId);units.add(q.unitId);added=true;
-   if(ids.length===20)break;
-  }
-  if(!added)break;
- }
- if(ids.length<10)return null;
- return {ids,weekStart,subjectCount:subjects.size,unitCount:units.size};
-}
-async function startAssessment(){
- if(!privateOrigin||!loggedIn||contest()?.id!=='camara-2026'){status('Entre na versão autenticada e selecione Câmara dos Deputados.');return;}
- const poolId=$('qs-assessment-pool').value;
- const localExposureIds=localAssessmentExposureIds();
- status('Reservando a bateria inédita…');$('qs-start').disabled=true;
- try{
-  const response=await fetch('/v1/study/assessment',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-Quiz-Sync':'1'},
-   body:JSON.stringify({action:'start',poolId,localExposureIds})});
-  const payload=await response.json();
-  if(!response.ok)throw Error(payload.error||'HTTP '+response.status);
-  const c=contest();session={version:1,id:id(),assessmentSessionId:payload.sessionId,assessmentPoolId:payload.poolId,
-   questions:payload.questions,concursoId:c.id,concursoName:c.nome,directed:true,mode:'avaliacao',scope:'reserved',
-   startedAt:new Date().toISOString(),finishedAt:null,ids:payload.questions.map(q=>q.id),answers:[]};
-  storeWrite();toggle('qs-config',false);toggle('qs-play',true);toggle('qs-summary',false);playing(true);render();readingStart();
-  status('Avaliação independente iniciada. A correção e o gabarito ficam indisponíveis até o envio final.');
- }catch(error){
-  status('Não foi possível iniciar a avaliação: '+error.message);
-  assessmentAvailabilityCache.delete(poolId);
-  availability();
- }
-}
-function start(recommended, directedMode='aprendizagem',sessionMeta={}){
- const directed=Array.isArray(recommended);
- if(!directed&&selected('qs-mode')==='avaliacao'){void startAssessment();return;}
- const n=directed?recommended.length:Number($('qs-count').value);if(!Number.isInteger(n)||n<1||n>100){status('Escolha entre 1 e 100 questões.');return;}
- const scope=selected('qs-scope'), custom=!directed&&scope==='custom';
- const pool=directed?null:eligible();
- const availableCount=directed?n:pool.length;
- if(!availableCount)return;
- if(!directed&&custom&&n<customSubjects().size){status('Escolha ao menos uma questão por matéria selecionada.');return;}
- if(!directed&&availableCount<n&&!window.confirm('Há '+availableCount+' questões para esta seleção. Iniciar com essa quantidade?'))return;
- const selection=$('qs-unidade').value;
- const unitId=scope==='single'&&!directed?(singleSubjectRanges.get(selection)?.unitId??null):null;
- const c=contest(),sessionId=sessionMeta.weeklyCumulative
-  ?'simulado-cumulativo-'+sessionMeta.weekStart+'-'+recommended.length+'-'+id():id();
- session={version:1,id:sessionId,concursoId:c.id,concursoName:c.nome,directed,mode:directed?directedMode:selected('qs-mode'),scope:directed||custom?'mixed':scope,subjectId:!directed&&selected('qs-scope')==='single'?$('qs-materia').value:null,unitId,questionSelection:!directed&&scope==='single'?(selected('qs-content-filter')||'algorithm'):'algorithm',...sessionMeta,startedAt:new Date().toISOString(),finishedAt:null,ids:directed?recommended:choose(Math.min(n,availableCount),pool),answers:[]};
- storeWrite();toggle('qs-config',false);toggle('qs-play',true);toggle('qs-summary',false);playing(true);render();readingStart();status('Bateria iniciada. Respostas registradas após cada envio.');
-}
-function question(){return session?.mode==='avaliacao'?session.questions?.[session.answers.length]:data.map.get(session.ids[session.answers.length]);}
-function theory(q){
- if(!q.articleId||!manifest.has(q.articleId))return null;const m=manifest.get(q.articleId),a=elem('a','Revisar artigo: '+(m.tituloExibicao||m.titulo||'ver conteúdo'));a.href=quizArticleLink(q.articleId,q.section||'',session.concursoId);a.target='_blank';a.rel='noopener noreferrer';return a;
-}
-function questionStatement(el,q){
- el.textContent=q.statement;
- if(q.format!=='reference'||!q.officialSource)return;
- const source=q.officialSource;
- const link=elem('a','Abrir caderno no item '+source.numero+' (PDF)');
- link.href=source.url;
- link.target='_blank';
- link.rel='noopener noreferrer';
- el.replaceChildren(link,document.createTextNode(' e julgar o enunciado. O PDF abre em outra aba.'));
-}
-function render(){
- if(!session)return;if(session.answers.length>=session.ids.length){void finish();return;}
- const q=question();if(!q){status('Questão indisponível. Encerre esta bateria.');return;}
- $('qs-number').textContent='Questão '+(session.answers.length+1)+' / '+session.ids.length;
- $('qs-context').textContent=(q.examPart||'')+' · '+(q.unitName||q.subjectName||q.subjectId);
- const levels={'muito-facil':'muito fácil',facil:'fácil',media:'média',dificil:'difícil','muito-dificil':'muito difícil'};
- $('qs-question-difficulty').textContent=q.estimatedDifficulty?'Dificuldade estimada: '+(levels[q.estimatedDifficulty]||q.estimatedDifficulty):'Dificuldade não classificada';
- $('qs-progress-bar').style.width=(100*session.answers.length/session.ids.length)+'%';questionStatement($('qs-statement'),q);
- document.querySelectorAll('input[name="qs-answer"]').forEach(e=>{e.checked=false;e.disabled=false;});
- shownAt=performance.now();
- $('qs-consulted').checked=false;
- $('qs-feedback-before').checked=false;
- $('qs-insecure').checked=false;$('qs-insecure').disabled=false;
- toggle('qs-blank-wrap',session.mode==='simulado'||session.mode==='avaliacao');toggle('qs-after',false);toggle('qs-feedback',false);toggle('qs-pending',false);toggle('qs-answer-form',true);toggle('qs-answer-metadata',true);toggle('qs-submit-row',true);
- toggle('qs-response-context',session.mode!=='avaliacao');
- $('qs-consulted').checked=false;$('qs-feedback-before').checked=false;
- $('qs-consulted').disabled=session.mode==='avaliacao';$('qs-feedback-before').disabled=session.mode==='avaliacao';
-}
-function questionProvenance(q){
- const label=q.origin==='real'?'Questão oficial':q.calibration?.type==='autoral-calibrada'?
-  'Questão autoral calibrada':'Questão autoral de aprendizagem';
+  const r…2094 tokens truncated…ão autoral de aprendizagem';
  const origin=elem('small',label);
  if(!q.officialSource)return origin;
  const source=q.officialSource;
@@ -566,13 +446,10 @@ function quizSyncAttempt(attempt){
 async function sync(a){
  if(!privateOrigin||!loggedIn)return;
  try{
-  const r=await fetch('/v1/study/quiz',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-Quiz-Sync':'1'},body:JSON.stringify({version:1,attempts:[quizSyncAttempt(a)]})});
-  if(r.status===401){loggedIn=false;throw Error('Sessão GitHub expirada.');}
-  if(!r.ok)throw Error('HTTP '+r.status);
-  markSynced(a.id);
-  try { localStorage.setItem('concursos-quiz-sincronizado', String(Date.now())); } catch {}
+  await postQuizAttempts([a]);
   $('qs-sync').textContent='Resposta sincronizada no histórico privado.';
- }catch(e){$('qs-sync').textContent='Resposta salva localmente. Sincronização pendente: '+e.message;}
+  toggle('qs-sync-retry',pendingQuizAnswers().length>0);
+ }catch(error){showSyncFailure(error,Math.max(1,pendingQuizAnswers().length));}
 }
 function answer(ev){
  ev.preventDefault();if(!session||session.finishedAt)return;
@@ -685,11 +562,43 @@ function resume(){
 function exportJson(){
  if(!session)return;const obj={...session,answers:session.answers.map(({synced,...a})=>a)},u=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'})),a=elem('a');a.href=u;a.download='bateria-'+session.concursoId+'-'+session.id+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1500);
 }
+function showSyncLogin(message,label='Entrar com GitHub para sincronizar'){
+ const link=$('qs-login'),returnPath=location.pathname+location.search||'/questoes.html';
+ link.href='/v1/login/github?return='+encodeURIComponent(returnPath);link.textContent=label;
+ toggle('qs-login',true);toggle('qs-sync-retry',false);$('qs-sync').textContent=message;
+}
+function pendingQuizAnswers(){
+ return storeRead().flatMap(saved=>saved.mode==='avaliacao'?[]:(saved.answers||[]))
+  .filter(answer=>!answer.synced&&answer.mode!=='avaliacao');
+}
+function showSyncFailure(error,count){
+ if(error.message==='Sessão GitHub expirada.'){
+  showSyncLogin('A sessão GitHub expirou. '+count+' resposta(s) continuam salvas neste navegador e aguardam envio.','Entrar novamente para sincronizar');
+  return;
+ }
+ $('qs-sync').textContent=count+' resposta(s) continuam salvas neste navegador. Sincronização pendente: '+error.message+'.';
+ const link=$('qs-login'),returnPath=location.pathname+location.search||'/questoes.html';
+ link.href='/v1/login/github?return='+encodeURIComponent(returnPath);
+ link.textContent='Entrar com GitHub';
+ toggle('qs-login',true);
+ toggle('qs-sync-retry',true);
+}
+async function postQuizAttempts(attempts){
+ const r=await fetch('/v1/study/quiz',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-Quiz-Sync':'1'},body:JSON.stringify({version:1,attempts:attempts.map(quizSyncAttempt)})});
+ if(r.status===401){loggedIn=false;throw Error('Sessão GitHub expirada.');}
+ if(!r.ok)throw Error('HTTP '+r.status);
+ markSynced(attempts.map(a=>a.id));
+ try{localStorage.setItem('concursos-quiz-sincronizado',String(Date.now()));}catch{}
+}
 async function auth(){
  toggle('qs-login',!privateOrigin);
  if(!privateOrigin){$('qs-sync').textContent='GitHub Pages: gravação somente neste navegador. Use o ambiente autenticado para sincronizar.';return;}
  try{const r=await fetch('/v1/session',{credentials:'same-origin',cache:'no-store'});loggedIn=r.ok;}catch{loggedIn=false;}
- if(!loggedIn){toggle('qs-login',true);$('qs-login').href='/v1/login/github?return=%2Fquestoes.html';$('qs-login').textContent='Entrar com GitHub para sincronizar';$('qs-sync').textContent='Sem login, respostas ficam apenas neste navegador.';return;}
+ if(!loggedIn){
+  const pending=pendingQuizAnswers().length;
+  showSyncLogin(pending?'Sessão GitHub necessária. '+pending+' resposta(s) continuam salvas neste navegador e aguardam envio.':'Sem login, respostas ficam apenas neste navegador.');return;
+ }
+ toggle('qs-login',false);toggle('qs-sync-retry',false);
  $('qs-sync').textContent='GitHub conectado. As respostas serão gravadas no banco privado.';
  await Promise.all([
   loadAuthenticatedCatalog('/v1/study/cgu-catalog','cgu-2026').then(()=>{cguCatalogLoaded=true;})
@@ -716,9 +625,20 @@ async function loadAuthenticatedCatalog(path,concursoId){
   }
  }
 }
+let syncPendingRunning=false;
 async function syncPending(){
- for(const saved of storeRead())for(const answer of saved.answers.filter(item=>!item.synced))await sync(answer);
+ if(!privateOrigin||!loggedIn||syncPendingRunning)return;
+ const pending=pendingQuizAnswers();if(!pending.length){toggle('qs-sync-retry',false);return;}
+ syncPendingRunning=true;const retry=$('qs-sync-retry');retry.disabled=true;retry.textContent='Sincronizando…';
+ try{
+  for(let i=0;i<pending.length;i+=50)await postQuizAttempts(pending.slice(i,i+50));
+  $('qs-sync').textContent=pending.length+' resposta(s) pendentes sincronizadas no histórico privado.';
+  toggle('qs-sync-retry',false);
+ }catch(error){showSyncFailure(error,pendingQuizAnswers().length||pending.length);}
+ finally{syncPendingRunning=false;retry.disabled=false;retry.textContent='Tentar sincronizar novamente';}
 }
+$('qs-sync-retry').addEventListener('click',()=>void syncPending());
+window.addEventListener('online',()=>{if(loggedIn)void syncPending();});
 function theme(){const t=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=t;localStorage.setItem('tema-concursos',t);$('qs-theme').textContent=t==='light'?'modo escuro':'modo claro';}
 function saveBatchForLogin(){
  if(!privateOrigin||!new URLSearchParams(location.hash.slice(1)).has('questoes'))return;

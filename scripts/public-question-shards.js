@@ -3,6 +3,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const digest=text=>'sha256:'+createHash('sha256').update(text,'utf8').digest('hex');
+const statementFingerprint=question=>typeof question.statement==='string'&&question.statement.trim()
+ ?createHash('sha256').update(question.statement.normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim(),'utf8').digest('hex')
+ :null;
 
 export function buildPublicQuestionShards(bank){
  if(!bank||bank.version!==1||!Array.isArray(bank.questions))throw Error('Invalid public question bank');
@@ -18,18 +21,33 @@ export function buildPublicQuestionShards(bank){
   return {id:question.id,concursoId:question.concursoId,subjectId:question.subjectId,
    unitId:question.unitId,format:question.format,estimatedDifficulty:question.estimatedDifficulty??null,shardId};
  });
+ const analysisKeys={id:'i',concursoId:'c',subjectId:'s',unitId:'u',format:'f',estimatedDifficulty:'d',shardId:'h',
+  examPart:'p',editalRef:'e',officialEditalCode:'o',articleId:'a',section:'t',conceptId:'n',mechanism:'m',origin:'r',
+  cognitiveOperation:'g',annulled:'x',statementFingerprint:'z'};
+ const analysisQuestions=bank.questions.map((question,index)=>{
+  const item={...questions[index],examPart:question.examPart??null,editalRef:question.editalRef??null,
+   officialEditalCode:question.officialEditalCode??null,articleId:question.articleId??null,
+   section:question.section??null,conceptId:question.conceptId??null,
+   mechanism:question.mechanism??null,origin:question.origin??null,
+   cognitiveOperation:question.cognitiveOperation??null,annulled:question.annulled===true,
+   statementFingerprint:statementFingerprint(question)};
+  return Object.fromEntries(Object.entries(analysisKeys).map(([key,short])=>[short,item[key]??null]));
+ });
  const shards=[...groups.values()].map(({shardId,questions})=>({shardId,
   text:JSON.stringify({version:1,catalogVersion,shardId,questions})}));
+ const analysisText=JSON.stringify({version:1,analysisSchema:1,catalogVersion,contests:bank.contests||[],
+  editalUnits:bank.editalUnits||[],questions:analysisQuestions});
  return {catalogVersion,indexText:JSON.stringify({version:1,catalogVersion,
-  contests:bank.contests||[],editalUnits:bank.editalUnits||[],questions}),shards};
+  contests:bank.contests||[],editalUnits:bank.editalUnits||[],questions}),analysisText,shards};
 }
 
 export function writePublicQuestionShards(bank,dataDest){
- const {catalogVersion,indexText,shards}=buildPublicQuestionShards(bank);
+ const {catalogVersion,indexText,analysisText,shards}=buildPublicQuestionShards(bank);
  const dir=path.join(dataDest,'questoes-publicas-shards');
  const versionDir=path.join(dir,catalogVersion.slice(7));
  fs.rmSync(dir,{recursive:true,force:true});fs.mkdirSync(versionDir,{recursive:true});
  for(const shard of shards)fs.writeFileSync(path.join(versionDir,shard.shardId+'.json'),shard.text);
  fs.writeFileSync(path.join(dataDest,'questoes-publicas-index.json'),indexText);
- return {catalogVersion,shards:shards.length,indexBytes:Buffer.byteLength(indexText)};
+ fs.writeFileSync(path.join(dataDest,'questoes-publicas-analysis.json'),analysisText);
+ return {catalogVersion,shards:shards.length,indexBytes:Buffer.byteLength(indexText),analysisBytes:Buffer.byteLength(analysisText)};
 }

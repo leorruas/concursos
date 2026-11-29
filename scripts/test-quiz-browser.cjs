@@ -3,6 +3,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
 const {chromium}=require('playwright');
+const baseUrl=process.env.QUIZ_TEST_BASE_URL||'http://127.0.0.1:8765';
 const {questions,editalUnits}=JSON.parse(fs.readFileSync(path.join(__dirname,'../_site/data/questoes-publicas.json'),'utf8'));
 const manifest=new Map(JSON.parse(fs.readFileSync(path.join(__dirname,'../_site/manifest.json'),'utf8'))
  .map(article=>[article.articleId,article]));
@@ -18,7 +19,7 @@ fs.mkdirSync(evidence,{recursive:true});
    const context=await browser.newContext({viewport:{width:preset.width,height:preset.height}});
    // A home usa a cor do texto para titulos editoriais, mesmo em links visitados.
    const home=await context.newPage();
-   await home.goto('http://127.0.0.1:8765/index.html',{waitUntil:'domcontentloaded',timeout:45000});
+   await home.goto(baseUrl+'/index.html',{waitUntil:'domcontentloaded',timeout:45000});
    await home.locator('.disciplina-card').first().waitFor({state:'visible',timeout:25000});
    // A transicao de cor dos cards nao deve interferir na assercao semantica.
    await home.addStyleTag({content:'*,*::before,*::after{transition:none!important;animation:none!important}'});
@@ -74,10 +75,13 @@ fs.mkdirSync(evidence,{recursive:true});
    const page=await context.newPage();
    const errors=[];
    page.on('pageerror',err=>errors.push(err.message));
-   await page.goto('http://127.0.0.1:8765/questoes.html',{waitUntil:'networkidle',timeout:45000});
+   await page.goto(baseUrl+'/questoes.html',{waitUntil:'networkidle',timeout:45000});
    await page.locator('#qs-config').waitFor({state:'attached',timeout:10000});
    await page.locator('#qs-config').evaluate(el=>el.hidden=false);
    await page.locator('#qs-config').waitFor({state:'visible',timeout:10000});
+   assert.equal(await page.locator('.qs-archive').count(),0,'arquivo da Dataprev não aparece na interface de questões');
+   assert.equal(await page.locator('#qs-concurso option[value="dataprev-2026"]').count(),0,'Dataprev não aparece entre os concursos disponíveis na interface de questões');
+   assert.equal(await page.locator('#qs-login').evaluate(el=>el.closest('#qs-config')===null),true,'login fica acessível fora da configuração durante uma bateria');
    assert.equal(await page.locator('#qs-start').isEnabled(),true,'questões precisam carregar');
    await page.screenshot({path:path.join(evidence,preset.name+'-setup.png'),fullPage:true});
    assert.ok(await page.locator('#qs-concurso option[value="cgu-2026"]').count());
@@ -325,7 +329,7 @@ fs.mkdirSync(evidence,{recursive:true});
     return route.fulfill({status:200,contentType:'application/json',body:JSON.stringify(fake)});
    });
    await page.clock.install({time:new Date('2026-11-19T02:59:30Z')});
-   await page.goto('http://127.0.0.1:8765/resultados.html?concurso=camara-2026',{waitUntil:'networkidle'});
+   await page.goto(baseUrl+'/resultados.html?concurso=camara-2026',{waitUntil:'networkidle'});
    await page.locator('#results-content').waitFor({state:'visible',timeout:15000});
    const summary=page.locator('#results-unified-method');
    assert.match(await summary.innerText(), /3 tentativas válidas/);
@@ -526,7 +530,7 @@ fs.mkdirSync(evidence,{recursive:true});
      return route.fulfill({status:401,contentType:'application/json',body:'{}'});
     const pathname=new RegExp('^/resultados-(?:resumo|revisoes|materias|historico)[.]html$').test(requested.pathname)
      ? '/resultados.html':requested.pathname;
-    const upstream=await fetch('http://127.0.0.1:8765'+pathname);
+    const upstream=await fetch(baseUrl+pathname);
     return route.fulfill({status:upstream.status,
      contentType:upstream.headers.get('content-type')||'text/plain',
      body:Buffer.from(await upstream.arrayBuffer())});
@@ -563,8 +567,83 @@ fs.mkdirSync(evidence,{recursive:true});
     '/resultados-historico.html?concurso=camara-2026&materia=direito-constitucional',
     'Login deve manter pagina, concurso e materia');
    await workerPage.close();
+
+   // HTTP 503 deve expor caminhos distintos de login e nova tentativa em Resultados.
+   const recoveryPage=await context.newPage();
+   let unified503Calls=0;
+   await recoveryPage.route('https://concurso-estudo.leoruas.workers.dev/**',async route=>{
+    const requested=new URL(route.request().url());
+    if(requested.pathname==='/v1/study/unified'){
+     unified503Calls++;
+     return route.fulfill({status:503,contentType:'application/json',body:'{}'});
+    }
+    if(requested.pathname.startsWith('/v1/'))
+     return route.fulfill({status:401,contentType:'application/json',body:'{}'});
+    const upstream=await fetch(baseUrl+requested.pathname+requested.search);
+    return route.fulfill({status:upstream.status,
+     contentType:upstream.headers.get('content-type')||'text/plain',
+     body:Buffer.from(await upstream.arrayBuffer())});
+   });
+   await recoveryPage.goto('https://concurso-estudo.leoruas.workers.dev/resultados.html?concurso=camara-2026',
+    {waitUntil:'networkidle'});
+   await recoveryPage.locator('#results-login').waitFor({state:'visible',timeout:15000});
+   assert.equal(await recoveryPage.locator('#results-retry').isVisible(),true,
+    'HTTP 503 em Resultados oferece nova tentativa');
+   assert.match(await recoveryPage.locator('#results-login').textContent(),/Entrar novamente/,
+    'HTTP 503 em Resultados mantém caminho de login sem presumir sessão expirada');
+   await recoveryPage.locator('#results-retry').click();
+   await recoveryPage.waitForFunction(()=>document.getElementById('results-retry')?.hidden===false&&
+    document.getElementById('results-status')?.textContent.includes('HTTP 503'));
+   assert.equal(unified503Calls,2,'nova tentativa consulta novamente o histórico');
+   await recoveryPage.close();
+
+   // Simular sessão autenticada e fila local pendente; 503 não pode apagá-la.
+   const syncPage=await context.newPage();
+   await syncPage.addInitScript(()=>localStorage.setItem('concursos-quiz-sessoes-v1',JSON.stringify([{
+    id:'fixture-session',mode:'aprendizagem',concursoId:'camara-2026',ids:[],finishedAt:Date.now(),answers:[{
+     id:'fixture-attempt',mode:'aprendizagem',concursoId:'camara-2026',questionId:'fixture-question',synced:false
+    }]
+   }])));
+   let quiz503Calls=0,quizResponseStatus=503;
+   await syncPage.route('https://concurso-estudo.leoruas.workers.dev/**',async route=>{
+    const requested=new URL(route.request().url());
+    if(requested.pathname==='/v1/session')
+     return route.fulfill({status:200,contentType:'application/json',body:'{}'});
+    if(requested.pathname==='/v1/study/quiz'&&route.request().method()==='POST'){
+     quiz503Calls++;
+     return route.fulfill({status:quizResponseStatus,contentType:'application/json',body:'{}'});
+    }
+    if(requested.pathname.startsWith('/v1/'))
+     return route.fulfill({status:401,contentType:'application/json',body:'{}'});
+    const upstream=await fetch(baseUrl+requested.pathname+requested.search);
+    return route.fulfill({status:upstream.status,
+     contentType:upstream.headers.get('content-type')||'text/plain',
+     body:Buffer.from(await upstream.arrayBuffer())});
+   });
+   await syncPage.goto('https://concurso-estudo.leoruas.workers.dev/questoes.html',{waitUntil:'networkidle'});
+   await syncPage.locator('#qs-sync-retry').waitFor({state:'visible',timeout:15000});
+   assert.equal(await syncPage.locator('#qs-login').isVisible(),true,
+    'HTTP 503 em Questões oferece caminho para login');
+   assert.equal(await syncPage.locator('#qs-sync-retry').isVisible(),true,
+    'HTTP 503 em Questões oferece nova tentativa');
+   assert.match(await syncPage.locator('#qs-sync').textContent(),/HTTP 503/,
+    'a interface informa o erro transitório sem chamá-lo de sessão expirada');
+   assert.equal(await syncPage.evaluate(()=>JSON.parse(localStorage.getItem('concursos-quiz-sessoes-v1'))[0].answers[0].synced),false,
+    'resposta não confirmada pelo servidor permanece pendente no navegador');
+   assert.equal(quiz503Calls,1,'a fila pendente foi enviada uma vez no carregamento');
+   quizResponseStatus=401;
+   await syncPage.locator('#qs-sync-retry').click();
+   await syncPage.waitForFunction(()=>document.getElementById('qs-sync')?.textContent.includes('A sessão GitHub expirou'),null,{timeout:15000});
+   assert.match(await syncPage.locator('#qs-login').textContent(),/Entrar novamente/,
+    'HTTP 401 oferece novo login');
+   assert.equal(await syncPage.locator('#qs-sync-retry').isVisible(),false,
+    'a nova tentativa fica oculta até a sessão ser renovada');
+   assert.equal(await syncPage.evaluate(()=>JSON.parse(localStorage.getItem('concursos-quiz-sessoes-v1'))[0].answers[0].synced),false,
+    'HTTP 401 também preserva a resposta pendente');
+   assert.equal(quiz503Calls,2,'a segunda tentativa chega à API e recebe a resposta de sessão expirada');
+   await syncPage.close();
    await context.close();
   }
-  console.log('OK: configuração, filtro Constitucional P1, correção, recomendações e layout mobile/desktop.');
+  console.log('OK: configuração, recuperação de sincronização 503, login e layout mobile/desktop.');
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

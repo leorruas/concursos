@@ -54,18 +54,10 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 .qs-stats strong{display:block;font-size:1.9rem}.qs-stats span{color:var(--muted);font-size:.78rem}
 .qs-review{border-top:1px solid color-mix(in srgb,var(--text) 18%,transparent);padding:17px 0}
 .qs-review summary{cursor:pointer}.qs-review p{font-size:.88rem;line-height:1.6;color:var(--muted)}
-.qs-archive{margin-top:26px;border-top:1px solid color-mix(in srgb,var(--text) 18%,transparent);padding:15px 0 0;color:var(--muted)}
-.qs-archive summary{display:flex;align-items:center;gap:10px;flex-wrap:wrap;list-style:none;cursor:pointer;width:fit-content;max-width:100%;font-size:.88rem;line-height:1.5;font-weight:600;color:var(--text)}
-.qs-archive summary::-webkit-details-marker{display:none}
-.qs-archive summary::before{content:"";width:7px;height:7px;flex:none;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .15s}
-.qs-archive[open] summary::before{transform:rotate(45deg)}
-.qs-archive summary:hover{color:var(--accent-blue)}
-.qs-archive summary:focus-visible{outline:2px solid var(--accent-blue);outline-offset:4px}
-.qs-archive-hint{font-size:.76rem;line-height:1.45;font-weight:400;color:var(--muted)}
-.qs-archive-links{display:flex;flex-direction:column;gap:10px;align-items:flex-start;padding:15px 0 4px 17px}
-.qs-archive-links a{font-size:.84rem;line-height:1.5;color:var(--accent-blue);text-decoration:underline;text-underline-offset:3px}
-@media(max-width:640px){.qs-archive summary{align-items:flex-start}.qs-archive-hint{flex-basis:100%;padding-left:17px}}
 .qs-footer{color:var(--muted);font-size:.8rem;border-top:1px solid color-mix(in srgb,var(--text) 20%,transparent);margin-top:60px;padding-top:20px}
+.qs-footer #qs-sync{margin:0}
+.qs-footer #qs-login,.qs-footer #qs-sync-retry{margin-top:10px}
+.qs-footer #qs-login[hidden],.qs-footer #qs-sync-retry[hidden]{display:none}
 @media(max-width:640px){.qs-shell{padding:18px}.qs-form{grid-template-columns:1fr}.qs-panel{padding:20px}.qs-hero{padding:38px 0}.qs-stats{grid-template-columns:repeat(2,1fr)}}
 
 .qs-question-attributes{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -283,7 +275,6 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 .questoes-page .qs-builder-footer{display:flex;justify-content:space-between;align-items:center;gap:14px 20px;flex-wrap:wrap;padding-top:22px;border-top:1px solid color-mix(in srgb,var(--text) 22%,transparent)}
 .questoes-page .qs-builder-footer #qs-availability{margin:0;flex:1 1 240px;max-width:50ch;font-size:.86rem;line-height:1.5;color:var(--text)}
 .questoes-page .qs-builder-footer .qs-actions{margin:0;justify-content:flex-end}
-.questoes-page #qs-config .qs-archive{margin-top:28px}
 .questoes-page #qs-recommended{
  max-width:900px;margin:0 auto 18px;padding:19px 26px;border-radius:12px;
  display:flex;justify-content:space-between;align-items:center;gap:14px 24px;
@@ -362,15 +353,7 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 <div class="qs-field" id="qs-assessment-options" hidden><label class="qs-label" for="qs-assessment-pool">Bateria inédita</label><select id="qs-assessment-pool"><option value="cpl-distribuida">Constitucional e Processo Legislativo · 100 itens</option><option value="etica-decoro">Ética e Decoro Parlamentar · 100 itens</option></select><p class="qs-chapter-caption">A disponibilidade é confirmada na versão autenticada conforme a calibração e a exposição anterior. A bateria só é corrigida depois do envio final.</p></div>
 </fieldset>
 </div></section>
-<div class="qs-builder-footer"><p class="qs-note" id="qs-availability" role="status" aria-live="polite"></p><div class="qs-actions"><button class="qs-button" id="qs-start" type="button">Iniciar bateria</button><a id="qs-login" class="qs-note" href="https://concurso-estudo.leoruas.workers.dev/questoes.html">Abrir versão com login GitHub</a></div></div>
-<details class="qs-archive">
-<summary>Arquivo da Dataprev <span class="qs-archive-hint">provas anteriores e materiais de referência</span></summary>
-<div class="qs-archive-links">
-<a href="index.html#/artigo/fgv-dataprev-e-corpus-de-comunicacao?concurso=dataprev-2026">Corpus de questões e provas da FGV</a>
-<a href="https://conhecimento.fgv.br/concursos/dataprev26">Provas e gabaritos no site da FGV</a>
-</div>
-</details>
-
+<div class="qs-builder-footer"><p class="qs-note" id="qs-availability" role="status" aria-live="polite"></p><div class="qs-actions"><button class="qs-button" id="qs-start" type="button">Iniciar bateria</button></div></div>
 </section>
 <section class="qs-panel" id="qs-play" hidden aria-label="Resolver questão">
 <div class="qs-top" id="qs-reading-start" tabindex="-1"><span class="qs-meta" id="qs-number"></span><button class="qs-stop" id="qs-finish" type="button">Encerrar bateria</button></div>
@@ -404,7 +387,11 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 <details class="qs-review-all"><summary>Conferir respostas e explicações <span id="qs-review-count"></span></summary><div id="qs-reviews"></div></details>
 <div class="qs-actions"><button class="qs-button" id="qs-restart" type="button">Montar outra bateria</button><a class="qs-button secondary qs-action-link" id="qs-results-link" href="resultados.html">Ver meus resultados</a><button class="qs-button secondary" id="qs-export" type="button">Exportar respostas</button></div>
 </section>
-<footer class="qs-footer" id="qs-sync">Seu histórico não é publicado no repositório de questões.</footer>
+<footer class="qs-footer">
+<p id="qs-sync" role="status" aria-live="polite">Seu histórico não é publicado no repositório de questões.</p>
+<a id="qs-login" class="qs-note" href="https://concurso-estudo.leoruas.workers.dev/questoes.html" hidden>Abrir versão com login GitHub</a>
+<button class="qs-button secondary" id="qs-sync-retry" type="button" hidden>Tentar sincronizar novamente</button>
+</footer>
 </div>
 <script src="web/16-study-nav.js" defer></script>
 <script src="web/15-questoes-ui.js" defer></script>

@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 12289)
+Total output lines: 325
+
 ---
 articleId: art-7fa341d609be8c25
 articleAliases: ["3 - Materias/Direito Constitucional/12 - iniciativa legislativa sujeitos e limites.md"]
@@ -149,21 +152,11 @@ O **art. 96, II** estabelece iniciativa de **STF, tribunais superiores e tribuna
 
 O **Ministério Público** possui autonomia e competências próprias de iniciativa para estrutura e regime de seus membros, conforme os **arts. 127, § 2º, e 128, § 5º**, que devem ser articulados ao **art. 61**. A referência expressa ao **Procurador-Geral da República** no art. 61 não apaga as condições e limites das matérias institucionais. Uma questão pode trocar indevidamente **STF**, **PGR**, **Procurador-Geral de Justiça** e **Presidente da República**, criando uma definição verdadeira mas aplicada ao órgão errado.
 
-**Fronteira orçamentária:** órgãos do Judiciário e do MP elaboram e encaminham **propostas orçamentárias setoriais** dentro dos limites constitucionais; o **projeto de lei orçamentária federal** é apresentado pelo **Executivo** (CF art. 165). **Elaborar proposta de órgão ≠ iniciar a LOA federal.** Ver [[3 - Materias/Orcamento Publico/12 - elaboracao da proposta orcamentaria orgaos e etapas|Elaboração da proposta orçamentária]].
-
-## Iniciativa popular federal: três requisitos cumulativos
-
-O **art. 61, § 2º, da CF** prevê projeto de lei de iniciativa popular apresentado à **Câmara dos Deputados**, subscrito por:
-
-1. **Pelo menos 1% do eleitorado nacional**;
-2. Assinaturas distribuídas por **pelo menos cinco estados**;
-3. **Não menos de 0,3% dos eleitores de cada um desses estados**.
-
-Os números são cumulativos: atingir **1% nacional** não dispensa distribuição territorial; apresentar assinaturas em **cinco estados** não dispensa o mínimo em cada estado. A iniciativa popular é **forma de apresentação de projeto de lei**, não procedimento pelo qual o eleitorado **aprova diretamente a lei**. A tramitação legislativa e seus requisitos permanecem aplicáveis.
+**Fr…289 tokens truncated…egislativa e seus requisitos permanecem aplicáveis.
 
 **Exemplo:** movimento reúne assinaturas correspondentes a 1,2% do eleitorado nacional em seis estados, mas, em um dos cinco estados necessários à distribuição mínima, obtém somente 0,2% do eleitorado estadual e não possui quinto estado alternativo com 0,3%. A quantidade nacional **não supre** o descumprimento do piso estadual.
 
-**Tramitação específica da iniciativa popular (RICD, art. 252):** além dos requisitos constitucionais, o Regimento exige assinaturas acompanhadas dos dados do eleitor, listas organizadas por município e unidade federativa e documento da Justiça Eleitoral sobre o número de eleitores. O projeto é **protocolizado na Secretaria-Geral da Mesa**, que verifica as exigências constitucionais (incisos I, II, IV e V). Uma **entidade da sociedade civil** pode patrocinar a coleta (III). O projeto integra a numeração geral e tem **a mesma tramitação dos demais projetos de lei**, observada a exclusão de apreciação conclusiva nas comissões do art. 24, II, c (inciso VI). O primeiro signatário, ou pessoa por ele indicada, pode usar a palavra por **20 minutos** na comissão ou no Plenário convertido em Comissão Geral (VII). O projeto deve tratar de **um único assunto** (VIII), e **vícios de linguagem ou de técnica legislativa não autorizam rejeição liminar**, cabendo à CCJC corrigir falhas formais (IX). A Mesa designa deputado para exercer atribuições regimentais do autor, conforme a indicação e anuência do primeiro signatário (X).
+**Tramitação específica da iniciativa popular (RICD, art. 252):** além dos requisitos constitucionais, o Regimento exige assinaturas acompanhadas dos dados do eleitor, listas organizadas por município e unidade federativa e documento da Justiça Eleitoral sobre o número de eleitores. O projeto é **protocolizado na Secretaria-Geral da Mesa**, que verifica as exigências constitucionais (incisos I, II, IV e V). Uma **entidade da sociedade civil** pode patrocinar a coleta (III). O projeto integra a numeração geral e tem **a mesma tramitação dos demais projetos de lei**, observada a exclusão de apreciação conclusiva nas comissões do art. 24, II, c (inciso VI). O primeiro signatário, ou pessoa por ele indicada, pode usar a palavra por **20 minutos** na comissão ou no Plenário convertido em Comissão Geral (VII). O projeto deve tratar de **um único assunto** (VIII), e **vícios de linguagem ou de técnica legislativa não autorizam rejeição liminar**, cabendo à CCJC corrigir falhas formais (IX). A mesma proteção está expressa na **Lei nº 9.709/1998, art. 13, § 2º**: o projeto não pode ser rejeitado por vício de forma, e cabe à Câmara, por seu órgão competente, corrigir impropriedades de técnica legislativa ou de redação. O **RICD, art. 252, IX**, disciplina essa providência internamente e atribui a correção à CCJC. Isso corrige falha formal; não supre, por exemplo, assinaturas abaixo dos requisitos constitucionais nem a exigência de assunto único. [Lei nº 9.709/1998, texto oficial](https://www.planalto.gov.br/ccivil_03/leis/l9709.htm). A Mesa designa deputado para exercer atribuições regimentais do autor, conforme a indicação e anuência do primeiro signatário (X).
 
 **Outra via de participação (RICD, art. 254):** sugestões enviadas à **Comissão de Legislação Participativa**, quando aprovadas por ela, **transformam-se em proposições legislativas de iniciativa da própria comissão** (§ 1º). Esse mecanismo é distinto da apresentação direta de projeto de iniciativa popular com os percentuais do art. 61, § 2º. Tampouco uma petição ou abaixo-assinado comum se converte automaticamente em projeto de lei.
 

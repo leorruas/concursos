@@ -1,0 +1,352 @@
+[
+  {
+    "id": "cam-nov29x-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "subjectName": "Ética Pública",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "O que acontece depois de uma censura verbal ou escrita?",
+    "theoryRefs": [
+      "article:art-5b41764164052519#O que acontece depois de uma censura verbal ou escrita?"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "O que acontece depois de uma censura verbal ou escrita?"
+    },
+    "conceptId": "mh-decoro-censura-efeitos",
+    "mechanism": "reincidencia-e-sem-suspensao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca do Código de Ética e Decoro Parlamentar da Câmara dos Deputados, julgue os itens a seguir.\n\nA aplicação de censura, verbal ou escrita, não suspende o mandato nem as prerrogativas do deputado, e a reincidência nas condutas puníveis com censura verbal pode fundamentar o pedido de censura escrita.",
+    "correctAnswer": "C",
+    "explanation": "A censura não suspende o mandato nem as prerrogativas parlamentares, que são efeitos de outras penalidades. O art. 12 admite que a reincidência nas condutas puníveis com censura verbal fundamente a censura escrita, por solicitação do presidente da Câmara ou da comissão.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29x-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29x-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "subjectName": "Ética Pública",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "O que acontece depois de uma censura verbal ou escrita?",
+    "theoryRefs": [
+      "article:art-5b41764164052519#O que acontece depois de uma censura verbal ou escrita?"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "O que acontece depois de uma censura verbal ou escrita?"
+    },
+    "conceptId": "mh-decoro-censura-escrita",
+    "mechanism": "recurso-de-dois-dias-uteis",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca do Código de Ética e Decoro Parlamentar da Câmara dos Deputados, julgue os itens a seguir.\n\nA censura escrita é aplicada pela Mesa da Câmara, depois de assegurados cinco dias úteis de defesa, e dela cabe recurso ao Plenário da Casa no prazo de cinco dias úteis.",
+    "correctAnswer": "E",
+    "explanation": "A primeira parte está correta: a Mesa aplica a censura escrita após cinco dias úteis de defesa (art. 12). O recurso ao Plenário da Câmara, porém, é de dois dias úteis, e não de cinco. Os cinco dias úteis valem para o recurso à CCJC na suspensão de prerrogativas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29x-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29x-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "subjectName": "Ética Pública",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "Confronto normativo: instrução, defesa e quórum de pareceres",
+    "theoryRefs": [
+      "article:art-5b41764164052519#Confronto normativo: instrução, defesa e quórum de pareceres"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "Confronto normativo: instrução, defesa e quórum de pareceres"
+    },
+    "conceptId": "mh-decoro-prerrogativas-recurso",
+    "mechanism": "recurso-ccjc-efeito-suspensivo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca do Código de Ética e Decoro Parlamentar da Câmara dos Deputados, julgue os itens a seguir.\n\nA suspensão de prerrogativas regimentais, por até seis meses, é decidida pelo Plenário da Câmara por maioria absoluta, em votação ostensiva, e dela cabe recurso à CCJC, em cinco dias úteis, com efeito suspensivo e limitado aos vícios apontados.",
+    "correctAnswer": "C",
+    "explanation": "Os arts. 13 e 14 do Código preveem decisão do Plenário por maioria absoluta, em votação ostensiva, e recurso de cinco dias úteis à CCJC, com efeito suspensivo, limitado à análise dos vícios apontados. O Regulamento antigo, que previa recurso sem efeito suspensivo, foi substituído nesse ponto.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29x-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29x-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "subjectName": "Ética Pública",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "Matriz comparativa de penalidades, autoridades e infrações",
+    "theoryRefs": [
+      "article:art-5b41764164052519#Matriz comparativa de penalidades, autoridades e infrações"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "Matriz comparativa de penalidades, autoridades e infrações"
+    },
+    "conceptId": "mh-decoro-suspensao-do-mandato",
+    "mechanism": "instrucao-improrrogavel",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca do Código de Ética e Decoro Parlamentar da Câmara dos Deputados, julgue os itens a seguir.\n\nNa suspensão do exercício do mandato, a instrução no Conselho de Ética é de trinta dias úteis, prorrogáveis uma vez por igual período, e o suplente é convocado se a suspensão superar cento e vinte dias.",
+    "correctAnswer": "E",
+    "explanation": "A segunda parte está correta (art. 14, § 2º). A instrução na suspensão do mandato é de trinta dias úteis improrrogáveis, e na perda do mandato, de quarenta dias úteis. A prorrogação única por igual período pertence às diligências da suspensão de prerrogativas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29x-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29x-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "subjectName": "Ética Pública",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "Composição e mandato (art. 7º)",
+    "theoryRefs": [
+      "article:art-5b41764164052519#Composição e mandato (art. 7º)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "Composição e mandato (art. 7º)"
+    },
+    "conceptId": "mh-decoro-composicao-do-conselho",
+    "mechanism": "cinco-faltas-consecutivas",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca do Código de Ética e Decoro Parlamentar da Câmara dos Deputados, julgue os itens a seguir.\n\nO Conselho de Ética tem vinte e um membros titulares, com mandato de dois anos, e o Presidente do Conselho declara a perda da vaga do titular que faltar a cinco reuniões consecutivas sem justificativa por escrito.",
+    "correctAnswer": "C",
+    "explanation": "O art. 7º fixa 21 titulares e igual número de suplentes, com mandato de dois anos. O Presidente do Conselho declara a perda da vaga se o titular faltar a cinco reuniões consecutivas ou, intercaladamente, a um terço das reuniões da sessão legislativa, salvo força maior justificada por escrito.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29x-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29x-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "subjectName": "Ética Pública",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "5. O procedimento disciplinar no Conselho de Ética e o julgamento em Plenário",
+    "theoryRefs": [
+      "article:art-5b41764164052519#5. O procedimento disciplinar no Conselho de Ética e o julgamento em Plenário"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "5. O procedimento disciplinar no Conselho de Ética e o julgamento em Plenário"
+    },
+    "conceptId": "mh-decoro-representacao-de-partido",
+    "mechanism": "partido-vai-direto-ao-conselho",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca do Código de Ética e Decoro Parlamentar da Câmara dos Deputados, julgue os itens a seguir.\n\nA representação subscrita por partido político representado no Congresso é submetida pela Mesa à mesma triagem preliminar de indícios e de inépcia aplicada à representação de cidadão, antes de ser encaminhada ao Conselho de Ética.",
+    "correctAnswer": "E",
+    "explanation": "A representação de partido político é encaminhada pela Mesa diretamente ao Conselho de Ética, em três sessões ordinárias (art. 9º, § 3º). A triagem de indícios e de inépcia aplica-se à representação de cidadão. Os dois ritos não se igualam.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29x-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29x-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "subjectName": "Ética Pública",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "Composição e mandato (art. 7º)",
+    "theoryRefs": [
+      "article:art-5b41764164052519#Composição e mandato (art. 7º)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "Composição e mandato (art. 7º)"
+    },
+    "conceptId": "mh-decoro-afastamento-de-membro",
+    "mechanism": "prova-inequivoca",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca do Código de Ética e Decoro Parlamentar da Câmara dos Deputados, julgue os itens a seguir.\n\nO membro do Conselho contra o qual seja instaurado processo disciplinar, com prova inequívoca da acusação, é afastado da função de ofício pelo Presidente do Conselho, até a decisão final.",
+    "correctAnswer": "C",
+    "explanation": "O art. 7º, § 7º, determina o afastamento imediato, por decisão de ofício do Presidente do Conselho, do membro contra quem se instaure processo disciplinar com prova inequívoca da acusação, até a decisão final. O afastamento é da função no colegiado, e não do mandato.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29x-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29x-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "subjectName": "Ética Pública",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "Matriz comparativa de penalidades, autoridades e infrações",
+    "theoryRefs": [
+      "article:art-5b41764164052519#Matriz comparativa de penalidades, autoridades e infrações"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "Matriz comparativa de penalidades, autoridades e infrações"
+    },
+    "conceptId": "mh-decoro-defesa-na-perda-do-mandato",
+    "mechanism": "dez-dias-e-oito-testemunhas",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca do Código de Ética e Decoro Parlamentar da Câmara dos Deputados, julgue os itens a seguir.\n\nNo rito da perda do mandato, o deputado dispõe de cinco dias úteis para a defesa, com direito a até cinco testemunhas, e a instrução é improrrogável de quarenta dias úteis.",
+    "correctAnswer": "E",
+    "explanation": "A instrução de quarenta dias úteis, improrrogável, está correta. Na perda do mandato, a defesa é de dez dias úteis, com até oito testemunhas (art. 14). O prazo de cinco dias úteis é o do recurso à CCJC e da defesa na censura escrita.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29x-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29x-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "subjectName": "Ética Pública",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "6. Autorização de acesso aos dados fiscais e impedimento patrimonial (art. 18)",
+    "theoryRefs": [
+      "article:art-5b41764164052519#6. Autorização de acesso aos dados fiscais e impedimento patrimonial (art. 18)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "6. Autorização de acesso aos dados fiscais e impedimento patrimonial (art. 18)"
+    },
+    "conceptId": "mh-decoro-impedimento-patrimonial",
+    "mechanism": "declaracao-ao-iniciar-a-apreciacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca do Código de Ética e Decoro Parlamentar da Câmara dos Deputados, julgue os itens a seguir.\n\nAo iniciar-se, em comissão ou em Plenário, a apreciação de matéria que envolva direta e especificamente os seus interesses patrimoniais, o deputado deve declarar-se impedido de votar, mediante declaração à Mesa ou à comissão.",
+    "correctAnswer": "C",
+    "explanation": "O art. 18, II, impõe a declaração de impedimento para votar quando a matéria envolva direta e especificamente os interesses patrimoniais do deputado, apresentada à Mesa ou, quando couber, à comissão, ao iniciar-se a apreciação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29x-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29x-g1-10",
+    "concursoId": "camara-2026",
+    "subjectId": "etica-publica",
+    "subjectName": "Ética Pública",
+    "unitId": "decoro-parlamentar",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5b41764164052519",
+    "section": "6. Autorização de acesso aos dados fiscais e impedimento patrimonial (art. 18)",
+    "theoryRefs": [
+      "article:art-5b41764164052519#6. Autorização de acesso aos dados fiscais e impedimento patrimonial (art. 18)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+      "section": "6. Autorização de acesso aos dados fiscais e impedimento patrimonial (art. 18)"
+    },
+    "conceptId": "mh-decoro-declaracao-de-bens",
+    "mechanism": "autorizacao-de-acesso-nao-e-declaracao-anual",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca do Código de Ética e Decoro Parlamentar da Câmara dos Deputados, julgue os itens a seguir.\n\nO art. 18 obriga o deputado a entregar, todos os anos, nova declaração de bens ao Conselho de Ética, e a autorização de acesso às declarações de imposto de renda é exigida apenas ao término do mandato.",
+    "correctAnswer": "E",
+    "explanation": "O art. 18, I, trata da autorização de acesso às declarações de ajuste anual do IRPF e suas retificações, apresentada ao assumir o mandato e quando solicitada pelo órgão competente. Não impõe a entrega anual de nova declaração de bens, nem exige a autorização só ao fim do mandato.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29x-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

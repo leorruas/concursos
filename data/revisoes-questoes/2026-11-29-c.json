@@ -1,0 +1,54 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Reescrita como caso Cebraspe de itens ainda não respondidos (IDs conferidos no D1); ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-const-200-pequeno-expediente-vaga-intransferivel",
+      "correctAnswer": "E",
+      "statement": "O deputado Marcos inscreveu-se para falar no Pequeno Expediente. Impossibilitado de comparecer, deseja ceder sua inscrição ao deputado Paulo, que não falou nas cinco sessões anteriores e, por isso, tem preferência para a inscrição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nMarcos pode transferir sua inscrição a Paulo, pelo fato de este não ter falado nas cinco sessões anteriores.",
+      "explanationAppend": "No caso, a preferência orienta a inscrição, mas não torna a vaga de Marcos transferível."
+    },
+    {
+      "id": "cam-const-200-auditoria-judiciario-iniciativa-propria",
+      "correctAnswer": "C",
+      "statement": "O Tribunal de Contas da União decidiu realizar auditoria patrimonial em uma unidade administrativa de órgão do Poder Judiciário federal, sem que nenhuma Casa do Congresso Nacional tivesse solicitado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO Tribunal pode realizar essa auditoria por iniciativa própria.",
+      "explanationAppend": "No caso, a fiscalização patrimonial recai sobre a gestão administrativa do órgão e pode ser feita por iniciativa do próprio Tribunal."
+    },
+    {
+      "id": "cam-const-200-comissao-geral-iniciativa-popular-aparte",
+      "correctAnswer": "E",
+      "statement": "A Câmara dos Deputados realizou Comissão Geral para discutir projeto de lei de iniciativa popular. Um dos signatários usou da palavra por trinta minutos e permitiu que deputados lhe fizessem apartes durante a fala.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA permissão de apartes durante os trinta minutos estava de acordo com o Regimento Interno.",
+      "explanationAppend": "No caso, o prazo de trinta minutos está correto, mas a fala prevista para essa discussão é sem apartes."
+    },
+    {
+      "id": "cam-calibrada-const-asilo-politico-principio-fundamental-externo",
+      "correctAnswer": "E",
+      "statement": "Em parecer sobre a Constituição, um assessor afirmou que a concessão de asilo político figura entre os objetivos fundamentais da República Federativa do Brasil, enumerados no art. 3º.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do assessor está correta.",
+      "explanationAppend": "No caso, o asilo político é princípio das relações internacionais (art. 4º, X), e não objetivo fundamental do art. 3º."
+    },
+    {
+      "id": "cam-const-200-peticao-abuso-taxa",
+      "correctAnswer": "E",
+      "statement": "Uma repartição pública federal passou a exigir o pagamento de taxa para receber petição de um particular que denunciava abuso de poder.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA cobrança da taxa como condição para receber a petição é compatível com a Constituição.",
+      "explanationAppend": "No caso, a Constituição assegura a petição aos poderes públicos, em defesa de direitos ou contra ilegalidade ou abuso de poder, sem pagamento de taxa."
+    },
+    {
+      "id": "cam-const-200-partido-estatuto-ordem-registro",
+      "correctAnswer": "E",
+      "statement": "Um grupo de cidadãos pretende criar partido político e redigiu o estatuto. Um deles afirma que a primeira providência deve ser registrar o estatuto no Tribunal Superior Eleitoral e que só depois o partido adquirirá personalidade jurídica, na forma da lei civil.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA ordem indicada está de acordo com a Constituição.",
+      "explanationAppend": "No caso, a ordem foi invertida: o partido adquire personalidade jurídica na forma da lei civil e depois registra o estatuto no TSE."
+    },
+    {
+      "id": "cam-revisao-fim-da-intervencao-permite-retorno-sem-impedimento",
+      "correctAnswer": "C",
+      "statement": "Após decreto de intervenção federal em um estado, cessaram os motivos que a justificaram, e não há impedimento legal ao retorno das autoridades que haviam sido afastadas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nCessados os motivos da intervenção, as autoridades afastadas de seus cargos a eles retornam.",
+      "explanationAppend": "No caso, encerrada a intervenção e sem impedimento legal, as autoridades afastadas voltam aos cargos."
+    },
+    {
+      "id": "cam-revisao-cidadania-nao-consta-da-lista-do-artigo-terceiro",
+      "correctAnswer": "E",
+      "statement": "Em consultoria sobre os princípios constitucionais, um consultor sustentou que a cidadania está enumerada no art. 3º da Constituição como objetivo fundamental da República, ao lado da redução das desigualdades.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO consultor está correto.",
+      "explanationAppend": "No caso, a cidadania é fundamento da República (art. 1º, II), e não objetivo fundamental do art. 3º."
+    }
+  ]
+}

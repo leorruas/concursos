@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29rep-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-3b8e7a6c91d4052f",
+    "section": "Três relações diferentes chamadas “mandato”",
+    "theoryRefs": [
+      "article:art-3b8e7a6c91d4052f#Três relações diferentes chamadas “mandato”"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/19 - representacao politica mandato delegacao e responsabilizacao.md",
+      "section": "Três relações diferentes chamadas “mandato”"
+    },
+    "conceptId": "sistemas-eleitorais-mandato-imperativo-disciplina",
+    "mechanism": "mandato-imperativo-disciplina",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de representação política, mandato e responsabilização, julgue os itens a seguir.\n\nA orientação ou disciplina de bancada numa votação converte o mandato parlamentar em mandato imperativo de cada eleitor, e o mandato livre significa ausência de limites constitucionais, de responsabilidades e de julgamento eleitoral.",
+    "correctAnswer": "E",
+    "explanation": "Disciplina partidária não converte o mandato em imperativo; instrução juridicamente vinculante dos mandantes é conceito distinto. E livre não significa ausência de limites constitucionais, responsabilidades, compromissos políticos ou julgamento eleitoral.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rep-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-3b8e7a6c91d4052f",
+    "section": "Edmund Burke: representante fiduciário e julgamento próprio",
+    "theoryRefs": [
+      "article:art-3b8e7a6c91d4052f#Edmund Burke: representante fiduciário e julgamento próprio"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/19 - representacao politica mandato delegacao e responsabilizacao.md",
+      "section": "Edmund Burke: representante fiduciário e julgamento próprio"
+    },
+    "conceptId": "sistemas-eleitorais-burke-trustee",
+    "mechanism": "burke-trustee",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de representação política, mandato e responsabilização, julgue os itens a seguir.\n\nNa concepção de Burke, o representante é fiduciário, devendo ouvir demandas e buscar o interesse dos representados, mas exercendo julgamento próprio sobre o bem público, e a discordância em relação à preferência imediata do eleitor não prova, por si só, que ele atuou contra interesses públicos.",
+    "correctAnswer": "C",
+    "explanation": "O discurso aos eleitores de Bristol (1774) apresenta o trustee: atenção às demandas, mas juízo próprio. A divergência com a preferência imediata pode decorrer de julgamento responsável. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rep-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-3b8e7a6c91d4052f",
+    "section": "Edmund Burke: representante fiduciário e julgamento próprio",
+    "theoryRefs": [
+      "article:art-3b8e7a6c91d4052f#Edmund Burke: representante fiduciário e julgamento próprio"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/19 - representacao politica mandato delegacao e responsabilizacao.md",
+      "section": "Edmund Burke: representante fiduciário e julgamento próprio"
+    },
+    "conceptId": "sistemas-eleitorais-delegado-nao-e-burocrata",
+    "mechanism": "delegado-nao-e-burocrata",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de representação política, mandato e responsabilização, julgue os itens a seguir.\n\nNo modelo do delegado, o representante segue as preferências expressas dos representados, e a figura equivale a um burocrata do Poder Executivo, ao passo que o fiduciário é o representante sem responsabilidade, por não estar sujeito a instruções vinculantes.",
+    "correctAnswer": "E",
+    "explanation": "Delegado é modelo de conduta do representante em relação aos representados, não burocrata do Executivo. Fiduciário não é representante sem responsabilidade: pode ser criticado, não reeleito e responsabilizado nos casos legais.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rep-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-3b8e7a6c91d4052f",
+    "section": "Hanna Pitkin: quatro perspectivas de representação",
+    "theoryRefs": [
+      "article:art-3b8e7a6c91d4052f#Hanna Pitkin: quatro perspectivas de representação"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/19 - representacao politica mandato delegacao e responsabilizacao.md",
+      "section": "Hanna Pitkin: quatro perspectivas de representação"
+    },
+    "conceptId": "sistemas-eleitorais-pitkin-quatro",
+    "mechanism": "pitkin-quatro",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de representação política, mandato e responsabilização, julgue os itens a seguir.\n\nEm Pitkin, as perspectivas são quatro, formalista, descritiva, simbólica e substantiva, e a formalista tem dois polos, a autorização e a responsabilização, de modo que cinco expressões não geram cinco perspectivas equivalentes.",
+    "correctAnswer": "C",
+    "explanation": "A formulação convencional é de quatro perspectivas, com dois enfoques dentro da formalista. Apresentar cinco grandes perspectivas equivalentes é o distrator. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rep-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-3b8e7a6c91d4052f",
+    "section": "Hanna Pitkin: quatro perspectivas de representação",
+    "theoryRefs": [
+      "article:art-3b8e7a6c91d4052f#Hanna Pitkin: quatro perspectivas de representação"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/19 - representacao politica mandato delegacao e responsabilizacao.md",
+      "section": "Hanna Pitkin: quatro perspectivas de representação"
+    },
+    "conceptId": "sistemas-eleitorais-descritiva-substantiva",
+    "mechanism": "descritiva-substantiva",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de representação política, mandato e responsabilização, julgue os itens a seguir.\n\nA ampliação da presença de um grupo na Câmara, na dimensão descritiva, comprova que as prioridades substantivas do grupo foram atendidas, e a representação simbólica exige semelhança objetiva entre representantes e representados.",
+    "correctAnswer": "E",
+    "explanation": "Presença não comprova atuação favorável: descritiva e substantiva são distintas. A representação simbólica não exige semelhança objetiva; uma instituição pode simbolizar unidade sem espelhar a composição sociológica.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rep-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-3b8e7a6c91d4052f",
+    "section": "Bernard Manin: os quatro princípios do governo representativo",
+    "theoryRefs": [
+      "article:art-3b8e7a6c91d4052f#Bernard Manin: os quatro princípios do governo representativo"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/19 - representacao politica mandato delegacao e responsabilizacao.md",
+      "section": "Bernard Manin: os quatro princípios do governo representativo"
+    },
+    "conceptId": "sistemas-eleitorais-manin-quatro-principios",
+    "mechanism": "manin-quatro-principios",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de representação política, mandato e responsabilização, julgue os itens a seguir.\n\nSegundo Manin, os governos representativos são marcados por seleção periódica por eleições, independência relativa dos governantes, liberdade de opinião pública e decisões submetidas à prova do debate público, sem que o debate exija unanimidade em cada votação.",
+    "correctAnswer": "C",
+    "explanation": "São os quatro princípios do autor. A independência relativa dos governantes não elimina o julgamento eleitoral nem a crítica, e a prova do debate público não exige unanimidade em cada votação. As afirmações estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rep-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-3b8e7a6c91d4052f",
+    "section": "Três metamorfoses do governo representativo",
+    "theoryRefs": [
+      "article:art-3b8e7a6c91d4052f#Três metamorfoses do governo representativo"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/19 - representacao politica mandato delegacao e responsabilizacao.md",
+      "section": "Três metamorfoses do governo representativo"
+    },
+    "conceptId": "sistemas-eleitorais-democracia-de-publico",
+    "mechanism": "democracia-de-publico",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de representação política, mandato e responsabilização, julgue os itens a seguir.\n\nPara Manin, a democracia de público significa que os partidos desapareceram e toda a política passou a ser decidida pela televisão ou pela internet, e o parlamentarismo de notáveis equivale ao sistema de governo parlamentarista.",
+    "correctAnswer": "E",
+    "explanation": "A análise descreve mudança nos vínculos de representação, não desaparecimento dos partidos. O parlamentarismo de notáveis é forma histórica de representação, que não equivale necessariamente ao sistema de governo parlamentarista.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rep-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-3b8e7a6c91d4052f",
+    "section": "O'Donnell: responsabilização vertical e horizontal",
+    "theoryRefs": [
+      "article:art-3b8e7a6c91d4052f#O'Donnell: responsabilização vertical e horizontal"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/19 - representacao politica mandato delegacao e responsabilizacao.md",
+      "section": "O'Donnell: responsabilização vertical e horizontal"
+    },
+    "conceptId": "sistemas-eleitorais-vertical-horizontal",
+    "mechanism": "vertical-horizontal",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de representação política, mandato e responsabilização, julgue os itens a seguir.\n\nNa tipologia de O'Donnell, a responsabilização vertical envolve cidadãos e organizações em relação aos ocupantes de cargos públicos, com destaque para as eleições, e a horizontal envolve agências do Estado com competência para controlar outras autoridades, não se limitando ao controle entre os três Poderes.",
+    "correctAnswer": "C",
+    "explanation": "Vertical: eleições, mobilização e vigilância social. Horizontal: instituições estatais com competência de controle, incluindo órgãos específicos, e não só a relação entre os Poderes. Vertical não é hierarquia interna entre superior e subordinado.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rep-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-3b8e7a6c91d4052f",
+    "section": "O'Donnell: responsabilização vertical e horizontal",
+    "theoryRefs": [
+      "article:art-3b8e7a6c91d4052f#O'Donnell: responsabilização vertical e horizontal"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/19 - representacao politica mandato delegacao e responsabilizacao.md",
+      "section": "O'Donnell: responsabilização vertical e horizontal"
+    },
+    "conceptId": "sistemas-eleitorais-social-aciona-horizontal",
+    "mechanism": "social-aciona-horizontal",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de representação política, mandato e responsabilização, julgue os itens a seguir.\n\nA accountability social, exercida por organizações, movimentos e imprensa, tem natureza de sanção formal, pois a divulgação de um relatório por uma organização equivale a instaurar a investigação horizontal e a condenar o agente público.",
+    "correctAnswer": "E",
+    "explanation": "A accountability social denuncia, produz informação e pressiona; pode acionar mecanismos horizontais, mas denúncia não é sanção formal nem equivale a instaurar apuração. A fiscalização, em si, também não significa condenação automática.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rep-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

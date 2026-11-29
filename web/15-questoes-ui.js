@@ -55,7 +55,13 @@ function storeWrite(){
  const next=all.filter(x=>x.id!==session.id);next.push(session);
  localStorage.setItem(STORE,JSON.stringify(next.slice(-50)));localStorage.setItem(ACTIVE,session.id);
 }
-function id(){return crypto.randomUUID();}
+function id(){
+ if(globalThis.crypto?.randomUUID)return crypto.randomUUID();
+ const b=new Uint8Array(16);(globalThis.crypto?.getRandomValues?crypto.getRandomValues(b):b.forEach((_,i)=>b[i]=Math.floor(Math.random()*256)));
+ b[6]=b[6]&15|64;b[8]=b[8]&63|128;
+ const h=[...b].map(x=>x.toString(16).padStart(2,'0')).join('');
+ return h.slice(0,8)+'-'+h.slice(8,12)+'-'+h.slice(12,16)+'-'+h.slice(16,20)+'-'+h.slice(20);
+}
 
 /* Ordenação editorial de leituras: não é índice de retenção. */
 function quizPriorityGroups(attempts,questionsById,contestId,cutoff=0){
@@ -836,7 +842,7 @@ async function init(){
  document.querySelectorAll('#qs-presets button').forEach(b=>b.addEventListener('click',()=>{count.value=b.dataset.count;refreshPresets();}));
  document.querySelectorAll('input[name="qs-scope"]').forEach(e=>e.addEventListener('change',availability));
  document.querySelectorAll('input[name="qs-content-filter"]').forEach(e=>e.addEventListener('change',availability));
- $('qs-start').addEventListener('click',start);$('qs-answer-form').addEventListener('submit',answer);
+ $('qs-start').addEventListener('click',()=>{try{start();}catch(error){console.error(error);status('Não foi possível iniciar a bateria: '+(error?.message||error));}});$('qs-answer-form').addEventListener('submit',answer);
  $('qs-next').addEventListener('click',()=>{const previous=session?.answers.length||0;render();if(session&&!session.finishedAt&&session.answers.length===previous)readingStart();});
  $('qs-finish').addEventListener('click',()=>{
   if(!session||session.finishedAt)return;

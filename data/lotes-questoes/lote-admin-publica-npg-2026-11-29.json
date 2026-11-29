@@ -1,0 +1,206 @@
+[
+  {
+    "id": "cam-nov29j-npg-01",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Nova Governança Pública",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b72a64e019f34c8d",
+    "section": "O problema que o conceito procura resolver",
+    "theoryRefs": [
+      "article:art-b72a64e019f34c8d#O problema que o conceito procura resolver"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/04 - nova governanca publica.md",
+      "section": "O problema que o conceito procura resolver"
+    },
+    "conceptId": "npg-pergunta-central",
+    "mechanism": "coordenar-sem-abandonar-competencias",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A Câmara dos Deputados e três outros órgãos formaram uma rede para ampliar o acesso à informação legislativa: cada um controla dados, infraestrutura ou conhecimento diferentes, e o resultado depende da combinação desses recursos. Um dos órgãos assumiu a coordenação principal da rede, e um dos participantes sustenta que a rede dispensa as regras de competência e prestação de contas de cada instituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Nova Governança Pública procura explicar como coordenar organizações interdependentes sem abandonar competências, direitos e prestação de contas.",
+    "correctAnswer": "C",
+    "explanation": "Quando recursos e decisões estão distribuídos por organizações diferentes, a NPG ajuda a entender como coordenar essas relações sem abandonar competências, direitos e prestação de contas. Cada órgão continua com suas responsabilidades. Se a rede dispensasse essas regras, deixaria de ser compatível com a NPG.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29j-npg"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29j-npg-02",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Nova Governança Pública",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b72a64e019f34c8d",
+    "section": "Três lentes que podem coexistir",
+    "theoryRefs": [
+      "article:art-b72a64e019f34c8d#Três lentes que podem coexistir"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/04 - nova governanca publica.md",
+      "section": "Três lentes que podem coexistir"
+    },
+    "conceptId": "npg-nao-revoga-legalidade",
+    "mechanism": "lentes-coexistem",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A Câmara dos Deputados e três outros órgãos formaram uma rede para ampliar o acesso à informação legislativa: cada um controla dados, infraestrutura ou conhecimento diferentes, e o resultado depende da combinação desses recursos. Um dos órgãos assumiu a coordenação principal da rede, e um dos participantes sustenta que a rede dispensa as regras de competência e prestação de contas de cada instituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Nova Governança Pública revoga a legalidade e a responsabilidade dos órgãos e substitui definitivamente a administração burocrática e a New Public Management, que deixaram de existir.",
+    "correctAnswer": "E",
+    "explanation": "A comparação entre administração burocrática, NPM e NPG é uma síntese didática de tendências, e não uma lei de sucessão. As lentes podem coexistir: uma rede pode usar contratos, metas, hierarquia legítima e cooperação ao mesmo tempo. A NPG acrescenta a pergunta sobre a coordenação entre atores, sem revogar a legalidade nem a responsabilidade.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29j-npg"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29j-npg-03",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Nova Governança Pública",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b72a64e019f34c8d",
+    "section": "Como as redes podem ser governadas: Provan e Kenis (2008)",
+    "theoryRefs": [
+      "article:art-b72a64e019f34c8d#Como as redes podem ser governadas: Provan e Kenis (2008)"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/04 - nova governanca publica.md",
+      "section": "Como as redes podem ser governadas: Provan e Kenis (2008)"
+    },
+    "conceptId": "npg-organizacao-lider",
+    "mechanism": "membro-coordena-a-rede",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A Câmara dos Deputados e três outros órgãos formaram uma rede para ampliar o acesso à informação legislativa: cada um controla dados, infraestrutura ou conhecimento diferentes, e o resultado depende da combinação desses recursos. Um dos órgãos assumiu a coordenação principal da rede, e um dos participantes sustenta que a rede dispensa as regras de competência e prestação de contas de cada instituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo um dos órgãos assumiu a coordenação principal, a rede se aproxima do arranjo de organização líder descrito por Provan e Kenis, que facilita as decisões, mas traz risco de assimetria de poder.",
+    "correctAnswer": "C",
+    "explanation": "Na organização líder, um membro da rede coordena as decisões principais, o que facilita a integração, mas pode gerar assimetria de poder e dependência excessiva do líder. Se os próprios membros decidissem coletivamente, seria governança compartilhada; se uma entidade própria fosse criada, seria NAO.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29j-npg"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29j-npg-04",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Nova Governança Pública",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b72a64e019f34c8d",
+    "section": "Como as redes podem ser governadas: Provan e Kenis (2008)",
+    "theoryRefs": [
+      "article:art-b72a64e019f34c8d#Como as redes podem ser governadas: Provan e Kenis (2008)"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/04 - nova governanca publica.md",
+      "section": "Como as redes podem ser governadas: Provan e Kenis (2008)"
+    },
+    "conceptId": "npg-nao-e-autarquia",
+    "mechanism": "nao-e-entidade-legal",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A Câmara dos Deputados e três outros órgãos formaram uma rede para ampliar o acesso à informação legislativa: cada um controla dados, infraestrutura ou conhecimento diferentes, e o resultado depende da combinação desses recursos. Um dos órgãos assumiu a coordenação principal da rede, e um dos participantes sustenta que a rede dispensa as regras de competência e prestação de contas de cada instituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe a rede criasse uma Organização Administrativa da Rede (NAO), ela passaria a constituir, por si só, uma nova espécie de autarquia prevista na legislação brasileira.",
+    "correctAnswer": "E",
+    "explanation": "A NAO (Network Administrative Organization) é uma forma analítica de coordenação de redes, e não uma nova autarquia ou espécie de entidade criada pela legislação brasileira. Ela descreve uma entidade administrativa específica para coordenar a rede, sem definir sua natureza jurídica.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29j-npg"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29j-npg-05",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Nova Governança Pública",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b72a64e019f34c8d",
+    "section": "Elementos e condições",
+    "theoryRefs": [
+      "article:art-b72a64e019f34c8d#Elementos e condições"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/04 - nova governanca publica.md",
+      "section": "Elementos e condições"
+    },
+    "conceptId": "npg-participacao-nao-garante-representatividade",
+    "mechanism": "quem-ficou-de-fora",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A Câmara dos Deputados e três outros órgãos formaram uma rede para ampliar o acesso à informação legislativa: cada um controla dados, infraestrutura ou conhecimento diferentes, e o resultado depende da combinação desses recursos. Um dos órgãos assumiu a coordenação principal da rede, e um dos participantes sustenta que a rede dispensa as regras de competência e prestação de contas de cada instituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a rede reúne diversos participantes, a ampla participação garante, por si só, a representatividade e afasta o risco de captura.",
+    "correctAnswer": "E",
+    "explanation": "Participação ampla não garante representatividade: é preciso observar quem ficou de fora, quem controla a pauta, quais grupos têm voz efetiva e quais interesses podem gerar captura. Cooperação pode melhorar resultados, mas demonstrar impacto exige evidência que considere explicações alternativas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29j-npg"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29j-npg-06",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Nova Governança Pública",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b72a64e019f34c8d",
+    "section": "Elementos e condições",
+    "theoryRefs": [
+      "article:art-b72a64e019f34c8d#Elementos e condições"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/04 - nova governanca publica.md",
+      "section": "Elementos e condições"
+    },
+    "conceptId": "npg-mecanismo-pratico",
+    "mechanism": "mapear-recursos-e-responsaveis",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A Câmara dos Deputados e três outros órgãos formaram uma rede para ampliar o acesso à informação legislativa: cada um controla dados, infraestrutura ou conhecimento diferentes, e o resultado depende da combinação desses recursos. Um dos órgãos assumiu a coordenação principal da rede, e um dos participantes sustenta que a rede dispensa as regras de competência e prestação de contas de cada instituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara governar a rede, é adequado mapear quem controla cada recurso, construir um objetivo comum, definir o responsável por cada decisão e entrega, criar um canal para resolver conflitos e acompanhar indicadores do conjunto.",
+    "correctAnswer": "C",
+    "explanation": "Esse é o mecanismo prático de governança de uma rede: mapear os recursos, objetivo comum, responsáveis, canal de conflitos e indicadores do conjunto, revisando os acordos quando o resultado não aparece. Exigir acordo sobre tudo pode bloquear a execução; decidir tudo sem os parceiros enfraquece a rede.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29j-npg"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  }
+]

@@ -1,0 +1,234 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Reescrita como caso Cebraspe de itens ainda não respondidos (IDs conferidos no D1); ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-adm-parecer-facultativo-conclusao",
+      "correctAnswer": "C",
+      "statement": "Em determinada decisão, a lei apenas facultava a consulta jurídica, e o parecer emitido recomendou solução diferente da que a autoridade pretendia adotar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a consulta é facultativa, a autoridade competente pode tomar decisão diferente da recomendação, desde que observe as exigências de legalidade e motivação aplicáveis.",
+      "explanationAppend": "No caso, o parecer facultativo não vincula a autoridade, que continua obrigada a decidir com legalidade e motivação."
+    },
+    {
+      "id": "cam-adm-indelegabilidade-recurso",
+      "correctAnswer": "E",
+      "statement": "Um dirigente federal pretende delegar a um subordinado a decisão de recursos administrativos, sob o argumento de que a Lei nº 9.784/1999 só impede a delegação de competências privativas da chefia do Poder Executivo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA decisão de recursos administrativos pode ser delegada livremente.",
+      "explanationAppend": "No caso, o art. 13 da Lei nº 9.784/1999 veda a delegação da decisão de recursos administrativos, além dos atos normativos e das competências exclusivas."
+    },
+    {
+      "id": "cam-adm-delegacao-sem-hierarquia",
+      "correctAnswer": "C",
+      "statement": "Um dirigente federal delegou parte de sua competência a titular de órgão que não lhe é hierarquicamente subordinado, por razões técnicas e territoriais.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNos termos da Lei nº 9.784/1999, a delegação pode ocorrer mesmo entre órgãos ou titulares que não estejam hierarquicamente subordinados.",
+      "explanationAppend": "No caso, o art. 12 permite a delegação quando conveniente por razões técnicas, sociais, econômicas, jurídicas ou territoriais."
+    },
+    {
+      "id": "cam-adm-delegacao-exercicio",
+      "correctAnswer": "E",
+      "statement": "Uma autoridade federal delegou parte de sua competência a um subordinado e sustenta, depois, que a atribuição foi definitivamente transferida e que ela está impedida de reassumir seu exercício.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese da autoridade está correta, pois, ao delegar, a autoridade transfere definitivamente a titularidade legal da atribuição.",
+      "explanationAppend": "No caso, a delegação transfere o exercício, não a titularidade, e o delegante pode revogá-la a qualquer tempo (art. 14, § 2º)."
+    },
+    {
+      "id": "cam-adm-publicidade-ato-delegacao",
+      "correctAnswer": "E",
+      "statement": "Uma autoridade federal prefere manter sigilo administrativo sobre o ato que delegou competência a outro agente, e pretende que ele produza efeitos perante os interessados sem publicação oficial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO ato de delegação de competência pode dispensar publicidade oficial para produzir efeitos perante interessados quando a autoridade preferir manter sigilo.",
+      "explanationAppend": "No caso, o ato de delegação e sua revogação devem ser publicados no meio oficial (art. 14, § 1º), e a preferência da autoridade não os dispensa."
+    },
+    {
+      "id": "cam-adm-impedimento-testemunha",
+      "correctAnswer": "C",
+      "statement": "Um servidor que atuou como testemunha em processo administrativo federal foi designado para decidir nesse mesmo processo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA autoridade que atuou como testemunha no processo encontra-se impedida de nele decidir, conforme hipótese expressa da Lei nº 9.784/1999.",
+      "explanationAppend": "No caso, o art. 18 da Lei nº 9.784/1999 impede de atuar o servidor que tenha participado ou venha a participar como perito, testemunha ou representante."
+    },
+    {
+      "id": "cam-adm-reformatio-recurso-contraditorio",
+      "correctAnswer": "C",
+      "statement": "Um interessado recorreu de decisão administrativa que lhe aplicou multa. A autoridade julgadora pretende agravar a penalidade, mas cientificou previamente o recorrente para que se manifestasse.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo recurso administrativo, a decisão pode agravar a situação do recorrente, desde que ele seja previamente cientificado para formular alegações, nos termos da lei.",
+      "explanationAppend": "No caso, o art. 64 da Lei nº 9.784/1999 admite a modificação da decisão, mesmo com agravamento, se o recorrente puder manifestar-se antes."
+    },
+    {
+      "id": "cam-dad-casos-2026-03-3",
+      "correctAnswer": "C",
+      "statement": "Uma lei específica autorizou a instituição de uma empresa pública federal, e discute-se a natureza do futuro ente.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAo autorizar a instituição da empresa pública, a lei específica não transforma o futuro ente em órgão sem personalidade própria de ministério.",
+      "explanationAppend": "No caso, a empresa pública é entidade com personalidade jurídica própria da Administração Indireta, instituída após a autorização legal."
+    },
+    {
+      "id": "cam-dad-casos-2026-07-2",
+      "correctAnswer": "E",
+      "statement": "Uma autoridade federal editou regulamento contrário à lei, sob o argumento de que a necessidade urgente de organizar seus serviços permitiria isso.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO poder regulamentar permite editar normas contrárias à lei sempre que a autoridade demonstrar necessidade urgente de organizar seus serviços.",
+      "explanationAppend": "No caso, o poder regulamentar existe para fiel execução da lei, e não autoriza normas contrárias a ela."
+    },
+    {
+      "id": "cam-dad-casos-2026-15-1",
+      "correctAnswer": "C",
+      "statement": "Um servidor estável teve sua demissão invalidada por decisão administrativa ou judicial e retornou ao cargo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA reintegração de servidor estável cuja demissão foi invalidada distingue-se da recondução, que possui pressupostos legais próprios.",
+      "explanationAppend": "No caso, a reintegração decorre da invalidação da demissão, e a recondução tem hipóteses próprias, como a inabilitação em estágio probatório."
+    },
+    {
+      "id": "cam-dad-casos-2026-16-1",
+      "correctAnswer": "C",
+      "statement": "Um servidor federal gozou férias e, em outra ocasião, recebeu indenizações eventuais por deslocamento a serviço.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO adicional de férias é garantia distinta das indenizações eventuais devidas ao servidor e não depende, por si, de deslocamento a serviço.",
+      "explanationAppend": "No caso, o adicional constitucional de férias tem fato gerador diferente do das diárias e da ajuda de custo."
+    },
+    {
+      "id": "cam-dad-casos-2026-20-1",
+      "correctAnswer": "C",
+      "statement": "Um particular sofreu dano causado por agente público no exercício da função e pleiteia indenização pelo regime de responsabilidade objetiva do Estado, sem demonstrar culpa do agente.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa responsabilidade civil objetiva do Estado, o dano e o nexo causal continuam relevantes, mesmo quando não se exige demonstração de culpa do agente público.",
+      "explanationAppend": "No caso, a dispensa de culpa não elimina a necessidade de demonstrar o dano e o nexo causal com a atuação estatal."
+    },
+    {
+      "id": "cam-dad-casos-2026-23-1",
+      "correctAnswer": "C",
+      "statement": "Uma autoridade federal decidiu um pedido em razão de competência que lhe foi delegada por ato publicado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA decisão adotada no exercício da delegação deve indicar essa condição, respeitando o conteúdo do ato delegatório publicado.",
+      "explanationAppend": "No caso, a decisão é considerada editada pela autoridade delegada e deve mencionar a delegação (art. 14, § 3º)."
+    },
+    {
+      "id": "cam-dad-casos-2026-24-1",
+      "correctAnswer": "C",
+      "statement": "Uma autoridade que participou como testemunha de determinado processo federal foi chamada a decidi-lo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA autoridade pode estar impedida de atuar na decisão do processo, conforme a Lei nº 9.784/1999.",
+      "explanationAppend": "No caso, a participação como testemunha é hipótese de impedimento prevista no art. 18 da Lei nº 9.784/1999."
+    },
+    {
+      "id": "cam-dad-casos-2026-25-2",
+      "correctAnswer": "E",
+      "statement": "Após a apuração de dano ao erário, um gestor foi acusado de improbidade, e a acusação sustenta que a reparação do dano torna automaticamente culposa toda a sua conduta, bastando isso para caracterizar a improbidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese da acusação está correta, ainda que ausente dolo.",
+      "explanationAppend": "No caso, a reparação do dano não torna automaticamente culposa a conduta nem a transforma em improbidade, que exige o dolo e o enquadramento legal."
+    },
+    {
+      "id": "cam-dad-casos-2026-26-1",
+      "correctAnswer": "C",
+      "statement": "O Congresso Nacional, com auxílio do Tribunal de Contas da União, fiscalizou a execução de um programa federal examinando também os resultados operacionais.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO controle externo exercido pelo Congresso Nacional com auxílio do TCU pode abranger aspectos operacionais, além de financeiros e contábeis.",
+      "explanationAppend": "No caso, a Constituição inclui a fiscalização operacional e patrimonial, bem como a contábil, financeira e orçamentária."
+    },
+    {
+      "id": "cam-dad-casos-2026-27-2",
+      "correctAnswer": "E",
+      "statement": "Um órgão contratou diretamente, por inexigibilidade, determinado fornecedor, sem justificar o preço, sob o argumento de que não existe disputa entre possíveis licitantes.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA justificativa de preço é dispensável em toda contratação direta por inexigibilidade.",
+      "explanationAppend": "No caso, a ausência de disputa não dispensa a justificativa do preço e da escolha do contratado, exigida pela Lei nº 14.133/2021."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-02-03",
+      "correctAnswer": "C",
+      "statement": "Uma autoridade administrativa decidiu um pedido e registrou os fundamentos de fato e de direito que a levaram à decisão.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA motivação da decisão contribui para o controle de sua legalidade, pois revela os fundamentos de fato e de direito adotados pela autoridade.",
+      "explanationAppend": "No caso, a motivação documenta as razões do ato e permite o controle pelos interessados, pela Administração e pelo Judiciário."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-04-03",
+      "correctAnswer": "E",
+      "statement": "Uma competência foi transferida do órgão central de um ministério para outro órgão do mesmo ministério, e um analista concluiu que houve necessariamente descentralização administrativa por serviços.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA conclusão do analista está correta.",
+      "explanationAppend": "No caso, a transferência entre órgãos da mesma pessoa jurídica é desconcentração, e a descentralização exige outra pessoa jurídica."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-08-01",
+      "correctAnswer": "C",
+      "statement": "Em um órgão federal, a chefia distribui tarefas entre os subordinados e fiscaliza sua execução, respeitando as competências de cada unidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO poder hierárquico permite distribuir tarefas e fiscalizar subordinados, respeitadas as competências e os limites legais de cada órgão.",
+      "explanationAppend": "No caso, a hierarquia organiza o funcionamento interno e pressupõe relação jurídica de subordinação, sem afastar os limites legais."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-09-01",
+      "correctAnswer": "C",
+      "statement": "A Administração expediu certidão que atesta determinada informação registrada, sem impor qualquer obrigação ao destinatário.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA certidão pode gozar de presunção de legitimidade sem possuir, por isso, imperatividade para impor obrigação ao destinatário.",
+      "explanationAppend": "No caso, a certidão é ato enunciativo: tem presunção de legitimidade, mas não impõe obrigações."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-15-02",
+      "correctAnswer": "E",
+      "statement": "Uma questão de concurso afirmou que, no regime federal, a nomeação é forma de vacância do cargo público, enquanto a exoneração é forma de provimento originário.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação está correta.",
+      "explanationAppend": "No caso, a nomeação é forma de provimento originário, e a exoneração é forma de vacância."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-16-01",
+      "correctAnswer": "C",
+      "statement": "Um servidor federal foi removido no interesse do serviço para outra sede e pleiteia ajuda de custo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA ajuda de custo, quando cabível, busca atender despesas associadas à mudança de sede no interesse do serviço, conforme critérios legais.",
+      "explanationAppend": "No caso, a ajuda de custo tem finalidade indenizatória e depende dos critérios previstos em lei."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-17-02",
+      "correctAnswer": "E",
+      "statement": "Um servidor foi punido disciplinarmente por fato que também causou dano indenizável à Administração, e a autoridade afirmou que a sanção disciplinar elimina a responsabilidade civil dele pelo mesmo fato.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação da autoridade está correta.",
+      "explanationAppend": "No caso, as responsabilidades civil, penal e administrativa são independentes, e a sanção disciplinar não afasta a responsabilidade civil."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-22-02",
+      "correctAnswer": "E",
+      "statement": "Uma autoridade federal preteriu formalidade prevista expressamente em lei, alegando que o servidor considerava mais célere outro procedimento.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO processo administrativo federal pode dispensar formalidade prevista expressamente em lei apenas porque o servidor considera mais célere utilizar outro procedimento.",
+      "explanationAppend": "No caso, o formalismo moderado dispensa formalidades não exigidas, mas não permite desrespeitar imposição legal."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-23-02",
+      "correctAnswer": "E",
+      "statement": "Uma autoridade recebeu competência por delegação, mas o delegante sustenta que as decisões só podem ser praticadas diretamente por ele, de modo que o delegado ficaria impedido de exercê-la.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese do delegante está correta.",
+      "explanationAppend": "No caso, a delegação transfere o exercício da competência ao delegado, que pode decidir nos limites do ato publicado."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-24-01",
+      "correctAnswer": "C",
+      "statement": "Uma autoridade que participou de um processo administrativo como testemunha foi designada para atuar na decisão desse processo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEla pode incidir em impedimento para atuar nele, conforme as hipóteses da Lei nº 9.784/1999.",
+      "explanationAppend": "No caso, a participação como testemunha é causa de impedimento, e a autoridade deve comunicar o fato e abster-se de atuar."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-25-01",
+      "correctAnswer": "C",
+      "statement": "Um gestor cometeu erro de gestão que gerou prejuízo, mas a conduta não preenche os requisitos legais da improbidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa Lei de Improbidade Administrativa, a responsabilização demanda os requisitos legais da conduta e não decorre automaticamente de todo erro de gestão.",
+      "explanationAppend": "No caso, o erro de gestão, sem a conduta dolosa tipificada, não configura improbidade."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-27-01",
+      "correctAnswer": "C",
+      "statement": "Um órgão federal elaborou o edital de uma licitação, fixando os critérios de julgamento e as condições de participação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO edital deve definir os critérios de julgamento e as condições de participação dentro dos limites da legislação aplicável.",
+      "explanationAppend": "No caso, o edital é o instrumento convocatório que vincula a Administração e os licitantes, nos limites da lei."
+    },
+    {
+      "id": "cam-dad-aplicacao-2026-27-02",
+      "correctAnswer": "E",
+      "statement": "Um órgão contratou diretamente determinado fornecedor, sem justificar o preço nem a escolha do contratado, alegando que não haverá disputa entre licitantes.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa contratação direta, o órgão fica dispensado de justificar o preço e a escolha do contratado.",
+      "explanationAppend": "No caso, a Lei nº 14.133/2021 exige instrução do processo, com justificativa de preço e da escolha, mesmo sem disputa."
+    },
+    {
+      "id": "cam-dad-ampl-2026-07-01",
+      "correctAnswer": "C",
+      "statement": "Uma autoridade administrativa impôs limites a determinada atividade privada para proteger a saúde e a segurança da coletividade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO poder de polícia administrativa pode impor limites legais ao exercício de atividades privadas para proteger interesses coletivos.",
+      "explanationAppend": "No caso, o poder de polícia restringe direitos individuais em favor do interesse público, nos limites da lei."
+    },
+    {
+      "id": "cam-dad-ampl-2026-19-01",
+      "correctAnswer": "C",
+      "statement": "Foi instaurada sindicância para apurar irregularidade funcional de um servidor federal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA sindicância pode resultar em arquivamento, penalidade compatível com o rito ou instauração de processo disciplinar.",
+      "explanationAppend": "No caso, a sindicância é meio de apuração que pode concluir por qualquer desses três desfechos."
+    },
+    {
+      "id": "cam-dad-ampl-2026-22-01",
+      "correctAnswer": "C",
+      "statement": "Um órgão federal conduziu processo administrativo observando a Lei nº 9.784/1999 e adotou, entre outros, os princípios de motivação, razoabilidade e proporcionalidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEsses princípios constam da lista de princípios que a Lei nº 9.784/1999 prevê para o processo administrativo federal.",
+      "explanationAppend": "No caso, o art. 2º da Lei nº 9.784/1999 inclui entre os princípios a motivação, a razoabilidade e a proporcionalidade."
+    },
+    {
+      "id": "cam-dad-ampl-2026-22-02",
+      "correctAnswer": "E",
+      "statement": "Uma autoridade federal exigiu que todos os atos de um processo administrativo seguissem forma solene, ainda que a lei não a exigisse.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo processo administrativo federal, todos os atos devem seguir forma solene, mesmo quando a lei não a exige.",
+      "explanationAppend": "No caso, os atos do processo não dependem de forma determinada senão quando a lei expressamente a exigir."
+    },
+    {
+      "id": "cam-dad-ampl-2026-25-01",
+      "correctAnswer": "C",
+      "statement": "Um agente público é acusado de improbidade administrativa por conduta posterior à reforma da Lei nº 8.429/1992.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs atos de improbidade administrativa exigem dolo, conforme a Lei nº 8.429/1992 alterada pela Lei nº 14.230/2021.",
+      "explanationAppend": "No caso, a reforma passou a exigir conduta dolosa para a tipificação da improbidade."
+    },
+    {
+      "id": "cam-dad-ampl-2026-25-02",
+      "correctAnswer": "E",
+      "statement": "Um agente público cometeu irregularidade administrativa por culpa, que não se enquadra em tipo legal de improbidade, e a acusação sustenta que ela sempre configura improbidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese da acusação está correta.",
+      "explanationAppend": "No caso, a irregularidade culposa e sem enquadramento em tipo legal não configura improbidade."
+    },
+    {
+      "id": "cam-dad-variantes-2026-23-1",
+      "correctAnswer": "C",
+      "statement": "Uma autoridade delegou competência por ato publicado e, depois, pretende revogar a delegação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA autoridade que delega competência continua obrigada a observar os limites da delegação e pode revogar o ato delegatório nos termos legais.",
+      "explanationAppend": "No caso, a Lei nº 9.784/1999 prevê a revogabilidade da delegação, que deve delimitar poderes e respeitar a publicação."
+    },
+    {
+      "id": "cam-dad-variantes-2026-25-1",
+      "correctAnswer": "C",
+      "statement": "Um servidor praticou ilegalidade funcional, e o órgão de controle sustenta que ela representa automaticamente improbidade administrativa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA ilegalidade funcional não representa automaticamente improbidade administrativa; a responsabilização depende de enquadramento e elemento subjetivo exigidos em lei.",
+      "explanationAppend": "No caso, é preciso que a conduta se enquadre nos tipos da lei e que haja o elemento subjetivo exigido."
+    }
+  ]
+}

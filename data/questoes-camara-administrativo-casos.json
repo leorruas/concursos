@@ -194,10 +194,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "Ao autorizar a instituição de empresa pública, lei específica não transforma o futuro ente em órgão sem personalidade própria de ministério.",
+    "statement": "Uma lei específica autorizou a instituição de uma empresa pública federal, e discute-se a natureza do futuro ente.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAo autorizar a instituição da empresa pública, a lei específica não transforma o futuro ente em órgão sem personalidade própria de ministério.",
     "correctAnswer": "C",
-    "explanation": "Empresa pública é entidade com personalidade jurídica própria da administração indireta e sua instituição é autorizada por lei específica.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 3; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "Empresa pública é entidade com personalidade jurídica própria da administração indireta e sua instituição é autorizada por lei específica. No caso, a empresa pública é entidade com personalidade jurídica própria da Administração Indireta, instituída após a autorização legal.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 3; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "Ao autorizar a instituição de empresa pública, lei específica não transforma o futuro ente em órgão sem personalidade própria de ministério.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-04-1",
@@ -442,10 +444,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "O poder regulamentar permite editar normas contrárias à lei sempre que a autoridade demonstrar necessidade urgente de organizar seus serviços.",
+    "statement": "Uma autoridade federal editou regulamento contrário à lei, sob o argumento de que a necessidade urgente de organizar seus serviços permitiria isso.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO poder regulamentar permite editar normas contrárias à lei sempre que a autoridade demonstrar necessidade urgente de organizar seus serviços.",
     "correctAnswer": "E",
-    "explanation": "O regulamento deve respeitar os limites constitucionais e legais e não pode contrariar lei sob justificativa de urgência.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 7; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "O regulamento deve respeitar os limites constitucionais e legais e não pode contrariar lei sob justificativa de urgência. No caso, o poder regulamentar existe para fiel execução da lei, e não autoriza normas contrárias a ela.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 7; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "O poder regulamentar permite editar normas contrárias à lei sempre que a autoridade demonstrar necessidade urgente de organizar seus serviços.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-07-3",
@@ -872,10 +876,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "A reintegração de servidor estável cuja demissão foi invalidada distingue-se da recondução, que possui pressupostos legais próprios.",
+    "statement": "Um servidor estável teve sua demissão invalidada por decisão administrativa ou judicial e retornou ao cargo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA reintegração de servidor estável cuja demissão foi invalidada distingue-se da recondução, que possui pressupostos legais próprios.",
     "correctAnswer": "C",
-    "explanation": "A Lei 8.112/1990 prevê hipóteses específicas para as duas formas de provimento.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 15; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "A Lei 8.112/1990 prevê hipóteses específicas para as duas formas de provimento. No caso, a reintegração decorre da invalidação da demissão, e a recondução tem hipóteses próprias, como a inabilitação em estágio probatório.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 15; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "A reintegração de servidor estável cuja demissão foi invalidada distingue-se da recondução, que possui pressupostos legais próprios.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-15-2",
@@ -916,10 +922,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "O adicional de férias é garantia distinta de indenizações eventuais devidas ao servidor e não depende, por si, de deslocamento a serviço.",
+    "statement": "Um servidor federal gozou férias e, em outra ocasião, recebeu indenizações eventuais por deslocamento a serviço.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO adicional de férias é garantia distinta das indenizações eventuais devidas ao servidor e não depende, por si, de deslocamento a serviço.",
     "correctAnswer": "C",
-    "explanation": "O adicional constitucional de férias tem fato gerador diferente de diárias e ajuda de custo.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 16; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "O adicional constitucional de férias tem fato gerador diferente de diárias e ajuda de custo. No caso, o adicional constitucional de férias tem fato gerador diferente do das diárias e da ajuda de custo.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 16; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "O adicional de férias é garantia distinta de indenizações eventuais devidas ao servidor e não depende, por si, de deslocamento a serviço.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-16-2",
@@ -1094,10 +1102,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "Na responsabilidade civil objetiva do Estado, o dano e o nexo causal continuam relevantes mesmo quando não se exige demonstração de culpa do agente público.",
+    "statement": "Um particular sofreu dano causado por agente público no exercício da função e pleiteia indenização pelo regime de responsabilidade objetiva do Estado, sem demonstrar culpa do agente.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa responsabilidade civil objetiva do Estado, o dano e o nexo causal continuam relevantes, mesmo quando não se exige demonstração de culpa do agente público.",
     "correctAnswer": "C",
-    "explanation": "A objetivação da responsabilidade não dispensa comprovação dos demais pressupostos da obrigação de indenizar.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 20; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "A objetivação da responsabilidade não dispensa comprovação dos demais pressupostos da obrigação de indenizar. No caso, a dispensa de culpa não elimina a necessidade de demonstrar o dano e o nexo causal com a atuação estatal.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 20; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "Na responsabilidade civil objetiva do Estado, o dano e o nexo causal continuam relevantes mesmo quando não se exige demonstração de culpa do agente público.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-20-2",
@@ -1228,10 +1238,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "Decisão adotada no exercício de delegação deve indicar essa condição, respeitando o conteúdo do ato delegatório publicado.",
+    "statement": "Uma autoridade federal decidiu um pedido em razão de competência que lhe foi delegada por ato publicado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA decisão adotada no exercício da delegação deve indicar essa condição, respeitando o conteúdo do ato delegatório publicado.",
     "correctAnswer": "C",
-    "explanation": "O art. 14 da Lei 9.784/1999 exige publicação do ato de delegação e indicação expressa de que a decisão é adotada por delegação.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 23; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "O art. 14 da Lei 9.784/1999 exige publicação do ato de delegação e indicação expressa de que a decisão é adotada por delegação. No caso, a decisão é considerada editada pela autoridade delegada e deve mencionar a delegação (art. 14, § 3º).",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 23; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "Decisão adotada no exercício de delegação deve indicar essa condição, respeitando o conteúdo do ato delegatório publicado.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-23-2",
@@ -1274,10 +1286,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "Uma autoridade que tenha participado como testemunha em processo federal pode estar impedida de atuar na sua decisão conforme a Lei 9.784/1999.",
+    "statement": "Uma autoridade que participou como testemunha de determinado processo federal foi chamada a decidi-lo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA autoridade pode estar impedida de atuar na decisão do processo, conforme a Lei nº 9.784/1999.",
     "correctAnswer": "C",
-    "explanation": "O art. 18 prevê participação como testemunha entre as hipóteses legais de impedimento, conforme suas condições.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 24; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "O art. 18 prevê participação como testemunha entre as hipóteses legais de impedimento, conforme suas condições. No caso, a participação como testemunha é hipótese de impedimento prevista no art. 18 da Lei nº 9.784/1999.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 24; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "Uma autoridade que tenha participado como testemunha em processo federal pode estar impedida de atuar na sua decisão conforme a Lei 9.784/1999.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-24-2",
@@ -1340,10 +1354,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A reparação de dano ao erário torna automaticamente culposa toda conduta administrativa e suficiente para caracterizar improbidade, ainda que ausente dolo.",
+    "statement": "Após a apuração de dano ao erário, um gestor foi acusado de improbidade, e a acusação sustenta que a reparação do dano torna automaticamente culposa toda a sua conduta, bastando isso para caracterizar a improbidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese da acusação está correta, ainda que ausente dolo.",
     "correctAnswer": "E",
-    "explanation": "Obrigação de reparar dano e responsabilização por improbidade têm pressupostos distintos; a improbidade exige dolo e tipo legal.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 25; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "Obrigação de reparar dano e responsabilização por improbidade têm pressupostos distintos; a improbidade exige dolo e tipo legal. No caso, a reparação do dano não torna automaticamente culposa a conduta nem a transforma em improbidade, que exige o dolo e o enquadramento legal.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 25; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "A reparação de dano ao erário torna automaticamente culposa toda conduta administrativa e suficiente para caracterizar improbidade, ainda que ausente dolo.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-26-1",
@@ -1362,10 +1378,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "O controle externo exercido pelo Congresso Nacional com auxílio do Tribunal de Contas da União pode abranger aspectos operacionais, além de financeiros e contábeis.",
+    "statement": "O Congresso Nacional, com auxílio do Tribunal de Contas da União, fiscalizou a execução de um programa federal examinando também os resultados operacionais.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO controle externo exercido pelo Congresso Nacional com auxílio do TCU pode abranger aspectos operacionais, além de financeiros e contábeis.",
     "correctAnswer": "C",
-    "explanation": "A Constituição inclui fiscalização operacional e patrimonial, bem como contábil, financeira e orçamentária.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 26; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "A Constituição inclui fiscalização operacional e patrimonial, bem como contábil, financeira e orçamentária. No caso, a Constituição inclui a fiscalização operacional e patrimonial, bem como a contábil, financeira e orçamentária.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 26; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "O controle externo exercido pelo Congresso Nacional com auxílio do Tribunal de Contas da União pode abranger aspectos operacionais, além de financeiros e contábeis.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-26-2",
@@ -1432,9 +1450,11 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A justificativa de preço é dispensável em toda contratação direta por inexigibilidade, porque não existe disputa entre possíveis licitantes.",
+    "statement": "Um órgão contratou diretamente, por inexigibilidade, determinado fornecedor, sem justificar o preço, sob o argumento de que não existe disputa entre possíveis licitantes.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA justificativa de preço é dispensável em toda contratação direta por inexigibilidade.",
     "correctAnswer": "E",
-    "explanation": "A contratação direta exige instrução processual conforme a Lei 14.133/2021, inclusive justificativa de preço.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 27; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "A contratação direta exige instrução processual conforme a Lei 14.133/2021, inclusive justificativa de preço. No caso, a ausência de disputa não dispensa a justificativa do preço e da escolha do contratado, exigida pela Lei nº 14.133/2021.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 27; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "A justificativa de preço é dispensável em toda contratação direta por inexigibilidade, porque não existe disputa entre possíveis licitantes.",
+    "revisadoEm": "2026-11-29"
   }
 ]

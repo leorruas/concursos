@@ -996,10 +996,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "A autoridade que delega competência continua obrigada a observar os limites da delegação e pode revogar o ato delegatório nos termos legais.",
+    "statement": "Uma autoridade delegou competência por ato publicado e, depois, pretende revogar a delegação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA autoridade que delega competência continua obrigada a observar os limites da delegação e pode revogar o ato delegatório nos termos legais.",
     "correctAnswer": "C",
-    "explanation": "A Lei 9.784 prevê a revogabilidade da delegação, que deve delimitar poderes e respeitar competências indelegáveis.",
-    "sourceNote": "Variação de aplicação do capítulo 23; adequada a treino de transferência, sem substituir a repetição literal do item."
+    "explanation": "A Lei 9.784 prevê a revogabilidade da delegação, que deve delimitar poderes e respeitar competências indelegáveis. No caso, a Lei nº 9.784/1999 prevê a revogabilidade da delegação, que deve delimitar poderes e respeitar a publicação.",
+    "sourceNote": "Variação de aplicação do capítulo 23; adequada a treino de transferência, sem substituir a repetição literal do item.",
+    "enunciadoAnterior": "A autoridade que delega competência continua obrigada a observar os limites da delegação e pode revogar o ato delegatório nos termos legais.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-variantes-2026-23-2",
@@ -1086,10 +1088,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "Uma ilegalidade funcional não representa automaticamente improbidade administrativa; a responsabilização depende de enquadramento e elemento subjetivo exigidos em lei.",
+    "statement": "Um servidor praticou ilegalidade funcional, e o órgão de controle sustenta que ela representa automaticamente improbidade administrativa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA ilegalidade funcional não representa automaticamente improbidade administrativa; a responsabilização depende de enquadramento e elemento subjetivo exigidos em lei.",
     "correctAnswer": "C",
-    "explanation": "A Lei 8.429, após a reforma de 2021, exige dolo para tipificação dos atos de improbidade e pressupõe adequação ao tipo.",
-    "sourceNote": "Variação de aplicação do capítulo 25; adequada a treino de transferência, sem substituir a repetição literal do item."
+    "explanation": "A Lei 8.429, após a reforma de 2021, exige dolo para tipificação dos atos de improbidade e pressupõe adequação ao tipo. No caso, é preciso que a conduta se enquadre nos tipos da lei e que haja o elemento subjetivo exigido.",
+    "sourceNote": "Variação de aplicação do capítulo 25; adequada a treino de transferência, sem substituir a repetição literal do item.",
+    "enunciadoAnterior": "Uma ilegalidade funcional não representa automaticamente improbidade administrativa; a responsabilização depende de enquadramento e elemento subjetivo exigidos em lei.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-variantes-2026-25-2",

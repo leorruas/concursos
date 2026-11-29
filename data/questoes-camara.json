@@ -53735,10 +53735,12 @@
         "path": "3 - Materias/Direito Administrativo/18 - parecer administrativo natureza tipos e responsabilidade do parecerista.md",
         "section": "2.1. Parecer facultativo"
       },
-      "statement": "Quando a consulta jurídica é facultativa, a autoridade competente pode tomar decisão diferente da recomendação, desde que observe as exigências de legalidade e motivação aplicáveis.",
+      "statement": "Em determinada decisão, a lei apenas facultava a consulta jurídica, e o parecer emitido recomendou solução diferente da que a autoridade pretendia adotar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a consulta é facultativa, a autoridade competente pode tomar decisão diferente da recomendação, desde que observe as exigências de legalidade e motivação aplicáveis.",
       "correctAnswer": "C",
-      "explanation": "O parecer facultativo é auxílio técnico, não decisão vinculante por sua simples emissão.",
-      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/18 - parecer administrativo natureza tipos e responsabilidade do parecerista.md na seção '2.1. Parecer facultativo'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada."
+      "explanation": "O parecer facultativo é auxílio técnico, não decisão vinculante por sua simples emissão. No caso, o parecer facultativo não vincula a autoridade, que continua obrigada a decidir com legalidade e motivação.",
+      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/18 - parecer administrativo natureza tipos e responsabilidade do parecerista.md na seção '2.1. Parecer facultativo'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada.",
+      "enunciadoAnterior": "Quando a consulta jurídica é facultativa, a autoridade competente pode tomar decisão diferente da recomendação, desde que observe as exigências de legalidade e motivação aplicáveis.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-adm-parecer-obrigatorio-nao-vinculante",
@@ -53935,10 +53937,12 @@
         "path": "3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md",
         "section": "4.2 As vedações absolutas à delegação: o mnemônico NO-RE-EX (art. 13)"
       },
-      "statement": "A decisão de recursos administrativos pode ser delegada livremente, porque a Lei nº 9.784/1999 só impede delegação de competências privativas da chefia do Poder Executivo.",
+      "statement": "Um dirigente federal pretende delegar a um subordinado a decisão de recursos administrativos, sob o argumento de que a Lei nº 9.784/1999 só impede a delegação de competências privativas da chefia do Poder Executivo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA decisão de recursos administrativos pode ser delegada livremente.",
       "correctAnswer": "E",
-      "explanation": "O art. 13 da Lei nº 9.784/1999 veda delegar decisão de recursos administrativos, atos normativos e matérias de competência exclusiva.",
-      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md na seção '4.2 As vedações absolutas à delegação: o mnemônico NO-RE-EX (art. 13)'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada."
+      "explanation": "O art. 13 da Lei nº 9.784/1999 veda delegar decisão de recursos administrativos, atos normativos e matérias de competência exclusiva. No caso, o art. 13 da Lei nº 9.784/1999 veda a delegação da decisão de recursos administrativos, além dos atos normativos e das competências exclusivas.",
+      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md na seção '4.2 As vedações absolutas à delegação: o mnemônico NO-RE-EX (art. 13)'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada.",
+      "enunciadoAnterior": "A decisão de recursos administrativos pode ser delegada livremente, porque a Lei nº 9.784/1999 só impede delegação de competências privativas da chefia do Poder Executivo.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-adm-delegacao-sem-hierarquia",
@@ -53963,10 +53967,12 @@
         "path": "3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md",
         "section": "4.1 Pressupostos e características da delegação (arts. 12 e 14)"
       },
-      "statement": "A delegação de competência administrativa pode ocorrer, nos termos da Lei nº 9.784/1999, mesmo entre órgãos ou titulares que não estejam hierarquicamente subordinados.",
+      "statement": "Um dirigente federal delegou parte de sua competência a titular de órgão que não lhe é hierarquicamente subordinado, por razões técnicas e territoriais.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNos termos da Lei nº 9.784/1999, a delegação pode ocorrer mesmo entre órgãos ou titulares que não estejam hierarquicamente subordinados.",
       "correctAnswer": "C",
-      "explanation": "O art. 12 permite delegação quando conveniente por razões técnicas, sociais, econômicas, jurídicas ou territoriais, inclusive sem subordinação.",
-      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md na seção '4.1 Pressupostos e características da delegação (arts. 12 e 14)'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada."
+      "explanation": "O art. 12 permite delegação quando conveniente por razões técnicas, sociais, econômicas, jurídicas ou territoriais, inclusive sem subordinação. No caso, o art. 12 permite a delegação quando conveniente por razões técnicas, sociais, econômicas, jurídicas ou territoriais.",
+      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md na seção '4.1 Pressupostos e características da delegação (arts. 12 e 14)'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada.",
+      "enunciadoAnterior": "A delegação de competência administrativa pode ocorrer, nos termos da Lei nº 9.784/1999, mesmo entre órgãos ou titulares que não estejam hierarquicamente subordinados.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-adm-avocacao-superior-subordinado",
@@ -54019,10 +54025,12 @@
         "path": "3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md",
         "section": "4. Delegação de competência: conceito, pressupostos e limites"
       },
-      "statement": "Ao delegar competência administrativa, a autoridade transfere definitivamente a titularidade legal da atribuição, tornando-se impedida de reassumir seu exercício.",
+      "statement": "Uma autoridade federal delegou parte de sua competência a um subordinado e sustenta, depois, que a atribuição foi definitivamente transferida e que ela está impedida de reassumir seu exercício.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese da autoridade está correta, pois, ao delegar, a autoridade transfere definitivamente a titularidade legal da atribuição.",
       "correctAnswer": "E",
-      "explanation": "A delegação transfere o exercício e pode ser revogada; a titularidade legal permanece com o órgão competente.",
-      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md na seção '4. Delegação de competência: conceito, pressupostos e limites'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada."
+      "explanation": "A delegação transfere o exercício e pode ser revogada; a titularidade legal permanece com o órgão competente. No caso, a delegação transfere o exercício, não a titularidade, e o delegante pode revogá-la a qualquer tempo (art. 14, § 2º).",
+      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md na seção '4. Delegação de competência: conceito, pressupostos e limites'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada.",
+      "enunciadoAnterior": "Ao delegar competência administrativa, a autoridade transfere definitivamente a titularidade legal da atribuição, tornando-se impedida de reassumir seu exercício.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-adm-publicidade-ato-delegacao",
@@ -54047,10 +54055,12 @@
         "path": "3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md",
         "section": "4.1 Pressupostos e características da delegação (arts. 12 e 14)"
       },
-      "statement": "Um ato de delegação de competência pode dispensar publicidade oficial para produzir efeitos perante interessados quando a autoridade preferir manter sigilo administrativo.",
+      "statement": "Uma autoridade federal prefere manter sigilo administrativo sobre o ato que delegou competência a outro agente, e pretende que ele produza efeitos perante os interessados sem publicação oficial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO ato de delegação de competência pode dispensar publicidade oficial para produzir efeitos perante interessados quando a autoridade preferir manter sigilo.",
       "correctAnswer": "E",
-      "explanation": "A Lei nº 9.784/1999 prevê publicação do ato de delegação e de sua revogação em meio oficial.",
-      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md na seção '4.1 Pressupostos e características da delegação (arts. 12 e 14)'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada."
+      "explanation": "A Lei nº 9.784/1999 prevê publicação do ato de delegação e de sua revogação em meio oficial. No caso, o ato de delegação e sua revogação devem ser publicados no meio oficial (art. 14, § 1º), e a preferência da autoridade não os dispensa.",
+      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md na seção '4.1 Pressupostos e características da delegação (arts. 12 e 14)'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada.",
+      "enunciadoAnterior": "Um ato de delegação de competência pode dispensar publicidade oficial para produzir efeitos perante interessados quando a autoridade preferir manter sigilo administrativo.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-adm-indelegabilidade-atos-normativos",
@@ -54105,10 +54115,12 @@
         "path": "3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md",
         "section": "1.1 Impedimento (art. 18): presunção absoluta e dever de abstenção"
       },
-      "statement": "A autoridade que atuou como testemunha em processo administrativo encontra-se impedida de nele decidir, conforme hipótese expressa da Lei nº 9.784/1999.",
+      "statement": "Um servidor que atuou como testemunha em processo administrativo federal foi designado para decidir nesse mesmo processo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA autoridade que atuou como testemunha no processo encontra-se impedida de nele decidir, conforme hipótese expressa da Lei nº 9.784/1999.",
       "correctAnswer": "C",
-      "explanation": "O art. 18 prevê impedimento de quem tenha participado como testemunha, perito ou representante, entre outras hipóteses.",
-      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md na seção '1.1 Impedimento (art. 18): presunção absoluta e dever de abstenção'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada."
+      "explanation": "O art. 18 prevê impedimento de quem tenha participado como testemunha, perito ou representante, entre outras hipóteses. No caso, o art. 18 da Lei nº 9.784/1999 impede de atuar o servidor que tenha participado ou venha a participar como perito, testemunha ou representante.",
+      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md na seção '1.1 Impedimento (art. 18): presunção absoluta e dever de abstenção'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada.",
+      "enunciadoAnterior": "A autoridade que atuou como testemunha em processo administrativo encontra-se impedida de nele decidir, conforme hipótese expressa da Lei nº 9.784/1999.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-adm-suspeicao-amizade-intima",
@@ -54189,10 +54201,12 @@
         "path": "3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md",
         "section": "4. Confronto crucial: *reformatio in pejus* no recurso versus vedação na revisão"
       },
-      "statement": "No recurso administrativo, a decisão pode agravar a situação do recorrente, desde que ele seja previamente cientificado para formular alegações, nos termos da lei.",
+      "statement": "Um interessado recorreu de decisão administrativa que lhe aplicou multa. A autoridade julgadora pretende agravar a penalidade, mas cientificou previamente o recorrente para que se manifestasse.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo recurso administrativo, a decisão pode agravar a situação do recorrente, desde que ele seja previamente cientificado para formular alegações, nos termos da lei.",
       "correctAnswer": "C",
-      "explanation": "O art. 64, parágrafo único, admite agravamento após ciência prévia; difere da revisão de sanção, em que não pode resultar agravamento.",
-      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md na seção '4. Confronto crucial: *reformatio in pejus* no recurso versus vedação na revisão'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada."
+      "explanation": "O art. 64, parágrafo único, admite agravamento após ciência prévia; difere da revisão de sanção, em que não pode resultar agravamento. No caso, o art. 64 da Lei nº 9.784/1999 admite a modificação da decisão, mesmo com agravamento, se o recorrente puder manifestar-se antes.",
+      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md na seção '4. Confronto crucial: *reformatio in pejus* no recurso versus vedação na revisão'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada.",
+      "enunciadoAnterior": "No recurso administrativo, a decisão pode agravar a situação do recorrente, desde que ele seja previamente cientificado para formular alegações, nos termos da lei.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-adm-hierarquia-entre-pessoas-juridicas",

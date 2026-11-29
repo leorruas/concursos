@@ -126,10 +126,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "A motivação da decisão administrativa pode contribuir para controle de sua legalidade, pois revela os fundamentos de fato e de direito adotados pela autoridade.",
+    "statement": "Uma autoridade administrativa decidiu um pedido e registrou os fundamentos de fato e de direito que a levaram à decisão.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA motivação da decisão contribui para o controle de sua legalidade, pois revela os fundamentos de fato e de direito adotados pela autoridade.",
     "correctAnswer": "C",
-    "explanation": "A motivação documenta as razões do ato e permite controle pelos interessados, pela administração e pelo Judiciário, quando cabível.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 2, com contraste distinto para reteste."
+    "explanation": "A motivação documenta as razões do ato e permite controle pelos interessados, pela administração e pelo Judiciário, quando cabível. No caso, a motivação documenta as razões do ato e permite o controle pelos interessados, pela Administração e pelo Judiciário.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 2, com contraste distinto para reteste.",
+    "enunciadoAnterior": "A motivação da decisão administrativa pode contribuir para controle de sua legalidade, pois revela os fundamentos de fato e de direito adotados pela autoridade.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-03-01",
@@ -260,12 +262,14 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "facil",
-    "statement": "Quando uma competência passa do órgão central para outro órgão da mesma pessoa jurídica, ocorre necessariamente descentralização administrativa por serviços.",
+    "statement": "Uma competência foi transferida do órgão central de um ministério para outro órgão do mesmo ministério, e um analista concluiu que houve necessariamente descentralização administrativa por serviços.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA conclusão do analista está correta.",
     "correctAnswer": "E",
-    "explanation": "O enunciado já informa que a competência permanece na mesma pessoa jurídica. Isso caracteriza repartição interna. A descentralização pressupõe a atuação de pessoa jurídica distinta.",
+    "explanation": "O enunciado já informa que a competência permanece na mesma pessoa jurídica. Isso caracteriza repartição interna. A descentralização pressupõe a atuação de pessoa jurídica distinta. No caso, a transferência entre órgãos da mesma pessoa jurídica é desconcentração, e a descentralização exige outra pessoa jurídica.",
     "sourceNote": "Lei nº 9.784/1999, art. 1º, § 2º, I e II. https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
     "cognitiveOperation": "compreensão",
-    "questionType": "conceitual"
+    "questionType": "conceitual",
+    "enunciadoAnterior": "Quando uma competência passa do órgão central para outro órgão da mesma pessoa jurídica, ocorre necessariamente descentralização administrativa por serviços.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-05-01",
@@ -484,10 +488,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "O poder hierárquico permite distribuir tarefas e fiscalizar subordinados, respeitadas as competências e os limites legais de cada órgão.",
+    "statement": "Em um órgão federal, a chefia distribui tarefas entre os subordinados e fiscaliza sua execução, respeitando as competências de cada unidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO poder hierárquico permite distribuir tarefas e fiscalizar subordinados, respeitadas as competências e os limites legais de cada órgão.",
     "correctAnswer": "C",
-    "explanation": "Hierarquia organiza o funcionamento interno e pressupõe relação jurídica de subordinação, sem afastar garantias e competências exclusivas.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 8, com contraste distinto para reteste."
+    "explanation": "Hierarquia organiza o funcionamento interno e pressupõe relação jurídica de subordinação, sem afastar garantias e competências exclusivas. No caso, a hierarquia organiza o funcionamento interno e pressupõe relação jurídica de subordinação, sem afastar os limites legais.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 8, com contraste distinto para reteste.",
+    "enunciadoAnterior": "O poder hierárquico permite distribuir tarefas e fiscalizar subordinados, respeitadas as competências e os limites legais de cada órgão.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-08-02",
@@ -550,10 +556,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "Uma certidão expedida pela administração pode gozar de presunção de legitimidade sem possuir, por isso, imperatividade para impor obrigação ao destinatário.",
+    "statement": "A Administração expediu certidão que atesta determinada informação registrada, sem impor qualquer obrigação ao destinatário.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA certidão pode gozar de presunção de legitimidade sem possuir, por isso, imperatividade para impor obrigação ao destinatário.",
     "correctAnswer": "C",
-    "explanation": "Presunção de legitimidade e imperatividade são atributos diferentes; atos enunciativos não impõem deveres por sua mera emissão.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 9, com contraste distinto para reteste."
+    "explanation": "Presunção de legitimidade e imperatividade são atributos diferentes; atos enunciativos não impõem deveres por sua mera emissão. No caso, a certidão é ato enunciativo: tem presunção de legitimidade, mas não impõe obrigações.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 9, com contraste distinto para reteste.",
+    "enunciadoAnterior": "Uma certidão expedida pela administração pode gozar de presunção de legitimidade sem possuir, por isso, imperatividade para impor obrigação ao destinatário.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-09-02",
@@ -884,10 +892,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A nomeação é forma de vacância do cargo público federal, enquanto a exoneração é forma de provimento originário.",
+    "statement": "Uma questão de concurso afirmou que, no regime federal, a nomeação é forma de vacância do cargo público, enquanto a exoneração é forma de provimento originário.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação está correta.",
     "correctAnswer": "E",
-    "explanation": "Nomeação é provimento, ao passo que exoneração figura entre formas de vacância.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 15, com contraste distinto para reteste."
+    "explanation": "Nomeação é provimento, ao passo que exoneração figura entre formas de vacância. No caso, a nomeação é forma de provimento originário, e a exoneração é forma de vacância.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 15, com contraste distinto para reteste.",
+    "enunciadoAnterior": "A nomeação é forma de vacância do cargo público federal, enquanto a exoneração é forma de provimento originário.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-16-01",
@@ -906,10 +916,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "Uma ajuda de custo, quando cabível, busca atender despesas associadas à mudança de sede no interesse do serviço, conforme critérios legais.",
+    "statement": "Um servidor federal foi removido no interesse do serviço para outra sede e pleiteia ajuda de custo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA ajuda de custo, quando cabível, busca atender despesas associadas à mudança de sede no interesse do serviço, conforme critérios legais.",
     "correctAnswer": "C",
-    "explanation": "A ajuda de custo é indenização prevista na Lei 8.112 e depende dos pressupostos legais de movimentação no interesse da administração.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 16, com contraste distinto para reteste."
+    "explanation": "A ajuda de custo é indenização prevista na Lei 8.112 e depende dos pressupostos legais de movimentação no interesse da administração. No caso, a ajuda de custo tem finalidade indenizatória e depende dos critérios previstos em lei.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 16, com contraste distinto para reteste.",
+    "enunciadoAnterior": "Uma ajuda de custo, quando cabível, busca atender despesas associadas à mudança de sede no interesse do serviço, conforme critérios legais.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-16-02",
@@ -972,10 +984,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A aplicação de sanção disciplinar elimina a possibilidade de responsabilidade civil do servidor pelo mesmo fato, ainda que haja dano indenizável.",
+    "statement": "Um servidor foi punido disciplinarmente por fato que também causou dano indenizável à Administração, e a autoridade afirmou que a sanção disciplinar elimina a responsabilidade civil dele pelo mesmo fato.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação da autoridade está correta.",
     "correctAnswer": "E",
-    "explanation": "As responsabilidades civil, penal e administrativa podem coexistir, nos termos do regime legal.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 17, com contraste distinto para reteste."
+    "explanation": "As responsabilidades civil, penal e administrativa podem coexistir, nos termos do regime legal. No caso, as responsabilidades civil, penal e administrativa são independentes, e a sanção disciplinar não afasta a responsabilidade civil.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 17, com contraste distinto para reteste.",
+    "enunciadoAnterior": "A aplicação de sanção disciplinar elimina a possibilidade de responsabilidade civil do servidor pelo mesmo fato, ainda que haja dano indenizável.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-18-01",
@@ -1198,10 +1212,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "Um processo administrativo federal pode dispensar formalidade prevista expressamente em lei apenas porque o servidor considera mais célere utilizar outro procedimento.",
+    "statement": "Uma autoridade federal preteriu formalidade prevista expressamente em lei, alegando que o servidor considerava mais célere outro procedimento.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO processo administrativo federal pode dispensar formalidade prevista expressamente em lei apenas porque o servidor considera mais célere utilizar outro procedimento.",
     "correctAnswer": "E",
-    "explanation": "O formalismo moderado dispensa formalidades não exigidas, mas não permite desrespeitar imposição legal.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 22, com contraste distinto para reteste."
+    "explanation": "O formalismo moderado dispensa formalidades não exigidas, mas não permite desrespeitar imposição legal. No caso, o formalismo moderado dispensa formalidades não exigidas, mas não permite desrespeitar imposição legal.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 22, com contraste distinto para reteste.",
+    "enunciadoAnterior": "Um processo administrativo federal pode dispensar formalidade prevista expressamente em lei apenas porque o servidor considera mais célere utilizar outro procedimento.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-23-01",
@@ -1242,10 +1258,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A autoridade que recebe competência por delegação fica impedida de exercê-la porque as decisões só podem ser praticadas diretamente pelo delegante.",
+    "statement": "Uma autoridade recebeu competência por delegação, mas o delegante sustenta que as decisões só podem ser praticadas diretamente por ele, de modo que o delegado ficaria impedido de exercê-la.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese do delegante está correta.",
     "correctAnswer": "E",
-    "explanation": "O delegado exerce competência dentro dos limites válidos da delegação; os atos por delegação indicam essa qualidade.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 23, com contraste distinto para reteste."
+    "explanation": "O delegado exerce competência dentro dos limites válidos da delegação; os atos por delegação indicam essa qualidade. No caso, a delegação transfere o exercício da competência ao delegado, que pode decidir nos limites do ato publicado.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 23, com contraste distinto para reteste.",
+    "enunciadoAnterior": "A autoridade que recebe competência por delegação fica impedida de exercê-la porque as decisões só podem ser praticadas diretamente pelo delegante.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-24-01",
@@ -1264,10 +1282,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "Uma autoridade que tenha participado do processo como testemunha pode incidir em impedimento para atuar nele, conforme as hipóteses da Lei 9.784/1999.",
+    "statement": "Uma autoridade que participou de um processo administrativo como testemunha foi designada para atuar na decisão desse processo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEla pode incidir em impedimento para atuar nele, conforme as hipóteses da Lei nº 9.784/1999.",
     "correctAnswer": "C",
-    "explanation": "A lei inclui entre causas de impedimento ter participado ou vir a participar como perito, testemunha ou representante, em condições especificadas.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 24, com contraste distinto para reteste."
+    "explanation": "A lei inclui entre causas de impedimento ter participado ou vir a participar como perito, testemunha ou representante, em condições especificadas. No caso, a participação como testemunha é causa de impedimento, e a autoridade deve comunicar o fato e abster-se de atuar.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 24, com contraste distinto para reteste.",
+    "enunciadoAnterior": "Uma autoridade que tenha participado do processo como testemunha pode incidir em impedimento para atuar nele, conforme as hipóteses da Lei 9.784/1999.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-24-02",
@@ -1308,10 +1328,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "Na Lei de Improbidade Administrativa, a responsabilização demanda os requisitos legais da conduta e não decorre automaticamente de todo erro de gestão.",
+    "statement": "Um gestor cometeu erro de gestão que gerou prejuízo, mas a conduta não preenche os requisitos legais da improbidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa Lei de Improbidade Administrativa, a responsabilização demanda os requisitos legais da conduta e não decorre automaticamente de todo erro de gestão.",
     "correctAnswer": "C",
-    "explanation": "O regime atual exige enquadramento típico e dolo para os atos de improbidade, sem equiparar mera irregularidade a improbidade.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 25, com contraste distinto para reteste."
+    "explanation": "O regime atual exige enquadramento típico e dolo para os atos de improbidade, sem equiparar mera irregularidade a improbidade. No caso, o erro de gestão, sem a conduta dolosa tipificada, não configura improbidade.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 25, com contraste distinto para reteste.",
+    "enunciadoAnterior": "Na Lei de Improbidade Administrativa, a responsabilização demanda os requisitos legais da conduta e não decorre automaticamente de todo erro de gestão.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-25-02",
@@ -1398,10 +1420,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "Na licitação, o edital deve definir os critérios de julgamento e as condições de participação dentro dos limites da legislação aplicável.",
+    "statement": "Um órgão federal elaborou o edital de uma licitação, fixando os critérios de julgamento e as condições de participação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO edital deve definir os critérios de julgamento e as condições de participação dentro dos limites da legislação aplicável.",
     "correctAnswer": "C",
-    "explanation": "A Lei 14.133 exige regras objetivas e publicidade do procedimento, com vinculação ao instrumento convocatório.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 27, com contraste distinto para reteste."
+    "explanation": "A Lei 14.133 exige regras objetivas e publicidade do procedimento, com vinculação ao instrumento convocatório. No caso, o edital é o instrumento convocatório que vincula a Administração e os licitantes, nos limites da lei.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 27, com contraste distinto para reteste.",
+    "enunciadoAnterior": "Na licitação, o edital deve definir os critérios de julgamento e as condições de participação dentro dos limites da legislação aplicável.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-aplicacao-2026-27-02",
@@ -1420,9 +1444,11 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "Na contratação direta, o órgão fica dispensado de justificar o preço e a escolha do contratado, pois não haverá disputa entre licitantes.",
+    "statement": "Um órgão contratou diretamente determinado fornecedor, sem justificar o preço nem a escolha do contratado, alegando que não haverá disputa entre licitantes.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa contratação direta, o órgão fica dispensado de justificar o preço e a escolha do contratado.",
     "correctAnswer": "E",
-    "explanation": "A contratação direta continua sujeita a instrução e justificativas exigidas pela Lei 14.133/2021, inclusive preço e escolha do contratado.",
-    "sourceNote": "Questão aplicada ao capítulo editorial 27, com contraste distinto para reteste."
+    "explanation": "A contratação direta continua sujeita a instrução e justificativas exigidas pela Lei 14.133/2021, inclusive preço e escolha do contratado. No caso, a Lei nº 14.133/2021 exige instrução do processo, com justificativa de preço e da escolha, mesmo sem disputa.",
+    "sourceNote": "Questão aplicada ao capítulo editorial 27, com contraste distinto para reteste.",
+    "enunciadoAnterior": "Na contratação direta, o órgão fica dispensado de justificar o preço e a escolha do contratado, pois não haverá disputa entre licitantes.",
+    "revisadoEm": "2026-11-29"
   }
 ]

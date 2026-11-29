@@ -416,10 +416,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "O poder de polícia administrativa pode impor limites legais ao exercício de atividades privadas para proteger interesses coletivos.",
+    "statement": "Uma autoridade administrativa impôs limites a determinada atividade privada para proteger a saúde e a segurança da coletividade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO poder de polícia administrativa pode impor limites legais ao exercício de atividades privadas para proteger interesses coletivos.",
     "correctAnswer": "C",
-    "explanation": "A polícia administrativa disciplina direitos e atividades conforme a lei.",
-    "sourceNote": "Questão original associada ao capítulo 7 do catálogo editorial."
+    "explanation": "A polícia administrativa disciplina direitos e atividades conforme a lei. No caso, o poder de polícia restringe direitos individuais em favor do interesse público, nos limites da lei.",
+    "sourceNote": "Questão original associada ao capítulo 7 do catálogo editorial.",
+    "enunciadoAnterior": "O poder de polícia administrativa pode impor limites legais ao exercício de atividades privadas para proteger interesses coletivos.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-ampl-2026-07-02",
@@ -1044,10 +1046,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "A sindicância federal pode resultar em arquivamento, penalidade compatível com o rito ou instauração de processo disciplinar.",
+    "statement": "Foi instaurada sindicância para apurar irregularidade funcional de um servidor federal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA sindicância pode resultar em arquivamento, penalidade compatível com o rito ou instauração de processo disciplinar.",
     "correctAnswer": "C",
-    "explanation": "A Lei 8.112 disciplina os possíveis resultados da sindicância.",
-    "sourceNote": "Questão original associada ao capítulo 19 do catálogo editorial."
+    "explanation": "A Lei 8.112 disciplina os possíveis resultados da sindicância. No caso, a sindicância é meio de apuração que pode concluir por qualquer desses três desfechos.",
+    "sourceNote": "Questão original associada ao capítulo 19 do catálogo editorial.",
+    "enunciadoAnterior": "A sindicância federal pode resultar em arquivamento, penalidade compatível com o rito ou instauração de processo disciplinar.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-ampl-2026-19-02",
@@ -1180,10 +1184,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "A Lei 9.784/1999 prevê, entre os princípios do processo administrativo federal, motivação, razoabilidade e proporcionalidade.",
+    "statement": "Um órgão federal conduziu processo administrativo observando a Lei nº 9.784/1999 e adotou, entre outros, os princípios de motivação, razoabilidade e proporcionalidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEsses princípios constam da lista de princípios que a Lei nº 9.784/1999 prevê para o processo administrativo federal.",
     "correctAnswer": "C",
-    "explanation": "A Lei nº 9.784/1999 relaciona expressamente motivação, razoabilidade e proporcionalidade entre os princípios da atuação administrativa.",
-    "sourceNote": "Questão original associada ao capítulo 22 do catálogo editorial."
+    "explanation": "A Lei nº 9.784/1999 relaciona expressamente motivação, razoabilidade e proporcionalidade entre os princípios da atuação administrativa. No caso, o art. 2º da Lei nº 9.784/1999 inclui entre os princípios a motivação, a razoabilidade e a proporcionalidade.",
+    "sourceNote": "Questão original associada ao capítulo 22 do catálogo editorial.",
+    "enunciadoAnterior": "A Lei 9.784/1999 prevê, entre os princípios do processo administrativo federal, motivação, razoabilidade e proporcionalidade.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-ampl-2026-22-02",
@@ -1202,10 +1208,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "No processo administrativo federal, todos os atos devem seguir forma solene, mesmo quando a lei não a exige.",
+    "statement": "Uma autoridade federal exigiu que todos os atos de um processo administrativo seguissem forma solene, ainda que a lei não a exigisse.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo processo administrativo federal, todos os atos devem seguir forma solene, mesmo quando a lei não a exige.",
     "correctAnswer": "E",
-    "explanation": "A Lei 9.784 adota formalismo moderado e exige forma determinada apenas nas hipóteses legais.",
-    "sourceNote": "Questão original associada ao capítulo 22 do catálogo editorial."
+    "explanation": "A Lei 9.784 adota formalismo moderado e exige forma determinada apenas nas hipóteses legais. No caso, os atos do processo não dependem de forma determinada senão quando a lei expressamente a exigir.",
+    "sourceNote": "Questão original associada ao capítulo 22 do catálogo editorial.",
+    "enunciadoAnterior": "No processo administrativo federal, todos os atos devem seguir forma solene, mesmo quando a lei não a exige.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-ampl-2026-23-01",
@@ -1316,10 +1324,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "media",
-    "statement": "Os atos de improbidade administrativa exigem dolo, conforme a Lei 8.429/1992 alterada pela Lei 14.230/2021.",
+    "statement": "Um agente público é acusado de improbidade administrativa por conduta posterior à reforma da Lei nº 8.429/1992.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs atos de improbidade administrativa exigem dolo, conforme a Lei nº 8.429/1992 alterada pela Lei nº 14.230/2021.",
     "correctAnswer": "C",
-    "explanation": "A reforma legal passou a exigir conduta dolosa para tipificação de improbidade.",
-    "sourceNote": "Questão original associada ao capítulo 25 do catálogo editorial."
+    "explanation": "A reforma legal passou a exigir conduta dolosa para tipificação de improbidade. No caso, a reforma passou a exigir conduta dolosa para a tipificação da improbidade.",
+    "sourceNote": "Questão original associada ao capítulo 25 do catálogo editorial.",
+    "enunciadoAnterior": "Os atos de improbidade administrativa exigem dolo, conforme a Lei 8.429/1992 alterada pela Lei 14.230/2021.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-ampl-2026-25-02",
@@ -1338,10 +1348,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "Uma irregularidade administrativa culposa sempre configura improbidade, ainda que não se enquadre em tipo legal.",
+    "statement": "Um agente público cometeu irregularidade administrativa por culpa, que não se enquadra em tipo legal de improbidade, e a acusação sustenta que ela sempre configura improbidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese da acusação está correta.",
     "correctAnswer": "E",
-    "explanation": "Improbidade depende de tipificação e dos requisitos subjetivos legais, não apenas de ilegalidade.",
-    "sourceNote": "Questão original associada ao capítulo 25 do catálogo editorial."
+    "explanation": "Improbidade depende de tipificação e dos requisitos subjetivos legais, não apenas de ilegalidade. No caso, a irregularidade culposa e sem enquadramento em tipo legal não configura improbidade.",
+    "sourceNote": "Questão original associada ao capítulo 25 do catálogo editorial.",
+    "enunciadoAnterior": "Uma irregularidade administrativa culposa sempre configura improbidade, ainda que não se enquadre em tipo legal.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-ampl-2026-26-01",

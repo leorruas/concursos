@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29for-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-296b7e51c403d8fa",
+    "section": "Quatro processos que o Cebraspe pode confundir",
+    "theoryRefs": [
+      "article:art-296b7e51c403d8fa#Quatro processos que o Cebraspe pode confundir"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/14 - teorias de formacao dos estados nacionais.md",
+      "section": "Quatro processos que o Cebraspe pode confundir"
+    },
+    "conceptId": "sistemas-eleitorais-estado-territorial-nacao",
+    "mechanism": "estado-territorial-nacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de teorias de formação dos Estados nacionais, julgue os itens a seguir.\n\nO Estado moderno territorial refere-se à organização política com autoridade em território delimitado, ao passo que o Estado-nação consolidado supõe a associação entre soberania estatal e comunidade nacional, e o Estado pode cobrar tributos e manter tribunais sem que todos os habitantes se identifiquem como uma única nação.",
+    "correctAnswer": "C",
+    "explanation": "Construção nacional não é mera extensão da administração: o Estado pode impor tributos e manter tribunais sem que todos se identifiquem como uma nação. A existência de uma língua comum também não garante, por si, a identificação nacional. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29for-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29for-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-296b7e51c403d8fa",
+    "section": "O mundo medieval e seus concorrentes: a formação não era inevitável",
+    "theoryRefs": [
+      "article:art-296b7e51c403d8fa#O mundo medieval e seus concorrentes: a formação não era inevitável"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/14 - teorias de formacao dos estados nacionais.md",
+      "section": "O mundo medieval e seus concorrentes: a formação não era inevitável"
+    },
+    "conceptId": "sistemas-eleitorais-spruyt-alternativas",
+    "mechanism": "spruyt-alternativas",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de teorias de formação dos Estados nacionais, julgue os itens a seguir.\n\nSegundo Spruyt, o Estado territorial soberano venceu a competição com as cidades-Estado e as ligas urbanas porque era o destino natural da história, e o feudalismo medieval consistia em hierarquia rígida e homogênea de reis, duques, condes e servos por toda a Europa.",
+    "correctAnswer": "E",
+    "explanation": "Spruyt rejeita a ideia de que o Estado territorial venceu por ser destino natural; analisa a competição entre formas institucionais alternativas, não etapas obrigatórias. O feudalismo variou no tempo e no espaço, e reduzi-lo a hierarquia homogênea é erro.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29for-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29for-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-296b7e51c403d8fa",
+    "section": "As quatro atividades de Tilly",
+    "theoryRefs": [
+      "article:art-296b7e51c403d8fa#As quatro atividades de Tilly"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/14 - teorias de formacao dos estados nacionais.md",
+      "section": "As quatro atividades de Tilly"
+    },
+    "conceptId": "sistemas-eleitorais-tilly-atividades",
+    "mechanism": "tilly-atividades",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de teorias de formação dos Estados nacionais, julgue os itens a seguir.\n\nNas quatro atividades de Tilly, o war making consiste em neutralizar os rivais internos ao território de controle e o state making em neutralizar rivais externos, ao passo que a proteção equivale à proteção social universal contemporânea.",
+    "correctAnswer": "E",
+    "explanation": "Os conceitos estão trocados: war making neutraliza rivais externos; state making, rivais internos. Proteção é a defesa de aliados ou grupos protegidos e não equivale à proteção social universal; extração é a obtenção de recursos para as demais atividades.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29for-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29for-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-296b7e51c403d8fa",
+    "section": "Três trajetórias de combinação entre coerção e capital",
+    "theoryRefs": [
+      "article:art-296b7e51c403d8fa#Três trajetórias de combinação entre coerção e capital"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/14 - teorias de formacao dos estados nacionais.md",
+      "section": "Três trajetórias de combinação entre coerção e capital"
+    },
+    "conceptId": "sistemas-eleitorais-tilly-trajetorias",
+    "mechanism": "tilly-trajetorias",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de teorias de formação dos Estados nacionais, julgue os itens a seguir.\n\nEm Tilly, a trajetória de coerção capitalizada articula grande aparato territorial com capital, crédito e cidades, tornou-se especialmente competitiva no desenvolvimento de importantes Estados territoriais europeus e não autoriza concluir que toda guerra forma um Estado mais forte.",
+    "correctAnswer": "C",
+    "explanation": "A mesma guerra não gera necessariamente a mesma organização estatal. A fórmula de que a guerra fez o Estado sintetiza o argumento histórico, mas não é lei universal nem juízo moral. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29for-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29for-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-296b7e51c403d8fa",
+    "section": "Estado moderno e nação: por que a identificação nacional não está dada",
+    "theoryRefs": [
+      "article:art-296b7e51c403d8fa#Estado moderno e nação: por que a identificação nacional não está dada"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/14 - teorias de formacao dos estados nacionais.md",
+      "section": "Estado moderno e nação: por que a identificação nacional não está dada"
+    },
+    "conceptId": "sistemas-eleitorais-civico-etnico",
+    "mechanism": "civico-etnico",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de teorias de formação dos Estados nacionais, julgue os itens a seguir.\n\nA distinção entre nacionalismo cívico e étnico permite classificar automaticamente cada comunidade concreta em um único tipo, e o pertencimento nacional depende obrigatoriamente de ancestralidade única e de homogeneidade cultural.",
+    "correctAnswer": "E",
+    "explanation": "Os tipos são analíticos e podem se combinar; nenhuma comunidade concreta deve ser classificada automaticamente. O pertencimento nacional não depende obrigatoriamente de ancestralidade única ou homogeneidade cultural.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29for-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29for-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-296b7e51c403d8fa",
+    "section": "Benedict Anderson: comunidades imaginadas e capitalismo editorial",
+    "theoryRefs": [
+      "article:art-296b7e51c403d8fa#Benedict Anderson: comunidades imaginadas e capitalismo editorial"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/14 - teorias de formacao dos estados nacionais.md",
+      "section": "Benedict Anderson: comunidades imaginadas e capitalismo editorial"
+    },
+    "conceptId": "sistemas-eleitorais-anderson-imaginada",
+    "mechanism": "anderson-imaginada",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de teorias de formação dos Estados nacionais, julgue os itens a seguir.\n\nPara Anderson, a nação é uma comunidade política imaginada, limitada e soberana, e o adjetivo imaginada não significa falsa ou inexistente, pois a comunidade possui efeitos políticos concretos e se apoia, entre outros fatores, no capitalismo editorial.",
+    "correctAnswer": "C",
+    "explanation": "Imaginada indica que os membros não se conhecem pessoalmente, mas percebem pertencimento comum. Limitada: fronteiras finitas, ainda que móveis. Soberana: vinculada à autodeterminação moderna. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29for-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29for-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-296b7e51c403d8fa",
+    "section": "Ernest Gellner: sociedade industrial, educação e padronização cultural",
+    "theoryRefs": [
+      "article:art-296b7e51c403d8fa#Ernest Gellner: sociedade industrial, educação e padronização cultural"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/14 - teorias de formacao dos estados nacionais.md",
+      "section": "Ernest Gellner: sociedade industrial, educação e padronização cultural"
+    },
+    "conceptId": "sistemas-eleitorais-gellner-industrial",
+    "mechanism": "gellner-industrial",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de teorias de formação dos Estados nacionais, julgue os itens a seguir.\n\nEm Gellner, o nacionalismo é o simples despertar de nações imemoriais adormecidas, e o mecanismo causal que o explica é, tal como em Anderson, a imaginação de comunidades pela circulação impressa.",
+    "correctAnswer": "E",
+    "explanation": "Gellner explica o nacionalismo pela transformação de sociedades agrárias em industriais, com educação padronizada, e não como despertar de nações imemoriais. Anderson enfatiza a imaginação de comunidades e a circulação impressa; os dois não compartilham um único mecanismo causal.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29for-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29for-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-296b7e51c403d8fa",
+    "section": "Eric Hobsbawm: tradições inventadas e nacionalismo moderno",
+    "theoryRefs": [
+      "article:art-296b7e51c403d8fa#Eric Hobsbawm: tradições inventadas e nacionalismo moderno"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/14 - teorias de formacao dos estados nacionais.md",
+      "section": "Eric Hobsbawm: tradições inventadas e nacionalismo moderno"
+    },
+    "conceptId": "sistemas-eleitorais-hobsbawm-tradicoes",
+    "mechanism": "hobsbawm-tradicoes",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de teorias de formação dos Estados nacionais, julgue os itens a seguir.\n\nPara Hobsbawm e Ranger, tradições inventadas são práticas simbólicas e ritualizadas que criam aparência de continuidade com o passado, e o termo invenção não significa que todo sentimento nacional seja falso, pois a investigação busca explicar como a continuidade é construída e legitimada.",
+    "correctAnswer": "C",
+    "explanation": "O conceito foi desenvolvido em The Invention of Tradition (1983). Invenção não é mentira. O protonacionalismo, laços anteriores à forma moderna, não é automaticamente nacionalismo moderno em escala estatal. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29for-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29for-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-296b7e51c403d8fa",
+    "section": "Stein Rokkan e Lipset: construção nacional e clivagens",
+    "theoryRefs": [
+      "article:art-296b7e51c403d8fa#Stein Rokkan e Lipset: construção nacional e clivagens"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/14 - teorias de formacao dos estados nacionais.md",
+      "section": "Stein Rokkan e Lipset: construção nacional e clivagens"
+    },
+    "conceptId": "sistemas-eleitorais-rokkan-clivagens",
+    "mechanism": "rokkan-clivagens",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de teorias de formação dos Estados nacionais, julgue os itens a seguir.\n\nAs clivagens de Lipset e Rokkan produzem necessariamente um partido por clivagem, e a tese do congelamento dos sistemas partidários significa que os partidos jamais mudem e que novas clivagens não surjam.",
+    "correctAnswer": "E",
+    "explanation": "Clivagem social não é partido político: as divisões podem ser politizadas e representadas, mas não produzem necessariamente um partido por clivagem. O congelamento relaciona a persistência de padrões a clivagens que estruturaram partidos em certas democracias, sem universalidade e sem excluir mudanças.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29for-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

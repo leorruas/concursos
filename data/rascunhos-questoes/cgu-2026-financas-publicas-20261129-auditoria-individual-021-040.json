@@ -1,0 +1,193 @@
+{
+  "sourceBlob": "19ca7367bfa36e492d0aa5b3c8232e7a950ee7e0",
+  "sourceCommit": "ac9fda1d40fb975c962a51572f030fa581ef9cc1",
+  "status": "parecer econômico preliminar; sem calibração individual",
+  "method": "Enunciados recuperados sem campos de resposta nesta rodada; sequência de respostas calculada antes de recuperar gabaritos e explicações. Alguns itens já haviam aparecido em rodadas anteriores, portanto não é teste cego independente.",
+  "matches": 20,
+  "limitations": [
+    "Sem confronto com artigos integrais, edital vigente ou cadernos oficiais nesta rodada.",
+    "Recomendações não incorporadas ao banco; dificuldade editorial sem dados empíricos."
+  ],
+  "items": [
+    {
+      "id": "cgu26-fin-nov29-021",
+      "answer": "E",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "decisiveFact": "Q*=160/3; tributo=80/3; com 40, Q=40.",
+      "counterfactual": "Dano marginal constante de 40 torna o tributo adequado.",
+      "action": "Manter."
+    },
+    {
+      "id": "cgu26-fin-nov29-022",
+      "answer": "C",
+      "operation": "Q",
+      "difficulty": "media",
+      "decisiveFact": "80−Q=20; com benefício marginal 10, Q=70.",
+      "counterfactual": "Benefício de 5 implica Q*=65; explicitar que subsídio de 10 deixa de ser ótimo.",
+      "action": "Rebaixar dificuldade; especificar custo marginal privado e benefício externo marginal constante."
+    },
+    {
+      "id": "cgu26-fin-nov29-023",
+      "answer": "E",
+      "operation": "A",
+      "difficulty": "media",
+      "decisiveFact": "Custos de negociação elevados impedem garantia de eficiência.",
+      "counterfactual": "Custos desprezíveis e negociação viável favorecem eficiência, sem garanti-la por si sós.",
+      "action": "Rebaixar dificuldade; retirar garantia categórica como pista."
+    },
+    {
+      "id": "cgu26-fin-nov29-024",
+      "answer": "C",
+      "operation": "I",
+      "difficulty": "media",
+      "decisiveFact": "Eficiência e distribuição dos ganhos são dimensões distintas.",
+      "counterfactual": "Custos elevados fragilizam a eficiência negociada.",
+      "action": "Preservar como âncora conceitual; 142r2 é cálculo."
+    },
+    {
+      "id": "cgu26-fin-nov29-025",
+      "answer": "C",
+      "operation": "D",
+      "difficulty": "media",
+      "decisiveFact": "Demanda por licenças influencia preço em mercado negociável.",
+      "counterfactual": "Preço administrado altera formação do preço.",
+      "action": "Manter; teto não implica emissões efetivas iguais ao teto."
+    },
+    {
+      "id": "cgu26-fin-nov29-026",
+      "answer": "C",
+      "operation": "Q",
+      "difficulty": "media",
+      "decisiveFact": "Duas redes custam 2400 versus 1800.",
+      "counterfactual": "Sem custo fixo, diferença zero.",
+      "action": "Explicitar 400 unidades de serviço, não apenas 400 consumidores, para evitar ambiguidade dimensional."
+    },
+    {
+      "id": "cgu26-fin-nov29-027",
+      "answer": "E",
+      "operation": "Q",
+      "difficulty": "media",
+      "decisiveFact": "Receita 1200, custo 2100, déficit 900.",
+      "counterfactual": "Custo fixo 300 gera déficit 300.",
+      "action": "Rebaixar dificuldade; usar insuficiência de receita frente ao custo total, pois déficit operacional pode excluir componentes do custo."
+    },
+    {
+      "id": "cgu26-fin-nov29-028",
+      "answer": "C",
+      "operation": "Q",
+      "difficulty": "media",
+      "decisiveFact": "Receita 720=custo; preço 6>CMg 2.",
+      "counterfactual": "Preço 2 gera falta de 480.",
+      "action": "Rebaixar dificuldade."
+    },
+    {
+      "id": "cgu26-fin-nov29-029",
+      "answer": "E",
+      "operation": "D",
+      "difficulty": "facil",
+      "decisiveFact": "Exclusividade legal não prova subaditividade de custos.",
+      "counterfactual": "Oferta concentrada mais barata que divisões viáveis caracteriza o caso econômico.",
+      "action": "Sem ajuste imediato."
+    },
+    {
+      "id": "cgu26-fin-nov29-030",
+      "answer": "E",
+      "operation": "I",
+      "difficulty": "media",
+      "decisiveFact": "Incentivo à redução de custos não garante qualidade.",
+      "counterfactual": "Trocar conclusão por incentivo à eficiência de custos produz afirmação defensável.",
+      "action": "Contrafactual altera proposição, não cenário; registrar essa distinção."
+    },
+    {
+      "id": "cgu26-fin-nov29-031",
+      "answer": "C",
+      "operation": "D",
+      "difficulty": "media",
+      "decisiveFact": "Estrutura de custos da rede independe da rivalidade da água.",
+      "counterfactual": "Sinal coletivo não rival ilustra outra propriedade.",
+      "action": "Operação dominante discriminação; contrafactual é exemplo alternativo."
+    },
+    {
+      "id": "cgu26-fin-nov29-032",
+      "answer": "C",
+      "operation": "Q",
+      "difficulty": "media",
+      "decisiveFact": "D'(10)=20; dano total e dano marginal são distintos.",
+      "counterfactual": "Q*=15 implica dano marginal 30.",
+      "action": "Reclassificar operação e dificuldade."
+    },
+    {
+      "id": "cgu26-fin-nov29-033",
+      "answer": "E",
+      "operation": "D",
+      "difficulty": "facil",
+      "decisiveFact": "Descompasso entre níveis é vertical.",
+      "counterfactual": "Comparação entre municípios caracteriza dimensão horizontal.",
+      "action": "Manter."
+    },
+    {
+      "id": "cgu26-fin-nov29-034",
+      "answer": "C",
+      "operation": "D",
+      "difficulty": "facil",
+      "decisiveFact": "Competência tributária e atribuição de despesa são distintas.",
+      "counterfactual": "Equiparar ambas produz proposição falsa.",
+      "action": "Manter; não se trata de contrafactual factual."
+    },
+    {
+      "id": "cgu26-fin-nov29-035",
+      "answer": "C",
+      "operation": "Q",
+      "difficulty": "facil",
+      "decisiveFact": "250−200=50.",
+      "counterfactual": "Capacidade de B=900 implica transferência 300.",
+      "action": "Rebaixar dificuldade."
+    },
+    {
+      "id": "cgu26-fin-nov29-036",
+      "answer": "E",
+      "operation": "I",
+      "difficulty": "media",
+      "decisiveFact": "R+T=R+(N−R)=N enquanto hiato positivo.",
+      "counterfactual": "Fórmula baseada em capacidade potencial fixa permite aumento do total.",
+      "action": "Rebaixar dificuldade; explicitar manutenção da necessidade padronizada."
+    },
+    {
+      "id": "cgu26-fin-nov29-037",
+      "answer": "C",
+      "operation": "A",
+      "difficulty": "media",
+      "decisiveFact": "Benefícios regionais omitidos da decisão local podem causar suboferta.",
+      "counterfactual": "Se benefícios fossem todos locais, desapareceria este canal.",
+      "action": "Manter."
+    },
+    {
+      "id": "cgu26-fin-nov29-038",
+      "answer": "E",
+      "operation": "I",
+      "difficulty": "media",
+      "decisiveFact": "Heterogeneidade de preferências não resolve trade-off de escala.",
+      "counterfactual": "Ausência de escala/externalidades favorece descentralização, mas não prova custo mínimo.",
+      "action": "Aprimorar contrafactual: produção separada comprovadamente menos custosa sob qualidade e benefícios equivalentes."
+    },
+    {
+      "id": "cgu26-fin-nov29-039",
+      "answer": "E",
+      "operation": "Q",
+      "difficulty": "facil",
+      "decisiveFact": "1200−(700+200)=300 mil.",
+      "counterfactual": "Sem coordenação, economia 500 mil.",
+      "action": "Rebaixar dificuldade."
+    },
+    {
+      "id": "cgu26-fin-nov29-040",
+      "answer": "C",
+      "operation": "D",
+      "difficulty": "facil",
+      "decisiveFact": "Obrigatoriedade e vinculação de destino independentes.",
+      "counterfactual": "Inferir livre aplicação da obrigatoriedade é falso.",
+      "action": "Rebaixar dificuldade; delimitar classificação geral sem inferir regras de repasse específico."
+    }
+  ]
+}

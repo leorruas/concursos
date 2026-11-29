@@ -12619,10 +12619,12 @@
         "path": "3 - Materias/Portugues/14 - informacao explicita pressuposto e inferencia.md",
         "section": "3. Os Ativadores (Gatilhos) de Pressuposição"
       },
-      "statement": "A frase “Após a reunião, o grupo continuou a analisar os dados” indica que a análise começou somente após a reunião.",
+      "statement": "O verbo “continuar” pressupõe que a atividade já estava em curso antes do momento indicado. Por isso, a frase “Após a reunião, o grupo continuou a analisar os dados” indica que a análise começou somente após a reunião.",
       "correctAnswer": "E",
-      "explanation": "“Continuou” pressupõe que a análise já estava em curso antes do momento indicado.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre pressuposição. "
+      "explanation": "“Continuou” pressupõe que a análise já estava em curso antes do momento indicado. Continuar indica prosseguimento: a análise já havia começado antes.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre pressuposição. ",
+      "enunciadoAnterior": "A frase “Após a reunião, o grupo continuou a analisar os dados” indica que a análise começou somente após a reunião.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -13631,10 +13633,12 @@
         "path": "3 - Materias/Portugues/20 - conectores relacoes logicas e sequenciacao.md",
         "section": "3. Relações Lógico-Semânticas e Catálogo de Conectores"
       },
-      "statement": "Em “À medida que crescia a demanda, aumentava o tempo de espera”, o conectivo apresenta duas grandezas que variam em relação uma à outra.",
+      "statement": "Em “À medida que crescia a demanda, aumentava o tempo de espera”, o conectivo apresenta duas grandezas que variam em relação uma à outra, exprimindo proporcionalidade, sem exigir razão matemática constante.",
       "correctAnswer": "C",
-      "explanation": "O crescimento da demanda acompanha o aumento da espera. O conector exprime proporcionalidade, sem exigir razão matemática constante.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre conectores proporcionais. "
+      "explanation": "O crescimento da demanda acompanha o aumento da espera. O conector exprime proporcionalidade, sem exigir razão matemática constante. O crescimento da demanda acompanha o aumento da espera.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre conectores proporcionais. ",
+      "enunciadoAnterior": "Em “À medida que crescia a demanda, aumentava o tempo de espera”, o conectivo apresenta duas grandezas que variam em relação uma à outra.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -13659,10 +13663,12 @@
         "path": "3 - Materias/Portugues/20 - conectores relacoes logicas e sequenciacao.md",
         "section": "3. Relações Lógico-Semânticas e Catálogo de Conectores"
       },
-      "statement": "Em “Quanto mais simples o formulário, menos dúvidas surgem”, a estrutura indica que a simplificação tem como finalidade produzir as dúvidas.",
+      "statement": "A estrutura correlativa “quanto mais..., menos...” relaciona duas variações de sentidos opostos. Assim, em “Quanto mais simples o formulário, menos dúvidas surgem”, a estrutura indica que a simplificação tem como finalidade produzir as dúvidas.",
       "correctAnswer": "E",
-      "explanation": "A estrutura correlaciona duas variações, de sentidos opostos. Ela não apresenta uma finalidade.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre conectores proporcionais. "
+      "explanation": "A estrutura correlaciona duas variações, de sentidos opostos. Ela não apresenta uma finalidade. A estrutura correlaciona variações e não apresenta finalidade.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre conectores proporcionais. ",
+      "enunciadoAnterior": "Em “Quanto mais simples o formulário, menos dúvidas surgem”, a estrutura indica que a simplificação tem como finalidade produzir as dúvidas.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -13771,10 +13777,12 @@
         "path": "3 - Materias/Portugues/14 - informacao explicita pressuposto e inferencia.md",
         "section": "5. Inferência Legítima versus Extrapolação no Padrão Cebraspe"
       },
-      "statement": "Reescrever “A equipe não analisou todos os pedidos” como “A equipe não analisou nenhum pedido” preserva a informação original.",
+      "statement": "Negar a totalidade de uma ação deixa em aberto se alguns itens foram alcançados, ao passo que a negação com “nenhum” exclui todos. Por isso, reescrever “A equipe não analisou todos os pedidos” como “A equipe não analisou nenhum pedido” preserva a informação original.",
       "correctAnswer": "E",
-      "explanation": "Negar a totalidade da análise deixa em aberto se alguns pedidos foram analisados. A segunda frase exclui todos eles.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre inferência e extrapolação. "
+      "explanation": "Negar a totalidade da análise deixa em aberto se alguns pedidos foram analisados. A segunda frase exclui todos eles. A segunda frase exclui todos os pedidos; a primeira admite que alguns tenham sido analisados.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre inferência e extrapolação. ",
+      "enunciadoAnterior": "Reescrever “A equipe não analisou todos os pedidos” como “A equipe não analisou nenhum pedido” preserva a informação original.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -13827,10 +13835,12 @@
         "path": "3 - Materias/Portugues/25 - subordinacao substantiva adjetiva e adverbial.md",
         "section": "5. Orações Reduzidas (Infinitivo, Gerúndio e Particípio)"
       },
-      "statement": "Em “Ao terminar a conferência, a equipe fechou o arquivo”, a oração reduzida exprime o objetivo de fechar o arquivo.",
+      "statement": "A oração reduzida de infinitivo “Ao terminar a conferência” marca o momento em que algo ocorre. Assim, em “Ao terminar a conferência, a equipe fechou o arquivo”, essa oração exprime o objetivo de fechar o arquivo.",
       "correctAnswer": "E",
-      "explanation": "A oração marca quando o arquivo foi fechado. A finalidade exigiria outra relação, como “para terminar a conferência”.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre orações reduzidas. "
+      "explanation": "A oração marca quando o arquivo foi fechado. A finalidade exigiria outra relação, como “para terminar a conferência”. A oração indica tempo; a finalidade exigiria outra relação, como “para terminar a conferência”.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre orações reduzidas. ",
+      "enunciadoAnterior": "Em “Ao terminar a conferência, a equipe fechou o arquivo”, a oração reduzida exprime o objetivo de fechar o arquivo.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -14901,10 +14911,12 @@
         "path": "3 - Materias/Portugues/31 - significacao lexical polissemia homonimia paronimia e ambiguidade.md",
         "section": "4. Ambiguidade (anfibologia): causas léxicas e estruturais e como desfazê-la"
       },
-      "statement": "Em “A pesquisadora entregou à supervisora seu relatório”, o possessivo “seu” permite mais de uma leitura quanto à autoria do relatório.",
+      "statement": "Em “A pesquisadora entregou à supervisora seu relatório”, o possessivo “seu” pode remeter à pesquisadora ou à supervisora, de modo que há mais de uma leitura quanto à autoria do relatório, ambiguidade que se elimina nomeando a pessoa.",
       "correctAnswer": "C",
-      "explanation": "O possessivo pode remeter à pesquisadora ou à supervisora. Nomear a pessoa elimina a ambiguidade.",
-      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre ambiguidade. "
+      "explanation": "O possessivo pode remeter à pesquisadora ou à supervisora. Nomear a pessoa elimina a ambiguidade. A ambiguidade decorre do possessivo de terceira pessoa.",
+      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre ambiguidade. ",
+      "enunciadoAnterior": "Em “A pesquisadora entregou à supervisora seu relatório”, o possessivo “seu” permite mais de uma leitura quanto à autoria do relatório.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -14929,10 +14941,12 @@
         "path": "3 - Materias/Portugues/31 - significacao lexical polissemia homonimia paronimia e ambiguidade.md",
         "section": "4. Ambiguidade (anfibologia): causas léxicas e estruturais e como desfazê-la"
       },
-      "statement": "Reescrever “A pesquisadora entregou à supervisora seu relatório” como “A pesquisadora entregou à supervisora o relatório da supervisora” preserva as duas leituras do possessivo.",
+      "statement": "A expressão “da supervisora” fixa a referência e elimina a leitura que atribuía o relatório à pesquisadora. Por isso, reescrever “A pesquisadora entregou à supervisora seu relatório” como “A pesquisadora entregou à supervisora o relatório da supervisora” preserva as duas leituras do possessivo.",
       "correctAnswer": "E",
-      "explanation": "A expressão “da supervisora” fixa a referência e elimina a leitura que atribuía o relatório à pesquisadora.",
-      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre ambiguidade. "
+      "explanation": "A expressão “da supervisora” fixa a referência e elimina a leitura que atribuía o relatório à pesquisadora. A reescrita fixa uma só leitura; as duas leituras originais não se preservam.",
+      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre ambiguidade. ",
+      "enunciadoAnterior": "Reescrever “A pesquisadora entregou à supervisora seu relatório” como “A pesquisadora entregou à supervisora o relatório da supervisora” preserva as duas leituras do possessivo.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -16301,10 +16315,12 @@
         "path": "3 - Materias/Portugues/13 - tema tese e progressao tematica.md",
         "section": "3. Macroestrutura Semântica e Macrorregras (Teun van Dijk)"
       },
-      "statement": "Um texto diz que uma escola recebeu arroz, feijão e farinha. Em uma síntese cujo foco é o abastecimento, “a escola recebeu alimentos” mantém o fato central por generalização.",
+      "statement": "Em uma síntese cujo foco é o abastecimento, a generalização substitui os itens por uma categoria que os abrange. Assim, se o texto diz que uma escola recebeu arroz, feijão e farinha, “a escola recebeu alimentos” mantém o fato central.",
       "correctAnswer": "C",
-      "explanation": "“Alimentos” é uma categoria que abrange todos os itens mencionados. A síntese preserva a informação mais geral.",
-      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre macrorregras de síntese. "
+      "explanation": "“Alimentos” é uma categoria que abrange todos os itens mencionados. A síntese preserva a informação mais geral. “Alimentos” abrange todos os itens mencionados.",
+      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre macrorregras de síntese. ",
+      "enunciadoAnterior": "Um texto diz que uma escola recebeu arroz, feijão e farinha. Em uma síntese cujo foco é o abastecimento, “a escola recebeu alimentos” mantém o fato central por generalização.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -16329,10 +16345,12 @@
         "path": "3 - Materias/Portugues/13 - tema tese e progressao tematica.md",
         "section": "3. Macroestrutura Semântica e Macrorregras (Teun van Dijk)"
       },
-      "statement": "Um texto informa que foram distribuídos cadernos, lápis e borrachas. Resumi-lo como “foram distribuídos equipamentos de informática” aplica corretamente a macrorregra de generalização.",
+      "statement": "A categoria generalizadora deve incluir os itens descritos. Por isso, se um texto informa que foram distribuídos cadernos, lápis e borrachas, resumi-lo como “foram distribuídos equipamentos de informática” aplica corretamente a macrorregra de generalização.",
       "correctAnswer": "E",
-      "explanation": "A categoria generalizadora deve incluir os itens descritos. “Material escolar” seria adequada. “Equipamentos de informática” muda a natureza dos objetos.",
-      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre macrorregras de síntese. "
+      "explanation": "A categoria generalizadora deve incluir os itens descritos. “Material escolar” seria adequada. “Equipamentos de informática” muda a natureza dos objetos. “Material escolar” seria adequado; “equipamentos de informática” muda a natureza dos objetos.",
+      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre macrorregras de síntese. ",
+      "enunciadoAnterior": "Um texto informa que foram distribuídos cadernos, lápis e borrachas. Resumi-lo como “foram distribuídos equipamentos de informática” aplica corretamente a macrorregra de generalização.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -16469,10 +16487,12 @@
         "path": "3 - Materias/Portugues/26 - pontuacao e efeitos na estrutura e no sentido.md",
         "section": "2.1. As Três Proibições Inegociáveis (Ordem Direta S-V-C)"
       },
-      "statement": "Em “A auditoria examinou cuidadosamente os contratos”, inserir uma vírgula apenas depois de “cuidadosamente” separaria o verbo de seu objeto direto.",
+      "statement": "Em “A auditoria examinou cuidadosamente os contratos”, o advérbio integra o predicado e “os contratos” complementa o verbo. Por isso, inserir uma vírgula apenas depois de “cuidadosamente” separaria o verbo de seu objeto direto.",
       "correctAnswer": "C",
-      "explanation": "O advérbio integra o predicado, e “os contratos” complementa “examinou”. A vírgula única romperia a ligação sintática entre eles.",
-      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre vírgula na ordem direta. "
+      "explanation": "O advérbio integra o predicado, e “os contratos” complementa “examinou”. A vírgula única romperia a ligação sintática entre eles. A vírgula única romperia a ligação sintática entre verbo e objeto.",
+      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre vírgula na ordem direta. ",
+      "enunciadoAnterior": "Em “A auditoria examinou cuidadosamente os contratos”, inserir uma vírgula apenas depois de “cuidadosamente” separaria o verbo de seu objeto direto.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -16497,10 +16517,12 @@
         "path": "3 - Materias/Portugues/26 - pontuacao e efeitos na estrutura e no sentido.md",
         "section": "2.1. As Três Proibições Inegociáveis (Ordem Direta S-V-C)"
       },
-      "statement": "Em “A equipe revisou minuciosamente, os formulários”, a vírgula é facultativa porque ocorre após expressão adverbial.",
+      "statement": "Em “A equipe revisou minuciosamente, os formulários”, a vírgula isola o objeto direto do verbo, contrariando a pontuação da ordem direta. Por isso, a vírgula é facultativa, porque ocorre após expressão adverbial.",
       "correctAnswer": "E",
-      "explanation": "Na estrutura apresentada, a vírgula isola o objeto direto do verbo, o que contraria a pontuação da ordem direta.",
-      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre vírgula na ordem direta. "
+      "explanation": "Na estrutura apresentada, a vírgula isola o objeto direto do verbo, o que contraria a pontuação da ordem direta. Mesmo após o advérbio, a vírgula entre o verbo e o objeto direto é inadequada.",
+      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre vírgula na ordem direta. ",
+      "enunciadoAnterior": "Em “A equipe revisou minuciosamente, os formulários”, a vírgula é facultativa porque ocorre após expressão adverbial.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -17313,10 +17335,12 @@
         "path": "3 - Materias/Portugues/21 - tempo modo e aspecto verbal na construcao do texto.md",
         "section": "3.2. A Tríade dos Pretéritos do Indicativo: O Confronto Favorito da Banca"
       },
-      "statement": "Em “Quando o sistema caiu, a servidora conferia as assinaturas”, o pretérito imperfeito apresenta a conferência como atividade em curso no momento da queda.",
+      "statement": "Em “Quando o sistema caiu, a servidora conferia as assinaturas”, a forma “conferia”, no pretérito imperfeito, apresenta a conferência como atividade em curso, pano de fundo temporal, no momento em que ocorre o evento marcado por “caiu”.",
       "correctAnswer": "C",
-      "explanation": "A forma “conferia” oferece o pano de fundo temporal. “Caiu” marca o evento que ocorre durante a atividade.",
-      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre pretéritos do indicativo. "
+      "explanation": "A forma “conferia” oferece o pano de fundo temporal. “Caiu” marca o evento que ocorre durante a atividade. O imperfeito marca a atividade em curso; o perfeito, o evento pontual.",
+      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre pretéritos do indicativo. ",
+      "enunciadoAnterior": "Em “Quando o sistema caiu, a servidora conferia as assinaturas”, o pretérito imperfeito apresenta a conferência como atividade em curso no momento da queda.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -17369,10 +17393,12 @@
         "path": "3 - Materias/Portugues/20 - conectores relacoes logicas e sequenciacao.md",
         "section": "4. Conectivos Polissêmicos em Destaque no Cebraspe"
       },
-      "statement": "Em “A reunião terminou e, logo depois, os participantes saíram”, “logo depois” situa a saída em momento próximo ao fim da reunião.",
+      "statement": "Em “A reunião terminou e, logo depois, os participantes saíram”, a expressão “logo depois” ordena os acontecimentos no tempo e indica proximidade entre o fim da reunião e a saída dos participantes.",
       "correctAnswer": "C",
-      "explanation": "A expressão ordena os acontecimentos no tempo e indica proximidade entre eles.",
-      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre conectivos. "
+      "explanation": "A expressão ordena os acontecimentos no tempo e indica proximidade entre eles. A expressão marca ordem e proximidade temporais.",
+      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre conectivos. ",
+      "enunciadoAnterior": "Em “A reunião terminou e, logo depois, os participantes saíram”, “logo depois” situa a saída em momento próximo ao fim da reunião.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -17425,10 +17451,12 @@
         "path": "3 - Materias/Portugues/27 - concordancia verbal e nominal regras e casos de fronteira.md",
         "section": "4. Arquitetura da concordância nominal: regras gerais e vocábulos de fronteira"
       },
-      "statement": "Em “O setor registrou menos despesas neste mês”, a forma “menos” permanece inalterada diante do substantivo feminino plural.",
+      "statement": "A forma “menos” é invariável, de modo que o gênero e o número do substantivo não a alteram. Assim, em “O setor registrou menos despesas neste mês”, “menos” permanece inalterado diante do substantivo feminino plural.",
       "correctAnswer": "C",
-      "explanation": "“Menos” é invariável. O gênero e o número de “despesas” não alteram sua forma.",
-      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre concordância nominal. "
+      "explanation": "“Menos” é invariável. O gênero e o número de “despesas” não alteram sua forma. “Menos” não varia: “menas” não é forma da norma-padrão.",
+      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre concordância nominal. ",
+      "enunciadoAnterior": "Em “O setor registrou menos despesas neste mês”, a forma “menos” permanece inalterada diante do substantivo feminino plural.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -17453,10 +17481,12 @@
         "path": "3 - Materias/Portugues/27 - concordancia verbal e nominal regras e casos de fronteira.md",
         "section": "4. Arquitetura da concordância nominal: regras gerais e vocábulos de fronteira"
       },
-      "statement": "A norma-padrão admite “menas receita” quando o termo quantifica um substantivo feminino singular.",
+      "statement": "A forma correta é sempre “menos”, por ser invariável, inclusive diante de substantivos femininos no singular ou no plural. Por isso, a norma-padrão admite “menas receita” quando o termo quantifica um substantivo feminino singular.",
       "correctAnswer": "E",
-      "explanation": "A forma é sempre “menos”, inclusive diante de substantivos femininos no singular ou no plural.",
-      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre concordância nominal. "
+      "explanation": "A forma é sempre “menos”, inclusive diante de substantivos femininos no singular ou no plural. “Menas” não é admitida na norma-padrão.",
+      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre concordância nominal. ",
+      "enunciadoAnterior": "A norma-padrão admite “menas receita” quando o termo quantifica um substantivo feminino singular.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -18371,10 +18401,12 @@
         "path": "3 - Materias/Portugues/17 - ortografia convencoes da escrita acentuacao e hifenizacao.md",
         "section": "2. Acentuação Gráfica: Sistema de Regras e Fundamentação Fonológica"
       },
-      "statement": "A palavra “têm” recebe acento circunflexo em “A secretaria e a ouvidoria têm acesso ao cadastro” porque concorda com sujeito composto que antecede o verbo.",
+      "statement": "Em “A secretaria e a ouvidoria têm acesso ao cadastro”, os dois núcleos unidos por “e” levam o verbo à terceira pessoa do plural, cuja forma é “têm”, com acento circunflexo, por concordar com sujeito composto que antecede o verbo.",
       "correctAnswer": "C",
-      "explanation": "Os dois núcleos unidos por “e” levam o verbo à terceira pessoa do plural, cuja forma é “têm”.",
-      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre acentuação. "
+      "explanation": "Os dois núcleos unidos por “e” levam o verbo à terceira pessoa do plural, cuja forma é “têm”. No singular, a forma é “tem”, sem acento.",
+      "reviewEvidence": "Conferência com a seção vinculada e o artigo sobre acentuação. ",
+      "enunciadoAnterior": "A palavra “têm” recebe acento circunflexo em “A secretaria e a ouvidoria têm acesso ao cadastro” porque concorda com sujeito composto que antecede o verbo.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",

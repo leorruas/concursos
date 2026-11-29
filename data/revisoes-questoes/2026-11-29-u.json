@@ -1,0 +1,102 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Itens curtos de português ainda não respondidos (IDs conferidos no D1) reescritos com regra e aplicação no mesmo enunciado; ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-revisao-continuar-nao-apresenta-atividade-como-iniciada-no-momento",
+      "correctAnswer": "E",
+      "statement": "O verbo “continuar” pressupõe que a atividade já estava em curso antes do momento indicado. Por isso, a frase “Após a reunião, o grupo continuou a analisar os dados” indica que a análise começou somente após a reunião.",
+      "explanationAppend": "Continuar indica prosseguimento: a análise já havia começado antes."
+    },
+    {
+      "id": "cam-revisao-a-medida-que-relaciona-duas-variacoes",
+      "correctAnswer": "C",
+      "statement": "Em “À medida que crescia a demanda, aumentava o tempo de espera”, o conectivo apresenta duas grandezas que variam em relação uma à outra, exprimindo proporcionalidade, sem exigir razão matemática constante.",
+      "explanationAppend": "O crescimento da demanda acompanha o aumento da espera."
+    },
+    {
+      "id": "cam-revisao-quanto-mais-quanto-menos-nao-indica-finalidade",
+      "correctAnswer": "E",
+      "statement": "A estrutura correlativa “quanto mais..., menos...” relaciona duas variações de sentidos opostos. Assim, em “Quanto mais simples o formulário, menos dúvidas surgem”, a estrutura indica que a simplificação tem como finalidade produzir as dúvidas.",
+      "explanationAppend": "A estrutura correlaciona variações e não apresenta finalidade."
+    },
+    {
+      "id": "cam-revisao-nao-analisou-todos-nao-equivale-a-nenhum",
+      "correctAnswer": "E",
+      "statement": "Negar a totalidade de uma ação deixa em aberto se alguns itens foram alcançados, ao passo que a negação com “nenhum” exclui todos. Por isso, reescrever “A equipe não analisou todos os pedidos” como “A equipe não analisou nenhum pedido” preserva a informação original.",
+      "explanationAppend": "A segunda frase exclui todos os pedidos; a primeira admite que alguns tenham sido analisados."
+    },
+    {
+      "id": "cam-revisao-ao-terminar-nao-marca-finalidade-na-frase",
+      "correctAnswer": "E",
+      "statement": "A oração reduzida de infinitivo “Ao terminar a conferência” marca o momento em que algo ocorre. Assim, em “Ao terminar a conferência, a equipe fechou o arquivo”, essa oração exprime o objetivo de fechar o arquivo.",
+      "explanationAppend": "A oração indica tempo; a finalidade exigiria outra relação, como “para terminar a conferência”."
+    },
+    {
+      "id": "cam-revisao-possessivo-pode-remeter-a-duas-pessoas",
+      "correctAnswer": "C",
+      "statement": "Em “A pesquisadora entregou à supervisora seu relatório”, o possessivo “seu” pode remeter à pesquisadora ou à supervisora, de modo que há mais de uma leitura quanto à autoria do relatório, ambiguidade que se elimina nomeando a pessoa.",
+      "explanationAppend": "A ambiguidade decorre do possessivo de terceira pessoa."
+    },
+    {
+      "id": "cam-revisao-relatorio-da-supervisora-fixa-uma-leitura",
+      "correctAnswer": "E",
+      "statement": "A expressão “da supervisora” fixa a referência e elimina a leitura que atribuía o relatório à pesquisadora. Por isso, reescrever “A pesquisadora entregou à supervisora seu relatório” como “A pesquisadora entregou à supervisora o relatório da supervisora” preserva as duas leituras do possessivo.",
+      "explanationAppend": "A reescrita fixa uma só leitura; as duas leituras originais não se preservam."
+    },
+    {
+      "id": "cam-revisao-itens-alimentares-podem-ser-generalizados-na-sintese",
+      "correctAnswer": "C",
+      "statement": "Em uma síntese cujo foco é o abastecimento, a generalização substitui os itens por uma categoria que os abrange. Assim, se o texto diz que uma escola recebeu arroz, feijão e farinha, “a escola recebeu alimentos” mantém o fato central.",
+      "explanationAppend": "“Alimentos” abrange todos os itens mencionados."
+    },
+    {
+      "id": "cam-revisao-generalizacao-nao-pode-mudar-natureza-dos-itens",
+      "correctAnswer": "E",
+      "statement": "A categoria generalizadora deve incluir os itens descritos. Por isso, se um texto informa que foram distribuídos cadernos, lápis e borrachas, resumi-lo como “foram distribuídos equipamentos de informática” aplica corretamente a macrorregra de generalização.",
+      "explanationAppend": "“Material escolar” seria adequado; “equipamentos de informática” muda a natureza dos objetos."
+    },
+    {
+      "id": "cam-revisao-adverbio-integrado-entre-verbo-e-objeto-sem-virgula",
+      "correctAnswer": "C",
+      "statement": "Em “A auditoria examinou cuidadosamente os contratos”, o advérbio integra o predicado e “os contratos” complementa o verbo. Por isso, inserir uma vírgula apenas depois de “cuidadosamente” separaria o verbo de seu objeto direto.",
+      "explanationAppend": "A vírgula única romperia a ligação sintática entre verbo e objeto."
+    },
+    {
+      "id": "cam-revisao-presenca-de-adverbio-nao-autoriza-virgula-antes-do-objeto",
+      "correctAnswer": "E",
+      "statement": "Em “A equipe revisou minuciosamente, os formulários”, a vírgula isola o objeto direto do verbo, contrariando a pontuação da ordem direta. Por isso, a vírgula é facultativa, porque ocorre após expressão adverbial.",
+      "explanationAppend": "Mesmo após o advérbio, a vírgula entre o verbo e o objeto direto é inadequada."
+    },
+    {
+      "id": "cam-revisao-imperfeito-autenticacao-em-andamento-no-passado",
+      "correctAnswer": "C",
+      "statement": "Em “Quando o sistema caiu, a servidora conferia as assinaturas”, a forma “conferia”, no pretérito imperfeito, apresenta a conferência como atividade em curso, pano de fundo temporal, no momento em que ocorre o evento marcado por “caiu”.",
+      "explanationAppend": "O imperfeito marca a atividade em curso; o perfeito, o evento pontual."
+    },
+    {
+      "id": "cam-revisao-logo-depois-expressa-proximidade-temporal",
+      "correctAnswer": "C",
+      "statement": "Em “A reunião terminou e, logo depois, os participantes saíram”, a expressão “logo depois” ordena os acontecimentos no tempo e indica proximidade entre o fim da reunião e a saída dos participantes.",
+      "explanationAppend": "A expressão marca ordem e proximidade temporais."
+    },
+    {
+      "id": "cam-revisao-menos-invariavel-com-despesas",
+      "correctAnswer": "C",
+      "statement": "A forma “menos” é invariável, de modo que o gênero e o número do substantivo não a alteram. Assim, em “O setor registrou menos despesas neste mês”, “menos” permanece inalterado diante do substantivo feminino plural.",
+      "explanationAppend": "“Menos” não varia: “menas” não é forma da norma-padrão."
+    },
+    {
+      "id": "cam-revisao-menas-nao-concorda-com-receita",
+      "correctAnswer": "E",
+      "statement": "A forma correta é sempre “menos”, por ser invariável, inclusive diante de substantivos femininos no singular ou no plural. Por isso, a norma-padrão admite “menas receita” quando o termo quantifica um substantivo feminino singular.",
+      "explanationAppend": "“Menas” não é admitida na norma-padrão."
+    },
+    {
+      "id": "cam-revisao-tem-circunflexo-com-nucleos-coordenados",
+      "correctAnswer": "C",
+      "statement": "Em “A secretaria e a ouvidoria têm acesso ao cadastro”, os dois núcleos unidos por “e” levam o verbo à terceira pessoa do plural, cuja forma é “têm”, com acento circunflexo, por concordar com sujeito composto que antecede o verbo.",
+      "explanationAppend": "No singular, a forma é “tem”, sem acento."
+    }
+  ]
+}

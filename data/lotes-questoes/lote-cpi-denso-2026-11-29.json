@@ -1,0 +1,177 @@
+[
+  {
+    "id": "cam-nov29m-cpi-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Fiscalização e controle",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-25e3bd6ae37991f6",
+    "section": "1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares",
+    "theoryRefs": [
+      "article:art-25e3bd6ae37991f6#1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
+      "section": "1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
+    },
+    "conceptId": "cpi-quorum-de-criacao",
+    "mechanism": "um-terco-dos-membros",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Uma comissão parlamentar de inquérito da Câmara dos Deputados, de 513 membros, foi criada a partir de requerimento subscrito por 171 deputados, para apurar fato determinado, pelo prazo de cento e vinte dias. Durante os trabalhos, a comissão aprovou, por deliberação do colegiado, a quebra do sigilo bancário de duas empresas e a condução coercitiva de uma testemunha regularmente intimada que faltou à oitiva. O presidente da comissão determinou, por decisão própria, busca e apreensão na sede de uma das empresas, em escritório não aberto ao público. Um depoente, ouvido na condição de investigado, invocou o direito ao silêncio.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO requerimento de criação da comissão atendeu ao quórum constitucional de assinaturas, pois um terço dos membros da Câmara dos Deputados corresponde a 171 deputados.",
+    "correctAnswer": "C",
+    "explanation": "A CPI é criada a requerimento de um terço dos membros de cada Casa, ou das duas, no caso de CPMI (CF, art. 58, § 3º), além da exigência de fato determinado e prazo certo. Um terço de 513 é 171, de modo que o número de assinaturas bastava, e a criação independe de votação do Plenário. Com 170 assinaturas, o requisito não seria atendido.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29m-cpi",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29m-cpi-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Fiscalização e controle",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-25e3bd6ae37991f6",
+    "section": "Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer",
+    "theoryRefs": [
+      "article:art-25e3bd6ae37991f6#Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
+      "section": "Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer"
+    },
+    "conceptId": "cpi-interceptacao-reserva-de-jurisdicao",
+    "mechanism": "quebra-de-sigilo-nao-abrange-conteudo-vivo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Uma comissão parlamentar de inquérito da Câmara dos Deputados, de 513 membros, foi criada a partir de requerimento subscrito por 171 deputados, para apurar fato determinado, pelo prazo de cento e vinte dias. Durante os trabalhos, a comissão aprovou, por deliberação do colegiado, a quebra do sigilo bancário de duas empresas e a condução coercitiva de uma testemunha regularmente intimada que faltou à oitiva. O presidente da comissão determinou, por decisão própria, busca e apreensão na sede de uma das empresas, em escritório não aberto ao público. Um depoente, ouvido na condição de investigado, invocou o direito ao silêncio.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a quebra do sigilo bancário foi aprovada pelo colegiado, a mesma deliberação permitiria à comissão determinar a interceptação do conteúdo das comunicações telefônicas das empresas, por serem ambas medidas de investigação de igual natureza.",
+    "correctAnswer": "E",
+    "explanation": "A CPI pode quebrar sigilo de dados bancários, fiscais e de registros telefônicos pretéritos, por deliberação do colegiado. A interceptação do conteúdo da comunicação em tempo real é medida sujeita à reserva de jurisdição (CF, art. 5º, XII) e depende de ordem judicial. As duas medidas não têm a mesma natureza.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29m-cpi",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29m-cpi-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Fiscalização e controle",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-25e3bd6ae37991f6",
+    "section": "Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer",
+    "theoryRefs": [
+      "article:art-25e3bd6ae37991f6#Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
+      "section": "Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer"
+    },
+    "conceptId": "cpi-busca-por-decisao-propria",
+    "mechanism": "presidente-nao-supre-a-ordem-judicial",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Uma comissão parlamentar de inquérito da Câmara dos Deputados, de 513 membros, foi criada a partir de requerimento subscrito por 171 deputados, para apurar fato determinado, pelo prazo de cento e vinte dias. Durante os trabalhos, a comissão aprovou, por deliberação do colegiado, a quebra do sigilo bancário de duas empresas e a condução coercitiva de uma testemunha regularmente intimada que faltou à oitiva. O presidente da comissão determinou, por decisão própria, busca e apreensão na sede de uma das empresas, em escritório não aberto ao público. Um depoente, ouvido na condição de investigado, invocou o direito ao silêncio.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA busca e apreensão determinada pelo presidente da comissão na sede da empresa é válida se fundamentada, já que a CPI detém poderes de investigação próprios das autoridades judiciais.",
+    "correctAnswer": "E",
+    "explanation": "A busca em local protegido pela inviolabilidade do domicílio, que abrange escritórios não abertos ao público, integra a reserva de jurisdição e exige ordem judicial. Além disso, a decisão monocrática do presidente não substitui a deliberação do colegiado. Os poderes da CPI não incluem essa medida.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29m-cpi",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29m-cpi-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Fiscalização e controle",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-25e3bd6ae37991f6",
+    "section": "B. Prerrogativas essenciais asseguradas a investigados e depoentes",
+    "theoryRefs": [
+      "article:art-25e3bd6ae37991f6#B. Prerrogativas essenciais asseguradas a investigados e depoentes"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
+      "section": "B. Prerrogativas essenciais asseguradas a investigados e depoentes"
+    },
+    "conceptId": "cpi-silencio-do-investigado",
+    "mechanism": "nemo-tenetur",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Uma comissão parlamentar de inquérito da Câmara dos Deputados, de 513 membros, foi criada a partir de requerimento subscrito por 171 deputados, para apurar fato determinado, pelo prazo de cento e vinte dias. Durante os trabalhos, a comissão aprovou, por deliberação do colegiado, a quebra do sigilo bancário de duas empresas e a condução coercitiva de uma testemunha regularmente intimada que faltou à oitiva. O presidente da comissão determinou, por decisão própria, busca e apreensão na sede de uma das empresas, em escritório não aberto ao público. Um depoente, ouvido na condição de investigado, invocou o direito ao silêncio.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO depoente investigado pode invocar o direito ao silêncio, e a comissão não pode compeli-lo a produzir prova contra si nem conduzi-lo coercitivamente para ser interrogado.",
+    "correctAnswer": "C",
+    "explanation": "O investigado não é obrigado a autoincriminar-se (CF, art. 5º, LXIII), e o STF, nas ADPFs 395 e 444, declarou incompatível com a Constituição a condução coercitiva de investigado ou réu para interrogatório. A CPI respeita essas garantias, que valem para o investigado e não para a testemunha.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29m-cpi",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29m-cpi-05",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Fiscalização e controle",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-25e3bd6ae37991f6",
+    "section": "Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer",
+    "theoryRefs": [
+      "article:art-25e3bd6ae37991f6#Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
+      "section": "Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer"
+    },
+    "conceptId": "cpi-conducao-de-testemunha",
+    "mechanism": "testemunha-faltosa-versus-investigado",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Uma comissão parlamentar de inquérito da Câmara dos Deputados, de 513 membros, foi criada a partir de requerimento subscrito por 171 deputados, para apurar fato determinado, pelo prazo de cento e vinte dias. Durante os trabalhos, a comissão aprovou, por deliberação do colegiado, a quebra do sigilo bancário de duas empresas e a condução coercitiva de uma testemunha regularmente intimada que faltou à oitiva. O presidente da comissão determinou, por decisão própria, busca e apreensão na sede de uma das empresas, em escritório não aberto ao público. Um depoente, ouvido na condição de investigado, invocou o direito ao silêncio.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA condução coercitiva da testemunha regularmente intimada que faltou, quando observados os requisitos legais, não se confunde com a condução de investigado para interrogatório, vedada pelo Supremo Tribunal Federal.",
+    "correctAnswer": "C",
+    "explanation": "A testemunha regularmente intimada tem dever legal de comparecer, e sua condução, nos requisitos legais, não equivale à do investigado, que pode exercer o direito ao silêncio. A decisão do STF nas ADPFs 395 e 444 trata da condução de investigado ou réu para interrogatório e não alcança, automaticamente, a testemunha.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29m-cpi",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  }
+]

@@ -404,7 +404,8 @@ async function updateSuggestions(){
   }:null;
   const weekly=cumulativeWeeklySelection(adaptive,exam);
   const retests=new Map();
-  for(const id of questionIds){
+  // O botão sugerido leva no máximo 10 itens, mas o modo Reteste enxerga todos os conceitos vencidos.
+  for(const id of new Set(topics.flatMap(topic=>topic.ids))){
    const q=data.map.get(id);if(!q)continue;
    if(!retests.has(q.subjectId))retests.set(q.subjectId,new Set());
    retests.get(q.subjectId).add(q.id);

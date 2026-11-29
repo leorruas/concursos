@@ -1,0 +1,90 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Reescrita como caso Cebraspe de itens ainda não respondidos (IDs conferidos no D1); ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-const-200-decreto-sustacao-mera-discordancia",
+      "correctAnswer": "E",
+      "statement": "O Presidente da República editou decreto regulamentar que se mantém rigorosamente nos limites da lei regulamentada. Parlamentares, embora reconheçam essa conformidade, discordam da conveniência política da regulamentação e propõem sustar o decreto com fundamento no art. 49, V, da Constituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO Congresso Nacional pode sustar o decreto, desde que discorde de sua conveniência política.",
+      "explanationAppend": "No caso, a sustação do art. 49, V, alcança atos que exorbitam do poder regulamentar, e a mera discordância política não a autoriza."
+    },
+    {
+      "id": "cam-revisao-competencia-de-fixar-limite-nao-transfere-iniciativa-ao-senador",
+      "correctAnswer": "E",
+      "statement": "O Presidente da República propôs ao Senado Federal limites globais para o montante da dívida consolidada dos estados. Um senador afirma que, por ser o Senado quem fixa tais limites, qualquer senador poderia formular a proposta prevista no art. 52, VI.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do senador está correta.",
+      "explanationAppend": "No caso, a iniciativa da proposta é do Presidente da República, e a competência do Senado é fixar os limites, o que não lhe transfere a iniciativa."
+    },
+    {
+      "id": "cam-revisao-estatuto-nao-torna-permanencia-compulsoria",
+      "correctAnswer": "E",
+      "statement": "Um cidadão filiou-se voluntariamente a uma associação cujo estatuto prevê que, após a filiação, ninguém pode deixar de integrá-la.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Constituição permite que o estatuto torne compulsória a permanência do associado, uma vez realizada a filiação.",
+      "explanationAppend": "No caso, a liberdade de associação protege dois momentos: ninguém é obrigado a associar-se nem a permanecer associado."
+    },
+    {
+      "id": "cam-revisao-lei-ordinaria-nao-substitui-complementar-cooperacao-comum",
+      "correctAnswer": "E",
+      "statement": "Pretende-se editar normas de cooperação entre a União e apenas alguns estados, com base no parágrafo único do art. 23 da Constituição. Um assessor propõe lei ordinária, por envolver só um subconjunto de entes da Federação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara editar essas normas de cooperação, basta lei ordinária quando elas envolverem apenas a União e os estados.",
+      "explanationAppend": "No caso, o dispositivo prevê leis complementares para a cooperação federativa, e a participação de um subconjunto de entes não converte a espécie em lei ordinária."
+    },
+    {
+      "id": "cam-const-200-sessao-secreta-quinto-automatico",
+      "correctAnswer": "E",
+      "statement": "Um quinto dos deputados apresentou requerimento escrito solicitando sessão secreta, indicando com precisão o objetivo da reunião.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO requerimento provoca automaticamente a realização da sessão secreta.",
+      "explanationAppend": "No caso, com a subscrição de um quinto a convocação depende de deliberação do Plenário, e a realização automática se limita a outras hipóteses regimentais."
+    },
+    {
+      "id": "cam-const-200-fundacao-sindicato-autorizacao",
+      "correctAnswer": "E",
+      "statement": "Um grupo de trabalhadores pretende fundar um sindicato, e o órgão estatal competente exige, além do registro, autorização prévia do Estado para a fundação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA lei pode exigir autorização do Estado para fundar sindicato, além do registro no órgão competente.",
+      "explanationAppend": "No caso, a Constituição ressalva o registro no órgão competente, mas veda a exigência de autorização estatal para a fundação."
+    },
+    {
+      "id": "cam-revisao-controle-externo-nao-exige-ato-da-administracao-direta",
+      "correctAnswer": "E",
+      "statement": "A Câmara dos Deputados pretende fiscalizar atos do Poder Executivo praticados por uma autarquia federal. Um deputado afirma que, com base no art. 49, X, a Casa só poderia fiscalizar atos da administração direta.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do deputado está correta.",
+      "explanationAppend": "No caso, a Constituição inclui no controle parlamentar os atos do Executivo, da administração direta e da indireta."
+    },
+    {
+      "id": "cam-const-200-tcu-idade-setenta-exatos",
+      "correctAnswer": "E",
+      "statement": "Um brasileiro que acabou de completar setenta anos foi indicado para o cargo de ministro do Tribunal de Contas da União.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEle satisfaz o requisito constitucional de idade para a nomeação.",
+      "explanationAppend": "No caso, a Constituição exige mais de trinta e cinco e menos de setenta anos, e quem completou setenta já não atende ao limite superior."
+    },
+    {
+      "id": "cam-revisao-prazo-de-veto-sem-deliberacao-nao-gera-rejeicao-tacita",
+      "correctAnswer": "E",
+      "statement": "O Congresso Nacional deixou transcorrer trinta dias sem deliberar sobre veto presidencial a dispositivo de um projeto de lei.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEsse silêncio produz a rejeição tácita do veto.",
+      "explanationAppend": "No caso, o veto passa a sobrestar as demais proposições na sessão conjunta, sem ser mantido nem rejeitado por silêncio."
+    },
+    {
+      "id": "cam-calibrada-const-duas-votacoes-validas-em-apenas-uma-casa",
+      "correctAnswer": "C",
+      "statement": "Um tratado internacional sobre direitos humanos foi aprovado pelo Congresso Nacional, e pretende-se que tenha equivalência de emenda constitucional.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara isso, exige-se aprovação em dois turnos em cada Casa do Congresso Nacional, por três quintos dos respectivos membros.",
+      "explanationAppend": "No caso, aprovar em apenas uma Casa, ou sem os três quintos, não confere ao tratado a equivalência de emenda."
+    },
+    {
+      "id": "cam-revisao-retirada-da-mesa-tambem-depende-do-colegiado",
+      "correctAnswer": "E",
+      "statement": "O presidente da Mesa da Câmara pediu a retirada de proposição de autoria da própria Mesa, sem autorização prévia do colegiado, alegando que, por se tratar da Mesa, a exigência seria dispensada.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA alegação do presidente está correta.",
+      "explanationAppend": "No caso, o art. 104, § 3º, do RICD exige a autorização prévia do colegiado também para proposições da Mesa."
+    },
+    {
+      "id": "cam-revisao-casa-iniciadora-nao-confirma-rejeicao-da-revisora",
+      "correctAnswer": "E",
+      "statement": "O Senado Federal rejeitou integralmente projeto de lei aprovado pela Câmara dos Deputados. Um deputado afirma que o projeto deve voltar à Câmara para que ela confirme ou derrube a rejeição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do deputado está correta.",
+      "explanationAppend": "No caso, a rejeição integral pela Casa revisora leva ao arquivamento do projeto, sem retorno à Casa iniciadora."
+    },
+    {
+      "id": "cam-revisao-combate-administrativo-a-poluicao-nao-e-exclusivo-da-uniao",
+      "correctAnswer": "E",
+      "statement": "Um órgão ambiental estadual pretende combater a poluição em seu território e foi informado de que só poderia atuar se recebesse delegação federal, pois a proteção administrativa do meio ambiente seria exclusiva da União.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA informação prestada ao órgão está correta.",
+      "explanationAppend": "No caso, a proteção do meio ambiente e o combate à poluição são competência administrativa comum da União, dos estados, do Distrito Federal e dos municípios."
+    },
+    {
+      "id": "cam-const-200-lc-consolidacao-reserva-constitucional",
+      "correctAnswer": "C",
+      "statement": "Uma comissão da Câmara debate qual espécie normativa deve disciplinar a elaboração, a redação, a alteração e a consolidação das leis.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Constituição reserva essa disciplina à lei complementar.",
+      "explanationAppend": "No caso, a Constituição reserva expressamente à lei complementar a disciplina da elaboração, da redação, da alteração e da consolidação das leis."
+    }
+  ]
+}

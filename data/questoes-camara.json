@@ -10871,10 +10871,12 @@
         "path": "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais.md",
         "section": "Aplicação e limites dos direitos fundamentais"
       },
-      "statement": "A equivalência de tratado internacional de direitos humanos a emenda constitucional exige aprovação em dois turnos em cada Casa do Congresso Nacional, por três quintos dos respectivos membros.",
+      "statement": "Um tratado internacional sobre direitos humanos foi aprovado pelo Congresso Nacional, e pretende-se que tenha equivalência de emenda constitucional.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara isso, exige-se aprovação em dois turnos em cada Casa do Congresso Nacional, por três quintos dos respectivos membros.",
       "correctAnswer": "C",
-      "explanation": "O dispositivo exige dois turnos em cada Casa e quórum de três quintos dos respectivos membros. Se uma Casa aprovar em apenas um turno, o rito de equivalência às emendas não estará completo.",
-      "reviewEvidence": "CF, art. 5º, § 3º. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html Cotejo pedagógico com o caderno CB2-03, item 92, da Câmara de 2014. Calibração auditada: a referência anterior ao item 92 da Câmara 2014 foi removida. O item oficial trata de reapreciação de matéria rejeitada na mesma sessão legislativa e não sustenta este mecanismo; espelho temático específico pendente."
+      "explanation": "O dispositivo exige dois turnos em cada Casa e quórum de três quintos dos respectivos membros. Se uma Casa aprovar em apenas um turno, o rito de equivalência às emendas não estará completo. No caso, aprovar em apenas uma Casa, ou sem os três quintos, não confere ao tratado a equivalência de emenda.",
+      "reviewEvidence": "CF, art. 5º, § 3º. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html Cotejo pedagógico com o caderno CB2-03, item 92, da Câmara de 2014. Calibração auditada: a referência anterior ao item 92 da Câmara 2014 foi removida. O item oficial trata de reapreciação de matéria rejeitada na mesma sessão legislativa e não sustenta este mecanismo; espelho temático específico pendente.",
+      "enunciadoAnterior": "A equivalência de tratado internacional de direitos humanos a emenda constitucional exige aprovação em dois turnos em cada Casa do Congresso Nacional, por três quintos dos respectivos membros.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "format": "CE",
@@ -12387,10 +12389,12 @@
         "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
         "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
       },
-      "statement": "O Congresso deixa transcorrer trinta dias sem deliberar sobre um veto presidencial. Esse silêncio produz a rejeição tácita do veto.",
+      "statement": "O Congresso Nacional deixou transcorrer trinta dias sem deliberar sobre veto presidencial a dispositivo de um projeto de lei.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEsse silêncio produz a rejeição tácita do veto.",
       "correctAnswer": "E",
-      "explanation": "O prazo de 30 dias para o Congresso apreciar um veto não cria uma decisão automática por silêncio. Se não houver deliberação nesse período, o veto entra na Ordem do Dia da sessão conjunta imediata, e as demais proposições ficam sobrestadas até a votação final (Constituição, art. 66, §§ 4º e 6º). O item está errado porque chama esse efeito de rejeição tácita. Para rejeitar o veto, o Congresso precisa votar e alcançar a maioria absoluta dos deputados e dos senadores; a passagem do prazo, por si só, não conta como voto.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 66, §§ 4º e 6º. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "O prazo de 30 dias para o Congresso apreciar um veto não cria uma decisão automática por silêncio. Se não houver deliberação nesse período, o veto entra na Ordem do Dia da sessão conjunta imediata, e as demais proposições ficam sobrestadas até a votação final (Constituição, art. 66, §§ 4º e 6º). O item está errado porque chama esse efeito de rejeição tácita. Para rejeitar o veto, o Congresso precisa votar e alcançar a maioria absoluta dos deputados e dos senadores; a passagem do prazo, por si só, não conta como voto. No caso, o veto passa a sobrestar as demais proposições na sessão conjunta, sem ser mantido nem rejeitado por silêncio.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 66, §§ 4º e 6º. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "O Congresso deixa transcorrer trinta dias sem deliberar sobre um veto presidencial. Esse silêncio produz a rejeição tácita do veto.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -13285,10 +13289,12 @@
         "path": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
         "section": "Competência comum: art. 23"
       },
-      "statement": "A proteção administrativa do meio ambiente é exclusiva da União. Os estados só podem atuar se receberem delegação federal.",
+      "statement": "Um órgão ambiental estadual pretende combater a poluição em seu território e foi informado de que só poderia atuar se recebesse delegação federal, pois a proteção administrativa do meio ambiente seria exclusiva da União.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA informação prestada ao órgão está correta.",
       "correctAnswer": "E",
-      "explanation": "**Regra:** proteger o meio ambiente e combater a poluição é competência administrativa comum da União, dos estados, do Distrito Federal e dos municípios. **Aplicação:** os estados podem agir diretamente dentro de suas atribuições, sem depender de delegação federal para toda medida de proteção ambiental. **Distinção:** competência comum trata da atuação administrativa; não se confunde com a competência legislativa concorrente sobre meio ambiente, em que a União edita normas gerais e os demais entes suplementam dentro dos limites constitucionais. (Constituição, arts. 23, VI, e 24, VI.)",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 23, VI. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "**Regra:** proteger o meio ambiente e combater a poluição é competência administrativa comum da União, dos estados, do Distrito Federal e dos municípios. **Aplicação:** os estados podem agir diretamente dentro de suas atribuições, sem depender de delegação federal para toda medida de proteção ambiental. **Distinção:** competência comum trata da atuação administrativa; não se confunde com a competência legislativa concorrente sobre meio ambiente, em que a União edita normas gerais e os demais entes suplementam dentro dos limites constitucionais. (Constituição, arts. 23, VI, e 24, VI.) No caso, a proteção do meio ambiente e o combate à poluição são competência administrativa comum da União, dos estados, do Distrito Federal e dos municípios.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 23, VI. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "A proteção administrativa do meio ambiente é exclusiva da União. Os estados só podem atuar se receberem delegação federal.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -15109,10 +15115,12 @@
         "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
         "section": "Competências do Congresso e das duas Casas: arts. 48 a 52"
       },
-      "statement": "Como o Senado fixa os limites globais da dívida consolidada dos estados, qualquer senador pode formular a proposta prevista no art. 52, VI.",
+      "statement": "O Presidente da República propôs ao Senado Federal limites globais para o montante da dívida consolidada dos estados. Um senador afirma que, por ser o Senado quem fixa tais limites, qualquer senador poderia formular a proposta prevista no art. 52, VI.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do senador está correta.",
       "correctAnswer": "E",
-      "explanation": "**Regra:** o art. 52, VI, atribui ao Senado a competência de fixar, por proposta do Presidente da República, limites globais para o montante da dívida consolidada dos entes federativos. **Aplicação:** o Senado delibera e fixa o limite; um senador individual não substitui o autor da proposta constitucionalmente indicado. **Distinção:** iniciativa da proposta e competência para decidir são funções diferentes. A competência deliberativa do Senado não torna todos os seus membros legitimados a iniciar essa proposição específica. (Constituição, art. 52, VI.)",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 52, VI. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "**Regra:** o art. 52, VI, atribui ao Senado a competência de fixar, por proposta do Presidente da República, limites globais para o montante da dívida consolidada dos entes federativos. **Aplicação:** o Senado delibera e fixa o limite; um senador individual não substitui o autor da proposta constitucionalmente indicado. **Distinção:** iniciativa da proposta e competência para decidir são funções diferentes. A competência deliberativa do Senado não torna todos os seus membros legitimados a iniciar essa proposição específica. (Constituição, art. 52, VI.) No caso, a iniciativa da proposta é do Presidente da República, e a competência do Senado é fixar os limites, o que não lhe transfere a iniciativa.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 52, VI. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "Como o Senado fixa os limites globais da dívida consolidada dos estados, qualquer senador pode formular a proposta prevista no art. 52, VI.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -15977,10 +15985,12 @@
         "path": "3 - Materias/Direito Constitucional/13 - tramitacao e fases do processo legislativo.md",
         "section": "Bicameralismo: Casa iniciadora e Casa revisora"
       },
-      "statement": "Aprovado pela Câmara e rejeitado integralmente pelo Senado, um projeto de lei deve voltar à Câmara para que ela confirme ou derrube a rejeição.",
+      "statement": "O Senado Federal rejeitou integralmente projeto de lei aprovado pela Câmara dos Deputados. Um deputado afirma que o projeto deve voltar à Câmara para que ela confirme ou derrube a rejeição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do deputado está correta.",
       "correctAnswer": "E",
-      "explanation": "**Regra:** se a Casa revisora rejeita integralmente um projeto de lei, ele é arquivado. **Aplicação:** como o Senado rejeitou o projeto vindo da Câmara, não há retorno à Casa iniciadora para uma votação de confirmação. **Distinção:** o projeto só volta à Casa em que começou quando a revisora aprova emendas; nessa situação, a iniciadora aprecia as alterações. Rejeição integral e aprovação com emendas produzem caminhos diferentes. (Constituição, art. 65.)",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 65. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "**Regra:** se a Casa revisora rejeita integralmente um projeto de lei, ele é arquivado. **Aplicação:** como o Senado rejeitou o projeto vindo da Câmara, não há retorno à Casa iniciadora para uma votação de confirmação. **Distinção:** o projeto só volta à Casa em que começou quando a revisora aprova emendas; nessa situação, a iniciadora aprecia as alterações. Rejeição integral e aprovação com emendas produzem caminhos diferentes. (Constituição, art. 65.) No caso, a rejeição integral pela Casa revisora leva ao arquivamento do projeto, sem retorno à Casa iniciadora.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 65. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "Aprovado pela Câmara e rejeitado integralmente pelo Senado, um projeto de lei deve voltar à Câmara para que ela confirme ou derrube a rejeição.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -18693,10 +18703,12 @@
         "path": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
         "section": "Competência comum: art. 23"
       },
-      "statement": "Para editar as normas de cooperação previstas no parágrafo único do art. 23, uma lei ordinária basta quando envolver apenas União e estados.",
+      "statement": "Pretende-se editar normas de cooperação entre a União e apenas alguns estados, com base no parágrafo único do art. 23 da Constituição. Um assessor propõe lei ordinária, por envolver só um subconjunto de entes da Federação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara editar essas normas de cooperação, basta lei ordinária quando elas envolverem apenas a União e os estados.",
       "correctAnswer": "E",
-      "explanation": "O dispositivo prevê leis complementares para a cooperação federativa. A participação de um subconjunto de entes não converte essa reserva em autorização de lei ordinária.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 23, parágrafo único. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "O dispositivo prevê leis complementares para a cooperação federativa. A participação de um subconjunto de entes não converte essa reserva em autorização de lei ordinária. No caso, o dispositivo prevê leis complementares para a cooperação federativa, e a participação de um subconjunto de entes não converte a espécie em lei ordinária.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 23, parágrafo único. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "Para editar as normas de cooperação previstas no parágrafo único do art. 23, uma lei ordinária basta quando envolver apenas União e estados.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -22147,10 +22159,12 @@
         "path": "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais.md",
         "section": "Art. 5º: núcleo dos direitos individuais e coletivos"
       },
-      "statement": "A liberdade de associação impede exigir que alguém se filie. Após a filiação, porém, a Constituição permite que o estatuto torne compulsória a permanência do associado.",
+      "statement": "Um cidadão filiou-se voluntariamente a uma associação cujo estatuto prevê que, após a filiação, ninguém pode deixar de integrá-la.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Constituição permite que o estatuto torne compulsória a permanência do associado, uma vez realizada a filiação.",
       "correctAnswer": "E",
-      "explanation": "A liberdade de associação protege dois momentos: ninguém pode ser obrigado a entrar em uma associação nem a continuar nela. Por isso, o estatuto pode organizar a entidade, mas não eliminar a liberdade constitucional de saída (CF, art. 5º, XX).",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 5º, XX. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "A liberdade de associação protege dois momentos: ninguém pode ser obrigado a entrar em uma associação nem a continuar nela. Por isso, o estatuto pode organizar a entidade, mas não eliminar a liberdade constitucional de saída (CF, art. 5º, XX). No caso, a liberdade de associação protege dois momentos: ninguém é obrigado a associar-se nem a permanecer associado.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 5º, XX. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "A liberdade de associação impede exigir que alguém se filie. Após a filiação, porém, a Constituição permite que o estatuto torne compulsória a permanência do associado.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -22495,10 +22509,12 @@
         "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
         "section": "Competências do Congresso e das duas Casas: arts. 48 a 52"
       },
-      "statement": "Para fins do art. 49, X, a Câmara só pode fiscalizar atos praticados por órgãos da administração direta. Atos do Executivo praticados por uma autarquia ficam fora dessa competência.",
+      "statement": "A Câmara dos Deputados pretende fiscalizar atos do Poder Executivo praticados por uma autarquia federal. Um deputado afirma que, com base no art. 49, X, a Casa só poderia fiscalizar atos da administração direta.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA afirmação do deputado está correta.",
       "correctAnswer": "E",
-      "explanation": "**Regra:** a Constituição inclui expressamente no controle parlamentar atos da administração direta e indireta. **Por que o item está errado:** o art. 49, X, não limita a competência aos ministérios e órgãos sem personalidade própria. **Aplicação:** atos de autarquia também podem ser fiscalizados, sem que isso autorize o Legislativo a assumir sua gestão diária.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 49, X. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "**Regra:** a Constituição inclui expressamente no controle parlamentar atos da administração direta e indireta. **Por que o item está errado:** o art. 49, X, não limita a competência aos ministérios e órgãos sem personalidade própria. **Aplicação:** atos de autarquia também podem ser fiscalizados, sem que isso autorize o Legislativo a assumir sua gestão diária. No caso, a Constituição inclui no controle parlamentar os atos do Executivo, da administração direta e da indireta.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 49, X. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "Para fins do art. 49, X, a Câmara só pode fiscalizar atos praticados por órgãos da administração direta. Atos do Executivo praticados por uma autarquia ficam fora dessa competência.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -25325,10 +25341,12 @@
         "path": "3 - Materias/Direito Constitucional/25 - regimento camara expedientes ordem do dia e proposicoes artigos 81 a 105.md",
         "section": "4. Proposições: apresentação digital, autoria e destino (arts. 100 a 105)"
       },
-      "statement": "O presidente da Mesa pede a retirada de uma proposição de autoria da Mesa sem autorização prévia do colegiado. Por se tratar da Mesa, a exigência de autorização é dispensada.",
+      "statement": "O presidente da Mesa da Câmara pediu a retirada de proposição de autoria da própria Mesa, sem autorização prévia do colegiado, alegando que, por se tratar da Mesa, a exigência seria dispensada.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA alegação do presidente está correta.",
       "correctAnswer": "E",
-      "explanation": "O art. 104, § 3º, do RICD exige autorização prévia do colegiado tanto para retirar proposição de comissão quanto proposição da Mesa. O presidente da Mesa pode formalizar o requerimento, mas não decide sozinho em nome do colegiado. A autoria institucional da proposta não elimina essa condição.",
-      "reviewEvidence": "Conferência com a seção vinculada e o RICD, art. 104, § 3º. https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html"
+      "explanation": "O art. 104, § 3º, do RICD exige autorização prévia do colegiado tanto para retirar proposição de comissão quanto proposição da Mesa. O presidente da Mesa pode formalizar o requerimento, mas não decide sozinho em nome do colegiado. A autoria institucional da proposta não elimina essa condição. No caso, o art. 104, § 3º, do RICD exige a autorização prévia do colegiado também para proposições da Mesa.",
+      "reviewEvidence": "Conferência com a seção vinculada e o RICD, art. 104, § 3º. https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html",
+      "enunciadoAnterior": "O presidente da Mesa pede a retirada de uma proposição de autoria da Mesa sem autorização prévia do colegiado. Por se tratar da Mesa, a exigência de autorização é dispensada.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -74715,10 +74733,12 @@
         "path": "3 - Materias/Direito Constitucional/03 - direitos sociais.md",
         "section": "4. Trabalho e participação coletiva nos arts. 7º a 11"
       },
-      "statement": "A lei pode exigir autorização do Estado para fundar sindicato, além do registro no órgão competente.",
+      "statement": "Um grupo de trabalhadores pretende fundar um sindicato, e o órgão estatal competente exige, além do registro, autorização prévia do Estado para a fundação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA lei pode exigir autorização do Estado para fundar sindicato, além do registro no órgão competente.",
       "correctAnswer": "E",
-      "explanation": "O erro é acrescentar autorização estatal para fundar o sindicato. A Constituição ressalva o registro no órgão competente e veda a exigência de autorização para a fundação. (Constituição Federal, art. 8º, I.)",
-      "reviewEvidence": "Constituição Federal, art. 8º, I — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Distingue autorização estatal de registro."
+      "explanation": "O erro é acrescentar autorização estatal para fundar o sindicato. A Constituição ressalva o registro no órgão competente e veda a exigência de autorização para a fundação. (Constituição Federal, art. 8º, I.) No caso, a Constituição ressalva o registro no órgão competente, mas veda a exigência de autorização estatal para a fundação.",
+      "reviewEvidence": "Constituição Federal, art. 8º, I — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Distingue autorização estatal de registro.",
+      "enunciadoAnterior": "A lei pode exigir autorização do Estado para fundar sindicato, além do registro no órgão competente.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-negociacao-coletiva-participacao-sindical",
@@ -76427,10 +76447,12 @@
         "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
         "section": "Composição do TCU"
       },
-      "statement": "Brasileiro que completou setenta anos satisfaz o requisito constitucional de idade para nomeação como ministro do Tribunal de Contas da União.",
+      "statement": "Um brasileiro que acabou de completar setenta anos foi indicado para o cargo de ministro do Tribunal de Contas da União.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEle satisfaz o requisito constitucional de idade para a nomeação.",
       "correctAnswer": "E",
-      "explanation": "O limite superior é estrito. A Constituição exige mais de trinta e cinco e menos de setenta anos. A pessoa que completou setenta anos já fica fora do intervalo. (Constituição Federal, art. 73, § 1º, I.)",
-      "reviewEvidence": "Constituição Federal, art. 73, § 1º, I — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Aplica um limite de idade estrito em um caso de fronteira."
+      "explanation": "O limite superior é estrito. A Constituição exige mais de trinta e cinco e menos de setenta anos. A pessoa que completou setenta anos já fica fora do intervalo. (Constituição Federal, art. 73, § 1º, I.) No caso, a Constituição exige mais de trinta e cinco e menos de setenta anos, e quem completou setenta já não atende ao limite superior.",
+      "reviewEvidence": "Constituição Federal, art. 73, § 1º, I — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Aplica um limite de idade estrito em um caso de fronteira.",
+      "enunciadoAnterior": "Brasileiro que completou setenta anos satisfaz o requisito constitucional de idade para nomeação como ministro do Tribunal de Contas da União.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-tcu-quota-presidencial-dois-origens",
@@ -77863,10 +77885,12 @@
         "path": "3 - Materias/Direito Constitucional/25 - regimento camara expedientes ordem do dia e proposicoes artigos 81 a 105.md",
         "section": "2. Grande Expediente, líderes, Comissão Geral e sessões secretas: arts. 87 a 94"
       },
-      "statement": "Requerimento escrito de um quinto dos deputados, com indicação precisa de objetivo, provoca automaticamente a realização de sessão secreta.",
+      "statement": "Um quinto dos deputados apresentou requerimento escrito solicitando sessão secreta, indicando com precisão o objetivo da reunião.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO requerimento provoca automaticamente a realização da sessão secreta.",
       "correctAnswer": "E",
-      "explanation": "Com subscrição de um quinto, a convocação depende de deliberação do Plenário. Entre as hipóteses de convocação automática está o requerimento de um terço dos deputados. (Regimento Interno, art. 92, I e II.)",
-      "reviewEvidence": "Regimento Interno da Câmara dos Deputados, art. 92, I e II — https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html | Critério de dificuldade: Distingue dois limiares de subscrição e seus efeitos."
+      "explanation": "Com subscrição de um quinto, a convocação depende de deliberação do Plenário. Entre as hipóteses de convocação automática está o requerimento de um terço dos deputados. (Regimento Interno, art. 92, I e II.) No caso, com a subscrição de um quinto a convocação depende de deliberação do Plenário, e a realização automática se limita a outras hipóteses regimentais.",
+      "reviewEvidence": "Regimento Interno da Câmara dos Deputados, art. 92, I e II — https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html | Critério de dificuldade: Distingue dois limiares de subscrição e seus efeitos.",
+      "enunciadoAnterior": "Requerimento escrito de um quinto dos deputados, com indicação precisa de objetivo, provoca automaticamente a realização de sessão secreta.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-assinatura-essencial-apos-mesa",
@@ -78367,10 +78391,12 @@
         "path": "3 - Materias/Direito Constitucional/22 - projetos de decreto legislativo e resolucao.md",
         "section": "Decreto legislativo: competências e casos concretos"
       },
-      "statement": "O Congresso pode sustar, com fundamento no art. 49, V, decreto regulamentar que se mantém dentro dos limites da lei, desde que discorde da conveniência política da regulamentação.",
+      "statement": "O Presidente da República editou decreto regulamentar que se mantém rigorosamente nos limites da lei regulamentada. Parlamentares, embora reconheçam essa conformidade, discordam da conveniência política da regulamentação e propõem sustar o decreto com fundamento no art. 49, V, da Constituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO Congresso Nacional pode sustar o decreto, desde que discorde de sua conveniência política.",
       "correctAnswer": "E",
-      "explanation": "O fundamento utilizado não autoriza a sustação por mera discordância. A competência constitucional alcança atos normativos que excedam o poder regulamentar ou os limites da delegação legislativa. (Constituição Federal, arts. 49, V, e 84, IV.)",
-      "reviewEvidence": "Constituição Federal, arts. 49, V, e 84, IV — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Distingue discordância política do excesso de poder normativo."
+      "explanation": "O fundamento utilizado não autoriza a sustação por mera discordância. A competência constitucional alcança atos normativos que excedam o poder regulamentar ou os limites da delegação legislativa. (Constituição Federal, arts. 49, V, e 84, IV.) No caso, a sustação do art. 49, V, alcança atos que exorbitam do poder regulamentar, e a mera discordância política não a autoriza.",
+      "reviewEvidence": "Constituição Federal, arts. 49, V, e 84, IV — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Distingue discordância política do excesso de poder normativo.",
+      "enunciadoAnterior": "O Congresso pode sustar, com fundamento no art. 49, V, decreto regulamentar que se mantém dentro dos limites da lei, desde que discorde da conveniência política da regulamentação.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-camara-remuneracao-lei-iniciativa-propria",
@@ -79489,10 +79515,12 @@
         "path": "3 - Materias/Direito Constitucional/10 - processo legislativo e poder constituinte.md",
         "section": "Lei ordinária × lei complementar"
       },
-      "statement": "A Constituição reserva à lei complementar a disciplina da elaboração, da redação, da alteração e da consolidação das leis.",
+      "statement": "Uma comissão da Câmara debate qual espécie normativa deve disciplinar a elaboração, a redação, a alteração e a consolidação das leis.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Constituição reserva essa disciplina à lei complementar.",
       "correctAnswer": "C",
-      "explanation": "A disciplina de como as leis são elaboradas, redigidas, alteradas e consolidadas é uma matéria expressamente reservada a lei complementar. (Constituição Federal, art. 59, parágrafo único.)",
-      "reviewEvidence": "Constituição Federal, art. 59, parágrafo único — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Reconhece reserva de espécie normativa para matéria expressa."
+      "explanation": "A disciplina de como as leis são elaboradas, redigidas, alteradas e consolidadas é uma matéria expressamente reservada a lei complementar. (Constituição Federal, art. 59, parágrafo único.) No caso, a Constituição reserva expressamente à lei complementar a disciplina da elaboração, da redação, da alteração e da consolidação das leis.",
+      "reviewEvidence": "Constituição Federal, art. 59, parágrafo único — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Reconhece reserva de espécie normativa para matéria expressa.",
+      "enunciadoAnterior": "A Constituição reserva à lei complementar a disciplina da elaboração, da redação, da alteração e da consolidação das leis.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-normas-gerais-credito-tributario-ordinaria",

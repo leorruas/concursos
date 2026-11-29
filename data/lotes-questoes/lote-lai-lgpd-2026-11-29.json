@@ -1,0 +1,274 @@
+[
+  {
+    "id": "cam-nov29o-lai-01",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / transparencia acesso a informacao e protecao de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2ca37017208841b8",
+    "section": "Transparência passiva",
+    "theoryRefs": [
+      "article:art-2ca37017208841b8#Transparência passiva"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados.md",
+      "section": "Transparência passiva"
+    },
+    "conceptId": "lai-pedido-sem-justificativa",
+    "mechanism": "identificar-requerente-sem-motivo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um cidadão apresentou à Câmara dos Deputados, sem indicar o motivo do pedido, requerimento de acesso a um contrato celebrado após licitação e ao relatório de auditoria interna que trata do mesmo contrato e cita dados pessoais de alguns servidores. A Câmara respondeu no décimo oitavo dia, negou o acesso ao relatório inteiro, alegando a presença desses dados, e não informou como o cidadão poderia recorrer. Em outro momento, uma servidora pediu à Câmara a confirmação de que seus dados pessoais são tratados pela Casa, e o órgão sofreu um incidente de segurança envolvendo dados sensíveis dela.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara que o pedido fosse atendido, o cidadão precisaria justificar o interesse pessoal na informação, sob pena de indeferimento, ainda que tenha se identificado e especificado o que desejava.",
+    "correctAnswer": "E",
+    "explanation": "O art. 10 da LAI exige identificar o requerente e especificar a informação, mas não permite exigir a justificativa pessoal de quem pede o acesso. A fundamentação é exigida do órgão que nega. Se o pedido não especificasse a informação, haveria problema de outra natureza.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29o-lai"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29o-lai-02",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / transparencia acesso a informacao e protecao de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2ca37017208841b8",
+    "section": "Prazo para resposta",
+    "theoryRefs": [
+      "article:art-2ca37017208841b8#Prazo para resposta"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados.md",
+      "section": "Prazo para resposta"
+    },
+    "conceptId": "lai-prazo-de-resposta",
+    "mechanism": "vinte-dias-prorrogaveis-por-dez",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um cidadão apresentou à Câmara dos Deputados, sem indicar o motivo do pedido, requerimento de acesso a um contrato celebrado após licitação e ao relatório de auditoria interna que trata do mesmo contrato e cita dados pessoais de alguns servidores. A Câmara respondeu no décimo oitavo dia, negou o acesso ao relatório inteiro, alegando a presença desses dados, e não informou como o cidadão poderia recorrer. Em outro momento, uma servidora pediu à Câmara a confirmação de que seus dados pessoais são tratados pela Casa, e o órgão sofreu um incidente de segurança envolvendo dados sensíveis dela.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA resposta apresentada no décimo oitavo dia está dentro do prazo de até vinte dias, prorrogável por mais dez mediante justificativa expressa, embora a regra seja o acesso imediato quando a informação estiver disponível.",
+    "correctAnswer": "C",
+    "explanation": "O art. 11 da LAI exige acesso imediato à informação disponível e, não sendo possível, resposta em até 20 dias, prorrogáveis por mais 10, com justificativa expressa e ciência do interessado. O prazo de 20 dias não é prazo de espera. O contrato já publicado seria entregue de imediato.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29o-lai"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29o-lai-03",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / transparencia acesso a informacao e protecao de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2ca37017208841b8",
+    "section": "Acesso parcial e sigilo",
+    "theoryRefs": [
+      "article:art-2ca37017208841b8#Acesso parcial e sigilo"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados.md",
+      "section": "Acesso parcial e sigilo"
+    },
+    "conceptId": "lai-acesso-parcial",
+    "mechanism": "parte-sigilosa-nao-torna-o-todo-sigiloso",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um cidadão apresentou à Câmara dos Deputados, sem indicar o motivo do pedido, requerimento de acesso a um contrato celebrado após licitação e ao relatório de auditoria interna que trata do mesmo contrato e cita dados pessoais de alguns servidores. A Câmara respondeu no décimo oitavo dia, negou o acesso ao relatório inteiro, alegando a presença desses dados, e não informou como o cidadão poderia recorrer. Em outro momento, uma servidora pediu à Câmara a confirmação de que seus dados pessoais são tratados pela Casa, e o órgão sofreu um incidente de segurança envolvendo dados sensíveis dela.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA negativa de acesso ao relatório inteiro é compatível com a LAI, que considera sigiloso todo o documento em que exista trecho com dados pessoais.",
+    "correctAnswer": "E",
+    "explanation": "Quando só parte do documento está protegida, a LAI assegura acesso à parte não sigilosa por certidão, extrato ou cópia com ocultação do trecho protegido. A existência de informação restrita não torna sigiloso o documento inteiro. A negativa total, sem justificativa do trecho, não se sustenta.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29o-lai"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29o-lai-04",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / transparencia acesso a informacao e protecao de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2ca37017208841b8",
+    "section": "Recursos e reclamação na LAI: atuação da CGU",
+    "theoryRefs": [
+      "article:art-2ca37017208841b8#Recursos e reclamação na LAI: atuação da CGU"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados.md",
+      "section": "Recursos e reclamação na LAI: atuação da CGU"
+    },
+    "conceptId": "lai-recurso-cgu-escopo",
+    "mechanism": "cgu-no-executivo-federal",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um cidadão apresentou à Câmara dos Deputados, sem indicar o motivo do pedido, requerimento de acesso a um contrato celebrado após licitação e ao relatório de auditoria interna que trata do mesmo contrato e cita dados pessoais de alguns servidores. A Câmara respondeu no décimo oitavo dia, negou o acesso ao relatório inteiro, alegando a presença desses dados, e não informou como o cidadão poderia recorrer. Em outro momento, uma servidora pediu à Câmara a confirmação de que seus dados pessoais são tratados pela Casa, e o órgão sofreu um incidente de segurança envolvendo dados sensíveis dela.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Controladoria-Geral da União atua como instância recursal da LAI no Poder Executivo federal, e não sobre os pedidos de acesso dirigidos pelo cidadão à Câmara dos Deputados, integrante do Poder Legislativo.",
+    "correctAnswer": "C",
+    "explanation": "No Poder Executivo federal, o Decreto nº 7.724/2012 organiza a sequência de recursos, com a CGU como terceira instância. A CGU não é instância recursal de todos os Poderes e entes. A Câmara tem regramento próprio para recursos sobre acesso à informação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29o-lai"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29o-lai-05",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / transparencia acesso a informacao e protecao de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2ca37017208841b8",
+    "section": "Prazo para o titular acessar os próprios dados: LGPD, art. 19",
+    "theoryRefs": [
+      "article:art-2ca37017208841b8#Prazo para o titular acessar os próprios dados: LGPD, art. 19"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados.md",
+      "section": "Prazo para o titular acessar os próprios dados: LGPD, art. 19"
+    },
+    "conceptId": "lgpd-prazo-do-titular",
+    "mechanism": "quinze-dias-art19",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um cidadão apresentou à Câmara dos Deputados, sem indicar o motivo do pedido, requerimento de acesso a um contrato celebrado após licitação e ao relatório de auditoria interna que trata do mesmo contrato e cita dados pessoais de alguns servidores. A Câmara respondeu no décimo oitavo dia, negou o acesso ao relatório inteiro, alegando a presença desses dados, e não informou como o cidadão poderia recorrer. Em outro momento, uma servidora pediu à Câmara a confirmação de que seus dados pessoais são tratados pela Casa, e o órgão sofreu um incidente de segurança envolvendo dados sensíveis dela.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe a servidora pedisse a declaração completa sobre o tratamento de seus dados, o prazo para fornecê-la seria de vinte dias, prorrogáveis por mais dez, como no pedido de acesso regido pela LAI.",
+    "correctAnswer": "E",
+    "explanation": "Pela LGPD, art. 19, o titular pode receber confirmação ou acesso em formato simplificado imediatamente, ou declaração clara e completa em até quinze dias. O prazo de vinte dias mais dez é da LAI e vale para o pedido público de informação. Os dois prazos pertencem a regimes diferentes.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29o-lai"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29o-lai-06",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / transparencia acesso a informacao e protecao de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2ca37017208841b8",
+    "section": "Refinamento — graus e prazos de sigilo",
+    "theoryRefs": [
+      "article:art-2ca37017208841b8#Refinamento — graus e prazos de sigilo"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados.md",
+      "section": "Refinamento — graus e prazos de sigilo"
+    },
+    "conceptId": "lai-sigilo-reservada-cinco-anos",
+    "mechanism": "u-s-r-25-15-5",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um cidadão apresentou à Câmara dos Deputados, sem indicar o motivo do pedido, requerimento de acesso a um contrato celebrado após licitação e ao relatório de auditoria interna que trata do mesmo contrato e cita dados pessoais de alguns servidores. A Câmara respondeu no décimo oitavo dia, negou o acesso ao relatório inteiro, alegando a presença desses dados, e não informou como o cidadão poderia recorrer. Em outro momento, uma servidora pediu à Câmara a confirmação de que seus dados pessoais são tratados pela Casa, e o órgão sofreu um incidente de segurança envolvendo dados sensíveis dela.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe parte do relatório fosse classificada no grau reservado, a restrição de acesso a essa parte poderia durar, no máximo, cinco anos, contados da data de produção da informação.",
+    "correctAnswer": "C",
+    "explanation": "O art. 24 da LAI fixa os prazos máximos de restrição em 25 anos para a informação ultrassecreta, 15 para a secreta e 5 para a reservada, contados da data de produção. Esse prazo de sigilo não se confunde com o prazo de resposta ao pedido de acesso.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29o-lai"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29o-lai-07",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / transparencia acesso a informacao e protecao de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2ca37017208841b8",
+    "section": "Sanções administrativas",
+    "theoryRefs": [
+      "article:art-2ca37017208841b8#Sanções administrativas"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados.md",
+      "section": "Sanções administrativas"
+    },
+    "conceptId": "lgpd-sancoes-orgaos-publicos",
+    "mechanism": "multa-nao-se-aplica-a-orgao-publico",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um cidadão apresentou à Câmara dos Deputados, sem indicar o motivo do pedido, requerimento de acesso a um contrato celebrado após licitação e ao relatório de auditoria interna que trata do mesmo contrato e cita dados pessoais de alguns servidores. A Câmara respondeu no décimo oitavo dia, negou o acesso ao relatório inteiro, alegando a presença desses dados, e não informou como o cidadão poderia recorrer. Em outro momento, uma servidora pediu à Câmara a confirmação de que seus dados pessoais são tratados pela Casa, e o órgão sofreu um incidente de segurança envolvendo dados sensíveis dela.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEm caso de descumprimento da LGPD pela Câmara, a ANPD poderia aplicar-lhe multa simples e multa diária, sanções do art. 52 que alcançam órgãos públicos da mesma forma que os agentes privados.",
+    "correctAnswer": "E",
+    "explanation": "O art. 52 prevê várias sanções, mas as multas simples e diária não se aplicam a órgãos e entidades públicos. O § 3º permite a esses entes outras sanções, como advertência, publicização da infração e bloqueio ou eliminação dos dados. O rol geral não vale igualmente para todos os agentes.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29o-lai"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29o-lai-08",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / transparencia acesso a informacao e protecao de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2ca37017208841b8",
+    "section": "Comunicação de incidentes de segurança",
+    "theoryRefs": [
+      "article:art-2ca37017208841b8#Comunicação de incidentes de segurança"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados.md",
+      "section": "Comunicação de incidentes de segurança"
+    },
+    "conceptId": "lgpd-incidente-comunicacao",
+    "mechanism": "risco-ou-dano-relevante",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um cidadão apresentou à Câmara dos Deputados, sem indicar o motivo do pedido, requerimento de acesso a um contrato celebrado após licitação e ao relatório de auditoria interna que trata do mesmo contrato e cita dados pessoais de alguns servidores. A Câmara respondeu no décimo oitavo dia, negou o acesso ao relatório inteiro, alegando a presença desses dados, e não informou como o cidadão poderia recorrer. Em outro momento, uma servidora pediu à Câmara a confirmação de que seus dados pessoais são tratados pela Casa, e o órgão sofreu um incidente de segurança envolvendo dados sensíveis dela.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO incidente de segurança que atingiu dados pessoais sensíveis da servidora e possa afetar significativamente seus direitos fundamentais deve ser comunicado ao titular e à ANPD, nos termos do art. 48 da LGPD e da Resolução CD/ANPD nº 15/2024.",
+    "correctAnswer": "C",
+    "explanation": "O art. 48 da LGPD e a Resolução CD/ANPD nº 15/2024 exigem a comunicação do incidente confirmado quando ele puder acarretar risco ou dano relevante aos titulares, o que envolve, entre outros critérios, a afetação significativa de direitos e o envolvimento de categorias como dados sensíveis. Uma mera vulnerabilidade, sem incidente, não exige comunicação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29o-lai"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  }
+]

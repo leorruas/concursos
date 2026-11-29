@@ -1,0 +1,114 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Itens curtos de constitucional/processo legislativo ainda não respondidos (IDs conferidos no D1) reescritos com duas regras por enunciado; ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-revisao-condenacao-no-senado-nao-afasta-demais-sancoes-judiciais",
+      "correctAnswer": "C",
+      "statement": "A condenação de ministro do Supremo Tribunal Federal pelo Senado por crime de responsabilidade pode levar à perda do cargo e à inabilitação por oito anos para o exercício de função pública, sem prejuízo das demais sanções judiciais cabíveis.",
+      "explanationAppend": "As sanções do Senado são políticas e não excluem as sanções judiciais."
+    },
+    {
+      "id": "cam-revisao-banco-central-arguicao-publica-votacao-secreta",
+      "correctAnswer": "C",
+      "statement": "Na apreciação da indicação de diretor do Banco Central, o Senado realiza arguição pública do indicado e decide por voto secreto, combinação que corresponde ao rito constitucional.",
+      "explanationAppend": "A arguição é pública e a deliberação é secreta, conforme a Constituição."
+    },
+    {
+      "id": "cam-revisao-limites-da-divida-consolidada-sao-fixados-pelo-senado-por-proposta-presidencial",
+      "correctAnswer": "C",
+      "statement": "A Constituição separa a iniciativa da proposta e a decisão final: o Presidente da República propõe limites globais para o montante da dívida consolidada, e cabe ao Senado Federal fixá-los (art. 52, VI), inclusive para os municípios.",
+      "explanationAppend": "Iniciativa do Presidente e decisão do Senado não se confundem."
+    },
+    {
+      "id": "cam-revisao-mesma-representacao-no-senado-com-populacoes-distintas",
+      "correctAnswer": "C",
+      "statement": "O Senado representa os estados e o Distrito Federal em igualdade numérica: cada unidade elege três senadores (art. 46, § 1º). Assim, dois estados de populações muito diferentes têm o mesmo número de cadeiras no Senado, ao contrário da Câmara, em que a representação é proporcional à população.",
+      "explanationAppend": "A igualdade no Senado é federativa; na Câmara, a representação é proporcional."
+    },
+    {
+      "id": "cam-revisao-registro-consular-basta-sem-transferencia-de-residencia",
+      "correctAnswer": "C",
+      "statement": "O filho de pai brasileiro ou de mãe brasileira, nascido no exterior, pode ser brasileiro nato se registrado em repartição brasileira competente. Assim, a filha de brasileira, nascida no exterior e registrada em repartição brasileira competente, satisfaz a condição constitucional mesmo que continue residindo fora do Brasil.",
+      "explanationAppend": "O registro consular basta; a residência no Brasil é exigida na outra hipótese, a da opção após a maioridade."
+    },
+    {
+      "id": "cam-revisao-comparecimento-do-stf-sem-convite-nao-confere-assento-na-mesa",
+      "correctAnswer": "E",
+      "statement": "Nas sessões solenes do Congresso, o Presidente da Câmara integra a Mesa, e o Presidente do Supremo Tribunal Federal só participa dela mediante convite. Por isso, o Presidente do STF que comparece sem convite passa a integrá-la automaticamente, bastando sua presença.",
+      "explanationAppend": "Comparecer à sessão não equivale a receber convite para integrar a Mesa."
+    },
+    {
+      "id": "cam-revisao-licenca-original-de-121-dias-autoriza-convocacao",
+      "correctAnswer": "C",
+      "statement": "Para que a licença para tratamento de saúde justifique a convocação de suplente, o afastamento original deve ser superior a 120 dias, vedada a soma de períodos. Assim, uma licença concedida originalmente por 121 dias satisfaz o requisito temporal.",
+      "explanationAppend": "121 dias superam o limite de 120; períodos somados não contam (RICD, art. 241, III)."
+    },
+    {
+      "id": "cam-revisao-pronunciamento-opcional-apos-os-oradores",
+      "correctAnswer": "C",
+      "statement": "Na sessão de recepção a chefe de Estado estrangeiro, o visitante não é obrigado a discursar, mas, se quiser falar, o Regimento Comum determina que seu pronunciamento ocorra depois dos oradores da sessão.",
+      "explanationAppend": "A regra define a posição da fala, e não a obrigação de discursar."
+    },
+    {
+      "id": "cam-revisao-iniciativa-de-comissao-nao-afasta-reserva-para-cargos",
+      "correctAnswer": "E",
+      "statement": "As comissões estão entre os legitimados para apresentar projetos de lei, mas não podem iniciar matéria reservada ao Presidente da República. Assim, uma comissão legislativa pode iniciar projeto que cria cargos na administração direta federal, pois a legitimação do art. 61 prevalece sobre a iniciativa privativa do Presidente.",
+      "explanationAppend": "A criação de cargos na administração direta federal é de iniciativa privativa do Presidente (art. 61, § 1º)."
+    },
+    {
+      "id": "cam-revisao-presidente-nao-da-urgencia-constitucional-a-projeto-alheio",
+      "correctAnswer": "E",
+      "statement": "A urgência constitucional do art. 64, § 1º, pode ser solicitada pelo Presidente para projeto de lei que ele próprio tenha enviado. Assim, o Presidente pode submeter à urgência um projeto de iniciativa de deputado, com base somente na existência de impacto financeiro.",
+      "explanationAppend": "O projeto de deputado não se enquadra na urgência presidencial, e o impacto financeiro não a autoriza."
+    },
+    {
+      "id": "cam-revisao-veto-integral-da-alinea-b-preserva-a",
+      "correctAnswer": "C",
+      "statement": "A Constituição admite o veto parcial sobre texto integral de artigo, parágrafo, inciso ou alínea. Assim, o Presidente pode vetar integralmente a alínea b de um inciso e sancionar a alínea a do mesmo inciso.",
+      "explanationAppend": "A unidade mínima autorizada é a alínea inteira; vetar palavra ou oração interna é inadmissível."
+    },
+    {
+      "id": "cam-revisao-veto-politico-admite-projeto-constitucional",
+      "correctAnswer": "C",
+      "statement": "O Presidente pode vetar projeto de lei, total ou parcialmente, por inconstitucionalidade ou por contrariedade ao interesse público, fundamentos alternativos. Assim, o projeto que considera constitucional, mas julga contrário ao interesse público, pode ser vetado.",
+      "explanationAppend": "O veto político independe de a Presidência considerar o projeto inconstitucional."
+    },
+    {
+      "id": "cam-revisao-veto-por-interesse-publico-exige-comunicar-motivos",
+      "correctAnswer": "E",
+      "statement": "Todo veto, seja por inconstitucionalidade, seja por contrariedade ao interesse público, deve ter seus motivos comunicados ao Presidente do Senado em até quarenta e oito horas. Por se tratar de juízo político, o veto por contrariedade ao interesse público dispensa essa comunicação.",
+      "explanationAppend": "A natureza política do fundamento não dispensa a comunicação dos motivos."
+    },
+    {
+      "id": "cam-revisao-plp-no-senado-exige-41-votos",
+      "correctAnswer": "C",
+      "statement": "O projeto de lei complementar é aprovado por maioria absoluta dos membros da Casa, e não pela maioria dos presentes. No Senado, composto por 81 membros, são necessários 41 votos; assim, 40 votos favoráveis, ainda que maioria entre 70 presentes, não bastam.",
+      "explanationAppend": "Maioria absoluta é calculada sobre o total de membros, não dos presentes."
+    },
+    {
+      "id": "cam-revisao-senado-maioria-absoluta-atendida-com-41",
+      "correctAnswer": "E",
+      "statement": "A lei complementar é aprovada por maioria absoluta, conforme o art. 69, isto é, mais da metade dos membros da Casa. Assim, no Senado, um projeto de lei complementar com 41 votos favoráveis é insuficiente, pois o quórum de aprovação é de três quintos dos membros.",
+      "explanationAppend": "Três quintos é o quórum da PEC; para a lei complementar basta a maioria absoluta, 41 de 81 no Senado."
+    },
+    {
+      "id": "cam-revisao-remessa-em-72-horas-da-redacao-aprovada",
+      "correctAnswer": "C",
+      "statement": "Na apreciação conclusiva pelas comissões, o prazo de setenta e duas horas para a remessa prevista no art. 58, § 5º, começa com a aprovação da redação final pela comissão competente, e o projeto é encaminhado ao Senado ou à Presidência da República conforme o caso.",
+      "explanationAppend": "O marco inicial do prazo é a aprovação da redação final."
+    },
+    {
+      "id": "cam-revisao-acolhimento-de-alteracoes-mantem-autor-da-redacao",
+      "correctAnswer": "C",
+      "statement": "Se a comissão sugere alterações ao voto do relator e este concorda com elas, ele próprio redige o novo texto até a reunião ordinária seguinte.",
+      "explanationAppend": "A concordância do relator mantém a redação com ele."
+    },
+    {
+      "id": "cam-revisao-mudanca-aceita-nao-designa-relator-substituto",
+      "correctAnswer": "E",
+      "statement": "Quando o relator aceita as alterações sugeridas pela Comissão, continua responsável por redigir o texto ajustado até a reunião seguinte. Por isso, o simples fato de mudar o texto transfere automaticamente a redação a um relator substituto.",
+      "explanationAppend": "O relator substituto só intervém quando a Comissão rejeita a conclusão do relator."
+    }
+  ]
+}

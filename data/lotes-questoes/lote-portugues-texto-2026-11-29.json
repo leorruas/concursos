@@ -1,0 +1,206 @@
+[
+  {
+    "id": "cam-nov29t-a-01",
+    "concursoId": "camara-2026",
+    "subjectId": "portugues",
+    "subjectName": "Língua Portuguesa",
+    "unitId": "lingua-portuguesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Portuguesa / Interpretação, coesão e conectores",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-90192f46b01d2516",
+    "section": "2. O Explícito versus o Implícito",
+    "theoryRefs": [
+      "article:art-90192f46b01d2516#2. O Explícito versus o Implícito"
+    ],
+    "source": {
+      "path": "3 - Materias/Portugues/14 - informacao explicita pressuposto e inferencia.md",
+      "section": "2. O Explícito versus o Implícito"
+    },
+    "conceptId": "pt-explicito-no-texto",
+    "mechanism": "controle-social-e-compreensao",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Texto:\nA divulgação de dados legislativos em formato aberto ampliou, nos últimos anos, as possibilidades de controle social sobre o Parlamento. Entretanto, a mera disponibilização das informações não garante, por si só, que os cidadãos as compreendam: tabelas extensas, linguagem técnica e siglas sem explicação constituem barreiras que afastam justamente o público que se pretendia alcançar. Por isso, instituições que levam a transparência a sério têm investido em painéis visuais e em textos de linguagem simples, de modo que o dado se converta em conhecimento. Ainda assim, nenhuma dessas medidas substitui o interesse do cidadão em acompanhar o trabalho de seus representantes, interesse que depende, em última instância, de fatores como tempo disponível e confiança nas instituições.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nSegundo o texto, a disponibilização de informações em formato aberto, embora amplie as possibilidades de controle social sobre o Parlamento, não assegura, por si só, que os cidadãos compreendam essas informações.",
+    "correctAnswer": "C",
+    "explanation": "O texto afirma expressamente que o formato aberto ampliou as possibilidades de controle social e que a mera disponibilização não garante a compreensão pelos cidadãos. Trata-se de informação explícita, e não de inferência. Se o julgamento dependesse de algo não escrito, haveria inferência ou extrapolação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29t-a"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29t-b-01",
+    "concursoId": "camara-2026",
+    "subjectId": "portugues",
+    "subjectName": "Língua Portuguesa",
+    "unitId": "lingua-portuguesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Portuguesa / Interpretação, coesão e conectores",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-90192f46b01d2516",
+    "section": "5. Inferência Legítima versus Extrapolação no Padrão Cebraspe",
+    "theoryRefs": [
+      "article:art-90192f46b01d2516#5. Inferência Legítima versus Extrapolação no Padrão Cebraspe"
+    ],
+    "source": {
+      "path": "3 - Materias/Portugues/14 - informacao explicita pressuposto e inferencia.md",
+      "section": "5. Inferência Legítima versus Extrapolação no Padrão Cebraspe"
+    },
+    "conceptId": "pt-extrapolacao",
+    "mechanism": "medidas-nao-substituem-o-interesse",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Texto:\nA divulgação de dados legislativos em formato aberto ampliou, nos últimos anos, as possibilidades de controle social sobre o Parlamento. Entretanto, a mera disponibilização das informações não garante, por si só, que os cidadãos as compreendam: tabelas extensas, linguagem técnica e siglas sem explicação constituem barreiras que afastam justamente o público que se pretendia alcançar. Por isso, instituições que levam a transparência a sério têm investido em painéis visuais e em textos de linguagem simples, de modo que o dado se converta em conhecimento. Ainda assim, nenhuma dessas medidas substitui o interesse do cidadão em acompanhar o trabalho de seus representantes, interesse que depende, em última instância, de fatores como tempo disponível e confiança nas instituições.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nInfere-se do texto que a adoção de painéis visuais e de linguagem simples torna desnecessário o interesse do cidadão em acompanhar o trabalho dos parlamentares.",
+    "correctAnswer": "E",
+    "explanation": "O texto afirma o contrário: nenhuma dessas medidas substitui o interesse do cidadão. A conclusão do item extrapola o texto e inverte a relação indicada. Uma inferência legítima não contradiz o que o autor afirma expressamente.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29t-b"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29t-c-01",
+    "concursoId": "camara-2026",
+    "subjectId": "portugues",
+    "subjectName": "Língua Portuguesa",
+    "unitId": "lingua-portuguesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Portuguesa / Interpretação, coesão e conectores",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-10e06314b6caf790",
+    "section": "2. A Oposição Decisiva no Cebraspe: Adversidade $\\times$ Concessão",
+    "theoryRefs": [
+      "article:art-10e06314b6caf790#2. A Oposição Decisiva no Cebraspe: Adversidade $\\times$ Concessão"
+    ],
+    "source": {
+      "path": "3 - Materias/Portugues/20 - conectores relacoes logicas e sequenciacao.md",
+      "section": "2. A Oposição Decisiva no Cebraspe: Adversidade $\\times$ Concessão"
+    },
+    "conceptId": "pt-entretanto-adversativo",
+    "mechanism": "entretanto-no-entanto",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Texto:\nA divulgação de dados legislativos em formato aberto ampliou, nos últimos anos, as possibilidades de controle social sobre o Parlamento. Entretanto, a mera disponibilização das informações não garante, por si só, que os cidadãos as compreendam: tabelas extensas, linguagem técnica e siglas sem explicação constituem barreiras que afastam justamente o público que se pretendia alcançar. Por isso, instituições que levam a transparência a sério têm investido em painéis visuais e em textos de linguagem simples, de modo que o dado se converta em conhecimento. Ainda assim, nenhuma dessas medidas substitui o interesse do cidadão em acompanhar o trabalho de seus representantes, interesse que depende, em última instância, de fatores como tempo disponível e confiança nas instituições.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nNo segundo período, o conectivo “Entretanto” estabelece oposição em relação ao primeiro período e poderia ser substituído por “No entanto” sem prejuízo da correção gramatical nem do sentido original.",
+    "correctAnswer": "C",
+    "explanation": "“Entretanto” e “No entanto” são conectivos adversativos equivalentes, que opõem o que se afirma no segundo período (a divulgação não garante compreensão) ao que se afirmou no primeiro (a ampliação do controle social). A troca mantém sentido e correção.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29t-c"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29t-d-01",
+    "concursoId": "camara-2026",
+    "subjectId": "portugues",
+    "subjectName": "Língua Portuguesa",
+    "unitId": "lingua-portuguesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Portuguesa / Interpretação, coesão e conectores",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-10e06314b6caf790",
+    "section": "3.1. Relação de Causa $\\times$ Consequência $\\times$ Explicação",
+    "theoryRefs": [
+      "article:art-10e06314b6caf790#3.1. Relação de Causa $\\times$ Consequência $\\times$ Explicação"
+    ],
+    "source": {
+      "path": "3 - Materias/Portugues/20 - conectores relacoes logicas e sequenciacao.md",
+      "section": "3.1. Relação de Causa $\\times$ Consequência $\\times$ Explicação"
+    },
+    "conceptId": "pt-por-isso-consequencia",
+    "mechanism": "por-isso-introduz-consequencia",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Texto:\nA divulgação de dados legislativos em formato aberto ampliou, nos últimos anos, as possibilidades de controle social sobre o Parlamento. Entretanto, a mera disponibilização das informações não garante, por si só, que os cidadãos as compreendam: tabelas extensas, linguagem técnica e siglas sem explicação constituem barreiras que afastam justamente o público que se pretendia alcançar. Por isso, instituições que levam a transparência a sério têm investido em painéis visuais e em textos de linguagem simples, de modo que o dado se converta em conhecimento. Ainda assim, nenhuma dessas medidas substitui o interesse do cidadão em acompanhar o trabalho de seus representantes, interesse que depende, em última instância, de fatores como tempo disponível e confiança nas instituições.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nNo terceiro período, o conectivo “Por isso” estabelece relação de consequência entre o investimento em painéis e textos simples e as barreiras de compreensão descritas no período anterior.",
+    "correctAnswer": "C",
+    "explanation": "“Por isso” retoma a causa (as barreiras de compreensão, tratadas no período anterior) e introduz a consequência (o investimento em painéis visuais e linguagem simples). A relação é de consequência, e não de oposição nem de concessão.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29t-d"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29t-e-01",
+    "concursoId": "camara-2026",
+    "subjectId": "portugues",
+    "subjectName": "Língua Portuguesa",
+    "unitId": "lingua-portuguesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Portuguesa / Interpretação, coesão e conectores",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-952aa54cbc30eb00",
+    "section": "3.4. Repetição Vocabular: Vício $\\times$ Recurso Legítimo",
+    "theoryRefs": [
+      "article:art-952aa54cbc30eb00#3.4. Repetição Vocabular: Vício $\\times$ Recurso Legítimo"
+    ],
+    "source": {
+      "path": "3 - Materias/Portugues/19 - substituicao elipse repeticao e coesao lexical.md",
+      "section": "3.4. Repetição Vocabular: Vício $\\times$ Recurso Legítimo"
+    },
+    "conceptId": "pt-repeticao-como-coesao",
+    "mechanism": "interesse-retomado-por-repeticao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Texto:\nA divulgação de dados legislativos em formato aberto ampliou, nos últimos anos, as possibilidades de controle social sobre o Parlamento. Entretanto, a mera disponibilização das informações não garante, por si só, que os cidadãos as compreendam: tabelas extensas, linguagem técnica e siglas sem explicação constituem barreiras que afastam justamente o público que se pretendia alcançar. Por isso, instituições que levam a transparência a sério têm investido em painéis visuais e em textos de linguagem simples, de modo que o dado se converta em conhecimento. Ainda assim, nenhuma dessas medidas substitui o interesse do cidadão em acompanhar o trabalho de seus representantes, interesse que depende, em última instância, de fatores como tempo disponível e confiança nas instituições.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nNo último período, o termo “interesse”, em “interesse que depende...”, retoma por repetição o termo “interesse” da oração anterior, recurso de coesão lexical que contribui para a progressão do texto.",
+    "correctAnswer": "C",
+    "explanation": "A repetição do mesmo termo para retomar um elemento anterior é recurso legítimo de coesão lexical, quando ajuda a manter a referência e evita ambiguidade. Aqui, a repetição de “interesse” liga a oração relativa ao termo retomado.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29t-e"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29t-f-01",
+    "concursoId": "camara-2026",
+    "subjectId": "portugues",
+    "subjectName": "Língua Portuguesa",
+    "unitId": "lingua-portuguesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Portuguesa / Interpretação, coesão e conectores",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-cde55b38eb404ce7",
+    "section": "Concordância verbal: primeiro identifique o sujeito",
+    "theoryRefs": [
+      "article:art-cde55b38eb404ce7#Concordância verbal: primeiro identifique o sujeito"
+    ],
+    "source": {
+      "path": "3 - Materias/Portugues/06 - concordancia verbal e nominal.md",
+      "section": "Concordância verbal: primeiro identifique o sujeito"
+    },
+    "conceptId": "pt-concordancia-tem-tem",
+    "mechanism": "instituicoes-no-plural",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Texto:\nA divulgação de dados legislativos em formato aberto ampliou, nos últimos anos, as possibilidades de controle social sobre o Parlamento. Entretanto, a mera disponibilização das informações não garante, por si só, que os cidadãos as compreendam: tabelas extensas, linguagem técnica e siglas sem explicação constituem barreiras que afastam justamente o público que se pretendia alcançar. Por isso, instituições que levam a transparência a sério têm investido em painéis visuais e em textos de linguagem simples, de modo que o dado se converta em conhecimento. Ainda assim, nenhuma dessas medidas substitui o interesse do cidadão em acompanhar o trabalho de seus representantes, interesse que depende, em última instância, de fatores como tempo disponível e confiança nas instituições.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA substituição de “têm investido” por “tem investido”, no terceiro período, preservaria a concordância verbal do período, cujo sujeito é “instituições que levam a transparência a sério”.",
+    "correctAnswer": "E",
+    "explanation": "O sujeito de “têm investido” é “instituições”, no plural, e o verbo deve concordar com ele: têm investido. A forma “tem” é singular e faria a concordância com um sujeito no singular. A oração relativa “que levam a transparência a sério” não altera o núcleo do sujeito.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29t-f"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  }
+]

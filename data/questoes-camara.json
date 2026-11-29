@@ -27779,10 +27779,12 @@
         "path": "3 - Materias/Informatica/03 - arquivo pasta nuvem e sincronizacao conceitos e operacoes.md",
         "section": "5. Fronteira crítica: sincronização versus backup"
       },
-      "statement": "Um serviço de sincronização guarda versões anteriores por sete dias e permite que um administrador as elimine antes desse prazo. Essa configuração oferece uma cópia imutável por sete dias.",
+      "statement": "Um serviço de sincronização guarda versões anteriores por sete dias e permite que um administrador as elimine antes desse prazo. O prazo de conservação, por si, não impede alterações ou eliminações antecipadas; por isso, essa configuração oferece uma cópia imutável por sete dias.",
       "correctAnswer": "E",
-      "explanation": "O prazo de conservação, sozinho, não impede alterações ou eliminações antecipadas. A permissão de excluí-las antes do prazo contradiz a alegação de imutabilidade.",
-      "reviewEvidence": "Conferência com a seção teórica vinculada."
+      "explanation": "O prazo de conservação, sozinho, não impede alterações ou eliminações antecipadas. A permissão de excluí-las antes do prazo contradiz a alegação de imutabilidade. A permissão de eliminar antes do prazo contradiz a alegação de imutabilidade.",
+      "reviewEvidence": "Conferência com a seção teórica vinculada.",
+      "enunciadoAnterior": "Um serviço de sincronização guarda versões anteriores por sete dias e permite que um administrador as elimine antes desse prazo. Essa configuração oferece uma cópia imutável por sete dias.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -29013,10 +29015,12 @@
         "path": "3 - Materias/Estado e Democracia/17 - formas de governo republica e monarquia.md",
         "section": "Quatro eixos que a banca não pode fundir"
       },
-      "statement": "Em uma monarquia constitucional, a chefia de Estado continua hereditária. Uma reforma exige que o gabinete responda politicamente perante o Parlamento. Essa exigência torna republicana a forma de governo.",
+      "statement": "Numa monarquia constitucional, uma reforma passa a exigir que o gabinete responda politicamente perante o Parlamento, mas a chefia de Estado continua hereditária. Como a exigência muda a relação entre o gabinete e o Parlamento, a forma de governo passa a ser republicana.",
       "correctAnswer": "E",
-      "explanation": "A exigência muda a relação política entre gabinete e Parlamento. O caso conserva a chefia de Estado hereditária, característica da forma monárquica.",
-      "reviewEvidence": "Conferência do caso, do gabarito e da explicação com a seção teórica vinculada."
+      "explanation": "A exigência muda a relação política entre gabinete e Parlamento. O caso conserva a chefia de Estado hereditária, característica da forma monárquica. A exigência trata da relação política entre gabinete e Parlamento; a chefia de Estado hereditária é característica da forma monárquica.",
+      "reviewEvidence": "Conferência do caso, do gabarito e da explicação com a seção teórica vinculada.",
+      "enunciadoAnterior": "Em uma monarquia constitucional, a chefia de Estado continua hereditária. Uma reforma exige que o gabinete responda politicamente perante o Parlamento. Essa exigência torna republicana a forma de governo.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-revisao-representatividade-numerica-sem-atuacao",
@@ -55731,10 +55735,12 @@
         "path": "3 - Materias/Administracao Publica/04 - nova governanca publica.md",
         "section": "Definição, contexto e autores"
       },
-      "statement": "Um serviço público construído com órgãos de diferentes níveis de governo e organizações da sociedade pode ser analisado pela lente da Nova Governança Pública.",
+      "statement": "A Nova Governança Pública enfatiza a interdependência, as redes e a produção articulada de serviços e políticas. Por isso, um serviço público construído com órgãos de diferentes níveis de governo e organizações da sociedade pode ser analisado pela lente dessa abordagem.",
       "correctAnswer": "C",
-      "explanation": "A NPG enfatiza interdependência, redes e produção articulada de serviços e políticas.",
-      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/04 - nova governanca publica.md / Definição, contexto e autores; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração."
+      "explanation": "A NPG enfatiza interdependência, redes e produção articulada de serviços e políticas. A coordenação entre múltiplos atores é o objeto típico da NPG.",
+      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/04 - nova governanca publica.md / Definição, contexto e autores; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração.",
+      "enunciadoAnterior": "Um serviço público construído com órgãos de diferentes níveis de governo e organizações da sociedade pode ser analisado pela lente da Nova Governança Pública.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-gov-tripla-governanca",
@@ -55759,10 +55765,12 @@
         "path": "3 - Materias/Administracao Publica/02 - governanca publica.md",
         "section": "Mecanismos: liderança, estratégia e controle"
       },
-      "statement": "Liderança, estratégia e controle são mecanismos de governança que podem atuar de maneira articulada na direção e no acompanhamento de uma política pública.",
+      "statement": "Liderança, estratégia e controle são mecanismos de governança que atuam como dimensões complementares da capacidade de orientar e monitorar a organização, de modo que podem agir de maneira articulada na direção e no acompanhamento de uma política pública.",
       "correctAnswer": "C",
-      "explanation": "O referencial de governança trata esses mecanismos como dimensões complementares da capacidade de orientar e monitorar a organização.",
-      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/02 - governanca publica.md / Mecanismos: liderança, estratégia e controle; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração."
+      "explanation": "O referencial de governança trata esses mecanismos como dimensões complementares da capacidade de orientar e monitorar a organização. Os mecanismos são complementares, e não alternativos.",
+      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/02 - governanca publica.md / Mecanismos: liderança, estratégia e controle; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração.",
+      "enunciadoAnterior": "Liderança, estratégia e controle são mecanismos de governança que podem atuar de maneira articulada na direção e no acompanhamento de uma política pública.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-gov-patrimonialismo-fusao-publico-privado",
@@ -55787,10 +55795,12 @@
         "path": "3 - Materias/Administracao Publica/01 - evolucao da administracao publica.md",
         "section": "Patrimonialismo"
       },
-      "statement": "Um gestor que usa a estrutura administrativa como extensão de seus interesses pessoais reproduz um traço do patrimonialismo, mesmo quando há regras formais em sua instituição.",
+      "statement": "A confusão entre as esferas pública e privada caracteriza o patrimonialismo, e a existência de regras formais não afasta automaticamente práticas patrimoniais. Assim, o gestor que usa a estrutura administrativa como extensão de seus interesses pessoais reproduz um traço do patrimonialismo, ainda que haja regras formais na instituição.",
       "correctAnswer": "C",
-      "explanation": "A confusão entre esferas pública e privada é característica do patrimonialismo; a existência de regras não afasta automaticamente práticas patrimoniais.",
-      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/01 - evolucao da administracao publica.md / Patrimonialismo; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração."
+      "explanation": "A confusão entre esferas pública e privada é característica do patrimonialismo; a existência de regras não afasta automaticamente práticas patrimoniais. As regras formais não impedem, por si, a prática patrimonial.",
+      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/01 - evolucao da administracao publica.md / Patrimonialismo; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração.",
+      "enunciadoAnterior": "Um gestor que usa a estrutura administrativa como extensão de seus interesses pessoais reproduz um traço do patrimonialismo, mesmo quando há regras formais em sua instituição.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-gov-governanca-nao-governabilidade",
@@ -55815,10 +55825,12 @@
         "path": "3 - Materias/Administracao Publica/02 - governanca publica.md",
         "section": "Governança × governabilidade"
       },
-      "statement": "Governança e governabilidade designam exatamente o mesmo fenômeno, de modo que apoio político parlamentar e capacidade de direção institucional são termos intercambiáveis.",
+      "statement": "A governabilidade relaciona-se às condições de sustentação política, e a governança, aos mecanismos de orientação, avaliação e controle. Por isso, os dois termos designam exatamente o mesmo fenômeno, sendo intercambiáveis o apoio político parlamentar e a capacidade de direção institucional.",
       "correctAnswer": "E",
-      "explanation": "Governabilidade se relaciona às condições de sustentação política; governança trata dos mecanismos de orientação, avaliação e controle.",
-      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/02 - governanca publica.md / Governança × governabilidade; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração."
+      "explanation": "Governabilidade se relaciona às condições de sustentação política; governança trata dos mecanismos de orientação, avaliação e controle. Apoio parlamentar é governabilidade; mecanismos de direção e controle são governança.",
+      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/02 - governanca publica.md / Governança × governabilidade; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração.",
+      "enunciadoAnterior": "Governança e governabilidade designam exatamente o mesmo fenômeno, de modo que apoio político parlamentar e capacidade de direção institucional são termos intercambiáveis.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-gov-rede-ausencia-papeis",
@@ -55843,10 +55855,12 @@
         "path": "3 - Materias/Administracao Publica/05 - redes de cooperacao e articulacao interinstitucional.md",
         "section": "Rede, hierarquia, mercado e participação"
       },
-      "statement": "Em uma rede de cooperação, a inexistência de cadeia hierárquica única elimina a necessidade de definir responsabilidades e procedimentos de decisão.",
+      "statement": "As redes de cooperação são menos hierárquicas que as estruturas tradicionais, mas demandam coordenação, papéis e mecanismos de prestação de contas. Por isso, a inexistência de cadeia hierárquica única elimina a necessidade de definir responsabilidades e procedimentos de decisão.",
       "correctAnswer": "E",
-      "explanation": "Redes demandam coordenação, papéis e mecanismos de prestação de contas, ainda que sejam menos hierárquicas.",
-      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/05 - redes de cooperacao e articulacao interinstitucional.md / Rede, hierarquia, mercado e participação; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração."
+      "explanation": "Redes demandam coordenação, papéis e mecanismos de prestação de contas, ainda que sejam menos hierárquicas. Menos hierarquia não dispensa papéis, responsabilidades e prestação de contas.",
+      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/05 - redes de cooperacao e articulacao interinstitucional.md / Rede, hierarquia, mercado e participação; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração.",
+      "enunciadoAnterior": "Em uma rede de cooperação, a inexistência de cadeia hierárquica única elimina a necessidade de definir responsabilidades e procedimentos de decisão.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-gov-parceria-arranjos-diferentes",
@@ -55871,10 +55885,12 @@
         "path": "3 - Materias/Administracao Publica/07 - parcerias com setor privado e terceiro setor.md",
         "section": "Modelos de organização: prestação direta, contrato e cooperação"
       },
-      "statement": "O desenho de uma política pode envolver prestação direta, contratação de fornecedor ou parceria cooperativa, cada qual com responsabilidades e regimes jurídicos a distinguir.",
+      "statement": "O desenho de uma política pública pode envolver prestação direta, contratação de fornecedor ou parceria cooperativa. A escolha do instrumento depende da finalidade e da base jurídica, e cada arranjo tem responsabilidades e regimes jurídicos que não são equivalentes.",
       "correctAnswer": "C",
-      "explanation": "A escolha de instrumento depende da finalidade e da base jurídica, e arranjos diferentes não são equivalentes.",
-      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/07 - parcerias com setor privado e terceiro setor.md / Modelos de organização: prestação direta, contrato e cooperação; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração."
+      "explanation": "A escolha de instrumento depende da finalidade e da base jurídica, e arranjos diferentes não são equivalentes. Os arranjos não são intercambiáveis.",
+      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/07 - parcerias com setor privado e terceiro setor.md / Modelos de organização: prestação direta, contrato e cooperação; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração.",
+      "enunciadoAnterior": "O desenho de uma política pode envolver prestação direta, contratação de fornecedor ou parceria cooperativa, cada qual com responsabilidades e regimes jurídicos a distinguir.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-gov-consulta-equivalente-decisao",
@@ -55899,10 +55915,12 @@
         "path": "3 - Materias/Administracao Publica/02 - governanca publica.md",
         "section": "Governança e partes interessadas"
       },
-      "statement": "Se um órgão disponibiliza questionário para ouvir usuários, todos os respondentes passam automaticamente a ter competência formal para decidir a política pública.",
+      "statement": "A consulta pode informar a decisão sem transferir competências legalmente estabelecidas. Por isso, se um órgão disponibiliza questionário para ouvir usuários, todos os respondentes passam automaticamente a ter competência formal para decidir a política pública.",
       "correctAnswer": "E",
-      "explanation": "Consulta pode informar a decisão sem transferir competências legalmente estabelecidas.",
-      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/02 - governanca publica.md / Governança e partes interessadas; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração."
+      "explanation": "Consulta pode informar a decisão sem transferir competências legalmente estabelecidas. Ouvir usuários não transfere a competência decisória.",
+      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/02 - governanca publica.md / Governança e partes interessadas; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração.",
+      "enunciadoAnterior": "Se um órgão disponibiliza questionário para ouvir usuários, todos os respondentes passam automaticamente a ter competência formal para decidir a política pública.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-gov-consulta-igual-coproducao",
@@ -55927,10 +55945,12 @@
         "path": "3 - Materias/Administracao Publica/06 - coproducao de servicos publicos e participacao cidada.md",
         "section": "Participação, consulta, cocriação e coprodução"
       },
-      "statement": "Coletar respostas a uma pesquisa de satisfação, sem envolver cidadãos no desenho ou na entrega do serviço, constitui necessariamente coprodução em sentido estrito.",
+      "statement": "A consulta é uma forma de participação, mas não corresponde automaticamente à coprodução do serviço. Por isso, coletar respostas a uma pesquisa de satisfação, sem envolver cidadãos no desenho ou na entrega do serviço, constitui necessariamente coprodução em sentido estrito.",
       "correctAnswer": "E",
-      "explanation": "Consulta é uma forma de participação, mas não corresponde automaticamente a coprodução do serviço.",
-      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/06 - coproducao de servicos publicos e participacao cidada.md / Participação, consulta, cocriação e coprodução; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração."
+      "explanation": "Consulta é uma forma de participação, mas não corresponde automaticamente a coprodução do serviço. Coprodução exige contribuição de cidadãos ou usuários na produção do serviço.",
+      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/06 - coproducao de servicos publicos e participacao cidada.md / Participação, consulta, cocriação e coprodução; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração.",
+      "enunciadoAnterior": "Coletar respostas a uma pesquisa de satisfação, sem envolver cidadãos no desenho ou na entrega do serviço, constitui necessariamente coprodução em sentido estrito.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-gov-ec19-inclusao-eficiencia",
@@ -55955,10 +55975,12 @@
         "path": "3 - Materias/Administracao Publica/01 - evolucao da administracao publica.md",
         "section": "Princípio da eficiência e Emenda Constitucional nº 19/1998"
       },
-      "statement": "A Emenda Constitucional nº 19/1998 incluiu expressamente a eficiência entre os princípios do caput do art. 37 da Constituição.",
+      "statement": "A Emenda Constitucional nº 19/1998, da reforma administrativa, incluiu expressamente a eficiência entre os princípios do caput do art. 37 da Constituição, que já continha legalidade, impessoalidade, moralidade e publicidade.",
       "correctAnswer": "C",
-      "explanation": "A reforma constitucional incluiu o princípio da eficiência na redação do caput do art. 37.",
-      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/01 - evolucao da administracao publica.md / Princípio da eficiência e Emenda Constitucional nº 19/1998; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração."
+      "explanation": "A reforma constitucional incluiu o princípio da eficiência na redação do caput do art. 37. Os cinco princípios do caput do art. 37 são legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/01 - evolucao da administracao publica.md / Princípio da eficiência e Emenda Constitucional nº 19/1998; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração.",
+      "enunciadoAnterior": "A Emenda Constitucional nº 19/1998 incluiu expressamente a eficiência entre os princípios do caput do art. 37 da Constituição.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-gov-burocracia-nomeacao-familiar",
@@ -55983,10 +56005,12 @@
         "path": "3 - Materias/Administracao Publica/01 - evolucao da administracao publica.md",
         "section": "Burocracia"
       },
-      "statement": "Em um modelo burocrático baseado na racionalidade legal, a escolha de servidores segundo parentesco pessoal é o critério típico que substitui a impessoalidade.",
+      "statement": "A burocracia racional-legal orienta-se por impessoalidade, regras e critérios definidos. Por isso, em um modelo burocrático baseado na racionalidade legal, a escolha de servidores segundo parentesco pessoal é o critério típico, que substitui a impessoalidade.",
       "correctAnswer": "E",
-      "explanation": "A burocracia racional-legal se orienta por impessoalidade, regras e critérios definidos, não por parentesco.",
-      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/01 - evolucao da administracao publica.md / Burocracia; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração."
+      "explanation": "A burocracia racional-legal se orienta por impessoalidade, regras e critérios definidos, não por parentesco. O parentesco como critério é traço patrimonialista, e não burocrático racional-legal.",
+      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/01 - evolucao da administracao publica.md / Burocracia; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração.",
+      "enunciadoAnterior": "Em um modelo burocrático baseado na racionalidade legal, a escolha de servidores segundo parentesco pessoal é o critério típico que substitui a impessoalidade.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-gov-transparencia-suficiente-integridade",
@@ -56011,10 +56035,12 @@
         "path": "3 - Materias/Administracao Publica/02 - governanca publica.md",
         "section": "Accountability"
       },
-      "statement": "A mera publicação de dados de despesa assegura automaticamente a integridade da gestão, mesmo que os dados estejam incompreensíveis e sem mecanismos de fiscalização.",
+      "statement": "A transparência formal, sozinha, não comprova integridade nem permite inferir controle social efetivo. Assim, a mera publicação de dados de despesa assegura automaticamente a integridade da gestão, ainda que os dados estejam incompreensíveis e sem mecanismos de fiscalização.",
       "correctAnswer": "E",
-      "explanation": "Transparência formal, sozinha, não comprova integridade nem permite inferir controle social efetivo.",
-      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/02 - governanca publica.md / Accountability; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração."
+      "explanation": "Transparência formal, sozinha, não comprova integridade nem permite inferir controle social efetivo. Dados incompreensíveis e sem fiscalização não geram controle social.",
+      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/02 - governanca publica.md / Accountability; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração.",
+      "enunciadoAnterior": "A mera publicação de dados de despesa assegura automaticamente a integridade da gestão, mesmo que os dados estejam incompreensíveis e sem mecanismos de fiscalização.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-gov-coproducao-usuarios-atuantes",
@@ -56039,10 +56065,12 @@
         "path": "3 - Materias/Administracao Publica/06 - coproducao de servicos publicos e participacao cidada.md",
         "section": "Definição, origem e autores"
       },
-      "statement": "Usuários que participam ativamente do desenho ou da realização de serviços, com papéis combinados com agentes públicos, podem integrar processos de coprodução.",
+      "statement": "A coprodução envolve a contribuição de cidadãos ou usuários à produção pública, em formatos distintos de participação. Assim, usuários que participam ativamente do desenho ou da realização de serviços, com papéis combinados com agentes públicos, podem integrar processos de coprodução.",
       "correctAnswer": "C",
-      "explanation": "A coprodução envolve contribuição de cidadãos ou usuários à produção pública, com formatos distintos de participação.",
-      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/06 - coproducao de servicos publicos e participacao cidada.md / Definição, origem e autores; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração."
+      "explanation": "A coprodução envolve contribuição de cidadãos ou usuários à produção pública, com formatos distintos de participação. O papel dos usuários varia entre planejamento e entrega.",
+      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/06 - coproducao de servicos publicos e participacao cidada.md / Definição, origem e autores; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração.",
+      "enunciadoAnterior": "Usuários que participam ativamente do desenho ou da realização de serviços, com papéis combinados com agentes públicos, podem integrar processos de coprodução.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-gov-dasp-fim-imediato-patrimonialismo",
@@ -56067,10 +56095,12 @@
         "path": "3 - Materias/Administracao Publica/01 - evolucao da administracao publica.md",
         "section": "DASP e profissionalização burocrática"
       },
-      "statement": "A criação de estruturas de profissionalização burocrática, como o DASP, comprova que práticas patrimoniais desapareceram integralmente da Administração Pública brasileira naquele período.",
+      "statement": "O DASP criou estruturas de profissionalização burocrática, mas a profissionalização não eliminou integralmente práticas tradicionais, pois modelos administrativos coexistem historicamente. Por isso, a criação do DASP comprova que as práticas patrimoniais desapareceram integralmente da Administração Pública brasileira naquele período.",
       "correctAnswer": "E",
-      "explanation": "A profissionalização não eliminou integralmente práticas tradicionais; modelos administrativos coexistem historicamente.",
-      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/01 - evolucao da administracao publica.md / DASP e profissionalização burocrática; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração."
+      "explanation": "A profissionalização não eliminou integralmente práticas tradicionais; modelos administrativos coexistem historicamente. A coexistência de modelos impede concluir pelo desaparecimento integral.",
+      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/01 - evolucao da administracao publica.md / DASP e profissionalização burocrática; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração.",
+      "enunciadoAnterior": "A criação de estruturas de profissionalização burocrática, como o DASP, comprova que práticas patrimoniais desapareceram integralmente da Administração Pública brasileira naquele período.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-gov-valor-publico-mais-que-custo",
@@ -56095,10 +56125,12 @@
         "path": "3 - Materias/Administracao Publica/02 - governanca publica.md",
         "section": "Valor público"
       },
-      "statement": "Ao avaliar um serviço de orientação legislativa, considerar acesso, confiança e utilidade social complementa a análise de seu custo financeiro e contribui para examinar valor público.",
+      "statement": "O valor público envolve resultados e legitimidade percebidos socialmente, e não se resume a corte de gastos. Assim, ao avaliar um serviço de orientação legislativa, considerar acesso, confiança e utilidade social complementa a análise de seu custo financeiro e contribui para examinar o valor público.",
       "correctAnswer": "C",
-      "explanation": "Valor público envolve resultados e legitimidade percebidos socialmente, não se resume a corte de gastos.",
-      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/02 - governanca publica.md / Valor público; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração."
+      "explanation": "Valor público envolve resultados e legitimidade percebidos socialmente, não se resume a corte de gastos. Custo é uma dimensão, mas valor público inclui resultados e legitimidade.",
+      "reviewEvidence": "Lote 023: conceito, gabarito e mecanismo cotejados no artigo 3 - Materias/Administracao Publica/02 - governanca publica.md / Valor público; conceitos legais de LAI e LGPD conferidos com normas atualizadas oficiais quando aplicável. Testes de integridade e similaridade antes da integração.",
+      "enunciadoAnterior": "Ao avaliar um serviço de orientação legislativa, considerar acesso, confiança e utilidade social complementa a análise de seu custo financeiro e contribui para examinar valor público.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-gov-planejamento-e-entrega-compartilhados",

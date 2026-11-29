@@ -1,0 +1,102 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Itens curtos de administração pública, informática e ciência política ainda não respondidos (IDs conferidos no D1) reescritos com duas regras por enunciado; ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-revisao-historico-curto-nao-equivale-a-imutabilidade",
+      "correctAnswer": "E",
+      "statement": "Um serviço de sincronização guarda versões anteriores por sete dias e permite que um administrador as elimine antes desse prazo. O prazo de conservação, por si, não impede alterações ou eliminações antecipadas; por isso, essa configuração oferece uma cópia imutável por sete dias.",
+      "explanationAppend": "A permissão de eliminar antes do prazo contradiz a alegação de imutabilidade."
+    },
+    {
+      "id": "cam-revisao-responsabilidade-do-gabinete-na-monarquia",
+      "correctAnswer": "E",
+      "statement": "Numa monarquia constitucional, uma reforma passa a exigir que o gabinete responda politicamente perante o Parlamento, mas a chefia de Estado continua hereditária. Como a exigência muda a relação entre o gabinete e o Parlamento, a forma de governo passa a ser republicana.",
+      "explanationAppend": "A exigência trata da relação política entre gabinete e Parlamento; a chefia de Estado hereditária é característica da forma monárquica."
+    },
+    {
+      "id": "cam-gov-npg-coordenacao-multiplos-atores",
+      "correctAnswer": "C",
+      "statement": "A Nova Governança Pública enfatiza a interdependência, as redes e a produção articulada de serviços e políticas. Por isso, um serviço público construído com órgãos de diferentes níveis de governo e organizações da sociedade pode ser analisado pela lente dessa abordagem.",
+      "explanationAppend": "A coordenação entre múltiplos atores é o objeto típico da NPG."
+    },
+    {
+      "id": "cam-gov-tripla-governanca",
+      "correctAnswer": "C",
+      "statement": "Liderança, estratégia e controle são mecanismos de governança que atuam como dimensões complementares da capacidade de orientar e monitorar a organização, de modo que podem agir de maneira articulada na direção e no acompanhamento de uma política pública.",
+      "explanationAppend": "Os mecanismos são complementares, e não alternativos."
+    },
+    {
+      "id": "cam-gov-patrimonialismo-fusao-publico-privado",
+      "correctAnswer": "C",
+      "statement": "A confusão entre as esferas pública e privada caracteriza o patrimonialismo, e a existência de regras formais não afasta automaticamente práticas patrimoniais. Assim, o gestor que usa a estrutura administrativa como extensão de seus interesses pessoais reproduz um traço do patrimonialismo, ainda que haja regras formais na instituição.",
+      "explanationAppend": "As regras formais não impedem, por si, a prática patrimonial."
+    },
+    {
+      "id": "cam-gov-governanca-nao-governabilidade",
+      "correctAnswer": "E",
+      "statement": "A governabilidade relaciona-se às condições de sustentação política, e a governança, aos mecanismos de orientação, avaliação e controle. Por isso, os dois termos designam exatamente o mesmo fenômeno, sendo intercambiáveis o apoio político parlamentar e a capacidade de direção institucional.",
+      "explanationAppend": "Apoio parlamentar é governabilidade; mecanismos de direção e controle são governança."
+    },
+    {
+      "id": "cam-gov-rede-ausencia-papeis",
+      "correctAnswer": "E",
+      "statement": "As redes de cooperação são menos hierárquicas que as estruturas tradicionais, mas demandam coordenação, papéis e mecanismos de prestação de contas. Por isso, a inexistência de cadeia hierárquica única elimina a necessidade de definir responsabilidades e procedimentos de decisão.",
+      "explanationAppend": "Menos hierarquia não dispensa papéis, responsabilidades e prestação de contas."
+    },
+    {
+      "id": "cam-gov-parceria-arranjos-diferentes",
+      "correctAnswer": "C",
+      "statement": "O desenho de uma política pública pode envolver prestação direta, contratação de fornecedor ou parceria cooperativa. A escolha do instrumento depende da finalidade e da base jurídica, e cada arranjo tem responsabilidades e regimes jurídicos que não são equivalentes.",
+      "explanationAppend": "Os arranjos não são intercambiáveis."
+    },
+    {
+      "id": "cam-gov-consulta-equivalente-decisao",
+      "correctAnswer": "E",
+      "statement": "A consulta pode informar a decisão sem transferir competências legalmente estabelecidas. Por isso, se um órgão disponibiliza questionário para ouvir usuários, todos os respondentes passam automaticamente a ter competência formal para decidir a política pública.",
+      "explanationAppend": "Ouvir usuários não transfere a competência decisória."
+    },
+    {
+      "id": "cam-gov-consulta-igual-coproducao",
+      "correctAnswer": "E",
+      "statement": "A consulta é uma forma de participação, mas não corresponde automaticamente à coprodução do serviço. Por isso, coletar respostas a uma pesquisa de satisfação, sem envolver cidadãos no desenho ou na entrega do serviço, constitui necessariamente coprodução em sentido estrito.",
+      "explanationAppend": "Coprodução exige contribuição de cidadãos ou usuários na produção do serviço."
+    },
+    {
+      "id": "cam-gov-ec19-inclusao-eficiencia",
+      "correctAnswer": "C",
+      "statement": "A Emenda Constitucional nº 19/1998, da reforma administrativa, incluiu expressamente a eficiência entre os princípios do caput do art. 37 da Constituição, que já continha legalidade, impessoalidade, moralidade e publicidade.",
+      "explanationAppend": "Os cinco princípios do caput do art. 37 são legalidade, impessoalidade, moralidade, publicidade e eficiência."
+    },
+    {
+      "id": "cam-gov-burocracia-nomeacao-familiar",
+      "correctAnswer": "E",
+      "statement": "A burocracia racional-legal orienta-se por impessoalidade, regras e critérios definidos. Por isso, em um modelo burocrático baseado na racionalidade legal, a escolha de servidores segundo parentesco pessoal é o critério típico, que substitui a impessoalidade.",
+      "explanationAppend": "O parentesco como critério é traço patrimonialista, e não burocrático racional-legal."
+    },
+    {
+      "id": "cam-gov-transparencia-suficiente-integridade",
+      "correctAnswer": "E",
+      "statement": "A transparência formal, sozinha, não comprova integridade nem permite inferir controle social efetivo. Assim, a mera publicação de dados de despesa assegura automaticamente a integridade da gestão, ainda que os dados estejam incompreensíveis e sem mecanismos de fiscalização.",
+      "explanationAppend": "Dados incompreensíveis e sem fiscalização não geram controle social."
+    },
+    {
+      "id": "cam-gov-coproducao-usuarios-atuantes",
+      "correctAnswer": "C",
+      "statement": "A coprodução envolve a contribuição de cidadãos ou usuários à produção pública, em formatos distintos de participação. Assim, usuários que participam ativamente do desenho ou da realização de serviços, com papéis combinados com agentes públicos, podem integrar processos de coprodução.",
+      "explanationAppend": "O papel dos usuários varia entre planejamento e entrega."
+    },
+    {
+      "id": "cam-gov-dasp-fim-imediato-patrimonialismo",
+      "correctAnswer": "E",
+      "statement": "O DASP criou estruturas de profissionalização burocrática, mas a profissionalização não eliminou integralmente práticas tradicionais, pois modelos administrativos coexistem historicamente. Por isso, a criação do DASP comprova que as práticas patrimoniais desapareceram integralmente da Administração Pública brasileira naquele período.",
+      "explanationAppend": "A coexistência de modelos impede concluir pelo desaparecimento integral."
+    },
+    {
+      "id": "cam-gov-valor-publico-mais-que-custo",
+      "correctAnswer": "C",
+      "statement": "O valor público envolve resultados e legitimidade percebidos socialmente, e não se resume a corte de gastos. Assim, ao avaliar um serviço de orientação legislativa, considerar acesso, confiança e utilidade social complementa a análise de seu custo financeiro e contribui para examinar o valor público.",
+      "explanationAppend": "Custo é uma dimensão, mas valor público inclui resultados e legitimidade."
+    }
+  ]
+}

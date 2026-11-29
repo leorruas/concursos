@@ -1,0 +1,342 @@
+[
+  {
+    "id": "cam-nov29r-controle-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Fiscalização e controle",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-f3e70dd8fbe34df4",
+    "section": "O procedimento específico da comissão mista: art. 72",
+    "theoryRefs": [
+      "article:art-f3e70dd8fbe34df4#O procedimento específico da comissão mista: art. 72"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "O procedimento específico da comissão mista: art. 72"
+    },
+    "conceptId": "tcu-art72-esclarecimentos-e-pronunciamento",
+    "mechanism": "cinco-dias-e-trinta-dias",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A comissão mista permanente do art. 166, § 1º, da Constituição constatou indícios de despesa não autorizada, sob a forma de investimento não programado, e pediu esclarecimentos à autoridade governamental responsável, que não os prestou. Em outra fiscalização, o Tribunal de Contas da União (TCU) verificou ilegalidade em um ato administrativo e em um contrato, assinou prazo para a correção e não foi atendido. O Congresso Nacional examina, por fim, as contas anuais do Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a autoridade não prestou os esclarecimentos no prazo de cinco dias, a comissão deveria solicitar ao TCU pronunciamento conclusivo sobre a matéria, no prazo de trinta dias.",
+    "correctAnswer": "C",
+    "explanation": "O art. 72 prevê que a autoridade tem cinco dias para esclarecer e, se não o fizer ou se os esclarecimentos forem insuficientes, a comissão solicita pronunciamento conclusivo do TCU em trinta dias. Esses prazos não se confundem com o de noventa dias do art. 71, § 2º.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29r-controle"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29r-controle-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Fiscalização e controle",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-f3e70dd8fbe34df4",
+    "section": "O procedimento específico da comissão mista: art. 72",
+    "theoryRefs": [
+      "article:art-f3e70dd8fbe34df4#O procedimento específico da comissão mista: art. 72"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "O procedimento específico da comissão mista: art. 72"
+    },
+    "conceptId": "tcu-art72-comissao-propoe-sustacao",
+    "mechanism": "propor-nao-e-sustar",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A comissão mista permanente do art. 166, § 1º, da Constituição constatou indícios de despesa não autorizada, sob a forma de investimento não programado, e pediu esclarecimentos à autoridade governamental responsável, que não os prestou. Em outra fiscalização, o Tribunal de Contas da União (TCU) verificou ilegalidade em um ato administrativo e em um contrato, assinou prazo para a correção e não foi atendido. O Congresso Nacional examina, por fim, as contas anuais do Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe o TCU considerasse irregular a despesa, a comissão mista deveria sustá-la por ato próprio, independentemente de avaliar o risco de dano irreparável ou de grave lesão à economia pública.",
+    "correctAnswer": "E",
+    "explanation": "A comissão apenas propõe ao Congresso Nacional a sustação, e só se entender que o gasto pode causar dano irreparável ou grave lesão à economia pública (art. 72, § 2º). A decisão de sustar é do Congresso, e a irregularidade isolada não elimina a avaliação do risco.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29r-controle"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29r-controle-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Fiscalização e controle",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-f3e70dd8fbe34df4",
+    "section": "Atos administrativos, contratos e execução de decisões",
+    "theoryRefs": [
+      "article:art-f3e70dd8fbe34df4#Atos administrativos, contratos e execução de decisões"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Atos administrativos, contratos e execução de decisões"
+    },
+    "conceptId": "tcu-sustacao-de-contrato",
+    "mechanism": "congresso-e-noventa-dias",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A comissão mista permanente do art. 166, § 1º, da Constituição constatou indícios de despesa não autorizada, sob a forma de investimento não programado, e pediu esclarecimentos à autoridade governamental responsável, que não os prestou. Em outra fiscalização, o Tribunal de Contas da União (TCU) verificou ilegalidade em um ato administrativo e em um contrato, assinou prazo para a correção e não foi atendido. O Congresso Nacional examina, por fim, as contas anuais do Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo caso do contrato, a sustação seria adotada diretamente pelo Congresso Nacional, que solicitaria ao Executivo as medidas cabíveis, cabendo ao TCU decidir se nenhum deles as efetivasse em noventa dias.",
+    "correctAnswer": "C",
+    "explanation": "O art. 71, §§ 1º e 2º, dispõe que, no caso de contrato, o ato de sustação é adotado pelo Congresso, que solicita ao Executivo as medidas. Se, em noventa dias, nem o Congresso nem o Executivo as efetivarem, o TCU decide a respeito.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29r-controle"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29r-controle-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Fiscalização e controle",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-f3e70dd8fbe34df4",
+    "section": "Atos administrativos, contratos e execução de decisões",
+    "theoryRefs": [
+      "article:art-f3e70dd8fbe34df4#Atos administrativos, contratos e execução de decisões"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Atos administrativos, contratos e execução de decisões"
+    },
+    "conceptId": "tcu-sustacao-de-ato",
+    "mechanism": "tcu-susta-ato-direto",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A comissão mista permanente do art. 166, § 1º, da Constituição constatou indícios de despesa não autorizada, sob a forma de investimento não programado, e pediu esclarecimentos à autoridade governamental responsável, que não os prestou. Em outra fiscalização, o Tribunal de Contas da União (TCU) verificou ilegalidade em um ato administrativo e em um contrato, assinou prazo para a correção e não foi atendido. O Congresso Nacional examina, por fim, as contas anuais do Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEm relação ao ato administrativo ilegal que não foi corrigido após o prazo assinado, a sustação de sua execução pelo TCU dependeria de prévia aprovação do Congresso Nacional.",
+    "correctAnswer": "E",
+    "explanation": "Para o ato administrativo, o TCU assina prazo para o cumprimento da lei e, se não atendido, susta a execução do ato impugnado, comunicando a decisão à Câmara dos Deputados e ao Senado Federal (art. 71, IX e X). A aprovação prévia do Congresso é regra do contrato, não do ato.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29r-controle"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29r-controle-05",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Fiscalização e controle",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-f3e70dd8fbe34df4",
+    "section": "Contas anuais do Presidente da República",
+    "theoryRefs": [
+      "article:art-f3e70dd8fbe34df4#Contas anuais do Presidente da República"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Contas anuais do Presidente da República"
+    },
+    "conceptId": "tcu-contas-do-presidente-parecer",
+    "mechanism": "apreciar-versus-julgar",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "A comissão mista permanente do art. 166, § 1º, da Constituição constatou indícios de despesa não autorizada, sob a forma de investimento não programado, e pediu esclarecimentos à autoridade governamental responsável, que não os prestou. Em outra fiscalização, o Tribunal de Contas da União (TCU) verificou ilegalidade em um ato administrativo e em um contrato, assinou prazo para a correção e não foi atendido. O Congresso Nacional examina, por fim, as contas anuais do Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO TCU emite parecer prévio sobre as contas anuais do Presidente da República, no prazo de sessenta dias de seu recebimento, mas o julgamento dessas contas cabe ao Congresso Nacional.",
+    "correctAnswer": "C",
+    "explanation": "O art. 71, I, atribui ao TCU o parecer prévio em sessenta dias do recebimento das contas presidenciais, e o art. 49, IX, atribui ao Congresso o julgamento. Apreciar as contas presidenciais não se confunde com julgar as contas de administradores e responsáveis, que é função do TCU.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29r-controle"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29r-mandato-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.2 Etapas e noções básicas",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-f3e70dd8fbe34df4",
+    "section": "Três proteções parlamentares que não devem ser confundidas",
+    "theoryRefs": [
+      "article:art-f3e70dd8fbe34df4#Três proteções parlamentares que não devem ser confundidas"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Três proteções parlamentares que não devem ser confundidas"
+    },
+    "conceptId": "imunidade-flagrante-inafiancavel",
+    "mechanism": "vinte-e-quatro-horas-e-maioria",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um deputado federal, já diplomado, foi surpreendido em flagrante de crime inafiançável, e os autos foram remetidos à Câmara dos Deputados. Em outro processo, o mesmo deputado responde por crime cometido depois da diplomação, e um partido representado na Casa pretende provocar a sustação da ação penal. Mais tarde, o deputado foi nomeado ministro de Estado e, em outro período, obteve licença por motivo de doença.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA prisão em flagrante de crime inafiançável é admitida, e os autos devem ser remetidos em vinte e quatro horas à Câmara, que decidirá sobre a prisão por voto da maioria de seus membros.",
+    "correctAnswer": "C",
+    "explanation": "O art. 53, § 2º, admite a prisão de congressista apenas em flagrante de crime inafiançável, com remessa dos autos em 24 horas à Casa respectiva, que decide sobre a prisão pelo voto da maioria de seus membros. A imunidade formal não impede essa hipótese.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29r-mandato"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29r-mandato-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.2 Etapas e noções básicas",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-f3e70dd8fbe34df4",
+    "section": "Três proteções parlamentares que não devem ser confundidas",
+    "theoryRefs": [
+      "article:art-f3e70dd8fbe34df4#Três proteções parlamentares que não devem ser confundidas"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Três proteções parlamentares que não devem ser confundidas"
+    },
+    "conceptId": "imunidade-sustacao-de-acao-penal",
+    "mechanism": "crime-posterior-a-diplomacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um deputado federal, já diplomado, foi surpreendido em flagrante de crime inafiançável, e os autos foram remetidos à Câmara dos Deputados. Em outro processo, o mesmo deputado responde por crime cometido depois da diplomação, e um partido representado na Casa pretende provocar a sustação da ação penal. Mais tarde, o deputado foi nomeado ministro de Estado e, em outro período, obteve licença por motivo de doença.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe o crime tivesse sido cometido antes da diplomação, o partido poderia igualmente provocar a votação da Casa para sustar o andamento da ação penal contra o deputado.",
+    "correctAnswer": "E",
+    "explanation": "A sustação do andamento da ação penal alcança crime ocorrido após a diplomação (art. 53, §§ 3º a 5º). Para o crime anterior à diplomação, a regra não incide. Sustar suspende a ação, sem absolver o parlamentar nem extinguir o crime.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29r-mandato"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29r-mandato-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.2 Etapas e noções básicas",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-f3e70dd8fbe34df4",
+    "section": "Três proteções parlamentares que não devem ser confundidas",
+    "theoryRefs": [
+      "article:art-f3e70dd8fbe34df4#Três proteções parlamentares que não devem ser confundidas"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Três proteções parlamentares que não devem ser confundidas"
+    },
+    "conceptId": "imunidade-sustacao-prazo-e-prescricao",
+    "mechanism": "quarenta-e-cinco-dias",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um deputado federal, já diplomado, foi surpreendido em flagrante de crime inafiançável, e os autos foram remetidos à Câmara dos Deputados. Em outro processo, o mesmo deputado responde por crime cometido depois da diplomação, e um partido representado na Casa pretende provocar a sustação da ação penal. Mais tarde, o deputado foi nomeado ministro de Estado e, em outro período, obteve licença por motivo de doença.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO pedido de sustação deve ser apreciado pela Casa no prazo improrrogável de quarenta e cinco dias, e a prescrição permanece suspensa enquanto durar a sustação do processo.",
+    "correctAnswer": "C",
+    "explanation": "O art. 53, §§ 3º a 5º, fixa o prazo de 45 dias para a apreciação do pedido de sustação, e a prescrição fica suspensa enquanto durar a sustação. A sustação não absolve o parlamentar.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29r-mandato"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29r-mandato-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.2 Etapas e noções básicas",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-f3e70dd8fbe34df4",
+    "section": "Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56",
+    "theoryRefs": [
+      "article:art-f3e70dd8fbe34df4#Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56"
+    },
+    "conceptId": "mandato-ministro-de-estado",
+    "mechanism": "investidura-sem-perda",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um deputado federal, já diplomado, foi surpreendido em flagrante de crime inafiançável, e os autos foram remetidos à Câmara dos Deputados. Em outro processo, o mesmo deputado responde por crime cometido depois da diplomação, e um partido representado na Casa pretende provocar a sustação da ação penal. Mais tarde, o deputado foi nomeado ministro de Estado e, em outro período, obteve licença por motivo de doença.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA nomeação do deputado para o cargo de ministro de Estado acarreta a perda de seu mandato, devendo ser realizada nova eleição para o preenchimento da vaga.",
+    "correctAnswer": "E",
+    "explanation": "O art. 56, I, permite a investidura em cargo de ministro de Estado sem perda do mandato, e o suplente é convocado enquanto durar a substituição (§ 1º). Não há cassação nem vacância definitiva nem eleição para a vaga.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29r-mandato"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29r-mandato-05",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.2 Etapas e noções básicas",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-f3e70dd8fbe34df4",
+    "section": "Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56",
+    "theoryRefs": [
+      "article:art-f3e70dd8fbe34df4#Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56"
+    },
+    "conceptId": "mandato-licenca-120-dias",
+    "mechanism": "suplente-acima-de-120-dias",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um deputado federal, já diplomado, foi surpreendido em flagrante de crime inafiançável, e os autos foram remetidos à Câmara dos Deputados. Em outro processo, o mesmo deputado responde por crime cometido depois da diplomação, e um partido representado na Casa pretende provocar a sustação da ação penal. Mais tarde, o deputado foi nomeado ministro de Estado e, em outro período, obteve licença por motivo de doença.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa licença por motivo de doença, a convocação constitucional do suplente ocorre quando a licença ultrapassa cento e vinte dias, sem que o deputado perca o mandato.",
+    "correctAnswer": "C",
+    "explanation": "Pelo art. 56, II e § 1º, a licença por doença não faz perder o mandato, e o suplente é convocado se a licença superar 120 dias. A eleição para preenchimento de vaga definitiva, por sua vez, só ocorre se faltarem mais de quinze meses para o fim do mandato.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29r-mandato"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  }
+]

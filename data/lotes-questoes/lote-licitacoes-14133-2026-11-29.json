@@ -1,0 +1,352 @@
+[
+  {
+    "id": "cam-nov29w-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 14.133/2021 / Modalidades de licitação: art. 28",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e3be4825ac4c455a",
+    "section": "Modalidades de licitação: art. 28",
+    "theoryRefs": [
+      "article:art-e3be4825ac4c455a#Modalidades de licitação: art. 28"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/08 - licitacoes e contratos.md",
+      "section": "Modalidades de licitação: art. 28"
+    },
+    "conceptId": "l14133-modalidades-lista",
+    "mechanism": "tomada-de-precos-nao-existe",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca das modalidades e dos critérios de julgamento da Lei nº 14.133/2021, julgue os itens a seguir.\n\nA Lei nº 14.133/2021 prevê as modalidades pregão, concorrência, concurso, leilão e tomada de preços, sendo vedadas a criação de outras modalidades e a combinação entre as previstas.",
+    "correctAnswer": "E",
+    "explanation": "A segunda parte está correta (art. 28, § 2º). Na lista, porém, tomada de preços não é modalidade da lei atual; a quinta modalidade é o diálogo competitivo. A tomada de preços e o convite saíram do regime.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29w-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29w-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 14.133/2021 / Modalidades de licitação: art. 28",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e3be4825ac4c455a",
+    "section": "Modalidades de licitação: art. 28",
+    "theoryRefs": [
+      "article:art-e3be4825ac4c455a#Modalidades de licitação: art. 28"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/08 - licitacoes e contratos.md",
+      "section": "Modalidades de licitação: art. 28"
+    },
+    "conceptId": "l14133-pregao-fronteira",
+    "mechanism": "pregao-bens-comuns",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca das modalidades e dos critérios de julgamento da Lei nº 14.133/2021, julgue os itens a seguir.\n\nO pregão destina-se a bens e serviços comuns, com critério de menor preço ou de maior desconto, e a lei o veda para serviços técnicos especializados predominantemente intelectuais e para obras e serviços de engenharia, salvo os serviços comuns de engenharia.",
+    "correctAnswer": "C",
+    "explanation": "O pregão serve à contratação de bens e serviços comuns, por menor preço ou maior desconto, e o art. 29, parágrafo único, veda seu uso para serviços técnicos especializados predominantemente intelectuais e para obras e serviços de engenharia, ressalvados os serviços comuns de engenharia.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29w-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29w-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 14.133/2021 / Critérios de julgamento: art. 33",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e3be4825ac4c455a",
+    "section": "Critérios de julgamento: art. 33",
+    "theoryRefs": [
+      "article:art-e3be4825ac4c455a#Critérios de julgamento: art. 33"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/08 - licitacoes e contratos.md",
+      "section": "Critérios de julgamento: art. 33"
+    },
+    "conceptId": "l14133-criterio-versus-modalidade",
+    "mechanism": "maior-desconto-e-criterio",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca das modalidades e dos critérios de julgamento da Lei nº 14.133/2021, julgue os itens a seguir.\n\nO maior lance é critério de julgamento aplicável ao leilão, e o maior desconto é modalidade de licitação voltada à contratação de bens comuns com disputa por lances.",
+    "correctAnswer": "E",
+    "explanation": "A primeira parte está correta. O maior desconto é critério de julgamento (art. 33), e não modalidade. A pergunta que tipo de disputa aponta a modalidade, e a pergunta que proposta vence aponta o critério. Pregão e leilão são modalidades, e menor preço e maior lance são critérios.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29w-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29w-g2-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 14.133/2021 / Contratação direta não elimina formalidades",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e3be4825ac4c455a",
+    "section": "Dispensa × inexigibilidade",
+    "theoryRefs": [
+      "article:art-e3be4825ac4c455a#Dispensa × inexigibilidade"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/08 - licitacoes e contratos.md",
+      "section": "Dispensa × inexigibilidade"
+    },
+    "conceptId": "l14133-contratacao-direta",
+    "mechanism": "nao-sao-modalidades",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "No que se refere à contratação direta, julgue os itens a seguir.\n\nA inexigibilidade e a dispensa são formas de contratação direta e não modalidades de licitação, e ambas exigem processo instruído e decisão da autoridade competente.",
+    "correctAnswer": "C",
+    "explanation": "A contratação direta ocorre por inexigibilidade, quando a competição é inviável, ou por dispensa, nas hipóteses legais. Nenhuma das duas é modalidade do art. 28, e ambas exigem processo instruído.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29w-g2",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29w-g2-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 14.133/2021 / Inexigibilidade: art. 74",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e3be4825ac4c455a",
+    "section": "Inexigibilidade: art. 74",
+    "theoryRefs": [
+      "article:art-e3be4825ac4c455a#Inexigibilidade: art. 74"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/08 - licitacoes e contratos.md",
+      "section": "Inexigibilidade: art. 74"
+    },
+    "conceptId": "l14133-credenciamento",
+    "mechanism": "credenciamento-nao-e-modalidade",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "No que se refere à contratação direta, julgue os itens a seguir.\n\nO credenciamento é a sexta modalidade licitatória da Lei nº 14.133/2021, e o art. 74 o prevê como uma das hipóteses em que a competição é inviável e se admite a contratação direta.",
+    "correctAnswer": "E",
+    "explanation": "O art. 74 trata do credenciamento como hipótese de inexigibilidade, e não como modalidade. A lei prevê cinco modalidades, e o credenciamento não é uma sexta modalidade licitatória.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29w-g2",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29w-g2-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 14.133/2021 / Inexigibilidade: art. 74",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e3be4825ac4c455a",
+    "section": "Inexigibilidade: art. 74",
+    "theoryRefs": [
+      "article:art-e3be4825ac4c455a#Inexigibilidade: art. 74"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/08 - licitacoes e contratos.md",
+      "section": "Inexigibilidade: art. 74"
+    },
+    "conceptId": "l14133-publicidade-inexigibilidade",
+    "mechanism": "art-74-iii-veda-publicidade",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "No que se refere à contratação direta, julgue os itens a seguir.\n\nO art. 74, inciso III, admite a inexigibilidade de licitação para a contratação de serviços de publicidade e divulgação prestados por empresa de notória especialização, desde que a competição seja inviável.",
+    "correctAnswer": "E",
+    "explanation": "O art. 74, III, veda expressamente a inexigibilidade para serviços de publicidade e divulgação. A criatividade da campanha não transforma a notória especialização em atalho para contratar agência.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29w-g2",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29w-g3-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 14.133/2021 / Garantias e vigência",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e3be4825ac4c455a",
+    "section": "Garantias e vigência",
+    "theoryRefs": [
+      "article:art-e3be4825ac4c455a#Garantias e vigência"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/08 - licitacoes e contratos.md",
+      "section": "Garantias e vigência"
+    },
+    "conceptId": "l14133-vigencia-servicos-continuos",
+    "mechanism": "cinco-anos-e-extincao-sem-onus",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca dos contratos administrativos regidos pela Lei nº 14.133/2021, julgue os itens a seguir.\n\nO contrato de serviço contínuo pode ter vigência inicial de até cinco anos, mediante vantagem econômica atestada pela autoridade, e a Administração pode extingui-lo sem ônus se, no início de um exercício, faltarem créditos orçamentários ou vantagem.",
+    "correctAnswer": "C",
+    "explanation": "Serviços e fornecimentos contínuos podem ter contrato inicial de até cinco anos, com vantagem atestada, e a Administração verifica créditos e vantagem em cada exercício. Sem crédito ou vantagem, pode extinguir o contrato sem ônus, respeitada a condição temporal do art. 106, § 1º.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29w-g3",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29w-g3-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 14.133/2021 / Garantias e vigência",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e3be4825ac4c455a",
+    "section": "Garantias e vigência",
+    "theoryRefs": [
+      "article:art-e3be4825ac4c455a#Garantias e vigência"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/08 - licitacoes e contratos.md",
+      "section": "Garantias e vigência"
+    },
+    "conceptId": "l14133-seguro-garantia",
+    "mechanism": "um-mes-apos-homologacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca dos contratos administrativos regidos pela Lei nº 14.133/2021, julgue os itens a seguir.\n\nO seguro-garantia escolhido pelo adjudicatário deve ser prestado antes da assinatura do contrato, e o edital fixa prazo mínimo de um mês, contado da homologação, para sua apresentação.",
+    "correctAnswer": "C",
+    "explanation": "Para o seguro-garantia escolhido pelo adjudicatário, o edital fixa prazo mínimo de um mês a partir da homologação, e a garantia é prestada antes da assinatura do contrato. O limite ordinário da garantia é de 5% do valor inicial, e o contratado escolhe a modalidade.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29w-g3",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29w-g3-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 14.133/2021 / Apostila, aditivo e matriz de riscos",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e3be4825ac4c455a",
+    "section": "Apostila, aditivo e matriz de riscos",
+    "theoryRefs": [
+      "article:art-e3be4825ac4c455a#Apostila, aditivo e matriz de riscos"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/08 - licitacoes e contratos.md",
+      "section": "Apostila, aditivo e matriz de riscos"
+    },
+    "conceptId": "l14133-apostila-garantia",
+    "mechanism": "garantia-altera-clausula",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca dos contratos administrativos regidos pela Lei nº 14.133/2021, julgue os itens a seguir.\n\nA substituição consensual da modalidade de garantia contratual pode ser registrada por apostila, instrumento que também registra o reajuste e a repactuação já previstos no contrato.",
+    "correctAnswer": "E",
+    "explanation": "A apostila registra fatos que não alteram materialmente o contrato, como reajuste e repactuação já previstos. A substituição consensual da garantia altera uma cláusula contratual e exige termo aditivo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29w-g3",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29w-g3-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 14.133/2021 / Apostila, aditivo e matriz de riscos",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e3be4825ac4c455a",
+    "section": "Apostila, aditivo e matriz de riscos",
+    "theoryRefs": [
+      "article:art-e3be4825ac4c455a#Apostila, aditivo e matriz de riscos"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/08 - licitacoes e contratos.md",
+      "section": "Apostila, aditivo e matriz de riscos"
+    },
+    "conceptId": "l14133-alteracao-unilateral-e-equilibrio",
+    "mechanism": "mesmo-termo-aditivo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca dos contratos administrativos regidos pela Lei nº 14.133/2021, julgue os itens a seguir.\n\nA alteração unilateral lícita que aumente os encargos do contratado exige a recomposição do equilíbrio econômico-financeiro no mesmo termo aditivo da alteração.",
+    "correctAnswer": "C",
+    "explanation": "Quando a alteração unilateral lícita muda os encargos do contratado, a recomposição do equilíbrio deve constar do mesmo termo aditivo, para que a alteração e a compensação sejam simultâneas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29w-g3",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

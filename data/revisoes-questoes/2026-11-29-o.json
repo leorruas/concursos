@@ -1,0 +1,90 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Itens curtos ainda não respondidos (IDs conferidos no D1) reescritos com duas regras por enunciado, na forma de metade certa e metade errada; ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-revisao-sete-conselheiros-para-tribunal-de-contas-estadual",
+      "correctAnswer": "C",
+      "statement": "Uma proposta estadual prevê sete conselheiros para o Tribunal de Contas do Estado, ao passo que a Constituição Federal fixa nove ministros para o Tribunal de Contas da União. Os dois números correspondem à composição prevista na Constituição Federal, nos arts. 73 e 75, parágrafo único.",
+      "explanationAppend": "Os dois números são os constitucionais: nove ministros no TCU e sete conselheiros em cada Tribunal de Contas estadual."
+    },
+    {
+      "id": "cam-revisao-mera-correcao-de-grafia-nao-equivale-a-reforma-de-merito",
+      "correctAnswer": "E",
+      "statement": "Aprovado o requerimento de encerramento da discussão, não se pode requerer o adiamento da votação na mesma sessão, salvo se o relator reformular o parecer para alterar o mérito. Assim, a correção de mero erro de grafia pelo relator aciona essa exceção e reabre a possibilidade de adiamento.",
+      "explanationAppend": "A primeira parte reproduz a regra e a exceção. O erro está em equiparar a correção de grafia à reformulação de mérito: corrigir uma palavra não muda a solução defendida no parecer."
+    },
+    {
+      "id": "cam-revisao-norma-geral-de-credito-tributario-reservada-a-complementar",
+      "correctAnswer": "C",
+      "statement": "Um projeto de lei ordinária pretende estabelecer normas gerais sobre obrigação, lançamento, crédito, prescrição e decadência tributários, aplicáveis a todos os entes federativos. Essa matéria está reservada à lei complementar, que exige maioria absoluta para sua aprovação.",
+      "explanationAppend": "Como a reserva é de lei complementar, o projeto ordinário não seria o instrumento adequado nesse alcance, e a aprovação exige maioria absoluta."
+    },
+    {
+      "id": "cam-revisao-eleicao-da-comissao-exclui-regra-especifica-de-rejeicao",
+      "correctAnswer": "C",
+      "statement": "Nas deliberações sobre o projeto orçamentário, a Comissão Mista começa a votar pelos representantes da Câmara, e a matéria é rejeitada se a maioria dos representantes de uma das Casas votar contra. O Regimento Comum, porém, exclui essa regra na eleição do presidente e do vice-presidente da comissão.",
+      "explanationAppend": "A regra de rejeição pela maioria de uma das representações é própria da deliberação sobre a matéria orçamentária, e o próprio Regimento abre exceção para a eleição dos dirigentes."
+    },
+    {
+      "id": "cam-revisao-recepcao-e-introducao-cabem-a-mesma-comissao",
+      "correctAnswer": "C",
+      "statement": "Na sessão de posse presidencial, uma comissão recebe o Presidente e o Vice-Presidente eleitos à entrada principal e, depois da suspensão e da reabertura da sessão, essa mesma comissão os introduz no Plenário, sem que a suspensão exija a formação de nova comissão.",
+      "explanationAppend": "A mesma comissão designada volta a atuar após a reabertura da sessão, conforme o procedimento do Regimento Comum."
+    },
+    {
+      "id": "cam-revisao-voto-individual-divergente-entra-na-apuracao",
+      "correctAnswer": "C",
+      "statement": "Em votação nominal, a liderança orienta a bancada a votar a favor da proposição, mas um parlamentar registra validamente voto contrário. A orientação da liderança expressa a posição política da bancada e não substitui o voto pessoal, de modo que o voto deve ser computado no sentido efetivamente indicado pelo parlamentar.",
+      "explanationAppend": "A apuração registra o voto individual de cada parlamentar; a orientação de liderança não o substitui."
+    },
+    {
+      "id": "cam-revisao-mesma-legenda-nao-impede-oradores-designados",
+      "correctAnswer": "C",
+      "statement": "Nas sessões solenes do Congresso, falam um senador e um deputado previamente designados pelas respectivas Casas, de preferência de partidos diferentes. Se ambos pertencem ao mesmo partido, essa coincidência, por si só, não impede seus pronunciamentos.",
+      "explanationAppend": "A palavra preferência orienta a escolha, mas não cria proibição nem requisito de validade (Regimento Comum, art. 55)."
+    },
+    {
+      "id": "cam-revisao-camara-tem-dez-dias-para-apreciar-emendas-do-senado",
+      "correctAnswer": "C",
+      "statement": "Em projeto de iniciativa presidencial sob urgência constitucional, o Senado aprova emendas e o texto volta à Câmara, Casa iniciadora, que dispõe de dez dias para apreciá-las. Esse prazo específico não se confunde com os quarenta e cinco dias de que cada Casa dispõe para o projeto.",
+      "explanationAppend": "O art. 64, § 4º, dá dez dias à Câmara para as emendas do Senado; os 45 dias do § 2º têm outro objeto."
+    },
+    {
+      "id": "cam-revisao-veto-nao-apreciado-entra-na-ordem-do-dia-seguinte",
+      "correctAnswer": "C",
+      "statement": "Decorridos trinta dias do recebimento do veto sem deliberação do Congresso, o veto não é considerado mantido nem rejeitado: ele passa à Ordem do Dia da sessão imediata, e as demais proposições ficam sobrestadas até a votação final.",
+      "explanationAppend": "O art. 66, § 6º, trata do sobrestamento, e a ADI 5.706 (2024) afirmou que o atraso não causa caducidade do veto nem perda da competência do Congresso."
+    },
+    {
+      "id": "cam-revisao-urgencia-sozinha-nao-basta-se-despesa-era-previsivel",
+      "correctAnswer": "E",
+      "statement": "O crédito extraordinário destina-se a despesas urgentes e imprevisíveis, como as de guerra, comoção interna ou calamidade pública. Por isso, o pagamento anual e previsível de uma despesa federal, tornado urgente por atraso administrativo, legitima, pela urgência, a abertura de crédito extraordinário por medida provisória.",
+      "explanationAppend": "A primeira parte está correta. O erro é dispensar a imprevisibilidade: a despesa anual era conhecida, e a urgência decorrente de atraso administrativo não basta (CF, art. 167, § 3º)."
+    },
+    {
+      "id": "cam-revisao-rejeicao-integral-na-revisora-acarreta-arquivamento",
+      "correctAnswer": "C",
+      "statement": "O Senado aprova projeto de lei de sua iniciativa e o envia à Câmara, Casa revisora. Se a Câmara o rejeitar integralmente, ele será arquivado; se aprovar emenda ou substitutivo, o texto voltará à Casa iniciadora para que aprecie a alteração.",
+      "explanationAppend": "Art. 65 da Constituição e seu parágrafo único: rejeição integral na revisora arquiva; emenda devolve o texto à iniciadora."
+    },
+    {
+      "id": "cam-revisao-relatorios-tcu-ao-congresso-trimestrais-e-anuais",
+      "correctAnswer": "C",
+      "statement": "O Tribunal de Contas da União encaminha ao Congresso Nacional relatórios de suas atividades em duas periodicidades cumulativas, trimestral e anual, obrigação que não se confunde com a resposta a pedido de informações.",
+      "explanationAppend": "O art. 71, § 4º, prevê relatórios trimestrais e anuais, e o anual não substitui os trimestrais."
+    },
+    {
+      "id": "cam-revisao-convite-habilita-presidente-do-stf-a-integrar-mesa",
+      "correctAnswer": "C",
+      "statement": "Na sessão solene conjunta, o Presidente da Câmara compõe a Mesa e o Presidente do Supremo Tribunal Federal pode integrá-la se for convidado, mas o convite apenas habilita a participação e não torna obrigatória a presença do ministro.",
+      "explanationAppend": "Regimento Comum, art. 53: o convite é condição para a participação, e não obrigação de comparecer."
+    },
+    {
+      "id": "cam-revisao-enviado-pode-assistir-em-lugar-reservado-apos-entrega",
+      "correctAnswer": "C",
+      "statement": "Na inauguração dos trabalhos do Congresso, o enviado do Presidente da República entrega a mensagem e se retira, mas, se quiser assistir à sessão, deve ser conduzido ao lugar previamente reservado para esse fim.",
+      "explanationAppend": "A possibilidade de assistir é regimental, e a entrega da mensagem, por si só, não obriga a permanência."
+    }
+  ]
+}

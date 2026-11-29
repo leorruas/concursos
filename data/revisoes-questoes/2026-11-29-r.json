@@ -1,0 +1,102 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Itens curtos de comunicação ainda não respondidos (IDs conferidos no D1) reescritos com duas regras por enunciado; ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-revisao-conglomerados-com-entrevista-de-todos",
+      "correctAnswer": "C",
+      "statement": "Uma pesquisa sorteia dez setores censitários entre cinquenta e entrevista todos os domicílios dos setores sorteados. Nesse desenho, o primeiro sorteio seleciona grupos, os setores funcionam como conglomerados e a coleta se concentra nas unidades dos grupos sorteados.",
+      "explanationAppend": "Na estratificação, haveria seleção de unidades dentro de todos os grupos definidos; aqui só os setores sorteados são pesquisados."
+    },
+    {
+      "id": "cam-revisao-diagrama-com-retorno-nao-garante-previsao",
+      "correctAnswer": "E",
+      "statement": "Um diagrama de comunicação acrescenta um canal de retorno do público à equipe. O diagrama mostra que o retorno pode ocorrer, mas sua simples inclusão permite prever quanto a aprovação pública aumentará após a campanha.",
+      "explanationAppend": "Para prever mudanças na aprovação, seriam necessárias relações justificadas e evidências que liguem a campanha ao resultado."
+    },
+    {
+      "id": "cam-di-custo-por-mil",
+      "correctAnswer": "C",
+      "statement": "O custo por mil impressões usa a quantidade de impressões como denominador, inclusive quando parte delas corresponde a contatos repetidos. Para medir o custo por pessoa distinta, seria necessário usar o alcance deduplicado.",
+      "explanationAppend": "Impressões contam exibições, e não pessoas distintas."
+    },
+    {
+      "id": "cam-di-frequencia-subgrupos",
+      "correctAnswer": "E",
+      "statement": "Uma campanha alcançou 100 moradores com frequência média 5 e 400 visitantes com frequência média 2, em grupos disjuntos. A frequência média combinada pondera cada frequência pelo alcance do grupo e é igual a 3,5.",
+      "explanationAppend": "São 500 contatos mais 800 contatos, ou seja, 1.300 contatos em 500 pessoas: 2,6, e não a média simples de 3,5."
+    },
+    {
+      "id": "cam-di-media-limiar",
+      "correctAnswer": "E",
+      "statement": "Numerador e denominador da frequência média precisam cobrir o mesmo período e o mesmo público. Por isso, se um relatório informa as impressões de todo o mês e o alcance distinto apenas da última semana, a divisão direta desses números fornece a frequência média mensal.",
+      "explanationAppend": "O alcance da última semana exclui pessoas alcançadas somente nas semanas anteriores; os períodos não coincidem."
+    },
+    {
+      "id": "cam-di-continuidade-e-picos",
+      "correctAnswer": "C",
+      "statement": "Manter inserções toda semana e aumentar a intensidade na semana que antecede uma audiência combina presença contínua durante todo o período e reforço pontual perto do evento.",
+      "explanationAppend": "A estratégia soma continuidade e pico, sem que uma exclua a outra."
+    },
+    {
+      "id": "cam-di-marco-sem-duracao",
+      "correctAnswer": "C",
+      "statement": "A linha de base do cronograma é a versão aprovada do plano, que serve de referência para comparar datas planejadas e realizadas, e uma projeção corrente pode estimar novas datas que divirjam dessa referência.",
+      "explanationAppend": "A linha de base documenta o plano aprovado; a projeção corrente estima o que deve ocorrer."
+    },
+    {
+      "id": "cam-di-predecessora-liberacao",
+      "correctAnswer": "E",
+      "statement": "Numa relação término–início, o evento que libera a sucessora é o término da predecessora. Assim, se o envio à emissora depende da conclusão da checagem, a autorização para que a checagem comece já satisfaz a precedência para o envio.",
+      "explanationAppend": "Começar a checagem não a conclui; o envio só é liberado pelo término da checagem."
+    },
+    {
+      "id": "cam-di-restricao-profissional",
+      "correctAnswer": "C",
+      "statement": "Duas peças tecnicamente independentes requerem simultaneamente o único operador de áudio disponível. A capacidade do recurso também limita o paralelismo, de modo que a ausência de dependência técnica entre as peças não basta para confirmar que o cronograma é exequível.",
+      "explanationAppend": "É preciso escalonar o trabalho ou ampliar a disponibilidade do recurso."
+    },
+    {
+      "id": "cam-di-janela-fixa-de-veiculacao",
+      "correctAnswer": "C",
+      "statement": "O cronograma precisa ligar a entrega ao limite externo de aceitação do veículo. Por isso, uma peça pode ser produzida dentro do prazo interno e perder a estreia se esse prazo cair depois do fechamento do veículo.",
+      "explanationAppend": "Cumprir a data interna não resolve a incompatibilidade com o limite externo."
+    },
+    {
+      "id": "cam-di-legenda-sinal-sonoro",
+      "correctAnswer": "C",
+      "statement": "Quando o som veicula informação essencial, transcrever apenas as falas pode deixar o destinatário sem parte do conteúdo. Assim, em um vídeo sem indicação visual de encerramento de votação, se uma sirene informa o término, a revisão da legenda deve verificar se essa informação sonora foi representada.",
+      "explanationAppend": "A legenda acessível representa também os sons que carregam informação essencial."
+    },
+    {
+      "id": "cam-di-revalidacao-por-tipo-de-mudanca",
+      "correctAnswer": "E",
+      "statement": "O roteiro aprovado identifica o conteúdo previsto, mas o controle de entrega precisa identificar o arquivo específico e o destinatário. Assim, quando duas emissoras recebem arquivos de mesmo conteúdo, codificados separadamente, basta registrar a aprovação do roteiro comum para comprovar qual versão foi entregue a cada uma.",
+      "explanationAppend": "Codificações e entregas são eventos distintos; o roteiro comum não identifica o arquivo nem o destinatário."
+    },
+    {
+      "id": "cam-di-nota-de-entrega-e-veiculacao",
+      "correctAnswer": "E",
+      "statement": "O aceite formal do arquivo final e sua conformidade com as especificações sustentam a entrega técnica. Por isso, esses documentos bastam para demonstrar que o vídeo foi veiculado na janela contratada, sem necessidade de registro datado de exibição.",
+      "explanationAppend": "A veiculação na janela requer evidência própria, como registro datado de exibição."
+    },
+    {
+      "id": "cam-di-checagem-apos-exportacao",
+      "correctAnswer": "C",
+      "statement": "A checagem da legenda no projeto de edição não verifica o efeito da exportação. Por isso, mesmo após a conferência no projeto, é pertinente verificar a versão exportada quando a conversão pode alterar a sincronização, pois a conformidade deve alcançar o arquivo distribuído.",
+      "explanationAppend": "O que o público recebe é o arquivo exportado."
+    },
+    {
+      "id": "cam-di-precisao-da-condicao",
+      "correctAnswer": "E",
+      "statement": "A hora-limite integra a precisão de um prazo. Por isso, trocar “Inscrições abertas até as 18h de terça-feira” por “Inscrições abertas até terça-feira” preserva a precisão do prazo, porque mantém a data de encerramento.",
+      "explanationAppend": "A substituição omite a hora-limite: uma pessoa pode julgar que ainda consegue se inscrever depois das 18h."
+    },
+    {
+      "id": "cam-di-adaptacao-e-elegibilidade",
+      "correctAnswer": "E",
+      "statement": "Adaptar a forma de uma peça não autoriza alterar as condições de acesso. Assim, se as vagas são reservadas a inscritos previamente, uma versão para rede social pode afirmar “qualquer pessoa pode comparecer sem inscrição”, por manter o tema da peça original.",
+      "explanationAppend": "O texto proposto muda a elegibilidade, o que a adaptação de forma não permite."
+    }
+  ]
+}

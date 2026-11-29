@@ -25927,10 +25927,12 @@
         "path": "3 - Materias/Comunicacao/103 - pesquisa de mercado desenho amostragem e interpretacao.md",
         "section": "Quatro desenhos probabilísticos: o que é sorteado?"
       },
-      "statement": "Uma pesquisa sorteia dez setores censitários entre cinquenta e entrevista todos os domicílios dos setores sorteados. Nesse desenho, os setores funcionam como conglomerados.",
+      "statement": "Uma pesquisa sorteia dez setores censitários entre cinquenta e entrevista todos os domicílios dos setores sorteados. Nesse desenho, o primeiro sorteio seleciona grupos, os setores funcionam como conglomerados e a coleta se concentra nas unidades dos grupos sorteados.",
       "correctAnswer": "C",
-      "explanation": "O primeiro sorteio seleciona grupos, e a coleta se concentra nas unidades desses grupos. Na estratificação com representação de cada estrato, haveria seleção de unidades dentro de todos os grupos definidos como estratos.",
-      "reviewEvidence": "Caso e resolução conferidos com a seção teórica vinculada."
+      "explanation": "O primeiro sorteio seleciona grupos, e a coleta se concentra nas unidades desses grupos. Na estratificação com representação de cada estrato, haveria seleção de unidades dentro de todos os grupos definidos como estratos. Na estratificação, haveria seleção de unidades dentro de todos os grupos definidos; aqui só os setores sorteados são pesquisados.",
+      "reviewEvidence": "Caso e resolução conferidos com a seção teórica vinculada.",
+      "enunciadoAnterior": "Uma pesquisa sorteia dez setores censitários entre cinquenta e entrevista todos os domicílios dos setores sorteados. Nesse desenho, os setores funcionam como conglomerados.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -27945,10 +27947,12 @@
         "path": "3 - Materias/Comunicacao/26 - teoria modelo escola e paradigma na comunicacao.md",
         "section": "Cinco termos e suas fronteiras"
       },
-      "statement": "Um diagrama acrescenta um canal de retorno do público à equipe de comunicação. A simples inclusão desse retorno permite prever quanto a aprovação pública aumentará após a campanha.",
+      "statement": "Um diagrama de comunicação acrescenta um canal de retorno do público à equipe. O diagrama mostra que o retorno pode ocorrer, mas sua simples inclusão permite prever quanto a aprovação pública aumentará após a campanha.",
       "correctAnswer": "E",
-      "explanation": "O diagrama mostra que o retorno pode ocorrer. Para prever mudanças na aprovação, seriam necessárias relações justificadas e evidências que liguem a campanha ao resultado.",
-      "reviewEvidence": "Conferência com a seção teórica vinculada."
+      "explanation": "O diagrama mostra que o retorno pode ocorrer. Para prever mudanças na aprovação, seriam necessárias relações justificadas e evidências que liguem a campanha ao resultado. Para prever mudanças na aprovação, seriam necessárias relações justificadas e evidências que liguem a campanha ao resultado.",
+      "reviewEvidence": "Conferência com a seção teórica vinculada.",
+      "enunciadoAnterior": "Um diagrama acrescenta um canal de retorno do público à equipe de comunicação. A simples inclusão desse retorno permite prever quanto a aprovação pública aumentará após a campanha.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -30689,10 +30693,12 @@
         "path": "3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e investimento.md",
         "section": "Taxonomia e fórmulas"
       },
-      "statement": "O custo por mil impressões usa a quantidade de impressões como denominador, inclusive quando parte delas corresponde a contatos repetidos.",
+      "statement": "O custo por mil impressões usa a quantidade de impressões como denominador, inclusive quando parte delas corresponde a contatos repetidos. Para medir o custo por pessoa distinta, seria necessário usar o alcance deduplicado.",
       "correctAnswer": "C",
-      "explanation": "O indicador mede custo por mil exibições. Para medir custo por pessoa distinta, seria necessário usar o alcance deduplicado.",
-      "reviewEvidence": "Cotejo editorial com Taxonomia e fórmulas do artigo 90 na base 9a0d80b6, com conferência independente da aritmética dos casos numéricos. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "O indicador mede custo por mil exibições. Para medir custo por pessoa distinta, seria necessário usar o alcance deduplicado. Impressões contam exibições, e não pessoas distintas.",
+      "reviewEvidence": "Cotejo editorial com Taxonomia e fórmulas do artigo 90 na base 9a0d80b6, com conferência independente da aritmética dos casos numéricos. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "O custo por mil impressões usa a quantidade de impressões como denominador, inclusive quando parte delas corresponde a contatos repetidos.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-frequencia-subgrupos",
@@ -30717,10 +30723,12 @@
         "path": "3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e investimento.md",
         "section": "Taxonomia e fórmulas"
       },
-      "statement": "Uma campanha alcançou 100 moradores com frequência média 5 e 400 visitantes com média 2. Se os grupos são disjuntos, a frequência média combinada é 3,5.",
+      "statement": "Uma campanha alcançou 100 moradores com frequência média 5 e 400 visitantes com frequência média 2, em grupos disjuntos. A frequência média combinada pondera cada frequência pelo alcance do grupo e é igual a 3,5.",
       "correctAnswer": "E",
-      "explanation": "A média pondera cada frequência pelo alcance do grupo. Foram 1.300 contatos em 500 pessoas, resultando em 2,6.",
-      "reviewEvidence": "Cotejo editorial com Taxonomia e fórmulas do artigo 90 na base 9a0d80b6, com conferência independente da aritmética dos casos numéricos. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "A média pondera cada frequência pelo alcance do grupo. Foram 1.300 contatos em 500 pessoas, resultando em 2,6. São 500 contatos mais 800 contatos, ou seja, 1.300 contatos em 500 pessoas: 2,6, e não a média simples de 3,5.",
+      "reviewEvidence": "Cotejo editorial com Taxonomia e fórmulas do artigo 90 na base 9a0d80b6, com conferência independente da aritmética dos casos numéricos. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Uma campanha alcançou 100 moradores com frequência média 5 e 400 visitantes com média 2. Se os grupos são disjuntos, a frequência média combinada é 3,5.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-media-limiar",
@@ -30745,10 +30753,12 @@
         "path": "3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e investimento.md",
         "section": "Taxonomia e fórmulas"
       },
-      "statement": "Se um relatório informa impressões de todo o mês e alcance distinto apenas da última semana, a divisão direta desses números fornece a frequência média mensal.",
+      "statement": "Numerador e denominador da frequência média precisam cobrir o mesmo período e o mesmo público. Por isso, se um relatório informa as impressões de todo o mês e o alcance distinto apenas da última semana, a divisão direta desses números fornece a frequência média mensal.",
       "correctAnswer": "E",
-      "explanation": "Numerador e denominador precisam cobrir o mesmo período e público. O alcance da última semana exclui pessoas alcançadas somente nas semanas anteriores.",
-      "reviewEvidence": "Cotejo editorial com Taxonomia e fórmulas do artigo 90 na base 9a0d80b6, com conferência independente da aritmética dos casos numéricos. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "Numerador e denominador precisam cobrir o mesmo período e público. O alcance da última semana exclui pessoas alcançadas somente nas semanas anteriores. O alcance da última semana exclui pessoas alcançadas somente nas semanas anteriores; os períodos não coincidem.",
+      "reviewEvidence": "Cotejo editorial com Taxonomia e fórmulas do artigo 90 na base 9a0d80b6, com conferência independente da aritmética dos casos numéricos. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Se um relatório informa impressões de todo o mês e alcance distinto apenas da última semana, a divisão direta desses números fornece a frequência média mensal.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-continuidade-e-picos",
@@ -30773,10 +30783,12 @@
         "path": "3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e investimento.md",
         "section": "Programação temporal"
       },
-      "statement": "Manter inserções toda semana e aumentar a intensidade na semana que antecede uma audiência combina presença contínua e reforço pontual.",
+      "statement": "Manter inserções toda semana e aumentar a intensidade na semana que antecede uma audiência combina presença contínua durante todo o período e reforço pontual perto do evento.",
       "correctAnswer": "C",
-      "explanation": "Há presença durante todo o período, com uma concentração adicional perto do evento.",
-      "reviewEvidence": "Cotejo editorial com Programação temporal do artigo 90 na base 9a0d80b6, com conferência independente da aritmética dos casos numéricos. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "Há presença durante todo o período, com uma concentração adicional perto do evento. A estratégia soma continuidade e pico, sem que uma exclua a outra.",
+      "reviewEvidence": "Cotejo editorial com Programação temporal do artigo 90 na base 9a0d80b6, com conferência independente da aritmética dos casos numéricos. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Manter inserções toda semana e aumentar a intensidade na semana que antecede uma audiência combina presença contínua e reforço pontual.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-economia-por-contato-e-cobertura",
@@ -30913,10 +30925,12 @@
         "path": "3 - Materias/Comunicacao/91 - cronograma de campanha sequencia e dependencias.md",
         "section": "Estrutura interna: atividade, duração, marco, prazo e dependência"
       },
-      "statement": "A linha de base do cronograma é a versão aprovada que serve de referência para comparar datas planejadas e realizadas.",
+      "statement": "A linha de base do cronograma é a versão aprovada do plano, que serve de referência para comparar datas planejadas e realizadas, e uma projeção corrente pode estimar novas datas que divirjam dessa referência.",
       "correctAnswer": "C",
-      "explanation": "A linha de base documenta o plano aprovado. Uma projeção corrente estima as novas datas e pode divergir da referência.",
-      "reviewEvidence": "Cotejo editorial com Estrutura interna: atividade, duração, marco, prazo e dependência do artigo 91 na base 9a0d80b6 e comparação com os casos e exercícios publicados no artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "A linha de base documenta o plano aprovado. Uma projeção corrente estima as novas datas e pode divergir da referência. A linha de base documenta o plano aprovado; a projeção corrente estima o que deve ocorrer.",
+      "reviewEvidence": "Cotejo editorial com Estrutura interna: atividade, duração, marco, prazo e dependência do artigo 91 na base 9a0d80b6 e comparação com os casos e exercícios publicados no artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "A linha de base do cronograma é a versão aprovada que serve de referência para comparar datas planejadas e realizadas.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-predecessora-liberacao",
@@ -30941,10 +30955,12 @@
         "path": "3 - Materias/Comunicacao/91 - cronograma de campanha sequencia e dependencias.md",
         "section": "Dependências: quatro relações usuais"
       },
-      "statement": "Se o envio à emissora depende da conclusão da checagem, a autorização para que a checagem comece já satisfaz a precedência para o envio.",
+      "statement": "Numa relação término–início, o evento que libera a sucessora é o término da predecessora. Assim, se o envio à emissora depende da conclusão da checagem, a autorização para que a checagem comece já satisfaz a precedência para o envio.",
       "correctAnswer": "E",
-      "explanation": "Numa relação término–início, o evento que libera a sucessora é o término da predecessora.",
-      "reviewEvidence": "Cotejo editorial com Dependências: quatro relações usuais do artigo 91 na base 9a0d80b6 e comparação com os casos e exercícios publicados no artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "Numa relação término–início, o evento que libera a sucessora é o término da predecessora. Começar a checagem não a conclui; o envio só é liberado pelo término da checagem.",
+      "reviewEvidence": "Cotejo editorial com Dependências: quatro relações usuais do artigo 91 na base 9a0d80b6 e comparação com os casos e exercícios publicados no artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Se o envio à emissora depende da conclusão da checagem, a autorização para que a checagem comece já satisfaz a precedência para o envio.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-restricao-profissional",
@@ -30969,10 +30985,12 @@
         "path": "3 - Materias/Comunicacao/91 - cronograma de campanha sequencia e dependencias.md",
         "section": "Recursos, aprovações e controle de mudanças"
       },
-      "statement": "Duas peças independentes requerem simultaneamente o único operador de áudio disponível. A ausência de dependência técnica entre elas não basta para confirmar que o cronograma é exequível.",
+      "statement": "Duas peças tecnicamente independentes requerem simultaneamente o único operador de áudio disponível. A capacidade do recurso também limita o paralelismo, de modo que a ausência de dependência técnica entre as peças não basta para confirmar que o cronograma é exequível.",
       "correctAnswer": "C",
-      "explanation": "A capacidade do recurso também limita o paralelismo. É preciso escalonar o trabalho ou ampliar a disponibilidade.",
-      "reviewEvidence": "Cotejo editorial com Recursos, aprovações e controle de mudanças do artigo 91 na base 9a0d80b6 e comparação com os casos e exercícios publicados no artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "A capacidade do recurso também limita o paralelismo. É preciso escalonar o trabalho ou ampliar a disponibilidade. É preciso escalonar o trabalho ou ampliar a disponibilidade do recurso.",
+      "reviewEvidence": "Cotejo editorial com Recursos, aprovações e controle de mudanças do artigo 91 na base 9a0d80b6 e comparação com os casos e exercícios publicados no artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Duas peças independentes requerem simultaneamente o único operador de áudio disponível. A ausência de dependência técnica entre elas não basta para confirmar que o cronograma é exequível.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-barras-e-dependencia",
@@ -31081,10 +31099,12 @@
         "path": "3 - Materias/Comunicacao/91 - cronograma de campanha sequencia e dependencias.md",
         "section": "Cronograma de produção versus programação de mídia"
       },
-      "statement": "Uma peça pode ser produzida dentro do prazo interno e perder a estreia se esse prazo cair depois do fechamento do veículo.",
+      "statement": "O cronograma precisa ligar a entrega ao limite externo de aceitação do veículo. Por isso, uma peça pode ser produzida dentro do prazo interno e perder a estreia se esse prazo cair depois do fechamento do veículo.",
       "correctAnswer": "C",
-      "explanation": "O cronograma precisa ligar a entrega ao limite externo de aceitação. Cumprir a data interna não resolve a incompatibilidade entre as duas datas.",
-      "reviewEvidence": "Cotejo editorial com Cronograma de produção versus programação de mídia do artigo 91 na base 9a0d80b6 e comparação com os casos e exercícios publicados no artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "O cronograma precisa ligar a entrega ao limite externo de aceitação. Cumprir a data interna não resolve a incompatibilidade entre as duas datas. Cumprir a data interna não resolve a incompatibilidade com o limite externo.",
+      "reviewEvidence": "Cotejo editorial com Cronograma de produção versus programação de mídia do artigo 91 na base 9a0d80b6 e comparação com os casos e exercícios publicados no artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Uma peça pode ser produzida dentro do prazo interno e perder a estreia se esse prazo cair depois do fechamento do veículo.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-convergencia-e-novo-gargalo",
@@ -31197,10 +31217,12 @@
         "path": "3 - Materias/Comunicacao/92 - producao de campanha fluxo aprovacao e controle.md",
         "section": "Acessibilidade como requisito de produção"
       },
-      "statement": "Em um vídeo sem indicação visual de encerramento, se uma sirene informa o término de uma votação, a revisão da legenda deve verificar se essa informação sonora foi representada.",
+      "statement": "Quando o som veicula informação essencial, transcrever apenas as falas pode deixar o destinatário sem parte do conteúdo. Assim, em um vídeo sem indicação visual de encerramento de votação, se uma sirene informa o término, a revisão da legenda deve verificar se essa informação sonora foi representada.",
       "correctAnswer": "C",
-      "explanation": "Quando o som veicula informação essencial, transcrever apenas as falas pode deixar o destinatário sem parte do conteúdo.",
-      "reviewEvidence": "Cotejo editorial com Acessibilidade como requisito de produção do artigo 92 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "Quando o som veicula informação essencial, transcrever apenas as falas pode deixar o destinatário sem parte do conteúdo. A legenda acessível representa também os sons que carregam informação essencial.",
+      "reviewEvidence": "Cotejo editorial com Acessibilidade como requisito de produção do artigo 92 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Em um vídeo sem indicação visual de encerramento, se uma sirene informa o término de uma votação, a revisão da legenda deve verificar se essa informação sonora foi representada.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-nome-de-arquivo-e-identidade",
@@ -31255,10 +31277,12 @@
         "path": "3 - Materias/Comunicacao/92 - producao de campanha fluxo aprovacao e controle.md",
         "section": "Controle de versões e alterações"
       },
-      "statement": "Duas emissoras recebem arquivos com o mesmo conteúdo, mas codificados separadamente. Para comprovar qual versão foi entregue a cada emissora, basta registrar a aprovação do roteiro comum.",
+      "statement": "O roteiro aprovado identifica o conteúdo previsto, mas o controle de entrega precisa identificar o arquivo específico e o destinatário. Assim, quando duas emissoras recebem arquivos de mesmo conteúdo, codificados separadamente, basta registrar a aprovação do roteiro comum para comprovar qual versão foi entregue a cada uma.",
       "correctAnswer": "E",
-      "explanation": "O roteiro aprovado identifica o conteúdo previsto. O controle de entrega precisa identificar o arquivo específico e o destinatário, pois codificações e entregas são eventos distintos.",
-      "reviewEvidence": "Cotejo editorial com Controle de versões e alterações do artigo 92 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "O roteiro aprovado identifica o conteúdo previsto. O controle de entrega precisa identificar o arquivo específico e o destinatário, pois codificações e entregas são eventos distintos. Codificações e entregas são eventos distintos; o roteiro comum não identifica o arquivo nem o destinatário.",
+      "reviewEvidence": "Cotejo editorial com Controle de versões e alterações do artigo 92 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Duas emissoras recebem arquivos com o mesmo conteúdo, mas codificados separadamente. Para comprovar qual versão foi entregue a cada emissora, basta registrar a aprovação do roteiro comum.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-nota-de-entrega-e-veiculacao",
@@ -31283,10 +31307,12 @@
         "path": "3 - Materias/Comunicacao/92 - producao de campanha fluxo aprovacao e controle.md",
         "section": "Evidências de execução versus efeitos da campanha"
       },
-      "statement": "O aceite formal do arquivo final e sua conformidade com as especificações bastam para demonstrar que o vídeo foi veiculado na janela contratada.",
+      "statement": "O aceite formal do arquivo final e sua conformidade com as especificações sustentam a entrega técnica. Por isso, esses documentos bastam para demonstrar que o vídeo foi veiculado na janela contratada, sem necessidade de registro datado de exibição.",
       "correctAnswer": "E",
-      "explanation": "Esses documentos sustentam a entrega técnica. A veiculação na janela requer evidência própria, como registro datado de exibição.",
-      "reviewEvidence": "Cotejo editorial com Evidências de execução versus efeitos da campanha do artigo 92 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "Esses documentos sustentam a entrega técnica. A veiculação na janela requer evidência própria, como registro datado de exibição. A veiculação na janela requer evidência própria, como registro datado de exibição.",
+      "reviewEvidence": "Cotejo editorial com Evidências de execução versus efeitos da campanha do artigo 92 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "O aceite formal do arquivo final e sua conformidade com as especificações bastam para demonstrar que o vídeo foi veiculado na janela contratada.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-checagem-apos-exportacao",
@@ -31311,10 +31337,12 @@
         "path": "3 - Materias/Comunicacao/92 - producao de campanha fluxo aprovacao e controle.md",
         "section": "Controle de versões e alterações"
       },
-      "statement": "Mesmo após a conferência da legenda no projeto de edição, é pertinente verificar a versão exportada quando a conversão pode alterar a sincronização.",
+      "statement": "A checagem da legenda no projeto de edição não verifica o efeito da exportação. Por isso, mesmo após a conferência no projeto, é pertinente verificar a versão exportada quando a conversão pode alterar a sincronização, pois a conformidade deve alcançar o arquivo distribuído.",
       "correctAnswer": "C",
-      "explanation": "A checagem do projeto não verifica o efeito da exportação. A conformidade deve alcançar o arquivo distribuído.",
-      "reviewEvidence": "Cotejo editorial com Controle de versões e alterações do artigo 92 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "A checagem do projeto não verifica o efeito da exportação. A conformidade deve alcançar o arquivo distribuído. O que o público recebe é o arquivo exportado.",
+      "reviewEvidence": "Cotejo editorial com Controle de versões e alterações do artigo 92 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Mesmo após a conferência da legenda no projeto de edição, é pertinente verificar a versão exportada quando a conversão pode alterar a sincronização.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-versao-execucao-efeito",
@@ -31395,10 +31423,12 @@
         "path": "3 - Materias/Comunicacao/93 - redacao publicitaria textos formatos e adequacao ao meio.md",
         "section": "Técnica: clareza, concisão, precisão e hierarquia"
       },
-      "statement": "Trocar “Inscrições abertas até as 18h de terça-feira” por “Inscrições abertas até terça-feira” preserva a precisão do prazo porque mantém a data de encerramento.",
+      "statement": "A hora-limite integra a precisão de um prazo. Por isso, trocar “Inscrições abertas até as 18h de terça-feira” por “Inscrições abertas até terça-feira” preserva a precisão do prazo, porque mantém a data de encerramento.",
       "correctAnswer": "E",
-      "explanation": "A substituição omite a hora-limite. Uma pessoa pode interpretar que ainda consegue se inscrever depois das 18h.",
-      "reviewEvidence": "Cotejo editorial com Técnica: clareza, concisão, precisão e hierarquia do artigo 93 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "A substituição omite a hora-limite. Uma pessoa pode interpretar que ainda consegue se inscrever depois das 18h. A substituição omite a hora-limite: uma pessoa pode julgar que ainda consegue se inscrever depois das 18h.",
+      "reviewEvidence": "Cotejo editorial com Técnica: clareza, concisão, precisão e hierarquia do artigo 93 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Trocar “Inscrições abertas até as 18h de terça-feira” por “Inscrições abertas até terça-feira” preserva a precisão do prazo porque mantém a data de encerramento.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-referencia-auditiva",
@@ -31451,10 +31481,12 @@
         "path": "3 - Materias/Comunicacao/93 - redacao publicitaria textos formatos e adequacao ao meio.md",
         "section": "Técnica de adaptação: transcriação e consistência"
       },
-      "statement": "Se as vagas são reservadas a inscritos previamente, uma versão para rede social pode afirmar “qualquer pessoa pode comparecer sem inscrição” por manter o tema da peça original.",
+      "statement": "Adaptar a forma de uma peça não autoriza alterar as condições de acesso. Assim, se as vagas são reservadas a inscritos previamente, uma versão para rede social pode afirmar “qualquer pessoa pode comparecer sem inscrição”, por manter o tema da peça original.",
       "correctAnswer": "E",
-      "explanation": "Adaptar a forma não autoriza alterar as condições de acesso. O texto proposto muda a elegibilidade.",
-      "reviewEvidence": "Cotejo editorial com Técnica de adaptação: transcriação e consistência do artigo 93 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3."
+      "explanation": "Adaptar a forma não autoriza alterar as condições de acesso. O texto proposto muda a elegibilidade. O texto proposto muda a elegibilidade, o que a adaptação de forma não permite.",
+      "reviewEvidence": "Cotejo editorial com Técnica de adaptação: transcriação e consistência do artigo 93 na base 9a0d80b6 e comparação com os exercícios do artigo. Lote 001: cotejo dos mecanismos com os exercícios dos artigos de referência, triagem lexical no banco e nos itens numerados do catálogo e teste de contrato de sessão v3.",
+      "enunciadoAnterior": "Se as vagas são reservadas a inscritos previamente, uma versão para rede social pode afirmar “qualquer pessoa pode comparecer sem inscrição” por manter o tema da peça original.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-teste-de-execucao",

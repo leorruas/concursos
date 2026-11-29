@@ -1,0 +1,308 @@
+[
+  {
+    "id": "cam-nov29f-sistemas-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas de governo",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d7b3e591a46c82f0",
+    "section": "Presidencialismo: separação de origem e sobrevivência dos poderes",
+    "theoryRefs": [
+      "article:art-d7b3e591a46c82f0#Presidencialismo: separação de origem e sobrevivência dos poderes"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/18 - sistemas de governo presidencialismo e parlamentarismo.md",
+      "section": "Presidencialismo: separação de origem e sobrevivência dos poderes"
+    },
+    "conceptId": "presidencialismo-eleicao-indireta",
+    "mechanism": "mandato-fixo-independe-de-confianca",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "No País X, o presidente, eleito pelo Parlamento para mandato fixo de cinco anos, exerce as chefias de Estado e de governo e nomeia e exonera os ministros. O Parlamento não pode derrubá-lo por voto político de desconfiança, mas pode alterar as propostas do Executivo e fiscalizar os ministros. No País Y, o rei é chefe de Estado, e o primeiro-ministro, chefe de governo, depende da confiança do Parlamento para permanecer no cargo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO País X é parlamentarista, pois seu presidente é escolhido pelo Parlamento.",
+    "correctAnswer": "E",
+    "explanation": "O que define o presidencialismo é o mandato do chefe do Executivo com duração fixa, independente de voto de confiança parlamentar, e a eleição popular direta não é requisito técnico universal. No País X o presidente é chefe de governo, tem mandato fixo e não pode ser derrubado por desconfiança política, logo o sistema é presidencialista, ainda que a escolha seja indireta. Se o Parlamento pudesse destituí-lo por voto político, o sistema seria parlamentar ou semipresidencial.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29f-sistemas"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29f-sistemas-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas de governo",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d7b3e591a46c82f0",
+    "section": "Presidencialismo: separação de origem e sobrevivência dos poderes",
+    "theoryRefs": [
+      "article:art-d7b3e591a46c82f0#Presidencialismo: separação de origem e sobrevivência dos poderes"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/18 - sistemas de governo presidencialismo e parlamentarismo.md",
+      "section": "Presidencialismo: separação de origem e sobrevivência dos poderes"
+    },
+    "conceptId": "presidencialismo-cooperacao-nao-e-parlamentarismo",
+    "mechanism": "alterar-propostas-e-fiscalizar",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "No País X, o presidente, eleito pelo Parlamento para mandato fixo de cinco anos, exerce as chefias de Estado e de governo e nomeia e exonera os ministros. O Parlamento não pode derrubá-lo por voto político de desconfiança, mas pode alterar as propostas do Executivo e fiscalizar os ministros. No País Y, o rei é chefe de Estado, e o primeiro-ministro, chefe de governo, depende da confiança do Parlamento para permanecer no cargo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO fato de o Parlamento do País X alterar as propostas do Executivo e fiscalizar os ministros não converte o arranjo em parlamentarismo.",
+    "correctAnswer": "C",
+    "explanation": "Presidencialismo não é ausência de cooperação: o Legislativo pode votar, alterar proposições e fiscalizar ministros sem que o governo dependa de sua confiança para sobreviver. O critério do parlamentarismo é a dependência do gabinete da confiança legislativa. Se o Parlamento pudesse destituir o governo por perda de confiança, o quadro seria outro.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29f-sistemas"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29f-sistemas-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas de governo",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d7b3e591a46c82f0",
+    "section": "A matriz de quatro classificações: impedir transposições",
+    "theoryRefs": [
+      "article:art-d7b3e591a46c82f0#A matriz de quatro classificações: impedir transposições"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/18 - sistemas de governo presidencialismo e parlamentarismo.md",
+      "section": "A matriz de quatro classificações: impedir transposições"
+    },
+    "conceptId": "forma-de-governo-versus-sistema-de-governo",
+    "mechanism": "monarquia-parlamentar-democratica",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "No País X, o presidente, eleito pelo Parlamento para mandato fixo de cinco anos, exerce as chefias de Estado e de governo e nomeia e exonera os ministros. O Parlamento não pode derrubá-lo por voto político de desconfiança, mas pode alterar as propostas do Executivo e fiscalizar os ministros. No País Y, o rei é chefe de Estado, e o primeiro-ministro, chefe de governo, depende da confiança do Parlamento para permanecer no cargo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA monarquia do País Y não é, por si só, incompatível com um sistema parlamentarista nem com um regime democrático.",
+    "correctAnswer": "C",
+    "explanation": "Forma de governo (monarquia ou república), sistema de governo (parlamentarismo ou presidencialismo) e regime político (democracia ou autoritarismo) são dimensões diferentes. Uma monarquia parlamentar pode ser democrática, como Y: o rei é chefe de Estado, e o primeiro-ministro responde ao Parlamento. A confusão provável é associar monarquia a autoritarismo ou república a presidencialismo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29f-sistemas"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29f-sistemas-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas de governo",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d7b3e591a46c82f0",
+    "section": "Parlamentarismo: confiança legislativa e responsabilidade do gabinete",
+    "theoryRefs": [
+      "article:art-d7b3e591a46c82f0#Parlamentarismo: confiança legislativa e responsabilidade do gabinete"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/18 - sistemas de governo presidencialismo e parlamentarismo.md",
+      "section": "Parlamentarismo: confiança legislativa e responsabilidade do gabinete"
+    },
+    "conceptId": "parlamentarismo-queda-do-gabinete",
+    "mechanism": "queda-nao-implica-dissolucao-automatica",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "No País X, o presidente, eleito pelo Parlamento para mandato fixo de cinco anos, exerce as chefias de Estado e de governo e nomeia e exonera os ministros. O Parlamento não pode derrubá-lo por voto político de desconfiança, mas pode alterar as propostas do Executivo e fiscalizar os ministros. No País Y, o rei é chefe de Estado, e o primeiro-ministro, chefe de governo, depende da confiança do Parlamento para permanecer no cargo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo País Y, a queda do primeiro-ministro por perda da confiança do Parlamento implica automaticamente a dissolução do Parlamento e a convocação de novas eleições.",
+    "correctAnswer": "E",
+    "explanation": "A sobrevivência do gabinete depende da confiança legislativa, mas a queda do primeiro-ministro não implica dissolução automática do Parlamento: a legislatura pode seguir e o gabinete ser substituído no seu interior. Em outros contextos, a dissolução e a nova eleição podem integrar a solução do impasse. A afirmação trata como automática uma consequência apenas possível.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29f-sistemas"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29f-governanca-01",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / governança e valor público",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-23fe2441eab94f8d",
+    "section": "Governança × gestão",
+    "theoryRefs": [
+      "article:art-23fe2441eab94f8d#Governança × gestão"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/02 - governanca publica.md",
+      "section": "Governança × gestão"
+    },
+    "conceptId": "governanca-versus-gestao",
+    "mechanism": "prioridade-e-cobranca-sao-governanca",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um órgão federal instituiu comitê de governança. A alta administração definiu como prioridade tornar acessível o portal de serviços, uma equipe técnica organizou os testes e corrigiu a navegação, e indicadores mostraram que parte do público continua excluída, o que levou a direção a redefinir prioridades e a cobrar a correção. O órgão conta com forte apoio parlamentar para aprovar suas políticas, e o comitê discutiu a ordem em que aplicaria as diretrizes do art. 4º do Decreto nº 9.203/2017.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA definição da prioridade e a cobrança de correção pela direção são funções de governança, enquanto organizar os testes e corrigir a navegação são atividades de gestão.",
+    "correctAnswer": "C",
+    "explanation": "Governança escolhe prioridades e limites, acompanha riscos e resultados e decide quando mudar a direção; gestão planeja processos, distribui recursos e conduz a execução. Definir a prioridade e cobrar a correção cabem à direção, e testar e corrigir a navegação cabe à equipe. Se a direção passasse a executar diretamente as rotinas de teste, estaria deslocando uma função de gestão.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29f-governanca"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29f-governanca-02",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / governança e valor público",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-23fe2441eab94f8d",
+    "section": "Valor público",
+    "theoryRefs": [
+      "article:art-23fe2441eab94f8d#Valor público"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/02 - governanca publica.md",
+      "section": "Valor público"
+    },
+    "conceptId": "valor-publico-entrega-versus-resultado",
+    "mechanism": "tarefas-concluidas-nao-provam-beneficio",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um órgão federal instituiu comitê de governança. A alta administração definiu como prioridade tornar acessível o portal de serviços, uma equipe técnica organizou os testes e corrigiu a navegação, e indicadores mostraram que parte do público continua excluída, o que levou a direção a redefinir prioridades e a cobrar a correção. O órgão conta com forte apoio parlamentar para aprovar suas políticas, e o comitê discutiu a ordem em que aplicaria as diretrizes do art. 4º do Decreto nº 9.203/2017.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a equipe concluiu todas as tarefas do plano de acessibilidade, está comprovado que o portal gerou valor público para os cidadãos.",
+    "correctAnswer": "E",
+    "explanation": "Valor público pergunta que benefício foi gerado, para quem e com que efeito (Decreto nº 9.203/2017, art. 2º, II). Tarefas concluídas são entregas, e os indicadores mostram que parte do público segue excluída. Medir tarefas, isoladamente, não prova benefício à população. Se os indicadores mostrassem o acesso efetivo do público-alvo, a conclusão seria diferente.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29f-governanca"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29f-governanca-03",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / governança e valor público",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-23fe2441eab94f8d",
+    "section": "Governança × governabilidade",
+    "theoryRefs": [
+      "article:art-23fe2441eab94f8d#Governança × governabilidade"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/02 - governanca publica.md",
+      "section": "Governança × governabilidade"
+    },
+    "conceptId": "governanca-versus-governabilidade",
+    "mechanism": "apoio-politico-nao-substitui-prestacao-de-contas",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um órgão federal instituiu comitê de governança. A alta administração definiu como prioridade tornar acessível o portal de serviços, uma equipe técnica organizou os testes e corrigiu a navegação, e indicadores mostraram que parte do público continua excluída, o que levou a direção a redefinir prioridades e a cobrar a correção. O órgão conta com forte apoio parlamentar para aprovar suas políticas, e o comitê discutiu a ordem em que aplicaria as diretrizes do art. 4º do Decreto nº 9.203/2017.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEm razão do forte apoio parlamentar de que dispõe, o órgão fica dispensado de mecanismos de prestação de contas, pois governabilidade e governança têm o mesmo conteúdo.",
+    "correctAnswer": "E",
+    "explanation": "Governabilidade trata das condições políticas para governar, como apoio legislativo e legitimidade; governança trata dos mecanismos para dirigir, monitorar e responsabilizar a organização. Ter sustentação política não substitui a prestação de contas, e as duas noções não se confundem. Se faltasse apoio parlamentar, a governança continuaria exigindo prestação de contas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29f-governanca"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29f-governanca-04",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / governança e valor público",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-23fe2441eab94f8d",
+    "section": "Diretrizes do art. 4º: transformar princípios em decisões",
+    "theoryRefs": [
+      "article:art-23fe2441eab94f8d#Diretrizes do art. 4º: transformar princípios em decisões"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/02 - governanca publica.md",
+      "section": "Diretrizes do art. 4º: transformar princípios em decisões"
+    },
+    "conceptId": "decreto-9203-diretrizes-prevenir-desvios",
+    "mechanism": "condutas-e-controles-baseados-em-riscos",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um órgão federal instituiu comitê de governança. A alta administração definiu como prioridade tornar acessível o portal de serviços, uma equipe técnica organizou os testes e corrigiu a navegação, e indicadores mostraram que parte do público continua excluída, o que levou a direção a redefinir prioridades e a cobrar a correção. O órgão conta com forte apoio parlamentar para aprovar suas políticas, e o comitê discutiu a ordem em que aplicaria as diretrizes do art. 4º do Decreto nº 9.203/2017.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA promoção da conduta da alta administração e dos controles internos baseados em risco integram as diretrizes do art. 4º voltadas a prevenir desvios.",
+    "correctAnswer": "C",
+    "explanation": "O art. 4º do Decreto nº 9.203/2017 reúne onze diretrizes, e as dos incisos V e VI tratam de prevenir desvios: promover a conduta da alta administração e implementar controles internos baseados na gestão de riscos. Já as de produzir resultados, coordenar organizações e decidir com evidências são outros conjuntos. Se o item citasse a simplificação de serviços, seria outro grupo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29f-governanca"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29f-governanca-05",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "subjectName": "Administração Pública e Governança",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / governança e valor público",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-23fe2441eab94f8d",
+    "section": "Diretrizes do art. 4º: transformar princípios em decisões",
+    "theoryRefs": [
+      "article:art-23fe2441eab94f8d#Diretrizes do art. 4º: transformar princípios em decisões"
+    ],
+    "source": {
+      "path": "3 - Materias/Administracao Publica/02 - governanca publica.md",
+      "section": "Diretrizes do art. 4º: transformar princípios em decisões"
+    },
+    "conceptId": "decreto-9203-diretrizes-nao-sao-sequencia",
+    "mechanism": "diretrizes-simultaneas",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um órgão federal instituiu comitê de governança. A alta administração definiu como prioridade tornar acessível o portal de serviços, uma equipe técnica organizou os testes e corrigiu a navegação, e indicadores mostraram que parte do público continua excluída, o que levou a direção a redefinir prioridades e a cobrar a correção. O órgão conta com forte apoio parlamentar para aprovar suas políticas, e o comitê discutiu a ordem em que aplicaria as diretrizes do art. 4º do Decreto nº 9.203/2017.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs onze diretrizes do art. 4º constituem fases cronológicas obrigatórias, que o comitê deve aplicar uma após a outra.",
+    "correctAnswer": "E",
+    "explanation": "As diretrizes do art. 4º funcionam de modo simultâneo, conforme as competências do órgão, e não são onze fases de uma sequência cronológica. O comitê escolhe como articulá-las. Se a norma fixasse etapas sucessivas, a afirmação estaria correta, mas ela não fixa.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29f-governanca"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  }
+]

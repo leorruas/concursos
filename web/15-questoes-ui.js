@@ -690,8 +690,8 @@ function exportJson(){
  if(!session)return;const obj={...session,answers:session.answers.map(({synced,...a})=>a)},u=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'})),a=elem('a');a.href=u;a.download='bateria-'+session.concursoId+'-'+session.id+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1500);
 }
 function showSyncLogin(message,label='Entrar com GitHub para sincronizar'){
- const link=$('qs-login'),returnPath=location.pathname+location.search||'/questoes.html';
- link.href='/v1/login/github?return='+encodeURIComponent(returnPath);link.textContent=label;
+ const link=$('qs-login');
+ link.href=WORKER+'/v1/login/github?return=%2Fquestoes.html';link.textContent=label;
  toggle('qs-login',true);toggle('qs-sync-retry',false);$('qs-sync').textContent=message;
 }
 function pendingQuizAnswers(){
@@ -704,8 +704,8 @@ function showSyncFailure(error,count){
   return;
  }
  $('qs-sync').textContent=count+' resposta(s) continuam salvas neste navegador. Sincronização pendente: '+error.message+'.';
- const link=$('qs-login'),returnPath=location.pathname+location.search||'/questoes.html';
- link.href='/v1/login/github?return='+encodeURIComponent(returnPath);
+ const link=$('qs-login');
+ link.href=WORKER+'/v1/login/github?return=%2Fquestoes.html';
  link.textContent='Tentar login GitHub';
  toggle('qs-login',true);
  toggle('qs-sync-retry',true);
@@ -718,10 +718,10 @@ async function postQuizAttempts(attempts){
  try{localStorage.setItem('concursos-quiz-sincronizado',String(Date.now()));}catch{}
 }
 async function auth(){
- const link=$('qs-login'),returnPath=location.pathname+location.search||'/questoes.html';
- link.href='/v1/login/github?return='+encodeURIComponent(returnPath);
- link.textContent='Renovar sessão GitHub';
- toggle('qs-login',!privateOrigin);
+ const link=$('qs-login');
+ link.href=WORKER+'/v1/login/github?return=%2Fquestoes.html';
+ link.textContent=privateOrigin?'Renovar sessão GitHub':'Abrir ambiente autenticado';
+ toggle('qs-login',true);
  if(!privateOrigin){$('qs-sync').textContent='GitHub Pages: gravação somente neste navegador. Use o ambiente autenticado para sincronizar.';return;}
  try{const r=await fetch('/v1/session',{credentials:'same-origin',cache:'no-store'});loggedIn=r.ok;}catch{loggedIn=false;}
  if(!loggedIn){

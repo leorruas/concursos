@@ -56,8 +56,9 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 .qs-review summary{cursor:pointer}.qs-review p{font-size:.88rem;line-height:1.6;color:var(--muted)}
 .qs-footer{color:var(--muted);font-size:.8rem;border-top:1px solid color-mix(in srgb,var(--text) 20%,transparent);margin-top:60px;padding-top:20px}
 .qs-footer #qs-sync{margin:0}
-.qs-footer #qs-login,.qs-footer #qs-sync-retry{margin-top:10px}
-.qs-footer #qs-login[hidden],.qs-footer #qs-sync-retry[hidden]{display:none}
+.qs-footer #qs-sync-retry{margin-top:10px}
+.study-topbar__links .qs-login-link,.study-topbar__links .qs-login-link:visited{color:var(--accent-blue);border-color:var(--accent-blue-alpha-30);background:var(--accent-blue-alpha-05);font-weight:700;text-transform:none}
+.study-topbar__links .qs-login-link:hover{background:var(--accent-blue-alpha-05);border-color:var(--accent-blue)}
 @media(max-width:640px){.qs-shell{padding:18px}.qs-form{grid-template-columns:1fr}.qs-panel{padding:20px}.qs-hero{padding:38px 0}.qs-stats{grid-template-columns:repeat(2,1fr)}}
 
 .qs-question-attributes{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -301,7 +302,7 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 </head>
 <body class="questoes-page">
 <div class="qs-shell">
-<nav class="study-topbar" data-active="questions" aria-label="Ferramentas de estudo"><a class="study-topbar__brand" data-study-nav="library" href="index.html">concursos <span>• leorruas</span></a><div class="study-topbar__links"><a data-study-nav="library" href="index.html">biblioteca</a><a data-study-nav="glossary" href="index.html#/glossario?concurso=camara-2026">glossário</a><a data-study-nav="flashcards" href="flashcards.html">flashcards</a><a data-study-nav="questions" href="questoes.html">questões</a><a data-study-nav="results" href="resultados.html">meus resultados</a><button type="button" id="qs-theme">modo claro</button></div></nav>
+<nav class="study-topbar" data-active="questions" aria-label="Ferramentas de estudo"><a class="study-topbar__brand" data-study-nav="library" href="index.html">concursos <span>• leorruas</span></a><div class="study-topbar__links"><a data-study-nav="library" href="index.html">biblioteca</a><a data-study-nav="glossary" href="index.html#/glossario?concurso=camara-2026">glossário</a><a data-study-nav="flashcards" href="flashcards.html">flashcards</a><a data-study-nav="questions" href="questoes.html">questões</a><a data-study-nav="results" href="resultados.html">meus resultados</a><a id="qs-login" class="qs-login-link" href="https://concurso-estudo.leoruas.workers.dev/v1/login/github?return=%2Fquestoes.html">Abrir ambiente autenticado</a><button type="button" id="qs-theme">modo claro</button></div></nav>
 <header class="qs-hero"><span class="qs-eyebrow">ESTUDO ATIVO / CONCURSOS</span><h1>questões.</h1><p>Escolha uma bateria ou combine matérias do seu concurso.</p></header>
 <p id="qs-status" role="status" aria-live="polite">Carregando questões…</p>
 <section class="qs-panel" id="qs-recommended" aria-labelledby="qs-recommended-title" hidden>
@@ -389,7 +390,6 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 </section>
 <footer class="qs-footer">
 <p id="qs-sync" role="status" aria-live="polite">Seu histórico não é publicado no repositório de questões.</p>
-<a id="qs-login" class="qs-note" href="https://concurso-estudo.leoruas.workers.dev/questoes.html" hidden>Abrir versão com login GitHub</a>
 <button class="qs-button secondary" id="qs-sync-retry" type="button" hidden>Tentar sincronizar novamente</button>
 </footer>
 </div>

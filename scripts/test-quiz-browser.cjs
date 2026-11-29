@@ -81,7 +81,11 @@ fs.mkdirSync(evidence,{recursive:true});
    await page.locator('#qs-config').waitFor({state:'visible',timeout:10000});
    assert.equal(await page.locator('.qs-archive').count(),0,'arquivo da Dataprev não aparece na interface de questões');
    assert.equal(await page.locator('#qs-concurso option[value="dataprev-2026"]').count(),0,'Dataprev não aparece entre os concursos disponíveis na interface de questões');
-   assert.equal(await page.locator('#qs-login').evaluate(el=>el.closest('#qs-config')===null),true,'login fica acessível fora da configuração durante uma bateria');
+   assert.equal(await page.locator('#qs-login').isVisible(),true,'atalho de login aparece sem rolar a página');
+   assert.equal(await page.locator('#qs-login').evaluate(el=>el.closest('.study-topbar__links')!==null),true,'login fica no topo, fora dos paineis de estudo');
+   const publicLoginUrl=new URL(await page.locator('#qs-login').getAttribute('href'));
+   assert.equal(publicLoginUrl.origin,'https://concurso-estudo.leoruas.workers.dev','a biblioteca pública encaminha ao ambiente autenticado');
+   assert.equal(publicLoginUrl.searchParams.get('return'),'/questoes.html','o login retorna a uma rota autorizada pelo Worker');
    assert.equal(await page.locator('#qs-start').isEnabled(),true,'questões precisam carregar');
    await page.screenshot({path:path.join(evidence,preset.name+'-setup.png'),fullPage:true});
    assert.ok(await page.locator('#qs-concurso option[value="cgu-2026"]').count());
@@ -614,6 +618,8 @@ fs.mkdirSync(evidence,{recursive:true});
    });
    await persistentLoginPage.goto('https://concurso-estudo.leoruas.workers.dev/questoes.html',{waitUntil:'networkidle'});
    await persistentLoginPage.locator('#qs-login').waitFor({state:'visible',timeout:15000});
+   assert.equal(await persistentLoginPage.locator('#qs-login').evaluate(el=>el.closest('.study-topbar__links')!==null),true,
+    'renovação de sessão aparece no topo do ambiente autenticado');
    assert.match(await persistentLoginPage.locator('#qs-login').textContent(),/Renovar sessão GitHub/,
     'a sessão válida mantém uma ação explícita para renová-la');
    await persistentLoginPage.close();

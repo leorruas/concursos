@@ -1,0 +1,352 @@
+[
+  {
+    "id": "cam-nov29exp-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6d8e3f041b9a52c7",
+    "section": "1. Pequeno Expediente e Ordem do Dia: arts. 81 a 86",
+    "theoryRefs": [
+      "article:art-6d8e3f041b9a52c7#1. Pequeno Expediente e Ordem do Dia: arts. 81 a 86"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/25 - regimento camara expedientes ordem do dia e proposicoes artigos 81 a 105.md",
+      "section": "1. Pequeno Expediente e Ordem do Dia: arts. 81 a 86"
+    },
+    "conceptId": "sistemas-eleitorais-pequeno-expediente",
+    "mechanism": "pequeno-expediente",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de expedientes, Ordem do Dia e uso da palavra no Plenário da Câmara (RICD, arts. 81 a 99), julgue os itens a seguir.\n\nNo Pequeno Expediente, os deputados inscritos fazem breves comunicações de até dez minutos, com apartes, e a inscrição, feita na Mesa das 8h às 13h30, pode ser transferida a outro parlamentar da mesma bancada.",
+    "correctAnswer": "E",
+    "explanation": "O art. 81 prevê comunicações de até cinco minutos, sem apartes, e inscrição pessoal e intransferível, das 8h às 13h30. O horário da inscrição está correto; os dez minutos, os apartes e a transferência são os erros. O prazo de dez minutos pertence à janela do art. 82, § 4º.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29exp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29exp-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6d8e3f041b9a52c7",
+    "section": "1. Pequeno Expediente e Ordem do Dia: arts. 81 a 86",
+    "theoryRefs": [
+      "article:art-6d8e3f041b9a52c7#1. Pequeno Expediente e Ordem do Dia: arts. 81 a 86"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/25 - regimento camara expedientes ordem do dia e proposicoes artigos 81 a 105.md",
+      "section": "1. Pequeno Expediente e Ordem do Dia: arts. 81 a 86"
+    },
+    "conceptId": "sistemas-eleitorais-dez-minutos-proposicoes",
+    "mechanism": "dez-minutos-proposicoes",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de expedientes, Ordem do Dia e uso da palavra no Plenário da Câmara (RICD, arts. 81 a 99), julgue os itens a seguir.\n\nEncerrado o Grande Expediente, abre-se o prazo de dez minutos para apresentação de proposições ou solicitação de apoio eletrônico a elas, resumidas à leitura das ementas, prazo que não se confunde com os cinco minutos de cada orador do Pequeno Expediente.",
+    "correctAnswer": "C",
+    "explanation": "Art. 82, § 4º: dez minutos para apresentar proposições ou pedir apoio, com leitura das ementas. O art. 81 trata dos cinco minutos das breves comunicações. As duas partes estão corretas e distinguem os números.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29exp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29exp-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6d8e3f041b9a52c7",
+    "section": "1. Pequeno Expediente e Ordem do Dia: arts. 81 a 86",
+    "theoryRefs": [
+      "article:art-6d8e3f041b9a52c7#1. Pequeno Expediente e Ordem do Dia: arts. 81 a 86"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/25 - regimento camara expedientes ordem do dia e proposicoes artigos 81 a 105.md",
+      "section": "1. Pequeno Expediente e Ordem do Dia: arts. 81 a 86"
+    },
+    "conceptId": "sistemas-eleitorais-obstrucao-legitima",
+    "mechanism": "obstrucao-legitima",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de expedientes, Ordem do Dia e uso da palavra no Plenário da Câmara (RICD, arts. 81 a 99), julgue os itens a seguir.\n\nA ausência de deputado às votações equivale à ausência às sessões para efeitos regimentais, ressalvada a obstrução legítima, que se configura quando o próprio parlamentar declara, individualmente, que faltou por obstrução, sem necessidade de aprovação pela bancada.",
+    "correctAnswer": "E",
+    "explanation": "O art. 82, § 6º, equipara a ausência às votações à ausência às sessões, ressalvada a obstrução legítima aprovada pela bancada ou liderança e comunicada à Mesa. A declaração individual não basta. A primeira parte está correta.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29exp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29exp-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6d8e3f041b9a52c7",
+    "section": "1. Pequeno Expediente e Ordem do Dia: arts. 81 a 86",
+    "theoryRefs": [
+      "article:art-6d8e3f041b9a52c7#1. Pequeno Expediente e Ordem do Dia: arts. 81 a 86"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/25 - regimento camara expedientes ordem do dia e proposicoes artigos 81 a 105.md",
+      "section": "1. Pequeno Expediente e Ordem do Dia: arts. 81 a 86"
+    },
+    "conceptId": "sistemas-eleitorais-ordem-de-apreciacao",
+    "mechanism": "ordem-de-apreciacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de expedientes, Ordem do Dia e uso da palavra no Plenário da Câmara (RICD, arts. 81 a 99), julgue os itens a seguir.\n\nPresente a maioria absoluta dos deputados, a sequência padrão da pauta começa pelas redações finais e prossegue por requerimentos de urgência e requerimentos de comissão sujeitos a votação, podendo ser alterada para posse de deputado, e não se designa Ordem do Dia para a primeira sessão plenária de cada sessão legislativa.",
+    "correctAnswer": "C",
+    "explanation": "Art. 83: redações finais, requerimentos de urgência, requerimentos de comissão, requerimentos de deputados dependentes de votação imediata e demais matérias. A ordem pode ser alterada para posse de deputado. O art. 85, parágrafo único, afasta a Ordem do Dia da primeira sessão plenária da sessão legislativa. As três partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29exp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29exp-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6d8e3f041b9a52c7",
+    "section": "2. Grande Expediente, líderes, Comissão Geral e sessões secretas: arts. 87 a 94",
+    "theoryRefs": [
+      "article:art-6d8e3f041b9a52c7#2. Grande Expediente, líderes, Comissão Geral e sessões secretas: arts. 87 a 94"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/25 - regimento camara expedientes ordem do dia e proposicoes artigos 81 a 105.md",
+      "section": "2. Grande Expediente, líderes, Comissão Geral e sessões secretas: arts. 87 a 94"
+    },
+    "conceptId": "sistemas-eleitorais-grande-expediente",
+    "mechanism": "grande-expediente",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de expedientes, Ordem do Dia e uso da palavra no Plenário da Câmara (RICD, arts. 81 a 99), julgue os itens a seguir.\n\nNo Grande Expediente, cada orador dispõe de vinte e cinco minutos, excluídos os apartes, e cada deputado pode falar até três vezes por semestre, sendo todas as falas obtidas por sorteio eletrônico.",
+    "correctAnswer": "E",
+    "explanation": "Os 25 minutos incluem os apartes, e das três falas por semestre apenas uma é por sorteio; duas dependem de cessão de vaga de outro parlamentar (art. 87). A lista é organizada por sorteio eletrônico, o que torna parcialmente correta a afirmação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29exp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29exp-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6d8e3f041b9a52c7",
+    "section": "2. Grande Expediente, líderes, Comissão Geral e sessões secretas: arts. 87 a 94",
+    "theoryRefs": [
+      "article:art-6d8e3f041b9a52c7#2. Grande Expediente, líderes, Comissão Geral e sessões secretas: arts. 87 a 94"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/25 - regimento camara expedientes ordem do dia e proposicoes artigos 81 a 105.md",
+      "section": "2. Grande Expediente, líderes, Comissão Geral e sessões secretas: arts. 87 a 94"
+    },
+    "conceptId": "sistemas-eleitorais-comissao-geral",
+    "mechanism": "comissao-geral",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de expedientes, Ordem do Dia e uso da palavra no Plenário da Câmara (RICD, arts. 81 a 99), julgue os itens a seguir.\n\nA sessão plenária pode ser transformada em Comissão Geral para debate de matéria relevante, discussão de projeto de iniciativa popular ou comparecimento de Ministro de Estado, e, no caso do projeto popular, o signatário ou deputado indicado pelo autor pode falar por trinta minutos sem apartes.",
+    "correctAnswer": "C",
+    "explanation": "Art. 91, incisos e § 2º: a Comissão Geral transforma a sessão plenária, sob direção do Presidente. O signatário do projeto popular fala por 30 minutos sem apartes, o que é participação de quem defende o projeto, não aprovação popular direta da lei. As partes são corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29exp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29exp-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6d8e3f041b9a52c7",
+    "section": "2. Grande Expediente, líderes, Comissão Geral e sessões secretas: arts. 87 a 94",
+    "theoryRefs": [
+      "article:art-6d8e3f041b9a52c7#2. Grande Expediente, líderes, Comissão Geral e sessões secretas: arts. 87 a 94"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/25 - regimento camara expedientes ordem do dia e proposicoes artigos 81 a 105.md",
+      "section": "2. Grande Expediente, líderes, Comissão Geral e sessões secretas: arts. 87 a 94"
+    },
+    "conceptId": "sistemas-eleitorais-sessao-secreta",
+    "mechanism": "sessao-secreta",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de expedientes, Ordem do Dia e uso da palavra no Plenário da Câmara (RICD, arts. 81 a 99), julgue os itens a seguir.\n\nA sessão secreta é convocada automaticamente diante de requerimento escrito subscrito por líder, ao passo que, quando o requerimento é de comissão para assunto de sua competência, depende de deliberação do Plenário.",
+    "correctAnswer": "E",
+    "explanation": "Os papéis estão trocados. A convocação é automática com requerimento de comissão, do Colégio de Líderes ou de um terço dos deputados; depende de deliberação do Plenário quando subscrito por líder ou por um quinto dos deputados (arts. 92 a 94).",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29exp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29exp-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6d8e3f041b9a52c7",
+    "section": "2. Grande Expediente, líderes, Comissão Geral e sessões secretas: arts. 87 a 94",
+    "theoryRefs": [
+      "article:art-6d8e3f041b9a52c7#2. Grande Expediente, líderes, Comissão Geral e sessões secretas: arts. 87 a 94"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/25 - regimento camara expedientes ordem do dia e proposicoes artigos 81 a 105.md",
+      "section": "2. Grande Expediente, líderes, Comissão Geral e sessões secretas: arts. 87 a 94"
+    },
+    "conceptId": "sistemas-eleitorais-comunicacoes-parlamentares",
+    "mechanism": "comunicacoes-parlamentares",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de expedientes, Ordem do Dia e uso da palavra no Plenário da Câmara (RICD, arts. 81 a 99), julgue os itens a seguir.\n\nSe a Ordem do Dia termina antes das 19h ou não há matéria a votar, o Presidente pode conceder a palavra a deputados indicados pelos líderes, alternadamente por partidos e blocos, por até dez minutos cada, o que se distingue das comunicações de liderança, que podem ocorrer em qualquer momento da sessão.",
+    "correctAnswer": "C",
+    "explanation": "Art. 90 trata das Comunicações Parlamentares, com indicação pelos líderes e até dez minutos cada. As Comunicações de Liderança (art. 89) podem ocorrer em qualquer momento da sessão. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29exp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29exp-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6d8e3f041b9a52c7",
+    "section": "3. Questão de ordem, reclamação e ata: arts. 95 a 99",
+    "theoryRefs": [
+      "article:art-6d8e3f041b9a52c7#3. Questão de ordem, reclamação e ata: arts. 95 a 99"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/25 - regimento camara expedientes ordem do dia e proposicoes artigos 81 a 105.md",
+      "section": "3. Questão de ordem, reclamação e ata: arts. 95 a 99"
+    },
+    "conceptId": "sistemas-eleitorais-questao-de-ordem",
+    "mechanism": "questao-de-ordem",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de expedientes, Ordem do Dia e uso da palavra no Plenário da Câmara (RICD, arts. 81 a 99), julgue os itens a seguir.\n\nDurante a Ordem do Dia, cabe questão de ordem sobre qualquer assunto regimental, e o deputado dispõe de cinco minutos para indicar o dispositivo pertinente, podendo repetir a manifestação sobre a mesma questão.",
+    "correctAnswer": "E",
+    "explanation": "Na Ordem do Dia, só cabe questão de ordem diretamente ligada à matéria da pauta, com três minutos e sem repetição sobre a mesma questão, indicando o dispositivo regimental ou constitucional (art. 95).",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29exp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29exp-g1-10",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-6d8e3f041b9a52c7",
+    "section": "3. Questão de ordem, reclamação e ata: arts. 95 a 99",
+    "theoryRefs": [
+      "article:art-6d8e3f041b9a52c7#3. Questão de ordem, reclamação e ata: arts. 95 a 99"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/25 - regimento camara expedientes ordem do dia e proposicoes artigos 81 a 105.md",
+      "section": "3. Questão de ordem, reclamação e ata: arts. 95 a 99"
+    },
+    "conceptId": "sistemas-eleitorais-art-84-revogado",
+    "mechanism": "art-84-revogado",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de expedientes, Ordem do Dia e uso da palavra no Plenário da Câmara (RICD, arts. 81 a 99), julgue os itens a seguir.\n\nA Resolução nº 21/2021 revogou o art. 84 do Regimento Interno, e o art. 66, III, com a mesma resolução, fixou as 16h para o início da Ordem do Dia nas sessões ordinárias, embora o art. 82 ainda conserve a fórmula de 11h ou 16h conforme o caso.",
+    "correctAnswer": "C",
+    "explanation": "A Resolução 21/2021 revogou o art. 84 e deu nova redação ao art. 66, III. O art. 82 conserva a fórmula histórica de 11h ou 16h. Em prova, identifica-se se o enunciado pede o art. 82 ou a organização da sessão ordinária do art. 66. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29exp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

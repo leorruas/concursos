@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29hp-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5d8b14e9c7a320f6",
+    "section": "Império: agrupamentos de elites e mecanismos de poder",
+    "theoryRefs": [
+      "article:art-5d8b14e9c7a320f6#Império: agrupamentos de elites e mecanismos de poder"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/29 - historia dos partidos politicos no brasil.md",
+      "section": "Império: agrupamentos de elites e mecanismos de poder"
+    },
+    "conceptId": "sistemas-eleitorais-liberais-conservadores",
+    "mechanism": "liberais-conservadores",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história dos partidos políticos no Brasil, julgue os itens a seguir.\n\nNo Segundo Reinado, a política reuniu o Partido Liberal e o Partido Conservador, associados a elites e redes de patronagem, e a existência desses dois agrupamentos não implica presidencialismo, sufrágio universal nem bipartidarismo democrático contemporâneo.",
+    "correctAnswer": "C",
+    "explanation": "A dinâmica ocorria em monarquia com Poder Moderador e restrições censitárias, com forte influência do imperador na formação de governos. Dois agrupamentos relevantes não significam um bipartidarismo democrático. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29hp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29hp-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5d8b14e9c7a320f6",
+    "section": "Primeira República: partidos estaduais e federalismo oligárquico",
+    "theoryRefs": [
+      "article:art-5d8b14e9c7a320f6#Primeira República: partidos estaduais e federalismo oligárquico"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/29 - historia dos partidos politicos no brasil.md",
+      "section": "Primeira República: partidos estaduais e federalismo oligárquico"
+    },
+    "conceptId": "sistemas-eleitorais-republicanos-estaduais",
+    "mechanism": "republicanos-estaduais",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história dos partidos políticos no Brasil, julgue os itens a seguir.\n\nNa Primeira República, o protagonismo das elites de São Paulo e de Minas Gerais caracteriza um sistema nacional bipartidário, e o fortalecimento dos estados na federação distribuiu automaticamente a cidadania política.",
+    "correctAnswer": "E",
+    "explanation": "Partidos republicanos estaduais, como PRP e PRM, marcaram as disputas, mas isso não configura bipartidarismo nacional de partidos institucionalizados. O fortalecimento das unidades estaduais não distribuiu automaticamente a cidadania.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29hp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29hp-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5d8b14e9c7a320f6",
+    "section": "Primeira República: partidos estaduais e federalismo oligárquico",
+    "theoryRefs": [
+      "article:art-5d8b14e9c7a320f6#Primeira República: partidos estaduais e federalismo oligárquico"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/29 - historia dos partidos politicos no brasil.md",
+      "section": "Primeira República: partidos estaduais e federalismo oligárquico"
+    },
+    "conceptId": "sistemas-eleitorais-coronelismo-leal",
+    "mechanism": "coronelismo-leal",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história dos partidos políticos no Brasil, julgue os itens a seguir.\n\nPara Victor Nunes Leal, o coronelismo caracteriza as relações entre poder local, dependência e estruturas representativas, e mandonismo, clientelismo, fraude e coronelismo podem aparecer juntos sem constituir categorias idênticas.",
+    "correctAnswer": "C",
+    "explanation": "As categorias se sobrepõem na prática, mas não são sinônimas: coronelismo descreve a relação entre poder local, dependência e estruturas representativas, enquanto mandonismo, clientelismo e fraude são outros fenômenos. A afirmação respeita a distinção conceitual e está correta.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29hp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29hp-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5d8b14e9c7a320f6",
+    "section": "Anos 1930 e Estado Novo: mobilização, ruptura e proibição",
+    "theoryRefs": [
+      "article:art-5d8b14e9c7a320f6#Anos 1930 e Estado Novo: mobilização, ruptura e proibição"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/29 - historia dos partidos politicos no brasil.md",
+      "section": "Anos 1930 e Estado Novo: mobilização, ruptura e proibição"
+    },
+    "conceptId": "sistemas-eleitorais-estado-novo-partidos",
+    "mechanism": "estado-novo-partidos",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história dos partidos políticos no Brasil, julgue os itens a seguir.\n\nO Estado Novo, instituído em 1937, manteve a vida partidária, e o avanço de estruturas administrativas e da legislação trabalhista comprova a abertura partidária do período.",
+    "correctAnswer": "E",
+    "explanation": "O golpe de 1937 fechou as instituições representativas e extinguiu os partidos. Modernização burocrática e legislação trabalhista não são prova de pluralismo; mobilização vinculada ao Estado não equivale a abertura partidária.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29hp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29hp-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5d8b14e9c7a320f6",
+    "section": "1945–1965: o sistema partidário da redemocratização",
+    "theoryRefs": [
+      "article:art-5d8b14e9c7a320f6#1945–1965: o sistema partidário da redemocratização"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/29 - historia dos partidos politicos no brasil.md",
+      "section": "1945–1965: o sistema partidário da redemocratização"
+    },
+    "conceptId": "sistemas-eleitorais-psd-ptb-udn",
+    "mechanism": "psd-ptb-udn",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história dos partidos políticos no Brasil, julgue os itens a seguir.\n\nNo sistema de 1945 a 1965, PSD, PTB e UDN foram protagonistas, mas não os únicos partidos, e PSD e PTB não eram um único partido, ainda que integrassem alianças.",
+    "correctAnswer": "C",
+    "explanation": "A presença de outras legendas, como o PCB histórico, faz parte da compreensão do período, e PSD e PTB eram organizações distintas, com bases e trajetórias próprias, mesmo quando integravam alianças. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29hp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29hp-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5d8b14e9c7a320f6",
+    "section": "1945–1965: o sistema partidário da redemocratização",
+    "theoryRefs": [
+      "article:art-5d8b14e9c7a320f6#1945–1965: o sistema partidário da redemocratização"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/29 - historia dos partidos politicos no brasil.md",
+      "section": "1945–1965: o sistema partidário da redemocratização"
+    },
+    "conceptId": "sistemas-eleitorais-pcb-registro",
+    "mechanism": "pcb-registro",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história dos partidos políticos no Brasil, julgue os itens a seguir.\n\nO Partido Comunista Brasileiro teve registro cancelado em 1947 e, a partir daí, cessou toda atividade política, e a UDN permaneceu continuamente fora de toda composição governamental por seu perfil oposicionista.",
+    "correctAnswer": "E",
+    "explanation": "O PCB teve breve legalidade após o Estado Novo e o registro foi cancelado em 1947, mas manteve atividades políticas sob repressão. O perfil oposicionista central da UDN não elimina aproximações e a participação em ministérios em certas conjunturas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29hp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29hp-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5d8b14e9c7a320f6",
+    "section": "1945–1965: o sistema partidário da redemocratização",
+    "theoryRefs": [
+      "article:art-5d8b14e9c7a320f6#1945–1965: o sistema partidário da redemocratização"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/29 - historia dos partidos politicos no brasil.md",
+      "section": "1945–1965: o sistema partidário da redemocratização"
+    },
+    "conceptId": "sistemas-eleitorais-siglas-repetidas",
+    "mechanism": "siglas-repetidas",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história dos partidos políticos no Brasil, julgue os itens a seguir.\n\nO PSD fundado em 1945 foi extinto em 1965, e o uso da sigla por partido criado décadas depois não comprova continuidade jurídica ou orgânica, devendo o PTB de 1945 também ser distinguido do PTB registrado a partir da reforma de 1979 e 1980.",
+    "correctAnswer": "C",
+    "explanation": "A repetição de siglas não prova continuidade jurídica ou orgânica entre partidos. Para identificar continuidade, examinam-se registro, organização, base e trajetória, e o PTB de 1945 difere do PTB reorganizado após a reforma de 1979. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29hp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29hp-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5d8b14e9c7a320f6",
+    "section": "Regime militar: extinção dos partidos e bipartidarismo controlado",
+    "theoryRefs": [
+      "article:art-5d8b14e9c7a320f6#Regime militar: extinção dos partidos e bipartidarismo controlado"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/29 - historia dos partidos politicos no brasil.md",
+      "section": "Regime militar: extinção dos partidos e bipartidarismo controlado"
+    },
+    "conceptId": "sistemas-eleitorais-ai2-arena-mdb",
+    "mechanism": "ai2-arena-mdb",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história dos partidos políticos no Brasil, julgue os itens a seguir.\n\nO Ato Institucional nº 2, de 27 de outubro de 1965, extinguiu os partidos existentes, e a Arena e o MDB, resultantes do Ato Complementar nº 4, configuravam competição eleitoral plena entre governo e oposição.",
+    "correctAnswer": "E",
+    "explanation": "A primeira parte está correta: o AI-2 extinguiu os partidos e o AC 4 fixou condições para novas organizações. Arena e MDB descrevem governo e oposição sob restrições autoritárias, não competição eleitoral plena; o bipartidarismo foi imposto.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29hp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29hp-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5d8b14e9c7a320f6",
+    "section": "Regime militar: extinção dos partidos e bipartidarismo controlado",
+    "theoryRefs": [
+      "article:art-5d8b14e9c7a320f6#Regime militar: extinção dos partidos e bipartidarismo controlado"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/29 - historia dos partidos politicos no brasil.md",
+      "section": "Regime militar: extinção dos partidos e bipartidarismo controlado"
+    },
+    "conceptId": "sistemas-eleitorais-mdb-origens",
+    "mechanism": "mdb-origens",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de história dos partidos políticos no Brasil, julgue os itens a seguir.\n\nO MDB reuniu políticos de várias origens, inclusive setores provenientes de PSD, PTB e UDN e correntes que atuaram legalmente dentro dos limites do sistema, e a Arena também incorporou políticos de diferentes trajetórias, de modo que a divisão entre as duas legendas não repete simplesmente as de 1945.",
+    "correctAnswer": "C",
+    "explanation": "As duas legendas surgiram de reorganização sob o regime militar, com recrutamento em partidos anteriores. A existência de duas legendas legais não implica competição democrática plena. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29hp-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

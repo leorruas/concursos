@@ -111,7 +111,7 @@ function markSynced(attemptIds){
 
 function shuffle(a){let x=a.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
 function contest(){return data?.contests.find(c=>c.id===$('qs-concurso').value);}
-function available(){const learning=selected('qs-pool')==='aprendizagem';return data?.questions.filter(q=>q.concursoId===contest()?.id&&q.format==='CE'&&!reservedQuestionIds.has(q.id)&&(!q.officialSource||loggedIn)&&(learning?q.learningTrack==='aprendizagem-orcamento-camara-2026':!q.learningTrack))||[];}
+function available(){const learning=selected('qs-pool')==='aprendizagem';return data?.questions.filter(q=>q.concursoId===contest()?.id&&q.format==='CE'&&q.practiceStatus!=='supplemental-post-edital'&&!reservedQuestionIds.has(q.id)&&(!q.officialSource||loggedIn)&&(learning?q.learningTrack==='aprendizagem-orcamento-camara-2026':!q.learningTrack))||[];}
 function answeredQuestionIds(contestId){
  return new Set(storeRead().filter(s=>s.concursoId===contestId).flatMap(s=>(s.answers||[]).map(a=>a.questionId)));
 }
@@ -867,7 +867,7 @@ async function init(){
   data.questions=data.questions.filter(q=>!reservedQuestionIds.has(q.id));
   data.map=new Map(data.questions.map(q=>[q.id,q]));
   for(const q of reservedFromActiveSessions)data.map.set(q.id,q);
-  const generalCount=data.questions.filter(q=>!q.learningTrack).length;
+  const generalCount=data.questions.filter(q=>!q.learningTrack&&q.practiceStatus!=='supplemental-post-edital').length;
   const learningCount=data.questions.filter(q=>q.learningTrack==='aprendizagem-orcamento-camara-2026').length;
   $('qs-pool').options[0].textContent='Banco geral ('+generalCount+')';
   $('qs-pool').options[1].textContent='Aprendizagem: Orçamento, capítulos 1–8 ('+learningCount+')';
@@ -879,7 +879,7 @@ async function init(){
   if(!Array.isArray(chapterCatalog?.contests))throw Error('Formato do catálogo editorial incompatível.');
   await auth();
   const options=data.contests.filter(c=>c.id!=='dataprev-2026').map(c=>{
-   const n=data.questions.filter(q=>q.concursoId===c.id).length;
+   const n=data.questions.filter(q=>q.concursoId===c.id&&q.practiceStatus!=='supplemental-post-edital').length;
    const count=c.id==='cgu-2026'&&!cguCatalogLoaded?n+' públicas':String(n);
    const option=elem('option',c.nome+' ('+count+')');option.value=c.id;return option;
   });

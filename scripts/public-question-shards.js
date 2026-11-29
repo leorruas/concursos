@@ -18,12 +18,14 @@ export function buildPublicQuestionShards(bank){
    groups.set(key,{shardId,questions:[]});
   }
   const group=groups.get(key);shardId=group.shardId;group.questions.push(question);
-  return {id:question.id,concursoId:question.concursoId,subjectId:question.subjectId,
+  const item={id:question.id,concursoId:question.concursoId,subjectId:question.subjectId,
    unitId:question.unitId,format:question.format,estimatedDifficulty:question.estimatedDifficulty??null,shardId};
+  if(question.practiceStatus!==undefined)item.practiceStatus=question.practiceStatus;
+  return item;
  });
  const analysisKeys={id:'i',concursoId:'c',subjectId:'s',unitId:'u',format:'f',estimatedDifficulty:'d',shardId:'h',
   examPart:'p',editalRef:'e',officialEditalCode:'o',articleId:'a',section:'t',conceptId:'n',mechanism:'m',origin:'r',
-  cognitiveOperation:'g',annulled:'x',statementFingerprint:'z'};
+  cognitiveOperation:'g',annulled:'x',statementFingerprint:'z',practiceStatus:'q'};
  const analysisQuestions=bank.questions.map((question,index)=>{
   const item={...questions[index],examPart:question.examPart??null,editalRef:question.editalRef??null,
    officialEditalCode:question.officialEditalCode??null,articleId:question.articleId??null,
@@ -35,7 +37,7 @@ export function buildPublicQuestionShards(bank){
  });
  const shards=[...groups.values()].map(({shardId,questions})=>({shardId,
   text:JSON.stringify({version:1,catalogVersion,shardId,questions})}));
- const analysisText=JSON.stringify({version:1,analysisSchema:1,catalogVersion,contests:bank.contests||[],
+ const analysisText=JSON.stringify({version:1,analysisSchema:2,catalogVersion,contests:bank.contests||[],
   editalUnits:bank.editalUnits||[],questions:analysisQuestions});
  return {catalogVersion,indexText:JSON.stringify({version:1,catalogVersion,
   contests:bank.contests||[],editalUnits:bank.editalUnits||[],questions}),analysisText,shards};

@@ -1,0 +1,24 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Reescrita como caso Cebraspe de itens ainda não respondidos (IDs conferidos no D1); ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-pl-l031-008-retirada-reapresentacao-deliberada",
+      "correctAnswer": "C",
+      "statement": "Um deputado retirou, antes da votação, proposição de sua autoria e pretende reapresentá-la na mesma sessão legislativa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNessa hipótese, a reapresentação na mesma sessão legislativa é possível se o Plenário a autorizar mediante deliberação.",
+      "explanationAppend": "No caso, a reapresentação de proposição retirada depende de autorização do Plenário, que pode concedê-la."
+    },
+    {
+      "id": "cam-orc-l091-003-regionalizacao-dentro-da-acao",
+      "correctAnswer": "C",
+      "statement": "Uma ação orçamentária federal destina recursos à construção de unidades de atendimento em dois estados diferentes.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA mesma ação pode ser desdobrada em dois subtítulos, que distinguem a localização das entregas em cada estado, sem que sejam criadas duas ações distintas.",
+      "explanationAppend": "No caso, o subtítulo detalha a localização dentro da mesma ação orçamentária, e não cria nova ação."
+    },
+    {
+      "id": "cam-const-200-veto-caput-votacao-publicidade",
+      "correctAnswer": "C",
+      "statement": "Ao apreciar veto presidencial a dispositivo de projeto de lei, o Congresso Nacional realizou a votação em sessão conjunta, de forma ostensiva.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Constituição vigente não exige escrutínio secreto para apreciar o veto, de modo que a votação ostensiva é compatível com ela.",
+      "explanationAppend": "No caso, a exigência de voto secreto para apreciar o veto foi suprimida do art. 66, § 4º, e a votação é ostensiva."
+    }
+  ]
+}

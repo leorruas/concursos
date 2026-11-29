@@ -62213,10 +62213,12 @@
         "path": "3 - Materias/Direito Constitucional/25 - regimento camara expedientes ordem do dia e proposicoes artigos 81 a 105.md",
         "section": "4. Proposições: apresentação digital, autoria e destino (arts. 100 a 105)"
       },
-      "statement": "Se uma proposição for retirada, o Plenário pode autorizar sua reapresentação na mesma sessão legislativa.",
+      "statement": "Um deputado retirou, antes da votação, proposição de sua autoria e pretende reapresentá-la na mesma sessão legislativa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNessa hipótese, a reapresentação na mesma sessão legislativa é possível se o Plenário a autorizar mediante deliberação.",
       "correctAnswer": "C",
-      "explanation": "A regra do art. 104, § 4º, do RICD impede reapresentar, na mesma sessão legislativa, proposição retirada. O próprio dispositivo abre uma exceção: o Plenário pode autorizar a reapresentação. Portanto, não basta o autor ou a comissão decidir reapresentá-la; é necessária deliberação do Plenário.",
-      "reviewEvidence": "Revisão editorial por IA em 14/11/2026. RICD, art. 104, § 4º. Critério de julgamento: A vedação de reapresentar a matéria retirada na mesma sessão legislativa admite exceção por deliberação do Plenário. Conferidos subtítulo literal e aderência ao edital. Cotejo de novidade com banco, piloto e exercícios da nota. Dificuldade estimada."
+      "explanation": "A regra do art. 104, § 4º, do RICD impede reapresentar, na mesma sessão legislativa, proposição retirada. O próprio dispositivo abre uma exceção: o Plenário pode autorizar a reapresentação. Portanto, não basta o autor ou a comissão decidir reapresentá-la; é necessária deliberação do Plenário. No caso, a reapresentação de proposição retirada depende de autorização do Plenário, que pode concedê-la.",
+      "reviewEvidence": "Revisão editorial por IA em 14/11/2026. RICD, art. 104, § 4º. Critério de julgamento: A vedação de reapresentar a matéria retirada na mesma sessão legislativa admite exceção por deliberação do Plenário. Conferidos subtítulo literal e aderência ao edital. Cotejo de novidade com banco, piloto e exercícios da nota. Dificuldade estimada.",
+      "enunciadoAnterior": "Se uma proposição for retirada, o Plenário pode autorizar sua reapresentação na mesma sessão legislativa.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-pl-l031-009-arquivamento-retencao-de-parecer",
@@ -68781,10 +68783,12 @@
         "path": "3 - Materias/Orcamento Publico/04b - classificacao da despesa.md",
         "section": "Classificação programática: programa × ação × subtítulo"
       },
-      "statement": "Uma mesma ação orçamentária federal pode ter dois subtítulos para distinguir a localização de suas entregas em estados diferentes.",
+      "statement": "Uma ação orçamentária federal destina recursos à construção de unidades de atendimento em dois estados diferentes.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA mesma ação pode ser desdobrada em dois subtítulos, que distinguem a localização das entregas em cada estado, sem que sejam criadas duas ações distintas.",
       "correctAnswer": "C",
-      "explanation": "A ação pode ser detalhada em subtítulos, que registram recortes como a localização da entrega. Portanto, dois estados podem aparecer em subtítulos distintos da mesma ação sem criar duas ações diferentes. (MTO 2026, item 4.4, estrutura programática.)",
-      "reviewEvidence": "Revisão por IA. Conferência da seção indicada e do MTO, capítulo 4. O subtítulo detalha a ação e pode identificar sua localização. É possível, assim, distinguir as duas programações territoriais dentro da mesma ação. Dificuldade estimada."
+      "explanation": "A ação pode ser detalhada em subtítulos, que registram recortes como a localização da entrega. Portanto, dois estados podem aparecer em subtítulos distintos da mesma ação sem criar duas ações diferentes. (MTO 2026, item 4.4, estrutura programática.) No caso, o subtítulo detalha a localização dentro da mesma ação orçamentária, e não cria nova ação.",
+      "reviewEvidence": "Revisão por IA. Conferência da seção indicada e do MTO, capítulo 4. O subtítulo detalha a ação e pode identificar sua localização. É possível, assim, distinguir as duas programações territoriais dentro da mesma ação. Dificuldade estimada.",
+      "enunciadoAnterior": "Uma mesma ação orçamentária federal pode ter dois subtítulos para distinguir a localização de suas entregas em estados diferentes.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-da-l092-001-assistencia-facultativa-advogado",
@@ -78429,10 +78433,12 @@
         "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
         "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
       },
-      "statement": "A Constituição vigente não exige escrutínio secreto para apreciar veto presidencial.",
+      "statement": "Ao apreciar veto presidencial a dispositivo de projeto de lei, o Congresso Nacional realizou a votação em sessão conjunta, de forma ostensiva.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Constituição vigente não exige escrutínio secreto para apreciar o veto, de modo que a votação ostensiva é compatível com ela.",
       "correctAnswer": "C",
-      "explanation": "**Regra:** após a EC 76/2013, o veto é apreciado em sessão conjunta sem exigência de escrutínio secreto. Para rejeitá-lo, exige-se maioria absoluta separada na Câmara e no Senado. **Aplicação:** a Constituição vigente não manda votar o veto secretamente. **Pegadinha:** não use redação constitucional anterior à emenda; publicidade da votação e quórum de rejeição são pontos distintos. (Constituição, art. 66, § 4º.)",
-      "reviewEvidence": "Constituição Federal, art. 66, § 4º, com redação da EC nº 76/2013 — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Identifica a retirada do sigilo do procedimento constitucional."
+      "explanation": "**Regra:** após a EC 76/2013, o veto é apreciado em sessão conjunta sem exigência de escrutínio secreto. Para rejeitá-lo, exige-se maioria absoluta separada na Câmara e no Senado. **Aplicação:** a Constituição vigente não manda votar o veto secretamente. **Pegadinha:** não use redação constitucional anterior à emenda; publicidade da votação e quórum de rejeição são pontos distintos. (Constituição, art. 66, § 4º.) No caso, a exigência de voto secreto para apreciar o veto foi suprimida do art. 66, § 4º, e a votação é ostensiva.",
+      "reviewEvidence": "Constituição Federal, art. 66, § 4º, com redação da EC nº 76/2013 — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Identifica a retirada do sigilo do procedimento constitucional.",
+      "enunciadoAnterior": "A Constituição vigente não exige escrutínio secreto para apreciar veto presidencial.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-veto-alinea-integral-sem-inciso",

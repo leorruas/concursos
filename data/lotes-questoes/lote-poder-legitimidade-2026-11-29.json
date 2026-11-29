@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29pod-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-81d6f4a2c7e093b5",
+    "section": "Primeira fronteira: influência, poder, autoridade, coerção e dominação",
+    "theoryRefs": [
+      "article:art-81d6f4a2c7e093b5#Primeira fronteira: influência, poder, autoridade, coerção e dominação"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/11 - poder autoridade legitimidade e dominacao.md",
+      "section": "Primeira fronteira: influência, poder, autoridade, coerção e dominação"
+    },
+    "conceptId": "sistemas-eleitorais-autoridade-formal-reconhecida",
+    "mechanism": "autoridade-formal-reconhecida",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de poder, autoridade, legitimidade e dominação, julgue os itens a seguir.\n\nA autoridade formal é a competência atribuída por normas, ao passo que a autoridade reconhecida envolve a efetiva aceitação de sua pretensão de comando, de modo que uma autoridade investida legalmente pode enfrentar resistência e baixa aceitação social.",
+    "correctAnswer": "C",
+    "explanation": "As duas podem ser investigadas separadamente em Ciência Política. Um cargo formal não garante aceitação efetiva, e a obediência sem legitimidade pode decorrer de coerção. Autoridade formal e reconhecida são investigáveis separadamente. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pod-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pod-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-81d6f4a2c7e093b5",
+    "section": "Weber: conceito de poder e dominação",
+    "theoryRefs": [
+      "article:art-81d6f4a2c7e093b5#Weber: conceito de poder e dominação"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/11 - poder autoridade legitimidade e dominacao.md",
+      "section": "Weber: conceito de poder e dominação"
+    },
+    "conceptId": "sistemas-eleitorais-weber-poder-dominacao",
+    "mechanism": "weber-poder-dominacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de poder, autoridade, legitimidade e dominação, julgue os itens a seguir.\n\nEm Weber, o poder é a probabilidade de encontrar obediência a uma ordem com conteúdo determinado, e a dominação é a probabilidade de impor a própria vontade numa relação social, mesmo contra resistência, qualquer que seja o fundamento dessa probabilidade.",
+    "correctAnswer": "E",
+    "explanation": "As definições estão trocadas. Para Weber, poder (Macht) é a probabilidade de impor a própria vontade mesmo contra resistência; dominação (Herrschaft) é a probabilidade de encontrar obediência a uma ordem com conteúdo determinado.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pod-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pod-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-81d6f4a2c7e093b5",
+    "section": "Weber: três tipos puros de dominação legítima",
+    "theoryRefs": [
+      "article:art-81d6f4a2c7e093b5#Weber: três tipos puros de dominação legítima"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/11 - poder autoridade legitimidade e dominacao.md",
+      "section": "Weber: três tipos puros de dominação legítima"
+    },
+    "conceptId": "sistemas-eleitorais-tres-tipos",
+    "mechanism": "tres-tipos",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de poder, autoridade, legitimidade e dominação, julgue os itens a seguir.\n\nOs três tipos puros de dominação legítima em Weber são o tradicional, fundado na validade de tradições estabelecidas, o carismático, fundado na devoção a uma qualidade pessoal extraordinária atribuída ao líder, e o legal-racional, fundado na crença na legalidade de regras instituídas.",
+    "correctAnswer": "C",
+    "explanation": "Tipo ideal é construção analítica que acentua traços para comparação, e não modelo moralmente ideal nem retrato de uma forma pura real. Cada tipo tem seu fundamento de crença na legitimidade. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pod-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pod-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-81d6f4a2c7e093b5",
+    "section": "Dominação carismática",
+    "theoryRefs": [
+      "article:art-81d6f4a2c7e093b5#Dominação carismática"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/11 - poder autoridade legitimidade e dominacao.md",
+      "section": "Dominação carismática"
+    },
+    "conceptId": "sistemas-eleitorais-carisma-popularidade",
+    "mechanism": "carisma-popularidade",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de poder, autoridade, legitimidade e dominação, julgue os itens a seguir.\n\nA popularidade eleitoral, aferida por votos, notoriedade midiática e aprovação em pesquisas, é critério conceitual suficiente para caracterizar a dominação carismática, de modo que toda autoridade eleita dispõe de legitimidade carismática.",
+    "correctAnswer": "E",
+    "explanation": "Carisma não é mera popularidade. O ponto decisivo é a crença dos seguidores na qualidade extraordinária do líder. Uma autoridade eleita pode ter legitimidade legal-racional pelo procedimento eleitoral mesmo sem ser percebida como excepcional.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pod-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pod-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-81d6f4a2c7e093b5",
+    "section": "Dahl: poder como relação de influência observável",
+    "theoryRefs": [
+      "article:art-81d6f4a2c7e093b5#Dahl: poder como relação de influência observável"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/11 - poder autoridade legitimidade e dominacao.md",
+      "section": "Dahl: poder como relação de influência observável"
+    },
+    "conceptId": "sistemas-eleitorais-dahl-poder-relacional",
+    "mechanism": "dahl-poder-relacional",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de poder, autoridade, legitimidade e dominação, julgue os itens a seguir.\n\nEm Dahl, A tem poder sobre B na medida em que consegue levar B a fazer algo que B não faria de outra forma, o que torna a análise observável pela comparação com um cenário contrafactual, embora demonstrar o contrafactual seja empiricamente difícil.",
+    "correctAnswer": "C",
+    "explanation": "O poder é relacional e situado, com agente, influenciado, escopo, meios e grau, conforme The Concept of Power (1957). A comparação com o contrafactual é o que dificulta a demonstração empírica. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pod-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pod-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-81d6f4a2c7e093b5",
+    "section": "Bachrach e Baratz: segunda face do poder",
+    "theoryRefs": [
+      "article:art-81d6f4a2c7e093b5#Bachrach e Baratz: segunda face do poder"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/11 - poder autoridade legitimidade e dominacao.md",
+      "section": "Bachrach e Baratz: segunda face do poder"
+    },
+    "conceptId": "sistemas-eleitorais-segunda-face",
+    "mechanism": "segunda-face",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de poder, autoridade, legitimidade e dominação, julgue os itens a seguir.\n\nSegundo Bachrach e Baratz, o poder se manifesta apenas nas decisões visíveis, como votações e alterações de projeto, e o fato de um assunto não ter sido votado basta, por si só, para provar a segunda face do poder.",
+    "correctAnswer": "E",
+    "explanation": "A segunda face é o controle da agenda e a não decisão: mecanismos que impedem questões de entrar no espaço de deliberação. Não basta observar que um assunto não foi votado; é preciso examinar processos que limitam a entrada ou a consideração do tema.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pod-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pod-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-81d6f4a2c7e093b5",
+    "section": "Steven Lukes: três dimensões do poder",
+    "theoryRefs": [
+      "article:art-81d6f4a2c7e093b5#Steven Lukes: três dimensões do poder"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/11 - poder autoridade legitimidade e dominacao.md",
+      "section": "Steven Lukes: três dimensões do poder"
+    },
+    "conceptId": "sistemas-eleitorais-lukes-terceira",
+    "mechanism": "lukes-terceira",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de poder, autoridade, legitimidade e dominação, julgue os itens a seguir.\n\nNa análise de Lukes, a terceira dimensão do poder diz respeito à formação de interesses, preferências e percepções, inclusive quando não há conflito aberto, mas nem toda concordância deve ser igualada a manipulação comprovada.",
+    "correctAnswer": "C",
+    "explanation": "As três dimensões são decisão, agenda e formação de preferências (Power: A Radical View, 1974). A terceira não é de Dahl, e igualar toda concordância à manipulação comprovada é a armadilha. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pod-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pod-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-81d6f4a2c7e093b5",
+    "section": "Foucault: poder produtivo, relações difusas e disciplina",
+    "theoryRefs": [
+      "article:art-81d6f4a2c7e093b5#Foucault: poder produtivo, relações difusas e disciplina"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/11 - poder autoridade legitimidade e dominacao.md",
+      "section": "Foucault: poder produtivo, relações difusas e disciplina"
+    },
+    "conceptId": "sistemas-eleitorais-foucault-nao-so-repressao",
+    "mechanism": "foucault-nao-so-repressao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de poder, autoridade, legitimidade e dominação, julgue os itens a seguir.\n\nPara Foucault, o poder é propriedade exclusiva dos governantes e atua somente pela proibição e pela repressão, razão pela qual a microfísica do poder significa ausência de Estado e irrelevância das instituições.",
+    "correctAnswer": "E",
+    "explanation": "Foucault desloca o foco para relações de poder que atravessam práticas, saberes, instituições e discursos, e o poder pode produzir comportamentos e categorias. A microfísica não significa ausência do Estado nem irrelevância das instituições.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pod-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pod-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-81d6f4a2c7e093b5",
+    "section": "Arendt: poder coletivo e distinção da violência",
+    "theoryRefs": [
+      "article:art-81d6f4a2c7e093b5#Arendt: poder coletivo e distinção da violência"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/11 - poder autoridade legitimidade e dominacao.md",
+      "section": "Arendt: poder coletivo e distinção da violência"
+    },
+    "conceptId": "sistemas-eleitorais-arendt-agir-em-concerto",
+    "mechanism": "arendt-agir-em-concerto",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de poder, autoridade, legitimidade e dominação, julgue os itens a seguir.\n\nEm Arendt, o poder corresponde à capacidade humana de agir em concerto, sustentada pela ação coletiva, distinguindo-se da violência e do vigor individual, e sua definição não é intercambiável com a de Weber, que enfatiza a imposição da vontade mesmo contra resistência.",
+    "correctAnswer": "C",
+    "explanation": "Uma questão pode oferecer formulação verdadeira de Arendt e atribuí-la a Weber. O poder arendtiano requer um grupo que age e sustenta a ação, e difere do vigor individual e da violência. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pod-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

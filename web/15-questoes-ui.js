@@ -318,6 +318,64 @@ function sharedCasePracticeIds(pool,seen){
  }
  return [...cases.values()].find(ids=>ids.length>=2&&ids.every(id=>!seen.has(id)))||[];
 }
+function cguDiagnosticPlan(questions,seen,mix){
+ const parts={
+  P1:{n:40,subjects:['estado-democracia','sociedade-brasileira','etica-publica','administracao-publica']},
+  P2:{n:40,subjects:['governanca-riscos-integridade','transparencia-ouvidoria','direito-administrativo','evidencias-dados-ia','auditoria-governamental']},
+  P3:{n:90,subjects:['auditoria-governamental','financas-publicas','orcamento-publico','contabilidade-publica','politicas-publicas','contratacoes-transferencias','integridade-responsabilizacao']}
+ };
+ const ids=[],partById={},missing=[],used=new Set();
+ for(const [part,{n,subjects}] of Object.entries(parts)){
+  const groups=subjects.map(subject=>mix(questions.filter(q=>{
+   if(q.subjectId!==subject||seen.has(q.id)||used.has(q.id))return false;
+   const candidates=Object.keys(parts).filter(p=>parts[p].subjects.includes(subject));
+   const inferred=candidates.length===1?candidates[0]:null;
+   return (q.examPart||inferred)===part;
+  })));
+  subjects.forEach((subject,i)=>{if(!groups[i].length)missing.push(part+' / '+subject);});
+  let count=0;
+  while(count<n){
+   let progress=false;
+   for(const group of groups){
+    while(group.length&&used.has(group[0].id))group.shift();
+    if(!group.length)continue;
+    const q=group.shift();ids.push(q.id);partById[q.id]=part;used.add(q.id);count++;progress=true;
+    if(count===n)break;
+   }
+   if(!progress)break;
+  }
+  if(count<n)missing.push(part+': '+count+'/'+n+' itens');
+ }
+ return {ids,partById,missing};
+}
+function cguDiagnosticScore(ids,partById,answers){
+ const totals={P1:{max:40,min:8,weight:1,net:0,answered:0},P2:{max:40,min:12,weight:1,net:0,answered:0},P3:{max:180,min:54,weight:2,net:0,answered:0}};
+ const byId=new Map(answers.map(a=>[a.questionId,a]));
+ for(const id of ids){
+  const t=totals[partById[id]],a=byId.get(id);
+  if(!t||!a)continue;
+  t.answered++;
+  t.net+=a.result==='correct'?t.weight:a.result==='incorrect'?-t.weight:0;
+ }
+ const net=Object.values(totals).reduce((sum,t)=>sum+t.net,0);
+ const complete=ids.length===170&&Object.values(totals).reduce((sum,t)=>sum+t.answered,0)===170;
+ return {totals,net,complete,meetsMinima:complete&&net>=78&&Object.values(totals).every(t=>t.net>=t.min)};
+}
+function offerCguDiagnostic(list,offer,exam){
+ if(exam.id!=='cgu-2026')return;
+ if(!privateOrigin||!loggedIn||!cguCatalogLoaded||!seenByContest.has(exam.id)){
+  list.append(elem('p','Simulado geral CGU: acesse o ambiente autenticado para consultar acervo e histórico.'));
+  return;
+ }
+ const seen=new Set([...answeredQuestionIds(exam.id),...(seenByContest.get(exam.id)||[]),...storeRead().filter(s=>s.concursoId===exam.id).flatMap(s=>s.ids||[])]);
+ const pool=data.questions.filter(q=>q.concursoId===exam.id&&q.format==='CE'&&!q.annulled&&!q.learningTrack&&q.practiceStatus!=='supplemental-post-edital'&&!reservedQuestionIds.has(q.id));
+ const plan=cguDiagnosticPlan(pool,seen,shuffle);
+ if(plan.missing.length){
+  list.append(elem('p','Simulado geral CGU indisponível: faltam questões sem exposição identificada em '+plan.missing.join('; ')+'.'));
+  return;
+ }
+ offer('Simulado geral CGU · diagnóstico','170 itens: P1 40, P2 40, P3 90. Todas as 15 matérias, correção ao final e referência de 5 horas. Distribuição por matéria editorial; dificuldade não calibrada integralmente.',plan.ids,'simulado',{cguGeneralDiagnostic:true,cguPartById:plan.partById});
+}
 function renderSuggestions(review,repeat,weekly){
  const list=$('qs-suggestion-list'), exam=contest();
  list.replaceChildren();
@@ -338,6 +396,7 @@ function renderSuggestions(review,repeat,weekly){
   button.addEventListener('click',()=>start(ids,mode,sessionMeta));
   list.append(button);
  }
+ offerCguDiagnostic(list,offer,exam);
  if(review)offer('Reteste de conceitos vencidos',review.title,review.questionIds,'reteste');
  else if(repeat)offer('Refazer questão anterior',repeat.title,[repeat.repeatQuestionId]);
  if(weekly)offer('Simulado cumulativo da semana',
@@ -492,7 +551,7 @@ async function startAssessment(){
 function start(recommended, directedMode='aprendizagem',sessionMeta={}){
  const directed=Array.isArray(recommended);
  if(!directed&&selected('qs-mode')==='avaliacao'){void startAssessment();return;}
- const n=directed?recommended.length:Number($('qs-count').value);if(!Number.isInteger(n)||n<1||n>100){status('Escolha entre 1 e 100 questões.');return;}
+ const n=directed?recommended.length:Number($('qs-count').value);if(!Number.isInteger(n)||n<1||(n>100&&!(directed&&sessionMeta.cguGeneralDiagnostic===true&&n===170&&contest()?.id==='cgu-2026'))){status('Escolha entre 1 e 100 questões.');return;}
  const scope=selected('qs-scope'), custom=!directed&&scope==='custom';
  const pool=directed?null:eligible();
  const availableCount=directed?n:pool.length;
@@ -504,7 +563,7 @@ function start(recommended, directedMode='aprendizagem',sessionMeta={}){
  const c=contest(),sessionId=sessionMeta.weeklyCumulative
   ?'simulado-cumulativo-'+sessionMeta.weekStart+'-'+recommended.length+'-'+id():id();
  session={version:1,id:sessionId,concursoId:c.id,concursoName:c.nome,directed,mode:directed?directedMode:selected('qs-mode'),scope:directed||custom?'mixed':scope,subjectId:!directed&&selected('qs-scope')==='single'?$('qs-materia').value:null,unitId,questionSelection:!directed&&scope==='single'?(selected('qs-content-filter')||'algorithm'):'algorithm',...sessionMeta,startedAt:new Date().toISOString(),finishedAt:null,ids:directed?recommended:choose(Math.min(n,availableCount),pool),answers:[]};
- storeWrite();toggle('qs-config',false);toggle('qs-play',true);toggle('qs-summary',false);playing(true);render();readingStart();status('Bateria iniciada. Respostas registradas após cada envio.');
+ storeWrite();toggle('qs-config',false);toggle('qs-play',true);toggle('qs-summary',false);playing(true);render();readingStart();status(session.cguGeneralDiagnostic?'Simulado iniciado. Correção ao final; tempo de referência: 5 horas.':'Bateria iniciada. Respostas registradas após cada envio.');
 }
 function question(){return session?.mode==='avaliacao'?session.questions?.[session.answers.length]:data.map.get(session.ids[session.answers.length]);}
 function theory(q){
@@ -524,7 +583,7 @@ function render(){
  if(!session)return;if(session.answers.length>=session.ids.length){void finish();return;}
  const q=question();if(!q){status('Questão indisponível. Encerre esta bateria.');return;}
  $('qs-number').textContent='Questão '+(session.answers.length+1)+' / '+session.ids.length;
- $('qs-context').textContent=(q.examPart||'')+' · '+(q.unitName||q.subjectName||q.subjectId);
+ $('qs-context').textContent=(session.cguPartById?.[q.id]||q.examPart||'')+' · '+(q.unitName||q.subjectName||q.subjectId)+(session.cguGeneralDiagnostic?' · '+Math.floor((Date.now()-Date.parse(session.startedAt))/60000)+' / 300 min':'');
  const levels={'muito-facil':'muito fácil',facil:'fácil',media:'média',dificil:'difícil','muito-dificil':'muito difícil'};
  $('qs-question-difficulty').textContent=q.estimatedDifficulty?'Dificuldade estimada: '+(levels[q.estimatedDifficulty]||q.estimatedDifficulty):'Dificuldade não classificada';
  $('qs-progress-bar').style.width=(100*session.answers.length/session.ids.length)+'%';questionStatement($('qs-statement'),q);
@@ -610,7 +669,7 @@ function answer(ev){
  $('qs-next').textContent=session.answers.length===session.ids.length?'Ver resultado':'Próxima questão';
  // Não deslocar a leitura automaticamente para longe do enunciado.
  $('qs-next').focus({preventScroll:true});
- status('Resposta registrada. '+(session.mode==='avaliacao'?'Correção disponível ao final.':'Confira o comentário junto ao enunciado.'));
+ status('Resposta registrada. '+((session.mode==='avaliacao'||session.mode==='simulado')?'Correção disponível ao final.':'Confira o comentário junto ao enunciado.'));
 }
 async function finish(){
  if(!session||session.finishedAt||session.finishing)return;
@@ -641,7 +700,7 @@ async function finish(){
  if(!session.finishedAt){session.finishedAt=new Date().toISOString();storeWrite();}
  localStorage.removeItem(ACTIVE);toggle('qs-play',false);toggle('qs-config',false);toggle('qs-summary',true);playing(false);
  window.scrollTo({top:0,behavior:'instant'});
- $('qs-result-context').textContent=session.concursoName+' / '+(session.weeklyCumulative?'simulado cumulativo semanal':({aprendizagem:'aprendizagem',reteste:'reteste espaçado',avaliacao:'avaliação independente',simulado:'bateria histórica'}[session.mode]||session.mode));
+ $('qs-result-context').textContent=session.concursoName+' / '+(session.cguGeneralDiagnostic?'simulado geral CGU (diagnóstico)':session.weeklyCumulative?'simulado cumulativo semanal':({aprendizagem:'aprendizagem',reteste:'reteste espaçado',avaliacao:'avaliação independente',simulado:'bateria histórica'}[session.mode]||session.mode));
  const correct=session.answers.filter(a=>a.result==='correct').length;
  const wrong=session.answers.filter(a=>a.result==='incorrect').length;
  const blank=session.answers.filter(a=>a.result==='blank').length;
@@ -655,6 +714,25 @@ async function finish(){
   ?'Pontuação líquida: '+(session.assessmentTotals?.net??(correct-wrong))+' / '+session.answers.length+
    '. A meta de 95% corresponde a 171/180 na prova completa; esta bateria mede apenas o pool reservado.'
   :correct+' de '+session.answers.length+' questões. '+(session.concursoId==='camara-2026'?'Saldo C/E: '+(correct-wrong)+'. ':'')+'Desempenho de aprendizagem, não equivale à nota oficial.';
+ if(session.cguGeneralDiagnostic){
+  const result=cguDiagnosticScore(session.ids,session.cguPartById,session.answers);
+  $('qs-result-percent').textContent=Math.round(100*result.net/260)+'% líquidos';
+  $('qs-score').textContent='Nota líquida: '+result.net+'/260. '+Object.entries(result.totals).map(([part,t])=>part+': '+t.net+'/'+t.max+' (mínimo '+t.min+')').join(' · ')+'. '+(result.complete?(result.meetsMinima?'Atingiu os mínimos objetivos.':'Abaixo de pelo menos um mínimo objetivo.'):'Diagnóstico parcial: '+session.answers.length+'/170 itens registrados.')+' Tempo: '+Math.round((Date.parse(session.finishedAt)-Date.parse(session.startedAt))/60000)+' min. Dificuldade não calibrada integralmente; resultado não estima classificação.';
+  const bySubject=new Map();
+  for(const id of session.ids){
+   const q=data.map.get(id);if(!q)continue;
+   const key=q.subjectId,stat=bySubject.get(key)||{name:q.subjectName||key,total:0,correct:0,wrong:0,blank:0,net:0};
+   stat.total++;const a=session.answers.find(a=>a.questionId===id);
+   if(a?.result==='correct'){stat.correct++;stat.net+=session.cguPartById[id]==='P3'?2:1;}
+   else if(a?.result==='incorrect'){stat.wrong++;stat.net-=session.cguPartById[id]==='P3'?2:1;}
+   else if(a?.result==='blank')stat.blank++;
+   bySubject.set(key,stat);
+  }
+  const root=$('qs-score'),details=elem('div');
+  details.append(elem('strong','Resultado por matéria'));
+  for(const stat of bySubject.values())details.append(elem('p',stat.name+': '+stat.correct+' acertos, '+stat.wrong+' erros, '+stat.blank+' brancos, '+(stat.total-stat.correct-stat.wrong-stat.blank)+' pendentes; saldo '+stat.net+'.'));
+  root.append(details);
+ }
  const difficultyGroups=new Map();
  for(const a of session.answers){
   const q=data.map.get(a.questionId),k=q?.estimatedDifficulty||'sem-classificacao';

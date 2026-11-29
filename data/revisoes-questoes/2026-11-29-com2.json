@@ -1,0 +1,228 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Reescrita como caso Cebraspe de itens de Comunicação ainda não respondidos (IDs conferidos no D1); ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-di-raci-informado",
+      "correctAnswer": "C",
+      "statement": "Em um projeto de comunicação, a coordenação distribui papéis pela matriz RACI e define quem deve ser mantido a par do andamento.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa matriz RACI, o papel informado recebe comunicação sobre o andamento ou a decisão, sem executá-la nem responder por ela.",
+      "explanationAppend": "No caso, o papel informado apenas recebe comunicação."
+    },
+    {
+      "id": "cam-di-agrupamento-funcional-por-especialidade",
+      "correctAnswer": "C",
+      "statement": "Uma agência reúne seus profissionais em equipes de redação, de direção de arte e de mídia, cada uma com sua chefia.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAgrupar os profissionais segundo especialidades, como redação e direção de arte, é compatível com uma estrutura funcional.",
+      "explanationAppend": "No caso, o agrupamento por especialidade caracteriza a estrutura funcional."
+    },
+    {
+      "id": "cam-di-decisao-de-aceite-sem-entrega",
+      "correctAnswer": "E",
+      "statement": "Uma coordenação autorizou o início da criação de uma peça publicitária, cuja entrega ainda não ocorreu.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA autorização para iniciar a criação comprova que a peça já atende aos critérios de aceite definidos para a entrega.",
+      "explanationAppend": "No caso, o aceite depende da entrega e da conferência, e não da autorização para começar."
+    },
+    {
+      "id": "cam-di-competencia-para-alterar-anexo",
+      "correctAnswer": "C",
+      "statement": "Segundo as regras de uma entidade, o Conselho de Ética apura infrações ao Código, e o Conselho Superior cuida dos anexos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO Conselho de Ética julga infrações ao Código, enquanto a alteração dos anexos compete ao Conselho Superior.",
+      "explanationAppend": "No caso, a competência de julgar e a de alterar anexos pertencem a conselhos diferentes."
+    },
+    {
+      "id": "cam-cs-emissao-recepcao-simultaneas",
+      "correctAnswer": "C",
+      "statement": "Em uma conversa entre duas pessoas, cada uma fala e, ao mesmo tempo, interpreta os gestos e as expressões da outra.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo modelo transacional da comunicação, uma pessoa pode emitir e interpretar sinais ao mesmo tempo.",
+      "explanationAppend": "No caso, emissão e recepção ocorrem simultaneamente no modelo transacional."
+    },
+    {
+      "id": "cam-cs-consumo-e-organizacao-da-producao",
+      "correctAnswer": "E",
+      "statement": "Um pesquisador quer examinar a padronização industrial de um catálogo audiovisual e sabe apenas que cada espectador gosta de um título diferente.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEsse dado basta para examinar a padronização industrial do catálogo audiovisual.",
+      "explanationAppend": "No caso, a padronização exige examinar a organização da produção, e não apenas o gosto dos espectadores."
+    },
+    {
+      "id": "cam-cs-simbolo-convencional",
+      "correctAnswer": "C",
+      "statement": "Ao classificar signos pelas categorias de Peirce, um analista examina a relação entre a palavra e o objeto que ela designa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa classificação de Peirce, a relação simbólica pode depender de convenção entre os usuários do signo.",
+      "explanationAppend": "No caso, o símbolo se liga ao objeto por convenção."
+    },
+    {
+      "id": "cam-cs-ritual-e-pressuposto-subjacente",
+      "correctAnswer": "E",
+      "statement": "Um analista observa uma reunião semanal de escuta em um órgão e quer descobrir o pressuposto cultural dos participantes sobre a abertura a críticas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA observação da reunião permite identificar diretamente o pressuposto cultural dos participantes sobre a abertura a críticas.",
+      "explanationAppend": "No caso, o pressuposto é nível subjacente do modelo de Schein e exige interpretação além do ritual observável."
+    },
+    {
+      "id": "cam-cs-publico-interno-nao-uniforme",
+      "correctAnswer": "E",
+      "statement": "Um órgão pretende segmentar seu público interno para planejar a comunicação com os servidores.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA segmentação do público interno pressupõe que todos os servidores tenham a mesma necessidade de informação.",
+      "explanationAppend": "No caso, segmentar é justamente reconhecer necessidades diferentes."
+    },
+    {
+      "id": "cam-cs-arranjo-fisico-como-artefato",
+      "correctAnswer": "C",
+      "statement": "Ao analisar a cultura de um órgão pelo modelo de Schein, um consultor descreve como os postos de trabalho estão dispostos no andar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO arranjo físico dos postos de trabalho é exemplo de artefato observável no modelo de Schein.",
+      "explanationAppend": "No caso, o arranjo físico é artefato, o nível visível da cultura."
+    },
+    {
+      "id": "cam-cs-satisfacao-individual-e-clima-da-equipe",
+      "correctAnswer": "E",
+      "statement": "Em uma entrevista, um único trabalhador de uma equipe relatou estar satisfeito com o ambiente de trabalho.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO relato dessa satisfação comprova que a equipe compartilha um clima favorável.",
+      "explanationAppend": "No caso, o relato de um indivíduo não comprova percepção compartilhada pela equipe."
+    },
+    {
+      "id": "cam-cs-discordancia-com-cobranca-respeitosa",
+      "correctAnswer": "C",
+      "statement": "Em uma equipe, qualquer pessoa pode manifestar objeções a um procedimento, e quem apresenta uma proposta explica os efeitos esperados.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nUma equipe pode acolher objeções a um procedimento e exigir que quem apresenta uma proposta descreva os efeitos esperados.",
+      "explanationAppend": "No caso, acolher discordância e cobrar fundamentação são práticas compatíveis."
+    },
+    {
+      "id": "cam-cs-atualizacao-com-verificacao-parcial",
+      "correctAnswer": "E",
+      "statement": "Um órgão precisa divulgar com rapidez a atualização de um incidente cuja causa ainda está em apuração.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara divulgar a atualização rapidamente, a equipe precisa apresentar como confirmada a causa que ainda está em apuração.",
+      "explanationAppend": "No caso, a rapidez não autoriza apresentar como confirmado o que está em apuração."
+    },
+    {
+      "id": "cam-cs-reputacao-com-experiencias-distintas",
+      "correctAnswer": "C",
+      "statement": "Dois grupos de usuários tiveram experiências muito diferentes com o mesmo serviço de uma instituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPúblicos que tiveram experiências diferentes com a mesma instituição podem consolidar avaliações diferentes dela ao longo do tempo.",
+      "explanationAppend": "No caso, a reputação se forma por experiências e pode variar entre os públicos."
+    },
+    {
+      "id": "cam-cs-medida-cautelar-antes-da-causa",
+      "correctAnswer": "C",
+      "statement": "Um sistema de agendamento gerou duplicidades, e a causa ainda está sob investigação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA equipe pode suspender temporariamente novos agendamentos e explicar a medida ao público enquanto a causa das duplicidades continua sob investigação.",
+      "explanationAppend": "No caso, a medida cautelar pode preceder a identificação da causa."
+    },
+    {
+      "id": "cam-cs-reclamacoes-caem-com-canal-fechado",
+      "correctAnswer": "E",
+      "statement": "Depois de o órgão retirar do ar o formulário de atendimento, o número de reclamações recebidas diminuiu.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA queda nas reclamações demonstra redução da insatisfação dos usuários.",
+      "explanationAppend": "No caso, a queda pode refletir o fechamento do canal, e não menor insatisfação."
+    },
+    {
+      "id": "cam-cs-horario-de-atualizacao-e-previsao",
+      "correctAnswer": "E",
+      "statement": "Durante a interrupção de um serviço, o órgão prometeu publicar novo boletim às 15 horas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA promessa de publicar novo boletim às 15 horas equivale a confirmar que o serviço voltará a operar às 15 horas.",
+      "explanationAppend": "No caso, o horário do boletim indica quando haverá informação, e não a previsão de retorno."
+    },
+    {
+      "id": "cam-cs-mesmo-canal-com-fluxos-distintos",
+      "correctAnswer": "C",
+      "statement": "Servidores de um órgão usam um mesmo grupo de mensagens para conversar entre si e para enviar pedidos à chefia.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nUm grupo de mensagens pode sustentar tanto a troca horizontal entre colegas quanto pedidos ascendentes enviados à chefia.",
+      "explanationAppend": "No caso, um mesmo canal pode comportar fluxos diferentes de comunicação."
+    },
+    {
+      "id": "cam-cs-escopo-com-custo-nao-previsto",
+      "correctAnswer": "E",
+      "statement": "Um órgão substitui uma oficina presencial por encontros virtuais e elimina a rubrica de deslocamento.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA substituição garante a redução do custo total da ação, já eliminada a rubrica de deslocamento.",
+      "explanationAppend": "No caso, outros custos, como plataforma e produção, podem aparecer e anular a economia."
+    },
+    {
+      "id": "cam-cs-politica-e-acao-pontual",
+      "correctAnswer": "E",
+      "statement": "Uma assessoria enviou aviso aos servidores sobre o novo horário de atendimento.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO envio do aviso é, por si só, a formulação de uma política de comunicação do órgão.",
+      "explanationAppend": "No caso, o aviso é ação pontual, e a política define diretrizes e critérios permanentes."
+    },
+    {
+      "id": "cam-cs-briefing-com-lacuna-de-execucao",
+      "correctAnswer": "E",
+      "statement": "Um briefing delimita o problema de comunicação e o público de uma campanha.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO briefing, por delimitar problema e público, comprova que já foram definidos responsáveis, orçamento e sequência de execução.",
+      "explanationAppend": "No caso, o briefing não substitui o planejamento de execução."
+    },
+    {
+      "id": "cam-cs-organograma-com-vinculos-a-confirmar",
+      "correctAnswer": "E",
+      "statement": "Uma equipe dispõe do organograma do órgão e quer saber a quem os servidores recorrem informalmente para esclarecer dúvidas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO organograma é suficiente para identificar quais colegas são procurados informalmente.",
+      "explanationAppend": "No caso, o organograma mostra a estrutura formal, e as redes informais exigem outro levantamento."
+    },
+    {
+      "id": "cam-cs-comentarios-como-sinal-de-pauta",
+      "correctAnswer": "E",
+      "statement": "Uma publicação do órgão recebeu dez comentários com a mesma dúvida.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs dez comentários demonstram que essa é a dúvida mais frequente entre todos os usuários do serviço.",
+      "explanationAppend": "No caso, a amostra de comentários não representa todos os usuários."
+    },
+    {
+      "id": "cam-cs-mesma-proporcao-com-resolucoes-distintas",
+      "correctAnswer": "C",
+      "statement": "Uma equipe prepara dois cards para redes sociais, um de 800 por 1.000 pixels e outro de 1.200 por 1.500 pixels.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs dois cards têm a mesma proporção, embora tenham resoluções diferentes.",
+      "explanationAppend": "No caso, 800 por 1.000 e 1.200 por 1.500 mantêm a razão de 4 por 5."
+    },
+    {
+      "id": "cam-cs-live-com-resposta-posterior",
+      "correctAnswer": "C",
+      "statement": "Em uma transmissão ao vivo, a equipe recebe muitas perguntas, algumas exigindo verificação de informações.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA equipe pode reservar tempo de moderação durante a transmissão e prever retorno posterior para as perguntas que exijam verificação.",
+      "explanationAppend": "No caso, é possível separar a resposta imediata da resposta verificada depois."
+    },
+    {
+      "id": "cam-cs-story-e-consulta-depois-da-janela",
+      "correctAnswer": "E",
+      "statement": "Um órgão publicou instruções em uma sequência disponível por tempo limitado e não guardou cópia em outro local.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA sequência assegura a consulta posterior às instruções, mesmo sem cópia persistente em outro local.",
+      "explanationAppend": "No caso, após a janela de disponibilidade, a consulta deixa de existir sem cópia persistente."
+    },
+    {
+      "id": "cam-cs-contingencia-com-canal-independente",
+      "correctAnswer": "C",
+      "statement": "Durante uma transmissão oficial, o sinal caiu e a equipe dispõe de outro canal oficial de comunicação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nUma mensagem no outro canal oficial pode informar ao público onde acompanhar a retomada da transmissão.",
+      "explanationAppend": "No caso, um canal independente serve de contingência."
+    },
+    {
+      "id": "cam-cs-linha-editorial-e-data",
+      "correctAnswer": "E",
+      "statement": "Um perfil oficial mantém calendário de postagens com datas reservadas para determinados temas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA linha editorial do perfil é definida exclusivamente pelas datas reservadas no calendário.",
+      "explanationAppend": "No caso, a linha editorial envolve critérios, temas e público, e o calendário é só uma parte."
+    },
+    {
+      "id": "cam-cs-aprovacao-sem-credencial",
+      "correctAnswer": "C",
+      "statement": "Em um órgão, um diretor aprova os conteúdos das redes sociais, mas as credenciais de publicação ficam com a equipe técnica.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nUma pessoa pode ter autoridade para aprovar um conteúdo sem ter credenciais para publicá-lo na plataforma.",
+      "explanationAppend": "No caso, autoridade de aprovação e acesso técnico de publicação são coisas distintas."
+    },
+    {
+      "id": "cam-cs-transmissao-e-pergunta-respondida",
+      "correctAnswer": "E",
+      "statement": "Uma equipe contou quantas perguntas apareceram durante uma transmissão ao vivo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEssa contagem basta para verificar quantas perguntas foram respondidas corretamente.",
+      "explanationAppend": "No caso, perguntas apresentadas e perguntas respondidas corretamente são medidas diferentes."
+    },
+    {
+      "id": "cam-cs-hashtag-com-referencia-ambigua",
+      "correctAnswer": "E",
+      "statement": "Uma hashtag corresponde ao nome de vários programas de um mesmo órgão.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA hashtag identifica de modo inequívoco qual programa aparece no post em que foi usada.",
+      "explanationAppend": "No caso, o nome repetido torna a referência ambígua."
+    },
+    {
+      "id": "cam-cs-dados-biograficos-sem-votacoes-nominais",
+      "correctAnswer": "E",
+      "statement": "A Câmara publica os dados biográficos dos deputados em seu portal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA publicação dos dados biográficos dispensa a divulgação das votações ostensivas nominais dos deputados em Plenário e nas comissões.",
+      "explanationAppend": "No caso, a divulgação das votações nominais é obrigação própria, que não se supre com dados biográficos."
+    },
+    {
+      "id": "cam-cs-contrato-distinto-de-edital",
+      "correctAnswer": "C",
+      "statement": "Um órgão divulgou informações sobre a seleção do fornecedor e depois celebrou o contrato.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA publicação das informações sobre a seleção do fornecedor não substitui a divulgação exigida sobre o contrato posteriormente celebrado.",
+      "explanationAppend": "No caso, a seleção e o contrato são momentos distintos, cada um com sua divulgação."
+    },
+    {
+      "id": "cam-cs-parlamento-e-categoria-governamental",
+      "correctAnswer": "E",
+      "statement": "A Câmara dos Deputados divulga as regras para acompanhar o trabalho de uma comissão.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA divulgação é governamental apenas porque a Câmara integra o Estado.",
+      "explanationAppend": "No caso, a comunicação pública do Legislativo tem natureza própria e não se confunde com a governamental do Executivo."
+    },
+    {
+      "id": "cam-cs-politica-e-peca-pontual",
+      "correctAnswer": "E",
+      "statement": "Um órgão produziu vídeo de orientação sobre matrícula e atingiu o público pretendido.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO vídeo constitui, por si, uma política de comunicação, por ter atingido o público pretendido.",
+      "explanationAppend": "No caso, o vídeo é peça pontual, e a política abrange diretrizes e objetivos duradouros."
+    },
+    {
+      "id": "cam-cs-usab-recuperacao-versus-prevencao",
+      "correctAnswer": "E",
+      "statement": "Uma interface rejeitou o envio de um formulário e exibiu instruções para corrigir o erro.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA oferta de instruções após a rejeição indica que a interface evitou que o erro ocorresse.",
+      "explanationAppend": "No caso, orientar a correção depois do erro é recuperação, e prevenir é impedir que ele aconteça."
+    },
+    {
+      "id": "cam-cs-pub-eleicao-sem-candidatura-da-autoridade",
+      "correctAnswer": "E",
+      "statement": "Fora do período eleitoral, uma autoridade que não anunciou candidatura promove sua imagem em publicidade do órgão.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA vedação constitucional à promoção pessoal só alcança autoridades que já tenham anunciado candidatura.",
+      "explanationAppend": "No caso, a vedação do art. 37, § 1º, vale para a publicidade oficial em geral, e não depende de candidatura."
+    }
+  ]
+}

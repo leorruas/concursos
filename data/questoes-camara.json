@@ -38251,10 +38251,12 @@
         "path": "3 - Materias/Comunicacao/121 - gestao de equipes publicitarias papeis trabalho e avaliacao.md",
         "section": "RACI: responsabilizar sem confundir execução e aceite"
       },
-      "statement": "Na matriz RACI, o papel informado recebe comunicação sobre o andamento ou a decisão.",
+      "statement": "Em um projeto de comunicação, a coordenação distribui papéis pela matriz RACI e define quem deve ser mantido a par do andamento.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa matriz RACI, o papel informado recebe comunicação sobre o andamento ou a decisão, sem executá-la nem responder por ela.",
       "correctAnswer": "C",
-      "explanation": "O papel informado acompanha o que ocorreu. Sua designação não lhe atribui execução nem aceite.",
-      "reviewEvidence": "Cotejo editorial do gabarito e do mecanismo com a seção RACI: responsabilizar sem confundir execução e aceite do artigo 121. Lote 007: comparação com exercícios do artigo 121, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "O papel informado acompanha o que ocorreu. Sua designação não lhe atribui execução nem aceite. No caso, o papel informado apenas recebe comunicação.",
+      "reviewEvidence": "Cotejo editorial do gabarito e do mecanismo com a seção RACI: responsabilizar sem confundir execução e aceite do artigo 121. Lote 007: comparação com exercícios do artigo 121, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "Na matriz RACI, o papel informado recebe comunicação sobre o andamento ou a decisão.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-agrupamento-funcional-por-especialidade",
@@ -38279,10 +38281,12 @@
         "path": "3 - Materias/Comunicacao/121 - gestao de equipes publicitarias papeis trabalho e avaliacao.md",
         "section": "Estruturas organizacionais: autoridade, coordenação e tensões"
       },
-      "statement": "Agrupar profissionais segundo especialidades, como redação e direção de arte, é compatível com uma estrutura funcional.",
+      "statement": "Uma agência reúne seus profissionais em equipes de redação, de direção de arte e de mídia, cada uma com sua chefia.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAgrupar os profissionais segundo especialidades, como redação e direção de arte, é compatível com uma estrutura funcional.",
       "correctAnswer": "C",
-      "explanation": "O critério de agrupamento é a função exercida.",
-      "reviewEvidence": "Cotejo editorial do gabarito e do mecanismo com a seção Estruturas organizacionais: autoridade, coordenação e tensões do artigo 121. Lote 007: comparação com exercícios do artigo 121, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "O critério de agrupamento é a função exercida. No caso, o agrupamento por especialidade caracteriza a estrutura funcional.",
+      "reviewEvidence": "Cotejo editorial do gabarito e do mecanismo com a seção Estruturas organizacionais: autoridade, coordenação e tensões do artigo 121. Lote 007: comparação com exercícios do artigo 121, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "Agrupar profissionais segundo especialidades, como redação e direção de arte, é compatível com uma estrutura funcional.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-suposicao-na-transicao-de-turno",
@@ -38503,10 +38507,12 @@
         "path": "3 - Materias/Comunicacao/121 - gestao de equipes publicitarias papeis trabalho e avaliacao.md",
         "section": "Decisões, aprovações e segregação de funções"
       },
-      "statement": "A autorização para iniciar a criação comprova que a peça já atende aos critérios de aceite.",
+      "statement": "Uma coordenação autorizou o início da criação de uma peça publicitária, cuja entrega ainda não ocorreu.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA autorização para iniciar a criação comprova que a peça já atende aos critérios de aceite definidos para a entrega.",
       "correctAnswer": "E",
-      "explanation": "Autorizar o início libera trabalho futuro. O aceite depende da verificação da entrega produzida.",
-      "reviewEvidence": "Cotejo editorial do gabarito e do mecanismo com a seção Decisões, aprovações e segregação de funções do artigo 121. Lote 007: comparação com exercícios do artigo 121, triagem lexical e testes de sessão v3 e seleção."
+      "explanation": "Autorizar o início libera trabalho futuro. O aceite depende da verificação da entrega produzida. No caso, o aceite depende da entrega e da conferência, e não da autorização para começar.",
+      "reviewEvidence": "Cotejo editorial do gabarito e do mecanismo com a seção Decisões, aprovações e segregação de funções do artigo 121. Lote 007: comparação com exercícios do artigo 121, triagem lexical e testes de sessão v3 e seleção.",
+      "enunciadoAnterior": "A autorização para iniciar a criação comprova que a peça já atende aos critérios de aceite.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-decisao-local-com-efeito-em-outra-area",
@@ -39609,10 +39615,12 @@
         "url": "https://www.conar.org.br/codigos",
         "locator": "art. 50, §§ 1º e 2º"
       },
-      "statement": "O Conselho de Ética julga infrações ao Código, enquanto a alteração dos anexos compete ao Conselho Superior.",
+      "statement": "Segundo as regras de uma entidade, o Conselho de Ética apura infrações ao Código, e o Conselho Superior cuida dos anexos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO Conselho de Ética julga infrações ao Código, enquanto a alteração dos anexos compete ao Conselho Superior.",
       "correctAnswer": "C",
-      "explanation": "O Código atribui o julgamento e a alteração normativa a órgãos distintos.",
-      "reviewEvidence": "Cotejo editorial de gabarito e comentário com a fonte primária e os exercícios da nota. Referência: art. 50, §§ 1º e 2º (https://www.conar.org.br/codigos). Lote 008: triagem lexical e verificação de integridade, sessão v3 e seleção."
+      "explanation": "O Código atribui o julgamento e a alteração normativa a órgãos distintos. No caso, a competência de julgar e a de alterar anexos pertencem a conselhos diferentes.",
+      "reviewEvidence": "Cotejo editorial de gabarito e comentário com a fonte primária e os exercícios da nota. Referência: art. 50, §§ 1º e 2º (https://www.conar.org.br/codigos). Lote 008: triagem lexical e verificação de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "O Conselho de Ética julga infrações ao Código, enquanto a alteração dos anexos compete ao Conselho Superior.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-di-certificacao-por-entidade-equivalente",
@@ -40571,10 +40579,12 @@
         "path": "3 - Materias/Comunicacao/31 - modelos lineares circulares e transacionais da comunicacao.md",
         "section": "Terceiro conjunto: modelo transacional"
       },
-      "statement": "No modelo transacional, uma pessoa pode emitir e interpretar sinais ao mesmo tempo.",
+      "statement": "Em uma conversa entre duas pessoas, cada uma fala e, ao mesmo tempo, interpreta os gestos e as expressões da outra.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo modelo transacional da comunicação, uma pessoa pode emitir e interpretar sinais ao mesmo tempo.",
       "correctAnswer": "C",
-      "explanation": "A interação admite produção e interpretação simultâneas, como falar enquanto se observam as reações do interlocutor.",
-      "reviewEvidence": "Cotejo editorial do enunciado, gabarito e operação cognitiva com Terceiro conjunto: modelo transacional em 3 - Materias/Comunicacao/31 - modelos lineares circulares e transacionais da comunicacao.md. Triagem lexical a 0,22 sem pares envolvendo o lote 009. Lote 009: integridade, sessão v3 e seleção por item do edital."
+      "explanation": "A interação admite produção e interpretação simultâneas, como falar enquanto se observam as reações do interlocutor. No caso, emissão e recepção ocorrem simultaneamente no modelo transacional.",
+      "reviewEvidence": "Cotejo editorial do enunciado, gabarito e operação cognitiva com Terceiro conjunto: modelo transacional em 3 - Materias/Comunicacao/31 - modelos lineares circulares e transacionais da comunicacao.md. Triagem lexical a 0,22 sem pares envolvendo o lote 009. Lote 009: integridade, sessão v3 e seleção por item do edital.",
+      "enunciadoAnterior": "No modelo transacional, uma pessoa pode emitir e interpretar sinais ao mesmo tempo.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-abstracao-no-modelo",
@@ -40683,10 +40693,12 @@
         "path": "3 - Materias/Comunicacao/38 - escola de frankfurt teoria critica e industria cultural.md",
         "section": "Núcleo do conceito"
       },
-      "statement": "Para examinar a padronização industrial de um catálogo audiovisual, basta saber que cada espectador gosta de um título diferente.",
+      "statement": "Um pesquisador quer examinar a padronização industrial de um catálogo audiovisual e sabe apenas que cada espectador gosta de um título diferente.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEsse dado basta para examinar a padronização industrial do catálogo audiovisual.",
       "correctAnswer": "E",
-      "explanation": "Preferências individuais não descrevem as rotinas e formas da produção. O exame da padronização exige comparar as estruturas e condições das obras.",
-      "reviewEvidence": "Cotejo editorial do enunciado, gabarito e operação cognitiva com Núcleo do conceito em 3 - Materias/Comunicacao/38 - escola de frankfurt teoria critica e industria cultural.md. Triagem lexical a 0,22 sem pares envolvendo o lote 009. Lote 009: integridade, sessão v3 e seleção por item do edital."
+      "explanation": "Preferências individuais não descrevem as rotinas e formas da produção. O exame da padronização exige comparar as estruturas e condições das obras. No caso, a padronização exige examinar a organização da produção, e não apenas o gosto dos espectadores.",
+      "reviewEvidence": "Cotejo editorial do enunciado, gabarito e operação cognitiva com Núcleo do conceito em 3 - Materias/Comunicacao/38 - escola de frankfurt teoria critica e industria cultural.md. Triagem lexical a 0,22 sem pares envolvendo o lote 009. Lote 009: integridade, sessão v3 e seleção por item do edital.",
+      "enunciadoAnterior": "Para examinar a padronização industrial de um catálogo audiovisual, basta saber que cada espectador gosta de um título diferente.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-leitura-oposicional-com-reconhecimento",
@@ -40767,10 +40779,12 @@
         "path": "3 - Materias/Comunicacao/41 - semiotica saussure peirce barthes e significacao.md",
         "section": "Ícone, índice e símbolo: o critério da relação com o objeto"
       },
-      "statement": "Na classificação de Peirce, a relação simbólica pode depender de convenção.",
+      "statement": "Ao classificar signos pelas categorias de Peirce, um analista examina a relação entre a palavra e o objeto que ela designa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa classificação de Peirce, a relação simbólica pode depender de convenção entre os usuários do signo.",
       "correctAnswer": "C",
-      "explanation": "O símbolo remete ao objeto segundo uma regra ou hábito interpretativo.",
-      "reviewEvidence": "Cotejo editorial do enunciado, gabarito e operação cognitiva com Ícone, índice e símbolo: o critério da relação com o objeto em 3 - Materias/Comunicacao/41 - semiotica saussure peirce barthes e significacao.md. Triagem lexical a 0,22 sem pares envolvendo o lote 009. Lote 009: integridade, sessão v3 e seleção por item do edital."
+      "explanation": "O símbolo remete ao objeto segundo uma regra ou hábito interpretativo. No caso, o símbolo se liga ao objeto por convenção.",
+      "reviewEvidence": "Cotejo editorial do enunciado, gabarito e operação cognitiva com Ícone, índice e símbolo: o critério da relação com o objeto em 3 - Materias/Comunicacao/41 - semiotica saussure peirce barthes e significacao.md. Triagem lexical a 0,22 sem pares envolvendo o lote 009. Lote 009: integridade, sessão v3 e seleção por item do edital.",
+      "enunciadoAnterior": "Na classificação de Peirce, a relação simbólica pode depender de convenção.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-clima-local-e-clima-amplo",
@@ -40963,10 +40977,12 @@
         "path": "3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras.md",
         "section": "Schein: o que cada um dos três níveis classifica?"
       },
-      "statement": "Observar uma reunião semanal de escuta permite identificar diretamente o pressuposto cultural dos participantes sobre a abertura a críticas.",
+      "statement": "Um analista observa uma reunião semanal de escuta em um órgão e quer descobrir o pressuposto cultural dos participantes sobre a abertura a críticas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA observação da reunião permite identificar diretamente o pressuposto cultural dos participantes sobre a abertura a críticas.",
       "correctAnswer": "E",
-      "explanation": "A reunião é uma prática observável. Inferir pressupostos exige investigar como as pessoas interpretam e usam a prática e o que ocorre quando há discordância.",
-      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com Schein: o que cada um dos três níveis classifica? em 3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras.md. Lote 010: triagem lexical, integridade, sessão v3 e seleção por item do edital."
+      "explanation": "A reunião é uma prática observável. Inferir pressupostos exige investigar como as pessoas interpretam e usam a prática e o que ocorre quando há discordância. No caso, o pressuposto é nível subjacente do modelo de Schein e exige interpretação além do ritual observável.",
+      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com Schein: o que cada um dos três níveis classifica? em 3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras.md. Lote 010: triagem lexical, integridade, sessão v3 e seleção por item do edital.",
+      "enunciadoAnterior": "Observar uma reunião semanal de escuta permite identificar diretamente o pressuposto cultural dos participantes sobre a abertura a críticas.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-percepcao-compartilhada-com-desacordo",
@@ -41691,10 +41707,12 @@
         "path": "3 - Materias/Comunicacao/09 - comunicacao interna.md",
         "section": "7. Segmentação do público interno"
       },
-      "statement": "Segmentar o público interno pressupõe que todos tenham a mesma necessidade de informação.",
+      "statement": "Um órgão pretende segmentar seu público interno para planejar a comunicação com os servidores.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA segmentação do público interno pressupõe que todos os servidores tenham a mesma necessidade de informação.",
       "correctAnswer": "E",
-      "explanation": "A segmentação identifica diferenças de necessidades ou condições entre grupos.",
-      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com 7. Segmentação do público interno em 3 - Materias/Comunicacao/09 - comunicacao interna.md. Lote 010: triagem lexical, integridade, sessão v3 e seleção por item do edital."
+      "explanation": "A segmentação identifica diferenças de necessidades ou condições entre grupos. No caso, segmentar é justamente reconhecer necessidades diferentes.",
+      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com 7. Segmentação do público interno em 3 - Materias/Comunicacao/09 - comunicacao interna.md. Lote 010: triagem lexical, integridade, sessão v3 e seleção por item do edital.",
+      "enunciadoAnterior": "Segmentar o público interno pressupõe que todos tenham a mesma necessidade de informação.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-mural-para-consulta-durante-o-turno",
@@ -41803,10 +41821,12 @@
         "path": "3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras.md",
         "section": "Schein: o que cada um dos três níveis classifica?"
       },
-      "statement": "O arranjo físico dos postos de trabalho é um exemplo de artefato observável no modelo de Schein.",
+      "statement": "Ao analisar a cultura de um órgão pelo modelo de Schein, um consultor descreve como os postos de trabalho estão dispostos no andar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO arranjo físico dos postos de trabalho é exemplo de artefato observável no modelo de Schein.",
       "correctAnswer": "C",
-      "explanation": "Artefatos incluem elementos visíveis e práticas observáveis. Seu significado pode exigir investigação.",
-      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com Schein: o que cada um dos três níveis classifica? em 3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras.md. Lote 010: triagem lexical, integridade, sessão v3 e seleção por item do edital."
+      "explanation": "Artefatos incluem elementos visíveis e práticas observáveis. Seu significado pode exigir investigação. No caso, o arranjo físico é artefato, o nível visível da cultura.",
+      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com Schein: o que cada um dos três níveis classifica? em 3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras.md. Lote 010: triagem lexical, integridade, sessão v3 e seleção por item do edital.",
+      "enunciadoAnterior": "O arranjo físico dos postos de trabalho é um exemplo de artefato observável no modelo de Schein.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-registro-formal-e-pratica-observada",
@@ -41859,10 +41879,12 @@
         "path": "3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras.md",
         "section": "Fronteiras com conceitos vizinhos"
       },
-      "statement": "O relato de satisfação de um único trabalhador comprova que a equipe compartilha um clima favorável.",
+      "statement": "Em uma entrevista, um único trabalhador de uma equipe relatou estar satisfeito com o ambiente de trabalho.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO relato dessa satisfação comprova que a equipe compartilha um clima favorável.",
       "correctAnswer": "E",
-      "explanation": "Satisfação individual e percepção coletiva têm unidades diferentes. Um relato isolado não demonstra compartilhamento.",
-      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com Fronteiras com conceitos vizinhos em 3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras.md. Lote 010: triagem lexical, integridade, sessão v3 e seleção por item do edital."
+      "explanation": "Satisfação individual e percepção coletiva têm unidades diferentes. Um relato isolado não demonstra compartilhamento. No caso, o relato de um indivíduo não comprova percepção compartilhada pela equipe.",
+      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com Fronteiras com conceitos vizinhos em 3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras.md. Lote 010: triagem lexical, integridade, sessão v3 e seleção por item do edital.",
+      "enunciadoAnterior": "O relato de satisfação de um único trabalhador comprova que a equipe compartilha um clima favorável.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-canal-e-restricao-de-uso",
@@ -41915,10 +41937,12 @@
         "path": "3 - Materias/Comunicacao/51 - gestao do clima pela comunicacao alcance limites e avaliacao.md",
         "section": "Terceiro mecanismo: segurança psicológica e aprendizagem"
       },
-      "statement": "Uma equipe pode acolher objeções a um procedimento e exigir que quem apresenta uma proposta descreva os efeitos esperados.",
+      "statement": "Em uma equipe, qualquer pessoa pode manifestar objeções a um procedimento, e quem apresenta uma proposta explica os efeitos esperados.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nUma equipe pode acolher objeções a um procedimento e exigir que quem apresenta uma proposta descreva os efeitos esperados.",
       "correctAnswer": "C",
-      "explanation": "Solicitar evidência é compatível com a liberdade de discordar quando a contribuição é tratada com respeito.",
-      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com Terceiro mecanismo: segurança psicológica e aprendizagem em 3 - Materias/Comunicacao/51 - gestao do clima pela comunicacao alcance limites e avaliacao.md. Lote 010: triagem lexical, integridade, sessão v3 e seleção por item do edital."
+      "explanation": "Solicitar evidência é compatível com a liberdade de discordar quando a contribuição é tratada com respeito. No caso, acolher discordância e cobrar fundamentação são práticas compatíveis.",
+      "reviewEvidence": "Cotejo editorial do gabarito e da operação cognitiva com Terceiro mecanismo: segurança psicológica e aprendizagem em 3 - Materias/Comunicacao/51 - gestao do clima pela comunicacao alcance limites e avaliacao.md. Lote 010: triagem lexical, integridade, sessão v3 e seleção por item do edital.",
+      "enunciadoAnterior": "Uma equipe pode acolher objeções a um procedimento e exigir que quem apresenta uma proposta descreva os efeitos esperados.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-efeito-com-tendencia-anterior",
@@ -42167,10 +42191,12 @@
         "path": "3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao.md",
         "section": "Seis princípios CERC: rapidez e precisão coexistem"
       },
-      "statement": "Para divulgar uma atualização rapidamente, a equipe precisa apresentar como confirmada a causa que ainda está em apuração.",
+      "statement": "Um órgão precisa divulgar com rapidez a atualização de um incidente cuja causa ainda está em apuração.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara divulgar a atualização rapidamente, a equipe precisa apresentar como confirmada a causa que ainda está em apuração.",
       "correctAnswer": "E",
-      "explanation": "Uma atualização pode apresentar fatos confirmados, declarar o que falta apurar e indicar quando haverá novo informe.",
-      "reviewEvidence": "Revisão editorial do enunciado e gabarito com Seis princípios CERC: rapidez e precisão coexistem em 3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao.md. Lote 011: cotejo com os exercícios publicados, triagem lexical e verificação do contrato de sessão e seleção."
+      "explanation": "Uma atualização pode apresentar fatos confirmados, declarar o que falta apurar e indicar quando haverá novo informe. No caso, a rapidez não autoriza apresentar como confirmado o que está em apuração.",
+      "reviewEvidence": "Revisão editorial do enunciado e gabarito com Seis princípios CERC: rapidez e precisão coexistem em 3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao.md. Lote 011: cotejo com os exercícios publicados, triagem lexical e verificação do contrato de sessão e seleção.",
+      "enunciadoAnterior": "Para divulgar uma atualização rapidamente, a equipe precisa apresentar como confirmada a causa que ainda está em apuração.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-porta-voz-e-validacao-tecnica",
@@ -42391,10 +42417,12 @@
         "path": "3 - Materias/Comunicacao/53 - identidade imagem e reputacao organizacional conceitos autores e fronteiras.md",
         "section": "Fombrun (1996): reputação e avaliação acumulada"
       },
-      "statement": "Públicos que tiveram experiências diferentes com a mesma instituição podem consolidar avaliações diferentes dela ao longo do tempo.",
+      "statement": "Dois grupos de usuários tiveram experiências muito diferentes com o mesmo serviço de uma instituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPúblicos que tiveram experiências diferentes com a mesma instituição podem consolidar avaliações diferentes dela ao longo do tempo.",
       "correctAnswer": "C",
-      "explanation": "A avaliação acumulada depende das experiências e informações de cada público. Uma reputação favorável num grupo não determina a avaliação de outro.",
-      "reviewEvidence": "Revisão editorial do enunciado e gabarito com Fombrun (1996): reputação e avaliação acumulada em 3 - Materias/Comunicacao/53 - identidade imagem e reputacao organizacional conceitos autores e fronteiras.md. Lote 011: cotejo com os exercícios publicados, triagem lexical e verificação do contrato de sessão e seleção."
+      "explanation": "A avaliação acumulada depende das experiências e informações de cada público. Uma reputação favorável num grupo não determina a avaliação de outro. No caso, a reputação se forma por experiências e pode variar entre os públicos.",
+      "reviewEvidence": "Revisão editorial do enunciado e gabarito com Fombrun (1996): reputação e avaliação acumulada em 3 - Materias/Comunicacao/53 - identidade imagem e reputacao organizacional conceitos autores e fronteiras.md. Lote 011: cotejo com os exercícios publicados, triagem lexical e verificação do contrato de sessão e seleção.",
+      "enunciadoAnterior": "Públicos que tiveram experiências diferentes com a mesma instituição podem consolidar avaliações diferentes dela ao longo do tempo.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-risco-e-incidente-sem-dano",
@@ -42783,10 +42811,12 @@
         "path": "3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao.md",
         "section": "Operação, comunicação e obrigação legal"
       },
-      "statement": "Uma equipe pode suspender temporariamente novos agendamentos e explicar a medida enquanto a causa das duplicidades continua sob investigação.",
+      "statement": "Um sistema de agendamento gerou duplicidades, e a causa ainda está sob investigação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA equipe pode suspender temporariamente novos agendamentos e explicar a medida ao público enquanto a causa das duplicidades continua sob investigação.",
       "correctAnswer": "C",
-      "explanation": "A ação limita o impacto observado. Informar a providência e a incerteza permite orientar os usuários sem antecipar a causa.",
-      "reviewEvidence": "Revisão editorial do enunciado e gabarito com Operação, comunicação e obrigação legal em 3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao.md. Lote 011: cotejo com os exercícios publicados, triagem lexical e verificação do contrato de sessão e seleção."
+      "explanation": "A ação limita o impacto observado. Informar a providência e a incerteza permite orientar os usuários sem antecipar a causa. No caso, a medida cautelar pode preceder a identificação da causa.",
+      "reviewEvidence": "Revisão editorial do enunciado e gabarito com Operação, comunicação e obrigação legal em 3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao.md. Lote 011: cotejo com os exercícios publicados, triagem lexical e verificação do contrato de sessão e seleção.",
+      "enunciadoAnterior": "Uma equipe pode suspender temporariamente novos agendamentos e explicar a medida enquanto a causa das duplicidades continua sob investigação.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-reclamacoes-caem-com-canal-fechado",
@@ -42811,10 +42841,12 @@
         "path": "3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao.md",
         "section": "Avaliação: o que é possível concluir?"
       },
-      "statement": "Uma queda nas reclamações após a retirada do formulário de atendimento demonstra redução da insatisfação.",
+      "statement": "Depois de o órgão retirar do ar o formulário de atendimento, o número de reclamações recebidas diminuiu.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA queda nas reclamações demonstra redução da insatisfação dos usuários.",
       "correctAnswer": "E",
-      "explanation": "A retirada altera a possibilidade de registrar reclamações. O total observado pode cair sem mudança na insatisfação.",
-      "reviewEvidence": "Revisão editorial do enunciado e gabarito com Avaliação: o que é possível concluir? em 3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao.md. Lote 011: cotejo com os exercícios publicados, triagem lexical e verificação do contrato de sessão e seleção."
+      "explanation": "A retirada altera a possibilidade de registrar reclamações. O total observado pode cair sem mudança na insatisfação. No caso, a queda pode refletir o fechamento do canal, e não menor insatisfação.",
+      "reviewEvidence": "Revisão editorial do enunciado e gabarito com Avaliação: o que é possível concluir? em 3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao.md. Lote 011: cotejo com os exercícios publicados, triagem lexical e verificação do contrato de sessão e seleção.",
+      "enunciadoAnterior": "Uma queda nas reclamações após a retirada do formulário de atendimento demonstra redução da insatisfação.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-correcao-com-indicacao-de-horario",
@@ -43119,10 +43151,12 @@
         "path": "3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao.md",
         "section": "Seis princípios CERC: rapidez e precisão coexistem"
       },
-      "statement": "Prometer publicar novo boletim às 15h equivale a confirmar que o serviço voltará a operar às 15h.",
+      "statement": "Durante a interrupção de um serviço, o órgão prometeu publicar novo boletim às 15 horas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA promessa de publicar novo boletim às 15 horas equivale a confirmar que o serviço voltará a operar às 15 horas.",
       "correctAnswer": "E",
-      "explanation": "O compromisso informa quando haverá nova comunicação. A retomada depende de confirmação operacional própria.",
-      "reviewEvidence": "Revisão editorial do enunciado e gabarito com Seis princípios CERC: rapidez e precisão coexistem em 3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao.md. Lote 011: cotejo com os exercícios publicados, triagem lexical e verificação do contrato de sessão e seleção."
+      "explanation": "O compromisso informa quando haverá nova comunicação. A retomada depende de confirmação operacional própria. No caso, o horário do boletim indica quando haverá informação, e não a previsão de retorno.",
+      "reviewEvidence": "Revisão editorial do enunciado e gabarito com Seis princípios CERC: rapidez e precisão coexistem em 3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao.md. Lote 011: cotejo com os exercícios publicados, triagem lexical e verificação do contrato de sessão e seleção.",
+      "enunciadoAnterior": "Prometer publicar novo boletim às 15h equivale a confirmar que o serviço voltará a operar às 15h.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-registro-e-apropriacao-da-informacao",
@@ -43203,10 +43237,12 @@
         "path": "3 - Materias/Comunicacao/58 - fluxos da comunicacao organizacional direcao hierarquia e transversalidade.md",
         "section": "Fluxo, rede, canal e finalidade"
       },
-      "statement": "Um grupo de mensagens pode sustentar tanto a troca horizontal entre colegas quanto pedidos ascendentes enviados à chefia.",
+      "statement": "Servidores de um órgão usam um mesmo grupo de mensagens para conversar entre si e para enviar pedidos à chefia.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nUm grupo de mensagens pode sustentar tanto a troca horizontal entre colegas quanto pedidos ascendentes enviados à chefia.",
       "correctAnswer": "C",
-      "explanation": "O canal é o meio utilizado. A direção de cada troca depende das posições de quem envia e de quem recebe.",
-      "reviewEvidence": "Cotejo editorial com Fluxo, rede, canal e finalidade em 3 - Materias/Comunicacao/58 - fluxos da comunicacao organizacional direcao hierarquia e transversalidade.md. Triagem lexical a 0,22 e verificação de mecanismos recorrentes. Lote 012: verificação de integridade, sessão v3 e seleção."
+      "explanation": "O canal é o meio utilizado. A direção de cada troca depende das posições de quem envia e de quem recebe. No caso, um mesmo canal pode comportar fluxos diferentes de comunicação.",
+      "reviewEvidence": "Cotejo editorial com Fluxo, rede, canal e finalidade em 3 - Materias/Comunicacao/58 - fluxos da comunicacao organizacional direcao hierarquia e transversalidade.md. Triagem lexical a 0,22 e verificação de mecanismos recorrentes. Lote 012: verificação de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "Um grupo de mensagens pode sustentar tanto a troca horizontal entre colegas quanto pedidos ascendentes enviados à chefia.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-confirmacao-de-aviso-por-rede-informal",
@@ -43595,10 +43631,12 @@
         "path": "3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao.md",
         "section": "Orçamento: estimar recursos não equivale a autorizar despesa"
       },
-      "statement": "Substituir uma oficina presencial por encontros virtuais garante redução do custo total se a rubrica de deslocamento for eliminada.",
+      "statement": "Um órgão substitui uma oficina presencial por encontros virtuais e elimina a rubrica de deslocamento.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA substituição garante a redução do custo total da ação, já eliminada a rubrica de deslocamento.",
       "correctAnswer": "E",
-      "explanation": "O formato virtual pode acrescentar custos de plataforma, suporte e adaptação. A comparação depende do conjunto de recursos previstos para cada formato.",
-      "reviewEvidence": "Cotejo editorial com Orçamento: estimar recursos não equivale a autorizar despesa em 3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao.md. Triagem lexical a 0,22 e verificação de mecanismos recorrentes. Lote 012: verificação de integridade, sessão v3 e seleção."
+      "explanation": "O formato virtual pode acrescentar custos de plataforma, suporte e adaptação. A comparação depende do conjunto de recursos previstos para cada formato. No caso, outros custos, como plataforma e produção, podem aparecer e anular a economia.",
+      "reviewEvidence": "Cotejo editorial com Orçamento: estimar recursos não equivale a autorizar despesa em 3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao.md. Triagem lexical a 0,22 e verificação de mecanismos recorrentes. Lote 012: verificação de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "Substituir uma oficina presencial por encontros virtuais garante redução do custo total se a rubrica de deslocamento for eliminada.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-risco-residual-apos-mitigacao",
@@ -43903,10 +43941,12 @@
         "path": "3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao.md",
         "section": "Quatro níveis de decisão: política, estratégia, plano e ação"
       },
-      "statement": "Enviar um aviso é, por si só, formular uma política de comunicação.",
+      "statement": "Uma assessoria enviou aviso aos servidores sobre o novo horário de atendimento.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO envio do aviso é, por si só, a formulação de uma política de comunicação do órgão.",
       "correctAnswer": "E",
-      "explanation": "O envio é uma ação. A política estabelece princípios e diretrizes para decisões recorrentes.",
-      "reviewEvidence": "Cotejo editorial com Quatro níveis de decisão: política, estratégia, plano e ação em 3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao.md. Triagem lexical a 0,22 e verificação de mecanismos recorrentes. Lote 012: verificação de integridade, sessão v3 e seleção."
+      "explanation": "O envio é uma ação. A política estabelece princípios e diretrizes para decisões recorrentes. No caso, o aviso é ação pontual, e a política define diretrizes e critérios permanentes.",
+      "reviewEvidence": "Cotejo editorial com Quatro níveis de decisão: política, estratégia, plano e ação em 3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao.md. Triagem lexical a 0,22 e verificação de mecanismos recorrentes. Lote 012: verificação de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "Enviar um aviso é, por si só, formular uma política de comunicação.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-operacao-apos-projeto",
@@ -43959,10 +43999,12 @@
         "path": "3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao.md",
         "section": "Briefing, plano de comunicação e plano de mídia"
       },
-      "statement": "Um briefing que delimita problema e público comprova que já foram definidos responsáveis, orçamento e sequência de execução.",
+      "statement": "Um briefing delimita o problema de comunicação e o público de uma campanha.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO briefing, por delimitar problema e público, comprova que já foram definidos responsáveis, orçamento e sequência de execução.",
       "correctAnswer": "E",
-      "explanation": "O briefing delimita insumos e condições iniciais. O plano articula os recursos e a execução.",
-      "reviewEvidence": "Cotejo editorial com Briefing, plano de comunicação e plano de mídia em 3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao.md. Triagem lexical a 0,22 e verificação de mecanismos recorrentes. Lote 012: verificação de integridade, sessão v3 e seleção."
+      "explanation": "O briefing delimita insumos e condições iniciais. O plano articula os recursos e a execução. No caso, o briefing não substitui o planejamento de execução.",
+      "reviewEvidence": "Cotejo editorial com Briefing, plano de comunicação e plano de mídia em 3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao.md. Triagem lexical a 0,22 e verificação de mecanismos recorrentes. Lote 012: verificação de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "Um briefing que delimita problema e público comprova que já foram definidos responsáveis, orçamento e sequência de execução.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-especificar-acao-sem-testar-escolha",
@@ -44211,10 +44253,12 @@
         "path": "3 - Materias/Comunicacao/59 - redes formais informais grapevine e circulacao da informacao.md",
         "section": "Rede de interação versus organograma"
       },
-      "statement": "O organograma é suficiente para identificar quais colegas são procurados informalmente para esclarecer dúvidas.",
+      "statement": "Uma equipe dispõe do organograma do órgão e quer saber a quem os servidores recorrem informalmente para esclarecer dúvidas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO organograma é suficiente para identificar quais colegas são procurados informalmente.",
       "correctAnswer": "E",
-      "explanation": "O organograma descreve relações formais. A busca por orientação informal precisa ser observada nas interações.",
-      "reviewEvidence": "Cotejo editorial com Rede de interação versus organograma em 3 - Materias/Comunicacao/59 - redes formais informais grapevine e circulacao da informacao.md. Triagem lexical a 0,22 e verificação de mecanismos recorrentes. Lote 012: verificação de integridade, sessão v3 e seleção."
+      "explanation": "O organograma descreve relações formais. A busca por orientação informal precisa ser observada nas interações. No caso, o organograma mostra a estrutura formal, e as redes informais exigem outro levantamento.",
+      "reviewEvidence": "Cotejo editorial com Rede de interação versus organograma em 3 - Materias/Comunicacao/59 - redes formais informais grapevine e circulacao da informacao.md. Triagem lexical a 0,22 e verificação de mecanismos recorrentes. Lote 012: verificação de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "O organograma é suficiente para identificar quais colegas são procurados informalmente para esclarecer dúvidas.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-escuta-da-experiencia-comunicacional",
@@ -44295,10 +44339,12 @@
         "path": "3 - Materias/Comunicacao/65 - planejamento editorial para redes sociais oficiais pautas linhas e calendario.md",
         "section": "Escuta, comentários e revisão de pauta"
       },
-      "statement": "Dez comentários sobre a mesma dúvida demonstram que ela é a mais frequente entre todos os usuários do serviço.",
+      "statement": "Uma publicação do órgão recebeu dez comentários com a mesma dúvida.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs dez comentários demonstram que essa é a dúvida mais frequente entre todos os usuários do serviço.",
       "correctAnswer": "E",
-      "explanation": "Os comentários são sinais úteis para investigação. A participação no canal não permite inferir frequência para todo o público.",
-      "reviewEvidence": "Lote 013: cotejo editorial com Escuta, comentários e revisão de pauta em 3 - Materias/Comunicacao/65 - planejamento editorial para redes sociais oficiais pautas linhas e calendario.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção."
+      "explanation": "Os comentários são sinais úteis para investigação. A participação no canal não permite inferir frequência para todo o público. No caso, a amostra de comentários não representa todos os usuários.",
+      "reviewEvidence": "Lote 013: cotejo editorial com Escuta, comentários e revisão de pauta em 3 - Materias/Comunicacao/65 - planejamento editorial para redes sociais oficiais pautas linhas e calendario.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "Dez comentários sobre a mesma dúvida demonstram que ela é a mais frequente entre todos os usuários do serviço.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-pauta-com-data-a-confirmar",
@@ -44407,10 +44453,12 @@
         "path": "3 - Materias/Comunicacao/67 - plataformas digitais publicos linguagens e proporcoes.md",
         "section": "Proporção, resolução, orientação e enquadramento"
       },
-      "statement": "Dois cards de 800 × 1.000 e 1.200 × 1.500 pixels têm a mesma proporção, embora tenham resoluções diferentes.",
+      "statement": "Uma equipe prepara dois cards para redes sociais, um de 800 por 1.000 pixels e outro de 1.200 por 1.500 pixels.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs dois cards têm a mesma proporção, embora tenham resoluções diferentes.",
       "correctAnswer": "C",
-      "explanation": "As duas razões largura por altura se reduzem a 4:5. As quantidades de pixels são diferentes.",
-      "reviewEvidence": "Lote 013: cotejo editorial com Proporção, resolução, orientação e enquadramento em 3 - Materias/Comunicacao/67 - plataformas digitais publicos linguagens e proporcoes.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção."
+      "explanation": "As duas razões largura por altura se reduzem a 4:5. As quantidades de pixels são diferentes. No caso, 800 por 1.000 e 1.200 por 1.500 mantêm a razão de 4 por 5.",
+      "reviewEvidence": "Lote 013: cotejo editorial com Proporção, resolução, orientação e enquadramento em 3 - Materias/Comunicacao/67 - plataformas digitais publicos linguagens e proporcoes.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "Dois cards de 800 × 1.000 e 1.200 × 1.500 pixels têm a mesma proporção, embora tenham resoluções diferentes.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-altura-comparada-em-largura-fixa",
@@ -44491,10 +44539,12 @@
         "path": "3 - Materias/Comunicacao/68 - formatos editoriais cards carrosseis videos stories e lives.md",
         "section": "Live e transmissão ao vivo: simultaneidade, moderação e contingência"
       },
-      "statement": "Uma equipe pode reservar tempo de moderação durante uma transmissão e prever retorno posterior para perguntas que exigem verificação.",
+      "statement": "Em uma transmissão ao vivo, a equipe recebe muitas perguntas, algumas exigindo verificação de informações.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA equipe pode reservar tempo de moderação durante a transmissão e prever retorno posterior para as perguntas que exijam verificação.",
       "correctAnswer": "C",
-      "explanation": "A simultaneidade permite interação. A verificação de algumas respostas pode requerer um fluxo posterior.",
-      "reviewEvidence": "Lote 013: cotejo editorial com Live e transmissão ao vivo: simultaneidade, moderação e contingência em 3 - Materias/Comunicacao/68 - formatos editoriais cards carrosseis videos stories e lives.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção."
+      "explanation": "A simultaneidade permite interação. A verificação de algumas respostas pode requerer um fluxo posterior. No caso, é possível separar a resposta imediata da resposta verificada depois.",
+      "reviewEvidence": "Lote 013: cotejo editorial com Live e transmissão ao vivo: simultaneidade, moderação e contingência em 3 - Materias/Comunicacao/68 - formatos editoriais cards carrosseis videos stories e lives.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "Uma equipe pode reservar tempo de moderação durante uma transmissão e prever retorno posterior para perguntas que exigem verificação.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-chamada-e-destino-incompativel",
@@ -44715,10 +44765,12 @@
         "path": "3 - Materias/Comunicacao/68 - formatos editoriais cards carrosseis videos stories e lives.md",
         "section": "Stories: disposição em sequência e janela de visibilidade"
       },
-      "statement": "Uma sequência disponível por tempo limitado assegura consulta posterior às instruções, mesmo sem cópia persistente em outro local.",
+      "statement": "Um órgão publicou instruções em uma sequência disponível por tempo limitado e não guardou cópia em outro local.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA sequência assegura a consulta posterior às instruções, mesmo sem cópia persistente em outro local.",
       "correctAnswer": "E",
-      "explanation": "A disponibilidade depende da janela de visibilidade. Orientações que precisam ser recuperadas depois devem ter uma referência persistente.",
-      "reviewEvidence": "Lote 013: cotejo editorial com Stories: disposição em sequência e janela de visibilidade em 3 - Materias/Comunicacao/68 - formatos editoriais cards carrosseis videos stories e lives.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção."
+      "explanation": "A disponibilidade depende da janela de visibilidade. Orientações que precisam ser recuperadas depois devem ter uma referência persistente. No caso, após a janela de disponibilidade, a consulta deixa de existir sem cópia persistente.",
+      "reviewEvidence": "Lote 013: cotejo editorial com Stories: disposição em sequência e janela de visibilidade em 3 - Materias/Comunicacao/68 - formatos editoriais cards carrosseis videos stories e lives.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "Uma sequência disponível por tempo limitado assegura consulta posterior às instruções, mesmo sem cópia persistente em outro local.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-palavra-chave-e-intencao-de-busca",
@@ -44883,10 +44935,12 @@
         "path": "3 - Materias/Comunicacao/68 - formatos editoriais cards carrosseis videos stories e lives.md",
         "section": "Live e transmissão ao vivo: simultaneidade, moderação e contingência"
       },
-      "statement": "Se a transmissão cair, uma mensagem em outro canal oficial pode informar ao público onde acompanhar a retomada.",
+      "statement": "Durante uma transmissão oficial, o sinal caiu e a equipe dispõe de outro canal oficial de comunicação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nUma mensagem no outro canal oficial pode informar ao público onde acompanhar a retomada da transmissão.",
       "correctAnswer": "C",
-      "explanation": "O canal de contingência precisa permanecer disponível quando o fluxo principal falha.",
-      "reviewEvidence": "Lote 013: cotejo editorial com Live e transmissão ao vivo: simultaneidade, moderação e contingência em 3 - Materias/Comunicacao/68 - formatos editoriais cards carrosseis videos stories e lives.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção."
+      "explanation": "O canal de contingência precisa permanecer disponível quando o fluxo principal falha. No caso, um canal independente serve de contingência.",
+      "reviewEvidence": "Lote 013: cotejo editorial com Live e transmissão ao vivo: simultaneidade, moderação e contingência em 3 - Materias/Comunicacao/68 - formatos editoriais cards carrosseis videos stories e lives.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "Se a transmissão cair, uma mensagem em outro canal oficial pode informar ao público onde acompanhar a retomada.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-escala-proporcional-nao-preenche-quadro",
@@ -44995,10 +45049,12 @@
         "path": "3 - Materias/Comunicacao/65 - planejamento editorial para redes sociais oficiais pautas linhas e calendario.md",
         "section": "Pilar, editoria, série, pauta e abordagem: cinco níveis diferentes"
       },
-      "statement": "A linha editorial de um perfil oficial é definida exclusivamente pelas datas reservadas no calendário.",
+      "statement": "Um perfil oficial mantém calendário de postagens com datas reservadas para determinados temas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA linha editorial do perfil é definida exclusivamente pelas datas reservadas no calendário.",
       "correctAnswer": "E",
-      "explanation": "A linha editorial orienta a seleção e o tratamento dos temas. As datas organizam a execução.",
-      "reviewEvidence": "Lote 013: cotejo editorial com Pilar, editoria, série, pauta e abordagem: cinco níveis diferentes em 3 - Materias/Comunicacao/65 - planejamento editorial para redes sociais oficiais pautas linhas e calendario.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção."
+      "explanation": "A linha editorial orienta a seleção e o tratamento dos temas. As datas organizam a execução. No caso, a linha editorial envolve critérios, temas e público, e o calendário é só uma parte.",
+      "reviewEvidence": "Lote 013: cotejo editorial com Pilar, editoria, série, pauta e abordagem: cinco níveis diferentes em 3 - Materias/Comunicacao/65 - planejamento editorial para redes sociais oficiais pautas linhas e calendario.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "A linha editorial de um perfil oficial é definida exclusivamente pelas datas reservadas no calendário.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-revisao-editorial-por-sazonalidade",
@@ -45051,10 +45107,12 @@
         "path": "3 - Materias/Comunicacao/66 - producao colaborativa governanca e aprovacao de postagens.md",
         "section": "Halvorson: workflow e governance como componentes diferentes"
       },
-      "statement": "Uma pessoa pode ter autoridade para aprovar um conteúdo sem ter credenciais para publicá-lo na plataforma.",
+      "statement": "Em um órgão, um diretor aprova os conteúdos das redes sociais, mas as credenciais de publicação ficam com a equipe técnica.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nUma pessoa pode ter autoridade para aprovar um conteúdo sem ter credenciais para publicá-lo na plataforma.",
       "correctAnswer": "C",
-      "explanation": "A decisão editorial e a execução técnica podem ser atribuídas a pessoas distintas.",
-      "reviewEvidence": "Lote 013: cotejo editorial com Halvorson: workflow e governance como componentes diferentes em 3 - Materias/Comunicacao/66 - producao colaborativa governanca e aprovacao de postagens.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção."
+      "explanation": "A decisão editorial e a execução técnica podem ser atribuídas a pessoas distintas. No caso, autoridade de aprovação e acesso técnico de publicação são coisas distintas.",
+      "reviewEvidence": "Lote 013: cotejo editorial com Halvorson: workflow e governance como componentes diferentes em 3 - Materias/Comunicacao/66 - producao colaborativa governanca e aprovacao de postagens.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "Uma pessoa pode ter autoridade para aprovar um conteúdo sem ter credenciais para publicá-lo na plataforma.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-correcao-com-rastreio-de-derivados",
@@ -45219,10 +45277,12 @@
         "path": "3 - Materias/Comunicacao/68 - formatos editoriais cards carrosseis videos stories e lives.md",
         "section": "Live e transmissão ao vivo: simultaneidade, moderação e contingência"
       },
-      "statement": "Contar quantas perguntas apareceram na transmissão basta para verificar quantas foram respondidas corretamente.",
+      "statement": "Uma equipe contou quantas perguntas apareceram durante uma transmissão ao vivo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEssa contagem basta para verificar quantas perguntas foram respondidas corretamente.",
       "correctAnswer": "E",
-      "explanation": "O total de perguntas registra participação. A resposta e sua correção exigem verificar o conteúdo tratado e as fontes usadas.",
-      "reviewEvidence": "Lote 013: cotejo editorial com Live e transmissão ao vivo: simultaneidade, moderação e contingência em 3 - Materias/Comunicacao/68 - formatos editoriais cards carrosseis videos stories e lives.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção."
+      "explanation": "O total de perguntas registra participação. A resposta e sua correção exigem verificar o conteúdo tratado e as fontes usadas. No caso, perguntas apresentadas e perguntas respondidas corretamente são medidas diferentes.",
+      "reviewEvidence": "Lote 013: cotejo editorial com Live e transmissão ao vivo: simultaneidade, moderação e contingência em 3 - Materias/Comunicacao/68 - formatos editoriais cards carrosseis videos stories e lives.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "Contar quantas perguntas apareceram na transmissão basta para verificar quantas foram respondidas corretamente.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-sequencia-efemera-com-dependencia",
@@ -45331,10 +45391,12 @@
         "path": "3 - Materias/Comunicacao/69 - capa legenda marcacao palavras chave e chamada para acao.md",
         "section": "Palavra-chave e hashtag: encontrar não é viralizar"
       },
-      "statement": "Uma hashtag que corresponde ao nome de vários programas identifica de modo inequívoco qual programa aparece no post.",
+      "statement": "Uma hashtag corresponde ao nome de vários programas de um mesmo órgão.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA hashtag identifica de modo inequívoco qual programa aparece no post em que foi usada.",
       "correctAnswer": "E",
-      "explanation": "O mesmo rótulo pode remeter a objetos diferentes. A legenda ou o contexto deve esclarecer a referência.",
-      "reviewEvidence": "Lote 013: cotejo editorial com Palavra-chave e hashtag: encontrar não é viralizar em 3 - Materias/Comunicacao/69 - capa legenda marcacao palavras chave e chamada para acao.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção."
+      "explanation": "O mesmo rótulo pode remeter a objetos diferentes. A legenda ou o contexto deve esclarecer a referência. No caso, o nome repetido torna a referência ambígua.",
+      "reviewEvidence": "Lote 013: cotejo editorial com Palavra-chave e hashtag: encontrar não é viralizar em 3 - Materias/Comunicacao/69 - capa legenda marcacao palavras chave e chamada para acao.md, comparação de mecanismos e verificação de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "Uma hashtag que corresponde ao nome de vários programas identifica de modo inequívoco qual programa aparece no post.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-credito-com-publicacao-derivada",
@@ -45749,10 +45811,12 @@
         "url": "https://www2.camara.leg.br/legin/int/atomes/2012/atodamesa-45-16-julho-2012-773823-normaatualizada-cd-mesa.html",
         "locator": "art. 5º, § 1º, I, a"
       },
-      "statement": "Publicar dados biográficos dos deputados dispensa divulgar suas votações ostensivas nominais em Plenário e nas comissões.",
+      "statement": "A Câmara publica os dados biográficos dos deputados em seu portal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA publicação dos dados biográficos dispensa a divulgação das votações ostensivas nominais dos deputados em Plenário e nas comissões.",
       "correctAnswer": "E",
-      "explanation": "O dispositivo inclui os dois conjuntos de informação. Divulgar dados biográficos não substitui a divulgação das votações abrangidas.",
-      "reviewEvidence": "Lote 014: cotejo do gabarito com art. 5º, § 1º, I, a na fonte oficial, revisão de sobreposições e testes de integridade, sessão v3 e seleção."
+      "explanation": "O dispositivo inclui os dois conjuntos de informação. Divulgar dados biográficos não substitui a divulgação das votações abrangidas. No caso, a divulgação das votações nominais é obrigação própria, que não se supre com dados biográficos.",
+      "reviewEvidence": "Lote 014: cotejo do gabarito com art. 5º, § 1º, I, a na fonte oficial, revisão de sobreposições e testes de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "Publicar dados biográficos dos deputados dispensa divulgar suas votações ostensivas nominais em Plenário e nas comissões.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-portal-pesquisa-com-informacao-desatualizada",
@@ -46439,10 +46503,12 @@
         "url": "https://www2.camara.leg.br/legin/fed/lei/2011/lei-12527-18-novembro-2011-611802-normaatualizada-pl.html",
         "locator": "art. 8º, § 1º, IV"
       },
-      "statement": "A publicação de informações sobre a seleção do fornecedor não substitui a divulgação exigida sobre o contrato posteriormente celebrado.",
+      "statement": "Um órgão divulgou informações sobre a seleção do fornecedor e depois celebrou o contrato.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA publicação das informações sobre a seleção do fornecedor não substitui a divulgação exigida sobre o contrato posteriormente celebrado.",
       "correctAnswer": "C",
-      "explanation": "O dispositivo contempla tanto o procedimento licitatório quanto os contratos celebrados.",
-      "reviewEvidence": "Lote 014: cotejo do gabarito com art. 8º, § 1º, IV na fonte oficial, revisão de sobreposições e testes de integridade, sessão v3 e seleção."
+      "explanation": "O dispositivo contempla tanto o procedimento licitatório quanto os contratos celebrados. No caso, a seleção e o contrato são momentos distintos, cada um com sua divulgação.",
+      "reviewEvidence": "Lote 014: cotejo do gabarito com art. 8º, § 1º, IV na fonte oficial, revisão de sobreposições e testes de integridade, sessão v3 e seleção.",
+      "enunciadoAnterior": "A publicação de informações sobre a seleção do fornecedor não substitui a divulgação exigida sobre o contrato posteriormente celebrado.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-obras-com-dados-de-acompanhamento",
@@ -46727,10 +46793,12 @@
         "path": "3 - Materias/Comunicacao/71 - comunicacao publica governamental e politico partidaria.md",
         "section": "Matriz: fronteiras entre as categorias"
       },
-      "statement": "A divulgação pela Câmara das regras para acompanhar uma comissão é governamental apenas porque a Câmara integra o Estado.",
+      "statement": "A Câmara dos Deputados divulga as regras para acompanhar o trabalho de uma comissão.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA divulgação é governamental apenas porque a Câmara integra o Estado.",
       "correctAnswer": "E",
-      "explanation": "A Câmara pertence ao Legislativo. O vínculo estatal, isoladamente, não caracteriza comunicação da gestão de governo.",
-      "reviewEvidence": "Lote 015. Cotejo editorial do gabarito e do mecanismo com a seção indicada do artigo 71. Triagem lexical do banco e dos exercícios catalogados a 0,22."
+      "explanation": "A Câmara pertence ao Legislativo. O vínculo estatal, isoladamente, não caracteriza comunicação da gestão de governo. No caso, a comunicação pública do Legislativo tem natureza própria e não se confunde com a governamental do Executivo.",
+      "reviewEvidence": "Lote 015. Cotejo editorial do gabarito e do mecanismo com a seção indicada do artigo 71. Triagem lexical do banco e dos exercícios catalogados a 0,22.",
+      "enunciadoAnterior": "A divulgação pela Câmara das regras para acompanhar uma comissão é governamental apenas porque a Câmara integra o Estado.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-comunicacao-politica-fora-do-pleito",
@@ -47539,10 +47607,12 @@
         "path": "3 - Materias/Comunicacao/02 - comunicacao publica.md",
         "section": "5. Instrumentos e política de comunicação"
       },
-      "statement": "Um vídeo de orientação sobre matrícula constitui, por si, uma política de comunicação se atingir o público pretendido.",
+      "statement": "Um órgão produziu vídeo de orientação sobre matrícula e atingiu o público pretendido.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO vídeo constitui, por si, uma política de comunicação, por ter atingido o público pretendido.",
       "correctAnswer": "E",
-      "explanation": "O vídeo é um produto. Uma política estabelece parâmetros integrados e relativamente duradouros para orientar a produção e outras ações.",
-      "reviewEvidence": "Lote 015. Cotejo editorial do gabarito e do mecanismo com a seção indicada do artigo 02. Triagem lexical do banco e dos exercícios catalogados a 0,22."
+      "explanation": "O vídeo é um produto. Uma política estabelece parâmetros integrados e relativamente duradouros para orientar a produção e outras ações. No caso, o vídeo é peça pontual, e a política abrange diretrizes e objetivos duradouros.",
+      "reviewEvidence": "Lote 015. Cotejo editorial do gabarito e do mecanismo com a seção indicada do artigo 02. Triagem lexical do banco e dos exercícios catalogados a 0,22.",
+      "enunciadoAnterior": "Um vídeo de orientação sobre matrícula constitui, por si, uma política de comunicação se atingir o público pretendido.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-escolha-instrumento-apos-diagnostico",
@@ -50255,10 +50325,12 @@
         "path": "3 - Materias/Comunicacao/77 - usabilidade metodos tecnicas e avaliacao.md",
         "section": "Inspeção heurística e avaliação cognitiva"
       },
-      "statement": "Uma interface que oferece instruções para corrigir um erro após rejeitar um envio necessariamente evitou que o erro ocorresse.",
+      "statement": "Uma interface rejeitou o envio de um formulário e exibiu instruções para corrigir o erro.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA oferta de instruções após a rejeição indica que a interface evitou que o erro ocorresse.",
       "correctAnswer": "E",
-      "explanation": "A instrução auxilia a recuperação após a falha. Prevenção procura impedir a ação problemática ou alertar antes de concluí-la.",
-      "reviewEvidence": "Lote 018. Cotejo editorial com artigo 77. Triagem lexical a 0,22."
+      "explanation": "A instrução auxilia a recuperação após a falha. Prevenção procura impedir a ação problemática ou alertar antes de concluí-la. No caso, orientar a correção depois do erro é recuperação, e prevenir é impedir que ele aconteça.",
+      "reviewEvidence": "Lote 018. Cotejo editorial com artigo 77. Triagem lexical a 0,22.",
+      "enunciadoAnterior": "Uma interface que oferece instruções para corrigir um erro após rejeitar um envio necessariamente evitou que o erro ocorresse.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-usab-flesch-e-referencia-ambigua",
@@ -52019,10 +52091,12 @@
         "path": "3 - Materias/Comunicacao/78 - publicidade institucional promocao pessoal e artigo 37 paragrafo 1.md",
         "section": "Eleições: restrições específicas e norma permanente"
       },
-      "statement": "Fora do período eleitoral, a vedação constitucional à promoção pessoal só alcança autoridades que já tenham anunciado candidatura.",
+      "statement": "Fora do período eleitoral, uma autoridade que não anunciou candidatura promove sua imagem em publicidade do órgão.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA vedação constitucional à promoção pessoal só alcança autoridades que já tenham anunciado candidatura.",
       "correctAnswer": "E",
-      "explanation": "O art. 37, § 1º, tem vigência permanente e não condiciona a vedação à candidatura.",
-      "reviewEvidence": "Lote 019. Cotejo editorial com o artigo 78 e, conforme o objeto, com o art. 37, § 1º, da Constituição, a Lei nº 9.504/1997 ou o Ato nº 218/2025. Triagem lexical a 0,22."
+      "explanation": "O art. 37, § 1º, tem vigência permanente e não condiciona a vedação à candidatura. No caso, a vedação do art. 37, § 1º, vale para a publicidade oficial em geral, e não depende de candidatura.",
+      "reviewEvidence": "Lote 019. Cotejo editorial com o artigo 78 e, conforme o objeto, com o art. 37, § 1º, da Constituição, a Lei nº 9.504/1997 ou o Ato nº 218/2025. Triagem lexical a 0,22.",
+      "enunciadoAnterior": "Fora do período eleitoral, a vedação constitucional à promoção pessoal só alcança autoridades que já tenham anunciado candidatura.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-cs-pub-correcao-de-encaminhamento",

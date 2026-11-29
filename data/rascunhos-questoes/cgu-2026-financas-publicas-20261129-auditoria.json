@@ -1,0 +1,383 @@
+{
+  "sourceBlob": "fceb7d6d5cea46c7954b0a409da67715030c91d6",
+  "method": "Reprodução em JavaScript das expressões e limiares de scripts/test-lexical-cues.js; não equivale à execução do CLI. Similaridade Jaccard de palavras normalizadas com mais de três caracteres, sem contexto compartilhado; triagem lexical, não semântica.",
+  "total": 200,
+  "full": [
+    {
+      "k": "necessariamente",
+      "n": 1,
+      "c": 0,
+      "flag": false,
+      "ids": [
+        "cgu26-fin-nov29-152"
+      ]
+    },
+    {
+      "k": "sempre",
+      "n": 0,
+      "c": 0,
+      "flag": false,
+      "ids": []
+    },
+    {
+      "k": "apenas/somente/exclusivamente",
+      "n": 13,
+      "c": 6,
+      "flag": false,
+      "ids": [
+        "cgu26-fin-nov29-018",
+        "cgu26-fin-nov29-037",
+        "cgu26-fin-nov29-051",
+        "cgu26-fin-nov29-063",
+        "cgu26-fin-nov29-064",
+        "cgu26-fin-nov29-072",
+        "cgu26-fin-nov29-087",
+        "cgu26-fin-nov29-088",
+        "cgu26-fin-nov29-089",
+        "cgu26-fin-nov29-090",
+        "cgu26-fin-nov29-134",
+        "cgu26-fin-nov29-151",
+        "cgu26-fin-nov29-167"
+      ]
+    },
+    {
+      "k": "basta/dispensa/prescinde",
+      "n": 3,
+      "c": 1,
+      "flag": false,
+      "ids": [
+        "cgu26-fin-nov29-130",
+        "cgu26-fin-nov29-137",
+        "cgu26-fin-nov29-168"
+      ]
+    },
+    {
+      "k": "nunca/jamais",
+      "n": 0,
+      "c": 0,
+      "flag": false,
+      "ids": []
+    },
+    {
+      "k": "qualquer",
+      "n": 1,
+      "c": 0,
+      "flag": false,
+      "ids": [
+        "cgu26-fin-nov29-140"
+      ]
+    },
+    {
+      "k": "todo/todos/todas",
+      "n": 17,
+      "c": 9,
+      "flag": false,
+      "ids": [
+        "cgu26-fin-nov29-082",
+        "cgu26-fin-nov29-083",
+        "cgu26-fin-nov29-084",
+        "cgu26-fin-nov29-085",
+        "cgu26-fin-nov29-086",
+        "cgu26-fin-nov29-091",
+        "cgu26-fin-nov29-092",
+        "cgu26-fin-nov29-093",
+        "cgu26-fin-nov29-094",
+        "cgu26-fin-nov29-113",
+        "cgu26-fin-nov29-114",
+        "cgu26-fin-nov29-115",
+        "cgu26-fin-nov29-116",
+        "cgu26-fin-nov29-134",
+        "cgu26-fin-nov29-166",
+        "cgu26-fin-nov29-171",
+        "cgu26-fin-nov29-200"
+      ]
+    },
+    {
+      "k": "pode/poderá",
+      "n": 35,
+      "c": 33,
+      "flag": true,
+      "ids": [
+        "cgu26-fin-nov29-002",
+        "cgu26-fin-nov29-015",
+        "cgu26-fin-nov29-017",
+        "cgu26-fin-nov29-019",
+        "cgu26-fin-nov29-024",
+        "cgu26-fin-nov29-025",
+        "cgu26-fin-nov29-039",
+        "cgu26-fin-nov29-040",
+        "cgu26-fin-nov29-047",
+        "cgu26-fin-nov29-053",
+        "cgu26-fin-nov29-057",
+        "cgu26-fin-nov29-078",
+        "cgu26-fin-nov29-080",
+        "cgu26-fin-nov29-101",
+        "cgu26-fin-nov29-107",
+        "cgu26-fin-nov29-122",
+        "cgu26-fin-nov29-128",
+        "cgu26-fin-nov29-129",
+        "cgu26-fin-nov29-135",
+        "cgu26-fin-nov29-137",
+        "cgu26-fin-nov29-142",
+        "cgu26-fin-nov29-143",
+        "cgu26-fin-nov29-147",
+        "cgu26-fin-nov29-149",
+        "cgu26-fin-nov29-151",
+        "cgu26-fin-nov29-155",
+        "cgu26-fin-nov29-157",
+        "cgu26-fin-nov29-159",
+        "cgu26-fin-nov29-165",
+        "cgu26-fin-nov29-167",
+        "cgu26-fin-nov29-169",
+        "cgu26-fin-nov29-171",
+        "cgu26-fin-nov29-187",
+        "cgu26-fin-nov29-190",
+        "cgu26-fin-nov29-194"
+      ]
+    },
+    {
+      "k": "deve/deverá",
+      "n": 3,
+      "c": 0,
+      "flag": false,
+      "ids": [
+        "cgu26-fin-nov29-081",
+        "cgu26-fin-nov29-144",
+        "cgu26-fin-nov29-200"
+      ]
+    },
+    {
+      "k": "ainda que/mesmo que",
+      "n": 14,
+      "c": 12,
+      "flag": false,
+      "ids": [
+        "cgu26-fin-nov29-002",
+        "cgu26-fin-nov29-017",
+        "cgu26-fin-nov29-029",
+        "cgu26-fin-nov29-047",
+        "cgu26-fin-nov29-085",
+        "cgu26-fin-nov29-102",
+        "cgu26-fin-nov29-122",
+        "cgu26-fin-nov29-128",
+        "cgu26-fin-nov29-142",
+        "cgu26-fin-nov29-155",
+        "cgu26-fin-nov29-159",
+        "cgu26-fin-nov29-161",
+        "cgu26-fin-nov29-165",
+        "cgu26-fin-nov29-171"
+      ]
+    }
+  ],
+  "isolated": [
+    {
+      "k": "necessariamente",
+      "n": 1,
+      "c": 0,
+      "flag": false,
+      "ids": [
+        "cgu26-fin-nov29-152"
+      ]
+    },
+    {
+      "k": "sempre",
+      "n": 0,
+      "c": 0,
+      "flag": false,
+      "ids": []
+    },
+    {
+      "k": "apenas/somente/exclusivamente",
+      "n": 9,
+      "c": 5,
+      "flag": false,
+      "ids": [
+        "cgu26-fin-nov29-018",
+        "cgu26-fin-nov29-037",
+        "cgu26-fin-nov29-051",
+        "cgu26-fin-nov29-063",
+        "cgu26-fin-nov29-064",
+        "cgu26-fin-nov29-072",
+        "cgu26-fin-nov29-134",
+        "cgu26-fin-nov29-151",
+        "cgu26-fin-nov29-167"
+      ]
+    },
+    {
+      "k": "basta/dispensa/prescinde",
+      "n": 3,
+      "c": 1,
+      "flag": false,
+      "ids": [
+        "cgu26-fin-nov29-130",
+        "cgu26-fin-nov29-137",
+        "cgu26-fin-nov29-168"
+      ]
+    },
+    {
+      "k": "nunca/jamais",
+      "n": 0,
+      "c": 0,
+      "flag": false,
+      "ids": []
+    },
+    {
+      "k": "qualquer",
+      "n": 1,
+      "c": 0,
+      "flag": false,
+      "ids": [
+        "cgu26-fin-nov29-140"
+      ]
+    },
+    {
+      "k": "todo/todos/todas",
+      "n": 6,
+      "c": 2,
+      "flag": false,
+      "ids": [
+        "cgu26-fin-nov29-082",
+        "cgu26-fin-nov29-116",
+        "cgu26-fin-nov29-134",
+        "cgu26-fin-nov29-166",
+        "cgu26-fin-nov29-171",
+        "cgu26-fin-nov29-200"
+      ]
+    },
+    {
+      "k": "pode/poderá",
+      "n": 35,
+      "c": 33,
+      "flag": true,
+      "ids": [
+        "cgu26-fin-nov29-002",
+        "cgu26-fin-nov29-015",
+        "cgu26-fin-nov29-017",
+        "cgu26-fin-nov29-019",
+        "cgu26-fin-nov29-024",
+        "cgu26-fin-nov29-025",
+        "cgu26-fin-nov29-039",
+        "cgu26-fin-nov29-040",
+        "cgu26-fin-nov29-047",
+        "cgu26-fin-nov29-053",
+        "cgu26-fin-nov29-057",
+        "cgu26-fin-nov29-078",
+        "cgu26-fin-nov29-080",
+        "cgu26-fin-nov29-101",
+        "cgu26-fin-nov29-107",
+        "cgu26-fin-nov29-122",
+        "cgu26-fin-nov29-128",
+        "cgu26-fin-nov29-129",
+        "cgu26-fin-nov29-135",
+        "cgu26-fin-nov29-137",
+        "cgu26-fin-nov29-142",
+        "cgu26-fin-nov29-143",
+        "cgu26-fin-nov29-147",
+        "cgu26-fin-nov29-149",
+        "cgu26-fin-nov29-151",
+        "cgu26-fin-nov29-155",
+        "cgu26-fin-nov29-157",
+        "cgu26-fin-nov29-159",
+        "cgu26-fin-nov29-165",
+        "cgu26-fin-nov29-167",
+        "cgu26-fin-nov29-169",
+        "cgu26-fin-nov29-171",
+        "cgu26-fin-nov29-187",
+        "cgu26-fin-nov29-190",
+        "cgu26-fin-nov29-194"
+      ]
+    },
+    {
+      "k": "deve/deverá",
+      "n": 3,
+      "c": 0,
+      "flag": false,
+      "ids": [
+        "cgu26-fin-nov29-081",
+        "cgu26-fin-nov29-144",
+        "cgu26-fin-nov29-200"
+      ]
+    },
+    {
+      "k": "ainda que/mesmo que",
+      "n": 14,
+      "c": 12,
+      "flag": false,
+      "ids": [
+        "cgu26-fin-nov29-002",
+        "cgu26-fin-nov29-017",
+        "cgu26-fin-nov29-029",
+        "cgu26-fin-nov29-047",
+        "cgu26-fin-nov29-085",
+        "cgu26-fin-nov29-102",
+        "cgu26-fin-nov29-122",
+        "cgu26-fin-nov29-128",
+        "cgu26-fin-nov29-142",
+        "cgu26-fin-nov29-155",
+        "cgu26-fin-nov29-159",
+        "cgu26-fin-nov29-161",
+        "cgu26-fin-nov29-165",
+        "cgu26-fin-nov29-171"
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "a": "cgu26-fin-nov29-021",
+      "b": "cgu26-fin-nov29-195",
+      "score": 0.545
+    },
+    {
+      "a": "cgu26-fin-nov29-184",
+      "b": "cgu26-fin-nov29-198",
+      "score": 0.5
+    },
+    {
+      "a": "cgu26-fin-nov29-044",
+      "b": "cgu26-fin-nov29-180",
+      "score": 0.476
+    },
+    {
+      "a": "cgu26-fin-nov29-074",
+      "b": "cgu26-fin-nov29-075",
+      "score": 0.458
+    },
+    {
+      "a": "cgu26-fin-nov29-141",
+      "b": "cgu26-fin-nov29-163",
+      "score": 0.429
+    },
+    {
+      "a": "cgu26-fin-nov29-115",
+      "b": "cgu26-fin-nov29-199",
+      "score": 0.409
+    },
+    {
+      "a": "cgu26-fin-nov29-073",
+      "b": "cgu26-fin-nov29-074",
+      "score": 0.407
+    },
+    {
+      "a": "cgu26-fin-nov29-026",
+      "b": "cgu26-fin-nov29-091",
+      "score": 0.4
+    },
+    {
+      "a": "cgu26-fin-nov29-044",
+      "b": "cgu26-fin-nov29-197",
+      "score": 0.4
+    },
+    {
+      "a": "cgu26-fin-nov29-055",
+      "b": "cgu26-fin-nov29-164",
+      "score": 0.4
+    }
+  ],
+  "remaining": [
+    "revisão independente dos gabaritos",
+    "validação de referências",
+    "comparação com provas oficiais",
+    "similaridade com banco histórico",
+    "execução dos validadores e preflight"
+  ]
+}

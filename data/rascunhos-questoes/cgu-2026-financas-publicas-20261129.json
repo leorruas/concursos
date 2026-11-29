@@ -370,5 +370,625 @@
       "type": "pendente",
       "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
     }
+  },
+  {
+    "id": "cgu26-fin-nov29-013",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3fe90c1472b84e6a",
+    "section": "Bens privados, públicos, de clube e recursos comuns",
+    "theoryRefs": [
+      "article:art-3fe90c1472b84e6a#Bens privados, públicos, de clube e recursos comuns"
+    ],
+    "conceptId": "exclusao",
+    "mechanism": "classificacao",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "facil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma prefeitura disponibiliza gratuitamente refeições em um restaurante com capacidade limitada e controla a entrada dos usuários. A ausência de cobrança caracteriza as refeições como bens públicos puros.",
+    "correctAnswer": "E",
+    "explanation": "As refeições são rivais e o controle de entrada permite exclusão. Gratuidade é uma decisão sobre financiamento, não uma propriedade econômica. Um sinal de alerta não rival e de acesso indiscriminado seria exemplo diferente.",
+    "difficultyRationale": "Identificar duas propriedades sem cálculo.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-014",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3fe90c1472b84e6a",
+    "section": "Bens privados, públicos, de clube e recursos comuns",
+    "theoryRefs": [
+      "article:art-3fe90c1472b84e6a#Bens privados, públicos, de clube e recursos comuns"
+    ],
+    "conceptId": "bem-clube",
+    "mechanism": "congestionamento",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma rodovia com pedágio possui capacidade ociosa durante a madrugada, de modo que um veículo adicional não prejudica os demais. Nesse período, a classificação econômica da utilização da rodovia aproxima-se da de um bem de clube.",
+    "correctAnswer": "C",
+    "explanation": "O pedágio permite exclusão e a capacidade ociosa permite uso não rival na faixa considerada. Se o tráfego adicional provocasse congestionamento, haveria rivalidade, alterando a classificação.",
+    "difficultyRationale": "Aplicar exclusão e rivalidade a uma condição temporal.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-015",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3fe90c1472b84e6a",
+    "section": "Carona versus tragédia dos comuns",
+    "theoryRefs": [
+      "article:art-3fe90c1472b84e6a#Carona versus tragédia dos comuns"
+    ],
+    "conceptId": "carona",
+    "mechanism": "incentivo",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Moradores podem contribuir voluntariamente para um sistema de alerta de enchentes cuja transmissão alcança toda a comunidade. A possibilidade de receber o alerta sem contribuir cria incentivo individual à subdeclaração da disposição de pagar.",
+    "correctAnswer": "C",
+    "explanation": "Como excluir não contribuintes é inviável, cada morador pode esperar que outros financiem o alerta. O incentivo pode provocar suboferta. Se o acesso fosse controlado individualmente e condicionado à contribuição, esse mecanismo seria reduzido.",
+    "difficultyRationale": "Relacionar ausência de exclusão à decisão de contribuir.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-016",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3fe90c1472b84e6a",
+    "section": "Carona versus tragédia dos comuns",
+    "theoryRefs": [
+      "article:art-3fe90c1472b84e6a#Carona versus tragédia dos comuns"
+    ],
+    "conceptId": "recursos-comuns",
+    "mechanism": "efeito-coletivo",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em um reservatório de acesso aberto, a captação individual de água reduz o volume disponível aos demais usuários. O problema de incentivos predominante é a suboferta de contribuições para produzir um bem de consumo não rival.",
+    "correctAnswer": "E",
+    "explanation": "O recurso é rival e de difícil exclusão. Cada captador pode desconsiderar o custo imposto aos demais, gerando sobreuso. Se o objeto fosse um alerta coletivo não rival financiado voluntariamente, a suboferta por carona seria uma hipótese pertinente.",
+    "difficultyRationale": "Distinguir o mecanismo pelo efeito do uso sobre terceiros.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-017",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3fe90c1472b84e6a",
+    "section": "Bens privados, públicos, de clube e recursos comuns",
+    "theoryRefs": [
+      "article:art-3fe90c1472b84e6a#Bens privados, públicos, de clube e recursos comuns"
+    ],
+    "conceptId": "custo-bem-publico",
+    "mechanism": "custo-marginal",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "facil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A transmissão de um sinal de emergência pode ter custo marginal nulo para alcançar um ouvinte adicional, mesmo quando a instalação e a manutenção do sistema exigem recursos públicos.",
+    "correctAnswer": "C",
+    "explanation": "Não rivalidade não implica custo total zero. O investimento e a manutenção podem ser necessários mesmo sem custo incremental relevante por ouvinte. Se cada recepção adicional exigisse equipamento dedicado, o custo marginal não seria necessariamente nulo.",
+    "difficultyRationale": "Separar custo de provisão de custo marginal.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-018",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3fe90c1472b84e6a",
+    "section": "Bens privados, públicos, de clube e recursos comuns",
+    "theoryRefs": [
+      "article:art-3fe90c1472b84e6a#Bens privados, públicos, de clube e recursos comuns"
+    ],
+    "conceptId": "provisao-coletiva",
+    "mechanism": "soma-beneficios",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um município estuda instalar um alerta coletivo não rival e não excludível. O custo de instalação é de R$ 90 mil e os benefícios monetários totais estimados para três grupos são R$ 35 mil, R$ 40 mil e R$ 25 mil. Considerando apenas esses valores, o benefício social líquido é de R$ 10 mil.",
+    "correctAnswer": "C",
+    "explanation": "Os benefícios simultâneos dos grupos somam 100 mil. Deduzido o custo de 90 mil, restam 10 mil. Se o terceiro grupo obtivesse benefício de 5 mil, o saldo seria negativo em 10 mil. A conclusão restringe-se aos valores informados.",
+    "difficultyRationale": "Agregar benefícios simultâneos e confrontar o custo de provisão.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-019",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "externalidade-producao",
+    "mechanism": "classificacao",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "facil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma empresa desenvolve um processo produtivo cujo conhecimento pode ser aproveitado gratuitamente por outras empresas sem remuneração à desenvolvedora. O benefício recebido por terceiros constitui externalidade positiva de produção.",
+    "correctAnswer": "C",
+    "explanation": "O efeito decorre da atividade produtiva e beneficia terceiros sem remuneração correspondente. Se a atividade impusesse dano ambiental não compensado, a externalidade seria negativa.",
+    "difficultyRationale": "Reconhecer origem e sinal do efeito externo.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-020",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "custo-social",
+    "mechanism": "calculo",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma atividade industrial tem custo marginal privado de R$ 75 por unidade e provoca dano marginal de R$ 20 a moradores próximos. Na margem considerada, o custo marginal social de produzir é R$ 55.",
+    "correctAnswer": "E",
+    "explanation": "O dano é custo adicional para a sociedade: 75 + 20 = 95. Subtrair o dano confunde prejuízo externo com benefício. Se houvesse benefício marginal externo de 20, o custo social líquido poderia ser representado como 55, mantendo as demais condições.",
+    "difficultyRationale": "Identificar o sinal do efeito externo e calcular o custo.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-021",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "pigou",
+    "mechanism": "margem-eficiente",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em mercado competitivo, a demanda inversa é P = 100 − Q, o custo marginal privado é 20 e o dano marginal externo é 0,5Q. Na ausência de outras falhas, um tributo corretivo unitário de 40 induziria a quantidade socialmente eficiente.",
+    "correctAnswer": "E",
+    "explanation": "A eficiência exige 100 − Q = 20 + 0,5Q, logo Q = 160/3. O dano marginal nessa quantidade é 80/3, aproximadamente 26,67. Um tributo de 40 levaria Q a 40. Se o dano marginal fosse constante e igual a 40, esse tributo seria adequado.",
+    "difficultyRationale": "Resolver o equilíbrio social e calcular o tributo na quantidade eficiente.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-022",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "externalidade-positiva",
+    "mechanism": "quantidade-eficiente",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A demanda privada inversa de um serviço é P = 80 − Q, seu custo marginal é 20 e cada unidade gera benefício externo de 10. Sob concorrência e sem outras distorções, um subsídio unitário de 10 elevaria a quantidade de equilíbrio de 60 para 70.",
+    "correctAnswer": "C",
+    "explanation": "Sem subsídio, 80 − Q = 20, então Q = 60. Com benefício externo de 10, a condição social é 90 − Q = 20, então Q = 70. O subsídio igual ao benefício marginal externo reproduz esse resultado. Se o benefício fosse 5, a quantidade eficiente seria 65.",
+    "difficultyRationale": "Comparar dois equilíbrios e vincular o instrumento ao benefício marginal.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-023",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "coase",
+    "mechanism": "custos-transacao",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma fábrica e milhares de moradores afetados por sua poluição possuem direitos de propriedade claramente definidos, mas a identificação dos prejudicados e a negociação conjunta apresentam custos elevados. A definição dos direitos é suficiente para assegurar a solução eficiente por negociação privada.",
+    "correctAnswer": "E",
+    "explanation": "A abordagem de Coase depende também de custos de transação baixos e possibilidade efetiva de negociação. Direitos claros não eliminam problemas de coordenação. Se a negociação fosse viável e praticamente sem custo, a hipótese de eficiência negociada ganharia fundamento.",
+    "difficultyRationale": "Combinar direitos, coordenação e custos de negociação.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-024",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "coase",
+    "mechanism": "distribuicao",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em um modelo com direitos bem definidos e custos de transação desprezíveis, a negociação entre poluidor e afetado pode alcançar uma alocação eficiente. A titularidade inicial dos direitos ainda pode alterar a distribuição dos ganhos da negociação.",
+    "correctAnswer": "C",
+    "explanation": "Eficiência e distribuição são dimensões diferentes. A titularidade inicial influencia quem precisa compensar quem. Se os custos de negociação fossem elevados, nem mesmo o resultado eficiente estaria assegurado.",
+    "difficultyRationale": "Separar resultado alocativo e distribuição dos ganhos.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-025",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "licencas-negociaveis",
+    "mechanism": "instrumento",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um programa fixa teto agregado de emissões e permite negociação de licenças entre empresas. Mantido o teto e assegurada a fiscalização, o preço das licenças pode variar conforme a demanda das empresas por direitos de emissão.",
+    "correctAnswer": "C",
+    "explanation": "O teto controla a quantidade agregada e a negociação forma um preço. Um tributo unitário fixado pelo governo, por contraste, estabelece preço e deixa a quantidade responder aos incentivos. Se o preço da licença fosse administrativamente fixado, a formação de preço descrita não ocorreria da mesma forma.",
+    "difficultyRationale": "Distinguir controle de quantidade de controle de preço.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-026",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Monopólio natural: escala, custo médio e regulação",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+    ],
+    "conceptId": "monopolio-natural",
+    "mechanism": "custo-total",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma rede atende 400 consumidores com custo total C(q) = 600 + 3q. Caso duas empresas instalem redes independentes com a mesma função de custo e dividam igualmente a demanda, o custo agregado aumentará em 600 unidades monetárias.",
+    "correctAnswer": "C",
+    "explanation": "Uma rede custa 600 + 1.200 = 1.800. Duas redes custam 2 × (600 + 600) = 2.400. A diferença de 600 decorre da duplicação do custo fixo. Se o custo fixo fosse zero, a divisão não elevaria o custo nesse modelo.",
+    "difficultyRationale": "Comparar custos totais sob estruturas de oferta alternativas.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-027",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Monopólio natural: escala, custo médio e regulação",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+    ],
+    "conceptId": "tarifa-marginal",
+    "mechanism": "recuperacao-custos",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma rede tem custo total C(q) = 900 + 4q e fornece 300 unidades mensais. Uma tarifa uniforme igual ao custo marginal, sem receita fixa adicional, produz déficit operacional total de 300 unidades monetárias.",
+    "correctAnswer": "E",
+    "explanation": "A tarifa marginal é 4, e a receita é 1.200. O custo total é 2.100; o déficit é 900, exatamente o custo fixo. Se o custo fixo fosse 300, mantendo o custo marginal e a quantidade, a afirmação seria verdadeira.",
+    "difficultyRationale": "Inferir tarifa marginal, receita e saldo financeiro.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-028",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Monopólio natural: escala, custo médio e regulação",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+    ],
+    "conceptId": "tarifa-media",
+    "mechanism": "eficiencia-cobertura",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma concessionária com custo total C(q) = 480 + 2q atende 120 unidades. Para essa quantidade, a tarifa uniforme de 6 cobre o custo total, embora exceda o custo marginal de fornecimento.",
+    "correctAnswer": "C",
+    "explanation": "O custo é 720 e a receita à tarifa 6 também é 720. O custo marginal é 2. Cobertura de custos não equivale a preço marginal. Se a tarifa fosse 2 e não houvesse outra receita, faltariam 480 para cobrir o custo.",
+    "difficultyRationale": "Combinar custo médio, marginal e equilíbrio financeiro.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-029",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Monopólio natural: escala, custo médio e regulação",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+    ],
+    "conceptId": "monopolio-legal",
+    "mechanism": "criterio-custos",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "facil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A exclusividade concedida por lei a um prestador comprova a existência de monopólio natural, ainda que a produção por duas empresas independentes custe menos que a produção concentrada.",
+    "correctAnswer": "E",
+    "explanation": "Monopólio natural depende de vantagem de custo da oferta concentrada na demanda relevante. Exclusividade jurídica é outro critério. Se uma empresa atendesse a demanda a menor custo que qualquer divisão viável, haveria fundamento econômico.",
+    "difficultyRationale": "Reconhecer o critério econômico de concentração.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-030",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Monopólio natural: escala, custo médio e regulação",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+    ],
+    "conceptId": "price-cap",
+    "mechanism": "incentivo-qualidade",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um regulador estabelece teto tarifário por período e permite que a concessionária retenha parte dos ganhos decorrentes de redução de custos. Esse arranjo elimina a necessidade de monitorar a qualidade do serviço durante o período regulatório.",
+    "correctAnswer": "E",
+    "explanation": "A retenção de ganhos incentiva economia de custos, mas pode incentivar cortes que prejudiquem qualidade. Indicadores e fiscalização continuam relevantes. Se a proposição dissesse que o arranjo pode incentivar eficiência de custos, seria defensável.",
+    "difficultyRationale": "Relacionar incentivo financeiro e risco de redução de qualidade.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-031",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Monopólio natural: escala, custo médio e regulação",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+    ],
+    "conceptId": "rede-bem-publico",
+    "mechanism": "classificacao-dupla",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma distribuidora de água opera rede cuja duplicação elevaria o custo total. O fato de a rede apresentar características de monopólio natural não impede que a água entregue e consumida seja um bem rival.",
+    "correctAnswer": "C",
+    "explanation": "A estrutura de custos da oferta e as propriedades do bem são critérios independentes. A água consumida por uma residência deixa de estar disponível para outra. Um sinal coletivo não rival seria diferente quanto ao consumo, ainda que sua infraestrutura também apresentasse economias de escala.",
+    "difficultyRationale": "Integrar estrutura de mercado e classificação do bem.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-032",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "dano-total-marginal",
+    "mechanism": "base-tributo",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma unidade produtiva gera dano ambiental total D(q) = q² e opera inicialmente com 20 unidades. Se a quantidade socialmente eficiente for 10, um tributo pigouviano unitário de 20 é compatível com o dano marginal na quantidade eficiente.",
+    "correctAnswer": "C",
+    "explanation": "A derivada de D(q) é 2q. Na quantidade eficiente 10, o dano marginal é 20. O dano total é 100 e o dano marginal na quantidade inicial seria 40. Se a quantidade eficiente fosse 15, o tributo correspondente seria 30.",
+    "difficultyRationale": "Distinguir dano total, médio e marginal e escolher a quantidade de referência.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
   }
 ]

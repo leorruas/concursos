@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29pin-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-84c6a2d19f503be7",
+    "section": "Mapa: atores, instituições, organizações e regimes",
+    "theoryRefs": [
+      "article:art-84c6a2d19f503be7#Mapa: atores, instituições, organizações e regimes"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/30 - politica internacional contemporanea atores e instituicoes.md",
+      "section": "Mapa: atores, instituições, organizações e regimes"
+    },
+    "conceptId": "sistemas-eleitorais-atores-natureza",
+    "mechanism": "atores-natureza",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de política internacional contemporânea: atores e instituições, julgue os itens a seguir.\n\nOs atores internacionais, como os Estados, as organizações intergovernamentais, as ONGs transnacionais e as empresas transnacionais, possuem a mesma natureza jurídica e a mesma capacidade de impor decisões, e o poder econômico de uma empresa transnacional lhe confere voto no Conselho de Segurança.",
+    "correctAnswer": "E",
+    "explanation": "Todos podem influenciar o resultado, mas não têm a mesma natureza jurídica, autoridade política ou capacidade de impor decisões. Poder econômico não equivale a voto no Conselho de Segurança, e atuação global de uma ONG não é soberania.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pin-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-84c6a2d19f503be7",
+    "section": "Mapa: atores, instituições, organizações e regimes",
+    "theoryRefs": [
+      "article:art-84c6a2d19f503be7#Mapa: atores, instituições, organizações e regimes"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/30 - politica internacional contemporanea atores e instituicoes.md",
+      "section": "Mapa: atores, instituições, organizações e regimes"
+    },
+    "conceptId": "sistemas-eleitorais-regime-governanca",
+    "mechanism": "regime-governanca",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de política internacional contemporânea: atores e instituições, julgue os itens a seguir.\n\nUm regime internacional é o conjunto de princípios, normas, regras e procedimentos de decisão numa área temática, e não um prédio ou órgão único, e a governança global pode existir com ou sem governo mundial central.",
+    "correctAnswer": "C",
+    "explanation": "Governança global é conjunto de regras e processos pelos quais atores coordenam ou disputam respostas a problemas transfronteiriços. O termo não pressupõe autoridade superior com competência geral para legislar sobre os Estados. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pin-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-84c6a2d19f503be7",
+    "section": "ONU: órgãos, competências e limites",
+    "theoryRefs": [
+      "article:art-84c6a2d19f503be7#ONU: órgãos, competências e limites"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/30 - politica internacional contemporanea atores e instituicoes.md",
+      "section": "ONU: órgãos, competências e limites"
+    },
+    "conceptId": "sistemas-eleitorais-seis-orgaos",
+    "mechanism": "seis-orgaos",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de política internacional contemporânea: atores e instituições, julgue os itens a seguir.\n\nA ONU tem seis órgãos principais, entre eles o Conselho de Tutela, que foi formalmente suprimido da Carta ao suspender suas operações em 1994, e a Corte Internacional de Justiça, que julga pessoas por crimes internacionais.",
+    "correctAnswer": "E",
+    "explanation": "O Conselho de Tutela suspendeu operações regulares em 1994, mas continua previsto como órgão principal; inatividade não é supressão formal. A CIJ resolve controvérsias entre Estados e não julga pessoas, função de tribunais penais como o TPI.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pin-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-84c6a2d19f503be7",
+    "section": "ONU: órgãos, competências e limites",
+    "theoryRefs": [
+      "article:art-84c6a2d19f503be7#ONU: órgãos, competências e limites"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/30 - politica internacional contemporanea atores e instituicoes.md",
+      "section": "ONU: órgãos, competências e limites"
+    },
+    "conceptId": "sistemas-eleitorais-conselho-seguranca",
+    "mechanism": "conselho-seguranca",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de política internacional contemporânea: atores e instituições, julgue os itens a seguir.\n\nO Conselho de Segurança tem quinze membros, cinco permanentes e dez eleitos para mandatos de dois anos, e, segundo o art. 27 da Carta, o voto contrário de membro permanente em matéria substantiva pode impedir a aprovação da decisão.",
+    "correctAnswer": "C",
+    "explanation": "O veto diz respeito a decisões substantivas. A composição e o mandato dos membros eleitos estão corretos. Essas decisões do Conselho têm natureza distinta das recomendações da Assembleia Geral. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pin-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-84c6a2d19f503be7",
+    "section": "ONU: órgãos, competências e limites",
+    "theoryRefs": [
+      "article:art-84c6a2d19f503be7#ONU: órgãos, competências e limites"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/30 - politica internacional contemporanea atores e instituicoes.md",
+      "section": "ONU: órgãos, competências e limites"
+    },
+    "conceptId": "sistemas-eleitorais-assembleia-geral",
+    "mechanism": "assembleia-geral",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de política internacional contemporânea: atores e instituições, julgue os itens a seguir.\n\nA Assembleia Geral é órgão universal em que cada Estado dispõe de um voto, e suas resoluções equivalem automaticamente às decisões obrigatórias do Conselho de Segurança, podendo ordenar sanções contra todos os Estados.",
+    "correctAnswer": "E",
+    "explanation": "Em regra, cada Estado tem um voto na Assembleia, mas suas resoluções não se equiparam automaticamente às decisões obrigatórias do Conselho. A recomendação de cooperação humanitária não se transforma em sanção obrigatória contra todos os Estados.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pin-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-84c6a2d19f503be7",
+    "section": "Economia política internacional: organismos e instrumentos",
+    "theoryRefs": [
+      "article:art-84c6a2d19f503be7#Economia política internacional: organismos e instrumentos"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/30 - politica internacional contemporanea atores e instituicoes.md",
+      "section": "Economia política internacional: organismos e instrumentos"
+    },
+    "conceptId": "sistemas-eleitorais-fmi-banco-mundial",
+    "mechanism": "fmi-banco-mundial",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de política internacional contemporânea: atores e instituições, julgue os itens a seguir.\n\nO FMI atua principalmente na estabilidade monetária e financeira internacional, com supervisão, apoio técnico e financiamento a países com problemas de balanço de pagamentos, ao passo que o Banco Mundial se concentra no financiamento e na assistência técnica para o desenvolvimento de longo prazo.",
+    "correctAnswer": "C",
+    "explanation": "Ambos têm origem em Bretton Woods (1944) e podem colaborar. A síntese de prova é: FMI, estabilidade macroeconômica e monetária; Banco Mundial, desenvolvimento e investimento. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pin-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-84c6a2d19f503be7",
+    "section": "Economia política internacional: organismos e instrumentos",
+    "theoryRefs": [
+      "article:art-84c6a2d19f503be7#Economia política internacional: organismos e instrumentos"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/30 - politica internacional contemporanea atores e instituicoes.md",
+      "section": "Economia política internacional: organismos e instrumentos"
+    },
+    "conceptId": "sistemas-eleitorais-omc-g20",
+    "mechanism": "omc-g20",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de política internacional contemporânea: atores e instituições, julgue os itens a seguir.\n\nA Organização Mundial do Comércio tem como objeto principal o câmbio e as finanças internacionais, e as declarações políticas do G20 constituem tratados universais automaticamente obrigatórios.",
+    "correctAnswer": "E",
+    "explanation": "A OMC opera regras multilaterais do comércio e mecanismos de solução de controvérsias, e o objeto principal do FMI é a estabilidade monetária e financeira. O G20 é fórum de coordenação, e declarações políticas do fórum não são tratados universais automaticamente obrigatórios.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pin-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-84c6a2d19f503be7",
+    "section": "Agenda contemporânea: problemas que atravessam fronteiras",
+    "theoryRefs": [
+      "article:art-84c6a2d19f503be7#Agenda contemporânea: problemas que atravessam fronteiras"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/30 - politica internacional contemporanea atores e instituicoes.md",
+      "section": "Agenda contemporânea: problemas que atravessam fronteiras"
+    },
+    "conceptId": "sistemas-eleitorais-refugiado-migrante",
+    "mechanism": "refugiado-migrante",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de política internacional contemporânea: atores e instituições, julgue os itens a seguir.\n\nRefugiado e migrante são categorias distintas, com regimes jurídicos próprios que podem se sobrepor em experiências concretas, e a COP é a conferência das partes de um tratado, e não um Estado nem uma organização autônoma que substitua a convenção.",
+    "correctAnswer": "C",
+    "explanation": "A governança climática inclui a UNFCCC e o Acordo de Paris. A COP é conferência das partes do tratado. A migração e o refúgio envolvem Estados, o ACNUR e compromissos internacionais. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pin-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-84c6a2d19f503be7",
+    "section": "Brasil: princípios constitucionais e atuação internacional",
+    "theoryRefs": [
+      "article:art-84c6a2d19f503be7#Brasil: princípios constitucionais e atuação internacional"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/30 - politica internacional contemporanea atores e instituicoes.md",
+      "section": "Brasil: princípios constitucionais e atuação internacional"
+    },
+    "conceptId": "sistemas-eleitorais-art-4-cf",
+    "mechanism": "art-4-cf",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de política internacional contemporânea: atores e instituições, julgue os itens a seguir.\n\nO art. 4º da Constituição determina que o princípio da não intervenção sempre prevalece sobre a prevalência dos direitos humanos, e a integração latino-americana, por ser objetivo constitucional, obriga o Brasil a aderir automaticamente a toda organização regional.",
+    "correctAnswer": "E",
+    "explanation": "Os dois princípios são expressos e podem demandar interpretação conjunta conforme o contexto, sem falsa relação de exclusão automática. A integração latino-americana é objetivo constitucional, mas não obriga adesão automática a toda organização regional.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pin-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

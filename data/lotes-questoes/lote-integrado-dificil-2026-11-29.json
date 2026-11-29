@@ -363,7 +363,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "integração",
-    "statement": "Após forte tempestade que desabrigou milhares de famílias, o Presidente da República editou, na mesma data, duas medidas provisórias: a primeira abriu crédito extraordinário para atender as famílias desabrigadas, e a segunda alterou prazos recursais do Código de Processo Civil, a pretexto de acelerar as decisões sobre indenizações. Ambas foram encaminhadas ao Congresso Nacional.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs duas medidas provisórias são constitucionalmente admissíveis, pois a urgência decorrente da tempestade justifica a edição de ambas.",
+    "statement": "Após forte tempestade que desabrigou milhares de famílias, o Presidente da República editou, na mesma data, duas medidas provisórias: a primeira abriu crédito extraordinário para atender as famílias desabrigadas, e a segunda alterou prazos recursais do Código de Processo Civil, a pretexto de acelerar as decisões sobre indenizações. Ambas foram encaminhadas ao Congresso Nacional.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs duas medidas provisórias são constitucionalmente admissíveis, pois a urgência decorrente da tempestade justifica a edição de ambas, independentemente da matéria tratada em cada uma.",
     "correctAnswer": "E",
     "explanation": "A urgência justifica a primeira, de crédito extraordinário (CF, art. 167, § 3º), mas não afasta a vedação de medida provisória sobre direito processual civil (art. 62, § 1º, I, b). A segunda trata de prazos recursais do CPC, matéria excluída. A afirmação trata a urgência como se afastasse a vedação.",
     "calibration": {
@@ -371,7 +371,8 @@
       "caseId": "cam-nov29k-mp"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; contexto longo e integração de dois dispositivos; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; contexto longo e integração de dois dispositivos; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "As duas medidas provisórias são constitucionalmente admissíveis, pois a urgência decorrente da tempestade justifica a edição de ambas."
   },
   {
     "id": "cam-nov29k-mp-02",

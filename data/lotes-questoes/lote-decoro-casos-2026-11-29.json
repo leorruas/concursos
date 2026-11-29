@@ -56,7 +56,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "No início da sessão legislativa, os líderes de partidos e blocos comunicaram ao Presidente da Câmara dos Deputados os nomes que integrariam o Conselho de Ética e Decoro Parlamentar. Entre os indicados estavam o deputado Fábio, que exerce o mandato como suplente convocado em substituição a um titular; o deputado Gil, que, na legislatura em curso, sofreu penalidade de suspensão de prerrogativas regimentais; e a deputada Helena, já membro do Conselho, que faltou a cinco reuniões consecutivas sem justificativa por escrito.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nGil está impedido de integrar o Conselho, porque recebeu, na legislatura, penalidade de suspensão de prerrogativas regimentais.",
+    "statement": "No início da sessão legislativa, os líderes de partidos e blocos comunicaram ao Presidente da Câmara dos Deputados os nomes que integrariam o Conselho de Ética e Decoro Parlamentar. Entre os indicados estavam o deputado Fábio, que exerce o mandato como suplente convocado em substituição a um titular; o deputado Gil, que, na legislatura em curso, sofreu penalidade de suspensão de prerrogativas regimentais; e a deputada Helena, já membro do Conselho, que faltou a cinco reuniões consecutivas sem justificativa por escrito.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nGil está impedido de integrar o Conselho de Ética, porque recebeu, na legislatura em curso, penalidade de suspensão de prerrogativas regimentais, hipótese expressamente prevista no Código.",
     "correctAnswer": "C",
     "explanation": "Não pode ser membro do Conselho o deputado que tenha recebido, na legislatura, penalidade de suspensão de prerrogativas regimentais ou do exercício do mandato (art. 7º, § 2º, II). Se Gil tivesse sofrido apenas censura, o impedimento não incidiria, pois a censura isolada não é suspensão.",
     "calibration": {
@@ -65,7 +65,8 @@
       "revisaDeItensCurtos": "cam-decoro-dificil-2026-exp*"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Gil está impedido de integrar o Conselho, porque recebeu, na legislatura, penalidade de suspensão de prerrogativas regimentais."
   },
   {
     "id": "cam-nov29d-conselho-03",
@@ -124,7 +125,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "No início da sessão legislativa, os líderes de partidos e blocos comunicaram ao Presidente da Câmara dos Deputados os nomes que integrariam o Conselho de Ética e Decoro Parlamentar. Entre os indicados estavam o deputado Fábio, que exerce o mandato como suplente convocado em substituição a um titular; o deputado Gil, que, na legislatura em curso, sofreu penalidade de suspensão de prerrogativas regimentais; e a deputada Helena, já membro do Conselho, que faltou a cinco reuniões consecutivas sem justificativa por escrito.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO mandato dos membros do Conselho de Ética é de quatro anos, coincidindo com a legislatura.",
+    "statement": "No início da sessão legislativa, os líderes de partidos e blocos comunicaram ao Presidente da Câmara dos Deputados os nomes que integrariam o Conselho de Ética e Decoro Parlamentar. Entre os indicados estavam o deputado Fábio, que exerce o mandato como suplente convocado em substituição a um titular; o deputado Gil, que, na legislatura em curso, sofreu penalidade de suspensão de prerrogativas regimentais; e a deputada Helena, já membro do Conselho, que faltou a cinco reuniões consecutivas sem justificativa por escrito.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO mandato dos membros do Conselho de Ética e Decoro Parlamentar é de quatro anos, coincidindo com o da legislatura, e a vedação à reeleição alcança todos os integrantes do colegiado.",
     "correctAnswer": "E",
     "explanation": "O mandato dos membros do Conselho é de dois anos, com exercício até a posse dos novos integrantes (art. 7º). A vedação específica à reeleição alcança Presidente e Vice-Presidentes do Conselho, não todos os membros. A afirmação confunde o mandato no colegiado com o mandato parlamentar de quatro anos.",
     "calibration": {
@@ -133,7 +134,8 @@
       "revisaDeItensCurtos": "cam-decoro-dificil-2026-exp*"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "O mandato dos membros do Conselho de Ética é de quatro anos, coincidindo com a legislatura."
   },
   {
     "id": "cam-nov29d-rito-01",

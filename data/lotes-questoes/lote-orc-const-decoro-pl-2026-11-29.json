@@ -154,7 +154,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O deputado federal Ricardo ofendeu gravemente uma colega durante reunião de comissão, e o presidente do colegiado lhe aplicou censura verbal. Meses depois, em nova reunião de comissão, Ricardo reincidiu em conduta punível com censura verbal. O presidente da comissão solicitou a aplicação de censura escrita, e a Mesa da Câmara dos Deputados, depois de assegurar a defesa, aplicou-a.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAo receber a censura verbal, Ricardo poderia recorrer ao Plenário da comissão no prazo de dois dias úteis.",
+    "statement": "O deputado federal Ricardo ofendeu gravemente uma colega durante reunião de comissão, e o presidente do colegiado lhe aplicou censura verbal. Meses depois, em nova reunião de comissão, Ricardo reincidiu em conduta punível com censura verbal. O presidente da comissão solicitou a aplicação de censura escrita, e a Mesa da Câmara dos Deputados, depois de assegurar a defesa, aplicou-a.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAo receber a censura verbal aplicada pelo presidente da comissão, Ricardo poderia recorrer ao Plenário da própria comissão no prazo de dois dias úteis, sem que a penalidade suspenda seu mandato.",
     "correctAnswer": "C",
     "explanation": "A censura verbal é aplicada pelo Presidente da Câmara, em sessão, ou pelo presidente da comissão, em reunião, e admite recurso ao respectivo Plenário em 2 dias úteis (Código de Ética, art. 11, parágrafo único). Ricardo foi punido em reunião de comissão; o recurso vai ao Plenário da comissão. Se fosse censura escrita, o recurso iria ao Plenário da Câmara.",
     "calibration": {
@@ -162,7 +162,8 @@
       "caseId": "cam-nov29-censura"
     },
     "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino.",
+    "enunciadoAnterior": "Ao receber a censura verbal, Ricardo poderia recorrer ao Plenário da comissão no prazo de dois dias úteis."
   },
   {
     "id": "cam-nov29-censura-02",
@@ -253,7 +254,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O deputado federal Ricardo ofendeu gravemente uma colega durante reunião de comissão, e o presidente do colegiado lhe aplicou censura verbal. Meses depois, em nova reunião de comissão, Ricardo reincidiu em conduta punível com censura verbal. O presidente da comissão solicitou a aplicação de censura escrita, e a Mesa da Câmara dos Deputados, depois de assegurar a defesa, aplicou-a.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs censuras já aplicadas a Ricardo poderiam ser consideradas como antecedentes na dosimetria de penalidade disciplinar futura.",
+    "statement": "O deputado federal Ricardo ofendeu gravemente uma colega durante reunião de comissão, e o presidente do colegiado lhe aplicou censura verbal. Meses depois, em nova reunião de comissão, Ricardo reincidiu em conduta punível com censura verbal. O presidente da comissão solicitou a aplicação de censura escrita, e a Mesa da Câmara dos Deputados, depois de assegurar a defesa, aplicou-a.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs censuras já aplicadas a Ricardo poderiam ser consideradas como antecedentes na dosimetria de penalidade disciplinar futura, sem que isso torne obrigatória a aplicação da pena mais grave.",
     "correctAnswer": "C",
     "explanation": "A dosimetria considera natureza e gravidade da infração, danos à Câmara e ao Congresso, agravantes e atenuantes e antecedentes do infrator (art. 10, § 1º). Os antecedentes são critério de graduação, não efeito automático: não obrigam a pena mais grave. Variação: sem antecedentes, o julgador teria um fator a menos para agravar.",
     "calibration": {
@@ -261,7 +262,8 @@
       "caseId": "cam-nov29-censura"
     },
     "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino.",
+    "enunciadoAnterior": "As censuras já aplicadas a Ricardo poderiam ser consideradas como antecedentes na dosimetria de penalidade disciplinar futura."
   },
   {
     "id": "cam-nov29-suspensao-01",
@@ -319,7 +321,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O Conselho de Ética e Decoro Parlamentar concluiu pela procedência de representação contra o deputado Paulo e propôs ao Plenário da Câmara dos Deputados a suspensão do exercício do seu mandato por noventa dias. O processo seguiu o rito do art. 14 do Código de Ética.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara aprovar a suspensão do exercício do mandato, bastaria a maioria simples dos deputados presentes, em votação secreta.",
+    "statement": "O Conselho de Ética e Decoro Parlamentar concluiu pela procedência de representação contra o deputado Paulo e propôs ao Plenário da Câmara dos Deputados a suspensão do exercício do seu mandato por noventa dias. O processo seguiu o rito do art. 14 do Código de Ética.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara aprovar a suspensão do exercício do mandato, bastaria a maioria simples dos deputados presentes, em votação secreta, depois de concluída a instrução no Conselho de Ética.",
     "correctAnswer": "E",
     "explanation": "A decisão do Plenário sobre suspensão do exercício do mandato exige maioria absoluta dos membros (257 votos), em votação ostensiva (art. 14). Maioria simples e voto secreto estão ambos errados. Confusão provável: tratar a sanção como deliberação ordinária.",
     "calibration": {
@@ -327,7 +329,8 @@
       "caseId": "cam-nov29-suspensao"
     },
     "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino.",
+    "enunciadoAnterior": "Para aprovar a suspensão do exercício do mandato, bastaria a maioria simples dos deputados presentes, em votação secreta."
   },
   {
     "id": "cam-nov29-suspensao-03",
@@ -352,7 +355,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O Conselho de Ética e Decoro Parlamentar concluiu pela procedência de representação contra o deputado Paulo e propôs ao Plenário da Câmara dos Deputados a suspensão do exercício do seu mandato por noventa dias. O processo seguiu o rito do art. 14 do Código de Ética.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nDurante o período de suspensão do exercício do mandato, ficariam também suspensas todas as prerrogativas regimentais de Paulo.",
+    "statement": "O Conselho de Ética e Decoro Parlamentar concluiu pela procedência de representação contra o deputado Paulo e propôs ao Plenário da Câmara dos Deputados a suspensão do exercício do seu mandato por noventa dias. O processo seguiu o rito do art. 14 do Código de Ética.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nDurante o período de suspensão do exercício do mandato, ficariam também suspensas todas as prerrogativas regimentais de Paulo, o que não ocorre na suspensão apenas de prerrogativas.",
     "correctAnswer": "C",
     "explanation": "A suspensão do exercício do mandato alcança o mandato e todas as prerrogativas regimentais (art. 14, § 1º). Difere da suspensão de prerrogativas do art. 13, na qual o Conselho pode escolher suspender todas ou apenas algumas, por até 6 meses, sem retirar o deputado da votação em Plenário.",
     "calibration": {
@@ -360,7 +363,8 @@
       "caseId": "cam-nov29-suspensao"
     },
     "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino.",
+    "enunciadoAnterior": "Durante o período de suspensão do exercício do mandato, ficariam também suspensas todas as prerrogativas regimentais de Paulo."
   },
   {
     "id": "cam-nov29-suspensao-04",
@@ -517,7 +521,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "A Lei Orçamentária Anual (LOA) da União para o exercício corrente fixou R$ 300 mil para a ação A, cuja execução exige agora R$ 400 mil. Para a ação B, planejável desde o início do ano, mas esquecida na proposta orçamentária, não há dotação específica. Surgiu, ainda, uma despesa imprevisível e urgente decorrente de calamidade pública.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa União, o crédito extraordinário para a despesa decorrente da calamidade pública seria aberto por medida provisória.",
+    "statement": "A Lei Orçamentária Anual (LOA) da União para o exercício corrente fixou R$ 300 mil para a ação A, cuja execução exige agora R$ 400 mil. Para a ação B, planejável desde o início do ano, mas esquecida na proposta orçamentária, não há dotação específica. Surgiu, ainda, uma despesa imprevisível e urgente decorrente de calamidade pública.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa União, o crédito extraordinário para atender a despesa decorrente da calamidade pública seria aberto por medida provisória, desde que presentes a imprevisibilidade e a urgência.",
     "correctAnswer": "C",
     "explanation": "Na União, o crédito extraordinário é aberto por medida provisória, observados os requisitos de imprevisibilidade e urgência (CF, arts. 167, § 3º, e 62). A regra geral de abertura por decreto (Lei nº 4.320/1964, art. 44) cede à regra constitucional específica. Suplementares e especiais, ao contrário, são autorizados por lei e abertos por decreto.",
     "calibration": {
@@ -525,7 +529,8 @@
       "caseId": "cam-nov29-credito"
     },
     "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino.",
+    "enunciadoAnterior": "Na União, o crédito extraordinário para a despesa decorrente da calamidade pública seria aberto por medida provisória."
   },
   {
     "id": "cam-nov29-reabertura-01",
@@ -550,7 +555,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "A União autorizou em outubro um crédito especial, do qual sobrou saldo ao fim do exercício. Havia também um crédito suplementar autorizado em novembro, igualmente com saldo, e um crédito especial autorizado em maio, com saldo remanescente. O Poder Executivo encaminhou ao Congresso Nacional um projeto de lei (PLN) para abrir outro crédito especial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO saldo do crédito especial autorizado em outubro poderá ser reaberto no exercício seguinte, nos limites do saldo.",
+    "statement": "A União autorizou em outubro um crédito especial, do qual sobrou saldo ao fim do exercício. Havia também um crédito suplementar autorizado em novembro, igualmente com saldo, e um crédito especial autorizado em maio, com saldo remanescente. O Poder Executivo encaminhou ao Congresso Nacional um projeto de lei (PLN) para abrir outro crédito especial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO saldo do crédito especial autorizado em outubro poderá ser reaberto no exercício seguinte, nos limites do saldo, e incorporado ao orçamento desse exercício.",
     "correctAnswer": "C",
     "explanation": "Créditos especiais e extraordinários autorizados nos últimos quatro meses do exercício podem ser reabertos nos limites dos saldos e incorporados ao orçamento do exercício seguinte (CF, art. 167, § 2º). Outubro está na janela. A reabertura não é pagamento nem autoriza exceder o saldo.",
     "calibration": {
@@ -558,7 +563,8 @@
       "caseId": "cam-nov29-reabertura"
     },
     "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino.",
+    "enunciadoAnterior": "O saldo do crédito especial autorizado em outubro poderá ser reaberto no exercício seguinte, nos limites do saldo."
   },
   {
     "id": "cam-nov29-reabertura-02",

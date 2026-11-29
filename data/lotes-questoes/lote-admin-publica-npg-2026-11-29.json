@@ -23,7 +23,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "A Câmara dos Deputados e três outros órgãos formaram uma rede para ampliar o acesso à informação legislativa: cada um controla dados, infraestrutura ou conhecimento diferentes, e o resultado depende da combinação desses recursos. Um dos órgãos assumiu a coordenação principal da rede, e um dos participantes sustenta que a rede dispensa as regras de competência e prestação de contas de cada instituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Nova Governança Pública procura explicar como coordenar organizações interdependentes sem abandonar competências, direitos e prestação de contas.",
+    "statement": "A Câmara dos Deputados e três outros órgãos formaram uma rede para ampliar o acesso à informação legislativa: cada um controla dados, infraestrutura ou conhecimento diferentes, e o resultado depende da combinação desses recursos. Um dos órgãos assumiu a coordenação principal da rede, e um dos participantes sustenta que a rede dispensa as regras de competência e prestação de contas de cada instituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Nova Governança Pública procura explicar como coordenar organizações interdependentes, que controlam recursos diferentes, sem abandonar competências, direitos e prestação de contas.",
     "correctAnswer": "C",
     "explanation": "Quando recursos e decisões estão distribuídos por organizações diferentes, a NPG ajuda a entender como coordenar essas relações sem abandonar competências, direitos e prestação de contas. Cada órgão continua com suas responsabilidades. Se a rede dispensasse essas regras, deixaria de ser compatível com a NPG.",
     "calibration": {
@@ -31,7 +31,8 @@
       "caseId": "cam-nov29j-npg"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A Nova Governança Pública procura explicar como coordenar organizações interdependentes sem abandonar competências, direitos e prestação de contas."
   },
   {
     "id": "cam-nov29j-npg-02",

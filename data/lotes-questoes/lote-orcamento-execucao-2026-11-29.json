@@ -465,7 +465,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Um órgão empenhou R$ 80 mil para comprar 40 equipamentos de mesmo preço. O fornecedor emitiu nota fiscal do valor total, mas entregou e teve aceitos, com a documentação necessária, apenas 20 equipamentos. O mesmo órgão empenhou R$ 20 mil por estimativa para consumo de energia, cuja despesa prevista passou a R$ 24 mil.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEm regra, o órgão pode liquidar R$ 40 mil, mantendo o restante do empenho para a execução pendente.",
+    "statement": "Um órgão empenhou R$ 80 mil para comprar 40 equipamentos de mesmo preço. O fornecedor emitiu nota fiscal do valor total, mas entregou e teve aceitos, com a documentação necessária, apenas 20 equipamentos. O mesmo órgão empenhou R$ 20 mil por estimativa para consumo de energia, cuja despesa prevista passou a R$ 24 mil.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEm regra, o órgão pode liquidar R$ 40 mil, correspondentes aos equipamentos entregues e aceitos com a documentação necessária, mantendo o restante do empenho para a execução pendente.",
     "correctAnswer": "C",
     "explanation": "A liquidação verifica o direito adquirido pelo credor com base nos documentos e no comprovante de entrega (Lei nº 4.320/1964, art. 63). Foram entregues e aceitos 20 dos 40 equipamentos, ou metade do empenho, e liquidar R$ 40 mil é liquidação parcial, não antecipada. A nota fiscal do total não prova a entrega.",
     "calibration": {
@@ -473,7 +473,8 @@
       "caseId": "cam-nov29h-estagios"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Em regra, o órgão pode liquidar R$ 40 mil, mantendo o restante do empenho para a execução pendente."
   },
   {
     "id": "cam-nov29h-estagios-02",
@@ -567,7 +568,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Um órgão empenhou R$ 80 mil para comprar 40 equipamentos de mesmo preço. O fornecedor emitiu nota fiscal do valor total, mas entregou e teve aceitos, com a documentação necessária, apenas 20 equipamentos. O mesmo órgão empenhou R$ 20 mil por estimativa para consumo de energia, cuja despesa prevista passou a R$ 24 mil.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA ordem de pagamento constitui um quarto estágio autônomo da despesa, posterior ao pagamento.",
+    "statement": "Um órgão empenhou R$ 80 mil para comprar 40 equipamentos de mesmo preço. O fornecedor emitiu nota fiscal do valor total, mas entregou e teve aceitos, com a documentação necessária, apenas 20 equipamentos. O mesmo órgão empenhou R$ 20 mil por estimativa para consumo de energia, cuja despesa prevista passou a R$ 24 mil.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA ordem de pagamento, expedida pela autoridade competente após a liquidação, constitui um quarto estágio autônomo da despesa, posterior ao pagamento e distinto dos demais.",
     "correctAnswer": "E",
     "explanation": "Na apresentação clássica, os estágios são empenho, liquidação e pagamento. A ordem de pagamento (art. 64) é expedida depois da liquidação e integra o procedimento do pagamento. Não é um quarto estágio autônomo, e muito menos posterior ao pagamento.",
     "calibration": {
@@ -575,6 +576,7 @@
       "caseId": "cam-nov29h-estagios"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A ordem de pagamento constitui um quarto estágio autônomo da despesa, posterior ao pagamento."
   }
 ]

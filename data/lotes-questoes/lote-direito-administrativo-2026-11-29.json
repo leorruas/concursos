@@ -319,7 +319,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAssim como no impedimento, a inimizade notória afasta automaticamente a servidora, sem necessidade de arguição pelo interessado.",
+    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAssim como no impedimento, a inimizade notória afasta automaticamente a servidora que preside a fase decisória, sem necessidade de arguição pelo interessado nem de apreciação da alegação.",
     "correctAnswer": "E",
     "explanation": "A suspeição por amizade íntima ou inimizade notória pode ser arguida pelo interessado e é examinada no caso concreto (art. 20). Já o impedimento decorre das hipóteses objetivas do art. 18. Por isso a alegação foi apreciada e pôde ser indeferida. A afirmação trata a suspeição como se fosse automática.",
     "calibration": {
@@ -327,7 +327,8 @@
       "caseId": "cam-nov29c-proc"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Assim como no impedimento, a inimizade notória afasta automaticamente a servidora, sem necessidade de arguição pelo interessado."
   },
   {
     "id": "cam-nov29c-proc-03",

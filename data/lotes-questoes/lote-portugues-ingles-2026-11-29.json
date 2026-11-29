@@ -57,7 +57,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nEm “às catorze horas”, o acento grave é obrigatório por tratar-se de indicação de hora exata determinada.",
+    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nEm “às catorze horas”, o acento grave é obrigatório por tratar-se de indicação de hora exata e determinada, em que a preposição “a” se funde com o artigo “as”.",
     "correctAnswer": "C",
     "explanation": "Na indicação de horas exatas, a preposição a se funde com o artigo as, e a crase é obrigatória: às catorze horas. A troca por “as catorze horas”, sem acento, tornaria o trecho incorreto. Se a hora fosse indeterminada, a análise precisaria considerar o contexto.",
     "calibration": {
@@ -65,7 +65,8 @@
       "caseId": "cam-nov29g-crase"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Em “às catorze horas”, o acento grave é obrigatório por tratar-se de indicação de hora exata determinada."
   },
   {
     "id": "cam-nov29g-crase-03",
@@ -159,7 +160,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nEm “refere-se a propostas”, o emprego do acento grave seria obrigatório, pois “propostas” é substantivo feminino.",
+    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nEm “refere-se a propostas”, o emprego do acento grave seria obrigatório, pois “propostas” é substantivo feminino e o verbo “referir-se” exige a preposição “a”.",
     "correctAnswer": "E",
     "explanation": "Quando o a está no singular e a palavra seguinte está no plural, não há artigo (as), apenas a preposição, com sentido genérico: refere-se a propostas. O gênero feminino não basta para a crase. Se o texto dissesse “às propostas de anos anteriores” (as propostas determinadas), a crase seria cabível.",
     "calibration": {
@@ -167,7 +168,8 @@
       "caseId": "cam-nov29g-crase"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Em “refere-se a propostas”, o emprego do acento grave seria obrigatório, pois “propostas” é substantivo feminino."
   },
   {
     "id": "cam-nov29g-crase-06",
@@ -193,7 +195,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA substituição de “às catorze horas” por “as catorze horas” manteria a correção gramatical do trecho.",
+    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA substituição de “às catorze horas” por “as catorze horas”, sem o acento grave, manteria a correção gramatical do trecho, pois a indicação de hora dispensa preposição.",
     "correctAnswer": "E",
     "explanation": "Em “receberam as cópias às catorze horas”, a preposição a (indicando o momento) se funde com o artigo as, o que exige o acento. Sem ele, “as catorze horas” seria artigo sem preposição, o que torna o trecho incorreto.",
     "calibration": {
@@ -201,7 +203,8 @@
       "caseId": "cam-nov29g-crase"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A substituição de “às catorze horas” por “as catorze horas” manteria a correção gramatical do trecho."
   },
   {
     "id": "cam-nov29g-connectors-01",
@@ -329,7 +332,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA palavra “however”, no segundo período, funciona como conjunção subordinativa e introduz oração concessiva.",
+    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA palavra “however”, usada no segundo período para marcar contraste com a ideia anterior, funciona como conjunção subordinativa e introduz oração concessiva dependente da oração principal.",
     "correctAnswer": "E",
     "explanation": "However é um advérbio conector de transição entre ideias contrastantes e não introduz oração subordinada. A concessão subordinada é feita por although, even though e though. A afirmação atribui a however uma função gramatical que ele não tem.",
     "calibration": {
@@ -337,7 +340,8 @@
       "caseId": "cam-nov29g-connectors"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A palavra “however”, no segundo período, funciona como conjunção subordinativa e introduz oração concessiva."
   },
   {
     "id": "cam-nov29g-connectors-05",

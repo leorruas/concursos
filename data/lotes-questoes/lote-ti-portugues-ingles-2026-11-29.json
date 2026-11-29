@@ -23,7 +23,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Texto:\nO presidente da comissão, atendendo a requerimento das lideranças, convocou sessão extraordinária. Compareceram à audiência pública os ministros de Estado. A Mesa Diretora informou aos líderes que a pauta estava trancada.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nSeria gramaticalmente correto inserir uma vírgula depois de “Compareceram à audiência pública”, isolando “os ministros de Estado”.",
+    "statement": "Texto:\nO presidente da comissão, atendendo a requerimento das lideranças, convocou sessão extraordinária. Compareceram à audiência pública os ministros de Estado. A Mesa Diretora informou aos líderes que a pauta estava trancada.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nSeria gramaticalmente correto inserir uma vírgula depois de “Compareceram à audiência pública”, isolando o sujeito posposto “os ministros de Estado” do verbo da oração.",
     "correctAnswer": "E",
     "explanation": "Na ordem direta, é proibida a vírgula entre o verbo e o sujeito, inclusive quando o sujeito vem posposto: “Compareceram à audiência pública os ministros de Estado”. Os ministros são o sujeito de “compareceram”. Se houvesse um termo intercalado entre duas vírgulas, a pontuação seria possível.",
     "calibration": {
@@ -31,7 +31,8 @@
       "caseId": "cam-nov29i-virgula"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Seria gramaticalmente correto inserir uma vírgula depois de “Compareceram à audiência pública”, isolando “os ministros de Estado”."
   },
   {
     "id": "cam-nov29i-virgula-02",
@@ -57,7 +58,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Texto:\nO presidente da comissão, atendendo a requerimento das lideranças, convocou sessão extraordinária. Compareceram à audiência pública os ministros de Estado. A Mesa Diretora informou aos líderes que a pauta estava trancada.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA inserção de uma vírgula depois de “informou aos líderes” manteria a correção do período.",
+    "statement": "Texto:\nO presidente da comissão, atendendo a requerimento das lideranças, convocou sessão extraordinária. Compareceram à audiência pública os ministros de Estado. A Mesa Diretora informou aos líderes que a pauta estava trancada.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA inserção de uma vírgula depois de “informou aos líderes”, separando o verbo e seu complemento da oração que se liga a ele, manteria a correção do período.",
     "correctAnswer": "E",
     "explanation": "A oração “que a pauta estava trancada” é o complemento (objeto direto) de “informou”. É proibida a vírgula entre o verbo e seus complementos, de modo que a inserção gera erro gramatical.",
     "calibration": {
@@ -65,7 +66,8 @@
       "caseId": "cam-nov29i-virgula"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A inserção de uma vírgula depois de “informou aos líderes” manteria a correção do período."
   },
   {
     "id": "cam-nov29i-virgula-03",
@@ -397,7 +399,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em uma rede interna de um órgão público, houve lentidão severa causada por programa que se propagava sozinho pelas conexões de rede, sem arquivo hospedeiro e sem ação dos usuários. Em outro computador, um aplicativo apresentado como utilitário de otimização instalou um backdoor. Em um terceiro incidente, arquivos foram cifrados e exigiu-se resgate, com ameaça de vazar dados antes copiados.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nDiferentemente do worm que causou a lentidão, o vírus dispensa arquivo hospedeiro para se propagar.",
+    "statement": "Em uma rede interna de um órgão público, houve lentidão severa causada por programa que se propagava sozinho pelas conexões de rede, sem arquivo hospedeiro e sem ação dos usuários. Em outro computador, um aplicativo apresentado como utilitário de otimização instalou um backdoor. Em um terceiro incidente, arquivos foram cifrados e exigiu-se resgate, com ameaça de vazar dados antes copiados.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nDiferentemente do worm que causou a lentidão na rede, o vírus dispensa arquivo hospedeiro para se propagar e não depende da execução de código infectado para ativar-se.",
     "correctAnswer": "E",
     "explanation": "O vírus insere cópias de si em outros programas ou arquivos e precisa de um hospedeiro e da execução do código infectado. É o worm que dispensa hospedeiro. A afirmação inverte a distinção entre os dois.",
     "calibration": {
@@ -405,7 +407,8 @@
       "caseId": "cam-nov29i-malware"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Diferentemente do worm que causou a lentidão, o vírus dispensa arquivo hospedeiro para se propagar."
   },
   {
     "id": "cam-nov29i-malware-05",

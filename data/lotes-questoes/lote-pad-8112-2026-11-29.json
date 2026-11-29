@@ -1,0 +1,308 @@
+[
+  {
+    "id": "cam-nov29p-pad-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 8.112/1990, processo administrativo disciplinar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-cc7c145f65061c3a",
+    "section": "1.1 A sindicância: natureza e resultados possíveis (art. 145)",
+    "theoryRefs": [
+      "article:art-cc7c145f65061c3a#1.1 A sindicância: natureza e resultados possíveis (art. 145)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/24 - sindicancia processo administrativo disciplinar e seus ritos.md",
+      "section": "1.1 A sindicância: natureza e resultados possíveis (art. 145)"
+    },
+    "conceptId": "pad-limite-da-sindicancia",
+    "mechanism": "suspensao-maxima-trinta-dias",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Chegou à autoridade competente de um órgão federal denúncia de uso irregular de veículo oficial por servidor estável. Foi instaurada sindicância, que, concluída em cinquenta dias, apontou indícios de infração punível com suspensão de quarenta e cinco dias. Em seguida, foi instaurado processo administrativo disciplinar, conduzido por comissão de três servidores estáveis, cujo presidente tem escolaridade inferior à do indiciado. Como houve dois indiciados, a comissão concluiu seus trabalhos em cento e vinte e cinco dias, e um dos indiciados, regularmente citado, não apresentou defesa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA própria sindicância poderia ter aplicado ao servidor a suspensão de quarenta e cinco dias, desde que assegurados o contraditório e a ampla defesa na apuração.",
+    "correctAnswer": "E",
+    "explanation": "Da sindicância pode resultar arquivamento, advertência ou suspensão de até 30 dias, ou a instauração de PAD. Para suspensão superior a 30 dias, o PAD é obrigatório (art. 146). A garantia de defesa não amplia o limite sancionatório da sindicância.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29p-pad"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29p-pad-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 8.112/1990, processo administrativo disciplinar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-cc7c145f65061c3a",
+    "section": "1.1 A sindicância: natureza e resultados possíveis (art. 145)",
+    "theoryRefs": [
+      "article:art-cc7c145f65061c3a#1.1 A sindicância: natureza e resultados possíveis (art. 145)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/24 - sindicancia processo administrativo disciplinar e seus ritos.md",
+      "section": "1.1 A sindicância: natureza e resultados possíveis (art. 145)"
+    },
+    "conceptId": "pad-prazo-da-sindicancia",
+    "mechanism": "trinta-dias-prorrogaveis",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Chegou à autoridade competente de um órgão federal denúncia de uso irregular de veículo oficial por servidor estável. Foi instaurada sindicância, que, concluída em cinquenta dias, apontou indícios de infração punível com suspensão de quarenta e cinco dias. Em seguida, foi instaurado processo administrativo disciplinar, conduzido por comissão de três servidores estáveis, cujo presidente tem escolaridade inferior à do indiciado. Como houve dois indiciados, a comissão concluiu seus trabalhos em cento e vinte e cinco dias, e um dos indiciados, regularmente citado, não apresentou defesa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA conclusão da sindicância em cinquenta dias é compatível com o prazo do art. 145, que é de trinta dias, prorrogável por igual período a critério da autoridade superior.",
+    "correctAnswer": "C",
+    "explanation": "O prazo da sindicância não excede 30 dias, podendo ser prorrogado por igual período (art. 145, parágrafo único). Em cinquenta dias, o limite de sessenta foi respeitado se houve prorrogação. Se a sindicância tivesse levado setenta dias, o prazo teria sido excedido.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29p-pad"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29p-pad-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 8.112/1990, processo administrativo disciplinar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-cc7c145f65061c3a",
+    "section": "2.1 Composição e garantias da comissão processante (art. 149)",
+    "theoryRefs": [
+      "article:art-cc7c145f65061c3a#2.1 Composição e garantias da comissão processante (art. 149)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/24 - sindicancia processo administrativo disciplinar e seus ritos.md",
+      "section": "2.1 Composição e garantias da comissão processante (art. 149)"
+    },
+    "conceptId": "pad-presidente-da-comissao",
+    "mechanism": "escolaridade-igual-ou-superior",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Chegou à autoridade competente de um órgão federal denúncia de uso irregular de veículo oficial por servidor estável. Foi instaurada sindicância, que, concluída em cinquenta dias, apontou indícios de infração punível com suspensão de quarenta e cinco dias. Em seguida, foi instaurado processo administrativo disciplinar, conduzido por comissão de três servidores estáveis, cujo presidente tem escolaridade inferior à do indiciado. Como houve dois indiciados, a comissão concluiu seus trabalhos em cento e vinte e cinco dias, e um dos indiciados, regularmente citado, não apresentou defesa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA comissão processante é regular ainda que seu presidente tenha escolaridade inferior à do indiciado, bastando que os três membros sejam servidores estáveis.",
+    "correctAnswer": "E",
+    "explanation": "O presidente da comissão deve ocupar cargo efetivo superior ou do mesmo nível do indiciado, ou ter escolaridade igual ou superior à dele (art. 149). A estabilidade dos três membros é exigida, mas não supre esse requisito.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29p-pad"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29p-pad-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 8.112/1990, processo administrativo disciplinar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-cc7c145f65061c3a",
+    "section": "2.2 Prazos do rito ordinário (art. 152)",
+    "theoryRefs": [
+      "article:art-cc7c145f65061c3a#2.2 Prazos do rito ordinário (art. 152)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/24 - sindicancia processo administrativo disciplinar e seus ritos.md",
+      "section": "2.2 Prazos do rito ordinário (art. 152)"
+    },
+    "conceptId": "pad-excesso-de-prazo",
+    "mechanism": "sumula-592-stj",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Chegou à autoridade competente de um órgão federal denúncia de uso irregular de veículo oficial por servidor estável. Foi instaurada sindicância, que, concluída em cinquenta dias, apontou indícios de infração punível com suspensão de quarenta e cinco dias. Em seguida, foi instaurado processo administrativo disciplinar, conduzido por comissão de três servidores estáveis, cujo presidente tem escolaridade inferior à do indiciado. Como houve dois indiciados, a comissão concluiu seus trabalhos em cento e vinte e cinco dias, e um dos indiciados, regularmente citado, não apresentou defesa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO fato de a comissão ter concluído os trabalhos em cento e vinte e cinco dias, além dos sessenta mais sessenta dias previstos, não invalida automaticamente o processo, salvo demonstração de prejuízo à defesa, segundo a Súmula 592 do STJ.",
+    "correctAnswer": "C",
+    "explanation": "O prazo de 60 dias, prorrogável por mais 60, é procedimental, e o seu excesso não gera nulidade automática. A Súmula 592 do STJ exige a demonstração de prejuízo à defesa. A prescrição e o afastamento preventivo têm marcos próprios.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29p-pad"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29p-pad-05",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 8.112/1990, processo administrativo disciplinar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-cc7c145f65061c3a",
+    "section": "3.2 Indiciação, citação e prazo de defesa escrita (art. 161)",
+    "theoryRefs": [
+      "article:art-cc7c145f65061c3a#3.2 Indiciação, citação e prazo de defesa escrita (art. 161)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/24 - sindicancia processo administrativo disciplinar e seus ritos.md",
+      "section": "3.2 Indiciação, citação e prazo de defesa escrita (art. 161)"
+    },
+    "conceptId": "pad-defesa-com-dois-indiciados",
+    "mechanism": "prazo-comum-de-vinte-dias",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Chegou à autoridade competente de um órgão federal denúncia de uso irregular de veículo oficial por servidor estável. Foi instaurada sindicância, que, concluída em cinquenta dias, apontou indícios de infração punível com suspensão de quarenta e cinco dias. Em seguida, foi instaurado processo administrativo disciplinar, conduzido por comissão de três servidores estáveis, cujo presidente tem escolaridade inferior à do indiciado. Como houve dois indiciados, a comissão concluiu seus trabalhos em cento e vinte e cinco dias, e um dos indiciados, regularmente citado, não apresentou defesa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nHavendo dois indiciados, cada um deles teria dez dias, contados separadamente, para apresentar defesa escrita após a citação pessoal.",
+    "correctAnswer": "E",
+    "explanation": "O prazo de defesa é de dez dias para um indiciado, mas, havendo dois ou mais, é comum e de vinte dias (art. 161, § 1º). O prazo pode ainda ser prorrogado pelo dobro, quando as diligências forem indispensáveis.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29p-pad"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29p-pad-06",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 8.112/1990, processo administrativo disciplinar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-cc7c145f65061c3a",
+    "section": "3.3 Revelia e a nomeação de defensor dativo (art. 164)",
+    "theoryRefs": [
+      "article:art-cc7c145f65061c3a#3.3 Revelia e a nomeação de defensor dativo (art. 164)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/24 - sindicancia processo administrativo disciplinar e seus ritos.md",
+      "section": "3.3 Revelia e a nomeação de defensor dativo (art. 164)"
+    },
+    "conceptId": "pad-revelia-e-defensor-dativo",
+    "mechanism": "sem-confissao-ficta",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Chegou à autoridade competente de um órgão federal denúncia de uso irregular de veículo oficial por servidor estável. Foi instaurada sindicância, que, concluída em cinquenta dias, apontou indícios de infração punível com suspensão de quarenta e cinco dias. Em seguida, foi instaurado processo administrativo disciplinar, conduzido por comissão de três servidores estáveis, cujo presidente tem escolaridade inferior à do indiciado. Como houve dois indiciados, a comissão concluiu seus trabalhos em cento e vinte e cinco dias, e um dos indiciados, regularmente citado, não apresentou defesa.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nDeclarada a revelia do indiciado regularmente citado, a autoridade deve designar servidor como defensor dativo, de cargo efetivo superior ou do mesmo nível ou de escolaridade igual ou superior à do indiciado, sem que a revelia gere confissão ficta.",
+    "correctAnswer": "C",
+    "explanation": "A revelia no PAD não induz confissão ficta automática, e o art. 164, § 2º, manda designar defensor dativo servidor de cargo efetivo superior ou do mesmo nível, ou de escolaridade igual ou superior à do indiciado. A lei não exige que seja advogado.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29p-pad"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29p-prescricao-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 8.112/1990, processo administrativo disciplinar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-18fed28e7af50bca",
+    "section": "3.2 Termo inicial da contagem prescricional (art. 142, § 1º)",
+    "theoryRefs": [
+      "article:art-18fed28e7af50bca#3.2 Termo inicial da contagem prescricional (art. 142, § 1º)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/22 - lei 8112 responsabilidades e penalidades disciplinares.md",
+      "section": "3.2 Termo inicial da contagem prescricional (art. 142, § 1º)"
+    },
+    "conceptId": "prescricao-termo-inicial",
+    "mechanism": "ciencia-da-autoridade-competente",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um servidor federal praticou, em janeiro de 2024, infração punível com suspensão. Um colega de trabalho teve ciência do fato em fevereiro de 2024, mas só em março de 2026 a autoridade competente para determinar a instauração de apuração tomou conhecimento documentado dos fatos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSegundo a Súmula 635 do STJ, o prazo prescricional da ação disciplinar começou a correr em março de 2026, com a ciência da autoridade competente para instaurar a apuração, e não em janeiro de 2024.",
+    "correctAnswer": "C",
+    "explanation": "O termo inicial é a data em que a autoridade competente para instaurar a apuração toma conhecimento do fato, e não, em regra, a data da infração (Súmula 635 do STJ). Por isso, o conhecimento da autoridade em março de 2026, e não a data de janeiro de 2024, marca o início da contagem do prazo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29p-prescricao"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29p-prescricao-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 8.112/1990, processo administrativo disciplinar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-18fed28e7af50bca",
+    "section": "3.2 Termo inicial da contagem prescricional (art. 142, § 1º)",
+    "theoryRefs": [
+      "article:art-18fed28e7af50bca#3.2 Termo inicial da contagem prescricional (art. 142, § 1º)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/22 - lei 8112 responsabilidades e penalidades disciplinares.md",
+      "section": "3.2 Termo inicial da contagem prescricional (art. 142, § 1º)"
+    },
+    "conceptId": "prescricao-ciencia-de-colega",
+    "mechanism": "colega-nao-inicia-prazo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um servidor federal praticou, em janeiro de 2024, infração punível com suspensão. Um colega de trabalho teve ciência do fato em fevereiro de 2024, mas só em março de 2026 a autoridade competente para determinar a instauração de apuração tomou conhecimento documentado dos fatos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA ciência do fato por um colega de trabalho em fevereiro de 2024 fez iniciar o prazo prescricional da ação disciplinar, pois a lei não exige que o conhecimento seja da autoridade competente.",
+    "correctAnswer": "E",
+    "explanation": "A simples ciência por outro servidor, sem atribuição para determinar a instauração, não inicia a prescrição. É preciso examinar quem tem atribuição legal para determinar a apuração.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29p-prescricao"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29p-prescricao-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-administrativo",
+    "subjectName": "Direito Administrativo",
+    "unitId": "direito-administrativo",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / Lei nº 8.112/1990, processo administrativo disciplinar",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-18fed28e7af50bca",
+    "section": "3.1 Prazos prescricionais básicos (art. 142, I a III)",
+    "theoryRefs": [
+      "article:art-18fed28e7af50bca#3.1 Prazos prescricionais básicos (art. 142, I a III)"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Administrativo/22 - lei 8112 responsabilidades e penalidades disciplinares.md",
+      "section": "3.1 Prazos prescricionais básicos (art. 142, I a III)"
+    },
+    "conceptId": "prescricao-prazo-da-suspensao",
+    "mechanism": "dois-anos",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um servidor federal praticou, em janeiro de 2024, infração punível com suspensão. Um colega de trabalho teve ciência do fato em fevereiro de 2024, mas só em março de 2026 a autoridade competente para determinar a instauração de apuração tomou conhecimento documentado dos fatos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a infração é punível com suspensão, o prazo prescricional da ação disciplinar, salvo hipótese de crime, é de dois anos.",
+    "correctAnswer": "C",
+    "explanation": "O art. 142 fixa cinco anos para a demissão, a cassação de aposentadoria ou disponibilidade e a destituição de cargo em comissão, dois anos para a suspensão e cento e oitenta dias para a advertência.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29p-prescricao"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  }
+]

@@ -1,0 +1,108 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Reescrita como caso Cebraspe de itens ainda não respondidos (IDs conferidos no D1); ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-const-200-transporte-direito-social",
+      "correctAnswer": "C",
+      "statement": "Uma associação de moradores propõe que o acesso ao transporte público seja tratado como direito social, e discute-se se a Constituição o reconhece nessa condição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO transporte integra o rol constitucional dos direitos sociais.",
+      "explanationAppend": "No caso, o transporte está no rol do art. 6º da Constituição, ao lado de saúde, educação, trabalho e moradia."
+    },
+    {
+      "id": "cam-const-bicameralismo-congresso",
+      "correctAnswer": "C",
+      "statement": "Um estudante de direito analisa a estrutura do Poder Legislativo da União.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO Congresso Nacional exerce o Poder Legislativo federal por meio de duas Casas: Câmara dos Deputados e Senado Federal.",
+      "explanationAppend": "No caso, a estrutura é bicameral: o Congresso se compõe da Câmara dos Deputados e do Senado Federal."
+    },
+    {
+      "id": "cam-const-200-partido-contas-justica-eleitoral",
+      "correctAnswer": "C",
+      "statement": "Um partido político novo discute quais deveres constitucionais deve observar após a sua criação, entre eles os de natureza financeira.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Constituição prevê que os partidos políticos prestem contas à Justiça Eleitoral.",
+      "explanationAppend": "No caso, a prestação de contas à Justiça Eleitoral é preceito do art. 17, III, da Constituição."
+    },
+    {
+      "id": "cam-const-separacao-e-funcao-atipica",
+      "correctAnswer": "C",
+      "statement": "A Câmara dos Deputados organizou seus próprios serviços administrativos e gerenciou seu quadro de servidores.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA independência e harmonia dos Poderes não impedem que o Legislativo exerça funções administrativas necessárias à sua organização.",
+      "explanationAppend": "No caso, o Legislativo exerce função atípica de natureza administrativa, compatível com a separação de Poderes."
+    },
+    {
+      "id": "cam-const-mandado-injuncao-falta-norma",
+      "correctAnswer": "C",
+      "statement": "Um cidadão não consegue exercer direito constitucional porque falta norma regulamentadora que o viabilize.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO mandado de injunção pode ser instrumento adequado para enfrentar a omissão.",
+      "explanationAppend": "No caso, a falta de norma regulamentadora que inviabiliza direitos e liberdades constitucionais é o pressuposto do mandado de injunção."
+    },
+    {
+      "id": "cam-const-nacionalidade-nato-nascido-brasil",
+      "correctAnswer": "C",
+      "statement": "Uma criança nasceu no território brasileiro, filha de pais estrangeiros que não estão a serviço de seu país.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA criança enquadra-se, em regra, como brasileira nata.",
+      "explanationAppend": "No caso, o nascimento no território brasileiro confere a nacionalidade originária, salvo se os pais estrangeiros estiverem a serviço de seu país."
+    },
+    {
+      "id": "cam-const-200-senado-credito-externo-municipio",
+      "correctAnswer": "C",
+      "statement": "Um município pretende contratar operação externa de natureza financeira e consulta qual autoridade deve autorizá-la.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Constituição atribui ao Senado Federal a autorização de operações externas de natureza financeira de interesse dos municípios.",
+      "explanationAppend": "No caso, a competência privativa do Senado abrange as operações externas de interesse da União, dos estados, do DF e dos municípios."
+    },
+    {
+      "id": "cam-const-200-certidao-interesse-pessoal-sem-taxa",
+      "correctAnswer": "C",
+      "statement": "Um cidadão obteve em repartição pública certidão para esclarecer situação de seu interesse pessoal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA obtenção dessa certidão está abrangida pela garantia constitucional de gratuidade.",
+      "explanationAppend": "No caso, a Constituição assegura a obtenção de certidões em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse pessoal, sem pagamento de taxa."
+    },
+    {
+      "id": "cam-const-200-duracao-razoavel-processo-administrativo",
+      "correctAnswer": "C",
+      "statement": "Um servidor aguarda há anos a decisão de seu processo administrativo e invoca a garantia da razoável duração do processo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA garantia da razoável duração do processo pode ser invocada em processo administrativo.",
+      "explanationAppend": "No caso, a Constituição assegura a razoável duração do processo no âmbito judicial e no administrativo."
+    },
+    {
+      "id": "cam-const-200-tcu-sancao-exige-previsao-legal",
+      "correctAnswer": "C",
+      "statement": "O Tribunal de Contas da União constatou ilegalidade de despesa e irregularidade de contas de um gestor.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nCompete ao Tribunal aplicar ao responsável as sanções previstas em lei.",
+      "explanationAppend": "No caso, o art. 71, VIII, da Constituição autoriza o TCU a aplicar aos responsáveis as sanções previstas em lei."
+    },
+    {
+      "id": "cam-const-200-municipio-bens-historicos-atuacao",
+      "correctAnswer": "C",
+      "statement": "Um município pretende agir na proteção de monumentos históricos locais.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO município pode atuar nessa proteção com fundamento na competência administrativa comum.",
+      "explanationAppend": "No caso, proteger documentos, obras e monumentos de valor histórico é competência administrativa comum de todos os entes (art. 23, III)."
+    },
+    {
+      "id": "cam-orc-l027-039-credito-extraordinario-mp-uniao",
+      "correctAnswer": "C",
+      "statement": "Ocorreu despesa imprevisível e urgente em âmbito federal, como a decorrente de calamidade pública, e o Governo avalia o instrumento para abrir o crédito.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo âmbito da União, o crédito extraordinário pode ser aberto por medida provisória, observados os requisitos constitucionais.",
+      "explanationAppend": "No caso, o art. 167, § 3º, e o art. 62 da Constituição permitem a abertura por medida provisória, desde que haja imprevisibilidade e urgência."
+    },
+    {
+      "id": "cam-orc-l027-031-anulacao-nao-receita-nova",
+      "correctAnswer": "C",
+      "statement": "Uma unidade orçamentária anulou parte de dotação disponível para financiar crédito adicional.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA anulação parcial de dotação, quando legalmente admitida, pode constituir fonte para a abertura de crédito adicional sem representar ingresso de receita nova.",
+      "explanationAppend": "No caso, a anulação apenas redistribui a autorização de gasto, e não gera recursos financeiros novos."
+    },
+    {
+      "id": "cam-orc-l027-035-superavit-financeiro-balanco",
+      "correctAnswer": "C",
+      "statement": "Um órgão pretende usar superávit financeiro como fonte de créditos suplementares e especiais.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO superávit financeiro é apurado a partir do balanço patrimonial do exercício anterior, com os ajustes legais pertinentes.",
+      "explanationAppend": "No caso, o art. 43, § 2º, da Lei nº 4.320/1964 trata da apuração do superávit com base no balanço patrimonial do exercício anterior."
+    },
+    {
+      "id": "cam-orc-l027-034-credito-extraordinario-deducao",
+      "correctAnswer": "C",
+      "statement": "Um órgão apura o excesso de arrecadação do exercício para financiar crédito adicional, e já foram abertos créditos extraordinários no mesmo exercício.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara determinar os recursos utilizáveis, devem ser deduzidos os créditos extraordinários abertos no exercício.",
+      "explanationAppend": "No caso, o art. 43, § 4º, da Lei nº 4.320/1964 manda deduzir os créditos extraordinários abertos no exercício."
+    },
+    {
+      "id": "cam-orc-l027-017-fonte-nao-natureza",
+      "correctAnswer": "C",
+      "statement": "Uma receita tributária já classificada quanto à natureza receberá também identificação por fonte ou destinação de recursos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA identificação adicional é cabível, pois a classificação por natureza descreve o ingresso, e a por fonte ou destinação permite controlar as regras de aplicação.",
+      "explanationAppend": "No caso, as duas classificações são complementares: natureza descreve a origem do ingresso e fonte controla a destinação dos recursos."
+    },
+    {
+      "id": "cam-orc-l027-009-credito-extraordinario-comunicacao-legislativo",
+      "correctAnswer": "E",
+      "statement": "Um decreto do Poder Executivo abriu crédito extraordinário, e o gestor sustenta que a urgência da despesa dispensa a comunicação imediata ao Poder Legislativo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSegundo a Lei nº 4.320/1964, a abertura de crédito extraordinário por decreto dispensa a comunicação imediata ao Legislativo, pois a urgência afasta o controle posterior.",
+      "explanationAppend": "No caso, o art. 44 da Lei nº 4.320/1964 exige a comunicação imediata ao Poder Legislativo; a urgência não afasta o controle."
+    }
+  ]
+}

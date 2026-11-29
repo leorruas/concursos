@@ -1,0 +1,1738 @@
+{
+  "status": "integridade estrutural de referencias; nao equivale a calibracao individual",
+  "sourceBlob": "075b146f84ee1060310e765aee3bd1e18c0fe37f",
+  "catalogBlob": "b5c9cc24f896d944e35d4a4dac9d9b4c291044fb",
+  "editalLocalBlob": "fe0ba0d6504339532875efeae9cd49ec22945a38",
+  "articles": [
+    {
+      "id": "art-a17c0a4f9de14b3e",
+      "path": "3 - Materias/Financas Publicas/01 - funcoes economicas do estado bens publicos e falhas de mercado.md",
+      "blob": "e6288a6c2f4c63646349e1400f84596f03649df9",
+      "headings": [
+        "Funções econômicas do Estado, bens públicos e falhas de mercado",
+        "Núcleo do conceito",
+        "Musgrave: três funções, três perguntas",
+        "Função alocativa",
+        "Função distributiva",
+        "Função estabilizadora",
+        "Eficiência e falhas de mercado",
+        "Desenvolvimento por conceito",
+        "Exemplo comentado: um rio entre municípios",
+        "Como a Cebraspe pode cobrar: itens didáticos C/E",
+        "Relações com outros temas",
+        "Tensões e pegadinhas",
+        "Heurísticas",
+        "Fontes e limites"
+      ]
+    },
+    {
+      "id": "art-c0e4f8a2356b4d12",
+      "path": "3 - Materias/Financas Publicas/02 - tributacao incidencia economica e equidade.md",
+      "blob": "d767a100e71e258d5e29912ebf5313946fe95985",
+      "headings": [
+        "Tributação, incidência econômica e equidade",
+        "Núcleo do conceito",
+        "Categorias que não devem ser confundidas",
+        "Incidência econômica e elasticidades",
+        "Desenvolvimento por conceito",
+        "Caso integrado de auditoria",
+        "Como a Cebraspe pode cobrar: itens didáticos C/E",
+        "Relações com outros temas",
+        "Tensões e pegadinhas",
+        "Heurísticas",
+        "Fontes e limites"
+      ]
+    },
+    {
+      "id": "art-3fe90c1472b84e6a",
+      "path": "3 - Materias/Financas Publicas/03 - bens publicos clube e recursos comuns.md",
+      "blob": "f626a235f2daa32446d8e873f07e1ca3e1a54c45",
+      "headings": [
+        "Bens públicos, bens de clube e recursos comuns",
+        "Núcleo do conceito",
+        "Bens privados, públicos, de clube e recursos comuns",
+        "Carona versus tragédia dos comuns",
+        "Como a Cebraspe cobra",
+        "Fontes"
+      ]
+    },
+    {
+      "id": "art-76de9b15ca304e82",
+      "path": "3 - Materias/Financas Publicas/04 - externalidades e monopolios naturais.md",
+      "blob": "eacf331b1b0c6d89129dee9e062b6e703d3a5aed",
+      "headings": [
+        "Externalidades, monopólios naturais e regulação",
+        "Núcleo do conceito",
+        "Externalidades: privado versus social",
+        "Monopólio natural: escala, custo médio e regulação",
+        "Como a Cebraspe cobra",
+        "Relações com outros temas",
+        "Fontes"
+      ]
+    },
+    {
+      "id": "art-6591a0f3bc2748ed",
+      "path": "3 - Materias/Financas Publicas/05 - federalismo fiscal e transferencias.md",
+      "blob": "51963ca3b1ad702014941450bb86006a3a90df54",
+      "headings": [
+        "Federalismo fiscal, responsabilidades e transferências",
+        "Núcleo do conceito",
+        "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+        "Como a Cebraspe cobra",
+        "Relações com outros temas",
+        "Fontes"
+      ]
+    },
+    {
+      "id": "art-3f57c19a8e6d42b0",
+      "path": "3 - Materias/Financas Publicas/06 - progressividade equidade e neutralidade tributaria.md",
+      "blob": "3c564af657bea3144094391f007d82ded0adf62d",
+      "headings": [
+        "Progressividade, equidade e neutralidade tributária",
+        "Núcleo do conceito",
+        "Progressividade, proporcionalidade e regressividade",
+        "Equidade horizontal, vertical e neutralidade",
+        "Como a Cebraspe cobra",
+        "Relações com outros temas",
+        "Fontes"
+      ]
+    },
+    {
+      "id": "art-59e3c20b6d784a1f",
+      "path": "3 - Materias/Financas Publicas/07 - resultados fiscais nfsp e divida.md",
+      "blob": "048066767655c9fd29e96977254451f078885938",
+      "headings": [
+        "Resultados fiscais, NFSP e dívida",
+        "Núcleo do conceito",
+        "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+        "Como a Cebraspe cobra",
+        "Relações com outros temas",
+        "Fontes"
+      ]
+    },
+    {
+      "id": "art-9be1a39d536a47ea",
+      "path": "3 - Materias/Atualidades/06 - politica fiscal resultado primario e divida publica.md",
+      "blob": "d946d6cd4e6bd5679b2e914ede3d8f34b67127bf",
+      "headings": [
+        "Política fiscal, resultado primário e dívida pública",
+        "Núcleo do conceito",
+        "Estrutura interna",
+        "Como interpretar uma notícia",
+        "Como a FGV pode cobrar",
+        "Relações com outros temas",
+        "Tensões e pegadinhas",
+        "Exemplo atual comentado",
+        "Heurísticas",
+        "Fontes"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "cgu26-fin-nov29-001",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Musgrave: três funções, três perguntas",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-002",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Eficiência e falhas de mercado",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-003",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Eficiência e falhas de mercado",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-004",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-005",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-006",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-007",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-008",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-009",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-010",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-011",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-012",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Como interpretar uma notícia",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-013",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-014",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-015",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Carona versus tragédia dos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-016",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Carona versus tragédia dos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-017",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-018",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-019",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-020",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-021",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-022",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-023",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-024",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-025",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-026",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-027",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-028",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-029",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-030",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-031",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-032",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-033",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-034",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-035",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-036",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-037",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-038",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-039",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-040",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-041",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-042",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-043",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-044",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-045",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-046",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-047",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-048",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-049",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-050",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-051",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Equidade horizontal, vertical e neutralidade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-052",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Equidade horizontal, vertical e neutralidade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-053",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Equidade horizontal, vertical e neutralidade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-054",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-055",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-056",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-057",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Função estabilizadora",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-058",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Função estabilizadora",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-059",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Musgrave: três funções, três perguntas",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-060",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Função estabilizadora",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-061",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Função estabilizadora",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-062",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Função estabilizadora",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-063",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Função estabilizadora",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-064",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Musgrave: três funções, três perguntas",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-065",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-066",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-067",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Estrutura interna",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-068",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Como interpretar uma notícia",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-069",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-070",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-071",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-072",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Como interpretar uma notícia",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-073",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Estrutura interna",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-074",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Estrutura interna",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-075",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Estrutura interna",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-076",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Estrutura interna",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-077",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-078",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-079",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Como interpretar uma notícia",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-080",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-081",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-082",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-083",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-084",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-085",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-086",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-087",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-088",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-089",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-090",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Equidade horizontal, vertical e neutralidade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-091r2",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-092",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-093",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-094",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-095",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-096",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-097",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-098",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-099",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-100",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-101",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Carona versus tragédia dos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-102",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-103",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Categorias que não devem ser confundidas",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-104",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Categorias que não devem ser confundidas",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-105",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Equidade horizontal, vertical e neutralidade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-106",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-107",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-108",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Carona versus tragédia dos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-109",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-110",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-111",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-112",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-113",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Estrutura interna",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-114",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Estrutura interna",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-115",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Estrutura interna",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-116",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Como interpretar uma notícia",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-117",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-118",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Função estabilizadora",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-119",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Função estabilizadora",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-120",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Função estabilizadora",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-121",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Eficiência e falhas de mercado",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-122",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Eficiência e falhas de mercado",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-123",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Eficiência e falhas de mercado",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-124",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-125",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Estrutura interna",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-126",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Função estabilizadora",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-127",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Como interpretar uma notícia",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-128",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Eficiência e falhas de mercado",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-129",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-130",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-131",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-132",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-133",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-134",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-135",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-136",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-137",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-138",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-139",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-140",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Equidade horizontal, vertical e neutralidade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-141",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-142r2",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-143",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-144",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-145",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-146",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-147",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-148",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-149",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-150",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-151",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-152",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-153",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-154",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-155",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Equidade horizontal, vertical e neutralidade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-156",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-157",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-158",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-159",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-160",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-161",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-162",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-163",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-164",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-165r2",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-166",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-167",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-168",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-169",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Estrutura interna",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-170",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-171",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-172",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-173",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-174",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Equidade horizontal, vertical e neutralidade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-175",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-176",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-177",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-178",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-179",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-180",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-181",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-182",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-183",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-184",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-185",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-186",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-187",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-188",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-189",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-190",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Equidade horizontal, vertical e neutralidade",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-191",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-192",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-193",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-194",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-195r2",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-196",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-197",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-198",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-199",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Estrutura interna",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    },
+    {
+      "id": "cgu26-fin-nov29-200",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "articleInCatalog": true,
+      "sectionExists": true,
+      "theoryRefsExist": true
+    }
+  ],
+  "limitations": [
+    "Conferência literal dos subtítulos e associação no catálogo; não demonstra suficiência substantiva de cada seção.",
+    "Edital local consultado, versão oficial vigente não confrontada nesta execução.",
+    "Validadores oficiais ainda não executados."
+  ]
+}

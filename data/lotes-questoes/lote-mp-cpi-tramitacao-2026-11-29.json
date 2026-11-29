@@ -1,0 +1,464 @@
+[
+  {
+    "id": "cam-nov29b-mp-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Medidas provisórias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7e91b362a40c58d2",
+    "section": "Relevância, urgência, eficácia e vigência",
+    "theoryRefs": [
+      "article:art-7e91b362a40c58d2#Relevância, urgência, eficácia e vigência"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
+      "section": "Relevância, urgência, eficácia e vigência"
+    },
+    "conceptId": "mp-45-dias-urgencia-nao-perda",
+    "mechanism": "dois-relogios-45-e-60",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em 10 de fevereiro, fora de período de recesso, o Presidente da República editou e publicou medida provisória que reestrutura uma carreira do serviço público. A medida foi encaminhada ao Congresso Nacional, e a comissão mista foi instalada. Passados 45 dias da publicação, nem a Câmara dos Deputados nem o Senado Federal haviam concluído a votação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAo completar 45 dias sem votação, a medida provisória perdeu a eficácia, devendo o Congresso Nacional disciplinar por decreto legislativo as relações jurídicas dela decorrentes.",
+    "correctAnswer": "E",
+    "explanation": "Há dois relógios independentes. Os 45 dias contados da publicação acionam o regime de urgência, com sobrestamento da pauta (CF, art. 62, § 6º). A perda de eficácia só ocorre se a medida não for convertida em lei em 60 dias, prorrogáveis uma vez por mais 60 (§§ 3º e 7º), ou seja, em regra 120 dias sem recesso. No 46º dia a MP continua em vigor e produzindo efeitos. A confusão provável é tratar o prazo de urgência como prazo de vigência. Se tivessem passado 120 dias sem conversão, a afirmação estaria certa.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29b-mp"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29b-mp-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Medidas provisórias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7e91b362a40c58d2",
+    "section": "Relevância, urgência, eficácia e vigência",
+    "theoryRefs": [
+      "article:art-7e91b362a40c58d2#Relevância, urgência, eficácia e vigência"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
+      "section": "Relevância, urgência, eficácia e vigência"
+    },
+    "conceptId": "mp-sobrestamento-casa",
+    "mechanism": "sobrestamento-na-casa-em-que-tramita",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em 10 de fevereiro, fora de período de recesso, o Presidente da República editou e publicou medida provisória que reestrutura uma carreira do serviço público. A medida foi encaminhada ao Congresso Nacional, e a comissão mista foi instalada. Passados 45 dias da publicação, nem a Câmara dos Deputados nem o Senado Federal haviam concluído a votação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEsgotados os 45 dias, ficam sobrestadas, na Casa em que a medida provisória estiver tramitando, as demais deliberações legislativas, até que se ultime a votação.",
+    "correctAnswer": "C",
+    "explanation": "O sobrestamento é a consequência do regime de urgência: passados 45 dias da publicação, a MP tranca a pauta da Casa em que estiver (CF, art. 62, § 6º). Trancar a pauta não extingue as outras proposições nem fecha o Congresso inteiro; ele apenas impede deliberar sobre outros temas daquela Casa até a votação, ressalvadas as exceções da prática parlamentar. Contraexemplo: concluir que a medida deixou de valer.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29b-mp"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29b-mp-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Medidas provisórias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7e91b362a40c58d2",
+    "section": "Rito na Resolução nº 1/2002 do Congresso Nacional",
+    "theoryRefs": [
+      "article:art-7e91b362a40c58d2#Rito na Resolução nº 1/2002 do Congresso Nacional"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
+      "section": "Rito na Resolução nº 1/2002 do Congresso Nacional"
+    },
+    "conceptId": "mp-conversao-sem-alteracao",
+    "mechanism": "promulgacao-pelo-presidente-da-mesa",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em 10 de fevereiro, fora de período de recesso, o Presidente da República editou e publicou medida provisória que reestrutura uma carreira do serviço público. A medida foi encaminhada ao Congresso Nacional, e a comissão mista foi instalada. Passados 45 dias da publicação, nem a Câmara dos Deputados nem o Senado Federal haviam concluído a votação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe as duas Casas aprovarem a medida provisória sem qualquer alteração, a lei de conversão ainda dependerá de sanção ou veto do Presidente da República.",
+    "correctAnswer": "E",
+    "explanation": "Quando a MP é aprovada sem alteração, é convertida em lei e promulgada pelo Presidente da Mesa do Congresso Nacional, sem sanção nem veto. Só se há alteração de texto o Congresso aprova um projeto de lei de conversão (PLV), que vai à sanção ou veto do Presidente da República. A afirmação aplica ao texto idêntico a regra do texto alterado. Se o Senado tivesse modificado a proposta, a conclusão mudaria.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29b-mp"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29b-mp-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Medidas provisórias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7e91b362a40c58d2",
+    "section": "Rito na Resolução nº 1/2002 do Congresso Nacional",
+    "theoryRefs": [
+      "article:art-7e91b362a40c58d2#Rito na Resolução nº 1/2002 do Congresso Nacional"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
+      "section": "Rito na Resolução nº 1/2002 do Congresso Nacional"
+    },
+    "conceptId": "mp-plv-medida-original-vigente",
+    "mechanism": "art62-par12",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em 10 de fevereiro, fora de período de recesso, o Presidente da República editou e publicou medida provisória que reestrutura uma carreira do serviço público. A medida foi encaminhada ao Congresso Nacional, e a comissão mista foi instalada. Passados 45 dias da publicação, nem a Câmara dos Deputados nem o Senado Federal haviam concluído a votação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe o Congresso Nacional aprovar projeto de lei de conversão com alterações, a medida provisória original permanecerá integralmente em vigor até que o Presidente da República sancione ou vete o projeto.",
+    "correctAnswer": "C",
+    "explanation": "A aprovação de um PLV não substitui de imediato a medida original. O art. 62, § 12, mantém integralmente em vigor a MP original até a sanção ou o veto do PLV. É preciso distinguir o projeto aprovado, que ainda aguarda a decisão presidencial, da vigência do texto original. Alteração que mudaria o gabarito: dizer que o texto do PLV vigora desde a aprovação pelo Congresso.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29b-mp"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29b-mp-05",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Medidas provisórias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-7e91b362a40c58d2",
+    "section": "Rejeição, perda de eficácia e relações jurídicas",
+    "theoryRefs": [
+      "article:art-7e91b362a40c58d2#Rejeição, perda de eficácia e relações jurídicas"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
+      "section": "Rejeição, perda de eficácia e relações jurídicas"
+    },
+    "conceptId": "mp-rejeitada-decreto-legislativo-60",
+    "mechanism": "art62-par11",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Em 10 de fevereiro, fora de período de recesso, o Presidente da República editou e publicou medida provisória que reestrutura uma carreira do serviço público. A medida foi encaminhada ao Congresso Nacional, e a comissão mista foi instalada. Passados 45 dias da publicação, nem a Câmara dos Deputados nem o Senado Federal haviam concluído a votação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe, em hipótese distinta, a medida fosse rejeitada e o Congresso Nacional não editasse o decreto legislativo em sessenta dias, as relações jurídicas constituídas durante sua vigência continuariam regidas por ela.",
+    "correctAnswer": "C",
+    "explanation": "A MP rejeitada perde eficácia desde a edição, mas o Congresso deve disciplinar por decreto legislativo as relações jurídicas que ela gerou. Se o decreto não vem em 60 dias da rejeição ou da perda de eficácia, as relações constituídas e os atos praticados durante a vigência permanecem regidos por ela (art. 62, §§ 3º e 11). Isso não transforma a MP em lei permanente nem autoriza atos novos depois do fim da vigência.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29b-mp"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29b-cpi-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Fiscalização e controle",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-25e3bd6ae37991f6",
+    "section": "3. Requisitos de validade da quebra de sigilo por CPI",
+    "theoryRefs": [
+      "article:art-25e3bd6ae37991f6#3. Requisitos de validade da quebra de sigilo por CPI"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
+      "section": "3. Requisitos de validade da quebra de sigilo por CPI"
+    },
+    "conceptId": "cpi-quebra-sigilo-colegiada",
+    "mechanism": "quebra-de-sigilo-por-deliberacao-do-colegiado",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Uma comissão parlamentar de inquérito da Câmara dos Deputados foi criada com o apoio de um terço dos membros, para apurar fato determinado e por prazo certo. O colegiado investiga o desvio de recursos de um contrato público e pretende alcançar dados de uma empresa contratada e de seu sócio, convocado a depor na condição de investigado, o qual não compareceu à reunião para a qual foi regularmente intimado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO presidente da comissão, por decisão própria e devidamente fundamentada, pode determinar a quebra do sigilo bancário da empresa contratada, sem necessidade de votação pelo colegiado.",
+    "correctAnswer": "E",
+    "explanation": "A quebra de sigilo bancário, fiscal ou de registros telefônicos pela CPI exige deliberação do colegiado, por maioria dos membros, em sessão formal, com fundamentação concreta ligada ao fato determinado. É nula a quebra determinada monocraticamente pelo presidente ou pelo relator, ainda que bem fundamentada. Variação: se o requerimento fosse aprovado pela maioria dos membros, com pertinência ao fato investigado, a quebra seria válida.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29b-cpi"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29b-cpi-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Fiscalização e controle",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-25e3bd6ae37991f6",
+    "section": "Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer",
+    "theoryRefs": [
+      "article:art-25e3bd6ae37991f6#Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
+      "section": "Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer"
+    },
+    "conceptId": "cpi-interceptacao-reserva-jurisdicao",
+    "mechanism": "dados-preteritos-versus-conteudo-em-tempo-real",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Uma comissão parlamentar de inquérito da Câmara dos Deputados foi criada com o apoio de um terço dos membros, para apurar fato determinado e por prazo certo. O colegiado investiga o desvio de recursos de um contrato público e pretende alcançar dados de uma empresa contratada e de seu sócio, convocado a depor na condição de investigado, o qual não compareceu à reunião para a qual foi regularmente intimado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA comissão pode, por deliberação do colegiado, determinar a quebra do sigilo dos registros telefônicos pretéritos do investigado, mas não a interceptação do conteúdo de suas conversas em tempo real.",
+    "correctAnswer": "C",
+    "explanation": "Os poderes de investigação da CPI abrangem a quebra de sigilo de dados bancários, fiscais e de registros telefônicos pretéritos (quem ligou, quando, por quanto tempo). A interceptação do conteúdo da comunicação em tempo real depende de ordem judicial (CF, art. 5º, XII), pela reserva constitucional de jurisdição. A distinção é entre dado passado e conteúdo vivo da conversa.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29b-cpi"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29b-cpi-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Fiscalização e controle",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-25e3bd6ae37991f6",
+    "section": "Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer",
+    "theoryRefs": [
+      "article:art-25e3bd6ae37991f6#Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
+      "section": "Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer"
+    },
+    "conceptId": "cpi-busca-domiciliar-reserva-jurisdicao",
+    "mechanism": "busca-na-residencia-exige-ordem-judicial",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Uma comissão parlamentar de inquérito da Câmara dos Deputados foi criada com o apoio de um terço dos membros, para apurar fato determinado e por prazo certo. O colegiado investiga o desvio de recursos de um contrato público e pretende alcançar dados de uma empresa contratada e de seu sócio, convocado a depor na condição de investigado, o qual não compareceu à reunião para a qual foi regularmente intimado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nDiante da gravidade do desvio, a comissão pode determinar, por deliberação própria, a busca e apreensão de documentos na residência do sócio investigado.",
+    "correctAnswer": "E",
+    "explanation": "A CPI tem poderes de investigação próprios das autoridades judiciais, mas a busca em residência é protegida pela inviolabilidade do domicílio (CF, art. 5º, XI) e integra a reserva de jurisdição: depende de ordem judicial, e a gravidade do fato não a dispensa. A CPI pode requisitar documentos de órgãos públicos e determinar a quebra de certos sigilos. Alteração que mudaria o julgamento: se a CPI pedisse a ordem ao juiz competente.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29b-cpi"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29b-cpi-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / Fiscalização e controle",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-25e3bd6ae37991f6",
+    "section": "Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer",
+    "theoryRefs": [
+      "article:art-25e3bd6ae37991f6#Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
+      "section": "Quadro sinóptico de competências: o que a CPI PODE × NÃO PODE fazer"
+    },
+    "conceptId": "cpi-conducao-coercitiva-investigado",
+    "mechanism": "adpfs-395-444",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Uma comissão parlamentar de inquérito da Câmara dos Deputados foi criada com o apoio de um terço dos membros, para apurar fato determinado e por prazo certo. O colegiado investiga o desvio de recursos de um contrato público e pretende alcançar dados de uma empresa contratada e de seu sócio, convocado a depor na condição de investigado, o qual não compareceu à reunião para a qual foi regularmente intimado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA comissão não pode determinar, por decisão própria, a condução coercitiva do sócio investigado que faltou à reunião, para ser interrogado.",
+    "correctAnswer": "C",
+    "explanation": "Nas ADPFs 395 e 444, o STF declarou incompatível com a Constituição a condução coercitiva de investigado ou réu para interrogatório, que viola o direito ao silêncio e a não autoincriminação. A situação do investigado é diferente da de uma testemunha regularmente intimada, cuja condução depende de requisitos legais. Como o sócio é investigado, a CPI não pode forçá-lo a comparecer. Se ele fosse testemunha, a conclusão seria outra.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29b-cpi"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29b-orc-01",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d8f21b70c49e563a",
+    "section": "Regras constitucionais para emendas ao orçamento anual",
+    "theoryRefs": [
+      "article:art-d8f21b70c49e563a#Regras constitucionais para emendas ao orçamento anual"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/13 - tramitacao legislativa das leis orcamentarias.md",
+      "section": "Regras constitucionais para emendas ao orçamento anual"
+    },
+    "conceptId": "emenda-fonte-pessoal-vedada",
+    "mechanism": "art166-par3-exclusoes",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O Presidente da República encaminhou ao Congresso Nacional o projeto da lei orçamentária anual. Na Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), um deputado apresentou emenda para acrescentar R$ 2 milhões a uma ação de infraestrutura, indicando como fonte o cancelamento de dotações de pessoal e encargos sociais. Posteriormente, a CMO iniciou a votação da parte da despesa que contém essa ação, e o Presidente enviou mensagem propondo modificar justamente essa mesma parte, sob o argumento de que o Plenário do Congresso ainda não havia apreciado o projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA emenda atende ao requisito de indicação de recursos, pois a anulação de dotações é fonte admitida, mesmo quando recai sobre pessoal e encargos sociais.",
+    "correctAnswer": "E",
+    "explanation": "A emenda ao projeto da LOA exige compatibilidade com o PPA e a LDO e indicação dos recursos necessários, admitidos os provenientes de anulação de despesa, mas com exclusões constitucionais: dotações para pessoal e encargos, serviço da dívida e transferências tributárias constitucionais (CF, art. 166, § 3º, II). A fonte escolhida está entre as excluídas. Se a anulação recaísse sobre outra despesa, não excluída, a fonte seria admissível.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29b-orc"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29b-orc-02",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d8f21b70c49e563a",
+    "section": "Sequência do projeto: do recebimento à lei",
+    "theoryRefs": [
+      "article:art-d8f21b70c49e563a#Sequência do projeto: do recebimento à lei"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/13 - tramitacao legislativa das leis orcamentarias.md",
+      "section": "Sequência do projeto: do recebimento à lei"
+    },
+    "conceptId": "parecer-cmo-nao-encerra",
+    "mechanism": "parecer-da-cmo-versus-aprovacao-do-congresso",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O Presidente da República encaminhou ao Congresso Nacional o projeto da lei orçamentária anual. Na Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), um deputado apresentou emenda para acrescentar R$ 2 milhões a uma ação de infraestrutura, indicando como fonte o cancelamento de dotações de pessoal e encargos sociais. Posteriormente, a CMO iniciou a votação da parte da despesa que contém essa ação, e o Presidente enviou mensagem propondo modificar justamente essa mesma parte, sob o argumento de que o Plenário do Congresso ainda não havia apreciado o projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAprovado o parecer na CMO, o projeto ainda precisa ser apreciado pelo Plenário do Congresso Nacional, em sessão conjunta, antes de seguir à sanção ou ao veto.",
+    "correctAnswer": "C",
+    "explanation": "O parecer da CMO é etapa necessária, mas não é aprovação do projeto: depois dele há a apreciação pelos Plenários, na forma do Regimento Comum (CF, art. 166, § 2º), e só então o texto aprovado segue à sanção ou ao veto. Parecer conclusivo da comissão não é lei sancionada. Alteração que mudaria o gabarito: afirmar que o parecer dispensa a votação plenária.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29b-orc"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29b-orc-03",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d8f21b70c49e563a",
+    "section": "Regras constitucionais para emendas ao orçamento anual",
+    "theoryRefs": [
+      "article:art-d8f21b70c49e563a#Regras constitucionais para emendas ao orçamento anual"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/13 - tramitacao legislativa das leis orcamentarias.md",
+      "section": "Regras constitucionais para emendas ao orçamento anual"
+    },
+    "conceptId": "mensagem-modificativa-antes-da-votacao",
+    "mechanism": "marco-e-a-votacao-na-comissao-nao-a-do-plenario",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O Presidente da República encaminhou ao Congresso Nacional o projeto da lei orçamentária anual. Na Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), um deputado apresentou emenda para acrescentar R$ 2 milhões a uma ação de infraestrutura, indicando como fonte o cancelamento de dotações de pessoal e encargos sociais. Posteriormente, a CMO iniciou a votação da parte da despesa que contém essa ação, e o Presidente enviou mensagem propondo modificar justamente essa mesma parte, sob o argumento de que o Plenário do Congresso ainda não havia apreciado o projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA mensagem do Presidente da República deve ser apreciada, porque a Constituição admite a modificação do projeto enquanto o Plenário do Congresso Nacional não o tiver votado.",
+    "correctAnswer": "E",
+    "explanation": "O marco do art. 166, § 5º, da CF é o início, na comissão mista, da votação da parte cuja alteração é proposta, e não a votação final em Plenário. Como a CMO já havia iniciado a votação dessa parte da despesa, a mensagem não pode ser apreciada, ainda que o Plenário nada tenha decidido. Se a mensagem tratasse de parte ainda não posta em votação na comissão, ela poderia ser apreciada.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29b-orc"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29b-orc-04",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d8f21b70c49e563a",
+    "section": "Regras constitucionais para emendas ao orçamento anual",
+    "theoryRefs": [
+      "article:art-d8f21b70c49e563a#Regras constitucionais para emendas ao orçamento anual"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/13 - tramitacao legislativa das leis orcamentarias.md",
+      "section": "Regras constitucionais para emendas ao orçamento anual"
+    },
+    "conceptId": "recursos-sem-despesa-autorizacao-previa",
+    "mechanism": "art166-par8",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O Presidente da República encaminhou ao Congresso Nacional o projeto da lei orçamentária anual. Na Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), um deputado apresentou emenda para acrescentar R$ 2 milhões a uma ação de infraestrutura, indicando como fonte o cancelamento de dotações de pessoal e encargos sociais. Posteriormente, a CMO iniciou a votação da parte da despesa que contém essa ação, e o Presidente enviou mensagem propondo modificar justamente essa mesma parte, sob o argumento de que o Plenário do Congresso ainda não havia apreciado o projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe um veto deixasse recursos sem a despesa correspondente, o Poder Executivo poderia usá-los livremente para suplementar outra ação, independentemente de nova autorização legislativa.",
+    "correctAnswer": "E",
+    "explanation": "Recursos que ficam sem despesa em razão de veto, alteração aprovada ou rejeição podem financiar créditos suplementares ou especiais, mas só com autorização legislativa prévia e específica (CF, art. 166, § 8º): prévia, anterior à abertura, e específica, dirigida à operação. O veto não confere liberdade geral para gastar. Se houvesse a lei autorizativa, o uso seria possível.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29b-orc"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29b-orc-05",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d8f21b70c49e563a",
+    "section": "Sequência do projeto: do recebimento à lei",
+    "theoryRefs": [
+      "article:art-d8f21b70c49e563a#Sequência do projeto: do recebimento à lei"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/13 - tramitacao legislativa das leis orcamentarias.md",
+      "section": "Sequência do projeto: do recebimento à lei"
+    },
+    "conceptId": "emendas-apresentadas-na-cmo",
+    "mechanism": "art166-par2",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "O Presidente da República encaminhou ao Congresso Nacional o projeto da lei orçamentária anual. Na Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), um deputado apresentou emenda para acrescentar R$ 2 milhões a uma ação de infraestrutura, indicando como fonte o cancelamento de dotações de pessoal e encargos sociais. Posteriormente, a CMO iniciou a votação da parte da despesa que contém essa ação, e o Presidente enviou mensagem propondo modificar justamente essa mesma parte, sob o argumento de que o Plenário do Congresso ainda não havia apreciado o projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA emenda do deputado deve ser apresentada na CMO, onde recebe parecer, cabendo depois a apreciação pelo Plenário das duas Casas, na forma do Regimento Comum.",
+    "correctAnswer": "C",
+    "explanation": "As emendas ao projeto são apresentadas na comissão mista, que sobre elas emite parecer, e apreciadas na forma regimental pelo Plenário das duas Casas (CF, art. 166, § 2º). A comissão examina, não decide sozinha: o parecer da CMO é etapa, e não aprovação definitiva. Confusão provável: tratar emenda parlamentar como nova espécie de crédito ou como decisão final do relator.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29b-orc"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  }
+]

@@ -318,6 +318,51 @@ function sharedCasePracticeIds(pool,seen){
  }
  return [...cases.values()].find(ids=>ids.length>=2&&ids.every(id=>!seen.has(id)))||[];
 }
+function renderSuggestions(review,repeat,weekly){
+ const list=$('qs-suggestion-list'), exam=contest();
+ list.replaceChildren();
+ if(!exam || exam.id==='dataprev-2026'){toggle('qs-suggestions',false);return;}
+ const pool=available().filter(q=>!q.annulled);
+ const seen=new Set([...(seenByContest.get(exam.id)||[]), ...storeRead()
+  .filter(s=>s.concursoId===exam.id).flatMap(s=>s.answers.map(a=>a.questionId))]);
+ function offer(title, reason, ids, mode='aprendizagem',sessionMeta={}){
+  if(!ids.length)return;
+  const quantity=ids.length+' '+(ids.length===1?'questão':'questões');
+  const button=elem('button'), count=elem('span',quantity), description=elem('span',reason);
+  button.type='button';button.className='qs-suggestion';
+  button.setAttribute('aria-label',title+' · '+quantity);
+  description.id='qs-suggestion-reason-'+list.childElementCount;
+  button.setAttribute('aria-describedby',description.id);
+  count.className='qs-meta';description.className='qs-suggestion-reason';
+  button.append(elem('strong',title),count,description);
+  button.addEventListener('click',()=>start(ids,mode,sessionMeta));
+  list.append(button);
+ }
+ offerCguDiagnostic(list,offer,exam);
+ if(review)offer('Reteste de conceitos vencidos',review.title,review.questionIds,'reteste');
+ else if(repeat)offer('Refazer questão anterior',repeat.title,[repeat.repeatQuestionId]);
+ if(weekly)offer('Simulado cumulativo da semana',
+  weekly.ids.length+' questões inéditas entre '+weekly.subjectCount+' matéria(s) e '+weekly.unitCount+
+  ' unidade(s) já estudadas; correção somente ao final.',weekly.ids,'simulado',
+  {weeklyCumulative:true,weekStart:weekly.weekStart});
+ offer('Diagnóstico misto','Questões distribuídas entre matérias de '+exam.nome+'.',choose(10,pool));
+ const official=loggedIn?pool.filter(q=>q.officialSource&&!seen.has(q.id)):[];
+ if(official.length&&(!loggedIn||seenByContest.has(exam.id))){
+  const relatedArticles=new Set(official.map(q=>q.articleId));
+  const authors=pool.filter(q=>q.origin==='inedita'&&relatedArticles.has(q.articleId)&&!seen.has(q.id));
+  const officialIds=choose(5,official);
+  const authorIds=choose(officialIds.length,authors);
+  const description=authorIds.length
+   ? officialIds.length+' '+(officialIds.length===1?'oficial':'oficiais')+
+    ' e '+authorIds.length+' '+(authorIds.length===1?'autoral relacionada.':'autorais relacionadas.')
+   : 'Itens oficiais da banca para responder nesta tela.';
+  offer(authorIds.length?'Praticar oficiais e autorais':'Praticar questões oficiais',description,
+   [...officialIds,...authorIds]);
+ }
+ offer('Praticar caso compartilhado','Julgue itens sobre o mesmo cenário. A correção aparece após cada resposta.',
+  loggedIn&&!seenByContest.has(exam.id)?[]:sharedCasePracticeIds(pool,seen),'aprendizagem');
+ toggle('qs-suggestions',list.childElementCount>0);
+}
 function cguDiagnosticPlan(questions,seen,mix){
  const parts={
   P1:{n:40,subjects:['estado-democracia','sociedade-brasileira','etica-publica','administracao-publica']},
@@ -375,51 +420,6 @@ function offerCguDiagnostic(list,offer,exam){
   return;
  }
  offer('Simulado geral CGU · diagnóstico','170 itens: P1 40, P2 40, P3 90. Todas as 15 matérias, correção ao final e referência de 5 horas. Distribuição por matéria editorial; dificuldade não calibrada integralmente.',plan.ids,'simulado',{cguGeneralDiagnostic:true,cguPartById:plan.partById});
-}
-function renderSuggestions(review,repeat,weekly){
- const list=$('qs-suggestion-list'), exam=contest();
- list.replaceChildren();
- if(!exam || exam.id==='dataprev-2026'){toggle('qs-suggestions',false);return;}
- const pool=available().filter(q=>!q.annulled);
- const seen=new Set([...(seenByContest.get(exam.id)||[]), ...storeRead()
-  .filter(s=>s.concursoId===exam.id).flatMap(s=>s.answers.map(a=>a.questionId))]);
- function offer(title, reason, ids, mode='aprendizagem',sessionMeta={}){
-  if(!ids.length)return;
-  const quantity=ids.length+' '+(ids.length===1?'questão':'questões');
-  const button=elem('button'), count=elem('span',quantity), description=elem('span',reason);
-  button.type='button';button.className='qs-suggestion';
-  button.setAttribute('aria-label',title+' · '+quantity);
-  description.id='qs-suggestion-reason-'+list.childElementCount;
-  button.setAttribute('aria-describedby',description.id);
-  count.className='qs-meta';description.className='qs-suggestion-reason';
-  button.append(elem('strong',title),count,description);
-  button.addEventListener('click',()=>start(ids,mode,sessionMeta));
-  list.append(button);
- }
- offerCguDiagnostic(list,offer,exam);
- if(review)offer('Reteste de conceitos vencidos',review.title,review.questionIds,'reteste');
- else if(repeat)offer('Refazer questão anterior',repeat.title,[repeat.repeatQuestionId]);
- if(weekly)offer('Simulado cumulativo da semana',
-  weekly.ids.length+' questões inéditas entre '+weekly.subjectCount+' matéria(s) e '+weekly.unitCount+
-  ' unidade(s) já estudadas; correção somente ao final.',weekly.ids,'simulado',
-  {weeklyCumulative:true,weekStart:weekly.weekStart});
- offer('Diagnóstico misto','Questões distribuídas entre matérias de '+exam.nome+'.',choose(10,pool));
- const official=loggedIn?pool.filter(q=>q.officialSource&&!seen.has(q.id)):[];
- if(official.length&&(!loggedIn||seenByContest.has(exam.id))){
-  const relatedArticles=new Set(official.map(q=>q.articleId));
-  const authors=pool.filter(q=>q.origin==='inedita'&&relatedArticles.has(q.articleId)&&!seen.has(q.id));
-  const officialIds=choose(5,official);
-  const authorIds=choose(officialIds.length,authors);
-  const description=authorIds.length
-   ? officialIds.length+' '+(officialIds.length===1?'oficial':'oficiais')+
-    ' e '+authorIds.length+' '+(authorIds.length===1?'autoral relacionada.':'autorais relacionadas.')
-   : 'Itens oficiais da banca para responder nesta tela.';
-  offer(authorIds.length?'Praticar oficiais e autorais':'Praticar questões oficiais',description,
-   [...officialIds,...authorIds]);
- }
- offer('Praticar caso compartilhado','Julgue itens sobre o mesmo cenário. A correção aparece após cada resposta.',
-  loggedIn&&!seenByContest.has(exam.id)?[]:sharedCasePracticeIds(pool,seen),'aprendizagem');
- toggle('qs-suggestions',list.childElementCount>0);
 }
 async function updateSuggestions(){
  const request=++suggestionRequest, exam=contest()?.id;

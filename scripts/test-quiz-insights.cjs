@@ -87,6 +87,39 @@ assert.equal(learning(signalRows,'camara-2026','direito-constitucional',now).all
 assert.ok(fs.readFileSync(path.join(root,'resultados.html'),'utf8').includes('id="results-quiz-learning"'),'relatório presente');
 const quizHtml=fs.readFileSync(path.join(root,'questoes.html'),'utf8');
 const quizSource=fs.readFileSync(path.join(root,'web/15-questoes-ui.js'),'utf8');
+const diagnosticPlan=getFunction(quizSource,'cguDiagnosticPlan','cguDiagnosticScore');
+const diagnosticScore=getFunction(quizSource,'cguDiagnosticScore','offerCguDiagnostic');
+const diagnosticSubjects={
+ P1:['estado-democracia','sociedade-brasileira','etica-publica','administracao-publica'],
+ P2:['governanca-riscos-integridade','transparencia-ouvidoria','direito-administrativo','evidencias-dados-ia','auditoria-governamental'],
+ P3:['auditoria-governamental','financas-publicas','orcamento-publico','contabilidade-publica','politicas-publicas','contratacoes-transferencias','integridade-responsabilizacao']
+};
+const diagnosticQuestions=[];
+for(const [part,subjects] of Object.entries(diagnosticSubjects)){
+ const perSubject=part==='P1'?12:part==='P2'?12:15;
+ for(const subjectId of subjects)for(let i=0;i<perSubject;i++)diagnosticQuestions.push({
+  id:'diag-'+part+'-'+subjectId+'-'+i,subjectId,examPart:part
+ });
+}
+const diagnosticSeen=new Set([diagnosticQuestions[0].id]);
+const diagnostic=diagnosticPlan(diagnosticQuestions,diagnosticSeen,items=>items);
+assert.deepEqual(Array.from(diagnostic.missing),[],'pool suficiente produz plano completo');
+assert.equal(diagnostic.ids.length,170,'diagnóstico geral contém 170 itens');
+assert.equal(new Set(diagnostic.ids).size,170,'diagnóstico não repete questões');
+assert.ok(!diagnostic.ids.includes(diagnosticQuestions[0].id),'questão já exposta fica de fora');
+assert.deepEqual(['P1','P2','P3'].map(part=>diagnostic.ids.filter(id=>diagnostic.partById[id]===part).length),[40,40,90],
+ 'distribuição respeita os blocos do edital');
+const diagnosticAnswers=[];
+for(const [part,correctCount,wrongCount] of [['P1',30,10],['P2',35,5],['P3',70,20]]){
+ const ids=diagnostic.ids.filter(id=>diagnostic.partById[id]===part);
+ ids.forEach((questionId,index)=>diagnosticAnswers.push({questionId,result:index<correctCount?'correct':index<correctCount+wrongCount?'incorrect':'blank'}));
+}
+const diagnosticResult=diagnosticScore(diagnostic.ids,diagnostic.partById,diagnosticAnswers);
+assert.equal(diagnosticResult.net,150,'questões P3 valem dois pontos líquidos');
+assert.equal(diagnosticResult.complete,true,'respostas, inclusive brancos, fecham o caderno');
+assert.equal(diagnosticResult.meetsMinima,true,'mínimos por bloco e total são verificados');
+assert.equal(diagnosticScore(diagnostic.ids,diagnostic.partById,diagnosticAnswers.slice(0,-1)).complete,false,
+ 'bateria sem um registro não é completa');
 assert.ok(!quizHtml.includes('Arquivo da Dataprev')&&!quizHtml.includes('qs-archive'),'arquivo Dataprev removido da interface de questões');
 assert.ok(quizHtml.indexOf('id="qs-login"')<quizHtml.indexOf('<footer class="qs-footer">')&&quizHtml.includes('class="study-topbar__links"'),'login fica no topo, fora dos paineis que somem durante a bateria');
 assert.ok(quizHtml.includes('Entrar / renovar sessão GitHub')&&quizSource.includes("privateOrigin?'Entrar ou renovar sessão GitHub'"),'rótulo estático e dinâmico permite iniciar ou renovar a sessão');

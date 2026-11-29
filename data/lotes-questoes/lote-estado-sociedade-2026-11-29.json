@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29ess-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-a60d8274be1935cf",
+    "section": "Estado, sociedade, sociedade civil e espaço público",
+    "theoryRefs": [
+      "article:art-a60d8274be1935cf#Estado, sociedade, sociedade civil e espaço público"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/13 - estado e sociedade origem funcoes e conflito.md",
+      "section": "Estado, sociedade, sociedade civil e espaço público"
+    },
+    "conceptId": "sistemas-eleitorais-estado-governo-esfera",
+    "mechanism": "estado-governo-esfera",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado e sociedade: origem, funções e conflito, julgue os itens a seguir.\n\nEstado e governo são sinônimos, de modo que a troca de governo extingue o Estado, e a esfera pública, no sentido de Habermas, existe somente em portais oficiais e na imprensa estatal.",
+    "correctAnswer": "E",
+    "explanation": "O Estado é conjunto durável de instituições, e o governo conduz politicamente as prioridades em um período; a troca de governo não extingue o Estado. A esfera pública é espaço de circulação de argumentos e crítica, e não se limita à imprensa estatal ou a portais oficiais.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ess-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ess-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-a60d8274be1935cf",
+    "section": "Duas perguntas sobre a origem: fundamento legítimo e formação histórica",
+    "theoryRefs": [
+      "article:art-a60d8274be1935cf#Duas perguntas sobre a origem: fundamento legítimo e formação histórica"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/13 - estado e sociedade origem funcoes e conflito.md",
+      "section": "Duas perguntas sobre a origem: fundamento legítimo e formação histórica"
+    },
+    "conceptId": "sistemas-eleitorais-origem-funcao",
+    "mechanism": "origem-funcao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado e sociedade: origem, funções e conflito, julgue os itens a seguir.\n\nA pergunta sobre por que a autoridade deve ser obedecida pertence à origem normativa, tratada pelas teorias do contrato social, e a pergunta sobre os processos históricos de formação estatal pertence à sociologia histórica, sendo que a função atual de uma instituição não prova sua origem.",
+    "correctAnswer": "C",
+    "explanation": "Hobbes, Locke e Rousseau justificam o poder sem provar contrato assinado; Tilly explica a formação por mecanismos causais. Deduzir a gênese da utilidade atual é explicação funcionalista excessiva. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ess-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ess-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-a60d8274be1935cf",
+    "section": "Hegel: família, sociedade civil e Estado",
+    "theoryRefs": [
+      "article:art-a60d8274be1935cf#Hegel: família, sociedade civil e Estado"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/13 - estado e sociedade origem funcoes e conflito.md",
+      "section": "Hegel: família, sociedade civil e Estado"
+    },
+    "conceptId": "sistemas-eleitorais-hegel-sociedade-civil",
+    "mechanism": "hegel-sociedade-civil",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado e sociedade: origem, funções e conflito, julgue os itens a seguir.\n\nEm Hegel, a sociedade civil é a associação voluntária sem fins lucrativos, identificando-se com o Estado como instituições indistintas, e a sequência família, sociedade civil e Estado é uma cronologia que todas as sociedades percorrem.",
+    "correctAnswer": "E",
+    "explanation": "Em Hegel, a sociedade civil é a esfera da particularidade, do trabalho e da troca, com instituições jurídicas e corporações, e não se confunde com o Estado nem com associações sem fins lucrativos. A sequência é conceitual e dialética, não cronologia universal.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ess-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ess-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-a60d8274be1935cf",
+    "section": "Gramsci: sociedade civil, hegemonia e Estado integral",
+    "theoryRefs": [
+      "article:art-a60d8274be1935cf#Gramsci: sociedade civil, hegemonia e Estado integral"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/13 - estado e sociedade origem funcoes e conflito.md",
+      "section": "Gramsci: sociedade civil, hegemonia e Estado integral"
+    },
+    "conceptId": "sistemas-eleitorais-estado-integral",
+    "mechanism": "estado-integral",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado e sociedade: origem, funções e conflito, julgue os itens a seguir.\n\nEm Gramsci, o Estado integral combina a sociedade política, dimensão de comando e coerção, com a sociedade civil, onde se disputa a direção moral e intelectual e o consenso, e a hegemonia articula-se à coerção.",
+    "correctAnswer": "C",
+    "explanation": "A distinção entre sociedade política e civil é analítica, e a formulação de Estado integral combina as duas, em vez de opô-las. Gramsci e Hegel usam sociedade civil com funções diferentes. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ess-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ess-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-a60d8274be1935cf",
+    "section": "Tocqueville: associações como mediação entre indivíduo e Estado",
+    "theoryRefs": [
+      "article:art-a60d8274be1935cf#Tocqueville: associações como mediação entre indivíduo e Estado"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/13 - estado e sociedade origem funcoes e conflito.md",
+      "section": "Tocqueville: associações como mediação entre indivíduo e Estado"
+    },
+    "conceptId": "sistemas-eleitorais-tocqueville-associacoes",
+    "mechanism": "tocqueville-associacoes",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado e sociedade: origem, funções e conflito, julgue os itens a seguir.\n\nPara Tocqueville, a igualdade de condições significa que todos os indivíduos possuem idêntica renda e propriedade, e a tirania da maioria restringe-se à violência do governo, sendo a maioria eleitoral garantia automática de proteção das minorias.",
+    "correctAnswer": "E",
+    "explanation": "A igualdade de condições aproxima posições e enfraquece hierarquias, sem igualdade material integral. A tirania da maioria inclui conformismo e pressões sociais sobre a liberdade de opinião, e a maioria eleitoral não garante proteção automática às minorias.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ess-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ess-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-a60d8274be1935cf",
+    "section": "Durkheim: integração social, solidariedade e regulação",
+    "theoryRefs": [
+      "article:art-a60d8274be1935cf#Durkheim: integração social, solidariedade e regulação"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/13 - estado e sociedade origem funcoes e conflito.md",
+      "section": "Durkheim: integração social, solidariedade e regulação"
+    },
+    "conceptId": "sistemas-eleitorais-durkheim-solidariedade",
+    "mechanism": "durkheim-solidariedade",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado e sociedade: origem, funções e conflito, julgue os itens a seguir.\n\nEm Durkheim, a solidariedade mecânica é associada à semelhança e à consciência coletiva intensa, e a orgânica, à diferenciação funcional e à interdependência, e a anomia é o enfraquecimento ou a insuficiência de referências normativas, e não a inexistência de lei escrita.",
+    "correctAnswer": "C",
+    "explanation": "Mecânica e orgânica não significam sem máquinas e com tecnologia: são categorias de solidariedade social. A divisão do trabalho pode, em condições problemáticas, produzir anomia. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ess-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ess-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-a60d8274be1935cf",
+    "section": "Skocpol: o Estado como ator, autonomia e capacidade",
+    "theoryRefs": [
+      "article:art-a60d8274be1935cf#Skocpol: o Estado como ator, autonomia e capacidade"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/13 - estado e sociedade origem funcoes e conflito.md",
+      "section": "Skocpol: o Estado como ator, autonomia e capacidade"
+    },
+    "conceptId": "sistemas-eleitorais-skocpol-autonomia",
+    "mechanism": "skocpol-autonomia",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado e sociedade: origem, funções e conflito, julgue os itens a seguir.\n\nPara Skocpol, a autonomia estatal significa independência absoluta da sociedade, e a capacidade estatal depende apenas do número de servidores, de modo que a aprovação de uma lei demonstra, por si, sua implementação.",
+    "correctAnswer": "E",
+    "explanation": "A autonomia é a capacidade de formular objetivos não redutíveis às demandas de grupos, sem independência absoluta. A capacidade exige organização, informação, recursos e coordenação, e não só servidores. A lei aprovada não demonstra, por si, a implementação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ess-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ess-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-a60d8274be1935cf",
+    "section": "Michael Mann: poder despótico e poder infraestrutural",
+    "theoryRefs": [
+      "article:art-a60d8274be1935cf#Michael Mann: poder despótico e poder infraestrutural"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/13 - estado e sociedade origem funcoes e conflito.md",
+      "section": "Michael Mann: poder despótico e poder infraestrutural"
+    },
+    "conceptId": "sistemas-eleitorais-mann-despotico-infra",
+    "mechanism": "mann-despotico-infra",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado e sociedade: origem, funções e conflito, julgue os itens a seguir.\n\nEm Mann, o poder despótico é a possibilidade de elites estatais decidirem sem negociação rotineira institucionalizada com grupos da sociedade civil, e o poder infraestrutural é a capacidade de implementar decisões em todo o território, podendo coexistir um poder infraestrutural alto com restrições democráticas ao poder despótico.",
+    "correctAnswer": "C",
+    "explanation": "Um Estado democrático pode ter capacidade de vacinação, arrecadação e execução ampla, sujeita a controles. Despótico não é sinônimo de autoritário, conceito mais amplo de regime. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ess-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29ess-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-a60d8274be1935cf",
+    "section": "Evans: autonomia inserida, coordenação e risco de captura",
+    "theoryRefs": [
+      "article:art-a60d8274be1935cf#Evans: autonomia inserida, coordenação e risco de captura"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/13 - estado e sociedade origem funcoes e conflito.md",
+      "section": "Evans: autonomia inserida, coordenação e risco de captura"
+    },
+    "conceptId": "sistemas-eleitorais-evans-autonomia-inserida",
+    "mechanism": "evans-autonomia-inserida",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de Estado e sociedade: origem, funções e conflito, julgue os itens a seguir.\n\nSegundo Evans, a autonomia inserida exige o isolamento social absoluto do aparato público, e a inserção do Estado em vínculos com atores sociais equivale à captura por interesses privados.",
+    "correctAnswer": "E",
+    "explanation": "A autonomia inserida combina coerência burocrática com vínculos sociais relevantes. Inserção não é sinônimo de captura, e autonomia não significa isolamento absoluto. O Estado predatório é aquele em que interesses particulares de ocupantes do Estado corroem a capacidade institucional.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29ess-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

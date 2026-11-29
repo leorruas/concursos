@@ -65,3 +65,7 @@ Tarefas podem exigir **vários guias**. Sempre abrir o guia 04 antes de uma alte
 ## Critério de conclusão
 
 Conteúdo correto no repositório, testes aprovados e publicação confirmada são condições diferentes. Quando uma delas não puder ser verificada, declarar exatamente qual é a pendência, sem dizer que a entrega está concluída.
+
+## Pedidos de questões: lote direto no site e publicação (29/11/2026)
+
+Quando o Léo pedir questões, criar o lote em `data/lotes-questoes/*.json`, que `scripts/build-site.js` valida e integra ao banco de treino, e publicar na mesma tarefa, sem esperar nova ordem e sem deixar o material só no chat ou em rascunho. Cada item precisa de `editalRef` com vínculo oficial, `section` existente no artigo e `theoryRefs` coerentes; rodar `node scripts/test-lexical-cues.js <lote>`, `node scripts/test-public-question-shards.mjs` e `node scripts/preflight-vault.js`. Publicar pelo fluxo acima (`codex/preflight/<nome>`, check, fast-forward, sem force) e confirmar o Pages. Esta regra prevalece sobre a divisão "Codex publica" de `1 - Planejamento/Regras que nunca mudam.md` (regras 9 e 10). Itens sem revisão independente entram como `revisada-ia-aguarda-conferencia-humana`.

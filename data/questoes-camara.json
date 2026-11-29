@@ -11373,10 +11373,12 @@
         "path": "3 - Materias/Direito Constitucional/03 - direitos sociais.md",
         "section": "4. Trabalho e participação coletiva nos arts. 7º a 11"
       },
-      "statement": "Uma vez deliberada a greve pelos trabalhadores de uma atividade essencial, a lei fica impedida de disciplinar o atendimento de necessidades inadiáveis da comunidade.",
+      "statement": "Os empregados de uma empresa que presta serviço essencial deliberaram, em assembleia, entrar em greve. O sindicato sustenta que, tendo a paralisação sido aprovada pelos trabalhadores, nenhuma lei poderia impor a manutenção de um atendimento mínimo à população.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese do sindicato está correta, pois, deliberada a greve de atividade essencial, a lei fica impedida de disciplinar o atendimento das necessidades inadiáveis da comunidade.",
       "correctAnswer": "E",
-      "explanation": "O direito de greve também existe em atividades essenciais, mas precisa conviver com a proteção das necessidades urgentes da comunidade. A Constituição determina que a lei defina quais atividades são essenciais e como esse atendimento será mantido. Portanto, a greve não impede a lei de estabelecer essa disciplina. A afirmação inverte justamente o papel que a Constituição atribui à lei. Fundamento: Constituição Federal, art. 9º, caput e § 1º.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 9º, §§ 1º e 2º. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "O direito de greve também existe em atividades essenciais, mas precisa conviver com a proteção das necessidades urgentes da comunidade. A Constituição determina que a lei defina quais atividades são essenciais e como esse atendimento será mantido. Portanto, a greve não impede a lei de estabelecer essa disciplina. A afirmação inverte justamente o papel que a Constituição atribui à lei. Fundamento: Constituição Federal, art. 9º, caput e § 1º. No caso, a deliberação dos trabalhadores não afasta a lei, que define as atividades essenciais e o atendimento que deve ser mantido.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 9º, §§ 1º e 2º. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "Uma vez deliberada a greve pelos trabalhadores de uma atividade essencial, a lei fica impedida de disciplinar o atendimento de necessidades inadiáveis da comunidade.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -14621,10 +14623,12 @@
         "path": "3 - Materias/Direito Administrativo/16 - classificacoes e especies de atos administrativos.md",
         "section": "1. Critérios Fundamentais de Classificação dos Atos"
       },
-      "statement": "Duas manifestações de órgãos diferentes fundem-se para formar uma única decisão. Essa formação caracteriza ato composto simplesmente porque há duas manifestações.",
+      "statement": "Duas manifestações de vontade, provenientes de órgãos diferentes, fundiram-se para formar uma única decisão administrativa. Um analista classificou o ato como composto, apenas porque há duas manifestações.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA classificação está correta, pois a existência de duas manifestações caracteriza, por si só, ato composto.",
       "correctAnswer": "E",
-      "explanation": "A fusão de vontades constitutivas caracteriza ato complexo. No composto existe um ato principal e outro acessório.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção vinculada sobre formação da vontade. "
+      "explanation": "A fusão de vontades constitutivas caracteriza ato complexo. No composto existe um ato principal e outro acessório. No caso, as duas vontades se fundem para formar uma só decisão, o que configura ato complexo; no composto há um ato principal e outro acessório.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção vinculada sobre formação da vontade. ",
+      "enunciadoAnterior": "Duas manifestações de órgãos diferentes fundem-se para formar uma única decisão. Essa formação caracteriza ato composto simplesmente porque há duas manifestações.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -19353,10 +19357,12 @@
         "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
         "section": "Publicação, vigência e vacatio legis"
       },
-      "statement": "Uma lei publicada no dia 10 estabelece vigência após decorridos vinte dias de sua publicação oficial. Por já estar disponível ao público, a lei começa a vigorar no próprio dia 10.",
+      "statement": "Uma lei federal, publicada no Diário Oficial da União em 10 de março, estabeleceu que entraria em vigor após decorridos vinte dias de sua publicação oficial. Um órgão público, por ter tido acesso ao texto já no dia 10, passou a aplicá-la nessa mesma data.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA lei já estava em vigor em 10 de março, pois a publicação oficial a torna obrigatória desde a data em que o texto fica disponível ao público.",
       "correctAnswer": "E",
-      "explanation": "**Regra:** publicação e vigência podem ocorrer em datas diferentes. Se a própria lei estabelece prazo de vacância, ela só entra em vigor depois que esse prazo se completa, com a contagem legal. **Aplicação:** a lei publicada no dia 10 inicia então a contagem dos vinte dias, mas não passa a valer no próprio dia da publicação. **Distinção:** publicar torna o texto oficialmente conhecido; vacatio legis adia seus efeitos obrigatórios. (LINDB, art. 1º, e art. 8º, § 1º.)",
-      "reviewEvidence": "Conferência com a seção vinculada e a Lei Complementar nº 95/1998, art. 8º. https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp95.htm"
+      "explanation": "**Regra:** publicação e vigência podem ocorrer em datas diferentes. Se a própria lei estabelece prazo de vacância, ela só entra em vigor depois que esse prazo se completa, com a contagem legal. **Aplicação:** a lei publicada no dia 10 inicia então a contagem dos vinte dias, mas não passa a valer no próprio dia da publicação. **Distinção:** publicar torna o texto oficialmente conhecido; vacatio legis adia seus efeitos obrigatórios. (LINDB, art. 1º, e art. 8º, § 1º.) No caso, o órgão aplicou a lei antes de ela entrar em vigor, porque a vacância prevista no próprio texto adia a obrigatoriedade para depois dos vinte dias.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Lei Complementar nº 95/1998, art. 8º. https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp95.htm",
+      "enunciadoAnterior": "Uma lei publicada no dia 10 estabelece vigência após decorridos vinte dias de sua publicação oficial. Por já estar disponível ao público, a lei começa a vigorar no próprio dia 10.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -26191,10 +26197,12 @@
         "path": "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais.md",
         "section": "Mandado de segurança — MS"
       },
-      "statement": "Para demonstrar o fato constitutivo do direito invocado, a parte depende de perícia que ainda deve ser realizada. O mandado de segurança é a via adequada para produzir essa prova durante a instrução.",
+      "statement": "Uma empresa foi multada por autoridade federal e pretende contestar o ato. Para demonstrar o fato constitutivo de seu direito, depende de perícia técnica que ainda deve ser realizada e não dispõe de documentos que o comprovem. Seu advogado propõe impetrar mandado de segurança para que a perícia seja produzida durante a instrução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO mandado de segurança é a via adequada para produzir essa prova durante a instrução, pois sua finalidade é proteger direito contra ilegalidade ou abuso de poder.",
       "correctAnswer": "E",
-      "explanation": "O mandado de segurança protege direito líquido e certo contra ilegalidade ou abuso de poder e exige que os fatos essenciais possam ser demonstrados desde o início, normalmente por prova documental já disponível. Seu rito não abre uma fase para produzir prova complexa, como perícia ainda necessária para descobrir o que aconteceu. Por isso, no caso, essa via não serve para realizar a perícia. A situação é diferente quando os fatos já estão comprovados e a discussão restante é apenas sobre o sentido da lei: controvérsia jurídica, por si só, não impede mandado de segurança (Súmula 625 do STF).",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 5º, LXIX. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "O mandado de segurança protege direito líquido e certo contra ilegalidade ou abuso de poder e exige que os fatos essenciais possam ser demonstrados desde o início, normalmente por prova documental já disponível. Seu rito não abre uma fase para produzir prova complexa, como perícia ainda necessária para descobrir o que aconteceu. Por isso, no caso, essa via não serve para realizar a perícia. A situação é diferente quando os fatos já estão comprovados e a discussão restante é apenas sobre o sentido da lei: controvérsia jurídica, por si só, não impede mandado de segurança (Súmula 625 do STF). No caso, a empresa ainda precisa produzir a prova; por isso, o mandado de segurança, que exige fatos comprovados desde o início, não é a via adequada.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 5º, LXIX. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "Para demonstrar o fato constitutivo do direito invocado, a parte depende de perícia que ainda deve ser realizada. O mandado de segurança é a via adequada para produzir essa prova durante a instrução.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-revisao-duvida-juridica-com-fatos-documentados",
@@ -60603,10 +60611,12 @@
         "path": "3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md",
         "section": "Autorização × abertura"
       },
-      "statement": "A autorização para abrir crédito suplementar inserida na própria LOA torna dispensável o ato de abertura do crédito, pois a autorização legislativa já incorpora automaticamente o reforço à dotação.",
+      "statement": "A LOA de determinado exercício autorizou o Poder Executivo a abrir créditos suplementares até certo limite. Durante o ano, uma unidade precisou reforçar a dotação de uma ação, e o gestor sustentou que, como a própria LOA já continha a autorização, nenhum ato de abertura seria necessário, pois o reforço se incorporaria automaticamente à dotação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese do gestor está correta, pois a autorização para abrir crédito suplementar inserida na LOA dispensa o ato de abertura do crédito.",
       "correctAnswer": "E",
-      "explanation": "A autorização legislativa e a abertura são etapas distintas. A LOA pode autorizar suplementares (CF, art. 165, § 8º), mas o ato de abertura deve observar a Lei nº 4.320/1964, arts. 42 e 46.",
-      "reviewEvidence": "Lote 027, revisão editorial técnica final por IA em 13/11/2026: ID cam-orc-l027-030-suplementar-lei-e-abertura, gabarito E, mecanismo separar-lei-autorizadora-e-ato-abertura. Relidos enunciado e explicação; verificados fundamento e critérios no artigo canônico 3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md, articleId art-87b69e1d4ac54f20, heading literal 'Autorização × abertura' (theoryRef conforme nota). Normas/fontes principais: Lei nº 4.320/1964 arts. 40 a 46; Constituição Federal arts. 62 e 167, conforme a questão. Triagem de novidade: revisão de 40 mecanismos distintos, comparação lexical do banco com 1.040 questões de expansão e 389 itens do piloto, seguida de inspeção dos pares de maior semelhança. Reformuladas duplicações demonstradas nos itens 001, 005, 006, 007, 008, 009, 014, 021 e 029; outras semelhanças temáticas têm critérios ou operações de julgamento diferentes. Verificadas integridade do JSON, IDs/conceitos/mecanismos únicos, fonte, seção, parte e gabarito. Revisão realizada por IA, NÃO homologação humana; gates automatizados devem ser confirmados no SHA final deste commit antes de integrar. Evidência das etapas anteriores: Lote 027, item 030, 12/11/2026. Artigo canônico art-87b69e1d4ac54f20, heading literal 'Autorização × abertura'. Norma preliminar: CF arts. 165 e 167 e Lei 4.320/1964 arts. 41 a 46, conforme item.  Não homologado."
+      "explanation": "A autorização legislativa e a abertura são etapas distintas. A LOA pode autorizar suplementares (CF, art. 165, § 8º), mas o ato de abertura deve observar a Lei nº 4.320/1964, arts. 42 e 46. No caso, a LOA apenas autorizou; para o reforço valer, o Executivo ainda precisa abrir o crédito pelo ato próprio.",
+      "reviewEvidence": "Lote 027, revisão editorial técnica final por IA em 13/11/2026: ID cam-orc-l027-030-suplementar-lei-e-abertura, gabarito E, mecanismo separar-lei-autorizadora-e-ato-abertura. Relidos enunciado e explicação; verificados fundamento e critérios no artigo canônico 3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md, articleId art-87b69e1d4ac54f20, heading literal 'Autorização × abertura' (theoryRef conforme nota). Normas/fontes principais: Lei nº 4.320/1964 arts. 40 a 46; Constituição Federal arts. 62 e 167, conforme a questão. Triagem de novidade: revisão de 40 mecanismos distintos, comparação lexical do banco com 1.040 questões de expansão e 389 itens do piloto, seguida de inspeção dos pares de maior semelhança. Reformuladas duplicações demonstradas nos itens 001, 005, 006, 007, 008, 009, 014, 021 e 029; outras semelhanças temáticas têm critérios ou operações de julgamento diferentes. Verificadas integridade do JSON, IDs/conceitos/mecanismos únicos, fonte, seção, parte e gabarito. Revisão realizada por IA, NÃO homologação humana; gates automatizados devem ser confirmados no SHA final deste commit antes de integrar. Evidência das etapas anteriores: Lote 027, item 030, 12/11/2026. Artigo canônico art-87b69e1d4ac54f20, heading literal 'Autorização × abertura'. Norma preliminar: CF arts. 165 e 167 e Lei 4.320/1964 arts. 41 a 46, conforme item.  Não homologado.",
+      "enunciadoAnterior": "A autorização para abrir crédito suplementar inserida na própria LOA torna dispensável o ato de abertura do crédito, pois a autorização legislativa já incorpora automaticamente o reforço à dotação.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-orc-l027-031-anulacao-nao-receita-nova",
@@ -67155,10 +67165,12 @@
         "path": "3 - Materias/Orcamento Publico/13 - tramitacao legislativa das leis orcamentarias.md",
         "section": "Regras constitucionais para emendas ao orçamento anual"
       },
-      "statement": "Após veto a uma despesa do projeto de LOA, os recursos que ficaram sem despesa correspondente podem ser empenhados imediatamente em outra finalidade apenas porque o veto deixou saldo disponível.",
+      "statement": "O Presidente da República vetou uma despesa do projeto de LOA, e o veto foi mantido, deixando R$ 5 milhões sem a despesa correspondente. O gestor de outra unidade propôs empenhar imediatamente esse valor em uma ação diferente, argumentando que o saldo estava disponível.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO empenho imediato em outra finalidade é possível apenas porque o veto deixou saldo disponível, sem necessidade de outra providência legislativa.",
       "correctAnswer": "E",
-      "explanation": "O art. 166, § 8º, admite usar esses recursos para créditos especiais ou suplementares mediante autorização legislativa prévia e específica. O saldo não autoriza empenho diretamente.",
-      "reviewEvidence": "Revisão editorial por IA. Critério cotejado na seção canônica: O art. 166, § 8º, admite usar esses recursos para créditos especiais ou suplementares mediante autorização legislativa prévia e específica. O saldo não autoriza empenho diretamente."
+      "explanation": "O art. 166, § 8º, admite usar esses recursos para créditos especiais ou suplementares mediante autorização legislativa prévia e específica. O saldo não autoriza empenho diretamente. No caso, o gestor ainda precisaria de crédito especial ou suplementar, com autorização legislativa prévia e específica, antes de empenhar o valor em outra ação.",
+      "reviewEvidence": "Revisão editorial por IA. Critério cotejado na seção canônica: O art. 166, § 8º, admite usar esses recursos para créditos especiais ou suplementares mediante autorização legislativa prévia e específica. O saldo não autoriza empenho diretamente.",
+      "enunciadoAnterior": "Após veto a uma despesa do projeto de LOA, os recursos que ficaram sem despesa correspondente podem ser empenhados imediatamente em outra finalidade apenas porque o veto deixou saldo disponível.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-orc-l074-002-cmo-ordem-relatorio-excecao",
@@ -67967,10 +67979,12 @@
         "path": "3 - Materias/Orcamento Publico/11 - responsabilidade fiscal e controle orcamentario.md",
         "section": "Despesa com pessoal: limites e marcos de ação"
       },
-      "statement": "Mesmo quando incidem as restrições do limite prudencial, a LRF ressalva a reposição decorrente de aposentadoria de servidor da área de segurança.",
+      "statement": "Um órgão federal ultrapassou o limite prudencial de despesa com pessoal previsto na Lei de Responsabilidade Fiscal e, por isso, sofre restrições para ampliar essa despesa. Nesse período, um servidor da área de segurança do órgão se aposentou, e a administração pretende repor a vaga.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nMesmo incidindo as restrições do limite prudencial, a LRF ressalva a reposição decorrente de aposentadoria de servidor da área de segurança.",
       "correctAnswer": "C",
-      "explanation": "No limite prudencial, a LRF restringe certas medidas de pessoal, mas ressalva a reposição decorrente de aposentadoria ou falecimento nas áreas de educação, saúde e segurança. A reposição descrita na questão se enquadra nessa exceção específica. (LRF, art. 22, parágrafo único, IV.)",
-      "reviewEvidence": "Revisão editorial por IA. LC 101/2000, art. 22, parágrafo único, IV. A vedação de provimento ressalva a reposição por aposentadoria ou falecimento de servidores das áreas de educação, saúde e segurança. Dificuldade estimada."
+      "explanation": "No limite prudencial, a LRF restringe certas medidas de pessoal, mas ressalva a reposição decorrente de aposentadoria ou falecimento nas áreas de educação, saúde e segurança. A reposição descrita na questão se enquadra nessa exceção específica. (LRF, art. 22, parágrafo único, IV.) No caso, a vaga de segurança aberta por aposentadoria está na exceção do limite prudencial; se a vaga fosse de outra área, a exceção não incidiria.",
+      "reviewEvidence": "Revisão editorial por IA. LC 101/2000, art. 22, parágrafo único, IV. A vedação de provimento ressalva a reposição por aposentadoria ou falecimento de servidores das áreas de educação, saúde e segurança. Dificuldade estimada.",
+      "enunciadoAnterior": "Mesmo quando incidem as restrições do limite prudencial, a LRF ressalva a reposição decorrente de aposentadoria de servidor da área de segurança.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-pt-l084-001-prefixo-inter-antes-r",
@@ -78943,10 +78957,12 @@
         "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
         "section": "Controle interno, denúncia e responsabilidade"
       },
-      "statement": "A avaliação do cumprimento das metas do plano plurianual é finalidade do sistema integrado de controle interno dos Poderes Legislativo, Executivo e Judiciário.",
+      "statement": "O controle interno de um dos Poderes da União analisou se as metas do plano plurianual estavam sendo cumpridas, bem como a execução dos programas de governo e dos orçamentos da União.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEssa avaliação insere-se entre as finalidades do sistema de controle interno mantido, de forma integrada, pelos Poderes Legislativo, Executivo e Judiciário.",
       "correctAnswer": "C",
-      "explanation": "A Constituição atribui essa avaliação ao sistema interno dos três Poderes, que também acompanha a execução dos programas de governo e dos orçamentos da União. (Constituição Federal, art. 74, caput e I.)",
-      "reviewEvidence": "Constituição Federal, art. 74, caput e I — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Identifica uma finalidade expressa do controle interno integrado."
+      "explanation": "A Constituição atribui essa avaliação ao sistema interno dos três Poderes, que também acompanha a execução dos programas de governo e dos orçamentos da União. (Constituição Federal, art. 74, caput e I.) No caso, a avaliação de metas do PPA e a execução de programas e orçamentos são finalidades que a Constituição atribui a esse sistema integrado.",
+      "reviewEvidence": "Constituição Federal, art. 74, caput e I — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Identifica uma finalidade expressa do controle interno integrado.",
+      "enunciadoAnterior": "A avaliação do cumprimento das metas do plano plurianual é finalidade do sistema integrado de controle interno dos Poderes Legislativo, Executivo e Judiciário.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-uniao-inspecao-trabalho",

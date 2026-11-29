@@ -1,0 +1,72 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Reescrita como caso Cebraspe de itens ainda não respondidos (IDs conferidos no D1 e nas sessões privadas); ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-revisao-publicacao-nao-elimina-vacancia-expressa",
+      "correctAnswer": "E",
+      "statement": "Uma lei federal, publicada no Diário Oficial da União em 10 de março, estabeleceu que entraria em vigor após decorridos vinte dias de sua publicação oficial. Um órgão público, por ter tido acesso ao texto já no dia 10, passou a aplicá-la nessa mesma data.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA lei já estava em vigor em 10 de março, pois a publicação oficial a torna obrigatória desde a data em que o texto fica disponível ao público.",
+      "explanationAppend": "No caso, o órgão aplicou a lei antes de ela entrar em vigor, porque a vacância prevista no próprio texto adia a obrigatoriedade para depois dos vinte dias."
+    },
+    {
+      "id": "cam-revisao-pericia-necessaria-nao-se-faz-no-ms",
+      "correctAnswer": "E",
+      "statement": "Uma empresa foi multada por autoridade federal e pretende contestar o ato. Para demonstrar o fato constitutivo de seu direito, depende de perícia técnica que ainda deve ser realizada e não dispõe de documentos que o comprovem. Seu advogado propõe impetrar mandado de segurança para que a perícia seja produzida durante a instrução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO mandado de segurança é a via adequada para produzir essa prova durante a instrução, pois sua finalidade é proteger direito contra ilegalidade ou abuso de poder.",
+      "explanationAppend": "No caso, a empresa ainda precisa produzir a prova; por isso, o mandado de segurança, que exige fatos comprovados desde o início, não é a via adequada."
+    },
+    {
+      "id": "cam-revisao-atividade-essencial-nao-afasta-regra-de-atendimento",
+      "correctAnswer": "E",
+      "statement": "Os empregados de uma empresa que presta serviço essencial deliberaram, em assembleia, entrar em greve. O sindicato sustenta que, tendo a paralisação sido aprovada pelos trabalhadores, nenhuma lei poderia impor a manutenção de um atendimento mínimo à população.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese do sindicato está correta, pois, deliberada a greve de atividade essencial, a lei fica impedida de disciplinar o atendimento das necessidades inadiáveis da comunidade.",
+      "explanationAppend": "No caso, a deliberação dos trabalhadores não afasta a lei, que define as atividades essenciais e o atendimento que deve ser mantido."
+    },
+    {
+      "id": "cam-const-200-interno-metas-ppa-tres-poderes",
+      "correctAnswer": "C",
+      "statement": "O controle interno de um dos Poderes da União analisou se as metas do plano plurianual estavam sendo cumpridas, bem como a execução dos programas de governo e dos orçamentos da União.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEssa avaliação insere-se entre as finalidades do sistema de controle interno mantido, de forma integrada, pelos Poderes Legislativo, Executivo e Judiciário.",
+      "explanationAppend": "No caso, a avaliação de metas do PPA e a execução de programas e orçamentos são finalidades que a Constituição atribui a esse sistema integrado."
+    },
+    {
+      "id": "cam-orc-l027-030-suplementar-lei-e-abertura",
+      "correctAnswer": "E",
+      "statement": "A LOA de determinado exercício autorizou o Poder Executivo a abrir créditos suplementares até certo limite. Durante o ano, uma unidade precisou reforçar a dotação de uma ação, e o gestor sustentou que, como a própria LOA já continha a autorização, nenhum ato de abertura seria necessário, pois o reforço se incorporaria automaticamente à dotação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese do gestor está correta, pois a autorização para abrir crédito suplementar inserida na LOA dispensa o ato de abertura do crédito.",
+      "explanationAppend": "No caso, a LOA apenas autorizou; para o reforço valer, o Executivo ainda precisa abrir o crédito pelo ato próprio."
+    },
+    {
+      "id": "cam-orc-l074-001-saldo-veto-credito-autorizacao",
+      "correctAnswer": "E",
+      "statement": "O Presidente da República vetou uma despesa do projeto de LOA, e o veto foi mantido, deixando R$ 5 milhões sem a despesa correspondente. O gestor de outra unidade propôs empenhar imediatamente esse valor em uma ação diferente, argumentando que o saldo estava disponível.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO empenho imediato em outra finalidade é possível apenas porque o veto deixou saldo disponível, sem necessidade de outra providência legislativa.",
+      "explanationAppend": "No caso, o gestor ainda precisaria de crédito especial ou suplementar, com autorização legislativa prévia e específica, antes de empenhar o valor em outra ação."
+    },
+    {
+      "id": "cam-orc-l083-003-lrf-excecao-reposicao-seguranca",
+      "correctAnswer": "C",
+      "statement": "Um órgão federal ultrapassou o limite prudencial de despesa com pessoal previsto na Lei de Responsabilidade Fiscal e, por isso, sofre restrições para ampliar essa despesa. Nesse período, um servidor da área de segurança do órgão se aposentou, e a administração pretende repor a vaga.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nMesmo incidindo as restrições do limite prudencial, a LRF ressalva a reposição decorrente de aposentadoria de servidor da área de segurança.",
+      "explanationAppend": "No caso, a vaga de segurança aberta por aposentadoria está na exceção do limite prudencial; se a vaga fosse de outra área, a exceção não incidiria."
+    },
+    {
+      "id": "cam-dad-casos-2026-23-2",
+      "correctAnswer": "E",
+      "statement": "O diretor de um órgão federal avocou, por tempo indeterminado, uma competência que a lei atribuía exclusivamente a um coordenador subordinado, declarando haver interesse público na medida.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA avocação é legítima, pois pode ser permanente e alcançar matéria de competência exclusiva do subordinado, desde que haja interesse público declarado.",
+      "explanationAppend": "No caso, a avocação foi permanente e atingiu competência exclusiva, o que o art. 15 não admite."
+    },
+    {
+      "id": "cam-dad-variantes-2026-27-2",
+      "correctAnswer": "E",
+      "statement": "Uma entidade pública contratou diretamente determinado serviço com fundamento em hipótese legal de dispensa de licitação. Depois, o gestor afirmou que, existindo a hipótese de dispensa, estaria provado que a competição era inviável, de modo que dispensa e inexigibilidade seriam regimes intercambiáveis.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese do gestor está correta, pois a existência de hipótese legal de dispensa prova, por si só, que a competição é inviável.",
+      "explanationAppend": "No caso, a dispensa decorre de hipótese prevista em lei, enquanto a inexigibilidade decorre da inviabilidade de competição; os dois regimes não se confundem."
+    },
+    {
+      "id": "cam-revisao-duas-vontades-constitutivas-nao-sao-aprovacao-acessoria",
+      "correctAnswer": "E",
+      "statement": "Duas manifestações de vontade, provenientes de órgãos diferentes, fundiram-se para formar uma única decisão administrativa. Um analista classificou o ato como composto, apenas porque há duas manifestações.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA classificação está correta, pois a existência de duas manifestações caracteriza, por si só, ato composto.",
+      "explanationAppend": "No caso, as duas vontades se fundem para formar uma só decisão, o que configura ato complexo; no composto há um ato principal e outro acessório."
+    },
+    {
+      "id": "cam-dad-dificil-2026-25-ampliacao-b-1",
+      "correctAnswer": "E",
+      "statement": "Um agente público praticou ilegalidade que causou prejuízo ao erário, sem que existam provas de que tenha agido com dolo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nApós a reforma da Lei de Improbidade Administrativa, a conduta configura automaticamente ato de improbidade, mesmo ausente o dolo.",
+      "explanationAppend": "No caso, a ilegalidade e o dano, sem dolo, não bastam para concluir pelo ato ímprobo."
+    }
+  ]
+}

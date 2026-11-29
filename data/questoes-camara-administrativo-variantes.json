@@ -1188,9 +1188,11 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A existência de hipótese legal de dispensa prova, por si só, que a competição é inviável, tornando dispensa e inexigibilidade regimes intercambiáveis.",
+    "statement": "Uma entidade pública contratou diretamente determinado serviço com fundamento em hipótese legal de dispensa de licitação. Depois, o gestor afirmou que, existindo a hipótese de dispensa, estaria provado que a competição era inviável, de modo que dispensa e inexigibilidade seriam regimes intercambiáveis.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA tese do gestor está correta, pois a existência de hipótese legal de dispensa prova, por si só, que a competição é inviável.",
     "correctAnswer": "E",
-    "explanation": "Dispensa e inexigibilidade são fundamentos diferentes de contratação direta: hipótese legal versus inviabilidade de competição.",
-    "sourceNote": "Variação de aplicação do capítulo 27; adequada a treino de transferência, sem substituir a repetição literal do item."
+    "explanation": "Dispensa e inexigibilidade são fundamentos diferentes de contratação direta: hipótese legal versus inviabilidade de competição. No caso, a dispensa decorre de hipótese prevista em lei, enquanto a inexigibilidade decorre da inviabilidade de competição; os dois regimes não se confundem.",
+    "sourceNote": "Variação de aplicação do capítulo 27; adequada a treino de transferência, sem substituir a repetição literal do item.",
+    "enunciadoAnterior": "A existência de hipótese legal de dispensa prova, por si só, que a competição é inviável, tornando dispensa e inexigibilidade regimes intercambiáveis.",
+    "revisadoEm": "2026-11-29"
   }
 ]

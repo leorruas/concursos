@@ -1232,10 +1232,12 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "A avocação de competência pode ser permanente e alcançar matéria de competência exclusiva do subordinado, desde que haja interesse público declarado.",
+    "statement": "O diretor de um órgão federal avocou, por tempo indeterminado, uma competência que a lei atribuía exclusivamente a um coordenador subordinado, declarando haver interesse público na medida.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA avocação é legítima, pois pode ser permanente e alcançar matéria de competência exclusiva do subordinado, desde que haja interesse público declarado.",
     "correctAnswer": "E",
-    "explanation": "O art. 15 restringe a avocação a caráter excepcional e temporário, por motivo relevante e devidamente justificado, de competência não exclusiva.",
-    "sourceNote": "Questão de caso e distinção do capítulo editorial 23; elaborada com base nos conceitos do artigo e nas normas pertinentes."
+    "explanation": "O art. 15 restringe a avocação a caráter excepcional e temporário, por motivo relevante e devidamente justificado, de competência não exclusiva. No caso, a avocação foi permanente e atingiu competência exclusiva, o que o art. 15 não admite.",
+    "sourceNote": "Questão de caso e distinção do capítulo editorial 23; elaborada com base nos conceitos do artigo e nas normas pertinentes.",
+    "enunciadoAnterior": "A avocação de competência pode ser permanente e alcançar matéria de competência exclusiva do subordinado, desde que haja interesse público declarado.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "id": "cam-dad-casos-2026-24-1",

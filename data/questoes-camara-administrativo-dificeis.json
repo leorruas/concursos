@@ -1876,10 +1876,12 @@
     "id": "cam-dad-dificil-2026-25-ampliacao-b-1",
     "conceptId": "improbidade-dolo",
     "mechanism": "ilegalidade-isolada",
-    "statement": "Após a reforma da Lei de Improbidade Administrativa, toda ilegalidade praticada por agente público que cause prejuízo ao erário configura automaticamente improbidade, mesmo quando ausente dolo.",
+    "statement": "Um agente público praticou ilegalidade que causou prejuízo ao erário, sem que existam provas de que tenha agido com dolo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nApós a reforma da Lei de Improbidade Administrativa, a conduta configura automaticamente ato de improbidade, mesmo ausente o dolo.",
     "correctAnswer": "E",
-    "explanation": "A Lei 8.429/1992 exige conduta dolosa tipificada nos arts. 9º, 10 e 11; ilegalidade e dano isolados não bastam para concluir pela existência de ato ímprobo.",
-    "sourceNote": "Fundamento: Lei 8.429/1992, art. 1º, §§ 1º a 3º, e art. 10, com redação da Lei 14.230/2021."
+    "explanation": "A Lei 8.429/1992 exige conduta dolosa tipificada nos arts. 9º, 10 e 11; ilegalidade e dano isolados não bastam para concluir pela existência de ato ímprobo. No caso, a ilegalidade e o dano, sem dolo, não bastam para concluir pelo ato ímprobo.",
+    "sourceNote": "Fundamento: Lei 8.429/1992, art. 1º, §§ 1º a 3º, e art. 10, com redação da Lei 14.230/2021.",
+    "enunciadoAnterior": "Após a reforma da Lei de Improbidade Administrativa, toda ilegalidade praticada por agente público que cause prejuízo ao erário configura automaticamente improbidade, mesmo quando ausente dolo.",
+    "revisadoEm": "2026-11-29"
   },
   {
     "concursoId": "camara-2026",

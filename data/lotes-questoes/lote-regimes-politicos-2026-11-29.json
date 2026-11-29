@@ -1,0 +1,282 @@
+[
+  {
+    "id": "cam-nov29rpl-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5e8b4c72d13f906a",
+    "section": "Três perguntas diferentes: regime, forma e sistema de governo",
+    "theoryRefs": [
+      "article:art-5e8b4c72d13f906a#Três perguntas diferentes: regime, forma e sistema de governo"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/16 - regimes politicos democracia autoritarismo e hibridismos.md",
+      "section": "Três perguntas diferentes: regime, forma e sistema de governo"
+    },
+    "conceptId": "sistemas-eleitorais-regime-forma-sistema",
+    "mechanism": "regime-forma-sistema",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de regimes políticos: democracia, autoritarismo e hibridismos, julgue os itens a seguir.\n\nA monarquia, como forma de governo, exclui eleições parlamentares competitivas, e a eleição direta de presidente da República impede, por si só, a perseguição política e a manipulação da competição.",
+    "correctAnswer": "E",
+    "explanation": "Forma de governo e regime respondem a perguntas diferentes. Um chefe de Estado hereditário não impede, por si só, eleições competitivas e controle parlamentar do governo, e a eleição direta de presidente não impede perseguição ou manipulação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rpl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rpl-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5e8b4c72d13f906a",
+    "section": "Joseph Schumpeter: método competitivo",
+    "theoryRefs": [
+      "article:art-5e8b4c72d13f906a#Joseph Schumpeter: método competitivo"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/16 - regimes politicos democracia autoritarismo e hibridismos.md",
+      "section": "Joseph Schumpeter: método competitivo"
+    },
+    "conceptId": "sistemas-eleitorais-schumpeter-metodo",
+    "mechanism": "schumpeter-metodo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de regimes políticos: democracia, autoritarismo e hibridismos, julgue os itens a seguir.\n\nEm Schumpeter, a democracia é um método institucional para chegar a decisões políticas, no qual os indivíduos adquirem poder de decisão por meio da disputa competitiva pelo voto popular, sem exigir participação direta de todos em cada política pública.",
+    "correctAnswer": "C",
+    "explanation": "Em Capitalismo, socialismo e democracia (1942), o foco recai sobre a seleção de lideranças pela competição eleitoral. Schumpeter não define democracia pela participação direta de todos em cada política pública. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rpl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rpl-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5e8b4c72d13f906a",
+    "section": "Robert Dahl: poliarquia, contestação e inclusividade",
+    "theoryRefs": [
+      "article:art-5e8b4c72d13f906a#Robert Dahl: poliarquia, contestação e inclusividade"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/16 - regimes politicos democracia autoritarismo e hibridismos.md",
+      "section": "Robert Dahl: poliarquia, contestação e inclusividade"
+    },
+    "conceptId": "sistemas-eleitorais-dahl-duas-dimensoes",
+    "mechanism": "dahl-duas-dimensoes",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de regimes políticos: democracia, autoritarismo e hibridismos, julgue os itens a seguir.\n\nPara Dahl, a poliarquia designa o ideal de perfeição democrática, e as dimensões da contestação pública e da inclusividade são sinônimas, de modo que ampliar o sufrágio resolve sozinho o déficit de oposição.",
+    "correctAnswer": "E",
+    "explanation": "A poliarquia designa arranjos reais de contestação e inclusão, não a perfeição democrática, e as duas dimensões variam e devem ser consideradas em conjunto. Uma eleição com sufrágio ampliado, mas sem oposição verdadeira, falha em contestação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rpl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rpl-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5e8b4c72d13f906a",
+    "section": "Adam Przeworski: incerteza e possibilidade de perder",
+    "theoryRefs": [
+      "article:art-5e8b4c72d13f906a#Adam Przeworski: incerteza e possibilidade de perder"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/16 - regimes politicos democracia autoritarismo e hibridismos.md",
+      "section": "Adam Przeworski: incerteza e possibilidade de perder"
+    },
+    "conceptId": "sistemas-eleitorais-przeworski-incerteza",
+    "mechanism": "przeworski-incerteza",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de regimes políticos: democracia, autoritarismo e hibridismos, julgue os itens a seguir.\n\nNa visão de Przeworski, a competição ocorre sob regras em que os partidos podem perder eleições e os resultados são incertos antes da disputa, e a democracia não precisa trocar de governo em toda eleição, desde que a oposição possa competir com possibilidade real de vitória.",
+    "correctAnswer": "C",
+    "explanation": "Possibilidade real de perder não é alternância obrigatória: um partido pode vencer sucessivamente de modo legítimo. A duração longa de um governo não comprova, por si só, fraude ou ausência de democracia. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rpl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rpl-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5e8b4c72d13f906a",
+    "section": "Juan J. Linz: autoritarismo como categoria distinta de totalitarismo",
+    "theoryRefs": [
+      "article:art-5e8b4c72d13f906a#Juan J. Linz: autoritarismo como categoria distinta de totalitarismo"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/16 - regimes politicos democracia autoritarismo e hibridismos.md",
+      "section": "Juan J. Linz: autoritarismo como categoria distinta de totalitarismo"
+    },
+    "conceptId": "sistemas-eleitorais-linz-pluralismo-limitado",
+    "mechanism": "linz-pluralismo-limitado",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de regimes políticos: democracia, autoritarismo e hibridismos, julgue os itens a seguir.\n\nEm Linz, o autoritarismo clássico se caracteriza por pluralismo político limitado e não responsável, ideologia difusa e mobilização em geral limitada ou despolitizadora, ao passo que o totalitarismo, no tipo ideal, tem ideologia articulada e mobilização extensa e intensa.",
+    "correctAnswer": "C",
+    "explanation": "O pluralismo limitado não é o pluralismo competitivo democrático, e a ideologia no autoritarismo clássico é difusa, com mentalidades. O totalitarismo tem ideologia articulada e mobilização intensa. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rpl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rpl-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5e8b4c72d13f906a",
+    "section": "Juan J. Linz: autoritarismo como categoria distinta de totalitarismo",
+    "theoryRefs": [
+      "article:art-5e8b4c72d13f906a#Juan J. Linz: autoritarismo como categoria distinta de totalitarismo"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/16 - regimes politicos democracia autoritarismo e hibridismos.md",
+      "section": "Juan J. Linz: autoritarismo como categoria distinta de totalitarismo"
+    },
+    "conceptId": "sistemas-eleitorais-linz-nao-escala",
+    "mechanism": "linz-nao-escala",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de regimes políticos: democracia, autoritarismo e hibridismos, julgue os itens a seguir.\n\nO totalitarismo é apenas um autoritarismo mais violento, situado numa escala de repressão, e o autoritarismo clássico exige a eliminação de todo pluralismo e a mobilização total da população.",
+    "correctAnswer": "E",
+    "explanation": "A tipologia de Linz dá relevância à estrutura do pluralismo, à ideologia e à mobilização, e não apenas à violência. O autoritarismo clássico tem pluralismo limitado e mobilização em geral limitada; um regime pode ser muito repressivo sem ser totalitário.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rpl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rpl-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5e8b4c72d13f906a",
+    "section": "Levitsky e Way: autoritarismo competitivo",
+    "theoryRefs": [
+      "article:art-5e8b4c72d13f906a#Levitsky e Way: autoritarismo competitivo"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/16 - regimes politicos democracia autoritarismo e hibridismos.md",
+      "section": "Levitsky e Way: autoritarismo competitivo"
+    },
+    "conceptId": "sistemas-eleitorais-autoritarismo-competitivo",
+    "mechanism": "autoritarismo-competitivo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de regimes políticos: democracia, autoritarismo e hibridismos, julgue os itens a seguir.\n\nNo autoritarismo competitivo, descrito por Levitsky e Way, as instituições democráticas formais são meios centrais para conquistar poder e a oposição concorre seriamente, mas o campo de competição é profundamente desequilibrado em favor de quem governa.",
+    "correctAnswer": "C",
+    "explanation": "A oposição pode fazer campanha, conquistar assentos e até vencer, mas a competição ocorre em condições desiguais. Isso distingue o regime tanto da democracia como do autoritarismo fechado. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rpl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29rpl-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-5e8b4c72d13f906a",
+    "section": "Andreas Schedler: autoritarismo eleitoral e cadeia da escolha democrática",
+    "theoryRefs": [
+      "article:art-5e8b4c72d13f906a#Andreas Schedler: autoritarismo eleitoral e cadeia da escolha democrática"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/16 - regimes politicos democracia autoritarismo e hibridismos.md",
+      "section": "Andreas Schedler: autoritarismo eleitoral e cadeia da escolha democrática"
+    },
+    "conceptId": "sistemas-eleitorais-schedler-cadeia",
+    "mechanism": "schedler-cadeia",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de regimes políticos: democracia, autoritarismo e hibridismos, julgue os itens a seguir.\n\nPara Schedler, a existência de eleições demonstra a democracia do regime, e a cadeia da escolha democrática, formada por cinco dimensões, é imune à manipulação por governantes autoritários.",
+    "correctAnswer": "E",
+    "explanation": "Eleições podem ser preservadas por regimes autoritários para legitimar governantes e controlar a competição, de modo que sua existência não demonstra democracia. A cadeia tem sete dimensões, e cada elo pode sofrer manipulação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29rpl-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

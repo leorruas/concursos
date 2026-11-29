@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 12289)
-Total output lines: 325
-
 ---
 articleId: art-7fa341d609be8c25
 articleAliases: ["3 - Materias/Direito Constitucional/12 - iniciativa legislativa sujeitos e limites.md"]
@@ -152,7 +149,17 @@ O **art. 96, II** estabelece iniciativa de **STF, tribunais superiores e tribuna
 
 O **Ministério Público** possui autonomia e competências próprias de iniciativa para estrutura e regime de seus membros, conforme os **arts. 127, § 2º, e 128, § 5º**, que devem ser articulados ao **art. 61**. A referência expressa ao **Procurador-Geral da República** no art. 61 não apaga as condições e limites das matérias institucionais. Uma questão pode trocar indevidamente **STF**, **PGR**, **Procurador-Geral de Justiça** e **Presidente da República**, criando uma definição verdadeira mas aplicada ao órgão errado.
 
-**Fr…289 tokens truncated…egislativa e seus requisitos permanecem aplicáveis.
+**Fronteira orçamentária:** órgãos do Judiciário e do MP elaboram e encaminham **propostas orçamentárias setoriais** dentro dos limites constitucionais; o **projeto de lei orçamentária federal** é apresentado pelo **Executivo** (CF art. 165). **Elaborar proposta de órgão ≠ iniciar a LOA federal.** Ver [[3 - Materias/Orcamento Publico/12 - elaboracao da proposta orcamentaria orgaos e etapas|Elaboração da proposta orçamentária]].
+
+## Iniciativa popular federal: três requisitos cumulativos
+
+O **art. 61, § 2º, da CF** prevê projeto de lei de iniciativa popular apresentado à **Câmara dos Deputados**, subscrito por:
+
+1. **Pelo menos 1% do eleitorado nacional**;
+2. Assinaturas distribuídas por **pelo menos cinco estados**;
+3. **Não menos de 0,3% dos eleitores de cada um desses estados**.
+
+Os números são cumulativos: atingir **1% nacional** não dispensa distribuição territorial; apresentar assinaturas em **cinco estados** não dispensa o mínimo em cada estado. A iniciativa popular é **forma de apresentação de projeto de lei**, não procedimento pelo qual o eleitorado **aprova diretamente a lei**. A tramitação legislativa e seus requisitos permanecem aplicáveis.
 
 **Exemplo:** movimento reúne assinaturas correspondentes a 1,2% do eleitorado nacional em seis estados, mas, em um dos cinco estados necessários à distribuição mínima, obtém somente 0,2% do eleitorado estadual e não possui quinto estado alternativo com 0,3%. A quantidade nacional **não supre** o descumprimento do piso estadual.
 

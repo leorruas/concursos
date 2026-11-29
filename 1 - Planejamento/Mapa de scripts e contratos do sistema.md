@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 16482)
-Total output lines: 443
-
 ---
 title: "Mapa de scripts e contratos do sistema"
 type: "guia"
@@ -178,7 +175,102 @@ Os doze arquivos abaixo são executáveis com `node scripts/<nome>`. O contrato 
 
 | Arquivo | Entrada e propriedade verificada | Escrita/limpeza e limites | Onde roda |
 | --- | --- | --- | --- |
-| `scripts/test-changeset-transaction.js` | Biblioteca + arquivos temporários; replace/append/prepend/create, conflito de hash sem escrita parcial, rollback e proibição de replace do histórico | Cria diretório temporário do sistema e limpa em finally; não cobre crash/lock nem todos os caminhos protegidos |…4482 tokens truncated…r faz read-modify-write | Concorrência durante aplicação/crash não têm a mesma garantia de uma transação de banco | Definir lock/journal ou mecanismo equivalente e testes de disputa/recuperação, se esse cenário ocorrer |
+| `scripts/test-changeset-transaction.js` | Biblioteca + arquivos temporários; replace/append/prepend/create, conflito de hash sem escrita parcial, rollback e proibição de replace do histórico | Cria diretório temporário do sistema e limpa em finally; não cobre crash/lock nem todos os caminhos protegidos | Preflight e CI |
+| `scripts/test-ingestion-idempotency.js` | Normalização, conteúdo/concurso, ledger; equivalência textual, distinção substantiva, duplicata bloqueada e outro concurso | Ledger temporário e limpeza em finally; não testa concorrência entre processos nem fluxo completo do wrapper | Preflight e CI |
+| `scripts/test-ingestion-propagation-policy.js` | Contextos e manifestos sintéticos; mapeamento, destinos de bateria/simulado/teoria, bloqueio de parcial e separação de projetos, inclusive Câmara | Sem escrita; hashes fictícios são suficientes porque o teste verifica presença, não transação | Preflight e CI |
+| `scripts/test-question-ingestion-policy.js` | Questões sintéticas e conjuntos esperados de destinos; conhecimento, confusão, interpretação, distração, acerto valioso e conteúdo ausente | Sem escrita; política isolada, sem integração com ingestão | Preflight e CI |
+| `scripts/test-ingest.js` | Motor legado; classificação, erros, duplicata histórica, fonte protegida, ambiguidade, dry-run e rollback induzido | Cria `scripts/.test-tmp`, faz escrita temporária em `log.md` no caso de rollback e limpa; executar em checkout isolado. Caso /115 usa `assert(..., true)` e não prova o cálculo | Fora do preflight/CI atuais |
+| `scripts/test-simulado-propagation.js` | Função real do validador em VM: inclusão/alteração/conclusão, exceção parcial, JSON no diff com registro, hub e concurso Câmara | Sem escrita; testa contrato de propagação, não toda a CLI Git | Preflight e CI |
+| `scripts/test-home-without-provas.js` | Home real em DOM mínimo: ausência de painel de provas ao iniciar e alternar concursos; cálculo preservado | Sem escrita; teste de integração sintética, complementado por inspeção no navegador | Preflight e CI |
+| `scripts/test-search-index.js` | Índice gerado + benchmarks; artigo, título da seção, anchor válido, termos preservados e anchors não duplicados | Sem escrita; mede presença lexical no corpus, não ranking | CI, após build |
+| `scripts/test-search-routing.js` | `web/00-route-utils.js` + regressão textual de `web/04-markdown.js`; categoria/título/seção, rotas antigas, disciplina, home e preservação de seção em wikilink | Sem escrita; valida contrato de deep link e clique, mas não executa DOM/scroll em navegador real | CI |
+| `scripts/test-hub-ordering.js` | Helpers de `02-data-home` em VM + inspeção de `02a-lazy-data`; hub no topo, tipo e await da rota inicial | Sem escrita; usa recorte do código e checks textuais; não testa UI completa | CI |
+| `scripts/test-math-rendering.js` | Helpers de `04-markdown` em VM; proteção/restauração, fórmula e código preservados | Sem escrita; asserção aceita delimitador de um dólar e não prova KaTeX visual em modo display | CI |
+| `scripts/test-search-ranking.js` | Manifesto/índice/dados/benchmarks + config, motor e dois adaptadores em VM; score diagnóstico coerente, Top 3 e seção correta em todos os casos; piso Top 1 da configuração (72% nesta versão) | Sem escrita; contexto fixo Dataprev, sem navegador; não cobre toda consulta possível | CI, após build |
+
+`scripts/search-benchmarks.json` é dado canônico de teste, não script: array de `{query, expectedPath, expectedSection}`. Falha semântica deve primeiro virar caso reproduzível, conforme [[1 - Planejamento/Governanca da busca]].
+
+## Contratos dos módulos da interface
+
+São scripts clássicos compartilhando funções/variáveis globais. Não são módulos JavaScript isolados: a ordem em `index.html` faz parte do contrato. O Node.js não deve executá-los como aplicação de navegador; testes carregam helpers específicos.
+
+| Arquivo | O que faz e entradas | Saídas/efeitos e dependências | Contrato e limites |
+| --- | --- | --- | --- |
+| `web/00-route-utils.js` | Constrói/parseia hash com categoria, título físico e seção | Expõe `construirRotaArtigo` e `parsearHashVault` em window/globalThis | Home, disciplina, artigo e `?secao=`; tolera decode inválido e preserva rotas sem seção. Teste de routing |
+| `web/01-core.js` | Lista pelo manifesto; fallback na árvore GitHub; define estado, seletores do DOM, categorias, tema e concurso ativo | `todosOsArtigos`, pastas, artigo atual, funções de título/rota; localStorage `tema-concursos` e `concurso_ativo_id` | Depende do HTML e route-utils. Fallback não aplica exatamente a regra do build, especialmente rascunhos parciais; não usar fallback como prova de publicação |
+| `web/02-data-home.js` | Carrega JSONs estratégicos, ordena hubs/artigos, monta home e índice de disciplina; contém carregamento inicial pesado | Atualiza arrays, cards e painel; clique persiste concurso ativo | Função pesada é substituída pelo módulo lazy. Renderizador atual cria seletor/contagem de dias, sem `.concurso-regua-indicadores`. Hubs explícitos ou nome legado primeiro |
+| `web/02a-lazy-data.js` | Carrega manifesto, índice compacto e camada estratégica em paralelo | Substitui `carregarTodosOsArtigos`; artigos com `conteudoCompleto:false`, índice por sourcePath e path público; aguarda rota inicial | Deve carregar depois de 02 e antes de init. Falha no índice permite metadados básicos; não baixa todos os corpos para iniciar. Teste de hubs |
+| `web/03-article-navigation.js` | Recebe artigo/seção, busca corpo sob demanda e limpa frontmatter/H1 duplicado | Leitor, breadcrumbs, histórico, anterior/próximo, cache de corpo, renderização Markdown/matemática/diagramas e scroll para seção | Depende de globais core e helpers de markdown/busca; evita renderizar fetch antigo se outro artigo foi aberto. Requer path e bibliotecas. Não prova sozinho que todos os wikilinks têm destino exato |
+| `web/04-markdown.js` | Processa matemática, callouts, comentários, blocos copiáveis, wikilinks e sumário H2/H3 | Altera HTML, listeners, clipboard e IntersectionObserver; ids do sumário seguem seções indexadas por posição; wikilinks com `#Subtítulo` preservam a seção na rota e no clique | Depende de leitor/estado e rotas. Wikilinks ainda resolvem a nota por basename; seção tenta casar o heading indexado e usa slug normalizado como fallback. Restauração matemática usa um dólar apesar de nó `math-display` |
+| `web/05-mermaid.js` | Recebe nós `.mermaid` e tema atual | Inicializa biblioteca Mermaid e renderiza, preservando fonte em dataset para troca de tema | Sem biblioteca retorna; erro de render é logado. Depende de core/leitor e biblioteca externa; geração dos nós deve estar compatível |
+| `web/05a-search-config.js` | Define `CONFIG_BUSCA_VAULT`: aliases, pesos de seção e piso Top 1 | Configuração global consumida pelo motor/adaptadores/validador | Fonte canônica de parâmetros deliberados; sem edição automática por cliques. Pesos base do motor ainda estão no código de 06 |
+| `web/06-search.js` | Normaliza consulta, filtra stopwords, aliases/fuzzy matching, cria entradas e pontua artigo com contexto de edital/erro | Índice em memória, resultados até 60, trecho/seção, rota e debug `?debugBusca=1` | Depende de config, dados e core. Exclui Avancos pelo papel; favorece contexto do concurso ativo sem limitar biblioteca a um concurso. Funções são substituídas por 06a/06b |
+| `web/06a-search-index.js` | Adapta funções de 06 ao índice compacto estruturado e mantém fallback | Sobrescreve tipo/papel/criação/score; termos únicos das seções, desativa bônus de proximidade para compacto; penaliza referência no score de artigo | Exige 06 carregado primeiro; trechos compactos não preservam todas as posições/frases do corpo |
+| `web/06b-section-ranking.js` | Ranqueia melhor seção e combina com score contextual de artigo | Substitui score/seção; `detalharPontuacaoEntradaBusca` retorna total, componentes e seção | Exige 06a; nesta config total = seção × 0,82 + artigo × 0,38, arredondado. Penalização de referência aplicada ao componente artigo não representa necessariamente todo o componente seção. Teste de ranking |
+| `web/08-provas.js` | Mantém helpers de ordenação, comparabilidade, links e descrição/notas de provas | Helpers disponíveis, sem carregar JSON ou alterar a home | Deve carregar antes do init. Por solicitação do usuário, a home não exibe desempenho em provas; removidos fetch, observer e montagem desse painel. Helpers de cálculo/descrição permanecem disponíveis sem efeitos de montagem. Trata Dataprev e TCDF explicitamente; Câmara cai em descrição genérica |
+| `web/07-router-init.js` | Liga busca/voltar/scroll/popstate, interpreta hash e inicia carregamento | Eventos, navegação e finalização do loader mesmo em erro | Carrega por último, após 08. Depende de todas as funções anteriores; carregar antes dos adaptadores pode iniciar comportamento errado |
+| `script.js` | Arquivo de compatibilidade com comentário sobre divisão do leitor | Nenhuma função nem efeito executável nesta versão | Copiado pelo build, mas não referenciado como script no HTML; lógica real está em web/ |
+
+### Ordem de carregamento obrigatória
+
+`00-route-utils → 01-core → 02-data-home → 02a-lazy-data → 03-article-navigation → 04-markdown → 05-mermaid → 05a-search-config → 06-search → 06a-search-index → 06b-section-ranking → 08-provas → 07-router-init`.
+
+A numeração dos nomes não basta: `08-provas.js` vem antes de `07-router-init.js` no HTML. As bibliotecas externas carregadas são Marked, Mermaid e KaTeX/auto-render. Marked e Mermaid usam URLs sem versão fixa; disponibilidade e mudanças externas podem afetar a interface sem alteração dos scripts locais.
+
+### Páginas independentes de resultados e questões
+
+`resultados.html` carrega `web/13-results-ui.js`, que projeta as recomendações autenticadas em atividades de revisão e as filtra pela matéria selecionada. Na página de Revisões, a fila mostra seis itens inicialmente; “Mostrar mais” acrescenta seis, “Mostrar tudo” revela o restante e a bateria é montada em rodízio pelas atividades filtradas, sem repetir IDs, com até dez questões indicadas (itens novos e retestes). A ação só fica habilitada quando há dez IDs disponíveis. `questoes.html` carrega `web/15-questoes-ui.js`, que valida o concurso, formato e catálogo antes de abrir a bateria; a rota de bateria recomendada aceita até dez itens. Essas telas não alteram históricos ao simplesmente abrir a bateria; as respostas só são registradas pelo fluxo normal de resolução.
+
+### JavaScript embutido em index.html
+
+**Entrada:** tema salvo, preferência do sistema e estado da raiz/DOM. **Faz:** aplica tema antecipadamente, mostra loader inicial/transição e publica `CONCURSOS_FINALIZAR_CARREGAMENTO`, `CONCURSOS_MOSTRAR_TRANSICAO` e `CONCURSOS_FINALIZAR_TRANSICAO`. **Efeitos:** classes, elementos e timers, incluindo fallback de 10 segundos. **Consumidores:** core, article-navigation e router-init. O loader desaparecer por timeout não prova que dados/renderização concluíram corretamente.
+
+## Contratos dos arquivos que passam entre scripts
+
+| Artefato | Quem produz/mantém | Consumidores e campos essenciais | Garantia/limite |
+| --- | --- | --- | --- |
+| Notas Markdown | Agente, com frontmatter, teoria e proveniência | Invariantes, build, leitor; título físico identifica rota, `title` identifica apresentação | Nota nova de matéria exige nota + hub quando existir + índice no mesmo commit |
+| Change set JSON | Agente após preview | Wrapper ou CLI → transação; `version`, operações/caminhos, hashes/conteúdo; ingestão também draft/fingerprint | Não confundir lista de destinos com conteúdo realmente sincronizado |
+| `data/ingestoes-processadas.json` | Wrapper seguro na transação | Idempotência/invariantes; fingerprint, input, concurso, classificação, processedAt | Ledger operacional, excluído de `_site/data`; não apagar para contornar duplicata |
+| `data/concursos.json` | Registro com fontes de concurso/metas | Integridade, home, busca, provas; id, banca, cargo, data, sourcePath, estruturaProva, metasCandidato | Separar fato de edital e meta pessoal |
+| `data/edital-itens.json` | Mapeamento de cobertura/evidência | Invariantes, integridade, busca; id/concursoId, notaPath, coberturaNota, exposicaoEstudo, evidência | Cobertura integral/parcial/ausente não equivale automaticamente a domínio mensurado |
+| `data/erros-recorrentes.json` | Diagnóstico baseado em evidência | Integridade e ranking; id, concursoId, disciplina, assunto, tipoErro, notaPath, sourcePath | Dado esperado é semântico; validador aceita siglas legadas |
+| `data/provas.json` | Registro de provas/simulados | Integridade e 08-provas; id, concursoId, sourcePath, resultado, comparabilidadeEdital | Markdown do simulado sozinho não cria entrada no painel; nota depende de comparabilidade/composição |
+| `data/questoes-ledger.json` | Ledger canônico anti-repetição | Uma linha lógica por questão: mecanismo, tópico, gabarito, resposta, segurança, repetição e reuso | Fonte obrigatória para planejar novos simulados; alimentado após resolução completa |
+| `_site/manifest.json` | Build | Core/lazy, validadores, testes e verificação ao vivo; titulo, tituloExibicao, sourcePath, path codificado, categoria | Catálogo derivado, não editar manualmente |
+| `_site/search-index.json` | Build | Lazy/adaptadores/sumário/testes; sourcePath, tipo, secoes com titulo/nivel/anchor/trecho/termos | Compacto, não preserva corpo completo nem todas as distâncias lexicais |
+| `log.md` | Agente via append/prepend com leitura/hash integral | Histórico humano e transação | Acumulativo; preservar bytes anteriores |
+
+## Contrato de integração e publicação
+
+`.github/workflows/pages.yml` roda em push para `main` ou disparo manual; checkout com profundidade 2, Node.js 20 e concorrência que cancela execuções anteriores. Sequência:
+
+1. Validar contrato do diff com `BASE_SHA`/`HEAD_SHA`.
+2. Testar idempotência, destino pedagógico, propagação e transação.
+3. Validar invariantes, integridade e governança da busca.
+4. Gerar `_site` e validar índice, recall, rotas, hubs, matemática e ranking.
+5. Auditar `_site`, configurar Pages e enviar somente `_site` como artefato.
+6. Tentar deploy; se falhar, aguardar 15 segundos e tentar uma segunda vez; exigir sucesso de ao menos uma tentativa.
+7. Confirmar catálogo ao vivo com `verify-live-pages.js`.
+
+**Contrato:** acompanhar a execução do HEAD final; commit intermediário/cancelado não é conclusão. Build local verde comprova artefato local. Workflow verde + catálogo confirmam as etapas automatizadas; funcionamento visual e atualização dos bytes de uma página exigem evidência adicional quando relevantes.
+
+## Lacunas verificadas entre governança e implementação
+
+As linhas abaixo preservam o diagnóstico do snapshot inicial; consultar o estado de correção a seguir para distinguir lacunas resolvidas e limites restantes. Prioridade deriva do impacto no contrato, não de incidente reproduzido em produção.
+
+| Prioridade | Evidência no código | Consequência | Correção e prova recomendadas |
+| --- | --- | --- | --- |
+| Alta | Propagação e destinos do motor/validador fixam `dataprev-2026`, mesmo com opção `--concurso` | Flag de concurso não garante separação dos projetos | Parametrizar destinos por concurso; teste que rejeite qualquer propagação Câmara → Dataprev e preserve fluxo Dataprev |
+| Alta | Política de simulado não exige `data/provas.json` nem caderno específico; contrato do diff cobre simulados novos, não todas as conclusões/edições | É possível cumprir checks mínimos e deixar painel/catálogos incompletos | Unificar conjunto obrigatório e detectar transição parcial → concluído; testar fonte + JSON + hubs + métricas no mesmo conjunto |
+| Alta | `08-provas` retorna sem `.concurso-regua-indicadores`, que `02-data-home` não cria | Registro correto em provas.json pode não aparecer na home | Ajustar ponto de inserção e reproduzir painel renderizado; esta relação foi verificada estaticamente, sem teste de navegador |
+| Média | `processarWikilinks` ainda resolve a nota por basename | Colisão entre notas homônimas pode escolher artigo errado, embora `#Subtítulo` agora seja preservado | Evoluir resolução para sourcePath exato e testar colisão de basename |
+| Alta | Gerador de simulados sem ledger pode reciclar o mesmo mecanismo com texto diferente | Nota aparente sobe por reconhecimento do exercício, não por transferência | Ledger + `--check-plan`; gates 75% new, 3% exact, 10% mechanical e 15% revisão intencional |
+| Média | `ingest-safe` indica `generate-ingestion-changeset.js` inexistente e imprime somente prefixo do fingerprint | Caminho sugerido para apply não pode ser seguido como documentado | Corrigir instrução/output; permitir obter fingerprint integral e plano revisável, sem inventar gerador disponível |
+| Média | Motor não extrai distribuição/acertos por bloco e não integra `classificarDestinoQuestao` | Preview não automatiza nota oficial nem destino de cada questão | Integrar schema/extração e política; testar distribuição válida/inválida, valores semânticos e destinos; agente continua responsável até isso existir |
+| Média | `test-ingest` fora do CI; caso da nota usa asserção constante; checks atuais não cobrem painel em DOM | Verde não detecta todas as lacunas observadas | Fortalecer propriedades sem enfraquecer régua; testar wrapper/integração/UI e fixtures isoladas |
+| Média | Verificação ao vivo compara só conjuntos de caminhos | Alteração de conteúdo com catálogo igual pode passar sem provar atualização dos bytes | Combinar workflow do HEAD com verificação de conteúdo/build id quando necessário |
+| Média | Hashes são conferidos antes da escrita sem lock; helper isolado do ledger faz read-modify-write | Concorrência durante aplicação/crash não têm a mesma garantia de uma transação de banco | Definir lock/journal ou mecanismo equivalente e testes de disputa/recuperação, se esse cenário ocorrer |
 | Média | Fallback GitHub do core não reproduz exclusão por frontmatter de rascunhos parciais | Lista de fallback diverge do contrato público do build | Preservar manifesto como fonte pública e testar fallback com rascunho; não anunciar publicação com base na árvore GitHub |
 | Média | Restauração de blocos matemáticos insere `$...$`; teste aceita um dólar | Classe display não comprova KaTeX em modo display | Verificar renderização visual e modo matemático apropriado; teste que diferencie display/inline |
 | Baixa | API pedagógica recebe siglas; integridade aceita siglas; `me.md` exige valores semânticos | Compatibilidade legado pode esconder desvio do schema esperado | Normalização explícita sem apagar proveniência, teste de serialização e migração revisável |

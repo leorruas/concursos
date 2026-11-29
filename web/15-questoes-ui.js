@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 14094)
-Total output lines: 881
-
 /* Baterias de concurso; a fonte pública contém apenas enunciados revisados. */
 (function(){
 'use strict';
@@ -403,7 +400,137 @@ async function updateSuggestions(){
     'Questões inéditas de '+includedTopics.size+' temas da sua fila de revisão.'
   }:null;
   const weekly=cumulativeWeeklySelection(adaptive,exam);
-  const r…2094 tokens truncated…ão autoral de aprendizagem';
+  const retests=new Map();
+  for(const id of questionIds){
+   const q=data.map.get(id);if(!q)continue;
+   if(!retests.has(q.subjectId))retests.set(q.subjectId,new Set());
+   retests.get(q.subjectId).add(q.id);
+  }
+  retestsByContest.set(exam,retests);
+  reviewQueueLoaded.add(exam);
+  const repeat=(adaptive?.recommendations||[]).find(item=>item.state==='review-pending'&&valid(item.repeatQuestionId));
+  renderSuggestions(review,repeat,weekly);
+  availability();
+ }catch{
+  if(request===suggestionRequest){renderSuggestions();availability();}
+ }
+}
+function weekStartInStudyZone(date){
+ if(typeof date!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(date))return null;
+ const value=new Date(date+'T12:00:00Z');
+ if(!Number.isFinite(value.getTime()))return null;
+ value.setUTCDate(value.getUTCDate()-((value.getUTCDay()+6)%7));
+ return value.toISOString().slice(0,10);
+}
+function cumulativeWeeklySelection(adaptive,examId){
+ if(examId!=='camara-2026'||!Array.isArray(adaptive?.coverage?.units))return null;
+ const weekStart=weekStartInStudyZone(adaptive.asOf);
+ if(!weekStart)return null;
+ const completedThisWeek=(adaptive.completedWeeklySimulationWeeks||[]).includes(weekStart)||
+  storeRead().some(saved=>saved.concursoId===examId&&saved.weeklyCumulative===true&&
+   saved.weekStart===weekStart&&Boolean(saved.finishedAt));
+ if(completedThisWeek)return null;
+ const studied=new Set(adaptive.coverage.units
+  .filter(unit=>['evaluated','studied-unassessed'].includes(unit.studyStatus)&&unit.subjectId&&unit.unitId)
+  .map(unit=>unit.subjectId+'::'+unit.unitId));
+ if(!studied.size)return null;
+ const seen=new Set([...(seenByContest.get(examId)||[]),...answeredQuestionIds(examId)]);
+ const questions=(data?.questions||[]).filter(q=>q.concursoId===examId&&q.format==='CE'&&q.unitId&&
+  studied.has(q.subjectId+'::'+q.unitId)&&!reservedQuestionIds.has(q.id)&&!seen.has(q.id)&&
+  (!q.officialSource||loggedIn)&&!q.annulled);
+ const groups=new Map();
+ for(const q of shuffle(questions)){
+  const key=q.subjectId+'::'+q.unitId;
+  if(!groups.has(key))groups.set(key,[]);
+  groups.get(key).push(q);
+ }
+ const order=shuffle([...groups.keys()]),ids=[],subjects=new Set(),units=new Set();
+ for(let round=0;ids.length<20;round++){
+  let added=false;
+  for(const key of order){
+   const q=groups.get(key)?.[round];
+   if(!q)continue;
+   ids.push(q.id);subjects.add(q.subjectId);units.add(q.unitId);added=true;
+   if(ids.length===20)break;
+  }
+  if(!added)break;
+ }
+ if(ids.length<10)return null;
+ return {ids,weekStart,subjectCount:subjects.size,unitCount:units.size};
+}
+async function startAssessment(){
+ if(!privateOrigin||!loggedIn||contest()?.id!=='camara-2026'){status('Entre na versão autenticada e selecione Câmara dos Deputados.');return;}
+ const poolId=$('qs-assessment-pool').value;
+ const localExposureIds=localAssessmentExposureIds();
+ status('Reservando a bateria inédita…');$('qs-start').disabled=true;
+ try{
+  const response=await fetch('/v1/study/assessment',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-Quiz-Sync':'1'},
+   body:JSON.stringify({action:'start',poolId,localExposureIds})});
+  const payload=await response.json();
+  if(!response.ok)throw Error(payload.error||'HTTP '+response.status);
+  const c=contest();session={version:1,id:id(),assessmentSessionId:payload.sessionId,assessmentPoolId:payload.poolId,
+   questions:payload.questions,concursoId:c.id,concursoName:c.nome,directed:true,mode:'avaliacao',scope:'reserved',
+   startedAt:new Date().toISOString(),finishedAt:null,ids:payload.questions.map(q=>q.id),answers:[]};
+  storeWrite();toggle('qs-config',false);toggle('qs-play',true);toggle('qs-summary',false);playing(true);render();readingStart();
+  status('Avaliação independente iniciada. A correção e o gabarito ficam indisponíveis até o envio final.');
+ }catch(error){
+  status('Não foi possível iniciar a avaliação: '+error.message);
+  assessmentAvailabilityCache.delete(poolId);
+  availability();
+ }
+}
+function start(recommended, directedMode='aprendizagem',sessionMeta={}){
+ const directed=Array.isArray(recommended);
+ if(!directed&&selected('qs-mode')==='avaliacao'){void startAssessment();return;}
+ const n=directed?recommended.length:Number($('qs-count').value);if(!Number.isInteger(n)||n<1||n>100){status('Escolha entre 1 e 100 questões.');return;}
+ const scope=selected('qs-scope'), custom=!directed&&scope==='custom';
+ const pool=directed?null:eligible();
+ const availableCount=directed?n:pool.length;
+ if(!availableCount)return;
+ if(!directed&&custom&&n<customSubjects().size){status('Escolha ao menos uma questão por matéria selecionada.');return;}
+ if(!directed&&availableCount<n&&!window.confirm('Há '+availableCount+' questões para esta seleção. Iniciar com essa quantidade?'))return;
+ const selection=$('qs-unidade').value;
+ const unitId=scope==='single'&&!directed?(singleSubjectRanges.get(selection)?.unitId??null):null;
+ const c=contest(),sessionId=sessionMeta.weeklyCumulative
+  ?'simulado-cumulativo-'+sessionMeta.weekStart+'-'+recommended.length+'-'+id():id();
+ session={version:1,id:sessionId,concursoId:c.id,concursoName:c.nome,directed,mode:directed?directedMode:selected('qs-mode'),scope:directed||custom?'mixed':scope,subjectId:!directed&&selected('qs-scope')==='single'?$('qs-materia').value:null,unitId,questionSelection:!directed&&scope==='single'?(selected('qs-content-filter')||'algorithm'):'algorithm',...sessionMeta,startedAt:new Date().toISOString(),finishedAt:null,ids:directed?recommended:choose(Math.min(n,availableCount),pool),answers:[]};
+ storeWrite();toggle('qs-config',false);toggle('qs-play',true);toggle('qs-summary',false);playing(true);render();readingStart();status('Bateria iniciada. Respostas registradas após cada envio.');
+}
+function question(){return session?.mode==='avaliacao'?session.questions?.[session.answers.length]:data.map.get(session.ids[session.answers.length]);}
+function theory(q){
+ if(!q.articleId||!manifest.has(q.articleId))return null;const m=manifest.get(q.articleId),a=elem('a','Revisar artigo: '+(m.tituloExibicao||m.titulo||'ver conteúdo'));a.href=quizArticleLink(q.articleId,q.section||'',session.concursoId);a.target='_blank';a.rel='noopener noreferrer';return a;
+}
+function questionStatement(el,q){
+ el.textContent=q.statement;
+ if(q.format!=='reference'||!q.officialSource)return;
+ const source=q.officialSource;
+ const link=elem('a','Abrir caderno no item '+source.numero+' (PDF)');
+ link.href=source.url;
+ link.target='_blank';
+ link.rel='noopener noreferrer';
+ el.replaceChildren(link,document.createTextNode(' e julgar o enunciado. O PDF abre em outra aba.'));
+}
+function render(){
+ if(!session)return;if(session.answers.length>=session.ids.length){void finish();return;}
+ const q=question();if(!q){status('Questão indisponível. Encerre esta bateria.');return;}
+ $('qs-number').textContent='Questão '+(session.answers.length+1)+' / '+session.ids.length;
+ $('qs-context').textContent=(q.examPart||'')+' · '+(q.unitName||q.subjectName||q.subjectId);
+ const levels={'muito-facil':'muito fácil',facil:'fácil',media:'média',dificil:'difícil','muito-dificil':'muito difícil'};
+ $('qs-question-difficulty').textContent=q.estimatedDifficulty?'Dificuldade estimada: '+(levels[q.estimatedDifficulty]||q.estimatedDifficulty):'Dificuldade não classificada';
+ $('qs-progress-bar').style.width=(100*session.answers.length/session.ids.length)+'%';questionStatement($('qs-statement'),q);
+ document.querySelectorAll('input[name="qs-answer"]').forEach(e=>{e.checked=false;e.disabled=false;});
+ shownAt=performance.now();
+ $('qs-consulted').checked=false;
+ $('qs-feedback-before').checked=false;
+ $('qs-insecure').checked=false;$('qs-insecure').disabled=false;
+ toggle('qs-blank-wrap',session.mode==='simulado'||session.mode==='avaliacao');toggle('qs-after',false);toggle('qs-feedback',false);toggle('qs-pending',false);toggle('qs-answer-form',true);toggle('qs-answer-metadata',true);toggle('qs-submit-row',true);
+ toggle('qs-response-context',session.mode!=='avaliacao');
+ $('qs-consulted').checked=false;$('qs-feedback-before').checked=false;
+ $('qs-consulted').disabled=session.mode==='avaliacao';$('qs-feedback-before').disabled=session.mode==='avaliacao';
+}
+function questionProvenance(q){
+ const label=q.origin==='real'?'Questão oficial':q.calibration?.type==='autoral-calibrada'?
+  'Questão autoral calibrada':'Questão autoral de aprendizagem';
  const origin=elem('small',label);
  if(!q.officialSource)return origin;
  const source=q.officialSource;

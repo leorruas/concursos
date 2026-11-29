@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 12114)
-Total output lines: 825
-
 import { createHash } from 'node:crypto';
 import { articleMetadata, validateIdentities, resolveCatalog } from './article-identity.js';
 import fs from 'fs';
@@ -520,7 +517,11 @@ const codigosAdmin=new Set(officialProgram.blocks.find(b=>b.section==='14.2.3'&&
 const distribuicaoAdmin=new Map(capitulosAdmin.map(id=>[id,0]));
 if(!Array.isArray(novasAdmin)||novasAdmin.length<54)throw Error('Expansão administrativa incompleta.');
 for(const q of novasAdmin){
- const re…114 tokens truncated…ia','dificil','facil','muito-facil','muito-dificil'].includes(q.estimatedDifficulty)||
+ const required=['id','subjectId','subjectName','unitId','unitName','editalRef','officialEditalCode','articleId','section','conceptId','mechanism','statement','correctAnswer','explanation','origin','estimatedDifficulty','sourceNote'];
+ if(q.concursoId!=='camara-2026'||q.subjectId!=='direito-administrativo'||
+    q.unitId!=='direito-administrativo'||q.examPart!=='P1'||q.format!=='CE'||
+    !['C','E'].includes(q.correctAnswer)||q.origin!=='inedita'||
+    !['media','dificil','facil','muito-facil','muito-dificil'].includes(q.estimatedDifficulty)||
     !required.every(k=>typeof q[k]==='string'&&q[k].trim())||
     !distribuicaoAdmin.has(q.articleId)||!codigosAdmin.has(q.officialEditalCode)||
     q.editalRef!=='14.2.3 / Direito Administrativo e Administração Pública / '+q.officialEditalCode||

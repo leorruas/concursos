@@ -5146,5 +5146,625 @@
       "type": "pendente",
       "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
     }
+  },
+  {
+    "id": "cgu26-fin-nov29-165",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3fe90c1472b84e6a",
+    "section": "Bens privados, públicos, de clube e recursos comuns",
+    "theoryRefs": [
+      "article:art-3fe90c1472b84e6a#Bens privados, públicos, de clube e recursos comuns"
+    ],
+    "conceptId": "bem-publico",
+    "mechanism": "recuperacao",
+    "cognitiveOperation": "R",
+    "estimatedDifficulty": "facil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "O custo total de instalação de um sistema coletivo de comunicação pode ser elevado mesmo que o custo de permitir sua recepção por um usuário adicional seja desprezível.",
+    "correctAnswer": "C",
+    "explanation": "O custo total da provisão difere do custo marginal de acesso. A recepção adicional pode não exigir equipamento ou recursos extras. Se cada usuário exigisse infraestrutura dedicada, o custo marginal poderia ser positivo.",
+    "difficultyRationale": "Recuperar a diferença entre custo total e incremental.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-166",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-6591a0f3bc2748ed",
+    "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+    "theoryRefs": [
+      "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+    ],
+    "conceptId": "federalismo",
+    "mechanism": "recuperacao",
+    "cognitiveOperation": "R",
+    "estimatedDifficulty": "facil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A equalização fiscal tem por objeto uniformizar as competências tributárias de todos os níveis de governo, em vez de reduzir diferenças de capacidade de prestação de serviços.",
+    "correctAnswer": "E",
+    "explanation": "A equalização busca reduzir diferenças de capacidade fiscal e necessidades de gasto, sem exigir uniformização de competências. Uma reforma de competências tributárias teria objeto diferente.",
+    "difficultyRationale": "Identificar a finalidade da equalização.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-167",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-c0e4f8a2356b4d12",
+    "section": "Incidência econômica e elasticidades",
+    "theoryRefs": [
+      "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+    ],
+    "conceptId": "incidencia-legal",
+    "mechanism": "recuperacao",
+    "cognitiveOperation": "R",
+    "estimatedDifficulty": "facil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A pessoa obrigada por lei a recolher um tributo pode suportar apenas parte de seu ônus econômico, caso as condições de mercado permitam repasse a outros agentes.",
+    "correctAnswer": "C",
+    "explanation": "A obrigação legal não determina integralmente a incidência econômica. Se o recolhedor suportasse todo o encargo sem repasse, a incidência legal e econômica coincidiriam nesse caso.",
+    "difficultyRationale": "Recuperar a distinção entre recolhimento e ônus.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-168",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Progressividade, proporcionalidade e regressividade",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Progressividade, proporcionalidade e regressividade"
+    ],
+    "conceptId": "taxa-media",
+    "mechanism": "recuperacao",
+    "cognitiveOperation": "R",
+    "estimatedDifficulty": "facil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "O aumento do valor absoluto do imposto pago por contribuintes de renda maior basta para demonstrar a progressividade da tributação em relação à renda.",
+    "correctAnswer": "E",
+    "explanation": "A progressividade exige aumento da taxa média, não apenas do valor pago. Em imposto proporcional, o valor cresce mantendo a mesma taxa. Se a taxa média aumentasse, haveria evidência de progressividade.",
+    "difficultyRationale": "Distinguir valor absoluto e proporção.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-169",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-9be1a39d536a47ea",
+    "section": "Estrutura interna",
+    "theoryRefs": [
+      "article:art-9be1a39d536a47ea#Estrutura interna"
+    ],
+    "conceptId": "divida-pib",
+    "mechanism": "recuperacao",
+    "cognitiveOperation": "R",
+    "estimatedDifficulty": "facil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A razão entre a dívida pública e o produto interno bruto nominal pode permanecer constante em um exercício no qual ambos os valores nominais aumentam na mesma proporção.",
+    "correctAnswer": "C",
+    "explanation": "Se numerador e denominador crescem na mesma proporção, o quociente permanece constante. Se apenas a dívida aumentasse, a razão subiria.",
+    "difficultyRationale": "Recuperar a propriedade de uma razão.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-170",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3fe90c1472b84e6a",
+    "section": "Bens privados, públicos, de clube e recursos comuns",
+    "theoryRefs": [
+      "article:art-3fe90c1472b84e6a#Bens privados, públicos, de clube e recursos comuns"
+    ],
+    "conceptId": "bem-publico",
+    "mechanism": "preferencias",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um município verifica que os moradores valorizam um sistema de sirenes de emergência, mas poucos aceitam contribuir voluntariamente para sua instalação. A baixa contribuição observada permite concluir que os benefícios sociais esperados são inferiores ao custo do sistema.",
+    "correctAnswer": "E",
+    "explanation": "A contribuição voluntária pode subestimar a disposição de pagar por benefício não excludível, devido ao carona. Se os benefícios fossem estimados de forma confiável e inferiores ao custo, a conclusão teria fundamento.",
+    "difficultyRationale": "Separar contribuição revelada e benefício social.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-171",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3fe90c1472b84e6a",
+    "section": "Bens privados, públicos, de clube e recursos comuns",
+    "theoryRefs": [
+      "article:art-3fe90c1472b84e6a#Bens privados, públicos, de clube e recursos comuns"
+    ],
+    "conceptId": "recurso-comum",
+    "mechanism": "gestao",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma comunidade estabelece limites de retirada de água de um aquífero e fiscaliza o cumprimento das regras. Essas medidas podem reduzir a sobreexploração mesmo que não se consiga cobrar individualmente de todos os beneficiários.",
+    "correctAnswer": "C",
+    "explanation": "Regras de retirada e fiscalização podem limitar o uso rival. A cobrança individual é um instrumento possível, não condição para qualquer controle. Sem fiscalização efetiva, o limite poderia não produzir o resultado.",
+    "difficultyRationale": "Aplicar a gestão coletiva ao problema de sobreuso.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-172",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-6591a0f3bc2748ed",
+    "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+    "theoryRefs": [
+      "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+    ],
+    "conceptId": "federalismo",
+    "mechanism": "escala-demanda",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A ampliação de uma unidade regional de saúde reduz seu custo médio, mas aumenta o deslocamento exigido dos usuários mais distantes. A redução do custo médio da unidade demonstra que a centralização minimiza o custo social total.",
+    "correctAnswer": "E",
+    "explanation": "O custo social inclui também deslocamento e outros efeitos sobre usuários. A economia na unidade pode ser compensada por esses custos. Se os custos adicionais fossem inferiores à economia e não houvesse outros efeitos, haveria fundamento para a conclusão.",
+    "difficultyRationale": "Combinar custos de produção e acesso.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-173",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-c0e4f8a2356b4d12",
+    "section": "Incidência econômica e elasticidades",
+    "theoryRefs": [
+      "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+    ],
+    "conceptId": "elasticidade",
+    "mechanism": "arrecadacao",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um imposto específico aumenta de R$ 5 para R$ 8 por unidade e a quantidade comercializada cai de 1.000 para 700 unidades. Apesar da redução da base física, a arrecadação cresce R$ 600.",
+    "correctAnswer": "C",
+    "explanation": "A receita anterior era 5.000 e a nova é 5.600. A diferença é 600. Se a nova quantidade fosse 600, a arrecadação cairia 200.",
+    "difficultyRationale": "Comparar arrecadação antes e depois de uma mudança conjunta.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-174",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Equidade horizontal, vertical e neutralidade",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Equidade horizontal, vertical e neutralidade"
+    ],
+    "conceptId": "neutralidade",
+    "mechanism": "tributacao-fixa",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em um modelo estático, um tributo de valor fixo independente da quantidade trabalhada mantém a remuneração líquida marginal de uma hora adicional de trabalho. Isso implica que a renda disponível do contribuinte também permanece inalterada.",
+    "correctAnswer": "E",
+    "explanation": "O tributo fixo preserva a remuneração marginal, mas reduz a renda disponível pelo valor cobrado. Se seu valor fosse zero, a renda disponível não sofreria essa redução.",
+    "difficultyRationale": "Separar incentivo marginal e efeito sobre renda.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-175",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Progressividade, proporcionalidade e regressividade",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Progressividade, proporcionalidade e regressividade"
+    ],
+    "conceptId": "progressividade",
+    "mechanism": "mudanca-denominador",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um tributo uniforme de R$ 120 representa 6% da renda de uma pessoa que ganha R$ 2 mil e 2% da renda de outra que ganha R$ 6 mil. A incidência em relação à renda é regressiva nesse recorte.",
+    "correctAnswer": "C",
+    "explanation": "As taxas calculadas são 120/2.000 e 120/6.000. A redução da taxa com o aumento da renda caracteriza regressividade. Um imposto de 6% sobre ambas as rendas seria proporcional.",
+    "difficultyRationale": "Calcular a incidência de uma cobrança fixa.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-176",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "externalidade",
+    "mechanism": "dano-evitado",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma fábrica reduz suas emissões após a instituição de um tributo corretivo, sem alterar o volume produzido. A manutenção do volume demonstra que o instrumento não alterou decisões econômicas relevantes.",
+    "correctAnswer": "E",
+    "explanation": "A empresa alterou a intensidade de emissão, possivelmente por tecnologia ou insumos. O instrumento pode afetar produção e técnica. Se nenhuma decisão de produção ou emissão mudasse, não haveria esse efeito comportamental observado.",
+    "difficultyRationale": "Identificar margem de ajuste distinta da quantidade produzida.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-177",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Monopólio natural: escala, custo médio e regulação",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+    ],
+    "conceptId": "monopolio-natural",
+    "mechanism": "custo-medio",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma rede com custo total C(q)=1.200+6q atende 300 unidades. Se passar a atender 600 unidades com a mesma tecnologia, seu custo médio cairá de 10 para 8 unidades monetárias.",
+    "correctAnswer": "C",
+    "explanation": "O custo médio é 1.200/q+6. Para 300, vale 10; para 600, vale 8. Sem custo fixo, permaneceria em 6.",
+    "difficultyRationale": "Calcular custo médio em duas escalas.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-178",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-59e3c20b6d784a1f",
+    "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+    "theoryRefs": [
+      "article:art-59e3c20b6d784a1f#Resultado fiscal e necessidades de financiamento: conexão indispensável"
+    ],
+    "conceptId": "resultado-nominal",
+    "mechanism": "limiar-juros",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "media",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um agregado apresenta superávit primário de 12 bilhões e juros nominais líquidos de 12 bilhões no mesmo período. O resultado nominal é superavitário em 12 bilhões.",
+    "correctAnswer": "E",
+    "explanation": "O saldo nominal é 12−12=0. Se os juros líquidos fossem nulos, o resultado nominal seria 12 bilhões de superávit.",
+    "difficultyRationale": "Identificar o limiar entre déficit e superávit nominal.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-179",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-6591a0f3bc2748ed",
+    "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+    "theoryRefs": [
+      "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+    ],
+    "conceptId": "equalizacao",
+    "mechanism": "formula-mista",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um fundo destina 40% de seus R$ 100 milhões em parcelas iguais a dois municípios e distribui os 60% restantes proporcionalmente a seus hiatos fiscais de 20 e 40 milhões. O município de maior hiato receberá R$ 60 milhões.",
+    "correctAnswer": "C",
+    "explanation": "Cada município recebe 20 da parcela igualitária. Na segunda parcela, o maior hiato recebe 60×40/60=40. Total 60. Se os hiatos fossem iguais, cada um receberia 50.",
+    "difficultyRationale": "Combinar critérios de distribuição e calcular participação relativa.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-180",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-c0e4f8a2356b4d12",
+    "section": "Incidência econômica e elasticidades",
+    "theoryRefs": [
+      "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+    ],
+    "conceptId": "incidencia",
+    "mechanism": "oferta-demanda",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em mercado competitivo com demanda inversa Pc=90−Q e oferta inversa Pp=10+3Q, um imposto unitário de 20 reduz o equilíbrio de 20 para 15 unidades. Os compradores suportam três quartos do tributo por unidade.",
+    "correctAnswer": "E",
+    "explanation": "Antes, Q=20 e P=70. Depois, Q=15, Pc=75 e Pp=55. O comprador suporta 5, ou um quarto; o produtor, 15. Se as inclinações fossem trocadas mantendo o modelo, os compradores suportariam três quartos.",
+    "difficultyRationale": "Resolver equilíbrios e derivar incidência a partir das inclinações.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-181",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Progressividade, proporcionalidade e regressividade",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Progressividade, proporcionalidade e regressividade"
+    ],
+    "conceptId": "incidencia-liquida",
+    "mechanism": "ranking",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Três famílias têm rendas de 2, 4 e 8 mil reais. Pagam tributos de 160, 280 e 480 reais e recebem benefícios de 200, 120 e zero. A taxa líquida de ônus cresce estritamente entre as três famílias.",
+    "correctAnswer": "C",
+    "explanation": "Os ônus líquidos são −40, 160 e 480, ou −2%, 4% e 6%. As taxas crescem em toda a sequência. Se a última recebesse benefício de 200, sua taxa cairia a 3,5%.",
+    "difficultyRationale": "Calcular três taxas líquidas e verificar monotonicidade.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-182",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Externalidades: privado versus social",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+    ],
+    "conceptId": "pigou",
+    "mechanism": "perda-social",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em um mercado competitivo, o benefício marginal é 100−Q, o custo marginal privado é 20 e o dano marginal externo constante é 20. A perda de bem-estar decorrente da produção competitiva sem correção, em relação ao ótimo social, é de 400 unidades monetárias.",
+    "correctAnswer": "E",
+    "explanation": "A quantidade privada é 80 e a social é 60. Entre elas, a diferença entre custo social e benefício cresce linearmente de zero a 20. A área é 20×20/2=200. Se o dano constante fosse 40, a perda seria 800.",
+    "difficultyRationale": "Encontrar as quantidades e integrar a perda marginal triangular.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-183",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-76de9b15ca304e82",
+    "section": "Monopólio natural: escala, custo médio e regulação",
+    "theoryRefs": [
+      "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+    ],
+    "conceptId": "tarifa",
+    "mechanism": "demanda-endogena",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma rede tem custo total C(q)=400+2q e demanda inversa P=12−0,1q. Ao cobrar preço igual ao custo marginal, atende 100 unidades e obtém receita de 200, insuficiente para cobrir seu custo total de 600.",
+    "correctAnswer": "C",
+    "explanation": "A tarifa marginal é 2. A demanda satisfaz 2=12−0,1q, logo q=100. Receita 200 e custo 600; falta o custo fixo de 400. Se esse custo fosse nulo, a receita cobriria o total.",
+    "difficultyRationale": "Determinar quantidade a partir do preço e reconciliar receita e custo.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
+  },
+  {
+    "id": "cgu26-fin-nov29-184",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-59e3c20b6d784a1f",
+    "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+    "theoryRefs": [
+      "article:art-59e3c20b6d784a1f#Resultado fiscal e necessidades de financiamento: conexão indispensável"
+    ],
+    "conceptId": "nfsp",
+    "mechanism": "reconciliacao",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "dificil",
+    "questionType": "autoral",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma estatística de financiamento registra aumento de 50 bilhões na dívida líquida, dos quais 14 decorrem de ajuste de avaliação positivo. Os juros nominais líquidos são 21 bilhões. Sem outros ajustes, a necessidade primária de financiamento é de 29 bilhões, com déficit positivo.",
+    "correctAnswer": "E",
+    "explanation": "O nominal é 50−14=36. Deduzidos juros de 21, o primário é 15. Sem o ajuste de avaliação, seria 29.",
+    "difficultyRationale": "Reconciliar estoque, ajuste e juros para recuperar o primário.",
+    "reviewStatus": "rascunho",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Pareamento individual com caderno oficial e gabarito definitivo ainda não verificado."
+    }
   }
 ]

@@ -1,0 +1,121 @@
+{
+  "status": "parecer substantivo de seis itens; sem liberacao",
+  "sourceBlob": "075b146f84ee1060310e765aee3bd1e18c0fe37f",
+  "articleCommit": "6671bd8b4b4b2190aa5591190ee66219ec615e1e",
+  "articleBlob": "8b8f1a9695d858c5f14579bec1bdd2952df10783",
+  "revisedBankCommit": "b3ea5b53ba6121309fb2faa10d96b36794bbccb7",
+  "officialSource": {
+    "code": "173TCUAUFC_001_01",
+    "exam": "https://cdn.cebraspe.org.br/concursos/TCU_15_AUFC/arquivos/173TCUAUFC_001_01.pdf",
+    "key": "https://cdn.cebraspe.org.br/concursos/tcu_15_aufc/arquivos/Gab_Definitivo_173TCUAUFC_001_01.PDF",
+    "page": 1,
+    "items": {
+      "109": "C",
+      "110": "C",
+      "111": "E",
+      "112": "E",
+      "113": "X",
+      "114": "E"
+    },
+    "verification": "Caderno: texto e imagem da página 1. Gabarito: tabela textual oficial; tentativa de imagem falhou nesta execução."
+  },
+  "items": [
+    {
+      "id": "cgu26-fin-nov29-015",
+      "officialItem": 112,
+      "officialKey": "E",
+      "officialSource": "TCU2015",
+      "correctAnswer": "C",
+      "operation": "A",
+      "difficulty": "media",
+      "solution": "Não exclusão gera incentivo ao carona; acesso condicionado à contribuição reduz esse incentivo.",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Carona versus tragédia dos comuns",
+      "editalSubitem": "1.1",
+      "assessment": "fundamentação suficiente; referência oficial testa mecanismo de provisão, não mesma proposição",
+      "status": "parecer substantivo registrado; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-074",
+      "officialItem": 109,
+      "officialKey": "C",
+      "officialSource": "TCU2015",
+      "correctAnswer": "C",
+      "operation": "Q",
+      "difficulty": "media",
+      "solution": "864−24=840; 840/1050=80%. Superávit 20 elevaria a razão.",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Superávit primário estabilizador da razão dívida/PIB",
+      "editalSubitem": "1.2",
+      "assessment": "fundamentação complementada; oficial conceitual, autoral numérica",
+      "status": "parecer substantivo registrado; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-115",
+      "officialItem": 109,
+      "officialKey": "C",
+      "officialSource": "TCU2015",
+      "correctAnswer": "C",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "solution": "900+72+6−6=972; 972/1620=60%. Sem ajuste, saldo estabilizador zero.",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Superávit primário estabilizador da razão dívida/PIB",
+      "editalSubitem": "1.2",
+      "assessment": "fundamentação complementada; dificuldade provisória; contexto compartilhado e proximidade com 074/199",
+      "status": "parecer substantivo registrado; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-143",
+      "officialItem": 114,
+      "officialKey": "E",
+      "officialSource": "TCU2015",
+      "correctAnswer": "C",
+      "operation": "D",
+      "difficulty": "media",
+      "solution": "Reembolso de custos reduz incentivo marginal à economia em comparação à retenção dos ganhos; incentivos adicionais podem alterar a comparação.",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "editalSubitem": "1.1",
+      "assessment": "fundamentação suficiente; não extrapolar para todos os contratos",
+      "status": "parecer substantivo registrado; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-170",
+      "officialItem": 112,
+      "officialKey": "E",
+      "officialSource": "TCU2015",
+      "correctAnswer": "E",
+      "operation": "I",
+      "difficulty": "media",
+      "solution": "Contribuição voluntária não identifica benefício social; estimativa independente inferior ao custo sustentaria conclusão.",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "editalSubitem": "1.1",
+      "assessment": "fundamentação suficiente para refutar inferência; não exclusão das sirenes é hipótese plausível, deve ser explicitada para atribuir especificamente ao carona",
+      "status": "parecer substantivo registrado; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-199",
+      "officialItem": 109,
+      "officialKey": "C",
+      "officialSource": "TCU2015",
+      "correctAnswer": "E",
+      "operation": "Q",
+      "difficulty": "media",
+      "solution": "600+48−18+10=640; 640/1050>60%; superávit 28 estabiliza. Sem ajuste, 18 estabilizaria.",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Superávit primário estabilizador da razão dívida/PIB",
+      "editalSubitem": "1.2",
+      "assessment": "fundamentação complementada; proximidade com 074/115 exige decisão sobre reteste",
+      "status": "parecer substantivo registrado; calibração final pendente"
+    }
+  ],
+  "limitations": [
+    "Pareamentos oficiais herdados das verificações anteriores; não reabertos nesta execução.",
+    "Edital vigente não revalidado integralmente nesta execução; enquadramento temático preliminar.",
+    "Dificuldade editorial; sem dados empíricos.",
+    "Sem execução dos validadores oficiais; nenhuma publicação.",
+    "Mudanças gravadas em commits sequenciais, não em transação atômica."
+  ]
+}

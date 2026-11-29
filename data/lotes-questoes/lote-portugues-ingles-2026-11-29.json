@@ -1,0 +1,410 @@
+[
+  {
+    "id": "cam-nov29g-crase-01",
+    "concursoId": "camara-2026",
+    "subjectId": "portugues",
+    "subjectName": "Língua Portuguesa",
+    "unitId": "lingua-portuguesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Portuguesa / domínio da estrutura morfossintática do período e reescrita",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-3f8cfa8b8d43c2bd",
+    "section": "2.1. Testes operacionais de verificação imediata",
+    "theoryRefs": [
+      "article:art-3f8cfa8b8d43c2bd#2.1. Testes operacionais de verificação imediata"
+    ],
+    "source": {
+      "path": "3 - Materias/Portugues/29 - crase condicoes de ocorrencia casos facultativos e impedimentos.md",
+      "section": "2.1. Testes operacionais de verificação imediata"
+    },
+    "conceptId": "crase-teste-do-masculino",
+    "mechanism": "encaminhar-a-comissao",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nO acento grave em “encaminhou à comissão” é obrigatório, pois o verbo “encaminhar” exige a preposição “a” e “comissão” admite o artigo definido feminino, como mostra a substituição por “encaminhou ao colegiado”.",
+    "correctAnswer": "C",
+    "explanation": "Há crase quando o termo regente exige a preposição a e o termo regido admite o artigo a. O teste do masculino confirma: “encaminhou ao colegiado” leva ao, logo, no feminino, leva à. Se o verbo fosse transitivo direto, como em “a comissão aprovou a emenda”, não haveria preposição nem crase.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29g-crase"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29g-crase-02",
+    "concursoId": "camara-2026",
+    "subjectId": "portugues",
+    "subjectName": "Língua Portuguesa",
+    "unitId": "lingua-portuguesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Portuguesa / domínio da estrutura morfossintática do período e reescrita",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-3f8cfa8b8d43c2bd",
+    "section": "4.2. Indicação de horas exatas e o paralelismo sintático",
+    "theoryRefs": [
+      "article:art-3f8cfa8b8d43c2bd#4.2. Indicação de horas exatas e o paralelismo sintático"
+    ],
+    "source": {
+      "path": "3 - Materias/Portugues/29 - crase condicoes de ocorrencia casos facultativos e impedimentos.md",
+      "section": "4.2. Indicação de horas exatas e o paralelismo sintático"
+    },
+    "conceptId": "crase-hora-determinada",
+    "mechanism": "as-catorze-horas",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nEm “às catorze horas”, o acento grave é obrigatório por tratar-se de indicação de hora exata determinada.",
+    "correctAnswer": "C",
+    "explanation": "Na indicação de horas exatas, a preposição a se funde com o artigo as, e a crase é obrigatória: às catorze horas. A troca por “as catorze horas”, sem acento, tornaria o trecho incorreto. Se a hora fosse indeterminada, a análise precisaria considerar o contexto.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29g-crase"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29g-crase-03",
+    "concursoId": "camara-2026",
+    "subjectId": "portugues",
+    "subjectName": "Língua Portuguesa",
+    "unitId": "lingua-portuguesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Portuguesa / domínio da estrutura morfossintática do período e reescrita",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-3f8cfa8b8d43c2bd",
+    "section": "2.1. Testes operacionais de verificação imediata",
+    "theoryRefs": [
+      "article:art-3f8cfa8b8d43c2bd#2.1. Testes operacionais de verificação imediata"
+    ],
+    "source": {
+      "path": "3 - Materias/Portugues/29 - crase condicoes de ocorrencia casos facultativos e impedimentos.md",
+      "section": "2.1. Testes operacionais de verificação imediata"
+    },
+    "conceptId": "crase-regencia-referencia",
+    "mechanism": "fazer-referencia-a",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nEm “fez referência a emenda aprovada”, a ausência do acento grave configura desvio, pois o substantivo “referência” exige a preposição “a” e “emenda” é termo feminino determinado.",
+    "correctAnswer": "C",
+    "explanation": "O substantivo referência pede a preposição a (fazer referência a algo), e emenda aprovada admite o artigo a. O teste do masculino confirma: “fez referência ao projeto aprovado”. Portanto o correto é “fez referência à emenda aprovada”. Se o termo regido fosse masculino, não haveria crase.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29g-crase"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29g-crase-04",
+    "concursoId": "camara-2026",
+    "subjectId": "portugues",
+    "subjectName": "Língua Portuguesa",
+    "unitId": "lingua-portuguesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Portuguesa / domínio da estrutura morfossintática do período e reescrita",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-3f8cfa8b8d43c2bd",
+    "section": "3. Catálogo de proibições absolutas (impedimentos da crase)",
+    "theoryRefs": [
+      "article:art-3f8cfa8b8d43c2bd#3. Catálogo de proibições absolutas (impedimentos da crase)"
+    ],
+    "source": {
+      "path": "3 - Materias/Portugues/29 - crase condicoes de ocorrencia casos facultativos e impedimentos.md",
+      "section": "3. Catálogo de proibições absolutas (impedimentos da crase)"
+    },
+    "conceptId": "crase-antes-de-verbo",
+    "mechanism": "a-antes-de-infinitivo",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nEm “passou a analisar os vetos”, seria correto empregar o acento grave em “a”, pois a preposição se funde com o artigo exigido por “passar”.",
+    "correctAnswer": "E",
+    "explanation": "Antes de verbo no infinitivo não existe artigo, restando apenas a preposição a, e por isso jamais ocorre crase (“passou a analisar”). A afirmação supõe um artigo diante de verbo. Se o termo seguinte fosse substantivo feminino determinado, como em “passou à análise”, a crase poderia ocorrer.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29g-crase"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29g-crase-05",
+    "concursoId": "camara-2026",
+    "subjectId": "portugues",
+    "subjectName": "Língua Portuguesa",
+    "unitId": "lingua-portuguesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Portuguesa / domínio da estrutura morfossintática do período e reescrita",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-3f8cfa8b8d43c2bd",
+    "section": "3. Catálogo de proibições absolutas (impedimentos da crase)",
+    "theoryRefs": [
+      "article:art-3f8cfa8b8d43c2bd#3. Catálogo de proibições absolutas (impedimentos da crase)"
+    ],
+    "source": {
+      "path": "3 - Materias/Portugues/29 - crase condicoes de ocorrencia casos facultativos e impedimentos.md",
+      "section": "3. Catálogo de proibições absolutas (impedimentos da crase)"
+    },
+    "conceptId": "crase-a-singular-diante-de-plural",
+    "mechanism": "a-propostas-sem-crase",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nEm “refere-se a propostas”, o emprego do acento grave seria obrigatório, pois “propostas” é substantivo feminino.",
+    "correctAnswer": "E",
+    "explanation": "Quando o a está no singular e a palavra seguinte está no plural, não há artigo (as), apenas a preposição, com sentido genérico: refere-se a propostas. O gênero feminino não basta para a crase. Se o texto dissesse “às propostas de anos anteriores” (as propostas determinadas), a crase seria cabível.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29g-crase"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29g-crase-06",
+    "concursoId": "camara-2026",
+    "subjectId": "portugues",
+    "subjectName": "Língua Portuguesa",
+    "unitId": "lingua-portuguesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Portuguesa / domínio da estrutura morfossintática do período e reescrita",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-3f8cfa8b8d43c2bd",
+    "section": "4.2. Indicação de horas exatas e o paralelismo sintático",
+    "theoryRefs": [
+      "article:art-3f8cfa8b8d43c2bd#4.2. Indicação de horas exatas e o paralelismo sintático"
+    ],
+    "source": {
+      "path": "3 - Materias/Portugues/29 - crase condicoes de ocorrencia casos facultativos e impedimentos.md",
+      "section": "4.2. Indicação de horas exatas e o paralelismo sintático"
+    },
+    "conceptId": "crase-hora-sem-acento",
+    "mechanism": "troca-por-as-catorze",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA substituição de “às catorze horas” por “as catorze horas” manteria a correção gramatical do trecho.",
+    "correctAnswer": "E",
+    "explanation": "Em “receberam as cópias às catorze horas”, a preposição a (indicando o momento) se funde com o artigo as, o que exige o acento. Sem ele, “as catorze horas” seria artigo sem preposição, o que torna o trecho incorreto.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29g-crase"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29g-connectors-01",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-730e432a862d8770",
+    "section": "1.1. Concessão e Oposição/Contraste",
+    "theoryRefs": [
+      "article:art-730e432a862d8770#1.1. Concessão e Oposição/Contraste"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/10 - conectivos relacoes logicas e sequenciacao discursiva em ingles.md",
+      "section": "1.1. Concessão e Oposição/Contraste"
+    },
+    "conceptId": "ingles-although-despite",
+    "mechanism": "concessiva-com-substantivo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA substituição de “Although the committee faced severe political disagreements” por “Despite the severe political disagreements the committee faced” preservaria o sentido original e a correção gramatical do período.",
+    "correctAnswer": "C",
+    "explanation": "Although é conjunção concessiva e introduz oração com sujeito e verbo; despite é preposição e exige sintagma nominal. Reescrever com despite e o substantivo (the severe political disagreements the committee faced) mantém o valor concessivo e a correção. Se o trecho com despite trouxesse oração finita direta, haveria erro.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29g-connectors"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29g-connectors-02",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-730e432a862d8770",
+    "section": "1.1. Concessão e Oposição/Contraste",
+    "theoryRefs": [
+      "article:art-730e432a862d8770#1.1. Concessão e Oposição/Contraste"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/10 - conectivos relacoes logicas e sequenciacao discursiva em ingles.md",
+      "section": "1.1. Concessão e Oposição/Contraste"
+    },
+    "conceptId": "ingles-despite-com-oracao-finita",
+    "mechanism": "despite-exige-sintagma-nominal",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nSeria gramaticalmente correto reescrever o primeiro período como “Despite the committee faced severe political disagreements, the members reached a bipartisan consensus”.",
+    "correctAnswer": "E",
+    "explanation": "Despite exige sintagma nominal ou gerúndio e não admite oração finita introduzida diretamente por verbo conjugado, a menos que venha com the fact that. Assim, “Despite the committee faced” é erro de regência sintática; seria correto “Despite the fact that the committee faced”.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29g-connectors"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29g-connectors-03",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-730e432a862d8770",
+    "section": "1.2. Causa, Motivo e Fundamentação",
+    "theoryRefs": [
+      "article:art-730e432a862d8770#1.2. Causa, Motivo e Fundamentação"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/10 - conectivos relacoes logicas e sequenciacao discursiva em ingles.md",
+      "section": "1.2. Causa, Motivo e Fundamentação"
+    },
+    "conceptId": "ingles-since-causal",
+    "mechanism": "since-equivale-a-because",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nNo segundo período, “since” introduz a causa da publicação tardia do relatório e poderia ser substituído por “because” sem alterar o sentido.",
+    "correctAnswer": "C",
+    "explanation": "Since, na oração em que introduz o motivo (several amendments had to be reviewed), tem valor causal e equivale a because. A afirmação é correta para esse uso. Se since indicasse tempo (desde), a troca por because mudaria o sentido.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29g-connectors"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29g-connectors-04",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-730e432a862d8770",
+    "section": "1.1. Concessão e Oposição/Contraste",
+    "theoryRefs": [
+      "article:art-730e432a862d8770#1.1. Concessão e Oposição/Contraste"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/10 - conectivos relacoes logicas e sequenciacao discursiva em ingles.md",
+      "section": "1.1. Concessão e Oposição/Contraste"
+    },
+    "conceptId": "ingles-however-adverbio",
+    "mechanism": "however-nao-e-conjuncao-subordinativa",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA palavra “however”, no segundo período, funciona como conjunção subordinativa e introduz oração concessiva.",
+    "correctAnswer": "E",
+    "explanation": "However é um advérbio conector de transição entre ideias contrastantes e não introduz oração subordinada. A concessão subordinada é feita por although, even though e though. A afirmação atribui a however uma função gramatical que ele não tem.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29g-connectors"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29g-connectors-05",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-730e432a862d8770",
+    "section": "1.1. Concessão e Oposição/Contraste",
+    "theoryRefs": [
+      "article:art-730e432a862d8770#1.1. Concessão e Oposição/Contraste"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/10 - conectivos relacoes logicas e sequenciacao discursiva em ingles.md",
+      "section": "1.1. Concessão e Oposição/Contraste"
+    },
+    "conceptId": "ingles-whereas-nao-e-concessao",
+    "mechanism": "oposicao-simples-versus-concessao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nSubstituir “Although” por “Whereas” no início do texto manteria o valor concessivo, pois ambos os conectores expressam o mesmo tipo de relação lógica.",
+    "correctAnswer": "E",
+    "explanation": "Whereas expressa oposição simples, que confronta duas realidades paralelas, sem frustração de expectativa. Although expressa concessão: o fato apresentado não impede a conclusão da oração principal. A troca altera a relação lógica, ainda que ambos sugiram algum contraste.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29g-connectors"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29g-connectors-06",
+    "concursoId": "camara-2026",
+    "subjectId": "ingles",
+    "subjectName": "Língua Inglesa",
+    "unitId": "lingua-inglesa",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Língua Inglesa / leitura, inferência e gramática em contexto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-730e432a862d8770",
+    "section": "1.2. Causa, Motivo e Fundamentação",
+    "theoryRefs": [
+      "article:art-730e432a862d8770#1.2. Causa, Motivo e Fundamentação"
+    ],
+    "source": {
+      "path": "3 - Materias/Ingles/10 - conectivos relacoes logicas e sequenciacao discursiva em ingles.md",
+      "section": "1.2. Causa, Motivo e Fundamentação"
+    },
+    "conceptId": "ingles-inferencia-publicacao-tardia",
+    "mechanism": "motivo-do-atraso-no-texto",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nSegundo o texto, a necessidade de revisar diversas emendas foi o motivo de o relatório final ter sido publicado depois do prazo planejado.",
+    "correctAnswer": "C",
+    "explanation": "O texto afirma que o relatório foi publicado later than planned, since several amendments had to be reviewed. A conjunção since indica o motivo. Se o texto atribuísse o atraso a divergências políticas, a afirmação seria falsa.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29g-connectors"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  }
+]

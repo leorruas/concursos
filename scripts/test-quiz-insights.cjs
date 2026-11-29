@@ -60,6 +60,7 @@ for(const file of files){
 const resultsSource=fs.readFileSync(path.join(root,'web/13-results-ui.js'),'utf8');
 const resultsHtml=fs.readFileSync(path.join(root,'resultados.html'),'utf8');
 assert.ok(resultsHtml.includes('id="results-nav-login"'),'atalho de login fica permanente na barra superior de Meus Resultados');
+assert.ok(resultsHtml.includes('Entrar / renovar sessão GitHub')&&resultsSource.includes("'Entrar ou renovar sessão GitHub'"),'rótulo da navegação identifica claramente login ou renovação');
 assert.ok(resultsSource.includes('function updateStudyLoginNav(state)')&&
  resultsSource.includes("studyLoginState==='expired'?'Entrar novamente com GitHub'")&&
  resultsSource.includes("studyLoginState==='signed-out'?'Entrar com GitHub'"),
@@ -87,6 +88,7 @@ const quizHtml=fs.readFileSync(path.join(root,'questoes.html'),'utf8');
 const quizSource=fs.readFileSync(path.join(root,'web/15-questoes-ui.js'),'utf8');
 assert.ok(!quizHtml.includes('Arquivo da Dataprev')&&!quizHtml.includes('qs-archive'),'arquivo Dataprev removido da interface de questões');
 assert.ok(quizHtml.indexOf('id="qs-login"')<quizHtml.indexOf('<footer class="qs-footer">')&&quizHtml.includes('class="study-topbar__links"'),'login fica no topo, fora dos paineis que somem durante a bateria');
+assert.ok(quizHtml.includes('Entrar / renovar sessão GitHub')&&quizSource.includes("privateOrigin?'Entrar ou renovar sessão GitHub'"),'rótulo estático e dinâmico permite iniciar ou renovar a sessão');
 assert.ok(quizHtml.includes('id="qs-sync-retry"'),'há controle visível para repetir uma sincronização pendente');
 assert.ok(quizSource.includes('function showSyncLogin(')&&quizSource.includes('Entrar novamente para sincronizar'),'sessão expirada oferece novo login');
 assert.ok(quizSource.includes("answer.mode!=='avaliacao'"),'retentativas não enviam itens de avaliação antes do encerramento');

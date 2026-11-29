@@ -31,7 +31,7 @@ function updateStudyLoginNav(state){
  link.textContent=location.origin!==WORKER?'Entrar com GitHub'
   :studyLoginState==='expired'?'Entrar novamente com GitHub'
   :studyLoginState==='signed-out'?'Entrar com GitHub'
-  :'Renovar sessão GitHub';
+  :'Entrar ou renovar sessão GitHub';
 }
 function fmtDate(s){if(!/^\d{4}-\d{2}-\d{2}$/.test(String(s||'')))return 'data não registrada';const [y,m,d]=s.split('-');return d+'/'+m+'/'+y;}
 function title(subject){return DISPLAY[subject]||subject||'Matéria sem classificação';}

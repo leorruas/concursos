@@ -631,8 +631,8 @@ fs.mkdirSync(evidence,{recursive:true});
    await persistentLoginPage.locator('#qs-login').waitFor({state:'visible',timeout:15000});
    assert.equal(await persistentLoginPage.locator('#qs-login').evaluate(el=>el.closest('.study-topbar__links')!==null),true,
     'renovação de sessão aparece no topo do ambiente autenticado');
-   assert.match(await persistentLoginPage.locator('#qs-login').textContent(),/Renovar sessão GitHub/,
-    'a sessão válida mantém uma ação explícita para renová-la');
+   assert.match(await persistentLoginPage.locator('#qs-login').textContent(),/Entrar ou renovar sessão GitHub/,
+    'a sessão válida mantém uma ação explícita para entrar ou renová-la');
    await persistentLoginPage.close();
 
    // Simular sessão autenticada e fila local pendente; 503 não pode apagá-la.

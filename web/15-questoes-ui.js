@@ -720,7 +720,7 @@ async function postQuizAttempts(attempts){
 async function auth(){
  const link=$('qs-login');
  link.href=WORKER+'/v1/login/github?return=%2Fquestoes.html';
- link.textContent=privateOrigin?'Renovar sessão GitHub':'Abrir ambiente autenticado';
+ link.textContent=privateOrigin?'Entrar ou renovar sessão GitHub':'Abrir ambiente autenticado';
  toggle('qs-login',true);
  if(!privateOrigin){$('qs-sync').textContent='GitHub Pages: gravação somente neste navegador. Use o ambiente autenticado para sincronizar.';return;}
  try{const r=await fetch('/v1/session',{credentials:'same-origin',cache:'no-store'});loggedIn=r.ok;}catch{loggedIn=false;}

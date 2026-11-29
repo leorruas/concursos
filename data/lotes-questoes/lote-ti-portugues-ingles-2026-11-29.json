@@ -93,7 +93,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Texto:\nO presidente da comissão, atendendo a requerimento das lideranças, convocou sessão extraordinária. Compareceram à audiência pública os ministros de Estado. A Mesa Diretora informou aos líderes que a pauta estava trancada.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nAs vírgulas que isolam “atendendo a requerimento das lideranças” podem ser substituídas por travessões duplos, sem prejuízo da correção gramatical.",
+    "statement": "Texto:\nO presidente da comissão, atendendo a requerimento das lideranças, convocou sessão extraordinária. Compareceram à audiência pública os ministros de Estado. A Mesa Diretora informou aos líderes que a pauta estava trancada.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nAs vírgulas que isolam “atendendo a requerimento das lideranças” podem ser substituídas por travessões duplos, sem prejuízo da correção gramatical, ainda que haja mudança no destaque dado ao termo intercalado.",
     "correctAnswer": "C",
     "explanation": "Vírgulas duplas, travessões duplos e parênteses podem isolar um termo intercalado e, em regra, substituem-se entre si. A troca mantém a correção, embora altere o grau de destaque da informação. Misturar um travessão com uma vírgula, abrindo e fechando a intercalação, seria incorreto.",
     "calibration": {
@@ -101,7 +101,8 @@
       "caseId": "cam-nov29i-virgula"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "As vírgulas que isolam “atendendo a requerimento das lideranças” podem ser substituídas por travessões duplos, sem prejuízo da correção gramatical."
   },
   {
     "id": "cam-nov29i-virgula-04",
@@ -127,7 +128,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Texto:\nO presidente da comissão, atendendo a requerimento das lideranças, convocou sessão extraordinária. Compareceram à audiência pública os ministros de Estado. A Mesa Diretora informou aos líderes que a pauta estava trancada.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA retirada apenas da vírgula posterior a “lideranças”, mantida a vírgula anterior a “atendendo”, preservaria a correção do primeiro período.",
+    "statement": "Texto:\nO presidente da comissão, atendendo a requerimento das lideranças, convocou sessão extraordinária. Compareceram à audiência pública os ministros de Estado. A Mesa Diretora informou aos líderes que a pauta estava trancada.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA retirada apenas da vírgula posterior a “lideranças”, mantida a vírgula anterior a “atendendo”, preservaria a correção do primeiro período, já que o termo intercalado continuaria isolado.",
     "correctAnswer": "E",
     "explanation": "O termo intercalado entre sujeito e verbo exige as duas vírgulas, que o isolam. Retirar só a segunda deixa uma vírgula separando o sujeito do verbo, erro que a Cebraspe cobra. Retirar as duas simultaneamente, ao contrário, geraria um período correto, ainda que sem o isolamento.",
     "calibration": {
@@ -135,7 +136,8 @@
       "caseId": "cam-nov29i-virgula"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A retirada apenas da vírgula posterior a “lideranças”, mantida a vírgula anterior a “atendendo”, preservaria a correção do primeiro período."
   },
   {
     "id": "cam-nov29i-voz-01",
@@ -331,7 +333,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em uma rede interna de um órgão público, houve lentidão severa causada por programa que se propagava sozinho pelas conexões de rede, sem arquivo hospedeiro e sem ação dos usuários. Em outro computador, um aplicativo apresentado como utilitário de otimização instalou um backdoor. Em um terceiro incidente, arquivos foram cifrados e exigiu-se resgate, com ameaça de vazar dados antes copiados.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nO aplicativo que se apresentava como utilitário e instalou o backdoor caracteriza um vírus, pois se propaga infectando outros arquivos do computador.",
+    "statement": "Em uma rede interna de um órgão público, houve lentidão severa causada por programa que se propagava sozinho pelas conexões de rede, sem arquivo hospedeiro e sem ação dos usuários. Em outro computador, um aplicativo apresentado como utilitário de otimização instalou um backdoor. Em um terceiro incidente, arquivos foram cifrados e exigiu-se resgate, com ameaça de vazar dados antes copiados.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nO aplicativo que se apresentava como utilitário de otimização e instalou o backdoor caracteriza um vírus, pois se propaga infectando outros arquivos do computador e se replica pela rede.",
     "correctAnswer": "E",
     "explanation": "O aplicativo disfarçado de utilitário legítimo é um cavalo de Troia. O trojan tradicional induz o usuário a instalá-lo, mas não se propaga infectando outros arquivos, como o vírus, nem se replica pela rede, como o worm.",
     "calibration": {
@@ -339,7 +341,8 @@
       "caseId": "cam-nov29i-malware"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "O aplicativo que se apresentava como utilitário e instalou o backdoor caracteriza um vírus, pois se propaga infectando outros arquivos do computador."
   },
   {
     "id": "cam-nov29i-malware-03",
@@ -365,7 +368,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em uma rede interna de um órgão público, houve lentidão severa causada por programa que se propagava sozinho pelas conexões de rede, sem arquivo hospedeiro e sem ação dos usuários. Em outro computador, um aplicativo apresentado como utilitário de otimização instalou um backdoor. Em um terceiro incidente, arquivos foram cifrados e exigiu-se resgate, com ameaça de vazar dados antes copiados.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nO terceiro incidente, com cifragem de arquivos, resgate e ameaça de vazamento de dados previamente copiados, caracteriza ransomware com dupla extorsão.",
+    "statement": "Em uma rede interna de um órgão público, houve lentidão severa causada por programa que se propagava sozinho pelas conexões de rede, sem arquivo hospedeiro e sem ação dos usuários. Em outro computador, um aplicativo apresentado como utilitário de otimização instalou um backdoor. Em um terceiro incidente, arquivos foram cifrados e exigiu-se resgate, com ameaça de vazar dados antes copiados.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nO terceiro incidente, com cifragem de arquivos, exigência de resgate e ameaça de vazamento de dados previamente copiados, caracteriza ransomware na modalidade de dupla extorsão.",
     "correctAnswer": "C",
     "explanation": "O ransomware torna os dados inacessíveis, em geral por criptografia, e exige resgate. Na dupla extorsão, os criminosos antes exfiltram os dados e ameaçam vazá-los se o resgate não for pago. Se não houvesse a ameaça de vazamento, seria o crypto-ransomware comum.",
     "calibration": {
@@ -373,7 +376,8 @@
       "caseId": "cam-nov29i-malware"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "O terceiro incidente, com cifragem de arquivos, resgate e ameaça de vazamento de dados previamente copiados, caracteriza ransomware com dupla extorsão."
   },
   {
     "id": "cam-nov29i-malware-04",

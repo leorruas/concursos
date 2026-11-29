@@ -93,7 +93,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "integração",
-    "statement": "Um ministério federal contratou diretamente, por inexigibilidade de licitação, a empresa Alfa para prestar serviço técnico especializado. Durante a execução, Alfa descumpriu cláusula contratual, e a autoridade competente do ministério, depois de assegurada a defesa prévia, aplicou-lhe multa de R$ 40 mil. Alfa recorreu à própria autoridade que aplicou a multa, alegando desproporção do valor. A autoridade manteve a decisão e encaminhou o recurso ao ministro, que, ao julgá-lo, entendeu que o valor deveria ser maior. Alfa sustenta, ainda, que o simples recurso suspende a exigibilidade da penalidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA interposição do recurso suspende automaticamente a exigibilidade da multa, de modo que a Administração não pode executá-la até o julgamento final.",
+    "statement": "Um ministério federal contratou diretamente, por inexigibilidade de licitação, a empresa Alfa para prestar serviço técnico especializado. Durante a execução, Alfa descumpriu cláusula contratual, e a autoridade competente do ministério, depois de assegurada a defesa prévia, aplicou-lhe multa de R$ 40 mil. Alfa recorreu à própria autoridade que aplicou a multa, alegando desproporção do valor. A autoridade manteve a decisão e encaminhou o recurso ao ministro, que, ao julgá-lo, entendeu que o valor deveria ser maior. Alfa sustenta, ainda, que o simples recurso suspende a exigibilidade da penalidade.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA interposição do recurso suspende automaticamente a exigibilidade da multa, de modo que a Administração não pode executá-la até o julgamento final, independentemente de pedido ou de risco de prejuízo.",
     "correctAnswer": "E",
     "explanation": "Pela regra do art. 61, o recurso administrativo não tem efeito suspensivo automático, e a decisão continua produzindo efeitos. O efeito suspensivo é exceção, concedido quando houver justo receio de prejuízo de difícil ou incerta reparação, e não decorre da simples interposição.",
     "calibration": {
@@ -102,7 +102,8 @@
       "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada.",
+    "enunciadoAnterior": "A interposição do recurso suspende automaticamente a exigibilidade da multa, de modo que a Administração não pode executá-la até o julgamento final."
   },
   {
     "id": "cam-nov29l-recurso-04",

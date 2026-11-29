@@ -253,7 +253,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Na Câmara dos Deputados, o diretor-geral recebeu um e-mail que citava corretamente o número de um processo interno e o nome do secretário-geral, solicitando que ele confirmasse suas credenciais em uma página indicada. Em outro episódio, um servidor digitou corretamente o endereço oficial do órgão no navegador, mas foi levado a uma página idêntica, porém falsa, pois o arquivo hosts de seu computador havia sido alterado por um malware.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo segundo episódio, mesmo com a URL correta, a verificação do certificado HTTPS da página poderia permitir ao servidor perceber o desvio.",
+    "statement": "Na Câmara dos Deputados, o diretor-geral recebeu um e-mail que citava corretamente o número de um processo interno e o nome do secretário-geral, solicitando que ele confirmasse suas credenciais em uma página indicada. Em outro episódio, um servidor digitou corretamente o endereço oficial do órgão no navegador, mas foi levado a uma página idêntica, porém falsa, pois o arquivo hosts de seu computador havia sido alterado por um malware.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo segundo episódio, mesmo com a URL correta, a verificação do certificado HTTPS da página poderia permitir ao servidor perceber o desvio, embora essa conferência dependa de um cliente íntegro.",
     "correctAnswer": "C",
     "explanation": "No pharming, a URL exibida pode permanecer legítima, mas a página falsa dificilmente apresenta um certificado válido para o domínio oficial; a validação de HTTPS e do certificado pode denunciar o desvio, embora dependa da integridade do cliente e da cadeia de confiança. Se o invasor tivesse um certificado válido para o domínio, o alerta não ocorreria.",
     "calibration": {
@@ -261,7 +261,8 @@
       "caseId": "cam-nov29e-phishing"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "No segundo episódio, mesmo com a URL correta, a verificação do certificado HTTPS da página poderia permitir ao servidor perceber o desvio."
   },
   {
     "id": "cam-nov29e-phishing-04",
@@ -286,7 +287,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Na Câmara dos Deputados, o diretor-geral recebeu um e-mail que citava corretamente o número de um processo interno e o nome do secretário-geral, solicitando que ele confirmasse suas credenciais em uma página indicada. Em outro episódio, um servidor digitou corretamente o endereço oficial do órgão no navegador, mas foi levado a uma página idêntica, porém falsa, pois o arquivo hosts de seu computador havia sido alterado por um malware.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA alteração do arquivo hosts no computador do servidor compromete necessariamente todos os usuários que consultam o servidor DNS do órgão.",
+    "statement": "Na Câmara dos Deputados, o diretor-geral recebeu um e-mail que citava corretamente o número de um processo interno e o nome do secretário-geral, solicitando que ele confirmasse suas credenciais em uma página indicada. Em outro episódio, um servidor digitou corretamente o endereço oficial do órgão no navegador, mas foi levado a uma página idêntica, porém falsa, pois o arquivo hosts de seu computador havia sido alterado por um malware.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA alteração do arquivo hosts no computador do servidor compromete necessariamente todos os usuários que consultam o servidor DNS do órgão, pois o desvio de nomes afeta toda a rede.",
     "correctAnswer": "E",
     "explanation": "O arquivo hosts é local: sua alteração desvia o acesso apenas naquela máquina. Afetar todos os usuários de um resolvedor exige comprometer o servidor DNS, como no envenenamento de cache. A afirmação confunde o alcance de dois mecanismos de pharming. Se o invasor tivesse envenenado o cache do DNS do órgão, usuários desse resolvedor poderiam ser atingidos.",
     "calibration": {
@@ -294,6 +295,7 @@
       "caseId": "cam-nov29e-phishing"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A alteração do arquivo hosts no computador do servidor compromete necessariamente todos os usuários que consultam o servidor DNS do órgão."
   }
 ]

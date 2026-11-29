@@ -154,7 +154,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O superintendente de uma autarquia federal, por razões técnicas e territoriais, delegou por ato publicado em meio oficial duas competências a gerente regional vinculado a outro órgão, sem subordinação hierárquica ao superintendente: a decisão sobre pedidos individuais de autorização de funcionamento e o julgamento dos recursos administrativos contra multas. Em outra situação, avocou, sem justificativa e sem prazo, a competência que a lei atribuía exclusivamente a um coordenador subordinado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA delegação do julgamento dos recursos administrativos é válida, pois o gerente regional pode receber competências mesmo sem subordinação ao delegante.",
+    "statement": "O superintendente de uma autarquia federal, por razões técnicas e territoriais, delegou por ato publicado em meio oficial duas competências a gerente regional vinculado a outro órgão, sem subordinação hierárquica ao superintendente: a decisão sobre pedidos individuais de autorização de funcionamento e o julgamento dos recursos administrativos contra multas. Em outra situação, avocou, sem justificativa e sem prazo, a competência que a lei atribuía exclusivamente a um coordenador subordinado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA delegação do julgamento dos recursos administrativos é válida, pois o gerente regional pode receber competências do superintendente mesmo sem subordinação hierárquica ao delegante, por razões técnicas e territoriais.",
     "correctAnswer": "E",
     "explanation": "Delegar não exige hierarquia (Lei nº 9.784/1999, art. 12), mas o art. 13 proíbe delegar a decisão de recursos administrativos, a edição de atos normativos e as matérias de competência exclusiva. O gerente poderia receber os pedidos individuais; o julgamento dos recursos, não. A diferença está no objeto da competência, não no vínculo entre as autoridades.",
     "calibration": {
@@ -162,7 +162,8 @@
       "caseId": "cam-nov29c-deleg"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A delegação do julgamento dos recursos administrativos é válida, pois o gerente regional pode receber competências mesmo sem subordinação ao delegante."
   },
   {
     "id": "cam-nov29c-deleg-02",
@@ -220,7 +221,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O superintendente de uma autarquia federal, por razões técnicas e territoriais, delegou por ato publicado em meio oficial duas competências a gerente regional vinculado a outro órgão, sem subordinação hierárquica ao superintendente: a decisão sobre pedidos individuais de autorização de funcionamento e o julgamento dos recursos administrativos contra multas. Em outra situação, avocou, sem justificativa e sem prazo, a competência que a lei atribuía exclusivamente a um coordenador subordinado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA avocação foi legítima, pois o superintendente é hierarquicamente superior ao coordenador e pode atrair as competências dele quando entender conveniente.",
+    "statement": "O superintendente de uma autarquia federal, por razões técnicas e territoriais, delegou por ato publicado em meio oficial duas competências a gerente regional vinculado a outro órgão, sem subordinação hierárquica ao superintendente: a decisão sobre pedidos individuais de autorização de funcionamento e o julgamento dos recursos administrativos contra multas. Em outra situação, avocou, sem justificativa e sem prazo, a competência que a lei atribuía exclusivamente a um coordenador subordinado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA avocação foi legítima, pois o superintendente é hierarquicamente superior ao coordenador e pode atrair as competências dele, em caráter permanente, sempre que entender conveniente à Administração.",
     "correctAnswer": "E",
     "explanation": "A hierarquia é requisito, mas não o único. A avocação do art. 15 é excepcional, exige motivos relevantes devidamente justificados e é temporária, e não alcança competência exclusiva do subordinado. A chefia tentou uma avocação permanente, sem justificativa, de competência exclusiva. Se a autoridade justificasse motivo relevante, por tempo limitado, e a competência não fosse exclusiva, a avocação seria possível.",
     "calibration": {
@@ -228,7 +229,8 @@
       "caseId": "cam-nov29c-deleg"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A avocação foi legítima, pois o superintendente é hierarquicamente superior ao coordenador e pode atrair as competências dele quando entender conveniente."
   },
   {
     "id": "cam-nov29c-deleg-04",
@@ -286,7 +288,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nCarlos está impedido de atuar no processo e, se não comunicar o fato à autoridade competente, comete falta grave para efeitos disciplinares.",
+    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nCarlos está impedido de atuar no processo e, se não comunicar o fato à autoridade competente, comete falta grave para efeitos disciplinares, ainda que não favoreça o interessado.",
     "correctAnswer": "C",
     "explanation": "O servidor que litiga, judicial ou administrativamente, com o interessado está impedido (Lei nº 9.784/1999, art. 18, III). Deve comunicar o fato à autoridade competente e abster-se de atuar, e a omissão é falta grave para efeitos disciplinares (art. 19). O impedimento é objetivo: não depende de prova de que Carlos favoreceria alguém.",
     "calibration": {
@@ -294,7 +296,8 @@
       "caseId": "cam-nov29c-proc"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Carlos está impedido de atuar no processo e, se não comunicar o fato à autoridade competente, comete falta grave para efeitos disciplinares."
   },
   {
     "id": "cam-nov29c-proc-02",
@@ -353,7 +356,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO recurso do interessado contra o indeferimento da arguição de suspeição suspende o andamento do processo até o julgamento.",
+    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO recurso do interessado contra o indeferimento da arguição de suspeição suspende o andamento do processo administrativo até o julgamento, em razão da gravidade da alegação de parcialidade.",
     "correctAnswer": "E",
     "explanation": "O indeferimento da alegação de suspeição pode ser recorrido, mas sem efeito suspensivo (art. 21). O processo segue enquanto o recurso é analisado. A regra geral do art. 61 também é a ausência de efeito suspensivo. Se a lei dissesse o contrário, a conclusão mudaria, mas ela diz que o recurso não paralisa o processo.",
     "calibration": {
@@ -361,7 +364,8 @@
       "caseId": "cam-nov29c-proc"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "O recurso do interessado contra o indeferimento da arguição de suspeição suspende o andamento do processo até o julgamento."
   },
   {
     "id": "cam-nov29c-proc-04",
@@ -386,7 +390,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo julgamento do recurso, a autoridade pode agravar a multa, desde que cientifique o recorrente para que formule alegações antes da decisão final.",
+    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo julgamento do recurso, a autoridade pode agravar a multa, desde que cientifique previamente o recorrente para que formule alegações antes da decisão final, nos termos da Lei nº 9.784/1999.",
     "correctAnswer": "C",
     "explanation": "Ao decidir o recurso, o órgão pode confirmar, modificar, anular ou revogar a decisão, inclusive agravando a situação do recorrente, desde que o cientifique para manifestação (Lei nº 9.784/1999, art. 64). Pedir a redução da multa não impede a autoridade de aumentá-la, desde que respeite o contraditório. O recorrente tem o risco, mas também a chance de se defender.",
     "calibration": {
@@ -394,7 +398,8 @@
       "caseId": "cam-nov29c-proc"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "No julgamento do recurso, a autoridade pode agravar a multa, desde que cientifique o recorrente para que formule alegações antes da decisão final."
   },
   {
     "id": "cam-nov29c-proc-05",
@@ -419,7 +424,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPosteriormente, se surgissem fatos novos que justificassem a revisão do processo sancionador, a autoridade poderia aproveitá-la para elevar a multa já aplicada.",
+    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPosteriormente, se surgissem fatos novos que justificassem a revisão do processo sancionador, a autoridade poderia aproveitá-la para elevar a multa já aplicada, desde que ouvisse o interessado.",
     "correctAnswer": "E",
     "explanation": "A revisão do processo sancionador, a qualquer tempo e diante de fatos novos ou circunstâncias relevantes, serve para adequar a sanção, e dela não pode resultar agravamento (art. 65, parágrafo único). A piora é admitida no recurso (art. 64), com ciência prévia, mas vedada na revisão. Alteração que mudaria o julgamento: se a discussão fosse sobre o recurso e não a revisão.",
     "calibration": {
@@ -427,6 +432,7 @@
       "caseId": "cam-nov29c-proc"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Posteriormente, se surgissem fatos novos que justificassem a revisão do processo sancionador, a autoridade poderia aproveitá-la para elevar a multa já aplicada."
   }
 ]

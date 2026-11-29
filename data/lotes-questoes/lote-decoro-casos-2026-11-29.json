@@ -194,7 +194,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O Partido Alfa, representado no Congresso Nacional, apresentou à Mesa da Câmara dos Deputados representação contra o deputado Ivo, por ato incompatível com o decoro. O deputado foi intimado do início da apuração no Conselho de Ética. Em outro momento, durante a apreciação, na comissão a que pertence, de projeto que altera regras para todas as empresas de um setor econômico, Ivo, sócio de uma pequena empresa desse setor, votou sem qualquer manifestação prévia.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nIvo deve ser intimado apenas da decisão final do Conselho, pois a manifestação do representado se limita à fase de defesa.",
+    "statement": "O Partido Alfa, representado no Congresso Nacional, apresentou à Mesa da Câmara dos Deputados representação contra o deputado Ivo, por ato incompatível com o decoro. O deputado foi intimado do início da apuração no Conselho de Ética. Em outro momento, durante a apreciação, na comissão a que pertence, de projeto que altera regras para todas as empresas de um setor econômico, Ivo, sócio de uma pequena empresa desse setor, votou sem qualquer manifestação prévia.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nIvo deve ser intimado apenas da decisão final do Conselho de Ética, pois a manifestação do representado se limita à fase de defesa e não alcança as demais fases do processo.",
     "correctAnswer": "E",
     "explanation": "O deputado representado deve ser intimado de todos os atos praticados pelo Conselho e pode manifestar-se em todas as fases do processo (art. 9º, § 5º). Limitar a intimação à decisão final suprimiria o contraditório. Se a norma previsse apenas a intimação final, a afirmação seria verdadeira, mas não é o caso.",
     "calibration": {
@@ -203,7 +203,8 @@
       "revisaDeItensCurtos": "cam-decoro-dificil-2026-exp*"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Ivo deve ser intimado apenas da decisão final do Conselho, pois a manifestação do representado se limita à fase de defesa."
   },
   {
     "id": "cam-nov29d-rito-03",

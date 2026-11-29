@@ -125,7 +125,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Ao final do segundo bimestre, verificou-se que a realização da receita poderá não comportar o cumprimento das metas de resultado primário do Anexo de Metas Fiscais. Dois órgãos do Poder Executivo, A e B, tiveram os empenhos limitados em R$ 6 milhões e R$ 12 milhões, respectivamente. Depois, a arrecadação melhorou e permitiu recompor R$ 9 milhões do total limitado. O Poder Judiciário, por sua vez, deixou de limitar seus próprios empenhos no prazo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA limitação de empenho do art. 9º alcança também as despesas com o serviço da dívida do órgão B.",
+    "statement": "Ao final do segundo bimestre, verificou-se que a realização da receita poderá não comportar o cumprimento das metas de resultado primário do Anexo de Metas Fiscais. Dois órgãos do Poder Executivo, A e B, tiveram os empenhos limitados em R$ 6 milhões e R$ 12 milhões, respectivamente. Depois, a arrecadação melhorou e permitiu recompor R$ 9 milhões do total limitado. O Poder Judiciário, por sua vez, deixou de limitar seus próprios empenhos no prazo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA limitação de empenho prevista no art. 9º da LRF alcança também as despesas com o serviço da dívida do órgão B, por se tratar de despesas obrigatórias, e não discricionárias.",
     "correctAnswer": "E",
     "explanation": "O § 2º do art. 9º ressalva da limitação as obrigações constitucionais e legais, incluindo o serviço da dívida, além das ressalvadas pela LDO. Estar protegido da limitação não dispensa empenho regular nem controle. Se a despesa fosse discricionária, sem ressalva, poderia ser limitada.",
     "calibration": {
@@ -133,7 +133,8 @@
       "caseId": "cam-nov29h-contingenciamento"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A limitação de empenho do art. 9º alcança também as despesas com o serviço da dívida do órgão B."
   },
   {
     "id": "cam-nov29h-contingenciamento-05",
@@ -193,7 +194,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em 31 de dezembro, um órgão federal tinha as seguintes despesas empenhadas e ainda não pagas: R$ 70 mil já liquidadas; R$ 40 mil de bens ainda não entregues; e R$ 20 mil de serviço já prestado, mas com a documentação de liquidação ainda incompleta. Havia condições legais para a inscrição em restos a pagar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs R$ 70 mil, empenhados e liquidados, mas não pagos até 31 de dezembro, são restos a pagar processados.",
+    "statement": "Em 31 de dezembro, um órgão federal tinha as seguintes despesas empenhadas e ainda não pagas: R$ 70 mil já liquidadas; R$ 40 mil de bens ainda não entregues; e R$ 20 mil de serviço já prestado, mas com a documentação de liquidação ainda incompleta. Havia condições legais para a inscrição em restos a pagar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs R$ 70 mil, empenhados e liquidados, mas não pagos até 31 de dezembro, são restos a pagar processados, restando pendente apenas o estágio do pagamento.",
     "correctAnswer": "C",
     "explanation": "Restos a pagar são as despesas empenhadas e não pagas até 31 de dezembro (Lei nº 4.320/1964, art. 36). Se já liquidadas, são processados, e resta o pagamento. Se o empenho não tivesse sido liquidado, seriam não processados.",
     "calibration": {
@@ -201,7 +202,8 @@
       "caseId": "cam-nov29h-restos"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Os R$ 70 mil, empenhados e liquidados, mas não pagos até 31 de dezembro, são restos a pagar processados."
   },
   {
     "id": "cam-nov29h-restos-02",
@@ -227,7 +229,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em 31 de dezembro, um órgão federal tinha as seguintes despesas empenhadas e ainda não pagas: R$ 70 mil já liquidadas; R$ 40 mil de bens ainda não entregues; e R$ 20 mil de serviço já prestado, mas com a documentação de liquidação ainda incompleta. Havia condições legais para a inscrição em restos a pagar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs R$ 40 mil de bens ainda não entregues não podem ser inscritos em restos a pagar, pois estes pressupõem despesa já liquidada.",
+    "statement": "Em 31 de dezembro, um órgão federal tinha as seguintes despesas empenhadas e ainda não pagas: R$ 70 mil já liquidadas; R$ 40 mil de bens ainda não entregues; e R$ 20 mil de serviço já prestado, mas com a documentação de liquidação ainda incompleta. Havia condições legais para a inscrição em restos a pagar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs R$ 40 mil de bens ainda não entregues não podem ser inscritos em restos a pagar, pois estes pressupõem despesa já liquidada, e sim lançados novamente como despesa do exercício seguinte.",
     "correctAnswer": "E",
     "explanation": "Restos a pagar pressupõem empenho, e não liquidação: as despesas empenhadas e não liquidadas são restos a pagar não processados. A expressão não processado não significa ausência de empenho, e sim ausência de liquidação. A afirmação confunde os dois tipos.",
     "calibration": {
@@ -235,7 +237,8 @@
       "caseId": "cam-nov29h-restos"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Os R$ 40 mil de bens ainda não entregues não podem ser inscritos em restos a pagar, pois estes pressupõem despesa já liquidada."
   },
   {
     "id": "cam-nov29h-restos-03",
@@ -261,7 +264,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em 31 de dezembro, um órgão federal tinha as seguintes despesas empenhadas e ainda não pagas: R$ 70 mil já liquidadas; R$ 40 mil de bens ainda não entregues; e R$ 20 mil de serviço já prestado, mas com a documentação de liquidação ainda incompleta. Havia condições legais para a inscrição em restos a pagar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs R$ 20 mil de serviço já prestado, com liquidação incompleta, são restos a pagar não processados na situação de em liquidação.",
+    "statement": "Em 31 de dezembro, um órgão federal tinha as seguintes despesas empenhadas e ainda não pagas: R$ 70 mil já liquidadas; R$ 40 mil de bens ainda não entregues; e R$ 20 mil de serviço já prestado, mas com a documentação de liquidação ainda incompleta. Havia condições legais para a inscrição em restos a pagar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs R$ 20 mil de serviço já prestado, com liquidação incompleta, são restos a pagar não processados na situação de em liquidação, porque o fato gerador ocorreu e falta a conferência formal.",
     "correctAnswer": "C",
     "explanation": "No RP não processado em liquidação, a entrega ou o serviço já aconteceu (fato gerador), mas a conferência formal não terminou. No a liquidar, falta o próprio fato gerador, como os bens não entregues. Ambos continuam não processados até a liquidação.",
     "calibration": {
@@ -269,7 +272,8 @@
       "caseId": "cam-nov29h-restos"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Os R$ 20 mil de serviço já prestado, com liquidação incompleta, são restos a pagar não processados na situação de em liquidação."
   },
   {
     "id": "cam-nov29h-restos-04",
@@ -363,7 +367,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em dezembro de 2026, uma unidade recebeu um serviço, mas só reconheceu formalmente a obrigação em fevereiro de 2027, sem que houvesse restos a pagar válidos que a sustentassem. Em outra unidade, um servidor precisou de adiantamento para uma despesa eventual de pronto pagamento, que não podia seguir o fluxo ordinário.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe houvesse empenho válido inscrito em restos a pagar, o pagamento da obrigação exigiria novo empenho ordinário no orçamento de 2027.",
+    "statement": "Em dezembro de 2026, uma unidade recebeu um serviço, mas só reconheceu formalmente a obrigação em fevereiro de 2027, sem que houvesse restos a pagar válidos que a sustentassem. Em outra unidade, um servidor precisou de adiantamento para uma despesa eventual de pronto pagamento, que não podia seguir o fluxo ordinário.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe houvesse empenho válido inscrito em restos a pagar, o pagamento da obrigação exigiria novo empenho ordinário, à conta da dotação do orçamento de 2027, e não a execução dos restos a pagar.",
     "correctAnswer": "E",
     "explanation": "Havendo empenho válido inscrito em RP, a liquidação e o pagamento seguem a execução de restos a pagar, sem novo empenho ordinário no orçamento atual. O exercício de origem fica vinculado ao empenho original. O novo empenho do ano atual é característica do tratamento da DEA.",
     "calibration": {
@@ -371,7 +375,8 @@
       "caseId": "cam-nov29h-dea"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Se houvesse empenho válido inscrito em restos a pagar, o pagamento da obrigação exigiria novo empenho ordinário no orçamento de 2027."
   },
   {
     "id": "cam-nov29h-dea-03",

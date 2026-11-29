@@ -121,7 +121,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Um projeto de lei ordinária aprovado pelas duas Casas foi recebido pelo Presidente da República, que, dentro do prazo constitucional, vetou integralmente o art. 4º, por considerá-lo contrário ao interesse público, e sancionou os demais dispositivos. O Presidente comunicou os motivos do veto ao Presidente do Senado Federal no prazo legal. Na sessão conjunta do Congresso Nacional, 270 deputados e 38 senadores votaram pela rejeição do veto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nRejeitado o veto, o art. 4º deveria ser promulgado diretamente pelo Presidente do Senado Federal, no prazo de quarenta e oito horas.",
+    "statement": "Um projeto de lei ordinária aprovado pelas duas Casas foi recebido pelo Presidente da República, que, dentro do prazo constitucional, vetou integralmente o art. 4º, por considerá-lo contrário ao interesse público, e sancionou os demais dispositivos. O Presidente comunicou os motivos do veto ao Presidente do Senado Federal no prazo legal. Na sessão conjunta do Congresso Nacional, 270 deputados e 38 senadores votaram pela rejeição do veto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nRejeitado o veto, o art. 4º deveria ser promulgado diretamente pelo Presidente do Senado Federal, no prazo de quarenta e oito horas, sem passar pelo Presidente da República.",
     "correctAnswer": "E",
     "explanation": "Após a rejeição do veto, o trecho restabelecido é enviado ao Presidente da República, que tem 48 horas para promulgar. Somente se ele não o fizer o Presidente do Senado tem igual prazo, e, na omissão deste, o Vice-Presidente do Senado (art. 66, § 7º). A afirmação inverte a ordem dos promulgadores. Se fosse PEC, a promulgação seria das Mesas da Câmara e do Senado.",
     "calibration": {
@@ -129,7 +129,8 @@
       "caseId": "cam-nov29-veto"
     },
     "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino.",
+    "enunciadoAnterior": "Rejeitado o veto, o art. 4º deveria ser promulgado diretamente pelo Presidente do Senado Federal, no prazo de quarenta e oito horas."
   },
   {
     "id": "cam-nov29-censura-01",
@@ -188,7 +189,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O deputado federal Ricardo ofendeu gravemente uma colega durante reunião de comissão, e o presidente do colegiado lhe aplicou censura verbal. Meses depois, em nova reunião de comissão, Ricardo reincidiu em conduta punível com censura verbal. O presidente da comissão solicitou a aplicação de censura escrita, e a Mesa da Câmara dos Deputados, depois de assegurar a defesa, aplicou-a.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA censura escrita por reincidência poderia ter sido aplicada pelo próprio presidente da comissão, que a solicitou, dispensada a atuação da Mesa.",
+    "statement": "O deputado federal Ricardo ofendeu gravemente uma colega durante reunião de comissão, e o presidente do colegiado lhe aplicou censura verbal. Meses depois, em nova reunião de comissão, Ricardo reincidiu em conduta punível com censura verbal. O presidente da comissão solicitou a aplicação de censura escrita, e a Mesa da Câmara dos Deputados, depois de assegurar a defesa, aplicou-a.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA censura escrita por reincidência poderia ter sido aplicada pelo próprio presidente da comissão, que a solicitou, dispensada a atuação da Mesa da Câmara dos Deputados e a defesa do deputado.",
     "correctAnswer": "E",
     "explanation": "A reincidência em hipótese de censura verbal pode fundamentar censura escrita, mas por solicitação do presidente da Câmara ou da comissão: quem solicita não decide. A censura escrita é aplicada pela Mesa, com defesa em 5 dias úteis e recurso ao Plenário da Câmara em 2 dias úteis (art. 12). Alteração que mudaria o gabarito: dizer que o presidente solicita e a Mesa aplica.",
     "calibration": {
@@ -196,7 +197,8 @@
       "caseId": "cam-nov29-censura"
     },
     "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino.",
+    "enunciadoAnterior": "A censura escrita por reincidência poderia ter sido aplicada pelo próprio presidente da comissão, que a solicitou, dispensada a atuação da Mesa."
   },
   {
     "id": "cam-nov29-censura-03",
@@ -221,7 +223,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O deputado federal Ricardo ofendeu gravemente uma colega durante reunião de comissão, e o presidente do colegiado lhe aplicou censura verbal. Meses depois, em nova reunião de comissão, Ricardo reincidiu em conduta punível com censura verbal. O presidente da comissão solicitou a aplicação de censura escrita, e a Mesa da Câmara dos Deputados, depois de assegurar a defesa, aplicou-a.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEm razão da censura escrita recebida, Ricardo ficaria impedido de integrar o Conselho de Ética e Decoro Parlamentar na legislatura.",
+    "statement": "O deputado federal Ricardo ofendeu gravemente uma colega durante reunião de comissão, e o presidente do colegiado lhe aplicou censura verbal. Meses depois, em nova reunião de comissão, Ricardo reincidiu em conduta punível com censura verbal. O presidente da comissão solicitou a aplicação de censura escrita, e a Mesa da Câmara dos Deputados, depois de assegurar a defesa, aplicou-a.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEm razão da censura escrita recebida, Ricardo ficaria impedido de integrar o Conselho de Ética e Decoro Parlamentar na legislatura, assim como ocorre com quem sofre suspensão do mandato.",
     "correctAnswer": "E",
     "explanation": "O impedimento de compor o Conselho (art. 7º, § 2º, II) decorre de penalidade de suspensão de prerrogativas ou de suspensão do exercício do mandato, não de censura isolada. A censura é sanção mais branda e não suspende mandato nem prerrogativas. Contraexemplo: um deputado que tenha sofrido suspensão de prerrogativas na legislatura ficaria impedido.",
     "calibration": {
@@ -229,7 +231,8 @@
       "caseId": "cam-nov29-censura"
     },
     "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino.",
+    "enunciadoAnterior": "Em razão da censura escrita recebida, Ricardo ficaria impedido de integrar o Conselho de Ética e Decoro Parlamentar na legislatura."
   },
   {
     "id": "cam-nov29-censura-04",
@@ -288,7 +291,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O Conselho de Ética e Decoro Parlamentar concluiu pela procedência de representação contra o deputado Paulo e propôs ao Plenário da Câmara dos Deputados a suspensão do exercício do seu mandato por noventa dias. O processo seguiu o rito do art. 14 do Código de Ética.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a suspensão proposta não supera cento e vinte dias, não haveria convocação de suplente durante o seu cumprimento.",
+    "statement": "O Conselho de Ética e Decoro Parlamentar concluiu pela procedência de representação contra o deputado Paulo e propôs ao Plenário da Câmara dos Deputados a suspensão do exercício do seu mandato por noventa dias. O processo seguiu o rito do art. 14 do Código de Ética.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a suspensão proposta não supera cento e vinte dias, não haveria convocação de suplente durante o seu cumprimento, conforme o Código de Ética e Decoro Parlamentar da Câmara.",
     "correctAnswer": "C",
     "explanation": "A suspensão do exercício do mandato pode chegar a 6 meses, mas o suplente só é convocado se ela superar 120 dias, imediatamente após a publicação da resolução (art. 14, § 2º). Noventa dias não alcançam esse marco. Variação: com cinco meses de suspensão, o suplente seria convocado.",
     "calibration": {
@@ -296,7 +299,8 @@
       "caseId": "cam-nov29-suspensao"
     },
     "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino.",
+    "enunciadoAnterior": "Como a suspensão proposta não supera cento e vinte dias, não haveria convocação de suplente durante o seu cumprimento."
   },
   {
     "id": "cam-nov29-suspensao-02",
@@ -422,7 +426,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "A Lei Orçamentária Anual (LOA) da União para o exercício corrente fixou R$ 300 mil para a ação A, cuja execução exige agora R$ 400 mil. Para a ação B, planejável desde o início do ano, mas esquecida na proposta orçamentária, não há dotação específica. Surgiu, ainda, uma despesa imprevisível e urgente decorrente de calamidade pública.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO reforço de R$ 100 mil para a ação A, que já tem dotação específica insuficiente, enquadra-se como crédito suplementar.",
+    "statement": "A Lei Orçamentária Anual (LOA) da União para o exercício corrente fixou R$ 300 mil para a ação A, cuja execução exige agora R$ 400 mil. Para a ação B, planejável desde o início do ano, mas esquecida na proposta orçamentária, não há dotação específica. Surgiu, ainda, uma despesa imprevisível e urgente decorrente de calamidade pública.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO reforço de R$ 100 mil para a ação A, que já tem dotação específica, mas insuficiente, enquadra-se como crédito suplementar, e não como crédito especial.",
     "correctAnswer": "C",
     "explanation": "Crédito suplementar reforça dotação que já existe, mas é insuficiente. A ação A já tem R$ 300 mil na LOA e falta valor, o que a identifica como suplementar. Seria especial se a ação não tivesse dotação específica. Ainda é preciso autorização legislativa e indicação de recursos (CF, art. 167, V).",
     "calibration": {
@@ -430,7 +434,8 @@
       "caseId": "cam-nov29-credito"
     },
     "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino.",
+    "enunciadoAnterior": "O reforço de R$ 100 mil para a ação A, que já tem dotação específica insuficiente, enquadra-se como crédito suplementar."
   },
   {
     "id": "cam-nov29-credito-02",
@@ -455,7 +460,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "A Lei Orçamentária Anual (LOA) da União para o exercício corrente fixou R$ 300 mil para a ação A, cuja execução exige agora R$ 400 mil. Para a ação B, planejável desde o início do ano, mas esquecida na proposta orçamentária, não há dotação específica. Surgiu, ainda, uma despesa imprevisível e urgente decorrente de calamidade pública.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara a ação B, por não haver dotação específica e a despesa ter sido omitida na proposta, o crédito adequado é o extraordinário.",
+    "statement": "A Lei Orçamentária Anual (LOA) da União para o exercício corrente fixou R$ 300 mil para a ação A, cuja execução exige agora R$ 400 mil. Para a ação B, planejável desde o início do ano, mas esquecida na proposta orçamentária, não há dotação específica. Surgiu, ainda, uma despesa imprevisível e urgente decorrente de calamidade pública.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara a ação B, por não haver dotação específica e a despesa ter sido apenas omitida na proposta orçamentária, embora previsível, o crédito adequado é o extraordinário.",
     "correctAnswer": "E",
     "explanation": "A ausência de dotação não prova imprevisibilidade e urgência. Despesa previsível e simplesmente esquecida exige crédito especial. O extraordinário é restrito a despesa imprevisível e urgente, como guerra, comoção interna ou calamidade pública (art. 167, § 3º), o que descreve a despesa da calamidade, não a ação B.",
     "calibration": {
@@ -463,7 +468,8 @@
       "caseId": "cam-nov29-credito"
     },
     "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino.",
+    "enunciadoAnterior": "Para a ação B, por não haver dotação específica e a despesa ter sido omitida na proposta, o crédito adequado é o extraordinário."
   },
   {
     "id": "cam-nov29-credito-03",
@@ -589,7 +595,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "A União autorizou em outubro um crédito especial, do qual sobrou saldo ao fim do exercício. Havia também um crédito suplementar autorizado em novembro, igualmente com saldo, e um crédito especial autorizado em maio, com saldo remanescente. O Poder Executivo encaminhou ao Congresso Nacional um projeto de lei (PLN) para abrir outro crédito especial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPor ter sido autorizado nos últimos quatro meses, o crédito suplementar de novembro também poderia ser reaberto no exercício seguinte.",
+    "statement": "A União autorizou em outubro um crédito especial, do qual sobrou saldo ao fim do exercício. Havia também um crédito suplementar autorizado em novembro, igualmente com saldo, e um crédito especial autorizado em maio, com saldo remanescente. O Poder Executivo encaminhou ao Congresso Nacional um projeto de lei (PLN) para abrir outro crédito especial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPor ter sido autorizado nos últimos quatro meses do exercício, o crédito suplementar de novembro também poderia ser reaberto no exercício seguinte, nos limites do saldo.",
     "correctAnswer": "E",
     "explanation": "A exceção do art. 167, § 2º, alcança apenas créditos especiais e extraordinários. Os suplementares não estão incluídos, ainda que autorizados nos últimos quatro meses. A banca troca a espécie para obter assertiva parcialmente verdadeira. Alteração: se o crédito de novembro fosse especial, estaria certo.",
     "calibration": {
@@ -597,7 +603,8 @@
       "caseId": "cam-nov29-reabertura"
     },
     "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino.",
+    "enunciadoAnterior": "Por ter sido autorizado nos últimos quatro meses, o crédito suplementar de novembro também poderia ser reaberto no exercício seguinte."
   },
   {
     "id": "cam-nov29-reabertura-03",

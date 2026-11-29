@@ -253,7 +253,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Uma comissão parlamentar de inquérito da Câmara dos Deputados foi criada com o apoio de um terço dos membros, para apurar fato determinado e por prazo certo. O colegiado investiga o desvio de recursos de um contrato público e pretende alcançar dados de uma empresa contratada e de seu sócio, convocado a depor na condição de investigado, o qual não compareceu à reunião para a qual foi regularmente intimado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nDiante da gravidade do desvio, a comissão pode determinar, por deliberação própria, a busca e apreensão de documentos na residência do sócio investigado.",
+    "statement": "Uma comissão parlamentar de inquérito da Câmara dos Deputados foi criada com o apoio de um terço dos membros, para apurar fato determinado e por prazo certo. O colegiado investiga o desvio de recursos de um contrato público e pretende alcançar dados de uma empresa contratada e de seu sócio, convocado a depor na condição de investigado, o qual não compareceu à reunião para a qual foi regularmente intimado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nDiante da gravidade do desvio, a comissão pode determinar, por deliberação própria do colegiado, a busca e apreensão de documentos na residência do sócio investigado, por deter poderes de autoridade judicial.",
     "correctAnswer": "E",
     "explanation": "A CPI tem poderes de investigação próprios das autoridades judiciais, mas a busca em residência é protegida pela inviolabilidade do domicílio (CF, art. 5º, XI) e integra a reserva de jurisdição: depende de ordem judicial, e a gravidade do fato não a dispensa. A CPI pode requisitar documentos de órgãos públicos e determinar a quebra de certos sigilos. Alteração que mudaria o julgamento: se a CPI pedisse a ordem ao juiz competente.",
     "calibration": {
@@ -261,7 +261,8 @@
       "caseId": "cam-nov29b-cpi"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Diante da gravidade do desvio, a comissão pode determinar, por deliberação própria, a busca e apreensão de documentos na residência do sócio investigado."
   },
   {
     "id": "cam-nov29b-cpi-04",
@@ -286,7 +287,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Uma comissão parlamentar de inquérito da Câmara dos Deputados foi criada com o apoio de um terço dos membros, para apurar fato determinado e por prazo certo. O colegiado investiga o desvio de recursos de um contrato público e pretende alcançar dados de uma empresa contratada e de seu sócio, convocado a depor na condição de investigado, o qual não compareceu à reunião para a qual foi regularmente intimado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA comissão não pode determinar, por decisão própria, a condução coercitiva do sócio investigado que faltou à reunião, para ser interrogado.",
+    "statement": "Uma comissão parlamentar de inquérito da Câmara dos Deputados foi criada com o apoio de um terço dos membros, para apurar fato determinado e por prazo certo. O colegiado investiga o desvio de recursos de um contrato público e pretende alcançar dados de uma empresa contratada e de seu sócio, convocado a depor na condição de investigado, o qual não compareceu à reunião para a qual foi regularmente intimado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA comissão não pode determinar, por decisão própria, a condução coercitiva do sócio investigado que faltou à reunião, para ser interrogado, mesmo que ele tenha sido regularmente intimado.",
     "correctAnswer": "C",
     "explanation": "Nas ADPFs 395 e 444, o STF declarou incompatível com a Constituição a condução coercitiva de investigado ou réu para interrogatório, que viola o direito ao silêncio e a não autoincriminação. A situação do investigado é diferente da de uma testemunha regularmente intimada, cuja condução depende de requisitos legais. Como o sócio é investigado, a CPI não pode forçá-lo a comparecer. Se ele fosse testemunha, a conclusão seria outra.",
     "calibration": {
@@ -294,7 +295,8 @@
       "caseId": "cam-nov29b-cpi"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A comissão não pode determinar, por decisão própria, a condução coercitiva do sócio investigado que faltou à reunião, para ser interrogado."
   },
   {
     "id": "cam-nov29b-orc-01",

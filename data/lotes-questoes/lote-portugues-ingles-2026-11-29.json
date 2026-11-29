@@ -264,7 +264,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nSeria gramaticalmente correto reescrever o primeiro período como “Despite the committee faced severe political disagreements, the members reached a bipartisan consensus”.",
+    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nSeria gramaticalmente correto reescrever o primeiro período como “Despite the committee faced severe political disagreements, the members reached a bipartisan consensus”, mantendo o valor concessivo.",
     "correctAnswer": "E",
     "explanation": "Despite exige sintagma nominal ou gerúndio e não admite oração finita introduzida diretamente por verbo conjugado, a menos que venha com the fact that. Assim, “Despite the committee faced” é erro de regência sintática; seria correto “Despite the fact that the committee faced”.",
     "calibration": {
@@ -272,7 +272,8 @@
       "caseId": "cam-nov29g-connectors"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Seria gramaticalmente correto reescrever o primeiro período como “Despite the committee faced severe political disagreements, the members reached a bipartisan consensus”."
   },
   {
     "id": "cam-nov29g-connectors-03",
@@ -298,7 +299,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nNo segundo período, “since” introduz a causa da publicação tardia do relatório e poderia ser substituído por “because” sem alterar o sentido.",
+    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nNo segundo período, “since” introduz a causa da publicação tardia do relatório e poderia ser substituído por “because” sem alterar o sentido, pois indica o motivo e não o tempo.",
     "correctAnswer": "C",
     "explanation": "Since, na oração em que introduz o motivo (several amendments had to be reviewed), tem valor causal e equivale a because. A afirmação é correta para esse uso. Se since indicasse tempo (desde), a troca por because mudaria o sentido.",
     "calibration": {
@@ -306,7 +307,8 @@
       "caseId": "cam-nov29g-connectors"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "No segundo período, “since” introduz a causa da publicação tardia do relatório e poderia ser substituído por “because” sem alterar o sentido."
   },
   {
     "id": "cam-nov29g-connectors-04",
@@ -367,7 +369,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nSubstituir “Although” por “Whereas” no início do texto manteria o valor concessivo, pois ambos os conectores expressam o mesmo tipo de relação lógica.",
+    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nSubstituir “Although” por “Whereas” no início do texto manteria o valor concessivo, pois ambos os conectores expressam o mesmo tipo de relação lógica entre as duas orações do período.",
     "correctAnswer": "E",
     "explanation": "Whereas expressa oposição simples, que confronta duas realidades paralelas, sem frustração de expectativa. Although expressa concessão: o fato apresentado não impede a conclusão da oração principal. A troca altera a relação lógica, ainda que ambos sugiram algum contraste.",
     "calibration": {
@@ -375,7 +377,8 @@
       "caseId": "cam-nov29g-connectors"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Substituir “Although” por “Whereas” no início do texto manteria o valor concessivo, pois ambos os conectores expressam o mesmo tipo de relação lógica."
   },
   {
     "id": "cam-nov29g-connectors-06",
@@ -401,7 +404,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nSegundo o texto, a necessidade de revisar diversas emendas foi o motivo de o relatório final ter sido publicado depois do prazo planejado.",
+    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nSegundo o texto, a necessidade de revisar diversas emendas foi o motivo de o relatório final ter sido publicado depois do prazo planejado, e não as divergências políticas da comissão.",
     "correctAnswer": "C",
     "explanation": "O texto afirma que o relatório foi publicado later than planned, since several amendments had to be reviewed. A conjunção since indica o motivo. Se o texto atribuísse o atraso a divergências políticas, a afirmação seria falsa.",
     "calibration": {
@@ -409,6 +412,7 @@
       "caseId": "cam-nov29g-connectors"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Segundo o texto, a necessidade de revisar diversas emendas foi o motivo de o relatório final ter sido publicado depois do prazo planejado."
   }
 ]

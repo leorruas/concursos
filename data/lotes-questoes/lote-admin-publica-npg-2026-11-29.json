@@ -160,7 +160,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "A Câmara dos Deputados e três outros órgãos formaram uma rede para ampliar o acesso à informação legislativa: cada um controla dados, infraestrutura ou conhecimento diferentes, e o resultado depende da combinação desses recursos. Um dos órgãos assumiu a coordenação principal da rede, e um dos participantes sustenta que a rede dispensa as regras de competência e prestação de contas de cada instituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a rede reúne diversos participantes, a ampla participação garante, por si só, a representatividade e afasta o risco de captura.",
+    "statement": "A Câmara dos Deputados e três outros órgãos formaram uma rede para ampliar o acesso à informação legislativa: cada um controla dados, infraestrutura ou conhecimento diferentes, e o resultado depende da combinação desses recursos. Um dos órgãos assumiu a coordenação principal da rede, e um dos participantes sustenta que a rede dispensa as regras de competência e prestação de contas de cada instituição.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a rede reúne diversos participantes de organizações diferentes, a ampla participação garante, por si só, a representatividade e afasta o risco de captura da pauta por alguns atores.",
     "correctAnswer": "E",
     "explanation": "Participação ampla não garante representatividade: é preciso observar quem ficou de fora, quem controla a pauta, quais grupos têm voz efetiva e quais interesses podem gerar captura. Cooperação pode melhorar resultados, mas demonstrar impacto exige evidência que considere explicações alternativas.",
     "calibration": {
@@ -168,7 +168,8 @@
       "caseId": "cam-nov29j-npg"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Como a rede reúne diversos participantes, a ampla participação garante, por si só, a representatividade e afasta o risco de captura."
   },
   {
     "id": "cam-nov29j-npg-06",

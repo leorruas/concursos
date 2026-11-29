@@ -58,7 +58,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "No País X, o presidente, eleito pelo Parlamento para mandato fixo de cinco anos, exerce as chefias de Estado e de governo e nomeia e exonera os ministros. O Parlamento não pode derrubá-lo por voto político de desconfiança, mas pode alterar as propostas do Executivo e fiscalizar os ministros. No País Y, o rei é chefe de Estado, e o primeiro-ministro, chefe de governo, depende da confiança do Parlamento para permanecer no cargo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO fato de o Parlamento do País X alterar as propostas do Executivo e fiscalizar os ministros não converte o arranjo em parlamentarismo.",
+    "statement": "No País X, o presidente, eleito pelo Parlamento para mandato fixo de cinco anos, exerce as chefias de Estado e de governo e nomeia e exonera os ministros. O Parlamento não pode derrubá-lo por voto político de desconfiança, mas pode alterar as propostas do Executivo e fiscalizar os ministros. No País Y, o rei é chefe de Estado, e o primeiro-ministro, chefe de governo, depende da confiança do Parlamento para permanecer no cargo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO fato de o Parlamento do País X alterar as propostas do Executivo e fiscalizar os ministros não converte o arranjo em parlamentarismo, pois o governo não depende da confiança legislativa para permanecer.",
     "correctAnswer": "C",
     "explanation": "Presidencialismo não é ausência de cooperação: o Legislativo pode votar, alterar proposições e fiscalizar ministros sem que o governo dependa de sua confiança para sobreviver. O critério do parlamentarismo é a dependência do gabinete da confiança legislativa. Se o Parlamento pudesse destituir o governo por perda de confiança, o quadro seria outro.",
     "calibration": {
@@ -66,7 +66,8 @@
       "caseId": "cam-nov29f-sistemas"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "O fato de o Parlamento do País X alterar as propostas do Executivo e fiscalizar os ministros não converte o arranjo em parlamentarismo."
   },
   {
     "id": "cam-nov29f-sistemas-03",
@@ -92,7 +93,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "No País X, o presidente, eleito pelo Parlamento para mandato fixo de cinco anos, exerce as chefias de Estado e de governo e nomeia e exonera os ministros. O Parlamento não pode derrubá-lo por voto político de desconfiança, mas pode alterar as propostas do Executivo e fiscalizar os ministros. No País Y, o rei é chefe de Estado, e o primeiro-ministro, chefe de governo, depende da confiança do Parlamento para permanecer no cargo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA monarquia do País Y não é, por si só, incompatível com um sistema parlamentarista nem com um regime democrático.",
+    "statement": "No País X, o presidente, eleito pelo Parlamento para mandato fixo de cinco anos, exerce as chefias de Estado e de governo e nomeia e exonera os ministros. O Parlamento não pode derrubá-lo por voto político de desconfiança, mas pode alterar as propostas do Executivo e fiscalizar os ministros. No País Y, o rei é chefe de Estado, e o primeiro-ministro, chefe de governo, depende da confiança do Parlamento para permanecer no cargo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA monarquia do País Y não é, por si só, incompatível com um sistema parlamentarista nem com um regime democrático, pois forma de governo, sistema de governo e regime político são dimensões distintas.",
     "correctAnswer": "C",
     "explanation": "Forma de governo (monarquia ou república), sistema de governo (parlamentarismo ou presidencialismo) e regime político (democracia ou autoritarismo) são dimensões diferentes. Uma monarquia parlamentar pode ser democrática, como Y: o rei é chefe de Estado, e o primeiro-ministro responde ao Parlamento. A confusão provável é associar monarquia a autoritarismo ou república a presidencialismo.",
     "calibration": {
@@ -100,7 +101,8 @@
       "caseId": "cam-nov29f-sistemas"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A monarquia do País Y não é, por si só, incompatível com um sistema parlamentarista nem com um regime democrático."
   },
   {
     "id": "cam-nov29f-sistemas-04",
@@ -194,7 +196,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Um órgão federal instituiu comitê de governança. A alta administração definiu como prioridade tornar acessível o portal de serviços, uma equipe técnica organizou os testes e corrigiu a navegação, e indicadores mostraram que parte do público continua excluída, o que levou a direção a redefinir prioridades e a cobrar a correção. O órgão conta com forte apoio parlamentar para aprovar suas políticas, e o comitê discutiu a ordem em que aplicaria as diretrizes do art. 4º do Decreto nº 9.203/2017.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a equipe concluiu todas as tarefas do plano de acessibilidade, está comprovado que o portal gerou valor público para os cidadãos.",
+    "statement": "Um órgão federal instituiu comitê de governança. A alta administração definiu como prioridade tornar acessível o portal de serviços, uma equipe técnica organizou os testes e corrigiu a navegação, e indicadores mostraram que parte do público continua excluída, o que levou a direção a redefinir prioridades e a cobrar a correção. O órgão conta com forte apoio parlamentar para aprovar suas políticas, e o comitê discutiu a ordem em que aplicaria as diretrizes do art. 4º do Decreto nº 9.203/2017.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a equipe concluiu todas as tarefas do plano de acessibilidade, está comprovado que o portal gerou valor público para os cidadãos, ainda que os indicadores mostrem parte do público excluída.",
     "correctAnswer": "E",
     "explanation": "Valor público pergunta que benefício foi gerado, para quem e com que efeito (Decreto nº 9.203/2017, art. 2º, II). Tarefas concluídas são entregas, e os indicadores mostram que parte do público segue excluída. Medir tarefas, isoladamente, não prova benefício à população. Se os indicadores mostrassem o acesso efetivo do público-alvo, a conclusão seria diferente.",
     "calibration": {
@@ -202,7 +204,8 @@
       "caseId": "cam-nov29f-governanca"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Como a equipe concluiu todas as tarefas do plano de acessibilidade, está comprovado que o portal gerou valor público para os cidadãos."
   },
   {
     "id": "cam-nov29f-governanca-03",
@@ -296,7 +299,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Um órgão federal instituiu comitê de governança. A alta administração definiu como prioridade tornar acessível o portal de serviços, uma equipe técnica organizou os testes e corrigiu a navegação, e indicadores mostraram que parte do público continua excluída, o que levou a direção a redefinir prioridades e a cobrar a correção. O órgão conta com forte apoio parlamentar para aprovar suas políticas, e o comitê discutiu a ordem em que aplicaria as diretrizes do art. 4º do Decreto nº 9.203/2017.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs onze diretrizes do art. 4º constituem fases cronológicas obrigatórias, que o comitê deve aplicar uma após a outra.",
+    "statement": "Um órgão federal instituiu comitê de governança. A alta administração definiu como prioridade tornar acessível o portal de serviços, uma equipe técnica organizou os testes e corrigiu a navegação, e indicadores mostraram que parte do público continua excluída, o que levou a direção a redefinir prioridades e a cobrar a correção. O órgão conta com forte apoio parlamentar para aprovar suas políticas, e o comitê discutiu a ordem em que aplicaria as diretrizes do art. 4º do Decreto nº 9.203/2017.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs onze diretrizes do art. 4º do Decreto nº 9.203/2017 constituem fases cronológicas obrigatórias, que o comitê deve aplicar uma após a outra, na ordem em que foram numeradas.",
     "correctAnswer": "E",
     "explanation": "As diretrizes do art. 4º funcionam de modo simultâneo, conforme as competências do órgão, e não são onze fases de uma sequência cronológica. O comitê escolhe como articulá-las. Se a norma fixasse etapas sucessivas, a afirmação estaria correta, mas ela não fixa.",
     "calibration": {
@@ -304,6 +307,7 @@
       "caseId": "cam-nov29f-governanca"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "As onze diretrizes do art. 4º constituem fases cronológicas obrigatórias, que o comitê deve aplicar uma após a outra."
   }
 ]

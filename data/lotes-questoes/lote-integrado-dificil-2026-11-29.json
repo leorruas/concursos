@@ -159,7 +159,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "integração",
-    "statement": "O deputado Léo foi alvo de representação por prática de ato atentatório ao decoro parlamentar, apresentada por um cidadão e recebida pela Mesa da Câmara dos Deputados. O Conselho de Ética e Decoro Parlamentar concluiu pela procedência e propôs ao Plenário a suspensão de algumas das prerrogativas regimentais de Léo por quatro meses. Em outro processo, contra o deputado Ivan, discute-se a suspensão do exercício do mandato por cem dias.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA suspensão das prerrogativas de Léo somente será aplicada se aprovada pelo Plenário da Câmara dos Deputados por maioria absoluta, em votação ostensiva.",
+    "statement": "O deputado Léo foi alvo de representação por prática de ato atentatório ao decoro parlamentar, apresentada por um cidadão e recebida pela Mesa da Câmara dos Deputados. O Conselho de Ética e Decoro Parlamentar concluiu pela procedência e propôs ao Plenário a suspensão de algumas das prerrogativas regimentais de Léo por quatro meses. Em outro processo, contra o deputado Ivan, discute-se a suspensão do exercício do mandato por cem dias.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA suspensão das prerrogativas de Léo somente será aplicada se aprovada pelo Plenário da Câmara dos Deputados por maioria absoluta, em votação ostensiva, depois de concluída a instrução no Conselho.",
     "correctAnswer": "C",
     "explanation": "As penalidades de suspensão de prerrogativas, de suspensão do mandato e de perda do mandato são decididas pelo Plenário da Câmara por maioria absoluta (257 votos), em votação ostensiva. As censuras seguem outro rito e outras autoridades. A afirmação reúne corretamente o órgão e o quórum.",
     "calibration": {
@@ -167,7 +167,8 @@
       "caseId": "cam-nov29k-decoro"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; contexto longo e integração de dois dispositivos; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; contexto longo e integração de dois dispositivos; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A suspensão das prerrogativas de Léo somente será aplicada se aprovada pelo Plenário da Câmara dos Deputados por maioria absoluta, em votação ostensiva."
   },
   {
     "id": "cam-nov29k-decoro-04",
@@ -261,7 +262,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "integração",
-    "statement": "A Lei Orçamentária Anual da União fixou R$ 300 mil para a ação A e autorizou o Poder Executivo a abrir créditos suplementares. Em outubro, o Congresso Nacional aprovou lei que autorizou crédito especial de R$ 5 milhões para uma nova ação B, tendo como fonte o excesso de arrecadação. Até agosto, arrecadaram-se R$ 12 milhões, contra R$ 11 milhões previstos para o período, e R$ 200 mil de créditos extraordinários já haviam sido abertos no exercício. Ao fim do exercício, restaram R$ 2 milhões não utilizados do crédito especial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO órgão poderia reabrir R$ 3 milhões do crédito especial no exercício seguinte, desde que a ação B permanecesse prevista no plano plurianual.",
+    "statement": "A Lei Orçamentária Anual da União fixou R$ 300 mil para a ação A e autorizou o Poder Executivo a abrir créditos suplementares. Em outubro, o Congresso Nacional aprovou lei que autorizou crédito especial de R$ 5 milhões para uma nova ação B, tendo como fonte o excesso de arrecadação. Até agosto, arrecadaram-se R$ 12 milhões, contra R$ 11 milhões previstos para o período, e R$ 200 mil de créditos extraordinários já haviam sido abertos no exercício. Ao fim do exercício, restaram R$ 2 milhões não utilizados do crédito especial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO órgão poderia reabrir R$ 3 milhões do crédito especial no exercício seguinte, desde que a ação B permanecesse prevista no plano plurianual, pois a previsão no PPA amplia o limite do saldo.",
     "correctAnswer": "E",
     "explanation": "A reabertura de créditos especiais autorizados nos últimos quatro meses só é possível nos limites dos saldos (CF, art. 167, § 2º). O saldo é de R$ 2 milhões, e a previsão no PPA não amplia esse limite. Reabrir R$ 3 milhões ultrapassa o saldo. Com R$ 2 milhões, a reabertura seria possível.",
     "calibration": {
@@ -269,7 +270,8 @@
       "caseId": "cam-nov29k-credito"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; contexto longo e integração de dois dispositivos; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; contexto longo e integração de dois dispositivos; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "O órgão poderia reabrir R$ 3 milhões do crédito especial no exercício seguinte, desde que a ação B permanecesse prevista no plano plurianual."
   },
   {
     "id": "cam-nov29k-credito-03",
@@ -432,7 +434,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "integração",
-    "statement": "Após forte tempestade que desabrigou milhares de famílias, o Presidente da República editou, na mesma data, duas medidas provisórias: a primeira abriu crédito extraordinário para atender as famílias desabrigadas, e a segunda alterou prazos recursais do Código de Processo Civil, a pretexto de acelerar as decisões sobre indenizações. Ambas foram encaminhadas ao Congresso Nacional.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe a medida provisória do crédito extraordinário fosse rejeitada, o Presidente da República poderia reeditá-la na mesma sessão legislativa, bastando alterar seu número.",
+    "statement": "Após forte tempestade que desabrigou milhares de famílias, o Presidente da República editou, na mesma data, duas medidas provisórias: a primeira abriu crédito extraordinário para atender as famílias desabrigadas, e a segunda alterou prazos recursais do Código de Processo Civil, a pretexto de acelerar as decisões sobre indenizações. Ambas foram encaminhadas ao Congresso Nacional.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe a medida provisória do crédito extraordinário fosse rejeitada, o Presidente da República poderia reeditá-la na mesma sessão legislativa, bastando alterar seu número e o texto de sua ementa.",
     "correctAnswer": "E",
     "explanation": "O art. 62, § 10, proíbe a reedição, na mesma sessão legislativa, de medida provisória rejeitada ou que tenha perdido a eficácia por decurso de prazo, e mudar o número não contorna a vedação. Sessão legislativa é o período anual de funcionamento do Congresso, e não a legislatura de quatro anos. Em outra sessão legislativa, a reedição seria possível.",
     "calibration": {
@@ -440,7 +442,8 @@
       "caseId": "cam-nov29k-mp"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; contexto longo e integração de dois dispositivos; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; contexto longo e integração de dois dispositivos; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Se a medida provisória do crédito extraordinário fosse rejeitada, o Presidente da República poderia reeditá-la na mesma sessão legislativa, bastando alterar seu número."
   },
   {
     "id": "cam-nov29k-mp-04",

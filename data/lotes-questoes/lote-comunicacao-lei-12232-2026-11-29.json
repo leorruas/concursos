@@ -1,0 +1,387 @@
+[
+  {
+    "id": "cam-nov29n-objeto-01",
+    "concursoId": "camara-2026",
+    "subjectId": "comunicacao",
+    "subjectName": "Comunicação Social",
+    "unitId": "divulgacao-institucional",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Divulgação Institucional / 8 / Lei nº 12.232/2010",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b08f53d19c4a726e",
+    "section": "Art. 2º, § 2º: o limite negativo do objeto",
+    "theoryRefs": [
+      "article:art-b08f53d19c4a726e#Art. 2º, § 2º: o limite negativo do objeto"
+    ],
+    "source": {
+      "path": "3 - Materias/Comunicacao/123 - lei 12232 2010 objeto agencias e contratacao de publicidade.md",
+      "section": "Art. 2º, § 2º: o limite negativo do objeto"
+    },
+    "conceptId": "l12232-objeto-limite-negativo",
+    "mechanism": "assessoria-e-evento-fora-do-contrato",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "A Câmara dos Deputados pretende contratar serviços de publicidade para uma campanha de utilidade pública sobre acesso à informação legislativa. A unidade demandante propõe que o mesmo contrato inclua o planejamento e a criação da campanha, a compra de espaço em veículos, a assessoria de imprensa do lançamento e a organização de um evento festivo de abertura. A administração avalia, ainda, contratar mais de uma agência e prestar parte dos serviços de comunicação institucional com servidores do próprio quadro.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO contrato de serviços de publicidade pode abranger, além do planejamento, da criação e da veiculação da campanha, a assessoria de imprensa do lançamento e a realização do evento festivo de abertura.",
+    "correctAnswer": "E",
+    "explanation": "O contrato de publicidade deve conter somente as atividades do art. 2º, caput e § 1º, e o § 2º veda incluir assessoria de imprensa, comunicação e relações públicas e a realização de eventos festivos de qualquer natureza. Esses serviços seguem procedimentos próprios. Divulgar o evento por peça publicitária é diferente de executá-lo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29n-objeto",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29n-objeto-02",
+    "concursoId": "camara-2026",
+    "subjectId": "comunicacao",
+    "subjectName": "Comunicação Social",
+    "unitId": "divulgacao-institucional",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Divulgação Institucional / 8 / Lei nº 12.232/2010",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b08f53d19c4a726e",
+    "section": "Arts. 20-A e 20-B: acréscimos de 2022 que mudam as pegadinhas",
+    "theoryRefs": [
+      "article:art-b08f53d19c4a726e#Arts. 20-A e 20-B: acréscimos de 2022 que mudam as pegadinhas"
+    ],
+    "source": {
+      "path": "3 - Materias/Comunicacao/123 - lei 12232 2010 objeto agencias e contratacao de publicidade.md",
+      "section": "Arts. 20-A e 20-B: acréscimos de 2022 que mudam as pegadinhas"
+    },
+    "conceptId": "l12232-comunicacao-institucional",
+    "mechanism": "art-20a-e-art-5",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "A Câmara dos Deputados pretende contratar serviços de publicidade para uma campanha de utilidade pública sobre acesso à informação legislativa. A unidade demandante propõe que o mesmo contrato inclua o planejamento e a criação da campanha, a compra de espaço em veículos, a assessoria de imprensa do lançamento e a organização de um evento festivo de abertura. A administração avalia, ainda, contratar mais de uma agência e prestar parte dos serviços de comunicação institucional com servidores do próprio quadro.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA assessoria de imprensa pode ser contratada como serviço de comunicação institucional, observado o art. 5º da Lei nº 12.232/2010, e esses serviços também podem ser prestados por servidores do próprio órgão.",
+    "correctAnswer": "C",
+    "explanation": "O art. 20-A, incluído pela Lei nº 14.356/2022, manda aplicar o art. 5º (melhor técnica ou técnica e preço) à contratação de relação com a imprensa e relações públicas, e o § 3º preserva a possibilidade de prestação por servidores. Isso não os coloca no contrato de publicidade do art. 2º.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29n-objeto",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29n-objeto-03",
+    "concursoId": "camara-2026",
+    "subjectId": "comunicacao",
+    "subjectName": "Comunicação Social",
+    "unitId": "divulgacao-institucional",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Divulgação Institucional / 8 / Lei nº 12.232/2010",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b08f53d19c4a726e",
+    "section": "Art. 4º: qualificação da agência",
+    "theoryRefs": [
+      "article:art-b08f53d19c4a726e#Art. 4º: qualificação da agência"
+    ],
+    "source": {
+      "path": "3 - Materias/Comunicacao/123 - lei 12232 2010 objeto agencias e contratacao de publicidade.md",
+      "section": "Art. 4º: qualificação da agência"
+    },
+    "conceptId": "l12232-qualificacao-cenp",
+    "mechanism": "certificado-cenp-ou-equivalente",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "A Câmara dos Deputados pretende contratar serviços de publicidade para uma campanha de utilidade pública sobre acesso à informação legislativa. A unidade demandante propõe que o mesmo contrato inclua o planejamento e a criação da campanha, a compra de espaço em veículos, a assessoria de imprensa do lançamento e a organização de um evento festivo de abertura. A administração avalia, ainda, contratar mais de uma agência e prestar parte dos serviços de comunicação institucional com servidores do próprio quadro.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO certificado de qualificação técnica de funcionamento exigido das agências contratadas só pode ser obtido perante o Conselho Executivo das Normas-Padrão (CENP), entidade que a lei indica de forma exclusiva.",
+    "correctAnswer": "E",
+    "explanation": "O art. 4º, § 1º, admite o certificado perante o CENP ou entidade equivalente, legalmente reconhecida como fiscalizadora e certificadora das condições técnicas das agências. A lei não estabelece exclusividade do CENP, que também não se confunde com o CONAR, que cuida da autorregulamentação ética.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29n-objeto",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29n-objeto-04",
+    "concursoId": "camara-2026",
+    "subjectId": "comunicacao",
+    "subjectName": "Comunicação Social",
+    "unitId": "divulgacao-institucional",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Divulgação Institucional / 8 / Lei nº 12.232/2010",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-b08f53d19c4a726e",
+    "section": "Arts. 2º, §§ 3º e 4º: uma ou mais agências",
+    "theoryRefs": [
+      "article:art-b08f53d19c4a726e#Arts. 2º, §§ 3º e 4º: uma ou mais agências"
+    ],
+    "source": {
+      "path": "3 - Materias/Comunicacao/123 - lei 12232 2010 objeto agencias e contratacao de publicidade.md",
+      "section": "Arts. 2º, §§ 3º e 4º: uma ou mais agências"
+    },
+    "conceptId": "l12232-mais-de-uma-agencia",
+    "mechanism": "selecao-interna-publicada",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "A Câmara dos Deputados pretende contratar serviços de publicidade para uma campanha de utilidade pública sobre acesso à informação legislativa. A unidade demandante propõe que o mesmo contrato inclua o planejamento e a criação da campanha, a compra de espaço em veículos, a assessoria de imprensa do lançamento e a organização de um evento festivo de abertura. A administração avalia, ainda, contratar mais de uma agência e prestar parte dos serviços de comunicação institucional com servidores do próprio quadro.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe a Câmara contratar mais de uma agência para o objeto, deverá instituir procedimento de seleção interna entre as contratadas, com metodologia aprovada pela Administração e publicada na imprensa oficial.",
+    "correctAnswer": "C",
+    "explanation": "O § 3º faculta adjudicar a mais de uma agência, com justificativa no processo, e o § 4º torna obrigatória a seleção interna, com metodologia aprovada pela Administração e publicada na imprensa oficial. A faculdade não dispensa o procedimento.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29n-objeto",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29n-procedimento-01",
+    "concursoId": "camara-2026",
+    "subjectId": "comunicacao",
+    "subjectName": "Comunicação Social",
+    "unitId": "divulgacao-institucional",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Divulgação Institucional / 8 / Lei nº 12.232/2010",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-64e9b713c8a250df",
+    "section": "Art. 6º: briefing, anonimato e critérios escritos no edital",
+    "theoryRefs": [
+      "article:art-64e9b713c8a250df#Art. 6º: briefing, anonimato e critérios escritos no edital"
+    ],
+    "source": {
+      "path": "3 - Materias/Comunicacao/124 - lei 12232 2010 procedimento julgamento execucao e fiscalizacao.md",
+      "section": "Art. 6º: briefing, anonimato e critérios escritos no edital"
+    },
+    "conceptId": "l12232-art6-reavaliacao-20-por-cento",
+    "mechanism": "diferenca-maior-que-20-do-quesito",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Em licitação de serviços de publicidade da Câmara dos Deputados, o edital fixou o tipo técnica e preço, quesitos de plano de comunicação publicitária e propostas em invólucros separados. A subcomissão técnica avaliou um quesito de 20 pontos, e três avaliadores atribuíram a uma agência as notas 13, 17 e 19. A subcomissão foi composta por cinco membros sorteados de uma lista com doze nomes. Concluído o julgamento final das propostas, a agência classificada em primeiro lugar foi convocada para apresentar a habilitação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA diferença entre a maior e a menor nota do quesito supera 20% da pontuação máxima do quesito e obriga a subcomissão a reavaliar as notas, registrando em ata a justificativa se mantiver a divergência.",
+    "correctAnswer": "C",
+    "explanation": "A diferença é de 6 pontos (19 menos 13), e 20% de 20 são 4. Como a diferença supera esse limite, a reavaliação é obrigatória, e, se a divergência persistir, os avaliadores cujas notas destoaram registram em ata a justificativa de manutenção (art. 6º, VII e § 1º). Com diferença de exatamente 4 pontos, o gatilho não ocorreria.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29n-procedimento",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29n-procedimento-02",
+    "concursoId": "camara-2026",
+    "subjectId": "comunicacao",
+    "subjectName": "Comunicação Social",
+    "unitId": "divulgacao-institucional",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Divulgação Institucional / 8 / Lei nº 12.232/2010",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-64e9b713c8a250df",
+    "section": "Art. 10: composição, sorteio, independência e impugnação",
+    "theoryRefs": [
+      "article:art-64e9b713c8a250df#Art. 10: composição, sorteio, independência e impugnação"
+    ],
+    "source": {
+      "path": "3 - Materias/Comunicacao/124 - lei 12232 2010 procedimento julgamento execucao e fiscalizacao.md",
+      "section": "Art. 10: composição, sorteio, independência e impugnação"
+    },
+    "conceptId": "l12232-art10-lista-do-sorteio",
+    "mechanism": "triplo-do-numero-de-membros",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Em licitação de serviços de publicidade da Câmara dos Deputados, o edital fixou o tipo técnica e preço, quesitos de plano de comunicação publicitária e propostas em invólucros separados. A subcomissão técnica avaliou um quesito de 20 pontos, e três avaliadores atribuíram a uma agência as notas 13, 17 e 19. A subcomissão foi composta por cinco membros sorteados de uma lista com doze nomes. Concluído o julgamento final das propostas, a agência classificada em primeiro lugar foi convocada para apresentar a habilitação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA subcomissão técnica de cinco membros pôde ser sorteada a partir de uma lista de doze nomes, na regra geral do § 2º do art. 10, desde que ao menos um terço dos nomes não tivesse vínculo com o órgão.",
+    "correctAnswer": "E",
+    "explanation": "Na regra geral, a lista deve ter ao menos o triplo do número de membros da subcomissão, ou seja, quinze nomes para cinco membros, incluindo ao menos um terço de pessoas sem vínculo. Doze nomes não bastam. A lista com o dobro de nomes é exceção do § 3º, ligada a valor estimado.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29n-procedimento",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29n-procedimento-03",
+    "concursoId": "camara-2026",
+    "subjectId": "comunicacao",
+    "subjectName": "Comunicação Social",
+    "unitId": "divulgacao-institucional",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Divulgação Institucional / 8 / Lei nº 12.232/2010",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-64e9b713c8a250df",
+    "section": "Art. 9º: os quatro invólucros e a diferença entre anonimato e identificação",
+    "theoryRefs": [
+      "article:art-64e9b713c8a250df#Art. 9º: os quatro invólucros e a diferença entre anonimato e identificação"
+    ],
+    "source": {
+      "path": "3 - Materias/Comunicacao/124 - lei 12232 2010 procedimento julgamento execucao e fiscalizacao.md",
+      "section": "Art. 9º: os quatro invólucros e a diferença entre anonimato e identificação"
+    },
+    "conceptId": "l12232-art9-via-identificada",
+    "mechanism": "mesmo-teor-sem-exemplos-criativos",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Em licitação de serviços de publicidade da Câmara dos Deputados, o edital fixou o tipo técnica e preço, quesitos de plano de comunicação publicitária e propostas em invólucros separados. A subcomissão técnica avaliou um quesito de 20 pontos, e três avaliadores atribuíram a uma agência as notas 13, 17 e 19. A subcomissão foi composta por cinco membros sorteados de uma lista com doze nomes. Concluído o julgamento final das propostas, a agência classificada em primeiro lugar foi convocada para apresentar a habilitação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA via identificada do plano de comunicação publicitária tem o mesmo teor da via não identificada, mas sem os exemplos de peças relativos à ideia criativa.",
+    "correctAnswer": "C",
+    "explanation": "O art. 9º, § 2º, dispõe que a via identificada do plano tem o mesmo teor da não identificada, sem os exemplos de peças da ideia criativa. A banca costuma afirmar que as duas são idênticas, inclusive nos exemplos, o que é incorreto.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29n-procedimento",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29n-procedimento-04",
+    "concursoId": "camara-2026",
+    "subjectId": "comunicacao",
+    "subjectName": "Comunicação Social",
+    "unitId": "divulgacao-institucional",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Divulgação Institucional / 8 / Lei nº 12.232/2010",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-64e9b713c8a250df",
+    "section": "Art. 11: sequência de julgamento e habilitação posterior",
+    "theoryRefs": [
+      "article:art-64e9b713c8a250df#Art. 11: sequência de julgamento e habilitação posterior"
+    ],
+    "source": {
+      "path": "3 - Materias/Comunicacao/124 - lei 12232 2010 procedimento julgamento execucao e fiscalizacao.md",
+      "section": "Art. 11: sequência de julgamento e habilitação posterior"
+    },
+    "conceptId": "l12232-art11-habilitacao-depois",
+    "mechanism": "apenas-classificados-apresentam",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Em licitação de serviços de publicidade da Câmara dos Deputados, o edital fixou o tipo técnica e preço, quesitos de plano de comunicação publicitária e propostas em invólucros separados. A subcomissão técnica avaliou um quesito de 20 pontos, e três avaliadores atribuíram a uma agência as notas 13, 17 e 19. A subcomissão foi composta por cinco membros sorteados de uma lista com doze nomes. Concluído o julgamento final das propostas, a agência classificada em primeiro lugar foi convocada para apresentar a habilitação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA convocação da agência para apresentar a habilitação deveria ter ocorrido antes do julgamento técnico, de modo que todas as licitantes comprovassem sua regularidade antes da abertura das propostas.",
+    "correctAnswer": "E",
+    "explanation": "Pela Lei nº 12.232/2010, art. 6º, I, e art. 11, § 4º, os documentos de habilitação são apresentados apenas pelas licitantes classificadas no julgamento final das propostas. A habilitação vem depois do julgamento final e não antes do técnico.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29n-procedimento",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29n-procedimento-05",
+    "concursoId": "camara-2026",
+    "subjectId": "comunicacao",
+    "subjectName": "Comunicação Social",
+    "unitId": "divulgacao-institucional",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Divulgação Institucional / 8 / Lei nº 12.232/2010",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-64e9b713c8a250df",
+    "section": "Art. 14: cadastro e três orçamentos de serviços especializados",
+    "theoryRefs": [
+      "article:art-64e9b713c8a250df#Art. 14: cadastro e três orçamentos de serviços especializados"
+    ],
+    "source": {
+      "path": "3 - Materias/Comunicacao/124 - lei 12232 2010 procedimento julgamento execucao e fiscalizacao.md",
+      "section": "Art. 14: cadastro e três orçamentos de serviços especializados"
+    },
+    "conceptId": "l12232-art14-meio-por-cento",
+    "mechanism": "limite-do-paragrafo-2",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Em licitação de serviços de publicidade da Câmara dos Deputados, o edital fixou o tipo técnica e preço, quesitos de plano de comunicação publicitária e propostas em invólucros separados. A subcomissão técnica avaliou um quesito de 20 pontos, e três avaliadores atribuíram a uma agência as notas 13, 17 e 19. A subcomissão foi composta por cinco membros sorteados de uma lista com doze nomes. Concluído o julgamento final das propostas, a agência classificada em primeiro lugar foi convocada para apresentar a habilitação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara um fornecimento especializado de R$ 30 mil em contrato cujo valor global é de R$ 8 milhões, o § 2º do art. 14 exigiria que os três orçamentos fossem coletados em envelopes fechados e abertos em sessão pública.",
+    "correctAnswer": "E",
+    "explanation": "O § 2º exige envelopes fechados e sessão pública quando o fornecimento supera 0,5% do valor global do contrato. Meio por cento de R$ 8 milhões são R$ 40 mil, e R$ 30 mil não superam esse limite. Os três orçamentos do § 1º continuam necessários.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29n-procedimento",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29n-procedimento-06",
+    "concursoId": "camara-2026",
+    "subjectId": "comunicacao",
+    "subjectName": "Comunicação Social",
+    "unitId": "divulgacao-institucional",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Divulgação Institucional / 8 / Lei nº 12.232/2010",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-64e9b713c8a250df",
+    "section": "Art. 15: comprovação de mídia e vantagens que pertencem ao contratante",
+    "theoryRefs": [
+      "article:art-64e9b713c8a250df#Art. 15: comprovação de mídia e vantagens que pertencem ao contratante"
+    ],
+    "source": {
+      "path": "3 - Materias/Comunicacao/124 - lei 12232 2010 procedimento julgamento execucao e fiscalizacao.md",
+      "section": "Art. 15: comprovação de mídia e vantagens que pertencem ao contratante"
+    },
+    "conceptId": "l12232-art15-vantagens-da-negociacao",
+    "mechanism": "bonificacao-pertence-ao-contratante",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Em licitação de serviços de publicidade da Câmara dos Deputados, o edital fixou o tipo técnica e preço, quesitos de plano de comunicação publicitária e propostas em invólucros separados. A subcomissão técnica avaliou um quesito de 20 pontos, e três avaliadores atribuíram a uma agência as notas 13, 17 e 19. A subcomissão foi composta por cinco membros sorteados de uma lista com doze nomes. Concluído o julgamento final das propostas, a agência classificada em primeiro lugar foi convocada para apresentar a habilitação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs bonificações em inserções concedidas por um veículo na negociação da compra de mídia da campanha pertencem à Câmara, e não à agência contratada.",
+    "correctAnswer": "C",
+    "explanation": "O parágrafo único do art. 15 estabelece que as vantagens obtidas na negociação de compra de mídia, como descontos e bonificações em tempo, espaço ou reaplicações, pertencem ao contratante. Os frutos de plano de incentivo do art. 18 são receita da agência.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29n-procedimento",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29n-procedimento-07",
+    "concursoId": "camara-2026",
+    "subjectId": "comunicacao",
+    "subjectName": "Comunicação Social",
+    "unitId": "divulgacao-institucional",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Divulgação Institucional / 8 / Lei nº 12.232/2010",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-64e9b713c8a250df",
+    "section": "Arts. 18 e 19: plano de incentivo, desconto negociado e desconto-padrão",
+    "theoryRefs": [
+      "article:art-64e9b713c8a250df#Arts. 18 e 19: plano de incentivo, desconto negociado e desconto-padrão"
+    ],
+    "source": {
+      "path": "3 - Materias/Comunicacao/124 - lei 12232 2010 procedimento julgamento execucao e fiscalizacao.md",
+      "section": "Arts. 18 e 19: plano de incentivo, desconto negociado e desconto-padrão"
+    },
+    "conceptId": "l12232-art18-plano-de-incentivo",
+    "mechanism": "receita-da-agencia",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "integração",
+    "statement": "Em licitação de serviços de publicidade da Câmara dos Deputados, o edital fixou o tipo técnica e preço, quesitos de plano de comunicação publicitária e propostas em invólucros separados. A subcomissão técnica avaliou um quesito de 20 pontos, e três avaliadores atribuíram a uma agência as notas 13, 17 e 19. A subcomissão foi composta por cinco membros sorteados de uma lista com doze nomes. Concluído o julgamento final das propostas, a agência classificada em primeiro lugar foi convocada para apresentar a habilitação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs frutos de plano de incentivo concedido por um veículo à agência contratada integram as vantagens da negociação de mídia e pertencem à Câmara.",
+    "correctAnswer": "E",
+    "explanation": "O art. 18 trata os frutos do plano de incentivo como receita da agência, que não altera a equação econômico-financeira do contrato, enquanto o art. 15 atribui ao contratante os descontos e bonificações da negociação. Os dois valores têm titularidades diferentes.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29n-procedimento",
+      "modelo": "Como a Cebraspe monta os itens (29/11/2026)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório, no padrão do documento de análise de provas reais; sem revisão humana especializada."
+  }
+]

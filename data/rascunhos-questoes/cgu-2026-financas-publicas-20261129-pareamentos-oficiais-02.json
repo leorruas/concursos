@@ -1,0 +1,178 @@
+{
+  "sourceBlob": "075b146f84ee1060310e765aee3bd1e18c0fe37f",
+  "previousAuditBlob": "7526442a26b24603dca2fbf1b5e0072d763589a4",
+  "agentsBlob": "8e601335a675cb5145c593a0c9cdd44a7fc8382b",
+  "status": "triagem documental complementar",
+  "sources": {
+    "TCU2015": {
+      "exam": "https://cdn.cebraspe.org.br/concursos/TCU_15_AUFC/arquivos/173TCUAUFC_001_01.pdf",
+      "key": "https://cdn.cebraspe.org.br/concursos/tcu_15_aufc/arquivos/Gab_Definitivo_173TCUAUFC_001_01.PDF",
+      "visualVerification": "página 1 de ambos confirmada; 109 C,110 C,111 E,112 E,113 X,114 E"
+    },
+    "SEFAZRJ2025": {
+      "exam": "https://cdn.cebraspe.org.br/concursos/sefaz_rj_25_auditor/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+      "key": "https://cdn.cebraspe.org.br/concursos/sefaz_rj_25_auditor/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf",
+      "format": "multipla escolha",
+      "visualVerification": "caderno página 7 e gabarito página 1; questão 45 conferida por texto e gabarito",
+      "excluded44": "A alternativa B oficial não deve ser generalizada como condição necessária ou suficiente de solvência sem hipóteses adicionais."
+    },
+    "SEFAPR2025": {
+      "exam": "https://cdn.cebraspe.org.br/concursos/sefa_pr_25/arquivos/9A9608A616856A6A1D56FC902BFB9123EF6D7FADBAF60956903E32D73001B8C8.pdf",
+      "status": "triagem visual da página 1; gabarito correspondente ainda não confirmado"
+    },
+    "SEPLAD2022": {
+      "exam": "https://cdn.cebraspe.org.br/concursos/seplad_df_22_auditor/arquivos/BONECA_800_SEPLAD_DF_002_CB1_CE1_MANH_COMJUSTIFICATIVA.PDF",
+      "status": "questão 1 é interpretação textual, não aferição de economia; excluída"
+    }
+  },
+  "items": [
+    {
+      "id": "cgu26-fin-nov29-002",
+      "officialItem": 40,
+      "officialKey": "D",
+      "subReference": "I e II",
+      "relation": "conceitual_parcial_formato_distinto",
+      "reason": "Definição de eficiência e independência de equidade.",
+      "operation": "D",
+      "estimatedDifficulty": "facil",
+      "status": "pendente de calibração CE"
+    },
+    {
+      "id": "cgu26-fin-nov29-121",
+      "officialItem": 40,
+      "officialKey": "D",
+      "subReference": "I",
+      "relation": "conceitual_parcial_formato_distinto",
+      "reason": "Aplicação da condição de melhoria de Pareto.",
+      "operation": "A",
+      "estimatedDifficulty": "facil",
+      "status": "pendente de calibração CE"
+    },
+    {
+      "id": "cgu26-fin-nov29-104",
+      "officialItem": 42,
+      "officialKey": "E",
+      "subReference": "B",
+      "relation": "conceitual_parcial_formato_distinto",
+      "reason": "Rejeição da inferência de progressividade a partir da natureza direta do tributo.",
+      "operation": "D",
+      "estimatedDifficulty": "facil",
+      "status": "pendente de calibração CE"
+    },
+    {
+      "id": "cgu26-fin-nov29-007",
+      "officialItem": 42,
+      "officialKey": "E",
+      "subReference": "E",
+      "relation": "conceitual_parcial_formato_distinto",
+      "reason": "Carga relativa à renda, em cenário hipotético; não demonstra padrão nacional.",
+      "operation": "Q",
+      "estimatedDifficulty": "facil",
+      "status": "pendente de calibração CE"
+    },
+    {
+      "id": "cgu26-fin-nov29-087",
+      "officialItem": 42,
+      "officialKey": "E",
+      "subReference": "E",
+      "relation": "conceitual_parcial_formato_distinto",
+      "reason": "Tributação sobre consumo e peso relativo por renda, sem generalização nacional.",
+      "operation": "Q",
+      "estimatedDifficulty": "media",
+      "status": "pendente de calibração CE"
+    },
+    {
+      "id": "cgu26-fin-nov29-008",
+      "officialItem": 42,
+      "officialKey": "E",
+      "subReference": "D",
+      "relation": "conceitual_parcial_formato_distinto",
+      "reason": "Transferência pode modificar incidência líquida; não prova compensação integral nacional.",
+      "operation": "Q",
+      "estimatedDifficulty": "media",
+      "status": "pendente de calibração CE"
+    },
+    {
+      "id": "cgu26-fin-nov29-058",
+      "officialItem": 41,
+      "officialKey": "B",
+      "subReference": "B",
+      "relation": "conceitual_parcial_formato_distinto",
+      "reason": "Distingue política contracíclica de pró-cíclica; instrumento oficial é monetário, autoral fiscal.",
+      "operation": "R",
+      "estimatedDifficulty": "facil",
+      "status": "pendente de calibração CE"
+    },
+    {
+      "id": "cgu26-fin-nov29-126",
+      "officialItem": 41,
+      "officialKey": "B",
+      "subReference": "B",
+      "relation": "conceitual_parcial_formato_distinto",
+      "reason": "Finalidade estabilizadora de moderação das flutuações.",
+      "operation": "R",
+      "estimatedDifficulty": "facil",
+      "status": "pendente de calibração CE"
+    },
+    {
+      "id": "cgu26-fin-nov29-001",
+      "officialItem": 39,
+      "officialKey": "C",
+      "subReference": "C",
+      "relation": "conceitual_parcial_formato_distinto",
+      "reason": "Finalidade alocativa da provisão de infraestrutura, coexistente com estabilização.",
+      "operation": "A",
+      "estimatedDifficulty": "media",
+      "status": "pendente de calibração CE"
+    },
+    {
+      "id": "cgu26-fin-nov29-006",
+      "officialItem": 45,
+      "officialKey": "C",
+      "subReference": "C",
+      "relation": "conceitual_parcial_formato_distinto",
+      "reason": "Distingue desequilíbrio horizontal e fluxo vertical; questão oficial exige escolha institucional.",
+      "operation": "D",
+      "estimatedDifficulty": "media",
+      "status": "pendente de calibração CE"
+    },
+    {
+      "id": "cgu26-fin-nov29-086",
+      "officialItem": 45,
+      "officialKey": "C",
+      "subReference": "C",
+      "relation": "conceitual_parcial_formato_distinto",
+      "reason": "Distingue dimensões dos desequilíbrios; não testa desenho institucional.",
+      "operation": "D",
+      "estimatedDifficulty": "media",
+      "status": "pendente de calibração CE"
+    },
+    {
+      "id": "cgu26-fin-nov29-151",
+      "officialItem": 45,
+      "officialKey": "C",
+      "subReference": "C",
+      "relation": "conceitual_parcial_formato_distinto",
+      "reason": "Compensação de necessidades distintas; referência oficial mais ampla.",
+      "operation": "A",
+      "estimatedDifficulty": "media",
+      "status": "pendente de calibração CE"
+    },
+    {
+      "id": "cgu26-fin-nov29-147",
+      "officialItem": 45,
+      "officialKey": "C",
+      "subReference": "C",
+      "relation": "conceitual_parcial_formato_distinto",
+      "reason": "Definição do desequilíbrio horizontal, premissa do item oficial.",
+      "operation": "R",
+      "estimatedDifficulty": "facil",
+      "status": "pendente de calibração CE"
+    }
+  ],
+  "limitations": [
+    "Múltipla escolha não calibra diretamente formato CE; sem dados empíricos de dificuldade.",
+    "Nenhuma calibração individual completa.",
+    "Edital vigente e teoria substantiva ainda pendentes de confronto por item."
+  ]
+}

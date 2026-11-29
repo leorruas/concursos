@@ -10536,10 +10536,12 @@
         "path": "3 - Materias/Direito Constitucional/03 - direitos sociais.md",
         "section": "1. O Catálogo do Artigo 6º"
       },
-      "statement": "Uma política pública oferece vacinação e vigilância epidemiológica antes de surgirem novos casos de uma doença. Essas ações preventivas integram a garantia constitucional do direito social à saúde.",
+      "statement": "A saúde é direito social e dever do Estado, garantido por políticas que reduzam o risco de doenças e assegurem acesso universal e igualitário às ações e serviços. Por isso, uma política que oferece vacinação e vigilância epidemiológica antes de surgirem novos casos de uma doença integra a garantia constitucional desse direito.",
       "correctAnswer": "C",
-      "explanation": "**Regra:** saúde é direito social e dever do Estado, garantido por políticas que reduzam o risco de doenças e assegurem acesso universal e igualitário às ações e serviços. **Aplicação:** vacinação e vigilância epidemiológica são ações preventivas e integram essa garantia mesmo antes de surgirem novos casos. **Pegadinha:** a proteção não começa apenas quando a pessoa já está doente. (Constituição, arts. 6º e 196.)",
-      "reviewEvidence": "CF, arts. 6º e 196. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html Cotejo pedagógico com o caderno CB2-03, item 71, da Câmara de 2014."
+      "explanation": "**Regra:** saúde é direito social e dever do Estado, garantido por políticas que reduzam o risco de doenças e assegurem acesso universal e igualitário às ações e serviços. **Aplicação:** vacinação e vigilância epidemiológica são ações preventivas e integram essa garantia mesmo antes de surgirem novos casos. **Pegadinha:** a proteção não começa apenas quando a pessoa já está doente. (Constituição, arts. 6º e 196.) A prevenção é parte do dever estatal de garantir o direito à saúde, e não apenas o tratamento de doentes.",
+      "reviewEvidence": "CF, arts. 6º e 196. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html Cotejo pedagógico com o caderno CB2-03, item 71, da Câmara de 2014.",
+      "enunciadoAnterior": "Uma política pública oferece vacinação e vigilância epidemiológica antes de surgirem novos casos de uma doença. Essas ações preventivas integram a garantia constitucional do direito social à saúde.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "format": "CE",
@@ -11305,10 +11307,12 @@
         "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
         "section": "2. A cláusula constitucional: \"Poderes de investigação próprios das autoridades judiciais\""
       },
-      "statement": "Uma comissão parlamentar de inquérito pretende interceptar o conteúdo de chamadas futuras. Seus poderes de investigação não suprem a ordem judicial exigida para interceptação.",
+      "statement": "Uma comissão parlamentar de inquérito dispõe de poderes de investigação próprios das autoridades judiciais, mas não pode substituir o juiz nas medidas que a Constituição reservou à jurisdição. Assim, para interceptar o conteúdo de chamadas futuras, a CPI não supre, com seus poderes de investigação, a ordem judicial exigida.",
       "correctAnswer": "C",
-      "explanation": "A CPI pode investigar fatos determinados e dispõe de poderes de investigação, mas não substitui o juiz nas medidas que a Constituição reservou à jurisdição. Interceptar uma chamada futura significa captar a conversa enquanto ela ocorre; para isso, o art. 5º, XII, exige ordem judicial e finalidade de investigação criminal ou instrução penal, conforme a Lei nº 9.296/1996, art. 1º. O item está certo: a comissão não pode autorizar essa interceptação por conta própria. Não confunda isso com solicitar registros já existentes de ligações, que são dados armazenados e têm regime jurídico distinto.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 5º, XII, e 58, § 3º. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "A CPI pode investigar fatos determinados e dispõe de poderes de investigação, mas não substitui o juiz nas medidas que a Constituição reservou à jurisdição. Interceptar uma chamada futura significa captar a conversa enquanto ela ocorre; para isso, o art. 5º, XII, exige ordem judicial e finalidade de investigação criminal ou instrução penal, conforme a Lei nº 9.296/1996, art. 1º. O item está certo: a comissão não pode autorizar essa interceptação por conta própria. Não confunda isso com solicitar registros já existentes de ligações, que são dados armazenados e têm regime jurídico distinto. Interceptar conversa em curso é medida reservada ao juiz; a CPI pode investigar fatos determinados, mas não substitui a jurisdição.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 5º, XII, e 58, § 3º. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "Uma comissão parlamentar de inquérito pretende interceptar o conteúdo de chamadas futuras. Seus poderes de investigação não suprem a ordem judicial exigida para interceptação.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -11711,10 +11715,12 @@
         "path": "3 - Materias/Direito Administrativo/03 - atos administrativos.md",
         "section": "Elementos e requisitos de validade do ato administrativo: competência, finalidade, forma, motivo e objeto"
       },
-      "statement": "Um ato já completou todas as etapas de sua formação, mas uma regra exige publicação posterior para que produza efeitos. Antes de publicado, pode ser perfeito e ainda ineficaz.",
+      "statement": "Um ato administrativo que completou todas as etapas de sua formação é perfeito. Se uma regra exige publicação posterior para que produza efeitos, ele pode permanecer ineficaz até a publicação, pois a perfeição descreve a formação completa e a eficácia, a aptidão para produzir efeitos.",
       "correctAnswer": "C",
-      "explanation": "Perfeição descreve a formação completa. Eficácia descreve a aptidão para produzir efeitos.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção vinculada sobre formação e efeitos do ato. "
+      "explanation": "Perfeição descreve a formação completa. Eficácia descreve a aptidão para produzir efeitos. Perfeição e eficácia são planos distintos: um ato pode ser perfeito e ainda ineficaz.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção vinculada sobre formação e efeitos do ato. ",
+      "enunciadoAnterior": "Um ato já completou todas as etapas de sua formação, mas uma regra exige publicação posterior para que produza efeitos. Antes de publicado, pode ser perfeito e ainda ineficaz.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -12115,10 +12121,12 @@
         "path": "3 - Materias/Direito Constitucional/25 - regimento camara expedientes ordem do dia e proposicoes artigos 81 a 105.md",
         "section": "1. Pequeno Expediente e Ordem do Dia: arts. 81 a 86"
       },
-      "statement": "Uma deputada estava inscrita para falar no Pequeno Expediente, mas a sessão não se realizou. A inscrição não atendida pode ser transferida para a sessão seguinte.",
+      "statement": "A inscrição para falar no Pequeno Expediente é pessoal e intransferível. Se a sessão em que a deputada estava inscrita não se realizou, a inscrição não atendida passa para a sessão ordinária seguinte.",
       "correctAnswer": "C",
-      "explanation": "**Regra:** a inscrição para falar no Pequeno Expediente é pessoal e intransferível, mas há uma exceção: se não puder ser atendida porque a sessão foi levantada ou não se realizou, passa para a sessão ordinária seguinte. **Aplicação:** como a sessão não aconteceu, a deputada conserva sua inscrição para a próxima sessão ordinária. **Distinção:** essa transferência excepcional preserva a inscrição da mesma pessoa; não a autoriza a cedê-la a um colega. (RICD, art. 81, §§ 2º e 4º.)",
-      "reviewEvidence": "Conferência com a seção vinculada e o Regimento Interno da Câmara, art. 81, § 4º. https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html"
+      "explanation": "**Regra:** a inscrição para falar no Pequeno Expediente é pessoal e intransferível, mas há uma exceção: se não puder ser atendida porque a sessão foi levantada ou não se realizou, passa para a sessão ordinária seguinte. **Aplicação:** como a sessão não aconteceu, a deputada conserva sua inscrição para a próxima sessão ordinária. **Distinção:** essa transferência excepcional preserva a inscrição da mesma pessoa; não a autoriza a cedê-la a um colega. (RICD, art. 81, §§ 2º e 4º.) A exceção à intransferibilidade ocorre quando a inscrição não pode ser atendida porque a sessão foi levantada ou não se realizou.",
+      "reviewEvidence": "Conferência com a seção vinculada e o Regimento Interno da Câmara, art. 81, § 4º. https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html",
+      "enunciadoAnterior": "Uma deputada estava inscrita para falar no Pequeno Expediente, mas a sessão não se realizou. A inscrição não atendida pode ser transferida para a sessão seguinte.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -12639,10 +12647,12 @@
         "path": "3 - Materias/Direito Administrativo/27 - poder hierarquico e poder disciplinar limites e distincoes.md",
         "section": "2. O poder disciplinar: conceito, fundamento e o regime da supremacia especial"
       },
-      "statement": "Uma empresa contratada descumpre obrigação de contrato administrativo. O vínculo contratual pode fundamentar a aplicação da sanção prevista em lei, observado o processo aplicável.",
+      "statement": "O contrato administrativo estabelece relação de sujeição específica, da qual resultam deveres e sanções próprios. Por isso, a empresa contratada que descumpre obrigação do contrato pode sofrer a sanção prevista em lei, observado o processo aplicável.",
       "correctAnswer": "C",
-      "explanation": "O contrato estabelece relação de sujeição específica, da qual resultam deveres e sanções próprios.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre sujeição especial. "
+      "explanation": "O contrato estabelece relação de sujeição específica, da qual resultam deveres e sanções próprios. O vínculo contratual funda deveres e sanções, mas a aplicação exige o processo cabível.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre sujeição especial. ",
+      "enunciadoAnterior": "Uma empresa contratada descumpre obrigação de contrato administrativo. O vínculo contratual pode fundamentar a aplicação da sanção prevista em lei, observado o processo aplicável.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -12751,10 +12761,12 @@
         "path": "3 - Materias/Direito Administrativo/15 - atributos do ato administrativo presuncao imperatividade autoexecutoriedade e tipicidade.md",
         "section": "3. Autoexecutoriedade"
       },
-      "statement": "Uma autoridade aplica regularmente multa administrativa. O poder de aplicá-la por ato próprio não autoriza, por si só, retirar dinheiro da conta do devedor para declarar a dívida quitada.",
+      "statement": "A imposição administrativa da multa e sua cobrança coercitiva são etapas distintas. Assim, a autoridade que aplica regularmente a multa por ato próprio não pode, só por isso, retirar valores da conta do devedor para declarar a dívida quitada, devendo seguir os meios de cobrança previstos no ordenamento.",
       "correctAnswer": "C",
-      "explanation": "A imposição administrativa da multa e a sua cobrança coercitiva são etapas distintas. Esta segue os meios de cobrança previstos no ordenamento.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre autoexecutoriedade. "
+      "explanation": "A imposição administrativa da multa e a sua cobrança coercitiva são etapas distintas. Esta segue os meios de cobrança previstos no ordenamento. O poder de aplicar a multa não autoriza a cobrança forçada direta: esta segue os meios previstos.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre autoexecutoriedade. ",
+      "enunciadoAnterior": "Uma autoridade aplica regularmente multa administrativa. O poder de aplicá-la por ato próprio não autoriza, por si só, retirar dinheiro da conta do devedor para declarar a dívida quitada.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -12893,10 +12905,12 @@
         "path": "3 - Materias/Direito Administrativo/02 - organizacao administrativa.md",
         "section": "Empresas públicas e sociedades de economia mista"
       },
-      "statement": "Uma estatal pode ser constituída como sociedade limitada e classificada como sociedade de economia mista desde que o Estado controle a maioria do capital votante.",
+      "statement": "A sociedade de economia mista exige que o Estado controle a maioria do capital votante e a forma de sociedade anônima. Por isso, uma estatal pode ser constituída como sociedade limitada e classificada como sociedade de economia mista, desde que o Estado controle a maioria do capital votante.",
       "correctAnswer": "E",
-      "explanation": "O controle público do capital votante não dispensa a forma de sociedade anônima exigida para a sociedade de economia mista.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre entidades estatais empresariais. "
+      "explanation": "O controle público do capital votante não dispensa a forma de sociedade anônima exigida para a sociedade de economia mista. O controle público do capital votante não dispensa a forma de sociedade anônima exigida para a sociedade de economia mista.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre entidades estatais empresariais. ",
+      "enunciadoAnterior": "Uma estatal pode ser constituída como sociedade limitada e classificada como sociedade de economia mista desde que o Estado controle a maioria do capital votante.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -13061,10 +13075,12 @@
         "path": "3 - Materias/Direito Administrativo/14 - ato administrativo conceito e distincao de fato administrativo.md",
         "section": "2. Ato Administrativo vs. Fato Administrativo"
       },
-      "statement": "Como o falecimento de um servidor é registrado pela Administração, o próprio falecimento deve ser classificado como ato administrativo.",
+      "statement": "O registro de um fato pela Administração é manifestação posterior, que não altera a natureza do evento documentado. Por isso, o falecimento de um servidor, por ser registrado pela Administração, deve ser classificado como ato administrativo.",
       "correctAnswer": "E",
-      "explanation": "O registro é uma manifestação posterior. O evento que ele documenta permanece um fato.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção vinculada sobre ato e fato. "
+      "explanation": "O registro é uma manifestação posterior. O evento que ele documenta permanece um fato. O falecimento é fato administrativo; o registro é que é ato. O registro posterior não transforma o evento em ato.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção vinculada sobre ato e fato. ",
+      "enunciadoAnterior": "Como o falecimento de um servidor é registrado pela Administração, o próprio falecimento deve ser classificado como ato administrativo.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -13229,10 +13245,12 @@
         "path": "3 - Materias/Direito Administrativo/02 - organizacao administrativa.md",
         "section": "Vinculação, supervisão e hierarquia"
       },
-      "statement": "A vinculação de uma autarquia a um ministério confere ao ministro poder hierárquico geral sobre todos os seus atos.",
+      "statement": "A vinculação de uma autarquia a um ministério sujeita-a à tutela, que é controle finalístico limitado pela lei, ao passo que a hierarquia ocorre no interior da mesma estrutura administrativa. Por isso, o ministro tem poder hierárquico geral sobre todos os atos da autarquia vinculada.",
       "correctAnswer": "E",
-      "explanation": "A tutela é controle finalístico limitado pela lei. A hierarquia ocorre no interior da mesma estrutura administrativa.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção vinculada sobre supervisão. "
+      "explanation": "A tutela é controle finalístico limitado pela lei. A hierarquia ocorre no interior da mesma estrutura administrativa. Tutela não é hierarquia: o ministro exerce controle finalístico nos limites da lei, não comando geral sobre os atos.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção vinculada sobre supervisão. ",
+      "enunciadoAnterior": "A vinculação de uma autarquia a um ministério confere ao ministro poder hierárquico geral sobre todos os seus atos.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -13315,10 +13333,12 @@
         "path": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
         "section": "Competência comum: art. 23"
       },
-      "statement": "Um município adota medidas administrativas de combate à poluição. Essa atuação encontra fundamento na competência comum dos entes federativos.",
+      "statement": "A Constituição divide competências administrativas, relativas ao que os entes fazem na prática, e competências legislativas, relativas a quem edita leis. O art. 23, VI, inclui União, estados, Distrito Federal e municípios na competência comum de proteger o meio ambiente e combater a poluição, de modo que o município que adota medidas administrativas contra a poluição atua com esse fundamento.",
       "correctAnswer": "C",
-      "explanation": "A Constituição divide competências administrativas (o que os entes devem ou podem fazer na prática) e competências legislativas (quem pode produzir leis sobre cada assunto). O art. 23, VI, inclui União, estados, Distrito Federal e municípios na proteção do meio ambiente e no combate à poluição. Por isso, um município pode adotar medidas administrativas contra a poluição, e o item está certo. Não confunda essa competência comum de atuação com a competência para editar normas gerais ambientais, que segue a repartição legislativa do art. 24.",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 23, VI. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "A Constituição divide competências administrativas (o que os entes devem ou podem fazer na prática) e competências legislativas (quem pode produzir leis sobre cada assunto). O art. 23, VI, inclui União, estados, Distrito Federal e municípios na proteção do meio ambiente e no combate à poluição. Por isso, um município pode adotar medidas administrativas contra a poluição, e o item está certo. Não confunda essa competência comum de atuação com a competência para editar normas gerais ambientais, que segue a repartição legislativa do art. 24. A competência comum do art. 23 é administrativa; a legislativa concorrente é a do art. 24.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 23, VI. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "Um município adota medidas administrativas de combate à poluição. Essa atuação encontra fundamento na competência comum dos entes federativos.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -13551,10 +13571,12 @@
         "path": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
         "section": "Municípios: interesse local e suplementação"
       },
-      "statement": "O município pode organizar o transporte coletivo local e prestá-lo sob regime de concessão. O serviço mantém seu caráter constitucional de essencial.",
+      "statement": "Compete ao município organizar e prestar os serviços públicos de interesse local, diretamente ou sob concessão ou permissão, e a Constituição qualifica o transporte coletivo como serviço essencial. Assim, a concessão do transporte coletivo local não afasta esse caráter essencial.",
       "correctAnswer": "C",
-      "explanation": "**Regra:** compete ao município organizar e prestar os serviços públicos de interesse local, diretamente ou sob concessão ou permissão; a Constituição qualifica o transporte coletivo como serviço essencial. **Aplicação:** a concessão transfere a execução à empresa contratada, mas não muda a titularidade municipal nem retira a essencialidade do serviço. **Distinção:** essencialidade descreve a importância constitucional do transporte; não impede a concessão nem desloca automaticamente a competência ao estado. (Constituição, art. 30, V.)",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 30, V. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "**Regra:** compete ao município organizar e prestar os serviços públicos de interesse local, diretamente ou sob concessão ou permissão; a Constituição qualifica o transporte coletivo como serviço essencial. **Aplicação:** a concessão transfere a execução à empresa contratada, mas não muda a titularidade municipal nem retira a essencialidade do serviço. **Distinção:** essencialidade descreve a importância constitucional do transporte; não impede a concessão nem desloca automaticamente a competência ao estado. (Constituição, art. 30, V.) A concessão muda o executor, não a natureza essencial do serviço.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, art. 30, V. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "O município pode organizar o transporte coletivo local e prestá-lo sob regime de concessão. O serviço mantém seu caráter constitucional de essencial.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -13889,10 +13911,12 @@
         "path": "3 - Materias/Direito Administrativo/15 - atributos do ato administrativo presuncao imperatividade autoexecutoriedade e tipicidade.md",
         "section": "2. Imperatividade (Poder Extroverso / Coercibilidade)"
       },
-      "statement": "Uma certidão administrativa que apenas atesta informação registrada não impõe obrigação ao destinatário. Ela exemplifica ato que não apresenta imperatividade.",
+      "statement": "A certidão administrativa declara informação registrada e não impõe obrigação ao destinatário, ao passo que a imperatividade caracteriza os atos que produzem efeitos independentemente da concordância do destinatário. Por isso, a certidão não apresenta imperatividade.",
       "correctAnswer": "C",
-      "explanation": "A certidão declara informação. A imperatividade está presente nos atos que impõem efeitos independentemente da concordância do destinatário.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção vinculada sobre imperatividade. "
+      "explanation": "A certidão declara informação. A imperatividade está presente nos atos que impõem efeitos independentemente da concordância do destinatário. A certidão é ato declaratório de conhecimento, sem imposição de conduta.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção vinculada sobre imperatividade. ",
+      "enunciadoAnterior": "Uma certidão administrativa que apenas atesta informação registrada não impõe obrigação ao destinatário. Ela exemplifica ato que não apresenta imperatividade.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -13945,10 +13969,12 @@
         "path": "3 - Materias/Direito Administrativo/04 - poderes administrativos.md",
         "section": "Vinculação e discricionariedade"
       },
-      "statement": "Quando a lei exige motivação para uma decisão administrativa, a margem de escolha da autoridade não afasta o dever de indicar os fundamentos da decisão.",
+      "statement": "A discricionariedade permite escolher entre alternativas legalmente admissíveis, e a exigência legal de motivação continua aplicável. Assim, a margem de escolha da autoridade não afasta o dever de indicar os fundamentos da decisão quando a lei o exige.",
       "correctAnswer": "C",
-      "explanation": "A discricionariedade permite escolher entre alternativas legalmente admissíveis. A exigência de motivação continua aplicável.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção vinculada sobre vinculação e discricionariedade. "
+      "explanation": "A discricionariedade permite escolher entre alternativas legalmente admissíveis. A exigência de motivação continua aplicável. Competência discricionária e dever de motivar operam em planos distintos.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção vinculada sobre vinculação e discricionariedade. ",
+      "enunciadoAnterior": "Quando a lei exige motivação para uma decisão administrativa, a margem de escolha da autoridade não afasta o dever de indicar os fundamentos da decisão.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -13973,10 +13999,12 @@
         "path": "3 - Materias/Direito Administrativo/04 - poderes administrativos.md",
         "section": "Vinculação e discricionariedade"
       },
-      "statement": "A autoridade pode omitir os fundamentos de uma decisão para a qual a lei exige motivação, desde que tenha atuado no espaço de conveniência que a lei lhe conferiu.",
+      "statement": "A competência discricionária e o dever de motivar operam em planos distintos. Por isso, a autoridade pode omitir os fundamentos de uma decisão para a qual a lei exige motivação, desde que tenha atuado no espaço de conveniência que a lei lhe conferiu.",
       "correctAnswer": "E",
-      "explanation": "Competência discricionária e dever de motivar operam em planos distintos. A margem de escolha não elimina a exigência legal.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção vinculada sobre vinculação e discricionariedade. "
+      "explanation": "Competência discricionária e dever de motivar operam em planos distintos. A margem de escolha não elimina a exigência legal. A margem de escolha não elimina a exigência legal de motivação.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção vinculada sobre vinculação e discricionariedade. ",
+      "enunciadoAnterior": "A autoridade pode omitir os fundamentos de uma decisão para a qual a lei exige motivação, desde que tenha atuado no espaço de conveniência que a lei lhe conferiu.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -14001,10 +14029,12 @@
         "path": "3 - Materias/Direito Administrativo/16 - classificacoes e especies de atos administrativos.md",
         "section": "2. Espécies de Atos Administrativos em Espécie (NONEP)"
       },
-      "statement": "Uma chefia expede ordem de serviço para organizar o fluxo de entrega de documentos entre as equipes subordinadas. Pela finalidade interna, o ato é ordinatório.",
+      "statement": "Os atos ordinatórios organizam o funcionamento do serviço e orientam a atuação interna dos subordinados. Assim, a ordem de serviço expedida pela chefia para organizar o fluxo de entrega de documentos entre equipes subordinadas é ato ordinatório, em razão de sua finalidade interna.",
       "correctAnswer": "C",
-      "explanation": "Atos ordinatórios organizam o funcionamento do serviço e orientam a atuação interna dos subordinados.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção vinculada sobre espécies de atos. "
+      "explanation": "Atos ordinatórios organizam o funcionamento do serviço e orientam a atuação interna dos subordinados. A finalidade interna e organizatória caracteriza o ato ordinatório.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção vinculada sobre espécies de atos. ",
+      "enunciadoAnterior": "Uma chefia expede ordem de serviço para organizar o fluxo de entrega de documentos entre as equipes subordinadas. Pela finalidade interna, o ato é ordinatório.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",

@@ -1,0 +1,96 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Itens curtos de direito administrativo e constitucional ainda não respondidos (IDs conferidos no D1) reescritos com duas regras por enunciado; ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-calibrada-const-saude-direito-social-exercicio-por-prevencao",
+      "correctAnswer": "C",
+      "statement": "A saúde é direito social e dever do Estado, garantido por políticas que reduzam o risco de doenças e assegurem acesso universal e igualitário às ações e serviços. Por isso, uma política que oferece vacinação e vigilância epidemiológica antes de surgirem novos casos de uma doença integra a garantia constitucional desse direito.",
+      "explanationAppend": "A prevenção é parte do dever estatal de garantir o direito à saúde, e não apenas o tratamento de doentes."
+    },
+    {
+      "id": "cam-revisao-interceptacao-de-chamada-futura-exige-ordem-judicial",
+      "correctAnswer": "C",
+      "statement": "Uma comissão parlamentar de inquérito dispõe de poderes de investigação próprios das autoridades judiciais, mas não pode substituir o juiz nas medidas que a Constituição reservou à jurisdição. Assim, para interceptar o conteúdo de chamadas futuras, a CPI não supre, com seus poderes de investigação, a ordem judicial exigida.",
+      "explanationAppend": "Interceptar conversa em curso é medida reservada ao juiz; a CPI pode investigar fatos determinados, mas não substitui a jurisdição."
+    },
+    {
+      "id": "cam-revisao-formacao-concluida-com-efeitos-condicionados",
+      "correctAnswer": "C",
+      "statement": "Um ato administrativo que completou todas as etapas de sua formação é perfeito. Se uma regra exige publicação posterior para que produza efeitos, ele pode permanecer ineficaz até a publicação, pois a perfeição descreve a formação completa e a eficácia, a aptidão para produzir efeitos.",
+      "explanationAppend": "Perfeição e eficácia são planos distintos: um ato pode ser perfeito e ainda ineficaz."
+    },
+    {
+      "id": "cam-revisao-sessao-nao-realizada-transfere-inscricao",
+      "correctAnswer": "C",
+      "statement": "A inscrição para falar no Pequeno Expediente é pessoal e intransferível. Se a sessão em que a deputada estava inscrita não se realizou, a inscrição não atendida passa para a sessão ordinária seguinte.",
+      "explanationAppend": "A exceção à intransferibilidade ocorre quando a inscrição não pode ser atendida porque a sessão foi levantada ou não se realizou."
+    },
+    {
+      "id": "cam-revisao-contrato-administrativo-cria-vinculo-especial",
+      "correctAnswer": "C",
+      "statement": "O contrato administrativo estabelece relação de sujeição específica, da qual resultam deveres e sanções próprios. Por isso, a empresa contratada que descumpre obrigação do contrato pode sofrer a sanção prevista em lei, observado o processo aplicável.",
+      "explanationAppend": "O vínculo contratual funda deveres e sanções, mas a aplicação exige o processo cabível."
+    },
+    {
+      "id": "cam-revisao-imposicao-da-multa-difere-de-cobranca-forcada",
+      "correctAnswer": "C",
+      "statement": "A imposição administrativa da multa e sua cobrança coercitiva são etapas distintas. Assim, a autoridade que aplica regularmente a multa por ato próprio não pode, só por isso, retirar valores da conta do devedor para declarar a dívida quitada, devendo seguir os meios de cobrança previstos no ordenamento.",
+      "explanationAppend": "O poder de aplicar a multa não autoriza a cobrança forçada direta: esta segue os meios previstos."
+    },
+    {
+      "id": "cam-revisao-controle-publico-nao-permite-forma-limitada-a-economia-mista",
+      "correctAnswer": "E",
+      "statement": "A sociedade de economia mista exige que o Estado controle a maioria do capital votante e a forma de sociedade anônima. Por isso, uma estatal pode ser constituída como sociedade limitada e classificada como sociedade de economia mista, desde que o Estado controle a maioria do capital votante.",
+      "explanationAppend": "O controle público do capital votante não dispensa a forma de sociedade anônima exigida para a sociedade de economia mista."
+    },
+    {
+      "id": "cam-revisao-registro-posterior-nao-transforma-evento-em-ato",
+      "correctAnswer": "E",
+      "statement": "O registro de um fato pela Administração é manifestação posterior, que não altera a natureza do evento documentado. Por isso, o falecimento de um servidor, por ser registrado pela Administração, deve ser classificado como ato administrativo.",
+      "explanationAppend": "O falecimento é fato administrativo; o registro é que é ato. O registro posterior não transforma o evento em ato."
+    },
+    {
+      "id": "cam-revisao-vinculacao-nao-confere-poder-hierarquico-geral",
+      "correctAnswer": "E",
+      "statement": "A vinculação de uma autarquia a um ministério sujeita-a à tutela, que é controle finalístico limitado pela lei, ao passo que a hierarquia ocorre no interior da mesma estrutura administrativa. Por isso, o ministro tem poder hierárquico geral sobre todos os atos da autarquia vinculada.",
+      "explanationAppend": "Tutela não é hierarquia: o ministro exerce controle finalístico nos limites da lei, não comando geral sobre os atos."
+    },
+    {
+      "id": "cam-revisao-municipio-pode-atuar-contra-poluicao-em-competencia-comum",
+      "correctAnswer": "C",
+      "statement": "A Constituição divide competências administrativas, relativas ao que os entes fazem na prática, e competências legislativas, relativas a quem edita leis. O art. 23, VI, inclui União, estados, Distrito Federal e municípios na competência comum de proteger o meio ambiente e combater a poluição, de modo que o município que adota medidas administrativas contra a poluição atua com esse fundamento.",
+      "explanationAppend": "A competência comum do art. 23 é administrativa; a legislativa concorrente é a do art. 24."
+    },
+    {
+      "id": "cam-revisao-transporte-coletivo-local-concedido-continua-essencial",
+      "correctAnswer": "C",
+      "statement": "Compete ao município organizar e prestar os serviços públicos de interesse local, diretamente ou sob concessão ou permissão, e a Constituição qualifica o transporte coletivo como serviço essencial. Assim, a concessão do transporte coletivo local não afasta esse caráter essencial.",
+      "explanationAppend": "A concessão muda o executor, não a natureza essencial do serviço."
+    },
+    {
+      "id": "cam-revisao-certidao-nao-impoe-conduta-ao-destinatario",
+      "correctAnswer": "C",
+      "statement": "A certidão administrativa declara informação registrada e não impõe obrigação ao destinatário, ao passo que a imperatividade caracteriza os atos que produzem efeitos independentemente da concordância do destinatário. Por isso, a certidão não apresenta imperatividade.",
+      "explanationAppend": "A certidão é ato declaratório de conhecimento, sem imposição de conduta."
+    },
+    {
+      "id": "cam-revisao-escolha-discricionaria-nao-afasta-dever-legal-de-motivar",
+      "correctAnswer": "C",
+      "statement": "A discricionariedade permite escolher entre alternativas legalmente admissíveis, e a exigência legal de motivação continua aplicável. Assim, a margem de escolha da autoridade não afasta o dever de indicar os fundamentos da decisão quando a lei o exige.",
+      "explanationAppend": "Competência discricionária e dever de motivar operam em planos distintos."
+    },
+    {
+      "id": "cam-revisao-conveniencia-nao-autoriza-omitir-fundamentos-exigidos",
+      "correctAnswer": "E",
+      "statement": "A competência discricionária e o dever de motivar operam em planos distintos. Por isso, a autoridade pode omitir os fundamentos de uma decisão para a qual a lei exige motivação, desde que tenha atuado no espaço de conveniência que a lei lhe conferiu.",
+      "explanationAppend": "A margem de escolha não elimina a exigência legal de motivação."
+    },
+    {
+      "id": "cam-revisao-ordem-de-servico-organiza-entrega-interna",
+      "correctAnswer": "C",
+      "statement": "Os atos ordinatórios organizam o funcionamento do serviço e orientam a atuação interna dos subordinados. Assim, a ordem de serviço expedida pela chefia para organizar o fluxo de entrega de documentos entre equipes subordinadas é ato ordinatório, em razão de sua finalidade interna.",
+      "explanationAppend": "A finalidade interna e organizatória caracteriza o ato ordinatório."
+    }
+  ]
+}

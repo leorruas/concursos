@@ -1,0 +1,102 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Itens curtos de orçamento ainda não respondidos (IDs conferidos no D1) reescritos com duas regras por enunciado; ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-orc-l027-003-ldo-sem-dotacao-nao-autoriza-gasto",
+      "correctAnswer": "E",
+      "statement": "A LDO estabelece as prioridades da administração e orienta a elaboração da LOA. Por isso, uma ação indicada como prioridade na LDO, mas que não recebeu dotação na LOA, pode ter o pagamento imediatamente autorizado no exercício, pois a prioridade equivale à abertura de dotação específica.",
+      "explanationAppend": "A prioridade na LDO orienta a LOA, mas não abre dotação nem autoriza empenho. Sem crédito na LOA, não se paga a despesa."
+    },
+    {
+      "id": "cam-orc-l027-014-anualidade-vs-politica-continuada",
+      "correctAnswer": "E",
+      "statement": "O exercício financeiro coincide com o ano civil (Lei nº 4.320/1964, art. 34). Por isso, o princípio da anualidade orçamentária impede a continuidade de políticas públicas por mais de um exercício, mesmo quando novas dotações são regularmente autorizadas em cada Lei Orçamentária Anual.",
+      "explanationAppend": "A coincidência com o ano civil está correta. O erro é tratar a anualidade da autorização como limite da duração das políticas, que podem continuar com planejamento plurianual e dotações anuais."
+    },
+    {
+      "id": "cam-orc-l027-018-imposto-vinculado-nao-muda-natureza",
+      "correctAnswer": "E",
+      "statement": "A Constituição vincula parte da receita de impostos à manutenção e ao desenvolvimento do ensino (art. 212). Em razão dessa vinculação, a administração deve reclassificar essa arrecadação como receita de contribuição, pois a finalidade obrigatória altera sua natureza.",
+      "explanationAppend": "A vinculação define onde aplicar a receita, e não muda o fato gerador: continua sendo imposto. Natureza e fonte/destinação são classificações diferentes."
+    },
+    {
+      "id": "cam-orc-l027-019-primaria-nao-e-corrente",
+      "correctAnswer": "E",
+      "statement": "A classificação corrente descreve a categoria econômica do ingresso, e a classificação primária indica seu tratamento na apuração do resultado fiscal. Por isso, toda receita corrente é necessariamente primária, pois os dois critérios são equivalentes.",
+      "explanationAppend": "Uma receita corrente pode ser financeira, como certos rendimentos de aplicações. Os critérios são distintos."
+    },
+    {
+      "id": "cam-orc-l027-022-emenda-ldo-ppa",
+      "correctAnswer": "E",
+      "statement": "O art. 166, § 4º, da Constituição exige que as emendas ao projeto da LDO sejam compatíveis com o PPA. Assim, uma emenda que contrarie o PPA pode ser aprovada, desde que o parlamentar indique cancelamento de despesa na proposta de LOA.",
+      "explanationAppend": "A compatibilidade com o PPA é condição própria, e a indicação de recursos para emendas à LOA não a substitui."
+    },
+    {
+      "id": "cam-orc-l027-024-transferencia-especial-convenio",
+      "correctAnswer": "C",
+      "statement": "A transferência especial de recursos de emenda individual impositiva a município é admitida independentemente de convênio (CF, art. 166-A). Essa dispensa, porém, não elimina as regras de destinação e as vedações aplicáveis, nem o controle e a transparência do uso dos valores.",
+      "explanationAppend": "A dispensa de convênio afasta um instrumento formal, mas não o dever de aplicar nas finalidades previstas nem a fiscalização."
+    },
+    {
+      "id": "cam-orc-l027-037-credito-adicional-nao-empenho",
+      "correctAnswer": "E",
+      "statement": "A abertura de crédito adicional cria ou reforça dotação orçamentária, e o empenho é o ato posterior que reserva parte do crédito a uma obrigação específica. Por isso, a abertura do crédito equivale ao empenho da despesa, dispensando a etapa de execução que reserva dotação para um credor.",
+      "explanationAppend": "Abrir crédito não reserva recursos para um credor nem comprova entrega ou pagamento. O empenho é etapa posterior."
+    },
+    {
+      "id": "cam-orc-l027-038-excesso-nao-dispensar-lei",
+      "correctAnswer": "E",
+      "statement": "A abertura de crédito especial exige autorização legislativa prévia e indicação dos recursos correspondentes (CF, art. 167, V). Por isso, a comprovação de excesso de arrecadação suficiente para custeá-lo afasta a necessidade da lei, porque a existência de recursos substitui a exigência constitucional.",
+      "explanationAppend": "Recurso disponível e autorização legislativa são requisitos distintos, e um não substitui o outro."
+    },
+    {
+      "id": "cam-orc-l047-001-adiantamento-terceiro-urgencia",
+      "correctAnswer": "E",
+      "statement": "O suprimento de fundos é a entrega excepcional de numerário a servidor para despesas previstas em lei que não podem seguir o processo normal, e exige empenho prévio em dotação própria (Lei nº 4.320/1964, art. 68). Assim, o servidor que responde por dois adiantamentos em aberto pode receber um terceiro, se houver urgência e dotação própria.",
+      "explanationAppend": "A urgência e a existência de dotação não superam a vedação de novo adiantamento a responsável por dois adiantamentos em aberto (art. 69)."
+    },
+    {
+      "id": "cam-orc-l091-002-elemento-sem-identificar-executor",
+      "correctAnswer": "E",
+      "statement": "No código de oito algarismos da natureza da despesa usado no SIOP, a modalidade de aplicação ocupa o 3º e o 4º dígitos, e o elemento de despesa, o 5º e o 6º. Assim, um extrato que informa apenas o elemento permite determinar se a aplicação do recurso será direta ou mediante transferência.",
+      "explanationAppend": "Quem indica aplicação direta ou por transferência é a modalidade de aplicação, e não o elemento."
+    },
+    {
+      "id": "ca-orc-cal-ampliacao-bienio-exato",
+      "correctAnswer": "E",
+      "statement": "Para o art. 17 da Lei de Responsabilidade Fiscal, a despesa corrente com obrigação legal é continuada quando a execução é imposta por período superior a dois exercícios. Assim, a lei federal que cria despesa corrente e obriga sua execução por exatamente dois exercícios satisfaz, por si, essa condição temporal.",
+      "explanationAppend": "Exatamente dois exercícios não superam o marco de mais de dois. Se a obrigação fosse por período superior, a condição estaria atendida."
+    },
+    {
+      "id": "ca-orc-cal-metas-cronograma-frequencias",
+      "correctAnswer": "E",
+      "statement": "A Lei de Responsabilidade Fiscal manda estabelecer cronograma de execução mensal de desembolso e desdobrar as receitas previstas em metas bimestrais de arrecadação. Assim, a programação prevê metas mensais de arrecadação e cronograma bimestral de desembolso como os dois intervalos mínimos legais.",
+      "explanationAppend": "As periodicidades estão trocadas: o cronograma de desembolso é mensal, e as metas de arrecadação, bimestrais."
+    },
+    {
+      "id": "ca-orc-cal-sustacao-contrato-passo-imediato",
+      "correctAnswer": "E",
+      "statement": "A Constituição distingue a sustação de ato e a de contrato: no caso de contrato, o ato de sustação compete inicialmente ao Congresso Nacional, que solicita de imediato as medidas ao Executivo. Por isso, detectada ilegalidade insuscetível de correção em contrato administrativo federal, o Tribunal de Contas pode sustá-lo imediatamente, com a mesma competência aplicável ao ato impugnado.",
+      "explanationAppend": "No contrato, o TCU só decide se Congresso ou Executivo não agirem em noventa dias (art. 71, §§ 1º e 2º)."
+    },
+    {
+      "id": "ca-orc-cal-multa-tcu-titulo-judicial",
+      "correctAnswer": "C",
+      "statement": "O Tribunal de Contas da União julgou as contas de um gestor e imputou débito. A decisão tem eficácia de título executivo, independentemente de sentença judicial prévia que constitua o débito, e permanece sujeita a controle jurisdicional.",
+      "explanationAppend": "A eficácia executiva decorre da Constituição para decisões que imputam débito ou multa (art. 71, § 3º); o controle judicial subsiste."
+    },
+    {
+      "id": "ca-orc-cal-sessao-recesso-projeto-sancao",
+      "correctAnswer": "C",
+      "statement": "A sessão legislativa não será interrompida sem a aprovação do projeto de lei de diretrizes orçamentárias (CF, art. 57, § 2º). Esse requisito é satisfeito pela aprovação congressual do projeto, ainda que ele se encontre na etapa de encaminhamento à sanção.",
+      "explanationAppend": "O marco constitucional é a aprovação do projeto; a sanção é etapa posterior da formação da lei."
+    },
+    {
+      "id": "ca-orc-cal-amortizacao-e-encargos-categorias",
+      "correctAnswer": "E",
+      "statement": "Em uma operação contratual que exige o pagamento conjunto de juros e de parcela do principal, a amortização do principal integra as despesas de capital, e os juros e encargos da mesma dívida também são despesas de capital, por integrarem o mesmo serviço da dívida.",
+      "explanationAppend": "A amortização é despesa de capital, mas juros e encargos da dívida são despesas correntes, ainda que decorram do mesmo contrato."
+    }
+  ]
+}

@@ -13,6 +13,10 @@
     "theoryRefs": [
       "article:art-7e91b362a40c58d2#Matérias constitucionalmente vedadas: art. 62, § 1º"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
+      "section": "Matérias constitucionalmente vedadas: art. 62, § 1º"
+    },
     "conceptId": "vedacao-processual",
     "mechanism": "caso-base-vedacao-processual",
     "estimatedDifficulty": "dificil",
@@ -25,8 +29,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas-02",
@@ -42,6 +47,10 @@
     "theoryRefs": [
       "article:art-7e91b362a40c58d2#Matérias constitucionalmente vedadas: art. 62, § 1º"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
+      "section": "Matérias constitucionalmente vedadas: art. 62, § 1º"
+    },
     "conceptId": "credito-extraordinario-excecao",
     "mechanism": "caso-base-credito-extraordinario-excecao",
     "estimatedDifficulty": "dificil",
@@ -54,8 +63,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas-03",
@@ -71,20 +81,25 @@
     "theoryRefs": [
       "article:art-7e91b362a40c58d2#Matérias constitucionalmente vedadas: art. 62, § 1º"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
+      "section": "Matérias constitucionalmente vedadas: art. 62, § 1º"
+    },
     "conceptId": "anterioridade-mp-ii",
     "mechanism": "caso-base-anterioridade-mp-ii",
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em 10 de março, o Presidente da República editou três medidas provisórias. A MP I altera prazos recursais do Código de Processo Civil. A MP II eleva a alíquota do imposto de importação sobre determinado insumo. A MP III abre crédito extraordinário para atender populações atingidas por enchentes. As três foram publicadas no mesmo dia e encaminhadas ao Congresso Nacional.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA elevação da alíquota prevista na MP II produzirá efeitos no exercício financeiro seguinte se a medida for convertida em lei até o último dia do exercício em que foi editada; do contrário, não produzirá efeitos nesse exercício.",
+    "statement": "Em 10 de março, o Presidente da República editou três medidas provisórias. A MP I altera prazos recursais do Código de Processo Civil. A MP II eleva a alíquota do imposto de importação sobre determinado insumo. A MP III abre crédito extraordinário para atender populações atingidas por enchentes. As três foram publicadas no mesmo dia e encaminhadas ao Congresso Nacional.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA majoração da alíquota promovida pela MP II só produzirá efeitos no exercício financeiro seguinte se a medida for convertida em lei até o último dia do exercício em que foi editada.",
     "correctAnswer": "E",
-    "explanation": "O art. 62, § 2º, condiciona a produção de efeitos, no exercício seguinte, da MP que institui ou majora impostos à conversão em lei até o último dia do exercício em que foi editada. A regra, porém, ressalva os impostos dos arts. 153, I, II, IV e V, e 154, II: importação, exportação, IPI, IOF e imposto extraordinário. O imposto de importação está entre as ressalvas; logo, a condição descrita não se aplica à MP II.",
+    "explanation": "O art. 62, § 2º, condiciona a produção de efeitos, no exercício seguinte, da medida provisória que institui ou majora impostos à conversão em lei até o último dia do exercício em que foi editada. A regra ressalva os impostos dos arts. 153, I, II, IV e V, e 154, II: importação, exportação, IPI, IOF e impostos extraordinários de guerra. O imposto de importação está entre as ressalvas, de modo que a condição descrita não se aplica à MP II. Se a MP majorasse, por exemplo, o imposto sobre a renda (art. 153, III), a condição valeria.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas-04",
@@ -100,6 +115,10 @@
     "theoryRefs": [
       "article:art-7e91b362a40c58d2#Matérias constitucionalmente vedadas: art. 62, § 1º"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
+      "section": "Matérias constitucionalmente vedadas: art. 62, § 1º"
+    },
     "conceptId": "urgencia-45-dias",
     "mechanism": "caso-base-urgencia-45-dias",
     "estimatedDifficulty": "dificil",
@@ -112,8 +131,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas-05",
@@ -129,6 +149,10 @@
     "theoryRefs": [
       "article:art-7e91b362a40c58d2#Matérias constitucionalmente vedadas: art. 62, § 1º"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
+      "section": "Matérias constitucionalmente vedadas: art. 62, § 1º"
+    },
     "conceptId": "reedicao-vedada",
     "mechanism": "caso-base-reedicao-vedada",
     "estimatedDifficulty": "dificil",
@@ -141,8 +165,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas-06",
@@ -158,6 +183,10 @@
     "theoryRefs": [
       "article:art-7e91b362a40c58d2#Matérias constitucionalmente vedadas: art. 62, § 1º"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos.md",
+      "section": "Matérias constitucionalmente vedadas: art. 62, § 1º"
+    },
     "conceptId": "relacoes-juridicas-sem-decreto",
     "mechanism": "caso-base-relacoes-juridicas-sem-decreto",
     "estimatedDifficulty": "dificil",
@@ -170,8 +199,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-mp-tres-medidas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso-01",
@@ -187,6 +217,10 @@
     "theoryRefs": [
       "article:art-51c7e2f904a68db3#Veto total versus parcial: a unidade mínima do texto"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Veto total versus parcial: a unidade mínima do texto"
+    },
     "conceptId": "veto-parcial-unidade",
     "mechanism": "caso-base-veto-parcial-unidade",
     "estimatedDifficulty": "media",
@@ -199,8 +233,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso-02",
@@ -216,6 +251,10 @@
     "theoryRefs": [
       "article:art-51c7e2f904a68db3#Veto total versus parcial: a unidade mínima do texto"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Veto total versus parcial: a unidade mínima do texto"
+    },
     "conceptId": "sancao-tacita",
     "mechanism": "caso-base-sancao-tacita",
     "estimatedDifficulty": "media",
@@ -228,8 +267,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso-03",
@@ -245,6 +285,10 @@
     "theoryRefs": [
       "article:art-51c7e2f904a68db3#Veto total versus parcial: a unidade mínima do texto"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Veto total versus parcial: a unidade mínima do texto"
+    },
     "conceptId": "derrubada-maioria-absoluta",
     "mechanism": "caso-base-derrubada-maioria-absoluta",
     "estimatedDifficulty": "media",
@@ -257,8 +301,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso-04",
@@ -274,6 +319,10 @@
     "theoryRefs": [
       "article:art-51c7e2f904a68db3#Veto total versus parcial: a unidade mínima do texto"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Veto total versus parcial: a unidade mínima do texto"
+    },
     "conceptId": "veto-votacao-aberta",
     "mechanism": "caso-base-veto-votacao-aberta",
     "estimatedDifficulty": "media",
@@ -286,8 +335,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso-05",
@@ -303,20 +353,25 @@
     "theoryRefs": [
       "article:art-51c7e2f904a68db3#Veto total versus parcial: a unidade mínima do texto"
     ],
-    "conceptId": "veto-sobrestamento",
-    "mechanism": "caso-base-veto-sobrestamento",
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Veto total versus parcial: a unidade mínima do texto"
+    },
+    "conceptId": "veto-fundamentos",
+    "mechanism": "caso-base-veto-fundamentos",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Um projeto de lei aprovado pelo Congresso Nacional foi remetido ao Presidente da República. No décimo dia útil após o recebimento, o Presidente vetou apenas a expressão \"e respectivos dependentes\", inserida no meio do inciso III do art. 4º, sancionou o restante do texto e comunicou os motivos do veto ao Presidente do Senado Federal dentro de quarenta e oito horas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEsgotado sem deliberação o prazo constitucional de apreciação, o veto será colocado na ordem do dia da sessão imediata, sobrestadas as demais proposições até sua votação final.",
+    "statement": "Um projeto de lei aprovado pelo Congresso Nacional foi remetido ao Presidente da República. No décimo dia útil após o recebimento, o Presidente vetou apenas a expressão \"e respectivos dependentes\", inserida no meio do inciso III do art. 4º, sancionou o restante do texto e comunicou os motivos do veto ao Presidente do Senado Federal dentro de quarenta e oito horas.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO Presidente da República poderia fundamentar o veto parcial na contrariedade do texto ao interesse público, ainda que o dispositivo fosse constitucional.",
     "correctAnswer": "C",
-    "explanation": "O art. 66, § 6º, determina que, esgotado sem deliberação o prazo de trinta dias do § 4º, o veto seja colocado na ordem do dia da sessão imediata, sobrestadas as demais proposições até sua votação final. É uma forma de trancamento de pauta da sessão conjunta, destinada a impedir que o veto permaneça indefinidamente sem apreciação.",
+    "explanation": "Pelo art. 66, § 1º, o Presidente que considerar o projeto, no todo ou em parte, inconstitucional ou contrário ao interesse público vetá-lo-á total ou parcialmente. Os dois fundamentos são alternativos: o primeiro é o veto jurídico, o segundo é o veto político. Os motivos são comunicados ao Presidente do Senado em quarenta e oito horas.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso-06",
@@ -332,6 +387,10 @@
     "theoryRefs": [
       "article:art-51c7e2f904a68db3#Veto total versus parcial: a unidade mínima do texto"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Veto total versus parcial: a unidade mínima do texto"
+    },
     "conceptId": "promulgacao-substituta",
     "mechanism": "caso-base-promulgacao-substituta",
     "estimatedDifficulty": "media",
@@ -344,8 +403,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-veto-expressao-inciso"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas-01",
@@ -361,20 +421,25 @@
     "theoryRefs": [
       "article:art-4c1041281ca44ee5#1. Emenda constitucional: mudar a regra fundamental"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/10 - processo legislativo e poder constituinte.md",
+      "section": "1. Emenda constitucional: mudar a regra fundamental"
+    },
     "conceptId": "iniciativa-um-terco-senado",
     "mechanism": "caso-base-iniciativa-um-terco-senado",
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Durante a vigência de intervenção federal decretada em um estado, foram apresentadas duas propostas de emenda à Constituição. A PEC A foi subscrita por vinte e sete senadores. A PEC B foi apresentada por quinze assembleias legislativas, cada uma delas tendo aprovado a iniciativa pela maioria relativa de seus membros.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nQuanto ao número de subscritores, a PEC A atende ao requisito constitucional de iniciativa.",
+    "statement": "Durante a vigência de intervenção federal decretada em um estado, foram apresentadas duas propostas de emenda à Constituição. A PEC A foi subscrita por vinte e sete senadores. A PEC B, que propõe suprimir o voto direto, secreto, universal e periódico nas eleições para o Poder Legislativo, foi apresentada por quinze assembleias legislativas, cada uma delas tendo aprovado a iniciativa pela maioria relativa de seus membros.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nQuanto ao número de subscritores, a PEC A atende ao requisito constitucional de iniciativa.",
     "correctAnswer": "C",
     "explanation": "O art. 60, I, admite proposta de emenda de, no mínimo, um terço dos membros da Câmara ou do Senado. O Senado tem oitenta e um membros, e um terço corresponde a vinte e sete. Assim, as vinte e sete assinaturas atendem ao mínimo exigido. Lembre-se de que, na Câmara, um terço de 513 corresponde a 171 deputados.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas-02",
@@ -390,20 +455,25 @@
     "theoryRefs": [
       "article:art-4c1041281ca44ee5#1. Emenda constitucional: mudar a regra fundamental"
     ],
-    "conceptId": "iniciativa-assembleias",
-    "mechanism": "caso-base-iniciativa-assembleias",
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/10 - processo legislativo e poder constituinte.md",
+      "section": "1. Emenda constitucional: mudar a regra fundamental"
+    },
+    "conceptId": "clausula-petrea-voto",
+    "mechanism": "caso-base-clausula-petrea-voto",
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Durante a vigência de intervenção federal decretada em um estado, foram apresentadas duas propostas de emenda à Constituição. A PEC A foi subscrita por vinte e sete senadores. A PEC B foi apresentada por quinze assembleias legislativas, cada uma delas tendo aprovado a iniciativa pela maioria relativa de seus membros.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA PEC B observa a regra constitucional de iniciativa por assembleias legislativas, tanto quanto ao número de casas legislativas quanto ao quórum de deliberação em cada uma delas.",
+    "statement": "Durante a vigência de intervenção federal decretada em um estado, foram apresentadas duas propostas de emenda à Constituição. A PEC A foi subscrita por vinte e sete senadores. A PEC B, que propõe suprimir o voto direto, secreto, universal e periódico nas eleições para o Poder Legislativo, foi apresentada por quinze assembleias legislativas, cada uma delas tendo aprovado a iniciativa pela maioria relativa de seus membros.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAinda que atendidos os requisitos de iniciativa, a PEC B não poderá sequer ser objeto de deliberação, mesmo depois de cessada a intervenção.",
     "correctAnswer": "C",
-    "explanation": "O art. 60, III, prevê proposta de mais da metade das assembleias legislativas das unidades da Federação, manifestando-se cada uma delas pela maioria relativa de seus membros. Há vinte e sete unidades (26 estados e o Distrito Federal); mais da metade exige ao menos catorze. Quinze assembleias, cada qual com maioria relativa, atendem aos dois requisitos.",
+    "explanation": "O art. 60, § 4º, II, veda a deliberação de proposta de emenda tendente a abolir o voto direto, secreto, universal e periódico, uma das cláusulas pétreas. A vedação alcança a própria deliberação, e não apenas a aprovação: a proposta nem pode ser votada. O número de assembleias e o quórum de iniciativa atendem ao art. 60, III, mas isso não afasta o limite material. Se a PEC apenas alterasse, por exemplo, a data da posse dos eleitos, sem abolir o voto, o limite material não incidiria.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas-03",
@@ -419,20 +489,25 @@
     "theoryRefs": [
       "article:art-4c1041281ca44ee5#1. Emenda constitucional: mudar a regra fundamental"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/10 - processo legislativo e poder constituinte.md",
+      "section": "1. Emenda constitucional: mudar a regra fundamental"
+    },
     "conceptId": "limite-circunstancial",
     "mechanism": "caso-base-limite-circunstancial",
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Durante a vigência de intervenção federal decretada em um estado, foram apresentadas duas propostas de emenda à Constituição. A PEC A foi subscrita por vinte e sete senadores. A PEC B foi apresentada por quinze assembleias legislativas, cada uma delas tendo aprovado a iniciativa pela maioria relativa de seus membros.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa vigência da intervenção federal, a PEC A poderá ser aprovada se alcançar três quintos dos votos dos membros de cada Casa, em dois turnos de discussão e votação.",
+    "statement": "Durante a vigência de intervenção federal decretada em um estado, foram apresentadas duas propostas de emenda à Constituição. A PEC A foi subscrita por vinte e sete senadores. A PEC B, que propõe suprimir o voto direto, secreto, universal e periódico nas eleições para o Poder Legislativo, foi apresentada por quinze assembleias legislativas, cada uma delas tendo aprovado a iniciativa pela maioria relativa de seus membros.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa vigência da intervenção federal, a PEC A poderá ser aprovada se alcançar três quintos dos votos dos membros de cada Casa, em dois turnos de discussão e votação.",
     "correctAnswer": "E",
     "explanation": "O art. 60, § 1º, dispõe que a Constituição não poderá ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio. Trata-se de limite circunstancial: enquanto durar a intervenção, nenhuma emenda pode ser promulgada, qualquer que seja o quórum obtido. O quórum de três quintos é requisito de aprovação em situação de normalidade, não afasta a vedação.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas-04",
@@ -448,20 +523,25 @@
     "theoryRefs": [
       "article:art-4c1041281ca44ee5#1. Emenda constitucional: mudar a regra fundamental"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/10 - processo legislativo e poder constituinte.md",
+      "section": "1. Emenda constitucional: mudar a regra fundamental"
+    },
     "conceptId": "quorum-tres-quintos",
     "mechanism": "caso-base-quorum-tres-quintos",
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Durante a vigência de intervenção federal decretada em um estado, foram apresentadas duas propostas de emenda à Constituição. A PEC A foi subscrita por vinte e sete senadores. A PEC B foi apresentada por quinze assembleias legislativas, cada uma delas tendo aprovado a iniciativa pela maioria relativa de seus membros.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nCessada a intervenção, a aprovação da PEC B dependerá de três quintos dos votos dos membros de cada Casa do Congresso Nacional, em dois turnos de discussão e votação em cada uma delas.",
+    "statement": "Durante a vigência de intervenção federal decretada em um estado, foram apresentadas duas propostas de emenda à Constituição. A PEC A foi subscrita por vinte e sete senadores. A PEC B, que propõe suprimir o voto direto, secreto, universal e periódico nas eleições para o Poder Legislativo, foi apresentada por quinze assembleias legislativas, cada uma delas tendo aprovado a iniciativa pela maioria relativa de seus membros.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nCessada a intervenção, a aprovação da PEC A dependerá de três quintos dos votos dos membros de cada Casa do Congresso Nacional, em dois turnos de discussão e votação em cada uma delas.",
     "correctAnswer": "C",
-    "explanation": "O art. 60, § 2º, exige que a proposta seja discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros. Cessado o limite circunstancial, aplica-se esse rito qualificado à PEC B.",
+    "explanation": "O art. 60, § 2º, exige que a proposta seja discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros. Cessado o limite circunstancial, aplica-se esse rito qualificado à PEC A.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas-05",
@@ -477,20 +557,25 @@
     "theoryRefs": [
       "article:art-4c1041281ca44ee5#1. Emenda constitucional: mudar a regra fundamental"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/10 - processo legislativo e poder constituinte.md",
+      "section": "1. Emenda constitucional: mudar a regra fundamental"
+    },
     "conceptId": "promulgacao-mesas",
     "mechanism": "caso-base-promulgacao-mesas",
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Durante a vigência de intervenção federal decretada em um estado, foram apresentadas duas propostas de emenda à Constituição. A PEC A foi subscrita por vinte e sete senadores. A PEC B foi apresentada por quinze assembleias legislativas, cada uma delas tendo aprovado a iniciativa pela maioria relativa de seus membros.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAprovada a PEC A, a emenda será submetida à sanção do Presidente da República, a quem caberá promulgá-la.",
+    "statement": "Durante a vigência de intervenção federal decretada em um estado, foram apresentadas duas propostas de emenda à Constituição. A PEC A foi subscrita por vinte e sete senadores. A PEC B, que propõe suprimir o voto direto, secreto, universal e periódico nas eleições para o Poder Legislativo, foi apresentada por quinze assembleias legislativas, cada uma delas tendo aprovado a iniciativa pela maioria relativa de seus membros.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAprovada a PEC A, a emenda será submetida à sanção do Presidente da República, a quem caberá promulgá-la.",
     "correctAnswer": "E",
     "explanation": "Emendas constitucionais não se submetem a sanção nem a veto. Pelo art. 60, § 3º, a emenda é promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal, com o respectivo número de ordem. A participação do Presidente da República no processo de reforma se limita à iniciativa prevista no art. 60, II.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas-06",
@@ -506,20 +591,25 @@
     "theoryRefs": [
       "article:art-4c1041281ca44ee5#1. Emenda constitucional: mudar a regra fundamental"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/10 - processo legislativo e poder constituinte.md",
+      "section": "1. Emenda constitucional: mudar a regra fundamental"
+    },
     "conceptId": "pec-rejeitada-mesma-sessao",
     "mechanism": "caso-base-pec-rejeitada-mesma-sessao",
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Durante a vigência de intervenção federal decretada em um estado, foram apresentadas duas propostas de emenda à Constituição. A PEC A foi subscrita por vinte e sete senadores. A PEC B foi apresentada por quinze assembleias legislativas, cada uma delas tendo aprovado a iniciativa pela maioria relativa de seus membros.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe a PEC A for rejeitada, a matéria nela tratada poderá ser objeto de nova proposta na mesma sessão legislativa, mediante proposta da maioria absoluta dos membros de qualquer das Casas.",
+    "statement": "Durante a vigência de intervenção federal decretada em um estado, foram apresentadas duas propostas de emenda à Constituição. A PEC A foi subscrita por vinte e sete senadores. A PEC B, que propõe suprimir o voto direto, secreto, universal e periódico nas eleições para o Poder Legislativo, foi apresentada por quinze assembleias legislativas, cada uma delas tendo aprovado a iniciativa pela maioria relativa de seus membros.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe a PEC A for rejeitada, a matéria nela tratada poderá ser objeto de nova proposta na mesma sessão legislativa, mediante proposta da maioria absoluta dos membros de qualquer das Casas.",
     "correctAnswer": "E",
     "explanation": "O art. 60, § 5º, determina que a matéria constante de proposta de emenda rejeitada ou havida por prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa, sem exceção. A ressalva da maioria absoluta existe no art. 67, mas se refere a projeto de lei rejeitado, e não a PEC. O item mistura as duas regras.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-pec-duas-propostas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados-01",
@@ -535,6 +625,10 @@
     "theoryRefs": [
       "article:art-25e3bd6ae37991f6#1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
+      "section": "1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
+    },
     "conceptId": "cpi-um-terco",
     "mechanism": "caso-base-cpi-um-terco",
     "estimatedDifficulty": "media",
@@ -547,8 +641,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados-02",
@@ -564,6 +659,10 @@
     "theoryRefs": [
       "article:art-25e3bd6ae37991f6#1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
+      "section": "1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
+    },
     "conceptId": "cpi-reserva-jurisdicao-busca",
     "mechanism": "caso-base-cpi-reserva-jurisdicao-busca",
     "estimatedDifficulty": "media",
@@ -576,8 +675,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados-03",
@@ -593,6 +693,10 @@
     "theoryRefs": [
       "article:art-25e3bd6ae37991f6#1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
+      "section": "1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
+    },
     "conceptId": "cpi-sigilo-bancario",
     "mechanism": "caso-base-cpi-sigilo-bancario",
     "estimatedDifficulty": "media",
@@ -605,8 +709,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados-04",
@@ -622,6 +727,10 @@
     "theoryRefs": [
       "article:art-25e3bd6ae37991f6#1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
+      "section": "1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
+    },
     "conceptId": "cpi-conclusoes-mp",
     "mechanism": "caso-base-cpi-conclusoes-mp",
     "estimatedDifficulty": "media",
@@ -634,8 +743,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados-05",
@@ -651,6 +761,10 @@
     "theoryRefs": [
       "article:art-25e3bd6ae37991f6#1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
+      "section": "1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
+    },
     "conceptId": "cpi-direito-minoria",
     "mechanism": "caso-base-cpi-direito-minoria",
     "estimatedDifficulty": "media",
@@ -663,8 +777,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados-06",
@@ -680,6 +795,10 @@
     "theoryRefs": [
       "article:art-25e3bd6ae37991f6#1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites.md",
+      "section": "1. Requisitos constitucionais de criação: o direito público subjetivo das minorias parlamentares"
+    },
     "conceptId": "cpi-silencio",
     "mechanism": "caso-base-cpi-silencio",
     "estimatedDifficulty": "media",
@@ -692,8 +811,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-cpi-180-deputados"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados-01",
@@ -709,6 +829,10 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Mandato, imunidades e sessões: arts. 53 a 58"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Mandato, imunidades e sessões: arts. 53 a 58"
+    },
     "conceptId": "flagrante-inafiancavel",
     "mechanism": "caso-base-flagrante-inafiancavel",
     "estimatedDifficulty": "media",
@@ -721,8 +845,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados-02",
@@ -738,6 +863,10 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Mandato, imunidades e sessões: arts. 53 a 58"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Mandato, imunidades e sessões: arts. 53 a 58"
+    },
     "conceptId": "inviolabilidade-fora-recinto",
     "mechanism": "caso-base-inviolabilidade-fora-recinto",
     "estimatedDifficulty": "media",
@@ -750,8 +879,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados-03",
@@ -767,6 +897,10 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Mandato, imunidades e sessões: arts. 53 a 58"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Mandato, imunidades e sessões: arts. 53 a 58"
+    },
     "conceptId": "sustacao-acao-penal",
     "mechanism": "caso-base-sustacao-acao-penal",
     "estimatedDifficulty": "media",
@@ -779,8 +913,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados-04",
@@ -796,20 +931,25 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Mandato, imunidades e sessões: arts. 53 a 58"
     ],
-    "conceptId": "sustacao-prazo-45",
-    "mechanism": "caso-base-sustacao-prazo-45",
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Mandato, imunidades e sessões: arts. 53 a 58"
+    },
+    "conceptId": "sustacao-iniciativa-partido",
+    "mechanism": "caso-base-sustacao-iniciativa-partido",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Três situações envolvem deputados federais. Deputado A, diplomado em dezembro e ainda não empossado, foi preso em flagrante por crime inafiançável. Deputado B, em entrevista concedida a uma rádio em seu estado, criticou duramente um ministro em razão de votação ocorrida na Câmara. Deputado C teve recebida pelo Supremo Tribunal Federal denúncia por crime cometido após a diplomação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO pedido de sustação da ação penal contra o deputado C deverá ser apreciado pela Câmara no prazo de noventa dias contados de seu recebimento pela Mesa Diretora.",
+    "statement": "Três situações envolvem deputados federais. Deputado A, diplomado em dezembro e ainda não empossado, foi preso em flagrante por crime inafiançável. Deputado B, em entrevista concedida a uma rádio em seu estado, criticou duramente um ministro em razão de votação ocorrida na Câmara. Deputado C teve recebida pelo Supremo Tribunal Federal denúncia por crime cometido após a diplomação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO pedido de sustação da ação penal contra o deputado C poderá ser apresentado por qualquer deputado, isoladamente, desde que obtenha depois o voto da maioria dos membros da Câmara.",
     "correctAnswer": "E",
-    "explanation": "O art. 53, § 4º, fixa o prazo improrrogável de quarenta e cinco dias, contados do recebimento do pedido pela Mesa Diretora, para que a Casa aprecie o pedido de sustação. O item troca o prazo constitucional.",
+    "explanation": "O art. 53, § 3º, restringe a iniciativa do pedido de sustação a partido político representado na Casa. Parlamentar isolado não tem legitimidade para provocar a sustação, ainda que depois a maioria vote a favor. A deliberação exige o voto da maioria dos membros da Casa.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados-05",
@@ -825,6 +965,10 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Mandato, imunidades e sessões: arts. 53 a 58"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Mandato, imunidades e sessões: arts. 53 a 58"
+    },
     "conceptId": "sustacao-prescricao",
     "mechanism": "caso-base-sustacao-prescricao",
     "estimatedDifficulty": "media",
@@ -837,8 +981,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados-06",
@@ -854,6 +999,10 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Mandato, imunidades e sessões: arts. 53 a 58"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Mandato, imunidades e sessões: arts. 53 a 58"
+    },
     "conceptId": "imunidade-estado-sitio",
     "mechanism": "caso-base-imunidade-estado-sitio",
     "estimatedDifficulty": "media",
@@ -866,8 +1015,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-imunidades-tres-deputados"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle-01",
@@ -883,20 +1033,25 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Composição do TCU"
     ],
-    "conceptId": "tcu-nove-ministros",
-    "mechanism": "caso-base-tcu-nove-ministros",
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Composição do TCU"
+    },
+    "conceptId": "tcu-composicao-vaga",
+    "mechanism": "caso-base-tcu-composicao-vaga",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Abriu-se vaga de ministro do Tribunal de Contas da União. Entre os nomes cogitados está o de um economista com sessenta e dois anos de idade e doze anos de atividade profissional que exige notórios conhecimentos de administração pública. No mesmo período, o TCU constatou ilegalidade em contrato administrativo de um ministério e deve ainda emitir parecer sobre as contas anuais prestadas pelo Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO TCU é integrado por onze ministros, com sede no Distrito Federal e jurisdição em todo o território nacional.",
-    "correctAnswer": "E",
-    "explanation": "Pelo art. 73, caput, o TCU é integrado por nove ministros, tem sede no Distrito Federal, quadro próprio de pessoal e jurisdição em todo o território nacional. Onze é o número de ministros do STF, o que torna a troca um erro comum.",
+    "statement": "Abriu-se vaga de ministro do Tribunal de Contas da União, que tem hoje oito ministros em exercício. Entre os nomes cogitados está o de um economista com sessenta e dois anos de idade e doze anos de atividade profissional que exige notórios conhecimentos de administração pública. No mesmo período, o TCU constatou ilegalidade em contrato administrativo de um ministério e deve ainda emitir parecer sobre as contas anuais prestadas pelo Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO preenchimento da vaga completará o número de ministros que a Constituição fixa para o Tribunal.",
+    "correctAnswer": "C",
+    "explanation": "O art. 73, caput, dispõe que o TCU é integrado por nove ministros, com sede no Distrito Federal, quadro próprio de pessoal e jurisdição em todo o território nacional. Com oito em exercício e uma vaga aberta, o preenchimento completa a composição. O número onze, que é o do STF, é a confusão comum em itens que invertem esse dado.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle-02",
@@ -912,20 +1067,25 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Composição do TCU"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Composição do TCU"
+    },
     "conceptId": "tcu-requisitos-idade",
     "mechanism": "caso-base-tcu-requisitos-idade",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Abriu-se vaga de ministro do Tribunal de Contas da União. Entre os nomes cogitados está o de um economista com sessenta e dois anos de idade e doze anos de atividade profissional que exige notórios conhecimentos de administração pública. No mesmo período, o TCU constatou ilegalidade em contrato administrativo de um ministério e deve ainda emitir parecer sobre as contas anuais prestadas pelo Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nQuanto à idade e ao tempo de atividade profissional, o economista atende aos requisitos constitucionais para a nomeação.",
+    "statement": "Abriu-se vaga de ministro do Tribunal de Contas da União, que tem hoje oito ministros em exercício. Entre os nomes cogitados está o de um economista com sessenta e dois anos de idade e doze anos de atividade profissional que exige notórios conhecimentos de administração pública. No mesmo período, o TCU constatou ilegalidade em contrato administrativo de um ministério e deve ainda emitir parecer sobre as contas anuais prestadas pelo Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nQuanto à idade e ao tempo de atividade profissional, o economista atende aos requisitos constitucionais para a nomeação.",
     "correctAnswer": "C",
     "explanation": "O art. 73, § 1º, exige brasileiros com mais de trinta e cinco e menos de setenta anos de idade (redação da EC nº 122/2022), idoneidade moral e reputação ilibada, notórios conhecimentos jurídicos, contábeis, econômicos e financeiros ou de administração pública e mais de dez anos de exercício de função ou atividade profissional que exija esses conhecimentos. Com 62 anos e 12 anos de atividade, o candidato atende aos dois requisitos objetivos.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle-03",
@@ -941,20 +1101,25 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Composição do TCU"
     ],
-    "conceptId": "tcu-dois-tercos-congresso",
-    "mechanism": "caso-base-tcu-dois-tercos-congresso",
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Composição do TCU"
+    },
+    "conceptId": "tcu-prerrogativas-stj",
+    "mechanism": "caso-base-tcu-prerrogativas-stj",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Abriu-se vaga de ministro do Tribunal de Contas da União. Entre os nomes cogitados está o de um economista com sessenta e dois anos de idade e doze anos de atividade profissional que exige notórios conhecimentos de administração pública. No mesmo período, o TCU constatou ilegalidade em contrato administrativo de um ministério e deve ainda emitir parecer sobre as contas anuais prestadas pelo Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nDois terços dos ministros do TCU são escolhidos pelo Congresso Nacional.",
-    "correctAnswer": "C",
-    "explanation": "O art. 73, § 2º, divide a escolha: um terço pelo Presidente da República, com aprovação do Senado, e dois terços pelo Congresso Nacional. Dos nove ministros, portanto, seis são escolhidos pelo Congresso e três pelo Presidente.",
+    "statement": "Abriu-se vaga de ministro do Tribunal de Contas da União, que tem hoje oito ministros em exercício. Entre os nomes cogitados está o de um economista com sessenta e dois anos de idade e doze anos de atividade profissional que exige notórios conhecimentos de administração pública. No mesmo período, o TCU constatou ilegalidade em contrato administrativo de um ministério e deve ainda emitir parecer sobre as contas anuais prestadas pelo Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nDepois de nomeado, o novo ministro terá as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Ministros do Supremo Tribunal Federal.",
+    "correctAnswer": "E",
+    "explanation": "Pelo art. 73, § 3º, os ministros do TCU têm as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Ministros do Superior Tribunal de Justiça, e não do STF. Quanto à aposentadoria e à pensão, aplicam-se as normas do art. 40. O item erra ao trocar o tribunal de referência.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle-04",
@@ -970,20 +1135,25 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Composição do TCU"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Composição do TCU"
+    },
     "conceptId": "tcu-escolha-presidente-vinculada",
     "mechanism": "caso-base-tcu-escolha-presidente-vinculada",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Abriu-se vaga de ministro do Tribunal de Contas da União. Entre os nomes cogitados está o de um economista com sessenta e dois anos de idade e doze anos de atividade profissional que exige notórios conhecimentos de administração pública. No mesmo período, o TCU constatou ilegalidade em contrato administrativo de um ministério e deve ainda emitir parecer sobre as contas anuais prestadas pelo Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs ministros escolhidos pelo Presidente da República são de sua livre escolha, sujeita apenas à aprovação pelo Senado Federal.",
+    "statement": "Abriu-se vaga de ministro do Tribunal de Contas da União, que tem hoje oito ministros em exercício. Entre os nomes cogitados está o de um economista com sessenta e dois anos de idade e doze anos de atividade profissional que exige notórios conhecimentos de administração pública. No mesmo período, o TCU constatou ilegalidade em contrato administrativo de um ministério e deve ainda emitir parecer sobre as contas anuais prestadas pelo Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs ministros escolhidos pelo Presidente da República são de sua livre escolha, sujeita apenas à aprovação pelo Senado Federal.",
     "correctAnswer": "E",
     "explanation": "A escolha presidencial é parcialmente vinculada. Pelo art. 73, § 2º, I, dos três ministros indicados pelo Presidente, com aprovação do Senado, dois são escolhidos alternadamente entre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo TCU, segundo critérios de antiguidade e merecimento. Somente uma vaga é de livre escolha.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle-05",
@@ -999,20 +1169,25 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Composição do TCU"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Composição do TCU"
+    },
     "conceptId": "contas-presidente-parecer",
     "mechanism": "caso-base-contas-presidente-parecer",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Abriu-se vaga de ministro do Tribunal de Contas da União. Entre os nomes cogitados está o de um economista com sessenta e dois anos de idade e doze anos de atividade profissional que exige notórios conhecimentos de administração pública. No mesmo período, o TCU constatou ilegalidade em contrato administrativo de um ministério e deve ainda emitir parecer sobre as contas anuais prestadas pelo Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nCabe ao TCU julgar as contas anuais prestadas pelo Presidente da República.",
+    "statement": "Abriu-se vaga de ministro do Tribunal de Contas da União, que tem hoje oito ministros em exercício. Entre os nomes cogitados está o de um economista com sessenta e dois anos de idade e doze anos de atividade profissional que exige notórios conhecimentos de administração pública. No mesmo período, o TCU constatou ilegalidade em contrato administrativo de um ministério e deve ainda emitir parecer sobre as contas anuais prestadas pelo Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nCabe ao TCU julgar as contas anuais prestadas pelo Presidente da República.",
     "correctAnswer": "E",
     "explanation": "O TCU aprecia as contas prestadas anualmente pelo Presidente da República mediante parecer prévio, a ser elaborado em sessenta dias de seu recebimento (art. 71, I). O julgamento compete exclusivamente ao Congresso Nacional (art. 49, IX). O Tribunal julga, por sua vez, as contas dos administradores e demais responsáveis por dinheiros públicos (art. 71, II).",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle-06",
@@ -1028,20 +1203,25 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Composição do TCU"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Composição do TCU"
+    },
     "conceptId": "contrato-sustacao-congresso",
     "mechanism": "caso-base-contrato-sustacao-congresso",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Abriu-se vaga de ministro do Tribunal de Contas da União. Entre os nomes cogitados está o de um economista com sessenta e dois anos de idade e doze anos de atividade profissional que exige notórios conhecimentos de administração pública. No mesmo período, o TCU constatou ilegalidade em contrato administrativo de um ministério e deve ainda emitir parecer sobre as contas anuais prestadas pelo Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo caso do contrato, o ato de sustação deve ser adotado diretamente pelo Congresso Nacional; somente se o Congresso ou o Poder Executivo não efetivarem as medidas cabíveis em noventa dias, o TCU decidirá a respeito.",
+    "statement": "Abriu-se vaga de ministro do Tribunal de Contas da União, que tem hoje oito ministros em exercício. Entre os nomes cogitados está o de um economista com sessenta e dois anos de idade e doze anos de atividade profissional que exige notórios conhecimentos de administração pública. No mesmo período, o TCU constatou ilegalidade em contrato administrativo de um ministério e deve ainda emitir parecer sobre as contas anuais prestadas pelo Presidente da República.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo caso do contrato, o ato de sustação deve ser adotado diretamente pelo Congresso Nacional; somente se o Congresso ou o Poder Executivo não efetivarem as medidas cabíveis em noventa dias, o TCU decidirá a respeito.",
     "correctAnswer": "C",
     "explanation": "Para atos administrativos, o próprio TCU pode sustar a execução se não for atendido (art. 71, X). Para contratos, o § 1º do art. 71 atribui a sustação diretamente ao Congresso Nacional, que solicita ao Executivo as medidas cabíveis. Pelo § 2º, se o Congresso ou o Executivo não efetivarem as medidas no prazo de noventa dias, o Tribunal decide a respeito.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-tcu-vaga-e-controle"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido-01",
@@ -1057,6 +1237,10 @@
     "theoryRefs": [
       "article:art-6bc728a14d0e49f3#Sujeitos, instrumento e duas modalidades de controle"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
+      "section": "Sujeitos, instrumento e duas modalidades de controle"
+    },
     "conceptId": "delegacao-por-resolucao",
     "mechanism": "caso-base-delegacao-por-resolucao",
     "estimatedDifficulty": "media",
@@ -1069,8 +1253,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido-02",
@@ -1086,6 +1271,10 @@
     "theoryRefs": [
       "article:art-6bc728a14d0e49f3#Sujeitos, instrumento e duas modalidades de controle"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
+      "section": "Sujeitos, instrumento e duas modalidades de controle"
+    },
     "conceptId": "delegacao-mp-vedada",
     "mechanism": "caso-base-delegacao-mp-vedada",
     "estimatedDifficulty": "media",
@@ -1098,8 +1287,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido-03",
@@ -1115,6 +1305,10 @@
     "theoryRefs": [
       "article:art-6bc728a14d0e49f3#Sujeitos, instrumento e duas modalidades de controle"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
+      "section": "Sujeitos, instrumento e duas modalidades de controle"
+    },
     "conceptId": "apreciacao-votacao-unica",
     "mechanism": "caso-base-apreciacao-votacao-unica",
     "estimatedDifficulty": "media",
@@ -1127,8 +1321,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido-04",
@@ -1144,6 +1339,10 @@
     "theoryRefs": [
       "article:art-6bc728a14d0e49f3#Sujeitos, instrumento e duas modalidades de controle"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
+      "section": "Sujeitos, instrumento e duas modalidades de controle"
+    },
     "conceptId": "sustacao-exorbitancia",
     "mechanism": "caso-base-sustacao-exorbitancia",
     "estimatedDifficulty": "media",
@@ -1156,8 +1355,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido-05",
@@ -1173,6 +1373,10 @@
     "theoryRefs": [
       "article:art-6bc728a14d0e49f3#Sujeitos, instrumento e duas modalidades de controle"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
+      "section": "Sujeitos, instrumento e duas modalidades de controle"
+    },
     "conceptId": "iniciativa-delegacao-presidente",
     "mechanism": "caso-base-iniciativa-delegacao-presidente",
     "estimatedDifficulty": "media",
@@ -1185,8 +1389,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido-06",
@@ -1202,6 +1407,10 @@
     "theoryRefs": [
       "article:art-6bc728a14d0e49f3#Sujeitos, instrumento e duas modalidades de controle"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa.md",
+      "section": "Sujeitos, instrumento e duas modalidades de controle"
+    },
     "conceptId": "delegacao-ppa-vedada",
     "mechanism": "caso-base-delegacao-ppa-vedada",
     "estimatedDifficulty": "media",
@@ -1214,8 +1423,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-lei-delegada-pedido"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes-01",
@@ -1231,20 +1441,25 @@
     "theoryRefs": [
       "article:art-ec49c177b1ae43c7#Habeas corpus — HC"
     ],
-    "conceptId": "ms-coletivo-partido",
-    "mechanism": "caso-base-ms-coletivo-partido",
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais.md",
+      "section": "Habeas corpus — HC"
+    },
+    "conceptId": "ms-coletivo-partido-um-ano",
+    "mechanism": "caso-base-ms-coletivo-partido-um-ano",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Três ações foram ajuizadas na mesma semana. Um partido político com um único deputado federal impetrou mandado de segurança coletivo em favor de seus filiados. Um empresário de alta renda, sem advogado, impetrou habeas corpus em favor do filho, preso por ordem que reputa ilegal. Um cidadão ajuizou habeas data para retificar dados incorretos a seu respeito mantidos em banco de dados de órgão público.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO partido político tem legitimidade para impetrar o mandado de segurança coletivo, ainda que conte com um único representante no Congresso Nacional.",
-    "correctAnswer": "C",
-    "explanation": "O art. 5º, LXX, a, legitima o partido político com representação no Congresso Nacional para impetrar mandado de segurança coletivo. Basta haver ao menos um parlamentar em qualquer das Casas; a Constituição não exige bancada mínima nem representação nas duas Casas.",
+    "statement": "Três ações foram ajuizadas na mesma semana. Um partido político com um único deputado federal impetrou mandado de segurança coletivo em favor de seus filiados. Um empresário de alta renda, sem advogado, impetrou habeas corpus em favor do filho, preso por ordem que reputa ilegal. Um cidadão ajuizou habeas data para retificar dados incorretos a seu respeito mantidos em banco de dados de órgão público.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara ter legitimidade ao mandado de segurança coletivo, o partido político precisa comprovar funcionamento há pelo menos um ano.",
+    "correctAnswer": "E",
+    "explanation": "O art. 5º, LXX, a, legitima o partido político com representação no Congresso Nacional, sem exigir tempo de existência. A exigência de funcionamento há pelo menos um ano, prevista na alínea b, vale para a associação legalmente constituída, e não para o partido. Confundir as duas alíneas é o erro do item.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes-02",
@@ -1260,6 +1475,10 @@
     "theoryRefs": [
       "article:art-ec49c177b1ae43c7#Habeas corpus — HC"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais.md",
+      "section": "Habeas corpus — HC"
+    },
     "conceptId": "hc-gratuidade-sem-prova",
     "mechanism": "caso-base-hc-gratuidade-sem-prova",
     "estimatedDifficulty": "media",
@@ -1272,8 +1491,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes-03",
@@ -1289,6 +1509,10 @@
     "theoryRefs": [
       "article:art-ec49c177b1ae43c7#Habeas corpus — HC"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais.md",
+      "section": "Habeas corpus — HC"
+    },
     "conceptId": "hc-sem-advogado",
     "mechanism": "caso-base-hc-sem-advogado",
     "estimatedDifficulty": "media",
@@ -1301,8 +1525,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes-04",
@@ -1318,20 +1543,25 @@
     "theoryRefs": [
       "article:art-ec49c177b1ae43c7#Habeas corpus — HC"
     ],
-    "conceptId": "hd-tambem-gratuito",
-    "mechanism": "caso-base-hd-tambem-gratuito",
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais.md",
+      "section": "Habeas corpus — HC"
+    },
+    "conceptId": "hd-gratuito",
+    "mechanism": "caso-base-hd-gratuito",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Três ações foram ajuizadas na mesma semana. Um partido político com um único deputado federal impetrou mandado de segurança coletivo em favor de seus filiados. Um empresário de alta renda, sem advogado, impetrou habeas corpus em favor do filho, preso por ordem que reputa ilegal. Um cidadão ajuizou habeas data para retificar dados incorretos a seu respeito mantidos em banco de dados de órgão público.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nDiferentemente do habeas corpus, o habeas data ajuizado pelo cidadão está sujeito ao pagamento de custas.",
-    "correctAnswer": "E",
-    "explanation": "O mesmo inciso LXXVII do art. 5º estende a gratuidade ao habeas data, nos termos da lei. Ambos os remédios são gratuitos. O item cria uma distinção que a Constituição não faz.",
+    "statement": "Três ações foram ajuizadas na mesma semana. Um partido político com um único deputado federal impetrou mandado de segurança coletivo em favor de seus filiados. Um empresário de alta renda, sem advogado, impetrou habeas corpus em favor do filho, preso por ordem que reputa ilegal. Um cidadão ajuizou habeas data para retificar dados incorretos a seu respeito mantidos em banco de dados de órgão público.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAssim como o habeas corpus, o habeas data ajuizado pelo cidadão é gratuito.",
+    "correctAnswer": "C",
+    "explanation": "O art. 5º, LXXVII, declara gratuitas as ações de habeas corpus e de habeas data, na forma da lei. A gratuidade decorre da natureza da ação, e não da condição econômica de quem a propõe.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes-05",
@@ -1347,6 +1577,10 @@
     "theoryRefs": [
       "article:art-ec49c177b1ae43c7#Habeas corpus — HC"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais.md",
+      "section": "Habeas corpus — HC"
+    },
     "conceptId": "hd-retificacao",
     "mechanism": "caso-base-hd-retificacao",
     "estimatedDifficulty": "media",
@@ -1359,8 +1593,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes-06",
@@ -1376,20 +1611,25 @@
     "theoryRefs": [
       "article:art-ec49c177b1ae43c7#Habeas corpus — HC"
     ],
-    "conceptId": "ms-coletivo-sindicato-ano",
-    "mechanism": "caso-base-ms-coletivo-sindicato-ano",
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais.md",
+      "section": "Habeas corpus — HC"
+    },
+    "conceptId": "ms-coletivo-sumula-629",
+    "mechanism": "caso-base-ms-coletivo-sumula-629",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Três ações foram ajuizadas na mesma semana. Um partido político com um único deputado federal impetrou mandado de segurança coletivo em favor de seus filiados. Um empresário de alta renda, sem advogado, impetrou habeas corpus em favor do filho, preso por ordem que reputa ilegal. Um cidadão ajuizou habeas data para retificar dados incorretos a seu respeito mantidos em banco de dados de órgão público.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe o mandado de segurança coletivo tivesse sido impetrado por organização sindical, esta deveria comprovar funcionamento há pelo menos um ano.",
+    "statement": "Três ações foram ajuizadas na mesma semana. Um partido político com um único deputado federal impetrou mandado de segurança coletivo em favor de seus filiados. Um empresário de alta renda, sem advogado, impetrou habeas corpus em favor do filho, preso por ordem que reputa ilegal. Um cidadão ajuizou habeas data para retificar dados incorretos a seu respeito mantidos em banco de dados de órgão público.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe o mandado de segurança coletivo fosse impetrado por entidade de classe em favor de seus associados, a impetração dependeria de autorização expressa de cada associado.",
     "correctAnswer": "E",
-    "explanation": "O art. 5º, LXX, b, legitima organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano. O STF entende que o requisito de um ano de funcionamento se aplica apenas às associações, e não às organizações sindicais nem às entidades de classe.",
+    "explanation": "A Súmula 629 do STF afirma que a impetração de mandado de segurança coletivo por entidade de classe em favor dos associados independe da autorização destes. A entidade atua em nome próprio, na defesa dos direitos da categoria. Isso difere da representação de filiados em outras ações, que exige autorização expressa (art. 5º, XXI).",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-remedios-tres-acoes"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos-01",
@@ -1405,6 +1645,10 @@
     "theoryRefs": [
       "article:art-7fa341d609be8c25#Iniciativa privativa do presidente: art. 61, § 1º"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/12 - iniciativa legislativa sujeitos e limites.md",
+      "section": "Iniciativa privativa do presidente: art. 61, § 1º"
+    },
     "conceptId": "cargos-autarquia-privativa",
     "mechanism": "caso-base-cargos-autarquia-privativa",
     "estimatedDifficulty": "dificil",
@@ -1417,8 +1661,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos-02",
@@ -1434,6 +1679,10 @@
     "theoryRefs": [
       "article:art-7fa341d609be8c25#Iniciativa privativa do presidente: art. 61, § 1º"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/12 - iniciativa legislativa sujeitos e limites.md",
+      "section": "Iniciativa privativa do presidente: art. 61, § 1º"
+    },
     "conceptId": "sancao-nao-convalida",
     "mechanism": "caso-base-sancao-nao-convalida",
     "estimatedDifficulty": "dificil",
@@ -1446,8 +1695,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos-03",
@@ -1463,6 +1713,10 @@
     "theoryRefs": [
       "article:art-7fa341d609be8c25#Iniciativa privativa do presidente: art. 61, § 1º"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/12 - iniciativa legislativa sujeitos e limites.md",
+      "section": "Iniciativa privativa do presidente: art. 61, § 1º"
+    },
     "conceptId": "tributario-iniciativa-geral",
     "mechanism": "caso-base-tributario-iniciativa-geral",
     "estimatedDifficulty": "dificil",
@@ -1475,8 +1729,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos-04",
@@ -1492,6 +1747,10 @@
     "theoryRefs": [
       "article:art-7fa341d609be8c25#Iniciativa privativa do presidente: art. 61, § 1º"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/12 - iniciativa legislativa sujeitos e limites.md",
+      "section": "Iniciativa privativa do presidente: art. 61, § 1º"
+    },
     "conceptId": "iniciativa-popular-cinco-estados",
     "mechanism": "caso-base-iniciativa-popular-cinco-estados",
     "estimatedDifficulty": "dificil",
@@ -1504,8 +1763,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos-05",
@@ -1521,6 +1781,10 @@
     "theoryRefs": [
       "article:art-7fa341d609be8c25#Iniciativa privativa do presidente: art. 61, § 1º"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/12 - iniciativa legislativa sujeitos e limites.md",
+      "section": "Iniciativa privativa do presidente: art. 61, § 1º"
+    },
     "conceptId": "iniciativa-popular-camara",
     "mechanism": "caso-base-iniciativa-popular-camara",
     "estimatedDifficulty": "dificil",
@@ -1533,8 +1797,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos-06",
@@ -1550,6 +1815,10 @@
     "theoryRefs": [
       "article:art-7fa341d609be8c25#Iniciativa privativa do presidente: art. 61, § 1º"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/12 - iniciativa legislativa sujeitos e limites.md",
+      "section": "Iniciativa privativa do presidente: art. 61, § 1º"
+    },
     "conceptId": "emenda-aumento-despesa",
     "mechanism": "caso-base-emenda-aumento-despesa",
     "estimatedDifficulty": "dificil",
@@ -1562,8 +1831,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-iniciativa-quatro-projetos"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial-01",
@@ -1579,6 +1849,10 @@
     "theoryRefs": [
       "article:art-68b5cf209e4d731a#Procedimento sumário: urgência constitucional presidencial"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/18 - procedimentos abreviado e sumario.md",
+      "section": "Procedimento sumário: urgência constitucional presidencial"
+    },
     "conceptId": "urgencia-45-dias-cada-casa",
     "mechanism": "caso-base-urgencia-45-dias-cada-casa",
     "estimatedDifficulty": "media",
@@ -1591,8 +1865,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial-02",
@@ -1608,6 +1883,10 @@
     "theoryRefs": [
       "article:art-68b5cf209e4d731a#Procedimento sumário: urgência constitucional presidencial"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/18 - procedimentos abreviado e sumario.md",
+      "section": "Procedimento sumário: urgência constitucional presidencial"
+    },
     "conceptId": "emendas-senado-dez-dias",
     "mechanism": "caso-base-emendas-senado-dez-dias",
     "estimatedDifficulty": "media",
@@ -1620,8 +1899,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial-03",
@@ -1637,6 +1917,10 @@
     "theoryRefs": [
       "article:art-68b5cf209e4d731a#Procedimento sumário: urgência constitucional presidencial"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/18 - procedimentos abreviado e sumario.md",
+      "section": "Procedimento sumário: urgência constitucional presidencial"
+    },
     "conceptId": "urgencia-recesso",
     "mechanism": "caso-base-urgencia-recesso",
     "estimatedDifficulty": "media",
@@ -1649,8 +1933,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial-04",
@@ -1666,6 +1951,10 @@
     "theoryRefs": [
       "article:art-68b5cf209e4d731a#Procedimento sumário: urgência constitucional presidencial"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/18 - procedimentos abreviado e sumario.md",
+      "section": "Procedimento sumário: urgência constitucional presidencial"
+    },
     "conceptId": "urgencia-codigo",
     "mechanism": "caso-base-urgencia-codigo",
     "estimatedDifficulty": "media",
@@ -1678,8 +1967,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial-05",
@@ -1695,6 +1985,10 @@
     "theoryRefs": [
       "article:art-68b5cf209e4d731a#Procedimento sumário: urgência constitucional presidencial"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/18 - procedimentos abreviado e sumario.md",
+      "section": "Procedimento sumário: urgência constitucional presidencial"
+    },
     "conceptId": "iniciativa-presidente-comeca-camara",
     "mechanism": "caso-base-iniciativa-presidente-comeca-camara",
     "estimatedDifficulty": "media",
@@ -1707,8 +2001,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial-06",
@@ -1724,6 +2019,10 @@
     "theoryRefs": [
       "article:art-68b5cf209e4d731a#Procedimento sumário: urgência constitucional presidencial"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/18 - procedimentos abreviado e sumario.md",
+      "section": "Procedimento sumário: urgência constitucional presidencial"
+    },
     "conceptId": "sobrestamento-excecao-prazo",
     "mechanism": "caso-base-sobrestamento-excecao-prazo",
     "estimatedDifficulty": "media",
@@ -1736,8 +2035,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-urgencia-presidencial"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes-01",
@@ -1753,6 +2053,10 @@
     "theoryRefs": [
       "article:art-68b5cf209e4d731a#Procedimento abreviado: o projeto pode ser decidido nas comissões"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/18 - procedimentos abreviado e sumario.md",
+      "section": "Procedimento abreviado: o projeto pode ser decidido nas comissões"
+    },
     "conceptId": "recurso-um-decimo",
     "mechanism": "caso-base-recurso-um-decimo",
     "estimatedDifficulty": "dificil",
@@ -1765,8 +2069,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes-02",
@@ -1782,6 +2087,10 @@
     "theoryRefs": [
       "article:art-68b5cf209e4d731a#Procedimento abreviado: o projeto pode ser decidido nas comissões"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/18 - procedimentos abreviado e sumario.md",
+      "section": "Procedimento abreviado: o projeto pode ser decidido nas comissões"
+    },
     "conceptId": "recurso-cinco-sessoes",
     "mechanism": "caso-base-recurso-cinco-sessoes",
     "estimatedDifficulty": "dificil",
@@ -1794,8 +2103,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes-03",
@@ -1811,6 +2121,10 @@
     "theoryRefs": [
       "article:art-68b5cf209e4d731a#Procedimento abreviado: o projeto pode ser decidido nas comissões"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/18 - procedimentos abreviado e sumario.md",
+      "section": "Procedimento abreviado: o projeto pode ser decidido nas comissões"
+    },
     "conceptId": "conclusivo-excecao-lc",
     "mechanism": "caso-base-conclusivo-excecao-lc",
     "estimatedDifficulty": "dificil",
@@ -1823,8 +2137,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes-04",
@@ -1840,6 +2155,10 @@
     "theoryRefs": [
       "article:art-68b5cf209e4d731a#Procedimento abreviado: o projeto pode ser decidido nas comissões"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/18 - procedimentos abreviado e sumario.md",
+      "section": "Procedimento abreviado: o projeto pode ser decidido nas comissões"
+    },
     "conceptId": "pareceres-divergentes",
     "mechanism": "caso-base-pareceres-divergentes",
     "estimatedDifficulty": "dificil",
@@ -1852,8 +2171,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes-05",
@@ -1869,6 +2189,10 @@
     "theoryRefs": [
       "article:art-68b5cf209e4d731a#Procedimento abreviado: o projeto pode ser decidido nas comissões"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/18 - procedimentos abreviado e sumario.md",
+      "section": "Procedimento abreviado: o projeto pode ser decidido nas comissões"
+    },
     "conceptId": "urgencia-perde-conclusivo",
     "mechanism": "caso-base-urgencia-perde-conclusivo",
     "estimatedDifficulty": "dificil",
@@ -1881,8 +2205,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes-06",
@@ -1898,6 +2223,10 @@
     "theoryRefs": [
       "article:art-68b5cf209e4d731a#Procedimento abreviado: o projeto pode ser decidido nas comissões"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/18 - procedimentos abreviado e sumario.md",
+      "section": "Procedimento abreviado: o projeto pode ser decidido nas comissões"
+    },
     "conceptId": "sem-recurso-vai-senado",
     "mechanism": "caso-base-sem-recurso-vai-senado",
     "estimatedDifficulty": "dificil",
@@ -1910,8 +2239,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-conclusivo-duas-comissoes"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado-01",
@@ -1927,20 +2257,25 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Competências do Congresso e das duas Casas: arts. 48 a 52"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Competências do Congresso e das duas Casas: arts. 48 a 52"
+    },
     "conceptId": "autorizacao-dois-tercos-camara",
     "mechanism": "caso-base-autorizacao-dois-tercos-camara",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Diversas matérias aguardam deliberação no Congresso Nacional: denúncia por crime de responsabilidade contra o Presidente da República; mensagem presidencial que submete o nome de diplomata para chefiar missão diplomática de caráter permanente; contas anuais do Presidente da República não apresentadas no prazo constitucional; proposta de limites globais para a dívida consolidada dos estados.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA instauração de processo contra o Presidente da República por crime de responsabilidade depende de autorização da Câmara dos Deputados, por dois terços de seus membros.",
+    "statement": "Diversas matérias aguardam deliberação no Congresso Nacional: denúncia por crime de responsabilidade contra o Presidente da República; mensagem presidencial que submete o nome de diplomata para chefiar missão diplomática de caráter permanente; contas anuais do Presidente da República não apresentadas no prazo constitucional; proposta de limites globais para a dívida consolidada dos estados. Há ainda denúncia por crime de responsabilidade contra um Ministro do Supremo Tribunal Federal e comunicação de decisão definitiva do STF que declarou inconstitucional, em controle difuso, uma lei federal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA instauração de processo contra o Presidente da República por crime de responsabilidade depende de autorização da Câmara dos Deputados, por dois terços de seus membros.",
     "correctAnswer": "C",
     "explanation": "Compete privativamente à Câmara autorizar, por dois terços de seus membros, a instauração de processo contra o Presidente e o Vice-Presidente da República e os Ministros de Estado (art. 51, I). Cabe ao Senado processar e julgar o Presidente nos crimes de responsabilidade (art. 52, I).",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado-02",
@@ -1956,20 +2291,25 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Competências do Congresso e das duas Casas: arts. 48 a 52"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Competências do Congresso e das duas Casas: arts. 48 a 52"
+    },
     "conceptId": "condenacao-dois-tercos-senado",
     "mechanism": "caso-base-condenacao-dois-tercos-senado",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Diversas matérias aguardam deliberação no Congresso Nacional: denúncia por crime de responsabilidade contra o Presidente da República; mensagem presidencial que submete o nome de diplomata para chefiar missão diplomática de caráter permanente; contas anuais do Presidente da República não apresentadas no prazo constitucional; proposta de limites globais para a dívida consolidada dos estados.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo julgamento pelo Senado Federal, a condenação do Presidente da República exige o voto da maioria absoluta dos senadores.",
+    "statement": "Diversas matérias aguardam deliberação no Congresso Nacional: denúncia por crime de responsabilidade contra o Presidente da República; mensagem presidencial que submete o nome de diplomata para chefiar missão diplomática de caráter permanente; contas anuais do Presidente da República não apresentadas no prazo constitucional; proposta de limites globais para a dívida consolidada dos estados. Há ainda denúncia por crime de responsabilidade contra um Ministro do Supremo Tribunal Federal e comunicação de decisão definitiva do STF que declarou inconstitucional, em controle difuso, uma lei federal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo julgamento pelo Senado Federal, a condenação do Presidente da República exige o voto da maioria absoluta dos senadores.",
     "correctAnswer": "E",
     "explanation": "No julgamento por crime de responsabilidade, o Senado é presidido pelo Presidente do STF, e a condenação somente pode ser proferida por dois terços dos votos do Senado, limitando-se à perda do cargo, com inabilitação por oito anos para o exercício de função pública (art. 52, parágrafo único).",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado-03",
@@ -1985,20 +2325,25 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Competências do Congresso e das duas Casas: arts. 48 a 52"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Competências do Congresso e das duas Casas: arts. 48 a 52"
+    },
     "conceptId": "chefe-missao-arguicao-secreta",
     "mechanism": "caso-base-chefe-missao-arguicao-secreta",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Diversas matérias aguardam deliberação no Congresso Nacional: denúncia por crime de responsabilidade contra o Presidente da República; mensagem presidencial que submete o nome de diplomata para chefiar missão diplomática de caráter permanente; contas anuais do Presidente da República não apresentadas no prazo constitucional; proposta de limites globais para a dívida consolidada dos estados.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA aprovação do chefe de missão diplomática compete ao Senado Federal, após arguição em sessão pública.",
+    "statement": "Diversas matérias aguardam deliberação no Congresso Nacional: denúncia por crime de responsabilidade contra o Presidente da República; mensagem presidencial que submete o nome de diplomata para chefiar missão diplomática de caráter permanente; contas anuais do Presidente da República não apresentadas no prazo constitucional; proposta de limites globais para a dívida consolidada dos estados. Há ainda denúncia por crime de responsabilidade contra um Ministro do Supremo Tribunal Federal e comunicação de decisão definitiva do STF que declarou inconstitucional, em controle difuso, uma lei federal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA aprovação do chefe de missão diplomática compete ao Senado Federal, após arguição em sessão pública.",
     "correctAnswer": "E",
     "explanation": "Compete privativamente ao Senado aprovar previamente, por voto secreto, após arguição em sessão secreta, a escolha dos chefes de missão diplomática de caráter permanente (art. 52, IV). Para magistrados, ministros do TCU, presidente e diretores do Banco Central e PGR, a arguição é pública (art. 52, III).",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado-04",
@@ -2014,20 +2359,25 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Competências do Congresso e das duas Casas: arts. 48 a 52"
     ],
-    "conceptId": "tomada-contas-camara",
-    "mechanism": "caso-base-tomada-contas-camara",
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Competências do Congresso e das duas Casas: arts. 48 a 52"
+    },
+    "conceptId": "stf-ministro-processo-senado",
+    "mechanism": "caso-base-stf-ministro-processo-senado",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Diversas matérias aguardam deliberação no Congresso Nacional: denúncia por crime de responsabilidade contra o Presidente da República; mensagem presidencial que submete o nome de diplomata para chefiar missão diplomática de caráter permanente; contas anuais do Presidente da República não apresentadas no prazo constitucional; proposta de limites globais para a dívida consolidada dos estados.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nCompete privativamente à Câmara dos Deputados proceder à tomada de contas do Presidente da República quando não apresentadas ao Congresso Nacional dentro de sessenta dias após a abertura da sessão legislativa.",
-    "correctAnswer": "C",
-    "explanation": "O art. 51, II, atribui privativamente à Câmara proceder à tomada de contas do Presidente quando não apresentadas ao Congresso dentro de sessenta dias após a abertura da sessão legislativa. O julgamento das contas, porém, cabe ao Congresso (art. 49, IX), após parecer prévio do TCU (art. 71, I).",
+    "statement": "Diversas matérias aguardam deliberação no Congresso Nacional: denúncia por crime de responsabilidade contra o Presidente da República; mensagem presidencial que submete o nome de diplomata para chefiar missão diplomática de caráter permanente; contas anuais do Presidente da República não apresentadas no prazo constitucional; proposta de limites globais para a dívida consolidada dos estados. Há ainda denúncia por crime de responsabilidade contra um Ministro do Supremo Tribunal Federal e comunicação de decisão definitiva do STF que declarou inconstitucional, em controle difuso, uma lei federal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara processar o Ministro do Supremo Tribunal Federal por crime de responsabilidade, é necessária autorização prévia da Câmara dos Deputados, por dois terços de seus membros.",
+    "correctAnswer": "E",
+    "explanation": "A autorização prévia da Câmara por dois terços (art. 51, I) alcança o Presidente, o Vice-Presidente e os Ministros de Estado. Os Ministros do STF, os membros do CNJ e do CNMP, o Procurador-Geral da República e o Advogado-Geral da União são processados e julgados diretamente pelo Senado nos crimes de responsabilidade (art. 52, II), sem essa etapa na Câmara. O item aplica ao ministro do STF a regra de outro grupo de autoridades.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado-05",
@@ -2043,20 +2393,25 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Competências do Congresso e das duas Casas: arts. 48 a 52"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Competências do Congresso e das duas Casas: arts. 48 a 52"
+    },
     "conceptId": "conselho-republica-ambas",
     "mechanism": "caso-base-conselho-republica-ambas",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Diversas matérias aguardam deliberação no Congresso Nacional: denúncia por crime de responsabilidade contra o Presidente da República; mensagem presidencial que submete o nome de diplomata para chefiar missão diplomática de caráter permanente; contas anuais do Presidente da República não apresentadas no prazo constitucional; proposta de limites globais para a dívida consolidada dos estados.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Câmara dos Deputados elege dois cidadãos para o Conselho da República, competência que o Senado Federal também exerce em relação a outros dois.",
+    "statement": "Diversas matérias aguardam deliberação no Congresso Nacional: denúncia por crime de responsabilidade contra o Presidente da República; mensagem presidencial que submete o nome de diplomata para chefiar missão diplomática de caráter permanente; contas anuais do Presidente da República não apresentadas no prazo constitucional; proposta de limites globais para a dívida consolidada dos estados. Há ainda denúncia por crime de responsabilidade contra um Ministro do Supremo Tribunal Federal e comunicação de decisão definitiva do STF que declarou inconstitucional, em controle difuso, uma lei federal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA Câmara dos Deputados elege dois cidadãos para o Conselho da República, competência que o Senado Federal também exerce em relação a outros dois.",
     "correctAnswer": "C",
     "explanation": "O Conselho da República inclui seis cidadãos brasileiros natos, com mais de trinta e cinco anos: dois nomeados pelo Presidente da República, dois eleitos pelo Senado e dois eleitos pela Câmara (art. 89, VII). A eleição está entre as competências privativas de cada Casa (arts. 51, V, e 52, XIV).",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado-06",
@@ -2072,20 +2427,25 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Competências do Congresso e das duas Casas: arts. 48 a 52"
     ],
-    "conceptId": "divida-consolidada-senado",
-    "mechanism": "caso-base-divida-consolidada-senado",
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Competências do Congresso e das duas Casas: arts. 48 a 52"
+    },
+    "conceptId": "senado-suspende-lei-inconstitucional",
+    "mechanism": "caso-base-senado-suspende-lei-inconstitucional",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Diversas matérias aguardam deliberação no Congresso Nacional: denúncia por crime de responsabilidade contra o Presidente da República; mensagem presidencial que submete o nome de diplomata para chefiar missão diplomática de caráter permanente; contas anuais do Presidente da República não apresentadas no prazo constitucional; proposta de limites globais para a dívida consolidada dos estados.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nCompete à Câmara dos Deputados fixar, por proposta do Presidente da República, limites globais para o montante da dívida consolidada dos estados.",
-    "correctAnswer": "E",
-    "explanation": "Compete privativamente ao Senado Federal fixar, por proposta do Presidente da República, limites globais para o montante da dívida consolidada da União, dos estados, do Distrito Federal e dos municípios (art. 52, VI). As competências do art. 52 sobre endividamento refletem o papel do Senado como Casa de representação dos entes federativos.",
+    "statement": "Diversas matérias aguardam deliberação no Congresso Nacional: denúncia por crime de responsabilidade contra o Presidente da República; mensagem presidencial que submete o nome de diplomata para chefiar missão diplomática de caráter permanente; contas anuais do Presidente da República não apresentadas no prazo constitucional; proposta de limites globais para a dívida consolidada dos estados. Há ainda denúncia por crime de responsabilidade contra um Ministro do Supremo Tribunal Federal e comunicação de decisão definitiva do STF que declarou inconstitucional, em controle difuso, uma lei federal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nQuanto à decisão do Supremo Tribunal Federal, compete privativamente ao Senado Federal suspender a execução, no todo ou em parte, da lei declarada inconstitucional.",
+    "correctAnswer": "C",
+    "explanation": "O art. 52, X, atribui privativamente ao Senado suspender a execução, no todo ou em parte, de lei declarada inconstitucional por decisão definitiva do STF. É o ato que dá alcance geral à decisão tomada em controle difuso, em que, em regra, ela vale apenas para as partes. A Câmara não participa dessa suspensão. Se a declaração tivesse vindo de ação direta, a decisão já teria eficácia contra todos, sem necessidade de ato do Senado.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-competencias-camara-senado"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro-01",
@@ -2101,6 +2461,10 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56"
+    },
     "conceptId": "condenacao-plenario",
     "mechanism": "caso-base-condenacao-plenario",
     "estimatedDifficulty": "media",
@@ -2113,8 +2477,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro-02",
@@ -2130,6 +2495,10 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56"
+    },
     "conceptId": "faltas-mesa-declara",
     "mechanism": "caso-base-faltas-mesa-declara",
     "estimatedDifficulty": "media",
@@ -2142,8 +2511,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro-03",
@@ -2159,6 +2529,10 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56"
+    },
     "conceptId": "ministro-nao-perde",
     "mechanism": "caso-base-ministro-nao-perde",
     "estimatedDifficulty": "media",
@@ -2171,8 +2545,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro-04",
@@ -2188,6 +2563,10 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56"
+    },
     "conceptId": "suplente-licenca-120",
     "mechanism": "caso-base-suplente-licenca-120",
     "estimatedDifficulty": "media",
@@ -2200,8 +2579,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro-05",
@@ -2217,6 +2597,10 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56"
+    },
     "conceptId": "perda-voto-aberto",
     "mechanism": "caso-base-perda-voto-aberto",
     "estimatedDifficulty": "media",
@@ -2229,8 +2613,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro-06",
@@ -2246,20 +2631,25 @@
     "theoryRefs": [
       "article:art-f3e70dd8fbe34df4#Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56"
     ],
-    "conceptId": "vaga-sem-suplente-15-meses",
-    "mechanism": "caso-base-vaga-sem-suplente-15-meses",
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/06 - poder legislativo.md",
+      "section": "Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56"
+    },
+    "conceptId": "licenca-interesse-particular-120",
+    "mechanism": "caso-base-licenca-interesse-particular-120",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Quatro deputados federais estão em situações diferentes. A foi condenado criminalmente por sentença transitada em julgado. B deixou de comparecer, na sessão legislativa, à terça parte das sessões ordinárias da Câmara, sem licença nem missão autorizada. C foi nomeado Ministro de Estado. D obteve licença por motivo de doença por cento e trinta dias.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOcorrendo vaga sem suplente quando faltarem doze meses para o término do mandato, deverá ser realizada eleição para preenchê-la.",
+    "statement": "Quatro deputados federais estão em situações diferentes. A foi condenado criminalmente por sentença transitada em julgado. B deixou de comparecer, na sessão legislativa, à terça parte das sessões ordinárias da Câmara, sem licença nem missão autorizada. C foi nomeado Ministro de Estado. D obteve licença por motivo de doença por cento e trinta dias.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe D tivesse obtido licença sem remuneração para tratar de interesse particular, poderia ficar afastado por até cento e trinta dias por sessão legislativa sem perder o mandato.",
     "correctAnswer": "E",
-    "explanation": "Pelo art. 56, § 2º, ocorrendo vaga e não havendo suplente, far-se-á eleição para preenchê-la se faltarem mais de quinze meses para o término do mandato. Com doze meses restantes, não há eleição, e a vaga permanece aberta até o fim da legislatura.",
+    "explanation": "O art. 56, II, preserva o mandato do parlamentar licenciado por doença ou, sem remuneração, para tratar de interesse particular, mas, neste último caso, o afastamento não pode ultrapassar cento e vinte dias por sessão legislativa. Cento e trinta dias excede o limite. A licença por doença, que é a de D, não tem esse teto para a manutenção do mandato; nela, os cento e vinte dias servem para a convocação do suplente (art. 56, § 1º).",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-perda-mandato-quatro"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas-01",
@@ -2275,6 +2665,10 @@
     "theoryRefs": [
       "article:art-2c08fdb390ff4b8b#Cargos privativos de brasileiro nato"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/04 - nacionalidade.md",
+      "section": "Cargos privativos de brasileiro nato"
+    },
     "conceptId": "nato-registro-consular",
     "mechanism": "caso-base-nato-registro-consular",
     "estimatedDifficulty": "dificil",
@@ -2287,8 +2681,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas-02",
@@ -2304,6 +2699,10 @@
     "theoryRefs": [
       "article:art-2c08fdb390ff4b8b#Cargos privativos de brasileiro nato"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/04 - nacionalidade.md",
+      "section": "Cargos privativos de brasileiro nato"
+    },
     "conceptId": "presidente-camara-nato",
     "mechanism": "caso-base-presidente-camara-nato",
     "estimatedDifficulty": "dificil",
@@ -2316,8 +2715,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas-03",
@@ -2333,6 +2733,10 @@
     "theoryRefs": [
       "article:art-2c08fdb390ff4b8b#Cargos privativos de brasileiro nato"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/04 - nacionalidade.md",
+      "section": "Cargos privativos de brasileiro nato"
+    },
     "conceptId": "naturalizado-deputado",
     "mechanism": "caso-base-naturalizado-deputado",
     "estimatedDifficulty": "dificil",
@@ -2345,8 +2749,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas-04",
@@ -2362,6 +2767,10 @@
     "theoryRefs": [
       "article:art-2c08fdb390ff4b8b#Cargos privativos de brasileiro nato"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/04 - nacionalidade.md",
+      "section": "Cargos privativos de brasileiro nato"
+    },
     "conceptId": "ministro-justica-naturalizado",
     "mechanism": "caso-base-ministro-justica-naturalizado",
     "estimatedDifficulty": "dificil",
@@ -2374,8 +2783,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas-05",
@@ -2391,6 +2801,10 @@
     "theoryRefs": [
       "article:art-2c08fdb390ff4b8b#Cargos privativos de brasileiro nato"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/04 - nacionalidade.md",
+      "section": "Cargos privativos de brasileiro nato"
+    },
     "conceptId": "extradicao-naturalizado",
     "mechanism": "caso-base-extradicao-naturalizado",
     "estimatedDifficulty": "dificil",
@@ -2403,8 +2817,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas-06",
@@ -2420,6 +2835,10 @@
     "theoryRefs": [
       "article:art-2c08fdb390ff4b8b#Cargos privativos de brasileiro nato"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/04 - nacionalidade.md",
+      "section": "Cargos privativos de brasileiro nato"
+    },
     "conceptId": "perda-ec131",
     "mechanism": "caso-base-perda-ec131",
     "estimatedDifficulty": "dificil",
@@ -2432,8 +2851,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-nacionalidade-tres-pessoas"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador-01",
@@ -2449,20 +2869,25 @@
     "theoryRefs": [
       "article:art-6a55fcee78be4a39#Inelegibilidades constitucionais"
     ],
-    "conceptId": "conjuge-inelegivel-reflexa",
-    "mechanism": "caso-base-conjuge-inelegivel-reflexa",
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/05 - direitos politicos.md",
+      "section": "Inelegibilidades constitucionais"
+    },
+    "conceptId": "inelegibilidade-reflexa-conjuge",
+    "mechanism": "caso-base-inelegibilidade-reflexa-conjuge",
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Um governador no segundo mandato consecutivo avalia candidatar-se ao Senado Federal. Sua esposa, que nunca exerceu mandato eletivo, pretende concorrer a deputada federal pelo mesmo estado. Um sargento com doze anos de serviço e um estudante de dezenove anos também planejam candidatar-se a deputado federal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA esposa do governador é inelegível para o cargo de deputada federal pelo mesmo estado, ressalva que não a alcançaria se já fosse titular de mandato eletivo e candidata à reeleição.",
+    "statement": "Um governador no segundo mandato consecutivo avalia candidatar-se ao Senado Federal. Sua esposa, que nunca exerceu mandato eletivo, pretende concorrer a deputada federal pelo mesmo estado. Um sargento com doze anos de serviço e um estudante de dezenove anos também planejam candidatar-se a deputado federal.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe o governador permanecer no cargo até o fim do mandato, sua esposa, que nunca exerceu mandato eletivo, será inelegível para o cargo de deputada federal pelo mesmo estado; a ressalva constitucional só a beneficiaria se já fosse titular de mandato eletivo e candidata à reeleição.",
     "correctAnswer": "C",
-    "explanation": "O art. 14, § 7º, torna inelegíveis, no território de jurisdição do titular, o cônjuge e os parentes consanguíneos ou afins, até o segundo grau ou por adoção, do Presidente, de governador ou de prefeito, ou de quem os haja substituído nos seis meses anteriores ao pleito, salvo se já titular de mandato eletivo e candidato à reeleição. A esposa, sem mandato, não se beneficia da ressalva.",
+    "explanation": "O art. 14, § 7º, torna inelegíveis, no território de jurisdição do titular, o cônjuge e os parentes consanguíneos ou afins, até o segundo grau ou por adoção, do Presidente, de governador ou de prefeito, ou de quem os haja substituído nos seis meses anteriores ao pleito, salvo se já titular de mandato eletivo e candidato à reeleição. A jurisdição do governador é o estado inteiro, que também é a circunscrição da eleição para deputado federal. A esposa, sem mandato, não se beneficia da ressalva.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador-02",
@@ -2478,6 +2903,10 @@
     "theoryRefs": [
       "article:art-6a55fcee78be4a39#Inelegibilidades constitucionais"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/05 - direitos politicos.md",
+      "section": "Inelegibilidades constitucionais"
+    },
     "conceptId": "desincompatibilizacao-seis-meses",
     "mechanism": "caso-base-desincompatibilizacao-seis-meses",
     "estimatedDifficulty": "media",
@@ -2490,8 +2919,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador-03",
@@ -2507,6 +2937,10 @@
     "theoryRefs": [
       "article:art-6a55fcee78be4a39#Inelegibilidades constitucionais"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/05 - direitos politicos.md",
+      "section": "Inelegibilidades constitucionais"
+    },
     "conceptId": "analfabeto-alistavel",
     "mechanism": "caso-base-analfabeto-alistavel",
     "estimatedDifficulty": "media",
@@ -2519,8 +2953,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador-04",
@@ -2536,6 +2971,10 @@
     "theoryRefs": [
       "article:art-6a55fcee78be4a39#Inelegibilidades constitucionais"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/05 - direitos politicos.md",
+      "section": "Inelegibilidades constitucionais"
+    },
     "conceptId": "militar-mais-dez-anos",
     "mechanism": "caso-base-militar-mais-dez-anos",
     "estimatedDifficulty": "media",
@@ -2548,8 +2987,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador-05",
@@ -2565,6 +3005,10 @@
     "theoryRefs": [
       "article:art-6a55fcee78be4a39#Inelegibilidades constitucionais"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/05 - direitos politicos.md",
+      "section": "Inelegibilidades constitucionais"
+    },
     "conceptId": "idade-minima-21",
     "mechanism": "caso-base-idade-minima-21",
     "estimatedDifficulty": "media",
@@ -2577,8 +3021,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador-06",
@@ -2594,6 +3039,10 @@
     "theoryRefs": [
       "article:art-6a55fcee78be4a39#Inelegibilidades constitucionais"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/05 - direitos politicos.md",
+      "section": "Inelegibilidades constitucionais"
+    },
     "conceptId": "terceiro-mandato-vedado",
     "mechanism": "caso-base-terceiro-mandato-vedado",
     "estimatedDifficulty": "media",
@@ -2606,8 +3055,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-elegibilidade-familia-governador"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida-01",
@@ -2623,6 +3073,10 @@
     "theoryRefs": [
       "article:art-efb14d491dd34d54#Como funciona uma intervenção: iniciativa, decreto e controle"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
+      "section": "Como funciona uma intervenção: iniciativa, decreto e controle"
+    },
     "conceptId": "divida-fundada-hipotese",
     "mechanism": "caso-base-divida-fundada-hipotese",
     "estimatedDifficulty": "dificil",
@@ -2635,8 +3089,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "alta"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida-02",
@@ -2652,6 +3107,10 @@
     "theoryRefs": [
       "article:art-efb14d491dd34d54#Como funciona uma intervenção: iniciativa, decreto e controle"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
+      "section": "Como funciona uma intervenção: iniciativa, decreto e controle"
+    },
     "conceptId": "decreto-24-horas",
     "mechanism": "caso-base-decreto-24-horas",
     "estimatedDifficulty": "dificil",
@@ -2664,8 +3123,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida-03",
@@ -2681,6 +3141,10 @@
     "theoryRefs": [
       "article:art-efb14d491dd34d54#Como funciona uma intervenção: iniciativa, decreto e controle"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
+      "section": "Como funciona uma intervenção: iniciativa, decreto e controle"
+    },
     "conceptId": "ordem-judicial-requisicao",
     "mechanism": "caso-base-ordem-judicial-requisicao",
     "estimatedDifficulty": "dificil",
@@ -2693,8 +3157,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida-04",
@@ -2710,6 +3175,10 @@
     "theoryRefs": [
       "article:art-efb14d491dd34d54#Como funciona uma intervenção: iniciativa, decreto e controle"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
+      "section": "Como funciona uma intervenção: iniciativa, decreto e controle"
+    },
     "conceptId": "conselho-republica-opinativo",
     "mechanism": "caso-base-conselho-republica-opinativo",
     "estimatedDifficulty": "dificil",
@@ -2722,8 +3191,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida-05",
@@ -2739,6 +3209,10 @@
     "theoryRefs": [
       "article:art-efb14d491dd34d54#Como funciona uma intervenção: iniciativa, decreto e controle"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
+      "section": "Como funciona uma intervenção: iniciativa, decreto e controle"
+    },
     "conceptId": "congresso-recesso-convocacao",
     "mechanism": "caso-base-congresso-recesso-convocacao",
     "estimatedDifficulty": "dificil",
@@ -2751,8 +3225,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida-06",
@@ -2768,6 +3243,10 @@
     "theoryRefs": [
       "article:art-efb14d491dd34d54#Como funciona uma intervenção: iniciativa, decreto e controle"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
+      "section": "Como funciona uma intervenção: iniciativa, decreto e controle"
+    },
     "conceptId": "representacao-pgr-dispensa",
     "mechanism": "caso-base-representacao-pgr-dispensa",
     "estimatedDifficulty": "dificil",
@@ -2780,8 +3259,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-intervencao-estado-divida"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-convocacao-ministro-01",
@@ -2797,6 +3277,10 @@
     "theoryRefs": [
       "article:art-5df4de59dcebb840#1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
+      "section": "1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)"
+    },
     "conceptId": "convocacao-ausencia-crime",
     "mechanism": "caso-base-convocacao-ausencia-crime",
     "estimatedDifficulty": "media",
@@ -2804,13 +3288,14 @@
     "cognitiveOperation": "aplicação",
     "statement": "A Comissão de Comunicação da Câmara dos Deputados aprovou requerimento de convocação do Ministro das Comunicações para prestar informações sobre a distribuição de verbas de publicidade. Paralelamente, a Mesa da Câmara encaminhou ao mesmo ministro pedido escrito de informações sobre contratos do setor.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA ausência do Ministro, sem justificação adequada, importará crime de responsabilidade.",
     "correctAnswer": "C",
-    "explanation": "A Câmara, o Senado ou qualquer de suas comissões podem convocar Ministro de Estado ou titulares de órgãos diretamente subordinados à Presidência da República para prestarem, pessoalmente, informações sobre assunto previamente determinado. A ausência sem justificação adequada importa crime de responsabilidade (art. 50, caput).",
+    "explanation": "A Câmara, o Senado ou qualquer de suas comissões podem convocar Ministro de Estado, titulares de órgãos diretamente subordinados à Presidência da República ou o Presidente do Comitê Gestor do IBS (redação da EC nº 132/2023) para prestarem, pessoalmente, informações sobre assunto previamente determinado. A ausência sem justificação adequada importa crime de responsabilidade (art. 50, caput).",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-convocacao-ministro"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "media"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-convocacao-ministro-02",
@@ -2826,6 +3311,10 @@
     "theoryRefs": [
       "article:art-5df4de59dcebb840#1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
+      "section": "1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)"
+    },
     "conceptId": "pedido-escrito-30-dias",
     "mechanism": "caso-base-pedido-escrito-30-dias",
     "estimatedDifficulty": "media",
@@ -2838,8 +3327,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-convocacao-ministro"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-convocacao-ministro-03",
@@ -2855,6 +3345,10 @@
     "theoryRefs": [
       "article:art-5df4de59dcebb840#1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
+      "section": "1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)"
+    },
     "conceptId": "comparecimento-espontaneo",
     "mechanism": "caso-base-comparecimento-espontaneo",
     "estimatedDifficulty": "media",
@@ -2867,8 +3361,9 @@
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-convocacao-ministro"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   },
   {
     "id": "cam-cpl-cebraspe-2026-nov29-convocacao-ministro-04",
@@ -2884,6 +3379,10 @@
     "theoryRefs": [
       "article:art-5df4de59dcebb840#1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)"
     ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
+      "section": "1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)"
+    },
     "conceptId": "presidente-nao-convocavel",
     "mechanism": "caso-base-presidente-nao-convocavel",
     "estimatedDifficulty": "media",
@@ -2891,12 +3390,13 @@
     "cognitiveOperation": "aplicação",
     "statement": "A Comissão de Comunicação da Câmara dos Deputados aprovou requerimento de convocação do Ministro das Comunicações para prestar informações sobre a distribuição de verbas de publicidade. Paralelamente, a Mesa da Câmara encaminhou ao mesmo ministro pedido escrito de informações sobre contratos do setor.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nCom base no mesmo dispositivo, a comissão poderia convocar o Presidente da República para prestar pessoalmente informações sobre a distribuição das verbas.",
     "correctAnswer": "E",
-    "explanation": "O art. 50 alcança Ministros de Estado e titulares de órgãos diretamente subordinados à Presidência da República, mas não o próprio Presidente. Convocá-lo para depor afrontaria a separação dos Poderes; o controle de seus atos se faz por outros instrumentos, como a prestação anual de contas e o processo por crime de responsabilidade.",
+    "explanation": "O art. 50 alcança Ministros de Estado, titulares de órgãos diretamente subordinados à Presidência da República e o Presidente do Comitê Gestor do IBS, mas não o próprio Presidente da República. Convocá-lo a depor afrontaria a separação dos Poderes; o controle de seus atos se faz por outros instrumentos, como a prestação anual de contas e o processo por crime de responsabilidade.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-cpl-cebraspe-2026-nov29-convocacao-ministro"
     },
-    "reviewStatus": "pendente-revisao-humana",
-    "reviewEvidence": "Redigido por Claude em 29/11/2026 com base no texto constitucional e no RICD; aguarda conferência do estudante ou do Codex antes de entrar no treino."
+    "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
+    "reviewEvidence": "Redigida e revisada por IA em 29/11/2026 (conferência de cada dispositivo com a teoria do repositório e verificação de similaridade com o banco). Não é revisão independente: conferir antes de entrar no treino.",
+    "dependenciaDoCaso": "baixa"
   }
 ]

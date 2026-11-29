@@ -1,0 +1,274 @@
+[
+  {
+    "id": "cam-nov29q-emendas-01",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-715e2d16a93446cb",
+    "section": "Refinamento normativo: percentuais e exceções que alteram o C/E",
+    "theoryRefs": [
+      "article:art-715e2d16a93446cb#Refinamento normativo: percentuais e exceções que alteram o C/E"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05a - emendas parlamentares e orcamento impositivo.md",
+      "section": "Refinamento normativo: percentuais e exceções que alteram o C/E"
+    },
+    "conceptId": "emendas-individuais-percentual-da-rcl",
+    "mechanism": "dois-por-cento-da-rcl",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Na lei orçamentária anual de determinado exercício, a receita corrente líquida (RCL) do exercício anterior ao encaminhamento do projeto foi de R$ 800 bilhões. Um deputado federal apresentou emenda individual para a compra de equipamentos de saúde por um município, com repasse de R$ 10 milhões por transferência especial. Depois de aprovada a emenda, o município pretende usar parte dos recursos na folha de pessoal, e a obra associada aos equipamentos depende de licença ambiental ainda não obtida. Uma bancada estadual e uma comissão também apresentaram emendas ao projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO montante das emendas individuais corresponde a 2% da RCL do exercício anterior ao encaminhamento do projeto, ou seja, R$ 16 bilhões, dos quais 1,55% da RCL cabem às emendas dos deputados.",
+    "correctAnswer": "C",
+    "explanation": "O art. 166, § 9º, fixa as emendas individuais em 2% da RCL do exercício anterior ao encaminhamento do projeto, sendo 1,55% para deputados e 0,45% para senadores. Dois por cento de R$ 800 bilhões são R$ 16 bilhões. Não se deve confundir esse ano de referência com o da execução.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29q-emendas"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29q-emendas-02",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-715e2d16a93446cb",
+    "section": "Emendas impositivas: obrigatoriedade condicionada",
+    "theoryRefs": [
+      "article:art-715e2d16a93446cb#Emendas impositivas: obrigatoriedade condicionada"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05a - emendas parlamentares e orcamento impositivo.md",
+      "section": "Emendas impositivas: obrigatoriedade condicionada"
+    },
+    "conceptId": "emendas-individuais-metade-para-saude",
+    "mechanism": "metade-do-percentual",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Na lei orçamentária anual de determinado exercício, a receita corrente líquida (RCL) do exercício anterior ao encaminhamento do projeto foi de R$ 800 bilhões. Um deputado federal apresentou emenda individual para a compra de equipamentos de saúde por um município, com repasse de R$ 10 milhões por transferência especial. Depois de aprovada a emenda, o município pretende usar parte dos recursos na folha de pessoal, e a obra associada aos equipamentos depende de licença ambiental ainda não obtida. Uma bancada estadual e uma comissão também apresentaram emendas ao projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo metade do percentual das emendas individuais é reservada a ações e serviços públicos de saúde, ao menos R$ 4 bilhões do total de R$ 16 bilhões devem ser a elas destinados.",
+    "correctAnswer": "E",
+    "explanation": "Metade de R$ 16 bilhões são R$ 8 bilhões, e não R$ 4 bilhões. A reserva para ações e serviços públicos de saúde corresponde à metade do percentual das emendas individuais. O item erra a conta, e não a regra.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29q-emendas"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29q-emendas-03",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-715e2d16a93446cb",
+    "section": "Transferência especial × finalidade definida",
+    "theoryRefs": [
+      "article:art-715e2d16a93446cb#Transferência especial × finalidade definida"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05a - emendas parlamentares e orcamento impositivo.md",
+      "section": "Transferência especial × finalidade definida"
+    },
+    "conceptId": "transferencia-especial-70-por-cento",
+    "mechanism": "despesas-de-capital",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Na lei orçamentária anual de determinado exercício, a receita corrente líquida (RCL) do exercício anterior ao encaminhamento do projeto foi de R$ 800 bilhões. Um deputado federal apresentou emenda individual para a compra de equipamentos de saúde por um município, com repasse de R$ 10 milhões por transferência especial. Depois de aprovada a emenda, o município pretende usar parte dos recursos na folha de pessoal, e a obra associada aos equipamentos depende de licença ambiental ainda não obtida. Uma bancada estadual e uma comissão também apresentaram emendas ao projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNa transferência especial dos R$ 10 milhões, ao menos 70% dos recursos, ou seja, R$ 7 milhões, devem ser aplicados em despesas de capital pelo município beneficiado.",
+    "correctAnswer": "C",
+    "explanation": "O art. 166-A exige que pelo menos 70% dos recursos da transferência especial sejam aplicados em despesas de capital. Setenta por cento de R$ 10 milhões são R$ 7 milhões. Despesa de capital abrange investimentos e aquisição de equipamentos.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29q-emendas"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29q-emendas-04",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-715e2d16a93446cb",
+    "section": "Transferência especial × finalidade definida",
+    "theoryRefs": [
+      "article:art-715e2d16a93446cb#Transferência especial × finalidade definida"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05a - emendas parlamentares e orcamento impositivo.md",
+      "section": "Transferência especial × finalidade definida"
+    },
+    "conceptId": "transferencia-especial-pessoal-vedado",
+    "mechanism": "pessoal-e-divida-vedados",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Na lei orçamentária anual de determinado exercício, a receita corrente líquida (RCL) do exercício anterior ao encaminhamento do projeto foi de R$ 800 bilhões. Um deputado federal apresentou emenda individual para a compra de equipamentos de saúde por um município, com repasse de R$ 10 milhões por transferência especial. Depois de aprovada a emenda, o município pretende usar parte dos recursos na folha de pessoal, e a obra associada aos equipamentos depende de licença ambiental ainda não obtida. Uma bancada estadual e uma comissão também apresentaram emendas ao projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO município poderá destinar à folha de pessoal parte do valor recebido por transferência especial, desde que respeite o percentual mínimo de aplicação em despesas de capital.",
+    "correctAnswer": "E",
+    "explanation": "A Constituição proíbe usar recursos dessas transferências no pagamento de pessoal e encargos sociais e de serviço da dívida. Respeitar o percentual de capital não autoriza o uso na folha. A restrição vale para a parcela que não é de capital também.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29q-emendas"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29q-emendas-05",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-715e2d16a93446cb",
+    "section": "Emendas impositivas: obrigatoriedade condicionada",
+    "theoryRefs": [
+      "article:art-715e2d16a93446cb#Emendas impositivas: obrigatoriedade condicionada"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05a - emendas parlamentares e orcamento impositivo.md",
+      "section": "Emendas impositivas: obrigatoriedade condicionada"
+    },
+    "conceptId": "emendas-impedimento-tecnico",
+    "mechanism": "licenca-ambiental-ausente",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Na lei orçamentária anual de determinado exercício, a receita corrente líquida (RCL) do exercício anterior ao encaminhamento do projeto foi de R$ 800 bilhões. Um deputado federal apresentou emenda individual para a compra de equipamentos de saúde por um município, com repasse de R$ 10 milhões por transferência especial. Depois de aprovada a emenda, o município pretende usar parte dos recursos na folha de pessoal, e a obra associada aos equipamentos depende de licença ambiental ainda não obtida. Uma bancada estadual e uma comissão também apresentaram emendas ao projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA ausência de licença ambiental obrigatória para a obra pode configurar impedimento de ordem técnica, que afasta a execução obrigatória da emenda, desde que o órgão responsável o fundamente.",
+    "correctAnswer": "C",
+    "explanation": "O art. 166, § 13, afasta a execução obrigatória diante de impedimento de ordem técnica, como a falta de licença ambiental exigida. O órgão precisa fundamentá-lo, e a mera preferência política não basta.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29q-emendas"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29q-emendas-06",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-715e2d16a93446cb",
+    "section": "Emendas impositivas: obrigatoriedade condicionada",
+    "theoryRefs": [
+      "article:art-715e2d16a93446cb#Emendas impositivas: obrigatoriedade condicionada"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05a - emendas parlamentares e orcamento impositivo.md",
+      "section": "Emendas impositivas: obrigatoriedade condicionada"
+    },
+    "conceptId": "emenda-aprovada-nao-e-empenho",
+    "mechanism": "programacao-versus-execucao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Na lei orçamentária anual de determinado exercício, a receita corrente líquida (RCL) do exercício anterior ao encaminhamento do projeto foi de R$ 800 bilhões. Um deputado federal apresentou emenda individual para a compra de equipamentos de saúde por um município, com repasse de R$ 10 milhões por transferência especial. Depois de aprovada a emenda, o município pretende usar parte dos recursos na folha de pessoal, e a obra associada aos equipamentos depende de licença ambiental ainda não obtida. Uma bancada estadual e uma comissão também apresentaram emendas ao projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA aprovação da emenda na lei orçamentária equivale ao empenho da despesa, o que dispensa as etapas de liquidação e de pagamento para a transferência dos recursos ao município.",
+    "correctAnswer": "E",
+    "explanation": "A emenda aprovada autoriza a programação, e o órgão executor ainda verifica os requisitos, empenha, liquida e paga. Programação aprovada não significa empenho nem pagamento realizados.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29q-emendas"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29q-emendas-07",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-715e2d16a93446cb",
+    "section": "Refinamento normativo: percentuais e exceções que alteram o C/E",
+    "theoryRefs": [
+      "article:art-715e2d16a93446cb#Refinamento normativo: percentuais e exceções que alteram o C/E"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05a - emendas parlamentares e orcamento impositivo.md",
+      "section": "Refinamento normativo: percentuais e exceções que alteram o C/E"
+    },
+    "conceptId": "emendas-de-comissao-sem-garantia",
+    "mechanism": "comissao-nao-herda-a-garantia",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Na lei orçamentária anual de determinado exercício, a receita corrente líquida (RCL) do exercício anterior ao encaminhamento do projeto foi de R$ 800 bilhões. Um deputado federal apresentou emenda individual para a compra de equipamentos de saúde por um município, com repasse de R$ 10 milhões por transferência especial. Depois de aprovada a emenda, o município pretende usar parte dos recursos na folha de pessoal, e a obra associada aos equipamentos depende de licença ambiental ainda não obtida. Uma bancada estadual e uma comissão também apresentaram emendas ao projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs emendas apresentadas pela comissão têm a mesma garantia constitucional de execução obrigatória que as emendas individuais, e a execução da bancada estadual, nos limites de 1% da RCL, segue regra idêntica.",
+    "correctAnswer": "E",
+    "explanation": "A garantia de execução está prevista para as emendas individuais e de bancada, e as emendas de comissões não adquirem automaticamente a mesma garantia constitucional. A bancada tem execução garantida de até 1% da RCL realizada no exercício anterior, regra diferente da individual.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29q-emendas"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29q-emendas-08",
+    "concursoId": "camara-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "processo-orcamentario",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 4.1 a 4.7 / tramitação e emendas orçamentárias",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-715e2d16a93446cb",
+    "section": "Transferência especial × finalidade definida",
+    "theoryRefs": [
+      "article:art-715e2d16a93446cb#Transferência especial × finalidade definida"
+    ],
+    "source": {
+      "path": "3 - Materias/Orcamento Publico/05a - emendas parlamentares e orcamento impositivo.md",
+      "section": "Transferência especial × finalidade definida"
+    },
+    "conceptId": "transferencia-especial-sem-convenio-com-controle",
+    "mechanism": "dispensa-de-convenio",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Na lei orçamentária anual de determinado exercício, a receita corrente líquida (RCL) do exercício anterior ao encaminhamento do projeto foi de R$ 800 bilhões. Um deputado federal apresentou emenda individual para a compra de equipamentos de saúde por um município, com repasse de R$ 10 milhões por transferência especial. Depois de aprovada a emenda, o município pretende usar parte dos recursos na folha de pessoal, e a obra associada aos equipamentos depende de licença ambiental ainda não obtida. Uma bancada estadual e uma comissão também apresentaram emendas ao projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA transferência especial dispensa convênio, mas não afasta a fiscalização do destino dos recursos nem as regras de aplicação e de rastreabilidade que o município deve observar.",
+    "correctAnswer": "C",
+    "explanation": "Na transferência especial, a União repassa os recursos diretamente ao ente, sem convênio, mas as regras de aplicação, transparência e controle continuam valendo. Dispensar convênio não significa dispensar fiscalização.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29q-emendas"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  }
+]

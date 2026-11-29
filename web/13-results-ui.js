@@ -15,8 +15,10 @@ let manifest=new Map(),current=null,subjectCatalog=null,discursiveProposals=[];
 let retestLoadFailed=false;
 let selectedSubject='',retests=null,coverageData=null,transferData=null,transferCombined=false,quizLearningAttempts=null;
 let subjectPeriod='total';
+let studyLoginState='unknown';
 const el=(tag,cls,text)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(text!==undefined)x.textContent=String(text);return x;};
-function updateStudyLoginNav(){
+function updateStudyLoginNav(state){
+ if(state)studyLoginState=state;
  const link=$('results-nav-login');
  if(!link)return;
  const safeContest=[...select.options].some(option=>option.value===select.value)?select.value:'camara-2026';
@@ -26,7 +28,10 @@ function updateStudyLoginNav(){
   ?location.pathname:'/resultados.html';
  const returnPath=(location.origin===WORKER?workerPath:'/resultados.html')+'?'+returnQuery.toString();
  link.href=WORKER+'/v1/login/github?return='+encodeURIComponent(returnPath);
- link.textContent=location.origin===WORKER?'Renovar sessão GitHub':'Entrar com GitHub';
+ link.textContent=location.origin!==WORKER?'Entrar com GitHub'
+  :studyLoginState==='expired'?'Entrar novamente com GitHub'
+  :studyLoginState==='signed-out'?'Entrar com GitHub'
+  :'Renovar sessão GitHub';
 }
 function fmtDate(s){if(!/^\d{4}-\d{2}-\d{2}$/.test(String(s||'')))return 'data não registrada';const [y,m,d]=s.split('-');return d+'/'+m+'/'+y;}
 function title(subject){return DISPLAY[subject]||subject||'Matéria sem classificação';}
@@ -1468,6 +1473,7 @@ async function load({keepCurrent = false} = {}){
   });
   if(version!==loadVersion)return;
   if(res.status===401){
+   updateStudyLoginNav('expired');
    current=null;
    root.hidden=true;
    $('results-logout').hidden=true;
@@ -1488,6 +1494,7 @@ async function load({keepCurrent = false} = {}){
   if(data?.version!==2||data.concursoId!==examId||!data.sources)throw Error('Contrato de diagnóstico desatualizado.');
   if(version!==loadVersion)return;
   current=data;
+  updateStudyLoginNav('active');
   retestLoadFailed=false;
   lastStudyDay=requestDay;
   transferCombined=data.learning?.version===1&&Array.isArray(data.learning.byConcept);
@@ -1579,6 +1586,7 @@ $('results-logout').addEventListener('click',async()=>{
  root.hidden=true;
  try{await fetch('/v1/logout',{method:'POST',credentials:'same-origin',headers:{Origin:location.origin}});}catch{}
  current=null;root.hidden=true;status.textContent='Sessão encerrada neste navegador.';$('results-login').hidden=false;$('results-logout').hidden=true;
+ updateStudyLoginNav('signed-out');
 });
 window.addEventListener('pageshow', event => { if (event.persisted) refreshIfNeeded(true); });
 document.addEventListener('visibilitychange', () => refreshIfNeeded(true));

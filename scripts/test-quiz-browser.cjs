@@ -577,6 +577,8 @@ fs.mkdirSync(evidence,{recursive:true});
    await workerPage.locator('#results-login').waitFor({state:'visible',timeout:15000});
    assert.match(await workerPage.locator('#results-login').textContent(),/Entrar novamente/,
     'HTTP 401 identifica explicitamente a necessidade de entrar novamente');
+   assert.match(await workerPage.locator('#results-nav-login').textContent(),/Entrar novamente/,
+    'HTTP 401 também atualiza o botão persistente da navegação superior');
    const authLink=new URL(await workerPage.locator('#results-login').getAttribute('href'));
    assert.equal(authLink.searchParams.get('return'),
     '/resultados-historico.html?concurso=camara-2026&materia=direito-constitucional',

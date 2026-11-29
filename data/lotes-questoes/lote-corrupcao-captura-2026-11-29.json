@@ -1,0 +1,282 @@
+[
+  {
+    "id": "cam-nov29cor-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-85de10b6743c4a2f",
+    "section": "Núcleo do conceito",
+    "theoryRefs": [
+      "article:art-85de10b6743c4a2f#Núcleo do conceito"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/06 - corrupcao clientelismo patronagem e captura.md",
+      "section": "Núcleo do conceito"
+    },
+    "conceptId": "sistemas-eleitorais-corrupcao-nao-e-tipo-penal",
+    "mechanism": "corrupcao-nao-e-tipo-penal",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de corrupção, clientelismo, patronagem e captura, julgue os itens a seguir.\n\nEm definição analítica frequente, a corrupção envolve abuso de poder confiado para obtenção de benefício particular ou indevido, e o conceito, útil para investigar relações entre interesses, poder e decisões, não equivale automaticamente a um tipo penal específico.",
+    "correctAnswer": "C",
+    "explanation": "O conceito analítico não se confunde com tipo penal, e a mera existência de relações entre interesse e poder não permite concluir que houve crime. Falar em corrupção como categoria de análise é diferente de enquadrar uma conduta em tipo penal. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29cor-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29cor-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-85de10b6743c4a2f",
+    "section": "Taxonomia aplicada",
+    "theoryRefs": [
+      "article:art-85de10b6743c4a2f#Taxonomia aplicada"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/06 - corrupcao clientelismo patronagem e captura.md",
+      "section": "Taxonomia aplicada"
+    },
+    "conceptId": "sistemas-eleitorais-falha-de-gestao",
+    "mechanism": "falha-de-gestao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de corrupção, clientelismo, patronagem e captura, julgue os itens a seguir.\n\nToda decisão administrativa inadequada, como a escolha de solução cara sem estudos suficientes, prova corrupção, pois a falha de gestão pressupõe sempre a intenção de favorecer determinada pessoa.",
+    "correctAnswer": "E",
+    "explanation": "Falha de gestão é decisão, processo ou execução inadequados, sem intenção de favorecer pessoa pressuposta. A escolha cara sem estudos pode ser falha de planejamento; corrupção exige desvio ou abuso de poder para vantagem indevida.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29cor-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29cor-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-85de10b6743c4a2f",
+    "section": "Taxonomia aplicada",
+    "theoryRefs": [
+      "article:art-85de10b6743c4a2f#Taxonomia aplicada"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/06 - corrupcao clientelismo patronagem e captura.md",
+      "section": "Taxonomia aplicada"
+    },
+    "conceptId": "sistemas-eleitorais-conflito-preventivo",
+    "mechanism": "conflito-preventivo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de corrupção, clientelismo, patronagem e captura, julgue os itens a seguir.\n\nA Lei nº 12.813/2013 disciplina hipóteses de confronto entre interesses públicos e privados, com finalidade preventiva, e a existência de interesse privado potencialmente conflitante com o dever funcional pode justificar providência antes da demonstração de dano efetivo.",
+    "correctAnswer": "C",
+    "explanation": "O conflito de interesses é a situação que pode comprometer ou influenciar impropriamente a função pública. Não exige dano ou vantagem já comprovados. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29cor-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29cor-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-85de10b6743c4a2f",
+    "section": "Taxonomia aplicada",
+    "theoryRefs": [
+      "article:art-85de10b6743c4a2f#Taxonomia aplicada"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/06 - corrupcao clientelismo patronagem e captura.md",
+      "section": "Taxonomia aplicada"
+    },
+    "conceptId": "sistemas-eleitorais-clientelismo-patronagem",
+    "mechanism": "clientelismo-patronagem",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de corrupção, clientelismo, patronagem e captura, julgue os itens a seguir.\n\nO clientelismo consiste na distribuição de posições e recursos em redes de favorecimento político, e a patronagem na troca particularista de favores por apoio, de modo que toda prestação de serviço a eleitor configura troca clientelista.",
+    "correctAnswer": "E",
+    "explanation": "Os conceitos estão trocados: o clientelismo é a troca particularista de favores, benefícios ou acesso por apoio político, e a patronagem é a distribuição de posições, recursos ou oportunidades em redes de favorecimento. Nem toda prestação de serviço a eleitor é clientelista.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29cor-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29cor-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-85de10b6743c4a2f",
+    "section": "Taxonomia aplicada",
+    "theoryRefs": [
+      "article:art-85de10b6743c4a2f#Taxonomia aplicada"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/06 - corrupcao clientelismo patronagem e captura.md",
+      "section": "Taxonomia aplicada"
+    },
+    "conceptId": "sistemas-eleitorais-nepotismo-sv13",
+    "mechanism": "nepotismo-sv13",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de corrupção, clientelismo, patronagem e captura, julgue os itens a seguir.\n\nO nepotismo é o favorecimento de parentes em situações vedadas pelo regime jurídico, e o simples parentesco entre autoridade e nomeado resolve, isoladamente, toda a análise normativa, tornando ilícita qualquer nomeação legal.",
+    "correctAnswer": "E",
+    "explanation": "A primeira parte está correta. Parentesco, isoladamente, não resolve a análise, que depende de vínculo, cargo e condições legais (Súmula Vinculante nº 13). Qualquer nomeação legal não é, por si, ilícita.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29cor-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29cor-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-85de10b6743c4a2f",
+    "section": "Taxonomia aplicada",
+    "theoryRefs": [
+      "article:art-85de10b6743c4a2f#Taxonomia aplicada"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/06 - corrupcao clientelismo patronagem e captura.md",
+      "section": "Taxonomia aplicada"
+    },
+    "conceptId": "sistemas-eleitorais-patrimonialismo",
+    "mechanism": "patrimonialismo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de corrupção, clientelismo, patronagem e captura, julgue os itens a seguir.\n\nO patrimonialismo, na tradição weberiana, designa a confusão entre as esferas pública e privada no exercício do poder, e não se pode deduzir que todo Estado contemporâneo seja patrimonialista puro.",
+    "correctAnswer": "C",
+    "explanation": "Patrimonialismo é categoria analítica, na tradição weberiana, de confusão entre as esferas pública e privada no exercício do poder. A afirmação não generaliza a categoria a todo Estado contemporâneo, o que seria o erro. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29cor-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29cor-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-85de10b6743c4a2f",
+    "section": "Participação legítima × captura",
+    "theoryRefs": [
+      "article:art-85de10b6743c4a2f#Participação legítima × captura"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/06 - corrupcao clientelismo patronagem e captura.md",
+      "section": "Participação legítima × captura"
+    },
+    "conceptId": "sistemas-eleitorais-influencia-captura",
+    "mechanism": "influencia-captura",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de corrupção, clientelismo, patronagem e captura, julgue os itens a seguir.\n\nA influência de grupos organizados é parte da disputa democrática, sujeita a normas de transparência e de prevenção do favorecimento, e a captura se caracteriza quando as decisões passam a responder de modo desproporcional a interesses particulares influentes.",
+    "correctAnswer": "C",
+    "explanation": "Participação por canais legítimos não é captura por si. O risco de captura aparece com assimetria de acesso e de informação e com decisões desproporcionalmente favoráveis a um interesse particular. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29cor-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29cor-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-85de10b6743c4a2f",
+    "section": "Caso comentado: três contratos e um parente",
+    "theoryRefs": [
+      "article:art-85de10b6743c4a2f#Caso comentado: três contratos e um parente"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/06 - corrupcao clientelismo patronagem e captura.md",
+      "section": "Caso comentado: três contratos e um parente"
+    },
+    "conceptId": "sistemas-eleitorais-audiencia-captura",
+    "mechanism": "audiencia-captura",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de corrupção, clientelismo, patronagem e captura, julgue os itens a seguir.\n\nSe um grupo econômico participa de audiência pública defendendo interesse próprio, a defesa do interesse próprio já caracteriza captura, sendo desnecessário examinar registros de reuniões, fundamento das decisões e alternativas rejeitadas.",
+    "correctAnswer": "E",
+    "explanation": "A contribuição não é captura apenas porque defende interesse próprio. É mais consistente examinar a assimetria de acesso, registros de reuniões, o fundamento das decisões, as alternativas rejeitadas e as mudanças de regras.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29cor-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

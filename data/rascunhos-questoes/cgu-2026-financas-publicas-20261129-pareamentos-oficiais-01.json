@@ -1,0 +1,185 @@
+{
+  "sourceBlob": "075b146f84ee1060310e765aee3bd1e18c0fe37f",
+  "status": "pareamento documental preliminar",
+  "sources": {
+    "TCU2015": {
+      "code": "173TCUAUFC_001_01",
+      "exam": "https://cdn.cebraspe.org.br/concursos/TCU_15_AUFC/arquivos/173TCUAUFC_001_01.pdf",
+      "key": "https://cdn.cebraspe.org.br/concursos/tcu_15_aufc/arquivos/Gab_Definitivo_173TCUAUFC_001_01.PDF",
+      "page": 1,
+      "items": {
+        "109": "C",
+        "110": "C",
+        "111": "E",
+        "112": "E",
+        "113": "X",
+        "114": "E"
+      },
+      "verification": "Caderno: texto e imagem da página 1. Gabarito: tabela textual oficial; tentativa de imagem falhou nesta execução."
+    },
+    "TCDF2020": {
+      "code": "575_TCDF_AUDITOR_001_01",
+      "exam": "https://cdn.cebraspe.org.br/concursos/tc_df_20_auditor_sub/arquivos/575_TCDF_AUDITOR_001_01.PDF",
+      "key": "https://cdn.cebraspe.org.br/concursos/tc_df_20_auditor_sub/arquivos/GAB_DEFINITIVO_575_TCDF_AUDITOR_001_01.PDF",
+      "verification": "Caderno textual e imagem do gabarito. Caderno de conhecimentos I, itens 1–75; não constitui amostra adequada de economia do setor público. Itens 46 e 48 tratam de classificação jurídica/orçamentária, não de mecanismo econômico equivalente.",
+      "excluded": true
+    }
+  },
+  "items": [
+    {
+      "id": "cgu26-fin-nov29-074",
+      "source": "TCU2015",
+      "officialItem": 109,
+      "officialKey": "C",
+      "relation": "direto",
+      "reason": "Estabilizar dívida/PIB exige saldo primário compatível com juros e crescimento; autoral exige cálculo, oficial comparação estática.",
+      "estimatedDifficulty": "media",
+      "operation": "Q",
+      "status": "pareamento preliminar; calibração pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-115",
+      "source": "TCU2015",
+      "officialItem": 109,
+      "officialKey": "C",
+      "relation": "direto",
+      "reason": "Mesmo mecanismo de estabilização, com ajuste patrimonial explícito e cálculo de estoque-alvo.",
+      "estimatedDifficulty": "dificil",
+      "operation": "Q",
+      "status": "pareamento preliminar; calibração pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-199",
+      "source": "TCU2015",
+      "officialItem": 109,
+      "officialKey": "C",
+      "relation": "direto",
+      "reason": "Mesmo mecanismo, testando efeito adicional de ajuste patrimonial.",
+      "estimatedDifficulty": "media",
+      "operation": "Q",
+      "status": "pareamento preliminar; calibração pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-073",
+      "source": "TCU2015",
+      "officialItem": 109,
+      "officialKey": "C",
+      "relation": "parcial",
+      "reason": "Dinâmica dívida/PIB sem primário; não testa diretamente superávit requerido.",
+      "estimatedDifficulty": "media",
+      "operation": "Q",
+      "status": "pareamento preliminar; calibração pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-075",
+      "source": "TCU2015",
+      "officialItem": 109,
+      "officialKey": "C",
+      "relation": "parcial",
+      "reason": "Dinâmica dívida/PIB com déficit; não compara superávits requeridos.",
+      "estimatedDifficulty": "media",
+      "operation": "Q",
+      "status": "pareamento preliminar; calibração pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-003",
+      "source": "TCU2015",
+      "officialItem": 111,
+      "officialKey": "E",
+      "relation": "parcial",
+      "reason": "Ambos distinguem falha de mercado e eficiência; autoral testa insuficiência da falha para justificar estatização, não teorema de equilíbrio competitivo.",
+      "estimatedDifficulty": "media",
+      "operation": "I",
+      "status": "pareamento preliminar; calibração pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-015",
+      "source": "TCU2015",
+      "officialItem": 112,
+      "officialKey": "E",
+      "relation": "direto",
+      "reason": "Não exclusão incentiva carona e dificulta provisão privada; autoral aplica ao financiamento voluntário.",
+      "estimatedDifficulty": "media",
+      "operation": "A",
+      "status": "pareamento preliminar; calibração pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-170",
+      "source": "TCU2015",
+      "officialItem": 112,
+      "officialKey": "E",
+      "relation": "direto",
+      "reason": "Carona torna contribuição observada insuficiente como medida de benefício social; autoral exige inferência adicional.",
+      "estimatedDifficulty": "media",
+      "operation": "I",
+      "status": "pareamento preliminar; calibração pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-085",
+      "source": "TCU2015",
+      "officialItem": 112,
+      "officialKey": "E",
+      "relation": "parcial",
+      "reason": "Compartilha não exclusão, mas testa classificação do bem, não eficiência de provisão.",
+      "estimatedDifficulty": "facil",
+      "operation": "D",
+      "status": "pareamento preliminar; calibração pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-143",
+      "source": "TCU2015",
+      "officialItem": 114,
+      "officialKey": "E",
+      "relation": "direto",
+      "reason": "Contrasta reembolso de custos com incentivos de retenção de ganhos; autoral explicita efeito sobre esforço de redução de custos.",
+      "estimatedDifficulty": "media",
+      "operation": "D",
+      "status": "pareamento preliminar; calibração pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-188",
+      "source": "TCU2015",
+      "officialItem": 114,
+      "officialKey": "E",
+      "relation": "parcial",
+      "reason": "Tarifa por custos, mas autoral testa evidência de eficiência produtiva, não classificação do regime.",
+      "estimatedDifficulty": "media",
+      "operation": "I",
+      "status": "pareamento preliminar; calibração pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-030",
+      "source": "TCU2015",
+      "officialItem": 113,
+      "officialKey": "X",
+      "relation": "risco",
+      "reason": "Item oficial anulado: evitar encadear conclusões sobre preço teto, produtividade, informação e captura. Autoral testa qualidade, não inferir motivo oficial de anulação.",
+      "estimatedDifficulty": "media",
+      "operation": "I",
+      "status": "pareamento preliminar; calibração pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-128",
+      "source": "TCU2015",
+      "officialItem": 113,
+      "officialKey": "X",
+      "relation": "risco",
+      "reason": "Conexão apenas temática com captura; item oficial anulado não fundamenta chave.",
+      "estimatedDifficulty": "facil",
+      "operation": "R",
+      "status": "pareamento preliminar; calibração pendente"
+    }
+  ],
+  "counts": {
+    "direct": 6,
+    "partial": 5,
+    "risk": 2,
+    "fullyCalibrated": 0
+  },
+  "limitations": [
+    "Sem comparação substantiva individual com teoria e edital vigente.",
+    "Não há dados de desempenho dos candidatos; dificuldade não é empírica.",
+    "Nenhuma causa de anulação presumida.",
+    "Não se copiam enunciados oficiais nem material privado do benchmark."
+  ]
+}

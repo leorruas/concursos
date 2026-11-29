@@ -158,7 +158,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O Partido Alfa, representado no Congresso Nacional, apresentou à Mesa da Câmara dos Deputados representação contra o deputado Ivo, por ato incompatível com o decoro. O deputado foi intimado do início da apuração no Conselho de Ética. Em outro momento, durante a apreciação de projeto na comissão a que pertence, Ivo, sócio de uma empresa diretamente beneficiada pela matéria, votou sem qualquer manifestação prévia.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a representação foi subscrita por partido político representado no Congresso, a Mesa deve encaminhá-la diretamente ao Conselho de Ética, no prazo de três sessões ordinárias.",
+    "statement": "O Partido Alfa, representado no Congresso Nacional, apresentou à Mesa da Câmara dos Deputados representação contra o deputado Ivo, por ato incompatível com o decoro. O deputado foi intimado do início da apuração no Conselho de Ética. Em outro momento, durante a apreciação, na comissão a que pertence, de projeto que altera regras para todas as empresas de um setor econômico, Ivo, sócio de uma pequena empresa desse setor, votou sem qualquer manifestação prévia.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a representação foi subscrita por partido político representado no Congresso, a Mesa deve encaminhá-la diretamente ao Conselho de Ética, no prazo de três sessões ordinárias.",
     "correctAnswer": "C",
     "explanation": "As representações de partido político seguem regra distinta da de cidadãos: a Mesa as encaminha diretamente ao Conselho, em três sessões ordinárias (Código de Ética, art. 9º, § 3º). A triagem de indícios e de inépcia do § 2º aplica-se à representação de cidadão. Se a representação fosse de um cidadão, a Mesa verificaria antes se há indícios suficientes.",
     "calibration": {
@@ -192,7 +192,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O Partido Alfa, representado no Congresso Nacional, apresentou à Mesa da Câmara dos Deputados representação contra o deputado Ivo, por ato incompatível com o decoro. O deputado foi intimado do início da apuração no Conselho de Ética. Em outro momento, durante a apreciação de projeto na comissão a que pertence, Ivo, sócio de uma empresa diretamente beneficiada pela matéria, votou sem qualquer manifestação prévia.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nIvo deve ser intimado apenas da decisão final do Conselho, pois a manifestação do representado se limita à fase de defesa.",
+    "statement": "O Partido Alfa, representado no Congresso Nacional, apresentou à Mesa da Câmara dos Deputados representação contra o deputado Ivo, por ato incompatível com o decoro. O deputado foi intimado do início da apuração no Conselho de Ética. Em outro momento, durante a apreciação, na comissão a que pertence, de projeto que altera regras para todas as empresas de um setor econômico, Ivo, sócio de uma pequena empresa desse setor, votou sem qualquer manifestação prévia.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nIvo deve ser intimado apenas da decisão final do Conselho, pois a manifestação do representado se limita à fase de defesa.",
     "correctAnswer": "E",
     "explanation": "O deputado representado deve ser intimado de todos os atos praticados pelo Conselho e pode manifestar-se em todas as fases do processo (art. 9º, § 5º). Limitar a intimação à decisão final suprimiria o contraditório. Se a norma previsse apenas a intimação final, a afirmação seria verdadeira, mas não é o caso.",
     "calibration": {
@@ -221,14 +221,14 @@
       "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
       "section": "6. Autorização de acesso aos dados fiscais e impedimento patrimonial (art. 18)"
     },
-    "conceptId": "impedimento-patrimonial-declaracao-previa",
-    "mechanism": "declarar-ao-iniciar-a-apreciacao",
+    "conceptId": "impedimento-patrimonial-interesse-geral-do-setor",
+    "mechanism": "direta-e-especificamente",
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O Partido Alfa, representado no Congresso Nacional, apresentou à Mesa da Câmara dos Deputados representação contra o deputado Ivo, por ato incompatível com o decoro. O deputado foi intimado do início da apuração no Conselho de Ética. Em outro momento, durante a apreciação de projeto na comissão a que pertence, Ivo, sócio de uma empresa diretamente beneficiada pela matéria, votou sem qualquer manifestação prévia.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAo iniciar-se a apreciação da matéria na comissão, Ivo deveria declarar seu impedimento para votar, por tratar-se de matéria que envolve direta e especificamente seus interesses patrimoniais.",
-    "correctAnswer": "C",
-    "explanation": "Durante o mandato, o deputado deve declarar-se impedido de votar, em Comissão ou Plenário, ao iniciar-se a apreciação de matéria que envolva direta e especificamente seus interesses patrimoniais, e a declaração é feita à Mesa ou à Comissão (art. 18, II). Votar sendo sócio da empresa beneficiada, sem declarar, é a omissão que o caso mostra. Se a matéria só beneficiasse o setor em geral, o impedimento não seria necessariamente exigido.",
+    "statement": "O Partido Alfa, representado no Congresso Nacional, apresentou à Mesa da Câmara dos Deputados representação contra o deputado Ivo, por ato incompatível com o decoro. O deputado foi intimado do início da apuração no Conselho de Ética. Em outro momento, durante a apreciação, na comissão a que pertence, de projeto que altera regras para todas as empresas de um setor econômico, Ivo, sócio de uma pequena empresa desse setor, votou sem qualquer manifestação prévia.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPor ser sócio de empresa do setor, Ivo estava obrigado a declarar impedimento ao iniciar-se a apreciação, mesmo sendo a matéria de efeito geral sobre o setor e não direta e especificamente sobre seu patrimônio.",
+    "correctAnswer": "E",
+    "explanation": "A declaração de impedimento é exigida quando a matéria envolve direta e especificamente os interesses patrimoniais do deputado (Código de Ética, art. 18, II). Um projeto de efeito geral sobre todo um setor não atinge direta e especificamente o patrimônio de um sócio, só por ele pertencer ao setor. O item amplia a regra a qualquer interesse indireto. Se o projeto beneficiasse nominalmente a empresa de Ivo, a declaração seria exigida.",
     "calibration": {
       "type": "autoral-padrao-cebraspe",
       "caseId": "cam-nov29d-rito",
@@ -260,7 +260,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O Partido Alfa, representado no Congresso Nacional, apresentou à Mesa da Câmara dos Deputados representação contra o deputado Ivo, por ato incompatível com o decoro. O deputado foi intimado do início da apuração no Conselho de Ética. Em outro momento, durante a apreciação de projeto na comissão a que pertence, Ivo, sócio de uma empresa diretamente beneficiada pela matéria, votou sem qualquer manifestação prévia.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO art. 18 do Código de Ética obriga cada deputado a entregar à Mesa, todos os anos, uma nova declaração de bens e rendas.",
+    "statement": "O Partido Alfa, representado no Congresso Nacional, apresentou à Mesa da Câmara dos Deputados representação contra o deputado Ivo, por ato incompatível com o decoro. O deputado foi intimado do início da apuração no Conselho de Ética. Em outro momento, durante a apreciação, na comissão a que pertence, de projeto que altera regras para todas as empresas de um setor econômico, Ivo, sócio de uma pequena empresa desse setor, votou sem qualquer manifestação prévia.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO art. 18 do Código de Ética obriga cada deputado a entregar à Mesa, todos os anos, uma nova declaração de bens e rendas.",
     "correctAnswer": "E",
     "explanation": "O art. 18, I, trata da autorização de acesso às Declarações de Ajuste Anual do IRPF e suas retificações, apresentada ao assumir o mandato e quando solicitada pelo órgão competente. Não impõe a entrega anual de nova declaração de bens. O sigilo dos dados deve ser preservado. A afirmação confunde autorização de acesso com obrigação periódica de declarar.",
     "calibration": {

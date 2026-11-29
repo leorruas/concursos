@@ -1,0 +1,282 @@
+[
+  {
+    "id": "cam-nov29pa-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d02984ae5f7c416b",
+    "section": "Núcleo do conceito",
+    "theoryRefs": [
+      "article:art-d02984ae5f7c416b#Núcleo do conceito"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/07 - principal agente acao coletiva e captura.md",
+      "section": "Núcleo do conceito"
+    },
+    "conceptId": "sistemas-eleitorais-modelos-complementares",
+    "mechanism": "modelos-complementares",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de problema principal-agente, ação coletiva e captura, julgue os itens a seguir.\n\nO problema principal-agente examina a delegação com objetivos divergentes e informação assimétrica, e o problema de ação coletiva examina como os incentivos individuais dependem das expectativas sobre o comportamento dos outros, sendo modelos complementares, e não leis universais de causalidade.",
+    "correctAnswer": "C",
+    "explanation": "Os dois modelos iluminam aspectos diferentes e um mesmo fenômeno de corrupção pode envolver ambos. Nenhum deles é lei universal de causalidade: o principal-agente trata de delegação e informação, e a ação coletiva, de expectativas e coordenação. As afirmações estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pa-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pa-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d02984ae5f7c416b",
+    "section": "Estruturas e classificações",
+    "theoryRefs": [
+      "article:art-d02984ae5f7c416b#Estruturas e classificações"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/07 - principal agente acao coletiva e captura.md",
+      "section": "Estruturas e classificações"
+    },
+    "conceptId": "sistemas-eleitorais-selecao-adversa-risco-moral",
+    "mechanism": "selecao-adversa-risco-moral",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de problema principal-agente, ação coletiva e captura, julgue os itens a seguir.\n\nA seleção adversa ocorre quando uma ação ou esforço oculto surge após a delegação, como a empresa que reduz a qualidade quando o monitoramento é fraco, e o risco moral decorre de informação oculta anterior à contratação.",
+    "correctAnswer": "E",
+    "explanation": "Os conceitos estão invertidos. A seleção adversa envolve informação oculta antes de contratar ou delegar, como o fornecedor que conhece defeito e não informa; o risco moral envolve ação oculta depois da delegação.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pa-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pa-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d02984ae5f7c416b",
+    "section": "Estruturas e classificações",
+    "theoryRefs": [
+      "article:art-d02984ae5f7c416b#Estruturas e classificações"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/07 - principal agente acao coletiva e captura.md",
+      "section": "Estruturas e classificações"
+    },
+    "conceptId": "sistemas-eleitorais-multiplos-principais",
+    "mechanism": "multiplos-principais",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de problema principal-agente, ação coletiva e captura, julgue os itens a seguir.\n\nNo governo, um agente pode responder a eleitores, superiores, lei, órgãos de controle e usuários, que nem sempre têm objetivos coincidentes, e a ampliação da fiscalização pode reduzir oportunidade de desvio, mas também aumentar custo administrativo e reduzir a discricionariedade necessária.",
+    "correctAnswer": "C",
+    "explanation": "A existência de múltiplos principais é característica do setor público, e os objetivos deles nem sempre coincidem. Mais fiscalização tem benefícios, como reduzir oportunidades de desvio, e custos, como o aumento da carga administrativa. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pa-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pa-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d02984ae5f7c416b",
+    "section": "Estruturas e classificações",
+    "theoryRefs": [
+      "article:art-d02984ae5f7c416b#Estruturas e classificações"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/07 - principal agente acao coletiva e captura.md",
+      "section": "Estruturas e classificações"
+    },
+    "conceptId": "sistemas-eleitorais-assimetria-nao-prova",
+    "mechanism": "assimetria-nao-prova",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de problema principal-agente, ação coletiva e captura, julgue os itens a seguir.\n\nA existência de informação assimétrica entre o contratante e o contratado basta, por si só, para comprovar a ocorrência de corrupção na execução de uma obra, pois a assimetria pressupõe objetivos divergentes e conduta ilícita.",
+    "correctAnswer": "E",
+    "explanation": "A assimetria é condição para o problema principal-agente, não prova de corrupção. A assimetria de informação e a divergência de objetivos criam oportunidade para desvio, mas a corrupção exige abuso de poder para vantagem indevida, que precisa ser demonstrado.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pa-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pa-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d02984ae5f7c416b",
+    "section": "Ação coletiva e normas organizacionais",
+    "theoryRefs": [
+      "article:art-d02984ae5f7c416b#Ação coletiva e normas organizacionais"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/07 - principal agente acao coletiva e captura.md",
+      "section": "Ação coletiva e normas organizacionais"
+    },
+    "conceptId": "sistemas-eleitorais-acao-coletiva-treinamento",
+    "mechanism": "acao-coletiva-treinamento",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de problema principal-agente, ação coletiva e captura, julgue os itens a seguir.\n\nO treinamento ético pode ter efeito limitado quando os servidores esperam retaliação a denunciantes ou impunidade de dirigentes, o que destaca a necessidade de confiança, coordenação e incentivos, sem provar que a abordagem principal-agente seja inútil.",
+    "correctAnswer": "C",
+    "explanation": "A ação coletiva mostra que a mudança de padrão depende de expectativas sobre o comportamento dos outros. Isso não invalida o modelo principal-agente, pois controle e coordenação podem coexistir. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pa-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pa-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d02984ae5f7c416b",
+    "section": "Ação coletiva e normas organizacionais",
+    "theoryRefs": [
+      "article:art-d02984ae5f7c416b#Ação coletiva e normas organizacionais"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/07 - principal agente acao coletiva e captura.md",
+      "section": "Ação coletiva e normas organizacionais"
+    },
+    "conceptId": "sistemas-eleitorais-acao-coletiva-nao-soma",
+    "mechanism": "acao-coletiva-nao-soma",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de problema principal-agente, ação coletiva e captura, julgue os itens a seguir.\n\nA ação coletiva consiste na simples soma de escolhas individuais independentes das expectativas sociais, de modo que a decisão de um servidor de não denunciar o desvio não depende do que ele espera que os colegas façam.",
+    "correctAnswer": "E",
+    "explanation": "Em ação coletiva, os incentivos individuais dependem da expectativa sobre o comportamento de outros. Servidores deixam de denunciar por crerem que o relato será ignorado ou punido. Interpretá-la como soma independente é o distrator.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pa-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pa-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d02984ae5f7c416b",
+    "section": "Influência legítima, redes e captura",
+    "theoryRefs": [
+      "article:art-d02984ae5f7c416b#Influência legítima, redes e captura"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/07 - principal agente acao coletiva e captura.md",
+      "section": "Influência legítima, redes e captura"
+    },
+    "conceptId": "sistemas-eleitorais-captura-efeitos",
+    "mechanism": "captura-efeitos",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de problema principal-agente, ação coletiva e captura, julgue os itens a seguir.\n\nA representação de interesses perante o Estado pode ser legítima, sujeita a regras, e a captura ocorre quando a capacidade de influenciar processos e decisões impede a consideração adequada da finalidade pública e de outras perspectivas, com efeitos demonstráveis.",
+    "correctAnswer": "C",
+    "explanation": "A influência é legítima em si; a captura exige impedimento de consideração adequada da finalidade pública e efeitos demonstráveis. É importante examinar quem teve acesso e como as decisões foram justificadas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pa-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29pa-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "estado-democracia",
+    "subjectName": "Ciência Política",
+    "unitId": "ciencia-politica",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Ciência Política / sistemas eleitorais e representação política",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-d02984ae5f7c416b",
+    "section": "Caso comentado",
+    "theoryRefs": [
+      "article:art-d02984ae5f7c416b#Caso comentado"
+    ],
+    "source": {
+      "path": "3 - Materias/Estado e Democracia/07 - principal agente acao coletiva e captura.md",
+      "section": "Caso comentado"
+    },
+    "conceptId": "sistemas-eleitorais-obras-medicao",
+    "mechanism": "obras-medicao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de problema principal-agente, ação coletiva e captura, julgue os itens a seguir.\n\nEm um programa de obras em que os gestores locais dependem das medições fornecidas pelo contratado, a assimetria entre contratante e contratado não caracteriza relação principal-agente, e a redução de material pelo contratado após a assinatura do contrato configura seleção adversa.",
+    "correctAnswer": "E",
+    "explanation": "Há assimetria principal-agente, pois o contratante conhece menos detalhes da execução. A redução de material depois de assinado o contrato é hipótese de risco moral, e não de seleção adversa, que envolve informação oculta antes do vínculo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29pa-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

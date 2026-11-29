@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cam-nov29adm-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c2e47b0915d863af",
+    "section": "1. Serviços administrativos e o filtro da Mesa: arts. 262 a 264",
+    "theoryRefs": [
+      "article:art-c2e47b0915d863af#1. Serviços administrativos e o filtro da Mesa: arts. 262 a 264"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/27 - administracao economia interna e policia da camara artigos 262 a 273.md",
+      "section": "1. Serviços administrativos e o filtro da Mesa: arts. 262 a 264"
+    },
+    "conceptId": "sistemas-eleitorais-art-262-regulamento",
+    "mechanism": "art-262-regulamento",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de administração, economia interna e polícia da Câmara (RICD, arts. 262 a 273), julgue os itens a seguir.\n\nOs serviços administrativos da Câmara regem-se por regulamentos especiais aprovados pela Mesa, que os dirige e pode expedir, ao mesmo tempo, normas e instruções complementares, e o Plenário aprova apenas as instruções.",
+    "correctAnswer": "E",
+    "explanation": "O art. 262 prevê regulamentos especiais aprovados pelo Plenário, considerados partes integrantes do Regimento, e a direção dos serviços pela Mesa, que pode expedir normas e instruções complementares. Os níveis de decisão estão trocados no item.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29adm-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29adm-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c2e47b0915d863af",
+    "section": "1. Serviços administrativos e o filtro da Mesa: arts. 262 a 264",
+    "theoryRefs": [
+      "article:art-c2e47b0915d863af#1. Serviços administrativos e o filtro da Mesa: arts. 262 a 264"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/27 - administracao economia interna e policia da camara artigos 262 a 273.md",
+      "section": "1. Serviços administrativos e o filtro da Mesa: arts. 262 a 264"
+    },
+    "conceptId": "sistemas-eleitorais-art-263-parecer-mesa",
+    "mechanism": "art-263-parecer-mesa",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de administração, economia interna e polícia da Câmara (RICD, arts. 262 a 273), julgue os itens a seguir.\n\nA proposição que modifique serviços administrativos da Câmara não pode ser submetida à deliberação do Plenário sem parecer da Mesa, e o parecer da Comissão de Constituição e Justiça e de Cidadania não substitui o da Mesa.",
+    "correctAnswer": "C",
+    "explanation": "O art. 263 cria filtro procedimental obrigatório, que não se confunde com aprovação final do Plenário. A CCJC emite parecer jurídico, mas não supre o parecer da Mesa. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29adm-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29adm-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c2e47b0915d863af",
+    "section": "1. Serviços administrativos e o filtro da Mesa: arts. 262 a 264",
+    "theoryRefs": [
+      "article:art-c2e47b0915d863af#1. Serviços administrativos e o filtro da Mesa: arts. 262 a 264"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/27 - administracao economia interna e policia da camara artigos 262 a 273.md",
+      "section": "1. Serviços administrativos e o filtro da Mesa: arts. 262 a 264"
+    },
+    "conceptId": "sistemas-eleitorais-art-264-reclamacao",
+    "mechanism": "art-264-reclamacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de administração, economia interna e polícia da Câmara (RICD, arts. 262 a 273), julgue os itens a seguir.\n\nA reclamação de pessoa sobre irregularidade nos serviços da Câmara é dirigida primeiro ao Plenário, que dispõe de setenta e duas horas para tomar providências, após o que o caso é levado à Mesa.",
+    "correctAnswer": "E",
+    "explanation": "Pelo art. 264, a reclamação é encaminhada primeiro à Mesa, que dispõe de 72 horas para tomar providências; só depois desse prazo pode ser levada ao Plenário. As instâncias estão invertidas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29adm-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29adm-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c2e47b0915d863af",
+    "section": "Iniciativa constitucional e norma regimental são perguntas diferentes",
+    "theoryRefs": [
+      "article:art-c2e47b0915d863af#Iniciativa constitucional e norma regimental são perguntas diferentes"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/27 - administracao economia interna e policia da camara artigos 262 a 273.md",
+      "section": "Iniciativa constitucional e norma regimental são perguntas diferentes"
+    },
+    "conceptId": "sistemas-eleitorais-remuneracao-art-51-iv",
+    "mechanism": "remuneracao-art-51-iv",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de administração, economia interna e polícia da Câmara (RICD, arts. 262 a 273), julgue os itens a seguir.\n\nA fixação da remuneração dos servidores dos serviços da Câmara depende de iniciativa de lei da própria Câmara, prevista no art. 51, IV, da Constituição, de modo que a questão não se resolve apenas por resolução interna.",
+    "correctAnswer": "C",
+    "explanation": "O art. 262 trata da organização interna e o art. 263 da instrução de proposição; a remuneração dos servidores é pergunta constitucional distinta, com iniciativa de lei da própria Câmara (art. 51, IV), e não mera questão interna. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29adm-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29adm-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c2e47b0915d863af",
+    "section": "2. Administração financeira, controle interno e patrimônio: arts. 265 e 266",
+    "theoryRefs": [
+      "article:art-c2e47b0915d863af#2. Administração financeira, controle interno e patrimônio: arts. 265 e 266"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/27 - administracao economia interna e policia da camara artigos 262 a 273.md",
+      "section": "2. Administração financeira, controle interno e patrimônio: arts. 265 e 266"
+    },
+    "conceptId": "sistemas-eleitorais-art-265-competencias",
+    "mechanism": "art-265-competencias",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de administração, economia interna e polícia da Câmara (RICD, arts. 262 a 273), julgue os itens a seguir.\n\nCabe ao Presidente da Câmara ordenar despesas dentro das disponibilidades orçamentárias e ao Diretor-Geral encaminhar ao TCU a prestação de contas do exercício anterior até 30 de junho, e a Mesa move os recursos orçamentários junto ao Banco do Brasil.",
+    "correctAnswer": "E",
+    "explanation": "As competências estão trocadas: ordenar despesas cabe ao Diretor-Geral (art. 265, § 1º); encaminhar a prestação de contas ao TCU até 30 de junho cabe ao Presidente da Câmara (§ 4º); a Mesa recebe balancetes mensais (§ 3º). A movimentação dos recursos ocorre junto ao Banco do Brasil ou à Caixa (§ 2º).",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29adm-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29adm-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c2e47b0915d863af",
+    "section": "Controle interno da Câmara × controle externo pelo TCU",
+    "theoryRefs": [
+      "article:art-c2e47b0915d863af#Controle interno da Câmara × controle externo pelo TCU"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/27 - administracao economia interna e policia da camara artigos 262 a 273.md",
+      "section": "Controle interno da Câmara × controle externo pelo TCU"
+    },
+    "conceptId": "sistemas-eleitorais-controle-interno-externo",
+    "mechanism": "controle-interno-externo",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de administração, economia interna e polícia da Câmara (RICD, arts. 262 a 273), julgue os itens a seguir.\n\nO controle interno da Câmara é exercido por órgãos próprios da Casa, nos termos do art. 265, e o controle externo da União cabe ao Congresso Nacional com o auxílio do TCU, de modo que a prestação de contas ao TCU não o converte em ordenador de despesas da Câmara.",
+    "correctAnswer": "C",
+    "explanation": "O art. 265 trata do controle interno; os arts. 70 e 71 da Constituição tratam do controle externo. A prestação de contas liga os mecanismos, mas não transfere a direção administrativa. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29adm-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29adm-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c2e47b0915d863af",
+    "section": "3. Polícia da Câmara, investigação e disciplina: arts. 267 a 271",
+    "theoryRefs": [
+      "article:art-c2e47b0915d863af#3. Polícia da Câmara, investigação e disciplina: arts. 267 a 271"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/27 - administracao economia interna e policia da camara artigos 262 a 273.md",
+      "section": "3. Polícia da Câmara, investigação e disciplina: arts. 267 a 271"
+    },
+    "conceptId": "sistemas-eleitorais-art-268-269",
+    "mechanism": "art-268-269",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de administração, economia interna e polícia da Câmara (RICD, arts. 262 a 273), julgue os itens a seguir.\n\nDiante de excesso de deputado sujeito a repressão disciplinar, o Presidente da Câmara aplica a sanção por sentença própria, e, quando o delito ocorre nos edifícios da Câmara, o inquérito é sempre presidido pelo diretor dos serviços de segurança.",
+    "correctAnswer": "E",
+    "explanation": "O Presidente requisita à Corregedoria a abertura de sindicância ou inquérito, e não pronuncia sentença penal. O inquérito por delito nos edifícios é presidido, em regra, pelo diretor dos serviços de segurança, mas, se o indiciado ou preso é membro da Casa, pelo Corregedor ou Corregedor substituto.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29adm-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29adm-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c2e47b0915d863af",
+    "section": "3. Polícia da Câmara, investigação e disciplina: arts. 267 a 271",
+    "theoryRefs": [
+      "article:art-c2e47b0915d863af#3. Polícia da Câmara, investigação e disciplina: arts. 267 a 271"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/27 - administracao economia interna e policia da camara artigos 262 a 273.md",
+      "section": "3. Polícia da Câmara, investigação e disciplina: arts. 267 a 271"
+    },
+    "conceptId": "sistemas-eleitorais-art-270-271",
+    "mechanism": "art-270-271",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de administração, economia interna e polícia da Câmara (RICD, arts. 262 a 273), julgue os itens a seguir.\n\nO policiamento dos edifícios, das dependências externas e dos blocos residenciais funcionais dos deputados é de competência privativa da Mesa, sob a direção do Presidente, e o porte de arma nas dependências da Câmara é proibido, salvo para os membros da segurança.",
+    "correctAnswer": "C",
+    "explanation": "A Mesa pode contratar segurança ou requisitar efetivos do Distrito Federal, mas preserva a direção institucional. O Corregedor supervisiona a proibição de porte de arma e pode determinar revista e desarmamento. As partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29adm-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29adm-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-c2e47b0915d863af",
+    "section": "4. Acesso do público, galerias e comércio: arts. 272 e 273",
+    "theoryRefs": [
+      "article:art-c2e47b0915d863af#4. Acesso do público, galerias e comércio: arts. 272 e 273"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/27 - administracao economia interna e policia da camara artigos 262 a 273.md",
+      "section": "4. Acesso do público, galerias e comércio: arts. 272 e 273"
+    },
+    "conceptId": "sistemas-eleitorais-art-272-273",
+    "mechanism": "art-272-273",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de administração, economia interna e polícia da Câmara (RICD, arts. 262 a 273), julgue os itens a seguir.\n\nQualquer pessoa pode ingressar e permanecer no edifício principal da Câmara, independentemente de crachá ou de trajes, e o comércio nas dependências da Câmara é permitido com autorização informal de qualquer deputado.",
+    "correctAnswer": "E",
+    "explanation": "O art. 272 exige que a pessoa esteja convenientemente trajada e porte crachá de identificação, durante o expediente. O art. 273 proíbe o comércio nas dependências, salvo autorização expressa da Mesa; autorização informal de deputado ou funcionário não equivale a ela.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29adm-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

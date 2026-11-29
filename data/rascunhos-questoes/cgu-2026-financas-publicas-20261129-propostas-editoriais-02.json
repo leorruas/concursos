@@ -1,0 +1,119 @@
+{
+  "sourceBlob": "fceb7d6d5cea46c7954b0a409da67715030c91d6",
+  "priorProposalBlob": "721bab3e051f4ae8587fafeef109bc8f792d6270",
+  "status": "segunda rodada de propostas; nenhuma alteração dos originais",
+  "proposals": [
+    {
+      "id": "cgu26-fin-nov29-002",
+      "statement": "Uma distribuição de recursos é eficiente no sentido de Pareto quando inexiste mudança viável que melhore a situação de alguém sem piorar a de outra pessoa. A concentração de renda é compatível com essa condição.",
+      "answer": "C",
+      "reason": "Define o critério de eficiência e mantém a distinção distributiva.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-015",
+      "statement": "A contribuição voluntária para um sistema de alerta de enchentes cuja transmissão alcança toda a comunidade cria incentivo à subdeclaração da disposição de pagar, pois o recebimento do alerta independe da contribuição individual.",
+      "answer": "C",
+      "reason": "Explicita a relação entre não exclusão e incentivo.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-019",
+      "statement": "Uma empresa desenvolve um processo produtivo cujo conhecimento outras empresas aproveitam gratuitamente, sem remuneração à desenvolvedora. O benefício recebido por terceiros constitui externalidade positiva de produção.",
+      "answer": "C",
+      "reason": "Converte possibilidade em ocorrência descrita.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-025",
+      "statement": "Um programa fixa teto agregado de emissões e permite negociação de licenças entre empresas. Mantido o teto e assegurada a fiscalização, a demanda por direitos de emissão integra a formação do preço das licenças.",
+      "answer": "C",
+      "reason": "Mantém o mecanismo de formação de preços sem supor variação efetiva.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-053",
+      "statement": "Um tributo destinado a internalizar danos ambientais altera a escolha de tecnologia das empresas. A alteração de comportamento, considerada isoladamente, é insuficiente para concluir que houve redução da eficiência econômica.",
+      "answer": "C",
+      "reason": "Fixa o evento e mantém a insuficiência da evidência.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-078",
+      "statement": "Dois governos possuem dívida de mesmo valor, mas um concentra passivos com taxas prefixadas e o outro passivos cuja remuneração acompanha taxas de curto prazo. A transmissão imediata de uma alta dessas taxas aos encargos contratuais dos estoques existentes depende dessa diferença de composição.",
+      "answer": "C",
+      "reason": "Delimita os encargos contratuais e o horizonte imediato.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-101",
+      "statement": "Situação hipotética: Um município oferece gratuitamente acesso a uma plataforma de dados meteorológicos cuja capacidade permite novos acessos sem perda de qualidade. O mesmo município administra uma piscina pública com entrada controlada e capacidade física de 80 usuários simultâneos. Por fim, existe na região um estoque de peixes de acesso aberto, cuja exploração por um pescador reduz a quantidade disponível aos demais.\n\nJulgue o item: O estoque de peixes está sujeito à tragédia dos comuns quando cada pescador considera seu benefício privado sem internalizar integralmente a redução do recurso disponível aos demais.",
+      "answer": "C",
+      "reason": "Mantém a condição causal e o caso compartilhado.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-137",
+      "statement": "A quantidade comercializada diminui após a elevação da alíquota específica. O conhecimento da nova alíquota, sem informação sobre a nova quantidade, é insuficiente para determinar a variação da arrecadação.",
+      "answer": "C",
+      "reason": "Mantém a indeterminação com resposta comportamental explícita.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-157",
+      "statement": "Um padrão de emissão e um tributo por unidade emitida são instrumentos de política ambiental: o primeiro estabelece uma restrição de comportamento e o segundo altera o custo privado da emissão.",
+      "answer": "C",
+      "reason": "Distingue mecanismos diretamente.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-167",
+      "statement": "Quando parte do ônus econômico de um tributo é repassada a outros agentes, a obrigação legal de recolhê-lo não coincide com a distribuição integral de seu encargo econômico.",
+      "answer": "C",
+      "reason": "Explicita condição de repasse.",
+      "requiresAnswerChange": false
+    },
+    {
+      "id": "cgu26-fin-nov29-165",
+      "statement": "Um sistema coletivo de comunicação exige gasto de instalação, mas admite ouvintes adicionais sem qualquer incremento de custo. Nessas condições, o custo marginal de recepção é positivo porque o custo de instalação é positivo.",
+      "answer": "E",
+      "reason": "Proposta alternativa para reduzir redundância com 017; exige mudança de gabarito, não incorporada.",
+      "requiresAnswerChange": true
+    }
+  ],
+  "simulation": {
+    "before": [
+      {
+        "k": "modal",
+        "n": 35,
+        "c": 33,
+        "rate": 0.9428571428571428,
+        "flag": true
+      },
+      {
+        "k": "concessive",
+        "n": 14,
+        "c": 12,
+        "rate": 0.8571428571428571,
+        "flag": false
+      }
+    ],
+    "after": [
+      {
+        "k": "modal",
+        "n": 16,
+        "c": 14,
+        "rate": 0.875,
+        "flag": true
+      },
+      {
+        "k": "concessive",
+        "n": 11,
+        "c": 9,
+        "rate": 0.8181818181818182,
+        "flag": false
+      }
+    ]
+  },
+  "warning": "Redução da frequência não comprova eliminação da pista; amostras menores podem escapar do limiar. Proposta 165 excluída da simulação por alterar gabarito."
+}

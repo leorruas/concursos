@@ -12775,10 +12775,12 @@
         "path": "3 - Materias/Direito Administrativo/01 - principios e lei de acesso a informacao.md",
         "section": "Eficiência"
       },
-      "statement": "A eficiência autoriza afastar regra legal obrigatória de um procedimento sempre que o gestor demonstrar que a omissão reduz custos.",
+      "statement": "Um gestor público dispensou a etapa de parecer jurídico prevista expressamente em lei para determinado procedimento, justificando que a omissão reduziria custos e tempo do órgão, em atenção ao princípio da eficiência.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA conduta é regular, pois a eficiência autoriza afastar regra legal obrigatória de um procedimento sempre que o gestor demonstre que a omissão reduz custos.",
       "correctAnswer": "E",
-      "explanation": "A redução de custos não autoriza descumprir a lei. Eficiência e legalidade são exigências simultâneas.",
-      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre eficiência. "
+      "explanation": "A redução de custos não autoriza descumprir a lei. Eficiência e legalidade são exigências simultâneas. No caso, a etapa era exigida em lei; a economia não autoriza descumprir a legalidade.",
+      "reviewEvidence": "Conferência com a seção vinculada e a seção sobre eficiência. ",
+      "enunciadoAnterior": "A eficiência autoriza afastar regra legal obrigatória de um procedimento sempre que o gestor demonstrar que a omissão reduz custos.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -19217,10 +19219,12 @@
         "path": "3 - Materias/Orcamento Publico/02a - esferas da loa e estatais dependentes.md",
         "section": "Três orçamentos em uma lei"
       },
-      "statement": "Uma ação federal de assistência social, destinada a famílias em situação de vulnerabilidade, deve ser classificada no orçamento da seguridade social.",
+      "statement": "Um programa federal de assistência social transfere renda a famílias em situação de vulnerabilidade, independentemente de contribuição prévia dos beneficiários.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA ação deve ser classificada no orçamento da seguridade social.",
       "correctAnswer": "C",
-      "explanation": "O orçamento da seguridade social abrange ações de saúde, previdência e assistência social. Assistência é direito que independe de contribuição prévia; essa característica a diferencia da previdência contributiva, mas não a desloca para o orçamento fiscal. (Constituição Federal, arts. 165, § 5º, III, 194, 201 e 203.)",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 165, § 5º, III, e 194. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "O orçamento da seguridade social abrange ações de saúde, previdência e assistência social. Assistência é direito que independe de contribuição prévia; essa característica a diferencia da previdência contributiva, mas não a desloca para o orçamento fiscal. (Constituição Federal, arts. 165, § 5º, III, 194, 201 e 203.) No caso, a ausência de contribuição não tira a assistência social da seguridade; só a previdência exige contribuição.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 165, § 5º, III, e 194. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "Uma ação federal de assistência social, destinada a famílias em situação de vulnerabilidade, deve ser classificada no orçamento da seguridade social.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -19245,10 +19249,12 @@
         "path": "3 - Materias/Orcamento Publico/02a - esferas da loa e estatais dependentes.md",
         "section": "Três orçamentos em uma lei"
       },
-      "statement": "Uma despesa federal com benefício assistencial deve constar do orçamento fiscal porque seus beneficiários não precisam contribuir para recebê-lo.",
+      "statement": "Uma despesa federal com benefício assistencial, pago a pessoas que não precisam contribuir para recebê-lo, foi incluída pelo órgão no orçamento fiscal, sob o argumento de que a ausência de contribuição afastaria a assistência da seguridade social.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA classificação está correta, pois, por não exigir contribuição, o benefício assistencial deve constar do orçamento fiscal.",
       "correctAnswer": "E",
-      "explanation": "A seguridade reúne saúde, previdência e assistência social; o fato de a assistência não exigir contribuição não a exclui desse conjunto. A contribuição é característica da previdência social, enquanto a assistência atende quem dela necessita, independentemente de contribuição. Logo, a natureza assistencial do benefício mantém a despesa na esfera da seguridade. (Constituição Federal, arts. 165, § 5º, III, 194, 201 e 203.)",
-      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 165, § 5º, III, e 194. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      "explanation": "A seguridade reúne saúde, previdência e assistência social; o fato de a assistência não exigir contribuição não a exclui desse conjunto. A contribuição é característica da previdência social, enquanto a assistência atende quem dela necessita, independentemente de contribuição. Logo, a natureza assistencial do benefício mantém a despesa na esfera da seguridade. (Constituição Federal, arts. 165, § 5º, III, 194, 201 e 203.) No caso, a assistência social integra a seguridade social independentemente de contribuição, e a despesa pertence ao orçamento da seguridade.",
+      "reviewEvidence": "Conferência com a seção vinculada e a Constituição Federal, arts. 165, § 5º, III, e 194. https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "enunciadoAnterior": "Uma despesa federal com benefício assistencial deve constar do orçamento fiscal porque seus beneficiários não precisam contribuir para recebê-lo.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "origin": "inedita",
@@ -53779,10 +53785,12 @@
         "path": "3 - Materias/Direito Administrativo/20 - lei 8112 provimento posse exercicio e vacancia.md",
         "section": "2. Prazos da investidura: nomeação, posse e exercício"
       },
-      "statement": "O prazo geral para tomar posse é de trinta dias contados da publicação do ato de provimento, ressalvadas hipóteses legais específicas.",
+      "statement": "Um candidato nomeado para cargo efetivo em órgão federal teve o ato de provimento publicado em determinada data e deseja saber o prazo para tomar posse, não havendo hipótese legal específica que altere esse prazo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO prazo geral para a posse é de trinta dias, contados da publicação do ato de provimento.",
       "correctAnswer": "C",
-      "explanation": "O art. 13, § 1º, estabelece o prazo de trinta dias para a posse, sujeito às regras legais de contagem e exceções.",
-      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/20 - lei 8112 provimento posse exercicio e vacancia.md na seção '2. Prazos da investidura: nomeação, posse e exercício'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada."
+      "explanation": "O art. 13, § 1º, estabelece o prazo de trinta dias para a posse, sujeito às regras legais de contagem e exceções. No caso, aplica-se o prazo geral de trinta dias do art. 13, § 1º, da Lei nº 8.112/1990.",
+      "reviewEvidence": "Lote 021: mecanismo, gabarito e explicação cotejados com o artigo 3 - Materias/Direito Administrativo/20 - lei 8112 provimento posse exercicio e vacancia.md na seção '2. Prazos da investidura: nomeação, posse e exercício'; itens da Lei nº 8.112/1990 e Lei nº 9.784/1999 confrontados com textos compilados do Planalto. Duplicidade textual e similaridade com o banco auditadas. Dificuldade didática estimada, não calibrada.",
+      "enunciadoAnterior": "O prazo geral para tomar posse é de trinta dias contados da publicação do ato de provimento, ressalvadas hipóteses legais específicas.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-adm-prazo-exercicio-15-dias",
@@ -60415,10 +60423,12 @@
         "path": "3 - Materias/Orcamento Publico/05a - emendas parlamentares e orcamento impositivo.md",
         "section": "Emendas parlamentares: individuais, bancadas e comissões"
       },
-      "statement": "A execução obrigatória de programação decorrente de emenda individual não impede o reconhecimento de impedimento de ordem técnica, nas condições constitucionais aplicáveis.",
+      "statement": "Uma emenda individual impositiva incluiu programação na LOA. Durante a execução, o órgão responsável demonstrou impedimento de ordem técnica para realizar a despesa conforme prevista.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA execução obrigatória da programação decorrente de emenda individual não impede o reconhecimento desse impedimento técnico, nas condições constitucionais aplicáveis.",
       "correctAnswer": "C",
-      "explanation": "A garantia de execução das emendas individuais não é absoluta: a Constituição, art. 166, § 13, prevê a ressalva de impedimentos de ordem técnica.",
-      "reviewEvidence": "Lote 027, revisão editorial técnica final por IA em 13/11/2026: ID cam-orc-l027-023-impedimento-tecnico-emenda, gabarito C, mecanismo distinguir-obrigatoriedade-e-excecao. Relidos enunciado e explicação; verificados fundamento e critérios no artigo canônico 3 - Materias/Orcamento Publico/05a - emendas parlamentares e orcamento impositivo.md, articleId art-715e2d16a93446cb, heading literal 'Emendas parlamentares: individuais, bancadas e comissões' (theoryRef conforme nota). Normas/fontes principais: Constituição Federal arts. 166 e 166-A; Lei Complementar nº 210/2024, art. 5º, conforme a questão. Triagem de novidade: revisão de 40 mecanismos distintos, comparação lexical do banco com 1.040 questões de expansão e 389 itens do piloto, seguida de inspeção dos pares de maior semelhança. Reformuladas duplicações demonstradas nos itens 001, 005, 006, 007, 008, 009, 014, 021 e 029; outras semelhanças temáticas têm critérios ou operações de julgamento diferentes. Verificadas integridade do JSON, IDs/conceitos/mecanismos únicos, fonte, seção, parte e gabarito. Revisão realizada por IA, NÃO homologação humana; gates automatizados devem ser confirmados no SHA final deste commit antes de integrar. Evidência das etapas anteriores: Lote 027, produção incremental 12/11/2026, item 023. Fonte canônica art-715e2d16a93446cb, seção literal 'Emendas parlamentares: individuais, bancadas e comissões'. Referência constitucional preliminar: art. 166, §§ 3º, 4º ou 13, ou art. 166-A, conforme enunciado. Verificação normativa independente, similaridade e CI pendentes; não homologado."
+      "explanation": "A garantia de execução das emendas individuais não é absoluta: a Constituição, art. 166, § 13, prevê a ressalva de impedimentos de ordem técnica. No caso, a garantia de execução das emendas individuais não é absoluta: o art. 166, § 13, ressalva os impedimentos de ordem técnica.",
+      "reviewEvidence": "Lote 027, revisão editorial técnica final por IA em 13/11/2026: ID cam-orc-l027-023-impedimento-tecnico-emenda, gabarito C, mecanismo distinguir-obrigatoriedade-e-excecao. Relidos enunciado e explicação; verificados fundamento e critérios no artigo canônico 3 - Materias/Orcamento Publico/05a - emendas parlamentares e orcamento impositivo.md, articleId art-715e2d16a93446cb, heading literal 'Emendas parlamentares: individuais, bancadas e comissões' (theoryRef conforme nota). Normas/fontes principais: Constituição Federal arts. 166 e 166-A; Lei Complementar nº 210/2024, art. 5º, conforme a questão. Triagem de novidade: revisão de 40 mecanismos distintos, comparação lexical do banco com 1.040 questões de expansão e 389 itens do piloto, seguida de inspeção dos pares de maior semelhança. Reformuladas duplicações demonstradas nos itens 001, 005, 006, 007, 008, 009, 014, 021 e 029; outras semelhanças temáticas têm critérios ou operações de julgamento diferentes. Verificadas integridade do JSON, IDs/conceitos/mecanismos únicos, fonte, seção, parte e gabarito. Revisão realizada por IA, NÃO homologação humana; gates automatizados devem ser confirmados no SHA final deste commit antes de integrar. Evidência das etapas anteriores: Lote 027, produção incremental 12/11/2026, item 023. Fonte canônica art-715e2d16a93446cb, seção literal 'Emendas parlamentares: individuais, bancadas e comissões'. Referência constitucional preliminar: art. 166, §§ 3º, 4º ou 13, ou art. 166-A, conforme enunciado. Verificação normativa independente, similaridade e CI pendentes; não homologado.",
+      "enunciadoAnterior": "A execução obrigatória de programação decorrente de emenda individual não impede o reconhecimento de impedimento de ordem técnica, nas condições constitucionais aplicáveis.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-orc-l027-024-transferencia-especial-convenio",
@@ -64225,10 +64235,12 @@
         "path": "3 - Materias/Direito Administrativo/21 - lei 8112 direitos vantagens deveres e proibicoes.md",
         "section": "2. Tipologia das vantagens pecuniárias: indenizações, gratificações e adicionais"
       },
-      "statement": "O recebimento reiterado de uma gratificação pelo servidor federal basta para incorporá-la aos proventos, mesmo sem hipótese legal de incorporação.",
+      "statement": "Um servidor federal recebe há anos, de forma reiterada, determinada gratificação paga pelo órgão. Ao se aposentar, pleiteia a inclusão do valor nos proventos, alegando que o recebimento contínuo já bastaria para incorporá-lo, ainda que nenhuma lei preveja a incorporação dessa gratificação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA pretensão do servidor procede, pois o recebimento reiterado da gratificação basta para incorporá-la aos proventos, mesmo sem hipótese legal de incorporação.",
       "correctAnswer": "E",
-      "explanation": "Gratificações e adicionais só se incorporam nos casos e condições indicados em lei. O recebimento reiterado não substitui a previsão legal.",
-      "reviewEvidence": "Revisão por IA em 14/11/2026. Lei nº 8.112/1990, art. 49, § 2º. Critério conferido: Gratificações e adicionais só se incorporam nos casos e condições indicados em lei. O recebimento reiterado não substitui a previsão legal. Dificuldade estimada."
+      "explanation": "Gratificações e adicionais só se incorporam nos casos e condições indicados em lei. O recebimento reiterado não substitui a previsão legal. No caso, sem previsão legal de incorporação, o tempo de recebimento não cria o direito.",
+      "reviewEvidence": "Revisão por IA em 14/11/2026. Lei nº 8.112/1990, art. 49, § 2º. Critério conferido: Gratificações e adicionais só se incorporam nos casos e condições indicados em lei. O recebimento reiterado não substitui a previsão legal. Dificuldade estimada.",
+      "enunciadoAnterior": "O recebimento reiterado de uma gratificação pelo servidor federal basta para incorporá-la aos proventos, mesmo sem hipótese legal de incorporação.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-en-l042-001-provided-condition-not-fact",
@@ -64869,10 +64881,12 @@
         "path": "3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos.md",
         "section": "Execução, cancelamento e seus limites"
       },
-      "statement": "Uma despesa regularmente liquidada foi inscrita em restos a pagar. O cancelamento do registro, sem análise da obrigação, basta para demonstrar que o direito do credor deixou de existir.",
+      "statement": "Uma despesa regularmente liquidada, com documentos que reconhecem o direito do credor e o valor devido, foi inscrita em restos a pagar. Depois, o órgão cancelou o registro dessa inscrição, sem analisar a obrigação subjacente.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO cancelamento do registro basta para demonstrar que o direito do credor deixou de existir.",
       "correctAnswer": "E",
-      "explanation": "A liquidação já reconheceu, com base em documentos, o direito do credor e o valor devido. Cancelar a inscrição contábil de restos a pagar não demonstra, por si só, pagamento, quitação ou outra causa que extinga a obrigação; seria necessário analisar o fundamento jurídico do cancelamento. (Lei nº 4.320/1964, arts. 36, 37 e 63.)",
-      "reviewEvidence": "Revisão por IA em 14/11/2026. Lei nº 4.320/1964, art. 36, e seção canônica. Critério conferido: A liquidação verifica o direito do credor. O cancelamento contábil isolado não demonstra causa jurídica de extinção da obrigação. Dificuldade estimada."
+      "explanation": "A liquidação já reconheceu, com base em documentos, o direito do credor e o valor devido. Cancelar a inscrição contábil de restos a pagar não demonstra, por si só, pagamento, quitação ou outra causa que extinga a obrigação; seria necessário analisar o fundamento jurídico do cancelamento. (Lei nº 4.320/1964, arts. 36, 37 e 63.) No caso, o cancelamento contábil não prova pagamento nem extinção da obrigação, e o direito reconhecido na liquidação permanece.",
+      "reviewEvidence": "Revisão por IA em 14/11/2026. Lei nº 4.320/1964, art. 36, e seção canônica. Critério conferido: A liquidação verifica o direito do credor. O cancelamento contábil isolado não demonstra causa jurídica de extinção da obrigação. Dificuldade estimada.",
+      "enunciadoAnterior": "Uma despesa regularmente liquidada foi inscrita em restos a pagar. O cancelamento do registro, sem análise da obrigação, basta para demonstrar que o direito do credor deixou de existir.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-orc-l047-004-dea-prescricao-interrompida",
@@ -67195,10 +67209,12 @@
         "path": "3 - Materias/Orcamento Publico/13 - tramitacao legislativa das leis orcamentarias.md",
         "section": "Sequência do projeto: do recebimento à lei"
       },
-      "statement": "O Plenário da CMO pode deliberar para inverter a ordem regimental que, como regra, põe a votação do relatório do Comitê de Admissibilidade de Emendas antes dos relatórios das matérias.",
+      "statement": "Na Comissão Mista de Orçamento, o regimento coloca, como regra, a votação do relatório do Comitê de Admissibilidade de Emendas antes dos relatórios das matérias. Um parlamentar propõe inverter essa ordem em uma reunião específica.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO Plenário da CMO pode deliberar pela inversão dessa ordem.",
       "correctAnswer": "C",
-      "explanation": "O art. 25 da Resolução nº 1/2006-CN estabelece a precedência e admite deliberação em contrário pelo Plenário da CMO.",
-      "reviewEvidence": "Revisão editorial por IA. Critério cotejado na seção canônica: O art. 25 da Resolução nº 1/2006-CN estabelece a precedência e admite deliberação em contrário pelo Plenário da CMO."
+      "explanation": "O art. 25 da Resolução nº 1/2006-CN estabelece a precedência e admite deliberação em contrário pelo Plenário da CMO. No caso, a precedência é regra, e o próprio art. 25 admite deliberação em contrário do Plenário da CMO.",
+      "reviewEvidence": "Revisão editorial por IA. Critério cotejado na seção canônica: O art. 25 da Resolução nº 1/2006-CN estabelece a precedência e admite deliberação em contrário pelo Plenário da CMO.",
+      "enunciadoAnterior": "O Plenário da CMO pode deliberar para inverter a ordem regimental que, como regra, põe a votação do relatório do Comitê de Admissibilidade de Emendas antes dos relatórios das matérias.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-orc-l074-003-emenda-anulacao-transferencias",
@@ -67223,10 +67239,12 @@
         "path": "3 - Materias/Orcamento Publico/13 - tramitacao legislativa das leis orcamentarias.md",
         "section": "Regras constitucionais para emendas ao orçamento anual"
       },
-      "statement": "Uma emenda que amplia despesa na LOA pode usar como fonte a anulação de dotação para transferências tributárias constitucionais a municípios se for compatível com o PPA e com a LDO.",
+      "statement": "Um parlamentar apresentou emenda ao projeto de LOA para ampliar a dotação de uma ação, indicando como fonte o cancelamento de dotação destinada a transferências tributárias constitucionais a municípios. A emenda é compatível com o PPA e com a LDO.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA emenda pode ser admitida, pois a compatibilidade com o PPA e a LDO é suficiente para legitimar essa fonte de anulação.",
       "correctAnswer": "E",
-      "explanation": "O art. 166, § 3º, II, exclui essas transferências das fontes de anulação admitidas. A compatibilidade com os instrumentos de planejamento não substitui a exigência sobre a fonte.",
-      "reviewEvidence": "Revisão editorial por IA. Critério cotejado na seção canônica: O art. 166, § 3º, II, exclui essas transferências das fontes de anulação admitidas. A compatibilidade com os instrumentos de planejamento não substitui a exigência sobre a fonte."
+      "explanation": "O art. 166, § 3º, II, exclui essas transferências das fontes de anulação admitidas. A compatibilidade com os instrumentos de planejamento não substitui a exigência sobre a fonte. No caso, a fonte indicada está entre as excluídas pelo art. 166, § 3º, II; a compatibilidade com o PPA e a LDO não a legitima.",
+      "reviewEvidence": "Revisão editorial por IA. Critério cotejado na seção canônica: O art. 166, § 3º, II, exclui essas transferências das fontes de anulação admitidas. A compatibilidade com os instrumentos de planejamento não substitui a exigência sobre a fonte.",
+      "enunciadoAnterior": "Uma emenda que amplia despesa na LOA pode usar como fonte a anulação de dotação para transferências tributárias constitucionais a municípios se for compatível com o PPA e com a LDO.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-pt-l075-001-registro-modalidade-dever",
@@ -76885,10 +76903,12 @@
         "path": "3 - Materias/Direito Constitucional/18 - procedimentos abreviado e sumario.md",
         "section": "Procedimento abreviado: o projeto pode ser decidido nas comissões"
       },
-      "statement": "Em uma Câmara com 513 membros, recurso assinado por cinquenta deputados atinge o mínimo de um décimo exigido para recorrer de apreciação conclusiva.",
+      "statement": "Em uma Câmara dos Deputados com 513 membros, cinquenta deputados assinaram recurso para que o Plenário aprecie projeto aprovado de forma conclusiva pelas comissões, indicando expressamente a parte que desejam submeter ao Plenário.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO recurso atinge o mínimo de assinaturas exigido, pois alcança um décimo dos membros da Casa.",
       "correctAnswer": "E",
-      "explanation": "**Regra:** para levar ao Plenário matéria apreciada conclusivamente pelas comissões, o recurso deve ser assinado por pelo menos um décimo dos membros da Câmara e indicar expressamente a parte que será deliberada (RICD, art. 58, § 3º; Constituição, art. 58, § 2º, I). **Aplicação:** um décimo de 513 é 51,3. Como não existe fração de assinatura e o requisito é “pelo menos”, arredonda-se para cima: são necessárias 52, não 50 nem 51. **Como resolver:** calcule a fração sobre a composição total e use o menor número inteiro que alcance o mínimo. (Constituição, art. 58, § 2º, I; RICD, art. 58, § 3º.)",
-      "reviewEvidence": "Regimento Interno, art. 58, § 2º, I, da Constituição e art. 58 do Regimento Interno — https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html | Constituição Federal — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Converte a fração constitucional em número mínimo inteiro."
+      "explanation": "**Regra:** para levar ao Plenário matéria apreciada conclusivamente pelas comissões, o recurso deve ser assinado por pelo menos um décimo dos membros da Câmara e indicar expressamente a parte que será deliberada (RICD, art. 58, § 3º; Constituição, art. 58, § 2º, I). **Aplicação:** um décimo de 513 é 51,3. Como não existe fração de assinatura e o requisito é “pelo menos”, arredonda-se para cima: são necessárias 52, não 50 nem 51. **Como resolver:** calcule a fração sobre a composição total e use o menor número inteiro que alcance o mínimo. (Constituição, art. 58, § 2º, I; RICD, art. 58, § 3º.) No caso, um décimo de 513 membros exige ao menos 52 assinaturas; com cinquenta, o recurso não alcança o mínimo.",
+      "reviewEvidence": "Regimento Interno, art. 58, § 2º, I, da Constituição e art. 58 do Regimento Interno — https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html | Constituição Federal — https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html | Critério de dificuldade: Converte a fração constitucional em número mínimo inteiro.",
+      "enunciadoAnterior": "Em uma Câmara com 513 membros, recurso assinado por cinquenta deputados atinge o mínimo de um décimo exigido para recorrer de apreciação conclusiva.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "cam-const-200-recurso-conclusivo-improvido-redacao",

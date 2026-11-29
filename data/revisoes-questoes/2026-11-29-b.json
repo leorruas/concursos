@@ -1,0 +1,72 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Reescrita como caso Cebraspe de itens ainda não respondidos (IDs conferidos no D1); ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-da-l041-005-gratificacao-incorporacao-condicionada",
+      "correctAnswer": "E",
+      "statement": "Um servidor federal recebe há anos, de forma reiterada, determinada gratificação paga pelo órgão. Ao se aposentar, pleiteia a inclusão do valor nos proventos, alegando que o recebimento contínuo já bastaria para incorporá-lo, ainda que nenhuma lei preveja a incorporação dessa gratificação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA pretensão do servidor procede, pois o recebimento reiterado da gratificação basta para incorporá-la aos proventos, mesmo sem hipótese legal de incorporação.",
+      "explanationAppend": "No caso, sem previsão legal de incorporação, o tempo de recebimento não cria o direito."
+    },
+    {
+      "id": "cam-const-200-recurso-conclusivo-cinquenta-assinaturas",
+      "correctAnswer": "E",
+      "statement": "Em uma Câmara dos Deputados com 513 membros, cinquenta deputados assinaram recurso para que o Plenário aprecie projeto aprovado de forma conclusiva pelas comissões, indicando expressamente a parte que desejam submeter ao Plenário.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO recurso atinge o mínimo de assinaturas exigido, pois alcança um décimo dos membros da Casa.",
+      "explanationAppend": "No caso, um décimo de 513 membros exige ao menos 52 assinaturas; com cinquenta, o recurso não alcança o mínimo."
+    },
+    {
+      "id": "cam-revisao-acao-de-assistencia-integra-seguridade",
+      "correctAnswer": "C",
+      "statement": "Um programa federal de assistência social transfere renda a famílias em situação de vulnerabilidade, independentemente de contribuição prévia dos beneficiários.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA ação deve ser classificada no orçamento da seguridade social.",
+      "explanationAppend": "No caso, a ausência de contribuição não tira a assistência social da seguridade; só a previdência exige contribuição."
+    },
+    {
+      "id": "cam-revisao-economia-de-tempo-nao-afasta-regra-obrigatoria",
+      "correctAnswer": "E",
+      "statement": "Um gestor público dispensou a etapa de parecer jurídico prevista expressamente em lei para determinado procedimento, justificando que a omissão reduziria custos e tempo do órgão, em atenção ao princípio da eficiência.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA conduta é regular, pois a eficiência autoriza afastar regra legal obrigatória de um procedimento sempre que o gestor demonstre que a omissão reduz custos.",
+      "explanationAppend": "No caso, a etapa era exigida em lei; a economia não autoriza descumprir a legalidade."
+    },
+    {
+      "id": "cam-dad-ampl-2026-27-02",
+      "correctAnswer": "E",
+      "statement": "Em uma licitação cujo edital adotou o critério de julgamento de menor preço e fixou requisitos mínimos de qualidade do objeto, a comissão classificou em primeiro lugar a proposta mais barata, que não atendia a uma especificação mínima de qualidade prevista no edital.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA classificação está correta, pois o critério de menor preço elimina a obrigação de observar os requisitos mínimos de qualidade previstos no edital.",
+      "explanationAppend": "No caso, a proposta mais barata deveria ser desclassificada por não atender ao edital, e só entre as propostas que o atendem vale o menor preço."
+    },
+    {
+      "id": "cam-adm-prazo-posse-30-dias",
+      "correctAnswer": "C",
+      "statement": "Um candidato nomeado para cargo efetivo em órgão federal teve o ato de provimento publicado em determinada data e deseja saber o prazo para tomar posse, não havendo hipótese legal específica que altere esse prazo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO prazo geral para a posse é de trinta dias, contados da publicação do ato de provimento.",
+      "explanationAppend": "No caso, aplica-se o prazo geral de trinta dias do art. 13, § 1º, da Lei nº 8.112/1990."
+    },
+    {
+      "id": "cam-orc-l074-003-emenda-anulacao-transferencias",
+      "correctAnswer": "E",
+      "statement": "Um parlamentar apresentou emenda ao projeto de LOA para ampliar a dotação de uma ação, indicando como fonte o cancelamento de dotação destinada a transferências tributárias constitucionais a municípios. A emenda é compatível com o PPA e com a LDO.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA emenda pode ser admitida, pois a compatibilidade com o PPA e a LDO é suficiente para legitimar essa fonte de anulação.",
+      "explanationAppend": "No caso, a fonte indicada está entre as excluídas pelo art. 166, § 3º, II; a compatibilidade com o PPA e a LDO não a legitima."
+    },
+    {
+      "id": "cam-revisao-beneficio-assistencial-nao-vai-ao-fiscal-por-ser-nao-contributivo",
+      "correctAnswer": "E",
+      "statement": "Uma despesa federal com benefício assistencial, pago a pessoas que não precisam contribuir para recebê-lo, foi incluída pelo órgão no orçamento fiscal, sob o argumento de que a ausência de contribuição afastaria a assistência da seguridade social.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA classificação está correta, pois, por não exigir contribuição, o benefício assistencial deve constar do orçamento fiscal.",
+      "explanationAppend": "No caso, a assistência social integra a seguridade social independentemente de contribuição, e a despesa pertence ao orçamento da seguridade."
+    },
+    {
+      "id": "cam-orc-l047-003-rp-cancelamento-direito-verificado",
+      "correctAnswer": "E",
+      "statement": "Uma despesa regularmente liquidada, com documentos que reconhecem o direito do credor e o valor devido, foi inscrita em restos a pagar. Depois, o órgão cancelou o registro dessa inscrição, sem analisar a obrigação subjacente.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO cancelamento do registro basta para demonstrar que o direito do credor deixou de existir.",
+      "explanationAppend": "No caso, o cancelamento contábil não prova pagamento nem extinção da obrigação, e o direito reconhecido na liquidação permanece."
+    },
+    {
+      "id": "cam-orc-l074-002-cmo-ordem-relatorio-excecao",
+      "correctAnswer": "C",
+      "statement": "Na Comissão Mista de Orçamento, o regimento coloca, como regra, a votação do relatório do Comitê de Admissibilidade de Emendas antes dos relatórios das matérias. Um parlamentar propõe inverter essa ordem em uma reunião específica.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO Plenário da CMO pode deliberar pela inversão dessa ordem.",
+      "explanationAppend": "No caso, a precedência é regra, e o próprio art. 25 admite deliberação em contrário do Plenário da CMO."
+    },
+    {
+      "id": "cam-orc-l027-023-impedimento-tecnico-emenda",
+      "correctAnswer": "C",
+      "statement": "Uma emenda individual impositiva incluiu programação na LOA. Durante a execução, o órgão responsável demonstrou impedimento de ordem técnica para realizar a despesa conforme prevista.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA execução obrigatória da programação decorrente de emenda individual não impede o reconhecimento desse impedimento técnico, nas condições constitucionais aplicáveis.",
+      "explanationAppend": "No caso, a garantia de execução das emendas individuais não é absoluta: o art. 166, § 13, ressalva os impedimentos de ordem técnica."
+    }
+  ]
+}

@@ -1408,9 +1408,11 @@
     "format": "CE",
     "origin": "inedita",
     "estimatedDifficulty": "dificil",
-    "statement": "O critério de menor preço elimina a obrigação de observar requisitos mínimos de qualidade previstos no edital.",
+    "statement": "Em uma licitação cujo edital adotou o critério de julgamento de menor preço e fixou requisitos mínimos de qualidade do objeto, a comissão classificou em primeiro lugar a proposta mais barata, que não atendia a uma especificação mínima de qualidade prevista no edital.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA classificação está correta, pois o critério de menor preço elimina a obrigação de observar os requisitos mínimos de qualidade previstos no edital.",
     "correctAnswer": "E",
-    "explanation": "O julgamento considera as exigências de qualidade e as condições estabelecidas no edital.",
-    "sourceNote": "Questão original associada ao capítulo 27 do catálogo editorial."
+    "explanation": "O julgamento considera as exigências de qualidade e as condições estabelecidas no edital. No caso, a proposta mais barata deveria ser desclassificada por não atender ao edital, e só entre as propostas que o atendem vale o menor preço.",
+    "sourceNote": "Questão original associada ao capítulo 27 do catálogo editorial.",
+    "enunciadoAnterior": "O critério de menor preço elimina a obrigação de observar requisitos mínimos de qualidade previstos no edital.",
+    "revisadoEm": "2026-11-29"
   }
 ]

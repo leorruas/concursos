@@ -1,0 +1,299 @@
+[
+  {
+    "id": "cam-nov29e-backup-01",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / backup",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e4f1e43ef81ff76b",
+    "section": "3. Dinâmica de restauração na prática (cenário de prova)",
+    "theoryRefs": [
+      "article:art-e4f1e43ef81ff76b#3. Dinâmica de restauração na prática (cenário de prova)"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/13 - backup estrategias tipos restauracao e diferenca de sincronizacao.md",
+      "section": "3. Dinâmica de restauração na prática (cenário de prova)"
+    },
+    "conceptId": "backup-restauracao-incremental",
+    "mechanism": "completo-mais-todos-os-incrementais",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um órgão público adota a seguinte rotina: backup completo aos domingos e backups incrementais de segunda a sexta-feira, à noite. Na quinta-feira de manhã, antes do backup do dia, uma falha de disco destruiu os dados do servidor de arquivos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara restaurar os dados ao estado da noite de quarta-feira, o órgão precisará do backup completo de domingo e dos incrementais de segunda, terça e quarta-feira, aplicados em sequência.",
+    "correctAnswer": "C",
+    "explanation": "O backup incremental copia só o que mudou desde o último backup de qualquer tipo, e desmarca o atributo de arquivo. Por isso a restauração no modelo clássico exige o completo mais todos os incrementais, em ordem. Se a rotina usasse diferenciais, bastariam o completo e o último diferencial.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29e-backup"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29e-backup-02",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / backup",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e4f1e43ef81ff76b",
+    "section": "3. Dinâmica de restauração na prática (cenário de prova)",
+    "theoryRefs": [
+      "article:art-e4f1e43ef81ff76b#3. Dinâmica de restauração na prática (cenário de prova)"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/13 - backup estrategias tipos restauracao e diferenca de sincronizacao.md",
+      "section": "3. Dinâmica de restauração na prática (cenário de prova)"
+    },
+    "conceptId": "backup-incremental-cadeia-quebrada",
+    "mechanism": "perda-de-um-incremental-inutiliza-os-seguintes",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um órgão público adota a seguinte rotina: backup completo aos domingos e backups incrementais de segunda a sexta-feira, à noite. Na quinta-feira de manhã, antes do backup do dia, uma falha de disco destruiu os dados do servidor de arquivos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nMesmo que o incremental de terça-feira esteja corrompido, será possível restaurar integralmente o estado de quarta-feira usando o completo de domingo e o incremental de quarta-feira.",
+    "correctAnswer": "E",
+    "explanation": "No esquema incremental, cada cópia depende da anterior: se um incremental da cadeia se perde, os posteriores ficam inutilizáveis para a restauração completa, pois as alterações de terça não estão no incremental de quarta. A afirmação ignora a dependência em cadeia. Se o diferencial fosse o tipo usado, a perda de um intermediário não impediria a restauração.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29e-backup"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29e-backup-03",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / backup",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e4f1e43ef81ff76b",
+    "section": "3. Dinâmica de restauração na prática (cenário de prova)",
+    "theoryRefs": [
+      "article:art-e4f1e43ef81ff76b#3. Dinâmica de restauração na prática (cenário de prova)"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/13 - backup estrategias tipos restauracao e diferenca de sincronizacao.md",
+      "section": "3. Dinâmica de restauração na prática (cenário de prova)"
+    },
+    "conceptId": "backup-diferencial-restauracao",
+    "mechanism": "completo-mais-ultimo-diferencial",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um órgão público adota a seguinte rotina: backup completo aos domingos e backups incrementais de segunda a sexta-feira, à noite. Na quinta-feira de manhã, antes do backup do dia, uma falha de disco destruiu os dados do servidor de arquivos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe, em vez de incrementais, o órgão fizesse backups diferenciais de segunda a quarta-feira, a restauração exigiria o completo de domingo e todos os diferenciais da semana.",
+    "correctAnswer": "E",
+    "explanation": "O diferencial copia tudo o que mudou desde o último backup completo e não desmarca o atributo. Assim, cada diferencial já contém os anteriores, e a restauração clássica usa o completo e apenas o diferencial mais recente íntegro. Exigir todos os diferenciais é a regra do incremental, não do diferencial.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29e-backup"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29e-backup-04",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / backup",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e4f1e43ef81ff76b",
+    "section": "5. Diferença crítica: Backup $\\times$ Sincronização em nuvem",
+    "theoryRefs": [
+      "article:art-e4f1e43ef81ff76b#5. Diferença crítica: Backup $\\times$ Sincronização em nuvem"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/13 - backup estrategias tipos restauracao e diferenca de sincronizacao.md",
+      "section": "5. Diferença crítica: Backup $\\times$ Sincronização em nuvem"
+    },
+    "conceptId": "backup-versus-sincronizacao",
+    "mechanism": "sincronizacao-nao-e-backup",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um órgão público adota a seguinte rotina: backup completo aos domingos e backups incrementais de segunda a sexta-feira, à noite. Na quinta-feira de manhã, antes do backup do dia, uma falha de disco destruiu os dados do servidor de arquivos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe os arquivos do servidor estivessem sincronizados com a nuvem, a sincronização cumpriria a função de backup e impediria que a perda ou a cifração por ransomware se propagasse aos arquivos na nuvem.",
+    "correctAnswer": "E",
+    "explanation": "Sincronização procura manter os mesmos arquivos atualizados em vários dispositivos, e uma exclusão ou cifração pode propagar-se a todos eles. Backup guarda pontos de recuperação independentes das alterações correntes. Lixeira e histórico de versões podem ajudar, mas não substituem uma estratégia de backup com retenção e restauração testada.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29e-backup"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29e-backup-05",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / backup",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-e4f1e43ef81ff76b",
+    "section": "4. Estratégia de segurança: a regra 3-2-1 de backup",
+    "theoryRefs": [
+      "article:art-e4f1e43ef81ff76b#4. Estratégia de segurança: a regra 3-2-1 de backup"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/13 - backup estrategias tipos restauracao e diferenca de sincronizacao.md",
+      "section": "4. Estratégia de segurança: a regra 3-2-1 de backup"
+    },
+    "conceptId": "backup-regra-3-2-1",
+    "mechanism": "tres-copias-duas-midias-uma-fora",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Um órgão público adota a seguinte rotina: backup completo aos domingos e backups incrementais de segunda a sexta-feira, à noite. Na quinta-feira de manhã, antes do backup do dia, uma falha de disco destruiu os dados do servidor de arquivos.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe o órgão mantiver apenas os dados de produção e uma única cópia em um dispositivo de armazenamento em rede na mesma sala, ambos em disco, o arranjo não atenderá à regra 3-2-1.",
+    "correctAnswer": "C",
+    "explanation": "A regra 3-2-1 pede ao menos três cópias (produção mais duas de backup), em duas mídias ou tecnologias diferentes, com uma cópia fora do local. O arranjo tem só duas cópias, na mesma tecnologia e no mesmo local, e nenhuma protege contra um incêndio na sala. Se houvesse uma terceira cópia em fita ou na nuvem, em outro local, o requisito seria atendido.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29e-backup"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29e-phishing-01",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / ferramentas digitais, segurança da informação e análise de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2f178d9576d10289",
+    "section": "1.1 Variantes cruciais cobradas em concurso",
+    "theoryRefs": [
+      "article:art-2f178d9576d10289#1.1 Variantes cruciais cobradas em concurso"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/16 - phishing pharming e engenharia social tecnicas e contramedidas.md",
+      "section": "1.1 Variantes cruciais cobradas em concurso"
+    },
+    "conceptId": "phishing-whaling",
+    "mechanism": "spear-phishing-contra-o-topo",
+    "estimatedDifficulty": "media",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Na Câmara dos Deputados, o diretor-geral recebeu um e-mail que citava corretamente o número de um processo interno e o nome do secretário-geral, solicitando que ele confirmasse suas credenciais em uma página indicada. Em outro episódio, um servidor digitou corretamente o endereço oficial do órgão no navegador, mas foi levado a uma página idêntica, porém falsa, pois o arquivo hosts de seu computador havia sido alterado por um malware.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO e-mail enviado ao diretor-geral, personalizado com dados reais e direcionado a um integrante do topo da hierarquia, caracteriza whaling, subespécie de spear phishing.",
+    "correctAnswer": "C",
+    "explanation": "Spear phishing é o ataque customizado para uma pessoa ou grupo específico, com coleta prévia de informações. Whaling é a modalidade voltada exclusivamente ao topo da hierarquia institucional. O e-mail cita processo e nome reais e mira o diretor-geral. Se fosse uma mensagem genérica enviada a milhões, seria o phishing clássico.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29e-phishing"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29e-phishing-02",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / ferramentas digitais, segurança da informação e análise de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2f178d9576d10289",
+    "section": "2. Pharming: o redirecionamento por alteração da resolução ou do destino",
+    "theoryRefs": [
+      "article:art-2f178d9576d10289#2. Pharming: o redirecionamento por alteração da resolução ou do destino"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/16 - phishing pharming e engenharia social tecnicas e contramedidas.md",
+      "section": "2. Pharming: o redirecionamento por alteração da resolução ou do destino"
+    },
+    "conceptId": "pharming-versus-phishing",
+    "mechanism": "usuario-digita-url-correta",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Na Câmara dos Deputados, o diretor-geral recebeu um e-mail que citava corretamente o número de um processo interno e o nome do secretário-geral, solicitando que ele confirmasse suas credenciais em uma página indicada. Em outro episódio, um servidor digitou corretamente o endereço oficial do órgão no navegador, mas foi levado a uma página idêntica, porém falsa, pois o arquivo hosts de seu computador havia sido alterado por um malware.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO desvio do servidor para a página falsa, mesmo digitando o endereço correto, caracteriza phishing, pois depende de a vítima ter sido induzida por mensagem fraudulenta a clicar em um link.",
+    "correctAnswer": "E",
+    "explanation": "No pharming, o usuário digita a URL oficial correta e é desviado por manipulação da resolução de nomes ou do destino, como o arquivo hosts, o DNS ou o roteador. O phishing se apoia na indução da vítima por mensagem ou contato. O servidor não clicou em link falso. Se ele tivesse clicado em um link de e-mail para uma URL adulterada, seria phishing.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29e-phishing"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29e-phishing-03",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / ferramentas digitais, segurança da informação e análise de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2f178d9576d10289",
+    "section": "2.2 Phishing e pharming: comparação por mecanismo, não por alcance",
+    "theoryRefs": [
+      "article:art-2f178d9576d10289#2.2 Phishing e pharming: comparação por mecanismo, não por alcance"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/16 - phishing pharming e engenharia social tecnicas e contramedidas.md",
+      "section": "2.2 Phishing e pharming: comparação por mecanismo, não por alcance"
+    },
+    "conceptId": "pharming-deteccao-certificado",
+    "mechanism": "https-pode-denunciar-o-desvio",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Na Câmara dos Deputados, o diretor-geral recebeu um e-mail que citava corretamente o número de um processo interno e o nome do secretário-geral, solicitando que ele confirmasse suas credenciais em uma página indicada. Em outro episódio, um servidor digitou corretamente o endereço oficial do órgão no navegador, mas foi levado a uma página idêntica, porém falsa, pois o arquivo hosts de seu computador havia sido alterado por um malware.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo segundo episódio, mesmo com a URL correta, a verificação do certificado HTTPS da página poderia permitir ao servidor perceber o desvio.",
+    "correctAnswer": "C",
+    "explanation": "No pharming, a URL exibida pode permanecer legítima, mas a página falsa dificilmente apresenta um certificado válido para o domínio oficial; a validação de HTTPS e do certificado pode denunciar o desvio, embora dependa da integridade do cliente e da cadeia de confiança. Se o invasor tivesse um certificado válido para o domínio, o alerta não ocorreria.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29e-phishing"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  },
+  {
+    "id": "cam-nov29e-phishing-04",
+    "concursoId": "camara-2026",
+    "subjectId": "informatica",
+    "unitId": "tecnologia-e-dados",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Tecnologia da Informação e Dados / ferramentas digitais, segurança da informação e análise de dados",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-2f178d9576d10289",
+    "section": "2.1 Mecanismos de execução do Pharming",
+    "theoryRefs": [
+      "article:art-2f178d9576d10289#2.1 Mecanismos de execução do Pharming"
+    ],
+    "source": {
+      "path": "3 - Materias/Informatica/16 - phishing pharming e engenharia social tecnicas e contramedidas.md",
+      "section": "2.1 Mecanismos de execução do Pharming"
+    },
+    "conceptId": "pharming-hosts-alcance-local",
+    "mechanism": "alteracao-do-hosts-afeta-a-maquina",
+    "estimatedDifficulty": "dificil",
+    "questionType": "aplicacao",
+    "cognitiveOperation": "aplicação",
+    "statement": "Na Câmara dos Deputados, o diretor-geral recebeu um e-mail que citava corretamente o número de um processo interno e o nome do secretário-geral, solicitando que ele confirmasse suas credenciais em uma página indicada. Em outro episódio, um servidor digitou corretamente o endereço oficial do órgão no navegador, mas foi levado a uma página idêntica, porém falsa, pois o arquivo hosts de seu computador havia sido alterado por um malware.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA alteração do arquivo hosts no computador do servidor compromete necessariamente todos os usuários que consultam o servidor DNS do órgão.",
+    "correctAnswer": "E",
+    "explanation": "O arquivo hosts é local: sua alteração desvia o acesso apenas naquela máquina. Afetar todos os usuários de um resolvedor exige comprometer o servidor DNS, como no envenenamento de cache. A afirmação confunde o alcance de dois mecanismos de pharming. Se o invasor tivesse envenenado o cache do DNS do órgão, usuários desse resolvedor poderiam ser atingidos.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29e-phishing"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+  }
+]

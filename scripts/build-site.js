@@ -719,7 +719,7 @@ console.log(`✓ ${orcamentoDificeis.length} questões difíceis de Orçamento i
 
 // Lotes autorais genéricos: todo arquivo data/lotes-questoes/*.json entra no banco de treino após validação.
 // Regra: pedido de questões => lote nesta pasta (ver "Regras que nunca mudam.md").
-const nomesMateriasLotes={'direito-constitucional':'Direito Constitucional','orcamento-publico':'Orçamento Público','etica-publica':'Ética Pública','direito-administrativo':'Direito Administrativo','comunicacao':'Comunicação Social'};
+const nomesMateriasLotes={'direito-constitucional':'Direito Constitucional','orcamento-publico':'Orçamento Público','etica-publica':'Ética Pública','direito-administrativo':'Direito Administrativo','comunicacao':'Comunicação Social','informatica':'Tecnologia da Informação e Dados'};
 const dirLotes=path.join(rootDir,'data/lotes-questoes');
 let totalLotes=0;
 for(const arq of (fs.existsSync(dirLotes)?fs.readdirSync(dirLotes).filter(f=>f.endsWith('.json')).sort():[])){
@@ -732,12 +732,12 @@ for(const arq of (fs.existsSync(dirLotes)?fs.readdirSync(dirLotes).filter(f=>f.e
   const sourcePath=arquivosPublicosPorId.get(q.articleId);
   const sectionExists=conteudosPorPath.get(sourcePath)?.split(/\r?\n/).some(linha=>linha.replace(/^#{1,6} /,'')===q.section);
   if(!required.every(k=>typeof q[k]==='string'&&q[k].trim())||q.concursoId!=='camara-2026'||q.format!=='CE'||q.origin!=='inedita'||
-    !['C','E'].includes(q.correctAnswer)||!officialEditalCode||!sectionExists||!nomesUnidades[q.unitId]||
+    !['C','E'].includes(q.correctAnswer)||!(officialEditalCode||reviewedReferences.has(referenceKey(q.unitId,q.editalRef)))||!sectionExists||!nomesUnidades[q.unitId]||
     !Array.isArray(q.theoryRefs)||!q.theoryRefs.includes('article:'+q.articleId+'#'+q.section)||
     q.statement.length<180||q.explanation.length<180||idsAntes.has(q.id)||reservedQuestionIds.has(q.id))
     throw Error('Questão de lote inválida ('+arq+'): '+q.id);
   const campos=['id','concursoId','subjectId','unitId','examPart','editalRef','articleId','section','theoryRefs','conceptId','mechanism','format','origin','estimatedDifficulty','questionType','cognitiveOperation','statement','correctAnswer','explanation'];
-  questoesPublicas.push({...Object.fromEntries(campos.map(k=>[k,q[k]])),subjectName:q.subjectName||nomesMateriasLotes[q.subjectId]||materiasQuestoes[q.subjectId],unitName:nomesUnidades[q.unitId],officialEditalCode});
+  questoesPublicas.push({...Object.fromEntries(campos.map(k=>[k,q[k]])),subjectName:q.subjectName||nomesMateriasLotes[q.subjectId]||materiasQuestoes[q.subjectId],unitName:nomesUnidades[q.unitId],officialEditalCode:officialEditalCode??null});
   totalLotes++;
  }
 }

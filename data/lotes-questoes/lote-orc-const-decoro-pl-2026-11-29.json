@@ -189,7 +189,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O deputado federal Ricardo ofendeu gravemente uma colega durante reunião de comissão, e o presidente do colegiado lhe aplicou censura verbal. Meses depois, em nova reunião de comissão, Ricardo reincidiu em conduta punível com censura verbal. O presidente da comissão solicitou a aplicação de censura escrita, e a Mesa da Câmara dos Deputados, depois de assegurar a defesa, aplicou-a.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA censura escrita por reincidência poderia ter sido aplicada pelo próprio presidente da comissão, que a solicitou, dispensada a atuação da Mesa da Câmara dos Deputados e a defesa do deputado.",
+    "statement": "O deputado federal Ricardo ofendeu gravemente uma colega durante reunião de comissão, e o presidente do colegiado lhe aplicou censura verbal. Meses depois, em nova reunião de comissão, Ricardo reincidiu em conduta punível com censura verbal. O presidente da comissão solicitou a aplicação de censura escrita, e a Mesa da Câmara dos Deputados, depois de assegurar a defesa, aplicou-a.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA censura escrita por reincidência poderia ter sido aplicada pelo presidente da comissão, que a solicitou, sem atuação da Mesa da Câmara dos Deputados e sem defesa prévia do deputado.",
     "correctAnswer": "E",
     "explanation": "A reincidência em hipótese de censura verbal pode fundamentar censura escrita, mas por solicitação do presidente da Câmara ou da comissão: quem solicita não decide. A censura escrita é aplicada pela Mesa, com defesa em 5 dias úteis e recurso ao Plenário da Câmara em 2 dias úteis (art. 12). Alteração que mudaria o gabarito: dizer que o presidente solicita e a Mesa aplica.",
     "calibration": {
@@ -325,7 +325,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O Conselho de Ética e Decoro Parlamentar concluiu pela procedência de representação contra o deputado Paulo e propôs ao Plenário da Câmara dos Deputados a suspensão do exercício do seu mandato por noventa dias. O processo seguiu o rito do art. 14 do Código de Ética.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara aprovar a suspensão do exercício do mandato, bastaria a maioria simples dos deputados presentes, em votação secreta, depois de concluída a instrução no Conselho de Ética.",
+    "statement": "O Conselho de Ética e Decoro Parlamentar concluiu pela procedência de representação contra o deputado Paulo e propôs ao Plenário da Câmara dos Deputados a suspensão do exercício do seu mandato por noventa dias. O processo seguiu o rito do art. 14 do Código de Ética.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nConcluída a instrução no Conselho de Ética, a suspensão do exercício do mandato seria aprovada pelo Plenário por maioria simples dos deputados presentes, em votação secreta.",
     "correctAnswer": "E",
     "explanation": "A decisão do Plenário sobre suspensão do exercício do mandato exige maioria absoluta dos membros (257 votos), em votação ostensiva (art. 14). Maioria simples e voto secreto estão ambos errados. Confusão provável: tratar a sanção como deliberação ordinária.",
     "calibration": {
@@ -460,7 +460,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "A Lei Orçamentária Anual (LOA) da União para o exercício corrente fixou R$ 300 mil para a ação A, cuja execução exige agora R$ 400 mil. Para a ação B, planejável desde o início do ano, mas esquecida na proposta orçamentária, não há dotação específica. Surgiu, ainda, uma despesa imprevisível e urgente decorrente de calamidade pública.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara a ação B, por não haver dotação específica e a despesa ter sido apenas omitida na proposta orçamentária, embora previsível, o crédito adequado é o extraordinário.",
+    "statement": "A Lei Orçamentária Anual (LOA) da União para o exercício corrente fixou R$ 300 mil para a ação A, cuja execução exige agora R$ 400 mil. Para a ação B, planejável desde o início do ano, mas esquecida na proposta orçamentária, não há dotação específica. Surgiu, ainda, uma despesa imprevisível e urgente decorrente de calamidade pública.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nPara a ação B, que não tem dotação específica e cuja despesa, embora previsível, foi omitida na proposta orçamentária, o crédito adequado é o extraordinário.",
     "correctAnswer": "E",
     "explanation": "A ausência de dotação não prova imprevisibilidade e urgência. Despesa previsível e simplesmente esquecida exige crédito especial. O extraordinário é restrito a despesa imprevisível e urgente, como guerra, comoção interna ou calamidade pública (art. 167, § 3º), o que descreve a despesa da calamidade, não a ação B.",
     "calibration": {
@@ -629,7 +629,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "A União autorizou em outubro um crédito especial, do qual sobrou saldo ao fim do exercício. Havia também um crédito suplementar autorizado em novembro, igualmente com saldo, e um crédito especial autorizado em maio, com saldo remanescente. O Poder Executivo encaminhou ao Congresso Nacional um projeto de lei (PLN) para abrir outro crédito especial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO saldo do crédito especial autorizado em maio também poderia ser reaberto no exercício seguinte, pois a reabertura depende apenas de ele ser especial.",
+    "statement": "A União autorizou em outubro um crédito especial, do qual sobrou saldo ao fim do exercício. Havia também um crédito suplementar autorizado em novembro, igualmente com saldo, e um crédito especial autorizado em maio, com saldo remanescente. O Poder Executivo encaminhou ao Congresso Nacional um projeto de lei (PLN) para abrir outro crédito especial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nMesmo autorizado em maio, o crédito especial teria seu saldo reaberto no exercício seguinte, nos limites do saldo.",
     "correctAnswer": "E",
     "explanation": "Ser especial não basta: o ato de autorização deve ter sido promulgado nos últimos quatro meses do exercício. Maio está fora da janela, então o saldo não pode ser reaberto. É preciso unir espécie (especial ou extraordinário) e momento (últimos quatro meses).",
     "calibration": {
@@ -637,7 +637,8 @@
       "caseId": "cam-nov29-reabertura"
     },
     "reviewStatus": "revisada-ia-aguarda-conferencia-humana",
-    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino."
+    "reviewEvidence": "Redigida por IA em 29/11/2026 a partir da teoria do repositório; não é revisão independente. Conferir antes do treino.",
+    "enunciadoAnterior": "O saldo do crédito especial autorizado em maio também poderia ser reaberto no exercício seguinte, pois a reabertura depende apenas de ele ser especial."
   },
   {
     "id": "cam-nov29-reabertura-04",

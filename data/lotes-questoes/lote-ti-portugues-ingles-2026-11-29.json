@@ -128,7 +128,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Texto:\nO presidente da comissão, atendendo a requerimento das lideranças, convocou sessão extraordinária. Compareceram à audiência pública os ministros de Estado. A Mesa Diretora informou aos líderes que a pauta estava trancada.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA retirada apenas da vírgula posterior a “lideranças”, mantida a vírgula anterior a “atendendo”, preservaria a correção do primeiro período, já que o termo intercalado continuaria isolado.",
+    "statement": "Texto:\nO presidente da comissão, atendendo a requerimento das lideranças, convocou sessão extraordinária. Compareceram à audiência pública os ministros de Estado. A Mesa Diretora informou aos líderes que a pauta estava trancada.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA retirada apenas da vírgula posterior a “lideranças”, mantida a anterior a “atendendo”, preservaria a correção do primeiro período, com o termo intercalado ainda isolado por vírgula.",
     "correctAnswer": "E",
     "explanation": "O termo intercalado entre sujeito e verbo exige as duas vírgulas, que o isolam. Retirar só a segunda deixa uma vírgula separando o sujeito do verbo, erro que a Cebraspe cobra. Retirar as duas simultaneamente, ao contrário, geraria um período correto, ainda que sem o isolamento.",
     "calibration": {
@@ -265,7 +265,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Text:\nThe committee is reviewing the bill. The Presidency granted the rapporteur an extension. The ethical allegations were dealt with by the committee.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA frase “The ethical allegations were dealt by the committee” é uma passiva correta de “The committee dealt with the ethical allegations”, pois a preposição se perde na passiva.",
+    "statement": "Text:\nThe committee is reviewing the bill. The Presidency granted the rapporteur an extension. The ethical allegations were dealt with by the committee.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA frase “The ethical allegations were dealt by the committee” é uma passiva correta de “The committee dealt with the ethical allegations”, com a supressão da preposição final.",
     "correctAnswer": "E",
     "explanation": "Na passiva preposicionada, a preposição fica logo depois do particípio: were dealt with by the committee. Suprimir o with torna a frase agramatical. A banca costuma propor justamente essa supressão.",
     "calibration": {
@@ -273,7 +273,8 @@
       "caseId": "cam-nov29i-voz"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A frase “The ethical allegations were dealt by the committee” é uma passiva correta de “The committee dealt with the ethical allegations”, pois a preposição se perde na passiva."
   },
   {
     "id": "cam-nov29i-malware-01",
@@ -333,7 +334,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em uma rede interna de um órgão público, houve lentidão severa causada por programa que se propagava sozinho pelas conexões de rede, sem arquivo hospedeiro e sem ação dos usuários. Em outro computador, um aplicativo apresentado como utilitário de otimização instalou um backdoor. Em um terceiro incidente, arquivos foram cifrados e exigiu-se resgate, com ameaça de vazar dados antes copiados.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nO aplicativo que se apresentava como utilitário de otimização e instalou o backdoor caracteriza um vírus, pois se propaga infectando outros arquivos do computador e se replica pela rede.",
+    "statement": "Em uma rede interna de um órgão público, houve lentidão severa causada por programa que se propagava sozinho pelas conexões de rede, sem arquivo hospedeiro e sem ação dos usuários. Em outro computador, um aplicativo apresentado como utilitário de otimização instalou um backdoor. Em um terceiro incidente, arquivos foram cifrados e exigiu-se resgate, com ameaça de vazar dados antes copiados.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nO aplicativo apresentado como utilitário de otimização, que instalou o backdoor, caracteriza um vírus, modalidade que se propaga infectando outros arquivos e se replica pela rede.",
     "correctAnswer": "E",
     "explanation": "O aplicativo disfarçado de utilitário legítimo é um cavalo de Troia. O trojan tradicional induz o usuário a instalá-lo, mas não se propaga infectando outros arquivos, como o vírus, nem se replica pela rede, como o worm.",
     "calibration": {
@@ -403,7 +404,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em uma rede interna de um órgão público, houve lentidão severa causada por programa que se propagava sozinho pelas conexões de rede, sem arquivo hospedeiro e sem ação dos usuários. Em outro computador, um aplicativo apresentado como utilitário de otimização instalou um backdoor. Em um terceiro incidente, arquivos foram cifrados e exigiu-se resgate, com ameaça de vazar dados antes copiados.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nDiferentemente do worm que causou a lentidão na rede, o vírus dispensa arquivo hospedeiro para se propagar e não depende da execução de código infectado para ativar-se.",
+    "statement": "Em uma rede interna de um órgão público, houve lentidão severa causada por programa que se propagava sozinho pelas conexões de rede, sem arquivo hospedeiro e sem ação dos usuários. Em outro computador, um aplicativo apresentado como utilitário de otimização instalou um backdoor. Em um terceiro incidente, arquivos foram cifrados e exigiu-se resgate, com ameaça de vazar dados antes copiados.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nDiferentemente do worm que causou a lentidão na rede, o vírus não precisa de arquivo hospedeiro para se propagar e independe da execução do código infectado para ativar-se.",
     "correctAnswer": "E",
     "explanation": "O vírus insere cópias de si em outros programas ou arquivos e precisa de um hospedeiro e da execução do código infectado. É o worm que dispensa hospedeiro. A afirmação inverte a distinção entre os dois.",
     "calibration": {

@@ -88,7 +88,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em 10 de fevereiro, fora de período de recesso, o Presidente da República editou e publicou medida provisória que reestrutura uma carreira do serviço público. A medida foi encaminhada ao Congresso Nacional, e a comissão mista foi instalada. Passados 45 dias da publicação, nem a Câmara dos Deputados nem o Senado Federal haviam concluído a votação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe as duas Casas aprovarem a medida provisória sem qualquer alteração, a lei de conversão ainda dependerá de sanção ou veto do Presidente da República.",
+    "statement": "Em 10 de fevereiro, fora de período de recesso, o Presidente da República editou e publicou medida provisória que reestrutura uma carreira do serviço público. A medida foi encaminhada ao Congresso Nacional, e a comissão mista foi instalada. Passados 45 dias da publicação, nem a Câmara dos Deputados nem o Senado Federal haviam concluído a votação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAprovada a medida provisória pelas duas Casas sem alterações no texto, a lei de conversão será encaminhada à sanção ou ao veto do Presidente da República.",
     "correctAnswer": "E",
     "explanation": "Quando a MP é aprovada sem alteração, é convertida em lei e promulgada pelo Presidente da Mesa do Congresso Nacional, sem sanção nem veto. Só se há alteração de texto o Congresso aprova um projeto de lei de conversão (PLV), que vai à sanção ou veto do Presidente da República. A afirmação aplica ao texto idêntico a regra do texto alterado. Se o Senado tivesse modificado a proposta, a conclusão mudaria.",
     "calibration": {
@@ -96,7 +96,8 @@
       "caseId": "cam-nov29b-mp"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Se as duas Casas aprovarem a medida provisória sem qualquer alteração, a lei de conversão ainda dependerá de sanção ou veto do Presidente da República."
   },
   {
     "id": "cam-nov29b-mp-04",
@@ -187,7 +188,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Uma comissão parlamentar de inquérito da Câmara dos Deputados foi criada com o apoio de um terço dos membros, para apurar fato determinado e por prazo certo. O colegiado investiga o desvio de recursos de um contrato público e pretende alcançar dados de uma empresa contratada e de seu sócio, convocado a depor na condição de investigado, o qual não compareceu à reunião para a qual foi regularmente intimado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO presidente da comissão, por decisão própria e devidamente fundamentada, pode determinar a quebra do sigilo bancário da empresa contratada, sem necessidade de votação pelo colegiado.",
+    "statement": "Uma comissão parlamentar de inquérito da Câmara dos Deputados foi criada com o apoio de um terço dos membros, para apurar fato determinado e por prazo certo. O colegiado investiga o desvio de recursos de um contrato público e pretende alcançar dados de uma empresa contratada e de seu sócio, convocado a depor na condição de investigado, o qual não compareceu à reunião para a qual foi regularmente intimado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO presidente da comissão pode determinar, por decisão própria e fundamentada, a quebra do sigilo bancário da empresa contratada, cabendo ao colegiado apenas referendá-la depois.",
     "correctAnswer": "E",
     "explanation": "A quebra de sigilo bancário, fiscal ou de registros telefônicos pela CPI exige deliberação do colegiado, por maioria dos membros, em sessão formal, com fundamentação concreta ligada ao fato determinado. É nula a quebra determinada monocraticamente pelo presidente ou pelo relator, ainda que bem fundamentada. Variação: se o requerimento fosse aprovado pela maioria dos membros, com pertinência ao fato investigado, a quebra seria válida.",
     "calibration": {
@@ -195,7 +196,8 @@
       "caseId": "cam-nov29b-cpi"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "O presidente da comissão, por decisão própria e devidamente fundamentada, pode determinar a quebra do sigilo bancário da empresa contratada, sem necessidade de votação pelo colegiado."
   },
   {
     "id": "cam-nov29b-cpi-02",
@@ -321,7 +323,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O Presidente da República encaminhou ao Congresso Nacional o projeto da lei orçamentária anual. Na Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), um deputado apresentou emenda para acrescentar R$ 2 milhões a uma ação de infraestrutura, indicando como fonte o cancelamento de dotações de pessoal e encargos sociais. Posteriormente, a CMO iniciou a votação da parte da despesa que contém essa ação, e o Presidente enviou mensagem propondo modificar justamente essa mesma parte, sob o argumento de que o Plenário do Congresso ainda não havia apreciado o projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA emenda atende ao requisito de indicação de recursos, pois a anulação de dotações é fonte admitida, mesmo quando recai sobre pessoal e encargos sociais.",
+    "statement": "O Presidente da República encaminhou ao Congresso Nacional o projeto da lei orçamentária anual. Na Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), um deputado apresentou emenda para acrescentar R$ 2 milhões a uma ação de infraestrutura, indicando como fonte o cancelamento de dotações de pessoal e encargos sociais. Posteriormente, a CMO iniciou a votação da parte da despesa que contém essa ação, e o Presidente enviou mensagem propondo modificar justamente essa mesma parte, sob o argumento de que o Plenário do Congresso ainda não havia apreciado o projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA indicação, como fonte da emenda, da anulação de dotações de pessoal e encargos sociais atende ao requisito constitucional de indicação de recursos para a alteração de despesa.",
     "correctAnswer": "E",
     "explanation": "A emenda ao projeto da LOA exige compatibilidade com o PPA e a LDO e indicação dos recursos necessários, admitidos os provenientes de anulação de despesa, mas com exclusões constitucionais: dotações para pessoal e encargos, serviço da dívida e transferências tributárias constitucionais (CF, art. 166, § 3º, II). A fonte escolhida está entre as excluídas. Se a anulação recaísse sobre outra despesa, não excluída, a fonte seria admissível.",
     "calibration": {
@@ -329,7 +331,8 @@
       "caseId": "cam-nov29b-orc"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A emenda atende ao requisito de indicação de recursos, pois a anulação de dotações é fonte admitida, mesmo quando recai sobre pessoal e encargos sociais."
   },
   {
     "id": "cam-nov29b-orc-02",
@@ -420,7 +423,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O Presidente da República encaminhou ao Congresso Nacional o projeto da lei orçamentária anual. Na Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), um deputado apresentou emenda para acrescentar R$ 2 milhões a uma ação de infraestrutura, indicando como fonte o cancelamento de dotações de pessoal e encargos sociais. Posteriormente, a CMO iniciou a votação da parte da despesa que contém essa ação, e o Presidente enviou mensagem propondo modificar justamente essa mesma parte, sob o argumento de que o Plenário do Congresso ainda não havia apreciado o projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe um veto deixasse recursos sem a despesa correspondente, o Poder Executivo poderia usá-los livremente para suplementar outra ação, independentemente de nova autorização legislativa.",
+    "statement": "O Presidente da República encaminhou ao Congresso Nacional o projeto da lei orçamentária anual. Na Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), um deputado apresentou emenda para acrescentar R$ 2 milhões a uma ação de infraestrutura, indicando como fonte o cancelamento de dotações de pessoal e encargos sociais. Posteriormente, a CMO iniciou a votação da parte da despesa que contém essa ação, e o Presidente enviou mensagem propondo modificar justamente essa mesma parte, sob o argumento de que o Plenário do Congresso ainda não havia apreciado o projeto.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nSe um veto deixasse recursos sem a despesa correspondente, o Poder Executivo poderia usá-los para suplementar outra ação, bastando decreto, sem nova lei autorizativa.",
     "correctAnswer": "E",
     "explanation": "Recursos que ficam sem despesa em razão de veto, alteração aprovada ou rejeição podem financiar créditos suplementares ou especiais, mas só com autorização legislativa prévia e específica (CF, art. 166, § 8º): prévia, anterior à abertura, e específica, dirigida à operação. O veto não confere liberdade geral para gastar. Se houvesse a lei autorizativa, o uso seria possível.",
     "calibration": {
@@ -428,7 +431,8 @@
       "caseId": "cam-nov29b-orc"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Se um veto deixasse recursos sem a despesa correspondente, o Poder Executivo poderia usá-los livremente para suplementar outra ação, independentemente de nova autorização legislativa."
   },
   {
     "id": "cam-nov29b-orc-05",

@@ -126,7 +126,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nEm “passou a analisar os vetos”, seria correto empregar o acento grave em “a”, pois a preposição se funde com o artigo exigido por “passar”.",
+    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nEm “passou a analisar os vetos pendentes”, a ocorrência da preposição “a” diante do verbo no infinitivo admite o emprego do acento grave, assim como se admite diante de substantivo feminino determinado.",
     "correctAnswer": "E",
     "explanation": "Antes de verbo no infinitivo não existe artigo, restando apenas a preposição a, e por isso jamais ocorre crase (“passou a analisar”). A afirmação supõe um artigo diante de verbo. Se o termo seguinte fosse substantivo feminino determinado, como em “passou à análise”, a crase poderia ocorrer.",
     "calibration": {
@@ -134,7 +134,8 @@
       "caseId": "cam-nov29g-crase"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Em “passou a analisar os vetos”, seria correto empregar o acento grave em “a”, pois a preposição se funde com o artigo exigido por “passar”."
   },
   {
     "id": "cam-nov29g-crase-05",
@@ -160,7 +161,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nEm “refere-se a propostas”, o emprego do acento grave seria obrigatório, pois “propostas” é substantivo feminino e o verbo “referir-se” exige a preposição “a”.",
+    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nEm “refere-se a propostas de anos anteriores”, o verbo “referir-se” exige a preposição “a”, o que torna obrigatório o emprego do acento grave diante de substantivo feminino plural.",
     "correctAnswer": "E",
     "explanation": "Quando o a está no singular e a palavra seguinte está no plural, não há artigo (as), apenas a preposição, com sentido genérico: refere-se a propostas. O gênero feminino não basta para a crase. Se o texto dissesse “às propostas de anos anteriores” (as propostas determinadas), a crase seria cabível.",
     "calibration": {
@@ -195,7 +196,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nA substituição de “às catorze horas” por “as catorze horas”, sem o acento grave, manteria a correção gramatical do trecho, pois a indicação de hora dispensa preposição.",
+    "statement": "Texto:\nA Secretaria-Geral da Mesa encaminhou à comissão o parecer do relator. Os deputados que pediram acesso aos autos receberam as cópias às catorze horas. Na reunião, o presidente fez referência a emenda aprovada na sessão anterior e passou a analisar os vetos pendentes. O relatório refere-se a propostas de anos anteriores.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nO trecho “as catorze horas”, sem o acento grave, seria igualmente correto na indicação de hora exata do recebimento das cópias, sem alterar o sentido do período.",
     "correctAnswer": "E",
     "explanation": "Em “receberam as cópias às catorze horas”, a preposição a (indicando o momento) se funde com o artigo as, o que exige o acento. Sem ele, “as catorze horas” seria artigo sem preposição, o que torna o trecho incorreto.",
     "calibration": {
@@ -369,7 +370,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nSubstituir “Although” por “Whereas” no início do texto manteria o valor concessivo, pois ambos os conectores expressam o mesmo tipo de relação lógica entre as duas orações do período.",
+    "statement": "Text:\nAlthough the committee faced severe political disagreements, the members reached a bipartisan consensus on the budget. The final report, however, was published later than planned, since several amendments had to be reviewed.\n\nCom base no texto apresentado, julgue o item a seguir.\n\nNo início do texto, “Although” e “Whereas” são conectores intercambiáveis, e a substituição de um pelo outro manteria o valor concessivo da relação entre as duas orações.",
     "correctAnswer": "E",
     "explanation": "Whereas expressa oposição simples, que confronta duas realidades paralelas, sem frustração de expectativa. Although expressa concessão: o fato apresentado não impede a conclusão da oração principal. A troca altera a relação lógica, ainda que ambos sugiram algum contraste.",
     "calibration": {

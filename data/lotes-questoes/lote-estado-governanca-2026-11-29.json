@@ -23,7 +23,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "No País X, o presidente, eleito pelo Parlamento para mandato fixo de cinco anos, exerce as chefias de Estado e de governo e nomeia e exonera os ministros. O Parlamento não pode derrubá-lo por voto político de desconfiança, mas pode alterar as propostas do Executivo e fiscalizar os ministros. No País Y, o rei é chefe de Estado, e o primeiro-ministro, chefe de governo, depende da confiança do Parlamento para permanecer no cargo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO País X é parlamentarista, pois o fato de seu presidente ser escolhido pelo Parlamento, e não por voto popular direto, impede a classificação do sistema como presidencialista.",
+    "statement": "No País X, o presidente, eleito pelo Parlamento para mandato fixo de cinco anos, exerce as chefias de Estado e de governo e nomeia e exonera os ministros. O Parlamento não pode derrubá-lo por voto político de desconfiança, mas pode alterar as propostas do Executivo e fiscalizar os ministros. No País Y, o rei é chefe de Estado, e o primeiro-ministro, chefe de governo, depende da confiança do Parlamento para permanecer no cargo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO País X, cujo presidente é escolhido pelo Parlamento e não por voto popular direto, não pode ser classificado como presidencialista, devendo ser enquadrado como parlamentarista.",
     "correctAnswer": "E",
     "explanation": "O que define o presidencialismo é o mandato do chefe do Executivo com duração fixa, independente de voto de confiança parlamentar, e a eleição popular direta não é requisito técnico universal. No País X o presidente é chefe de governo, tem mandato fixo e não pode ser derrubado por desconfiança política, logo o sistema é presidencialista, ainda que a escolha seja indireta. Se o Parlamento pudesse destituí-lo por voto político, o sistema seria parlamentar ou semipresidencial.",
     "calibration": {
@@ -128,7 +128,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "No País X, o presidente, eleito pelo Parlamento para mandato fixo de cinco anos, exerce as chefias de Estado e de governo e nomeia e exonera os ministros. O Parlamento não pode derrubá-lo por voto político de desconfiança, mas pode alterar as propostas do Executivo e fiscalizar os ministros. No País Y, o rei é chefe de Estado, e o primeiro-ministro, chefe de governo, depende da confiança do Parlamento para permanecer no cargo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo País Y, a queda do primeiro-ministro por perda da confiança do Parlamento implica automaticamente a dissolução do Parlamento e a convocação de novas eleições.",
+    "statement": "No País X, o presidente, eleito pelo Parlamento para mandato fixo de cinco anos, exerce as chefias de Estado e de governo e nomeia e exonera os ministros. O Parlamento não pode derrubá-lo por voto político de desconfiança, mas pode alterar as propostas do Executivo e fiscalizar os ministros. No País Y, o rei é chefe de Estado, e o primeiro-ministro, chefe de governo, depende da confiança do Parlamento para permanecer no cargo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nNo País Y, a perda da confiança do Parlamento pelo primeiro-ministro acarreta a dissolução do Parlamento e a convocação de novas eleições gerais.",
     "correctAnswer": "E",
     "explanation": "A sobrevivência do gabinete depende da confiança legislativa, mas a queda do primeiro-ministro não implica dissolução automática do Parlamento: a legislatura pode seguir e o gabinete ser substituído no seu interior. Em outros contextos, a dissolução e a nova eleição podem integrar a solução do impasse. A afirmação trata como automática uma consequência apenas possível.",
     "calibration": {
@@ -136,7 +136,8 @@
       "caseId": "cam-nov29f-sistemas"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "No País Y, a queda do primeiro-ministro por perda da confiança do Parlamento implica automaticamente a dissolução do Parlamento e a convocação de novas eleições."
   },
   {
     "id": "cam-nov29f-governanca-01",
@@ -231,7 +232,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Um órgão federal instituiu comitê de governança. A alta administração definiu como prioridade tornar acessível o portal de serviços, uma equipe técnica organizou os testes e corrigiu a navegação, e indicadores mostraram que parte do público continua excluída, o que levou a direção a redefinir prioridades e a cobrar a correção. O órgão conta com forte apoio parlamentar para aprovar suas políticas, e o comitê discutiu a ordem em que aplicaria as diretrizes do art. 4º do Decreto nº 9.203/2017.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEm razão do forte apoio parlamentar de que dispõe, o órgão fica dispensado de mecanismos de prestação de contas, pois governabilidade e governança têm o mesmo conteúdo.",
+    "statement": "Um órgão federal instituiu comitê de governança. A alta administração definiu como prioridade tornar acessível o portal de serviços, uma equipe técnica organizou os testes e corrigiu a navegação, e indicadores mostraram que parte do público continua excluída, o que levou a direção a redefinir prioridades e a cobrar a correção. O órgão conta com forte apoio parlamentar para aprovar suas políticas, e o comitê discutiu a ordem em que aplicaria as diretrizes do art. 4º do Decreto nº 9.203/2017.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO órgão, que conta com forte apoio parlamentar para aprovar suas políticas, atende aos requisitos de governança do Decreto nº 9.203/2017 e dispensa mecanismos próprios de prestação de contas.",
     "correctAnswer": "E",
     "explanation": "Governabilidade trata das condições políticas para governar, como apoio legislativo e legitimidade; governança trata dos mecanismos para dirigir, monitorar e responsabilizar a organização. Ter sustentação política não substitui a prestação de contas, e as duas noções não se confundem. Se faltasse apoio parlamentar, a governança continuaria exigindo prestação de contas.",
     "calibration": {
@@ -239,7 +240,8 @@
       "caseId": "cam-nov29f-governanca"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Em razão do forte apoio parlamentar de que dispõe, o órgão fica dispensado de mecanismos de prestação de contas, pois governabilidade e governança têm o mesmo conteúdo."
   },
   {
     "id": "cam-nov29f-governanca-04",

@@ -125,7 +125,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "integração",
-    "statement": "O deputado Léo foi alvo de representação por prática de ato atentatório ao decoro parlamentar, apresentada por um cidadão e recebida pela Mesa da Câmara dos Deputados. O Conselho de Ética e Decoro Parlamentar concluiu pela procedência e propôs ao Plenário a suspensão de algumas das prerrogativas regimentais de Léo por quatro meses. Em outro processo, contra o deputado Ivan, discute-se a suspensão do exercício do mandato por cem dias.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo a suspensão proposta contra Léo não atinge o exercício do mandato, ele não poderia recorrer à Comissão de Constituição e Justiça e de Cidadania, pois esse recurso só cabe nas penalidades de suspensão do mandato e de perda do mandato.",
+    "statement": "O deputado Léo foi alvo de representação por prática de ato atentatório ao decoro parlamentar, apresentada por um cidadão e recebida pela Mesa da Câmara dos Deputados. O Conselho de Ética e Decoro Parlamentar concluiu pela procedência e propôs ao Plenário a suspensão de algumas das prerrogativas regimentais de Léo por quatro meses. Em outro processo, contra o deputado Ivan, discute-se a suspensão do exercício do mandato por cem dias.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nLéo, contra quem foi proposta apenas a suspensão de algumas prerrogativas regimentais, não poderia recorrer à Comissão de Constituição e Justiça e de Cidadania, recurso previsto só para a suspensão e a perda do mandato.",
     "correctAnswer": "E",
     "explanation": "O recurso à CCJC, no prazo de cinco dias úteis, com efeito suspensivo e limitado à análise dos vícios apontados, está previsto também para a suspensão de prerrogativas regimentais (art. 13). A afirmação restringe indevidamente o cabimento do recurso.",
     "calibration": {
@@ -133,7 +133,8 @@
       "caseId": "cam-nov29k-decoro"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; contexto longo e integração de dois dispositivos; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; contexto longo e integração de dois dispositivos; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Como a suspensão proposta contra Léo não atinge o exercício do mandato, ele não poderia recorrer à Comissão de Constituição e Justiça e de Cidadania, pois esse recurso só cabe nas penalidades de suspensão do mandato e de perda do mandato."
   },
   {
     "id": "cam-nov29k-decoro-03",
@@ -262,7 +263,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "integração",
-    "statement": "A Lei Orçamentária Anual da União fixou R$ 300 mil para a ação A e autorizou o Poder Executivo a abrir créditos suplementares. Em outubro, o Congresso Nacional aprovou lei que autorizou crédito especial de R$ 5 milhões para uma nova ação B, tendo como fonte o excesso de arrecadação. Até agosto, arrecadaram-se R$ 12 milhões, contra R$ 11 milhões previstos para o período, e R$ 200 mil de créditos extraordinários já haviam sido abertos no exercício. Ao fim do exercício, restaram R$ 2 milhões não utilizados do crédito especial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO órgão poderia reabrir R$ 3 milhões do crédito especial no exercício seguinte, desde que a ação B permanecesse prevista no plano plurianual, pois a previsão no PPA amplia o limite do saldo.",
+    "statement": "A Lei Orçamentária Anual da União fixou R$ 300 mil para a ação A e autorizou o Poder Executivo a abrir créditos suplementares. Em outubro, o Congresso Nacional aprovou lei que autorizou crédito especial de R$ 5 milhões para uma nova ação B, tendo como fonte o excesso de arrecadação. Até agosto, arrecadaram-se R$ 12 milhões, contra R$ 11 milhões previstos para o período, e R$ 200 mil de créditos extraordinários já haviam sido abertos no exercício. Ao fim do exercício, restaram R$ 2 milhões não utilizados do crédito especial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO órgão poderia reabrir R$ 3 milhões do crédito especial no exercício seguinte, desde que a ação B permanecesse prevista no plano plurianual e na lei de diretrizes orçamentárias.",
     "correctAnswer": "E",
     "explanation": "A reabertura de créditos especiais autorizados nos últimos quatro meses só é possível nos limites dos saldos (CF, art. 167, § 2º). O saldo é de R$ 2 milhões, e a previsão no PPA não amplia esse limite. Reabrir R$ 3 milhões ultrapassa o saldo. Com R$ 2 milhões, a reabertura seria possível.",
     "calibration": {
@@ -331,7 +332,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "integração",
-    "statement": "A Lei Orçamentária Anual da União fixou R$ 300 mil para a ação A e autorizou o Poder Executivo a abrir créditos suplementares. Em outubro, o Congresso Nacional aprovou lei que autorizou crédito especial de R$ 5 milhões para uma nova ação B, tendo como fonte o excesso de arrecadação. Até agosto, arrecadaram-se R$ 12 milhões, contra R$ 11 milhões previstos para o período, e R$ 200 mil de créditos extraordinários já haviam sido abertos no exercício. Ao fim do exercício, restaram R$ 2 milhões não utilizados do crédito especial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA autorização para abrir créditos suplementares contida na LOA dispensa lei específica para a abertura do crédito especial da ação B, pois a LOA já contém autorização de créditos adicionais.",
+    "statement": "A Lei Orçamentária Anual da União fixou R$ 300 mil para a ação A e autorizou o Poder Executivo a abrir créditos suplementares. Em outubro, o Congresso Nacional aprovou lei que autorizou crédito especial de R$ 5 milhões para uma nova ação B, tendo como fonte o excesso de arrecadação. Até agosto, arrecadaram-se R$ 12 milhões, contra R$ 11 milhões previstos para o período, e R$ 200 mil de créditos extraordinários já haviam sido abertos no exercício. Ao fim do exercício, restaram R$ 2 milhões não utilizados do crédito especial.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA autorização para abrir créditos suplementares prevista na LOA alcança também a abertura do crédito especial da ação B, dispensada lei específica para essa espécie.",
     "correctAnswer": "E",
     "explanation": "A LOA pode autorizar a abertura de créditos suplementares, exceção ao princípio da exclusividade (CF, art. 165, § 8º), mas essa exceção não alcança créditos especiais, que dependem de lei própria. A afirmação estende uma exceção a outra espécie.",
     "calibration": {
@@ -339,7 +340,8 @@
       "caseId": "cam-nov29k-credito"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; contexto longo e integração de dois dispositivos; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; contexto longo e integração de dois dispositivos; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A autorização para abrir créditos suplementares contida na LOA dispensa lei específica para a abertura do crédito especial da ação B, pois a LOA já contém autorização de créditos adicionais."
   },
   {
     "id": "cam-nov29k-mp-01",
@@ -365,7 +367,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "integração",
-    "statement": "Após forte tempestade que desabrigou milhares de famílias, o Presidente da República editou, na mesma data, duas medidas provisórias: a primeira abriu crédito extraordinário para atender as famílias desabrigadas, e a segunda alterou prazos recursais do Código de Processo Civil, a pretexto de acelerar as decisões sobre indenizações. Ambas foram encaminhadas ao Congresso Nacional.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs duas medidas provisórias são constitucionalmente admissíveis, pois a urgência decorrente da tempestade justifica a edição de ambas, independentemente da matéria tratada em cada uma.",
+    "statement": "Após forte tempestade que desabrigou milhares de famílias, o Presidente da República editou, na mesma data, duas medidas provisórias: a primeira abriu crédito extraordinário para atender as famílias desabrigadas, e a segunda alterou prazos recursais do Código de Processo Civil, a pretexto de acelerar as decisões sobre indenizações. Ambas foram encaminhadas ao Congresso Nacional.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAs duas medidas provisórias editadas após a tempestade são constitucionalmente admissíveis, atendidos os pressupostos de relevância e urgência do art. 62 da Constituição.",
     "correctAnswer": "E",
     "explanation": "A urgência justifica a primeira, de crédito extraordinário (CF, art. 167, § 3º), mas não afasta a vedação de medida provisória sobre direito processual civil (art. 62, § 1º, I, b). A segunda trata de prazos recursais do CPC, matéria excluída. A afirmação trata a urgência como se afastasse a vedação.",
     "calibration": {

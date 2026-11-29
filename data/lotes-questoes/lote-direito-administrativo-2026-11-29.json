@@ -55,7 +55,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em março de 2019, uma chefia de unidade de órgão federal, sem a competência para a decisão, mas em matéria não exclusiva de autoridade determinada, concedeu a uma servidora uma vantagem pecuniária mensal. O primeiro pagamento ocorreu em março de 2019, e a servidora recebeu os valores de boa-fé. Em novembro de 2026, a autoridade competente do órgão pretende anular o ato por vício de competência.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEm hipótese distinta, o simples despacho da autoridade afirmando que a servidora agiu de má-fé, sem prova, bastaria para afastar o prazo decadencial de cinco anos.",
+    "statement": "Em março de 2019, uma chefia de unidade de órgão federal, sem a competência para a decisão, mas em matéria não exclusiva de autoridade determinada, concedeu a uma servidora uma vantagem pecuniária mensal. O primeiro pagamento ocorreu em março de 2019, e a servidora recebeu os valores de boa-fé. Em novembro de 2026, a autoridade competente do órgão pretende anular o ato por vício de competência.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nHavendo despacho da autoridade em que se afirme que a servidora agiu de má-fé, ainda que não produzida prova nesse sentido, afasta-se o prazo decadencial de cinco anos para anular o ato.",
     "correctAnswer": "E",
     "explanation": "A exceção do art. 54 exige má-fé comprovada. A afirmação da autoridade, sem demonstração no processo, não afasta o prazo: a decadência protege o destinatário contra a revisão indefinida de atos favoráveis. A confusão provável é tratar a suspeita como prova. Alteração que mudaria o julgamento: se a má-fé estivesse demonstrada com garantia de defesa.",
     "calibration": {
@@ -63,7 +63,8 @@
       "caseId": "cam-nov29c-atos"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Em hipótese distinta, o simples despacho da autoridade afirmando que a servidora agiu de má-fé, sem prova, bastaria para afastar o prazo decadencial de cinco anos."
   },
   {
     "id": "cam-nov29c-atos-03",
@@ -154,7 +155,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O superintendente de uma autarquia federal, por razões técnicas e territoriais, delegou por ato publicado em meio oficial duas competências a gerente regional vinculado a outro órgão, sem subordinação hierárquica ao superintendente: a decisão sobre pedidos individuais de autorização de funcionamento e o julgamento dos recursos administrativos contra multas. Em outra situação, avocou, sem justificativa e sem prazo, a competência que a lei atribuía exclusivamente a um coordenador subordinado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA delegação do julgamento dos recursos administrativos é válida, pois o gerente regional pode receber competências do superintendente mesmo sem subordinação hierárquica ao delegante, por razões técnicas e territoriais.",
+    "statement": "O superintendente de uma autarquia federal, por razões técnicas e territoriais, delegou por ato publicado em meio oficial duas competências a gerente regional vinculado a outro órgão, sem subordinação hierárquica ao superintendente: a decisão sobre pedidos individuais de autorização de funcionamento e o julgamento dos recursos administrativos contra multas. Em outra situação, avocou, sem justificativa e sem prazo, a competência que a lei atribuía exclusivamente a um coordenador subordinado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO superintendente podia delegar ao gerente regional, mesmo sem subordinação hierárquica, o julgamento dos recursos administrativos interpostos contra as multas, por razões técnicas e territoriais.",
     "correctAnswer": "E",
     "explanation": "Delegar não exige hierarquia (Lei nº 9.784/1999, art. 12), mas o art. 13 proíbe delegar a decisão de recursos administrativos, a edição de atos normativos e as matérias de competência exclusiva. O gerente poderia receber os pedidos individuais; o julgamento dos recursos, não. A diferença está no objeto da competência, não no vínculo entre as autoridades.",
     "calibration": {
@@ -221,7 +222,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "O superintendente de uma autarquia federal, por razões técnicas e territoriais, delegou por ato publicado em meio oficial duas competências a gerente regional vinculado a outro órgão, sem subordinação hierárquica ao superintendente: a decisão sobre pedidos individuais de autorização de funcionamento e o julgamento dos recursos administrativos contra multas. Em outra situação, avocou, sem justificativa e sem prazo, a competência que a lei atribuía exclusivamente a um coordenador subordinado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA avocação foi legítima, pois o superintendente é hierarquicamente superior ao coordenador e pode atrair as competências dele, em caráter permanente, sempre que entender conveniente à Administração.",
+    "statement": "O superintendente de uma autarquia federal, por razões técnicas e territoriais, delegou por ato publicado em meio oficial duas competências a gerente regional vinculado a outro órgão, sem subordinação hierárquica ao superintendente: a decisão sobre pedidos individuais de autorização de funcionamento e o julgamento dos recursos administrativos contra multas. Em outra situação, avocou, sem justificativa e sem prazo, a competência que a lei atribuía exclusivamente a um coordenador subordinado.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA avocação praticada pelo superintendente é legítima, por se tratar de superior hierárquico do coordenador, e pode alcançar competência exclusiva deste, em caráter permanente, quando conveniente à Administração.",
     "correctAnswer": "E",
     "explanation": "A hierarquia é requisito, mas não o único. A avocação do art. 15 é excepcional, exige motivos relevantes devidamente justificados e é temporária, e não alcança competência exclusiva do subordinado. A chefia tentou uma avocação permanente, sem justificativa, de competência exclusiva. Se a autoridade justificasse motivo relevante, por tempo limitado, e a competência não fosse exclusiva, a avocação seria possível.",
     "calibration": {
@@ -322,7 +323,7 @@
     "estimatedDifficulty": "media",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nAssim como no impedimento, a inimizade notória afasta automaticamente a servidora que preside a fase decisória, sem necessidade de arguição pelo interessado nem de apreciação da alegação.",
+    "statement": "Em processo administrativo federal que apura infração e pode resultar em multa de R$ 1.000, o servidor Carlos, instrutor do processo, litiga judicialmente com o interessado. Uma servidora que preside a fase decisória é alvo de arguição de suspeição por inimizade notória com o interessado, e a alegação é indeferida. Aplicada a multa, o interessado interpõe recurso pedindo sua redução.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nTal como ocorre no impedimento, a inimizade notória da servidora com o interessado a afasta do processo, independentemente de arguição, e a alegação não precisa ser apreciada pela autoridade.",
     "correctAnswer": "E",
     "explanation": "A suspeição por amizade íntima ou inimizade notória pode ser arguida pelo interessado e é examinada no caso concreto (art. 20). Já o impedimento decorre das hipóteses objetivas do art. 18. Por isso a alegação foi apreciada e pôde ser indeferida. A afirmação trata a suspeição como se fosse automática.",
     "calibration": {

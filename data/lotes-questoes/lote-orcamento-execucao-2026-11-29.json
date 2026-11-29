@@ -160,7 +160,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Ao final do segundo bimestre, verificou-se que a realização da receita poderá não comportar o cumprimento das metas de resultado primário do Anexo de Metas Fiscais. Dois órgãos do Poder Executivo, A e B, tiveram os empenhos limitados em R$ 6 milhões e R$ 12 milhões, respectivamente. Depois, a arrecadação melhorou e permitiu recompor R$ 9 milhões do total limitado. O Poder Judiciário, por sua vez, deixou de limitar seus próprios empenhos no prazo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA limitação de empenho de A e de B equivale à anulação das dotações, de modo que os valores limitados ficam automaticamente disponíveis como fonte para abrir créditos adicionais.",
+    "statement": "Ao final do segundo bimestre, verificou-se que a realização da receita poderá não comportar o cumprimento das metas de resultado primário do Anexo de Metas Fiscais. Dois órgãos do Poder Executivo, A e B, tiveram os empenhos limitados em R$ 6 milhões e R$ 12 milhões, respectivamente. Depois, a arrecadação melhorou e permitiu recompor R$ 9 milhões do total limitado. O Poder Judiciário, por sua vez, deixou de limitar seus próprios empenhos no prazo.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA limitação de empenho de A e de B tem o mesmo efeito da anulação das dotações, e os valores limitados ficam disponíveis como fonte para abrir créditos adicionais.",
     "correctAnswer": "E",
     "explanation": "O contingenciamento restringe novos comprometimentos e a movimentação financeira, mas não é, automaticamente, anulação da dotação. A anulação altera a autorização orçamentária e pode fornecer recursos a créditos adicionais, o que depende de procedimento próprio. A limitação pode ser revertida pela recomposição.",
     "calibration": {
@@ -168,7 +168,8 @@
       "caseId": "cam-nov29h-contingenciamento"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "A limitação de empenho de A e de B equivale à anulação das dotações, de modo que os valores limitados ficam automaticamente disponíveis como fonte para abrir créditos adicionais."
   },
   {
     "id": "cam-nov29h-restos-01",
@@ -229,7 +230,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Em 31 de dezembro, um órgão federal tinha as seguintes despesas empenhadas e ainda não pagas: R$ 70 mil já liquidadas; R$ 40 mil de bens ainda não entregues; e R$ 20 mil de serviço já prestado, mas com a documentação de liquidação ainda incompleta. Havia condições legais para a inscrição em restos a pagar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs R$ 40 mil de bens ainda não entregues não podem ser inscritos em restos a pagar, pois estes pressupõem despesa já liquidada, e sim lançados novamente como despesa do exercício seguinte.",
+    "statement": "Em 31 de dezembro, um órgão federal tinha as seguintes despesas empenhadas e ainda não pagas: R$ 70 mil já liquidadas; R$ 40 mil de bens ainda não entregues; e R$ 20 mil de serviço já prestado, mas com a documentação de liquidação ainda incompleta. Havia condições legais para a inscrição em restos a pagar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nOs R$ 40 mil de bens ainda não entregues não podem ser inscritos em restos a pagar, devendo ser empenhados novamente à conta do orçamento do exercício seguinte.",
     "correctAnswer": "E",
     "explanation": "Restos a pagar pressupõem empenho, e não liquidação: as despesas empenhadas e não liquidadas são restos a pagar não processados. A expressão não processado não significa ausência de empenho, e sim ausência de liquidação. A afirmação confunde os dois tipos.",
     "calibration": {
@@ -505,7 +506,7 @@
     "estimatedDifficulty": "dificil",
     "questionType": "aplicacao",
     "cognitiveOperation": "aplicação",
-    "statement": "Um órgão empenhou R$ 80 mil para comprar 40 equipamentos de mesmo preço. O fornecedor emitiu nota fiscal do valor total, mas entregou e teve aceitos, com a documentação necessária, apenas 20 equipamentos. O mesmo órgão empenhou R$ 20 mil por estimativa para consumo de energia, cuja despesa prevista passou a R$ 24 mil.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nComo o fornecedor emitiu nota fiscal do total de R$ 80 mil, o órgão pode liquidar integralmente esse valor, pois a nota fiscal comprova a entrega dos equipamentos.",
+    "statement": "Um órgão empenhou R$ 80 mil para comprar 40 equipamentos de mesmo preço. O fornecedor emitiu nota fiscal do valor total, mas entregou e teve aceitos, com a documentação necessária, apenas 20 equipamentos. O mesmo órgão empenhou R$ 20 mil por estimativa para consumo de energia, cuja despesa prevista passou a R$ 24 mil.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nEmitida pelo fornecedor nota fiscal do total de R$ 80 mil, o órgão pode liquidar integralmente esse valor, ficando comprovada a entrega dos equipamentos.",
     "correctAnswer": "E",
     "explanation": "A nota fiscal não prova, por si, que os produtos foram entregues e aceitos. A liquidação não é carimbo mecânico sobre a nota: exige comprovantes de entrega ou de prestação efetiva do serviço. Como só metade foi entregue, só a parte correspondente pode ser liquidada.",
     "calibration": {
@@ -513,7 +514,8 @@
       "caseId": "cam-nov29h-estagios"
     },
     "reviewStatus": "revisada-ia",
-    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA)."
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada (projeto conduzido com IA).",
+    "enunciadoAnterior": "Como o fornecedor emitiu nota fiscal do total de R$ 80 mil, o órgão pode liquidar integralmente esse valor, pois a nota fiscal comprova a entrega dos equipamentos."
   },
   {
     "id": "cam-nov29h-estagios-03",

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "cam-nov29veto-g1-01",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-51c7e2f904a68db3",
+    "section": "Sanção expressa, sanção tácita e veto: decisões alternativas",
+    "theoryRefs": [
+      "article:art-51c7e2f904a68db3#Sanção expressa, sanção tácita e veto: decisões alternativas"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Sanção expressa, sanção tácita e veto: decisões alternativas"
+    },
+    "conceptId": "sistemas-eleitorais-irretratabilidade-do-veto",
+    "mechanism": "irretratabilidade-do-veto",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sanção, veto e promulgação no processo legislativo (CF, art. 66), julgue os itens a seguir.\n\nManifestado o veto a dispositivo de projeto de lei, o presidente da República pode retirá-lo antes da apreciação pelo Congresso para sancionar a parte vetada, mas não pode apresentar veto adicional tardio a dispositivo que já havia sido sancionado.",
+    "correctAnswer": "E",
+    "explanation": "Segundo o STF (ADPFs 714, 715, 716 e 893), o veto manifestado é irretratável: o presidente não pode retirá-lo para sancionar a parte antes vetada. A segunda parte, sobre a vedação de veto adicional tardio a dispositivo sancionado, está correta. O erro está em admitir a retirada.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29veto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29veto-g1-02",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-51c7e2f904a68db3",
+    "section": "Sanção expressa, sanção tácita e veto: decisões alternativas",
+    "theoryRefs": [
+      "article:art-51c7e2f904a68db3#Sanção expressa, sanção tácita e veto: decisões alternativas"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Sanção expressa, sanção tácita e veto: decisões alternativas"
+    },
+    "conceptId": "sistemas-eleitorais-sancao-tacita-silencio",
+    "mechanism": "sancao-tacita-silencio",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sanção, veto e promulgação no processo legislativo (CF, art. 66), julgue os itens a seguir.\n\nO silêncio do presidente da República por quinze dias úteis, contados do recebimento do projeto, importa sanção tácita, ao passo que o veto não se forma por silêncio, pois exige manifestação expressa e motivada comunicada ao presidente do Senado Federal.",
+    "correctAnswer": "C",
+    "explanation": "Art. 66, §§ 1º e 3º: decorrido o prazo sem manifestação, há sanção; já o veto exige forma expressa e razões. A sanção tácita decorre do decurso do prazo sem veto, e não da publicação. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29veto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29veto-g1-03",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-51c7e2f904a68db3",
+    "section": "Prazos: dia útil, hora e dia corrido não são permutáveis",
+    "theoryRefs": [
+      "article:art-51c7e2f904a68db3#Prazos: dia útil, hora e dia corrido não são permutáveis"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Prazos: dia útil, hora e dia corrido não são permutáveis"
+    },
+    "conceptId": "sistemas-eleitorais-prazos-misturados",
+    "mechanism": "prazos-misturados",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sanção, veto e promulgação no processo legislativo (CF, art. 66), julgue os itens a seguir.\n\nO veto exercido deve ter suas razões comunicadas ao presidente do Senado Federal em quarenta e oito horas, e o Congresso Nacional dispõe de trinta dias úteis, contados do recebimento do veto, para apreciá-lo em sessão conjunta.",
+    "correctAnswer": "E",
+    "explanation": "As 48 horas para comunicar as razões estão corretas. O erro está nos trinta dias do Congresso, que a Constituição não qualifica como úteis; o portal oficial os descreve como corridos, contados da protocolização na Presidência do Senado (RCCN, art. 104-A). Os 15 dias úteis pertencem ao presidente da República.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29veto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29veto-g1-04",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-51c7e2f904a68db3",
+    "section": "Prazos: dia útil, hora e dia corrido não são permutáveis",
+    "theoryRefs": [
+      "article:art-51c7e2f904a68db3#Prazos: dia útil, hora e dia corrido não são permutáveis"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Prazos: dia útil, hora e dia corrido não são permutáveis"
+    },
+    "conceptId": "sistemas-eleitorais-adpf-1078-contagem",
+    "mechanism": "adpf-1078-contagem",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sanção, veto e promulgação no processo legislativo (CF, art. 66), julgue os itens a seguir.\n\nSegundo a ADPF 1.078, a contagem dos quinze dias úteis para o veto começa no primeiro dia útil após o recebimento do projeto, e o marco para verificar a tempestividade do veto é sua comunicação ao Legislativo, não a data de publicação em diário oficial.",
+    "correctAnswer": "C",
+    "explanation": "A jurisprudência fixa o início da contagem no primeiro dia útil após o recebimento e aponta a comunicação ao Legislativo como marco final. A publicação tardia, isoladamente, não prova veto intempestivo. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29veto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29veto-g1-05",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-51c7e2f904a68db3",
+    "section": "Veto total versus parcial: a unidade mínima do texto",
+    "theoryRefs": [
+      "article:art-51c7e2f904a68db3#Veto total versus parcial: a unidade mínima do texto"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Veto total versus parcial: a unidade mínima do texto"
+    },
+    "conceptId": "sistemas-eleitorais-veto-de-palavra",
+    "mechanism": "veto-de-palavra",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sanção, veto e promulgação no processo legislativo (CF, art. 66), julgue os itens a seguir.\n\nO art. 66, § 2º, da Constituição permite que o veto parcial recaia sobre qualquer trecho do projeto, inclusive uma palavra ou expressão isolada de um inciso, desde que o presidente indique as razões e comunique o presidente do Senado.",
+    "correctAnswer": "E",
+    "explanation": "O veto parcial só pode abranger o texto integral de artigo, parágrafo, inciso ou alínea. A exigência de razões e de comunicação ao Senado é correta, mas o veto de palavra ou oração interna é inadmissível: ele reescreveria o projeto por supressões, o que o dispositivo veda.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29veto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29veto-g1-06",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-51c7e2f904a68db3",
+    "section": "Veto total versus parcial: a unidade mínima do texto",
+    "theoryRefs": [
+      "article:art-51c7e2f904a68db3#Veto total versus parcial: a unidade mínima do texto"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Veto total versus parcial: a unidade mínima do texto"
+    },
+    "conceptId": "sistemas-eleitorais-sancao-parcial-publicacao",
+    "mechanism": "sancao-parcial-publicacao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sanção, veto e promulgação no processo legislativo (CF, art. 66), julgue os itens a seguir.\n\nHavendo veto parcial, a parcela não vetada pode ser sancionada, promulgada e publicada, e o trecho vetado só passa a integrar a lei se o Congresso rejeitar o veto e o texto for promulgado.",
+    "correctAnswer": "C",
+    "explanation": "O trecho vetado não passa automaticamente à lei: depende da rejeição do veto e da promulgação respectiva. A parcela não vetada segue seu curso normal até a publicação. As duas afirmações estão corretas, e por isso o item é Certo.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29veto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29veto-g1-07",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-51c7e2f904a68db3",
+    "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias",
+    "theoryRefs": [
+      "article:art-51c7e2f904a68db3#Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
+    },
+    "conceptId": "sistemas-eleitorais-duas-maiorias-veto",
+    "mechanism": "duas-maiorias-veto",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sanção, veto e promulgação no processo legislativo (CF, art. 66), julgue os itens a seguir.\n\nPara rejeitar um veto em sessão conjunta, exige-se a maioria absoluta dos congressistas reunidos, razão pela qual 298 votos contrários ao veto bastam mesmo que o total seja formado por 270 deputados e apenas 28 senadores.",
+    "correctAnswer": "E",
+    "explanation": "A rejeição exige maioria absoluta dos deputados (257) e dos senadores (41), computadas separadamente. Com 270 deputados e 28 senadores, a Câmara atinge sua maioria, mas o Senado não, e o veto é mantido. A sessão reúne as Casas sem somar os quóruns.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29veto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29veto-g1-08",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-51c7e2f904a68db3",
+    "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias",
+    "theoryRefs": [
+      "article:art-51c7e2f904a68db3#Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Controle do veto pelo Congresso: sessão conjunta, duas maiorias"
+    },
+    "conceptId": "sistemas-eleitorais-ec-76-votacao-ostensiva",
+    "mechanism": "ec-76-votacao-ostensiva",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sanção, veto e promulgação no processo legislativo (CF, art. 66), julgue os itens a seguir.\n\nA rejeição de veto é votada de forma ostensiva, pois a exigência de escrutínio secreto foi suprimida pela Emenda Constitucional nº 76/2013, e o prazo vencido sem apreciação não extingue a competência do Congresso, segundo a ADI 5.706.",
+    "correctAnswer": "C",
+    "explanation": "A EC 76/2013 retirou o voto secreto do § 4º, e a ADI 5.706 (2024) afirmou que o atraso gera pauta e sobrestamento (art. 66, § 6º), sem caducidade do veto nem perda da competência. As duas partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29veto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29veto-g1-09",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-51c7e2f904a68db3",
+    "section": "Promulgação: competência principal e substituições específicas",
+    "theoryRefs": [
+      "article:art-51c7e2f904a68db3#Promulgação: competência principal e substituições específicas"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Promulgação: competência principal e substituições específicas"
+    },
+    "conceptId": "sistemas-eleitorais-promulgacao-subsidiaria",
+    "mechanism": "promulgacao-subsidiaria",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sanção, veto e promulgação no processo legislativo (CF, art. 66), julgue os itens a seguir.\n\nNa sanção tácita ou na rejeição do veto, o presidente da República tem quarenta e oito horas para promulgar; se não o fizer, a promulgação cabe ao presidente da Câmara dos Deputados e, na omissão deste, a seu vice-presidente.",
+    "correctAnswer": "E",
+    "explanation": "O art. 66, § 7º, prevê a sequência presidente da República, presidente do Senado e vice-presidente do Senado. Os prazos de 48 horas estão corretos, mas a substituição não passa pela Câmara dos Deputados nem por parlamentar qualquer.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29veto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  },
+  {
+    "id": "cam-nov29veto-g1-10",
+    "concursoId": "camara-2026",
+    "subjectId": "direito-constitucional",
+    "subjectName": "Direito Constitucional",
+    "unitId": "processo-legislativo",
+    "examPart": "P2",
+    "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.3 Comissões, pareceres, deliberação, votação, sanção e veto",
+    "format": "CE",
+    "origin": "inedita",
+    "articleId": "art-51c7e2f904a68db3",
+    "section": "Promulgação: competência principal e substituições específicas",
+    "theoryRefs": [
+      "article:art-51c7e2f904a68db3#Promulgação: competência principal e substituições específicas"
+    ],
+    "source": {
+      "path": "3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao.md",
+      "section": "Promulgação: competência principal e substituições específicas"
+    },
+    "conceptId": "sistemas-eleitorais-pec-sem-sancao",
+    "mechanism": "pec-sem-sancao",
+    "estimatedDifficulty": "dificil",
+    "questionType": "precisao-normativa",
+    "cognitiveOperation": "precisão normativa",
+    "statement": "Acerca de sanção, veto e promulgação no processo legislativo (CF, art. 66), julgue os itens a seguir.\n\nA emenda à Constituição aprovada em dois turnos, por três quintos dos membros de cada Casa, é promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal, sem sanção nem veto presidencial, e o § 7º do art. 66 não se aplica a esse procedimento.",
+    "correctAnswer": "C",
+    "explanation": "Art. 60, § 3º: a emenda é promulgada pelas Mesas, sem passar pelo presidente. O § 7º do art. 66 trata de sanção tácita e rejeição de veto em projetos de lei, e não se transporta à emenda. As três partes estão corretas.",
+    "calibration": {
+      "type": "autoral-padrao-cebraspe",
+      "caseId": "cam-nov29veto-g1",
+      "modelo": "item direto de metade certa e metade errada (Como a Cebraspe monta os itens)"
+    },
+    "reviewStatus": "revisada-ia",
+    "reviewEvidence": "Redigida e conferida por IA em 29/11/2026 contra a teoria do repositório; sem revisão humana especializada."
+  }
+]

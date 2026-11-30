@@ -28271,10 +28271,12 @@
         "path": "3 - Materias/Ingles/09 - coesao referencial e referentes de pronomes.md",
         "section": "3.2. A concordância de número com *THEY / THEIR*"
       },
-      "statement": "“The editors sent the summary to the printer after they had checked it for inconsistencies.” In this sentence, “they” refers to “the editors” and “it” refers to “the summary”.",
+      "statement": "Na frase “The editors sent the summary to the printer after they had checked it for inconsistencies.”, o pronome “they” refere-se a “the editors”, equipe que verificou o material, e “it” refere-se a “the summary”, objeto que pode apresentar inconsistências. A proximidade de “printer” não decide a referência.",
       "correctAnswer": "C",
-      "explanation": "A equipe editorial é quem verificou o material. “It” recupera o objeto que pode apresentar inconsistências, o resumo. A proximidade de “printer” não decide a referência.",
-      "reviewEvidence": "Conferência do caso, do gabarito e da explicação com a seção teórica vinculada."
+      "explanation": "A equipe editorial é quem verificou o material. “It” recupera o objeto que pode apresentar inconsistências, o resumo. A proximidade de “printer” não decide a referência. “It” recupera o objeto verificado, o resumo.",
+      "reviewEvidence": "Conferência do caso, do gabarito e da explicação com a seção teórica vinculada.",
+      "enunciadoAnterior": "“The editors sent the summary to the printer after they had checked it for inconsistencies.” In this sentence, “they” refers to “the editors” and “it” refers to “the summary”.",
+      "revisadoEm": "2026-11-30"
     },
     {
       "origin": "inedita",
@@ -28299,10 +28301,12 @@
         "path": "3 - Materias/Ingles/09 - coesao referencial e referentes de pronomes.md",
         "section": "3.2. A concordância de número com *THEY / THEIR*"
       },
-      "statement": "“Each applicant received a confirmation email after they completed the form.” The pronoun “they” must refer to more than one applicant at a time.",
+      "statement": "Em “Each applicant received a confirmation email after they completed the form.”, o inglês admite o “they” singular para uma pessoa sem gênero especificado, e “each applicant” distribui a situação por candidato. Por isso, “they” deve se referir a mais de um candidato ao mesmo tempo.",
       "correctAnswer": "E",
-      "explanation": "O inglês admite o singular “they” para uma pessoa sem gênero especificado. “Each applicant” distribui a situação por candidato, com a ação atribuída a cada um.",
-      "reviewEvidence": "Conferência do caso, do gabarito e da explicação com a seção teórica vinculada."
+      "explanation": "O inglês admite o singular “they” para uma pessoa sem gênero especificado. “Each applicant” distribui a situação por candidato, com a ação atribuída a cada um. O singular “they” refere-se a cada candidato individualmente.",
+      "reviewEvidence": "Conferência do caso, do gabarito e da explicação com a seção teórica vinculada.",
+      "enunciadoAnterior": "“Each applicant received a confirmation email after they completed the form.” The pronoun “they” must refer to more than one applicant at a time.",
+      "revisadoEm": "2026-11-30"
     },
     {
       "origin": "inedita",
@@ -28327,10 +28331,12 @@
         "path": "3 - Materias/Ingles/16 - comparativos quantificadores e delimitadores de escopo em ingles.md",
         "section": "2.1. O Contraste Crítico: *Few* vs. *A Few* e *Little* vs. *A Little*"
       },
-      "statement": "“Few volunteers returned for the second shift.” The sentence emphasizes that the number of returning volunteers was small, but does not state that nobody returned.",
+      "statement": "Em “Few volunteers returned for the second shift.”, o termo “few” apresenta o número de voluntários que retornaram como pequeno ou insuficiente, mas a frase não equivale a “no volunteers”, que afirmaria a ausência total de retorno.",
       "correctAnswer": "C",
-      "explanation": "“Few” apresenta o número como pequeno ou insuficiente. O enunciado não equivale a “no volunteers”, que afirmaria ausência de voluntários no segundo turno.",
-      "reviewEvidence": "Conferência do caso, do gabarito e da explicação com a seção teórica vinculada."
+      "explanation": "“Few” apresenta o número como pequeno ou insuficiente. O enunciado não equivale a “no volunteers”, que afirmaria ausência de voluntários no segundo turno. “Few” destaca a escassez sem negar totalmente.",
+      "reviewEvidence": "Conferência do caso, do gabarito e da explicação com a seção teórica vinculada.",
+      "enunciadoAnterior": "“Few volunteers returned for the second shift.” The sentence emphasizes that the number of returning volunteers was small, but does not state that nobody returned.",
+      "revisadoEm": "2026-11-30"
     },
     {
       "origin": "inedita",
@@ -28355,10 +28361,12 @@
         "path": "3 - Materias/Ingles/16 - comparativos quantificadores e delimitadores de escopo em ingles.md",
         "section": "2.1. O Contraste Crítico: *Few* vs. *A Few* e *Little* vs. *A Little*"
       },
-      "statement": "“A few witnesses agreed to speak, so the inquiry could proceed.” Replacing “a few” with “few” preserves the positive framing of the number of willing witnesses.",
+      "statement": "Em “A few witnesses agreed to speak, so the inquiry could proceed.”, a expressão “a few” destaca que houve algumas pessoas dispostas, o que sustenta a continuação do inquérito. Por isso, substituir “a few” por “few” preserva essa orientação positiva do número.",
       "correctAnswer": "E",
-      "explanation": "“A few” destaca que houve algumas pessoas dispostas, o que sustenta a continuação no contexto. “Few” enfatizaria a escassez e mudaria a orientação do enunciado.",
-      "reviewEvidence": "Conferência do caso, do gabarito e da explicação com a seção teórica vinculada."
+      "explanation": "“A few” destaca que houve algumas pessoas dispostas, o que sustenta a continuação no contexto. “Few” enfatizaria a escassez e mudaria a orientação do enunciado. “Few” enfatizaria a escassez e mudaria a orientação do enunciado.",
+      "reviewEvidence": "Conferência do caso, do gabarito e da explicação com a seção teórica vinculada.",
+      "enunciadoAnterior": "“A few witnesses agreed to speak, so the inquiry could proceed.” Replacing “a few” with “few” preserves the positive framing of the number of willing witnesses.",
+      "revisadoEm": "2026-11-30"
     },
     {
       "origin": "inedita",
@@ -29169,10 +29177,12 @@
         "path": "3 - Materias/Ingles/10 - conectivos relacoes logicas e sequenciacao discursiva em ingles.md",
         "section": "1.4. Condição e Hipótese"
       },
-      "statement": "“The journal will not consider a submission unless the authors include a data availability statement.” The sentence guarantees that every submission with such a statement will be considered.",
+      "statement": "Em “The journal will not consider a submission unless the authors include a data availability statement.”, a presença da declaração é condição necessária para a análise. Por isso, a frase garante que toda submissão com a declaração será considerada.",
       "correctAnswer": "E",
-      "explanation": "A ausência da declaração impede a análise. A frase estabelece a presença da declaração como condição necessária e deixa em aberto a existência de outros requisitos.",
-      "reviewEvidence": "Conferência do caso, do gabarito e da explicação com a seção teórica vinculada."
+      "explanation": "A ausência da declaração impede a análise. A frase estabelece a presença da declaração como condição necessária e deixa em aberto a existência de outros requisitos. A condição é necessária, mas não suficiente: podem existir outros requisitos.",
+      "reviewEvidence": "Conferência do caso, do gabarito e da explicação com a seção teórica vinculada.",
+      "enunciadoAnterior": "“The journal will not consider a submission unless the authors include a data availability statement.” The sentence guarantees that every submission with such a statement will be considered.",
+      "revisadoEm": "2026-11-30"
     },
     {
       "id": "cam-revisao-unless-terminal-ordem-de-reabertura",
@@ -29225,10 +29235,12 @@
         "path": "3 - Materias/Ingles/10 - conectivos relacoes logicas e sequenciacao discursiva em ingles.md",
         "section": "1. Classificação Funcional e Relações Lógico-Semânticas"
       },
-      "statement": "“Before the courier handed over the package, the receptionist had already logged its tracking number.” The receptionist logged the tracking number earlier than the handover.",
+      "statement": "Em “Before the courier handed over the package, the receptionist had already logged its tracking number.”, “before” estabelece a anterioridade do registro em relação à entrega, e “had already logged” reforça que o registro estava concluído antes da entrega.",
       "correctAnswer": "C",
-      "explanation": "Before estabelece a anterioridade do registro em relação à entrega. Had already logged reforça que o registro estava concluído.",
-      "reviewEvidence": "Conferência do caso, do gabarito e da explicação com a seção teórica vinculada."
+      "explanation": "Before estabelece a anterioridade do registro em relação à entrega. Had already logged reforça que o registro estava concluído. O registro precede a entrega e já estava concluído.",
+      "reviewEvidence": "Conferência do caso, do gabarito e da explicação com a seção teórica vinculada.",
+      "enunciadoAnterior": "“Before the courier handed over the package, the receptionist had already logged its tracking number.” The receptionist logged the tracking number earlier than the handover.",
+      "revisadoEm": "2026-11-30"
     },
     {
       "id": "cam-revisao-turno-preparacao-durante-checagem",
@@ -56987,10 +56999,12 @@
         "path": "3 - Materias/Ingles/11 - vocabulario contextual polissemia e falsos cognatos em ingles.md",
         "section": "2. Falsos Cognatos Críticos no Setor Público (*False Friends*)"
       },
-      "statement": "Na frase “The office actually received fewer requests”, o termo “actually” expressa necessariamente o sentido temporal de “atualmente”.",
+      "statement": "Na frase “The office actually received fewer requests”, o termo “actually” costuma marcar “na verdade”, e não “atualmente”. Por isso, ele expressa necessariamente o sentido temporal de “atualmente”.",
       "correctAnswer": "E",
-      "explanation": "Actually costuma marcar “na verdade”, não “atualmente”, o que impede essa tradução automática.",
-      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/11 - vocabulario contextual polissemia e falsos cognatos em ingles.md, seção '2. Falsos Cognatos Críticos no Setor Público (*False Friends*)'. Dificuldade estimada e integração após testes de integridade."
+      "explanation": "Actually costuma marcar “na verdade”, não “atualmente”, o que impede essa tradução automática. “Actually” é falso cognato de “atualmente”.",
+      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/11 - vocabulario contextual polissemia e falsos cognatos em ingles.md, seção '2. Falsos Cognatos Críticos no Setor Público (*False Friends*)'. Dificuldade estimada e integração após testes de integridade.",
+      "enunciadoAnterior": "Na frase “The office actually received fewer requests”, o termo “actually” expressa necessariamente o sentido temporal de “atualmente”.",
+      "revisadoEm": "2026-11-30"
     },
     {
       "id": "cam-eng-few-marcacao-negativa",
@@ -57043,10 +57057,12 @@
         "path": "3 - Materias/Ingles/09 - coesao referencial e referentes de pronomes.md",
         "section": "4. Pronomes demonstrativos: *THIS, THAT, THESE, THOSE* e a referência proposicional"
       },
-      "statement": "No trecho “The server failed during the hearing. This forced the team to switch channels”, “this” pode retomar todo o evento de falha do servidor.",
+      "statement": "No trecho “The server failed during the hearing. This forced the team to switch channels”, o demonstrativo “this” pode retomar todo o evento da falha do servidor, pois pode encapsular a situação anterior, e não apenas um substantivo isolado.",
       "correctAnswer": "C",
-      "explanation": "O demonstrativo pode encapsular a situação anterior, não apenas um substantivo isolado.",
-      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/09 - coesao referencial e referentes de pronomes.md, seção '4. Pronomes demonstrativos: *THIS, THAT, THESE, THOSE* e a referência proposicional'. Dificuldade estimada e integração após testes de integridade."
+      "explanation": "O demonstrativo pode encapsular a situação anterior, não apenas um substantivo isolado. “This” pode retomar uma oração inteira.",
+      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/09 - coesao referencial e referentes de pronomes.md, seção '4. Pronomes demonstrativos: *THIS, THAT, THESE, THOSE* e a referência proposicional'. Dificuldade estimada e integração após testes de integridade.",
+      "enunciadoAnterior": "No trecho “The server failed during the hearing. This forced the team to switch channels”, “this” pode retomar todo o evento de falha do servidor.",
+      "revisadoEm": "2026-11-30"
     },
     {
       "id": "cam-eng-may-prova-certeza",
@@ -57071,10 +57087,12 @@
         "path": "3 - Materias/Ingles/08 - informacoes explicitas inferencias e limites da deducao.md",
         "section": "4. O sistema de *Hedging* e a calibração modal: certeza, probabilidade e possibilidade"
       },
-      "statement": "No trecho “The new procedure may reduce delays”, a palavra “may” permite concluir que a redução já foi observada e comprovada.",
+      "statement": "No trecho “The new procedure may reduce delays”, o modal “may” expressa possibilidade. Por isso, a palavra permite concluir que a redução já foi observada e comprovada.",
       "correctAnswer": "E",
-      "explanation": "May expressa possibilidade; o trecho não comprova ocorrência ou efeito.",
-      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/08 - informacoes explicitas inferencias e limites da deducao.md, seção '4. O sistema de *Hedging* e a calibração modal: certeza, probabilidade e possibilidade'. Dificuldade estimada e integração após testes de integridade."
+      "explanation": "May expressa possibilidade; o trecho não comprova ocorrência ou efeito. “May” não comprova ocorrência nem efeito.",
+      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/08 - informacoes explicitas inferencias e limites da deducao.md, seção '4. O sistema de *Hedging* e a calibração modal: certeza, probabilidade e possibilidade'. Dificuldade estimada e integração após testes de integridade.",
+      "enunciadoAnterior": "No trecho “The new procedure may reduce delays”, a palavra “may” permite concluir que a redução já foi observada e comprovada.",
+      "revisadoEm": "2026-11-30"
     },
     {
       "id": "cam-eng-may-indica-possibilidade",
@@ -57099,10 +57117,12 @@
         "path": "3 - Materias/Ingles/15 - modalizacao possibilidade obrigacao deducao e conselho em ingles.md",
         "section": "1.2. Modalidade Epistêmica: O Conhecimento e a Certeza"
       },
-      "statement": "Em “The committee may postpone the vote”, o modal “may” pode expressar possibilidade, sem afirmar que o adiamento ocorrerá.",
+      "statement": "Em “The committee may postpone the vote”, o modal “may” pode expressar possibilidade epistêmica e, sem contexto adicional, não confirma que o adiamento ocorrerá.",
       "correctAnswer": "C",
-      "explanation": "May pode sinalizar possibilidade epistêmica; sem contexto adicional, não confirma o evento.",
-      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/15 - modalizacao possibilidade obrigacao deducao e conselho em ingles.md, seção '1.2. Modalidade Epistêmica: O Conhecimento e a Certeza'. Dificuldade estimada e integração após testes de integridade."
+      "explanation": "May pode sinalizar possibilidade epistêmica; sem contexto adicional, não confirma o evento. A frase indica possibilidade, e não fato.",
+      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/15 - modalizacao possibilidade obrigacao deducao e conselho em ingles.md, seção '1.2. Modalidade Epistêmica: O Conhecimento e a Certeza'. Dificuldade estimada e integração após testes de integridade.",
+      "enunciadoAnterior": "Em “The committee may postpone the vote”, o modal “may” pode expressar possibilidade, sem afirmar que o adiamento ocorrerá.",
+      "revisadoEm": "2026-11-30"
     },
     {
       "id": "cam-eng-that-nao-restritiva-pos-virgula",
@@ -57127,10 +57147,12 @@
         "path": "3 - Materias/Ingles/09 - coesao referencial e referentes de pronomes.md",
         "section": "5.2. A regra proibitiva de *THAT* após vírgula ou preposição"
       },
-      "statement": "Em inglês formal, a oração explicativa de “The platform, that was updated yesterday, is offline” utiliza “that” após vírgula de modo igualmente recomendado à forma com “which”.",
+      "statement": "Na oração relativa explicativa, delimitada por vírgulas, a forma adequada é “which”, e não “that”. Por isso, em “The platform, that was updated yesterday, is offline”, o uso de “that” após a vírgula é igualmente recomendado em inglês formal à forma com “which”.",
       "correctAnswer": "E",
-      "explanation": "Na oração relativa explicativa delimitada por vírgulas, a forma adequada é “which”, não “that”.",
-      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/09 - coesao referencial e referentes de pronomes.md, seção '5.2. A regra proibitiva de *THAT* após vírgula ou preposição'. Dificuldade estimada e integração após testes de integridade."
+      "explanation": "Na oração relativa explicativa delimitada por vírgulas, a forma adequada é “which”, não “that”. A relativa explicativa pede “which”.",
+      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/09 - coesao referencial e referentes de pronomes.md, seção '5.2. A regra proibitiva de *THAT* após vírgula ou preposição'. Dificuldade estimada e integração após testes de integridade.",
+      "enunciadoAnterior": "Em inglês formal, a oração explicativa de “The platform, that was updated yesterday, is offline” utiliza “that” após vírgula de modo igualmente recomendado à forma com “which”.",
+      "revisadoEm": "2026-11-30"
     },
     {
       "id": "cam-eng-passiva-com-agente",
@@ -57155,10 +57177,12 @@
         "path": "3 - Materias/Ingles/14 - voz ativa passiva e foco informacional em ingles.md",
         "section": "1. Estrutura Canônica da Voz Passiva e Foco Informacional"
       },
-      "statement": "A reescrita de “The staff updated the portal” como “The portal was updated by the staff” preserva o evento e seu agente.",
+      "statement": "A voz passiva desloca o foco informacional para o objeto original, mas mantém o agente com “by”. Assim, a reescrita de “The staff updated the portal” como “The portal was updated by the staff” preserva o evento e seu agente.",
       "correctAnswer": "C",
-      "explanation": "A voz passiva desloca o foco informacional para o objeto original, mas mantém o agente com by.",
-      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/14 - voz ativa passiva e foco informacional em ingles.md, seção '1. Estrutura Canônica da Voz Passiva e Foco Informacional'. Dificuldade estimada e integração após testes de integridade."
+      "explanation": "A voz passiva desloca o foco informacional para o objeto original, mas mantém o agente com by. A passiva com “by” mantém o agente.",
+      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/14 - voz ativa passiva e foco informacional em ingles.md, seção '1. Estrutura Canônica da Voz Passiva e Foco Informacional'. Dificuldade estimada e integração após testes de integridade.",
+      "enunciadoAnterior": "A reescrita de “The staff updated the portal” como “The portal was updated by the staff” preserva o evento e seu agente.",
+      "revisadoEm": "2026-11-30"
     },
     {
       "id": "cam-eng-proposito-informativo-versus-persuasivo",
@@ -57183,10 +57207,12 @@
         "path": "3 - Materias/Ingles/07 - como localizar assunto tese e proposito em textos em ingles.md",
         "section": "4. O propósito comunicativo do autor (*Author's Purpose*) e o tom textual"
       },
-      "statement": "Um texto iniciado por “This note summarizes the available evidence and identifies unresolved questions” anuncia necessariamente a intenção de convencer o leitor a adotar uma política específica.",
+      "statement": "O texto iniciado por “This note summarizes the available evidence and identifies unresolved questions” explicita propósito de síntese e de identificação de dúvidas. Por isso, ele anuncia necessariamente a intenção de convencer o leitor a adotar uma política específica.",
       "correctAnswer": "E",
-      "explanation": "O enunciado explicita propósito de síntese e identificação de dúvidas, sem objetivo persuasivo necessário.",
-      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/07 - como localizar assunto tese e proposito em textos em ingles.md, seção '4. O propósito comunicativo do autor (*Author's Purpose*) e o tom textual'. Dificuldade estimada e integração após testes de integridade."
+      "explanation": "O enunciado explicita propósito de síntese e identificação de dúvidas, sem objetivo persuasivo necessário. O trecho não traz objetivo persuasivo necessário.",
+      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/07 - como localizar assunto tese e proposito em textos em ingles.md, seção '4. O propósito comunicativo do autor (*Author's Purpose*) e o tom textual'. Dificuldade estimada e integração após testes de integridade.",
+      "enunciadoAnterior": "Um texto iniciado por “This note summarizes the available evidence and identifies unresolved questions” anuncia necessariamente a intenção de convencer o leitor a adotar uma política específica.",
+      "revisadoEm": "2026-11-30"
     },
     {
       "id": "cam-eng-should-have-conselho-retrospectivo",
@@ -57211,10 +57237,12 @@
         "path": "3 - Materias/Ingles/15 - modalizacao possibilidade obrigacao deducao e conselho em ingles.md",
         "section": "2.2. Avaliação Deôntica de Conduta Não Ocorrida"
       },
-      "statement": "A frase “The team should have tested the page first” permite avaliar retrospectivamente uma providência que seria recomendável ter adotado.",
+      "statement": "A estrutura “should have” + particípio expressa avaliação ou crítica sobre ação anterior não realizada ou julgada insuficiente. Assim, a frase “The team should have tested the page first” permite avaliar retrospectivamente uma providência que seria recomendável ter adotado.",
       "correctAnswer": "C",
-      "explanation": "Should have + particípio expressa avaliação ou crítica sobre ação anterior não realizada ou julgada insuficiente.",
-      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/15 - modalizacao possibilidade obrigacao deducao e conselho em ingles.md, seção '2.2. Avaliação Deôntica de Conduta Não Ocorrida'. Dificuldade estimada e integração após testes de integridade."
+      "explanation": "Should have + particípio expressa avaliação ou crítica sobre ação anterior não realizada ou julgada insuficiente. Trata-se de crítica retrospectiva.",
+      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/15 - modalizacao possibilidade obrigacao deducao e conselho em ingles.md, seção '2.2. Avaliação Deôntica de Conduta Não Ocorrida'. Dificuldade estimada e integração após testes de integridade.",
+      "enunciadoAnterior": "A frase “The team should have tested the page first” permite avaliar retrospectivamente uma providência que seria recomendável ter adotado.",
+      "revisadoEm": "2026-11-30"
     },
     {
       "id": "cam-eng-must-have-obrigacao-passada",
@@ -57239,10 +57267,12 @@
         "path": "3 - Materias/Ingles/15 - modalizacao possibilidade obrigacao deducao e conselho em ingles.md",
         "section": "2.1. Dedução Lógica sobre o Passado"
       },
-      "statement": "Em “She must have overlooked the note”, o modal perfeito descreve necessariamente uma obrigação jurídica descumprida, e não uma dedução do falante.",
+      "statement": "A estrutura “must have” + particípio expressa frequentemente forte inferência sobre evento passado, e não obrigação normativa. Por isso, em “She must have overlooked the note”, o modal perfeito descreve necessariamente uma obrigação jurídica descumprida, e não uma dedução do falante.",
       "correctAnswer": "E",
-      "explanation": "Must have + particípio expressa frequentemente forte inferência sobre evento passado, não obrigação normativa.",
-      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/15 - modalizacao possibilidade obrigacao deducao e conselho em ingles.md, seção '2.1. Dedução Lógica sobre o Passado'. Dificuldade estimada e integração após testes de integridade."
+      "explanation": "Must have + particípio expressa frequentemente forte inferência sobre evento passado, não obrigação normativa. “Must have” indica dedução do falante.",
+      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/15 - modalizacao possibilidade obrigacao deducao e conselho em ingles.md, seção '2.1. Dedução Lógica sobre o Passado'. Dificuldade estimada e integração após testes de integridade.",
+      "enunciadoAnterior": "Em “She must have overlooked the note”, o modal perfeito descreve necessariamente uma obrigação jurídica descumprida, e não uma dedução do falante.",
+      "revisadoEm": "2026-11-30"
     },
     {
       "id": "cam-eng-sem-dados-nao-zero",
@@ -57267,10 +57297,12 @@
         "path": "3 - Materias/Ingles/08 - informacoes explicitas inferencias e limites da deducao.md",
         "section": "5. Relações de causalidade versus mera correlação no discurso analítico"
       },
-      "statement": "A frase “There is no reliable data on the number of complaints” indica falta de informação confiável, e não comprovação de que não houve reclamações.",
+      "statement": "A frase “There is no reliable data on the number of complaints” indica falta de informação confiável, e a ausência de dados confiáveis não equivale à ausência do fenômeno. Portanto, ela não comprova que não houve reclamações.",
       "correctAnswer": "C",
-      "explanation": "Ausência de dados confiáveis não equivale à ausência do fenômeno.",
-      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/08 - informacoes explicitas inferencias e limites da deducao.md, seção '5. Relações de causalidade versus mera correlação no discurso analítico'. Dificuldade estimada e integração após testes de integridade."
+      "explanation": "Ausência de dados confiáveis não equivale à ausência do fenômeno. Falta de dados não é ausência do fenômeno.",
+      "reviewEvidence": "Lote 024: análise linguística e semântica do enunciado original em inglês, gabarito e explicação cotejados com artigo 3 - Materias/Ingles/08 - informacoes explicitas inferencias e limites da deducao.md, seção '5. Relações de causalidade versus mera correlação no discurso analítico'. Dificuldade estimada e integração após testes de integridade.",
+      "enunciadoAnterior": "A frase “There is no reliable data on the number of complaints” indica falta de informação confiável, e não comprovação de que não houve reclamações.",
+      "revisadoEm": "2026-11-30"
     },
     {
       "id": "cam-eng-since-present-perfect",

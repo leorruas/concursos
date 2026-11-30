@@ -1,0 +1,102 @@
+{
+  "data": "2026-11-30",
+  "motivo": "Itens curtos de inglês ainda não respondidos (IDs conferidos no D1) reescritos com regra e contraste no mesmo enunciado; ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "cam-revisao-it-retoma-minuta-they-equipe",
+      "correctAnswer": "C",
+      "statement": "Na frase “The editors sent the summary to the printer after they had checked it for inconsistencies.”, o pronome “they” refere-se a “the editors”, equipe que verificou o material, e “it” refere-se a “the summary”, objeto que pode apresentar inconsistências. A proximidade de “printer” não decide a referência.",
+      "explanationAppend": "“It” recupera o objeto verificado, o resumo."
+    },
+    {
+      "id": "cam-revisao-they-com-antecedente-humano-singular",
+      "correctAnswer": "E",
+      "statement": "Em “Each applicant received a confirmation email after they completed the form.”, o inglês admite o “they” singular para uma pessoa sem gênero especificado, e “each applicant” distribui a situação por candidato. Por isso, “they” deve se referir a mais de um candidato ao mesmo tempo.",
+      "explanationAppend": "O singular “they” refere-se a cada candidato individualmente."
+    },
+    {
+      "id": "cam-revisao-few-voluntarios-sem-negacao-total",
+      "correctAnswer": "C",
+      "statement": "Em “Few volunteers returned for the second shift.”, o termo “few” apresenta o número de voluntários que retornaram como pequeno ou insuficiente, mas a frase não equivale a “no volunteers”, que afirmaria a ausência total de retorno.",
+      "explanationAppend": "“Few” destaca a escassez sem negar totalmente."
+    },
+    {
+      "id": "cam-revisao-a-few-esperanca-de-continuar",
+      "correctAnswer": "E",
+      "statement": "Em “A few witnesses agreed to speak, so the inquiry could proceed.”, a expressão “a few” destaca que houve algumas pessoas dispostas, o que sustenta a continuação do inquérito. Por isso, substituir “a few” por “few” preserva essa orientação positiva do número.",
+      "explanationAppend": "“Few” enfatizaria a escassez e mudaria a orientação do enunciado."
+    },
+    {
+      "id": "cam-revisao-unless-envio-sem-garantia",
+      "correctAnswer": "E",
+      "statement": "Em “The journal will not consider a submission unless the authors include a data availability statement.”, a presença da declaração é condição necessária para a análise. Por isso, a frase garante que toda submissão com a declaração será considerada.",
+      "explanationAppend": "A condição é necessária, mas não suficiente: podem existir outros requisitos."
+    },
+    {
+      "id": "cam-revisao-registro-antes-da-entrega",
+      "correctAnswer": "C",
+      "statement": "Em “Before the courier handed over the package, the receptionist had already logged its tracking number.”, “before” estabelece a anterioridade do registro em relação à entrega, e “had already logged” reforça que o registro estava concluído antes da entrega.",
+      "explanationAppend": "O registro precede a entrega e já estava concluído."
+    },
+    {
+      "id": "cam-eng-actually-significa-atualmente",
+      "correctAnswer": "E",
+      "statement": "Na frase “The office actually received fewer requests”, o termo “actually” costuma marcar “na verdade”, e não “atualmente”. Por isso, ele expressa necessariamente o sentido temporal de “atualmente”.",
+      "explanationAppend": "“Actually” é falso cognato de “atualmente”."
+    },
+    {
+      "id": "cam-eng-this-encapsula-evento",
+      "correctAnswer": "C",
+      "statement": "No trecho “The server failed during the hearing. This forced the team to switch channels”, o demonstrativo “this” pode retomar todo o evento da falha do servidor, pois pode encapsular a situação anterior, e não apenas um substantivo isolado.",
+      "explanationAppend": "“This” pode retomar uma oração inteira."
+    },
+    {
+      "id": "cam-eng-may-prova-certeza",
+      "correctAnswer": "E",
+      "statement": "No trecho “The new procedure may reduce delays”, o modal “may” expressa possibilidade. Por isso, a palavra permite concluir que a redução já foi observada e comprovada.",
+      "explanationAppend": "“May” não comprova ocorrência nem efeito."
+    },
+    {
+      "id": "cam-eng-may-indica-possibilidade",
+      "correctAnswer": "C",
+      "statement": "Em “The committee may postpone the vote”, o modal “may” pode expressar possibilidade epistêmica e, sem contexto adicional, não confirma que o adiamento ocorrerá.",
+      "explanationAppend": "A frase indica possibilidade, e não fato."
+    },
+    {
+      "id": "cam-eng-that-nao-restritiva-pos-virgula",
+      "correctAnswer": "E",
+      "statement": "Na oração relativa explicativa, delimitada por vírgulas, a forma adequada é “which”, e não “that”. Por isso, em “The platform, that was updated yesterday, is offline”, o uso de “that” após a vírgula é igualmente recomendado em inglês formal à forma com “which”.",
+      "explanationAppend": "A relativa explicativa pede “which”."
+    },
+    {
+      "id": "cam-eng-passiva-com-agente",
+      "correctAnswer": "C",
+      "statement": "A voz passiva desloca o foco informacional para o objeto original, mas mantém o agente com “by”. Assim, a reescrita de “The staff updated the portal” como “The portal was updated by the staff” preserva o evento e seu agente.",
+      "explanationAppend": "A passiva com “by” mantém o agente."
+    },
+    {
+      "id": "cam-eng-proposito-informativo-versus-persuasivo",
+      "correctAnswer": "E",
+      "statement": "O texto iniciado por “This note summarizes the available evidence and identifies unresolved questions” explicita propósito de síntese e de identificação de dúvidas. Por isso, ele anuncia necessariamente a intenção de convencer o leitor a adotar uma política específica.",
+      "explanationAppend": "O trecho não traz objetivo persuasivo necessário."
+    },
+    {
+      "id": "cam-eng-should-have-conselho-retrospectivo",
+      "correctAnswer": "C",
+      "statement": "A estrutura “should have” + particípio expressa avaliação ou crítica sobre ação anterior não realizada ou julgada insuficiente. Assim, a frase “The team should have tested the page first” permite avaliar retrospectivamente uma providência que seria recomendável ter adotado.",
+      "explanationAppend": "Trata-se de crítica retrospectiva."
+    },
+    {
+      "id": "cam-eng-must-have-obrigacao-passada",
+      "correctAnswer": "E",
+      "statement": "A estrutura “must have” + particípio expressa frequentemente forte inferência sobre evento passado, e não obrigação normativa. Por isso, em “She must have overlooked the note”, o modal perfeito descreve necessariamente uma obrigação jurídica descumprida, e não uma dedução do falante.",
+      "explanationAppend": "“Must have” indica dedução do falante."
+    },
+    {
+      "id": "cam-eng-sem-dados-nao-zero",
+      "correctAnswer": "C",
+      "statement": "A frase “There is no reliable data on the number of complaints” indica falta de informação confiável, e a ausência de dados confiáveis não equivale à ausência do fenômeno. Portanto, ela não comprova que não houve reclamações.",
+      "explanationAppend": "Falta de dados não é ausência do fenômeno."
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "date": "2026-11-30",
+  "status": "resolução preliminar antes de cotejo; não auditoria formal isolada",
+  "packetBlob": "7de4b17b6bad7abe5760cb6b182877e1c0cdc051",
+  "protocol": "Resolver enunciados do caderno sem consultar banco com chaves nesta rodada; histórico conhecido impede isolamento formal. Nenhum dado de estudante.",
+  "blocks": [
+    {
+      "block": 7,
+      "items": [
+        {
+          "id": "cgu26-fin-nov29-060",
+          "proposedKey": "E",
+          "reason": "Instituição de programa novo é decisão discricionária."
+        },
+        {
+          "id": "cgu26-fin-nov29-114",
+          "proposedKey": "E",
+          "reason": "960/1620≈59,26%; queda de 0,74 ponto."
+        },
+        {
+          "id": "cgu26-fin-nov29-067",
+          "proposedKey": "E",
+          "reason": "DPF e DBGG têm universos e critérios distintos."
+        },
+        {
+          "id": "cgu26-fin-nov29-032",
+          "proposedKey": "C",
+          "reason": "Dano marginal 2q=20 no ótimo."
+        },
+        {
+          "id": "cgu26-fin-nov29-102",
+          "proposedKey": "E",
+          "reason": "Classificação econômica não define propriedade jurídica."
+        },
+        {
+          "id": "cgu26-fin-nov29-047",
+          "proposedKey": "C",
+          "reason": "Ganho líquido = dano evitado menos ganhos privados perdidos."
+        },
+        {
+          "id": "cgu26-fin-nov29-155",
+          "proposedKey": "C",
+          "reason": "Retornos relativos mudam mesmo com receita constante."
+        },
+        {
+          "id": "cgu26-fin-nov29-010",
+          "proposedKey": "E",
+          "reason": "60%→54%, queda de 6 pontos."
+        },
+        {
+          "id": "cgu26-fin-nov29-135",
+          "proposedKey": "C",
+          "reason": "Elasticidades relativas mudam repartição do ônus."
+        },
+        {
+          "id": "cgu26-fin-nov29-006",
+          "proposedKey": "E",
+          "reason": "Fluxo vertical corrige diferença horizontal."
+        },
+        {
+          "id": "cgu26-fin-nov29-025",
+          "proposedKey": "C",
+          "reason": "Preço depende da demanda por licenças diante da oferta limitada."
+        },
+        {
+          "id": "cgu26-fin-nov29-087",
+          "proposedKey": "E",
+          "reason": "Taxas 8%, 6%, 4%; C tem menor."
+        },
+        {
+          "id": "cgu26-fin-nov29-151",
+          "proposedKey": "C",
+          "reason": "Capacidade igual não implica necessidade igual."
+        },
+        {
+          "id": "cgu26-fin-nov29-070",
+          "proposedKey": "E",
+          "reason": "17−(−8)=25."
+        },
+        {
+          "id": "cgu26-fin-nov29-048",
+          "proposedKey": "C",
+          "reason": "600/5000=12%, marginal 20%."
+        },
+        {
+          "id": "cgu26-fin-nov29-007",
+          "proposedKey": "C",
+          "reason": "8% versus 6%."
+        },
+        {
+          "id": "cgu26-fin-nov29-120",
+          "proposedKey": "E",
+          "reason": "Investimento explica apenas 4, não 25."
+        },
+        {
+          "id": "cgu26-fin-nov29-058",
+          "proposedKey": "E",
+          "reason": "Descrição pró-cíclica."
+        },
+        {
+          "id": "cgu26-fin-nov29-165r2",
+          "proposedKey": "C",
+          "reason": "Recurso comum é não excludente e rival."
+        },
+        {
+          "id": "cgu26-fin-nov29-029",
+          "proposedKey": "E",
+          "reason": "Monopólio legal não prova subaditividade de custo."
+        }
+      ]
+    },
+    {
+      "block": 8,
+      "items": [
+        {
+          "id": "cgu26-fin-nov29-143",
+          "proposedKey": "C",
+          "reason": "Reembolso de custos pode reduzir incentivo à economia."
+        },
+        {
+          "id": "cgu26-fin-nov29-041",
+          "proposedKey": "E",
+          "reason": "Lado menos elástico suporta mais; compradores."
+        },
+        {
+          "id": "cgu26-fin-nov29-121",
+          "proposedKey": "C",
+          "reason": "Melhora alguém sem piorar outros."
+        },
+        {
+          "id": "cgu26-fin-nov29-036",
+          "proposedKey": "E",
+          "reason": "No hiato positivo, R+T=N; ganho zero se permanecer positivo."
+        },
+        {
+          "id": "cgu26-fin-nov29-009",
+          "proposedKey": "C",
+          "reason": "225−240+28=13."
+        },
+        {
+          "id": "cgu26-fin-nov29-162",
+          "proposedKey": "C",
+          "reason": "300+600−100=800; 10%."
+        },
+        {
+          "id": "cgu26-fin-nov29-182r2",
+          "proposedKey": "E",
+          "reason": "Ganhos líquidos 60−20=40 e 90−65=25."
+        },
+        {
+          "id": "cgu26-fin-nov29-124r2",
+          "proposedKey": "C",
+          "reason": "50−42−8+3=3."
+        },
+        {
+          "id": "cgu26-fin-nov29-103r2",
+          "proposedKey": "C",
+          "reason": "Inicial q20 e tributo 20 em ambos; após mudança, específico q27×20=540; ad valorem q26×23=598."
+        },
+        {
+          "id": "cgu26-fin-nov29-153",
+          "proposedKey": "C",
+          "reason": "28−6=22."
+        },
+        {
+          "id": "cgu26-fin-nov29-105",
+          "proposedKey": "C",
+          "reason": "Tratamento diferenciado segundo capacidade."
+        },
+        {
+          "id": "cgu26-fin-nov29-094r2",
+          "proposedKey": "E",
+          "reason": "Uniforme 2% ambos; duas partes 19/500=3,8% e 31/2000=1,55%."
+        },
+        {
+          "id": "cgu26-fin-nov29-163",
+          "proposedKey": "E",
+          "reason": "Ótimo q30; competitivo 100/3, não 40."
+        },
+        {
+          "id": "cgu26-fin-nov29-072",
+          "proposedKey": "E",
+          "reason": "15−22=−7."
+        },
+        {
+          "id": "cgu26-fin-nov29-043",
+          "proposedKey": "C",
+          "reason": "q30, Pc70, Pp50."
+        },
+        {
+          "id": "cgu26-fin-nov29-141",
+          "proposedKey": "E",
+          "reason": "Ótimo q40; efeito externo −10, exige tributo, não subsídio."
+        },
+        {
+          "id": "cgu26-fin-nov29-107",
+          "proposedKey": "C",
+          "reason": "Preferências locais podem justificar descentralização."
+        },
+        {
+          "id": "cgu26-fin-nov29-183",
+          "proposedKey": "C",
+          "reason": "q100; receita 200; custo 600."
+        },
+        {
+          "id": "cgu26-fin-nov29-142r2",
+          "proposedKey": "C",
+          "reason": "Oficina recebe 100 em vez de ganhar 80; vizinho paga 100 em vez de sofrer 120."
+        },
+        {
+          "id": "cgu26-fin-nov29-045",
+          "proposedKey": "C",
+          "reason": "12×80=960; 12×20/2=120."
+        }
+      ]
+    },
+    {
+      "block": 9,
+      "items": [
+        {
+          "id": "cgu26-fin-nov29-148",
+          "proposedKey": "E",
+          "reason": "Taxa média decrescente caracteriza regressividade."
+        },
+        {
+          "id": "cgu26-fin-nov29-037",
+          "proposedKey": "C",
+          "reason": "Benefícios externos ignorados podem gerar subprovisão."
+        },
+        {
+          "id": "cgu26-fin-nov29-170",
+          "proposedKey": "E",
+          "reason": "Carona impede inferência sobre benefício social."
+        },
+        {
+          "id": "cgu26-fin-nov29-097",
+          "proposedKey": "E",
+          "reason": "10×40/2=200."
+        },
+        {
+          "id": "cgu26-fin-nov29-003",
+          "proposedKey": "E",
+          "reason": "Falha de mercado não prova superioridade da provisão estatal."
+        },
+        {
+          "id": "cgu26-fin-nov29-179",
+          "proposedKey": "C",
+          "reason": "20+60×40/60=60."
+        },
+        {
+          "id": "cgu26-fin-nov29-116",
+          "proposedKey": "E",
+          "reason": "Razão dívida/PIB não mede todos os riscos de refinanciamento."
+        },
+        {
+          "id": "cgu26-fin-nov29-093",
+          "proposedKey": "C",
+          "reason": "18×100+3×600=3600; preço marginal igual a 3."
+        },
+        {
+          "id": "cgu26-fin-nov29-054",
+          "proposedKey": "C",
+          "reason": "Saldo é fluxo; dívida em data é estoque."
+        },
+        {
+          "id": "cgu26-fin-nov29-186",
+          "proposedKey": "E",
+          "reason": "Identificar beneficiários não permite excluir."
+        },
+        {
+          "id": "cgu26-fin-nov29-145",
+          "proposedKey": "C",
+          "reason": "Bem de clube excludente e não rival até congestionamento."
+        },
+        {
+          "id": "cgu26-fin-nov29-002",
+          "proposedKey": "C",
+          "reason": "Eficiência de Pareto não implica equidade."
+        },
+        {
+          "id": "cgu26-fin-nov29-088",
+          "proposedKey": "C",
+          "reason": "A +50; B 300/5000=6%; C 400/10000=4%."
+        },
+        {
+          "id": "cgu26-fin-nov29-027",
+          "proposedKey": "E",
+          "reason": "Receita 1200; custo 2100; falta 900."
+        },
+        {
+          "id": "cgu26-fin-nov29-023",
+          "proposedKey": "E",
+          "reason": "Custos de transação elevados impedem conclusão."
+        },
+        {
+          "id": "cgu26-fin-nov29-191",
+          "proposedKey": "E",
+          "reason": "Unidades de medida distintas não provam método distinto."
+        },
+        {
+          "id": "cgu26-fin-nov29-013",
+          "proposedKey": "E",
+          "reason": "Refeições rivais e acesso controlado."
+        },
+        {
+          "id": "cgu26-fin-nov29-019",
+          "proposedKey": "C",
+          "reason": "Benefício externo não remunerado de produção."
+        },
+        {
+          "id": "cgu26-fin-nov29-140",
+          "proposedKey": "E",
+          "reason": "Capacidade contributiva pode considerar necessidades essenciais."
+        },
+        {
+          "id": "cgu26-fin-nov29-195r2",
+          "proposedKey": "C",
+          "reason": "Ótimo 90/4=22,5; q tributado 20; perda 4×2,5²/2=12,5."
+        }
+      ]
+    },
+    {
+      "block": 10,
+      "items": [
+        {
+          "id": "cgu26-fin-nov29-046",
+          "proposedKey": "E",
+          "reason": "Incidência econômica independe da atribuição legal sob hipóteses."
+        },
+        {
+          "id": "cgu26-fin-nov29-171",
+          "proposedKey": "C",
+          "reason": "Limites fiscalizados podem controlar extração sem cobrança."
+        },
+        {
+          "id": "cgu26-fin-nov29-147",
+          "proposedKey": "C",
+          "reason": "Disparidades entre entes do mesmo nível são horizontais."
+        },
+        {
+          "id": "cgu26-fin-nov29-021",
+          "proposedKey": "E",
+          "reason": "Ótimo 80/1,5≈53,33; dano marginal ≈26,67, não 40."
+        },
+        {
+          "id": "cgu26-fin-nov29-083",
+          "proposedKey": "C",
+          "reason": "A 15; B 25; diferença 10."
+        },
+        {
+          "id": "cgu26-fin-nov29-101",
+          "proposedKey": "C",
+          "reason": "Sobreuso por não internalizar custos aos demais."
+        },
+        {
+          "id": "cgu26-fin-nov29-089",
+          "proposedKey": "E",
+          "reason": "Taxas −2%, 6%, 4% não monotônicas."
+        },
+        {
+          "id": "cgu26-fin-nov29-190",
+          "proposedKey": "C",
+          "reason": "Tributo fixo não muda retorno marginal e taxa média cai com renda."
+        },
+        {
+          "id": "cgu26-fin-nov29-026",
+          "proposedKey": "C",
+          "reason": "Duplicação acrescenta custo fixo 600."
+        },
+        {
+          "id": "cgu26-fin-nov29-198",
+          "proposedKey": "C",
+          "reason": "45−(−5)−35=15."
+        },
+        {
+          "id": "cgu26-fin-nov29-187",
+          "proposedKey": "C",
+          "reason": "Tributo pigouviano igual ao dano marginal internaliza externalidade."
+        },
+        {
+          "id": "cgu26-fin-nov29-185",
+          "proposedKey": "E",
+          "reason": "Arrecadação reflete capacidade e esforço."
+        },
+        {
+          "id": "cgu26-fin-nov29-174",
+          "proposedKey": "E",
+          "reason": "Tributo fixo reduz renda disponível."
+        },
+        {
+          "id": "cgu26-fin-nov29-134",
+          "proposedKey": "E",
+          "reason": "Equalização de capacidade não internaliza transbordamentos necessariamente."
+        },
+        {
+          "id": "cgu26-fin-nov29-137",
+          "proposedKey": "C",
+          "reason": "Arrecadação é alíquota vezes quantidade."
+        },
+        {
+          "id": "cgu26-fin-nov29-172",
+          "proposedKey": "E",
+          "reason": "Custo social inclui deslocamento dos usuários."
+        },
+        {
+          "id": "cgu26-fin-nov29-014",
+          "proposedKey": "C",
+          "reason": "Pedágio exclui; capacidade ociosa implica não rivalidade."
+        },
+        {
+          "id": "cgu26-fin-nov29-028",
+          "proposedKey": "C",
+          "reason": "6×120=720=480+240; CMg=2."
+        },
+        {
+          "id": "cgu26-fin-nov29-012",
+          "proposedKey": "E",
+          "reason": "Agregados distintos impedem inferência de juros."
+        },
+        {
+          "id": "cgu26-fin-nov29-098",
+          "proposedKey": "C",
+          "reason": "7×160=1120 e 3×160=480; não incluem peso morto."
+        }
+      ]
+    }
+  ]
+}

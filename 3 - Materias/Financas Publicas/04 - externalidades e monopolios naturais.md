@@ -5,7 +5,7 @@ title: "Externalidades, monopólios naturais e regulação"
 type: "artigo"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-11-30
 ---
 
 # Externalidades, monopólios naturais e regulação
@@ -33,6 +33,10 @@ Com dano externo, **custo marginal social (CMS) = custo marginal privado (CMP) +
 
 **Exemplo:** custo adicional privado de produção **R$ 30** e dano externo marginal **R$ 12** tornam o CMS **R$ 42**. Tributo de R$ 12 pode alinhar os custos na hipótese, mas sem a curva de benefícios não se deduz a quantidade ótima nem se pode assumir eficácia de fiscalização.
 
+**Como calcular o instrumento corretivo.** Em concorrência, sem outras distorções, a quantidade privada iguala benefício marginal privado e custo marginal privado. Com dano externo positivo, a quantidade eficiente iguala benefício marginal privado ao custo marginal social, isto é, custo privado mais dano marginal externo. Exemplo: benefício marginal privado 90−q, custo marginal privado 30 e dano marginal externo q. Sem correção, q=60; com correção eficiente, 90−q=30+q, logo q*=30 e o tributo unitário corretivo é 30. Se o dano informado for total D(q)=q²/2, seu dano marginal é D'(q)=q; não se deve cobrar o dano total como tributo por unidade. Quando o efeito externo marginal líquido é negativo no ótimo, a correção é uma cobrança, não um subsídio.
+
+**Intervalo de acordo sob Coase.** Imagine que o direito de emitir ruído pertença a uma oficina, cujo benefício privado da emissão seja 60 e cujo dano ao vizinho seja 100. Com informação suficiente, possibilidade de negociar e custos nulos, evitar a emissão gera ganho conjunto de 40. Um pagamento do vizinho à oficina entre 60 e 100 permite acordo que não prejudique nenhuma parte; entre esses extremos, ambas ganham estritamente. Um pagamento de 75 deixa 15 à oficina e 25 ao vizinho em comparação com a emissão. Se o direito inicial fosse do vizinho, a distribuição inicial mudaria. Custos de transação podem consumir o ganho e impedir o acordo; a titularidade inicial não é irrelevante para a distribuição.
+
 ## Monopólio natural: escala, custo médio e regulação
 
 O **monopólio natural** se caracteriza quando, para a demanda relevante, **uma só empresa pode atender o mercado a custo total inferior ao de duas ou mais empresas**, frequentemente por elevados custos fixos e economias de escala. Exemplos usuais são redes locais de distribuição de água e certas infraestruturas de eletricidade, **não necessariamente toda a cadeia produtiva**.
@@ -45,6 +49,8 @@ Se os custos totais forem hipoteticamente **CT(q) = 200 + 2q**, em unidades mone
 
 **Pegadinha estrutural:** rede de água pode ser **monopólio natural na oferta**, mas **a água consumida por uma residência é rival**. Não confundir falha de concorrência com bem público puro. A empresa que presta serviço pode ser estatal, privada ou concessionária, sem que a natureza econômica dos custos seja definida pela titularidade.
 
+
+**Tarifa em duas partes e adesão.** Uma tarifa por unidade igual ao custo marginal pode ser combinada com uma cobrança fixa para recuperar o custo fixo. Se todos permanecem atendidos, basta dividir o custo fixo pelo número de usuários. Se a cobrança fixa altera a adesão, deve-se recalcular a receita com o número efetivo de participantes; não presumir adesão constante. Exemplo: CT(q)=800+2q. Com tarifa por unidade de 2 e 100 usuários, a parcela fixa de 8 recupera o custo fixo. Se permanecerem só 80, essa cobrança gera 640 e o déficit é 160, independentemente da quantidade consumida, desde que preço unitário e custo marginal sejam ambos 2. Uma parcela fixa de 10 cobriria o custo fixo se os 80 permanecessem. Comparar recuperação financeira, eficiência na margem de consumo e efeitos da exclusão de usuários; um resultado não prova o outro.
 
 ## Como a Cebraspe cobra
 

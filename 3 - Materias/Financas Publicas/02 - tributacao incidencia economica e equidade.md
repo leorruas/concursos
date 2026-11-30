@@ -5,7 +5,7 @@ title: "Tributação, incidência econômica e equidade"
 type: "artigo"
 status: "ativo"
 created: 2026-11-04
-updated: 2026-11-05
+updated: 2026-11-30
 ---
 
 # Tributação, incidência econômica e equidade
@@ -53,6 +53,10 @@ A regra vale em condições de **oferta e demanda competitivas**. Monopólio, me
 **Exemplo:** antes do tributo, o preço era **R$ 100**. Após um tributo específico de **R$ 12**, consumidores pagam **R$ 109**, fornecedores recebem **R$ 97**. Dos R$ 12, **R$ 9** recaem sobre compradores (75%) e **R$ 3** sobre ofertantes (25%), comparados com o preço inicial. A obrigação legal poderia ser de recolhimento do vendedor e isso não mudaria, por si, a distribuição econômica. **Sem a quantidade transacionada, não se calcula arrecadação total.**
 
 **Peso morto (*deadweight loss*) × arrecadação:** a transferência de recursos ao Estado pela tributação não é o mesmo que a perda de ganhos de transação causada por alterações de quantidade. Distorções, custos de conformidade e evasão devem ser considerados. Um tributo que corrija uma **externalidade** pode melhorar eficiência mesmo alterando decisões de consumo ou produção.
+
+**Equilíbrio após tributo e perda de excedente.** Com curvas inversas lineares de demanda Pc = a − bq e oferta Pp = c + dq, e b+d positivo, o equilíbrio sem imposto satisfaz Pc=Pp. Com tributo unitário t, deve satisfazer Pc−Pp=t: q=(a−c−t)/(b+d), para solução interior positiva. A arrecadação é t×q. Na ausência de outras distorções, a perda de excedente total é t×(q0−q)/2, onde q0 é a quantidade sem tributo. A fórmula triangular exige curvas lineares no intervalo e inclui a arrecadação como transferência, não como perda. Exemplo: Pc=100−3q, Pp=20+q, q0=20. Com t=16, q=16, arrecadação=256 e perda=32. Com t=64, q=4, arrecadação=256 e perda=512. Arrecadações iguais podem ter custos sociais diferentes.
+
+**Ônus agregado por mercado.** O encargo tributário dos compradores sobre as unidades que continuam comercializadas é a elevação do preço em relação ao equilíbrio anterior multiplicada pela quantidade posterior. Para combinar mercados, somar esses encargos e dividir pela soma das arrecadações, em vez de calcular a média simples das porcentagens de repasse. Exemplo: com tributo de 5 por unidade, dois mercados vendem respectivamente 100 e 300 unidades e os compradores arcam com 4 e 1 por unidade. O encargo dos compradores é 400+300=700, ou 35% da arrecadação de 2.000. A mudança na participação dos mercados pode alterar esse percentual agregado mesmo sem mudança na divisão por unidade dentro de cada mercado. Não confundir esse encargo com toda a perda de excedente.
 
 ## Desenvolvimento por conceito
 

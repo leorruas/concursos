@@ -5,7 +5,7 @@ title: "Federalismo fiscal, responsabilidades e transferências"
 type: "artigo"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-11-30
 ---
 
 # Federalismo fiscal, responsabilidades e transferências
@@ -33,6 +33,8 @@ Desdobramento da [[3 - Materias/Financas Publicas/01 - funcoes economicas do est
 
 A OCDE diferencia equalização por **receita potencial**, **necessidade/custo de gasto** ou ambos. Transferências mal desenhadas podem enfraquecer incentivo à arrecadação própria e à responsabilização por resultados. Relacionar a [[3 - Materias/Orcamento Publico/04 - classificacoes da receita e da despesa|classificação de transferências]].
 
+
+**Equalização e incentivo à arrecadação própria.** Um fundo pode calcular o hiato fiscal usando capacidade potencial, que procura medir o que um ente poderia arrecadar sob um padrão, ou usando receita efetivamente arrecadada, que também depende de seu esforço e de decisões tributárias. Exemplo: necessidade padronizada de 100, receita própria de 60 e capacidade potencial de 80. Se o fundo cobre metade do hiato positivo calculado pela receita efetiva, transfere 20; caso a receita aumente para 70, transfere 15, e os recursos totais sobem de 80 para 85. Se o fundo usa a capacidade potencial, transfere 10 nos dois momentos enquanto a capacidade permanece em 80, de modo que o ganho integral de receita própria é preservado. O exemplo assume que a fórmula e as demais variáveis permanecem fixas. O uso de capacidade potencial evita esse mecanismo específico de redução do incentivo, mas não garante que a medida adotada seja precisa ou livre de outras distorções.
 
 ## Como a Cebraspe cobra
 

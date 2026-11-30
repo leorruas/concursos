@@ -1,0 +1,168 @@
+{
+  "status": "Etapa C e D parciais: complementação de teoria e substituições autorais; calibração pendente",
+  "baseCommit": "689c4a0cd514cabd07b81825b4c48afc1a0cc11c",
+  "previousBankBlob": "d32cb52ba22275fdb70c68d8aef47f13dae2f508",
+  "articles": [
+    {
+      "path": "3 - Materias/Financas Publicas/02 - tributacao incidencia economica e equidade.md",
+      "previousBlob": "d767a100e71e258d5e29912ebf5313946fe95985",
+      "reason": "Equilíbrio pós-tributo, peso morto e incidência agregada"
+    },
+    {
+      "path": "3 - Materias/Financas Publicas/03 - bens publicos clube e recursos comuns.md",
+      "previousBlob": "f626a235f2daa32446d8e873f07e1ca3e1a54c45",
+      "reason": "Benefício líquido de alternativas e financiamento voluntário"
+    },
+    {
+      "path": "3 - Materias/Financas Publicas/04 - externalidades e monopolios naturais.md",
+      "previousBlob": "eacf331b1b0c6d89129dee9e062b6e703d3a5aed",
+      "reason": "Cálculo pigouviano, Coase e tarifa em duas partes com adesão variável"
+    },
+    {
+      "path": "3 - Materias/Financas Publicas/05 - federalismo fiscal e transferencias.md",
+      "previousBlob": "51963ca3b1ad702014941450bb86006a3a90df54",
+      "reason": "Fórmulas de equalização e incentivo marginal"
+    },
+    {
+      "path": "3 - Materias/Financas Publicas/07 - resultados fiscais nfsp e divida.md",
+      "previousBlob": "bc0b9060e63636c1dde3cf3bbaf3096049a15659",
+      "reason": "Reconciliação entre fluxos e estoques com ajustes"
+    }
+  ],
+  "decisions": [
+    {
+      "type": "substituicao_substantiva",
+      "oldId": "cgu26-fin-nov29-033",
+      "newId": "cgu26-fin-nov29-033r2",
+      "oldDifficulty": "facil",
+      "newDifficulty": "dificil",
+      "reason": "Comparar contrafactuais com duas bases e distinguir ganho marginal do nível total. Preserva 006/086/147 como variantes de classificação.",
+      "keyPreserved": true
+    },
+    {
+      "type": "substituicao_substantiva",
+      "oldId": "cgu26-fin-nov29-044",
+      "newId": "cgu26-fin-nov29-044r2",
+      "oldDifficulty": "facil",
+      "newDifficulty": "dificil",
+      "reason": "Resolver equilíbrio para dois instrumentos e comparar arrecadação e perda de excedente, evitando simples multiplicação de quantidade já fornecida. O item 096 mantém essa operação básica.",
+      "keyPreserved": true
+    },
+    {
+      "type": "substituicao_substantiva",
+      "oldId": "cgu26-fin-nov29-099",
+      "newId": "cgu26-fin-nov29-099r2",
+      "oldDifficulty": "facil",
+      "newDifficulty": "dificil",
+      "reason": "Comparar alternativas mutuamente exclusivas, distinguir viabilidade financeira de benefício social e reconhecer limites das contribuições como sinal de preferência.",
+      "keyPreserved": true
+    },
+    {
+      "type": "substituicao_substantiva",
+      "oldId": "cgu26-fin-nov29-108",
+      "newId": "cgu26-fin-nov29-108r2",
+      "oldDifficulty": "facil",
+      "newDifficulty": "media",
+      "reason": "Integrar problemas de bens públicos e recursos comuns e distinguir financiamento de incentivo marginal. Nível médio: não exige cálculo e a condição decisiva é explícita.",
+      "keyPreserved": true
+    },
+    {
+      "type": "substituicao_substantiva",
+      "oldId": "cgu26-fin-nov29-124",
+      "newId": "cgu26-fin-nov29-124r2",
+      "oldDifficulty": "facil",
+      "newDifficulty": "dificil",
+      "reason": "Selecionar convenção, combinar ajustes com sinais opostos e resolver incógnita de reconciliação. Diferente de 011 (definição) e 111 (conferência de resultado fornecido).",
+      "keyPreserved": true
+    },
+    {
+      "type": "substituicao_substantiva",
+      "oldId": "cgu26-fin-nov29-177",
+      "newId": "cgu26-fin-nov29-177r2",
+      "oldDifficulty": "media",
+      "newDifficulty": "dificil",
+      "reason": "Escolher modelo de receita para duas estruturas, calcular custos e comparar participação efetiva, sem supor adesão constante. Preserva 091r2 como cálculo direto de custo médio.",
+      "keyPreserved": true
+    },
+    {
+      "type": "substituicao_substantiva",
+      "oldId": "cgu26-fin-nov29-189",
+      "newId": "cgu26-fin-nov29-189r2",
+      "oldDifficulty": "facil",
+      "newDifficulty": "dificil",
+      "reason": "Combinar incidência por unidade, composição da base e ponderação de dois mercados. Não repetir simples variação de arrecadação de 173.",
+      "keyPreserved": true
+    },
+    {
+      "type": "precisao_editorial",
+      "id": "cgu26-fin-nov29-083",
+      "previousStatement": "Situação hipotética: Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, acessível a todos os moradores sem controle de acesso e sem redução do sinal recebido pelos demais.\n\nJulgue o item: O fundo federal transferirá R$ 10 milhões a mais a B que a A, apesar de B apresentar menor necessidade padronizada de gasto.",
+      "reason": "Precisar não exclusão no caso compartilhado; preservar os quatro julgamentos e IDs.",
+      "keyPreserved": true
+    },
+    {
+      "type": "precisao_editorial",
+      "id": "cgu26-fin-nov29-084",
+      "previousStatement": "Situação hipotética: Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, acessível a todos os moradores sem controle de acesso e sem redução do sinal recebido pelos demais.\n\nJulgue o item: Após os repasses, a diferença entre os hiatos fiscais residuais de B e A será de R$ 20 milhões, pois ambos os municípios recebem recursos pela mesma fórmula.",
+      "reason": "Precisar não exclusão no caso compartilhado; preservar os quatro julgamentos e IDs.",
+      "keyPreserved": true
+    },
+    {
+      "type": "precisao_editorial",
+      "id": "cgu26-fin-nov29-085",
+      "previousStatement": "Situação hipotética: Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, acessível a todos os moradores sem controle de acesso e sem redução do sinal recebido pelos demais.\n\nJulgue o item: As propriedades de bem público puro do sistema de alerta independem da decisão dos municípios de financiar sua instalação com receitas tributárias.",
+      "reason": "Precisar não exclusão no caso compartilhado; preservar os quatro julgamentos e IDs.",
+      "keyPreserved": true
+    },
+    {
+      "type": "precisao_editorial",
+      "id": "cgu26-fin-nov29-086",
+      "previousStatement": "Situação hipotética: Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, acessível a todos os moradores sem controle de acesso e sem redução do sinal recebido pelos demais.\n\nJulgue o item: A origem federal dos repasses permite classificar o fluxo financeiro como vertical, enquanto a diferença de capacidade fiscal entre A e B representa uma dimensão horizontal do problema.",
+      "reason": "Precisar não exclusão no caso compartilhado; preservar os quatro julgamentos e IDs.",
+      "keyPreserved": true
+    },
+    {
+      "type": "precisao_editorial",
+      "id": "cgu26-fin-nov29-170",
+      "previousStatement": "Um município verifica que os moradores valorizam um sistema de sirenes de emergência, mas poucos aceitam contribuir voluntariamente para sua instalação. A baixa contribuição observada permite concluir que os benefícios sociais esperados são inferiores ao custo do sistema.",
+      "reason": "Explicitar não exclusão que sustenta o argumento de carona; preservar a inferência e chave.",
+      "keyPreserved": true
+    },
+    {
+      "type": "precisao_editorial",
+      "id": "cgu26-fin-nov29-130",
+      "previousStatement": "Uma biblioteca digital permite acesso simultâneo a um arquivo, mas a licença limita a leitura a cinco pessoas por vez. A possibilidade técnica de copiar o arquivo basta para excluir rivalidade nas condições efetivas de acesso.",
+      "reason": "Precisar que a rivalidade recai sobre vagas/licenças de acesso e não sobre o arquivo em si; julgamento preservado.",
+      "keyPreserved": true
+    }
+  ],
+  "checks": {
+    "count": 200,
+    "uniqueIds": 200,
+    "keysPreservedByReplacement": true,
+    "keys": {
+      "C": 102,
+      "E": 98
+    },
+    "beforeDifficulty": {
+      "facil": 74,
+      "media": 117,
+      "dificil": 9
+    },
+    "afterDifficulty": {
+      "facil": 68,
+      "media": 117,
+      "dificil": 15
+    },
+    "missingReferences": 0,
+    "duplicateStatements": 0,
+    "replaced": 7,
+    "editorialClarifications": 6
+  },
+  "limitations": [
+    "IDs novos para mudança substantiva; versões 01 a 05 permanecem intactas.",
+    "Seis clarificações editoriais preservam mecanismo de julgamento e chave; relatórios anteriores permanecem históricos e devem ser confrontados com revisão 06 antes de calibração final.",
+    "As sete novas proposições não têm pareamento individual verificado. Níveis estimados pelo raciocínio; não medição empírica.",
+    "Sem resolução cega integral nem scripts oficiais; todos os itens continuam rascunhos; sem ingestão, merge ou deploy."
+  ]
+}

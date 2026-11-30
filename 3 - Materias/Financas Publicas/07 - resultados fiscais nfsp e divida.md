@@ -5,7 +5,7 @@ title: "Resultados fiscais, NFSP e dívida"
 type: "artigo"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # Resultados fiscais, NFSP e dívida
@@ -35,6 +35,8 @@ As **Necessidades de Financiamento do Setor Público (NFSP)**, nas estatísticas
 **Déficit é fluxo, dívida é estoque.** A trajetória dívida/PIB depende dos saldos primários, juros, crescimento, câmbio, operações financeiras e diferenças metodológicas. Mesmo com dívida nominal crescente, a razão dívida/PIB pode cair se o denominador crescer mais rapidamente. **Sustentabilidade fiscal** requer examinar capacidade de financiamento ao longo do tempo, riscos, prazo e composição da dívida, não apenas um superávit mensal isolado.
 
 O **Governo Central** do Tesouro não tem necessariamente o mesmo recorte do **setor público consolidado** do BCB. Para leitura atualizada de estatísticas, identificar **setor, período, método, saldo e base** na [[3 - Materias/Atualidades/06 - politica fiscal resultado primario e divida publica|nota de política fiscal]]. As classificações orçamentárias e limites legais são assuntos de [[3 - Materias/Orcamento Publico/07 - receitas publicas e estagios|Receitas Públicas]] e [[3 - Materias/Orcamento Publico/11 - responsabilidade fiscal e controle orcamentario|LRF e controle]].
+
+**Reconciliação em modelo simplificado.** Com déficit positivo, necessidade primária = despesas primárias − receitas primárias; juros nominais líquidos = juros devidos − juros recebidos, no mesmo critério e período; necessidade nominal = necessidade primária + juros líquidos. Pela ótica de financiamento, se os únicos ajustes externos ao resultado forem A (positivos quando aumentam o estoque), necessidade nominal = dívida líquida final − inicial − A. Exemplo: necessidade primária 18, juros devidos 40 e recebidos 8, logo juros líquidos 32 e necessidade nominal 50. Se a dívida líquida aumenta de 300 a 362 e há ajuste de avaliação positivo de 12, o resultado abaixo da linha é 62−12=50. Se o ajuste positivo aumenta para 20, mantendo todos os fluxos fiscais constantes, a variação da dívida passa a 70, mas a necessidade nominal continua 50. Em uma análise de reconciliação, diferença entre métodos pede investigação de ajustes, perímetro, critérios e dados; não comprova omissão nem autoriza inventar ajuste. Se o caso for hipotético e expressamente pressupuser que fluxos estão completos, um resíduo pode ser calculado como hipótese de ajuste a investigar.
 
 ### Superávit primário estabilizador da razão dívida/PIB
 

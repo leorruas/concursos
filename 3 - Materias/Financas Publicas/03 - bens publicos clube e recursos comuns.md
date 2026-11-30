@@ -5,7 +5,7 @@ title: "Bens públicos, bens de clube e recursos comuns"
 type: "artigo"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-11-30
 ---
 
 # Bens públicos, bens de clube e recursos comuns
@@ -31,6 +31,8 @@ A classificação econômica depende de **duas propriedades independentes**:
 **Bem público na economia ≠ bem público no direito.** Um computador tombado no patrimônio de uma universidade é **bem público em sentido jurídico-patrimonial**, mas seu uso por uma pessoa pode impedir o uso por outra: rivalidade permanece. Serviço de saúde gratuito pode ter vagas disputadas e ser excludível por capacidade ou critérios institucionais; gratuidade e gestão estatal não o convertem automaticamente em **bem público puro**.
 
 **Não rivalidade não significa custo de produzir zero.** Um sistema nacional de alertas pode demandar investimento elevado, embora a recepção de mais um alerta tenha custo marginal baixo. **Não exclusão não significa que ninguém pague**: é possível financiar coletivamente um benefício do qual não se consegue excluir usuários.
+
+**Decisão entre projetos coletivos.** Em um modelo simplificado com benefícios monetários comparáveis, sem dupla contagem e com todos os custos relevantes informados, o benefício social líquido de um projeto é a soma dos benefícios individuais menos seu custo. Para projetos mutuamente exclusivos, comparar benefícios líquidos e considerar a alternativa de não executar. Exemplo: um sistema de alerta custa 40 e gera benefícios estimados de 55; outro custa 70 e gera benefícios de 95. Os ganhos líquidos são 15 e 25, respectivamente. Se o segundo arrecada apenas 45 por contribuições voluntárias, sua falta de financiamento não prova que o benefício líquido seja menor: a não exclusão pode incentivar comportamento de carona. A escolha econômica do projeto e a viabilidade de financiá-lo são decisões relacionadas, mas distintas.
 
 ### Carona versus tragédia dos comuns
 

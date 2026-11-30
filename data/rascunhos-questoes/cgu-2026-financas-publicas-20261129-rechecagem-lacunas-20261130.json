@@ -1,0 +1,162 @@
+{
+  "status": "rechecagem preliminar das 21 lacunas; gabarito autoral ainda não consultado nesta rodada; não constitui auditoria independente formal",
+  "date": "2026-11-30",
+  "baseCommit": "748bd5c746cafa4877cd530ea4f3f7374771129e",
+  "sourceBlob": "73209ed7db4102c1419cdd50d89acd22de169874",
+  "packetBlob": "7de4b17b6bad7abe5760cb6b182877e1c0cdc051",
+  "method": "Resolução a partir dos enunciados sem chaves autorais. O checkpoint de cobertura foi consultado para selecionar as lacunas, em desacordo com o isolamento estrito exigido para resolução independente; não aumentar esse indicador. Nenhuma resposta de estudante.",
+  "items": [
+    {
+      "id": "cgu26-fin-nov29-033r2",
+      "proposedKey": "E",
+      "reason": "Com receita efetiva, total 70+25=95 e 80+20=100, ganho 5; com capacidade potencial fixa, transferência 15 em ambos, ganho 10.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-036",
+      "proposedKey": "E",
+      "reason": "Enquanto o hiato é positivo antes e depois, T=N−R; R+T=N. Se cruzar o limite, só o excedente além dele aumenta o total.",
+      "confidence": "alta",
+      "ambiguity": "Explicitar que o hiato continua positivo após o aumento; a conclusão geral do enunciado é falsa, mas a fronteira merece precisão."
+    },
+    {
+      "id": "cgu26-fin-nov29-039r2",
+      "proposedKey": "E",
+      "reason": "Custo social 680+60+190=930 mil, contra 900 mil: aumento de 30 mil. Repasse intrafederativo não reduz o custo de recursos reais.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-040",
+      "proposedKey": "C",
+      "reason": "Dever de transferir e vinculação do emprego são dimensões distintas; pode haver transferência legal obrigatória com finalidade definida.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-045",
+      "proposedKey": "C",
+      "reason": "Receita fiscal 12×80=960; perda de bem-estar 12×20/2=120. A arrecadação é transferência, a perda é excedente eliminado.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-048",
+      "proposedKey": "C",
+      "reason": "Imposto 0,20×(5000−2000)=600; taxa média 600/5000=12%; taxa marginal 20%.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-097",
+      "proposedKey": "E",
+      "reason": "Peso morto 10×(200−160)/2=200, não 400. As variações de preço somam 10.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-106r2",
+      "proposedKey": "E",
+      "reason": "Renda disponível antes 2950×0,9+500=3155; depois 3050×0,9=2745; queda 410, não 500.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-127r2",
+      "proposedKey": "E",
+      "reason": "Projeção 24−5−4=15; com melhora de 3 chega a 18, exatamente a meta.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-131",
+      "proposedKey": "E",
+      "reason": "Repasse inicial 4, final min(8,6)=6; totais 6 e 10, aumento de 4 milhões.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-152r2",
+      "proposedKey": "E",
+      "reason": "Fixo: total 11→13, ganho 2. Contrapartida: 3+6=9→5+8=13, ganho 4.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-156",
+      "proposedKey": "E",
+      "reason": "Imposto 0,1×3000+0,2×1000=500; 800 aplicaria a alíquota marginal à renda inteira.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-160",
+      "proposedKey": "E",
+      "reason": "Total inicial 60+0,75×40=90; final 80+0,75×20=95; ganho 5.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-161",
+      "proposedKey": "C",
+      "reason": "Mesmo imposto unitário t; perdas t×30/2 e t×10/2, razão 3. A arrecadação depende também da quantidade final.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-162",
+      "proposedKey": "C",
+      "reason": "Imposto bruto 0,1×3000+0,2×3000=900; crédito 100; líquido 800, taxa média 10%.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-169r2",
+      "proposedKey": "C",
+      "reason": "Dívida final do primeiro ano 500+40−20+20=540. Segundo: 540+54−11,5−5=577,5; PIB 1155; razão 50%.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-174",
+      "proposedKey": "E",
+      "reason": "Tributo fixo positivo preserva remuneração marginal, mas reduz a renda disponível pelo valor do tributo se horas e demais rendas permanecem fixas.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-179",
+      "proposedKey": "C",
+      "reason": "Parcela igual 40/2=20; parcela proporcional 60×40/(20+40)=40; total 60 milhões.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-185",
+      "proposedKey": "E",
+      "reason": "A arrecadação efetiva reflete tanto a base quanto política tributária e esforço; não identifica isoladamente capacidade potencial.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-192",
+      "proposedKey": "C",
+      "reason": "Equalização cai de 20 para 16; receita sobe 8; contrapartida cresce 8, abaixo do teto; total aumenta 8−4+8=12.",
+      "confidence": "alta"
+    },
+    {
+      "id": "cgu26-fin-nov29-194",
+      "proposedKey": "E",
+      "reason": "Uniforme: 6×12+6×20=192. Concentrada: 10×12+2×20=160; diferença 32.",
+      "confidence": "alta"
+    }
+  ],
+  "referenceScreening": [
+    {
+      "source": "SEFA/PR edital 2025, economista, aplicação 22/02/2026, 135_SEFAPR_004_01",
+      "items": [
+        6,
+        7,
+        8
+      ],
+      "paper": "https://cdn.cebraspe.org.br/concursos/sefa_pr_25/arquivos/9A9608A616856A6A1D56FC902BFB9123EF6D7FADBAF60956903E32D73001B8C8.pdf",
+      "key": "https://cdn.cebraspe.org.br/concursos/sefa_pr_25/arquivos/DBBCB93819E60FBF3DFD675D59FF097121EF8AA8FFD44ED67DEC8384FA02301C.pdf",
+      "decision": "rejeitada: itens anulados no gabarito definitivo; modelo informado também inconsistente (Q=68 na oferta ao preço 17, não 74; equilíbrio tributado calculado Q=72). Não contabilizar.",
+      "related": [
+        "045",
+        "097",
+        "161"
+      ]
+    },
+    {
+      "source": "TCU Procurador 2015, discursiva P3 questão 1, padrão de resposta",
+      "url": "https://cdn.cebraspe.org.br/concursos/TCU_15_PROCURADOR/arquivos/P3-Questao1.pdf",
+      "decision": "apoio conceitual para 040, não contabilizado como pareamento objetivo com gabarito definitivo: formato discursivo, versão final do padrão não identificada."
+    }
+  ],
+  "release": "blocked",
+  "next": "Confrontar chaves autorais após fixar este registro. Registrar discrepâncias, sem alterar banco nem main; auditoria independente formal continua pendente."
+}

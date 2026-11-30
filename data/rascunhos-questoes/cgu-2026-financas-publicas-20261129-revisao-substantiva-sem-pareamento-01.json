@@ -1,0 +1,941 @@
+{
+  "status": "Revisão substantiva complementar das 46 questões sem pareamento válido na revisão 07",
+  "baseCommit": "b5764dc06cb1ac42d76c456cc67b1050a20e8bf5",
+  "sourceBlob": "8428384b1f683eb2006bd7bc67ed39df9ddfe8ab",
+  "counts": {
+    "reviewed": 46,
+    "matchingKeys": 46,
+    "mismatches": 0,
+    "itemsWithPreviousValidPair": 154,
+    "itemsStillWithoutValidPair": 46,
+    "competitiveReleased": 0
+  },
+  "items": [
+    {
+      "id": "cgu26-fin-nov29-012",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "I",
+      "previousOperation": "I",
+      "difficulty": "media",
+      "rule": "Comparabilidade fiscal",
+      "decisiveFact": "Agregados institucionais diferentes.",
+      "solution": "Somar 12 e 30 só apuraria juros líquidos se ambos os resultados fossem do mesmo agregado, período e critério. Aqui não se pode atribuir 42 ao Governo Central.",
+      "counterexampleOrVariation": "Se nominal −30 e primário +12 fossem do mesmo agregado e critério, juros líquidos seriam 42.",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Como interpretar uma notícia",
+      "theoryRefs": [
+        "article:art-9be1a39d536a47ea#Como interpretar uma notícia"
+      ],
+      "assessment": "Fundamento em Atualidades; suficiente para diferença de agregados.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-025",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "D",
+      "previousOperation": "D",
+      "difficulty": "media",
+      "rule": "Teto e mercado de licenças",
+      "decisiveFact": "Oferta de direitos limitada e licenças negociáveis.",
+      "solution": "A demanda por direitos integra a formação do preço, ainda que o teto permaneça fixo.",
+      "counterexampleOrVariation": "Se licenças fossem distribuídas sem mercado e com preço administrado fixo, a demanda não formaria preço de negociação.",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "theoryRefs": [
+        "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+      ],
+      "assessment": "Complemento no artigo 04, revisão 07; suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-030",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "I",
+      "previousOperation": "I",
+      "difficulty": "media",
+      "rule": "Regulação por incentivos e qualidade",
+      "decisiveFact": "Concessionária retém parte dos ganhos de custo.",
+      "solution": "Pode reduzir custo sacrificando qualidade; teto não substitui monitoramento.",
+      "counterexampleOrVariation": "Se obrigação e monitoramento efetivo da qualidade fossem mantidos, o incentivo de custo poderia coexistir com qualidade.",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "theoryRefs": [
+        "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+      ],
+      "assessment": "Fonte de risco anterior: TCU 113 anulado; buscar item válido específico sobre qualidade. Teoria suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-033r2",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "I",
+      "previousOperation": "I",
+      "difficulty": "dificil",
+      "rule": "Equalização e incentivo marginal",
+      "decisiveFact": "Necessidade 120, potencial 90, efetiva 70→80; cobertura metade.",
+      "solution": "Base efetiva: total 95→100, ganho 5. Base potencial: total 85→95, ganho 10.",
+      "counterexampleOrVariation": "Se as transferências permanecessem constantes nos dois regimes, os ganhos seriam iguais.",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "theoryRefs": [
+        "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+      ],
+      "assessment": "Artigo 05 complementado; suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-036",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "I",
+      "previousOperation": "I",
+      "difficulty": "media",
+      "rule": "Compensação integral do hiato",
+      "decisiveFact": "Transferência igual a necessidade menos arrecadação enquanto positiva.",
+      "solution": "Enquanto o hiato continua positivo, +1 de receita reduz repasse em 1, total constante. Se atravessar o limite, ganho é menor que 1 enquanto havia hiato positivo inicial.",
+      "counterexampleOrVariation": "Com transferência fixa sem redução, o ganho de receita própria seria integral.",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "theoryRefs": [
+        "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+      ],
+      "assessment": "Artigo 05 suficiente; tornar condição de manutenção do hiato explícita se preparar variante.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-038",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "I",
+      "previousOperation": "I",
+      "difficulty": "media",
+      "rule": "Descentralização e escala",
+      "decisiveFact": "Preferências heterogêneas e infraestrutura de custo fixo elevado.",
+      "solution": "Decisão local pode coexistir com execução compartilhada; minimização do custo social exige comparar custos e qualidade.",
+      "counterexampleOrVariation": "Se todos os custos relevantes de produção isolada fossem menores, haveria evidência favorável ao arranjo isolado.",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "theoryRefs": [
+        "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+      ],
+      "assessment": "Artigo 05 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-039",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "facil",
+      "rule": "Custos de coordenação",
+      "decisiveFact": "Três custos fixos de 400 versus 700+200.",
+      "solution": "1200−900=300 mil, não 500.",
+      "counterexampleOrVariation": "Se coordenação custasse zero, economia 500.",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "theoryRefs": [
+        "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+      ],
+      "assessment": "Artigo 05 suficiente; manter nível fácil.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-040",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "D",
+      "previousOperation": "D",
+      "difficulty": "facil",
+      "rule": "Obrigatoriedade e destinação",
+      "decisiveFact": "Dever de transferir e emprego dos recursos.",
+      "solution": "São dimensões independentes; uma transferência legalmente obrigatória pode ser vinculada.",
+      "counterexampleOrVariation": "Se norma deixasse o repasse facultativo, vinculação sozinha não o tornaria obrigatório.",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "theoryRefs": [
+        "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+      ],
+      "assessment": "Artigo 05 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-043",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "media",
+      "rule": "Equilíbrio após tributo",
+      "decisiveFact": "Pc=100−Q, Pp=20+Q, t=20.",
+      "solution": "80−2Q=20; Q=30, Pc=70, Pp=50.",
+      "counterexampleOrVariation": "Com tributo 40, Q=20, Pc=80, Pp=40.",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "theoryRefs": [
+        "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+      ],
+      "assessment": "Artigo 02 revisão 06 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-044r2",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "dificil",
+      "rule": "Receita igual e perda de excedente",
+      "decisiveFact": "Pc=90−2q, Pp=10+2q; t20 e t60.",
+      "solution": "q0=20; q=15 e 5; ambas receitas 300; perdas 50 e 450; diferença 400.",
+      "counterexampleOrVariation": "Trocar diferença declarada para 400 tornaria C.",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "theoryRefs": [
+        "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+      ],
+      "assessment": "Artigo 02 suficiente; buscar exemplo oficial com cálculo de peso morto em C/E.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-045",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "media",
+      "rule": "Arrecadação versus peso morto",
+      "decisiveFact": "t12, q0=100, q1=80, curvas lineares, sem externalidade.",
+      "solution": "Receita 12×80=960; perda 12×20/2=120.",
+      "counterexampleOrVariation": "Com q1=90, receita 1080, perda 60.",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "theoryRefs": [
+        "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+      ],
+      "assessment": "Artigo 02 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-048",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "media",
+      "rule": "Alíquota média e marginal",
+      "decisiveFact": "Isenção de 2000, renda 5000, 20% do excedente.",
+      "solution": "Imposto 600; média 600/5000=12%, marginal 20%.",
+      "counterexampleOrVariation": "Sem isenção, média 20%.",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "theoryRefs": [
+        "article:art-3f57c19a8e6d42b0#Progressividade, proporcionalidade e regressividade"
+      ],
+      "assessment": "Artigo 06 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-068",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "R",
+      "previousOperation": "R",
+      "difficulty": "facil",
+      "rule": "Meta e resultado observado",
+      "decisiveFact": "Objetivo institucional versus apuração efetiva.",
+      "solution": "Meta define valor desejado; resultado observado corresponde ao apurado no período.",
+      "counterexampleOrVariation": "Projeção não é realização observada.",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Como interpretar uma notícia",
+      "theoryRefs": [
+        "article:art-9be1a39d536a47ea#Como interpretar uma notícia"
+      ],
+      "assessment": "Atualidades suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-072",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "facil",
+      "rule": "Receita extraordinária",
+      "decisiveFact": "Saldo +15 inclui receita não recorrente +22.",
+      "solution": "Excluir receita: 15−22=−7, déficit; não superávit.",
+      "counterexampleOrVariation": "Se receita fosse 8, ajustado +7.",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado observado, ciclo e operações não recorrentes",
+      "theoryRefs": [
+        "article:art-59e3c20b6d784a1f#Resultado observado, ciclo e operações não recorrentes"
+      ],
+      "assessment": "Artigo 07 seção resultado observado suficiente; não chamar ajuste isolado de estrutural completo.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-078",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "I",
+      "previousOperation": "I",
+      "difficulty": "media",
+      "rule": "Exposição a juros",
+      "decisiveFact": "Dívida prefixada e indexada a taxas curtas.",
+      "solution": "Encargos contratuais respondem conforme a indexação; emissão futura e refinanciamento também importam.",
+      "counterexampleOrVariation": "Com composição e termos contratuais idênticos, essa diferença não explicaria exposição distinta.",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "theoryRefs": [
+        "article:art-59e3c20b6d784a1f#Resultado fiscal e necessidades de financiamento: conexão indispensável"
+      ],
+      "assessment": "Artigo 07 revisão 07 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-079",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "D",
+      "previousOperation": "D",
+      "difficulty": "media",
+      "rule": "Comparabilidade temporal e de agregado",
+      "decisiveFact": "Governo Central mensal versus consolidado em 12 meses.",
+      "solution": "Períodos e perímetros distintos impedem atribuir diferença integralmente a entes regionais.",
+      "counterexampleOrVariation": "Com mesmo período e composição completa reconciliada, diferenças entre agregados poderiam ser decompostas.",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Como interpretar uma notícia",
+      "theoryRefs": [
+        "article:art-9be1a39d536a47ea#Como interpretar uma notícia"
+      ],
+      "assessment": "Atualidades suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-081",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "A",
+      "previousOperation": "A",
+      "difficulty": "facil",
+      "rule": "Financiamento e receita primária",
+      "decisiveFact": "Emissão 50 e receita primária 100.",
+      "solution": "Emissão é operação de financiamento, não receita primária; não adicionar os 50.",
+      "counterexampleOrVariation": "Se outros 50 fossem receita primária, integrariam o resultado.",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "theoryRefs": [
+        "article:art-59e3c20b6d784a1f#Resultado fiscal e necessidades de financiamento: conexão indispensável"
+      ],
+      "assessment": "Artigo 07 separa operações não financeiras e financiamento; explicitar emissão na fórmula do primário se necessário.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-094",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "I",
+      "previousOperation": "I",
+      "difficulty": "media",
+      "rule": "Eficiência marginal versus distribuição",
+      "decisiveFact": "Tarifa em duas partes, todos permanecem, preço marginal igual ao custo marginal.",
+      "solution": "Eficiência na margem do consumo não demonstra superioridade distributiva; parcela fixa pode ter impactos distintos por renda e uso.",
+      "counterexampleOrVariation": "Com dados de renda, acesso e critério distributivo, seria possível comparar a distribuição sob esses critérios.",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "theoryRefs": [
+        "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+      ],
+      "assessment": "Artigo 04 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-096",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "facil",
+      "rule": "Base tributada posterior",
+      "decisiveFact": "t10, q0=200, q1=160.",
+      "solution": "Receita 1600; usar quantidade anterior daria 2000, indevidamente.",
+      "counterexampleOrVariation": "Sem queda de quantidade, receita 2000.",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "theoryRefs": [
+        "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+      ],
+      "assessment": "Artigo 02 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-097",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "media",
+      "rule": "Perda de excedente triangular",
+      "decisiveFact": "t10, queda 40, curvas lineares, sem externalidades.",
+      "solution": "Área 10×40/2=200, não 400.",
+      "counterexampleOrVariation": "Com queda de 80, perda 400.",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "theoryRefs": [
+        "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+      ],
+      "assessment": "Artigo 02 suficiente; variante de 045, caso compartilhado.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-103",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "R",
+      "previousOperation": "R",
+      "difficulty": "facil",
+      "rule": "Tributo específico e ad valorem",
+      "decisiveFact": "Valor por unidade versus percentual sobre valor.",
+      "solution": "Bases físicas e monetárias distinguem os mecanismos de cálculo.",
+      "counterexampleOrVariation": "Cobrança de 5% do preço não é específica por unidade física.",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Categorias que não devem ser confundidas",
+      "theoryRefs": [
+        "article:art-c0e4f8a2356b4d12#Categorias que não devem ser confundidas"
+      ],
+      "assessment": "Artigo 02 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-106",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "D",
+      "previousOperation": "D",
+      "difficulty": "facil",
+      "rule": "Taxas média e marginal",
+      "decisiveFact": "Quociente imposto total/renda total.",
+      "solution": "É alíquota média; marginal é imposto adicional por unidade adicional de renda.",
+      "counterexampleOrVariation": "Com alíquota proporcional sem deduções, valores coincidem, mas conceitos continuam distintos.",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "theoryRefs": [
+        "article:art-3f57c19a8e6d42b0#Progressividade, proporcionalidade e regressividade"
+      ],
+      "assessment": "Artigo 06 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-119",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "media",
+      "rule": "Decomposição das despesas",
+      "decisiveFact": "Total 190→195; benefícios +8 e investimento +4.",
+      "solution": "Variação total +5; demais despesas =5−8−4=−7.",
+      "counterexampleOrVariation": "Se total subisse 12, demais despesas ficariam constantes.",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Função estabilizadora",
+      "theoryRefs": [
+        "article:art-a17c0a4f9de14b3e#Função estabilizadora"
+      ],
+      "assessment": "Artigo 01 e complemento do artigo 07 suficientes.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-127r2",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "media",
+      "rule": "Meta anual e projeção",
+      "decisiveFact": "Meta 18, observado +24, projeção −5−4 e melhora 3.",
+      "solution": "Projeção inicial 15, revisada 18: alcança a meta projetada, não abaixo.",
+      "counterexampleOrVariation": "Melhora de 2 levaria a 17, abaixo.",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado observado, ciclo e operações não recorrentes",
+      "theoryRefs": [
+        "article:art-59e3c20b6d784a1f#Resultado observado, ciclo e operações não recorrentes"
+      ],
+      "assessment": "Artigo 07 revisão 07 suficiente; explicitar convenção de superávit positivo em variante se necessário.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-131",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "media",
+      "rule": "Contrapartida com teto",
+      "decisiveFact": "2 para 1, teto 6, gasto 2→4.",
+      "solution": "Total 2+4=6 e 4+6=10; ganho 4.",
+      "counterexampleOrVariation": "Sem teto, novo repasse 8 e ganho total 6.",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "theoryRefs": [
+        "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+      ],
+      "assessment": "Artigo 05 revisão 07 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-141",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "dificil",
+      "rule": "Efeito marginal externo com sinal variável",
+      "decisiveFact": "Efeito externo líquido 30−Q; benefício 90−Q, custo 40.",
+      "solution": "Ótimo:90−Q+30−Q=40; Q=40. Efeito externo no ótimo −10, exige tributo de 10; subsídio de 10 levaria Q=60.",
+      "counterexampleOrVariation": "Se efeito externo no ótimo fosse +10, subsídio de 10 poderia implementar o ótimo.",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "theoryRefs": [
+        "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+      ],
+      "assessment": "Artigo 04 suficiente; questão combina sinal com cálculo.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-152r2",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "dificil",
+      "rule": "Comparação de transferências",
+      "decisiveFact": "Fixa 8 versus 2 para 1 até 8; gasto 3→5.",
+      "solution": "Fixa: 11→13, ganho 2. Contrapartida: 9→13, ganho 4.",
+      "counterexampleOrVariation": "Se gasto inicial e final já estivessem acima do teto de repasse, incremento seria igual.",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "theoryRefs": [
+        "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+      ],
+      "assessment": "Artigo 05 suficiente, mas exemplo didático utiliza exatamente os mesmos números; variar números no artigo antes de uso competitivo.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-156",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "facil",
+      "rule": "Tributação por faixas",
+      "decisiveFact": "10% até 3000 e 20% do excedente; renda 4000.",
+      "solution": "300+200=500, não 800.",
+      "counterexampleOrVariation": "Com alíquota única de 20% sobre toda a renda, imposto 800.",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "theoryRefs": [
+        "article:art-3f57c19a8e6d42b0#Progressividade, proporcionalidade e regressividade"
+      ],
+      "assessment": "Artigo 06 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-157",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "D",
+      "previousOperation": "D",
+      "difficulty": "media",
+      "rule": "Padrões e instrumentos de preço",
+      "decisiveFact": "Restrição de emissão e tributo por unidade.",
+      "solution": "Padrão restringe quantidade/comportamento; tributo muda incentivo marginal.",
+      "counterexampleOrVariation": "Uma multa por violar o padrão não torna toda regulação um tributo por unidade emitida.",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "theoryRefs": [
+        "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+      ],
+      "assessment": "Artigo 04 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-160",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "media",
+      "rule": "Equalização parcial e esforço",
+      "decisiveFact": "Necessidade 100, receita 60→80, cobertura 75%.",
+      "solution": "Inicial 60+30=90; final 80+15=95; ganho 5.",
+      "counterexampleOrVariation": "Sem redução do repasse, ganho 20.",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "theoryRefs": [
+        "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+      ],
+      "assessment": "Artigo 05 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-161",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "media",
+      "rule": "Comparar peso morto",
+      "decisiveFact": "Mesmo tributo t, quedas 30 e 10, curvas lineares.",
+      "solution": "Perdas 15t e 5t: razão 3 para tributo positivo.",
+      "counterexampleOrVariation": "Com tributo distinto, proporção poderia mudar.",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "theoryRefs": [
+        "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+      ],
+      "assessment": "Artigo 02 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-162",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "media",
+      "rule": "Faixas e crédito não reembolsável",
+      "decisiveFact": "Renda 8000, isenção 2000; 10% dos 3000 seguintes, 20% dos 3000 restantes; crédito 100.",
+      "solution": "Imposto bruto 300+600=900; líquido 800; média 10%.",
+      "counterexampleOrVariation": "Sem crédito, média 11,25%.",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "theoryRefs": [
+        "article:art-3f57c19a8e6d42b0#Progressividade, proporcionalidade e regressividade"
+      ],
+      "assessment": "Artigo 06 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-163",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "media",
+      "rule": "Ótimo privado e social",
+      "decisiveFact": "BMP=120−2Q; CMP=20+Q; dano 10.",
+      "solution": "Privado: 100=3Q, Q=33,333; social: 90=3Q, Q=30. Segunda quantidade da assertiva incorreta.",
+      "counterexampleOrVariation": "Se a questão indicasse Q privado 100/3, seria C.",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "theoryRefs": [
+        "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+      ],
+      "assessment": "Artigo 04 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-169",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "R",
+      "previousOperation": "R",
+      "difficulty": "facil",
+      "rule": "Razão dívida/PIB",
+      "decisiveFact": "Crescimento proporcional igual do numerador e denominador.",
+      "solution": "D1/Y1=D0(1+g)/[Y0(1+g)]=D0/Y0, para PIB positivo.",
+      "counterexampleOrVariation": "Se dívida crescesse mais que PIB, razão subiria.",
+      "articleId": "art-9be1a39d536a47ea",
+      "section": "Estrutura interna",
+      "theoryRefs": [
+        "article:art-9be1a39d536a47ea#Estrutura interna"
+      ],
+      "assessment": "Atualidades suficiente; artigo 07 oferece fórmula.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-172",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "I",
+      "previousOperation": "I",
+      "difficulty": "media",
+      "rule": "Custo social de centralização",
+      "decisiveFact": "Custo médio da unidade menor; deslocamentos aumentam.",
+      "solution": "Custos de acesso dos usuários e demais efeitos precisam ser somados; custo médio isolado não demonstra minimização social.",
+      "counterexampleOrVariation": "Se economia total comprovadamente superasse todos os custos adicionais, haveria evidência favorável.",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "theoryRefs": [
+        "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+      ],
+      "assessment": "Artigo 05 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-174",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "I",
+      "previousOperation": "I",
+      "difficulty": "media",
+      "rule": "Neutralidade marginal e renda",
+      "decisiveFact": "Tributo fixo positivo não depende de horas.",
+      "solution": "Retorno marginal pode ficar igual, mas renda disponível cai pelo valor fixo com horas e outras rendas constantes.",
+      "counterexampleOrVariation": "Com tributo zero ou transferência compensatória igual, renda disponível permaneceria.",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Equidade horizontal, vertical e neutralidade",
+      "theoryRefs": [
+        "article:art-3f57c19a8e6d42b0#Equidade horizontal, vertical e neutralidade"
+      ],
+      "assessment": "Artigo 06 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-176",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "A",
+      "previousOperation": "A",
+      "difficulty": "media",
+      "rule": "Mudança tecnológica",
+      "decisiveFact": "Emissões caem sem mudar produção após tributo.",
+      "solution": "A tecnologia ou o uso de insumos pode mudar; volume produzido não mede toda decisão econômica.",
+      "counterexampleOrVariation": "Se não houvesse alteração de nenhuma decisão, não seria possível atribuir redução ao incentivo sem evidência adicional.",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "theoryRefs": [
+        "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+      ],
+      "assessment": "Artigo 04 revisão 07 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-179",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "media",
+      "rule": "Fórmula combinada de distribuição",
+      "decisiveFact": "40% de 100 repartidos igual; 60% por hiatos 20 e 40.",
+      "solution": "B recebe 20+60×40/60=60.",
+      "counterexampleOrVariation": "Com hiatos iguais, B receberia 50.",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "theoryRefs": [
+        "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+      ],
+      "assessment": "Artigo 05 cobre critério e cálculo de repasses; acrescentar exemplo de fórmula híbrida se necessário.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-182r2",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "I",
+      "previousOperation": "I",
+      "difficulty": "dificil",
+      "rule": "Avaliação econômica de controle",
+      "decisiveFact": "Dano inicial 150, final 90/60; custos 20/65.",
+      "solution": "Ganhos líquidos 60−20=40 e 90−65=25; A superior.",
+      "counterexampleOrVariation": "Com custo B 40, ganho 50 e B superior.",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "theoryRefs": [
+        "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+      ],
+      "assessment": "Artigo 04 e avaliação de externalidades suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-185",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "I",
+      "previousOperation": "I",
+      "difficulty": "media",
+      "rule": "Receita efetiva e potencial",
+      "decisiveFact": "Bases equivalentes; descontos reduzem receita de um ente.",
+      "solution": "Receita efetiva reflete capacidade e esforço; fórmula isolada não separa efeitos.",
+      "counterexampleOrVariation": "Com estimativa padronizada de capacidade e dados de benefícios, pode-se investigar diferença.",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "theoryRefs": [
+        "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+      ],
+      "assessment": "Artigo 05 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-191",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "D",
+      "previousOperation": "D",
+      "difficulty": "facil",
+      "rule": "Unidade de medida",
+      "decisiveFact": "Mesmo período, moeda corrente e % do PIB.",
+      "solution": "Números podem representar mesmo resultado em unidades distintas; converter com PIB e checar agregado.",
+      "counterexampleOrVariation": "Se após conversão em mesma unidade e perímetro valores diferirem, investigar metodologia/dados.",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "theoryRefs": [
+        "article:art-59e3c20b6d784a1f#Resultado fiscal e necessidades de financiamento: conexão indispensável"
+      ],
+      "assessment": "Atualidades e artigo 07 suficientes.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-192",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "dificil",
+      "rule": "Equalização e contrapartida",
+      "decisiveFact": "Receita 40→48, equalização metade de 80−receita; contrapartida 8 até 10.",
+      "solution": "Antes 40+20=60; depois 48+16+8=72; ganho 12.",
+      "counterexampleOrVariation": "Com teto de contrapartida 4, ganho 8.",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "theoryRefs": [
+        "article:art-6591a0f3bc2748ed#Federalismo fiscal: responsabilidades, recursos e desigualdades"
+      ],
+      "assessment": "Artigo 05 revisão 07 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-193",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "dificil",
+      "rule": "Provisão eficiente de bem não rival",
+      "decisiveFact": "BMs 50−q e 40−q; custo marginal 60.",
+      "solution": "Soma vertical 90−2q=60, q=15, benefícios positivos.",
+      "counterexampleOrVariation": "Com custo marginal 30, q=30.",
+      "articleId": "art-3fe90c1472b84e6a",
+      "section": "Bens privados, públicos, de clube e recursos comuns",
+      "theoryRefs": [
+        "article:art-3fe90c1472b84e6a#Bens privados, públicos, de clube e recursos comuns"
+      ],
+      "assessment": "Artigo 03 revisão 07 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-194",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "media",
+      "rule": "Redução de emissão ao menor custo",
+      "decisiveFact": "Custos 12 e 20, meta 12; cada uma reduz até 10.",
+      "solution": "Uniforme 6×12+6×20=192; 10/2 custa 120+40=160.",
+      "counterexampleOrVariation": "Com custos trocados, concentrar 10 na primeira custaria 224, acima de 192.",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "theoryRefs": [
+        "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+      ],
+      "assessment": "Artigo 04 revisão 07 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-195r2",
+      "derivedAnswer": "C",
+      "storedAnswer": "C",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "dificil",
+      "rule": "Perda de bem-estar por correção excessiva",
+      "decisiveFact": "BMP=100−2q, CMP=10+q, dano q, t30.",
+      "solution": "Ótimo 90=4q→22,5; com tributo 90−30=3q→20. Benefício líquido social em q20=10, em q22,5=0; perda triangular 12,5.",
+      "counterexampleOrVariation": "Tributo 22,5 alinharia quantidade ao ótimo.",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "theoryRefs": [
+        "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+      ],
+      "assessment": "Artigo 04 suficiente; permanece como item de integração quantitativa.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    },
+    {
+      "id": "cgu26-fin-nov29-200",
+      "derivedAnswer": "E",
+      "storedAnswer": "E",
+      "match": true,
+      "operation": "Q",
+      "previousOperation": "Q",
+      "difficulty": "media",
+      "rule": "Liquidez versus saldo fiscal",
+      "decisiveFact": "Disponibilidades 70, primário 20, juros 10, amortizações 100.",
+      "solution": "Caixa para principal 80, faltam 20, não 10.",
+      "counterexampleOrVariation": "Sem juros, faltariam 10.",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "theoryRefs": [
+        "article:art-59e3c20b6d784a1f#Resultado fiscal e necessidades de financiamento: conexão indispensável"
+      ],
+      "assessment": "Artigo 07 revisão 07 suficiente.",
+      "status": "revisao substantiva sem pareamento oficial individual; pendente de calibracao"
+    }
+  ],
+  "limitations": [
+    "Resolução refeita a partir dos enunciados com acesso anterior às chaves. Não é auditoria cega independente.",
+    "Não cria ou inventa pareamentos; nenhuma fonte oficial individual adicional foi atribuída nesta rodada.",
+    "Relatórios de versões anteriores permanecem históricos; 200 itens possuem análise substantiva acumulada, mas os registros devem ser reconciliados contra revisão 07 antes da certificação final.",
+    "A revisão do conteúdo não substitui scripts oficiais, teste de banco publicado integral, avaliação empírica ou publicação."
+  ]
+}

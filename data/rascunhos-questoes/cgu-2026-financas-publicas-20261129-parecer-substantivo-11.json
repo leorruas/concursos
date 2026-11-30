@@ -1,0 +1,329 @@
+{
+  "status": "Parecer 11: equilíbrio tributário e decomposição fiscal, revisão 09",
+  "baseCommit": "802ac30f1cc6674c6e36ef4f55732b0e36ba7963",
+  "sourceBlob": "73209ed7db4102c1419cdd50d89acd22de169874",
+  "sources": {
+    "ANCINE2013": {
+      "cargo": "Cargo 5: Especialista em Regulação da Atividade Cinematográfica e Audiovisual, Área II",
+      "application": "2013-11-03",
+      "code": "ANCINE13_005_11",
+      "format": "CE",
+      "exam": "https://cdn.cebraspe.org.br/concursos/ANCINE_13/arquivos/ANCINE13_005_11.pdf",
+      "key": "https://cdn.cebraspe.org.br/concursos/ANCINE_13/arquivos/Gab_definitivo_ANCINE13_005_11.PDF",
+      "items": {
+        "61": "C",
+        "74": "C"
+      },
+      "verification": "Caderno índices 0 e 1 e gabarito índice 0 conferidos visualmente. Item 61: 4000−Q/40=1600+3Q/200+800; Q=40000, Pd=3000."
+    },
+    "TELEBRAS2025": {
+      "cargo": "Cargo 7: Especialista em Gestão de Telecomunicações, Analista Superior, Finanças",
+      "application": "2026-02-08",
+      "code": "153_TELEBRAS_007_01",
+      "format": "CE",
+      "exam": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_25/arquivos/92FB4B86D7C5AC2A5CC08DF9CD991140E639B55610EE5900A299D821FFFBB14F.pdf",
+      "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_25/arquivos/7005A9FEEB9349464573BE2F9826ED80F115614006AC46F3E7A33B893BF285A9.pdf",
+      "items": {
+        "64": "C",
+        "66": "C"
+      },
+      "verification": "Caderno e gabarito índice 0 conferidos visualmente nesta rodada."
+    },
+    "SEFINCE2023": {
+      "cargo": "Cargo 3: Analista Fazendário Municipal, Ciências Econômicas/Finanças",
+      "application": "2023-07-23",
+      "code": "848_SEFIN_CE_ANALISTA_003_01",
+      "format": "CE",
+      "exam": "https://cdn.cebraspe.org.br/concursos/sefin_fortaleza_ce_23/arquivos/848_SEFIN_CE_ANALISTA_003_01.PDF",
+      "key": "https://cdn.cebraspe.org.br/concursos/sefin_fortaleza_ce_23/arquivos/GAB_DEFINITIVO_848_SEFIN_CE_ANALISTA_003_01.PDF",
+      "items": {
+        "55": "E",
+        "56": "C",
+        "138": "E"
+      },
+      "verification": "Caderno índices 0 e 4 e gabarito índice 0 conferidos visualmente."
+    }
+  },
+  "items": [
+    {
+      "id": "cgu26-fin-nov29-043",
+      "officialSource": "ANCINE2013",
+      "officialItem": 61,
+      "officialKey": "C",
+      "format": "CE",
+      "relation": "direto",
+      "correctAnswer": "C",
+      "operation": "Q",
+      "difficulty": "media",
+      "rule": "Cunha de imposto específico e equilíbrio competitivo",
+      "decisiveFact": "Pc=100−Q; Pp=20+Q; t=20.",
+      "solution": "100−Q−(20+Q)=20; Q=30; Pc=70; Pp=50.",
+      "counterexampleOrVariation": "t=40 dá Q=20, Pc=80, Pp=40.",
+      "comparison": "O oficial exige exatamente resolver curvas inversas com imposto unitário para achar preço; autoral calcula três grandezas. Mesma operação central.",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "theoryRefs": [
+        "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.2",
+      "assessment": "Fundamento teórico presente; nível editorial; não resolução independente.",
+      "status": "parecer substantivo; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-044r2",
+      "officialSource": "ANCINE2013",
+      "officialItem": 61,
+      "officialKey": "C",
+      "format": "CE",
+      "relation": "parcial",
+      "correctAnswer": "E",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "rule": "Equilíbrio e comparação de excedente",
+      "decisiveFact": "Curvas Pc=90−2q, Pp=10+2q; t=20 ou 60.",
+      "solution": "q0=20, q1=15, q2=5; receita 300 em ambos; perdas 50 e 450; diferença 400.",
+      "counterexampleOrVariation": "Com afirmação de diferença 400 seria C.",
+      "comparison": "O oficial verifica a cunha e o equilíbrio, etapa indispensável do autoral; não testa perda de bem-estar. Buscar segunda fonte de peso morto.",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "theoryRefs": [
+        "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.2",
+      "assessment": "Fundamento teórico presente; nível editorial; não resolução independente.",
+      "status": "parecer substantivo; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-103r2",
+      "officialSource": "ANCINE2013",
+      "officialItem": 61,
+      "officialKey": "C",
+      "format": "CE",
+      "relation": "parcial",
+      "correctAnswer": "C",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "rule": "Tributo específico e ad valorem",
+      "decisiveFact": "Pc=100−2q, Pp=20+q; demanda alternativa 121−2q.",
+      "solution": "Inicialmente q20, Pp40 e receita 400 em ambos. Depois específico q27, receita540; ad valorem q26, Pp46 e receita598.",
+      "counterexampleOrVariation": "Sem mudança de demanda, receita permanece igual.",
+      "comparison": "O oficial exige resolver a mesma relação de cunha específica; o autoral adiciona regime ad valorem e comparação contrafactual. Não equivalência integral.",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "theoryRefs": [
+        "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.2",
+      "assessment": "Fundamento teórico presente; nível editorial; não resolução independente.",
+      "status": "parecer substantivo; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-096",
+      "officialSource": "ANCINE2013",
+      "officialItem": 61,
+      "officialKey": "C",
+      "format": "CE",
+      "relation": "parcial",
+      "correctAnswer": "C",
+      "operation": "Q",
+      "difficulty": "facil",
+      "rule": "Base física após tributação",
+      "decisiveFact": "t=10, q inicial 200, final 160.",
+      "solution": "Receita 10×160=1600, não 2000.",
+      "counterexampleOrVariation": "Se q final 200, receita 2000.",
+      "comparison": "O oficial fornece curvas e exige calcular equilíbrio após imposto; autoral usa quantidade posterior já dada como base. Referência de mecanismo econômico, sem equivalência de operação.",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "theoryRefs": [
+        "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.2",
+      "assessment": "Fundamento teórico presente; nível editorial; não resolução independente.",
+      "status": "parecer substantivo; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-180",
+      "officialSource": "ANCINE2013",
+      "officialItem": 61,
+      "officialKey": "C",
+      "format": "CE",
+      "relation": "direto",
+      "correctAnswer": "E",
+      "operation": "Q",
+      "difficulty": "media",
+      "rule": "Cunha e incidência a partir de curvas",
+      "decisiveFact": "Pc=90−Q; Pp=10+3Q; t20.",
+      "solution": "q0=20, p0=70; q1=15, Pc75 e Pp55; consumidor suporta 5/20=25%, não 75%.",
+      "counterexampleOrVariation": "Invertendo inclinações para 3 e 1, consumidor suportaria 75%.",
+      "comparison": "O oficial calcula Pc após tributo em curvas inversas; autoral recupera equilíbrio anterior e reparte ônus. Complementa referência conceitual existente.",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "theoryRefs": [
+        "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.2",
+      "assessment": "Fundamento teórico presente; nível editorial; não resolução independente.",
+      "status": "parecer substantivo; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-068r2",
+      "officialSource": "TELEBRAS2025",
+      "officialItem": 64,
+      "officialKey": "C",
+      "format": "CE",
+      "relation": "direto",
+      "correctAnswer": "C",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "rule": "Resultado observado e estrutural",
+      "decisiveFact": "Saldos +12 e +8; ciclo +8 e −4; receita não recorrente +10 e zero.",
+      "solution": "Ajustados −6 e +12; melhora 18 apesar de piora observada 4.",
+      "counterexampleOrVariation": "Com ciclo +4 no segundo, ajustado +4 e melhora10.",
+      "comparison": "O oficial testa separação entre resultado estrutural e observado diante de estabilizadores automáticos; autoral calcula decomposição com ajustes adicionais.",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado observado, ciclo e operações não recorrentes",
+      "theoryRefs": [
+        "article:art-59e3c20b6d784a1f#Resultado observado, ciclo e operações não recorrentes"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.2",
+      "assessment": "Fundamento teórico presente; nível editorial; não resolução independente.",
+      "status": "parecer substantivo; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-119",
+      "officialSource": "TELEBRAS2025",
+      "officialItem": 64,
+      "officialKey": "C",
+      "format": "CE",
+      "relation": "parcial",
+      "correctAnswer": "C",
+      "operation": "Q",
+      "difficulty": "media",
+      "rule": "Decomposição de variação de despesa",
+      "decisiveFact": "Despesa 190→195; automático +8 e discricionário +4.",
+      "solution": "Restante 5−8−4=−7.",
+      "counterexampleOrVariation": "Com aumento total12, restante zero.",
+      "comparison": "Oficial distingue componente automático e estrutural; autoral faz reconciliação aritmética, sem inferir saldo estrutural.",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Função estabilizadora",
+      "theoryRefs": [
+        "article:art-a17c0a4f9de14b3e#Função estabilizadora"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.2",
+      "assessment": "Fundamento teórico presente; nível editorial; não resolução independente.",
+      "status": "parecer substantivo; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-081r2",
+      "officialSource": "TELEBRAS2025",
+      "officialItem": 66,
+      "officialKey": "C",
+      "format": "CE",
+      "relation": "direto",
+      "correctAnswer": "E",
+      "operation": "I",
+      "difficulty": "dificil",
+      "rule": "Fluxos fiscais e caixa",
+      "decisiveFact": "Inicial30, receitas100, despesas92, juros6, venda ativos18, emissão40, amortização50.",
+      "solution": "Primário8, nominal2, caixa final40; variação10 não equivale a nominal10.",
+      "counterexampleOrVariation": "Se operações financeiras líquidas fossem zero, a variação do caixa coincidiria com nominal.",
+      "comparison": "Oficial separa déficit econômico e insuficiência de caixa; autoral integra fluxos financeiros e primários. Mesma distinção com cálculo adicional.",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "theoryRefs": [
+        "article:art-59e3c20b6d784a1f#Resultado fiscal e necessidades de financiamento: conexão indispensável"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.2",
+      "assessment": "Fundamento teórico presente; nível editorial; não resolução independente.",
+      "status": "parecer substantivo; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-078r2",
+      "officialSource": "ANCINE2013",
+      "officialItem": 74,
+      "officialKey": "C",
+      "format": "CE",
+      "relation": "parcial",
+      "correctAnswer": "C",
+      "operation": "I",
+      "difficulty": "dificil",
+      "rule": "Composição da dívida e transmissão de juros",
+      "decisiveFact": "A:200 indexados+100 refinanciados; B:100+250; choque 2 p.p.",
+      "solution": "A=6, B=7 bilhões de encargos adicionais.",
+      "counterexampleOrVariation": "Sem refinanciamento, A=4, B=2.",
+      "comparison": "Oficial trata influência da parcela indexada sobre transmissão monetária; autoral calcula sensibilidade de encargos com refinanciamento. Não equiparar canal macroeconômico a cálculo fiscal.",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "theoryRefs": [
+        "article:art-59e3c20b6d784a1f#Resultado fiscal e necessidades de financiamento: conexão indispensável"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.2",
+      "assessment": "Fundamento teórico presente; nível editorial; não resolução independente.",
+      "status": "parecer substantivo; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-094r2",
+      "officialSource": "SEFINCE2023",
+      "officialItem": 55,
+      "officialKey": "E",
+      "format": "CE",
+      "relation": "parcial",
+      "correctAnswer": "E",
+      "operation": "I",
+      "difficulty": "dificil",
+      "rule": "Regulação tarifária e distribuição",
+      "decisiveFact": "80 usuários, q total400; tarifas 5 ou 15+2q; renda500 e2000.",
+      "solution": "Ambas arrecadam2000; uniforme 2% de cada renda; duas partes 3,8% e 1,55%.",
+      "counterexampleOrVariation": "Grupos idênticos de renda e consumo teriam mesmo ônus relativo.",
+      "comparison": "Oficial discute preço marginal em monopólio natural; autoral adiciona recuperação financeira e distribuição, operação não presente no oficial. Não deduzir justificativa oficial.",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "theoryRefs": [
+        "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.1",
+      "assessment": "Fundamento teórico presente; nível editorial; não resolução independente.",
+      "status": "parecer substantivo; calibração final pendente"
+    }
+  ],
+  "counts": {
+    "reviewed": 10,
+    "newValid": 9,
+    "valid": 179,
+    "ce": 174,
+    "direct": 64,
+    "distinct": 65,
+    "without": 21
+  },
+  "rejectedCandidates": [
+    {
+      "source": "POLC_AL_22",
+      "exam": "https://cdn.cebraspe.org.br/concursos/polc_al_22/arquivos/701_POLC_AL_004_01.PDF",
+      "key": "https://cdn.cebraspe.org.br/concursos/polc_al_22/arquivos/GAB_DEFINITIVO_701_POLC_AL_004_01_%28CARGO_4%29.PDF",
+      "item": 114,
+      "officialKey": "C",
+      "reason": "Formulação usa peso morto para descrever aumento de preço e queda de quantidade, não perda líquida de excedente. Não usar como fundamento do cálculo triangular."
+    },
+    {
+      "source": "INPI_14",
+      "exam": "https://cdn.cebraspe.org.br/concursos/INPI_14/arquivos/119INPI14_021_24.pdf",
+      "item": 85,
+      "reason": "Gabarito definitivo correspondente não localizado; não contar."
+    }
+  ],
+  "limitations": [
+    "Acesso prévio aos gabaritos; revisão não cega.",
+    "Referência parcial não comprova equivalência de dificuldade.",
+    "Nenhuma mudança no banco ou publicação."
+  ]
+}

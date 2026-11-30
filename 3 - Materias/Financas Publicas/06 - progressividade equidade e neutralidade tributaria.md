@@ -40,6 +40,8 @@ A classificação distributiva usual examina a **taxa média efetiva** do tribut
 
 **Alíquota e crédito fixo.** Um imposto hipotético de 10% da renda, com crédito não reembolsável de 100 unidades, gera imposto de 100 sobre renda de 2.000 e de 300 sobre renda de 4.000, sem outras deduções. As taxas médias são 5% e 7,5%. A alíquota nominal permanece igual, mas a taxa média aumenta. Um crédito não reembolsável reduz o imposto apurado até zero, sem gerar pagamento ao contribuinte quando excede o imposto; uma transferência ou crédito reembolsável pode gerar benefício líquido.
 
+**Retirada de benefícios e incentivo efetivo.** Renda disponível = renda bruta − tributos + benefícios. Entre dois valores de renda, a taxa efetiva sobre o acréscimo é a variação do ônus líquido (tributos menos benefícios) dividida pela variação da renda bruta. Se um benefício é retirado abruptamente, essa taxa no intervalo pode superar 100%, sem que a alíquota legal do imposto seja superior a 100%. Exemplo hipotético: renda de 1.900 para 2.100, imposto de 20% e perda de benefício de 300 ao ultrapassar o limite. O imposto aumenta 40, o ônus líquido aumenta 340 e a renda disponível cai 140; taxa efetiva no intervalo de 170%. Não confundir medida de variação finita com derivada no ponto de descontinuidade ou com taxa média.
+
 ## Equidade horizontal, vertical e neutralidade
 
 **Equidade horizontal:** pessoas em situações econômicas equivalentes, segundo critério pertinente, deveriam ser tratadas de forma equivalente. Duas pessoas com igual capacidade contributiva podem sofrer cargas diferentes por benefícios ou bases de apuração distintos; uma investigação distributiva examina essa diferença.

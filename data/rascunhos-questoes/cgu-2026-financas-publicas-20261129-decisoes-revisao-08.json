@@ -1,0 +1,192 @@
+{
+  "status": "Revisão 08, substituições autorais e revisão substantiva",
+  "baseCommit": "7fa18898f3f953a9299929c3290754f2d22d0725",
+  "sourceBlob": "8428384b1f683eb2006bd7bc67ed39df9ddfe8ab",
+  "decisions": [
+    {
+      "previousId": "cgu26-fin-nov29-039",
+      "newId": "cgu26-fin-nov29-039r2",
+      "reason": "Substituir questão não pareada por operação de aplicação ou integração mais exigente; preservar versão anterior.",
+      "key": "E",
+      "substantiveReview": "O custo social consorciado é 680+60+190=930 mil, superior aos 900 mil iniciais em 30 mil. O repasse de 100 mil reduz a despesa líquida municipal, mas é transferência dentro da Federação, não economia de recursos reais. Se os deslocamentos adicionais fossem de 90 mil, o custo social seria 830 mil e a economia seria de 70 mil.",
+      "operation": "I",
+      "difficulty": "dificil",
+      "articleId": "art-6591a0f3bc2748ed",
+      "section": "Federalismo fiscal: responsabilidades, recursos e desigualdades",
+      "officialReference": null
+    },
+    {
+      "previousId": "cgu26-fin-nov29-068",
+      "newId": "cgu26-fin-nov29-068r2",
+      "reason": "Substituir questão não pareada por operação de aplicação ou integração mais exigente; preservar versão anterior.",
+      "key": "C",
+      "substantiveReview": "O primeiro saldo ajustado é 12−8−10=−6. O segundo é 8−(−4)=12. A melhora é 18, enquanto o observado cai 4. Se o componente cíclico do segundo exercício fosse +4, o saldo ajustado seria 4, com melhora de 10.",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado observado, ciclo e operações não recorrentes",
+      "officialReference": null
+    },
+    {
+      "previousId": "cgu26-fin-nov29-081",
+      "newId": "cgu26-fin-nov29-081r2",
+      "reason": "Substituir questão não pareada por operação de aplicação ou integração mais exigente; preservar versão anterior.",
+      "key": "E",
+      "substantiveReview": "O saldo primário é 8 e o nominal é 8−6=2. O caixa final é 30+8−6+18+40−50=40, crescendo 10. Venda de ativos financeiros, emissão e amortização não integram o saldo primário ou nominal deste modelo. Se as operações financeiras líquidas somassem zero, a variação de caixa coincidiria com o saldo nominal.",
+      "operation": "I",
+      "difficulty": "dificil",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "officialReference": null
+    },
+    {
+      "previousId": "cgu26-fin-nov29-094",
+      "newId": "cgu26-fin-nov29-094r2",
+      "reason": "Substituir questão não pareada por operação de aplicação ou integração mais exigente; preservar versão anterior.",
+      "key": "E",
+      "substantiveReview": "O consumo total é 400 e o custo é 2.000. A receita uniforme é 5×400=2.000; a segunda, 15×80+2×400=2.000. Na uniforme, as contas de 10 e 40 equivalem a 2% das rendas. Na segunda, as contas de 19 e 31 equivalem a 3,8% e 1,55%. Recuperação financeira não implica igualdade de ônus relativo. Se ambos os grupos tivessem renda e consumo idênticos, a igualdade entre eles seria preservada.",
+      "operation": "I",
+      "difficulty": "dificil",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "officialReference": null
+    },
+    {
+      "previousId": "cgu26-fin-nov29-106",
+      "newId": "cgu26-fin-nov29-106r2",
+      "reason": "Substituir questão não pareada por operação de aplicação ou integração mais exigente; preservar versão anterior.",
+      "key": "E",
+      "substantiveReview": "Antes: 2.950−295+500=3.155. Depois: 3.050−305=2.745. A redução é 410, pois o aumento bruto de 100, descontado o imposto adicional de 10, compensa 90 da perda de benefício. A taxa efetiva sobre o acréscimo de renda é (10+500)/100=510%, medida no intervalo, não a alíquota legal. Sem retirada do benefício, a renda disponível aumentaria 90.",
+      "operation": "I",
+      "difficulty": "media",
+      "articleId": "art-3f57c19a8e6d42b0",
+      "section": "Progressividade, proporcionalidade e regressividade",
+      "officialReference": null
+    },
+    {
+      "previousId": "cgu26-fin-nov29-169",
+      "newId": "cgu26-fin-nov29-169r2",
+      "reason": "Substituir questão não pareada por operação de aplicação ou integração mais exigente; preservar versão anterior.",
+      "key": "C",
+      "substantiveReview": "Dívida ao fim do primeiro exercício: 500+40−20+20=540. PIB final do segundo: 1.155; a dívida-alvo é 50%×1.155=577,5. Juros do segundo: 54. Logo S=540+54−5−577,5=11,5. Sem o ajuste negativo de 5, seriam necessários 16,5.",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Superávit primário estabilizador da razão dívida/PIB",
+      "officialReference": null
+    },
+    {
+      "previousId": "cgu26-fin-nov29-078",
+      "newId": "cgu26-fin-nov29-078r2",
+      "reason": "Substituir questão não pareada por operação de aplicação ou integração mais exigente; preservar versão anterior.",
+      "key": "C",
+      "substantiveReview": "A: 0,02×(200+100)=6 bilhões. B: 0,02×(100+250)=7 bilhões. Os títulos prefixados não refinanciados mantêm suas taxas; os refinanciados e indexados são exposições distintas. Sem refinanciamento, A teria aumento de 4 e B de 2, invertendo a comparação.",
+      "operation": "I",
+      "difficulty": "dificil",
+      "articleId": "art-59e3c20b6d784a1f",
+      "section": "Resultado fiscal e necessidades de financiamento: conexão indispensável",
+      "officialReference": null
+    },
+    {
+      "previousId": "cgu26-fin-nov29-103",
+      "newId": "cgu26-fin-nov29-103r2",
+      "reason": "Substituir questão não pareada por operação de aplicação ou integração mais exigente; preservar versão anterior.",
+      "key": "C",
+      "substantiveReview": "Inicialmente, no específico, Pc−Pp=20 implica q=20; no ad valorem, Pc=1,5Pp também implica q=20. Pp=40 e ambos arrecadam 400. Após a mudança, o específico resolve 121−2q=40+q, q=27, receita 540. O ad valorem resolve 121−2q=30+1,5q, q=26, Pp=46, receita 0,5×46×26=598. Se a demanda não mudasse, a igualdade inicial permaneceria.",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "officialReference": null
+    }
+  ],
+  "theoryFiles": [
+    "3 - Materias/Financas Publicas/05 - federalismo fiscal e transferencias.md",
+    "3 - Materias/Financas Publicas/06 - progressividade equidade e neutralidade tributaria.md",
+    "3 - Materias/Financas Publicas/07 - resultados fiscais nfsp e divida.md",
+    "3 - Materias/Financas Publicas/04 - externalidades e monopolios naturais.md",
+    "3 - Materias/Financas Publicas/02 - tributacao incidencia economica e equidade.md"
+  ],
+  "checks": {
+    "total": 200,
+    "ids": 200,
+    "statements": 200,
+    "C": 102,
+    "E": 98,
+    "difficulty": {
+      "facil": 60,
+      "media": 117,
+      "dificil": 23
+    },
+    "changed": 8,
+    "similarityCollisions": [],
+    "lexical": [
+      {
+        "term": "necessariamente",
+        "n": 0,
+        "c": 0
+      },
+      {
+        "term": "sempre",
+        "n": 0,
+        "c": 0
+      },
+      {
+        "term": "apenas",
+        "n": 9,
+        "c": 4
+      },
+      {
+        "term": "basta",
+        "n": 2,
+        "c": 0
+      },
+      {
+        "term": "nunca",
+        "n": 0,
+        "c": 0
+      },
+      {
+        "term": "qualquer",
+        "n": 1,
+        "c": 0
+      },
+      {
+        "term": "todo",
+        "n": 9,
+        "c": 3
+      },
+      {
+        "term": "pode",
+        "n": 10,
+        "c": 7
+      },
+      {
+        "term": "deve",
+        "n": 2,
+        "c": 0
+      },
+      {
+        "term": "ainda",
+        "n": 2,
+        "c": 0
+      }
+    ],
+    "lexicalFlags": []
+  },
+  "coverage": {
+    "substantiveReviewed": 200,
+    "validOfficialReferences": 168,
+    "unpaired": 32,
+    "ce": 163,
+    "directCe": 59,
+    "fullyCalibrated": 0
+  },
+  "limitations": [
+    "Resolução com exposição aos gabaritos, não auditoria cega.",
+    "Similaridade auxiliar por proposição versus próprio lote e 80 questões de data/questoes-cgu.json; não é o teste oficial nem catálogo integral.",
+    "Checagem lexical auxiliar por proposição, não execução do script oficial.",
+    "Dificuldade editorial, não medida em candidatos.",
+    "Sem merge, deploy ou alterações de dados privados."
+  ]
+}

@@ -56,6 +56,8 @@ Se os custos totais forem hipoteticamente **CT(q) = 200 + 2q**, em unidades mone
 
 **Tarifa em duas partes e adesão.** Uma tarifa por unidade igual ao custo marginal pode ser combinada com uma cobrança fixa para recuperar o custo fixo. Se todos permanecem atendidos, basta dividir o custo fixo pelo número de usuários. Se a cobrança fixa altera a adesão, deve-se recalcular a receita com o número efetivo de participantes; não presumir adesão constante. Exemplo: CT(q)=800+2q. Com tarifa por unidade de 2 e 100 usuários, a parcela fixa de 8 recupera o custo fixo. Se permanecerem só 80, essa cobrança gera 640 e o déficit é 160, independentemente da quantidade consumida, desde que preço unitário e custo marginal sejam ambos 2. Uma parcela fixa de 10 cobriria o custo fixo se os 80 permanecessem. Comparar recuperação financeira, eficiência na margem de consumo e efeitos da exclusão de usuários; um resultado não prova o outro.
 
+**Distribuição do ônus em tarifas.** Se a tarifa uniforme é u e a tarifa em duas partes cobra F por usuário e v por unidade, os pagamentos são uq e F+vq. Quando u>v, o consumo de indiferença é F/(u−v): usuários abaixo desse ponto pagam mais na tarifa em duas partes, e acima dele pagam menos, mantidas as quantidades. Exemplo: u=4, v=1, F=9; o ponto é 3 unidades. Para consumos de 2 e 5, as contas passam de 8 e 20 para 11 e 14. Comparar cada conta com a renda do respectivo usuário; recuperar o mesmo custo total não garante a mesma distribuição nem prova eficiência ou acesso quando a demanda pode mudar.
+
 ## Como a Cebraspe cobra
 
 Distinguir externalidade positiva/negativa, custo privado/social, monopólio natural/econômico e objetivos distintos de regulação. Os itens integrados e as referências continuam no artigo original.

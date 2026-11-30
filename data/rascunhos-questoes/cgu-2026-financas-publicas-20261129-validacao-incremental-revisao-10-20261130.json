@@ -1,0 +1,341 @@
+{
+  "date": "2026-11-30",
+  "status": "revisão 10 editorial concluída; validação incremental parcial; publicação bloqueada",
+  "baseCommit": "807c76f26f6d90b9017db0cb6b987a0a6fe3591c",
+  "inputs": [
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisado-09.json",
+      "blob": "73209ed7db4102c1419cdd50d89acd22de169874"
+    },
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisado-10.json",
+      "blob": "3b47dde87a2b0e87d9d29afaefa04334f046bfae"
+    },
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-propostas-didaticas-revisao-10-20261130.json",
+      "blob": "ebaa68851c245629d4d30806679b4902fd048248"
+    }
+  ],
+  "counts": {
+    "total": 200,
+    "uniqueIds": 200,
+    "changedExplanations": 57,
+    "changedStatements": 1,
+    "changedKeys": 0,
+    "changedOtherFields": 0,
+    "shortExplanations": 0,
+    "shortStatements": 29,
+    "officialPairings": 179,
+    "formalIndependent": 0,
+    "released": 0
+  },
+  "shortStatementReview": [
+    {
+      "id": "cgu26-fin-nov29-034",
+      "operation": "D",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Distingue competência tributária de execução; proposição conceitual direta."
+    },
+    {
+      "id": "cgu26-fin-nov29-040",
+      "operation": "D",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Distingue dever jurídico e vínculo de destinação; não requer caso artificial."
+    },
+    {
+      "id": "cgu26-fin-nov29-050",
+      "operation": "Q",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Exige calcular e comparar duas taxas médias."
+    },
+    {
+      "id": "cgu26-fin-nov29-054",
+      "operation": "D",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Reconhecimento da diferença entre fluxo e estoque."
+    },
+    {
+      "id": "cgu26-fin-nov29-057",
+      "operation": "R",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Distingue regra preexistente de decisão discricionária."
+    },
+    {
+      "id": "cgu26-fin-nov29-058",
+      "operation": "R",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Identifica inversão da atuação contracíclica."
+    },
+    {
+      "id": "cgu26-fin-nov29-059",
+      "operation": "R",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Identifica finalidade distributiva entre as três funções."
+    },
+    {
+      "id": "cgu26-fin-nov29-066",
+      "operation": "R",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Distingue primário e nominal pelo tratamento dos juros."
+    },
+    {
+      "id": "cgu26-fin-nov29-067",
+      "operation": "D",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Contrasta universos da dívida pública federal e dívida bruta do governo geral."
+    },
+    {
+      "id": "cgu26-fin-nov29-104",
+      "operation": "D",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Identifica conclusão indevida a partir da classificação direto/indireto."
+    },
+    {
+      "id": "cgu26-fin-nov29-105",
+      "operation": "R",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Reconhece critério de equidade vertical."
+    },
+    {
+      "id": "cgu26-fin-nov29-107",
+      "operation": "R",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Reconhece hipótese de aderência às preferências locais, sem universalizar."
+    },
+    {
+      "id": "cgu26-fin-nov29-123",
+      "operation": "I",
+      "difficulty": "media",
+      "decision": "preservar",
+      "reason": "Distingue redução de gasto, eficiência produtiva e alocativa; caso exige avaliação de evidência."
+    },
+    {
+      "id": "cgu26-fin-nov29-125",
+      "operation": "R",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Identifica operação de subtração dos ativos dedutíveis."
+    },
+    {
+      "id": "cgu26-fin-nov29-126",
+      "operation": "R",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Reconhece finalidade macroeconômica estabilizadora."
+    },
+    {
+      "id": "cgu26-fin-nov29-128",
+      "operation": "R",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Identifica mecanismo específico de falha de governo."
+    },
+    {
+      "id": "cgu26-fin-nov29-139",
+      "operation": "Q",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Calcula ônus líquido e taxa sobre renda inicial."
+    },
+    {
+      "id": "cgu26-fin-nov29-144",
+      "operation": "A",
+      "difficulty": "media",
+      "decision": "preservar",
+      "reason": "Transfere indevidamente condição de custo da distribuição para geração."
+    },
+    {
+      "id": "cgu26-fin-nov29-145",
+      "operation": "R",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Distingue rivalidade e exclusão sob capacidade ociosa."
+    },
+    {
+      "id": "cgu26-fin-nov29-146",
+      "operation": "D",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Identifica inferência inválida entre não exclusão e não rivalidade."
+    },
+    {
+      "id": "cgu26-fin-nov29-147",
+      "operation": "R",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Reconhece desequilíbrio horizontal por capacidade e necessidade."
+    },
+    {
+      "id": "cgu26-fin-nov29-148",
+      "operation": "D",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Distingue taxa média constante e decrescente."
+    },
+    {
+      "id": "cgu26-fin-nov29-156",
+      "operation": "Q",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Calcula imposto por faixas, evitando aplicar marginal à renda inteira."
+    },
+    {
+      "id": "cgu26-fin-nov29-165r2",
+      "operation": "D",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Identifica combinação de propriedades de recurso comum."
+    },
+    {
+      "id": "cgu26-fin-nov29-166",
+      "operation": "R",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Distingue equalização de reforma de competências."
+    },
+    {
+      "id": "cgu26-fin-nov29-167",
+      "operation": "D",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Distingue incidência econômica e obrigação legal."
+    },
+    {
+      "id": "cgu26-fin-nov29-168",
+      "operation": "D",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Distingue valor absoluto e taxa média."
+    },
+    {
+      "id": "cgu26-fin-nov29-178",
+      "operation": "Q",
+      "difficulty": "facil",
+      "decision": "preservar",
+      "reason": "Calcula nominal pela diferença entre primário e juros."
+    },
+    {
+      "id": "cgu26-fin-nov29-196",
+      "operation": "Q",
+      "difficulty": "media",
+      "decision": "preservar",
+      "reason": "Combina curva de demanda, receita e custo total; contexto matemático suficiente."
+    }
+  ],
+  "item036": {
+    "key": "E",
+    "recheck": "Hiato positivo antes e depois: T=N−R; total R+T=N. Aumentar R em 1 diminui T em 1; total não muda.",
+    "internalSimilarity": {
+      "count": 199,
+      "max": {
+        "id": "cgu26-fin-nov29-160",
+        "score": 0.2777777777777778,
+        "key": "E"
+      },
+      "alerts": []
+    }
+  },
+  "lexical": {
+    "method": "Reimplementação dos critérios e expressões regulares do script em JavaScript; não execução Node",
+    "alerts": 0,
+    "details": [
+      {
+        "cue": "necessariamente",
+        "n": 0,
+        "c": 0,
+        "flag": false
+      },
+      {
+        "cue": "sempre",
+        "n": 0,
+        "c": 0,
+        "flag": false
+      },
+      {
+        "cue": "apenas/somente/exclusivamente",
+        "n": 13,
+        "c": 5,
+        "flag": false
+      },
+      {
+        "cue": "basta/dispensa/prescinde",
+        "n": 2,
+        "c": 0,
+        "flag": false
+      },
+      {
+        "cue": "nunca/jamais",
+        "n": 0,
+        "c": 0,
+        "flag": false
+      },
+      {
+        "cue": "qualquer",
+        "n": 1,
+        "c": 0,
+        "flag": false
+      },
+      {
+        "cue": "todo/todos/todas",
+        "n": 15,
+        "c": 7,
+        "flag": false
+      },
+      {
+        "cue": "pode/poderá",
+        "n": 10,
+        "c": 7,
+        "flag": false
+      },
+      {
+        "cue": "deve/deverá",
+        "n": 2,
+        "c": 0,
+        "flag": false
+      },
+      {
+        "cue": "ainda que/mesmo que",
+        "n": 2,
+        "c": 0,
+        "flag": false
+      }
+    ]
+  },
+  "publishedSimilarity": {
+    "method": "Rechecagem incremental só do enunciado modificado, com algoritmo Jaccard do script e blobs do snapshot anterior",
+    "catalogCommit": "7b8b130104a9d5e814f9b9049c942164368cf08d",
+    "checked": 3675,
+    "expected": 4498,
+    "alerts": 0,
+    "max": 0.10810810810810811,
+    "missing": {
+      "shardId": "3e2c834b64f3e6c049b1",
+      "blob": "38032cc3f850aa8ca85538ffd5c086b72f9efb70",
+      "count": 823,
+      "reason": "Resposta truncada; leitura por linhas não retornou conteúdo."
+    }
+  },
+  "limitations": [
+    "A resolução preliminar integral da revisão 09 não é auditoria formal; 036 reavaliado nesta revisão e demais enunciados e chaves preservados.",
+    "Revisão didática direcionada à suficiência de textos; não prova desempenho em prova.",
+    "Referências teóricas e metadados preservados exatamente, sem novo parecer oficial.",
+    "Terminal git ls-remote falha por DNS. Build, preflight, adaptação do carregador, similaridade contra catálogo atual e publicação ainda pendentes."
+  ],
+  "next": [
+    "Gerar caderno sem chaves da revisão 10 atualizado para 036.",
+    "Executar auditoria em contexto isolado e completar validação técnica em checkout real.",
+    "Adaptar carregador segregado para CGU e publicar somente após os gates."
+  ]
+}

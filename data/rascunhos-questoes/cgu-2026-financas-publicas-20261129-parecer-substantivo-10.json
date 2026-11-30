@@ -1,0 +1,318 @@
+{
+  "status": "Parecer 10: regulação e incidência; revisão 09 exclusivamente de metadados",
+  "baseCommit": "c67c13c529c64236abf7a4c40adc81ba2f5ca8d1",
+  "sourceBlob": "c48f39e5bf7cd1b488fa8e4f7f680b087491d2c9",
+  "sources": {
+    "ANA2024": {
+      "cargo": "Cargo 1: Especialista em Regulação de Recursos Hídricos e Saneamento Básico, Especialidade 1",
+      "application": "2024-04-28",
+      "code": "957_ANA_001_01",
+      "format": "CE",
+      "exam": "https://cdn.cebraspe.org.br/concursos/ana_24/arquivos/957_ANA_001_01.PDF",
+      "key": "https://cdn.cebraspe.org.br/concursos/ana_24/arquivos/GAB_DEFINITIVO_957_ANA_001_01.PDF",
+      "items": {
+        "76": "E",
+        "86": "E",
+        "88": "C"
+      },
+      "verification": "Caderno índices 2 e 3 e gabarito definitivo índice 0 examinados visualmente."
+    },
+    "ANM2024C13": {
+      "cargo": "Cargo 13: Especialista em Recursos Minerais, Comunicação",
+      "application": "2025-02-16",
+      "code": "038_ANM_013_01",
+      "format": "CE",
+      "exam": "https://cdn.cebraspe.org.br/concursos/anm_24/arquivos/038_ANM_013_01.PDF",
+      "key": "https://cdn.cebraspe.org.br/concursos/anm_24/arquivos/Gab_Definitivo_038_ANM_013_01.PDF",
+      "items": {
+        "75": "C",
+        "84": "E"
+      },
+      "verification": "Caderno índice 1 e gabarito definitivo índice 0 examinados visualmente."
+    },
+    "SEFINCE2023": {
+      "cargo": "Cargo 3: Analista Fazendário Municipal, Ciências Econômicas/Finanças",
+      "application": "2023-07-23",
+      "code": "848_SEFIN_CE_ANALISTA_003_01",
+      "format": "CE",
+      "exam": "https://cdn.cebraspe.org.br/concursos/sefin_fortaleza_ce_23/arquivos/848_SEFIN_CE_ANALISTA_003_01.PDF",
+      "key": "https://cdn.cebraspe.org.br/concursos/sefin_fortaleza_ce_23/arquivos/GAB_DEFINITIVO_848_SEFIN_CE_ANALISTA_003_01.PDF",
+      "items": {
+        "53": "E",
+        "55": "E",
+        "59": "E"
+      },
+      "verification": "Caderno índice 0 e gabarito definitivo índice 0 examinados visualmente."
+    }
+  },
+  "items": [
+    {
+      "id": "cgu26-fin-nov29-030",
+      "officialSource": "ANA2024",
+      "officialItem": 86,
+      "officialKey": "E",
+      "format": "CE",
+      "relation": "direto",
+      "correctAnswer": "E",
+      "operation": "I",
+      "difficulty": "media",
+      "rule": "Regulação por incentivos e qualidade",
+      "decisiveFact": "Concessionária retém ganhos de redução de custos; teto não garante qualidade.",
+      "solution": "O incentivo à redução de custo pode deteriorar a qualidade; supervisão permanece necessária.",
+      "counterexampleOrVariation": "Se houver monitoramento de qualidade e sanções adequadas, incentivo de custo pode coexistir com padrão de serviço.",
+      "comparison": "O oficial rejeita excluir qualidade da supervisão; autoral aplica a mesma omissão ao preço-teto. O item 88 confirma a existência de metas de eficiência, não a dispensabilidade de controle.",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "theoryRefs": [
+        "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.1",
+      "assessment": "Teoria existente cobre a operação; parecer não cego.",
+      "decision": "Manter; substitui referência de risco por fonte válida.",
+      "status": "parecer substantivo; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-176",
+      "officialSource": "ANA2024",
+      "officialItem": 76,
+      "officialKey": "E",
+      "format": "CE",
+      "relation": "parcial",
+      "correctAnswer": "E",
+      "operation": "A",
+      "difficulty": "media",
+      "rule": "Incentivo marginal e tecnologia de abatimento",
+      "decisiveFact": "Emissões diminuem sem redução da produção.",
+      "solution": "O tributo pode alterar tecnologia ou insumos sem alterar quantidade produzida; volume não prova ausência de efeito econômico.",
+      "counterexampleOrVariation": "Se custos e escolhas permanecessem invariantes, não seria possível atribuir redução ao instrumento sem evidência adicional.",
+      "comparison": "Oficial rejeita certeza de instalação de filtro após cobrança; autoral rejeita certeza de ausência de mudança com produção constante. Ambos testam limites da inferência sobre resposta tecnológica.",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Externalidades: privado versus social",
+      "theoryRefs": [
+        "article:art-76de9b15ca304e82#Externalidades: privado versus social"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.1",
+      "assessment": "Teoria existente cobre a operação; parecer não cego.",
+      "decision": "Manter; não confundir com prova de causalidade empírica.",
+      "status": "parecer substantivo; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-027",
+      "officialSource": "SEFINCE2023",
+      "officialItem": 55,
+      "officialKey": "E",
+      "format": "CE",
+      "relation": "direto",
+      "correctAnswer": "E",
+      "operation": "Q",
+      "difficulty": "media",
+      "rule": "Tarifa marginal e recuperação de custo fixo",
+      "decisiveFact": "CT=900+4q e q=300; preço marginal 4.",
+      "solution": "Receita 1200; custo 2100; falta 900, não 300.",
+      "counterexampleOrVariation": "Custo fixo de 300 daria insuficiência de 300.",
+      "comparison": "Oficial rejeita recomendação genérica de preço marginal para monopólio natural; autoral demonstra insuficiência financeira. Não inferir justificativa oficial da chave E.",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "theoryRefs": [
+        "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.1",
+      "assessment": "Teoria existente cobre a operação; parecer não cego.",
+      "decision": "Manter; operação quantitativa adicional.",
+      "status": "parecer substantivo; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-093",
+      "officialSource": "SEFINCE2023",
+      "officialItem": 55,
+      "officialKey": "E",
+      "format": "CE",
+      "relation": "parcial",
+      "correctAnswer": "C",
+      "operation": "Q",
+      "difficulty": "media",
+      "rule": "Tarifa em duas partes",
+      "decisiveFact": "Custo fixo 1800, 100 usuários, parcela fixa 18, CMg 3 e q600.",
+      "solution": "Receita 1800+1800=3600, cobre CT; preço marginal igual a CMg.",
+      "counterexampleOrVariation": "Se 80 usuários permanecessem com parcela fixa 18, haveria insuficiência de 360.",
+      "comparison": "Oficial examina regulação por preço marginal; autoral acrescenta instrumento de recuperação de custos.",
+      "articleId": "art-76de9b15ca304e82",
+      "section": "Monopólio natural: escala, custo médio e regulação",
+      "theoryRefs": [
+        "article:art-76de9b15ca304e82#Monopólio natural: escala, custo médio e regulação"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.1",
+      "assessment": "Teoria existente cobre a operação; parecer não cego.",
+      "decision": "Manter.",
+      "status": "parecer substantivo; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-041",
+      "officialSource": "SEFINCE2023",
+      "officialItem": 59,
+      "officialKey": "E",
+      "format": "CE",
+      "relation": "direto",
+      "correctAnswer": "E",
+      "operation": "A",
+      "difficulty": "media",
+      "rule": "Incidência e elasticidades relativas",
+      "decisiveFact": "Demanda menos elástica que oferta.",
+      "solution": "No modelo marginal, consumidores suportam mais, não vendedores.",
+      "counterexampleOrVariation": "Com oferta menos elástica, produtores suportariam maior parcela.",
+      "comparison": "Oficial rejeita inferência a partir de elasticidade da demanda isolada; autoral fornece comparação relativa. Excedente perdido e ônus sobre unidades vendidas não são idênticos.",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "theoryRefs": [
+        "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.2",
+      "assessment": "Teoria existente cobre a operação; parecer não cego.",
+      "decision": "Manter como referência complementar com ressalva da distinção.",
+      "status": "parecer substantivo; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-136",
+      "officialSource": "SEFINCE2023",
+      "officialItem": 59,
+      "officialKey": "E",
+      "format": "CE",
+      "relation": "parcial",
+      "correctAnswer": "E",
+      "operation": "Q",
+      "difficulty": "media",
+      "rule": "Incidência marginal",
+      "decisiveFact": "Es=2, Ed=0,5.",
+      "solution": "Consumidores 2/(2+0,5)=80%, não 20%.",
+      "counterexampleOrVariation": "Invertendo elasticidades, parcela seria 20%.",
+      "comparison": "Oficial explora papel de elasticidade; autoral exige expressão quantitativa.",
+      "articleId": "art-c0e4f8a2356b4d12",
+      "section": "Incidência econômica e elasticidades",
+      "theoryRefs": [
+        "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.2",
+      "assessment": "Teoria existente cobre a operação; parecer não cego.",
+      "decision": "Manter; referência parcial.",
+      "status": "parecer substantivo; calibração final pendente"
+    },
+    {
+      "id": "cgu26-fin-nov29-122",
+      "officialSource": "ANA2024",
+      "officialItem": 86,
+      "officialKey": "E",
+      "format": "CE",
+      "relation": "parcial",
+      "correctAnswer": "C",
+      "operation": "A",
+      "difficulty": "media",
+      "rule": "Assimetria informacional e supervisão",
+      "decisiveFact": "Qualidade não observável antes da aquisição.",
+      "solution": "Informação verificável reduz assimetria sem exigir mudar número de fornecedores.",
+      "counterexampleOrVariation": "Divulgação sem verificabilidade não assegura correção.",
+      "comparison": "Oficial usa supervisão para mitigar assimetria entre agente e principal; autoral trata relação consumidor-fornecedor.",
+      "articleId": "art-a17c0a4f9de14b3e",
+      "section": "Eficiência e falhas de mercado",
+      "theoryRefs": [
+        "article:art-a17c0a4f9de14b3e#Eficiência e falhas de mercado"
+      ],
+      "editalRef": "P3.2.1",
+      "editalSubitem": "1.1",
+      "assessment": "Teoria existente cobre a operação; parecer não cego.",
+      "decision": "Manter referência complementar.",
+      "status": "parecer substantivo; calibração final pendente"
+    }
+  ],
+  "counts": {
+    "reviewed": 7,
+    "newPairs": 2,
+    "valid": 170,
+    "ce": 165,
+    "direct": 61,
+    "distinct": 63,
+    "unpaired": 30,
+    "fullyCalibrated": 0
+  },
+  "metadataCorrections": [
+    {
+      "id": "cgu26-fin-nov29-083",
+      "before": {
+        "caseId": "fin-nov29-caso-1",
+        "sharedContext": "Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, acessível a todos os moradores sem controle de acesso e sem redução do sinal recebido pelos demais."
+      },
+      "after": {
+        "caseId": "fin-nov29-caso-1",
+        "sharedContext": "Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, cuja transmissão não permite excluir individualmente os moradores a custo viável e cuja recepção adicional não reduz o sinal recebido pelos demais."
+      },
+      "reason": "Sincronizar metadados com enunciado já revisado, sem alteração da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-084",
+      "before": {
+        "caseId": "fin-nov29-caso-1",
+        "sharedContext": "Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, acessível a todos os moradores sem controle de acesso e sem redução do sinal recebido pelos demais."
+      },
+      "after": {
+        "caseId": "fin-nov29-caso-1",
+        "sharedContext": "Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, cuja transmissão não permite excluir individualmente os moradores a custo viável e cuja recepção adicional não reduz o sinal recebido pelos demais."
+      },
+      "reason": "Sincronizar metadados com enunciado já revisado, sem alteração da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-085",
+      "before": {
+        "caseId": "fin-nov29-caso-1",
+        "sharedContext": "Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, acessível a todos os moradores sem controle de acesso e sem redução do sinal recebido pelos demais."
+      },
+      "after": {
+        "caseId": "fin-nov29-caso-1",
+        "sharedContext": "Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, cuja transmissão não permite excluir individualmente os moradores a custo viável e cuja recepção adicional não reduz o sinal recebido pelos demais."
+      },
+      "reason": "Sincronizar metadados com enunciado já revisado, sem alteração da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-086",
+      "before": {
+        "caseId": "fin-nov29-caso-1",
+        "sharedContext": "Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, acessível a todos os moradores sem controle de acesso e sem redução do sinal recebido pelos demais."
+      },
+      "after": {
+        "caseId": "fin-nov29-caso-1",
+        "sharedContext": "Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, cuja transmissão não permite excluir individualmente os moradores a custo viável e cuja recepção adicional não reduz o sinal recebido pelos demais."
+      },
+      "reason": "Sincronizar metadados com enunciado já revisado, sem alteração da proposição."
+    },
+    {
+      "id": "cgu26-fin-nov29-099r2",
+      "before": {
+        "caseId": "fin-nov29-caso-5",
+        "sharedContext": "Um município oferece gratuitamente acesso a uma plataforma de dados meteorológicos cuja capacidade permite novos acessos sem perda de qualidade. O mesmo município administra uma piscina pública com entrada controlada e capacidade física de 80 usuários simultâneos. Por fim, existe na região um estoque de peixes de acesso aberto, cuja exploração por um pescador reduz a quantidade disponível aos demais."
+      },
+      "after": {
+        "caseId": null,
+        "sharedContext": null
+      },
+      "reason": "Sincronizar metadados com enunciado já revisado, sem alteração da proposição."
+    }
+  ],
+  "checks": {
+    "ids": 200,
+    "unchangedStatementsKeysExplanations": true,
+    "caseGroups": 8,
+    "caseItems": 30,
+    "caseMismatches": 0
+  },
+  "limitations": [
+    "Os cargos de regulação e fazenda são referências complementares, não prova de equivalência à carreira de controle.",
+    "O item ANM 84 tem chave E apesar de mencionar monitoramento; não inferir causa ou usá-lo como referência direta de 030. ANA 86 é a referência principal.",
+    "Gabaritos foram vistos antes da resolução. Não é auditoria independente.",
+    "Não foi encontrada fonte com chave definitiva inequivocamente correspondente ao caderno Aracaju 730; os gabaritos 552 são de outra aplicação e não foram aproveitados.",
+    "Não foram executados scripts oficiais, nem merge ou deploy."
+  ]
+}

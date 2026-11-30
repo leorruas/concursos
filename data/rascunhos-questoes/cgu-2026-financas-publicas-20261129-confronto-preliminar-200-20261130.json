@@ -1,0 +1,1314 @@
+{
+  "date": "2026-11-30",
+  "status": "200 resoluções preliminares conferidas; sem divergência; não equivale a auditoria independente formal; publicação bloqueada",
+  "baseCommit": "365ca05a201b82f845eedad05b85868800cfdf14",
+  "inputs": [
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisado-09.json",
+      "blob": "73209ed7db4102c1419cdd50d89acd22de169874"
+    },
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-resolucao-preliminar-blocos-01-06-20261130.json",
+      "blob": "40d3357bf4cf40f671deb316a89a698cb5a217a2"
+    },
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-resolucao-preliminar-blocos-07-10-20261130.json",
+      "blob": "e59015429d5d7b5ab2263aa6af7082f125675180"
+    },
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-caderno-resolucao-independente-09.json",
+      "blob": "7de4b17b6bad7abe5760cb6b182877e1c0cdc051"
+    },
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-checkpoint-revisao-09-pos-parecer-11.json",
+      "blob": "87bfbd40fba9a33a7620401f2eed41424065d00b"
+    }
+  ],
+  "method": "Todos os 200 julgamentos e fundamentos foram gravados em dois commits anteriores ao acesso às chaves nesta rodada; agente conhece histórico do banco e parte das respostas por rodadas anteriores, logo não satisfaz isolamento formal. Nenhuma resposta de estudante.",
+  "counts": {
+    "total": 200,
+    "preliminaryResolved": 200,
+    "unique": 200,
+    "matched": 200,
+    "divergent": 0,
+    "missing": 0,
+    "formalIndependent": 0,
+    "released": 0,
+    "valid": 179,
+    "ce": 174,
+    "direct": 64,
+    "without": 21,
+    "distinct": 65,
+    "difficulty": {
+      "facil": 60,
+      "media": 117,
+      "dificil": 23
+    }
+  },
+  "packetOrderVerified": true,
+  "byBlock": [
+    {
+      "block": 1,
+      "total": 20,
+      "matched": 20
+    },
+    {
+      "block": 2,
+      "total": 20,
+      "matched": 20
+    },
+    {
+      "block": 3,
+      "total": 20,
+      "matched": 20
+    },
+    {
+      "block": 4,
+      "total": 20,
+      "matched": 20
+    },
+    {
+      "block": 5,
+      "total": 20,
+      "matched": 20
+    },
+    {
+      "block": 6,
+      "total": 20,
+      "matched": 20
+    },
+    {
+      "block": 7,
+      "total": 20,
+      "matched": 20
+    },
+    {
+      "block": 8,
+      "total": 20,
+      "matched": 20
+    },
+    {
+      "block": 9,
+      "total": 20,
+      "matched": 20
+    },
+    {
+      "block": 10,
+      "total": 20,
+      "matched": 20
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "cgu26-fin-nov29-166",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-199",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-115",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-051",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-106r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-113",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-015",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-197",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-020",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-011",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-092",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-039r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-075",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-100",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-034",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-042",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-146",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-128",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-167",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-005",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-090",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-033r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-073",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-129",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-052",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-178",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-176",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-125",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-118",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-149",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-196",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-016",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-031",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-059",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-062",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-066",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-091r2",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-024",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-184",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-126",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-065",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-192",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-156",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-077",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-157",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-104",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-119",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-193",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-071",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-030",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-050",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-132",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-161",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-053",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-096",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-133",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-181",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-123",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-122",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-079",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-188",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-130",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-040",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-063",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-127r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-008",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-154",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-081r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-068r2",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-189r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-180",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-159",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-044r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-194",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-164",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-064",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-057",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-085",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-035",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-117",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-055",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-001",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-074",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-038",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-131",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-138",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-144",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-109",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-069",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-084",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-061",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-175",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-112",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-018",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-095",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-152r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-099r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-158",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-004",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-169r2",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-108r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-160",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-078r2",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-136",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-139",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-080",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-111",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-150",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-110",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-076",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-173",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-082",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-086",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-022",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-049",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-056",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-168",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-200",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-017",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-177r2",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-060",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-114",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-067",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-032",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-102",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-047",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-155",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-010",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-135",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-006",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-025",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-087",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-151",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-070",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-048",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-007",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-120",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-058",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-165r2",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-029",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-143",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-041",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-121",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-036",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-009",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-162",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-182r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-124r2",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-103r2",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-153",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-105",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-094r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-163",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-072",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-043",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-141",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-107",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-183",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-142r2",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-045",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-148",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-037",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-170",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-097",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-003",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-179",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-116",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-093",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-054",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-186",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-145",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-002",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-088",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-027",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-023",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-191",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-013",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-019",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-140",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-195r2",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-046",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-171",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-147",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-021",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-083",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-101",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-089",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-190",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-026",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-198",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-187",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-185",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-174",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-134",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-137",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-172",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-014",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-028",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-012",
+      "proposed": "E",
+      "original": "E",
+      "match": true
+    },
+    {
+      "id": "cgu26-fin-nov29-098",
+      "proposed": "C",
+      "original": "C",
+      "match": true
+    }
+  ],
+  "editorialFlags": [
+    {
+      "id": "cgu26-fin-nov29-036",
+      "note": "Explicitar permanência do hiato positivo antes e depois do aumento. O gabarito E permanece defensável como negação da afirmação geral; evitar leitura de fronteira."
+    }
+  ],
+  "next": [
+    "Auditoria formal em contexto novo, apenas caderno sem gabarito.",
+    "Revisar precisão de 036, sem mudança automática.",
+    "Verificar carregador CGU, executar build/preflight e demais gates antes da publicação."
+  ]
+}

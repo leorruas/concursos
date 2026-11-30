@@ -1,0 +1,30 @@
+{
+  "data": "2026-11-29",
+  "motivo": "Itens curtos de orçamento ainda não respondidos (IDs conferidos no D1) reescritos com regra e contraste no mesmo enunciado; ID e gabarito preservados.",
+  "revisoes": [
+    {
+      "id": "ca-orc-ampl-programacao-tres-esferas",
+      "correctAnswer": "C",
+      "statement": "A Constituição reúne na lei orçamentária anual três esferas de programação: a fiscal, a da seguridade social e a de investimento das estatais. A lei de diretrizes orçamentárias, em contraste, orienta a elaboração e não constitui uma dessas esferas.",
+      "explanationAppend": "A classificação por esfera identifica o regime da programação dentro da LOA."
+    },
+    {
+      "id": "ca-orc-ampl-decreto-exercicio-financeiro",
+      "correctAnswer": "E",
+      "statement": "O exercício financeiro coincide com o ano civil. Por isso, a possibilidade de reabertura de certos créditos no ano seguinte muda o marco de encerramento do exercício financeiro.",
+      "explanationAppend": "A reabertura transporta a autorização para outro exercício, que continua distinto, sem alterar o marco de encerramento."
+    },
+    {
+      "id": "ca-orc-ampl-responsavel-ordena-despacho",
+      "correctAnswer": "C",
+      "statement": "A autoridade competente expede a ordem de pagamento depois da liquidação regular, e a ordem autoriza o desembolso. Assim, a ordem de pagamento é um despacho da autoridade competente para que a despesa liquidada seja paga, e o comprovante bancário registra apenas seu cumprimento.",
+      "explanationAppend": "A ordem autoriza o pagamento; o comprovante o registra."
+    },
+    {
+      "id": "ca-orc-ampl-credito-suplementar-decreto-existe",
+      "correctAnswer": "C",
+      "statement": "O crédito suplementar reforça dotação existente, e a Constituição permite autorizá-lo no texto da própria lei orçamentária anual. A abertura, porém, exige ato do Executivo e recursos disponíveis.",
+      "explanationAppend": "A autorização na LOA não dispensa o ato de abertura nem a indicação de recursos."
+    }
+  ]
+}

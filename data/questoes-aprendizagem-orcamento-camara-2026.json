@@ -54,8 +54,10 @@
           "operation": "compreensão",
           "answer": "E",
           "section": "Do planejamento à entrega: o que acontece com o orçamento",
-          "statement": "Uma política pública está materialmente concluída assim que sua ação e respectiva dotação aparecem na LOA, pois a lei anual registra a entrega física planejada.",
-          "explanation": "A LOA pode autorizar recursos para uma ação, mas a autorização não demonstra contratação, execução nem entrega. A meta física e o resultado precisam ser acompanhados por informações de execução. O item confunde previsão/autorização com produto efetivamente realizado. Lei nº 4.320/1964, art. 2º, § 2º, III; CF, arts. 70 e 71."
+          "statement": "A LOA pode autorizar recursos para uma ação, mas a autorização não demonstra contratação, execução nem entrega. Por isso, uma política pública está materialmente concluída assim que sua ação e respectiva dotação aparecem na LOA, pois a lei anual registra a entrega física planejada.",
+          "explanation": "A LOA pode autorizar recursos para uma ação, mas a autorização não demonstra contratação, execução nem entrega. A meta física e o resultado precisam ser acompanhados por informações de execução. O item confunde previsão/autorização com produto efetivamente realizado. Lei nº 4.320/1964, art. 2º, § 2º, III; CF, arts. 70 e 71. A LOA registra programação e meta, não entrega; a execução física exige acompanhamento.",
+          "enunciadoAnterior": "Uma política pública está materialmente concluída assim que sua ação e respectiva dotação aparecem na LOA, pois a lei anual registra a entrega física planejada.",
+          "revisadoEm": "2026-11-29"
         },
         {
           "id": "cam-orc-apr-cap01-005",
@@ -65,8 +67,10 @@
           "operation": "reconhecimento",
           "answer": "C",
           "section": "Estrutura do ciclo orçamentário",
-          "statement": "No processo federal, preparar a proposta, submetê-la à apreciação legislativa, executar o orçamento aprovado e acompanhar sua execução são momentos distintos do ciclo orçamentário.",
-          "explanation": "O ciclo descreve o percurso institucional do orçamento: elaboração, discussão e aprovação, execução e controle/avaliação. A sequência identifica etapas do processo, embora ciclos de exercícios diferentes se sobreponham no calendário. CF, arts. 70, 71, 165 e 166; Lei nº 4.320/1964, arts. 75 a 77."
+          "statement": "O ciclo orçamentário descreve o percurso institucional do orçamento: elaboração, discussão e aprovação, execução e controle e avaliação. Assim, preparar a proposta, submetê-la à apreciação legislativa, executar o orçamento aprovado e acompanhar sua execução são momentos distintos desse ciclo.",
+          "explanation": "O ciclo descreve o percurso institucional do orçamento: elaboração, discussão e aprovação, execução e controle/avaliação. A sequência identifica etapas do processo, embora ciclos de exercícios diferentes se sobreponham no calendário. CF, arts. 70, 71, 165 e 166; Lei nº 4.320/1964, arts. 75 a 77. A sequência identifica etapas do processo.",
+          "enunciadoAnterior": "No processo federal, preparar a proposta, submetê-la à apreciação legislativa, executar o orçamento aprovado e acompanhar sua execução são momentos distintos do ciclo orçamentário.",
+          "revisadoEm": "2026-11-29"
         },
         {
           "id": "cam-orc-apr-cap01-006",
@@ -76,8 +80,10 @@
           "operation": "distinção",
           "answer": "E",
           "section": "Fronteiras fundamentais para recuperar em prova",
-          "statement": "Como a despesa pública passa por empenho, liquidação e pagamento, essas três etapas substituem, no ciclo orçamentário, a elaboração, a aprovação e o controle.",
-          "explanation": "Empenho, liquidação e pagamento são estágios da execução da despesa; elaboração, aprovação, execução e controle/avaliação são momentos do ciclo orçamentário. Uma classificação descreve atos de uma despesa; a outra, o processo orçamentário mais amplo. Lei nº 4.320/1964, arts. 58 a 65 e 75 a 77."
+          "statement": "Empenho, liquidação e pagamento são estágios da execução da despesa, e elaboração, aprovação, execução e controle são momentos do ciclo orçamentário. Por isso, essas três etapas da despesa substituem, no ciclo orçamentário, a elaboração, a aprovação e o controle.",
+          "explanation": "Empenho, liquidação e pagamento são estágios da execução da despesa; elaboração, aprovação, execução e controle/avaliação são momentos do ciclo orçamentário. Uma classificação descreve atos de uma despesa; a outra, o processo orçamentário mais amplo. Lei nº 4.320/1964, arts. 58 a 65 e 75 a 77. São classificações de natureza diferente: atos da despesa e fases do ciclo.",
+          "enunciadoAnterior": "Como a despesa pública passa por empenho, liquidação e pagamento, essas três etapas substituem, no ciclo orçamentário, a elaboração, a aprovação e o controle.",
+          "revisadoEm": "2026-11-29"
         },
         {
           "id": "cam-orc-apr-cap01-007",
@@ -153,8 +159,10 @@
           "operation": "aplicação",
           "answer": "C",
           "section": "Controle e avaliação",
-          "statement": "Durante a execução de uma obra autorizada, o Tribunal de Contas pode fiscalizar legalidade, legitimidade e economicidade dos atos, sem precisar aguardar o encerramento do exercício.",
-          "explanation": "A fiscalização não é exclusivamente posterior. A Constituição atribui ao controle externo funções de fiscalização contábil, financeira, orçamentária, operacional e patrimonial, e os Tribunais de Contas podem realizar inspeções e auditorias. CF, arts. 70 e 71, IV."
+          "statement": "A fiscalização do controle externo não é exclusivamente posterior. Assim, durante a execução de uma obra autorizada, o Tribunal de Contas pode fiscalizar a legalidade, a legitimidade e a economicidade dos atos, sem precisar aguardar o encerramento do exercício.",
+          "explanation": "A fiscalização não é exclusivamente posterior. A Constituição atribui ao controle externo funções de fiscalização contábil, financeira, orçamentária, operacional e patrimonial, e os Tribunais de Contas podem realizar inspeções e auditorias. CF, arts. 70 e 71, IV. O controle externo abrange fiscalização contábil, financeira, orçamentária, operacional e patrimonial.",
+          "enunciadoAnterior": "Durante a execução de uma obra autorizada, o Tribunal de Contas pode fiscalizar legalidade, legitimidade e economicidade dos atos, sem precisar aguardar o encerramento do exercício.",
+          "revisadoEm": "2026-11-29"
         },
         {
           "id": "cam-orc-apr-cap01-014",
@@ -208,8 +216,10 @@
           "operation": "compreensão",
           "answer": "E",
           "section": "Controle e avaliação",
-          "statement": "A fiscalização orçamentária constitucional limita-se à legalidade formal das despesas; legitimidade, economicidade e resultados operacionais não integram o controle público.",
-          "explanation": "O art. 70 inclui expressamente legalidade, legitimidade e economicidade e alcança também fiscalização operacional, entre outras dimensões. O item reduz indevidamente tanto os critérios de controle quanto seu objeto. CF, art. 70, caput."
+          "statement": "O art. 70 da Constituição inclui expressamente a legalidade, a legitimidade e a economicidade e alcança também a fiscalização operacional. Por isso, a fiscalização orçamentária constitucional limita-se à legalidade formal das despesas, e a legitimidade, a economicidade e os resultados operacionais não integram o controle público.",
+          "explanation": "O art. 70 inclui expressamente legalidade, legitimidade e economicidade e alcança também fiscalização operacional, entre outras dimensões. O item reduz indevidamente tanto os critérios de controle quanto seu objeto. CF, art. 70, caput. O item reduz indevidamente os critérios e as dimensões do controle.",
+          "enunciadoAnterior": "A fiscalização orçamentária constitucional limita-se à legalidade formal das despesas; legitimidade, economicidade e resultados operacionais não integram o controle público.",
+          "revisadoEm": "2026-11-29"
         },
         {
           "id": "cam-orc-apr-cap01-019",
@@ -230,8 +240,10 @@
           "operation": "integração",
           "answer": "E",
           "section": "Discussão e aprovação legislativa",
-          "statement": "Os planos e programas nacionais, regionais e setoriais são aprovados exclusivamente pela comissão mista orçamentária, pois sua compatibilidade com o PPA dispensa apreciação pelo Congresso.",
-          "explanation": "Os planos e programas previstos na Constituição devem ser elaborados em consonância com o PPA e apreciados pelo Congresso Nacional. A comissão mista examina e emite parecer, sem substituir a apreciação congressual. CF, arts. 165, § 4º, e 166, § 1º, II."
+          "statement": "Os planos e programas nacionais, regionais e setoriais devem ser elaborados em consonância com o PPA e apreciados pelo Congresso Nacional. Por isso, eles são aprovados exclusivamente pela comissão mista orçamentária, pois sua compatibilidade com o PPA dispensa a apreciação do Congresso.",
+          "explanation": "Os planos e programas previstos na Constituição devem ser elaborados em consonância com o PPA e apreciados pelo Congresso Nacional. A comissão mista examina e emite parecer, sem substituir a apreciação congressual. CF, arts. 165, § 4º, e 166, § 1º, II. A comissão mista examina e emite parecer, sem substituir a apreciação do Congresso.",
+          "enunciadoAnterior": "Os planos e programas nacionais, regionais e setoriais são aprovados exclusivamente pela comissão mista orçamentária, pois sua compatibilidade com o PPA dispensa apreciação pelo Congresso.",
+          "revisadoEm": "2026-11-29"
         },
         {
           "id": "cam-orc-apr-cap01-021",
@@ -241,8 +253,10 @@
           "operation": "aplicação",
           "answer": "C",
           "section": "Dotação orçamentária: autorização e limite de gasto",
-          "statement": "Um ministério possui dotação suficiente para contratar um serviço, mas o cronograma financeiro libera recursos em parcelas. A autorização orçamentária não prova que todo o caixa esteja imediatamente disponível.",
-          "explanation": "Dotação e disponibilidade financeira respondem a perguntas diferentes: a primeira indica autorização/limite orçamentário; a segunda, recursos de caixa no momento da execução. A programação financeira pode escalonar desembolsos sem apagar a dotação. CF, art. 165; LC nº 101/2000, arts. 8º e 9º."
+          "statement": "Dotação e disponibilidade financeira respondem a perguntas diferentes: a primeira indica a autorização ou o limite orçamentário, e a segunda, os recursos de caixa no momento da execução. Assim, um ministério com dotação suficiente para contratar um serviço pode receber os recursos em parcelas, conforme o cronograma financeiro.",
+          "explanation": "Dotação e disponibilidade financeira respondem a perguntas diferentes: a primeira indica autorização/limite orçamentário; a segunda, recursos de caixa no momento da execução. A programação financeira pode escalonar desembolsos sem apagar a dotação. CF, art. 165; LC nº 101/2000, arts. 8º e 9º. A programação financeira libera o caixa; a dotação não prova que ele esteja integralmente disponível.",
+          "enunciadoAnterior": "Um ministério possui dotação suficiente para contratar um serviço, mas o cronograma financeiro libera recursos em parcelas. A autorização orçamentária não prova que todo o caixa esteja imediatamente disponível.",
+          "revisadoEm": "2026-11-29"
         },
         {
           "id": "cam-orc-apr-cap01-022",
@@ -252,8 +266,10 @@
           "operation": "aplicação",
           "answer": "E",
           "section": "Dotação orçamentária: autorização e limite de gasto",
-          "statement": "A existência de saldo de caixa em uma conta pública autoriza o gestor a assumir despesas até aquele montante, ainda que não haja crédito orçamentário suficiente.",
-          "explanation": "Caixa não substitui crédito orçamentário. A Constituição veda realizar despesas ou assumir obrigações diretas acima dos créditos orçamentários ou adicionais. O gestor precisa tanto de autorização orçamentária quanto de condições financeiras para executar a despesa. CF, art. 167, II; Lei nº 4.320/1964, arts. 58 a 60."
+          "statement": "O caixa não substitui o crédito orçamentário, e a Constituição veda realizar despesas ou assumir obrigações diretas acima dos créditos orçamentários ou adicionais. Por isso, a existência de saldo de caixa em uma conta pública autoriza o gestor a assumir despesas até aquele montante, ainda que não haja crédito orçamentário suficiente.",
+          "explanation": "Caixa não substitui crédito orçamentário. A Constituição veda realizar despesas ou assumir obrigações diretas acima dos créditos orçamentários ou adicionais. O gestor precisa tanto de autorização orçamentária quanto de condições financeiras para executar a despesa. CF, art. 167, II; Lei nº 4.320/1964, arts. 58 a 60. O gestor precisa de autorização orçamentária e de disponibilidade financeira.",
+          "enunciadoAnterior": "A existência de saldo de caixa em uma conta pública autoriza o gestor a assumir despesas até aquele montante, ainda que não haja crédito orçamentário suficiente.",
+          "revisadoEm": "2026-11-29"
         },
         {
           "id": "cam-orc-apr-cap01-023",
@@ -296,8 +312,10 @@
           "operation": "aplicação",
           "answer": "E",
           "section": "O que significa programação física cumprida",
-          "statement": "Uma ação que gastou apenas 70% da dotação necessariamente entregou no máximo 70% de sua meta física, pois execução física e financeira variam sempre na mesma proporção.",
-          "explanation": "Não existe equivalência automática entre percentual financeiro e percentual físico. Custos unitários, cronogramas, preços e composição das entregas podem fazer as duas medidas variar de modo diferente. Para saber quantos produtos foram entregues, deve-se observar a meta física e sua realização, não inferi-las do gasto. CF, art. 70."
+          "statement": "Não existe equivalência automática entre o percentual financeiro e o percentual físico, pois custos unitários, cronogramas e preços podem fazer as duas medidas variar de modo diferente. Por isso, uma ação que gastou apenas 70% da dotação necessariamente entregou no máximo 70% de sua meta física.",
+          "explanation": "Não existe equivalência automática entre percentual financeiro e percentual físico. Custos unitários, cronogramas, preços e composição das entregas podem fazer as duas medidas variar de modo diferente. Para saber quantos produtos foram entregues, deve-se observar a meta física e sua realização, não inferi-las do gasto. CF, art. 70. Execução física e financeira não variam sempre na mesma proporção.",
+          "enunciadoAnterior": "Uma ação que gastou apenas 70% da dotação necessariamente entregou no máximo 70% de sua meta física, pois execução física e financeira variam sempre na mesma proporção.",
+          "revisadoEm": "2026-11-29"
         },
         {
           "id": "cam-orc-apr-cap01-027",
@@ -329,8 +347,10 @@
           "operation": "distinção",
           "answer": "E",
           "section": "Fronteiras fundamentais para recuperar em prova",
-          "statement": "Uma ação prevista no PPA fica automaticamente autorizada a receber despesas em todos os exercícios do plano, mesmo que as respectivas LOAs não contenham dotações.",
-          "explanation": "O PPA organiza planejamento de médio prazo, mas não substitui a autorização anual da LOA. Para executar despesa em determinado exercício, deve existir crédito orçamentário suficiente, observadas as demais regras. CF, arts. 165, §§ 1º e 2º, e 167, I e II."
+          "statement": "O PPA organiza o planejamento de médio prazo, mas não substitui a autorização anual da LOA. Por isso, uma ação prevista no PPA fica automaticamente autorizada a receber despesas em todos os exercícios do plano, mesmo que as respectivas LOAs não contenham dotações.",
+          "explanation": "O PPA organiza planejamento de médio prazo, mas não substitui a autorização anual da LOA. Para executar despesa em determinado exercício, deve existir crédito orçamentário suficiente, observadas as demais regras. CF, arts. 165, §§ 1º e 2º, e 167, I e II. Para executar despesa em determinado exercício, deve existir crédito orçamentário suficiente na LOA.",
+          "enunciadoAnterior": "Uma ação prevista no PPA fica automaticamente autorizada a receber despesas em todos os exercícios do plano, mesmo que as respectivas LOAs não contenham dotações.",
+          "revisadoEm": "2026-11-29"
         },
         {
           "id": "cam-orc-apr-cap01-030",
@@ -351,8 +371,10 @@
           "operation": "análise",
           "answer": "E",
           "section": "Ciclo orçamentário × estágios da despesa",
-          "statement": "Como a liquidação ocorre depois do empenho, ela constitui uma fase legislativa do ciclo orçamentário, situada entre a aprovação da LOA e a fiscalização do Tribunal de Contas.",
-          "explanation": "A liquidação é estágio da execução da despesa no qual se verifica o direito adquirido pelo credor; não é fase legislativa. O ciclo contém momentos mais abrangentes, e sua etapa de execução inclui os estágios definidos na Lei nº 4.320/1964. Lei nº 4.320/1964, arts. 63 e 75 a 77."
+          "statement": "A liquidação é estágio da execução da despesa, no qual se verifica o direito adquirido pelo credor, e ocorre depois do empenho. Por isso, ela constitui uma fase legislativa do ciclo orçamentário, situada entre a aprovação da LOA e a fiscalização do Tribunal de Contas.",
+          "explanation": "A liquidação é estágio da execução da despesa no qual se verifica o direito adquirido pelo credor; não é fase legislativa. O ciclo contém momentos mais abrangentes, e sua etapa de execução inclui os estágios definidos na Lei nº 4.320/1964. Lei nº 4.320/1964, arts. 63 e 75 a 77. A liquidação não é fase legislativa: integra a execução.",
+          "enunciadoAnterior": "Como a liquidação ocorre depois do empenho, ela constitui uma fase legislativa do ciclo orçamentário, situada entre a aprovação da LOA e a fiscalização do Tribunal de Contas.",
+          "revisadoEm": "2026-11-29"
         },
         {
           "id": "cam-orc-apr-cap01-032",
@@ -450,8 +472,10 @@
           "operation": "integração",
           "answer": "E",
           "section": "Do planejamento à entrega: o que acontece com o orçamento",
-          "statement": "Como a LOA apresenta o programa anual de trabalho em termos de obras e serviços, sua aprovação garante que todos os resultados sociais pretendidos serão alcançados no exercício.",
-          "explanation": "A lei e seus quadros apresentam programação e metas, mas não garantem que os resultados ocorrerão. A execução pode enfrentar atrasos, custos e impedimentos; a avaliação exige evidência sobre produtos e efeitos. Lei nº 4.320/1964, art. 2º, § 2º, III; CF, arts. 70 e 71."
+          "statement": "A LOA e seus quadros apresentam o programa anual de trabalho em termos de obras e serviços, com programação e metas. Por isso, sua aprovação garante que todos os resultados sociais pretendidos serão alcançados no exercício.",
+          "explanation": "A lei e seus quadros apresentam programação e metas, mas não garantem que os resultados ocorrerão. A execução pode enfrentar atrasos, custos e impedimentos; a avaliação exige evidência sobre produtos e efeitos. Lei nº 4.320/1964, art. 2º, § 2º, III; CF, arts. 70 e 71. A lei não garante resultados; a avaliação exige evidência sobre produtos e efeitos.",
+          "enunciadoAnterior": "Como a LOA apresenta o programa anual de trabalho em termos de obras e serviços, sua aprovação garante que todos os resultados sociais pretendidos serão alcançados no exercício.",
+          "revisadoEm": "2026-11-29"
         },
         {
           "id": "cam-orc-apr-cap01-041",
@@ -472,8 +496,10 @@
           "operation": "aplicação",
           "answer": "E",
           "section": "Ciclo orçamentário × estágios da despesa",
-          "statement": "Se houver caixa e empenho válido, o órgão poderá pagar o fornecedor antes da liquidação, pois a conferência posterior da entrega atende ao controle concomitante.",
-          "explanation": "A liquidação verifica o direito adquirido pelo credor e precede a ordem de pagamento; o pagamento só pode ocorrer após regular liquidação. Caixa e empenho não dispensam comprovar o fornecimento ou serviço. Lei nº 4.320/1964, arts. 62 a 64."
+          "statement": "A liquidação verifica o direito adquirido pelo credor e precede a ordem de pagamento, de modo que o pagamento só pode ocorrer após a regular liquidação. Por isso, havendo caixa e empenho válido, o órgão poderá pagar o fornecedor antes da liquidação, pois a conferência posterior da entrega atende ao controle concomitante.",
+          "explanation": "A liquidação verifica o direito adquirido pelo credor e precede a ordem de pagamento; o pagamento só pode ocorrer após regular liquidação. Caixa e empenho não dispensam comprovar o fornecimento ou serviço. Lei nº 4.320/1964, arts. 62 a 64. Caixa e empenho não dispensam comprovar o fornecimento ou o serviço.",
+          "enunciadoAnterior": "Se houver caixa e empenho válido, o órgão poderá pagar o fornecedor antes da liquidação, pois a conferência posterior da entrega atende ao controle concomitante.",
+          "revisadoEm": "2026-11-29"
         },
         {
           "id": "cam-orc-apr-cap01-043",
@@ -505,8 +531,10 @@
           "operation": "integração",
           "answer": "C",
           "section": "Direito financeiro × contabilidade pública × finanças públicas",
-          "statement": "Uma despesa pode ser analisada sob perguntas distintas: se havia autorização orçamentária, como foi registrada contabilmente e quais efeitos fiscais produziu; uma resposta contábil não substitui automaticamente a jurídica.",
-          "explanation": "Direito financeiro define regras e limites para arrecadar e gastar; contabilidade registra fatos e patrimônio; finanças públicas também examinam efeitos econômicos e fiscais. As dimensões se relacionam, mas uma classificação contábil não cria crédito nem sana falta de autorização. CF, arts. 163 a 169; Lei nº 4.320/1964, arts. 2º e 58 a 65."
+          "statement": "Direito financeiro define regras e limites para arrecadar e gastar, a contabilidade registra fatos e patrimônio, e as finanças públicas também examinam efeitos econômicos e fiscais. Assim, uma despesa pode ser analisada sob perguntas distintas, e uma resposta contábil não substitui automaticamente a jurídica.",
+          "explanation": "Direito financeiro define regras e limites para arrecadar e gastar; contabilidade registra fatos e patrimônio; finanças públicas também examinam efeitos econômicos e fiscais. As dimensões se relacionam, mas uma classificação contábil não cria crédito nem sana falta de autorização. CF, arts. 163 a 169; Lei nº 4.320/1964, arts. 2º e 58 a 65. As dimensões se relacionam, mas não se substituem.",
+          "enunciadoAnterior": "Uma despesa pode ser analisada sob perguntas distintas: se havia autorização orçamentária, como foi registrada contabilmente e quais efeitos fiscais produziu; uma resposta contábil não substitui automaticamente a jurídica.",
+          "revisadoEm": "2026-11-29"
         },
         {
           "id": "cam-orc-apr-cap01-046",
@@ -1561,7 +1589,7 @@
         {
           "id": "cam-orc-apr-cap03-040",
           "conceptId": "integracao-orcamento-empresas",
-        "mechanism": "confundir-programa-de-dispendios-globais-e-orcamento-de-investimento",
+          "mechanism": "confundir-programa-de-dispendios-globais-e-orcamento-de-investimento",
           "difficulty": "dificil",
           "operation": "integração",
           "answer": "E",

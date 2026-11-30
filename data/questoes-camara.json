@@ -90324,9 +90324,9 @@
       "origin": "inedita",
       "format": "CE",
       "estimatedDifficulty": "facil",
-      "statement": "No orçamento federal, as programações fiscal, da seguridade social e de investimento das estatais são componentes da mesma lei orçamentária anual.",
+      "statement": "A Constituição reúne na lei orçamentária anual três esferas de programação: a fiscal, a da seguridade social e a de investimento das estatais. A lei de diretrizes orçamentárias, em contraste, orienta a elaboração e não constitui uma dessas esferas.",
       "correctAnswer": "C",
-      "explanation": "A Constituição reúne essas três esferas na lei orçamentária anual. A classificação por esfera identifica o regime da programação. A lei de diretrizes, em comparação, orienta a elaboração e não constitui uma quarta esfera. Constituição Federal, art. 165, §§ 2º e 5º.",
+      "explanation": "A Constituição reúne essas três esferas na lei orçamentária anual. A classificação por esfera identifica o regime da programação. A lei de diretrizes, em comparação, orienta a elaboração e não constitui uma quarta esfera. Constituição Federal, art. 165, §§ 2º e 5º. A classificação por esfera identifica o regime da programação dentro da LOA.",
       "cognitiveOperation": "reconhecimento",
       "questionType": "aprendizagem",
       "calibration": {
@@ -90346,7 +90346,9 @@
         "path": "3 - Materias/Orcamento Publico/02a - esferas da loa e estatais dependentes.md",
         "section": "Três orçamentos em uma lei"
       },
-      "reviewStatus": "validada"
+      "reviewStatus": "validada",
+      "enunciadoAnterior": "No orçamento federal, as programações fiscal, da seguridade social e de investimento das estatais são componentes da mesma lei orçamentária anual.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "ca-orc-ampl-decreto-exercicio-financeiro",
@@ -90360,9 +90362,9 @@
       "origin": "inedita",
       "format": "CE",
       "estimatedDifficulty": "facil",
-      "statement": "A possibilidade de reabertura de certos créditos no ano seguinte muda o marco de encerramento do exercício financeiro.",
+      "statement": "O exercício financeiro coincide com o ano civil. Por isso, a possibilidade de reabertura de certos créditos no ano seguinte muda o marco de encerramento do exercício financeiro.",
       "correctAnswer": "E",
-      "explanation": "O exercício coincide com o ano civil. Reabrir o saldo autorizado de crédito especial ou extraordinário nos termos constitucionais transporta a autorização para outro exercício, que continua distinto. Lei nº 4.320/1964, art. 34, e Constituição Federal, art. 167, § 2º.",
+      "explanation": "O exercício coincide com o ano civil. Reabrir o saldo autorizado de crédito especial ou extraordinário nos termos constitucionais transporta a autorização para outro exercício, que continua distinto. Lei nº 4.320/1964, art. 34, e Constituição Federal, art. 167, § 2º. A reabertura transporta a autorização para outro exercício, que continua distinto, sem alterar o marco de encerramento.",
       "cognitiveOperation": "reconhecimento",
       "questionType": "aprendizagem",
       "calibration": {
@@ -90382,7 +90384,9 @@
         "path": "3 - Materias/Orcamento Publico/03 - principios orcamentarios e vedacoes constitucionais.md",
         "section": "Unidade, universalidade e anualidade"
       },
-      "reviewStatus": "validada"
+      "reviewStatus": "validada",
+      "enunciadoAnterior": "A possibilidade de reabertura de certos créditos no ano seguinte muda o marco de encerramento do exercício financeiro.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "ca-orc-ampl-responsavel-ordena-despacho",
@@ -90396,9 +90400,9 @@
       "origin": "inedita",
       "format": "CE",
       "estimatedDifficulty": "facil",
-      "statement": "A ordem de pagamento é um despacho da autoridade competente para que a despesa liquidada seja paga.",
+      "statement": "A autoridade competente expede a ordem de pagamento depois da liquidação regular, e a ordem autoriza o desembolso. Assim, a ordem de pagamento é um despacho da autoridade competente para que a despesa liquidada seja paga, e o comprovante bancário registra apenas seu cumprimento.",
       "correctAnswer": "C",
-      "explanation": "A autoridade competente expede a ordem depois da liquidação regular. A ordem autoriza o desembolso. O comprovante bancário, que pode ser gerado em outro momento, registra seu cumprimento. Lei nº 4.320/1964, arts. 62, 64 e 65.",
+      "explanation": "A autoridade competente expede a ordem depois da liquidação regular. A ordem autoriza o desembolso. O comprovante bancário, que pode ser gerado em outro momento, registra seu cumprimento. Lei nº 4.320/1964, arts. 62, 64 e 65. A ordem autoriza o pagamento; o comprovante o registra.",
       "cognitiveOperation": "reconhecimento",
       "questionType": "aprendizagem",
       "calibration": {
@@ -90418,7 +90422,9 @@
         "path": "3 - Materias/Orcamento Publico/08 - despesas publicas e estagios.md",
         "section": "Pagamento e ordem de pagamento"
       },
-      "reviewStatus": "validada"
+      "reviewStatus": "validada",
+      "enunciadoAnterior": "A ordem de pagamento é um despacho da autoridade competente para que a despesa liquidada seja paga.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "ca-orc-ampl-credito-suplementar-decreto-existe",
@@ -90432,9 +90438,9 @@
       "origin": "inedita",
       "format": "CE",
       "estimatedDifficulty": "facil",
-      "statement": "O crédito suplementar é instrumento de reforço de dotação e pode ter sua autorização prevista na própria lei orçamentária anual.",
+      "statement": "O crédito suplementar reforça dotação existente, e a Constituição permite autorizá-lo no texto da própria lei orçamentária anual. A abertura, porém, exige ato do Executivo e recursos disponíveis.",
       "correctAnswer": "C",
-      "explanation": "A espécie suplementar reforça dotação existente e a Constituição permite autorizá-la no texto da lei anual. A abertura exige ato do Executivo e recursos disponíveis. A previsão genérica de crédito especial na lei anual não goza da mesma ressalva à exclusividade. Constituição Federal, art. 165, § 8º, e Lei nº 4.320/1964, arts. 41 a 43.",
+      "explanation": "A espécie suplementar reforça dotação existente e a Constituição permite autorizá-la no texto da lei anual. A abertura exige ato do Executivo e recursos disponíveis. A previsão genérica de crédito especial na lei anual não goza da mesma ressalva à exclusividade. Constituição Federal, art. 165, § 8º, e Lei nº 4.320/1964, arts. 41 a 43. A autorização na LOA não dispensa o ato de abertura nem a indicação de recursos.",
       "cognitiveOperation": "reconhecimento",
       "questionType": "aprendizagem",
       "calibration": {
@@ -90454,7 +90460,9 @@
         "path": "3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares.md",
         "section": "Autorização × abertura"
       },
-      "reviewStatus": "validada"
+      "reviewStatus": "validada",
+      "enunciadoAnterior": "O crédito suplementar é instrumento de reforço de dotação e pode ter sua autorização prevista na própria lei orçamentária anual.",
+      "revisadoEm": "2026-11-29"
     },
     {
       "id": "ca-orc-ampl-conservacao-imovel-custeio",

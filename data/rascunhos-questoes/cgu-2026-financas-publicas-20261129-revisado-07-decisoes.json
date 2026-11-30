@@ -1,0 +1,321 @@
+{
+  "status": "Revisao 07: correcoes de teoria, tres substituicoes e auditoria auxiliar",
+  "baseCommit": "ce424664a9d56697d9d0c40853bee223efdfc04c",
+  "previousBankBlob": "a4f11542e2096d85b3682bd42d4a373c10baf08e",
+  "articles": [
+    {
+      "path": "3 - Materias/Financas Publicas/03 - bens publicos clube e recursos comuns.md",
+      "previousBlob": "cbadde74c41f49fd1c55cb9ff0773944cbb49a11"
+    },
+    {
+      "path": "3 - Materias/Financas Publicas/04 - externalidades e monopolios naturais.md",
+      "previousBlob": "e68bbfe70475b0d1f680076bb4a86ae1711943cd"
+    },
+    {
+      "path": "3 - Materias/Financas Publicas/05 - federalismo fiscal e transferencias.md",
+      "previousBlob": "986e14747dff0096b9dd22b90b9cade647788236"
+    },
+    {
+      "path": "3 - Materias/Financas Publicas/07 - resultados fiscais nfsp e divida.md",
+      "previousBlob": "eca780d9d28e7b4528404dd62159a03d26ec7337"
+    }
+  ],
+  "decisions": [
+    {
+      "type": "substituicao_substantiva",
+      "oldId": "cgu26-fin-nov29-182",
+      "newId": "cgu26-fin-nov29-182r2",
+      "reason": "Comparar benefícios incrementais com custos e distinguir redução física de ganho líquido. Substitui cálculo triangular muito próximo de 195r2.",
+      "oldDifficulty": "dificil",
+      "newDifficulty": "dificil",
+      "keyPreserved": true
+    },
+    {
+      "type": "substituicao_substantiva",
+      "oldId": "cgu26-fin-nov29-152",
+      "newId": "cgu26-fin-nov29-152r2",
+      "reason": "Comparar regimes, respeitar teto e distinguir nível final de incremento. Evita repetir a distinção jurídica já testada por 040.",
+      "oldDifficulty": "facil",
+      "newDifficulty": "dificil",
+      "keyPreserved": true
+    },
+    {
+      "type": "substituicao_substantiva",
+      "oldId": "cgu26-fin-nov29-127",
+      "newId": "cgu26-fin-nov29-127r2",
+      "reason": "Distinguir valor observado, projeção e distância da meta; evita repetição da definição de 068.",
+      "oldDifficulty": "facil",
+      "newDifficulty": "media",
+      "keyPreserved": true
+    }
+  ],
+  "checks": {
+    "items": 200,
+    "uniqueIds": 200,
+    "keysBefore": {
+      "C": 102,
+      "E": 98
+    },
+    "keysAfter": {
+      "C": 102,
+      "E": 98
+    },
+    "allKeysByPositionPreserved": true,
+    "difficultyBefore": {
+      "facil": 68,
+      "media": 117,
+      "dificil": 15
+    },
+    "difficultyAfter": {
+      "facil": 66,
+      "media": 118,
+      "dificil": 16
+    },
+    "missingReferences": 0,
+    "duplicateStatements": 0,
+    "lexical": {
+      "method": "Reimplementacao auxiliar da regra de scripts/test-lexical-cues.js no executor JS do conector, mesmas regex e limites; nao execucao Node.",
+      "before": [
+        {
+          "cue": "necessariamente",
+          "n": 1,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "sempre",
+          "n": 0,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "apenas/somente/exclusivamente",
+          "n": 13,
+          "c": 5,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "basta/dispensa/prescinde",
+          "n": 2,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "nunca/jamais",
+          "n": 0,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "qualquer",
+          "n": 1,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "todo/todos/todas",
+          "n": 13,
+          "c": 6,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "pode/poderá",
+          "n": 11,
+          "c": 7,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "deve/deverá",
+          "n": 3,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "ainda que/mesmo que",
+          "n": 2,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        }
+      ],
+      "after": [
+        {
+          "cue": "necessariamente",
+          "n": 0,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "sempre",
+          "n": 0,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "apenas/somente/exclusivamente",
+          "n": 13,
+          "c": 5,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "basta/dispensa/prescinde",
+          "n": 2,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "nunca/jamais",
+          "n": 0,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "qualquer",
+          "n": 1,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "todo/todos/todas",
+          "n": 14,
+          "c": 6,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "pode/poderá",
+          "n": 11,
+          "c": 7,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "deve/deverá",
+          "n": 3,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "ainda que/mesmo que",
+          "n": 2,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        }
+      ],
+      "afterPropositionOnly": [
+        {
+          "cue": "necessariamente",
+          "n": 0,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "sempre",
+          "n": 0,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "apenas/somente/exclusivamente",
+          "n": 9,
+          "c": 4,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "basta/dispensa/prescinde",
+          "n": 2,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "nunca/jamais",
+          "n": 0,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "qualquer",
+          "n": 1,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "todo/todos/todas",
+          "n": 7,
+          "c": 2,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "pode/poderá",
+          "n": 11,
+          "c": 7,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "deve/deverá",
+          "n": 3,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        },
+        {
+          "cue": "ainda que/mesmo que",
+          "n": 2,
+          "c": 0,
+          "eligible": false,
+          "flag": false
+        }
+      ]
+    },
+    "similarity": {
+      "method": "Jaccard e stopwords do script oficial, comparacao auxiliar interna e contra arquivo de origem CGU de 80 itens; nao substitui build nem varredura contra catalogo publicado integral",
+      "rawBeforeCount": 46,
+      "rawAfterCount": 45,
+      "rawAfterSharedContext": 45,
+      "propositionOnlyBefore": [
+        {
+          "a": "cgu26-fin-nov29-182",
+          "b": "cgu26-fin-nov29-195r2",
+          "jaccard": 0.576,
+          "sameKey": false,
+          "sharedContext": false
+        }
+      ],
+      "propositionOnlyAfter": [],
+      "publicSourceBlob": "224b01d6d8f3d7c5c512689ce3fc2cb183d895c6",
+      "publicSourceCount": 80,
+      "crossPairs": []
+    }
+  },
+  "limitations": [
+    "Nao se executou o processo Node dos scripts oficiais nem build-site/preflight; teste auxiliar replica regras de comparacao no executor JS.",
+    "O script atual separa apenas comando julgue o item a seguir; o lote usa Julgue o item:. Alertas de contexto compartilhado precisam ser distinguidos de similaridade da assertiva; nao alteramos scripts globais nesta missao.",
+    "Nenhuma palavra-gatilho atingia a amostra minima de 15 no teste anterior; registrar quantidades, nao interpretar ausencia de flag como prova de ausencia de vies.",
+    "Sem auditoria cega integral, sem dados de candidatos e sem liberacao. Novas proposicoes precisam de pareamento individual. Versoes anteriores preservadas."
+  ]
+}

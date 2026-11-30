@@ -61,6 +61,10 @@ Em outro exemplo, um saldo primário positivo de 12 inclui receita extraordinár
 
 Referência metodológica: [FMI, *When and How to Adjust Beyond the Business Cycle? A Guide to Structural Fiscal Balances* (2011)](https://www.elibrary.imf.org/view/journals/005/2011/002/article-A001-en.xml). A distinção entre ajuste cíclico e estrutural depende da metodologia e dos dados; os exemplos acima são hipotéticos.
 
+**Meta, resultado acumulado e projeção.** Uma meta de saldo primário anual exige comparação com o resultado do mesmo ano, agregado e convenção de sinais. Se o acumulado observado até setembro é +16 e o saldo previsto para outubro a dezembro é −7, a projeção anual é +9; para uma meta de +12, a insuficiência projetada é 3. O resultado efetivo só pode ser apurado quando os fluxos do período ocorrerem. Ajustes legais da meta ou exclusões metodológicas exigem análise própria; o modelo supõe ausência dessas mudanças.
+
+**Risco de juros e necessidade de caixa.** A dívida com remuneração prefixada tem encargos contratuais previamente definidos; a dívida indexada a taxas de curto prazo pode transmitir mudanças de juros aos encargos conforme o contrato. Mesmo títulos prefixados podem gerar maior custo futuro quando refinanciados. A composição e os vencimentos importam. Em um exemplo de caixa, há disponibilidades de 50, superávit primário previsto de 15, juros a pagar de 8 e amortizações de principal de 70. Se todos os fluxos afetam o caixa no mesmo período e não há outros, faltam 70−(50+15−8)=13 para honrar amortizações. O saldo nominal do período pode ser superavitário (7) e ainda haver necessidade de obter recursos para pagar principal. Distinguir liquidez, resultado fiscal e sustentabilidade de longo prazo.
+
 ## Como a Cebraspe cobra
 
 Distinguir **primário e nominal**, **fluxo e estoque**, **NFSP e emissão de títulos**, além dos universos do Tesouro e do Banco Central. Os casos e itens didáticos integrados anteriores permanecem na nota de origem.

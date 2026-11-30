@@ -1,0 +1,171 @@
+{
+  "status": "confronto concluído; auditoria independente formal e publicação ainda bloqueadas",
+  "baseCommit": "9eabab40eb9ec78cfd5a9ce956df945992ae08e3",
+  "bankBlob": "73209ed7db4102c1419cdd50d89acd22de169874",
+  "preKeyRecordBlob": "ae81e0090dca959a780ae4d9fc5d98fe289fa11f",
+  "counts": {
+    "bank": 200,
+    "preliminaryRecheck": 21,
+    "matching": 21,
+    "divergent": 0,
+    "officialReferences": 179,
+    "remainingWithoutReference": 21,
+    "independentFormal": 0,
+    "released": 0
+  },
+  "results": [
+    {
+      "id": "cgu26-fin-nov29-033r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-036",
+      "proposed": "E",
+      "original": "E",
+      "match": true,
+      "note": "Explicitar que o hiato continua positivo após o aumento; a conclusão geral do enunciado é falsa, mas a fronteira merece precisão."
+    },
+    {
+      "id": "cgu26-fin-nov29-039r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-040",
+      "proposed": "C",
+      "original": "C",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-045",
+      "proposed": "C",
+      "original": "C",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-048",
+      "proposed": "C",
+      "original": "C",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-097",
+      "proposed": "E",
+      "original": "E",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-106r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-127r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-131",
+      "proposed": "E",
+      "original": "E",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-152r2",
+      "proposed": "E",
+      "original": "E",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-156",
+      "proposed": "E",
+      "original": "E",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-160",
+      "proposed": "E",
+      "original": "E",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-161",
+      "proposed": "C",
+      "original": "C",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-162",
+      "proposed": "C",
+      "original": "C",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-169r2",
+      "proposed": "C",
+      "original": "C",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-174",
+      "proposed": "E",
+      "original": "E",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-179",
+      "proposed": "C",
+      "original": "C",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-185",
+      "proposed": "E",
+      "original": "E",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-192",
+      "proposed": "C",
+      "original": "C",
+      "match": true,
+      "note": null
+    },
+    {
+      "id": "cgu26-fin-nov29-194",
+      "proposed": "E",
+      "original": "E",
+      "match": true,
+      "note": null
+    }
+  ],
+  "decision": "Preservar banco; avaliar precisão da fronteira no item 036; nenhuma mudança de gabarito automática. Não confundir concordância de IA com validação independente formal.",
+  "next": [
+    "Abrir sessão nova com apenas o caderno de resolução independente, sem acesso aos relatórios ou às chaves.",
+    "Pesquisar referências oficiais adicionais sem elevar a cobertura por aproximações artificiais.",
+    "Adaptar carregador CGU e executar build, preflight e publicação conforme AGENTS.md."
+  ]
+}

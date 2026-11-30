@@ -1,0 +1,421 @@
+{
+  "date": "2026-11-30",
+  "status": "proposta editorial para revisão 10; não publicada",
+  "baseCommit": "883ce4055351a8984a7798ae2e33af25ccdcbb96",
+  "bankBlob": "73209ed7db4102c1419cdd50d89acd22de169874",
+  "counts": {
+    "shortExplanations": 56,
+    "shortStatements": 29,
+    "uniqueFlagged": 73,
+    "changes": 58
+  },
+  "changes": [
+    {
+      "id": "cgu26-fin-nov29-043",
+      "field": "explanation",
+      "before": "A cunha exige 100−Q−(20+Q)=20. Logo Q=30, Pc=70 e Pp=50. Sem tributo, Q=40 e ambos os preços seriam 60. Se o tributo fosse 10, a quantidade seria 35.",
+      "after": "Em equilíbrio competitivo com imposto específico, o preço pago pelo comprador (Pc) excede o preço líquido recebido pelo produtor (Pp) pelo valor do imposto. Logo, 100−Q−(20+Q)=20, o que dá Q=30, Pc=70 e Pp=50. Sem imposto, ambos os preços seriam 60 e a quantidade seria 40; com imposto de 10, a quantidade seria 35.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-048",
+      "field": "explanation",
+      "before": "O tributo é 20%×3.000=600, que representa 12% de 5.000. A unidade adicional está na faixa de 20%. Se toda a renda fosse tributada a 20%, a taxa média também seria 20%.",
+      "after": "A alíquota marginal indica quanto de imposto incide sobre uma unidade adicional de renda; a média efetiva divide o imposto total pela renda inteira. Aqui, os primeiros R$ 2.000 são isentos: 20%×3.000=600. A média é 600/5.000=12%, enquanto a faixa marginal é de 20%. Se toda a renda fosse tributada a 20%, a média também seria 20%.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-050",
+      "field": "explanation",
+      "before": "Ambos pagam 8% da renda. O valor absoluto maior não caracteriza progressividade. Se o segundo pagasse R$ 900, sua taxa média seria 10%, superior à do primeiro.",
+      "after": "Classifica-se a tributação pela proporção da renda absorvida pelo imposto. O primeiro contribuinte paga 240/3.000=8%; o segundo, 720/9.000=8%. A taxa média constante caracteriza proporcionalidade entre os dois, apesar da diferença em reais. Se o segundo pagasse R$ 900, sua taxa seria de 10%, caracterizando progressividade nesse recorte.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-055",
+      "field": "explanation",
+      "before": "A variação é 70, mas 25 correspondem a ajuste fora do resultado. A NFSP nominal é 45. Se não houvesse ajustes, 70 seria correto sob as hipóteses do caso.",
+      "after": "As Necessidades de Financiamento do Setor Público (NFSP), pela ótica abaixo da linha, partem da variação da dívida líquida e excluem os ajustes que alteram o estoque sem integrar o resultado fiscal. A dívida cresce 70 bilhões, mas 25 são ajuste patrimonial. A necessidade nominal é +45 bilhões, com déficit positivo. Sem ajustes, seria +70.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-056",
+      "field": "explanation",
+      "before": "A dívida líquida inicial é 400 e a final 385. O aumento de ativos de 55 supera o aumento de passivos de 40. Se os ativos permanecessem em 100, a dívida líquida cresceria 40.",
+      "after": "No modelo simplificado, a dívida líquida corresponde aos passivos financeiros menos os ativos dedutíveis. Inicialmente, 500−100=400; ao final, 540−155=385. A dívida líquida diminui 15 porque os ativos cresceram 55, mais que os 40 de aumento dos passivos. Se os ativos permanecessem em 100, a dívida líquida subiria 40.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-057",
+      "field": "explanation",
+      "before": "A resposta decorre das regras vigentes. A aprovação de um benefício novo para enfrentar uma recessão seria uma medida discricionária, mesmo se tivesse finalidade estabilizadora.",
+      "after": "Estabilizadores automáticos são regras tributárias ou de gasto que respondem às mudanças na atividade econômica sem uma nova decisão a cada oscilação. Por exemplo, a arrecadação diminui quando a renda cai, mantendo-se a alíquota. Criar um benefício novo durante uma recessão seria medida discricionária, mesmo com finalidade estabilizadora.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-059",
+      "field": "explanation",
+      "before": "A função distributiva se refere à repartição dos recursos. Uma medida voltada predominantemente a corrigir dano ambiental externo corresponderia à função alocativa.",
+      "after": "Na classificação de Musgrave, a função distributiva procura modificar a repartição de renda e riqueza, por exemplo mediante tributação progressiva e benefícios focalizados. A função alocativa trata da oferta e do uso dos recursos; a estabilizadora, das oscilações macroeconômicas. Um tributo para corrigir dano ambiental tem finalidade predominantemente alocativa.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-061",
+      "field": "explanation",
+      "before": "A renda após imposto cai de 375 para 345 bilhões, perda de 30. As transferências constantes não alteram a diferença. Sem tributação marginal sobre a renda, a perda seria de 40.",
+      "after": "A renda disponível é a renda bruta menos tributos, mais transferências. Com imposto proporcional de 25%, as famílias conservam 75% de cada unidade de renda: 500×0,75=375 e 460×0,75=345 bilhões, antes das transferências constantes. A queda é de 30 bilhões. Sem imposto sobre o acréscimo ou a redução da renda, a perda seria de 40.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-065",
+      "field": "explanation",
+      "before": "Nessa convenção, déficit é positivo e superávit é negativo. Na convenção alternativa de saldo fiscal positivo para superávit, a representação seria positiva.",
+      "after": "O sinal depende da convenção do indicador. Nas Necessidades de Financiamento do Setor Público, quando o déficit é positivo, a necessidade primária corresponde às despesas primárias menos as receitas primárias. Receitas de 120 e despesas de 100 produzem necessidade de −20, isto é, superávit. Na convenção de saldo primário, esse mesmo superávit seria +20.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-066",
+      "field": "explanation",
+      "before": "O primário exclui esses juros e o nominal os incorpora. Uma diferença obtida entre agregados institucionais distintos não poderia ser atribuída automaticamente aos juros.",
+      "after": "O resultado primário mede o saldo das operações primárias, excluídos os juros nominais líquidos; o nominal incorpora esses juros. Com superávit primário de 15 e juros líquidos de 20, o saldo nominal é −5. A comparação exige mesmo período, abrangência e critério: subtrair indicadores de agregados distintos não revela automaticamente os juros.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-070",
+      "field": "explanation",
+      "before": "A necessidade nominal é a primária acrescida dos juros: 17=−8+J, portanto J=25. Se a necessidade primária fosse +8, os juros seriam 9.",
+      "after": "Com déficit positivo, a necessidade nominal de financiamento é igual à necessidade primária mais os juros nominais líquidos do mesmo agregado. Assim, 17=−8+J e J=25 bilhões. O −8 representa superávit primário. O valor de 9 somente resultaria se a necessidade primária fosse +8, isto é, déficit, em vez de superávit.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-071",
+      "field": "explanation",
+      "before": "A soma é 12−7−9=−4 bilhões. O superávit inicial não compensa os déficits posteriores. Se o último déficit fosse 3 bilhões, o acumulado seria superavitário em 2.",
+      "after": "O resultado primário é um fluxo: para apurar o saldo acumulado em períodos consecutivos, somam-se os valores com seus respectivos sinais, desde que a abrangência seja a mesma. Aqui, +12−7−9=−4 bilhões. Os déficits superam o superávit inicial. Se o último déficit fosse 3 bilhões, a soma seria +2, um superávit.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-075",
+      "field": "explanation",
+      "before": "O estoque final é 530 e o PIB 1.080. A razão cai de 50% para cerca de 49,07%. Se o PIB nominal crescesse apenas 4%, a razão aumentaria para aproximadamente 50,96%.",
+      "after": "A razão dívida/PIB compara o estoque de dívida com o Produto Interno Bruto nominal. Juros e déficit primário elevam a dívida a 500+25+5=530 bilhões, mas o PIB cresce a 1.080. A razão cai de 50% para aproximadamente 49,07%. Se o PIB crescesse apenas 4%, a razão subiria para cerca de 50,96%.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-076",
+      "field": "explanation",
+      "before": "A variação soma 20 de ajuste cambial, 15 de juros e menos 10 de superávit, totalizando 25. O estoque final é 425. Se não houvesse exposição cambial, seria 405.",
+      "after": "A dívida final reúne o estoque inicial, os juros, o resultado primário e os ajustes que alteram sua avaliação. A depreciação cambial eleva em 20 bilhões o valor em moeda nacional dos passivos expostos. Portanto, 400+20+15−10=425 bilhões. O superávit reduz o estoque; sem exposição cambial, a dívida final seria 405.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-082",
+      "field": "explanation",
+      "before": "O primário é superavitário em 10. Os juros líquidos são 24−9=15. O saldo nominal é 10−15=−5. Se os juros recebidos fossem 14, o saldo nominal seria zero.",
+      "after": "Na convenção de saldo positivo para superávit, o resultado nominal é o saldo primário menos os juros nominais líquidos. O primário é 300−290=10; os juros líquidos são 24−9=15, pois os recebidos compensam parte dos pagos. O saldo nominal é −5, déficit. Se os juros recebidos fossem 14, o nominal seria zero.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-084",
+      "field": "explanation",
+      "before": "Os hiatos residuais são 30−15=15 e 50−25=25 milhões. A diferença passa de 20 para 10. Se não houvesse repasse, seria 20 milhões.",
+      "after": "O hiato fiscal é a diferença entre a necessidade padronizada de gasto e a capacidade fiscal. Antes do fundo, A tem hiato de 30 e B de 50 milhões. Como o fundo cobre metade, restam 15 para A e 25 para B. A diferença residual é 10 milhões; os 20 milhões correspondem à diferença antes dos repasses.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-088",
+      "field": "explanation",
+      "before": "A recebe 250 e suporta 200, ganho líquido de 50. B suporta 300/5.000=6%; C, 400/10.000=4%. Se o benefício de A fosse 150, sua renda diminuiria 50.",
+      "after": "A incidência líquida considera o tributo suportado menos a transferência recebida. A paga 200 e recebe 250: seus recursos aumentam 50. B e C não recebem benefício e suportam, respectivamente, 300/5.000=6% e 400/10.000=4% de suas rendas. Se A recebesse apenas 150, seu saldo líquido seria uma perda de 50.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-089",
+      "field": "explanation",
+      "before": "As taxas líquidas são −2%, 6% e 4%. A taxa sobe de A para B e cai de B para C, portanto não cresce monotonamente. Se o ônus de C alcançasse 700, a última taxa seria 7%.",
+      "after": "A taxa líquida de ônus é o tributo suportado menos o benefício recebido, dividido pela renda inicial. A, B e C apresentam, respectivamente, −2%, 6% e 4%. A taxa sobe de A para B e cai de B para C, contrariando a progressividade monotônica. Se o ônus de C fosse 700, sua taxa seria 7% e a sequência seria crescente.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-092",
+      "field": "explanation",
+      "before": "O custo é 3.600 e a receita seria 3.000, faltando 600. A tarifa média de equilíbrio é 6. Se a tarifa fosse 6, cobriria o custo.",
+      "after": "Para recuperar os custos, a receita tarifária total deve ser pelo menos igual ao custo total do serviço. Com 600 unidades, o custo é 1.800+3×600=3.600 reais; a tarifa de 5 gera apenas 3.000. Faltam 600 reais. Mantida a quantidade, uma tarifa de 6 por unidade cobriria o custo, pois esse é o custo médio.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-096",
+      "field": "explanation",
+      "before": "A base efetivamente tributada é 160 unidades, produzindo 1.600. O valor de 2.000 pressupõe que a quantidade não tenha diminuído.",
+      "after": "A arrecadação de um imposto específico é o valor do imposto por unidade multiplicado pela quantidade efetivamente tributada. Após o imposto, vendem-se 160 unidades: 10×160=1.600 reais. O cálculo de 2.000 usa a quantidade anterior à reação do mercado e somente seria correto se as vendas permanecessem em 200 unidades.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-097",
+      "field": "explanation",
+      "before": "A área triangular é 10×(200−160)/2=200. O valor 400 omite a divisão por dois. Se a redução fosse de 80 unidades, a perda seria 400.",
+      "after": "Peso morto é a perda de excedente econômico das transações que deixam de ocorrer após o imposto. Com curvas lineares e sem externalidades, a área é triangular: base 200−160=40, altura 10. Assim, 40×10/2=200 reais. O valor 400 omite a divisão por dois e não corresponde à arrecadação, que é 1.600.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-109",
+      "field": "explanation",
+      "before": "As despesas primárias excedem as receitas em 450−420=30. Com déficit positivo, a necessidade é +30. Se as receitas fossem 480, seria −30.",
+      "after": "A necessidade primária de financiamento acima da linha é calculada a partir dos fluxos primários, excluindo os juros. Como o caso usa déficit positivo, despesas menos receitas resultam em 450−420=+30 bilhões. Se as receitas fossem 480, o resultado seria −30 bilhões, correspondente a um superávit primário.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-110",
+      "field": "explanation",
+      "before": "Os juros recebidos reduzem o encargo líquido: 65−15=50. Se os 15 fossem juros adicionais devidos, a soma seria 80.",
+      "after": "Juros nominais líquidos representam o encargo de juros devidos descontados os juros recebidos pelo mesmo agregado, no mesmo critério. Aqui, 65−15=50 bilhões. Somar 65 e 15 trataria um recebimento como encargo adicional. A soma de 80 seria adequada se os 15 fossem juros devidos, e não recebidos.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-111",
+      "field": "explanation",
+      "before": "Acima da linha: 30+50=80. Abaixo: 792−700−12=80. Se o ajuste fosse 10, haveria discrepância de 2.",
+      "after": "Acima da linha, a necessidade nominal soma o déficit primário de 30 aos juros líquidos de 50, chegando a 80 bilhões. Abaixo da linha, parte-se da variação da dívida líquida e retira-se o ajuste patrimonial: 792−700−12=80. Os métodos coincidem neste modelo. Se o ajuste fosse 10, restaria discrepância de 2.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-113",
+      "field": "explanation",
+      "before": "900+72−18+6=960. Se houvesse déficit primário de 18, o estoque seria 996.",
+      "after": "Na identidade simplificada da dívida, os juros e ajustes positivos elevam o estoque, enquanto o superávit primário o reduz. Aplicando os valores do enunciado: 900+72−18+6=960 bilhões. Se o resultado primário fosse um déficit de 18, ele aumentaria a dívida em vez de reduzi-la, produzindo estoque de 996.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-114",
+      "field": "explanation",
+      "before": "A razão passa de 60% para 960/1.620≈59,26%, redução de 0,74 ponto. Se o PIB final fosse 1.640, a redução superaria um ponto.",
+      "after": "A razão dívida/PIB mede a dívida como proporção do Produto Interno Bruto nominal. Inicialmente, 900/1.500=60%; ao final, 960/1.620≈59,26%. A queda é de cerca de 0,74 ponto percentual, inferior a um ponto. Se o PIB final fosse 1.640, a redução superaria um ponto, mantendo a dívida em 960.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-115",
+      "field": "explanation",
+      "before": "O estoque-alvo é 0,6×1.620=972. Antes do primário, o estoque seria 978. O superávit necessário é 6. Sem o ajuste de avaliação, seria zero.",
+      "after": "Estabilizar a razão dívida/PIB significa manter a proporção inicial, e não necessariamente o estoque nominal. O alvo é 60%×1.620=972 bilhões. Sem superávit, a dívida atingiria 900+72+6=978. Logo, bastam 6 bilhões de superávit para alcançar o alvo; se não existisse o ajuste de avaliação de 6, bastaria saldo primário nulo.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-117",
+      "field": "explanation",
+      "before": "O saldo passa de +10 a −15, diferença de −25. Se a despesa do segundo ano fosse 185, a deterioração seria 15.",
+      "after": "O saldo primário, com superávit positivo, corresponde às receitas primárias menos as despesas primárias. No primeiro ano é 200−190=+10; no segundo, 180−195=−15. A variação é −15−10=−25 bilhões, uma deterioração de 25. Se a despesa do segundo ano fosse 185, a deterioração seria de 15.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-118",
+      "field": "explanation",
+      "before": "A elevação resulta de regra preexistente que responde ao ciclo. Se o governo tivesse instituído um benefício novo por decisão específica, seria discricionário.",
+      "after": "A classificação entre estabilizador automático e medida discricionária depende de como a resposta fiscal foi instituída. O benefício de desemprego cresce segundo regra que já existia antes da recessão: trata-se de resposta automática ao ciclo. Se o governo criasse um benefício novo para enfrentar aquela recessão, sua instituição seria discricionária.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-119",
+      "field": "explanation",
+      "before": "A despesa total cresce 5, enquanto benefícios e investimentos crescem 12. As demais despesas variam 5−12=−7. Se a despesa total crescesse 12, as demais permaneceriam constantes.",
+      "after": "A variação total da despesa corresponde à soma das variações de seus componentes. A despesa cresce de 190 para 195, ou 5 bilhões. Benefícios e investimentos explicam aumento de 8+4=12. Portanto, as demais despesas caíram 7, pois 5−12=−7. Se o total tivesse crescido 12, as demais despesas permaneceriam constantes.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-121",
+      "field": "explanation",
+      "before": "Pelo menos uma pessoa melhora e ninguém piora. Se a redução de espera exigisse piorar o atendimento de outro grupo, a melhoria de Pareto não estaria demonstrada.",
+      "after": "Uma melhoria de Pareto ocorre quando pelo menos uma pessoa fica em situação melhor sem que nenhuma outra piore. No caso, alguns usuários esperam menos, os demais mantêm seu atendimento e terceiros não sofrem prejuízo. Isso demonstra que havia uma melhoria possível. Se outro grupo passasse a esperar mais, a condição de Pareto deixaria de estar demonstrada.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-125",
+      "field": "explanation",
+      "before": "Os ativos dedutíveis são subtraídos dos passivos pertinentes. Se os ativos fossem substituídos por passivos adicionais integrantes do conceito, a soma poderia ser adequada.",
+      "after": "Em um agregado simplificado, a dívida líquida é obtida pela diferença entre os passivos financeiros considerados e os ativos financeiros dedutíveis. Por exemplo, passivos de 500 e ativos dedutíveis de 100 produzem dívida líquida de 400, e não 600. A composição exata dos ativos e passivos depende da metodologia do indicador.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-126",
+      "field": "explanation",
+      "before": "A estabilização busca moderar o ciclo macroeconômico. Se o objetivo fosse apenas modificar a repartição de renda, a finalidade dominante seria distributiva.",
+      "after": "A função estabilizadora de Musgrave busca moderar as oscilações macroeconômicas, como recessão, desemprego e pressões inflacionárias. Uma política que antecipa investimentos para sustentar a demanda durante uma recessão exemplifica essa função. Se o objetivo predominante fosse alterar a repartição de renda, a função seria distributiva.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-128",
+      "field": "explanation",
+      "before": "A captura pode desviar a intervenção de sua finalidade. Se os incentivos e controles impedissem esse desvio, esse mecanismo específico de falha não estaria presente.",
+      "after": "Falha de governo ocorre quando a intervenção estatal não alcança seu objetivo público por problemas de informação, incentivos ou instituições. Na captura regulatória, interesses dos regulados desviam decisões do regulador, por exemplo levando-o a favorecer empresas em prejuízo dos usuários. O diálogo com os regulados, por si só, não demonstra captura.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-131",
+      "field": "explanation",
+      "before": "Inicialmente, o total é 2+4=6. Depois, o teto limita o repasse a 6, e o total é 4+6=10. O aumento é 4, não 6. Sem teto, o aumento seria 6.",
+      "after": "A transferência com contrapartida cresce com o gasto próprio até o teto previsto. Inicialmente, o município aplica 2 e recebe 4, totalizando 6 milhões. Ao aplicar 4, receberia 8 sem limite, mas o teto restringe o repasse a 6. O total passa a 10: aumento de 4 milhões. Somente sem teto o aumento seria de 6.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-136",
+      "field": "explanation",
+      "before": "A parcela dos consumidores é 2/(2+0,5)=80%. O lado menos elástico suporta mais. Se as elasticidades fossem trocadas, a parcela dos consumidores seria 20%.",
+      "after": "Na incidência marginal de um pequeno imposto unitário em equilíbrio competitivo inicialmente sem imposto, a parcela do comprador é a elasticidade da oferta dividida pela soma das elasticidades em valor absoluto: 2/(2+0,5)=80%. O lado menos elástico tem menos capacidade de evitar o ônus. Os 20% cabem aos vendedores; se as elasticidades fossem trocadas, caberiam aos consumidores.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-138",
+      "field": "explanation",
+      "before": "Os valores líquidos são 600−300=300 e 1.200−300=900, equivalentes a 7,5% e 11,25%. O crédito fixo altera a taxa média. Sem o crédito, ambas seriam 15%.",
+      "after": "Um crédito não reembolsável reduz o imposto apurado até zero, sem gerar pagamento adicional. Com renda de 4.000, o imposto líquido é 600−300=300, ou 7,5%; com 8.000, é 1.200−300=900, ou 11,25%. A alíquota nominal comum não garante a mesma taxa média quando há crédito fixo. Sem crédito, ambas seriam 15%.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-139",
+      "field": "explanation",
+      "before": "O ônus líquido é 150 e 150/2.000=7,5%. Se a restituição fosse 50, a carga seria 10%.",
+      "after": "Para avaliar a incidência líquida de tributos e restituições, divide-se o ônus remanescente pela renda de referência. A família suporta 250−100=150 reais; 150/2.000=7,5%. Usar os 250 integrais ignoraria a restituição. Se ela fosse de apenas 50 reais, a taxa líquida seria 10%.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-147",
+      "field": "explanation",
+      "before": "A equalização pode considerar capacidade e necessidade. Se a comparação envolvesse atribuições e receitas de níveis distintos, o desequilíbrio seria vertical.",
+      "after": "Desequilíbrio fiscal horizontal diz respeito a diferenças entre entes do mesmo nível de governo, como municípios com bases tributáveis ou custos de prestação de serviços distintos. A equalização pode considerar tanto capacidade de arrecadação quanto necessidade de gasto. Já o desequilíbrio vertical envolve a distribuição de receitas e responsabilidades entre níveis de governo.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-148",
+      "field": "explanation",
+      "before": "Uma taxa média decrescente caracteriza regressividade. A proporcionalidade exige taxa média constante. Se a taxa fosse de 8% em todas as faixas, seria proporcional.",
+      "after": "A classificação pela renda depende da taxa média efetiva, isto é, da parcela da renda absorvida pelo tributo. Se a taxa diminui à medida que a renda aumenta, a tributação é regressiva. Proporcionalidade exige taxa constante: por exemplo, 8% tanto para uma renda de 2.000 quanto para uma de 8.000.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-149",
+      "field": "explanation",
+      "before": "O subsídio pode internalizar o benefício externo. Se houvesse dano marginal externo em vez de benefício, um tributo corretivo poderia ser adequado.",
+      "after": "Uma externalidade positiva de consumo ocorre quando terceiros recebem benefício que não é plenamente considerado pelo consumidor, como na redução do contágio proporcionada por uma vacina. O mercado pode oferecer quantidade inferior à eficiente. Um subsídio calibrado ao benefício marginal externo no ótimo pode corrigir esse incentivo; para dano externo, o instrumento pode ser um tributo.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-156",
+      "field": "explanation",
+      "before": "São 300 na primeira faixa e 200 na segunda, total de 500. Aplicar a alíquota superior a toda a renda seria outro regime, no qual o valor seria 800.",
+      "after": "Em um imposto por faixas, cada alíquota incide apenas sobre a parcela da renda situada na respectiva faixa. Aqui, os primeiros 3.000 geram 300 de imposto e os 1.000 restantes geram 200, totalizando 500. O valor 800 resultaria de aplicar 20% sobre toda a renda, o que contraria o regime informado.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-160",
+      "field": "explanation",
+      "before": "Inicialmente, recebe 30 e dispõe de 90. Depois, recebe 15 e dispõe de 95. O ganho líquido é 5, pois o repasse cai 15. Com transferência fixa, o ganho seria 20.",
+      "after": "Quando a equalização depende da receita efetiva, parte do ganho de arrecadação pode ser compensada pela redução do repasse. Inicialmente, o hiato é 40, o repasse é 30 e o total é 90. Depois, o hiato é 20, o repasse é 15 e o total é 95. O ganho líquido é 5. Com repasse fixo, seria de 20.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-162",
+      "field": "explanation",
+      "before": "O imposto bruto é 300+600=900; deduzido o crédito, 800. A taxa média é 800/8.000=10%. Sem crédito seria 11,25%.",
+      "after": "O imposto por faixas incide separadamente sobre cada parcela da renda. A primeira faixa é isenta; a segunda gera 3.000×10%=300 e a terceira, 3.000×20%=600. Do total de 900 deduz-se o crédito de 100, resultando em 800. A taxa média efetiva é 800/8.000=10%; sem o crédito, seria 11,25%.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-164",
+      "field": "explanation",
+      "before": "A dívida líquida passa de 520 para 550, aumento de 30. Deduzido o ajuste de 8, a necessidade nominal é 22. Sem ajuste, seria 30.",
+      "after": "A necessidade nominal de financiamento abaixo da linha exclui ajustes patrimoniais que alteram a dívida sem integrar o resultado fiscal. A dívida líquida inicial é 700−180=520 e a final 750−200=550. O aumento de 30 inclui ajuste positivo de 8, de modo que a necessidade nominal é 22. Sem esse ajuste, seria 30.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-173",
+      "field": "explanation",
+      "before": "A receita anterior era 5.000 e a nova é 5.600. A diferença é 600. Se a nova quantidade fosse 600, a arrecadação cairia 200.",
+      "after": "A arrecadação de imposto específico depende de dois fatores: valor cobrado por unidade e quantidade efetivamente tributada. Antes, 5×1.000=5.000 reais; depois, 8×700=5.600. A arrecadação cresce 600 apesar da redução das vendas. Se a nova quantidade fosse 600, a receita cairia para 4.800, perda de 200.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-174",
+      "field": "explanation",
+      "before": "O tributo fixo preserva a remuneração marginal, mas reduz a renda disponível pelo valor cobrado. Se seu valor fosse zero, a renda disponível não sofreria essa redução.",
+      "after": "Um tributo fixo por pessoa preserva a remuneração marginal do trabalho porque uma hora adicional não eleva o imposto devido. Contudo, a renda disponível corresponde à renda bruta menos o tributo, mais outros recursos. Se as horas trabalhadas e demais rendas não mudarem, ela diminui pelo valor fixo cobrado. Somente uma cobrança nula não produziria essa redução.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-175",
+      "field": "explanation",
+      "before": "As taxas calculadas são 120/2.000 e 120/6.000. A redução da taxa com o aumento da renda caracteriza regressividade. Um imposto de 6% sobre ambas as rendas seria proporcional.",
+      "after": "A regressividade é identificada pela queda da taxa média efetiva quando a renda aumenta. O mesmo tributo de 120 reais absorve 120/2.000=6% da renda menor e 120/6.000=2% da maior. Logo, é regressivo nesse recorte. Uma cobrança de 6% da renda de ambos seria proporcional, mesmo gerando pagamentos distintos em reais.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-178",
+      "field": "explanation",
+      "before": "O saldo nominal é 12−12=0. Se os juros líquidos fossem nulos, o resultado nominal seria 12 bilhões de superávit.",
+      "after": "O resultado nominal incorpora os juros nominais líquidos ao resultado primário. Na convenção de superávit positivo, subtraem-se os juros do saldo primário: 12−12=0. O superávit primário cobre integralmente os juros, sem gerar superávit nominal. Se os juros líquidos fossem nulos, o nominal seria superavitário em 12 bilhões.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-179",
+      "field": "explanation",
+      "before": "Cada município recebe 20 da parcela igualitária. Na segunda parcela, o maior hiato recebe 60×40/60=40. Total 60. Se os hiatos fossem iguais, cada um receberia 50.",
+      "after": "Uma fórmula de equalização pode combinar critérios de distribuição. Dos 40 milhões divididos igualmente, cada município recebe 20. Na parcela proporcional de 60 milhões, o município de maior hiato tem 40/60 dos hiatos totais e recebe 40 milhões. Somando, são 60 milhões. Se os hiatos fossem iguais, cada município receberia 50.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-181",
+      "field": "explanation",
+      "before": "Os ônus líquidos são −40, 160 e 480, ou −2%, 4% e 6%. As taxas crescem em toda a sequência. Se a última recebesse benefício de 200, sua taxa cairia a 3,5%.",
+      "after": "Para comparar a incidência líquida por renda, subtraem-se os benefícios dos tributos e divide-se o resultado pela renda inicial. Os ônus são −40, 160 e 480 reais, correspondentes a −2%, 4% e 6%. A taxa cresce em todas as passagens. Se a última família recebesse benefício de 200, sua taxa cairia a 3,5% e a sequência deixaria de ser crescente.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-183",
+      "field": "explanation",
+      "before": "A tarifa marginal é 2. A demanda satisfaz 2=12−0,1q, logo q=100. Receita 200 e custo 600; falta o custo fixo de 400. Se esse custo fosse nulo, a receita cobriria o total.",
+      "after": "O custo marginal é o custo de uma unidade adicional: na função dada, vale 2. Ao fixar a tarifa em 2, a demanda satisfaz 2=12−0,1q, logo q=100. A receita é 200 e o custo total é 400+2×100=600. Faltam os 400 de custo fixo. Sem custo fixo, a receita ao preço marginal cobriria integralmente o custo.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-192",
+      "field": "explanation",
+      "before": "Antes, dispõe de 40+20=60. Depois, a receita é 48, a equalização 16 e a contrapartida 8, total 72. O ganho é 12. Se a contrapartida fosse limitada a 4, o ganho seria 8.",
+      "after": "Os repasses devem ser calculados separadamente. Antes, a receita própria de 40 mais equalização de 20 totaliza 60 milhões. Depois, a receita sobe a 48, a equalização cai para (80−48)/2=16 e a contrapartida adiciona 8, abaixo do teto de 10. O total chega a 72: ganho de 12. Com teto de contrapartida de 4, o ganho seria de 8.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-197",
+      "field": "explanation",
+      "before": "Para t=20, q=30 e receita 600. Para t=60, q=10 e receita também 600. Com t=40, q=20 e receita 800. Uma alíquota maior não garante receita maior.",
+      "after": "A arrecadação é o produto do imposto específico pela quantidade que permanece no mercado. Para t=20, q=30 e a receita é 600; para t=60, q=10 e a receita também é 600. Aumentar o imposto não eleva a arrecadação nesse intervalo. Com t=40, q=20 e a receita seria 800.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-198",
+      "field": "explanation",
+      "before": "A variação observada é 45. Retirando o ajuste negativo, o nominal é 45−(−5)=50. O primário é 50−35=15. Se o ajuste fosse positivo em 5, seria 5.",
+      "after": "Com déficit positivo, a necessidade nominal de financiamento é a variação da dívida líquida menos o ajuste patrimonial. Como o ajuste de −5 reduziu o estoque, deve-se retirá-lo: 345−300−(−5)=50 bilhões. Deduzindo juros líquidos de 35, obtém-se necessidade primária de 15. Se o ajuste fosse +5, o primário seria 5.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-199",
+      "field": "explanation",
+      "before": "Sem ajuste, o estoque é 630, exatamente 60% do PIB final. Com ajuste, chega a 640, ou 60,95%. Para estabilizar a razão após o ajuste, o superávit deveria ser 28 bilhões.",
+      "after": "Para manter a razão inicial dívida/PIB de 60%, a dívida final deve ser 0,6×1.050=630 bilhões. Com o superávit de 18 e o ajuste positivo de 10, chega a 600+48−18+10=640, ou aproximadamente 60,95% do PIB. O superávit necessário seria 28 bilhões. Sem o ajuste de 10, os 18 seriam suficientes.",
+      "reason": "Explicitar regra, aplicação ao caso e contraste ou exemplo, sem alterar gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-036",
+      "field": "statement",
+      "before": "Um fundo transfere a cada município a diferença entre necessidade padronizada e arrecadação própria efetiva, enquanto essa diferença for positiva. Mantida a necessidade padronizada, um aumento de R$ 1 na arrecadação própria aumenta em R$ 1 os recursos totais disponíveis após a transferência.",
+      "after": "Um fundo transfere a cada município a diferença positiva entre necessidade padronizada e arrecadação própria efetiva. Mantida a necessidade e permanecendo positiva essa diferença antes e depois da mudança, um aumento de R$ 1 na arrecadação própria eleva em R$ 1 os recursos totais disponíveis após a transferência.",
+      "reason": "Precisar a hipótese de hiato positivo antes e depois; preserva operação e gabarito."
+    },
+    {
+      "id": "cgu26-fin-nov29-036",
+      "field": "explanation",
+      "before": "O aumento reduz a transferência no mesmo valor, mantendo os recursos totais constantes enquanto o hiato for positivo. Se a fórmula usasse capacidade potencial fixa e não arrecadação efetiva, o incremento poderia elevar o total.",
+      "after": "Se o fundo cobre integralmente o hiato positivo, o repasse é igual à necessidade padronizada menos a receita própria efetiva. Enquanto o hiato permanece positivo, cada real de arrecadação adicional reduz o repasse em um real: a soma não muda. Se a necessidade for 100 e a receita passar de 70 a 71, o repasse cai de 30 para 29, mantendo o total em 100. Acima da necessidade, o repasse é zero e a lógica muda.",
+      "reason": "Explicitar o limite de aplicação da fórmula."
+    }
+  ],
+  "decision": "Preservar enunciados curtos que exigem operação clara; não usar mínimo de caracteres como critério isolado. Manter IDs e chaves em rascunho. Alteração de 036 exige rechecagem da nova versão."
+}

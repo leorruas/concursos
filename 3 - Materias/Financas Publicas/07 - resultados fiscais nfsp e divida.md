@@ -49,6 +49,16 @@ Exemplo: dívida inicial de 400 bilhões, PIB inicial de 800 bilhões, juros de 
 Se J = i × D0, em que i é a taxa efetiva nominal de juros sobre o estoque inicial, a expressão também pode ser escrita como `S* = (i − g) × D0 + A`. Um valor negativo de S* indica que, nas hipóteses do modelo, um déficit primário de magnitude correspondente estabilizaria a razão. Estabilizar a razão em um exercício não demonstra solvência de longo prazo nem capacidade de refinanciar vencimentos: é preciso avaliar trajetórias futuras, riscos, liquidez e composição da dívida.
 
 
+### Resultado observado, ciclo e operações não recorrentes
+
+O **saldo observado** é o resultado efetivamente apurado para o período e o agregado. O **saldo ajustado ao ciclo** procura estimar o resultado que ocorreria sob as políticas vigentes caso a economia estivesse no nível de produto potencial, descontando a parcela ligada às oscilações econômicas. O **saldo estrutural** costuma ir além do ajuste cíclico, excluindo efeitos não recorrentes e outros fatores transitórios relevantes conforme a metodologia adotada. No saldo primário, os juros nominais líquidos ficam fora da comparação.
+
+Em um exemplo de decomposição, o resultado primário passa de superávit de 20 a déficit de 5, uma variação de −25. Se o caso informa perda de receitas de 12 causada pelo ciclo, aumento automático de benefícios de 5 e nova despesa discricionária de 3, esses efeitos explicam −20; permanecem −5 de outros movimentos. Atribuir os −25 integralmente à nova despesa de 3 confunde variação observada com causa. Sem dados de produto potencial, elasticidades e demais ajustes, o caso não permite estimar por si só o saldo estrutural oficial.
+
+Em outro exemplo, um saldo primário positivo de 12 inclui receita extraordinária não recorrente de 16. Se a hipótese é excluir somente essa receita, o saldo ajustado é 12 − 16 = −4. Esse ajuste isolado não equivale necessariamente ao saldo estrutural completo.
+
+Referência metodológica: [FMI, *When and How to Adjust Beyond the Business Cycle? A Guide to Structural Fiscal Balances* (2011)](https://www.elibrary.imf.org/view/journals/005/2011/002/article-A001-en.xml). A distinção entre ajuste cíclico e estrutural depende da metodologia e dos dados; os exemplos acima são hipotéticos.
+
 ## Como a Cebraspe cobra
 
 Distinguir **primário e nominal**, **fluxo e estoque**, **NFSP e emissão de títulos**, além dos universos do Tesouro e do Banco Central. Os casos e itens didáticos integrados anteriores permanecem na nota de origem.

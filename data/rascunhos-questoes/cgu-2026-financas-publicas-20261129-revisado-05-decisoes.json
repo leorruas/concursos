@@ -1,0 +1,222 @@
+{
+  "status": "Etapa C parcial: complementos teóricos e referências; revisão 05 preserva os 200 enunciados e chaves",
+  "baseCommit": "62cde8023495ecd6bf994dad7ac4207e558e6f7a",
+  "previousBankBlob": "0b515caaad03d6a496590c700fa0e8cd5098a6e8",
+  "articles": [
+    {
+      "path": "3 - Materias/Financas Publicas/01 - funcoes economicas do estado bens publicos e falhas de mercado.md",
+      "previousBlob": "e6288a6c2f4c63646349e1400f84596f03649df9",
+      "reason": "Estabilizadores automáticos: renda disponível, decisão e decomposição do saldo observado",
+      "relatedItems": [
+        "057",
+        "060",
+        "061",
+        "062",
+        "118",
+        "119",
+        "120"
+      ]
+    },
+    {
+      "path": "3 - Materias/Financas Publicas/06 - progressividade equidade e neutralidade tributaria.md",
+      "previousBlob": "3c564af657bea3144094391f007d82ded0adf62d",
+      "reason": "Incidência líquida, taxas negativas e crédito fixo; comparação de três faixas",
+      "relatedItems": [
+        "008",
+        "088",
+        "089",
+        "138",
+        "139",
+        "162",
+        "181"
+      ]
+    },
+    {
+      "path": "3 - Materias/Financas Publicas/07 - resultados fiscais nfsp e divida.md",
+      "previousBlob": "8b8f1a9695d858c5f14579bec1bdd2952df10783",
+      "reason": "Resultado observado, cíclico, estrutural e receitas não recorrentes",
+      "relatedItems": [
+        "062",
+        "072",
+        "120"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "id": "cgu26-fin-nov29-073",
+      "type": "vinculo_teorico",
+      "previous": {
+        "articleId": "art-9be1a39d536a47ea",
+        "section": "Estrutura interna",
+        "theoryRefs": [
+          "article:art-9be1a39d536a47ea#Estrutura interna"
+        ]
+      },
+      "next": {
+        "articleId": "art-59e3c20b6d784a1f",
+        "section": "Superávit primário estabilizador da razão dívida/PIB",
+        "theoryRefs": [
+          "article:art-59e3c20b6d784a1f#Superávit primário estabilizador da razão dívida/PIB"
+        ]
+      },
+      "reason": "Seção de Finanças Públicas desenvolve explicitamente a operação exigida; preservar enunciado, chave e ID."
+    },
+    {
+      "id": "cgu26-fin-nov29-075",
+      "type": "vinculo_teorico",
+      "previous": {
+        "articleId": "art-9be1a39d536a47ea",
+        "section": "Estrutura interna",
+        "theoryRefs": [
+          "article:art-9be1a39d536a47ea#Estrutura interna"
+        ]
+      },
+      "next": {
+        "articleId": "art-59e3c20b6d784a1f",
+        "section": "Superávit primário estabilizador da razão dívida/PIB",
+        "theoryRefs": [
+          "article:art-59e3c20b6d784a1f#Superávit primário estabilizador da razão dívida/PIB"
+        ]
+      },
+      "reason": "Seção de Finanças Públicas desenvolve explicitamente a operação exigida; preservar enunciado, chave e ID."
+    },
+    {
+      "id": "cgu26-fin-nov29-076",
+      "type": "vinculo_teorico",
+      "previous": {
+        "articleId": "art-9be1a39d536a47ea",
+        "section": "Estrutura interna",
+        "theoryRefs": [
+          "article:art-9be1a39d536a47ea#Estrutura interna"
+        ]
+      },
+      "next": {
+        "articleId": "art-59e3c20b6d784a1f",
+        "section": "Superávit primário estabilizador da razão dívida/PIB",
+        "theoryRefs": [
+          "article:art-59e3c20b6d784a1f#Superávit primário estabilizador da razão dívida/PIB"
+        ]
+      },
+      "reason": "Seção de Finanças Públicas desenvolve explicitamente a operação exigida; preservar enunciado, chave e ID."
+    },
+    {
+      "id": "cgu26-fin-nov29-113",
+      "type": "vinculo_teorico",
+      "previous": {
+        "articleId": "art-9be1a39d536a47ea",
+        "section": "Estrutura interna",
+        "theoryRefs": [
+          "article:art-9be1a39d536a47ea#Estrutura interna"
+        ]
+      },
+      "next": {
+        "articleId": "art-59e3c20b6d784a1f",
+        "section": "Superávit primário estabilizador da razão dívida/PIB",
+        "theoryRefs": [
+          "article:art-59e3c20b6d784a1f#Superávit primário estabilizador da razão dívida/PIB"
+        ]
+      },
+      "reason": "Seção de Finanças Públicas desenvolve explicitamente a operação exigida; preservar enunciado, chave e ID."
+    },
+    {
+      "id": "cgu26-fin-nov29-114",
+      "type": "vinculo_teorico",
+      "previous": {
+        "articleId": "art-9be1a39d536a47ea",
+        "section": "Estrutura interna",
+        "theoryRefs": [
+          "article:art-9be1a39d536a47ea#Estrutura interna"
+        ]
+      },
+      "next": {
+        "articleId": "art-59e3c20b6d784a1f",
+        "section": "Superávit primário estabilizador da razão dívida/PIB",
+        "theoryRefs": [
+          "article:art-59e3c20b6d784a1f#Superávit primário estabilizador da razão dívida/PIB"
+        ]
+      },
+      "reason": "Seção de Finanças Públicas desenvolve explicitamente a operação exigida; preservar enunciado, chave e ID."
+    },
+    {
+      "id": "cgu26-fin-nov29-116",
+      "type": "vinculo_teorico",
+      "previous": {
+        "articleId": "art-9be1a39d536a47ea",
+        "section": "Como interpretar uma notícia",
+        "theoryRefs": [
+          "article:art-9be1a39d536a47ea#Como interpretar uma notícia"
+        ]
+      },
+      "next": {
+        "articleId": "art-59e3c20b6d784a1f",
+        "section": "Superávit primário estabilizador da razão dívida/PIB",
+        "theoryRefs": [
+          "article:art-59e3c20b6d784a1f#Superávit primário estabilizador da razão dívida/PIB"
+        ]
+      },
+      "reason": "Seção de Finanças Públicas desenvolve explicitamente a operação exigida; preservar enunciado, chave e ID."
+    },
+    {
+      "id": "cgu26-fin-nov29-072",
+      "type": "vinculo_teorico",
+      "previous": {
+        "articleId": "art-9be1a39d536a47ea",
+        "section": "Como interpretar uma notícia",
+        "theoryRefs": [
+          "article:art-9be1a39d536a47ea#Como interpretar uma notícia"
+        ]
+      },
+      "next": {
+        "articleId": "art-59e3c20b6d784a1f",
+        "section": "Resultado observado, ciclo e operações não recorrentes",
+        "theoryRefs": [
+          "article:art-59e3c20b6d784a1f#Resultado observado, ciclo e operações não recorrentes"
+        ]
+      },
+      "reason": "Seção de Finanças Públicas desenvolve explicitamente a operação exigida; preservar enunciado, chave e ID."
+    },
+    {
+      "id": "cgu26-fin-nov29-062",
+      "type": "referencia_complementar",
+      "previous": [
+        "article:art-a17c0a4f9de14b3e#Função estabilizadora"
+      ],
+      "next": [
+        "article:art-a17c0a4f9de14b3e#Função estabilizadora",
+        "article:art-59e3c20b6d784a1f#Resultado observado, ciclo e operações não recorrentes"
+      ],
+      "reason": "Distinguir resultado observado, causas e limites de inferência sobre resultado estrutural."
+    },
+    {
+      "id": "cgu26-fin-nov29-120",
+      "type": "referencia_complementar",
+      "previous": [
+        "article:art-a17c0a4f9de14b3e#Função estabilizadora"
+      ],
+      "next": [
+        "article:art-a17c0a4f9de14b3e#Função estabilizadora",
+        "article:art-59e3c20b6d784a1f#Resultado observado, ciclo e operações não recorrentes"
+      ],
+      "reason": "Distinguir resultado observado, causas e limites de inferência sobre resultado estrutural."
+    }
+  ],
+  "checks": {
+    "items": 200,
+    "uniqueIds": 200,
+    "keysUnchanged": true,
+    "statementsUnchanged": true,
+    "changedItems": 9,
+    "keys": {
+      "C": 102,
+      "E": 98
+    },
+    "missingReferences": 0,
+    "catalogArticleCount": 8
+  },
+  "limitations": [
+    "Verificação auxiliar por JSON e títulos literais, não scripts oficiais.",
+    "Nenhum enunciado, gabarito ou ID mudou; ajustes substantivos 085/170/130 e reconstrução de dificuldade continuam pendentes.",
+    "Sem dados de desempenho, calibração competitiva, build, merge ou deploy."
+  ]
+}

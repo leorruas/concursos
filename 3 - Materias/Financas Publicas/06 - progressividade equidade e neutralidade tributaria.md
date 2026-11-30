@@ -5,7 +5,7 @@ title: "Progressividade, equidade e neutralidade tributária"
 type: "artigo"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-11-29
 ---
 
 # Progressividade, equidade e neutralidade tributária
@@ -35,6 +35,10 @@ A classificação distributiva usual examina a **taxa média efetiva** do tribut
 **Exemplo regressivo sobre consumo:** família A ganha **R$ 2.000** e gasta **R$ 1.600** em bens tributados à carga efetiva hipotética de 10%, suportando **R$ 160, ou 8% da renda**. Família B ganha **R$ 10.000** e gasta **R$ 5.000** nas mesmas condições, suportando **R$ 500, ou 5% da renda**. Embora B pague mais reais e a taxa sobre consumo seja idêntica, o peso **em relação à renda** é regressivo. O resultado depende das hipóteses de gasto, renda e horizonte de análise; não é valor empírico do Brasil.
 
 **Tributo isolado × sistema tributário:** identificar regressividade de determinado imposto não comprova regressividade de toda a tributação. Também é preciso considerar benefícios e **incidência dos gastos públicos** para estimar o efeito redistributivo líquido do Estado. O imposto pode ser regressivo e uma transferência financiada por ele ser progressiva.
+
+**Incidência líquida de tributos e transferências.** Em um recorte simplificado, o ônus líquido é o tributo economicamente suportado menos as transferências monetárias recebidas. A taxa líquida de ônus é esse valor dividido pela renda inicial positiva. Exemplo: uma família com renda de 3.000 paga tributo de 240 e recebe transferência de 300. Seu ônus líquido é −60, ou −2% da renda inicial; a renda após ambos os fluxos é 3.060. Outra família com renda de 9.000 paga 450 e não recebe transferência: sua taxa líquida é 5%. A taxa líquida cresce entre as duas famílias, embora o tributo isolado represente 8% da primeira renda e 5% da segunda. Para três ou mais grupos, comparar todas as taxas relevantes; a taxa pode crescer em um intervalo e cair em outro, de modo que não há progressividade monotônica em todo o recorte. Esse cálculo simplificado não incorpora automaticamente serviços públicos em espécie ou efeitos indiretos sobre preços e rendimentos.
+
+**Alíquota e crédito fixo.** Um imposto hipotético de 10% da renda, com crédito não reembolsável de 100 unidades, gera imposto de 100 sobre renda de 2.000 e de 300 sobre renda de 4.000, sem outras deduções. As taxas médias são 5% e 7,5%. A alíquota nominal permanece igual, mas a taxa média aumenta. Um crédito não reembolsável reduz o imposto apurado até zero, sem gerar pagamento ao contribuinte quando excede o imposto; uma transferência ou crédito reembolsável pode gerar benefício líquido.
 
 ## Equidade horizontal, vertical e neutralidade
 

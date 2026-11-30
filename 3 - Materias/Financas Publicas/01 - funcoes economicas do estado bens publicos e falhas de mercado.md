@@ -5,7 +5,7 @@ title: "Funções econômicas do Estado, bens públicos e falhas de mercado"
 type: "artigo"
 status: "ativo"
 created: 2026-11-04
-updated: 2026-11-05
+updated: 2026-11-29
 ---
 
 # Funções econômicas do Estado, bens públicos e falhas de mercado
@@ -37,6 +37,10 @@ Pergunta **como renda, riqueza e oportunidades são repartidas**. Tributos e ben
 Pergunta **como suavizar oscilações de produto, emprego e inflação**. **Estabilizadores automáticos** variam com o ciclo sem nova lei/decisão a cada ocorrência; **medidas discricionárias** requerem escolha específica. Política **contracíclica** atenua a oscilação, **pró-cíclica** pode ampliá-la. Limites: espaço fiscal, atrasos de execução e financiamento.
 
 **Uma obra pública pode servir a duas funções:** alocar infraestrutura e sustentar demanda na recessão. Classificar segundo a finalidade dominante mencionada no caso.
+
+**Exemplo de estabilizador automático:** uma família tem renda antes dos tributos de 100 unidades, paga imposto proporcional de 20% e não recebe transferências. A renda disponível é 80. Se a renda antes dos tributos cair para 90, mantendo a regra, o imposto cai para 18 e a renda disponível passa a 72. A perda de renda disponível é de 8, menor que a queda inicial de 10. A redução automática da arrecadação ajuda a amortecer o impacto sobre a renda das famílias; não exige aprovação de nova alíquota.
+
+**Separar instrumento e momento da decisão:** um benefício de desemprego que cresce segundo regra preexistente durante a recessão é um estabilizador automático. Um programa de investimento criado durante a recessão é discricionário, mesmo que seus pagamentos sejam processados automaticamente depois de aprovado. Se as receitas caem 12 e os benefícios sob regra preexistente aumentam 3, o saldo primário piora 15 por esses movimentos. Se simultaneamente o governo corta investimento em 18, o saldo observado melhora 3, apesar da piora de 15 atribuída aos movimentos automáticos do exemplo. A variação total do saldo não identifica, por si só, sua parcela estrutural. Para essa distinção, ver [[3 - Materias/Financas Publicas/07 - resultados fiscais nfsp e divida#Resultado observado, ciclo e operações não recorrentes|resultado observado, ciclo e operações não recorrentes]].
 
 ## Eficiência e falhas de mercado
 

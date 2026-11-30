@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-30",
+  "status": "implementação técnica segregada em branch; lote permanece rascunho; sem autorização de publicação",
+  "baseCommit": "e9783cbe5e3f4d67fb834859a6a7853ba885a7c5",
+  "bankBlob": "3b47dde87a2b0e87d9d29afaefa04334f046bfae",
+  "inputs": [
+    {
+      "path": "scripts/build-site.js",
+      "blob": "ee872065c657e61ca787bb9b11ee91e16ba7705a"
+    },
+    {
+      "path": "scripts/preflight-vault.js",
+      "blob": "eca612df1ec26076826bf70764a53e63807eaf0a"
+    },
+    {
+      "path": "data/catalogo-materias-por-concurso.json",
+      "blob": "b5c9cc24f896d944e35d4a4dac9d9b4c291044fb"
+    },
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisado-10.json",
+      "blob": "3b47dde87a2b0e87d9d29afaefa04334f046bfae"
+    },
+    {
+      "path": "data/questoes-cgu.json",
+      "blob": "224b01d6d8f3d7c5c512689ce3fc2cb183d895c6"
+    },
+    {
+      "path": "2 - Editais/CGU 2026 - Auditoria.md",
+      "blob": "fe0ba0d6504339532875efeae9cd49ec22945a38"
+    },
+    {
+      "path": "data/avaliacao-reservada-camara-2026.json",
+      "blob": "204f711affd4ac885c87e9359636622151caf90d"
+    },
+    {
+      "path": "3 - Materias/Financas Publicas/01 - funcoes economicas do estado bens publicos e falhas de mercado.md",
+      "blob": "4c5537bfec58cf2c8b93710d1b1dc5cfd4553a6f"
+    },
+    {
+      "path": "3 - Materias/Financas Publicas/02 - tributacao incidencia economica e equidade.md",
+      "blob": "2b9c423df1b32f813c39efebba3599a409d5dfad"
+    },
+    {
+      "path": "3 - Materias/Financas Publicas/03 - bens publicos clube e recursos comuns.md",
+      "blob": "df7af67ea38dabcf92cfb3fb0f5edc887c7afa41"
+    },
+    {
+      "path": "3 - Materias/Financas Publicas/04 - externalidades e monopolios naturais.md",
+      "blob": "a2ffcdc50776af557d7033f6f444f162695e3ed3"
+    },
+    {
+      "path": "3 - Materias/Financas Publicas/05 - federalismo fiscal e transferencias.md",
+      "blob": "bfdebdd8954d23059c0051e43d45d45dd5c71ffe"
+    },
+    {
+      "path": "3 - Materias/Financas Publicas/06 - progressividade equidade e neutralidade tributaria.md",
+      "blob": "4775da3cbc410369e9e5f6459879d8b75ad654a2"
+    },
+    {
+      "path": "3 - Materias/Financas Publicas/07 - resultados fiscais nfsp e divida.md",
+      "blob": "1edb0ec9a1b87d36b404dd874d5f2e4987f44d20"
+    },
+    {
+      "path": "3 - Materias/Atualidades/06 - politica fiscal resultado primario e divida publica.md",
+      "blob": "d946d6cd4e6bd5679b2e914ede3d8f34b67127bf"
+    }
+  ],
+  "tests": {
+    "unitCases": 22,
+    "unitExecution": "Funções JavaScript idênticas às gravadas executadas em V8 antes do commit; não é execução Node em checkout.",
+    "realDraftRejected": true,
+    "projectedSimulation": 200,
+    "simulationScope": "Cópia transitória em memória com status revisada-ia apenas para testar contrato; banco original permanece rascunho.",
+    "articleCount": 8,
+    "theoryRefs": 202,
+    "legacyCguCount": 80
+  },
+  "changes": [
+    "Módulo de validação restrito a CGU Finanças Públicas P3.2.1, separado da Câmara.",
+    "Roteamento de lotes CGU no build, sem editar banco histórico ou pasta de lotes.",
+    "Teste unitário incluído no preflight."
+  ],
+  "limits": [
+    "O checklist interno do edital foi verificado, não nova leitura do PDF oficial nesta rodada.",
+    "Sem checkout completo por falha DNS; build, preflight, shards, testes de interface e publicação não executados.",
+    "A auditoria formal independente permanece pendente. A simulação não aprova editorialmente o lote nem altera status."
+  ],
+  "next": [
+    "Executar node scripts/test-cgu-finance-lots.js em checkout real.",
+    "Executar build/preflight e validar que catálogo de Câmara e CGU existente não mudou sem o lote.",
+    "Após resolver gate editorial e técnico, preparar lote em data/lotes-questoes com status apropriado; executar similaridade pós-build e publicar pelo fluxo autorizado."
+  ]
+}

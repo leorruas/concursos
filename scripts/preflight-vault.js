@@ -33,6 +33,7 @@ const checks = [
   ['Propagação de simulados concluídos', 'scripts/test-simulado-propagation.js'],
   ['Home sem desempenho em provas', 'scripts/test-home-without-provas.js'],
   ['Transações multi-arquivo', 'scripts/test-changeset-transaction.js'],
+  ['Lotes de Finanças Públicas da CGU', 'scripts/test-cgu-finance-lots.js'],
   ['Build do site público', 'scripts/build-site.js'],
   ['Privacidade do artefato público', 'scripts/test-public-privacy.js'],
   ['Publicação dos flashcards', 'scripts/validate-flashcards.js', '--site'],

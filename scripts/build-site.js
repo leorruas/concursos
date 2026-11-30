@@ -8,6 +8,7 @@ import { buildGlossary } from './glossary-data.js';
 import { buildGlossaryFlashcards, mergeGlossaryFlashcards } from './glossary-flashcards.js';
 import { buildCamaraFlashcardChapterTracks } from './flashcard-chapters.js';
 import { writePublicQuestionShards } from './public-question-shards.js';
+import { validateCguFinanceLot } from './cgu-finance-lots.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -725,6 +726,17 @@ let totalLotes=0;
 for(const arq of (fs.existsSync(dirLotes)?fs.readdirSync(dirLotes).filter(f=>f.endsWith('.json')).sort():[])){
  const lote=JSON.parse(fs.readFileSync(path.join(dirLotes,arq),'utf8'));
  if(!Array.isArray(lote))throw Error('Lote de questões deve ser uma lista: '+arq);
+ // Rota segregada: os lotes CGU nunca usam unidades ou referências da Câmara.
+ if(lote.some(q=>q?.concursoId==='cgu-2026')){
+  const projected=validateCguFinanceLot(lote,{
+   catalog:catalogoMaterias,articlePaths:arquivosPublicosPorId,articleContents:conteudosPorPath,
+   existingIds:new Set(questoesPublicas.map(q=>q.id)),reservedIds:reservedQuestionIds,
+   editalText:fs.readFileSync(path.join(rootDir,'2 - Editais/CGU 2026 - Auditoria.md'),'utf8')
+  });
+  questoesPublicas.push(...projected);
+  totalLotes+=projected.length;
+  continue;
+ }
  const idsAntes=new Set(questoesPublicas.map(q=>q.id));
  for(const q of lote){
   const required=['id','concursoId','subjectId','unitId','examPart','editalRef','articleId','section','conceptId','mechanism','questionType','cognitiveOperation','estimatedDifficulty','statement','correctAnswer','explanation'];

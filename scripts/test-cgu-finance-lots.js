@@ -1,0 +1,40 @@
+import { validateCguFinanceLot } from './cgu-finance-lots.js';
+
+function runTests(validate) {
+  const check = (condition, label) => { if (!condition) throw new Error('Falha: '+label); };
+  const ctx = {
+    catalog:{contests:[{concursoId:'cgu-2026',subjects:[{subjectId:'financas-publicas',rotulo:'Finanças Públicas',itemEdital:'P3.2',articleIds:['art-a','art-b']}]}]},
+    articlePaths:new Map([['art-a','a.md'],['art-b','b.md'],['art-c','c.md']]),
+    articleContents:new Map([['a.md','# A\n## Regra'],['b.md','# B\n## Exceção'],['c.md','# C\n## Regra']]),
+    existingIds:new Set(['existente']),reservedIds:new Set(['reservado']),
+    editalText:'### 2. Finanças públicas, orçamento e contabilidade pública\n- [ ] 1 Economia do setor público: funções do Estado.\n### 3. Outro assunto'
+  };
+  const q={id:'novo',concursoId:'cgu-2026',subjectId:'financas-publicas',subjectName:'Finanças Públicas',unitId:'up3-2-1',unitName:'Finanças Públicas',examPart:'P3',editalRef:'P3.2.1',articleId:'art-a',section:'Regra',conceptId:'regra',mechanism:'distincao',questionType:'autoral',cognitiveOperation:'D',estimatedDifficulty:'facil',format:'CE',origin:'inedita',statement:'Uma afirmação direta pode exigir distinção conceitual.',correctAnswer:'C',explanation:'Uma distinção teórica deve indicar a regra, a situação de aplicação e o efeito que permite julgar o enunciado. O contraste com a categoria próxima mostra por que uma mudança de hipótese levaria a outro julgamento.',reviewStatus:'revisada-ia',theoryRefs:['article:art-a#Regra','article:art-b#Exceção'],reviewEvidence:'interno',calibration:{type:'pendente'}};
+  let n=0;
+  const test=(name,fn)=>{fn();n++;};
+  const rejects=(name,lot,context=ctx)=>test(name,()=>{let failed=false;try{validate(lot,context);}catch(e){failed=true;}check(failed,name);});
+  test('aceita item direto e preserva metadados públicos',()=>{const [x]=validate([q],ctx);check(x.id===q.id&&x.reviewStatus===q.reviewStatus&&x.theoryRefs.length===2&&x.statement===q.statement,'projeção');check(!('reviewEvidence'in x)&&!('calibration'in x),'sem metadados internos');});
+  rejects('rascunho',[{...q,reviewStatus:'rascunho'}]);
+  rejects('concurso misturado',[q,{...q,id:'outro',concursoId:'camara-2026'}]);
+  rejects('matéria errada',[{...q,subjectId:'orcamento-publico'}]);
+  rejects('unidade errada',[{...q,unitId:'up3-2-2'}]);
+  rejects('referência errada',[{...q,editalRef:'P3.2.2'}]);
+  rejects('parte errada',[{...q,examPart:'P2'}]);
+  rejects('programa ausente',[q],{...ctx,editalText:''});
+  rejects('artigo fora do percurso',[{...q,articleId:'art-c',theoryRefs:['article:art-c#Regra']}]);
+  rejects('seção inexistente',[{...q,section:'Ausente',theoryRefs:['article:art-a#Ausente']}]);
+  rejects('segunda referência inválida',[{...q,theoryRefs:['article:art-a#Regra','article:art-b#Ausente']}]);
+  rejects('referência principal ausente',[{...q,theoryRefs:['article:art-b#Exceção']}]);
+  rejects('referência duplicada',[{...q,theoryRefs:['article:art-a#Regra','article:art-a#Regra']}]);
+  rejects('ID existente',[{...q,id:'existente'}]);
+  rejects('ID reservado',[{...q,id:'reservado'}]);
+  rejects('ID repetido no lote',[q,q]);
+  rejects('gabarito inválido',[{...q,correctAnswer:'A'}]);
+  rejects('origem oficial',[{...q,origin:'real'}]);
+  rejects('operação ausente',[{...q,cognitiveOperation:''}]);
+  rejects('explicação curta',[{...q,explanation:'Curta.'}]);
+  rejects('lote vazio',[]);
+  test('não modifica a fonte nem o conjunto de IDs',()=>{const before=JSON.stringify(q);validate([q],ctx);check(JSON.stringify(q)===before&&ctx.existingIds.size===1,'imutabilidade');});
+  return n;
+}
+console.log('CGU Finanças Públicas: '+runTests(validateCguFinanceLot)+' casos aprovados.');

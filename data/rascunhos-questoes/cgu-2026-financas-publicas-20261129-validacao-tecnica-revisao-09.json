@@ -1,0 +1,177 @@
+{
+  "status": "validacao parcial rastreavel; nao constitui preflight nem autorizacao de publicacao",
+  "baseCommit": "75fb8ca87d9c4cdf82062542b0d8ac44c81e5e2d",
+  "bankBlob": "73209ed7db4102c1419cdd50d89acd22de169874",
+  "bankCount": 200,
+  "answerDistribution": {
+    "C": 102,
+    "E": 98
+  },
+  "lexical": {
+    "script": "scripts/test-lexical-cues.js",
+    "scriptBlob": "807c2d1432aabe6b5254b64d7f76d58092499b81",
+    "execution": "Fonte original executada em V8; shebang retirado; require fs/path, process e console simulados; JSON integral da revisao 09; sem checkout Node.",
+    "exitCode": 0,
+    "eligibleCategory": {
+      "category": "todo/todos/todas",
+      "n": 15,
+      "percentC": 47
+    },
+    "alerts": 0
+  },
+  "similarity": {
+    "script": "scripts/check-lote-similarity.js",
+    "scriptBlob": "04d31c2059b2c3af9c33ae84a943330483b77d16",
+    "execution": "Fonte original executada em V8 com adaptadores de Node simulados; comparacao em tres grupos disjuntos do catalogo publicado.",
+    "publishedCommit": "7b8b130104a9d5e814f9b9049c942164368cf08d",
+    "catalogVersion": "sha256:681bcab16f0a269c595773411c3ad6ace5a40b32bb1e56547ef39cb04d241088",
+    "indexBlob": "2cfc20054560b549c219fbc1ef63cefed78a8165",
+    "shards": [
+      {
+        "id": "9c5d9808fcf75ba67bb0",
+        "blob": "8b996cd749a68297013155a857d8b40601a58105",
+        "count": 487
+      },
+      {
+        "id": "482532ebb93235ac8581",
+        "blob": "f82929042b3ed431ad79587f2de2f1659b02f0b0",
+        "count": 522
+      },
+      {
+        "id": "7a9c0438466bee9a8bec",
+        "blob": "60636f34f1a180c79ceda683bac0116b0d7d23fc",
+        "count": 693
+      },
+      {
+        "id": "b6f43801fb2560a16941",
+        "blob": "0d6b91b93f424217372ee07259f48f31fab7b02c",
+        "count": 181
+      },
+      {
+        "id": "3e94ab3124e4fd4e895e",
+        "blob": "6add88ab8cc6bcf6726bd86817c95eddf74473e8",
+        "count": 223
+      },
+      {
+        "id": "7e5944a4671f028d9498",
+        "blob": "b953dd143833b39e7405d0da384a6568fb435747",
+        "count": 452
+      },
+      {
+        "id": "d26288cdc07dcf945f6b",
+        "blob": "0e7d92534ff1d7d12c92068cfca39d35fe936a60",
+        "count": 144
+      },
+      {
+        "id": "f394f19149788420937c",
+        "blob": "efd17ae726c82095abe9bd83cd6e917d3a72e0fa",
+        "count": 132
+      },
+      {
+        "id": "f0f413740d46955df4bc",
+        "blob": "7f8b7f459917efa074563c9f0dd99706d8c77ac8",
+        "count": 354
+      },
+      {
+        "id": "1e8374a51ee4dc371810",
+        "blob": "cb9a923dcd6eb637aef7b689eed49842ac37272c",
+        "count": 2
+      },
+      {
+        "id": "f550e3496a9555ad12bb",
+        "blob": "eb1374973e85e0a9bef1439e6035a287be64a157",
+        "count": 120
+      },
+      {
+        "id": "6162f0922228e947c824",
+        "blob": "0b8f0916162b1f941bf1231ac3be482e924e8cc1",
+        "count": 285
+      },
+      {
+        "id": "a282455dd2f015ff32ea",
+        "blob": "7441e2770d59497e16272070f4f9b3f49bc29d2c",
+        "count": 3
+      },
+      {
+        "id": "e8c8c30c8b3f165d82dd",
+        "blob": "98e4b10cd9d883831fc8ed06ebfd5abc05bba408",
+        "count": 27
+      },
+      {
+        "id": "91a683080930a393a4c1",
+        "blob": "88165646f54cf3be2acdb50888f33c6505de0a6e",
+        "count": 6
+      },
+      {
+        "id": "aba8c39347e5ae55bacc",
+        "blob": "4630fbe6574e728dfc615df1b6a709005b73fa28",
+        "count": 2
+      },
+      {
+        "id": "c69cd2f45cb914ee7d9c",
+        "blob": "d1c366e5f2a94a7c248eb123a534ea05365d0a03",
+        "count": 6
+      },
+      {
+        "id": "6244ed3579a9be462076",
+        "blob": "ebb057f3d8bc106771ec733997d8c41054cd4cd3",
+        "count": 36
+      },
+      {
+        "id": "3e2c834b64f3e6c049b1",
+        "blob": "38032cc3f850aa8ca85538ffd5c086b72f9efb70",
+        "count": 823
+      }
+    ],
+    "catalogCount": 4498,
+    "groups": [
+      {
+        "count": 2834,
+        "exitCode": 0,
+        "alerts": 0
+      },
+      {
+        "count": 841,
+        "exitCode": 0,
+        "alerts": 0
+      },
+      {
+        "count": 823,
+        "exitCode": 0,
+        "alerts": 0
+      }
+    ],
+    "threshold": 0.5,
+    "comparisons": 899600,
+    "alerts": 0,
+    "limitations": [
+      "Nao e build local nem comparacao contra catalogo futuro.",
+      "Nao substitui revisao de equivalencia semantica."
+    ]
+  },
+  "theoryReferences": {
+    "catalogBlob": "b5c9cc24f896d944e35d4a4dac9d9b4c291044fb",
+    "items": 200,
+    "uniqueIds": 200,
+    "theoryRefs": 202,
+    "errors": 0,
+    "articleBlobs": [
+      "4c5537bfec58cf2c8b93710d1b1dc5cfd4553a6f",
+      "2b9c423df1b32f813c39efebba3599a409d5dfad",
+      "df7af67ea38dabcf92cfb3fb0f5edc887c7afa41",
+      "a2ffcdc50776af557d7033f6f444f162695e3ed3",
+      "bfdebdd8954d23059c0051e43d45d45dd5c71ffe",
+      "4775da3cbc410369e9e5f6459879d8b75ad654a2",
+      "1edb0ec9a1b87d36b404dd874d5f2e4987f44d20",
+      "d946d6cd4e6bd5679b2e914ede3d8f34b67127bf"
+    ]
+  },
+  "notExecuted": [
+    "Node no checkout real",
+    "build-site.js",
+    "test-public-question-shards.mjs",
+    "preflight-vault.js",
+    "resolucao independente"
+  ],
+  "blocker": "git ls-remote ao GitHub falhou por DNS; carregador generico de lotes ainda exclusivo da Camara"
+}

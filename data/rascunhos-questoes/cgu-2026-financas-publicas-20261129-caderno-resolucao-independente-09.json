@@ -1,0 +1,857 @@
+{
+  "status": "Caderno de resolução independente; ainda não resolvido",
+  "sourceBlob": "73209ed7db4102c1419cdd50d89acd22de169874",
+  "protocol": "Usar em contexto novo, sem consultar versões do banco, relatórios de pareceres, checkpoint, gabaritos ou histórico desta elaboração. Resolver os enunciados completos, justificar regra e fato decisivo, apontar ambiguidade, indicar nível e confiança. Registrar respostas antes de acessar gabaritos; comparar em etapa separada. Não é avaliação de usuário nem contém dados de tentativas.",
+  "blocks": [
+    {
+      "block": 1,
+      "items": [
+        {
+          "id": "cgu26-fin-nov29-166",
+          "statement": "A equalização fiscal tem por objeto uniformizar as competências tributárias de todos os níveis de governo, em vez de reduzir diferenças de capacidade de prestação de serviços."
+        },
+        {
+          "id": "cgu26-fin-nov29-199",
+          "statement": "Um país inicia o ano com dívida de 600 bilhões e PIB de 1.000 bilhões. Os juros são 48 bilhões, o superávit primário é 18 bilhões e o PIB final é 1.050 bilhões. Com ajuste patrimonial adicional positivo de 10 bilhões e sem outros fatores, o superávit de 18 bilhões é suficiente para manter a razão dívida/PIB inicial."
+        },
+        {
+          "id": "cgu26-fin-nov29-115",
+          "statement": "Situação hipotética: Uma economia registra dívida de 900 bilhões e PIB nominal de 1.500 bilhões ao início do exercício. Ao longo do ano, os juros nominais sobre o estoque inicial somam 72 bilhões, o superávit primário é 18 bilhões e ajustes de avaliação aumentam a dívida em 6 bilhões. O PIB nominal ao final é 1.620 bilhões. Admita que esses sejam todos os fatores de variação do estoque.\n\nJulgue o item: Um superávit primário de 6 bilhões seria suficiente para manter a razão dívida/PIB inicial, mantidos juros, ajustes e PIB final."
+        },
+        {
+          "id": "cgu26-fin-nov29-051",
+          "statement": "Dois contribuintes apresentam a mesma capacidade contributiva segundo o critério adotado, mas apenas um recebe benefício fiscal sem justificativa baseada nesse critério. A diferença de carga constitui, em princípio, questão de equidade vertical."
+        },
+        {
+          "id": "cgu26-fin-nov29-106r2",
+          "statement": "Um programa hipotético tributa toda a renda à alíquota de 10% e concede benefício mensal de R$ 500 a quem recebe até R$ 3.000, retirado integralmente acima desse limite. Quando a renda bruta passa de R$ 2.950 para R$ 3.050, a renda disponível diminui exatamente R$ 500, valor do benefício perdido."
+        },
+        {
+          "id": "cgu26-fin-nov29-113",
+          "statement": "Situação hipotética: Uma economia registra dívida de 900 bilhões e PIB nominal de 1.500 bilhões ao início do exercício. Ao longo do ano, os juros nominais sobre o estoque inicial somam 72 bilhões, o superávit primário é 18 bilhões e ajustes de avaliação aumentam a dívida em 6 bilhões. O PIB nominal ao final é 1.620 bilhões. Admita que esses sejam todos os fatores de variação do estoque.\n\nJulgue o item: O estoque de dívida ao final do exercício será de 960 bilhões."
+        },
+        {
+          "id": "cgu26-fin-nov29-015",
+          "statement": "A contribuição voluntária para um sistema de alerta de enchentes cuja transmissão alcança toda a comunidade cria incentivo à subdeclaração da disposição de pagar, pois o recebimento do alerta independe da contribuição individual."
+        },
+        {
+          "id": "cgu26-fin-nov29-197",
+          "statement": "Em um mercado com demanda inversa Pc=100−q e oferta inversa Pp=20+q, o imposto específico t gera quantidade de equilíbrio q=40−t/2. O governo pode obter arrecadação maior elevando o imposto de 20 para 60, mantidas essas curvas."
+        },
+        {
+          "id": "cgu26-fin-nov29-020",
+          "statement": "Uma atividade industrial tem custo marginal privado de R$ 75 por unidade e provoca dano marginal de R$ 20 a moradores próximos. Na margem considerada, o custo marginal social de produzir é R$ 55."
+        },
+        {
+          "id": "cgu26-fin-nov29-011",
+          "statement": "A apuração fiscal acima da linha utiliza fluxos de receitas e despesas, enquanto a apuração abaixo da linha parte da ótica do financiamento, considerando a evolução da dívida líquida e os ajustes metodológicos pertinentes."
+        },
+        {
+          "id": "cgu26-fin-nov29-092",
+          "statement": "Situação hipotética: Uma concessionária distribui água em uma região com demanda mensal de 600 unidades. Cada rede independente tem custo total C(q)=1.800+3q, com custos em reais. O regulador considera uma tarifa uniforme e, alternativamente, uma cobrança em duas partes, composta por parcela fixa por usuário e preço por unidade consumida. Há 100 usuários, todos permanecendo atendidos nas alternativas examinadas.\n\nJulgue o item: Para a quantidade informada, a tarifa uniforme de R$ 5 por unidade é suficiente para recuperar o custo total da rede, sem receitas adicionais."
+        },
+        {
+          "id": "cgu26-fin-nov29-039r2",
+          "statement": "Dois municípios gastam, em conjunto, R$ 900 mil anuais com laboratórios próprios. A operação consorciada custaria R$ 680 mil, acrescidos de R$ 60 mil de coordenação e R$ 190 mil de deslocamentos adicionais dos usuários. A União repassaria R$ 100 mil aos municípios. Mantidos os serviços e demais custos, e considerando o conjunto da Federação e os usuários, o consórcio reduziria o custo social anual em R$ 70 mil."
+        },
+        {
+          "id": "cgu26-fin-nov29-075",
+          "statement": "Um país inicia o exercício com dívida de 500 bilhões e PIB de 1.000 bilhões. Os juros nominais somam 25 bilhões, o déficit primário é de 5 bilhões e o PIB nominal cresce 8%. Na ausência de outros ajustes, esses fluxos elevam a razão dívida/PIB."
+        },
+        {
+          "id": "cgu26-fin-nov29-100",
+          "statement": "Situação hipotética: Um município oferece gratuitamente acesso a uma plataforma de dados meteorológicos cuja capacidade permite novos acessos sem perda de qualidade. O mesmo município administra uma piscina pública com entrada controlada e capacidade física de 80 usuários simultâneos. Por fim, existe na região um estoque de peixes de acesso aberto, cuja exploração por um pescador reduz a quantidade disponível aos demais.\n\nJulgue o item: Quando a piscina opera no limite de sua capacidade, admitir um usuário adicional mediante a saída de outro evidencia rivalidade no acesso, mesmo sendo o serviço oferecido pelo poder público."
+        },
+        {
+          "id": "cgu26-fin-nov29-034",
+          "statement": "A atribuição de executar um serviço público a determinado nível de governo e a competência para instituir tributos constituem dimensões distintas da organização fiscal federativa."
+        },
+        {
+          "id": "cgu26-fin-nov29-042",
+          "statement": "No modelo competitivo simples, uma demanda perfeitamente inelástica permite que o comprador suporte integralmente um tributo unitário, desde que a oferta responda ao preço e o equilíbrio permaneça viável."
+        },
+        {
+          "id": "cgu26-fin-nov29-146",
+          "statement": "A dificuldade de excluir usuários de um recurso natural implica que seu consumo por uma pessoa não reduz a quantidade disponível para as demais."
+        },
+        {
+          "id": "cgu26-fin-nov29-128",
+          "statement": "A captura de um regulador por interesses dos agentes regulados constitui falha de governo quando desvia a intervenção de sua finalidade pública."
+        },
+        {
+          "id": "cgu26-fin-nov29-167",
+          "statement": "Quando parte do ônus econômico de um tributo é repassada a outros agentes, a obrigação legal de recolhê-lo não coincide com a distribuição integral de seu encargo econômico."
+        },
+        {
+          "id": "cgu26-fin-nov29-005",
+          "statement": "Em mercado competitivo, um imposto específico de R$ 8 reduz as vendas mensais de 10 mil para 7 mil unidades. Sem mudanças simultâneas nas condições de oferta e demanda, o preço comum anterior de R$ 50 passa a R$ 55 para o consumidor. Nesse mês, a arrecadação é de R$ 56 mil e o ônus tributário sobre as unidades comercializadas suportado pelos vendedores é de R$ 21 mil."
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "items": [
+        {
+          "id": "cgu26-fin-nov29-090",
+          "statement": "Situação hipotética: Um governo avalia o impacto distributivo de um programa financiado por tributos. As famílias A, B e C recebem rendas mensais de R$ 2.500, R$ 5.000 e R$ 10.000. Suas despesas com produtos tributados, medidas antes do imposto, são de R$ 2.000, R$ 3.000 e R$ 4.000, respectivamente. O tributo corresponde a 10% dessas despesas e é integralmente suportado pelos consumidores. Um benefício mensal de R$ 250 é destinado exclusivamente à família A.\n\nJulgue o item: A comparação das três famílias comprova violação da equidade horizontal, uma vez que cada uma delas suporta carga tributária distinta em valores absolutos."
+        },
+        {
+          "id": "cgu26-fin-nov29-033r2",
+          "statement": "Um fundo federal cobre metade da diferença positiva entre necessidade padronizada e receita própria. Um município tem necessidade de 120, capacidade potencial de 90 e arrecadação de 70. Ele aumenta a arrecadação para 80 sem mudar a capacidade potencial. Se o fundo passasse a utilizar capacidade potencial em vez de receita efetiva, o ganho de recursos totais decorrente desse aumento de arrecadação permaneceria igual."
+        },
+        {
+          "id": "cgu26-fin-nov29-073",
+          "statement": "No início de um exercício, a dívida é de 600 bilhões e o PIB nominal de 1.000 bilhões. A taxa efetiva de juros sobre a dívida inicial é de 10%, o PIB nominal cresce 5% e o resultado primário é nulo. Sem outros ajustes, a razão dívida/PIB ao final será superior a 62%."
+        },
+        {
+          "id": "cgu26-fin-nov29-129",
+          "statement": "Uma emissora pública que transmitia conteúdo aberto passa a utilizar autenticação individual, mantendo capacidade suficiente para novos acessos sem perda de qualidade. A mudança introduz exclusão sem introduzir rivalidade no consumo."
+        },
+        {
+          "id": "cgu26-fin-nov29-052",
+          "statement": "Um imposto aplica a mesma alíquota proporcional à renda obtida por trabalho adicional, reduzindo a remuneração líquida de cada hora extra. A proporcionalidade da taxa média, por si, demonstra neutralidade na escolha entre trabalho e lazer."
+        },
+        {
+          "id": "cgu26-fin-nov29-178",
+          "statement": "Um agregado apresenta superávit primário de 12 bilhões e juros nominais líquidos de 12 bilhões no mesmo período. O resultado nominal é superavitário em 12 bilhões."
+        },
+        {
+          "id": "cgu26-fin-nov29-176",
+          "statement": "Uma fábrica reduz suas emissões após a instituição de um tributo corretivo, sem alterar o volume produzido. A manutenção do volume demonstra que o instrumento não alterou decisões econômicas relevantes."
+        },
+        {
+          "id": "cgu26-fin-nov29-125",
+          "statement": "A dívida líquida é obtida pela soma da dívida bruta e dos ativos financeiros dedutíveis do agregado considerado."
+        },
+        {
+          "id": "cgu26-fin-nov29-118",
+          "statement": "Situação hipotética: Em dois anos consecutivos, um governo registra receitas primárias de 200 e 180 bilhões e despesas primárias de 190 e 195 bilhões, respectivamente. No segundo ano, uma regra preexistente de benefícios vinculados ao desemprego responde à recessão, elevando despesas em 8 bilhões. Uma medida aprovada durante a recessão aumenta investimentos em 4 bilhões. As demais despesas variam conforme outros fatores.\n\nJulgue o item: A elevação dos benefícios vinculados ao desemprego decorre de medida discricionária, pois aumenta a despesa durante a recessão."
+        },
+        {
+          "id": "cgu26-fin-nov29-149",
+          "statement": "Uma externalidade positiva de consumo pode justificar subsídio corretivo quando o benefício marginal social excede o benefício marginal privado e a quantidade de mercado é insuficiente."
+        },
+        {
+          "id": "cgu26-fin-nov29-196",
+          "statement": "Uma rede possui custo total C(q)=100+q e demanda inversa P=21−q. Uma tarifa uniforme de 6, com demanda atendida conforme essa curva, permite recuperar integralmente o custo total."
+        },
+        {
+          "id": "cgu26-fin-nov29-016",
+          "statement": "Em um reservatório de acesso aberto, a captação individual de água reduz o volume disponível aos demais usuários. O problema de incentivos predominante é a suboferta de contribuições para produzir um bem de consumo não rival."
+        },
+        {
+          "id": "cgu26-fin-nov29-031",
+          "statement": "Uma distribuidora de água opera rede cuja duplicação elevaria o custo total. O fato de a rede apresentar características de monopólio natural não impede que a água entregue e consumida seja um bem rival."
+        },
+        {
+          "id": "cgu26-fin-nov29-059",
+          "statement": "Na classificação de Musgrave, a função distributiva do Estado abrange medidas tributárias e de gasto público destinadas a modificar a distribuição de renda e riqueza."
+        },
+        {
+          "id": "cgu26-fin-nov29-062",
+          "statement": "Em uma recessão, receitas tributárias caem 18 bilhões por efeito das regras vigentes, benefícios vinculados ao desemprego crescem 7 bilhões e o governo decide cortar investimentos em 30 bilhões. Considerados os fluxos primários informados, o conjunto melhora o saldo primário em 5 bilhões, embora os estabilizadores automáticos isoladamente o deteriorem."
+        },
+        {
+          "id": "cgu26-fin-nov29-066",
+          "statement": "A diferença conceitual entre resultado primário e resultado nominal envolve a inclusão dos juros nominais pertinentes ao agregado fiscal examinado."
+        },
+        {
+          "id": "cgu26-fin-nov29-091r2",
+          "statement": "Situação hipotética: Uma concessionária distribui água em uma região com demanda mensal de 600 unidades. Cada rede independente tem custo total C(q)=1.800+3q, com custos em reais. O regulador considera uma tarifa uniforme e, alternativamente, uma cobrança em duas partes, composta por parcela fixa por usuário e preço por unidade consumida. Há 100 usuários, todos permanecendo atendidos nas alternativas examinadas.\n\nJulgue o item: Se a rede continuar única e a demanda mensal subir para 900 unidades, mantendo-se os 100 usuários e a tecnologia, o custo médio cairá em R$ 1 por unidade em relação à demanda inicial."
+        },
+        {
+          "id": "cgu26-fin-nov29-024",
+          "statement": "Em um modelo com direitos bem definidos e custos de transação desprezíveis, a negociação entre poluidor e afetado pode alcançar uma alocação eficiente. A titularidade inicial dos direitos ainda pode alterar a distribuição dos ganhos da negociação."
+        },
+        {
+          "id": "cgu26-fin-nov29-184",
+          "statement": "Uma estatística de financiamento registra aumento de 50 bilhões na dívida líquida, dos quais 14 decorrem de ajuste de avaliação positivo. Os juros nominais líquidos são 21 bilhões. Sem outros ajustes, a diferença entre a variação da dívida líquida e os juros é suficiente para apurar a necessidade primária de financiamento."
+        },
+        {
+          "id": "cgu26-fin-nov29-126",
+          "statement": "A função estabilizadora da política fiscal abrange a atuação sobre oscilações da atividade econômica, do emprego e dos preços."
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "items": [
+        {
+          "id": "cgu26-fin-nov29-065",
+          "statement": "Na convenção em que as necessidades de financiamento apresentam sinal positivo para déficit, um superávit primário é representado por uma necessidade primária de financiamento positiva."
+        },
+        {
+          "id": "cgu26-fin-nov29-192",
+          "statement": "Um município dispõe de 40 milhões de receita própria e recebe transferência de equalização equivalente à metade da diferença positiva entre 80 milhões e sua receita própria. Outro programa oferece contrapartida federal de 1 real por real municipal aplicado em saneamento, até 10 milhões. Se o município aumentar a receita própria em 8 milhões e aplicar integralmente esse incremento em saneamento, sem aplicação anterior, seus recursos totais antes da despesa aumentarão 12 milhões."
+        },
+        {
+          "id": "cgu26-fin-nov29-156",
+          "statement": "Um imposto hipotético cobra 10% sobre os primeiros R$ 3 mil de renda e 20% sobre o excedente. Para renda de R$ 4 mil, o imposto total é de R$ 800."
+        },
+        {
+          "id": "cgu26-fin-nov29-077",
+          "statement": "Dois governos apresentam a mesma razão dívida/PIB e igual saldo primário corrente. Um deles concentra vencimentos da dívida no próximo semestre; o outro distribui vencimentos por vários anos. Os indicadores comuns bastam para concluir que ambos possuem o mesmo risco de refinanciamento."
+        },
+        {
+          "id": "cgu26-fin-nov29-157",
+          "statement": "Um padrão de emissão e um tributo por unidade emitida são instrumentos de política ambiental: o primeiro estabelece uma restrição de comportamento e o segundo altera o custo privado da emissão."
+        },
+        {
+          "id": "cgu26-fin-nov29-104",
+          "statement": "A classificação de um tributo como direto permite concluir que sua carga econômica efetiva é progressiva em relação à renda dos contribuintes."
+        },
+        {
+          "id": "cgu26-fin-nov29-119",
+          "statement": "Situação hipotética: Em dois anos consecutivos, um governo registra receitas primárias de 200 e 180 bilhões e despesas primárias de 190 e 195 bilhões, respectivamente. No segundo ano, uma regra preexistente de benefícios vinculados ao desemprego responde à recessão, elevando despesas em 8 bilhões. Uma medida aprovada durante a recessão aumenta investimentos em 4 bilhões. As demais despesas variam conforme outros fatores.\n\nJulgue o item: As despesas primárias não relacionadas aos dois aumentos explicitados no caso diminuíram 7 bilhões entre os exercícios."
+        },
+        {
+          "id": "cgu26-fin-nov29-193",
+          "statement": "Um bem público puro tem quantidade coletiva q, custo marginal constante de 60 e benefícios marginais individuais de 50−q e 40−q para dois beneficiários. Para quantidades em que ambos os benefícios sejam positivos, a provisão eficiente é de 30 unidades."
+        },
+        {
+          "id": "cgu26-fin-nov29-071",
+          "statement": "Um agregado apresenta saldos primários mensais de +12, −7 e −9 bilhões em três meses consecutivos, com superávit positivo. O saldo primário acumulado do trimestre é deficitário em 4 bilhões."
+        },
+        {
+          "id": "cgu26-fin-nov29-030",
+          "statement": "Um regulador estabelece teto tarifário por período e permite que a concessionária retenha parte dos ganhos decorrentes de redução de custos. Esse arranjo elimina a necessidade de monitorar a qualidade do serviço durante o período regulatório."
+        },
+        {
+          "id": "cgu26-fin-nov29-050",
+          "statement": "Dois contribuintes com rendas de R$ 3 mil e R$ 9 mil pagam, respectivamente, R$ 240 e R$ 720 de imposto. Em relação à renda, a tributação observada entre eles é proporcional."
+        },
+        {
+          "id": "cgu26-fin-nov29-132",
+          "statement": "Dois municípios têm populações de 50 mil e 100 mil habitantes. A capacidade fiscal total é de R$ 40 milhões no primeiro e R$ 70 milhões no segundo. Se o fundo adotar capacidade fiscal por habitante como critério exclusivo, o segundo município apresenta menor capacidade."
+        },
+        {
+          "id": "cgu26-fin-nov29-161",
+          "statement": "Dois mercados competitivos sem externalidades recebem o mesmo tributo unitário. As curvas são lineares e as reduções de quantidade são de 30 e 10 unidades, respectivamente. A perda de excedente do primeiro será três vezes a do segundo, independentemente da proporção entre suas arrecadações."
+        },
+        {
+          "id": "cgu26-fin-nov29-053",
+          "statement": "Um tributo destinado a internalizar danos ambientais altera a escolha de tecnologia das empresas. A alteração de comportamento, considerada isoladamente, é insuficiente para concluir que houve redução da eficiência econômica."
+        },
+        {
+          "id": "cgu26-fin-nov29-096",
+          "statement": "Situação hipotética: Em um mercado competitivo de determinado bem, antes de um imposto unitário, são comercializadas 200 unidades ao preço de R$ 40. Após a introdução do imposto de R$ 10, a quantidade cai para 160, o consumidor passa a pagar R$ 47 e o vendedor recebe R$ 37 por unidade. As curvas de oferta e demanda são lineares na faixa considerada e não há externalidades.\n\nJulgue o item: A arrecadação tributária corresponde a R$ 1.600, embora o produto do tributo unitário pela quantidade originalmente comercializada seja R$ 2.000."
+        },
+        {
+          "id": "cgu26-fin-nov29-133",
+          "statement": "Uma região decide manter a escolha das prioridades de saúde em cada município, mas compartilhar a aquisição de insumos em escala regional. O arranjo permite combinar adaptação local das decisões com economias de escala nas compras."
+        },
+        {
+          "id": "cgu26-fin-nov29-181",
+          "statement": "Três famílias têm rendas de 2, 4 e 8 mil reais. Pagam tributos de 160, 280 e 480 reais e recebem benefícios de 200, 120 e zero. A taxa líquida de ônus cresce estritamente entre as três famílias."
+        },
+        {
+          "id": "cgu26-fin-nov29-123",
+          "statement": "Um órgão reduz em 20% o gasto de um programa, mas deixa de medir a qualidade das entregas e o volume de serviços. A economia registrada comprova ganho de eficiência alocativa."
+        },
+        {
+          "id": "cgu26-fin-nov29-122",
+          "statement": "Em um mercado no qual consumidores não conseguem avaliar a qualidade de produtos antes da compra, a exigência de informação verificável constitui instrumento de combate à assimetria informacional. Sua aplicação não exige mudança no número de fornecedores."
+        },
+        {
+          "id": "cgu26-fin-nov29-079",
+          "statement": "Um relatório compara o saldo primário mensal do Governo Central com o saldo acumulado em doze meses do setor público consolidado e atribui a diferença integralmente ao desempenho dos governos regionais."
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "items": [
+        {
+          "id": "cgu26-fin-nov29-188",
+          "statement": "Uma agência fixa a tarifa com base nos custos declarados pela empresa regulada, sem comparar tais custos com referências independentes. A recuperação integral dos custos declarados constitui evidência suficiente de eficiência produtiva."
+        },
+        {
+          "id": "cgu26-fin-nov29-130",
+          "statement": "Uma biblioteca digital permite acesso simultâneo a um arquivo, mas a licença limita a leitura a cinco pessoas por vez. A possibilidade técnica de copiar o arquivo basta para excluir a possibilidade de rivalidade pelas vagas simultâneas de acesso."
+        },
+        {
+          "id": "cgu26-fin-nov29-040",
+          "statement": "A obrigatoriedade legal de um repasse é compatível com a vinculação de sua destinação: a primeira diz respeito ao dever de transferir e a segunda ao emprego dos recursos."
+        },
+        {
+          "id": "cgu26-fin-nov29-063",
+          "statement": "Um programa de obras concebido para combater uma recessão começa a executar despesas apenas quando a economia já apresenta excesso de demanda. A finalidade inicialmente contracíclica assegura que o efeito da execução permaneça contracíclico."
+        },
+        {
+          "id": "cgu26-fin-nov29-127r2",
+          "statement": "A meta primária anual de um agregado é superávit de 18 bilhões. Até outubro, o resultado acumulado é +24; para novembro e dezembro, projetam-se déficits de 5 e 4 bilhões. Sem mudança da meta ou do método, uma melhora de 3 bilhões na projeção ainda deixaria o resultado anual abaixo da meta."
+        },
+        {
+          "id": "cgu26-fin-nov29-008",
+          "statement": "Em duas famílias com rendas de R$ 2 mil e R$ 10 mil, o ônus de um imposto é, respectivamente, R$ 200 e R$ 600. A primeira recebe transferência de R$ 300 financiada pela arrecadação e a segunda não recebe benefício. Entre essas duas famílias, a incidência líquida do conjunto é regressiva em relação às rendas iniciais."
+        },
+        {
+          "id": "cgu26-fin-nov29-154",
+          "statement": "No modelo competitivo, uma restrição que torne a oferta perfeitamente inelástica, mantendo demanda sensível ao preço, transfere integralmente aos consumidores o ônus econômico de um pequeno imposto unitário."
+        },
+        {
+          "id": "cgu26-fin-nov29-081r2",
+          "statement": "Um governo inicia o exercício com disponibilidades de 30 bilhões. No período, arrecada 100 bilhões de receitas primárias, realiza 92 bilhões de despesas primárias, paga 6 bilhões de juros, vende ativos financeiros por 18 bilhões, emite títulos por 40 bilhões e amortiza principal de 50 bilhões. Todos os fluxos são de caixa, do mesmo agregado, sem outros eventos ou juros recebidos. O aumento das disponibilidades demonstra superávit nominal de 10 bilhões."
+        },
+        {
+          "id": "cgu26-fin-nov29-068r2",
+          "statement": "Em dois exercícios, os saldos primários observados, com superávit positivo, foram de +12 e +8 bilhões. Os componentes cíclicos foram, respectivamente, +8 e −4 bilhões. No primeiro exercício houve receita não recorrente de 10 bilhões; no segundo, nenhuma. Admitindo que esses sejam os únicos ajustes necessários, o saldo ajustado melhorou em 18 bilhões, apesar da redução do saldo observado."
+        },
+        {
+          "id": "cgu26-fin-nov29-189r2",
+          "statement": "Dois mercados competitivos estão sujeitos a tributo unitário de 10. Os consumidores suportam 8 por unidade no mercado A e 2 no B. Inicialmente vendem-se 100 unidades em A e 200 em B. Em cenário alternativo, vendem-se 200 em A e 100 em B, mantendo-se a repartição do ônus por unidade em cada mercado. Como a arrecadação total não varia, a parcela agregada do imposto suportada pelos consumidores também permanece constante."
+        },
+        {
+          "id": "cgu26-fin-nov29-180",
+          "statement": "Em mercado competitivo com demanda inversa Pc=90−Q e oferta inversa Pp=10+3Q, um imposto unitário de 20 reduz o equilíbrio de 20 para 15 unidades. A diferença de preços antes e depois do imposto indica que os compradores suportam três quartos do ônus unitário."
+        },
+        {
+          "id": "cgu26-fin-nov29-159",
+          "statement": "No mesmo período e agregado, um déficit primário menor que o do exercício anterior, combinado com juros nominais líquidos positivos, resulta em déficit nominal se o saldo primário continuar deficitário."
+        },
+        {
+          "id": "cgu26-fin-nov29-044r2",
+          "statement": "Em mercado competitivo sem externalidades, a demanda inversa é Pc=90−2q e a oferta inversa é Pp=10+2q. O governo compara tributos unitários de 20 e 60. Os dois instrumentos geram a mesma arrecadação, mas a perda de excedente total associada ao segundo supera a do primeiro em 300 unidades monetárias."
+        },
+        {
+          "id": "cgu26-fin-nov29-194",
+          "statement": "Uma empresa pode reduzir uma unidade de emissão a custo marginal constante de 12, e outra a custo marginal constante de 20. Cada empresa emite inicialmente 10 unidades e pode eliminar até 10. Para reduzir a emissão total em 12 unidades, a imposição de redução uniforme de 6 unidades a cada empresa é mais barata que uma distribuição que concentre 10 unidades de redução na primeira empresa."
+        },
+        {
+          "id": "cgu26-fin-nov29-164",
+          "statement": "Em um agregado simplificado, passivos financeiros sobem de 700 para 750 e ativos dedutíveis de 180 para 200. Do aumento da dívida líquida, 8 decorrem de ajuste patrimonial positivo alheio ao resultado fiscal. Sem outros ajustes, a variação observada autoriza registrar necessidade nominal de financiamento de 30, com déficit positivo."
+        },
+        {
+          "id": "cgu26-fin-nov29-064",
+          "statement": "Um governo concede benefício de renda exclusivamente a famílias abaixo de um limite de renda, com o objetivo declarado de reduzir a desigualdade. A possível elevação do consumo das famílias não impede a classificação da finalidade predominante como distributiva."
+        },
+        {
+          "id": "cgu26-fin-nov29-057",
+          "statement": "Nos estabilizadores fiscais automáticos, a resposta das receitas ou despesas à atividade econômica decorre de regras preexistentes, sem exigir nova medida a cada fase do ciclo."
+        },
+        {
+          "id": "cgu26-fin-nov29-085",
+          "statement": "Situação hipotética: Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, cuja transmissão não permite excluir individualmente os moradores a custo viável e cuja recepção adicional não reduz o sinal recebido pelos demais.\n\nJulgue o item: As propriedades de bem público puro do sistema de alerta independem da decisão dos municípios de financiar sua instalação com receitas tributárias."
+        },
+        {
+          "id": "cgu26-fin-nov29-035",
+          "statement": "Um fundo cobre integralmente a diferença positiva entre necessidade padronizada de gasto e capacidade fiscal potencial. Em milhares de reais, A tem necessidade de 900 e capacidade de 650; B tem necessidade de 1.200 e capacidade de 1.000. Embora B tenha maior necessidade, A receberá 50 a mais."
+        },
+        {
+          "id": "cgu26-fin-nov29-117",
+          "statement": "Situação hipotética: Em dois anos consecutivos, um governo registra receitas primárias de 200 e 180 bilhões e despesas primárias de 190 e 195 bilhões, respectivamente. No segundo ano, uma regra preexistente de benefícios vinculados ao desemprego responde à recessão, elevando despesas em 8 bilhões. Uma medida aprovada durante a recessão aumenta investimentos em 4 bilhões. As demais despesas variam conforme outros fatores.\n\nJulgue o item: O saldo primário deteriorou-se em 25 bilhões entre os dois anos, considerando superávit positivo."
+        }
+      ]
+    },
+    {
+      "block": 5,
+      "items": [
+        {
+          "id": "cgu26-fin-nov29-055",
+          "statement": "Em um exercício hipotético, a dívida líquida passa de 800 para 870 bilhões. Um ajuste patrimonial de 25 bilhões aumenta o estoque sem integrar o resultado fiscal, e não há outros ajustes. A necessidade nominal de financiamento, pela ótica abaixo da linha e com déficit positivo, é de 70 bilhões."
+        },
+        {
+          "id": "cgu26-fin-nov29-001",
+          "statement": "Durante uma recessão, o governo antecipa a construção de escolas já previstas, justificando a medida pela necessidade de reduzir o desemprego. A finalidade estabilizadora da antecipação é compatível com a função alocativa da oferta de infraestrutura educacional."
+        },
+        {
+          "id": "cgu26-fin-nov29-074",
+          "statement": "Uma economia inicia o ano com dívida de 800 bilhões e PIB nominal de 1.000 bilhões. Os juros sobre o estoque inicial somam 64 bilhões e o PIB nominal cresce para 1.050 bilhões. Sem outros ajustes, um superávit primário de 24 bilhões mantém a razão dívida/PIB em 80%."
+        },
+        {
+          "id": "cgu26-fin-nov29-038",
+          "statement": "Municípios apresentam preferências distintas quanto à oferta de serviços culturais, mas compartilham uma infraestrutura de alto custo fixo. A existência de preferências heterogêneas é suficiente para concluir que a produção isolada por município minimiza o custo social."
+        },
+        {
+          "id": "cgu26-fin-nov29-131",
+          "statement": "Um programa federal paga R$ 2 para cada R$ 1 aplicado pelo município em saneamento, até o teto de R$ 6 milhões de repasse. Se o município elevar sua aplicação própria de R$ 2 milhões para R$ 4 milhões, os recursos totais do programa aumentarão em R$ 6 milhões."
+        },
+        {
+          "id": "cgu26-fin-nov29-138",
+          "statement": "Um tributo cobra 15% da renda e concede crédito não reembolsável de R$ 300. Para rendas de R$ 4 mil e R$ 8 mil, as taxas médias efetivas são iguais, pois a alíquota nominal é a mesma."
+        },
+        {
+          "id": "cgu26-fin-nov29-144",
+          "statement": "A existência de economias de escala na rede de distribuição elétrica permite concluir que a geração de energia no mesmo mercado também deve ser realizada por um único fornecedor."
+        },
+        {
+          "id": "cgu26-fin-nov29-109",
+          "statement": "Situação hipotética: Um demonstrativo anual de um agregado público, em bilhões de reais, apresenta receitas primárias de 420, despesas primárias de 450, juros nominais devidos de 65 e juros nominais recebidos de 15. A dívida líquida inicial é 700 e a final é 792. Um ajuste patrimonial positivo de 12 aumenta o estoque sem integrar o resultado fiscal. Não há outros ajustes. A necessidade de financiamento é expressa com déficit positivo.\n\nJulgue o item: A necessidade primária de financiamento apurada acima da linha corresponde a 30 bilhões."
+        },
+        {
+          "id": "cgu26-fin-nov29-069",
+          "statement": "Um agregado registra déficit nominal de 40 bilhões no exercício e utiliza parte de suas disponibilidades financeiras para cobrir necessidades de caixa. O déficit apurado permite concluir que houve emissão líquida de títulos no valor exato de 40 bilhões."
+        },
+        {
+          "id": "cgu26-fin-nov29-084",
+          "statement": "Situação hipotética: Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, cuja transmissão não permite excluir individualmente os moradores a custo viável e cuja recepção adicional não reduz o sinal recebido pelos demais.\n\nJulgue o item: Após os repasses, a diferença entre os hiatos fiscais residuais de B e A será de R$ 20 milhões, pois ambos os municípios recebem recursos pela mesma fórmula."
+        },
+        {
+          "id": "cgu26-fin-nov29-061",
+          "statement": "Em uma economia hipotética, a renda agregada das famílias cai de 500 para 460 bilhões, o imposto sobre essa renda corresponde a 25% e as transferências permanecem constantes. A perda de renda disponível após o imposto é de 40 bilhões."
+        },
+        {
+          "id": "cgu26-fin-nov29-175",
+          "statement": "Um tributo uniforme de R$ 120 representa 6% da renda de uma pessoa que ganha R$ 2 mil e 2% da renda de outra que ganha R$ 6 mil. A incidência em relação à renda é regressiva nesse recorte."
+        },
+        {
+          "id": "cgu26-fin-nov29-112",
+          "statement": "Situação hipotética: Um demonstrativo anual de um agregado público, em bilhões de reais, apresenta receitas primárias de 420, despesas primárias de 450, juros nominais devidos de 65 e juros nominais recebidos de 15. A dívida líquida inicial é 700 e a final é 792. Um ajuste patrimonial positivo de 12 aumenta o estoque sem integrar o resultado fiscal. Não há outros ajustes. A necessidade de financiamento é expressa com déficit positivo.\n\nJulgue o item: Se o ajuste patrimonial positivo fosse duplicado, mantendo os fluxos e os demais fatores constantes, o resultado nominal apurado abaixo da linha passaria a indicar déficit de 92 bilhões."
+        },
+        {
+          "id": "cgu26-fin-nov29-018",
+          "statement": "Um município estuda instalar um alerta coletivo não rival e não excludível. O custo de instalação é de R$ 90 mil e os benefícios monetários totais estimados para três grupos distintos, sem dupla contagem, são R$ 35 mil, R$ 40 mil e R$ 25 mil. Considerando apenas esses valores, o benefício social líquido é de R$ 10 mil."
+        },
+        {
+          "id": "cgu26-fin-nov29-095",
+          "statement": "Situação hipotética: Em um mercado competitivo de determinado bem, antes de um imposto unitário, são comercializadas 200 unidades ao preço de R$ 40. Após a introdução do imposto de R$ 10, a quantidade cai para 160, o consumidor passa a pagar R$ 47 e o vendedor recebe R$ 37 por unidade. As curvas de oferta e demanda são lineares na faixa considerada e não há externalidades.\n\nJulgue o item: Dos R$ 10 de tributo por unidade efetivamente vendida, os produtores suportam R$ 7 e os consumidores, R$ 3, independentemente do responsável pelo recolhimento legal."
+        },
+        {
+          "id": "cgu26-fin-nov29-152r2",
+          "statement": "Um município compara uma transferência fixa de 8 milhões, vinculada ao saneamento, com outra que paga dois reais por real de gasto municipal no setor, até o teto de 8 milhões. Se elevar seu gasto próprio de 3 para 5 milhões, o incremento de recursos do programa será de 4 milhões nos dois regimes."
+        },
+        {
+          "id": "cgu26-fin-nov29-099r2",
+          "statement": "Um município compara dois projetos mutuamente exclusivos de proteção contra enchentes, ambos não rivais e de exclusão inviável. O projeto A custa 60 e tem benefício social estimado de 75; B custa 90 e tem benefício de 120. As contribuições voluntárias previstas são 55 e 70, respectivamente. Considerando apenas esses benefícios e custos, A é economicamente preferível a B por apresentar menor insuficiência de financiamento voluntário."
+        },
+        {
+          "id": "cgu26-fin-nov29-158",
+          "statement": "Uma vacinação beneficia diretamente quem recebe a dose e reduz o risco de transmissão a terceiros. O benefício direto do próprio vacinado constitui, por essa razão, externalidade positiva."
+        },
+        {
+          "id": "cgu26-fin-nov29-004",
+          "statement": "Em um mercado competitivo, o preço anterior ao tributo era R$ 80. Depois da introdução de um tributo unitário de R$ 15, compradores pagam R$ 86 e vendedores recebem R$ 71 líquidos. Os compradores suportam 60% do ônus econômico unitário."
+        },
+        {
+          "id": "cgu26-fin-nov29-169r2",
+          "statement": "Uma economia inicia o primeiro exercício com dívida de 500 bilhões e PIB nominal de 1.000 bilhões. Nesse exercício, registra juros de 40 bilhões, superávit primário de 20 bilhões, ajuste patrimonial positivo de 20 bilhões e PIB final de 1.050 bilhões. No segundo exercício, os juros equivalem a 10% da dívida inicial do período, o PIB cresce 10% e o ajuste patrimonial é de −5 bilhões. Um superávit primário de 11,5 bilhões no segundo exercício restaura a razão dívida/PIB do início do primeiro exercício."
+        }
+      ]
+    },
+    {
+      "block": 6,
+      "items": [
+        {
+          "id": "cgu26-fin-nov29-108r2",
+          "statement": "Uma comunidade precisa financiar um sinal de alerta coletivo, não rival e de exclusão inviável, e conter a retirada de água de um aquífero de acesso aberto. É instituída uma cobrança fixa dos moradores que cobre a manutenção de ambos os sistemas, sem controlar o volume de água retirado. Essa cobrança elimina, por si, o incentivo à extração excessiva de água."
+        },
+        {
+          "id": "cgu26-fin-nov29-160",
+          "statement": "Um fundo cobre 75% do hiato positivo entre necessidade de gasto e arrecadação efetiva. Um município com necessidade de 100 e arrecadação de 60 eleva sua arrecadação para 80. Os recursos totais disponíveis crescem 20 unidades."
+        },
+        {
+          "id": "cgu26-fin-nov29-078r2",
+          "statement": "Dois governos têm dívida de 500 bilhões cada. A possui 200 bilhões indexados à taxa de curto prazo e refinancia 100 bilhões de títulos prefixados no início do ano; B possui 100 bilhões indexados e refinancia 250 bilhões de prefixados. Uma alta de dois pontos percentuais incide durante todo o ano sobre os estoques indexados e os valores refinanciados, sem outras alterações. Embora B tenha menor parcela indexada, seu aumento anual dos encargos é superior ao de A."
+        },
+        {
+          "id": "cgu26-fin-nov29-136",
+          "statement": "Em uma aproximação marginal de mercado competitivo, a elasticidade da oferta é 2 e o valor absoluto da elasticidade da demanda é 0,5. A parcela do tributo suportada pelos consumidores é de 20%."
+        },
+        {
+          "id": "cgu26-fin-nov29-139",
+          "statement": "Uma política concede restituição de R$ 100 sobre um tributo de R$ 250 a uma família de renda de R$ 2 mil. O ônus líquido equivale a 7,5% da renda inicial."
+        },
+        {
+          "id": "cgu26-fin-nov29-080",
+          "statement": "Uma apuração acima da linha indica déficit primário de 30 bilhões. A apuração abaixo da linha para o mesmo período e universo indica necessidade primária de financiamento de 34 bilhões, com déficit positivo. A diferença de 4 bilhões pode constituir discrepância estatística, sem demonstrar isoladamente omissão de despesa."
+        },
+        {
+          "id": "cgu26-fin-nov29-111",
+          "statement": "Situação hipotética: Um demonstrativo anual de um agregado público, em bilhões de reais, apresenta receitas primárias de 420, despesas primárias de 450, juros nominais devidos de 65 e juros nominais recebidos de 15. A dívida líquida inicial é 700 e a final é 792. Um ajuste patrimonial positivo de 12 aumenta o estoque sem integrar o resultado fiscal. Não há outros ajustes. A necessidade de financiamento é expressa com déficit positivo.\n\nJulgue o item: A necessidade nominal calculada a partir dos fluxos coincide com a obtida pela variação ajustada da dívida líquida."
+        },
+        {
+          "id": "cgu26-fin-nov29-150",
+          "statement": "Um sistema de alerta por rádio é substituído por mensagens individuais cujo recebimento depende de cadastro pago. Se a capacidade de envio continuar suficiente para atender novos usuários sem prejuízo aos anteriores, a mudança aproxima o serviço de um bem de clube."
+        },
+        {
+          "id": "cgu26-fin-nov29-110",
+          "statement": "Situação hipotética: Um demonstrativo anual de um agregado público, em bilhões de reais, apresenta receitas primárias de 420, despesas primárias de 450, juros nominais devidos de 65 e juros nominais recebidos de 15. A dívida líquida inicial é 700 e a final é 792. Um ajuste patrimonial positivo de 12 aumenta o estoque sem integrar o resultado fiscal. Não há outros ajustes. A necessidade de financiamento é expressa com déficit positivo.\n\nJulgue o item: Os juros nominais líquidos representam 80 bilhões, pois os valores devidos e recebidos integram o cálculo do resultado nominal."
+        },
+        {
+          "id": "cgu26-fin-nov29-076",
+          "statement": "Um agregado inicia o período com dívida de 400 bilhões, dos quais 100 bilhões correspondem a passivos em moeda estrangeira. Uma depreciação cambial de 20% eleva em 20 bilhões o valor desses passivos em moeda nacional. Com superávit primário de 10 bilhões e juros de 15 bilhões, a dívida final será de 425 bilhões, sem outros eventos."
+        },
+        {
+          "id": "cgu26-fin-nov29-173",
+          "statement": "Um imposto específico aumenta de R$ 5 para R$ 8 por unidade e a quantidade comercializada cai de 1.000 para 700 unidades. Apesar da redução da base física, a arrecadação cresce R$ 600."
+        },
+        {
+          "id": "cgu26-fin-nov29-082",
+          "statement": "Um demonstrativo hipotético registra receitas primárias de 300, despesas primárias de 290, juros nominais pagos de 24 e juros nominais recebidos de 9, todos no mesmo critério de apuração. O saldo nominal é deficitário em 5 unidades monetárias."
+        },
+        {
+          "id": "cgu26-fin-nov29-086",
+          "statement": "Situação hipotética: Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, cuja transmissão não permite excluir individualmente os moradores a custo viável e cuja recepção adicional não reduz o sinal recebido pelos demais.\n\nJulgue o item: A origem federal dos repasses permite classificar o fluxo financeiro como vertical, enquanto a diferença de capacidade fiscal entre A e B representa uma dimensão horizontal do problema."
+        },
+        {
+          "id": "cgu26-fin-nov29-022",
+          "statement": "A demanda privada inversa de um serviço é P = 80 − Q, seu custo marginal privado é 20 e seu benefício marginal externo é constante e igual a 10. Sob concorrência e sem outras distorções, um subsídio unitário de 10 elevaria a quantidade de equilíbrio de 60 para 70."
+        },
+        {
+          "id": "cgu26-fin-nov29-049",
+          "statement": "A renda de A é R$ 4 mil e a de B, R$ 12 mil. Um tributo de 10% sobre o consumo incide sobre gastos de R$ 3 mil e R$ 6 mil, respectivamente. Outro tributo onera A em R$ 80 e B em R$ 720. Considerados conjuntamente, os dois tributos apresentam incidência regressiva."
+        },
+        {
+          "id": "cgu26-fin-nov29-056",
+          "statement": "Em um agregado hipotético, a dívida bruta considerada no cálculo passa de 500 para 540 e os ativos financeiros dedutíveis passam de 100 para 155. Mantidas as demais parcelas, a dívida líquida cai 15 unidades monetárias, embora a bruta cresça."
+        },
+        {
+          "id": "cgu26-fin-nov29-168",
+          "statement": "O aumento do valor absoluto do imposto pago por contribuintes de renda maior basta para demonstrar a progressividade da tributação em relação à renda."
+        },
+        {
+          "id": "cgu26-fin-nov29-200",
+          "statement": "Um governo deve amortizar 100 bilhões em títulos no próximo mês e possui disponibilidades de 70 bilhões. No mês, prevê superávit primário de 20 bilhões e juros de 10 bilhões, todos com efeito imediato no caixa. Sem outros fluxos ou reservas, precisa obter 10 bilhões adicionais para realizar todos os pagamentos."
+        },
+        {
+          "id": "cgu26-fin-nov29-017",
+          "statement": "A transmissão de um sinal de emergência tem capacidade para alcançar ouvintes adicionais sem aumento do custo de operação. A existência de despesas de instalação e manutenção é compatível com custo marginal nulo de recepção."
+        },
+        {
+          "id": "cgu26-fin-nov29-177r2",
+          "statement": "Uma concessionária possui custo total C(q)=1.000+2q. Uma tarifa uniforme de 5 por unidade resulta em 350 unidades vendidas. Uma alternativa cobra 2 por unidade mais 12 por usuário, retém 80 usuários e vende 500 unidades. Nos dois cenários, os dados de demanda já incorporam a resposta dos usuários às tarifas. A tarifa uniforme gera excedente financeiro de 50, enquanto a alternativa em duas partes apresenta insuficiência de receita de 40."
+        }
+      ]
+    },
+    {
+      "block": 7,
+      "items": [
+        {
+          "id": "cgu26-fin-nov29-060",
+          "statement": "Durante uma queda da atividade, o Executivo propõe um programa temporário de investimentos não previsto nas regras anteriores. Embora os pagamentos do programa sejam processados automaticamente após sua aprovação, a decisão de instituí-lo caracteriza um estabilizador automático."
+        },
+        {
+          "id": "cgu26-fin-nov29-114",
+          "statement": "Situação hipotética: Uma economia registra dívida de 900 bilhões e PIB nominal de 1.500 bilhões ao início do exercício. Ao longo do ano, os juros nominais sobre o estoque inicial somam 72 bilhões, o superávit primário é 18 bilhões e ajustes de avaliação aumentam a dívida em 6 bilhões. O PIB nominal ao final é 1.620 bilhões. Admita que esses sejam todos os fatores de variação do estoque.\n\nJulgue o item: Apesar do crescimento nominal da dívida, a razão dívida/PIB cai em mais de um ponto percentual."
+        },
+        {
+          "id": "cgu26-fin-nov29-067",
+          "statement": "A dívida pública federal e a dívida bruta do governo geral são denominações intercambiáveis para o estoque de obrigações financeiras administrado pelo Tesouro Nacional."
+        },
+        {
+          "id": "cgu26-fin-nov29-032",
+          "statement": "Uma unidade produtiva gera dano ambiental total D(q) = q² e opera inicialmente com 20 unidades. Se a quantidade socialmente eficiente for 10, um tributo pigouviano unitário de 20 é compatível com o dano marginal na quantidade eficiente."
+        },
+        {
+          "id": "cgu26-fin-nov29-102",
+          "statement": "Situação hipotética: Um município oferece gratuitamente acesso a uma plataforma de dados meteorológicos cuja capacidade permite novos acessos sem perda de qualidade. O mesmo município administra uma piscina pública com entrada controlada e capacidade física de 80 usuários simultâneos. Por fim, existe na região um estoque de peixes de acesso aberto, cuja exploração por um pescador reduz a quantidade disponível aos demais.\n\nJulgue o item: O controle de entrada na piscina comprova que ela é um bem privado em sentido jurídico, ainda que pertença ao município e integre seu patrimônio."
+        },
+        {
+          "id": "cgu26-fin-nov29-047",
+          "statement": "Uma atividade em mercado competitivo gera dano externo não incorporado ao preço. A redução da quantidade após um tributo corretivo melhora o bem-estar social se o dano evitado superar a perda dos ganhos privados das transações suprimidas, calculados antes do tributo e sem outras distorções."
+        },
+        {
+          "id": "cgu26-fin-nov29-155",
+          "statement": "Dois investimentos de risco e retorno bruto equivalentes recebem tratamentos tributários distintos, alterando seus retornos líquidos relativos. A arrecadação total constante é compatível com a existência de incentivo tributário à escolha de um investimento em detrimento do outro."
+        },
+        {
+          "id": "cgu26-fin-nov29-010",
+          "statement": "A dívida de um agregado público cresce de R$ 600 bilhões para R$ 648 bilhões, enquanto seu PIB nominal aumenta de R$ 1 trilhão para R$ 1,2 trilhão. A elevação do estoque implica aumento da razão dívida/PIB em 4,8 pontos percentuais."
+        },
+        {
+          "id": "cgu26-fin-nov29-135",
+          "statement": "A demanda por combustível pode responder pouco ao preço no curto prazo e mais no longo prazo, quando consumidores conseguem substituir veículos. Mantida a elasticidade da oferta, a incidência econômica de um tributo pode mudar entre os horizontes."
+        },
+        {
+          "id": "cgu26-fin-nov29-006",
+          "statement": "Dois municípios têm responsabilidades semelhantes, mas capacidades distintas de arrecadação. A União transfere recursos ao município de menor capacidade para aproximar sua oferta de serviços da do outro. A origem federal dos recursos torna vertical o desequilíbrio que se pretende corrigir."
+        },
+        {
+          "id": "cgu26-fin-nov29-025",
+          "statement": "Um programa fixa teto agregado de emissões e permite negociação de licenças entre empresas. Mantido o teto e assegurada a fiscalização, a demanda por direitos de emissão integra a formação do preço das licenças."
+        },
+        {
+          "id": "cgu26-fin-nov29-087",
+          "statement": "Situação hipotética: Um governo avalia o impacto distributivo de um programa financiado por tributos. As famílias A, B e C recebem rendas mensais de R$ 2.500, R$ 5.000 e R$ 10.000. Suas despesas com produtos tributados, medidas antes do imposto, são de R$ 2.000, R$ 3.000 e R$ 4.000, respectivamente. O tributo corresponde a 10% dessas despesas e é integralmente suportado pelos consumidores. Um benefício mensal de R$ 250 é destinado exclusivamente à família A.\n\nJulgue o item: Antes de considerar o benefício, a família C suporta a maior carga tributária proporcional à renda, por apresentar a maior despesa tributável em valores monetários."
+        },
+        {
+          "id": "cgu26-fin-nov29-151",
+          "statement": "Dois estados têm capacidade fiscal por habitante idêntica, mas um possui maior custo de prestação de serviços devido à dispersão territorial. Um fundo baseado exclusivamente na capacidade fiscal por habitante pode deixar de corrigir essa diferença de necessidade."
+        },
+        {
+          "id": "cgu26-fin-nov29-070",
+          "statement": "Uma tabela informa necessidade primária de financiamento de −8 bilhões e necessidade nominal de financiamento de +17 bilhões, ambas com déficit positivo e igual abrangência. Os juros nominais líquidos correspondem a 9 bilhões."
+        },
+        {
+          "id": "cgu26-fin-nov29-048",
+          "statement": "Um imposto hipotético isenta os primeiros R$ 2 mil de renda e aplica 20% sobre o excedente. Um contribuinte com renda de R$ 5 mil apresenta alíquota marginal de 20% e alíquota média efetiva de 12%, sem outras deduções."
+        },
+        {
+          "id": "cgu26-fin-nov29-007",
+          "statement": "Uma família com renda mensal de R$ 4 mil suporta R$ 320 de imposto sobre consumo; outra, com renda de R$ 16 mil, suporta R$ 960. Embora a segunda pague mais em reais, a incidência observada é regressiva em relação à renda."
+        },
+        {
+          "id": "cgu26-fin-nov29-120",
+          "statement": "Situação hipotética: Em dois anos consecutivos, um governo registra receitas primárias de 200 e 180 bilhões e despesas primárias de 190 e 195 bilhões, respectivamente. No segundo ano, uma regra preexistente de benefícios vinculados ao desemprego responde à recessão, elevando despesas em 8 bilhões. Uma medida aprovada durante a recessão aumenta investimentos em 4 bilhões. As demais despesas variam conforme outros fatores.\n\nJulgue o item: A deterioração de 25 bilhões do saldo primário permite atribuir integralmente esse valor à decisão discricionária de elevar investimentos."
+        },
+        {
+          "id": "cgu26-fin-nov29-058",
+          "statement": "Uma política fiscal contracíclica caracteriza-se por reforçar a expansão da demanda durante períodos de crescimento acelerado e contrair a demanda durante recessões."
+        },
+        {
+          "id": "cgu26-fin-nov29-165r2",
+          "statement": "A não exclusão de um recurso de acesso aberto é compatível com rivalidade no consumo quando sua utilização por um agente reduz a quantidade disponível aos demais."
+        },
+        {
+          "id": "cgu26-fin-nov29-029",
+          "statement": "A exclusividade concedida por lei a um prestador comprova a existência de monopólio natural, ainda que a produção por duas empresas independentes custe menos que a produção concentrada."
+        }
+      ]
+    },
+    {
+      "block": 8,
+      "items": [
+        {
+          "id": "cgu26-fin-nov29-143",
+          "statement": "Um contrato regulatório que reembolsa custos comprovados acrescidos de remuneração pode reduzir o incentivo à economia de custos, em comparação com um regime que permita ao prestador reter ganhos de eficiência."
+        },
+        {
+          "id": "cgu26-fin-nov29-041",
+          "statement": "Em mercado competitivo, a demanda por determinado produto é menos elástica que a oferta. Mantidas as hipóteses usuais de incidência marginal de um tributo unitário, a parcela suportada pelos vendedores tende a superar a dos compradores."
+        },
+        {
+          "id": "cgu26-fin-nov29-121",
+          "statement": "Uma reorganização administrativa reduz o tempo de espera de alguns usuários sem alterar o atendimento dos demais nem elevar custos ou prejudicar terceiros. Sob essas hipóteses, a situação anterior admite melhoria de Pareto."
+        },
+        {
+          "id": "cgu26-fin-nov29-036",
+          "statement": "Um fundo transfere a cada município a diferença entre necessidade padronizada e arrecadação própria efetiva, enquanto essa diferença for positiva. Mantida a necessidade padronizada, um aumento de R$ 1 na arrecadação própria aumenta em R$ 1 os recursos totais disponíveis após a transferência."
+        },
+        {
+          "id": "cgu26-fin-nov29-009",
+          "statement": "Em determinado período, um agregado público registra receitas primárias de R$ 240 milhões, despesas primárias de R$ 225 milhões e juros nominais líquidos de R$ 28 milhões. Na convenção de necessidade de financiamento positiva para déficit, a necessidade nominal de financiamento é de R$ 13 milhões positivos."
+        },
+        {
+          "id": "cgu26-fin-nov29-162",
+          "statement": "Um imposto isenta renda até 2 mil, cobra 10% sobre a parcela de 2 mil a 5 mil e 20% sobre o excedente. Um crédito não reembolsável de 100 é deduzido do imposto apurado. Para renda de 8 mil, a taxa média efetiva é de 10%."
+        },
+        {
+          "id": "cgu26-fin-nov29-182r2",
+          "statement": "Duas técnicas de controle de emissões reduzem o dano ambiental total de 150 para 90 e 60, respectivamente. A primeira custa 20 e a segunda, 65, sem alterar produção ou outros benefícios. Em comparação com a ausência de controle, a segunda técnica gera maior ganho líquido de bem-estar por evitar mais dano."
+        },
+        {
+          "id": "cgu26-fin-nov29-124r2",
+          "statement": "Em um agregado hipotético, o déficit primário é 20 e os juros nominais líquidos são 22. A dívida líquida sobe de 500 para 550. Um ajuste de avaliação positivo de 8 e outro negativo de 3 são identificados. Admitindo fluxos completos, mesmo período e agregado, e que a única diferença restante seja um ajuste patrimonial ainda não identificado, a reconciliação exige um ajuste adicional positivo de 3."
+        },
+        {
+          "id": "cgu26-fin-nov29-103r2",
+          "statement": "Em mercado competitivo, as curvas inversas são Pc=100−2q e Pp=20+q, sendo Pc o preço ao consumidor e Pp o preço líquido do produtor. Comparam-se um imposto específico de 20 por unidade e um ad valorem de 50% sobre Pp. Os regimes geram a mesma arrecadação inicialmente, mas, se a demanda passar a Pc=121−2q, o ad valorem arrecadará mais que o específico."
+        },
+        {
+          "id": "cgu26-fin-nov29-153",
+          "statement": "Após a introdução de um imposto unitário de R$ 6 em mercado competitivo, o preço pago pelo consumidor aumenta de R$ 24 para R$ 28. O preço líquido recebido pelo vendedor passa a R$ 22."
+        },
+        {
+          "id": "cgu26-fin-nov29-105",
+          "statement": "A equidade vertical admite tratamento tributário diferenciado de pessoas com capacidades econômicas distintas, conforme o critério de justiça adotado."
+        },
+        {
+          "id": "cgu26-fin-nov29-094r2",
+          "statement": "Uma concessionária atende dois grupos de 40 usuários cada. No primeiro, cada usuário consome duas unidades mensais e tem renda de R$ 500; no segundo, consome oito unidades e tem renda de R$ 2.000. O custo total mensal é C(q)=1.200+2q. Mantidos consumo e acesso, comparam-se tarifa uniforme de R$ 5 por unidade e tarifa de R$ 15 fixos mais R$ 2 por unidade. Como ambas recuperam integralmente o custo, a segunda preserva a igualdade do ônus tarifário em proporção à renda entre os grupos."
+        },
+        {
+          "id": "cgu26-fin-nov29-163",
+          "statement": "O benefício marginal privado de uma atividade é 120−2Q e seu custo marginal privado é 20+Q. Cada unidade produz dano externo marginal constante de 10. A quantidade eficiente é 30 e a quantidade competitiva sem intervenção é 40."
+        },
+        {
+          "id": "cgu26-fin-nov29-072",
+          "statement": "Um governo registra saldo primário anual de 15 bilhões, incluindo receita primária extraordinária e não recorrente de 22 bilhões. Em uma análise simplificada que exclua somente essa receita, o saldo ajustado é superavitário em 7 bilhões."
+        },
+        {
+          "id": "cgu26-fin-nov29-043",
+          "statement": "As curvas de demanda e oferta inversas de um mercado são Pc=100−Q e Pp=20+Q. Com tributo unitário de 20, o novo equilíbrio competitivo terá quantidade 30, preço ao consumidor 70 e preço líquido ao produtor 50."
+        },
+        {
+          "id": "cgu26-fin-nov29-141",
+          "statement": "Em mercado competitivo sem outras distorções, uma atividade apresenta efeito externo marginal líquido de 30−Q, benefício privado marginal de 90−Q e custo marginal privado de 40. A quantidade eficiente é 40. Sob essas hipóteses, o regulador pode implementar esse resultado mediante subsídio positivo de 10 por unidade."
+        },
+        {
+          "id": "cgu26-fin-nov29-107",
+          "statement": "A descentralização fiscal pode favorecer a adaptação da oferta de serviços às preferências locais, especialmente quando essas preferências diferem entre jurisdições."
+        },
+        {
+          "id": "cgu26-fin-nov29-183",
+          "statement": "Uma rede tem custo total C(q)=400+2q e demanda inversa P=12−0,1q. Ao cobrar preço igual ao custo marginal, atende 100 unidades e obtém receita de 200, insuficiente para cobrir seu custo total de 600."
+        },
+        {
+          "id": "cgu26-fin-nov29-142r2",
+          "statement": "Uma oficina obteria ganho de 80 ao emitir ruído, enquanto o vizinho sofreria dano de 120. O direito inicial de emitir pertence à oficina, os custos de negociação são nulos e as partes conhecem esses valores. Um pagamento de 100 do vizinho à oficina para impedir a emissão beneficia ambas as partes."
+        },
+        {
+          "id": "cgu26-fin-nov29-045",
+          "statement": "Em mercado competitivo sem externalidades, com curvas lineares, um tributo unitário de R$ 12 reduz a quantidade de 100 para 80 unidades. A arrecadação de R$ 960 e a perda de excedente de R$ 120 representam medidas econômicas distintas."
+        }
+      ]
+    },
+    {
+      "block": 9,
+      "items": [
+        {
+          "id": "cgu26-fin-nov29-148",
+          "statement": "Uma tributação é proporcional à renda quando sua taxa média efetiva diminui à medida que aumenta a renda dos contribuintes."
+        },
+        {
+          "id": "cgu26-fin-nov29-037",
+          "statement": "A vacinação financiada por um município reduz o contágio também em municípios vizinhos. Se o gestor local considerar apenas benefícios dos próprios residentes, poderá investir menos do que seria desejável do ponto de vista regional."
+        },
+        {
+          "id": "cgu26-fin-nov29-170",
+          "statement": "Um município verifica que os moradores valorizam um sistema de sirenes de emergência, audível na área protegida mesmo por quem não contribui, mas poucos aceitam contribuir voluntariamente para sua instalação. A baixa contribuição observada permite concluir que os benefícios sociais esperados são inferiores ao custo do sistema."
+        },
+        {
+          "id": "cgu26-fin-nov29-097",
+          "statement": "Situação hipotética: Em um mercado competitivo de determinado bem, antes de um imposto unitário, são comercializadas 200 unidades ao preço de R$ 40. Após a introdução do imposto de R$ 10, a quantidade cai para 160, o consumidor passa a pagar R$ 47 e o vendedor recebe R$ 37 por unidade. As curvas de oferta e demanda são lineares na faixa considerada e não há externalidades.\n\nJulgue o item: Sob as hipóteses indicadas, a perda de excedente econômico associada às transações que deixam de ocorrer corresponde a R$ 400."
+        },
+        {
+          "id": "cgu26-fin-nov29-003",
+          "statement": "Uma auditoria constatou que a prestação privada de um serviço sofre com assimetria de informação. A constatação, por si, permite concluir que a substituição dos fornecedores privados por um prestador estatal produzirá ganho líquido de bem-estar."
+        },
+        {
+          "id": "cgu26-fin-nov29-179",
+          "statement": "Um fundo destina 40% de seus R$ 100 milhões em parcelas iguais a dois municípios e distribui os 60% restantes proporcionalmente a seus hiatos fiscais de 20 e 40 milhões. O município de maior hiato receberá R$ 60 milhões."
+        },
+        {
+          "id": "cgu26-fin-nov29-116",
+          "statement": "Situação hipotética: Uma economia registra dívida de 900 bilhões e PIB nominal de 1.500 bilhões ao início do exercício. Ao longo do ano, os juros nominais sobre o estoque inicial somam 72 bilhões, o superávit primário é 18 bilhões e ajustes de avaliação aumentam a dívida em 6 bilhões. O PIB nominal ao final é 1.620 bilhões. Admita que esses sejam todos os fatores de variação do estoque.\n\nJulgue o item: A redução da razão dívida/PIB em um exercício demonstra que o governo dispõe de capacidade de refinanciamento suficiente para todos os vencimentos futuros."
+        },
+        {
+          "id": "cgu26-fin-nov29-093",
+          "statement": "Situação hipotética: Uma concessionária distribui água em uma região com demanda mensal de 600 unidades. Cada rede independente tem custo total C(q)=1.800+3q, com custos em reais. O regulador considera uma tarifa uniforme e, alternativamente, uma cobrança em duas partes, composta por parcela fixa por usuário e preço por unidade consumida. Há 100 usuários, todos permanecendo atendidos nas alternativas examinadas.\n\nJulgue o item: Uma cobrança fixa de R$ 18 por usuário, combinada com tarifa de R$ 3 por unidade consumida, recuperaria o custo total sem elevar o preço marginal de consumo acima do custo marginal."
+        },
+        {
+          "id": "cgu26-fin-nov29-054",
+          "statement": "O saldo primário de um exercício constitui medida de fluxo, enquanto o estoque da dívida apurado ao encerramento do exercício corresponde a uma posição em determinada data."
+        },
+        {
+          "id": "cgu26-fin-nov29-186",
+          "statement": "Uma cidade consegue identificar os moradores protegidos por uma barreira contra inundações, mas não consegue retirar a proteção das casas de quem deixa de contribuir. A identificação dos beneficiários torna a proteção economicamente excludível."
+        },
+        {
+          "id": "cgu26-fin-nov29-145",
+          "statement": "A possibilidade de restringir o acesso é compatível com a ausência de rivalidade no consumo de um bem de clube enquanto sua capacidade não estiver congestionada."
+        },
+        {
+          "id": "cgu26-fin-nov29-002",
+          "statement": "Uma distribuição de recursos é eficiente no sentido de Pareto quando inexiste mudança viável que melhore a situação de alguém sem piorar a de outra pessoa. A concentração de renda é compatível com essa condição."
+        },
+        {
+          "id": "cgu26-fin-nov29-088",
+          "statement": "Situação hipotética: Um governo avalia o impacto distributivo de um programa financiado por tributos. As famílias A, B e C recebem rendas mensais de R$ 2.500, R$ 5.000 e R$ 10.000. Suas despesas com produtos tributados, medidas antes do imposto, são de R$ 2.000, R$ 3.000 e R$ 4.000, respectivamente. O tributo corresponde a 10% dessas despesas e é integralmente suportado pelos consumidores. Um benefício mensal de R$ 250 é destinado exclusivamente à família A.\n\nJulgue o item: Considerados conjuntamente imposto e benefício, os recursos da família A após imposto e benefício aumentam R$ 50, e os ônus líquidos das famílias B e C correspondem a 6% e 4% de suas rendas iniciais."
+        },
+        {
+          "id": "cgu26-fin-nov29-027",
+          "statement": "Uma rede tem custo total C(q) = 900 + 4q e fornece 300 unidades mensais. Uma tarifa uniforme igual ao custo marginal, sem receita fixa adicional, gera receita inferior ao custo total em 300 unidades monetárias."
+        },
+        {
+          "id": "cgu26-fin-nov29-023",
+          "statement": "Uma fábrica e milhares de moradores afetados por sua poluição possuem direitos de propriedade claramente definidos, mas a identificação dos prejudicados e a negociação conjunta apresentam custos elevados. A definição dos direitos é suficiente para assegurar a solução eficiente por negociação privada."
+        },
+        {
+          "id": "cgu26-fin-nov29-191",
+          "statement": "Duas estatísticas registram resultados primários para o mesmo período, uma expressa em moeda corrente e outra em porcentagem do PIB. A diferença entre os números comprova divergência de metodologia fiscal."
+        },
+        {
+          "id": "cgu26-fin-nov29-013",
+          "statement": "Uma prefeitura disponibiliza gratuitamente refeições em um restaurante com capacidade limitada e controla a entrada dos usuários. A ausência de cobrança caracteriza as refeições como bens públicos puros."
+        },
+        {
+          "id": "cgu26-fin-nov29-019",
+          "statement": "Uma empresa desenvolve um processo produtivo cujo conhecimento outras empresas aproveitam gratuitamente, sem remuneração à desenvolvedora. O benefício recebido por terceiros constitui externalidade positiva de produção."
+        },
+        {
+          "id": "cgu26-fin-nov29-140",
+          "statement": "Dois contribuintes de renda idêntica possuem despesas essenciais distintas em razão de necessidades de saúde. A renda igual é suficiente para demonstrar que qualquer diferença de tratamento tributário viola a equidade horizontal, independentemente do critério de capacidade adotado."
+        },
+        {
+          "id": "cgu26-fin-nov29-195r2",
+          "statement": "Em mercado competitivo, o benefício marginal privado é 100−2q, o custo marginal privado é 10+q e o dano marginal externo é q. Um tributo unitário de 30 leva a produção a 20 unidades e gera perda de bem-estar de 12,5 unidades monetárias em relação ao ótimo social."
+        }
+      ]
+    },
+    {
+      "block": 10,
+      "items": [
+        {
+          "id": "cgu26-fin-nov29-046",
+          "statement": "Uma lei transfere a obrigação de recolher imposto unitário do vendedor para o comprador, preservando valor por unidade, condições concorrenciais e ausência de custos de conformidade adicionais. Essa alteração, por si só, muda a divisão do ônus econômico."
+        },
+        {
+          "id": "cgu26-fin-nov29-171",
+          "statement": "Uma comunidade estabelece limites de retirada de água de um aquífero e fiscaliza o cumprimento das regras. A cobrança individual de todos os beneficiários não é condição necessária para que essas medidas reduzam a sobreexploração."
+        },
+        {
+          "id": "cgu26-fin-nov29-147",
+          "statement": "Diferenças de capacidade arrecadatória e de necessidades de despesa entre entes do mesmo nível de governo são fontes de desequilíbrio fiscal horizontal."
+        },
+        {
+          "id": "cgu26-fin-nov29-021",
+          "statement": "Em mercado competitivo, a demanda inversa é P = 100 − Q, o custo marginal privado é 20 e o dano marginal externo é 0,5Q. Na ausência de outras falhas, um tributo corretivo unitário de 40 induziria a quantidade socialmente eficiente."
+        },
+        {
+          "id": "cgu26-fin-nov29-083",
+          "statement": "Situação hipotética: Dois municípios vizinhos, A e B, compartilham uma bacia hidrográfica. A possui capacidade fiscal anual de R$ 90 milhões e necessidade padronizada de gasto de R$ 120 milhões; B possui capacidade de R$ 45 milhões e necessidade de R$ 95 milhões. Um fundo federal cobre metade da diferença positiva entre necessidade e capacidade. Os municípios estudam instalar um sistema coletivo de alerta de enchentes, cuja transmissão não permite excluir individualmente os moradores a custo viável e cuja recepção adicional não reduz o sinal recebido pelos demais.\n\nJulgue o item: O fundo federal transferirá R$ 10 milhões a mais a B que a A, apesar de B apresentar menor necessidade padronizada de gasto."
+        },
+        {
+          "id": "cgu26-fin-nov29-101",
+          "statement": "Situação hipotética: Um município oferece gratuitamente acesso a uma plataforma de dados meteorológicos cuja capacidade permite novos acessos sem perda de qualidade. O mesmo município administra uma piscina pública com entrada controlada e capacidade física de 80 usuários simultâneos. Por fim, existe na região um estoque de peixes de acesso aberto, cuja exploração por um pescador reduz a quantidade disponível aos demais.\n\nJulgue o item: O estoque de peixes está sujeito à tragédia dos comuns quando cada pescador considera seu benefício privado sem internalizar integralmente a redução do recurso disponível aos demais."
+        },
+        {
+          "id": "cgu26-fin-nov29-089",
+          "statement": "Situação hipotética: Um governo avalia o impacto distributivo de um programa financiado por tributos. As famílias A, B e C recebem rendas mensais de R$ 2.500, R$ 5.000 e R$ 10.000. Suas despesas com produtos tributados, medidas antes do imposto, são de R$ 2.000, R$ 3.000 e R$ 4.000, respectivamente. O tributo corresponde a 10% dessas despesas e é integralmente suportado pelos consumidores. Um benefício mensal de R$ 250 é destinado exclusivamente à família A.\n\nJulgue o item: A inclusão do benefício transforma o conjunto em uma política cuja taxa líquida de ônus cresce de maneira monotônica entre as três faixas de renda."
+        },
+        {
+          "id": "cgu26-fin-nov29-190",
+          "statement": "Uma cobrança fixa positiva por contribuinte, independente do rendimento adicional, preserva a remuneração marginal do trabalho no modelo estático e representa fração maior da renda dos contribuintes de menor renda positiva."
+        },
+        {
+          "id": "cgu26-fin-nov29-026",
+          "statement": "Uma rede fornece 400 unidades de serviço com custo total C(q) = 600 + 3q, em que q é a quantidade fornecida. Caso duas empresas instalem redes independentes com a mesma função de custo e dividam igualmente a demanda, o custo agregado aumentará em 600 unidades monetárias."
+        },
+        {
+          "id": "cgu26-fin-nov29-198",
+          "statement": "A dívida líquida inicial de um agregado é 300 bilhões e a final 345 bilhões. Um ajuste de avaliação negativo de 5 bilhões reduz o estoque sem integrar o resultado fiscal, e os juros nominais líquidos somam 35 bilhões. Sem outros ajustes, a necessidade primária de financiamento é de 15 bilhões, com déficit positivo."
+        },
+        {
+          "id": "cgu26-fin-nov29-187",
+          "statement": "Em mercado competitivo sem outras distorções, uma cobrança suportada pelo produtor por unidade produzida, igual ao dano marginal externo constante, internaliza esse dano nas decisões de produção."
+        },
+        {
+          "id": "cgu26-fin-nov29-185",
+          "statement": "Um fundo de equalização utiliza arrecadação efetiva para medir capacidade fiscal. Dois municípios têm bases tributáveis equivalentes, mas um concede descontos amplos em seus tributos. A fórmula permite distinguir, sem informação adicional, baixa capacidade potencial de baixo esforço arrecadatório."
+        },
+        {
+          "id": "cgu26-fin-nov29-174",
+          "statement": "Em um modelo estático, um tributo positivo de valor fixo independente da quantidade trabalhada mantém a remuneração líquida marginal de uma hora adicional de trabalho. Isso implica que, mantidas as horas trabalhadas e as demais fontes de renda, a renda disponível do contribuinte também permanece inalterada."
+        },
+        {
+          "id": "cgu26-fin-nov29-134",
+          "statement": "Um município a montante investe em tratamento de esgoto, beneficiando principalmente localidades a jusante. A equalização de capacidade fiscal entre municípios, baseada exclusivamente em receitas potenciais, assegura que o investimento local incorpore todos os benefícios ambientais externos."
+        },
+        {
+          "id": "cgu26-fin-nov29-137",
+          "statement": "A quantidade comercializada diminui após a elevação da alíquota específica. O conhecimento da nova alíquota, sem informação sobre a nova quantidade, é insuficiente para determinar a variação da arrecadação."
+        },
+        {
+          "id": "cgu26-fin-nov29-172",
+          "statement": "A ampliação de uma unidade regional de saúde reduz seu custo médio, mas aumenta o deslocamento exigido dos usuários mais distantes. A redução do custo médio da unidade demonstra que a centralização minimiza o custo social total."
+        },
+        {
+          "id": "cgu26-fin-nov29-014",
+          "statement": "Uma rodovia com pedágio possui capacidade ociosa durante a madrugada, de modo que um veículo adicional não prejudica os demais. Nesse período, a classificação econômica da utilização da rodovia aproxima-se da de um bem de clube."
+        },
+        {
+          "id": "cgu26-fin-nov29-028",
+          "statement": "Uma concessionária com custo total C(q) = 480 + 2q atende 120 unidades. Para essa quantidade, a tarifa uniforme de 6 cobre o custo total, embora exceda o custo marginal de fornecimento."
+        },
+        {
+          "id": "cgu26-fin-nov29-012",
+          "statement": "O Tesouro informa superávit primário do Governo Central de R$ 12 bilhões, e o Banco Central divulga déficit nominal do setor público consolidado de R$ 30 bilhões no mesmo mês. A diferença entre os valores permite apurar juros nominais líquidos de R$ 42 bilhões do Governo Central."
+        },
+        {
+          "id": "cgu26-fin-nov29-098",
+          "statement": "Situação hipotética: Em um mercado competitivo de determinado bem, antes de um imposto unitário, são comercializadas 200 unidades ao preço de R$ 40. Após a introdução do imposto de R$ 10, a quantidade cai para 160, o consumidor passa a pagar R$ 47 e o vendedor recebe R$ 37 por unidade. As curvas de oferta e demanda são lineares na faixa considerada e não há externalidades.\n\nJulgue o item: O ônus tributário sobre as unidades ainda comercializadas soma R$ 1.120 para compradores e R$ 480 para vendedores; esses montantes não incluem a perda de excedente das transações eliminadas."
+        }
+      ]
+    }
+  ]
+}

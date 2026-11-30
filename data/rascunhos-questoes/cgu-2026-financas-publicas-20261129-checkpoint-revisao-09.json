@@ -1,0 +1,4269 @@
+{
+  "status": "Checkpoint revisão 09; caderno independente preparado, não executado",
+  "baseCommit": "f64b5d0a61233514e21e3e5f74f2275629bffab3",
+  "bankBlob": "73209ed7db4102c1419cdd50d89acd22de169874",
+  "counts": {
+    "total": 200,
+    "valid": 170,
+    "ce": 165,
+    "direct": 61,
+    "without": 30,
+    "distinct": 63,
+    "difficulty": {
+      "facil": 60,
+      "media": 117,
+      "dificil": 23
+    }
+  },
+  "items": [
+    {
+      "id": "cgu26-fin-nov29-001",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "SEFAZRJ2025",
+          "item": 39,
+          "key": "C",
+          "relation": "conceitual_parcial_formato_distinto"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 77,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-002",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "SEFAZRJ2025",
+          "item": 40,
+          "key": "D",
+          "relation": "conceitual_parcial_formato_distinto"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 83,
+          "key": "C",
+          "relation": "direto"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "TCESC2016",
+          "item": 59,
+          "key": "E",
+          "relation": "direto"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+          "source": "ANATEL2024",
+          "item": 62,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-003",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "TCU2015",
+          "item": 111,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-004",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "SEECDF2020",
+          "item": 55,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-005",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "SEECDF2020",
+          "item": 55,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-006",
+      "operation": "D",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "SEFAZRJ2025",
+          "item": 45,
+          "key": "C",
+          "relation": "conceitual_parcial_formato_distinto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-007",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "SEFAZRJ2025",
+          "item": 42,
+          "key": "E",
+          "relation": "conceitual_parcial_formato_distinto"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 57,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-008",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "SEFAZRJ2025",
+          "item": 42,
+          "key": "E",
+          "relation": "conceitual_parcial_formato_distinto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-009",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 85,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-010",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "TCEPA2016",
+          "item": 87,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-011",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "TCEPA2016ADM",
+          "item": 85,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-012",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+          "source": "TELEBRAS2025",
+          "item": 52,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-013",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "ANP2022",
+          "item": 86,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-014",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 84,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-015",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-01.json",
+          "source": "TCU2015",
+          "item": 112,
+          "key": "E",
+          "relation": "nao_classificada"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-016",
+      "operation": "D",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 84,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-017",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "MPOG2012",
+          "item": 46,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-018",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-08.json",
+          "source": "TCU2015",
+          "item": 112,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-019",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "CD2014",
+          "item": 162,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-020",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "MPOG2012",
+          "item": 47,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-021",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "MPOG2012",
+          "item": 47,
+          "key": "E",
+          "relation": "parcial"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+          "source": "IPEA2008",
+          "item": 109,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-022",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "CD2014",
+          "item": 162,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-023",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "MPOG2012",
+          "item": 45,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-024",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "MPOG2012",
+          "item": 45,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-025",
+      "operation": "D",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+          "source": "IPEA2008",
+          "item": 110,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-026",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "ANP2022",
+          "item": 93,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-027",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "TCESC2016",
+          "item": 73,
+          "key": "E",
+          "relation": "parcial"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-10.json",
+          "source": "SEFINCE2023",
+          "item": 55,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-028",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "TCESC2016",
+          "item": 73,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-029",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "ANP2022",
+          "item": 93,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-030",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-10.json",
+          "source": "ANA2024",
+          "item": 86,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "TCU2015",
+          "item": 113,
+          "key": "X",
+          "relation": "risco"
+        }
+      ],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-031",
+      "operation": "D",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "ANP2022",
+          "item": 86,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-032",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "MPOG2012",
+          "item": 47,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-033r2",
+      "operation": "I",
+      "difficulty": "dificil",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-034",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-08.json",
+          "source": "TRF62024",
+          "item": 115,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-035",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-08.json",
+          "source": "TRF62024",
+          "item": 115,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-036",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-037",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "ANP2022",
+          "item": 87,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-038",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+          "source": "TELEBRAS2025",
+          "item": 61,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-039r2",
+      "operation": "I",
+      "difficulty": "dificil",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-decisoes-revisao-08.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-040",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-041",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "SEECDF2020",
+          "item": 55,
+          "key": "E",
+          "relation": "direto"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-10.json",
+          "source": "SEFINCE2023",
+          "item": 59,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-042",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "SEECDF2020",
+          "item": 55,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-043",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-044r2",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-045",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-046",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "SEECDF2020",
+          "item": 55,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-047",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "CD2014",
+          "item": 161,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-048",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-049",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 57,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-050",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 57,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-051",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 82,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-052",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 56,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-053",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "CD2014",
+          "item": 160,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-054",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "CD2014",
+          "item": 168,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-055",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "TCERN2015",
+          "item": 136,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-056",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-08.json",
+          "source": "TRF62024",
+          "item": 119,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-057",
+      "operation": "R",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 64,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-058",
+      "operation": "R",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "SEFAZRJ2025",
+          "item": 41,
+          "key": "B",
+          "relation": "conceitual_parcial_formato_distinto"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "ANM2024",
+          "item": 53,
+          "key": "E",
+          "relation": "parcial"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "MPOG2012",
+          "item": 41,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-059",
+      "operation": "R",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "ANM2024",
+          "item": 52,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-060",
+      "operation": "D",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 64,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-061",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 64,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-062",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 64,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-063",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "MPOG2012",
+          "item": 41,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-064",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "ANM2024",
+          "item": 52,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-065",
+      "operation": "R",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-08.json",
+          "source": "TRF62024",
+          "item": 118,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-066",
+      "operation": "R",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 85,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-067",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 74,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-068r2",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-decisoes-revisao-08.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-069",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 66,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-070",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 85,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-071",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "CD2014",
+          "item": 168,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-072",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+          "source": "TELEBRAS2025",
+          "item": 64,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-073",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "TCU2015",
+          "item": 109,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-074",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-01.json",
+          "source": "TCU2015",
+          "item": 109,
+          "key": "C",
+          "relation": "nao_classificada"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-075",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "TCU2015",
+          "item": 109,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-076",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "TCEPA2016",
+          "item": 87,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-077",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "TCEPA2016",
+          "item": 87,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-078r2",
+      "operation": "I",
+      "difficulty": "dificil",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-decisoes-revisao-08.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-079",
+      "operation": "D",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+          "source": "TELEBRAS2025",
+          "item": 52,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-080",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "TCERN2015",
+          "item": 136,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-081r2",
+      "operation": "I",
+      "difficulty": "dificil",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-decisoes-revisao-08.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-082",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 85,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-083",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-08.json",
+          "source": "TRF62024",
+          "item": 115,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-084",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-08.json",
+          "source": "TRF62024",
+          "item": 115,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-085",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "TCU2015",
+          "item": 112,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-086",
+      "operation": "D",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "SEFAZRJ2025",
+          "item": 45,
+          "key": "C",
+          "relation": "conceitual_parcial_formato_distinto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-087",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "SEFAZRJ2025",
+          "item": 42,
+          "key": "E",
+          "relation": "conceitual_parcial_formato_distinto"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 57,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-088",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "CD2014",
+          "item": 149,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-089",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "CD2014",
+          "item": 149,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-090",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 82,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-091r2",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "TCERN2015",
+          "item": 150,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-092",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "TCERN2015",
+          "item": 150,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-093",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "TCERN2015",
+          "item": 150,
+          "key": "C",
+          "relation": "parcial"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-10.json",
+          "source": "SEFINCE2023",
+          "item": 55,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-094r2",
+      "operation": "I",
+      "difficulty": "dificil",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-decisoes-revisao-08.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-095",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "SEECDF2020",
+          "item": 55,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-096",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-097",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-098",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "SEECDF2020",
+          "item": 55,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-099r2",
+      "operation": "I",
+      "difficulty": "dificil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-08.json",
+          "source": "TCU2015",
+          "item": 112,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-100",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "ANP2022",
+          "item": 86,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-101",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "TCEPA2016ADM",
+          "item": 78,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-102",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "ANP2022",
+          "item": 86,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-103r2",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-decisoes-revisao-08.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-104",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "SEFAZRJ2025",
+          "item": 42,
+          "key": "E",
+          "relation": "conceitual_parcial_formato_distinto"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 59,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-105",
+      "operation": "R",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 82,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-106r2",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-decisoes-revisao-08.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-107",
+      "operation": "R",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 61,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-108r2",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "TCEPA2016ADM",
+          "item": 77,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-109",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "TCEPA2016",
+          "item": 84,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-110",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "TCEPA2016",
+          "item": 84,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-111",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "TCEPA2016",
+          "item": 84,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-112",
+      "operation": "I",
+      "difficulty": "dificil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "TCEPA2016",
+          "item": 84,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-113",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "TCEPA2016",
+          "item": 87,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-114",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "TCEPA2016",
+          "item": 87,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-115",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-01.json",
+          "source": "TCU2015",
+          "item": 109,
+          "key": "C",
+          "relation": "nao_classificada"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-116",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 53,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-117",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "TCEPA2016",
+          "item": 84,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-118",
+      "operation": "A",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 64,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-119",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-120",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 64,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-121",
+      "operation": "A",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "SEFAZRJ2025",
+          "item": 40,
+          "key": "D",
+          "relation": "conceitual_parcial_formato_distinto"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 83,
+          "key": "C",
+          "relation": "direto"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "TCESC2016",
+          "item": 59,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-122",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "TCESC2016",
+          "item": 71,
+          "key": "C",
+          "relation": "direto"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-10.json",
+          "source": "ANA2024",
+          "item": 86,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-123",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-08.json",
+          "source": "TCU2015",
+          "item": 111,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-124r2",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "TCERN2015",
+          "item": 136,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-125",
+      "operation": "R",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-08.json",
+          "source": "TRF62024",
+          "item": 119,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-126",
+      "operation": "R",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "SEFAZRJ2025",
+          "item": 41,
+          "key": "B",
+          "relation": "conceitual_parcial_formato_distinto"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "ANM2024",
+          "item": 53,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-127r2",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-128",
+      "operation": "R",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "ANP2022",
+          "item": 94,
+          "key": "E",
+          "relation": "direto"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "TCEPA2016",
+          "item": 79,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "TCU2015",
+          "item": 113,
+          "key": "X",
+          "relation": "risco"
+        }
+      ],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-129",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 84,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-130",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 84,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-131",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-132",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-08.json",
+          "source": "TRF62024",
+          "item": 115,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-133",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 61,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-134",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "TCEPA2016ADM",
+          "item": 78,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-135",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "SEECDF2020",
+          "item": 55,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-136",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "SEECDF2020",
+          "item": 55,
+          "key": "E",
+          "relation": "direto"
+        },
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-10.json",
+          "source": "SEFINCE2023",
+          "item": 59,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-137",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-08.json",
+          "source": "TRF62024",
+          "item": 120,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-138",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 57,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-139",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "CD2014",
+          "item": 149,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-140",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 82,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-141",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+          "source": "IPEA2008",
+          "item": 109,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-142r2",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "MPOG2012",
+          "item": 45,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-143",
+      "operation": "D",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-01.json",
+          "source": "TCU2015",
+          "item": 114,
+          "key": "E",
+          "relation": "nao_classificada"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-144",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "ANP2022",
+          "item": 93,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-145",
+      "operation": "R",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 84,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-146",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 84,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-147",
+      "operation": "R",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "SEFAZRJ2025",
+          "item": 45,
+          "key": "C",
+          "relation": "conceitual_parcial_formato_distinto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-148",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 57,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-149",
+      "operation": "R",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "MPOG2012",
+          "item": 44,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-150",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 84,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-151",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "SEFAZRJ2025",
+          "item": 45,
+          "key": "C",
+          "relation": "conceitual_parcial_formato_distinto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-152r2",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-153",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "SEECDF2020",
+          "item": 55,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-154",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "SEECDF2020",
+          "item": 55,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-155",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 56,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-156",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-157",
+      "operation": "D",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+          "source": "IPEA2008",
+          "item": 109,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-158",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "ANP2022",
+          "item": 87,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-159",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 85,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-160",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-161",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-162",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-163",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+          "source": "IPEA2008",
+          "item": 110,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-164",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "TCERN2015",
+          "item": 136,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-165r2",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 84,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-166",
+      "operation": "R",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-08.json",
+          "source": "TRF62024",
+          "item": 115,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-167",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "SEECDF2020",
+          "item": 55,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-168",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 57,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-169r2",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-decisoes-revisao-08.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-170",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-01.json",
+          "source": "TCU2015",
+          "item": 112,
+          "key": "E",
+          "relation": "nao_classificada"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-171",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "TCEPA2016ADM",
+          "item": 77,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-172",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+          "source": "TELEBRAS2025",
+          "item": 61,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-173",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-08.json",
+          "source": "TRF62024",
+          "item": 120,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-174",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-175",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 57,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-176",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-10.json",
+          "source": "ANA2024",
+          "item": 76,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-177r2",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "TCERN2015",
+          "item": 150,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-178",
+      "operation": "Q",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 85,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-179",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-180",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "SEECDF2020",
+          "item": 55,
+          "key": "E",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-181",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "CD2014",
+          "item": 149,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-182r2",
+      "operation": "I",
+      "difficulty": "dificil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+          "source": "CD2014",
+          "item": 161,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-183",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "TCERN2015",
+          "item": 150,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-184",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "TCERN2015",
+          "item": 136,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-185",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-186",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-04.json",
+          "source": "CODEVASF2024",
+          "item": 84,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-187",
+      "operation": "A",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-05.json",
+          "source": "MPOG2012",
+          "item": 47,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-188",
+      "operation": "I",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-02.json",
+          "source": "TCU2015",
+          "item": 114,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-189r2",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-06.json",
+          "source": "SEECDF2020",
+          "item": 55,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-190",
+      "operation": "D",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-03.json",
+          "source": "TELEBRAS2025",
+          "item": 56,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-191",
+      "operation": "D",
+      "difficulty": "facil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+          "source": "TELEBRAS2025",
+          "item": 52,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-192",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-193",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+          "source": "ANATEL2024",
+          "item": 61,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-194",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": false,
+      "hasCE": false,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-195r2",
+      "operation": "Q",
+      "difficulty": "dificil",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+          "source": "IPEA2008",
+          "item": 109,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-196",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "TCERN2015",
+          "item": 150,
+          "key": "C",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-197",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-08.json",
+          "source": "TRF62024",
+          "item": 120,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-198",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-07.json",
+          "source": "TCERN2015",
+          "item": 136,
+          "key": "E",
+          "relation": "parcial"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-199",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-01.json",
+          "source": "TCU2015",
+          "item": 109,
+          "key": "C",
+          "relation": "nao_classificada"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": null,
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": false,
+      "independentReview": "pending",
+      "release": "blocked"
+    },
+    {
+      "id": "cgu26-fin-nov29-200",
+      "operation": "Q",
+      "difficulty": "media",
+      "officialReferences": [
+        {
+          "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+          "source": "TELEBRAS2025",
+          "item": 66,
+          "key": "C",
+          "relation": "direto"
+        }
+      ],
+      "riskReferences": [],
+      "substantiveReview": {
+        "report": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisao-substantiva-sem-pareamento-01.json"
+      },
+      "hasValidReference": true,
+      "hasCE": true,
+      "hasDirectCE": true,
+      "independentReview": "pending",
+      "release": "blocked"
+    }
+  ],
+  "packetPath": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-caderno-resolucao-independente-09.json",
+  "sourceReports": [
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-checkpoint-revisao-07.json",
+      "blob": "87c7c0245b2f7325a4601c664850f459771e2a5d"
+    },
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-09.json",
+      "blob": "2b4d0794a9fb2977dac78302fffa39c1809607db"
+    },
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-decisoes-revisao-08.json",
+      "blob": "2e0f82f353a5f8eccea4b8f880eed1e3c653e0ca"
+    },
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-parecer-substantivo-10.json",
+      "blob": "478a6eb3366dbe5718733330cdbda0b065896026"
+    }
+  ],
+  "blockers": [
+    {
+      "type": "build",
+      "detail": "scripts/build-site.js linhas 720–744 no HEAD examinado: carregador de lotes exige concursoId camara-2026 e referências/unidades da Câmara; CGU tem carregador separado em data/questoes-cgu.json. Não inserir rascunho na pasta de lotes nem alterar dados de Câmara; planejar adaptação segregada com testes."
+    },
+    {
+      "type": "tests",
+      "detail": "Não houve checkout e execução de build/preflight/validadores oficiais nesta rodada; sem liberação."
+    },
+    {
+      "type": "independent",
+      "detail": "Caderno preparado sem chaves, não resolvido em contexto independente. Não confundir com certificação."
+    },
+    {
+      "type": "references",
+      "detail": "30 itens sem pareamento válido, cinco apenas MC; 61 com rótulo direto C/E. Evitar equivalência cognitiva artificial."
+    }
+  ],
+  "decisions": [
+    "Preservar 200 itens, 102 C e 98 E, textos, explicações e IDs da revisão 08.",
+    "Distribuir 200 itens em 10 blocos de 20 com ordem pseudoaleatória determinística; não divulgar a chave no caderno.",
+    "Manter os rascunhos fora do catálogo público de treino. Não alterar main nem publicar."
+  ],
+  "next": [
+    "Resolver caderno em novo contexto separado sem fontes de gabarito, salvar respostas autorais da auditoria antes de cotejar.",
+    "Investigar fontes específicas de equalização e peso morto; tratar referência de conteúdo separadamente de equivalência operacional.",
+    "Reavaliar nível com resolução independente e revisar divergências.",
+    "Executar gates oficiais em checkout; resolver integração CGU em etapa técnica isolada."
+  ]
+}

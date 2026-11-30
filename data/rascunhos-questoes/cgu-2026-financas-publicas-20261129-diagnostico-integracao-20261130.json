@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-30",
+  "status": "diagnóstico estático de integração; não altera carregador nem libera publicação",
+  "baseCommit": "15da59cfca7718f90f72bbe1957b937442f1ad8b",
+  "inputs": [
+    {
+      "path": "data/rascunhos-questoes/cgu-2026-financas-publicas-20261129-revisado-09.json",
+      "blob": "73209ed7db4102c1419cdd50d89acd22de169874"
+    },
+    {
+      "path": "data/catalogo-materias-por-concurso.json",
+      "blob": "b5c9cc24f896d944e35d4a4dac9d9b4c291044fb"
+    },
+    {
+      "path": "data/questoes-cgu.json",
+      "blob": "224b01d6d8f3d7c5c512689ce3fc2cb183d895c6"
+    },
+    {
+      "path": "scripts/build-site.js",
+      "blob": "ee872065c657e61ca787bb9b11ee91e16ba7705a"
+    },
+    {
+      "path": "scripts/publicar.sh",
+      "blob": "336b605457ef4d8fd89687211608e58a3dfb5a14"
+    }
+  ],
+  "counts": {
+    "bank": 200,
+    "existingCgu": 80,
+    "collisionExistingCgu": 0,
+    "articleOutsideSubject": 0,
+    "statementBelow180": 29,
+    "explanationBelow180": 56,
+    "eitherBelow180": 73
+  },
+  "findings": [
+    "build-site.js:653–669 carrega 80 questões CGU existentes; verifica campos mínimos, mas não preserva theoryRefs nem reviewStatus e não valida a associação do artigo à matéria nesse bloco.",
+    "build-site.js:720–744 carregador de lotes genéricos restringe concursoId à Câmara, usa mapas de unidades e referências da Câmara e exige 180 caracteres no enunciado e na explicação. O lote CGU não pode ser simplesmente copiado para essa pasta.",
+    "Todos os itens novos usam unidade up3-2-1, editalRef P3.2.1, parte P3; o catálogo vincula Finanças Públicas a P3.2. A subreferência precisa ser validada no edital CGU, não no mapa Câmara.",
+    "O comprimento isolado não mede dificuldade; não preencher artificialmente textos curtos. Definir e testar critérios específicos de CGU e preservar explicações didáticas."
+  ],
+  "testPlan": [
+    "Lote CGU válido com vínculos próprios, sem alterar projeção dos lotes Câmara.",
+    "Rejeitar concurso/matéria/unidade/referência incompatíveis, artigo fora da matéria, seção ausente, theoryRefs inválidas, ID duplicado e reservado.",
+    "Rejeitar rascunho ainda bloqueado; preservar reviewStatus e referências na projeção autorizada.",
+    "Verificar catálogo final e shards, contagem CGU e invariância dos itens Câmara; executar preflight, build e publicar.sh somente em checkout real após liberação editorial."
+  ],
+  "blocker": "git ls-remote https://github.com/leorruas/concursos.git HEAD falhou: Could not resolve host: github.com. A inspeção via conector não equivale a executar build ou testes.",
+  "decision": "Não modificar scripts funcionais sem execução dos testes obrigatórios. Não inserir banco em pasta de publicação."
+}

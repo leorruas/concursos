@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-30",
+  "status": "Complemento da validação incremental: snapshot anterior integralmente comparado com item 036 revisado; publicação ainda bloqueada",
+  "baseCommit": "642a1e13bdc97514bf29015d96daa3ce887a06b3",
+  "bankBlob": "3b47dde87a2b0e87d9d29afaefa04334f046bfae",
+  "priorReportBlob": "2e92f30e92b8bcc482e9d2ed063e19cf65b7799e",
+  "packetBlob": "43223bea74d5716b359648736038acdd0dea14a2",
+  "packetValidation": {
+    "items": 200,
+    "uniqueIds": 200,
+    "allMatchBank": true,
+    "keyFree": true,
+    "sourceBlobMatches": true
+  },
+  "similarity": {
+    "method": "Recuperação do fragmento pelo blob SHA e aplicação dos mesmos tokens e Jaccard do script; demais 3675 itens ver relatório anterior.",
+    "lastShard": {
+      "blob": "38032cc3f850aa8ca85538ffd5c086b72f9efb70",
+      "id": "3e2c834b64f3e6c049b1",
+      "count": 823,
+      "max": {
+        "id": "ca-orc-cal-investimento-auxilio-municipio",
+        "score": 0.09523809523809523
+      },
+      "alerts": []
+    },
+    "snapshotTotal": 4498,
+    "alerts": 0,
+    "max": 0.10810810810810811,
+    "unchangedItems": 199,
+    "priorSnapshotComparisonRetained": 895102,
+    "incrementalComparisons": 4498
+  },
+  "limitations": "Comparação no snapshot publicado anteriormente, não build atual; auditoria formal ainda pendente; sem publicação."
+}

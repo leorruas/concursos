@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-30",
+  "status": "correção técnica proposta em branch; simulação integral sobre catálogo publicado anterior; publicação não realizada",
+  "baseCommit": "1ad5d50055b0a431a8f78b344fed890c16909a1c",
+  "inputs": {
+    "bankBlob": "3b47dde87a2b0e87d9d29afaefa04334f046bfae",
+    "publicSnapshotCommit": "7b8b130104a9d5e814f9b9049c942164368cf08d",
+    "publicBankBlob": "472f5eb22a2c4d0123a3f2002ce97a81e3fa048b",
+    "analysisBlob": "2fea3c2a4141578355859a0a7464ec3ba739b459",
+    "indexBlob": "2cfc20054560b549c219fbc1ef63cefed78a8165"
+  },
+  "simulation": {
+    "publishedQuestions": 4498,
+    "newQuestions": 200,
+    "combinedQuestions": 4698,
+    "oldAnalysisBytes": 2498681,
+    "combinedBeforeBytes": 2578672,
+    "combinedAfterBytes": 2476310,
+    "remainingBytes": 23690,
+    "savings": 102362,
+    "publicFullBytes": 6313334,
+    "publicIndexBytes": 1016463,
+    "shardCount": 20,
+    "newShard": {
+      "id": "94b74285ad29df25d403",
+      "count": 200,
+      "bytes": 249711
+    },
+    "largestShard": {
+      "id": "3e2c834b64f3e6c049b1",
+      "count": 823,
+      "bytes": 1333620
+    },
+    "catalogVersion": "sha256:556670baa3af9af8880156e3bb99663aad015573d9605ac2b2d814cf4bd44490",
+    "oldSnapshotReconstructedExactly": true,
+    "identicalFullIndexAndShards": true,
+    "semanticAnalysisItems": 4698,
+    "defaultFields": {
+      "o": null,
+      "g": null,
+      "q": null,
+      "x": false
+    }
+  },
+  "tests": {
+    "nodeFixture": "Teste original e modificado executados com Node 22.16.0; sem _site completo. Hashes esperados dos arquivos modificados: 6716d817f5992f1bc687d8b974d22a4ba5ac866f e 210cc3060593b7839c1845f781063f148cb2777a.",
+    "fullSimulation": "Fonte original e modificada do gerador executada em V8 com SHA-256 implementado em JS e conferido por vetor conhecido e igualdade integral do snapshot publicado. Não é build completo."
+  },
+  "consumerInspection": "Código atual do Worker no cofre (worker.mjs e public-quiz-batch.mjs) usa catálogo integral ou índice compacto de seleção, não o índice analítico. Não foram consultados dados pessoais nem alterado o cofre. Outros consumidores/deploy não validados; compatibilidade exige teste no ambiente real.",
+  "limits": [
+    "Margem limitada para próximos lotes; considerar fragmentação do índice analítico por concurso em mudança coordenada.",
+    "Sem checkout por DNS, build e preflight completos pendentes; auditoria independente pendente.",
+    "Simulação em memória com status revisada-ia não altera lote rascunho."
+  ]
+}

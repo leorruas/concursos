@@ -7,6 +7,10 @@ const statementFingerprint=question=>typeof question.statement==='string'&&quest
  ?createHash('sha256').update(question.statement.normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim(),'utf8').digest('hex')
  :null;
 
+// Sparse analysis rows retain schema 2 field names. These optional fields have
+// explicit defaults; readers may restore them with {...questionDefaults, ...row}.
+const questionDefaults={o:null,g:null,q:null,x:false};
+
 export function buildPublicQuestionShards(bank){
  if(!bank||bank.version!==1||!Array.isArray(bank.questions))throw Error('Invalid public question bank');
  const catalogText=JSON.stringify(bank),catalogVersion=digest(catalogText),groups=new Map();
@@ -33,11 +37,12 @@ export function buildPublicQuestionShards(bank){
    mechanism:question.mechanism??null,origin:question.origin??null,
    cognitiveOperation:question.cognitiveOperation??null,annulled:question.annulled===true,
    statementFingerprint:statementFingerprint(question)};
-  return Object.fromEntries(Object.entries(analysisKeys).map(([key,short])=>[short,item[key]??null]));
+  return Object.fromEntries(Object.entries(analysisKeys).map(([key,short])=>[short,item[key]??null])
+   .filter(([short,value])=>!Object.hasOwn(questionDefaults,short)||value!==questionDefaults[short]));
  });
  const shards=[...groups.values()].map(({shardId,questions})=>({shardId,
   text:JSON.stringify({version:1,catalogVersion,shardId,questions})}));
- const analysisText=JSON.stringify({version:1,analysisSchema:2,catalogVersion,contests:bank.contests||[],
+ const analysisText=JSON.stringify({version:1,analysisSchema:2,questionDefaults,catalogVersion,contests:bank.contests||[],
   editalUnits:bank.editalUnits||[],questions:analysisQuestions});
  return {catalogVersion,indexText:JSON.stringify({version:1,catalogVersion,
   contests:bank.contests||[],editalUnits:bank.editalUnits||[],questions}),analysisText,shards};

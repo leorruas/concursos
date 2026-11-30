@@ -7,7 +7,8 @@ const statementFingerprint=question=>typeof question.statement==='string'&&quest
  ?createHash('sha256').update(question.statement.normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim(),'utf8').digest('hex')
  :null;
 
-// Sparse analysis rows retain schema 2 field names. These optional fields have
+// Sparse analysis rows (schema 3): `e` (editalRef) and `t` (section) are integer indexes into the top-level
+// `editalRefs` and `sections` tables; null stays null. Other field names follow schema 2. These optional fields have
 // explicit defaults; readers may restore them with {...questionDefaults, ...row}.
 const questionDefaults={o:null,g:null,q:null,x:false};
 
@@ -30,6 +31,8 @@ export function buildPublicQuestionShards(bank){
  const analysisKeys={id:'i',concursoId:'c',subjectId:'s',unitId:'u',format:'f',estimatedDifficulty:'d',shardId:'h',
   examPart:'p',editalRef:'e',officialEditalCode:'o',articleId:'a',section:'t',conceptId:'n',mechanism:'m',origin:'r',
   cognitiveOperation:'g',annulled:'x',statementFingerprint:'z',practiceStatus:'q'};
+ const tableOf=values=>{const list=[...new Set(values.filter(v=>typeof v==='string'))];return {list,index:new Map(list.map((v,i)=>[v,i]))}};
+ const editalRefTable=tableOf(bank.questions.map(q=>q.editalRef)),sectionTable=tableOf(bank.questions.map(q=>q.section));
  const analysisQuestions=bank.questions.map((question,index)=>{
   const item={...questions[index],examPart:question.examPart??null,editalRef:question.editalRef??null,
    officialEditalCode:question.officialEditalCode??null,articleId:question.articleId??null,
@@ -37,13 +40,15 @@ export function buildPublicQuestionShards(bank){
    mechanism:question.mechanism??null,origin:question.origin??null,
    cognitiveOperation:question.cognitiveOperation??null,annulled:question.annulled===true,
    statementFingerprint:statementFingerprint(question)};
+  item.editalRef=editalRefTable.index.get(item.editalRef)??null;
+  item.section=sectionTable.index.get(item.section)??null;
   return Object.fromEntries(Object.entries(analysisKeys).map(([key,short])=>[short,item[key]??null])
    .filter(([short,value])=>!Object.hasOwn(questionDefaults,short)||value!==questionDefaults[short]));
  });
  const shards=[...groups.values()].map(({shardId,questions})=>({shardId,
   text:JSON.stringify({version:1,catalogVersion,shardId,questions})}));
- const analysisText=JSON.stringify({version:1,analysisSchema:2,questionDefaults,catalogVersion,contests:bank.contests||[],
-  editalUnits:bank.editalUnits||[],questions:analysisQuestions});
+ const analysisText=JSON.stringify({version:1,analysisSchema:3,questionDefaults,catalogVersion,contests:bank.contests||[],
+  editalUnits:bank.editalUnits||[],editalRefs:editalRefTable.list,sections:sectionTable.list,questions:analysisQuestions});
  return {catalogVersion,indexText:JSON.stringify({version:1,catalogVersion,
   contests:bank.contests||[],editalUnits:bank.editalUnits||[],questions}),analysisText,shards};
 }

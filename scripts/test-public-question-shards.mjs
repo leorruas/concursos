@@ -18,7 +18,8 @@ assert.equal(index.catalogVersion,'sha256:'+createHash('sha256').update(JSON.str
 assert.equal(index.contests[0].dataProva,bank.contests[0].dataProva);
 assert.equal(index.editalUnits.length,1);
 assert.equal(analysis.catalogVersion,index.catalogVersion);
-assert.equal(analysis.analysisSchema,2);
+assert.ok(Array.isArray(analysis.editalRefs)&&Array.isArray(analysis.sections),'analysis tables exist');
+assert.equal(analysis.analysisSchema,3);
 assert.equal(analysis.questions.length,bank.questions.length);
 assert.equal(analysis.questions[0].statement,undefined,'analysis index excludes question bodies');
 assert.match(analysis.questions[0].z,/^[0-9a-f]{64}$/);
@@ -51,7 +52,7 @@ try{
  assert.equal(JSON.parse(readFileSync(path.join(dir,'questoes-publicas-index.json'),'utf8')).questions.length,3);
  const analysisWritten=JSON.parse(readFileSync(path.join(dir,'questoes-publicas-analysis.json'),'utf8'));
  assert.equal(analysisWritten.questions.length,3);
- assert.equal(analysisWritten.analysisSchema,2);
+ assert.equal(analysisWritten.analysisSchema,3);
  assert.equal(readFileSync(path.join(dir,'questoes-publicas-shards',index.catalogVersion.slice(7),built.shards[0].shardId+'.json'),'utf8'),built.shards[0].text);
 }finally{rmSync(dir,{recursive:true,force:true});}
 console.log('OK: índice e fragmentos cobrem o banco sem perder ou trocar itens; versão SHA identifica o catálogo integral.');
@@ -63,7 +64,7 @@ if(existsSync(generatedBankPath)){
  const generatedIndex=JSON.parse(readFileSync(path.join(generatedRoot,'data/questoes-publicas-index.json'),'utf8'));
  const generatedAnalysisText=readFileSync(path.join(generatedRoot,'data/questoes-publicas-analysis.json'),'utf8');
  const generatedAnalysis=JSON.parse(generatedAnalysisText);
- assert.equal(generatedAnalysis.analysisSchema,2);
+ assert.equal(generatedAnalysis.analysisSchema,3);
  assert.ok(Buffer.byteLength(generatedAnalysisText)<2500000,'generated Worker analysis index fits safe limit');
  assert.equal(generatedIndex.catalogVersion,'sha256:'+createHash('sha256').update(fullText,'utf8').digest('hex'));
  assert.equal(generatedAnalysis.catalogVersion,generatedIndex.catalogVersion);
@@ -76,6 +77,8 @@ if(existsSync(generatedBankPath)){
   assert.equal(item.statement,undefined,'analysis index contains no question body');
   assert.equal(item.h,indexById.get(question.id).shardId);
   const hydrated={...generatedAnalysis.questionDefaults,...item};
+  assert.equal(hydrated.e===null?null:generatedAnalysis.editalRefs[hydrated.e],question.editalRef??null,'editalRef round-trips through the table');
+  assert.equal(hydrated.t===null?null:generatedAnalysis.sections[hydrated.t],question.section??null,'section round-trips through the table');
   assert.equal(hydrated.o,question.officialEditalCode??null);
   assert.equal(hydrated.g,question.cognitiveOperation??null);
   assert.equal(hydrated.q,question.practiceStatus??null);

@@ -37,7 +37,7 @@ Dentro do BP, **quadro** significa uma seção do relatório, com critérios e f
 | **3º** | Contas de Compensação | Que atos potenciais ainda a executar precisam ser acompanhados? | Controles de efeitos futuros possíveis |
 | **4º** | Superávit ou Déficit Financeiro | Qual é a diferença entre ativo e passivo financeiros, discriminada por fonte? | Utiliza valores do **2º quadro** |
 
-**Ponto de orientação:** a divisão *circulante/não circulante* pertence ao **1º quadro**. A divisão *financeiro/permanente* pertence ao **2º quadro**. O **3º** é o de compensação, destinado a atos potenciais a executar.
+**Ponto de orientação:** a divisão *circulante/não circulante* (o que se realiza ou vence em até 12 meses versus além disso; a definição completa vem adiante) pertence ao **1º quadro**. A divisão *financeiro/permanente* pertence ao **2º quadro**. O **3º** é o de compensação, destinado a atos potenciais a executar.
 
 **Os três quadros que acompanham o Principal** têm finalidades diferentes: o **2º** separa ativos e passivos em *financeiro* e *permanente*, pelos critérios da lei; o **3º** acompanha atos que podem gerar efeitos no futuro, como certas garantias contratuais; e o **4º** mostra o **superávit ou déficit financeiro por fonte/destinação de recursos**. Na prova, identifique o quadro pelo **nome e pela finalidade**.
 

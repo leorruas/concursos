@@ -12,7 +12,7 @@ updated: 2026-11-06
 
 ## Núcleo do conceito
 
-A Contabilidade Aplicada ao Setor Público (CASP) produz informação sobre **patrimônio**, **execução do orçamento**, **movimentação financeira** e **controles** da entidade. Essas dimensões respondem a perguntas distintas. Uma despesa pode ser empenhada sem desembolso; um pagamento pode liquidar obrigação reconhecida em exercício anterior; e uma aquisição pode trocar dinheiro por equipamento sem reduzir imediatamente o patrimônio líquido. A Lei nº 4.320/1964, especialmente os arts. 35, 85, 89, 100 e 104, e o **Manual de Contabilidade Aplicada ao Setor Público (MCASP), 11ª edição**, sustentam essa separação.
+A Contabilidade Aplicada ao Setor Público (CASP) produz informação sobre **patrimônio**, **execução do orçamento**, **movimentação financeira** e **controles** da entidade. Essas dimensões respondem a perguntas distintas. Uma despesa pode ser **empenhada** (reservada no orçamento para ser paga) sem que o dinheiro saia; um pagamento pode quitar uma dívida reconhecida em ano anterior; e uma compra pode trocar dinheiro por equipamento sem reduzir o **patrimônio líquido (PL)**, que é o que sobra do patrimônio depois de descontadas as dívidas. A Lei nº 4.320/1964, especialmente os arts. 35, 85, 89, 100 e 104, e o **Manual de Contabilidade Aplicada ao Setor Público (MCASP), 11ª edição**, sustentam essa separação.
 
 A chave é distinguir **o fato econômico**, **a etapa de execução do orçamento** e **a entrada ou saída de dinheiro**. Esses eventos podem coincidir, mas não são equivalentes.
 
@@ -28,7 +28,7 @@ Agora compare dois acontecimentos **sem depender do pagamento**: (a) um emprést
 
 ## Quatro perguntas sobre o mesmo fato
 
-Uma mesma compra pode envolver **empenho** (compromisso na execução do orçamento), **entrega** (fato patrimonial de incorporação do ativo e reconhecimento da obrigação) e **pagamento** (saída de caixa). Essas etapas podem ocorrer em datas distintas. As perguntas abaixo são **enfoques de análise**, e não nomes de quatro naturezas de contas do Plano de Contas Aplicado ao Setor Público (PCASP).
+Uma mesma compra pode envolver **empenho** (compromisso na execução do orçamento), **entrega** (fato patrimonial de incorporação do ativo e reconhecimento da obrigação) e **pagamento** (saída de caixa). Essas etapas podem ocorrer em datas distintas. O **fato gerador** é o acontecimento que faz nascer o direito ou a obrigação, como a entrega do equipamento; **VPA** e **VPD** (variações patrimoniais aumentativas e diminutivas) são aumentos e reduções do patrimônio líquido, explicados adiante. As perguntas abaixo são **enfoques de análise**, e não nomes de quatro naturezas de contas do Plano de Contas Aplicado ao Setor Público (PCASP).
 
 | Enfoque de análise | Pergunta central | Marcos e evidências usuais | O que não permite concluir sozinho |
 | :--- | :--- | :--- | :--- |

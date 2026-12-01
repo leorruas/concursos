@@ -141,11 +141,13 @@ Na primeira ocorrência em prosa de cada artigo, apresentar o nome completo segu
 
 ## Definição que diz alguma coisa: proibido texto vazio (01/12/2026)
 
-Toda frase que define ou classifica um termo em artigo, glossário ou flashcard precisa passar nos três testes abaixo. Se falhar em um, reescrever ou cortar.
+Toda frase que define ou classifica um termo em artigo, glossário ou flashcard precisa passar nos quatro testes abaixo. Se falhar em um, reescrever ou cortar.
 
 1. **Teste da troca:** se eu trocar o termo por outro da matéria (ativo por passivo, BO por BF), a frase continua verdadeira? Se sim, ela não distingue nada. Exemplo vazio: “o ativo reúne os recursos que atendem aos critérios de reconhecimento”.
 2. **Teste do critério:** a frase diz **qual condição decide** se um caso entra na categoria? Evitar listas de substantivos abstratos (recursos, informações, aspectos, elementos, critérios) sem dizer quais.
 3. **Teste do caso:** com só essa frase, dá para classificar um exemplo concreto? Se não, acrescentar o critério ou um exemplo e um contraexemplo.
+
+4. **Teste da ordem:** nenhum termo técnico, sigla ou classificação (por exemplo, circulante, Quadro Principal, restos a pagar, VPA) aparece antes da frase que o define ou explica em palavras comuns. Se o termo é usado antes, definir na primeira menção, em uma oração curta, ou reordenar o texto; remeter a outro artigo ou a uma seção posterior não basta.
 
 **Palavras de alerta:** `reúne`, `abrange`, `engloba`, `refere-se a`, `envolve`, `aspectos relevantes`, `de forma geral`. Aparecendo sem “quando”, “se”, “para”, “porque” ou exemplo, a frase é suspeita.
 

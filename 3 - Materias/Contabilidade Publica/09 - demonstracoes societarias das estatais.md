@@ -47,7 +47,7 @@ A **NBC TSP 11** trata de apresentação das demonstrações de entidades sob o 
 
 ## BP: capital público, passivos e ativos
 
-O BP societário separa ativos e passivos **circulantes e não circulantes**, segundo critérios de ciclo operacional, prazo, realização/liquidação e direitos pertinentes. No patrimônio líquido aparecem capital e reservas conforme normas. **Aporte do controlador para integralização de capital** eleva o PL e não constitui automaticamente receita. **Empréstimo recebido** eleva caixa e passivo, sem lucro pelo recebimento. O reconhecimento de receita por serviço obedece aos CPCs aplicáveis.
+O BP societário separa ativos e passivos **circulantes e não circulantes** (o que se realiza ou vence em até 12 meses ou no ciclo operacional, e o que fica além), segundo critérios de ciclo operacional, prazo, realização/liquidação e direitos pertinentes. No patrimônio líquido aparecem capital e reservas conforme normas. **Aporte do controlador para integralização de capital** eleva o PL e não constitui automaticamente receita. **Empréstimo recebido** eleva caixa e passivo, sem lucro pelo recebimento. O reconhecimento de receita por serviço obedece aos CPCs aplicáveis.
 
 **Provisões e contingências** nas estatais exigem exame do **CPC 25**: [[3 - Materias/Contabilidade Publica/07 - provisoes e passivos e ativos contingentes|provisões]]. Imobilizado, depreciação e recuperabilidade exigem regras societárias pertinentes, inclusive **CPC 27** e **CPC 01 (R1)**: [[3 - Materias/Contabilidade Publica/08 - depreciacao reducao ao valor recuperavel e ativos|ativos]]. A propriedade estatal, por si só, não aplica indistintamente regras de ativos de serviços públicos a toda demonstração empresarial.
 

@@ -23,9 +23,9 @@ A Lei nº 4.320/1964 fundamenta o **BO no art. 102** e o **BF no art. 103**. O *
 
 ## Finalidade dos demonstrativos e apresentação conjunta
 
-**Balanço Orçamentário (BO): para que serve?** Compara o orçamento autorizado com sua execução. Mostra receitas previstas e arrecadadas, dotações e despesas empenhadas, liquidadas e pagas. Ajuda a analisar a execução do planejamento e o cumprimento das autorizações. Seu resultado orçamentário não corresponde necessariamente ao dinheiro que sobrou no banco.
+**Balanço Orçamentário (BO): para que serve?** Compara, de um lado, o que a lei orçamentária autorizou (receita prevista e dotações de despesa) e, de outro, o que de fato aconteceu (receita arrecadada; despesa empenhada, liquidada e paga). Mostra, por exemplo, se uma receita prevista de R$ 100 chegou a R$ 100 ou ficou em R$ 90. Ajuda a analisar a execução do planejamento e o cumprimento das autorizações. Seu resultado orçamentário não corresponde necessariamente ao dinheiro que sobrou no banco.
 
-**Balanço Financeiro (BF): para que serve?** Organiza ingressos e dispêndios orçamentários e extraorçamentários, transferências e saldos de caixa do início e do fim do exercício. Ajuda a explicar a movimentação financeira e a conciliar o caixa com os registros orçamentários. Não é um extrato bancário: inclui compensações contábeis, como a inscrição de restos a pagar.
+**Balanço Financeiro (BF): para que serve?** Organiza tudo o que entrou e saiu do caixa no ano, tanto do orçamento (receitas arrecadadas e despesas pagas) quanto de fora dele, além das transferências financeiras, e termina com o saldo de caixa do início e do fim do exercício. Ajuda a explicar a movimentação financeira e a conciliar o caixa com os registros orçamentários. Não é um extrato bancário: inclui compensações contábeis, como a inscrição de restos a pagar.
 
 **Como ler o exemplo:** o BO mostra R$ 100 arrecadados e R$ 60 empenhados, portanto resultado orçamentário de R$ 40. O BF mostra que foram pagos apenas R$ 40 e restaram R$ 60 de caixa real, embora R$ 20 dessa quantia correspondam a uma obrigação ainda não paga. Por isso, os R$ 20 de restos a pagar aparecem também como recebimento extraorçamentário compensatório, sem que representem dinheiro recebido. O saldo real de caixa e a existência de obrigações são informações diferentes.
 
@@ -98,7 +98,7 @@ O BF mostra, em um mesmo quadro, os seguintes agrupamentos fundamentais:
 
 - **Ingresso orçamentário**: receitas orçamentárias realizadas.
 - **Transferências financeiras recebidas** e outras movimentações financeiras recebidas conforme a estrutura aplicável.
-- **Recebimentos extraorçamentários**: entradas que não são novas receitas orçamentárias do período, incluindo registros compensatórios específicos.
+- **Recebimentos extraorçamentários**: entradas que não são receita do orçamento do período (por exemplo, valores retidos de terceiros que o ente guarda e devolve depois), incluindo registros compensatórios específicos, como a inscrição de restos a pagar.
 - **Dispêndio orçamentário**: despesa orçamentária executada.
 - **Transferências financeiras concedidas**, demais movimentações e **pagamentos extraorçamentários**.
 - **Saldo em espécie do exercício anterior** e **saldo transferido ao exercício seguinte** (caixa e equivalentes, observadas as segregações previstas no MCASP).
@@ -174,7 +174,7 @@ A **previsão de receita na LOA** e a **arrecadação efetiva** são estágios d
 
 ## Resultado financeiro do BF × superávit financeiro do BP
 
-A coincidência de palavras é um dos melhores pontos de discriminação conceitual. O **resultado financeiro do BF** acompanha a diferença entre os saldos de caixa no início e no fim, conforme os componentes da demonstração. Já o **superávit financeiro apurado no BP**, para fins orçamentários, considera **ativo financeiro menos passivo financeiro**, observados os ajustes legais pertinentes. Assim, ter caixa maior no fim do ano não assegura superávit financeiro livre ou no mesmo valor.
+Cuidado: as duas expressões usam a palavra “financeiro”, mas medem coisas diferentes. O **resultado financeiro do BF** acompanha a diferença entre os saldos de caixa no início e no fim, conforme os componentes da demonstração. Já o **superávit financeiro apurado no BP**, para fins orçamentários, considera **ativo financeiro menos passivo financeiro**, observados os ajustes legais pertinentes. Assim, ter caixa maior no fim do ano não assegura superávit financeiro livre ou no mesmo valor.
 
 Exemplo curto: o ente recebe **R$ 50 de depósito de terceiros**, sujeito a devolução. A operação pode aumentar o caixa, mas também cria obrigação de igual valor. É **entrada extraorçamentária**, não receita orçamentária nem VPA por si só. A mera presença de R$ 50 no caixa não constitui ganho de R$ 50 de patrimônio líquido nem justifica afirmar que há superávit financeiro de R$ 50.
 
@@ -227,4 +227,4 @@ Antes de uma conta, **identifique a coluna**: previsão, arrecadação, dotaçã
 2. [Lei nº 4.320/1964, Planalto](https://www.planalto.gov.br/ccivil_03/leis/l4320.htm), arts. 35, 102 e 103, inclusive parágrafo único deste último.
 3. [PCASP, Tesouro Nacional](https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/federacao/plano-de-contas-aplicado-ao-setor-publico-pcasp-1), natureza das contas e versão do exercício.
 
-**Cobertura editorial:** desenvolvimento inicial de P3.2.4 para BO/BF; **Balanço Patrimonial (BP), Demonstração das Variações Patrimoniais (DVP), Demonstração dos Fluxos de Caixa (DFC), notas e conciliações** permanecem pendentes de notas próprias. Publicar este artigo não significa estudar ou dominar a unidade.
+**Cobertura editorial:** desenvolvimento inicial de P3.2.4 para BO/BF; **Balanço Patrimonial (BP), Demonstração das Variações Patrimoniais (DVP), Demonstração dos Fluxos de Caixa (DFC), notas e conciliações** permanecem pendentes de notas próprias.

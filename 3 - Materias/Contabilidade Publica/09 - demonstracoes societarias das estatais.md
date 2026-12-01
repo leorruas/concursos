@@ -71,7 +71,7 @@ O **Método da Equivalência Patrimonial (MEP)** para investimentos em coligadas
 
 O **CPC 05 (R1), Divulgação sobre Partes Relacionadas**, inclui pessoas com **controle, controle conjunto, influência significativa ou papel no pessoal-chave da administração** e determinadas pessoas próximas de sua família; inclui também entidades do mesmo grupo, coligadas, empreendimentos conjuntos e outras relações previstas (item 9).
 
-**Transação com parte relacionada** é transferência de recursos, serviços ou obrigações **com ou sem cobrança de preço**. Uma relação de controle pode demandar divulgação mesmo sem transação no período (item 13). Fornecedor importante **não se torna parte relacionada apenas por dependência econômica** (item 11). Transação relacionada exige atenção à divulgação, **não autoriza presumir fraude**. Afirmações de condições equivalentes às de mercado precisam de comprovação (item 23).
+**Parte relacionada** é quem tem ligação com a entidade por controle, influência significativa ou posição de administração-chave (por exemplo, uma controlada ou um diretor da estatal). **Transação com parte relacionada** é transferência de recursos, serviços ou obrigações **com ou sem cobrança de preço**. Uma relação de controle pode demandar divulgação mesmo sem transação no período (item 13). Fornecedor importante **não se torna parte relacionada apenas por dependência econômica** (item 11). Transação relacionada exige atenção à divulgação, **não autoriza presumir fraude**. Afirmações de condições equivalentes às de mercado precisam de comprovação (item 23).
 
 ### Exceção das entidades relacionadas com o Estado
 

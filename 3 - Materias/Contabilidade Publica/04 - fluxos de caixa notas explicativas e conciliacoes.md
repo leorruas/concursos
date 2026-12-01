@@ -26,7 +26,7 @@ Se o equipamento tiver **R$ 6 de depreciação reconhecida**, isso reduz o valor
 
 A DFC agrupa os movimentos efetivos em **três atividades**: **operacionais** (recebimentos e pagamentos ligados às atividades correntes), **investimento** (aquisição e alienação de ativos de longo prazo e investimentos pertinentes) e **financiamento** (mudanças em recursos captados e obrigações de financiamento, conforme a classificação aplicável). Por isso, receber empréstimo não é o mesmo evento que arrecadar tributo, embora ambos elevem o caixa.
 
-**Notas explicativas** são informações que detalham políticas, saldos, riscos e fatos necessários à compreensão das demonstrações. **Conciliar** significa mostrar como dois registros aparentemente diferentes se relacionam: no caso, o recebimento real de R$ 100, o pagamento real de R$ 40, a obrigação de R$ 20 e a depreciação de R$ 6. A nota e a conciliação **explicam** os números; não transformam um lançamento sem caixa em recebimento real.
+**Notas explicativas** são textos e tabelas que acompanham as demonstrações e explicam o que os números sozinhos não mostram: quais regras contábeis foram adotadas (por exemplo, o método de depreciação), de que se compõe um saldo e quais riscos ou fatos relevantes existem (por exemplo, um processo judicial). **Conciliar** significa mostrar como dois registros aparentemente diferentes se relacionam: no caso, o recebimento real de R$ 100, o pagamento real de R$ 40, a obrigação de R$ 20 e a depreciação de R$ 6. A nota e a conciliação **explicam** os números; não transformam um lançamento sem caixa em recebimento real.
 
 ## Estrutura interna: três atividades
 
@@ -73,7 +73,7 @@ O manual sugere a sequência:
 1. **Informações gerais:** natureza jurídica, atividades, domicílio e conformidade.
 2. **Políticas contábeis relevantes:** bases de mensuração, critérios de reconhecimento, mudanças e julgamentos importantes.
 3. **Detalhamento dos itens dos demonstrativos:** notas de suporte por rubrica com **referência cruzada**.
-4. **Outras informações relevantes:** contingências, riscos, restrições, ajustes e compromissos não suficientemente evidenciados nas tabelas.
+4. **Outras informações relevantes:** o que o leitor precisa saber para entender a situação, mas não aparece nas tabelas, como um processo judicial que pode gerar pagamento, uma restrição de uso de um saldo ou um compromisso já assumido para anos seguintes.
 
 **Política contábil** é uma regra ou base escolhida de acordo com normas. **Estimativa contábil** é a quantificação sujeita a incerteza, como vida útil para depreciação. **Erro de período anterior** demanda análise própria e não equivale automaticamente a mudança de estimativa. A presença de estimativas não invalida por si as demonstrações; os pressupostos materiais precisam ser divulgados quando pertinentes.
 

@@ -138,6 +138,19 @@ Leia o [guia editorial](1%20-%20Planejamento/Guia%20editorial%20-%20Glossario%2C
 
 Na primeira ocorrência em prosa de cada artigo, apresentar o nome completo seguido da sigla entre parênteses; depois usar a sigla. O artigo deve ser compreensível isoladamente, mesmo quando reutilizado em outro concurso. Conferir também listas, tabelas, questões comentadas, títulos e diagramas: quando a sigla aparecer primeiro em um título ou link de navegação, expandi-la na introdução do texto. Siglas ambíguas precisam ser resolvidas conforme a fonte, nunca por substituição em massa. Explicar também o conceito se a expansão não bastar para o estudo. Ver `1 - Planejamento/Padronizacao de siglas e primeiras ocorrencias.md`, `data/dicionario-siglas-editorial.json` e o verificador não bloqueante `node scripts/audit-acronyms.js`. Alertas são hipóteses de revisão, não autorização para editar sem conferir o significado.
 
+
+## Definição que diz alguma coisa: proibido texto vazio (01/12/2026)
+
+Toda frase que define ou classifica um termo em artigo, glossário ou flashcard precisa passar nos três testes abaixo. Se falhar em um, reescrever ou cortar.
+
+1. **Teste da troca:** se eu trocar o termo por outro da matéria (ativo por passivo, BO por BF), a frase continua verdadeira? Se sim, ela não distingue nada. Exemplo vazio: “o ativo reúne os recursos que atendem aos critérios de reconhecimento”.
+2. **Teste do critério:** a frase diz **qual condição decide** se um caso entra na categoria? Evitar listas de substantivos abstratos (recursos, informações, aspectos, elementos, critérios) sem dizer quais.
+3. **Teste do caso:** com só essa frase, dá para classificar um exemplo concreto? Se não, acrescentar o critério ou um exemplo e um contraexemplo.
+
+**Palavras de alerta:** `reúne`, `abrange`, `engloba`, `refere-se a`, `envolve`, `aspectos relevantes`, `de forma geral`. Aparecendo sem “quando”, “se”, “para”, “porque” ou exemplo, a frase é suspeita.
+
+**Formato mínimo:** o que é + critério que decide + o que fica de fora ou a consequência + exemplo. Modelo: “Ativo é um recurso econômico presente, controlado pela entidade como resultado de eventos passados, com potencial de gerar benefícios ou prestar serviços; um computador entregue à universidade é ativo, a promessa de recebê-lo sem controle ainda não é”. Não resolver a vagueza com mais palavras abstratas.
+
 ## Organização pedagógica por perguntas e conjuntos conceituais
 
 Antes de listar tipos, classificações ou siglas, apresentar a **pergunta que o classificador responde**, sua finalidade e o critério de separação. Em seguida, explicar suas categorias internas com um caso concreto que evolui por uma mudança de cada vez. Só então comparar classificadores vizinhos e aplicar itens de prova. Não usar percentuais de acerto isolados como evidência de compreensão; observar aplicação a casos novos e confiança declarada. O chat pode usar questões curtas durante a aula e baterias maiores na revisão, conforme `CHAT.md`.

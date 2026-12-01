@@ -12,7 +12,7 @@ updated: 2026-11-05
 
 ## Núcleo do conceito
 
-**Qual problema a governança tenta resolver?** Imagine uma empresa estatal que presta serviço essencial e precisa decidir se amplia o atendimento a uma população pouco atendida. Essa decisão envolve **finalidade pública, custo, risco, recursos e responsabilidade**. Para uma questão de prova, pergunte separadamente: **quem define as diretrizes, quem executa, quem fiscaliza e como a empresa presta contas?** São funções distintas e podem envolver órgãos e instrumentos diferentes.
+**Qual problema a governança tenta resolver?** Imagine uma empresa estatal que presta serviço essencial e precisa decidir se amplia o atendimento a uma população pouco atendida. Essa decisão mistura perguntas diferentes: o serviço atende à **finalidade pública**? Quanto **custa** e quem arca com o **risco**? Quem **responde** se der errado? Para uma questão de prova, pergunte separadamente: **quem define as diretrizes, quem executa, quem fiscaliza e como a empresa presta contas?** São funções distintas e podem envolver órgãos e instrumentos diferentes.
 
 No exemplo, o **conselho de administração** participa da direção estratégica e da supervisão nos termos da lei e do estatuto; a **diretoria** executa a gestão; o **conselho fiscal** exerce atribuições próprias de fiscalização; auditoria e controles internos avaliam processos e riscos conforme suas competências. A existência desses órgãos **não elimina** a obrigação de demonstrar a finalidade pública da medida, as fontes de financiamento, seus efeitos econômicos e a qualidade do serviço. Uma decisão socialmente desejável não se torna automaticamente financeiramente viável, nem a busca de resultado econômico elimina a função social prevista em lei.
 
@@ -69,7 +69,7 @@ O art. 8º prevê ainda **política de divulgação**, **política de dividendos
 | **Área de integridade, riscos e conformidade** | Verificar cumprimento de obrigações e riscos, com vinculação ao diretor-presidente, liderança por diretor estatutário e mecanismos de atuação independente. | Art. 9º, § 2º. |
 | **Auditoria interna** | Avaliar controles, riscos, processos de governança e confiabilidade do processo de informação financeira; vincular-se ao conselho diretamente ou pelo comitê. | Art. 9º, § 3º. |
 
-**Conselho de Administração × diretoria:** o conselho orienta e supervisiona, a diretoria executa; isso não elimina responsabilidade do conselho por avaliar metas. **Conselho Fiscal × Comitê de Auditoria:** ambos fiscalizam aspectos relevantes, mas possuem competências e enquadramento distintos; o Comitê de Auditoria **auxilia e se reporta diretamente ao Conselho de Administração**.
+**Conselho de Administração × diretoria:** o conselho orienta e supervisiona, a diretoria executa; isso não elimina responsabilidade do conselho por avaliar metas. **Conselho Fiscal × Comitê de Auditoria:** o **Conselho Fiscal** fiscaliza os atos dos administradores e o cumprimento de seus deveres legais e estatutários; o **Comitê de Auditoria** acompanha os controles internos, a auditoria interna e independente e a qualidade das demonstrações financeiras, e **auxilia e se reporta diretamente ao Conselho de Administração**.
 
 **Auditoria interna × auditoria independente:** auditoria interna integra as estruturas previstas na Lei das Estatais e se reporta à governança; auditor independente é contratado para examinar as demonstrações financeiras segundo regras profissionais e societárias. **Auditoria independente não substitui a auditoria interna, o Comitê de Auditoria ou o controle externo.**
 

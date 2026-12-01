@@ -54,7 +54,7 @@ Revisar as fronteiras em [[3 - Materias/Contabilidade Publica/01 - patrimonio pu
 
 **Objeto intermediário** representa atividade, unidade, programa ou serviço cujo custo interessa à gestão, sem ser necessariamente a entrega ao cidadão. Exemplo: manutenção de equipamentos hospitalares ou esterilização de materiais que apoiam cirurgias.
 
-**Centro de responsabilidade** é a unidade organizacional encarregada de atividades, recursos e resultados, com gestor responsável. Um ambulatório pode ser centro de responsabilidade; cada tipo de consulta pode ser objeto final. **Centro** descreve estrutura de gestão; **objeto** descreve aquilo cujo custo será medido. Um único centro pode reunir vários objetos.
+**Centro de responsabilidade** é a unidade da organização cujo gestor responde pelos recursos que usa e pelos resultados que entrega. Um ambulatório pode ser centro de responsabilidade; cada tipo de consulta pode ser objeto final. **Centro** descreve estrutura de gestão; **objeto** descreve aquilo cujo custo será medido. Um único centro pode reunir vários objetos.
 
 A **granularidade** muda a leitura. O custo mensal do hospital não é igual ao custo por internação; o custo por internação também não informa sozinho o custo por paciente-dia. Medidas muito detalhadas aumentam trabalho de identificação e podem exigir rateios pouco confiáveis.
 
@@ -80,7 +80,7 @@ Os itens 54 a 57 da NBC TSP 34 estabelecem a prioridade, quando viável: **aprop
 
 ### Finalístico × suporte; controlável × não controlável
 
-**Finalístico** refere-se a atividades diretamente ligadas à missão e às entregas públicas. **De suporte** refere-se ao apoio, como administração e manutenção. Ambos podem ser relevantes ao custo total do serviço.
+**Finalístico** é a atividade que produz diretamente o serviço entregue ao cidadão (por exemplo, a aula numa universidade ou a consulta num hospital universitário). **De suporte** é a que sustenta essas atividades sem entregar o serviço final (por exemplo, administração, limpeza e manutenção). Ambos podem ser relevantes ao custo total do serviço.
 
 **Controlável** descreve uso de recursos sobre o qual o gestor, em determinado nível, exerce influência. **Não controlável** é aquele fora de sua esfera de decisão. Um contrato centralizado pode ser não controlável para um gestor local e controlável para a direção superior. O eixo depende do **nível de responsabilidade**.
 

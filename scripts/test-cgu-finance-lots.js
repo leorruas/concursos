@@ -60,6 +60,15 @@ function runTests(validate) {
   rejects('caseText curto demais',[{...k1,caseText:'Curto.'},{...k2,caseText:'Curto.'}]);
   rejects('caseId fora do padrão',[{...k1,caseId:'Caso Inválido'},{...k2,caseId:'Caso Inválido'}]);
   rejects('caseOrder não inteiro',[{...k1,caseOrder:'1'},k2]);
+  // Orçamento Público (P3.2.2 e P3.2.3).
+  const octx = {...ctx,
+    catalog:{contests:[{concursoId:'cgu-2026',subjects:[{subjectId:'orcamento-publico',rotulo:'Orçamento Público',itemEdital:'P3.2',articleIds:['art-a','art-b']}]}]},
+    editalText:'### 2. Finanças públicas, orçamento e contabilidade pública\n- [ ] 2 Orçamento e planejamento: PPA, LDO e LOA.\n- [ ] 3 Execução e responsabilidade fiscal: empenho.\n### 3. Outro'};
+  const oq = {...q,subjectId:'orcamento-publico',subjectName:'Orçamento Público',unitId:'up3-2-2',unitName:'Orçamento Público',editalRef:'P3.2.2'};
+  test('aceita item de Orçamento em P3.2.2 e P3.2.3',()=>{validate([oq],octx);validate([{...oq,unitId:'up3-2-3',editalRef:'P3.2.3'}],octx);});
+  rejects('orçamento com unidade de contabilidade',[{...oq,unitId:'up3-2-4',editalRef:'P3.2.4'}],octx);
+  rejects('orçamento com referência de outra unidade',[{...oq,editalRef:'P3.2.3'}],octx);
+  rejects('orçamento sem checklist do edital',[oq],{...octx,editalText:'### 2. Finanças públicas, orçamento e contabilidade pública\n- [ ] 1 Economia do setor público: x.\n### 3. Outro'});
   test('não modifica a fonte nem o conjunto de IDs',()=>{const before=JSON.stringify(q);validate([q],ctx);check(JSON.stringify(q)===before&&ctx.existingIds.size===1,'imutabilidade');});
   return n;
 }

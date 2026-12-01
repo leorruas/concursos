@@ -3,6 +3,12 @@ const PROFILES = {
   'financas-publicas': {
     units: {'up3-2-1': {refs: ['P3.2.1'], checklist: /^- \[[ xX]\] 1 Economia do setor público:/}}
   },
+  'orcamento-publico': {
+    units: {
+      'up3-2-2': {refs: ['P3.2.2','P3.2.2.1','P3.2.2.2'], checklist: /^- \[[ xX]\] 2 Orçamento e planejamento:/},
+      'up3-2-3': {refs: ['P3.2.3','P3.2.3.1','P3.2.3.2'], checklist: /^- \[[ xX]\] 3 Execução e responsabilidade fiscal:/}
+    }
+  },
   'contabilidade-publica': {
     units: {
       'up3-2-4': {refs: ['P3.2.4','P3.2.4.1','P3.2.4.2'], checklist: /^- \[[ xX]\] 4 Informação contábil:/},

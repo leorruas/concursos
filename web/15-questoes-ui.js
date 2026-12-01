@@ -311,7 +311,7 @@ function choose(n, pool=eligible()){
 function sharedCasePracticeIds(pool,seen){
  const cases=new Map();
  for(const q of pool){
-  const caseId=q.calibration?.caseId;
+  const caseId=q.caseId||q.calibration?.caseId;
   if(!caseId)continue;
   if(!cases.has(caseId))cases.set(caseId,[]);
   cases.get(caseId).push(q.id);
@@ -562,15 +562,37 @@ function start(recommended, directedMode='aprendizagem',sessionMeta={}){
  const unitId=scope==='single'&&!directed?(singleSubjectRanges.get(selection)?.unitId??null):null;
  const c=contest(),sessionId=sessionMeta.weeklyCumulative
   ?'simulado-cumulativo-'+sessionMeta.weekStart+'-'+recommended.length+'-'+id():id();
- session={version:1,id:sessionId,concursoId:c.id,concursoName:c.nome,directed,mode:directed?directedMode:selected('qs-mode'),scope:directed||custom?'mixed':scope,subjectId:!directed&&selected('qs-scope')==='single'?$('qs-materia').value:null,unitId,questionSelection:!directed&&scope==='single'?(selected('qs-content-filter')||'algorithm'):'algorithm',...sessionMeta,startedAt:new Date().toISOString(),finishedAt:null,ids:directed?recommended:choose(Math.min(n,availableCount),pool),answers:[]};
+ session={version:1,id:sessionId,concursoId:c.id,concursoName:c.nome,directed,mode:directed?directedMode:selected('qs-mode'),scope:directed||custom?'mixed':scope,subjectId:!directed&&selected('qs-scope')==='single'?$('qs-materia').value:null,unitId,questionSelection:!directed&&scope==='single'?(selected('qs-content-filter')||'algorithm'):'algorithm',...sessionMeta,startedAt:new Date().toISOString(),finishedAt:null,ids:keepCasesTogether(directed?recommended:choose(Math.min(n,availableCount),pool)),answers:[]};
  storeWrite();toggle('qs-config',false);toggle('qs-play',true);toggle('qs-summary',false);playing(true);render();readingStart();status(session.cguGeneralDiagnostic?'Simulado iniciado. Correção ao final; tempo de referência: 5 horas.':'Bateria iniciada. Respostas registradas após cada envio.');
+}
+function keepCasesTogether(ids){
+ const caseOf=id=>data.map.get(id)?.caseId||null,orderOf=id=>{const n=data.map.get(id)?.caseOrder;return Number.isInteger(n)?n:0;};
+ const byCase=new Map(),placed=new Set(),out=[];
+ for(const id of ids){const c=caseOf(id);if(!c)continue;if(!byCase.has(c))byCase.set(c,[]);byCase.get(c).push(id);}
+ for(const id of ids){
+  if(placed.has(id))continue;
+  const c=caseOf(id);
+  if(!c){out.push(id);placed.add(id);continue;}
+  for(const sibling of byCase.get(c).slice().sort((a,b)=>orderOf(a)-orderOf(b))){if(!placed.has(sibling)){out.push(sibling);placed.add(sibling);}}
+ }
+ return out;
+}
+function caseProgress(q){
+ if(!q?.caseId)return '';
+ const siblings=session.ids.filter(id=>data.map.get(id)?.caseId===q.caseId);
+ return siblings.length>1?' · caso compartilhado: item '+(siblings.indexOf(q.id)+1)+' de '+siblings.length:'';
 }
 function question(){return session?.mode==='avaliacao'?session.questions?.[session.answers.length]:data.map.get(session.ids[session.answers.length]);}
 function theory(q){
  if(!q.articleId||!manifest.has(q.articleId))return null;const m=manifest.get(q.articleId),a=elem('a','Revisar artigo: '+(m.tituloExibicao||m.titulo||'ver conteúdo'));a.href=quizArticleLink(q.articleId,q.section||'',session.concursoId);a.target='_blank';a.rel='noopener noreferrer';return a;
 }
 function questionStatement(el,q){
- el.textContent=q.statement;
+ const caseText=typeof q.caseText==='string'?q.caseText.trim():'';
+ if(caseText){
+  const box=elem('div'),context=elem('p',caseText),lead=elem('p','Com base nessa situação, julgue o item a seguir.'),statement=elem('p',q.statement);
+  box.className='qs-case';context.className='qs-case-text';lead.className='qs-case-lead';statement.className='qs-case-statement';
+  box.append(context,lead,statement);el.replaceChildren(box);
+ }else el.textContent=q.statement;
  if(q.format!=='reference'||!q.officialSource)return;
  const source=q.officialSource;
  const link=elem('a','Abrir caderno no item '+source.numero+' (PDF)');
@@ -583,7 +605,7 @@ function render(){
  if(!session)return;if(session.answers.length>=session.ids.length){void finish();return;}
  const q=question();if(!q){status('Questão indisponível. Encerre esta bateria.');return;}
  $('qs-number').textContent='Questão '+(session.answers.length+1)+' / '+session.ids.length;
- $('qs-context').textContent=(session.cguPartById?.[q.id]||q.examPart||'')+' · '+(q.unitName||q.subjectName||q.subjectId)+(session.cguGeneralDiagnostic?' · '+Math.floor((Date.now()-Date.parse(session.startedAt))/60000)+' / 300 min':'');
+ $('qs-context').textContent=(session.cguPartById?.[q.id]||q.examPart||'')+' · '+(q.unitName||q.subjectName||q.subjectId)+(session.cguGeneralDiagnostic?' · '+Math.floor((Date.now()-Date.parse(session.startedAt))/60000)+' / 300 min':'')+caseProgress(q);
  const levels={'muito-facil':'muito fácil',facil:'fácil',media:'média',dificil:'difícil','muito-dificil':'muito difícil'};
  $('qs-question-difficulty').textContent=q.estimatedDifficulty?'Dificuldade estimada: '+(levels[q.estimatedDifficulty]||q.estimatedDifficulty):'Dificuldade não classificada';
  $('qs-progress-bar').style.width=(100*session.answers.length/session.ids.length)+'%';questionStatement($('qs-statement'),q);

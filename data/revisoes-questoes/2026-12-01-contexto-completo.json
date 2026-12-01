@@ -1,0 +1,36 @@
+{
+  "data": "2026-12-01",
+  "motivo": "Tornar autônomos itens que citavam 'o mesmo caso' ou o caso de outro item sem trazer as premissas numéricas necessárias ao julgamento; manter ID e gabarito. Itens com tentativa registrada devem ter a tentativa conferida no D1 pelo responsável antes de manter o novo enunciado.",
+  "revisoes": [
+    {
+      "id": "cgu26-cont-dez01-038",
+      "correctAnswer": "E",
+      "statement": "Uma entidade reconhece e arrecada R$ 100 de tributo no ano e empenha e liquida R$ 60. Se esses R$ 60 tivessem sido gastos com serviço integralmente prestado e consumido, em vez de equipamento, o resultado patrimonial do exercício seria de R$ 100.",
+      "sourcePath": "data/lotes-questoes/cgu-2026-contabilidade-publica-cap1-5-20261201.json"
+    },
+    {
+      "id": "cgu26-cont-dez01-074",
+      "correctAnswer": "E",
+      "statement": "Uma entidade arrecada R$ 100, empenha e liquida R$ 60 em equipamento recebido, paga R$ 40 e inscreve R$ 20 em restos a pagar processados, com saldos iniciais nulos. A inscrição compensatória de R$ 20 no Balanço Financeiro reduz o passivo financeiro de R$ 20, de modo que o superávit financeiro apurado no 4º quadro do BP seria de R$ 60.",
+      "sourcePath": "data/lotes-questoes/cgu-2026-contabilidade-publica-cap1-5-20261201.json"
+    },
+    {
+      "id": "cgu26-cont-dez01-104",
+      "correctAnswer": "E",
+      "statement": "Em um exercício com R$ 100 de VPA tributária e R$ 6 de depreciação, sem outros fatos, o resultado patrimonial é de R$ 100, pois a depreciação não representa desembolso e, por isso, não integra a Demonstração das Variações Patrimoniais.",
+      "sourcePath": "data/lotes-questoes/cgu-2026-contabilidade-publica-cap1-5-20261201.json"
+    },
+    {
+      "id": "cgu26-cont-dez01-190",
+      "correctAnswer": "E",
+      "statement": "Uma unidade empenhou R$ 20.000 para 100 caixas de reagentes a R$ 200 cada. O fornecedor faturou as 100 caixas, mas entregou 70, que foram aceitas. A liquidação suportada é de R$ 20.000, pois o empenho e a nota fiscal compreendem as 100 caixas, e a diferença é questão de glosa posterior.",
+      "sourcePath": "data/lotes-questoes/cgu-2026-contabilidade-publica-cap1-5-20261201.json"
+    },
+    {
+      "id": "cgu26-cont-dez01-192",
+      "correctAnswer": "E",
+      "statement": "Uma unidade liquidou R$ 14.000 de reagentes e, no período, consumiu 50 caixas (R$ 10.000), além de R$ 9.000 de equipe, R$ 1.000 de depreciação e R$ 2.000 de energia atribuída por critério documentado. O custo do serviço é de R$ 14.000, que corresponde ao valor liquidado, pois só se apropria como custo o que foi reconhecido na liquidação.",
+      "sourcePath": "data/lotes-questoes/cgu-2026-contabilidade-publica-cap1-5-20261201.json"
+    }
+  ]
+}

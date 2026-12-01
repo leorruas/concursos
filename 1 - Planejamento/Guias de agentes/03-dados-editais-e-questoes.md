@@ -171,3 +171,7 @@ O change set é regido por **[[1 - Planejamento/Contrato transacional de mudanca
 A camada segura calcula fingerprint do conteúdo e consulta `data/ingestoes-processadas.json`. Uma ingestão já aplicada é bloqueada mesmo que a mesma evidência reapareça em outro arquivo ou com outro `--type`. O ledger e a limpeza da inbox canônica entram na mesma transação dos demais arquivos. Em caso de falha das validações pós-escrita, o conjunto inteiro sofre rollback.
 
 É proibido contornar o mecanismo chamando `scripts/ingest-vault.js --apply` diretamente. Também é proibido usar replace/delete em `log.md`; o aplicador transacional aceita apenas `append` ou `prepend` com hash da versão integral atual.
+
+## Casos compartilhados nos lotes (01/12/2026)
+
+Lotes CGU em `data/lotes-questoes/` aceitam `caseId`, `caseText` e `caseOrder` (opcional); regras de validação e de uso no `AGENTS.md` (“Casos compartilhados”) e no guia 02. Para ingestão e registro privado, o ID da questão continua sendo a unidade de tentativa; o caso é só texto de apresentação e não altera tentativas, ledger nem sessões já gravadas.

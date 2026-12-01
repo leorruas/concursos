@@ -47,6 +47,19 @@ function runTests(validate) {
   rejects('lote com duas matérias',[cq,{...q,id:'misto'}],cctx);
   rejects('contabilidade sem checklist do edital',[cq],{...cctx,editalText:'### 2. Finanças públicas, orçamento e contabilidade pública\n- [ ] 1 Economia do setor público: x.\n### 3. Outro'});
   rejects('nome de matéria incompatível',[{...cq,subjectName:'Finanças Públicas'}],cctx);
+  // Casos compartilhados: caseId/caseText opcionais, sempre em par e com ao menos dois itens por caso.
+  const texto='Uma entidade pública reconhece um tributo e realiza uma despesa no mesmo exercício, sem outros eventos relevantes para o caso.';
+  const k1={...q,id:'caso-1',caseId:'caso-teste',caseText:texto,caseOrder:1}, k2={...q,id:'caso-2',caseId:'caso-teste',caseText:texto,caseOrder:2};
+  test('aceita caso compartilhado e preserva os campos do caso',()=>{const [a,b]=validate([k1,k2],ctx);check(a.caseId==='caso-teste'&&a.caseText===texto&&b.caseOrder===2,'projeção do caso');});
+  test('item sem caso não ganha campos de caso',()=>{const [a]=validate([q],ctx);check(!('caseId' in a)&&!('caseText' in a),'sem caso');});
+  test('aceita caseId sem caseText (lotes anteriores, caso dentro do statement)',()=>{const [a]=validate([{...q,id:'leg',caseId:'caso-antigo'}],ctx);check(a.caseId==='caso-antigo'&&!('caseText' in a),'legado');});
+  rejects('caseText misturado com item sem caseText',[k1,{...k2,caseText:undefined}]);
+  rejects('caseText sem caseId',[{...k1,caseId:undefined},k2]);
+  rejects('caso com um único item',[k1]);
+  rejects('caseText divergente no mesmo caso',[k1,{...k2,caseText:texto+' Variação.'}]);
+  rejects('caseText curto demais',[{...k1,caseText:'Curto.'},{...k2,caseText:'Curto.'}]);
+  rejects('caseId fora do padrão',[{...k1,caseId:'Caso Inválido'},{...k2,caseId:'Caso Inválido'}]);
+  rejects('caseOrder não inteiro',[{...k1,caseOrder:'1'},k2]);
   test('não modifica a fonte nem o conjunto de IDs',()=>{const before=JSON.stringify(q);validate([q],ctx);check(JSON.stringify(q)===before&&ctx.existingIds.size===1,'imutabilidade');});
   return n;
 }

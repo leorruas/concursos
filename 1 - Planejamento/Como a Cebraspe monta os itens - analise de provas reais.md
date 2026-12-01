@@ -53,7 +53,7 @@ Padrões vistos na leitura de cerca de 145 itens de Direito, finanças e gestão
 ## 4. Procedimento para criar um item no estilo da banca
 
 1. **Escolher o ponto de falha.** Defina a regra, o fato que decide e o mecanismo (seção 3) antes de escrever. Sem ponto de falha claro, o item vira reconhecimento de definição.
-2. **Decidir o formato do bloco.** Com itens independentes, use comando de uma linha. Com um caso, use 60 a 130 palavras e de 3 a 5 itens, **cada um sobre uma regra diferente do mesmo caso**. Misture no mesmo bloco temático itens de caso e itens diretos.
+2. **Decidir o formato do bloco.** Com itens independentes, use comando de uma linha. Com um caso, use 60 a 130 palavras e de 3 a 5 itens, **cada um sobre uma regra diferente do mesmo caso**. Misture no mesmo bloco temático itens de caso e itens diretos. Em lotes CGU, grave o caso uma vez em `caseText` e use `caseId` para agrupar os itens (ver `AGENTS.md`, “Casos compartilhados”); o `statement` guarda só a afirmação.
 3. **O contexto traz fatos, não a regra.** Não repita no caso as palavras do dispositivo ou da exceção. O candidato deve ter de saber a regra para julgar.
 4. **Um período, de 20 a 45 palavras.** A mediana real é de cerca de 30 palavras, geralmente com 2 ou 3 orações ou uma enumeração. Afirmações de 15 a 20 palavras são a minoria nos cadernos jurídicos analisados.
 5. **Palavras absolutas e atenuantes em ambos os gabaritos.** Use absolutos em minoria dos itens e tanto em Certo quanto em Errado. Use atenuantes ("em regra", "pode") também em itens Errados.

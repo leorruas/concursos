@@ -34,6 +34,7 @@ const checks = [
   ['Home sem desempenho em provas', 'scripts/test-home-without-provas.js'],
   ['Transações multi-arquivo', 'scripts/test-changeset-transaction.js'],
   ['Lotes de Finanças e Contabilidade Públicas da CGU', 'scripts/test-cgu-finance-lots.js'],
+  ['Casos compartilhados na interface de questões', 'scripts/test-case-grouping.js'],
   ['Build do site público', 'scripts/build-site.js'],
   ['Privacidade do artefato público', 'scripts/test-public-privacy.js'],
   ['Publicação dos flashcards', 'scripts/validate-flashcards.js', '--site'],

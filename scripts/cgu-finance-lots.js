@@ -34,7 +34,8 @@ export function validateCguFinanceLot(lot, {catalog, articlePaths, articleConten
     const content = path && articleContents.get(path);
     return typeof content === 'string' && content.split(/\r?\n/).some(line => /^#{1,6} /.test(line) && line.replace(/^#{1,6} /,'').trim() === title);
   };
-  return lot.map(q => {
+  const cases = new Map();
+  const projected = lot.map(q => {
     const id = q?.id || 'sem ID';
     if (!q || !required.every(k => typeof q[k] === 'string' && q[k].trim())) fail(id,'campos obrigatórios ausentes');
     if (seen.has(id) || reservedIds.has(id)) fail(id,'ID duplicado ou reservado');
@@ -52,10 +53,25 @@ export function validateCguFinanceLot(lot, {catalog, articlePaths, articleConten
           const match = /^article:([^#]+)#(.+)$/.exec(ref);
           return !!match && allowedArticles.has(match[1]) && hasHeading(match[1],match[2]);
         })) fail(id,'referência teórica inválida');
+    // Casos compartilhados (opcional). caseId agrupa itens do mesmo caso; com caseText, o caso é escrito uma vez e o
+    // statement traz só a afirmação. Lotes anteriores usam caseId com o caso dentro do statement (sem caseText).
+    const hasCaseId = q.caseId !== undefined, hasCaseText = q.caseText !== undefined;
+    if (hasCaseText && !hasCaseId) fail(id,'caseText exige caseId');
+    if (hasCaseId && (typeof q.caseId !== 'string' || !/^[a-z0-9][a-z0-9-]{2,60}$/.test(q.caseId))) fail(id,'caseId inválido (kebab-case)');
+    if (q.caseOrder !== undefined && (!hasCaseId || !Number.isInteger(q.caseOrder))) fail(id,'caseOrder exige caseId e deve ser inteiro');
+    if (hasCaseText) {
+      if (typeof q.caseText !== 'string' || q.caseText.trim().length < 80) fail(id,'caseText com ao menos 80 caracteres');
+      const known = cases.get(q.caseId);
+      if (known && (known.text !== q.caseText || known.subjectId !== q.subjectId)) fail(id,'itens do mesmo caso devem ter o mesmo caseText e a mesma matéria');
+      cases.set(q.caseId, known || {text: q.caseText, subjectId: q.subjectId, count: 0});
+      cases.get(q.caseId).count++;
+    } else if (hasCaseId && cases.has(q.caseId)) fail(id,'caso com caseText não pode misturar itens sem caseText');
     seen.add(id);
     // Projeção explícita: não expor pareceres, dados pessoais, justificativas internas
     // nem declarar calibração competitiva a partir de status editorial.
-    const fields = [...required,'theoryRefs'];
+    const fields = [...required,'theoryRefs',...(q.caseId !== undefined ? ['caseId',...(q.caseText !== undefined ? ['caseText'] : []),...(q.caseOrder !== undefined ? ['caseOrder'] : [])] : [])];
     return Object.fromEntries(fields.map(k => [k,q[k]]));
   });
+  for (const [caseId, info] of cases) if (info.count < 2) fail(caseId,'caso compartilhado com um único item; use o enunciado completo ou acrescente itens');
+  return projected;
 }

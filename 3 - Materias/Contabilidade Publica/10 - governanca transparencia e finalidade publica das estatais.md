@@ -83,7 +83,7 @@ O **art. 17** exige qualificação de administradores, com **experiência profis
 
 O **Comitê de Auditoria Estatutário** tem **3 a 5 membros, em sua maioria independentes**, incluindo ao menos **um com experiência reconhecida em contabilidade societária** (art. 25). Deve reunir-se **no mínimo bimestralmente** (art. 24, § 3º), e a divulgação de suas atas pode ser substituída por **extrato** quando a divulgação integral oferecer risco legítimo, sem afastar acesso dos órgãos de controle às atas completas conforme art. 24, §§ 4º a 6º.
 
-### Cota de mulheres nos conselhos: atualização de 2025
+### Cota mínima de mulheres nos conselhos de administração
 
 A **Lei nº 15.177, de 23/07/2025**, acrescentou o **art. 19-A à Lei nº 13.303/2016** e prevê **reserva mínima de 30% dos assentos titulares de Conselhos de Administração para mulheres** nas empresas abrangidas. A Lei nº 15.177/2025, **art. 3º**, permite implementação **gradual conforme as eleições posteriores à sua vigência**: **10% na primeira eleição, 20% na segunda e 30% na terceira**. **Não exigir automaticamente 30% já na primeira eleição**.
 

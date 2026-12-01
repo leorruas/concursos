@@ -43,7 +43,7 @@ Dentro do BP, **quadro** significa uma seção do relatório, com critérios e f
 
 **Como eles se relacionam?** O **4º quadro utiliza os componentes financeiros identificados no 2º**. Por exemplo, R$ 100 de ativo financeiro menos R$ 30 de passivo financeiro resultam, em cálculo básico e sem outros ajustes, em R$ 70 de superávit financeiro, cuja distribuição por fonte precisa ser verificada. O **3º quadro não entra nessa subtração**: acompanha situações potenciais que não representam, por si, ativos ou passivos reconhecidos no Quadro Principal.
 
-### Refinamento: onde cada conceito entra?
+### onde cada conceito entra?
 
 Existem **três níveis diferentes**: **demonstração contábil** (o relatório inteiro), **quadro** (uma parte de determinada demonstração) e **classificação ou conta** (a maneira de organizar valores dentro dela). O **Balanço Orçamentário (BO)**, o **Balanço Financeiro (BF)** e o **Balanço Patrimonial (BP)** estão no **mesmo nível**: são relatórios distintos. **Somente o BP se desdobra nos quatro quadros patrimoniais mostrados abaixo.**
 
@@ -197,7 +197,7 @@ O **superávit financeiro** corresponde, em sua forma básica, à **diferença p
 
 Exemplo: ativo financeiro de R$ 200 e passivo financeiro de R$ 160 indicam diferença de R$ 40. **Isso não permite afirmar que todo R$ 40 esteja livre** para financiar qualquer despesa: vínculos de fonte e regras de utilização devem ser conferidos. Superávit financeiro também não é o mesmo que a variação de caixa evidenciada na DFC.
 
-### Refinamento: passivo financeiro e classe 6
+### passivo financeiro e classe 6
 
 O [MCASP 11, Parte V, § 4.2.2, e Parte IV, § 3.5.3.2](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf), inclui contas orçamentárias da **classe 6**, como **crédito empenhado a liquidar** e **restos a pagar não processados (RPNP) a liquidar**, na apuração do quadro de **Ativos e Passivos Financeiros e Permanentes**, inclusive quando **não existe passivo patrimonial do mesmo valor no Quadro Principal**. O passivo financeiro não é mera soma dos passivos circulantes.
 

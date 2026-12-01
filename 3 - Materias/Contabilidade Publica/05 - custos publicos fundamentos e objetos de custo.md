@@ -128,7 +128,7 @@ Imagine dotação de R$ 130.000, empenhos de R$ 120.000, pagamentos de R$ 110.00
 
 **Execução física** mede entregas realizadas e sua qualidade. **Execução orçamentária** acompanha autorização e estágios da despesa. **Execução financeira** acompanha pagamentos e disponibilidade de recursos. **Custos** medem recursos consumidos atribuídos a objetos. Despesa liquidada não comprova, por si, meta física; produção informada não valida automaticamente o custo apropriado.
 
-## Refinamento: comprovação da despesa e teste físico-financeiro
+## comprovação da despesa e teste físico-financeiro
 
 A **Lei nº 4.320/1964, arts. 62 e 63**, exige **liquidação regular antes do pagamento**. Liquidar é **verificar o direito adquirido pelo credor**, apurando **origem e objeto, importância exata e pessoa a quem pagar**. Para fornecimentos e serviços, a verificação considera **contrato/ajuste, nota de empenho e comprovantes de entrega ou prestação efetiva** (§ 2º). Essa é a **evidência do crédito**, distinta da execução financeira, do custo e da entrega da política pública. **Recebimento provisório e definitivo** do objeto obedecem às regras próprias do **art. 140 da Lei nº 14.133/2021** e do contrato, conforme a natureza de obra, serviço ou compra. **Recebimento, liquidação e pagamento não são sinônimos nem a mesma decisão administrativa**: confrontar os documentos e o aceite aplicável antes de afirmar que toda quantidade faturada virou dívida liquidável. Ver [[3 - Materias/Orcamento Publico/08 - despesas publicas e estagios|estágios da despesa]].
 

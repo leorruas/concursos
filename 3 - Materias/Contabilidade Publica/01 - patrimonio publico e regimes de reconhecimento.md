@@ -63,7 +63,7 @@ A **depreciação** do equipamento poderá provocar VPD em períodos posteriores
 
 **Compra, pagamento e depreciação são fatos diferentes:** um equipamento de R$ 40 mil é recebido e reconhecido como ativo. Se o fornecedor receber R$ 30 mil, permanecem R$ 10 mil de obrigação. Se houver R$ 4 mil de depreciação reconhecida como VPD no período, o valor contábil líquido do equipamento será R$ 36 mil, considerada somente essa depreciação. A **VPD desse exemplo é R$ 4 mil**, e não R$ 40 mil ou R$ 44 mil: a incorporação cria um ativo; o pagamento reduz caixa e passivo; a depreciação reconhece consumo do potencial de serviços. Os três valores não são parcelas de uma mesma VPD.
 
-### Refinamento: operações sucessivas e contrapartidas diferentes
+### operações sucessivas e contrapartidas diferentes
 
 Para resolver uma questão com dois ou três acontecimentos, **não calcule o patrimônio líquido a partir da dívida**. Primeiro mantenha três colunas separadas, com **ativo, passivo e patrimônio líquido (PL)**; depois atualize **um fato por vez**.
 
@@ -133,7 +133,7 @@ O **PCASP** estrutura as contas por natureza da informação: **patrimonial** (c
 
 O [Tesouro publicou PCASP Federação e Estendido 2026](https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/federacao/plano-de-contas-aplicado-ao-setor-publico-pcasp-1) (portarias STN/MF nº **1.952/2025** e nº **3.133/2025**). Embora o **PCASP 2027** já esteja disponível pela Portaria STN/MF nº **2.520/2026**, a publicação **não antecipa sua aplicação ao exercício de 2026**. Para uma questão, verificar **ano de referência, versão e natureza da conta**. O enfoque de caixa/fluxos financeiros é **transversal**, não uma quarta natureza de informação contábil do PCASP. [MCASP 11, Parte IV](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf).
 
-### Refinamento: fato gerador antes da liquidação
+### fato gerador antes da liquidação
 
 O [MCASP 11, Parte I, §§ 3.4 e 4.7.4.2](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf), distingue **competência patrimonial** da conclusão administrativa do estágio de **liquidação**. Um serviço de **R$ 50 efetivamente prestado e consumido em dezembro** pode produzir **VPD e obrigação de R$ 50**, mesmo se a liquidação ainda estiver pendente: com empenho e requisitos de inscrição atendidos, trata-se de **restos a pagar não processados em liquidação**. Se **não ocorreu a prestação do serviço** nem outro fato gerador, empenho isolado **não exige VPD nem passivo patrimonial**; a inscrição, quando válida, será de **restos a pagar não processados (RPNP) a liquidar**.
 

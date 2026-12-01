@@ -148,17 +148,17 @@ Do ponto de vista patrimonial, sob as hipóteses do exemplo anterior, há **caix
 
 **Em 2027**, se ocorrer apenas o pagamento dos R$ 20 inscritos em RP, haverá redução do caixa e da obrigação, e pagamento extraorçamentário no BF de 2027. Não se produz novo empenho orçamentário de 2027 apenas porque o RP foi pago nesse ano.
 
-### Refinamento: compensação por inscrição de RPNP em liquidação
+### compensação por inscrição de RPNP em liquidação
 
 No [MCASP 11, Parte V, capítulo 3](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf) e no art. 103, parágrafo único, da Lei 4.320, o ingresso compensatório no BF **não se limita a restos a pagar processados**. Imagine **R$ 50 empenhados por serviço já prestado, mas não liquidado administrativamente**: com inscrição regular em **RPNP em liquidação**, o BF inclui **R$ 50 de recebimento extraorçamentário compensatório** para neutralizar os mesmos R$ 50 de despesa orçamentária, **sem entrada efetiva de caixa**.
 
 Se também houve **R$ 70 de receita tributária arrecadada** e nenhum pagamento, o BF apresenta **ingressos de R$ 120 (70 + 50)** e **dispêndios e caixa final de R$ 120 (50 + 70)**. O caixa real é **R$ 70** e o BO apura **resultado +R$ 20 (70 − 50)**. O crédito tributário a receber e a VPD/passivo pelo serviço são tratados pela competência, conforme [[3 - Materias/Contabilidade Publica/04 - fluxos de caixa notas explicativas e conciliacoes#Novo exemplo: competência, RPNP e cinco demonstrações|conciliação de cinco demonstrações]].
 
-### Refinamento: inscrição integral de RP e consumo parcial do contrato
+### inscrição integral de RP e consumo parcial do contrato
 
 Suponha que a entidade empenhe **R$ 70 mil** para manutenção, receba e consuma **R$ 30 mil de serviços**, sem concluir a liquidação administrativa ou efetuar pagamentos até 31 de dezembro. Se todo o empenho remanescente for regularmente inscrito em **restos a pagar não processados (RPNP)**, o **Balanço Financeiro pode apresentar R$ 70 mil como ingresso extraorçamentário compensatório** pela inscrição da despesa ainda não paga. O registro não é receita nova nem entrada de caixa. No controle da execução, a divisão é **RPNP em liquidação: R$ 30 mil**, porque o fato gerador ocorreu; e **RPNP a liquidar: R$ 40 mil**, porque falta a prestação do serviço. A **VPD patrimonial é R$ 30 mil**, correspondente à prestação e ao consumo, não R$ 70 mil. A igualdade dos valores do empenho, da inscrição de RP e do ingresso compensatório **não obriga a reconhecer VPD de igual valor**.
 
-### Refinamento: VPA, arrecadação, empenho e caixa no mesmo exercício
+### VPA, arrecadação, empenho e caixa no mesmo exercício
 
 Imagine **VPA tributária reconhecida de R$ 90 mil**, com **R$ 35 mil arrecadados** desse crédito no exercício. A entidade empenha e liquida **R$ 20 mil em serviços integralmente prestados e consumidos** e paga somente **R$ 10 mil**. Sem saldos anteriores, outros fatos ou ajustes, os cálculos são:
 
@@ -178,7 +178,7 @@ A coincidência de palavras é um dos melhores pontos de discriminação conceit
 
 Exemplo curto: o ente recebe **R$ 50 de depósito de terceiros**, sujeito a devolução. A operação pode aumentar o caixa, mas também cria obrigação de igual valor. É **entrada extraorçamentária**, não receita orçamentária nem VPA por si só. A mera presença de R$ 50 no caixa não constitui ganho de R$ 50 de patrimônio líquido nem justifica afirmar que há superávit financeiro de R$ 50.
 
-### Refinamento: o que o balanço financeiro não resolve sozinho
+### o que o balanço financeiro não resolve sozinho
 
 Considere duas situações independentes, ambas com saldos iniciais nulos, arrecadação de R$ 100, empenho e liquidação de R$ 60 e pagamento de R$ 40. A parcela não paga, R$ 20, foi regularmente inscrita em **restos a pagar processados (RPP)**. A diferença está no objeto adquirido: **equipamento incorporado ao ativo** ou **serviço integralmente consumido**. Sem depreciação, ajustes ou outros fatos:
 

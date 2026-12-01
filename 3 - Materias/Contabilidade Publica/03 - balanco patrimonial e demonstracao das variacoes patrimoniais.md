@@ -137,10 +137,10 @@ A classificação em **ativo financeiro/permanente** e **passivo financeiro/perm
 
 | Classificação | Critério |
 | :--- | :--- |
-| **Ativo patrimonial** | Recursos controlados e reconhecidos por competência. |
-| **Passivo patrimonial** | Obrigações presentes reconhecidas por competência. |
+| **Ativo patrimonial** | O que a entidade controla e vai lhe trazer benefício ou serviço no futuro, por um fato que já aconteceu, mesmo sem dinheiro recebido. |
+| **Passivo patrimonial** | Dívida que a entidade já tem porque o fato que a gera já aconteceu (por exemplo, o serviço foi prestado), mesmo sem pagamento. |
 | **Ativo financeiro** | Disponibilidades, créditos e valores realizáveis independentemente de autorização orçamentária. |
-| **Passivo financeiro** | Obrigações e compromissos considerados segundo critérios legais e do MCASP, inclusive situações sem passivo patrimonial correspondente no quadro principal. |
+| **Passivo financeiro** | Dívidas pagáveis sem nova autorização do Legislativo e despesas já empenhadas e não pagas, pela regra da lei, mesmo quando ainda não existe dívida patrimonial no Quadro Principal. |
 
 A classificação financeira não equivale à divisão circulante/não circulante. Valores do passivo financeiro podem incluir restos a pagar não processados a liquidar, mesmo sem passivo patrimonial correspondente.
 
@@ -158,12 +158,12 @@ A classificação financeira não equivale à divisão circulante/não circulant
 
 | Conceito | Critério e momento relevante | Onde aparece | Exemplo |
 | :--- | :--- | :--- | :--- |
-| **Ativo patrimonial** | Recurso controlado, decorrente de fato passado, com benefícios ou potencial de serviços; não exige dinheiro recebido | **1º quadro do BP**; circulante ou não circulante | Caixa, computadores e crédito tributário já reconhecido |
-| **Ativo financeiro** | Numerário e valores ou créditos com **atributo financeiro (F)**, realizáveis sem autorização orçamentária; não depende de existir dotação ou de a fonte ser livre | **2º quadro do BP** | Dinheiro em caixa; **nem todo crédito a receber** recebe atributo F |
-| **Ativo permanente (legal)** | Bens, créditos e valores classificados com atributo **P** segundo as regras aplicáveis | **2º quadro do BP** | Computadores de uso e, no exemplo do MCASP, **crédito tributário a receber ainda não arrecadado (P)** |
-| **Passivo patrimonial** | Obrigação presente decorrente de fato passado, reconhecida quando ocorre seu **fato gerador**, mesmo antes da liquidação administrativa | **1º quadro do BP**; circulante ou não circulante | Serviço prestado e consumido, mas ainda não liquidado formalmente |
-| **Passivo financeiro (legal)** | Obrigações com pagamento independente de nova autorização orçamentária **e compromissos empenhados ainda não pagos**, mesmo se o fato gerador patrimonial não ocorreu; incluem-se certos passivos extraorçamentários | **2º quadro do BP** | Empenho válido por serviço ainda não prestado; fornecedor empenhado e não pago; caução de terceiro a devolver |
-| **Passivo permanente (legal)** | Obrigações cuja amortização ou resgate dependem de autorização legislativa; parcelas podem mudar de atributo após o empenho | **2º quadro do BP** | Parcela de empréstimo ainda não empenhada, nas condições descritas pelo MCASP |
+| **Ativo patrimonial** | Algo que a entidade controla e que vai lhe trazer benefício ou serviço no futuro, por causa de um fato que já aconteceu. Não precisa ter entrado dinheiro: basta o direito existir e atender aos critérios de reconhecimento. | **1º quadro do BP**; circulante ou não circulante | Caixa, computadores da escola e um tributo já lançado e ainda não pago. Contraexemplo: uma doação apenas prometida, que a entidade ainda não controla |
+| **Ativo financeiro** | Dinheiro, ou valor que pode virar dinheiro sem precisar de autorização do Legislativo (atributo **F**). Ser F não depende de existir dotação no orçamento nem de a fonte de recursos ser livre. | **2º quadro do BP** | R$ 10 mil na conta do órgão. Contraexemplo: um imposto a receber, que **nem sempre** recebe atributo F |
+| **Ativo permanente (legal)** | Bem, crédito ou valor que a lei classifica como **P**: só pode ser vendido ou usado como dinheiro com autorização do Legislativo, conforme as regras aplicáveis. | **2º quadro do BP** | Computadores de uso e, no exemplo do MCASP, **crédito tributário ainda não arrecadado (P)**. Quando o tributo é pago, o dinheiro passa a F |
+| **Passivo patrimonial** | Dívida que a entidade já tem porque o fato que a gera já aconteceu (por exemplo, o serviço foi prestado e usado), mesmo que ainda não tenha sido conferida (liquidada) nem paga. | **1º quadro do BP**; circulante ou não circulante | Serviço prestado e consumido, ainda sem liquidação formal. Contraexemplo: serviço ainda não prestado, que não gera passivo patrimonial |
+| **Passivo financeiro (legal)** | Dívida que a lei trata como pagável sem nova autorização do Legislativo, e também despesa já **empenhada** e ainda não paga, mesmo que o serviço nem tenha sido prestado. Inclui certos valores de terceiros guardados pelo ente (extraorçamentários). | **2º quadro do BP** | Empenho válido de serviço ainda não prestado (é passivo financeiro, mas não é passivo patrimonial); fornecedor empenhado e não pago; caução de terceiro a devolver |
+| **Passivo permanente (legal)** | Dívida de prazo longo que só pode ser amortizada ou resgatada com autorização do Legislativo. Quando uma parcela é empenhada para pagamento, ela pode passar a contar como financeira. | **2º quadro do BP** | Parcela de empréstimo ainda não empenhada, nas condições descritas pelo MCASP; depois do empenho, a parcela muda de atributo |
 
 **Dois exemplos que desarmam a confusão:**
 

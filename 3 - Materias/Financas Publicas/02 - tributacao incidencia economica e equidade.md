@@ -31,7 +31,7 @@ Recorte de estudo: **CGU 2026, Cargo 1, Cebraspe, Certo/Errado (C/E), P3.2.1.2**
 
 **Alíquota específica:** R$ 4 por unidade de produto, por exemplo. **Alíquota ad valorem:** 10% do valor definido como base de cálculo. A definição legal da base, as deduções e o desenho da cadeia de tributação importam para a incidência; não presumir que o percentual de preço seja equivalente ao percentual de renda familiar.
 
-**Tributação direta/indireta** é classificação útil, mas insuficiente para conclusão distributiva. Mesmo impostos sobre bens e serviços podem ter diferentes efeitos conforme itens essenciais, alíquotas, substituição, padrão de consumo e políticas compensatórias. O efeito combinado dos tributos e gastos também pode diferir da incidência de um tributo isolado.
+A classificação **direta/indireta** separa tributos sobre renda e patrimônio (por exemplo, o Imposto de Renda) de tributos sobre bens e serviços (por exemplo, o ICMS). É útil, mas insuficiente para concluir quem perde com o tributo. Mesmo impostos sobre bens e serviços podem ter diferentes efeitos conforme itens essenciais, alíquotas, substituição, padrão de consumo e políticas compensatórias. O efeito combinado dos tributos e gastos também pode diferir da incidência de um tributo isolado.
 
 ## Incidência econômica e elasticidades
 
@@ -39,7 +39,7 @@ No modelo competitivo simples, um tributo por unidade gera diferença entre o **
 
 **Tributo por unidade = Pc − Pp.**
 
-A **elasticidade-preço** mostra quanto quantidade demandada ou ofertada responde a mudanças de preço. No modelo, **quem tem menor capacidade relativa de ajustar quantidades costuma suportar mais do tributo**.
+A **elasticidade-preço** mede, em percentual, quanto a quantidade reage a uma mudança de preço: se o preço sobe 10% e a quantidade demandada cai 5%, a elasticidade da demanda é 0,5 (em módulo), isto é, os compradores reagem pouco. No modelo, **quem tem menor capacidade relativa de ajustar quantidades (menor elasticidade) costuma suportar mais do tributo**, porque tem menos como fugir dele.
 
 | Oferta e demanda | Parcela do ônus relativamente maior | Explicação |
 | :--- | :--- | :--- |
@@ -70,7 +70,7 @@ A classificação distributiva foi preservada em [[3 - Materias/Financas Publica
 
 Uma proposta de tributo de **R$ 12 por unidade** tem, sob modelo simplificado, **incidência econômica de R$ 9 sobre consumidores e R$ 3 sobre ofertantes**. Famílias de renda baixa consomem mais desse serviço como fração de suas rendas. A cobrança pode ser **regressiva em relação à renda**, mesmo que a empresa recolha o tributo. A prova da regressividade exige dados sobre **consumo, repasse, renda e substituição**, não apenas a lei.
 
-O governo quer financiar novos serviços com a arrecadação. Para aferir resultados, verificar **volume efetivamente tributado, arrecadação primária, custos, entregas e beneficiários**. Se a arrecadação melhora o primário, isso não demonstra melhora idêntica do nominal ou trajetória da dívida, pois juros e outros eventos afetam esses indicadores. **Resultado fiscal, incidência econômica e efetividade da política são três objetos diferentes de auditoria.**
+O governo quer financiar novos serviços com a arrecadação. Para aferir resultados, verificar **volume efetivamente tributado, arrecadação primária, custos, entregas e beneficiários**. Se a arrecadação melhora o primário, isso não demonstra melhora idêntica do nominal ou trajetória da dívida, pois juros e outros eventos afetam esses indicadores. **Resultado fiscal** (quanto o governo arrecadou e gastou), **incidência econômica** (quem de fato suporta o tributo) e **efetividade da política** (se o serviço financiado chegou aos beneficiários) **são três objetos diferentes de auditoria.**
 
 ## Como a Cebraspe pode cobrar: itens didáticos C/E
 

@@ -16,9 +16,9 @@ Desdobramento da [[3 - Materias/Financas Publicas/01 - funcoes economicas do est
 
 ## Federalismo fiscal: responsabilidades, recursos e desigualdades
 
-**Federalismo fiscal** examina **quem decide, presta serviços, tributa e recebe transferências**. A Constituição brasileira estabelece competências e repartição tributária (arts. **23, 30 e 145 a 162**). **Competência de prestação, competência tributária e direito a transferências não são equivalentes**.
+**Federalismo fiscal** examina **quem decide, presta serviços, tributa e recebe transferências**. A Constituição brasileira estabelece competências e repartição tributária (arts. **23, 30 e 145 a 162**). **Competência de prestação, competência tributária e direito a transferências não são equivalentes**: manter a escola municipal (prestação), criar o ISS (tributária) e receber parte do que a União arrecada, como a cota do Fundo de Participação dos Municípios (transferência), são coisas separadas.
 
-**Desequilíbrio vertical** é o descompasso de receitas e responsabilidades **entre níveis** de governo. **Desequilíbrio horizontal** é diferença de capacidade fiscal e necessidades de despesa **entre entes do mesmo nível**. **Equalização fiscal** pode reduzir a segunda por recursos **verticais**, sem exigir transferência direta horizontal.
+**Desequilíbrio vertical** é o descompasso de receitas e responsabilidades **entre níveis** de governo (por exemplo, municípios com muitas obrigações em saúde e pouca arrecadação própria, enquanto a União concentra receitas). **Desequilíbrio horizontal** é diferença de capacidade fiscal e necessidades de despesa **entre entes do mesmo nível** (por exemplo, um município rico e outro pobre, ambos municípios). **Equalização fiscal** pode reduzir a segunda por recursos **verticais**, sem exigir transferência direta horizontal.
 
 | Distinção | Interpretação |
 | :--- | :--- |

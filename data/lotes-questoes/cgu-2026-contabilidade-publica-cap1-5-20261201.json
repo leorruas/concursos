@@ -4670,9 +4670,11 @@
   "estimatedDifficulty": "dificil",
   "format": "CE",
   "origin": "inedita",
-  "statement": "No caso em que R$ 30 do tributo ficam a receber e o serviço de R$ 50 não é pago, a DFC registra apenas +R$ 70 nas atividades operacionais, sem lançar como fluxo o valor a receber, a despesa não paga nem os restos a pagar inscritos.",
+  "statement": "Uma entidade reconheceu R$ 100 em tributos, dos quais R$ 30 permanecem a receber e o restante foi arrecadado no exercício. Empenhou R$ 50 por serviço prestado e consumido, inscrito em restos a pagar sem liquidação formal nem pagamento. Sem outros eventos, a Demonstração dos Fluxos de Caixa (DFC) apresenta fluxo operacional líquido positivo de R$ 70, sem incluir os valores a receber, a despesa não paga ou a inscrição dos restos a pagar.",
+  "enunciadoAnterior": "No caso em que R$ 30 do tributo ficam a receber e o serviço de R$ 50 não é pago, a DFC registra apenas +R$ 70 nas atividades operacionais, sem lançar como fluxo o valor a receber, a despesa não paga nem os restos a pagar inscritos.",
+  "revisadoEm": "2026-12-01",
   "correctAnswer": "C",
-  "explanation": "Só o que entrou ou saiu efetivamente do caixa integra a DFC. O valor a receber (30), a despesa não paga (50) e o RP inscrito são fatos sem caixa. As atividades de investimento e financiamento são zero, e a variação líquida de caixa é +70.",
+  "explanation": "A Demonstração dos Fluxos de Caixa (DFC), pelo método direto adotado no MCASP, registra entradas e saídas efetivas de caixa e equivalentes. Dos R$ 100 de tributos reconhecidos, R$ 30 permanecem a receber: foram arrecadados R$ 100 − R$ 30 = R$ 70. Como o serviço de R$ 50 não foi pago, nem a prestação do serviço nem a inscrição em restos a pagar provocam saída de caixa. Sem outros eventos, o fluxo operacional líquido é +R$ 70, e os fluxos de investimento e financiamento são zero. Se o serviço fosse pago no exercício, o fluxo operacional líquido seria +R$ 20. Fundamento: MCASP, 11ª edição, Parte V, capítulo 6 (Demonstração dos Fluxos de Caixa).",
   "difficultyRationale": "Exige excluir três valores do caso por não serem fluxos efetivos.",
   "reviewStatus": "revisada-ia",
   "calibration": {

@@ -1,0 +1,13 @@
+{
+  "data": "2026-12-01",
+  "motivo": "Restituir premissas numéricas indispensáveis ao julgamento autônomo do item de DFC; manter ID e gabarito.",
+  "revisoes": [
+    {
+      "id": "cgu26-cont-dez01-151",
+      "correctAnswer": "C",
+      "statement": "Uma entidade reconheceu R$ 100 em tributos, dos quais R$ 30 permanecem a receber e o restante foi arrecadado no exercício. Empenhou R$ 50 por serviço prestado e consumido, inscrito em restos a pagar sem liquidação formal nem pagamento. Sem outros eventos, a Demonstração dos Fluxos de Caixa (DFC) apresenta fluxo operacional líquido positivo de R$ 70, sem incluir os valores a receber, a despesa não paga ou a inscrição dos restos a pagar.",
+      "explanationAppend": "A Demonstração dos Fluxos de Caixa (DFC), pelo método direto adotado no MCASP, registra entradas e saídas efetivas de caixa e equivalentes. Dos R$ 100 de tributos reconhecidos, R$ 30 permanecem a receber: foram arrecadados R$ 100 − R$ 30 = R$ 70. Como o serviço de R$ 50 não foi pago, nem a prestação do serviço nem a inscrição em restos a pagar provocam saída de caixa. Sem outros eventos, o fluxo operacional líquido é +R$ 70, e os fluxos de investimento e financiamento são zero. Se o serviço fosse pago no exercício, o fluxo operacional líquido seria +R$ 20. Fundamento: MCASP, 11ª edição, Parte V, capítulo 6 (Demonstração dos Fluxos de Caixa).",
+      "sourcePath": "data/lotes-questoes/cgu-2026-contabilidade-publica-cap1-5-20261201.json"
+    }
+  ]
+}

@@ -94,3 +94,5 @@ A [[1 - Planejamento/Contabilidade Publica - Auditoria de cobertura CGU 2026|mat
 Lote concluído só quando arquivos, fontes, exemplos, vínculos de catálogo e publicação estiverem verificados. A matéria só pode ser chamada de **cobertura documental integral** depois de confrontar cada subitem do edital com notas substanciais e registrar lacunas residuais. Aula, domínio, retenção e prontidão para P3 continuam estados separados.
 
 **Plano relacionado:** [[1 - Planejamento/Contratacoes e Transferencias - Plano de artigos|Contratações e transferências]], sobretudo os critérios de comprovação de execução financeira, entrega física e prestação de contas.
+
+**Registro de vigência (04/11/2026):** NBC TSP 03 (2016) é a referência para exercícios de 2026; a NBC TSP 03 (R1), publicada em 17/03/2026, aplica-se a exercícios iniciados em 01/01/2027. Texto didático em [[3 - Materias/Contabilidade Publica/07 - provisoes e passivos e ativos contingentes|artigo 07]], sem data de auditoria. Pendente: renomear os títulos "Refinamento" dos artigos 01, 02, 03, 05, 09 e 10, o que exige atualizar âncoras e `theoryRefs`.

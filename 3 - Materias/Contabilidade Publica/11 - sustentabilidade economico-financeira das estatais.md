@@ -22,9 +22,11 @@ A ordem de leitura é **identificar a missão e as obrigações**, examinar demo
 
 Uma estatal pode **apurar lucro e enfrentar insuficiência de caixa** para investir e pagar dívidas; pode registrar prejuízo devido a investimentos, depreciação ou obrigações públicas sem que, isoladamente, isso prove ineficiência; e pode ter **boa liquidez temporária sustentada por endividamento**, sem sustentabilidade duradoura. A avaliação deve combinar **resultado societário, caixa, dívida, investimentos, qualidade do serviço e obrigação pública explicitada**.
 
-No recorte da **CGU 2026, Cargo 1 Auditoria, Cebraspe, Certo/Errado (C/E)**, este artigo aprofunda a fronteira **P3.2.7.2** entre **finalidade pública, autonomia empresarial, financiamento, riscos fiscais e prestação de contas**. A nota [[3 - Materias/Contabilidade Publica/10 - governanca transparencia e finalidade publica das estatais|Governança e finalidade pública]] explica os deveres dos órgãos e documentos; [[3 - Materias/Contabilidade Publica/09 - demonstracoes societarias das estatais|Demonstrações societárias]] explica BP, DRE e DFC. Aqui, o objeto é **como cruzar essas evidências em decisões e auditoria de sustentabilidade**.
+Para a **CGU 2026 (Cebraspe, Certo/Errado)**, este artigo trata da fronteira entre **finalidade pública, autonomia empresarial, financiamento, riscos fiscais e prestação de contas**. A nota [[3 - Materias/Contabilidade Publica/10 - governanca transparencia e finalidade publica das estatais|Governança e finalidade pública]] explica os deveres dos órgãos e documentos; [[3 - Materias/Contabilidade Publica/09 - demonstracoes societarias das estatais|Demonstrações societárias]] explica BP, DRE e DFC. Aqui, o objeto é **como cruzar essas evidências em decisões e auditoria de sustentabilidade**.
 
 ## Resultado, caixa, liquidez, solvência e capacidade de investimento
+
+Siglas usadas na tabela: **CAPEX** (*capital expenditure*) é o gasto com investimento em ativos duradouros, como rede e veículos; **ROA** e **ROE** medem o retorno sobre o ativo e sobre o patrimônio líquido; **DFC** é a Demonstração dos Fluxos de Caixa.
 
 | Dimensão | Pergunta | Indício útil | Simplificação perigosa |
 | :--- | :--- | :--- | :--- |
@@ -121,7 +123,7 @@ Os itens são **inéditos didáticos**, dirigidos à CGU 2026, Cebraspe, Certo/E
 
 **Item 4.** “O CPC 03 (R2) veda a classificação de juros pagos como fluxo de financiamento, uma vez que determina obrigatoriamente seu registro no fluxo operacional.” **Errado.** O item 34A **encoraja fortemente**, mas **não impõe exclusividade**. A classificação diferente exige **nota evidenciando a opção**, com consistência de apresentação.
 
-## Tensões e pegadinhas
+## Armadilhas e roteiro de prova
 
 **Lucro × caixa operacional:** competência versus disponibilidade. **Caixa operacional × caixa livre após investimento e dívida:** gerar caixa não significa financiar toda expansão. **Despesa de juros × amortização do principal:** despesa financeira e saída para quitar passivo são fenômenos diferentes. **Aporte de capital × receita de serviço × empréstimo:** capital próprio, faturamento e dívida têm impactos distintos no BP, DRE e DFC. **Estatal controlada × dependente:** controle acionário não basta para dependência; classificar pela **natureza dos recursos recebidos**. **Finalidade pública × prejuízo permitido sem análise:** missão exige transparência de custos e fonte de financiamento. **Resultado positivo × meta física:** lucro pode coexistir com descumprimento de entrega. **Garantia prestada × despesa realizada:** exposição potencial requer análise, não é pagamento automático. **Autonomia da administração × ausência de controle:** a estatal preserva sua esfera decisória e presta contas.
 
@@ -134,15 +136,10 @@ Os itens são **inéditos didáticos**, dirigidos à CGU 2026, Cebraspe, Certo/E
 - [[3 - Materias/Orcamento Publico/11 - responsabilidade fiscal e controle orcamentario|Responsabilidade fiscal]]: empresa dependente e repercussões no orçamento e no risco fiscal.
 - [[3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas|Avaliação de políticas públicas]]: efetividade da missão e causalidade não se inferem do lucro.
 
-## Heurísticas
-
-Se o enunciado disser **“a estatal deu lucro”**, procurar **DFC, CAPEX, dívida, caixa futuro e entrega física**. Se disser **“recebeu recursos do controlador”**, perguntar **qual a natureza e finalidade do repasse**: receita de serviço, custeio, dívida, capitalização ou garantia. Se disser **“cumpriu sua finalidade pública”**, exigir **meta, denominador, qualidade e evidência**. Para concluir sobre sustentabilidade, observar **continuidade do serviço e financiamento em vários períodos**, não apenas a fotografia de um balanço.
+**Roteiro:** se o enunciado disser **“a estatal deu lucro”**, procurar **DFC, CAPEX, dívida, caixa futuro e entrega física**. Se disser **“recebeu recursos do controlador”**, perguntar **qual a natureza e finalidade do repasse**: receita de serviço, custeio, dívida, capitalização ou garantia. Se disser **“cumpriu sua finalidade pública”**, exigir **meta, denominador, qualidade e evidência**. Para concluir sobre sustentabilidade, observar **continuidade do serviço e financiamento em vários períodos**, não apenas a fotografia de um balanço.
 
 ## Fontes e limites
 
 1. [Lei nº 13.303/2016, texto atualizado](https://www2.camara.leg.br/legin/fed/lei/2016/lei-13303-30-junho-2016-783296-normaatualizada-pl.html): **arts. 8º (I, III, VI e § 2º), 23, 27, 85 a 90**; obrigações e impactos econômico-financeiros das políticas públicas, finalidade social, gestão e supervisão.
 2. [Lei Complementar nº 101/2000, texto compilado](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm), **art. 2º, II e III**; controlada, dependente e exceção para aumento de participação acionária.
 3. [CPC 03 (R2), itens 31 a 34A, versão disponibilizada pela CVM](https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_03_R2_rev_13.pdf): juros pagos são fortemente encorajados como fluxo operacional; apresentação alternativa como financiamento requer nota explicativa. [Página do CPC 03](https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=34): categorias da DFC e consistência. [CPC 26 (R1), apresentação das demonstrações](https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=57): apresentação financeira segundo regime societário pertinente.
-4. [[3 - Materias/Contabilidade Publica/10 - governanca transparencia e finalidade publica das estatais|Governança]], [[3 - Materias/Contabilidade Publica/09 - demonstracoes societarias das estatais|Demonstrações societárias]] e [[1 - Planejamento/Contabilidade Publica - Auditoria de cobertura CGU 2026|matriz de P3.2]]: bases já consolidadas na wiki, complementadas por esta análise.
-
-**Cobertura editorial:** o artigo atende o núcleo de sustentabilidade econômico-financeira de **P3.2.7.2** e referencia os demais subitens de governança. **Cobertura documental substantiva não representa certificação normativa integral, estudo observado, acertos ou retenção.** Os números usados são hipóteses didáticas, não dados reais de uma empresa estatal.

@@ -1,0 +1,13 @@
+{
+  "data": "2026-12-02",
+  "motivo": "Explicitar saldos iniciais, natureza da arrecadação, incorporação do equipamento e ausência de outros fatos contábeis; manter ID e gabarito. Proposta sujeita à verificação de tentativas e ao portão local antes de aplicar e publicar.",
+  "revisoes": [
+    {
+      "id": "cgu26-cont-dez01-073",
+      "correctAnswer": "C",
+      "statement": "Considere dois casos independentes em que a entidade inicia o exercício com saldos patrimoniais e financeiros zerados. Em cada caso, reconhece e arrecada R$ 100 em tributos, empenha e liquida R$ 60 e paga R$ 40, inscrevendo R$ 20 em restos a pagar processados (RPP). No primeiro, adquire equipamento de R$ 60 incorporado ao imobilizado; no segundo, recebe serviço integralmente consumido. Desconsiderados outros fatos contábeis, o patrimônio líquido é de R$ 100 no primeiro e de R$ 40 no segundo, mas o superávit financeiro é de R$ 40 nos dois.",
+      "explanationAppend": "Com saldos iniciais zerados e tributos reconhecidos no próprio exercício, a VPA é de R$ 100 nos dois casos. O equipamento incorporado permanece no ativo; o serviço consumido é VPD de R$ 60. O superávit financeiro resulta do ativo financeiro menos o passivo financeiro: R$ 60 de caixa menos R$ 20 de RPP, conforme art. 43, § 2º, da Lei nº 4.320/1964, consideradas as premissas do caso.",
+      "sourcePath": "data/lotes-questoes/cgu-2026-contabilidade-publica-cap1-5-20261201.json"
+    }
+  ]
+}

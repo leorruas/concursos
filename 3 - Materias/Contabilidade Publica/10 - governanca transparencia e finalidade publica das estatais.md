@@ -12,19 +12,24 @@ updated: 2026-11-05
 
 ## Núcleo do conceito
 
-**Qual problema a governança tenta resolver?** Imagine uma empresa estatal que presta serviço essencial e precisa decidir se amplia o atendimento a uma população pouco atendida. Essa decisão mistura perguntas diferentes: o serviço atende à **finalidade pública**? Quanto **custa** e quem arca com o **risco**? Quem **responde** se der errado? Para uma questão de prova, pergunte separadamente: **quem define as diretrizes, quem executa, quem fiscaliza e como a empresa presta contas?** São funções distintas e podem envolver órgãos e instrumentos diferentes.
+**Qual problema a governança tenta resolver?** Uma estatal presta serviço essencial e precisa decidir se amplia o atendimento a uma população pouco atendida. Essa decisão mistura perguntas diferentes: o serviço atende à **finalidade pública**? Quanto **custa** e quem arca com o risco? Quem **responde** se der errado? A **governança** organiza as respostas: define **quem decide, quem executa, quem fiscaliza e como a empresa presta contas** de sua finalidade pública.
 
-No exemplo, o **conselho de administração** participa da direção estratégica e da supervisão nos termos da lei e do estatuto; a **diretoria** executa a gestão; o **conselho fiscal** exerce atribuições próprias de fiscalização; auditoria e controles internos avaliam processos e riscos conforme suas competências. A existência desses órgãos **não elimina** a obrigação de demonstrar a finalidade pública da medida, as fontes de financiamento, seus efeitos econômicos e a qualidade do serviço. Uma decisão socialmente desejável não se torna automaticamente financeiramente viável, nem a busca de resultado econômico elimina a função social prevista em lei.
+A lei que organiza isso é a **Lei nº 13.303/2016** (a **Lei das Estatais**), atualizada inclusive pela **Lei nº 15.177/2025**. Ela exige articulação entre objetivo social, interesse coletivo ou segurança nacional, estratégia, controles internos, demonstrações financeiras e indicadores de políticas públicas.
 
-Para ler a estrutura a seguir sem misturar categorias, mantenha quatro perguntas: **finalidade** (por que a estatal existe), **governança** (quem decide e supervisiona), **controle** (quem verifica conformidade, riscos e resultados) e **transparência** (quais informações são divulgadas e com que responsabilidade). Um relatório anual, uma carta de políticas públicas e uma demonstração contábil podem ser documentos relacionados, mas não são substitutos entre si.
+**Quatro perguntas para não misturar categorias:**
 
-A governança de empresas estatais organiza **quem decide, quem executa, quem supervisiona, quais informações devem ser divulgadas e como a empresa presta contas de sua finalidade pública**. A **Lei nº 13.303/2016**, atualizada inclusive pela **Lei nº 15.177/2025**, exige articulação entre objetivo social, interesse coletivo ou segurança nacional, estratégia, controles internos, demonstrações financeiras e indicadores de políticas públicas.
+- **Finalidade:** por que a estatal existe?
+- **Governança:** quem decide e supervisiona?
+- **Controle:** quem verifica conformidade, riscos e resultados?
+- **Transparência:** quais informações são divulgadas e com que responsabilidade?
 
-O **art. 27** vincula a função social da empresa pública e da sociedade de economia mista ao **interesse coletivo ou imperativo de segurança nacional expressos na autorização legal de criação**. O interesse coletivo orienta o bem-estar econômico, a alocação socialmente eficiente dos recursos e a ampliação economicamente sustentada do acesso a bens e serviços; desenvolvimento ou emprego de tecnologia brasileira também integra a previsão legal, **desde que economicamente justificado**. A empresa deve adotar práticas de **sustentabilidade ambiental e responsabilidade social corporativa** compatíveis com seu mercado (art. 27, § 2º).
+No exemplo, o **conselho de administração** dirige a estratégia e supervisiona; a **diretoria** executa a gestão; o **conselho fiscal** fiscaliza; a auditoria e os controles internos avaliam processos e riscos. Ter esses órgãos **não elimina** a obrigação de demonstrar a finalidade pública da medida, as fontes de financiamento, seus efeitos econômicos e a qualidade do serviço. Uma decisão socialmente desejável não se torna sozinha financeiramente viável, e buscar resultado econômico não elimina a função social prevista em lei. Um relatório anual, uma carta de políticas públicas e uma demonstração contábil são documentos relacionados, mas **não se substituem**.
 
-**Missão pública não equivale à permissão para qualquer prejuízo, gasto ou intervenção do controlador.** A finalidade autorizada, os instrumentos de política pública, os recursos e os resultados devem ser demonstráveis. O [[3 - Materias/Contabilidade Publica/09 - demonstracoes societarias das estatais|artigo 09]] explica a **Demonstração do Resultado do Exercício (DRE)** e a diferença para a **Demonstração das Variações Patrimoniais (DVP)**. Esta nota se concentra nos deveres de governança e prestação de contas, sem repetir as demonstrações.
+**Função social (art. 27).** A função social da empresa pública e da sociedade de economia mista se vincula ao **interesse coletivo ou ao imperativo de segurança nacional expressos na autorização legal de criação**. O interesse coletivo orienta o bem-estar econômico, a alocação socialmente eficiente dos recursos e a ampliação economicamente sustentada do acesso a bens e serviços; desenvolver ou empregar tecnologia brasileira também entra, **desde que economicamente justificado**. A empresa deve adotar práticas de **sustentabilidade ambiental e responsabilidade social corporativa** compatíveis com seu mercado (art. 27, § 2º).
 
-**CGU 2026, Cebraspe (Certo/Errado):** priorizar distinções entre **carta anual de políticas públicas, carta de governança, relatório integrado**, responsabilidades de **conselhos e diretoria**, **risco/compliance/auditoria** e **controle estatal versus ingerência**. Os percentuais e prazos devem ser interpretados junto das condições e exceções legais.
+**Missão pública não é licença para qualquer prejuízo, gasto ou intervenção do controlador.** A finalidade autorizada, os instrumentos, os recursos e os resultados devem ser demonstráveis. O [[3 - Materias/Contabilidade Publica/09 - demonstracoes societarias das estatais|artigo 09]] explica a **Demonstração do Resultado do Exercício (DRE)** e sua diferença para a **Demonstração das Variações Patrimoniais (DVP)**; este artigo se concentra nos deveres de governança e prestação de contas.
+
+**Para a prova (CGU 2026, Cebraspe, Certo/Errado):** priorize as distinções entre **carta anual de políticas públicas, carta de governança e relatório integrado**, as responsabilidades de **conselhos e diretoria**, **risco, compliance e auditoria**, e **controle estatal × ingerência**. Percentuais e prazos devem ser lidos com as condições e exceções legais.
 
 ## Alcance: estatais de todos os entes e exceção de porte
 
@@ -139,7 +144,7 @@ A **carta anual do art. 8º, I** deve permitir entender **compromisso, recursos 
 
 **Hipóteses concorrentes a testar:** demanda inferior à prevista; redução de oferta; diferenças de perfil das viagens; custo fixo elevado; qualidade inadequada; meta mal formulada; falhas na fonte de dados. O auditor deve verificar documentação, indicadores e causa provável dos desvios antes de concluir sobre eficiência ou responsabilidade.
 
-**Aprofundamento autônomo de P3.2.7.2:** [[3 - Materias/Contabilidade Publica/11 - sustentabilidade economico-financeira das estatais|Sustentabilidade econômico-financeira das estatais]] compara **lucro, fluxo de caixa, capacidade de investimento, serviço da dívida, capitalizações, transferências de custeio e dependência fiscal**, com exemplo numérico integrado ao cumprimento da missão. Os conceitos de governança, carta anual e finalidades deste artigo permanecem aqui; a análise de financiamento não será duplicada.
+**Aprofundamento:** [[3 - Materias/Contabilidade Publica/11 - sustentabilidade economico-financeira das estatais|Sustentabilidade econômico-financeira das estatais]] compara **lucro, fluxo de caixa, capacidade de investimento, serviço da dívida, capitalizações, transferências de custeio e dependência fiscal**, com exemplo numérico integrado ao cumprimento da missão. Os conceitos de governança, carta anual e finalidade ficam neste artigo; a análise de financiamento fica lá.
 
 ## Como a banca pode cobrar: itens C/E comentados
 
@@ -160,19 +165,15 @@ Estes são **itens inéditos didáticos**, no formato de **Certo/Errado (C/E)** 
 - [[3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas|Monitoramento e avaliação]]: eficácia, eficiência e efetividade.
 - [[3 - Materias/Auditoria Governamental/evidencias-e-documentacao|Evidências de auditoria]]: registros, indícios e conclusões sustentadas.
 
-## Tensões e pegadinhas
+## Armadilhas e roteiro de prova
 
 **Carta de políticas × carta de governança × relatório integrado × política de igualdade:** objetivos e bases normativas diferentes. **Art. 8º, § 4º, incisos I–IX × inciso X:** redação não atualizada para o novo inciso. **Controlada × dependente:** controle societário não se confunde com enquadramento fiscal. **Conselho × diretoria:** supervisionar versus executar. **Conselho Fiscal × Comitê de Auditoria:** órgãos e atribuições distintos. **Compliance × auditoria interna:** vínculos distintos. **Conselheiro independente × reserva de mulheres:** percentuais e regras diferentes. **30% imediato × transição eleitoral 10/20/30:** verificar a Lei nº 15.177/2025. **Autonomia × ausência de fiscalização:** autonomia não exclui controle. **Controle × ingerência:** órgãos de controle não assumem gestão. **Lucro × cumprimento de missão:** resultado societário não mede sozinho impacto social.
 
-## Heurísticas
+**Roteiro:** para cada item, localize **artigo → sujeito responsável → documento/decisão → periodicidade → exceção**. Se mencionar carta anual, verificar **inciso I ou VIII do art. 8º**. Se mencionar área de riscos, perguntar **a quem se reporta**; se mencionar auditoria interna, lembrar **Conselho de Administração**. Se cobrar percentuais, verificar **alcance da Lei 13.303 (porte), regra de independência e transição da Lei 15.177/2025**. Para avaliação pública, confrontar **finalidade autorizada → obrigação documentada → custos e receitas → metas físicas → resultados sociais**.
 
-Para cada item, localizar **artigo → sujeito responsável → documento/decisão → periodicidade → exceção**. Se mencionar carta anual, verificar **inciso I ou VIII do art. 8º**. Se mencionar área de riscos, perguntar **a quem se reporta**; se mencionar auditoria interna, lembrar **Conselho de Administração**. Se cobrar percentuais, verificar **alcance da Lei 13.303 (porte), regra de independência e transição da Lei 15.177/2025**. Para avaliação pública, confrontar **finalidade autorizada → obrigação documentada → custos e receitas → metas físicas → resultados sociais**.
-
-## Fontes e limites de cobertura
+## Fontes e limites
 
 1. [Lei nº 13.303/2016, texto atualizado pela Câmara dos Deputados](https://www2.camara.leg.br/legin/fed/lei/2016/lei-13303-30-junho-2016-783296-normaatualizada-pl.html): arts. **1º–2º, 6º–10, 13–19-A, 22–27 e 85–90**. Conferida em 04/11/2026; em caso de nova alteração, prevalece a redação vigente no fato e no edital.
 2. [Lei nº 15.177/2025, texto no Senado Federal](https://legis.senado.leg.br/norma/41155497/publicacao/41159056): art. **2º** (reserva e arredondamento), art. **3º** (transição por eleições), art. **8º** (alterações do art. 8º, X, e art. 19-A da Lei 13.303).
 3. [Decreto nº 8.945/2016 e alterações, regulamentação federal](https://www2.camara.leg.br/legin/fed/decret/2016/decreto-8945-27-dezembro-2016-784146-norma-pe.html): detalha governança no âmbito da União; não transplantar automaticamente detalhes regulamentares federais para estados e municípios.
 4. [Lei nº 12.527/2011, acesso à informação](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm) e [Lei nº 6.404/1976](https://www.planalto.gov.br/ccivil_03/leis/l6404compilada.htm): transparência, sigilos e regime societário.
-
-**Cobertura editorial:** o artigo 10 desenvolve governança e finalidade pública em P3.2.7/F07; [[3 - Materias/Contabilidade Publica/11 - sustentabilidade economico-financeira das estatais|Sustentabilidade econômico-financeira das estatais]] aprofunda especificamente a sustentabilidade econômico-financeira **P3.2.7.2**, distinguindo caixa, resultado e financiamento. Os artigos são complementares e **a validação normativa completa e a aprendizagem ainda estão pendentes**.

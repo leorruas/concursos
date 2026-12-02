@@ -137,18 +137,24 @@ Conta a **finalidade principal** do bem, não o tipo de órgão dono. Nas **demo
 
 ## Reversão: limite que muda a resposta da prova
 
-Uma perda reconhecida pode ser **revertida** se novas estimativas mostrarem que o bem se recuperou. Mas há um **teto**: após a reversão, o valor contábil **não pode passar do valor que o bem teria hoje, líquido da depreciação, se a perda nunca tivesse ocorrido** (NBC TSP 09, itens 65 a 70; NBC TSP 10, regras correspondentes).
+Uma perda reconhecida pode ser **revertida** se novas estimativas mostrarem que o bem se recuperou. Mas a reversão serve para **desfazer a perda**, não para deixar o bem valendo mais do que valeria se a perda nunca tivesse existido. Por isso há um **teto**: depois da reversão, o valor contábil (o valor que consta nos livros) **não pode passar do valor que o bem teria hoje, já descontada a depreciação, se a perda nunca tivesse ocorrido** (NBC TSP 09, itens 65 a 70; NBC TSP 10, regras correspondentes).
 
-**Caso progressivo, com a máquina de R$ 300.000** (residual R$ 30.000, 5 anos, não geradora):
+**A frase-chave:** o valor nos livros pode voltar até onde estaria se a perda nunca tivesse existido, e não mais que isso.
 
-1. Fim do 2º ano: contábil **R$ 192.000**. Teste: recuperável de serviço **R$ 150.000**. Perda: **R$ 42.000**. Valor passa a R$ 150.000.
-2. Restam 3 anos: nova depreciação = (150.000 − 30.000) ÷ 3 = **R$ 40.000 por ano**.
-3. Fim do 3º ano: valor contábil **R$ 110.000** (150.000 − 40.000).
-4. Evidências favoráveis: recuperável reestimado em **R$ 170.000**.
-5. **Teto:** sem perda alguma, o valor seria 300.000 − 3 × 54.000 = **R$ 138.000**.
-6. **Reversão máxima = 138.000 − 110.000 = R$ 28.000**. Não são R$ 60.000 (até 170.000).
+**Caso passo a passo, com a máquina de R$ 300.000** (residual R$ 30.000, vida útil de 5 anos, não geradora de caixa):
 
-**Reversão, reavaliação e mudança de vida útil não são o mesmo evento.** A reversão tem teto e condições próprias; a reavaliação e a revisão da vida útil têm outras bases.
+1. **Dois anos normais.** A depreciação é de R$ 54.000 por ano. No fim do 2º ano, o valor contábil é **R$ 192.000**.
+2. **Má notícia.** O teste mostra que o valor recuperável de serviço é só **R$ 150.000**. Como os livros dizem 192, há uma **perda de R$ 42.000** e o valor contábil cai para **R$ 150.000**.
+3. **Mais um ano.** Como o valor caiu, a depreciação por ano também cai: restam 3 anos, então (150.000 − 30.000) ÷ 3 = **R$ 40.000 por ano** (e não 54.000). No fim do 3º ano, o valor contábil é **R$ 110.000**.
+4. **Boa notícia.** Uma nova estimativa mostra que o valor recuperável subiu para **R$ 170.000**. Dá para subir os livros de 110 até 170? **Não.**
+5. **O teto.** Se a perda do passo 2 nunca tivesse acontecido, a depreciação teria seguido em R$ 54.000 por ano e os livros mostrariam hoje 300.000 − 3 × 54.000 = **R$ 138.000**. Esse é o limite máximo.
+6. **A reversão.** Os livros sobem de 110.000 até 138.000, ou seja, **R$ 28.000**. Os R$ 170.000 ficam ignorados, porque estão acima do teto. **Não são R$ 60.000** (a diferença até 170.000).
+
+**Por que 28 mil, e não os 42 mil da perda original?** Porque, ao cair o valor, a depreciação anual também caiu (de 54.000 para 40.000), o que devolveu R$ 14.000 por ano. Em um ano: 42.000 − 14.000 = 28.000.
+
+**Como resolver em prova:** (1) calcule quanto os livros mostrariam hoje se a perda nunca tivesse existido; (2) compare esse valor com o novo valor recuperável e fique com o **menor**; (3) a reversão é esse valor menos o valor contábil atual.
+
+**Reversão, reavaliação e mudança de vida útil não são o mesmo evento.** A reversão tem teto e condições próprias; a reavaliação e a revisão da vida útil têm outras bases. Sem o teto, a reversão viraria uma reavaliação disfarçada.
 
 ## Mensuração subsequente, baixa e demonstrações
 

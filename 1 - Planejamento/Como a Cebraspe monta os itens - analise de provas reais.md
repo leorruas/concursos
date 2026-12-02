@@ -175,13 +175,16 @@ Medido sobre o texto efetivamente exibido (caso mais afirmação):
 - Medidas de 29/11/2026 sobre Câmara 2014 (básicos), TCU 2015 (Técnico e Auditor, gerais) e TCU 2025 (Técnico): registradas no histórico deste arquivo.
 - CGE/AL 2026, Analista de Controle Interno (caderno com conhecimentos básicos e específicos, em cópia pública de terceiros, sem gabarito lido): [PDF](https://arquivos.qconcursos.com/prova/arquivo_prova/158486/cespe-cebraspe-2026-cge-al-analista-de-controle-interno-prova.pdf).
 - SEPLAD/DF 2022, Auditor de Controle Interno: [justificativas de alteração de gabarito](https://cdn.cebraspe.org.br/concursos/seplad_df_22_auditor/arquivos/SEPLAD_DF_22_AUDITOR_JUSTIFICATIVAS_DE_ALTERAES_DE_GABARITO.PDF). Prova de múltipla escolha; serve só para entender por que a banca anula.
+- Cadernos acrescentados em 02/12/2026 (leitura local do texto; sem reproduzir itens): **MPO 2024**, Analista (Certo/Errado, 99 itens lidos, com blocos de realidade brasileira, administração e análise de dados/LGPD); **FUB 2025**, conhecimentos básicos (118 itens) e específicos (68 itens), Certo/Errado; **SECONT/ES 2022** (50 itens, Certo/Errado, auditoria interna, gestão de riscos, estatística, transparência, Lei nº 14.133/2021); **CGE/CE 2019**, Ciência Política e Gestão Pública (questões 61 a 100) e **TCE/PR 2024**, conhecimentos gerais e Cargos 1 (Administrativa), 2 (Contábil) e 6 (Jurídica), com gabaritos. **CGE/CE 2019 e TCE/PR 2024 são de múltipla escolha**: servem para cobertura de assuntos, enunciado e anulações, não para o estilo Certo/Errado.
 - Edital nº 1 – CGU – AFFC (8/10/2026), versão atualizada pelo Edital nº 3 (6/11/2026): [PDF](https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/9F208573B5EE30224B402D22562A44BD2F387D5E7FBD78CA8A15212F1DE98E7D.pdf).
 - Relatório de benchmark de 29/11/2026: `data/banco-questoes/RELATORIO-BENCHMARK-CEBRASPE-CONTROLE-2026-11-29.md`, no repositório privado `concurso-dados`, branch `analise/calibracao-cebraspe-controle-2026-11-29`.
 
 ## 10. Pendências desta análise
 
 - **Provas de controle com mesma matéria.** Só o TCU 2015 cobre o bloco P3.2 de forma ampla; o CGE/AL 2026 acrescenta cerca de 21 itens de finanças e orçamento. Faltam cadernos recentes com orçamento e contabilidade pública para saber se a baixa incidência numérica se mantém.
-- **Páginas do Cebraspe renderizadas por JavaScript.** As páginas de TCDF 2024, TCE/PR 2024, TCE/RS 2025 e SEPLAD/DF 2022 não expõem os links dos PDFs a quem lê só o HTML. Para ampliar a amostra, é preciso abrir as páginas no navegador e passar as URLs diretas dos cadernos e dos gabaritos.
+- **Páginas do Cebraspe renderizadas por JavaScript.** Elas não expõem os links dos PDFs a quem lê só o HTML; abrir no navegador (painel do app) e esperar o carregamento resolve. TCE/PR 2024 já foi lido (múltipla escolha). Ainda sem leitura: TCE/RS 2025 e TCDF 2024 (este último é só de cargos auxiliares).
+- **Sem objetivo de métodos causais.** Só apareceram itens de avaliação ex ante e ex post, indicadores, árvore de objetivos e dificuldade de avaliar impacto (TCE/PR e CGE/CE, múltipla escolha). Itens Certo/Errado sobre contrafactual, diferenças em diferenças, descontinuidade ou pareamento não foram achados em nenhum caderno.
+- **Lacunas sem amostra:** ouvidoria (um item de múltipla escolha no CGE/CE 2019), IA e qualidade de dados em auditoria, ciência política em Certo/Errado além de poucos itens do MPO 2024.
 - **Dificuldade estatística.** Sem dados de candidatos, a matriz é editorial. Um simulado aplicado em amostra independente seria a única forma de calibrar de fato.
 - **Retroatividade.** Os lotes já publicados de Contabilidade, Orçamento e Finanças não foram reescritos por causa do diagnóstico da seção 5. Itens já respondidos não mudam (regra 12).
 
@@ -208,7 +211,7 @@ Nível de evidência: **forte** (mais de 40 itens lidos), **média** (10 a 40), 
 | Matéria | Evidência | O que as provas lidas mostram | O que torna o item difícil | Lacuna |
 | --- | --- | --- | --- | --- |
 | Estado, democracia, direitos e ciência política (P1) | Fraca | Cerca de 13 itens de direito constitucional (poder constituinte, federalismo, eficácia de norma, competências). Item curto (mediana de 21 palavras), 62% com norma ou jurisprudência. Dois itens do TCU 2025 sobre rigidez constitucional e poder constituinte originário foram **anulados** | Generalização doutrinária ("existe em todas as sociedades") e jurisprudência que mede o enunciado; categorias doutrinárias com duas leituras | Nenhum caderno lido cobre ciência política, legitimidade, captura, clientelismo e patronagem, como pede o edital. Só dois itens de administração tocam accountability e clientelismo |
-| Sociedade brasileira, desigualdades, diversidade e desenvolvimento (P1) | Nenhuma | Só blocos regionais (história e geografia de Alagoas e do DF), que cobram fatos | Desconhecida. O edital pede "leitura contextual de indicadores", o que sugere item de interpretação e não de memorização | Precisa de cadernos de sociologia e de realidade brasileira da mesma banca |
+| Sociedade brasileira, desigualdades, diversidade e desenvolvimento (P1) | Média (MPO 2024 e FUB 2025, depois da primeira rodada) | Antes: só blocos regionais, que cobram fatos. Depois: itens de leitura de figura e de texto (ver subseção abaixo) | Conclusão sobre tendência que o dado não sustenta. O edital pede "leitura contextual de indicadores", o que sugere item de interpretação e não de memorização | Faltam diversidade, gênero e raça em Certo/Errado |
 | Ética pública (P1) | Fraca a média | Itens sobre conflito de interesses (CGE/AL), improbidade e processo disciplinar (TCU 2025). Redação de regra e exceção, com palavra restritiva: "exige a constatação de lesão", "não há conflito durante a licença" | Conhecer o requisito exato da lei. O edital cita artigos (Lei nº 12.813/2013, arts. 3º a 5º, 8º e 10; Lei nº 9.784/1999, arts. 18 a 21), o que antecipa itens literais | Faltam itens de valores e deveres da CGU e de assédio e discriminação |
 | Administração pública e fundamentos de políticas públicas (P1) | Forte | Cerca de 53 itens, de TCE/RN 2025, TCU 2015 e TCU 2025. Conceituais, com mediana de 33 palavras, sem dados numéricos, 9% de absolutas e 9% de negação | Troca de definições próximas (eficiência e eficácia; missão e visão; accountability horizontal e vertical; modelos burocrático, gerencial e pós-burocrático), e implicações forçadas ("a autonomia gerencial implica reduzir o controle") | Itens do TCE/RN são longos e acadêmicos. Falta amostra sobre orçamento em nível conceitual (PPA, LDO, LOA) e sobre transformação digital e IA |
 | Governança, riscos e integridade (P2) | Média | Itens sobre governança e controle preventivo e simultâneo (TCE/RN), e responsabilização de pessoa jurídica e acordo de leniência (CGE/AL) | Regra com atribuição trocada ("graduada conforme a responsabilização de dirigentes"), "exige, alternativamente" e consequência indevida | Faltam gestão de riscos (risco, causa, consequência, controle) e integridade privada, pedidas no edital |
@@ -220,6 +223,30 @@ Nível de evidência: **forte** (mais de 40 itens lidos), **média** (10 a 40), 
 | Políticas públicas e métodos de investigação e avaliação (P3) | Fraca | Itens de TCU 2015 e TCE/RN 2025 sobre eficiência, eficácia, indicadores (produto, eficácia) e formulação, com troca de definições | Troca de critério de avaliação e de tipo de indicador | **Nenhum item sobre desenho causal, contrafactual, diferenças em diferenças, descontinuidade ou pareamento**, que o edital cobra |
 | Auditoria de contratações, transferências e execução de recursos (P3) | Fraca | Um item sobre irregularidade em obra ("jogo de cronograma", CGE/AL), um sobre fiscalização de convênios (TCDF) e dois sobre transferências voluntárias (TCU 2015) | Conhecer a irregularidade típica e o requisito legal da transferência | Nenhum item sobre a Lei nº 14.133/2021 (TCDF 2020 e TCU 2015 são anteriores) |
 | Integridade, transparência e responsabilização aplicadas ao controle público (P3) | Média | Lei Anticorrupção (leniência, delegação, graduação), acesso à informação e processo de contas (dispensa de multa, comunicação à Câmara, sigilo de denúncia) | "Exige", "obrigatoriamente" e competência atribuída a órgão errado | Faltam itens de apuração e responsabilização por tipo de infração |
+
+### Cadernos acrescentados (02/12/2026)
+
+| Caderno (formato) | Itens | Mediana de palavras (p25–p75) | Dados numéricos | Absolutas | Negação |
+| --- | ---: | --- | ---: | ---: | ---: |
+| MPO 2024, Analista (C/E) | 99 | 33 (23–45) | 7% | 10% | 13% |
+| FUB 2025, básicos (C/E) | 118 | 30 (22–41) | 8% | 6% | 20% |
+| FUB 2025, específicos (C/E) | 68 | 34 (25–43) | 7% | 4% | 21% |
+| SECONT/ES 2022 (C/E) | 50 | 35 (25–48) | 10% | 8% | 12% |
+
+Medidas por regex sobre o texto extraído; a segmentação por item é aproximada. O que mudou na avaliação por matéria:
+
+- **Sociedade brasileira, desigualdades e desenvolvimento (P1): de "nenhuma" para "média".** O MPO 2024 traz um bloco de realidade brasileira com **cartograma e gráficos** (informalidade ocupacional por unidade da Federação, estrutura fundiária e conflitos no campo, infraestrutura paralisada e desigualdade regional). O item pede **ler a figura e concluir** ("a informalidade se distribuiu de forma homogênea", "houve queda acentuada na desigualdade fundiária"); o erro está em contrariar o que o dado mostra ou em afirmar tendência sem base. O FUB 2025 usa texto de interpretação sobre exclusão digital e desigualdade com dado de pesquisa (TIC Domicílios), cujos itens testam o que o texto diz, não o que a pessoa sabe. Dificuldade: média; o perigo é o item de figura, que exige leitura precisa de escala e de unidade.
+- **Estado, democracia e ciência política (P1): de "fraca" para "fraca a média".** O MPO 2024 tem itens de legitimação pelo procedimento, bem-estar social e proteção social na Constituição; o CGE/CE 2019 (múltipla escolha) cobre ciência política e gestão pública. Continua sem amostra Certo/Errado de captura, clientelismo e patronagem.
+- **Evidências, dados e IA (P2): de "fraca" para "média".** O MPO 2024 tem bloco de **análise de dados com a LGPD** (anonimização, dado pessoal, identidade e informações de dados anonimizados), e o FUB 2025 tem dois itens de LGPD com a Lei de Acesso à Informação (por exemplo, se o rol de hipóteses de sigilo é exaustivo). Itens literais e curtos, com a regra de definição trocada. Sobre IA como evidência de auditoria: nenhum item.
+- **Governança, riscos e integridade (P2): sobe de "média" para "média a forte" em gestão de riscos.** O SECONT/ES 2022 tem cerca de nove itens de risco e ISO 31000 (princípios, processo, apetite, tratamento) e o FUB 2025 tem três; a forma é de definição e de relação entre etapas do processo.
+- **Auditoria de contratações (P3): de "fraca" para "fraca a média" no assunto, ainda sem profundidade.** Lei nº 14.133/2021 apareceu em quatro itens: princípios aplicáveis a contratações no exterior, modalidades que o gestor "não poderia combinar" (FUB 2025) e vício sanável de proposta frente à vinculação ao edital (SECONT/ES 2022). São itens de regra literal com uma exigência acrescentada ("é defeso", "ainda que sanáveis"). Nenhum item de auditoria de contratação em si (matriz de risco, fraude em licitação, execução).
+- **Transparência, ouvidoria e participação social (P2): continua "média"; ouvidoria segue sem amostra Certo/Errado.**
+- **Direito constitucional/administrativo:** no TCE/PR 2024 (Cargo 6, jurídica, múltipla escolha) a mediana sobe para 48 palavras e 44% dos itens citam jurisprudência do STF ou STJ; é a mesma tendência do TCDF 2020. A extensão cresce com o caso e com a jurisprudência, não com a doutrina.
+
+**TCE/PR 2024 (múltipla escolha) — o que serve para a CGU.** Medidas de enunciado: Cargo 1 (Administrativa) com mediana de 28 palavras, 12% com caso e 8% com números; Cargo 2 (Contábil) com 30 palavras, 29% com caso e **51% com números**; Cargo 6 (Jurídica) com 48 palavras, 27% com caso e 44% com jurisprudência; gerais com 53 palavras, 16% com caso. Duas observações:
+
+1. **Anulações:** 13 dos cerca de 196 itens lidos foram anulados (7 nos conhecimentos gerais, 3 no Cargo 2, 2 no Cargo 1 e 1 no Cargo 6), quase sempre por lacuna do enunciado ou por duas opções defensáveis. Reforça a regra da seção 11: o enunciado nomeia a norma ou a corrente.
+2. **Conteúdos que a CGU também lista e que aparecem aqui como pergunta de conceito:** avaliação de impacto e o que a dificulta (alocação subjetiva dos participantes), árvore de objetivos e a sequência lógica de sua aplicação, avaliação de efetividade (relação entre implementação e impactos), avaliação ex ante (identificar erros de desenho antes da implementação), indicadores sintéticos (IDH) e perguntas fechadas dicotômicas. Isso mostra o **nível** de conhecimento de avaliação de políticas que a banca costuma pedir; o item Certo/Errado da CGU pode usar o mesmo conceito com a troca de critério (ex ante x ex post, efetividade x eficácia).
 
 ### Leituras transversais por matéria
 
@@ -240,10 +267,10 @@ Nível de evidência: **forte** (mais de 40 itens lidos), **média** (10 a 40), 
 | Administração e políticas públicas | Média a baixa | Alta | Terminologia e implicações forçadas |
 | Ética pública | Média | Baixa | Requisito literal da lei |
 | Estado, democracia e ciência política | Média a alta | Baixa | Doutrina com mais de uma leitura |
-| Evidências, dados e IA | Média | Baixa | Julgar argumentos e evidências |
+| Evidências, dados e IA | Média | Baixa | Julgar argumentos; definição trocada na LGPD |
 | Métodos de avaliação de políticas | Alta (estimada) | Muito baixa | Desenho causal; sem amostra lida |
-| Sociedade brasileira e desigualdades | Desconhecida | Nenhuma | Sem amostra |
-| Contratações e transferências | Média (estimada) | Muito baixa | Lei nova; sem amostra |
+| Sociedade brasileira e desigualdades | Média (leitura de figura) | Baixa | Ler cartograma e gráfico sem extrapolar a tendência |
+| Contratações e transferências | Média (estimada) | Baixa | Regra literal da Lei nº 14.133/2021 com exigência acrescentada |
 
 ## Relações
 

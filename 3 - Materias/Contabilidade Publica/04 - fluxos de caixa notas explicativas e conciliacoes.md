@@ -12,9 +12,14 @@ updated: 2026-11-05
 
 ## Núcleo do conceito
 
-A **Demonstração dos Fluxos de Caixa (DFC)** apresenta **entradas e saídas efetivas de caixa e equivalentes**, separadas em atividades **operacionais, de investimento e de financiamento**. Diferencia-se do **Balanço Financeiro (BF)**, que inclui mecanismos orçamentários e lançamentos compensatórios, e da **Demonstração das Variações Patrimoniais (DVP)**, que reconhece variações pelo regime patrimonial, inclusive fatos sem pagamento.
+Se a pergunta é **"quanto dinheiro de fato entrou e saiu, e para quê?"**, a resposta está na **Demonstração dos Fluxos de Caixa (DFC)**. Ela lista as **entradas e saídas efetivas de caixa e equivalentes** e as separa em três atividades: **operacionais** (o dia a dia), **de investimento** (compra e venda de bens duradouros) e **de financiamento** (empréstimos e seu pagamento).
 
-**Caixa:** numerário e depósitos disponíveis. **Equivalentes de caixa:** aplicações de curto prazo, alta liquidez, prontamente conversíveis em quantia conhecida e com risco insignificante de mudança de valor. Aplicação de prazo curto **não se torna equivalente apenas pelo vencimento**: liquidez, conversibilidade e risco são requisitos. O Manual de Contabilidade Aplicada ao Setor Público (MCASP) cita como exemplo habitual vencimento de até três meses **a partir da aquisição**, junto dos demais critérios.
+Duas outras demonstrações parecem responder à mesma pergunta, mas não respondem:
+
+- O **Balanço Financeiro (BF)** também mostra entradas e saídas, mas inclui lançamentos do orçamento e **compensações que não são dinheiro** (como a inscrição de restos a pagar).
+- A **Demonstração das Variações Patrimoniais (DVP)** reconhece aumentos e reduções do patrimônio pelo **regime patrimonial**, inclusive fatos **sem pagamento** (como depreciação ou serviço consumido e ainda não pago).
+
+**Caixa** é o numerário e os depósitos disponíveis. **Equivalentes de caixa** são aplicações de curto prazo, de alta liquidez, prontamente conversíveis em quantia conhecida e com risco insignificante de mudança de valor. Uma aplicação de prazo curto **não vira equivalente só pelo vencimento**: liquidez, conversibilidade e risco são requisitos. O Manual de Contabilidade Aplicada ao Setor Público (MCASP) cita como exemplo habitual o vencimento de até três meses **a partir da aquisição**, junto dos demais critérios.
 
 ## Antes das categorias: o que é fluxo de caixa?
 
@@ -30,7 +35,7 @@ A DFC agrupa os movimentos efetivos em **três atividades**: **operacionais** (r
 
 ## Estrutura interna: três atividades
 
-O [MCASP, 11ª edição, Parte V, capítulo 6, § 6.2](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf), **exige método direto** na DFC padronizada para os entes da Federação, com as principais classes de recebimentos e pagamentos brutos. A **Norma Brasileira de Contabilidade (NBC) TSP 12**, norma técnica do setor público, admite método direto ou indireto no fluxo operacional e incentiva o primeiro, mas o **MCASP exige o direto para padronização**. **Vigência:** a [NBC TSP 12 (R1)](https://www.legisweb.com.br/legislacao/?id=492485) foi publicada em 2026, mas sua aplicação geral está prevista para exercícios iniciados em **01/01/2027**, ressalvado normativo nacional com prazo específico. Não antecipar sua aplicação aos dados contábeis de 2026. As versões estão no [CFC](https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/).
+Há duas formas de montar o fluxo operacional. No **método direto**, listam-se os recebimentos e pagamentos brutos (tributos recebidos, salários pagos, fornecedores pagos). No **método indireto**, parte-se do resultado do período e ajustam-se os itens que não são caixa (depreciação, valores a receber e a pagar). O [MCASP, 11ª edição, Parte V, capítulo 6, § 6.2](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf), **exige o método direto** na DFC padronizada para os entes da Federação, com as principais classes de recebimentos e pagamentos brutos. A **Norma Brasileira de Contabilidade (NBC) TSP 12**, norma técnica do setor público, admite os dois métodos no fluxo operacional e incentiva o direto, mas o **MCASP exige o direto para padronização**. **Vigência:** a [NBC TSP 12 (R1)](https://www.legisweb.com.br/legislacao/?id=492485) foi publicada em 2026, mas sua aplicação geral está prevista para exercícios iniciados em **01/01/2027**, ressalvado normativo nacional com prazo específico. Não antecipar sua aplicação aos dados contábeis de 2026. As versões estão no [CFC](https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/).
 
 | Fluxo | O que abrange | Exemplos de movimentação efetiva |
 | :--- | :--- | :--- |
@@ -148,7 +153,7 @@ A entidade inicia 2026 com caixa, ativo, passivo e patrimônio líquido (PL) igu
 
 São itens **inéditos de estudo**, sem alegação de reprodução de caderno Cebraspe.
 
-## Relações, tensões e heurísticas
+## Relações, armadilhas e roteiro
 
 - [[3 - Materias/Contabilidade Publica/02 - balanco orcamentario e balanco financeiro|BO e BF]]: inscrição compensatória de RPP.
 - [[3 - Materias/Contabilidade Publica/03 - balanco patrimonial e demonstracao das variacoes patrimoniais|BP/DVP]]: estoques patrimoniais e competência.
@@ -156,12 +161,12 @@ São itens **inéditos de estudo**, sem alegação de reprodução de caderno Ce
 - [[3 - Materias/Auditoria Governamental/evidencias-e-documentacao|Evidências de auditoria]]: comprovante bancário não prova entrega.
 - [[3 - Materias/Avaliacao de Politicas Publicas/01 - teoria da mudanca|Teoria da mudança]]: gasto não comprova resultado social.
 
-**Saldo × fluxo; caixa × VPA/VPD; BF × DFC; nota explicativa × reconhecimento; liquidez × disponibilidade livre.** Heurística: **(1) houve entrada/saída efetiva? (2) qual tipo de atividade? (3) que passivo/ativo explica a diferença patrimonial? (4) o que deve ser evidenciado em nota?**
+**Armadilhas:** saldo × fluxo; caixa × VPA/VPD; BF × DFC; nota explicativa × reconhecimento; liquidez × disponibilidade livre.
+
+**Roteiro para resolver um item:** (1) houve entrada ou saída **efetiva** de dinheiro? (2) de que tipo de atividade (operacional, investimento, financiamento)? (3) que ativo ou passivo explica a diferença patrimonial? (4) o que deve ser evidenciado em nota?
 
 ## Fontes e limites
 
 - [MCASP 11, Parte V, capítulos 6 e 8](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf), páginas impressas **589–595 e 598–605**, consultadas em 04/11/2026.
 - [Lei nº 4.320/1964, arts. 101 a 105](https://www.planalto.gov.br/ccivil_03/leis/l4320.htm).
 - [NBC TSP do Conselho Federal de Contabilidade, especialmente NBC TSP 11 e 12](https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/).
-
-**Cobertura:** DFC, notas e conciliações no recorte P3.2.4; custos, provisões, ativos e estatais permanecem para lotes seguintes. Não se infere estudo ou retenção.

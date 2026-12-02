@@ -95,7 +95,7 @@ Exemplo: a entidade processa um fornecedor para ser ressarcida e há parecer de 
 
 **Regra para memorizar:** para dívida, “provável” já obriga a registrar; para direito, “provável” só obriga a avisar. Só a quase certeza permite registrar o ganho. A mesma palavra “provável” produz tratamentos diferentes para passivo e para ativo.
 
-## Quanto provisionar?
+## Mensuração: probabilidade não é valor contábil
 
 Probabilidade e valor são variáveis diferentes. A probabilidade responde **se** se reconhece a provisão; o valor é a **melhor estimativa do desembolso** necessário para liquidar a obrigação na data das demonstrações, considerando evidências, cenários e riscos.
 
@@ -136,7 +136,7 @@ Estes pontos aparecem em provas, mas dependem de ter a régua e as três pergunt
 
 **Exclusões.** A norma tem regras especiais ou exclusões para benefícios sociais, instrumentos financeiros, seguros, benefícios a empregados e tributos, entre outros. Verifique o regime específico antes de aplicar a árvore de decisão.
 
-## O que vai nas notas explicativas
+## Evidenciação nas notas
 
 Provisão reconhecida **também** exige divulgação:
 

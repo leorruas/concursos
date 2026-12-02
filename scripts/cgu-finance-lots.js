@@ -12,7 +12,9 @@ const PROFILES = {
   'contabilidade-publica': {
     units: {
       'up3-2-4': {refs: ['P3.2.4','P3.2.4.1','P3.2.4.2'], checklist: /^- \[[ xX]\] 4 Informação contábil:/},
-      'up3-2-5': {refs: ['P3.2.5','P3.2.5.1','P3.2.5.2'], checklist: /^- \[[ xX]\] 5 Custos e execução:/}
+      'up3-2-5': {refs: ['P3.2.5','P3.2.5.1','P3.2.5.2'], checklist: /^- \[[ xX]\] 5 Custos e execução:/},
+      'up3-2-6': {refs: ['P3.2.6','P3.2.6.1','P3.2.6.2','P3.2.6.3'], checklist: /^- \[[ xX]\] 6 Informação societária/},
+      'up3-2-7': {refs: ['P3.2.7','P3.2.7.1','P3.2.7.2','P3.2.7.3','P3.2.7.4'], checklist: /^- \[[ xX]\] 7 Governança de estatais/}
     }
   }
 };

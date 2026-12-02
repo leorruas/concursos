@@ -39,9 +39,11 @@ function runTests(validate) {
     catalog:{contests:[{concursoId:'cgu-2026',subjects:[
       {subjectId:'financas-publicas',rotulo:'Finanças Públicas',itemEdital:'P3.2',articleIds:['art-a','art-b']},
       {subjectId:'contabilidade-publica',rotulo:'Contabilidade Pública',itemEdital:'P3.2',articleIds:['art-a','art-b']}]}]},
-    editalText:'### 2. Finanças públicas, orçamento e contabilidade pública\n- [ ] 1 Economia do setor público: funções do Estado.\n- [ ] 4 Informação contábil: balanços.\n- [ ] 5 Custos e execução: custos.\n### 3. Outro assunto'};
+    editalText:'### 2. Finanças públicas, orçamento e contabilidade pública\n- [ ] 1 Economia do setor público: funções do Estado.\n- [ ] 4 Informação contábil: balanços.\n- [ ] 5 Custos e execução: custos.\n- [ ] 6 Informação societária de estatais: balanço.\n- [ ] 7 Governança de estatais: conselhos.\n### 3. Outro assunto'};
   const cq = {...q,subjectId:'contabilidade-publica',subjectName:'Contabilidade Pública',unitId:'up3-2-4',unitName:'Contabilidade Pública',editalRef:'P3.2.4'};
   test('aceita item de Contabilidade em P3.2.4 e P3.2.5',()=>{validate([cq],cctx);validate([{...cq,unitId:'up3-2-5',editalRef:'P3.2.5'}],cctx);});
+  test('aceita item de Contabilidade em P3.2.6 e P3.2.7',()=>{validate([{...cq,unitId:'up3-2-6',editalRef:'P3.2.6'}],cctx);validate([{...cq,unitId:'up3-2-7',editalRef:'P3.2.7'}],cctx);});
+  rejects('unidade 6 com referência da 4',[{...cq,unitId:'up3-2-6'}],cctx);
   rejects('contabilidade com unidade de finanças',[{...cq,unitId:'up3-2-1',editalRef:'P3.2.1'}],cctx);
   rejects('contabilidade com referência de outra unidade',[{...cq,editalRef:'P3.2.5'}],cctx);
   rejects('lote com duas matérias',[cq,{...q,id:'misto'}],cctx);

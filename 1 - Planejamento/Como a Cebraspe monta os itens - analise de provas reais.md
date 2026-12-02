@@ -11,7 +11,7 @@ updated: 2026-12-02
 **Uso:** ler antes de criar ou revisar questões Certo/Errado (C/E) para a CGU 2026, a Câmara ou matérias vizinhas. Esta versão **substitui** a de 29/11/2026. Ela mede cadernos oficiais lidos por extração de texto, define uma **matriz de dificuldade** com nove eixos e compara o resultado com os lotes do repositório. Não reproduz itens: os exemplos são paráfrases dos mecanismos.
 
 **Limites que valem para tudo abaixo.**
-- **Amostra pequena.** Quatro cadernos lidos nesta rodada, mais as medidas de 29/11 sobre outros cinco. Os números orientam, não fixam cotas.
+- **Amostra pequena.** Cinco cadernos lidos (TCU 2015, TCDF 2020, TCU 2025, TCE/RN 2025 e CGE/AL 2026), mais as medidas de 29/11 sobre outros cinco. Os números orientam, não fixam cotas.
 - **Extração aproximada.** O texto vem de PDF em duas colunas (PDFKit). Linhas de itens vizinhos podem se misturar; **medianas são confiáveis, máximos não**. TCU 2015 e TCU 2025 foram lidos quase por inteiro (94 e 100 itens). O TCDF 2020 teve 59 itens lidos e o TCE/RN 2025, 70; o TCE/RN não tem gabarito aqui.
 - **Dificuldade estatística não é medida.** Não existem respostas de candidatos aos itens oficiais. Tudo que se diz sobre dificuldade usa **proxies** (tamanho, dados, operação, ambiguidade, anulação) e julgamento editorial.
 - **Cargo e matéria.** Só o caderno TCU 2015 (Auditoria Governamental) cobre finanças, orçamento, contabilidade e custos de forma comparável ao bloco P3.2 da CGU. Os demais servem a estilo, estrutura e auditoria.
@@ -36,6 +36,7 @@ Conferido no texto do **Edital nº 1 – CGU – AFFC, de 8/10/2026, versão atu
 | TCDF 2020, Auditor (Direito e Finanças) | 59 | 27 / 30 / 2 | 29 (23–44; 68) | 3% | 12% | 19% | 34% | 5% |
 | TCU 2025, Auditor (básicos e Auditoria) | 100 | 47 / 50 / 3 | 32 (24–41; 48) | 3% | 14% | 18% | 15% | 2% |
 | TCE/RN 2025, específicos (sem gabarito aqui) | 70 | n/d | 38 (33–45; 53) | 0% | 6% | 13% | 10% | 0% |
+| CGE/AL 2026, Analista de Controle Interno, básicos e específicos (sem gabarito aqui) | 120 | n/d | 32 (21–44; 64) | 12% | 24% | 22% | 18% | 8% |
 
 \* Dados numéricos reais: valores em R$, percentuais ou quantias com "mil/milhão". Números de artigos e de leis **não** contam.
 
@@ -172,14 +173,77 @@ Medido sobre o texto efetivamente exibido (caso mais afirmação):
 - TCU 2025, Auditor Federal de Controle Externo (aplicação em 2026): [caderno](https://cdn.cebraspe.org.br/concursos/tcu_25_aufc/arquivos/E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366.pdf) e [gabarito definitivo](https://cdn.cebraspe.org.br/concursos/tcu_25_aufc/arquivos/FC2383E92E294F91C8C350498AC15C7A00B7B145773F86084285F93A425AC852.pdf).
 - TCE/RN 2025, conhecimentos específicos: [caderno](https://cdn.cebraspe.org.br/concursos/tce_rn_25/arquivos/B3F1A6D892C73E57EA16095EDF4A6672273AC8C3CAC0DC492C5F579122A8F3BA.pdf). Gabarito definitivo específico ainda não pareado: usar só para forma.
 - Medidas de 29/11/2026 sobre Câmara 2014 (básicos), TCU 2015 (Técnico e Auditor, gerais) e TCU 2025 (Técnico): registradas no histórico deste arquivo.
+- CGE/AL 2026, Analista de Controle Interno (caderno com conhecimentos básicos e específicos, em cópia pública de terceiros, sem gabarito lido): [PDF](https://arquivos.qconcursos.com/prova/arquivo_prova/158486/cespe-cebraspe-2026-cge-al-analista-de-controle-interno-prova.pdf).
+- SEPLAD/DF 2022, Auditor de Controle Interno: [justificativas de alteração de gabarito](https://cdn.cebraspe.org.br/concursos/seplad_df_22_auditor/arquivos/SEPLAD_DF_22_AUDITOR_JUSTIFICATIVAS_DE_ALTERAES_DE_GABARITO.PDF). Prova de múltipla escolha; serve só para entender por que a banca anula.
 - Edital nº 1 – CGU – AFFC (8/10/2026), versão atualizada pelo Edital nº 3 (6/11/2026): [PDF](https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/9F208573B5EE30224B402D22562A44BD2F387D5E7FBD78CA8A15212F1DE98E7D.pdf).
 - Relatório de benchmark de 29/11/2026: `data/banco-questoes/RELATORIO-BENCHMARK-CEBRASPE-CONTROLE-2026-11-29.md`, no repositório privado `concurso-dados`, branch `analise/calibracao-cebraspe-controle-2026-11-29`.
 
 ## 10. Pendências desta análise
 
-- **Provas de controle com mesma matéria.** Só o TCU 2015 cobre o bloco P3.2. Falta ler cadernos recentes com orçamento e contabilidade pública (CGE, TCE e outros) para saber se a baixa incidência numérica se mantém.
+- **Provas de controle com mesma matéria.** Só o TCU 2015 cobre o bloco P3.2 de forma ampla; o CGE/AL 2026 acrescenta cerca de 21 itens de finanças e orçamento. Faltam cadernos recentes com orçamento e contabilidade pública para saber se a baixa incidência numérica se mantém.
+- **Páginas do Cebraspe renderizadas por JavaScript.** As páginas de TCDF 2024, TCE/PR 2024, TCE/RS 2025 e SEPLAD/DF 2022 não expõem os links dos PDFs a quem lê só o HTML. Para ampliar a amostra, é preciso abrir as páginas no navegador e passar as URLs diretas dos cadernos e dos gabaritos.
 - **Dificuldade estatística.** Sem dados de candidatos, a matriz é editorial. Um simulado aplicado em amostra independente seria a única forma de calibrar de fato.
 - **Retroatividade.** Os lotes já publicados de Contabilidade, Orçamento e Finanças não foram reescritos por causa do diagnóstico da seção 5. Itens já respondidos não mudam (regra 12).
+
+## 11. Avaliação por matéria do edital CGU (cadernos lidos)
+
+O edital da CGU 2026 não tem Português, Inglês, Matemática nem Informática. O Cargo 1 cobra 14 blocos: **P1** (40 itens), com Estado, democracia, direitos e ciência política; sociedade brasileira, desigualdades e desenvolvimento; ética pública; e administração pública e fundamentos de políticas públicas. **P2** (40 itens), com governança, riscos e integridade; transparência, ouvidoria e participação social; direito público aplicado, controle e responsabilização; evidências, dados e IA; e auditoria governamental e atuação da CGU. **P3** (90 itens), com auditoria (avaliação, consultoria, apuração); finanças, orçamento e contabilidade; políticas públicas e métodos de avaliação; auditoria de contratações, transferências e execução de recursos; e integridade, transparência e responsabilização aplicadas ao controle.
+
+**Método.** Os itens dos cinco cadernos da seção 2 foram agrupados por **comando** ("Acerca de..., julgue os itens") e pelo tema do comando. O agrupamento é aproximado: blocos de direito penal, direito civil, língua portuguesa, matemática e história ou geografia regionais ficaram **fora** (cerca de 40% dos itens lidos), e o grupo de ética e responsabilização misturou alguns itens de outros ramos; por isso, as medidas numéricas abaixo valem só para os grupos mais limpos. As descrições por matéria vêm de **leitura dos itens**. Dificuldade estatística continua não medida.
+
+### Medidas dos grupos mais limpos
+
+| Grupo (itens lidos) | Mediana de palavras (p25–p75) | Dados numéricos | Absolutas | Negação | Condicional | Norma citada |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Auditoria e controle (53) | 33 (26–42) | 0% | 19% | 25% | 40% | 15% |
+| Administração pública, governança e políticas públicas (53) | 33 (25–36) | 0% | 9% | 9% | 28% | 13% |
+| Direito constitucional e administrativo (13) | 21 (18–25) | 0% | 23% | 8% | 8% | 62% |
+| Transparência e acesso à informação (8) | 21 (15–26) | 0% | 38% | 12% | 12% | 0% |
+| Finanças, orçamento, contabilidade e custos (98) | 31 (23–45) | 7% | 12% | 18% | 40% | 20% |
+
+### Por matéria do edital
+
+Nível de evidência: **forte** (mais de 40 itens lidos), **média** (10 a 40), **fraca** (menos de 10 ou só adjacente) e **nenhuma**.
+
+| Matéria | Evidência | O que as provas lidas mostram | O que torna o item difícil | Lacuna |
+| --- | --- | --- | --- | --- |
+| Estado, democracia, direitos e ciência política (P1) | Fraca | Cerca de 13 itens de direito constitucional (poder constituinte, federalismo, eficácia de norma, competências). Item curto (mediana de 21 palavras), 62% com norma ou jurisprudência. Dois itens do TCU 2025 sobre rigidez constitucional e poder constituinte originário foram **anulados** | Generalização doutrinária ("existe em todas as sociedades") e jurisprudência que mede o enunciado; categorias doutrinárias com duas leituras | Nenhum caderno lido cobre ciência política, legitimidade, captura, clientelismo e patronagem, como pede o edital. Só dois itens de administração tocam accountability e clientelismo |
+| Sociedade brasileira, desigualdades, diversidade e desenvolvimento (P1) | Nenhuma | Só blocos regionais (história e geografia de Alagoas e do DF), que cobram fatos | Desconhecida. O edital pede "leitura contextual de indicadores", o que sugere item de interpretação e não de memorização | Precisa de cadernos de sociologia e de realidade brasileira da mesma banca |
+| Ética pública (P1) | Fraca a média | Itens sobre conflito de interesses (CGE/AL), improbidade e processo disciplinar (TCU 2025). Redação de regra e exceção, com palavra restritiva: "exige a constatação de lesão", "não há conflito durante a licença" | Conhecer o requisito exato da lei. O edital cita artigos (Lei nº 12.813/2013, arts. 3º a 5º, 8º e 10; Lei nº 9.784/1999, arts. 18 a 21), o que antecipa itens literais | Faltam itens de valores e deveres da CGU e de assédio e discriminação |
+| Administração pública e fundamentos de políticas públicas (P1) | Forte | Cerca de 53 itens, de TCE/RN 2025, TCU 2015 e TCU 2025. Conceituais, com mediana de 33 palavras, sem dados numéricos, 9% de absolutas e 9% de negação | Troca de definições próximas (eficiência e eficácia; missão e visão; accountability horizontal e vertical; modelos burocrático, gerencial e pós-burocrático), e implicações forçadas ("a autonomia gerencial implica reduzir o controle") | Itens do TCE/RN são longos e acadêmicos. Falta amostra sobre orçamento em nível conceitual (PPA, LDO, LOA) e sobre transformação digital e IA |
+| Governança, riscos e integridade (P2) | Média | Itens sobre governança e controle preventivo e simultâneo (TCE/RN), e responsabilização de pessoa jurídica e acordo de leniência (CGE/AL) | Regra com atribuição trocada ("graduada conforme a responsabilização de dirigentes"), "exige, alternativamente" e consequência indevida | Faltam gestão de riscos (risco, causa, consequência, controle) e integridade privada, pedidas no edital |
+| Transparência, ouvidoria e participação social (P2) | Média | Seis itens de acesso à informação e dois de conflito de interesses (CGE/AL), mais itens de governo aberto e participação (TCE/RN). Item curto (mediana de 21 palavras), com 38% de absolutas | Prazo e exceção de sigilo (25 anos, 100 anos, prorrogação única), gratuidade, classificação "automática"; regra geral com exceção | Nenhum item de ouvidoria. Faltam participação social aplicada |
+| Direito público aplicado, controle e responsabilização (P2) | Média | Processo disciplinar, controle jurisdicional, cargo em comissão (TCU 2025); situação hipotética de processo disciplinar com controle judicial (TCDF); atos, poderes, responsabilidade civil e controle (CGE/AL) | Norma com ressalva ("não é possível incursão no mérito, ressalvadas as hipóteses..."), limiar legal (suspensão acima de 30 dias), jurisprudência. Um item de sustação de contrato pelo TCU foi **anulado** | Faltam decisão administrativa, motivação, proporcionalidade e segurança jurídica como pede o edital |
+| Evidências, dados e IA (P2) | Fraca | Seis itens do TCU 2025 sobre argumentação e senso crítico de auditoria ("Suponha que...", argumento apelativo, justificativa sem processo analítico) | Julgar a qualidade de um argumento. Os itens dividem-se entre Certo e Errado sem pista de palavra | Nenhum item sobre qualidade de dados, viés, validação independente, limites da IA como evidência |
+| Auditoria governamental e atuação integrada da CGU (P2) e Auditoria: avaliação, consultoria e apuração (P3) | Forte | Cerca de 53 itens de TCU 2025, TCE/RN 2025, CGE/AL 2026 e TCU 2015. Definições e distinções entre tipos de auditoria, instrumentos, planejamento, materialidade, risco, evidência e documentação. Sem dados numéricos. Blocos de 4 a 5 itens por comando | Item errado costuma conter palavra restritiva ou generalização ("limita-se", "prescinde", "obrigatoriamente", "impossibilita", "condicionada ao encerramento"), mas a palavra restritiva também aparece em itens certos, e portanto não é pista. Outras fontes: trocar o objetivo de um tipo de auditoria; atribuir ao instrumento propriedade que ele não tem; relação inversa entre materialidade e testes | Itens citam normas globais e brasileiras de auditoria (ISSAI, NBASP, IIA) e instrumentos da própria CGU (a matriz de planejamento com "causa do achado"). Falta amostra sobre apuração, diferença para correição e processo sancionador |
+| Finanças, orçamento e contabilidade (P3) | Forte (TCU 2015 e CGE/AL) | Seção 2. Três quartos de recuperar ou discriminar; dados em 7% dos itens | Premissa omitida e doutrina conflitante, que levam à anulação | Seção 10 |
+| Políticas públicas e métodos de investigação e avaliação (P3) | Fraca | Itens de TCU 2015 e TCE/RN 2025 sobre eficiência, eficácia, indicadores (produto, eficácia) e formulação, com troca de definições | Troca de critério de avaliação e de tipo de indicador | **Nenhum item sobre desenho causal, contrafactual, diferenças em diferenças, descontinuidade ou pareamento**, que o edital cobra |
+| Auditoria de contratações, transferências e execução de recursos (P3) | Fraca | Um item sobre irregularidade em obra ("jogo de cronograma", CGE/AL), um sobre fiscalização de convênios (TCDF) e dois sobre transferências voluntárias (TCU 2015) | Conhecer a irregularidade típica e o requisito legal da transferência | Nenhum item sobre a Lei nº 14.133/2021 (TCDF 2020 e TCU 2015 são anteriores) |
+| Integridade, transparência e responsabilização aplicadas ao controle público (P3) | Média | Lei Anticorrupção (leniência, delegação, graduação), acesso à informação e processo de contas (dispensa de multa, comunicação à Câmara, sigilo de denúncia) | "Exige", "obrigatoriamente" e competência atribuída a órgão errado | Faltam itens de apuração e responsabilização por tipo de infração |
+
+### Leituras transversais por matéria
+
+1. **O estilo muda com o assunto.** Auditoria e administração pública são conceituais e curtas, sem dados; transparência e direito público são literais, com prazos, limiares e ressalvas; finanças e contabilidade misturam conceito com casos de dados em 7% a 12% dos itens. Um lote deve imitar o estilo de cada matéria, e não o de uma média.
+2. **Mecanismo dominante fora de finanças:** acrescentar uma exigência que a norma não faz ("exige constatação de lesão", "obrigatoriamente"), retirar a exceção, universalizar ("todos", "qualquer") ou inverter a relação entre conceitos de gestão ("autonomia implica menos controle").
+3. **Palavra restritiva não revela o gabarito.** Entre os itens com restrição ("limita-se", "vedado", "prescinde", "somente", "exige" e semelhantes) em todas as áreas lidas com gabarito, 12 de 22 são Errados (55%).
+4. **Fonte das anulações.** Nas provas lidas e nas justificativas do SEPLAD/DF 2022, a banca anula por: resposta que extrapola o texto; enunciado que não diz qual norma considerar (por exemplo, se vale a Constituição); duas opções corretas; adjetivo sem sentido único. Regra para os lotes: quando a resposta depende de uma norma ou de uma corrente, o enunciado a nomeia.
+5. **O peso de cada matéria depende do cargo e do edital.** Nos cadernos lidos, auditoria e administração pública vão de 12% a 21% dos itens nos cadernos mistos (CGE/AL 2026 e TCU 2025) e chegam a 66% no TCE/RN 2025, que é específico de gestão e auditoria. Finanças, orçamento e contabilidade vão de 3% (TCU 2025) a 52% (TCU 2015). Não há proporção estável para extrapolar; vale o peso do edital da CGU (P3 com 90 itens).
+
+### Dificuldade relativa por matéria (editorial, com confiança)
+
+| Matéria | Dificuldade por item | Confiança | Principal fonte de dificuldade |
+| --- | --- | --- | --- |
+| Finanças, orçamento e contabilidade | Alta | Média | Integração, premissa e terminologia |
+| Direito público aplicado e responsabilização | Alta | Média | Jurisprudência e requisito exato da norma |
+| Transparência e integridade (leis específicas) | Média a alta | Média | Prazos, exceções e competência |
+| Auditoria governamental | Média | Alta | Distinções finas entre conceitos e instrumentos |
+| Administração e políticas públicas | Média a baixa | Alta | Terminologia e implicações forçadas |
+| Ética pública | Média | Baixa | Requisito literal da lei |
+| Estado, democracia e ciência política | Média a alta | Baixa | Doutrina com mais de uma leitura |
+| Evidências, dados e IA | Média | Baixa | Julgar argumentos e evidências |
+| Métodos de avaliação de políticas | Alta (estimada) | Muito baixa | Desenho causal; sem amostra lida |
+| Sociedade brasileira e desigualdades | Desconhecida | Nenhuma | Sem amostra |
+| Contratações e transferências | Média (estimada) | Muito baixa | Lei nova; sem amostra |
 
 ## Relações
 

@@ -16,7 +16,13 @@ updated: 2026-11-05
 
 Acompanhe uma sequência hipotética: (1) a contabilidade identifica **depreciação de R$ 1 mil** de computadores usados no ensino; (2) a gestão verifica **quais cursos utilizaram os equipamentos** e valida uma medida de utilização; (3) o sistema atribui parcelas justificadas aos **objetos de custo**; (4) os gestores analisam o valor **junto da quantidade de alunos, das aulas e da qualidade entregue**. O número isolado não determina eficiência: um curso pode custar mais por atender público com necessidades específicas ou oferecer atividades mais complexas.
 
-Três funções distintas serão detalhadas abaixo: a **norma** define os critérios gerais da informação de custos; o **manual federal** orienta a implementação e a organização dessas informações; os **sistemas e processos** coletam, tratam, validam e apresentam os dados. Não confundir o nome de um sistema tecnológico com a metodologia de cálculo, nem considerar indicador de custo uma prova automática de impacto de política pública.
+Três camadas diferentes aparecem neste artigo, e cada uma responde a uma pergunta:
+
+- **A norma** (NBC TSP 34) diz **quais critérios** a informação de custos deve seguir.
+- **O manual federal** (MIC) diz **como organizar e implantar** o sistema no governo federal.
+- **Os sistemas e processos** (como o SIC/TG, ferramenta de consulta) **coletam, tratam, validam e apresentam** os dados.
+
+Não confunda o nome de um sistema tecnológico com a metodologia de cálculo, nem trate um indicador de custo como prova automática de impacto de política pública.
 
 A informação de custos liga **recursos consumidos**, **entregas públicas** e **decisões de gestão**. Permite estudar quanto um serviço consumiu, onde os recursos foram aplicados, o que foi entregue e como avaliar o desempenho. Orçamento executado, dinheiro pago e custo gerencial podem assumir valores distintos. Os conceitos de gasto, custo e objeto de custo estão no [[3 - Materias/Contabilidade Publica/05 - custos publicos fundamentos e objetos de custo|artigo 05]]; esta nota explica **como implantar o sistema e utilizar os resultados**.
 
@@ -147,15 +153,13 @@ Na **Controladoria-Geral da União (CGU) 2026**, a banca é **Cebraspe** e os it
 - [[3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas|Avaliação de políticas públicas]]: produto, resultado e causalidade.
 - [[3 - Materias/Auditoria Governamental/evidencias-e-documentacao|Evidências]]: rastreabilidade e confiabilidade das fontes.
 
-## Tensões e pegadinhas
+## Armadilhas e roteiro de prova
 
 **Sistema de custos × ferramenta SIC/TG:** gestão, método e responsabilidades versus processamento de informação. **SIAFI × SIC/TG:** registro versus consulta. **Quatro funções × cinco processos:** correspondências distintas. **Controle × avaliação do gerenciamento:** desempenho do serviço versus funcionamento do sistema. **Profissional contábil × gestor de origem:** geração da informação não substitui responsabilidade sobre registro operacional.
 
 **Custo × empenho × pagamento:** eventos e medidas distintos. **Eficiência × eficácia × efetividade:** relação insumo-produto, cumprimento de meta e impacto social. **Capacidade × meta:** oferta potencial não é compromisso pactuado. **Automação × qualidade:** integração não impede erros de origem. **Recomendação de divulgação × obrigação:** atenção à força normativa do verbo.
 
-## Heurísticas
-
-Em questões sobre custos, identificar em sequência: **objeto → consumo → fonte → responsável → método → indicador**. Quando aparecer SIC/TG, lembrar **consultas e processamento, sem lançamento original**. Para memorizar o fluxo do MIC: **definir → mensurar → divulgar → controlar → avaliar o gerenciamento**. Em comparação de desempenho, verificar denominador, qualidade, período, critérios e meta antes de concluir.
+**Roteiro:** em questões sobre custos, identifique em sequência: **objeto → consumo → fonte → responsável → método → indicador**. Quando aparecer SIC/TG, lembrar **consultas e processamento, sem lançamento original**. Para memorizar o fluxo do MIC: **definir → mensurar → divulgar → controlar → avaliar o gerenciamento**. Em comparação de desempenho, verificar denominador, qualidade, período, critérios e meta antes de concluir.
 
 ## Fontes e limites
 
@@ -163,5 +167,3 @@ Em questões sobre custos, identificar em sequência: **objeto → consumo → f
 2. [NBC TSP 34, Conselho Federal de Contabilidade](https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/): itens 5, 24–28, 59–62, 66 e 70–78. [Texto integral para localização](https://www.legisweb.com.br/legislacao/?id=424130).
 3. [Custos, Tesouro Nacional](https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/custos): Portarias nº 157 e 716/2011, SIC/TG e Detacustos.
 4. [LRF, art. 50, § 3º](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm) e [Lei nº 10.180/2001, art. 15, V](https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10180.htm).
-
-**Cobertura editorial:** o recorte P3.2.5 possui os artigos 05 e 06, com fundamentos, arquitetura, sistemas, responsabilidades e indicadores. **A correspondência integral ao PDF oficial do edital e retificações ainda requer conferência própria.** Esta publicação não representa aula, acertos, retenção ou domínio.

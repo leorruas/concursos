@@ -2,7 +2,7 @@
 
 Este arquivo é a entrada obrigatória para **qualquer tarefa no repositório**. Antes de editar, ler este arquivo e abrir os guias indicados abaixo; não confiar apenas no resumo de conversas anteriores.
 
-**Regras permanentes do concurso:** consultar [[1 - Planejamento/Regras que nunca mudam]] antes do trabalho. Em cada lote novo de questões, rodar `node scripts/test-lexical-cues.js <arquivo-do-lote>` em modo estrito; a varredura do banco histórico fica em aviso (`--warn`) enquanto os itens legados são revisados.
+**Regras permanentes do concurso:** consultar [[1 - Planejamento/Regras que nunca mudam]] antes do trabalho. Em cada lote novo de questões, rodar `node scripts/test-lexical-cues.js <arquivo-do-lote>` em modo estrito e `node scripts/test-lexical-cues.js --grupos <arquivo-do-lote>` para conferir as classes de absolutas e de negação (alvos no guia “Como a Cebraspe monta os itens”); a varredura do banco histórico fica em aviso (`--warn`) enquanto os itens legados são revisados.
 
 ## Repositórios e privacidade
 
@@ -27,7 +27,7 @@ Este arquivo é a entrada obrigatória para **qualquer tarefa no repositório**.
 | Artigos, didática, siglas, EPUB, glossário, flashcards, revisões e estudo pelo chat | [02: Estudo e editorial](1%20-%20Planejamento/Guias%20de%20agentes/02-estudo-e-editorial.md) |
 | Questões, simulados, resultados, editais, provas-espelho, dados privados e separação CGU/Câmara | [03: Dados, editais e questões](1%20-%20Planejamento/Guias%20de%20agentes/03-dados-editais-e-questoes.md) |
 | Commit, CI, Pages, busca, scripts, mudanças multi-arquivo e publicação | [04: Publicação e validação](1%20-%20Planejamento/Guias%20de%20agentes/04-publicacao-e-validacao.md) |
-| Criar ou revisar questões C/E no estilo da banca (estrutura, tamanho, mecanismos de erro e procedimento observados em provas reais) | [Como a Cebraspe monta os itens: análise de provas reais](1%20-%20Planejamento/Como%20a%20Cebraspe%20monta%20os%20itens%20-%20analise%20de%20provas%20reais.md) |
+| Criar ou revisar questões C/E no estilo da banca (estrutura, tamanho, mecanismos de erro, matriz de dificuldade em nove eixos, comparação com os lotes e procedimento, a partir de cadernos reais lidos em 02/12/2026) | [Como a Cebraspe monta os itens: análise de provas reais](1%20-%20Planejamento/Como%20a%20Cebraspe%20monta%20os%20itens%20-%20analise%20de%20provas%20reais.md) |
 
 **Gabaritos didáticos e correção de erros:** ao comentar qualquer questão, responder primeiro qual é a regra, quem está sujeito a ela, quando se aplica e qual efeito produz; depois explicar o erro do enunciado e comparar com a regra que ele confundiu. Expandir siglas e traduzir termos técnicos, dar ao menos um exemplo e um contraexemplo quando isso contribuir para a compreensão. Citar artigos e incisos como prova da explicação, e não como substitutos dela. Quando a questão comparar incisos, nomear expressamente o objeto de cada um (por exemplo: registro de nascimento/óbito versus gratuidade de habeas corpus/habeas data) e separar cabimento, gratuidade e requisitos processuais. Conferir se o artigo vinculado desenvolve o conceito efetivamente cobrado; corrigir a teoria na origem quando faltar, preservar o enunciado e as respostas históricas nos registros privados. Evitar explicações circulares como 'errado porque o inciso trata de outra hipótese' sem descrever a hipótese.
 

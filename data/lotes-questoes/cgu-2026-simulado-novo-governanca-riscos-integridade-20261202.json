@@ -1,0 +1,312 @@
+[
+ {
+  "id": "cgu26-sim2-gove-041",
+  "concursoId": "cgu-2026",
+  "subjectId": "governanca-riscos-integridade",
+  "subjectName": "Governança, riscos e integridade",
+  "unitId": "up2-1-1",
+  "unitName": "Governança, riscos e integridade",
+  "examPart": "P2",
+  "editalRef": "P2.1.1",
+  "articleId": "art-23fe2441eab94f8d",
+  "section": "Governança × gestão",
+  "theoryRefs": [
+   "article:art-23fe2441eab94f8d#Governança × gestão"
+  ],
+  "conceptId": "governanca-gestao-distincao",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "facil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Cabe à governança avaliar, direcionar e monitorar a gestão, ao passo que a gestão planeja, executa e controla as ações para cumprir as diretrizes definidas pela governança.",
+  "correctAnswer": "C",
+  "explanation": "Governança é o conjunto de mecanismos de liderança, estratégia e controle para avaliar, direcionar e monitorar a gestão; gestão é a execução, que opera dentro dessas diretrizes. As funções são complementares e distintas: a governança responde pelo rumo e pela supervisão, a gestão pela entrega.",
+  "difficultyRationale": "Recuperação direta da distinção entre as duas funções.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-gove-042",
+  "concursoId": "cgu-2026",
+  "subjectId": "governanca-riscos-integridade",
+  "subjectName": "Governança, riscos e integridade",
+  "unitId": "up2-1-2",
+  "unitName": "Governança, riscos e integridade",
+  "examPart": "P2",
+  "editalRef": "P2.1.2",
+  "articleId": "art-e090ae9b07314c94",
+  "section": "Núcleo do conceito",
+  "theoryRefs": [
+   "article:art-e090ae9b07314c94#Núcleo do conceito"
+  ],
+  "conceptId": "risco-residual",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O risco residual é aquele existente antes da adoção de qualquer controle, razão pela qual sua avaliação independe do desenho e do funcionamento dos controles implementados.",
+  "correctAnswer": "E",
+  "explanation": "O risco inerente é o que existe sem considerar controles; o residual é o que permanece depois de os controles serem aplicados. Por isso a avaliação do risco residual depende do desenho e da operação efetiva dos controles. O item atribui ao residual a definição do inerente.",
+  "difficultyRationale": "Troca de definição entre dois conceitos vizinhos com consequência incorreta.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-gove-043",
+  "concursoId": "cgu-2026",
+  "subjectId": "governanca-riscos-integridade",
+  "subjectName": "Governança, riscos e integridade",
+  "unitId": "up2-1-2",
+  "unitName": "Governança, riscos e integridade",
+  "examPart": "P2",
+  "editalRef": "P2.1.2",
+  "articleId": "art-e090ae9b07314c94",
+  "section": "Três linhas: papéis e responsabilidades",
+  "theoryRefs": [
+   "article:art-e090ae9b07314c94#Três linhas: papéis e responsabilidades"
+  ],
+  "conceptId": "tres-linhas-papeis",
+  "mechanism": "troca-atribuicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "No modelo das três linhas, a auditoria interna compõe a segunda linha, pois monitora riscos e conformidade, e deve participar da operação dos controles para assegurar sua eficácia.",
+  "correctAnswer": "E",
+  "explanation": "Na primeira linha estão os gestores que operam e respondem pelos controles; a segunda linha apoia e monitora riscos e conformidade; a auditoria interna é a terceira linha e atua de forma independente. Participar da operação dos controles comprometeria a independência e a objetividade da avaliação.",
+  "difficultyRationale": "Atribuição trocada de linha, com justificativa que viola a independência.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-gove-044",
+  "concursoId": "cgu-2026",
+  "subjectId": "governanca-riscos-integridade",
+  "subjectName": "Governança, riscos e integridade",
+  "unitId": "up2-1-2",
+  "unitName": "Governança, riscos e integridade",
+  "examPart": "P2",
+  "editalRef": "P2.1.2",
+  "articleId": "art-e090ae9b07314c94",
+  "section": "Um mesmo controle: risco, desenho e funcionamento",
+  "theoryRefs": [
+   "article:art-e090ae9b07314c94#Um mesmo controle: risco, desenho e funcionamento"
+  ],
+  "conceptId": "controle-desenho-funcionamento",
+  "mechanism": "nexo-causal",
+  "questionType": "autoral",
+  "cognitiveOperation": "A",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A existência formal de um controle não demonstra, por si só, sua eficácia nem a redução do risco residual, pois é preciso verificar se ele foi desenhado para tratar a causa do risco e se opera de fato no período avaliado.",
+  "correctAnswer": "C",
+  "explanation": "Um mesmo controle pode estar bem desenhado e não operar, ou operar sem tratar a causa do risco. Avaliar eficácia exige examinar desenho e funcionamento ao longo do período, com evidências. Concluir pela redução do risco apenas porque o controle existe formalmente é inferência não sustentada.",
+  "difficultyRationale": "Exige separar existência, desenho e funcionamento; o item descreve a posição correta.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-gove-045",
+  "concursoId": "cgu-2026",
+  "subjectId": "governanca-riscos-integridade",
+  "subjectName": "Governança, riscos e integridade",
+  "unitId": "up2-1-2",
+  "unitName": "Governança, riscos e integridade",
+  "examPart": "P2",
+  "editalRef": "P2.1.2",
+  "articleId": "art-e090ae9b07314c94",
+  "section": "Núcleo do conceito",
+  "theoryRefs": [
+   "article:art-e090ae9b07314c94#Núcleo do conceito"
+  ],
+  "conceptId": "segregacao-funcoes",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A segregação de funções reduz o risco de que uma só pessoa inicie, autorize e registre uma operação, e, quando a estrutura impede a separação completa, controles compensatórios como a revisão independente podem mitigar o risco.",
+  "correctAnswer": "C",
+  "explanation": "Segregar funções evita concentração de etapas incompatíveis, por exemplo solicitar, aprovar e pagar. Em unidades pequenas, em que a separação plena é inviável, aplicam-se controles compensatórios, como revisão por terceiro e conferência posterior, reduzindo o risco sem eliminar sua necessidade.",
+  "difficultyRationale": "Combina conceito e solução prática para a limitação estrutural.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-gove-046",
+  "concursoId": "cgu-2026",
+  "subjectId": "governanca-riscos-integridade",
+  "subjectName": "Governança, riscos e integridade",
+  "unitId": "up2-1-3",
+  "unitName": "Governança, riscos e integridade",
+  "examPart": "P2",
+  "editalRef": "P2.1.3",
+  "articleId": "art-4ab9e70f261b4d8a",
+  "section": "Autoridade, programa, plano e instrumentos",
+  "theoryRefs": [
+   "article:art-4ab9e70f261b4d8a#Autoridade, programa, plano e instrumentos"
+  ],
+  "conceptId": "programa-integridade-escopo",
+  "mechanism": "troca-escopo",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O programa de integridade pública se esgota na aprovação e na divulgação de um código de conduta, pois o monitoramento da prática e a avaliação dos resultados são tarefas da auditoria interna, e não do programa.",
+  "correctAnswer": "E",
+  "explanation": "O programa de integridade envolve plano, gestão de riscos de integridade, instrumentos como canais e capacitação, e monitoramento contínuo. O código de conduta é um dos instrumentos, não o programa inteiro. A auditoria avalia o programa, mas não o substitui no monitoramento da própria implementação.",
+  "difficultyRationale": "Reduz o programa a um de seus instrumentos.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-gove-047",
+  "concursoId": "cgu-2026",
+  "subjectId": "governanca-riscos-integridade",
+  "subjectName": "Governança, riscos e integridade",
+  "unitId": "up2-1-4",
+  "unitName": "Governança, riscos e integridade",
+  "examPart": "P2",
+  "editalRef": "P2.1.4",
+  "articleId": "art-94a37e1b82fd406c",
+  "section": "Dimensões da diligência e evidências",
+  "theoryRefs": [
+   "article:art-94a37e1b82fd406c#Dimensões da diligência e evidências"
+  ],
+  "conceptId": "diligencia-terceiros",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A diligência de terceiros, como fornecedores e intermediários, consiste em verificar reputação, vínculos e histórico de integridade antes da contratação e em acompanhar o relacionamento depois, compondo o programa de integridade da empresa.",
+  "correctAnswer": "C",
+  "explanation": "A diligência de terceiros é medida de prevenção do programa de integridade privado. Antes da contratação, avalia-se reputação, estrutura societária e histórico; ao longo do contrato, monitora-se o comportamento e a execução, com registros que permitam demonstrar a diligência.",
+  "difficultyRationale": "Recuperação de conceito com dimensões antes e depois do contrato.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-gove-048",
+  "concursoId": "cgu-2026",
+  "subjectId": "governanca-riscos-integridade",
+  "subjectName": "Governança, riscos e integridade",
+  "unitId": "up2-1-4",
+  "unitName": "Governança, riscos e integridade",
+  "examPart": "P2",
+  "editalRef": "P2.1.4",
+  "articleId": "art-94a37e1b82fd406c",
+  "section": "Programa formal e aplicação real",
+  "theoryRefs": [
+   "article:art-94a37e1b82fd406c#Programa formal e aplicação real"
+  ],
+  "conceptId": "programa-formal-efetividade",
+  "mechanism": "troca-escopo",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Para avaliar o programa de integridade de uma empresa, basta comprovar que ele foi formalmente aprovado e publicado, porque a efetiva aplicação diz respeito apenas à responsabilização individual dos dirigentes.",
+  "correctAnswer": "E",
+  "explanation": "A avaliação de programa de integridade considera a existência formal, a implementação e a efetividade: o programa precisa ser aplicado, com alocação de recursos, treinamento, monitoramento e resposta a desvios. Programa só no papel não demonstra efetividade, e a aplicação real é elemento da avaliação do próprio programa.",
+  "difficultyRationale": "Confunde existência formal com efetividade e transfere a aplicação para outro regime.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-gove-049",
+  "concursoId": "cgu-2026",
+  "subjectId": "governanca-riscos-integridade",
+  "subjectName": "Governança, riscos e integridade",
+  "unitId": "up2-1-5",
+  "unitName": "Governança, riscos e integridade",
+  "examPart": "P2",
+  "editalRef": "P2.1.5",
+  "articleId": "art-7c26df491e034ab8",
+  "section": "Incentivos e indicadores de funcionamento",
+  "theoryRefs": [
+   "article:art-7c26df491e034ab8#Incentivos e indicadores de funcionamento"
+  ],
+  "conceptId": "denuncia-baixa-deteccao",
+  "mechanism": "leitura-indicador",
+  "questionType": "autoral",
+  "cognitiveOperation": "A",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Um número baixo de denúncias em um canal pode indicar tanto baixa ocorrência de irregularidades quanto baixa detecção, e por isso deve ser lido junto com outras evidências sobre o ambiente de integridade.",
+  "correctAnswer": "C",
+  "explanation": "Poucas denúncias são compatíveis com um ambiente íntegro e com medo de retaliação, desconfiança no canal ou desconhecimento dele. Interpretar o indicador exige combinar outras evidências, como pesquisas de percepção, taxa de apuração e taxa de retaliação reportada.",
+  "difficultyRationale": "Indicador com explicação alternativa; exige não atribuir causa única.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-gove-050",
+  "concursoId": "cgu-2026",
+  "subjectId": "governanca-riscos-integridade",
+  "subjectName": "Governança, riscos e integridade",
+  "unitId": "up2-1-1",
+  "unitName": "Governança, riscos e integridade",
+  "examPart": "P2",
+  "editalRef": "P2.1.1",
+  "articleId": "art-23fe2441eab94f8d",
+  "section": "Governança × governabilidade",
+  "theoryRefs": [
+   "article:art-23fe2441eab94f8d#Governança × governabilidade"
+  ],
+  "conceptId": "governanca-governabilidade",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Governabilidade refere-se ao conjunto de mecanismos de liderança, estratégia e controle para avaliar e direcionar a gestão, ao passo que a governança diz respeito à capacidade política de o governo implementar suas decisões.",
+  "correctAnswer": "E",
+  "explanation": "Governança é o conjunto de mecanismos para avaliar, direcionar e monitorar a gestão. Governabilidade é a capacidade política de o governo implementar suas decisões, ligada ao apoio e à sustentação de que dispõe. O item troca os dois conceitos.",
+  "difficultyRationale": "Troca de definições entre termos vizinhos.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ }
+]

@@ -1,0 +1,312 @@
+[
+ {
+  "id": "cgu26-sim2-soci-011",
+  "concursoId": "cgu-2026",
+  "subjectId": "sociedade-brasileira",
+  "subjectName": "Sociedade brasileira",
+  "unitId": "up1-2-1",
+  "unitName": "Sociedade brasileira",
+  "examPart": "P1",
+  "editalRef": "P1.2.1",
+  "articleId": "art-44d0b13c6f8a47e2",
+  "section": "Estruturas, autores e fronteiras",
+  "theoryRefs": [
+   "article:art-44d0b13c6f8a47e2#Estruturas, autores e fronteiras"
+  ],
+  "conceptId": "estratificacao-mobilidade",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "facil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Mobilidade social é a mudança de posição de indivíduos ou grupos na estrutura de estratificação; quando um filho alcança posição ocupacional superior à do pai, fala-se em mobilidade intergeracional ascendente.",
+  "correctAnswer": "C",
+  "explanation": "Estratificação é a distribuição desigual e hierarquizada de recursos, prestígio e poder; mobilidade é o movimento entre essas posições. Comparar a posição de pais e filhos mede mobilidade intergeracional, e a subida de posição a torna ascendente. O item usa os conceitos de forma correta.",
+  "difficultyRationale": "Recuperação de definição com aplicação mínima.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-soci-012",
+  "concursoId": "cgu-2026",
+  "subjectId": "sociedade-brasileira",
+  "subjectName": "Sociedade brasileira",
+  "unitId": "up1-2-2",
+  "unitName": "Sociedade brasileira",
+  "examPart": "P1",
+  "editalRef": "P1.2.2",
+  "articleId": "art-28e7c6135d904aab",
+  "section": "Sérgio Buarque de Holanda e o homem cordial",
+  "theoryRefs": [
+   "article:art-28e7c6135d904aab#Sérgio Buarque de Holanda e o homem cordial"
+  ],
+  "conceptId": "homem-cordial",
+  "mechanism": "troca-autor",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Para Sérgio Buarque de Holanda, o homem cordial expressa a polidez e a ausência de conflito nas relações sociais brasileiras e, por isso, é a base da impessoalidade exigida pela burocracia moderna.",
+  "correctAnswer": "E",
+  "explanation": "Em Raízes do Brasil, a cordialidade não significa gentileza: refere-se à primazia do coração e das relações pessoais sobre a regra impessoal, o que dificulta separar o público do privado. É, portanto, obstáculo à impessoalidade burocrática, e não sua base. O item inverte a consequência da noção.",
+  "difficultyRationale": "Termo de senso comum ('cordial') induz leitura errada; exige conhecer o sentido técnico do autor.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-soci-013",
+  "concursoId": "cgu-2026",
+  "subjectId": "sociedade-brasileira",
+  "subjectName": "Sociedade brasileira",
+  "unitId": "up1-2-3",
+  "unitName": "Sociedade brasileira",
+  "examPart": "P1",
+  "editalRef": "P1.2.3",
+  "articleId": "art-fcbf8bc6df474e22",
+  "section": "Núcleo do conceito",
+  "theoryRefs": [
+   "article:art-fcbf8bc6df474e22#Núcleo do conceito"
+  ],
+  "conceptId": "informalidade-indicador",
+  "mechanism": "leitura-indicador",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Uma queda da taxa de desocupação indica, por si só, melhora da qualidade do emprego, porque pessoas que deixam a força de trabalho e trabalhadores informais deixam de ser contabilizados como ocupados.",
+  "correctAnswer": "E",
+  "explanation": "A taxa de desocupação mede, entre as pessoas na força de trabalho, as que procuram emprego e não encontram. Ela pode cair quando pessoas desistem de procurar e saem da força de trabalho, e não diz nada sobre formalização, renda ou estabilidade. Trabalhadores informais continuam contados como ocupados. A conclusão do item não decorre do indicador.",
+  "difficultyRationale": "Leitura de indicador com implicação indevida e justificativa factualmente errada sobre informais.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-soci-014",
+  "concursoId": "cgu-2026",
+  "subjectId": "sociedade-brasileira",
+  "subjectName": "Sociedade brasileira",
+  "unitId": "up1-2-4",
+  "unitName": "Sociedade brasileira",
+  "examPart": "P1",
+  "editalRef": "P1.2.4",
+  "articleId": "art-3fc7e9d1a04b4658",
+  "section": "Estrutura, categorias e fronteiras",
+  "theoryRefs": [
+   "article:art-3fc7e9d1a04b4658#Estrutura, categorias e fronteiras"
+  ],
+  "conceptId": "interseccionalidade",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A interseccionalidade permite compreender que a combinação de categorias como raça, gênero e classe pode produzir barreiras de acesso a serviços públicos que não se explicam pela soma de cada categoria isolada.",
+  "correctAnswer": "C",
+  "explanation": "O conceito de interseccionalidade, associado a Kimberlé Crenshaw, parte da ideia de que sistemas de opressão se cruzam e geram experiências específicas de desvantagem. Por isso indicadores desagregados por mais de uma categoria podem revelar barreiras que médias gerais ou análises por um único recorte escondem.",
+  "difficultyRationale": "Aplicação do conceito ao acesso a serviços, sem pista lexical.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-soci-015",
+  "concursoId": "cgu-2026",
+  "subjectId": "sociedade-brasileira",
+  "subjectName": "Sociedade brasileira",
+  "unitId": "up1-2-5",
+  "unitName": "Sociedade brasileira",
+  "examPart": "P1",
+  "editalRef": "P1.2.5",
+  "articleId": "art-d8c45b2e901f4a73",
+  "section": "Indicadores e interpretações",
+  "theoryRefs": [
+   "article:art-d8c45b2e901f4a73#Indicadores e interpretações"
+  ],
+  "conceptId": "pobreza-indicadores",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O índice de Gini mede a proporção da população abaixo da linha de pobreza e, quando aumenta, indica que mais pessoas passaram a viver em extrema pobreza.",
+  "correctAnswer": "E",
+  "explanation": "O índice de Gini mede a desigualdade da distribuição de renda, variando de 0 (igualdade perfeita) a 1 (concentração máxima); não mede pobreza. A proporção abaixo da linha de pobreza é outro indicador. Pode haver redução da pobreza com Gini estável ou queda de Gini sem melhora absoluta de renda dos mais pobres.",
+  "difficultyRationale": "Troca de indicador de desigualdade por indicador de pobreza, com conclusão derivada.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-soci-016",
+  "concursoId": "cgu-2026",
+  "subjectId": "sociedade-brasileira",
+  "subjectName": "Sociedade brasileira",
+  "unitId": "up1-2-5",
+  "unitName": "Sociedade brasileira",
+  "examPart": "P1",
+  "editalRef": "P1.2.5",
+  "articleId": "art-d8c45b2e901f4a73",
+  "section": "Proteção social, transferências e efeitos",
+  "theoryRefs": [
+   "article:art-d8c45b2e901f4a73#Proteção social, transferências e efeitos"
+  ],
+  "conceptId": "transferencia-renda-efeito",
+  "mechanism": "nexo-causal",
+  "questionType": "autoral",
+  "cognitiveOperation": "A",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Programas de transferência de renda condicionada podem reduzir a pobreza corrente e, quando associados a exigências de saúde e educação, buscam também diminuir sua reprodução entre gerações, embora o efeito dependa da qualidade dos serviços ofertados.",
+  "correctAnswer": "C",
+  "explanation": "A transferência alivia a privação imediata de renda; as condicionalidades procuram ampliar capital humano, e o efeito de longo prazo depende de haver escola e atenção à saúde de qualidade onde as famílias vivem. O item admite o limite do desenho, sem prometer resultado automático.",
+  "difficultyRationale": "Afirmação cautelosa e condicionada; erro seria prometer efeito garantido.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-soci-017",
+  "concursoId": "cgu-2026",
+  "subjectId": "sociedade-brasileira",
+  "subjectName": "Sociedade brasileira",
+  "unitId": "up1-2-3",
+  "unitName": "Sociedade brasileira",
+  "examPart": "P1",
+  "editalRef": "P1.2.3",
+  "articleId": "art-2abbed45a7b04a21",
+  "section": "Núcleo do conceito",
+  "theoryRefs": [
+   "article:art-2abbed45a7b04a21#Núcleo do conceito"
+  ],
+  "conceptId": "demografia-transicao",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "facil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A transição demográfica caracteriza-se pela queda das taxas de natalidade e mortalidade e pelo envelhecimento da estrutura etária, o que altera a demanda por serviços como saúde, previdência e educação.",
+  "correctAnswer": "C",
+  "explanation": "A transição demográfica é o processo pelo qual a população passa de altas para baixas taxas de natalidade e mortalidade, aumentando a proporção de idosos. Isso reduz a demanda relativa por educação básica e eleva a de saúde e previdência, e deve orientar planejamento de políticas.",
+  "difficultyRationale": "Recuperação de conceito e efeito direto.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-soci-018",
+  "concursoId": "cgu-2026",
+  "subjectId": "sociedade-brasileira",
+  "subjectName": "Sociedade brasileira",
+  "unitId": "up1-2-2",
+  "unitName": "Sociedade brasileira",
+  "examPart": "P1",
+  "editalRef": "P1.2.2",
+  "articleId": "art-28e7c6135d904aab",
+  "section": "Florestan Fernandes e a crítica do mito da democracia racial",
+  "theoryRefs": [
+   "article:art-28e7c6135d904aab#Florestan Fernandes e a crítica do mito da democracia racial"
+  ],
+  "conceptId": "mito-democracia-racial",
+  "mechanism": "troca-autor",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Florestan Fernandes criticou o mito da democracia racial por considerar que ele encobria a persistência de desigualdades raciais e a exclusão da população negra do mercado de trabalho livre após a abolição.",
+  "correctAnswer": "C",
+  "explanation": "Em A integração do negro na sociedade de classes, Florestan Fernandes mostrou que a abolição não incorporou os libertos em condições de igualdade ao trabalho livre e que a ideia de convivência harmônica entre as raças ocultava a desigualdade concreta. O item atribui corretamente ao autor a crítica ao mito e sua razão.",
+  "difficultyRationale": "Atribuição de autoria e tese a um autor frequentemente confundido com Freyre.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-soci-019",
+  "concursoId": "cgu-2026",
+  "subjectId": "sociedade-brasileira",
+  "subjectName": "Sociedade brasileira",
+  "unitId": "up1-2-4",
+  "unitName": "Sociedade brasileira",
+  "examPart": "P1",
+  "editalRef": "P1.2.4",
+  "articleId": "art-3fc7e9d1a04b4658",
+  "section": "Indicadores desagregados",
+  "theoryRefs": [
+   "article:art-3fc7e9d1a04b4658#Indicadores desagregados"
+  ],
+  "conceptId": "indicadores-desagregados",
+  "mechanism": "leitura-indicador",
+  "questionType": "autoral",
+  "cognitiveOperation": "A",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Se o acesso médio de um município ao ensino superior melhorou, pode-se concluir que as desigualdades de acesso entre grupos raciais e territoriais também diminuíram, dispensando indicadores desagregados.",
+  "correctAnswer": "E",
+  "explanation": "Uma média pode melhorar enquanto a desigualdade entre grupos permanece ou aumenta, se os ganhos se concentram nos grupos já favorecidos. Indicadores desagregados por raça, gênero, território e deficiência são necessários para verificar equidade. O item conclui sobre grupos a partir de um dado agregado.",
+  "difficultyRationale": "Falácia de agregação; exige perceber que média não informa distribuição.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-soci-020",
+  "concursoId": "cgu-2026",
+  "subjectId": "sociedade-brasileira",
+  "subjectName": "Sociedade brasileira",
+  "unitId": "up1-2-3",
+  "unitName": "Sociedade brasileira",
+  "examPart": "P1",
+  "editalRef": "P1.2.3",
+  "articleId": "art-fcbf8bc6df474e22",
+  "section": "Núcleo do conceito",
+  "theoryRefs": [
+   "article:art-fcbf8bc6df474e22#Núcleo do conceito"
+  ],
+  "conceptId": "informalidade-conceito",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O trabalhador informal atua, em regra, à margem de vínculo formal ou registro, e a informalidade tende a expor a pessoa a menor proteção social e a maior instabilidade de renda, embora seja compatível com alta qualificação.",
+  "correctAnswer": "C",
+  "explanation": "A informalidade é definida pela ausência de registro e de proteção social vinculada ao emprego, e se associa a menor estabilidade de renda. Não é sinônimo de baixa qualificação: há informais qualificados, como profissionais autônomos. O item evita a generalização que seria incorreta.",
+  "difficultyRationale": "Afirmação com ressalva que neutraliza a generalização típica do item errado.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ }
+]

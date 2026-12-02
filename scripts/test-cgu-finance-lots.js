@@ -71,6 +71,19 @@ function runTests(validate) {
   rejects('orçamento com unidade de contabilidade',[{...oq,unitId:'up3-2-4',editalRef:'P3.2.4'}],octx);
   rejects('orçamento com referência de outra unidade',[{...oq,editalRef:'P3.2.3'}],octx);
   rejects('orçamento sem checklist do edital',[oq],{...octx,editalText:'### 2. Finanças públicas, orçamento e contabilidade pública\n- [ ] 1 Economia do setor público: x.\n### 3. Outro'});
+  // Demais matérias do edital (P1, P2 e P3 fora de finanças) e auditoria em P2.5 e P3.1.
+  const gctx = {...ctx,
+    catalog:{contests:[{concursoId:'cgu-2026',subjects:[
+      {subjectId:'estado-democracia',rotulo:'Estado e democracia',itemEdital:'P1.1',articleIds:['art-a','art-b']},
+      {subjectId:'auditoria-governamental',rotulo:'Auditoria Governamental',itemEdital:'P2.5',articleIds:['art-a','art-b']}]}]}};
+  const eq = {...q,subjectId:'estado-democracia',subjectName:'Estado e democracia',unitId:'up1-1-3',unitName:'Estado e democracia',examPart:'P1',editalRef:'P1.1.3'};
+  test('aceita item de P1 sem checklist de finanças',()=>{validate([eq],gctx);});
+  rejects('P1 com parte de P3',[{...eq,examPart:'P3'}],gctx);
+  rejects('P1 com referência de outra matéria',[{...eq,editalRef:'P1.2.3'}],gctx);
+  rejects('P1 com unidade inexistente',[{...eq,unitId:'up1-1-10',editalRef:'P1.1.10'}],gctx);
+  const au = {...q,subjectId:'auditoria-governamental',subjectName:'Auditoria Governamental',unitId:'u07',unitName:'Auditoria Governamental',examPart:'P3',editalRef:'P3.1.3'};
+  test('aceita auditoria em P3.1 e em P2.5',()=>{validate([au],gctx);validate([{...au,examPart:'P2',editalRef:'P2.5.3'}],gctx);});
+  rejects('auditoria com parte incompatível com o código',[{...au,examPart:'P2'}],gctx);
   test('não modifica a fonte nem o conjunto de IDs',()=>{const before=JSON.stringify(q);validate([q],ctx);check(JSON.stringify(q)===before&&ctx.existingIds.size===1,'imutabilidade');});
   return n;
 }

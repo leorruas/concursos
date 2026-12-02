@@ -1,0 +1,157 @@
+[
+ {
+  "id": "cgu26-sim2-dire-071",
+  "concursoId": "cgu-2026",
+  "subjectId": "direito-administrativo",
+  "subjectName": "Direito Administrativo",
+  "unitId": "up2-3-1",
+  "unitName": "Direito Administrativo",
+  "examPart": "P2",
+  "editalRef": "P2.3.1",
+  "articleId": "art-a7703dd0e3fc4618",
+  "section": "Teoria dos motivos determinantes",
+  "theoryRefs": [
+   "article:art-a7703dd0e3fc4618#Teoria dos motivos determinantes"
+  ],
+  "conceptId": "motivos-determinantes",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Pela teoria dos motivos determinantes, quando a administração motiva o ato, sua validade fica vinculada à existência e à veracidade dos motivos declarados, ainda que a motivação fosse dispensável.",
+  "correctAnswer": "C",
+  "explanation": "A teoria dos motivos determinantes aplica-se a atos motivados: se os motivos apresentados são inexistentes ou falsos, o ato é inválido, mesmo que a lei não exigisse motivação. É decorrência da vinculação da administração aos fundamentos que ela mesma declara.",
+  "difficultyRationale": "Recuperação de teoria com aplicação correta.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-dire-072",
+  "concursoId": "cgu-2026",
+  "subjectId": "direito-administrativo",
+  "subjectName": "Direito Administrativo",
+  "unitId": "up2-3-1",
+  "unitName": "Direito Administrativo",
+  "examPart": "P2",
+  "editalRef": "P2.3.1",
+  "articleId": "art-a7703dd0e3fc4618",
+  "section": "Vícios Sanáveis versus Vícios Insanáveis e Convalidação",
+  "theoryRefs": [
+   "article:art-a7703dd0e3fc4618#Vícios Sanáveis versus Vícios Insanáveis e Convalidação"
+  ],
+  "conceptId": "convalidacao-vicios",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Os vícios de competência e de forma são insanáveis, de modo que o ato administrativo que os contenha não pode ser convalidado, devendo ser sempre anulado.",
+  "correctAnswer": "E",
+  "explanation": "A convalidação é possível, em regra, para vícios de competência que não seja exclusiva e para vícios de forma que não seja essencial, desde que não haja lesão ao interesse público nem prejuízo a terceiros. Vício no objeto, no motivo ou na finalidade, em regra, é insanável. O item generaliza a proibição.",
+  "difficultyRationale": "Generalização que ignora as exceções à convalidação.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-dire-073",
+  "concursoId": "cgu-2026",
+  "subjectId": "direito-administrativo",
+  "subjectName": "Direito Administrativo",
+  "unitId": "up2-3-2",
+  "unitName": "Direito Administrativo",
+  "examPart": "P2",
+  "editalRef": "P2.3.2",
+  "articleId": "art-4c8a4b35894d4fa9",
+  "section": "Recursos administrativos",
+  "theoryRefs": [
+   "article:art-4c8a4b35894d4fa9#Recursos administrativos"
+  ],
+  "conceptId": "processo-prazo-recurso",
+  "mechanism": "troca-prazo",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Salvo disposição legal específica, é de trinta dias o prazo para interposição de recurso administrativo, contado da ciência ou da divulgação oficial da decisão recorrida.",
+  "correctAnswer": "E",
+  "explanation": "O art. 59 da Lei nº 9.784/1999 fixa o prazo de dez dias para interposição de recurso administrativo, contado da ciência ou da divulgação oficial da decisão, salvo disposição legal específica. O prazo de trinta dias aparece em outro momento: é o prazo máximo, em regra, para o órgão decidir o recurso, contado do recebimento dos autos.",
+  "difficultyRationale": "Prazo trocado em regra literal.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-dire-074",
+  "concursoId": "cgu-2026",
+  "subjectId": "direito-administrativo",
+  "subjectName": "Direito Administrativo",
+  "unitId": "up2-3-3",
+  "unitName": "Direito Administrativo",
+  "examPart": "P2",
+  "editalRef": "P2.3.3",
+  "articleId": "art-cbd0b4285d514319",
+  "section": "Controle judicial",
+  "theoryRefs": [
+   "article:art-cbd0b4285d514319#Controle judicial"
+  ],
+  "conceptId": "controle-judicial-merito",
+  "mechanism": "duas-regras",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O controle judicial dos atos discricionários alcança a legalidade e a juridicidade, inclusive a razoabilidade e a proporcionalidade, e preserva a escolha de mérito legitimamente feita pela administração.",
+  "correctAnswer": "C",
+  "explanation": "O Judiciário controla a legalidade em sentido amplo, o que inclui princípios como a razoabilidade e a proporcionalidade. Dentro dos limites legais, a escolha de conveniência e oportunidade pertence à administração, e o juiz não pode substituí-la por seu juízo.",
+  "difficultyRationale": "Duas regras corretas que se limitam entre si.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-dire-075",
+  "concursoId": "cgu-2026",
+  "subjectId": "direito-administrativo",
+  "subjectName": "Direito Administrativo",
+  "unitId": "up2-3-4",
+  "unitName": "Direito Administrativo",
+  "examPart": "P2",
+  "editalRef": "P2.3.4",
+  "articleId": "art-ea06e80ef83f4af7",
+  "section": "Dolo na LIA",
+  "theoryRefs": [
+   "article:art-ea06e80ef83f4af7#Dolo na LIA"
+  ],
+  "conceptId": "improbidade-dolo",
+  "mechanism": "troca-escopo",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Segundo a Lei de Improbidade Administrativa, na redação dada pela Lei nº 14.230/2021, o ato que causa prejuízo ao erário pode ser punido na modalidade culposa, bastando a negligência do agente.",
+  "correctAnswer": "E",
+  "explanation": "A Lei nº 14.230/2021 suprimiu a modalidade culposa e passou a exigir dolo para todos os atos de improbidade. Ilegalidade ou erro de gestão, por si sós, não configuram improbidade, e mesmo o ato que causa prejuízo ao erário exige a vontade livre e consciente de alcançar o resultado ilícito.",
+  "difficultyRationale": "Regra anterior à reforma de 2021 apresentada como vigente.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ }
+]

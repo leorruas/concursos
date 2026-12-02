@@ -1,0 +1,560 @@
+[
+ {
+  "id": "cgu26-sim2-audi-076",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u01",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P2",
+  "editalRef": "P2.5.1",
+  "articleId": "art-10bfa7268f8340bf",
+  "section": "Consultoria",
+  "theoryRefs": [
+   "article:art-10bfa7268f8340bf#Consultoria"
+  ],
+  "conceptId": "auditoria-consultoria-papel",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "facil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Na consultoria, a auditoria interna assessora a gestão a partir de demandas, mantendo com os gestores as responsabilidades da gestão, enquanto na avaliação examina objetos de modo independente para emitir conclusão.",
+  "correctAnswer": "C",
+  "explanation": "Avaliação é exame independente para concluir sobre o objeto, e consultoria é assessoramento solicitado, sem que o auditor assuma funções de gestão nem decida pelo gestor. A distinção protege a objetividade e orienta o escopo e as responsabilidades de cada trabalho.",
+  "difficultyRationale": "Recuperação da distinção entre os serviços.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-077",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u02",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P2",
+  "editalRef": "P2.5.2",
+  "articleId": "art-47d19972e3bc4d29",
+  "section": "4. Monitoramento: verificar a resposta e o resultado",
+  "theoryRefs": [
+   "article:art-47d19972e3bc4d29#4. Monitoramento: verificar a resposta e o resultado"
+  ],
+  "conceptId": "ciclo-auditoria-monitoramento",
+  "mechanism": "troca-fase",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O monitoramento é a etapa do ciclo em que se formulam as questões de auditoria e se define o escopo, anterior à execução dos testes.",
+  "correctAnswer": "E",
+  "explanation": "Formular questões e definir escopo pertencem ao planejamento. O monitoramento ocorre ao final do ciclo, para verificar se as recomendações foram atendidas e se houve efeito sobre o problema. O item atribui ao monitoramento a função do planejamento.",
+  "difficultyRationale": "Troca de etapa do ciclo.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-078",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u06",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P2",
+  "editalRef": "P2.5.3",
+  "articleId": "art-2ac819ec38f94031",
+  "section": "Suficiência × adequação: estrutura normativa",
+  "theoryRefs": [
+   "article:art-2ac819ec38f94031#Suficiência × adequação: estrutura normativa"
+  ],
+  "conceptId": "evidencia-suficiencia-adequacao",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A evidência de auditoria deve ser suficiente, adequada e confiável, e documentos obtidos diretamente de terceiros independentes tendem a ser mais confiáveis do que os fornecidos pela unidade auditada.",
+  "correctAnswer": "C",
+  "explanation": "Suficiência é a quantidade de evidência; adequação, sua relevância e confiabilidade para o objetivo. A fonte externa e independente é, em regra, mais confiável que a gerada pelo próprio auditado. O auditor combina os atributos para sustentar a conclusão.",
+  "difficultyRationale": "Combina três atributos e um critério de confiabilidade da fonte.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-079",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u11",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P2",
+  "editalRef": "P2.5.4",
+  "articleId": "art-77be37cc96764e98",
+  "section": "Atendimento formal versus efetividade operacional",
+  "theoryRefs": [
+   "article:art-77be37cc96764e98#Atendimento formal versus efetividade operacional"
+  ],
+  "conceptId": "recomendacao-atendimento-efetividade",
+  "mechanism": "efeito-forcado",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O atendimento formal de uma recomendação, comprovado pela conclusão do plano de ação, é suficiente para demonstrar benefício, dispensando a verificação do efeito sobre o problema que a motivou.",
+  "correctAnswer": "E",
+  "explanation": "Atendimento formal significa cumprir a ação prevista; benefício exige que a ação tenha produzido o efeito esperado sobre o problema, o que se verifica no monitoramento. Pode haver atendimento sem benefício, e o item ignora essa distinção.",
+  "difficultyRationale": "Confunde ação cumprida com resultado obtido.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-080",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u14",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P2",
+  "editalRef": "P2.5.5",
+  "articleId": "art-b97d2e4a6c8340a1",
+  "section": "Integração sem perda de competência: um fluxo de caso",
+  "theoryRefs": [
+   "article:art-b97d2e4a6c8340a1#Integração sem perda de competência: um fluxo de caso"
+  ],
+  "conceptId": "cgu-integracao-competencias",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Na atuação integrada da CGU, auditoria, ouvidoria, correição e transparência são funções distintas, e a integração entre elas preserva a competência própria de cada uma.",
+  "correctAnswer": "C",
+  "explanation": "A integração busca coordenar informações e respostas de controle, evitando lacunas e sobreposições, mas cada função mantém objeto, instrumentos e responsabilidades próprios. Uma denúncia, por exemplo, pode alimentar a auditoria e a correição, que seguem regimes distintos.",
+  "difficultyRationale": "Integração sem fusão de competências.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-081",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u01",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P3",
+  "editalRef": "P3.1.1",
+  "articleId": "art-10bfa7268f8340bf",
+  "section": "Fronteiras entre modalidades",
+  "theoryRefs": [
+   "article:art-10bfa7268f8340bf#Fronteiras entre modalidades"
+  ],
+  "conceptId": "consultoria-desenho-controle",
+  "mechanism": "troca-escopo",
+  "questionType": "autoral",
+  "cognitiveOperation": "A",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Se o gestor pede orientação sobre o desenho de um controle ainda não implementado, a auditoria interna deve realizar avaliação, pois a consultoria só é cabível depois que o controle estiver em operação.",
+  "correctAnswer": "E",
+  "explanation": "A consultoria é o serviço adequado para assessorar o gestor na concepção de controles ainda não implementados, desde que a auditoria não assuma decisões nem responsabilidades de gestão. Avaliar controle em operação é outro serviço, com outro objetivo. O item inverte o momento em que cada serviço se aplica.",
+  "difficultyRationale": "Troca do momento adequado de cada serviço.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-082",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u01",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P3",
+  "editalRef": "P3.1.1",
+  "articleId": "art-10bfa7268f8340bf",
+  "section": "Apuração",
+  "theoryRefs": [
+   "article:art-10bfa7268f8340bf#Apuração"
+  ],
+  "conceptId": "apuracao-objeto",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A apuração tem por objeto fatos específicos e possíveis irregularidades, com foco em esclarecer materialidade e autoria, ao passo que a avaliação examina a adequação e a eficácia de processos, controles e gestão de riscos.",
+  "correctAnswer": "C",
+  "explanation": "Avaliação examina processos, controles e riscos para concluir sobre sua adequação e eficácia; apuração investiga fatos determinados, buscando esclarecer o que ocorreu e quem foi responsável. Os dois serviços podem se alimentar mutuamente, mas têm perguntas, instrumentos e consequências distintos.",
+  "difficultyRationale": "Distinção de objetos entre avaliação e apuração.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-083",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u05",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P3",
+  "editalRef": "P3.1.2",
+  "articleId": "art-417d0901f19843a5",
+  "section": "Distinção em relação ao PAINT",
+  "theoryRefs": [
+   "article:art-417d0901f19843a5#Distinção em relação ao PAINT"
+  ],
+  "conceptId": "paint-planejamento-individual",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O planejamento individual da auditoria define as prioridades anuais da unidade de auditoria interna, ao passo que o PAINT detalha os procedimentos de cada trabalho.",
+  "correctAnswer": "E",
+  "explanation": "O PAINT é o plano anual de auditoria interna e define as prioridades da unidade; o planejamento individual detalha objetivos, escopo, critérios, procedimentos e cronograma de cada trabalho. O item inverte os dois documentos.",
+  "difficultyRationale": "Troca de dois instrumentos de planejamento em níveis diferentes.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-084",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u09",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P3",
+  "editalRef": "P3.1.2",
+  "articleId": "art-247a95edc82e4ef3",
+  "section": "Matriz de planejamento versus matriz de achados",
+  "theoryRefs": [
+   "article:art-247a95edc82e4ef3#Matriz de planejamento versus matriz de achados"
+  ],
+  "conceptId": "matriz-planejamento-achados",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A matriz de planejamento organiza questões, critérios, informações requeridas, fontes e procedimentos da auditoria, enquanto a matriz de achados registra critério, condição, causa e efeito do que foi encontrado.",
+  "correctAnswer": "C",
+  "explanation": "A matriz de planejamento é o instrumento de desenho antes da execução; a matriz de achados consolida o resultado depois da execução, com a estrutura critério, condição, causa e efeito. Confundir os dois leva a registrar achados como se fossem planejamento.",
+  "difficultyRationale": "Distinção entre instrumentos de planejamento e de resultado.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-085",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u07",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P3",
+  "editalRef": "P3.1.3",
+  "articleId": "art-a760ecbf01b84d2e",
+  "section": "Teste de controle: desenho versus efetividade operacional",
+  "theoryRefs": [
+   "article:art-a760ecbf01b84d2e#Teste de controle: desenho versus efetividade operacional"
+  ],
+  "conceptId": "teste-controle-substantivo",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Os testes de controle visam detectar distorções materiais nos saldos e nas transações, ao passo que os procedimentos substantivos avaliam a eficácia operacional dos controles internos.",
+  "correctAnswer": "E",
+  "explanation": "Teste de controle avalia o desenho e a eficácia operacional dos controles; procedimento substantivo examina diretamente saldos, transações e outras informações para detectar distorções. O item atribui a cada tipo o objetivo do outro.",
+  "difficultyRationale": "Objetivos trocados entre dois tipos de procedimento.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-086",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u07",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P3",
+  "editalRef": "P3.1.3",
+  "articleId": "art-a760ecbf01b84d2e",
+  "section": "Procedimento substantivo: detalhes e análise",
+  "theoryRefs": [
+   "article:art-a760ecbf01b84d2e#Procedimento substantivo: detalhes e análise"
+  ],
+  "conceptId": "procedimento-analitico",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O procedimento analítico substantivo compara valores registrados com expectativas desenvolvidas pelo auditor, e diferenças relevantes em relação à expectativa exigem investigação adicional.",
+  "correctAnswer": "C",
+  "explanation": "No procedimento analítico, o auditor formula uma expectativa a partir de dados independentes e compara com o valor registrado. Quando a diferença supera o limite aceitável, é preciso investigar as causas antes de concluir. A comparação sem expectativa prévia não é analítica no sentido técnico.",
+  "difficultyRationale": "Descrição do procedimento com consequência correta.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-087",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u08",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P3",
+  "editalRef": "P3.1.3",
+  "articleId": "art-f248acc45b9541df",
+  "section": "Classificação e fronteiras: método probabilístico e não probabilístico",
+  "theoryRefs": [
+   "article:art-f248acc45b9541df#Classificação e fronteiras: método probabilístico e não probabilístico"
+  ],
+  "conceptId": "amostra-nao-probabilistica",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Quando a amostra é não probabilística, seus resultados podem ser extrapolados estatisticamente para a população, com cálculo do erro de amostragem, desde que o auditor documente o critério de seleção.",
+  "correctAnswer": "E",
+  "explanation": "A extrapolação estatística e o cálculo do erro de amostragem exigem seleção probabilística, na qual cada elemento tem probabilidade conhecida de ser escolhido. Amostras não probabilísticas, como a por julgamento, não permitem esse cálculo, ainda que o critério seja documentado, e seus resultados valem para os itens examinados.",
+  "difficultyRationale": "Condição de generalização ignorada com justificativa plausível.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-088",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u08",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P3",
+  "editalRef": "P3.1.3",
+  "articleId": "art-f248acc45b9541df",
+  "section": "Risco amostral versus erro não amostral",
+  "theoryRefs": [
+   "article:art-f248acc45b9541df#Risco amostral versus erro não amostral"
+  ],
+  "conceptId": "risco-amostragem",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O risco de a conclusão baseada na amostra diferir da que se obteria examinando toda a população é denominado risco de não amostragem e decorre de falhas do auditor na interpretação das evidências.",
+  "correctAnswer": "E",
+  "explanation": "Esse é o risco de amostragem, inerente ao uso de amostra, que pode ser reduzido com amostras maiores. O risco de não amostragem decorre de fatores não relacionados à amostra, como escolha de procedimento inadequado ou má interpretação das evidências. Os conceitos são distintos.",
+  "difficultyRationale": "Troca de dois conceitos vizinhos de risco.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-089",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u09",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P3",
+  "editalRef": "P3.1.4",
+  "articleId": "art-247a95edc82e4ef3",
+  "section": "Estrutura: critério, condição, causa e efeito",
+  "theoryRefs": [
+   "article:art-247a95edc82e4ef3#Estrutura: critério, condição, causa e efeito"
+  ],
+  "conceptId": "achado-criterio-condicao",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Na estrutura do achado, o critério é o padrão com o qual a situação é comparada, a condição é a situação encontrada, a causa explica por que a condição diverge do critério e o efeito é a consequência dessa divergência.",
+  "correctAnswer": "C",
+  "explanation": "Critério é o que deveria ser; condição, o que foi encontrado; causa, a razão da diferença; efeito, a consequência real ou potencial. O achado só se sustenta quando os quatro elementos estão documentados com evidências, e a causa deve ser tratada pelas recomendações.",
+  "difficultyRationale": "Recuperação de estrutura completa.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-090",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u09",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P3",
+  "editalRef": "P3.1.4",
+  "articleId": "art-247a95edc82e4ef3",
+  "section": "Indícios de fraude e limites da atuação",
+  "theoryRefs": [
+   "article:art-247a95edc82e4ef3#Indícios de fraude e limites da atuação"
+  ],
+  "conceptId": "indicio-fraude-limite",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Ao identificar indícios de fraude, o auditor conclui que houve fraude e deve indicar, no relatório, a autoria e o dolo dos envolvidos, por se tratar de competência da auditoria.",
+  "correctAnswer": "E",
+  "explanation": "Auditoria identifica indícios, sinais e padrões atípicos e comunica à instância competente; a conclusão sobre fraude, autoria e dolo cabe aos processos de apuração e responsabilização, com contraditório. Indícios não são prova de intenção, e atribuir autoria extrapola a conclusão sustentável pela evidência.",
+  "difficultyRationale": "Extrapola indício para conclusão de fraude e autoria.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-091",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u13",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P3",
+  "editalRef": "P3.1.5",
+  "articleId": "art-aca7f105c372489e",
+  "section": "Analisar 100% de uma base não significa analisar 100% do universo",
+  "theoryRefs": [
+   "article:art-aca7f105c372489e#Analisar 100% de uma base não significa analisar 100% do universo"
+  ],
+  "conceptId": "dados-qualidade-100",
+  "mechanism": "nexo-causal",
+  "questionType": "autoral",
+  "cognitiveOperation": "A",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A análise de toda a base de dados, em vez de amostra, não dispensa a verificação da qualidade, da integridade e da rastreabilidade dos dados, pois uma análise completa de dados falhos produz conclusões falhas.",
+  "correctAnswer": "C",
+  "explanation": "Analisar 100% da população elimina o risco de amostragem, mas não o de dados inválidos, incompletos ou adulterados. É preciso validar origem, integridade e completude antes de concluir, e documentar o tratamento para permitir verificação.",
+  "difficultyRationale": "Distingue cobertura de qualidade.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-092",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u13",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P3",
+  "editalRef": "P3.1.5",
+  "articleId": "art-aca7f105c372489e",
+  "section": "IA e erros de classificação",
+  "theoryRefs": [
+   "article:art-aca7f105c372489e#IA e erros de classificação"
+  ],
+  "conceptId": "ia-alerta-evidencia",
+  "mechanism": "efeito-forcado",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O alerta emitido por um algoritmo de classificação constitui evidência suficiente para fundamentar o achado de auditoria, desde que o modelo tenha sido validado pelo próprio desenvolvedor.",
+  "correctAnswer": "E",
+  "explanation": "O alerta de um modelo é um sinal de risco, sujeito a falsos positivos, e precisa ser confirmado por procedimentos independentes. A validação pelo desenvolvedor não substitui validação independente. A evidência de auditoria exige suficiência, adequação e confiabilidade.",
+  "difficultyRationale": "Trata sinal de risco como evidência e aceita validação interna.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-audi-093",
+  "concursoId": "cgu-2026",
+  "subjectId": "auditoria-governamental",
+  "subjectName": "Auditoria Governamental",
+  "unitId": "u12",
+  "unitName": "Auditoria Governamental",
+  "examPart": "P3",
+  "editalRef": "P3.1.6",
+  "articleId": "art-38af14d12a5745bd",
+  "section": "Revisão técnica versus interferência na independência",
+  "theoryRefs": [
+   "article:art-38af14d12a5745bd#Revisão técnica versus interferência na independência"
+  ],
+  "conceptId": "supervisao-interferencia",
+  "mechanism": "duas-regras",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A revisão técnica da supervisão avalia a qualidade do trabalho e a sustentação das conclusões, mas não pode interferir na formação das conclusões e opiniões da equipe, que devem decorrer das evidências.",
+  "correctAnswer": "C",
+  "explanation": "A supervisão verifica se o trabalho segue as normas e se as conclusões estão sustentadas por evidência, e pode exigir mais trabalho ou melhor documentação. Orientar a conclusão para um resultado desejado violaria a objetividade. O item combina o papel e o limite da supervisão.",
+  "difficultyRationale": "Papel da supervisão com seu limite.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ }
+]

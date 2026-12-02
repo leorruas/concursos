@@ -1,0 +1,312 @@
+[
+ {
+  "id": "cgu26-sim2-esta-001",
+  "concursoId": "cgu-2026",
+  "subjectId": "estado-democracia",
+  "subjectName": "Estado e democracia",
+  "unitId": "up1-1-1",
+  "unitName": "Estado e democracia",
+  "examPart": "P1",
+  "editalRef": "P1.1.1",
+  "articleId": "art-10a6f28c9e4b435d",
+  "section": "Weber: tipos ideais de dominação legítima",
+  "theoryRefs": [
+   "article:art-10a6f28c9e4b435d#Weber: tipos ideais de dominação legítima"
+  ],
+  "conceptId": "weber-dominacao-legal",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "facil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Na tipologia de Weber, a dominação carismática funda-se na crença na legalidade de regras estatuídas e no direito de mando de quem foi investido por elas.",
+  "correctAnswer": "E",
+  "explanation": "A crença na legalidade de regras estatuídas e no direito de mando de quem foi investido por elas define a dominação legal-racional, típica da burocracia moderna. A dominação carismática repousa na devoção a uma pessoa tida como extraordinária, e a tradicional, na santidade de ordens herdadas. O item atribui ao carisma a definição do tipo legal.",
+  "difficultyRationale": "Definição de tipo ideal trocada entre dois tipos de dominação.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-esta-002",
+  "concursoId": "cgu-2026",
+  "subjectId": "estado-democracia",
+  "subjectName": "Estado e democracia",
+  "unitId": "up1-1-2",
+  "unitName": "Estado e democracia",
+  "examPart": "P1",
+  "editalRef": "P1.1.2",
+  "articleId": "art-b3687f2a0e954d61",
+  "section": "Núcleo do conceito",
+  "theoryRefs": [
+   "article:art-b3687f2a0e954d61#Núcleo do conceito"
+  ],
+  "conceptId": "accountability-horizontal",
+  "mechanism": "troca-atribuicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A accountability horizontal ocorre quando o eleitor premia ou pune o governante nas urnas e, por isso, não alcança o controle que tribunais de contas e Ministério Público exercem sobre o Poder Executivo.",
+  "correctAnswer": "E",
+  "explanation": "A accountability vertical é a que o eleitor exerce sobre o governante, principalmente pelo voto. A horizontal é a fiscalização mútua entre instituições do Estado com poder para sancionar ou investigar, como tribunais de contas, Ministério Público e Judiciário. O item descreve a vertical e a usa para excluir justamente os órgãos que compõem a horizontal.",
+  "difficultyRationale": "Troca de conceito com consequência forçada: exclui os controladores que o conceito inclui.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-esta-003",
+  "concursoId": "cgu-2026",
+  "subjectId": "estado-democracia",
+  "subjectName": "Estado e democracia",
+  "unitId": "up1-1-3",
+  "unitName": "Estado e democracia",
+  "examPart": "P1",
+  "editalRef": "P1.1.3",
+  "articleId": "art-e7a140c692bd438f",
+  "section": "Estrutura e fronteiras",
+  "theoryRefs": [
+   "article:art-e7a140c692bd438f#Estrutura e fronteiras"
+  ],
+  "conceptId": "federalismo-autonomia-coordenacao",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Como a autonomia dos entes federativos decorre de competências próprias fixadas na Constituição, o federalismo brasileiro dispensa instrumentos de cooperação e coordenação entre União, estados e municípios.",
+  "correctAnswer": "E",
+  "explanation": "A autonomia federativa é a capacidade de auto-organização, governo próprio e competências definidas, e convive com a necessidade de coordenar políticas que dependem de vários entes, como saúde e educação. A própria Constituição prevê competências comuns e cooperação, e a ausência de coordenação gera sobreposição e lacunas. O erro está em transformar autonomia em dispensa de articulação.",
+  "difficultyRationale": "Exige distinguir autonomia de isolamento e perceber que o item cria uma implicação ausente.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-esta-004",
+  "concursoId": "cgu-2026",
+  "subjectId": "estado-democracia",
+  "subjectName": "Estado e democracia",
+  "unitId": "up1-1-6",
+  "unitName": "Estado e democracia",
+  "examPart": "P1",
+  "editalRef": "P1.1.6",
+  "articleId": "art-85de10b6743c4a2f",
+  "section": "Taxonomia aplicada",
+  "theoryRefs": [
+   "article:art-85de10b6743c4a2f#Taxonomia aplicada"
+  ],
+  "conceptId": "captura-clientelismo",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Enquanto a captura consiste na troca de apoio político por benefícios individuais, como empregos e favores, o clientelismo designa a influência indevida de grupos sobre decisões regulatórias em benefício de um setor.",
+  "correctAnswer": "E",
+  "explanation": "As definições estão invertidas. Clientelismo é a troca de apoio político, especialmente voto, por benefícios individuais, como empregos, favores e acesso a serviços. Captura ocorre quando grupos de interesse passam a orientar decisões ou normas do órgão público em benefício próprio, em prejuízo do interesse geral. Trocar os nomes preserva as duas descrições, mas as associa ao conceito errado.",
+  "difficultyRationale": "Duas definições corretas com os rótulos invertidos; o candidato precisa saber as duas.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-esta-005",
+  "concursoId": "cgu-2026",
+  "subjectId": "estado-democracia",
+  "subjectName": "Estado e democracia",
+  "unitId": "up1-1-7",
+  "unitName": "Estado e democracia",
+  "examPart": "P1",
+  "editalRef": "P1.1.7",
+  "articleId": "art-d02984ae5f7c416b",
+  "section": "Estruturas e classificações",
+  "theoryRefs": [
+   "article:art-d02984ae5f7c416b#Estruturas e classificações"
+  ],
+  "conceptId": "principal-agente-assimetria",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "facil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "No problema principal-agente, a assimetria de informação permite que o agente persiga interesses próprios quando o principal observa apenas parte de seu esforço, o que justifica monitoramento e incentivos.",
+  "correctAnswer": "C",
+  "explanation": "No problema principal-agente, o principal delega tarefas ao agente, que sabe mais sobre o que faz do que o principal consegue observar. Essa assimetria abre espaço para que o agente aja em benefício próprio, e por isso se desenham mecanismos de monitoramento, controle e incentivo. O item descreve corretamente a relação e a resposta institucional.",
+  "difficultyRationale": "Recuperação direta do núcleo do conceito.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-esta-006",
+  "concursoId": "cgu-2026",
+  "subjectId": "estado-democracia",
+  "subjectName": "Estado e democracia",
+  "unitId": "up1-1-7",
+  "unitName": "Estado e democracia",
+  "examPart": "P1",
+  "editalRef": "P1.1.7",
+  "articleId": "art-d02984ae5f7c416b",
+  "section": "Ação coletiva e normas organizacionais",
+  "theoryRefs": [
+   "article:art-d02984ae5f7c416b#Ação coletiva e normas organizacionais"
+  ],
+  "conceptId": "acao-coletiva-carona",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Em grupos grandes, o incentivo individual a contribuir para um bem coletivo é menor, porque o benefício alcança também quem não contribui; esse comportamento oportunista é conhecido como carona.",
+  "correctAnswer": "C",
+  "explanation": "Na lógica da ação coletiva, bens coletivos beneficiam todos os membros do grupo, contribuintes ou não. Quanto maior o grupo, menor a parcela individual do benefício e mais fácil escapar do custo, o que favorece o carona. Por isso a cooperação em grandes grupos costuma depender de incentivos seletivos, de regras ou de coerção.",
+  "difficultyRationale": "Exige ligar tamanho do grupo, exclusão impossível e comportamento de carona.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-esta-007",
+  "concursoId": "cgu-2026",
+  "subjectId": "estado-democracia",
+  "subjectName": "Estado e democracia",
+  "unitId": "up1-1-8",
+  "unitName": "Estado e democracia",
+  "examPart": "P1",
+  "editalRef": "P1.1.8",
+  "articleId": "art-29e731c65a4d480b",
+  "section": "Efeitos não pretendidos",
+  "theoryRefs": [
+   "article:art-29e731c65a4d480b#Efeitos não pretendidos"
+  ],
+  "conceptId": "efeitos-nao-pretendidos",
+  "mechanism": "efeito-colateral",
+  "questionType": "autoral",
+  "cognitiveOperation": "A",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Controles prévios mais rígidos em contratações, adotados para reduzir desvios, podem atrasar entregas e estimular contratações emergenciais com menos competição, o que mostra que uma resposta anticorrupção pode produzir efeitos colaterais indesejados.",
+  "correctAnswer": "C",
+  "explanation": "Respostas à corrupção operam sobre incentivos e podem gerar efeitos colaterais: exigir mais etapas de aprovação eleva o custo e o tempo, e gestores pressionados por prazo podem recorrer a dispensas e emergências, que têm menos competição. O conceito não nega o valor do controle, apenas pede avaliar o desenho e monitorar o resultado concreto da medida.",
+  "difficultyRationale": "Aplicação a um mecanismo plausível de efeito colateral, sem pista de palavra.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-esta-008",
+  "concursoId": "cgu-2026",
+  "subjectId": "estado-democracia",
+  "subjectName": "Estado e democracia",
+  "unitId": "up1-1-5",
+  "unitName": "Estado e democracia",
+  "examPart": "P1",
+  "editalRef": "P1.1.5",
+  "articleId": "art-6a55fcee78be4a39",
+  "section": "Facultativos",
+  "theoryRefs": [
+   "article:art-6a55fcee78be4a39#Facultativos"
+  ],
+  "conceptId": "direitos-politicos-alistamento",
+  "mechanism": "duas-regras",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Alistamento e voto são facultativos para os analfabetos e para os maiores de setenta anos, ao passo que os estrangeiros e, durante o serviço militar obrigatório, os conscritos são inalistáveis.",
+  "correctAnswer": "C",
+  "explanation": "A Constituição torna o alistamento e o voto facultativos para analfabetos, maiores de setenta anos e maiores de dezesseis e menores de dezoito anos. Já os estrangeiros e os conscritos durante o serviço militar obrigatório são inalistáveis, isto é, nem sequer podem se tornar eleitores. O item combina corretamente as duas regras sem confundir facultatividade com inalistabilidade.",
+  "difficultyRationale": "Duas regras corretas postas lado a lado; o erro típico seria tratar inalistável como facultativo.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-esta-009",
+  "concursoId": "cgu-2026",
+  "subjectId": "estado-democracia",
+  "subjectName": "Estado e democracia",
+  "unitId": "up1-1-5",
+  "unitName": "Estado e democracia",
+  "examPart": "P1",
+  "editalRef": "P1.1.5",
+  "articleId": "art-cbd0b4285d514319",
+  "section": "Controle social",
+  "theoryRefs": [
+   "article:art-cbd0b4285d514319#Controle social"
+  ],
+  "conceptId": "controle-social-tcu",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O controle social é exercido por pessoas sem vínculo estatal, razão pela qual não pode ser provocado perante os tribunais de contas, cuja atuação depende de iniciativa dos próprios órgãos fiscalizados.",
+  "correctAnswer": "E",
+  "explanation": "O controle social inclui pedidos de acesso à informação, ouvidorias e denúncias, e a Constituição admite expressamente que qualquer cidadão, partido, associação ou sindicato denuncie irregularidades ao Tribunal de Contas da União. Os tribunais de contas também atuam por iniciativa própria e por solicitação do Congresso. O item cria uma restrição inexistente.",
+  "difficultyRationale": "Restrição inventada para negar um canal que a Constituição prevê.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-esta-010",
+  "concursoId": "cgu-2026",
+  "subjectId": "estado-democracia",
+  "subjectName": "Estado e democracia",
+  "unitId": "up1-1-9",
+  "unitName": "Estado e democracia",
+  "examPart": "P1",
+  "editalRef": "P1.1.9",
+  "articleId": "art-73a4cb2e1d964085",
+  "section": "Estrutura constitucional da atuação econômica",
+  "theoryRefs": [
+   "article:art-73a4cb2e1d964085#Estrutura constitucional da atuação econômica"
+  ],
+  "conceptId": "art173-atividade-economica",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A exploração direta de atividade econômica pelo Estado só é admitida quando necessária aos imperativos da segurança nacional ou a relevante interesse coletivo, nos termos definidos em lei, ressalvados os casos previstos na Constituição.",
+  "correctAnswer": "C",
+  "explanation": "O art. 173 da Constituição estabelece a regra de que a atividade econômica pertence à iniciativa privada, e a exploração direta pelo Estado depende de imperativo de segurança nacional ou relevante interesse coletivo definidos em lei, além dos casos que a própria Constituição prevê. Não é proibição absoluta de empresas estatais, mas exceção condicionada.",
+  "difficultyRationale": "Regra com exceções e condicionante legal; exige não ler como proibição nem como livre atuação.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ }
+]

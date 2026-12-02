@@ -1,0 +1,374 @@
+[
+ {
+  "id": "cgu26-sim2-inte-121",
+  "concursoId": "cgu-2026",
+  "subjectId": "integridade-responsabilizacao",
+  "subjectName": "Integridade e responsabilização",
+  "unitId": "up3-5-1",
+  "unitName": "Integridade e responsabilização",
+  "examPart": "P3",
+  "editalRef": "P3.5.1",
+  "articleId": "art-97c3d284b6a04e15",
+  "section": "Processo possível, sem ordem obrigatória",
+  "theoryRefs": [
+   "article:art-97c3d284b6a04e15#Processo possível, sem ordem obrigatória"
+  ],
+  "conceptId": "respostas-controle-integracao",
+  "mechanism": "duas-regras",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "As respostas de controle compreendem prevenção, detecção, apuração e sanção, e a integração entre elas preserva a análise de cada caso: a irregularidade detectada pode ser corrigida ou arquivada em vez de sancionada.",
+  "correctAnswer": "C",
+  "explanation": "Prevenir, detectar, apurar e sancionar são respostas de controle que se articulam, mas cada uma exige juízo próprio: nem toda irregularidade justifica sanção, pois pode ser corrigida ou arquivada por falta de indícios. A integração evita lacunas, não elimina a análise de cada caso.",
+  "difficultyRationale": "Integração sem automatismo.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-inte-122",
+  "concursoId": "cgu-2026",
+  "subjectId": "integridade-responsabilizacao",
+  "subjectName": "Integridade e responsabilização",
+  "unitId": "up3-5-2",
+  "unitName": "Integridade e responsabilização",
+  "examPart": "P3",
+  "editalRef": "P3.5.2",
+  "articleId": "art-2ca37017208841b8",
+  "section": "Nova conexão: LAI e auditoria governamental",
+  "theoryRefs": [
+   "article:art-2ca37017208841b8#Nova conexão: LAI e auditoria governamental"
+  ],
+  "conceptId": "lai-auditoria-documento-preparatorio",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "A",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A negativa de acesso a documentos de uma auditoria em andamento é irregular, pois relatórios preliminares e papéis de trabalho são públicos desde a sua produção.",
+  "correctAnswer": "E",
+  "explanation": "A LAI admite restringir o acesso a documentos preparatórios até a edição do ato ou da decisão que fundamentam, e há hipóteses específicas de sigilo, como as de informação pessoal e de atividades de fiscalização. Não há publicidade imediata de todo documento produzido durante a auditoria.",
+  "difficultyRationale": "Ignora o regime dos documentos preparatórios.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-inte-123",
+  "concursoId": "cgu-2026",
+  "subjectId": "integridade-responsabilizacao",
+  "subjectName": "Integridade e responsabilização",
+  "unitId": "up3-5-3",
+  "unitName": "Integridade e responsabilização",
+  "examPart": "P3",
+  "editalRef": "P3.5.3",
+  "articleId": "art-4e9c6a2853bd401f",
+  "section": "Proteção de identidade e retaliação",
+  "theoryRefs": [
+   "article:art-4e9c6a2853bd401f#Proteção de identidade e retaliação"
+  ],
+  "conceptId": "denunciante-protecao",
+  "mechanism": "duas-regras",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A proteção da identidade do denunciante abrange o sigilo de seus dados e a vedação de retaliação, e a pseudonimização do relato não elimina o risco de identificação quando o conteúdo permite inferir a fonte.",
+  "correctAnswer": "C",
+  "explanation": "Proteger o denunciante envolve restringir o acesso a seus dados, impedir retaliação e atentar para a reidentificação indireta, em que o conteúdo do relato permite inferir a pessoa. Pseudonimizar o relato reduz o risco, mas não o elimina.",
+  "difficultyRationale": "Duas medidas de proteção com uma limitação técnica.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-inte-124",
+  "concursoId": "cgu-2026",
+  "subjectId": "integridade-responsabilizacao",
+  "subjectName": "Integridade e responsabilização",
+  "unitId": "up3-5-3",
+  "unitName": "Integridade e responsabilização",
+  "examPart": "P3",
+  "editalRef": "P3.5.3",
+  "articleId": "art-4e9c6a2853bd401f",
+  "section": "Etapas e categorias",
+  "theoryRefs": [
+   "article:art-4e9c6a2853bd401f#Etapas e categorias"
+  ],
+  "conceptId": "denuncia-anonima",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A denúncia anônima, por não identificar seu autor, não pode originar procedimento investigativo, devendo ser arquivada de plano.",
+  "correctAnswer": "E",
+  "explanation": "A denúncia sem identificação do autor pode ser apreciada e, se contiver elementos mínimos de autoria e materialidade, dar origem a apuração preliminar ou à instauração de procedimento. A ausência de identificação não obriga o arquivamento, mas exige cautela com a prova.",
+  "difficultyRationale": "Cria vedação que a prática de controle não adota.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-inte-125",
+  "concursoId": "cgu-2026",
+  "subjectId": "integridade-responsabilizacao",
+  "subjectName": "Integridade e responsabilização",
+  "unitId": "up3-5-4",
+  "unitName": "Integridade e responsabilização",
+  "examPart": "P3",
+  "editalRef": "P3.5.4",
+  "articleId": "art-dc91e63b7f2840a5",
+  "section": "Componentes e fronteiras de avaliação",
+  "theoryRefs": [
+   "article:art-dc91e63b7f2840a5#Componentes e fronteiras de avaliação"
+  ],
+  "conceptId": "programa-integridade-componentes",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O programa de integridade de uma pessoa jurídica é avaliado, entre outros aspectos, pelo comprometimento da alta direção, pelos padrões de conduta, pelos treinamentos periódicos e pelo monitoramento contínuo, e sua mera existência formal não demonstra efetividade.",
+  "correctAnswer": "C",
+  "explanation": "A avaliação considera componentes como alta direção, padrões de conduta, treinamento, canais, diligência de terceiros e monitoramento. A efetividade depende da aplicação real e da adaptação ao perfil de risco da empresa, e programa apenas formal não a comprova.",
+  "difficultyRationale": "Lista componentes e ressalva a efetividade.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-inte-126",
+  "concursoId": "cgu-2026",
+  "subjectId": "integridade-responsabilizacao",
+  "subjectName": "Integridade e responsabilização",
+  "unitId": "up3-5-5",
+  "unitName": "Integridade e responsabilização",
+  "examPart": "P3",
+  "editalRef": "P3.5.5",
+  "articleId": "art-f3c5d02897be4a61",
+  "section": "Fronteiras entre regimes",
+  "theoryRefs": [
+   "article:art-f3c5d02897be4a61#Fronteiras entre regimes"
+  ],
+  "conceptId": "responsabilidade-objetiva-pj",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A responsabilização administrativa da pessoa jurídica pela Lei Anticorrupção depende da demonstração de culpa ou dolo de seus dirigentes, por ter a lei adotado a responsabilidade subjetiva.",
+  "correctAnswer": "E",
+  "explanation": "A Lei nº 12.846/2013 adota a responsabilidade objetiva da pessoa jurídica, nas esferas administrativa e civil, pelos atos lesivos praticados em seu interesse ou benefício. Não se exige prova de culpa ou dolo da empresa, embora a responsabilização individual de dirigentes dependa de sua culpabilidade.",
+  "difficultyRationale": "Troca do regime de responsabilidade previsto na lei.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-inte-127",
+  "concursoId": "cgu-2026",
+  "subjectId": "integridade-responsabilizacao",
+  "subjectName": "Integridade e responsabilização",
+  "unitId": "up3-5-5",
+  "unitName": "Integridade e responsabilização",
+  "examPart": "P3",
+  "editalRef": "P3.5.5",
+  "articleId": "art-f3c5d02897be4a61",
+  "section": "Admissibilidade, instrução, decisão e defesa",
+  "theoryRefs": [
+   "article:art-f3c5d02897be4a61#Admissibilidade, instrução, decisão e defesa"
+  ],
+  "conceptId": "admissibilidade-juizo",
+  "mechanism": "duas-regras",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A instauração de processo de responsabilização exige juízo de admissibilidade sobre a presença de indícios mínimos de autoria e materialidade, e a decisão de instaurar é distinta do juízo de culpa.",
+  "correctAnswer": "C",
+  "explanation": "Admissibilidade é o exame preliminar dos elementos que justificam abrir o processo; a culpa só se define ao final, após instrução e defesa. Tratar a instauração como condenação viola o contraditório e a ampla defesa.",
+  "difficultyRationale": "Distingue juízo de admissibilidade de juízo de mérito.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-inte-128",
+  "concursoId": "cgu-2026",
+  "subjectId": "integridade-responsabilizacao",
+  "subjectName": "Integridade e responsabilização",
+  "unitId": "up3-5-6",
+  "unitName": "Integridade e responsabilização",
+  "examPart": "P3",
+  "editalRef": "P3.5.6",
+  "articleId": "art-89e7bd341c2f4a60",
+  "section": "Classificações: sujeito, finalidade e consequência",
+  "theoryRefs": [
+   "article:art-89e7bd341c2f4a60#Classificações: sujeito, finalidade e consequência"
+  ],
+  "conceptId": "pad-par-sujeito",
+  "mechanism": "troca-categoria",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O PAD e o PAR têm o mesmo sujeito de responsabilização, pois ambos se destinam a apurar a conduta de servidores públicos federais.",
+  "correctAnswer": "E",
+  "explanation": "O processo administrativo disciplinar apura infrações de servidores. O processo administrativo de responsabilização é o instrumento da Lei Anticorrupção para apurar atos lesivos praticados por pessoas jurídicas. Os sujeitos, as normas e as sanções são distintos.",
+  "difficultyRationale": "Confunde sujeitos de dois processos.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-inte-129",
+  "concursoId": "cgu-2026",
+  "subjectId": "integridade-responsabilizacao",
+  "subjectName": "Integridade e responsabilização",
+  "unitId": "up3-5-6",
+  "unitName": "Integridade e responsabilização",
+  "examPart": "P3",
+  "editalRef": "P3.5.6",
+  "articleId": "art-89e7bd341c2f4a60",
+  "section": "Caso comparativo",
+  "theoryRefs": [
+   "article:art-89e7bd341c2f4a60#Caso comparativo"
+  ],
+  "conceptId": "leniencia-efeitos",
+  "mechanism": "efeito-forcado",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O acordo de leniência celebrado com a pessoa jurídica a isenta de todas as sanções administrativas e judiciais e, por isso, dispensa a reparação integral do dano.",
+  "correctAnswer": "E",
+  "explanation": "A Lei nº 12.846/2013 prevê que a leniência pode isentar a empresa de algumas sanções, como a publicação extraordinária da decisão, e reduzir a multa em até dois terços, mas não a dispensa da obrigação de reparar integralmente o dano. A leniência exige colaboração efetiva e cumprimento de requisitos.",
+  "difficultyRationale": "Exagera os efeitos do acordo e exclui a reparação.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-inte-130",
+  "concursoId": "cgu-2026",
+  "subjectId": "integridade-responsabilizacao",
+  "subjectName": "Integridade e responsabilização",
+  "unitId": "up3-5-6",
+  "unitName": "Integridade e responsabilização",
+  "examPart": "P3",
+  "editalRef": "P3.5.6",
+  "articleId": "art-89e7bd341c2f4a60",
+  "section": "Refinamento normativo: TAC, prescrição e prazos do PAD/PAR (05/11/2026)",
+  "theoryRefs": [
+   "article:art-89e7bd341c2f4a60#Refinamento normativo: TAC, prescrição e prazos do PAD/PAR (05/11/2026)"
+  ],
+  "conceptId": "prescricao-lei-anticorrupcao",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Na Lei Anticorrupção, a prescrição das infrações ocorre em cinco anos, contados da ciência da infração ou, no caso de infração permanente ou continuada, do dia em que tiver cessado.",
+  "correctAnswer": "C",
+  "explanation": "O art. 25 da Lei nº 12.846/2013 fixa o prazo prescricional de cinco anos, com início na ciência da infração ou, nas infrações permanentes ou continuadas, na cessação. A instauração de processo interrompe a prescrição.",
+  "difficultyRationale": "Recuperação direta do prazo e dos termos iniciais.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-inte-131",
+  "concursoId": "cgu-2026",
+  "subjectId": "integridade-responsabilizacao",
+  "subjectName": "Integridade e responsabilização",
+  "unitId": "up3-5-7",
+  "unitName": "Integridade e responsabilização",
+  "examPart": "P3",
+  "editalRef": "P3.5.7",
+  "articleId": "art-5e3af7291d064b8c",
+  "section": "Recorrência, denúncia e detecção",
+  "theoryRefs": [
+   "article:art-5e3af7291d064b8c#Recorrência, denúncia e detecção"
+  ],
+  "conceptId": "sancoes-indicador-leitura",
+  "mechanism": "leitura-indicador",
+  "questionType": "autoral",
+  "cognitiveOperation": "A",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A redução do número de sanções aplicadas em um período demonstra, por si só, menor ocorrência de infrações, não havendo outra explicação plausível, como menor detecção ou mudança de prioridades.",
+  "correctAnswer": "E",
+  "explanation": "Menos sanções podem refletir menos infrações, mas também menor detecção, menos investigação ou mudança de prioridades, e a recorrência de casos pode indicar fragilidade das respostas. A leitura do indicador exige olhar também as taxas de detecção e de reincidência.",
+  "difficultyRationale": "Leitura de indicador com causa única.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-inte-132",
+  "concursoId": "cgu-2026",
+  "subjectId": "integridade-responsabilizacao",
+  "subjectName": "Integridade e responsabilização",
+  "unitId": "up3-5-7",
+  "unitName": "Integridade e responsabilização",
+  "examPart": "P3",
+  "editalRef": "P3.5.7",
+  "articleId": "art-5e3af7291d064b8c",
+  "section": "Distinções e análise",
+  "theoryRefs": [
+   "article:art-5e3af7291d064b8c#Distinções e análise"
+  ],
+  "conceptId": "sancao-reparacao",
+  "mechanism": "duas-regras",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Sanção e reparação têm finalidades distintas: a sanção responde à infração, e a reparação busca recompor o dano, de modo que cada uma exige cumprimento próprio.",
+  "correctAnswer": "C",
+  "explanation": "A sanção pune e busca prevenir; a reparação recompõe o patrimônio lesado. Pode haver sanção sem dano e dano sem sanção, e o pagamento de multa não afasta a obrigação de ressarcir quando houver dano demonstrado.",
+  "difficultyRationale": "Distinção de finalidades de dois institutos.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ }
+]

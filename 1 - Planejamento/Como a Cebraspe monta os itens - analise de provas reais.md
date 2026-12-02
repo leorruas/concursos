@@ -297,3 +297,4 @@ Lidos: TCDF 2024, Auditor, dois cadernos com **justificativas oficiais** de cada
 
 - Fórmula de elaboração e testes do item: guia 02 (`1 - Planejamento/Guias de agentes/02-estudo-e-editorial.md`), seções "Fórmula de elaboração de questões contextualizadas Cebraspe", "Operação cognitiva e testes do item" e "Casos compartilhados".
 - Corpus de provas-espelho e itens oficiais rastreáveis: `data/corpus-provas-espelho.json` e `data/questoes-camara-referencias-oficiais.json`.
+- Simulado montado com esta análise: [[1 - Planejamento/Simulado CGU 2026 - composicao de 02-12-2026|composição do simulado de 02/12/2026]].

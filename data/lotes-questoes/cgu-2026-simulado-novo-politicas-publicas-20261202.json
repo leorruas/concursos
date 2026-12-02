@@ -1,0 +1,405 @@
+[
+ {
+  "id": "cgu26-sim2-poli-094",
+  "concursoId": "cgu-2026",
+  "subjectId": "politicas-publicas",
+  "subjectName": "Políticas Públicas e avaliação",
+  "unitId": "up3-3-1",
+  "unitName": "Políticas Públicas e avaliação",
+  "examPart": "P3",
+  "editalRef": "P3.3.1",
+  "articleId": "art-50878ee79345479b",
+  "section": "Núcleo do conceito",
+  "theoryRefs": [
+   "article:art-50878ee79345479b#Núcleo do conceito"
+  ],
+  "conceptId": "teoria-mudanca",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "facil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A teoria da mudança explicita como e por que se espera que as atividades de uma política produzam os resultados pretendidos, encadeando insumos, atividades, produtos, resultados e impactos e registrando os pressupostos.",
+  "correctAnswer": "C",
+  "explanation": "A teoria da mudança descreve a lógica causal da política, indicando o problema, as populações, os mecanismos e as hipóteses que ligam ações a resultados. Registrar os pressupostos permite examinar onde a cadeia pode falhar e planejar a avaliação.",
+  "difficultyRationale": "Recuperação direta do conceito.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-poli-095",
+  "concursoId": "cgu-2026",
+  "subjectId": "politicas-publicas",
+  "subjectName": "Políticas Públicas e avaliação",
+  "unitId": "up3-3-1",
+  "unitName": "Políticas Públicas e avaliação",
+  "examPart": "P3",
+  "editalRef": "P3.3.1",
+  "articleId": "art-50878ee79345479b",
+  "section": "Avaliabilidade: quando a política pode ser avaliada",
+  "theoryRefs": [
+   "article:art-50878ee79345479b#Avaliabilidade: quando a política pode ser avaliada"
+  ],
+  "conceptId": "avaliabilidade",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Uma política é avaliável apenas depois de executada integralmente, pois a avaliabilidade depende de a política já ter produzido seus resultados finais.",
+  "correctAnswer": "E",
+  "explanation": "Avaliabilidade é a condição de uma política poder ser avaliada com credibilidade: objetivos claros, teoria da mudança, indicadores e dados disponíveis. Pode ser verificada antes da execução e é pré-requisito, e não consequência, da avaliação de resultados.",
+  "difficultyRationale": "Troca de condição prévia por consequência.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-poli-096",
+  "concursoId": "cgu-2026",
+  "subjectId": "politicas-publicas",
+  "subjectName": "Políticas Públicas e avaliação",
+  "unitId": "up3-3-3",
+  "unitName": "Políticas Públicas e avaliação",
+  "examPart": "P3",
+  "editalRef": "P3.3.3",
+  "articleId": "art-50878ee79345479b",
+  "section": "Estrutura interna: o encadeamento da intervenção",
+  "theoryRefs": [
+   "article:art-50878ee79345479b#Estrutura interna: o encadeamento da intervenção"
+  ],
+  "conceptId": "eficacia-eficiencia",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A eficiência mede se os resultados pretendidos foram alcançados, ao passo que a eficácia mede a relação entre os recursos empregados e os produtos obtidos.",
+  "correctAnswer": "E",
+  "explanation": "Eficácia mede se os objetivos e metas foram alcançados; eficiência mede a relação entre recursos empregados e produtos ou resultados obtidos; efetividade verifica o impacto na realidade. O item troca eficácia e eficiência.",
+  "difficultyRationale": "Definições trocadas entre critérios de avaliação.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-poli-097",
+  "concursoId": "cgu-2026",
+  "subjectId": "politicas-publicas",
+  "subjectName": "Políticas Públicas e avaliação",
+  "unitId": "up3-3-3",
+  "unitName": "Políticas Públicas e avaliação",
+  "examPart": "P3",
+  "editalRef": "P3.3.3",
+  "articleId": "art-50878ee79345479b",
+  "section": "Estrutura interna: o encadeamento da intervenção",
+  "theoryRefs": [
+   "article:art-50878ee79345479b#Estrutura interna: o encadeamento da intervenção"
+  ],
+  "conceptId": "avaliacao-ex-ante",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A avaliação ex ante busca estimar efeitos de uma política já implementada, comparando os resultados anteriores e posteriores à sua execução.",
+  "correctAnswer": "E",
+  "explanation": "A avaliação ex ante ocorre antes da implementação e examina a adequação do problema, do desenho e da viabilidade, permitindo corrigir erros antes de gastar recursos. A comparação entre antes e depois da execução é característica da avaliação ex post.",
+  "difficultyRationale": "Troca de momento entre dois tipos de avaliação.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-poli-098",
+  "concursoId": "cgu-2026",
+  "subjectId": "politicas-publicas",
+  "subjectName": "Políticas Públicas e avaliação",
+  "unitId": "up3-3-4",
+  "unitName": "Políticas Públicas e avaliação",
+  "examPart": "P3",
+  "editalRef": "P3.3.4",
+  "articleId": "art-b63d1e90a4fc4872",
+  "section": "Triangulação: convergência, divergência e independência (4.2)",
+  "theoryRefs": [
+   "article:art-b63d1e90a4fc4872#Triangulação: convergência, divergência e independência (4.2)"
+  ],
+  "conceptId": "triangulacao-convergencia",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A triangulação combina fontes e métodos, como entrevistas, análise documental e dados administrativos, para verificar se as conclusões convergem, e a divergência entre as fontes deve ser registrada e investigada.",
+  "correctAnswer": "C",
+  "explanation": "Triangular é confrontar evidências obtidas por caminhos distintos. Convergência fortalece a conclusão; divergência indica limites de uma fonte ou diferença de contexto e merece explicação. Ocultar divergência enfraquece a confiabilidade da avaliação.",
+  "difficultyRationale": "Recuperação de técnica com tratamento da divergência.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-poli-099",
+  "concursoId": "cgu-2026",
+  "subjectId": "politicas-publicas",
+  "subjectName": "Políticas Públicas e avaliação",
+  "unitId": "up3-3-4",
+  "unitName": "Políticas Públicas e avaliação",
+  "examPart": "P3",
+  "editalRef": "P3.3.4",
+  "articleId": "art-b63d1e90a4fc4872",
+  "section": "Estudo de caso: escopo e lógica de explicação (4.1)",
+  "theoryRefs": [
+   "article:art-b63d1e90a4fc4872#Estudo de caso: escopo e lógica de explicação (4.1)"
+  ],
+  "conceptId": "estudo-caso-generalizacao",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O estudo de caso permite generalização estatística dos resultados para a população de políticas semelhantes, bastando que o caso tenha sido escolhido por sua relevância para o gestor.",
+  "correctAnswer": "E",
+  "explanation": "O estudo de caso aprofunda a compreensão de mecanismos e de contexto, mas permite generalização analítica limitada, e não estatística, pois o caso não é amostra probabilística. A relevância para o gestor orienta a escolha, mas não torna o caso representativo.",
+  "difficultyRationale": "Exige distinguir generalização analítica de estatística.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-poli-100",
+  "concursoId": "cgu-2026",
+  "subjectId": "politicas-publicas",
+  "subjectName": "Políticas Públicas e avaliação",
+  "unitId": "up3-3-5",
+  "unitName": "Políticas Públicas e avaliação",
+  "examPart": "P3",
+  "editalRef": "P3.3.5",
+  "articleId": "art-7e9c4a1d68b24f30",
+  "section": "Contrafactual, seleção e confundimento (5.1)",
+  "theoryRefs": [
+   "article:art-7e9c4a1d68b24f30#Contrafactual, seleção e confundimento (5.1)"
+  ],
+  "conceptId": "contrafactual-conceito",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O contrafactual representa o que teria ocorrido com os beneficiários caso a política não tivesse sido implementada e, como não pode ser observado diretamente, é estimado com um grupo de comparação.",
+  "correctAnswer": "C",
+  "explanation": "O efeito causal é a diferença entre o resultado observado e o resultado que ocorreria sem a política. Como só se observa um dos estados, estima-se o outro com grupo de comparação adequado, que precisa ser semelhante aos beneficiários nas características relevantes.",
+  "difficultyRationale": "Recuperação do conceito central da identificação causal.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-poli-101",
+  "concursoId": "cgu-2026",
+  "subjectId": "politicas-publicas",
+  "subjectName": "Políticas Públicas e avaliação",
+  "unitId": "up3-3-5",
+  "unitName": "Políticas Públicas e avaliação",
+  "examPart": "P3",
+  "editalRef": "P3.3.5",
+  "articleId": "art-7e9c4a1d68b24f30",
+  "section": "Diferenças em diferenças (DiD): mudanças, não níveis (5.2)",
+  "theoryRefs": [
+   "article:art-7e9c4a1d68b24f30#Diferenças em diferenças (DiD): mudanças, não níveis (5.2)"
+  ],
+  "conceptId": "did-tendencias-paralelas",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O método de diferenças em diferenças compara a variação do resultado entre tratados e não tratados ao longo do tempo e dispensa a hipótese de tendências paralelas na ausência da política.",
+  "correctAnswer": "E",
+  "explanation": "A validade do método depende da hipótese de tendências paralelas: na ausência da política, tratados e controles evoluiriam de modo semelhante. Sem ela, a diferença de variações pode refletir tendências distintas, e não efeito da política. O item descarta a hipótese central.",
+  "difficultyRationale": "Remove a hipótese identificadora do método.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-poli-102",
+  "concursoId": "cgu-2026",
+  "subjectId": "politicas-publicas",
+  "subjectName": "Políticas Públicas e avaliação",
+  "unitId": "up3-3-5",
+  "unitName": "Políticas Públicas e avaliação",
+  "examPart": "P3",
+  "editalRef": "P3.3.5",
+  "articleId": "art-7e9c4a1d68b24f30",
+  "section": "Regressão descontínua (RDD): perto do limiar (5.2)",
+  "theoryRefs": [
+   "article:art-7e9c4a1d68b24f30#Regressão descontínua (RDD): perto do limiar (5.2)"
+  ],
+  "conceptId": "rdd-efeito-local",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Na regressão descontínua, comparam-se unidades logo acima e logo abaixo de um limiar de elegibilidade, supondo que, perto do corte, sejam semelhantes, de modo que o efeito estimado é local, relativo às unidades próximas do limiar.",
+  "correctAnswer": "C",
+  "explanation": "A descontinuidade na regra de elegibilidade cria um quase experimento: perto do limiar, quem entra e quem não entra são comparáveis. O efeito estimado vale para essa vizinhança do corte, e não necessariamente para unidades distantes dele.",
+  "difficultyRationale": "Descreve o desenho e o limite de generalização.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-poli-103",
+  "concursoId": "cgu-2026",
+  "subjectId": "politicas-publicas",
+  "subjectName": "Políticas Públicas e avaliação",
+  "unitId": "up3-3-5",
+  "unitName": "Políticas Públicas e avaliação",
+  "examPart": "P3",
+  "editalRef": "P3.3.5",
+  "articleId": "art-7e9c4a1d68b24f30",
+  "section": "Pareamento: semelhança observável e limites (5.2)",
+  "theoryRefs": [
+   "article:art-7e9c4a1d68b24f30#Pareamento: semelhança observável e limites (5.2)"
+  ],
+  "conceptId": "pareamento-nao-observaveis",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O pareamento elimina o viés de seleção causado por variáveis não observadas, pois torna tratados e comparáveis em todas as características, observáveis ou não.",
+  "correctAnswer": "E",
+  "explanation": "O pareamento torna os grupos semelhantes nas características observadas usadas na comparação. Se a seleção depende de fatores não observados, o viés permanece. Por isso o método exige a hipótese de que, condicionado ao observável, a seleção é independente do resultado.",
+  "difficultyRationale": "Atribui ao método capacidade de tratar não observáveis.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-poli-104",
+  "concursoId": "cgu-2026",
+  "subjectId": "politicas-publicas",
+  "subjectName": "Políticas Públicas e avaliação",
+  "unitId": "up3-3-6",
+  "unitName": "Políticas Públicas e avaliação",
+  "examPart": "P3",
+  "editalRef": "P3.3.6",
+  "articleId": "art-21b7c6e3d90a4f58",
+  "section": "Validade interna e externa: duas perguntas (6.1)",
+  "theoryRefs": [
+   "article:art-21b7c6e3d90a4f58#Validade interna e externa: duas perguntas (6.1)"
+  ],
+  "conceptId": "validade-interna-externa",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A validade interna refere-se a se o efeito estimado pode ser atribuído à política no contexto estudado, e a validade externa, a se o resultado pode ser generalizado para outros contextos, populações ou períodos.",
+  "correctAnswer": "C",
+  "explanation": "Uma avaliação pode ter forte validade interna, como um experimento bem conduzido, e baixa validade externa, por ter sido feita em contexto específico. A recomendação deve declarar o limite de generalização.",
+  "difficultyRationale": "Recuperação de distinção metodológica.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-poli-105",
+  "concursoId": "cgu-2026",
+  "subjectId": "politicas-publicas",
+  "subjectName": "Políticas Públicas e avaliação",
+  "unitId": "up3-3-6",
+  "unitName": "Políticas Públicas e avaliação",
+  "examPart": "P3",
+  "editalRef": "P3.3.6",
+  "articleId": "art-21b7c6e3d90a4f58",
+  "section": "Incerteza e resultados nulos (6.1)",
+  "theoryRefs": [
+   "article:art-21b7c6e3d90a4f58#Incerteza e resultados nulos (6.1)"
+  ],
+  "conceptId": "resultado-nulo",
+  "mechanism": "efeito-forcado",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Quando uma avaliação não encontra efeito estatisticamente significativo, deve-se concluir que a política não produz efeito, pois resultados nulos não admitem outra interpretação.",
+  "correctAnswer": "E",
+  "explanation": "A ausência de efeito significativo pode decorrer de efeito real pequeno, amostra insuficiente, implementação deficiente ou medida inadequada. Resultado nulo informa, mas exige cautela: declara-se a incerteza e discutem-se as alternativas, em vez de afirmar ausência de efeito.",
+  "difficultyRationale": "Converte ausência de evidência em evidência de ausência.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-poli-106",
+  "concursoId": "cgu-2026",
+  "subjectId": "politicas-publicas",
+  "subjectName": "Políticas Públicas e avaliação",
+  "unitId": "up3-3-7",
+  "unitName": "Políticas Públicas e avaliação",
+  "examPart": "P3",
+  "editalRef": "P3.3.7",
+  "articleId": "art-8a54c2f17e3d469b",
+  "section": "Anonimização, pseudonimização e risco residual",
+  "theoryRefs": [
+   "article:art-8a54c2f17e3d469b#Anonimização, pseudonimização e risco residual"
+  ],
+  "conceptId": "pseudonimizacao-anonimizacao",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A pesquisa avaliativa que envolve pessoas exige proteção de dados e privacidade, e a pseudonimização, por manter chave que permite reidentificar o participante, difere da anonimização.",
+  "correctAnswer": "C",
+  "explanation": "Pseudonimização substitui identificadores, mas o titular ainda pode ser reidentificado com informação adicional mantida em separado. Anonimização, quando efetiva, impede a reidentificação por meios razoáveis. Por isso a pseudonimização exige as mesmas cautelas de proteção.",
+  "difficultyRationale": "Distinção de dois instrumentos de proteção de dados.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ }
+]

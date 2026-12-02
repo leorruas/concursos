@@ -1,0 +1,321 @@
+[
+ {
+  "id": "cgu26-sim2-evid-061",
+  "concursoId": "cgu-2026",
+  "subjectId": "evidencias-dados-ia",
+  "subjectName": "Evidências, dados e inteligência artificial",
+  "unitId": "up2-4-2",
+  "unitName": "Evidências, dados e inteligência artificial",
+  "examPart": "P2",
+  "editalRef": "P2.4.2",
+  "articleId": "art-76af310de8594bc2",
+  "section": "Estrutura, taxas e comparabilidade",
+  "theoryRefs": [
+   "article:art-76af310de8594bc2#Estrutura, taxas e comparabilidade"
+  ],
+  "conceptId": "taxa-denominador",
+  "mechanism": "calculo-simples",
+  "questionType": "autoral",
+  "cognitiveOperation": "Q",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Em proporção ao número de servidores, a unidade B apresenta maior incidência de denúncias do que a unidade A.",
+  "correctAnswer": "E",
+  "explanation": "A unidade A registrou 12 denúncias para 400 servidores, ou 3 por 100; a unidade B, 60 para 3.000, ou 2 por 100. Em termos proporcionais, a incidência da unidade A é maior. Comparar apenas o número absoluto de 60 contra 12 ignora o denominador e leva à conclusão invertida.",
+  "difficultyRationale": "Cálculo de duas taxas simples; erro natural é comparar números absolutos.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  },
+  "caseId": "denuncias-duas-unidades",
+  "caseText": "Duas unidades regionais de um órgão têm canais de integridade equivalentes. Em um ano, a unidade A, com 400 servidores, registrou 12 denúncias; a unidade B, com 3.000 servidores, registrou 60. Considere apenas essas informações.",
+  "caseOrder": 1
+ },
+ {
+  "id": "cgu26-sim2-evid-062",
+  "concursoId": "cgu-2026",
+  "subjectId": "evidencias-dados-ia",
+  "subjectName": "Evidências, dados e inteligência artificial",
+  "unitId": "up2-4-2",
+  "unitName": "Evidências, dados e inteligência artificial",
+  "examPart": "P2",
+  "editalRef": "P2.4.2",
+  "articleId": "art-76af310de8594bc2",
+  "section": "Estrutura, taxas e comparabilidade",
+  "theoryRefs": [
+   "article:art-76af310de8594bc2#Estrutura, taxas e comparabilidade"
+  ],
+  "conceptId": "denominador-induz-erro",
+  "mechanism": "leitura-indicador",
+  "questionType": "autoral",
+  "cognitiveOperation": "A",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Comparar números absolutos de denúncias, ignorando o tamanho de cada unidade, pode induzir à conclusão de que a unidade B tem pior ambiente de integridade.",
+  "correctAnswer": "C",
+  "explanation": "Números absolutos dependem do tamanho da população exposta. A unidade B tem mais servidores e, por isso, tende a registrar mais denúncias, o que não equivale a pior ambiente. Indicadores comparáveis usam taxas, com denominadores apropriados, e ainda assim precisam de outras evidências.",
+  "difficultyRationale": "Aplicação do conceito de denominador ao caso.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  },
+  "caseId": "denuncias-duas-unidades",
+  "caseText": "Duas unidades regionais de um órgão têm canais de integridade equivalentes. Em um ano, a unidade A, com 400 servidores, registrou 12 denúncias; a unidade B, com 3.000 servidores, registrou 60. Considere apenas essas informações.",
+  "caseOrder": 2
+ },
+ {
+  "id": "cgu26-sim2-evid-063",
+  "concursoId": "cgu-2026",
+  "subjectId": "evidencias-dados-ia",
+  "subjectName": "Evidências, dados e inteligência artificial",
+  "unitId": "up2-4-2",
+  "unitName": "Evidências, dados e inteligência artificial",
+  "examPart": "P2",
+  "editalRef": "P2.4.2",
+  "articleId": "art-76af310de8594bc2",
+  "section": "Tabelas e gráficos",
+  "theoryRefs": [
+   "article:art-76af310de8594bc2#Tabelas e gráficos"
+  ],
+  "conceptId": "taxa-baixa-subnotificacao",
+  "mechanism": "nexo-causal",
+  "questionType": "autoral",
+  "cognitiveOperation": "A",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A menor taxa de denúncias por servidor observada em uma das unidades prova que seu ambiente de integridade é melhor, pois o canal registrou menos relatos de irregularidades por pessoa.",
+  "correctAnswer": "E",
+  "explanation": "A taxa mais baixa de denúncias pode refletir menos irregularidades, mas também menor confiança no canal, medo de retaliação ou desconhecimento, isto é, subnotificação. O indicador sozinho não permite concluir sobre a qualidade do ambiente; exige triangulação com outras fontes.",
+  "difficultyRationale": "Conclusão causal a partir de indicador isolado.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  },
+  "caseId": "denuncias-duas-unidades",
+  "caseText": "Duas unidades regionais de um órgão têm canais de integridade equivalentes. Em um ano, a unidade A, com 400 servidores, registrou 12 denúncias; a unidade B, com 3.000 servidores, registrou 60. Considere apenas essas informações.",
+  "caseOrder": 3
+ },
+ {
+  "id": "cgu26-sim2-evid-064",
+  "concursoId": "cgu-2026",
+  "subjectId": "evidencias-dados-ia",
+  "subjectName": "Evidências, dados e inteligência artificial",
+  "unitId": "up2-4-1",
+  "unitName": "Evidências, dados e inteligência artificial",
+  "examPart": "P2",
+  "editalRef": "P2.4.1",
+  "articleId": "art-1f82bd75e4c24a96",
+  "section": "Triangulação e sua fronteira",
+  "theoryRefs": [
+   "article:art-1f82bd75e4c24a96#Triangulação e sua fronteira"
+  ],
+  "conceptId": "triangulacao-fontes",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A triangulação consiste em repetir a coleta com a mesma fonte para confirmar o dado, e não em confrontar fontes, métodos ou observadores diferentes sobre o mesmo ponto.",
+  "correctAnswer": "E",
+  "explanation": "Triangulação é a confrontação de fontes, métodos ou pessoas distintos sobre a mesma questão, para verificar convergência ou divergência. Repetir a coleta com a mesma fonte aumenta a repetição, mas não reduz o viés próprio daquela fonte.",
+  "difficultyRationale": "Definição invertida de técnica de evidência.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-evid-065",
+  "concursoId": "cgu-2026",
+  "subjectId": "evidencias-dados-ia",
+  "subjectName": "Evidências, dados e inteligência artificial",
+  "unitId": "up2-4-3",
+  "unitName": "Evidências, dados e inteligência artificial",
+  "examPart": "P2",
+  "editalRef": "P2.4.3",
+  "articleId": "art-4cbf9823a7d145e0",
+  "section": "Núcleo do conceito",
+  "theoryRefs": [
+   "article:art-4cbf9823a7d145e0#Núcleo do conceito"
+  ],
+  "conceptId": "associacao-causalidade",
+  "mechanism": "nexo-causal",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A correlação observada entre a existência de uma ouvidoria estruturada e menor número de reclamações permite concluir que a ouvidoria causou a queda no número de reclamações.",
+  "correctAnswer": "E",
+  "explanation": "Correlação indica associação, não causa. A queda pode decorrer de mudança nos serviços, de subnotificação, de outro programa simultâneo ou de seleção de unidades que já tinham melhor desempenho. Inferir causalidade exige desenho que trate o contrafactual e os fatores de confusão.",
+  "difficultyRationale": "Associação x causalidade em contexto de gestão pública.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-evid-066",
+  "concursoId": "cgu-2026",
+  "subjectId": "evidencias-dados-ia",
+  "subjectName": "Evidências, dados e inteligência artificial",
+  "unitId": "up2-4-3",
+  "unitName": "Evidências, dados e inteligência artificial",
+  "examPart": "P2",
+  "editalRef": "P2.4.3",
+  "articleId": "art-4cbf9823a7d145e0",
+  "section": "Sensibilidade, especificidade e valor preditivo positivo",
+  "theoryRefs": [
+   "article:art-4cbf9823a7d145e0#Sensibilidade, especificidade e valor preditivo positivo"
+  ],
+  "conceptId": "falsos-positivos-limiar",
+  "mechanism": "calculo-conceito",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Em um modelo que seleciona objetos para auditoria, um falso positivo é um alerta emitido para um caso que, depois de examinado, se revela regular; reduzir o limiar de alerta tende a aumentar os falsos positivos e a reduzir os falsos negativos.",
+  "correctAnswer": "C",
+  "explanation": "Falso positivo é alerta indevido; falso negativo é irregularidade não sinalizada. Ao baixar o limiar de alerta, o modelo sinaliza mais casos: capta mais irregularidades reais, o que reduz falsos negativos, mas sinaliza também mais casos regulares, o que eleva falsos positivos. A escolha do limiar equilibra os dois erros e o custo da análise.",
+  "difficultyRationale": "Exige a relação de compensação entre dois tipos de erro.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-evid-067",
+  "concursoId": "cgu-2026",
+  "subjectId": "evidencias-dados-ia",
+  "subjectName": "Evidências, dados e inteligência artificial",
+  "unitId": "up2-4-4",
+  "unitName": "Evidências, dados e inteligência artificial",
+  "examPart": "P2",
+  "editalRef": "P2.4.4",
+  "articleId": "art-b7e4092af5c348d1",
+  "section": "Escuta sem indução e documentação",
+  "theoryRefs": [
+   "article:art-b7e4092af5c348d1#Escuta sem indução e documentação"
+  ],
+  "conceptId": "entrevista-inducao",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Na entrevista de apuração, perguntas que sugerem a resposta esperada comprometem a confiabilidade do relato, razão pela qual o registro deve preservar a pergunta formulada e a resposta dada.",
+  "correctAnswer": "C",
+  "explanation": "A escuta sem indução evita que a pergunta contamine a resposta. O registro com pergunta e resposta permite avaliar a confiabilidade do relato e reconstruir o procedimento, o que protege tanto a apuração quanto a pessoa ouvida.",
+  "difficultyRationale": "Recuperação de boa prática de coleta de evidência.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-evid-068",
+  "concursoId": "cgu-2026",
+  "subjectId": "evidencias-dados-ia",
+  "subjectName": "Evidências, dados e inteligência artificial",
+  "unitId": "up2-4-4",
+  "unitName": "Evidências, dados e inteligência artificial",
+  "examPart": "P2",
+  "editalRef": "P2.4.4",
+  "articleId": "art-b7e4092af5c348d1",
+  "section": "Reidentificação indireta",
+  "theoryRefs": [
+   "article:art-b7e4092af5c348d1#Reidentificação indireta"
+  ],
+  "conceptId": "reidentificacao-indireta",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A retirada do nome da pessoa denunciante do relato garante seu anonimato, mesmo quando o cargo, a lotação e as datas descritas permitem identificá-la por outros meios.",
+  "correctAnswer": "E",
+  "explanation": "Remover o nome não elimina o risco de reidentificação: cargo, lotação, circunstâncias e metadados podem apontar a fonte. A proteção exige avaliar o conjunto das informações e restringir o acesso e a divulgação.",
+  "difficultyRationale": "Anonimização superficial com exceção que a invalida.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-evid-069",
+  "concursoId": "cgu-2026",
+  "subjectId": "evidencias-dados-ia",
+  "subjectName": "Evidências, dados e inteligência artificial",
+  "unitId": "up2-4-5",
+  "unitName": "Evidências, dados e inteligência artificial",
+  "examPart": "P2",
+  "editalRef": "P2.4.5",
+  "articleId": "art-5d6b81c3e0a942f7",
+  "section": "Supervisão humana e contestabilidade",
+  "theoryRefs": [
+   "article:art-5d6b81c3e0a942f7#Supervisão humana e contestabilidade"
+  ],
+  "conceptId": "ia-supervisao-contestabilidade",
+  "mechanism": "efeito-forcado",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O resultado de um modelo de inteligência artificial usado para classificar manifestações dispensa revisão humana quando a acurácia média é alta, pois os erros se distribuem de modo homogêneo entre os grupos de manifestantes.",
+  "correctAnswer": "E",
+  "explanation": "Uma acurácia média alta não garante desempenho uniforme: o modelo pode errar mais com certos grupos, temas ou linguagens. Por isso se mantêm supervisão humana, canais de contestação e monitoramento do desempenho por segmento, especialmente quando a decisão afeta direitos. O item generaliza a média para todos os grupos.",
+  "difficultyRationale": "Falácia da média em contexto de IA.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-evid-070",
+  "concursoId": "cgu-2026",
+  "subjectId": "evidencias-dados-ia",
+  "subjectName": "Evidências, dados e inteligência artificial",
+  "unitId": "up2-4-1",
+  "unitName": "Evidências, dados e inteligência artificial",
+  "examPart": "P2",
+  "editalRef": "P2.4.1",
+  "articleId": "art-1f82bd75e4c24a96",
+  "section": "Núcleo do conceito",
+  "theoryRefs": [
+   "article:art-1f82bd75e4c24a96#Núcleo do conceito"
+  ],
+  "conceptId": "dado-evidencia-interpretacao",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Dado é o registro bruto de um fato; evidência é a informação suficiente, adequada e confiável para sustentar uma conclusão; interpretação é o significado atribuído a ela em função de critérios e do contexto.",
+  "correctAnswer": "C",
+  "explanation": "Dado, evidência e interpretação não são sinônimos: o dado só vira evidência quando se mostra adequado e suficiente para responder a uma pergunta, e a interpretação depende de critérios e de contexto. Separar os três evita tratar um registro isolado como prova de conclusão.",
+  "difficultyRationale": "Recuperação conceitual de três termos pareados.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ }
+]

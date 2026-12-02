@@ -1,0 +1,312 @@
+[
+ {
+  "id": "cgu26-sim2-admi-031",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração Pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração Pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-2e8a8f600b964d40",
+  "section": "Patrimonialismo",
+  "theoryRefs": [
+   "article:art-2e8a8f600b964d40#Patrimonialismo"
+  ],
+  "conceptId": "patrimonialismo-burocracia",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "facil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O patrimonialismo é o modelo caracterizado pela separação entre patrimônio público e privado e pela seleção de servidores por mérito, razão pela qual constitui o ponto de partida da burocracia weberiana.",
+  "correctAnswer": "E",
+  "explanation": "O patrimonialismo confunde o patrimônio público com o do governante e distribui cargos por proximidade ou favor. A separação entre público e privado e a seleção por mérito são características da burocracia. O item atribui à forma patrimonial propriedades da burocrática.",
+  "difficultyRationale": "Troca de características entre modelos de administração.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-admi-032",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração Pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração Pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-2e8a8f600b964d40",
+  "section": "Administração gerencial",
+  "theoryRefs": [
+   "article:art-2e8a8f600b964d40#Administração gerencial"
+  ],
+  "conceptId": "gerencial-controle",
+  "mechanism": "efeito-forcado",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Na administração gerencial, a autonomia concedida aos gestores implica abandono do controle, que deixa de se concentrar nos processos e passa a ser dispensado também para os resultados.",
+  "correctAnswer": "E",
+  "explanation": "O modelo gerencial desloca o foco do controle de procedimentos para o de resultados, com contratualização de metas e responsabilização. Autonomia não significa ausência de controle; muda o objeto e o momento. O item usa a autonomia para concluir pela supressão do controle.",
+  "difficultyRationale": "Implicação forçada entre autonomia e ausência de controle.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-admi-033",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração Pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração Pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-2e8a8f600b964d40",
+  "section": "Decreto-Lei nº 200/1967",
+  "theoryRefs": [
+   "article:art-2e8a8f600b964d40#Decreto-Lei nº 200/1967"
+  ],
+  "conceptId": "dl200-descentralizacao",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O Decreto-Lei nº 200/1967 consagrou a descentralização funcional por meio da administração indireta, com autarquias, fundações, empresas públicas e sociedades de economia mista, como instrumento de flexibilização da gestão.",
+  "correctAnswer": "C",
+  "explanation": "O Decreto-Lei nº 200/1967 organizou a administração federal em direta e indireta e adotou a descentralização como princípio, buscando maior agilidade na prestação de serviços e na atividade econômica. É referência da reforma que antecede a gerencial dos anos 1990.",
+  "difficultyRationale": "Recuperação histórica e conceitual.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-admi-034",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração Pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração Pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-2e8a8f600b964d40",
+  "section": "PDRAE: quatro setores, propriedade e formas de execução (CAM-AP-005; DA-026)",
+  "theoryRefs": [
+   "article:art-2e8a8f600b964d40#PDRAE: quatro setores, propriedade e formas de execução (CAM-AP-005; DA-026)"
+  ],
+  "conceptId": "pdrae-setores",
+  "mechanism": "troca-categoria",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "No Plano Diretor da Reforma do Aparelho do Estado, os serviços não exclusivos, como universidades e hospitais, integram o núcleo estratégico e devem ser prestados diretamente por servidores estatutários.",
+  "correctAnswer": "E",
+  "explanation": "O PDRAE separou núcleo estratégico, atividades exclusivas, serviços não exclusivos e produção de bens para o mercado. Universidades e hospitais foram classificados como serviços não exclusivos, nos quais o Estado atua com a sociedade e para os quais se propôs a forma de organização social, não o núcleo estratégico.",
+  "difficultyRationale": "Classificação trocada entre setores do plano.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-admi-035",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração Pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração Pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-2e8a8f600b964d40",
+  "section": "Princípio da eficiência e Emenda Constitucional nº 19/1998",
+  "theoryRefs": [
+   "article:art-2e8a8f600b964d40#Princípio da eficiência e Emenda Constitucional nº 19/1998"
+  ],
+  "conceptId": "eficiencia-ec19",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "facil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A eficiência, incluída pela Emenda Constitucional nº 19/1998 entre os princípios da administração pública, orienta a busca de melhores resultados com uso racional dos recursos, mas convive com a legalidade e a ela se soma, sem substituí-la.",
+  "correctAnswer": "C",
+  "explanation": "A EC nº 19/1998 acrescentou a eficiência aos princípios de legalidade, impessoalidade, moralidade e publicidade, no marco da reforma gerencial. O princípio orienta a atuação para melhores resultados com uso racional dos recursos, sem afastar a legalidade.",
+  "difficultyRationale": "Recuperação direta.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-admi-036",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração Pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração Pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-23fe2441eab94f8d",
+  "section": "Governança × gestão",
+  "theoryRefs": [
+   "article:art-23fe2441eab94f8d#Governança × gestão"
+  ],
+  "conceptId": "governanca-gestao",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Governança e gestão pública são sinônimos, pois ambas se referem à execução diária das atividades da organização, diferindo apenas quanto ao nível hierárquico em que são exercidas.",
+  "correctAnswer": "E",
+  "explanation": "Governança é o conjunto de mecanismos de liderança, estratégia e controle para avaliar, direcionar e monitorar a gestão; gestão é a execução, dentro das diretrizes definidas. São funções distintas, ainda que complementares. O item as funde.",
+  "difficultyRationale": "Fusão de conceitos distintos.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-admi-037",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração Pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração Pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-23fe2441eab94f8d",
+  "section": "Valor público: triângulo estratégico de Mark Moore (CAM-AP-010)",
+  "theoryRefs": [
+   "article:art-23fe2441eab94f8d#Valor público: triângulo estratégico de Mark Moore (CAM-AP-010)"
+  ],
+  "conceptId": "valor-publico-triangulo",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "No triângulo estratégico de Mark Moore, a criação de valor público exige que a organização combine propósito valorizado pela sociedade, legitimidade e apoio, e capacidade operacional para entregar.",
+  "correctAnswer": "C",
+  "explanation": "O triângulo estratégico conjuga três vértices: valor público a ser criado, ambiente de autorização que lhe dá legitimidade e apoio e capacidade operacional para entregar. A falta de qualquer um compromete a estratégia. O item descreve corretamente os três elementos.",
+  "difficultyRationale": "Recuperação do modelo com seus três elementos.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-admi-038",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração Pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração Pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-23fe2441eab94f8d",
+  "section": "Princípios do Decreto nº 9.203/2017",
+  "theoryRefs": [
+   "article:art-23fe2441eab94f8d#Princípios do Decreto nº 9.203/2017"
+  ],
+  "conceptId": "decreto9203-principios",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O Decreto nº 9.203/2017 elenca como princípios da governança pública, entre outros, a capacidade de resposta, a integridade, a confiabilidade, a melhoria regulatória, a prestação de contas e a transparência.",
+  "correctAnswer": "C",
+  "explanation": "O art. 3º do Decreto nº 9.203/2017 enumera como princípios da governança pública a capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade e transparência. O item lista corretamente exemplos desse rol.",
+  "difficultyRationale": "Recuperação de rol normativo.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-admi-039",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração Pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração Pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-23fe2441eab94f8d",
+  "section": "Cadeia de valor público (CAM-AP-011): hipótese de criação de valor e verificação",
+  "theoryRefs": [
+   "article:art-23fe2441eab94f8d#Cadeia de valor público (CAM-AP-011): hipótese de criação de valor e verificação"
+  ],
+  "conceptId": "cadeia-valor-hipotese",
+  "mechanism": "nexo-causal",
+  "questionType": "autoral",
+  "cognitiveOperation": "A",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Na cadeia de valor público, a entrega de produtos garante que os resultados e impactos pretendidos serão alcançados, de modo que a avaliação pode se limitar ao cumprimento do cronograma de produtos.",
+  "correctAnswer": "E",
+  "explanation": "A cadeia de valor liga insumos, atividades, produtos, resultados e impactos como hipóteses de causalidade, que precisam ser testadas. Entregar produtos não garante resultado, pois depende de fatores externos e da adequação do desenho. Por isso a avaliação deve olhar resultados e impactos, além da execução.",
+  "difficultyRationale": "Confusão entre produto e resultado, com palavra-pista débil.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-admi-040",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração Pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração Pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-2e8a8f600b964d40",
+  "section": "Modelos coexistem",
+  "theoryRefs": [
+   "article:art-2e8a8f600b964d40#Modelos coexistem"
+  ],
+  "conceptId": "modelos-coexistem",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Os modelos patrimonialista, burocrático e gerencial coexistem em muitas organizações, pois características de cada um podem aparecer ao mesmo tempo, o que exige diagnóstico caso a caso.",
+  "correctAnswer": "C",
+  "explanation": "A literatura sobre administração pública no Brasil mostra que práticas patrimoniais, burocráticas e gerenciais convivem em diferentes órgãos e momentos. Por isso classificar uma organização exige observar sua prática concreta, e não apenas o discurso de reforma.",
+  "difficultyRationale": "Afirmação de coexistência de modelos, contra a leitura linear.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ }
+]

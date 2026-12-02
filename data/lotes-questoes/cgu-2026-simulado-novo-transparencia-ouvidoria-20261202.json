@@ -1,0 +1,312 @@
+[
+ {
+  "id": "cgu26-sim2-tran-051",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-1",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.1",
+  "articleId": "art-2ca37017208841b8",
+  "section": "Prazo para resposta",
+  "theoryRefs": [
+   "article:art-2ca37017208841b8#Prazo para resposta"
+  ],
+  "conceptId": "lai-prazo-resposta",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "facil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Na Lei de Acesso à Informação, o órgão deve conceder o acesso imediatamente ou, se for inviável, responder em até vinte dias, prorrogáveis por mais dez mediante justificativa expressa ao requerente.",
+  "correctAnswer": "C",
+  "explanation": "O art. 11 da Lei nº 12.527/2011 estabelece resposta imediata, quando possível, ou em prazo não superior a vinte dias, prorrogável por mais dez dias com justificativa. O prazo do pedido de acesso é distinto do prazo de classificação do sigilo e do prazo das manifestações de ouvidoria.",
+  "difficultyRationale": "Recuperação direta do prazo da LAI.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-tran-052",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-1",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.1",
+  "articleId": "art-2ca37017208841b8",
+  "section": "Refinamento — graus e prazos de sigilo",
+  "theoryRefs": [
+   "article:art-2ca37017208841b8#Refinamento — graus e prazos de sigilo"
+  ],
+  "conceptId": "lai-graus-sigilo",
+  "mechanism": "troca-prazo",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A informação classificada como secreta tem prazo máximo de restrição de vinte e cinco anos, contado da data de sua produção.",
+  "correctAnswer": "E",
+  "explanation": "Os prazos máximos de restrição são de vinte e cinco anos para a ultrassecreta, quinze para a secreta e cinco para a reservada, contados da produção. O prazo de vinte e cinco anos pertence ao grau ultrassecreta. O item atribui à secreta o prazo de outro grau.",
+  "difficultyRationale": "Prazo de um grau atribuído a outro; heurística 25-15-5.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-tran-053",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-1",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.1",
+  "articleId": "art-2ca37017208841b8",
+  "section": "Acesso parcial e sigilo",
+  "theoryRefs": [
+   "article:art-2ca37017208841b8#Acesso parcial e sigilo"
+  ],
+  "conceptId": "lai-acesso-parcial",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Se parte do documento contiver informação pessoal ou sigilosa, o órgão deve negar o acesso ao documento inteiro, pois a ocultação de trechos descaracteriza a cópia como documento original.",
+  "correctAnswer": "E",
+  "explanation": "A LAI assegura o acesso à parte não sigilosa, por meio de certidão, extrato ou cópia com ocultação do trecho protegido. A existência de informação restrita no documento não o torna sigiloso por inteiro. O item cria uma regra de negativa total não prevista.",
+  "difficultyRationale": "Cria regra de negativa integral que a lei afasta.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-tran-054",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-1",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.1",
+  "articleId": "art-2ca37017208841b8",
+  "section": "Gratuidade",
+  "theoryRefs": [
+   "article:art-2ca37017208841b8#Gratuidade"
+  ],
+  "conceptId": "lai-gratuidade",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O serviço de busca e fornecimento da informação é gratuito, podendo o órgão cobrar apenas o valor necessário ao ressarcimento dos custos de serviços e materiais utilizados na reprodução de documentos.",
+  "correctAnswer": "C",
+  "explanation": "A LAI prevê gratuidade da busca e do fornecimento da informação, ressalvado o ressarcimento do custo de reprodução. Quem não tem condição econômica pode ficar isento, mediante declaração. O item descreve corretamente a regra e sua única ressalva.",
+  "difficultyRationale": "Regra geral com exceção única descrita corretamente.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-tran-055",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-1",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.1",
+  "articleId": "art-2ca37017208841b8",
+  "section": "Transparência ativa × passiva",
+  "theoryRefs": [
+   "article:art-2ca37017208841b8#Transparência ativa × passiva"
+  ],
+  "conceptId": "lai-ativa-passiva",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A transparência passiva consiste na divulgação, por iniciativa do órgão, de informações de interesse coletivo, independentemente de requerimento, enquanto a ativa depende de pedido apresentado pelo cidadão.",
+  "correctAnswer": "E",
+  "explanation": "Transparência ativa é a divulgação espontânea, por iniciativa do órgão, de informações de interesse coletivo, geralmente em sítio eletrônico. Passiva é a que ocorre em resposta a pedido de acesso à informação. O item troca as duas definições.",
+  "difficultyRationale": "Troca de conceitos pareados.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-tran-056",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-2",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.2",
+  "articleId": "art-2ca37017208841b8",
+  "section": "Informação pessoal × informação sigilosa",
+  "theoryRefs": [
+   "article:art-2ca37017208841b8#Informação pessoal × informação sigilosa"
+  ],
+  "conceptId": "informacao-pessoal-sigilo",
+  "mechanism": "duas-regras",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "As informações pessoais relativas à intimidade, vida privada, honra e imagem têm acesso restrito a agentes públicos legalmente autorizados e à pessoa a que se referem, independentemente de classificação de sigilo, pelo prazo máximo de cem anos.",
+  "correctAnswer": "C",
+  "explanation": "A Lei nº 12.527/2011 protege a informação pessoal por regime próprio: acesso restrito, independentemente de classificação, por até cem anos a contar da produção, salvo consentimento ou hipóteses legais. Informação pessoal não se confunde com informação classificada como sigilosa; são regimes distintos com prazos distintos.",
+  "difficultyRationale": "Separa informação pessoal de informação classificada; exige o prazo próprio.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-tran-057",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-3",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.3",
+  "articleId": "art-c97e4b1d802f465a",
+  "section": "Resposta conclusiva × resultado final do processo",
+  "theoryRefs": [
+   "article:art-c97e4b1d802f465a#Resposta conclusiva × resultado final do processo"
+  ],
+  "conceptId": "ouvidoria-resposta-conclusiva",
+  "mechanism": "troca-escopo",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A ouvidoria só pode encerrar o tratamento da denúncia quando a apuração tiver sido concluída com decisão final sobre a responsabilização, pois a resposta conclusiva ao usuário depende do resultado do processo.",
+  "correctAnswer": "E",
+  "explanation": "A resposta conclusiva da ouvidoria pode comunicar que a denúncia foi encaminhada à unidade competente e informar as providências cabíveis, sem aguardar decisão final de PAD, auditoria ou processo judicial. Devolutiva ao usuário, apuração e responsabilização são etapas distintas.",
+  "difficultyRationale": "Funde devolutiva, apuração e responsabilização.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-tran-058",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-3",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.3",
+  "articleId": "art-c97e4b1d802f465a",
+  "section": "Tipos de manifestação e fronteiras",
+  "theoryRefs": [
+   "article:art-c97e4b1d802f465a#Tipos de manifestação e fronteiras"
+  ],
+  "conceptId": "ouvidoria-reclamacao-denuncia",
+  "mechanism": "troca-categoria",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Insatisfação com o atendimento recebido configura, em regra, reclamação, ao passo que a comunicação de possível irregularidade ou ilícito a instância competente configura denúncia, devendo a classificação seguir o teor do relato.",
+  "correctAnswer": "C",
+  "explanation": "A reclamação expressa insatisfação com serviço ou atendimento; a denúncia comunica possível irregularidade ou ilícito. A classificação segue o conteúdo do relato, e não o rótulo escolhido pelo manifestante, pois cada tipo tem tratamento e destino distintos.",
+  "difficultyRationale": "Distinção de tipos com critério explícito de classificação.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-tran-059",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-4",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.4",
+  "articleId": "art-e1c24b7f60934a8d",
+  "section": "Instrumentos e limites",
+  "theoryRefs": [
+   "article:art-e1c24b7f60934a8d#Instrumentos e limites"
+  ],
+  "conceptId": "participacao-vinculante",
+  "mechanism": "efeito-forcado",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A realização de audiência ou consulta pública confere caráter vinculante às contribuições recebidas, de modo que a autoridade fica obrigada a acolhê-las ou a refazer o procedimento.",
+  "correctAnswer": "E",
+  "explanation": "Em regra, audiências e consultas públicas têm caráter consultivo: ampliam informação e legitimidade, mas não obrigam a autoridade a acolher as contribuições, que deve apenas considerá-las e, quando for o caso, justificar a decisão. O item atribui vinculação que depende de previsão legal específica.",
+  "difficultyRationale": "Atribui efeito vinculante sem base legal.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-tran-060",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-1",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.1",
+  "articleId": "art-2ca37017208841b8",
+  "section": "Transparência passiva",
+  "theoryRefs": [
+   "article:art-2ca37017208841b8#Transparência passiva"
+  ],
+  "conceptId": "lai-identificacao-motivo",
+  "mechanism": "duas-regras",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "É vedada a exigência de justificativa dos motivos determinantes do pedido de acesso à informação, mas o pedido deve conter a identificação do requerente e a especificação da informação requerida.",
+  "correctAnswer": "C",
+  "explanation": "O art. 10 da LAI exige a identificação do requerente e a especificação da informação, mas veda exigências quanto aos motivos do pedido. A pessoa não precisa justificar para que quer a informação, e a identificação não pode ser usada para discriminar. O item combina as duas regras corretamente.",
+  "difficultyRationale": "Duas regras do mesmo artigo, uma restritiva e uma permissiva.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ }
+]

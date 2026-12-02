@@ -1,0 +1,312 @@
+[
+ {
+  "id": "cgu26-sim2-etic-021",
+  "concursoId": "cgu-2026",
+  "subjectId": "etica-publica",
+  "subjectName": "Ética pública",
+  "unitId": "up1-3-3",
+  "unitName": "Ética pública",
+  "examPart": "P1",
+  "editalRef": "P1.3.3",
+  "articleId": "art-2d79b55e1c2b4a9f",
+  "section": "Estrutura do art. 5º: conflito durante o exercício do cargo",
+  "theoryRefs": [
+   "article:art-2d79b55e1c2b4a9f#Estrutura do art. 5º: conflito durante o exercício do cargo"
+  ],
+  "conceptId": "conflito-interesses-lei12813",
+  "mechanism": "duas-regras",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Durante o exercício do cargo, configura conflito de interesses receber presente de quem tenha interesse em decisão do agente, e, depois da saída do cargo, constitui conflito divulgar informação privilegiada obtida em razão do cargo.",
+  "correctAnswer": "C",
+  "explanation": "O art. 5º da Lei nº 12.813/2013 trata do conflito durante o exercício, como receber presente de quem tenha interesse em decisão do agente, enquanto o art. 6º cuida da situação após a saída, como divulgar ou usar informação privilegiada. O item combina corretamente as duas hipóteses, cada uma no momento adequado.",
+  "difficultyRationale": "Combina duas hipóteses legais em momentos distintos.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-etic-022",
+  "concursoId": "cgu-2026",
+  "subjectId": "etica-publica",
+  "subjectName": "Ética pública",
+  "unitId": "up1-3-3",
+  "unitName": "Ética pública",
+  "examPart": "P1",
+  "editalRef": "P1.3.3",
+  "articleId": "art-2d79b55e1c2b4a9f",
+  "section": "Depois da saída do cargo: duas regras diferentes",
+  "theoryRefs": [
+   "article:art-2d79b55e1c2b4a9f#Depois da saída do cargo: duas regras diferentes"
+  ],
+  "conceptId": "quarentena-conflito",
+  "mechanism": "troca-prazo",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O ex-ocupante de cargo de alto escalão que se desliga da administração federal pode, imediatamente, prestar serviços a pessoa jurídica com a qual manteve relacionamento oficial, desde que não utilize informação privilegiada.",
+  "correctAnswer": "E",
+  "explanation": "Para ocupantes dos cargos sujeitos a esse regime, a lei federal proíbe, por seis meses após a saída, prestar serviço a pessoa jurídica com a qual tenha mantido relacionamento oficial relevante, sem exigir prova de uso de informação privilegiada. O item cria exceção que a norma não admite e ignora a quarentena.",
+  "difficultyRationale": "Exceção inventada ('desde que não utilize') para afastar a quarentena.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-etic-023",
+  "concursoId": "cgu-2026",
+  "subjectId": "etica-publica",
+  "subjectName": "Ética pública",
+  "unitId": "up1-3-3",
+  "unitName": "Ética pública",
+  "examPart": "P1",
+  "editalRef": "P1.3.3",
+  "articleId": "art-6cb31a2f7b814e63",
+  "section": "Art. 18: hipóteses legais de impedimento",
+  "theoryRefs": [
+   "article:art-6cb31a2f7b814e63#Art. 18: hipóteses legais de impedimento"
+  ],
+  "conceptId": "impedimento-art18",
+  "mechanism": "troca-categoria",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O servidor que seja amigo íntimo ou inimigo notório de interessado em processo administrativo está impedido de atuar, e a omissão do dever de comunicar o fato configura falta grave.",
+  "correctAnswer": "E",
+  "explanation": "Amizade íntima e inimizade notória são hipóteses de suspeição, previstas no art. 20 da Lei nº 9.784/1999, e não de impedimento, cujas hipóteses estão no art. 18, como ter interesse direto ou indireto na matéria. A omissão do dever de comunicar, no caso do impedimento, é falta grave. O item troca a categoria.",
+  "difficultyRationale": "Hipótese de suspeição tratada como impedimento.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-etic-024",
+  "concursoId": "cgu-2026",
+  "subjectId": "etica-publica",
+  "subjectName": "Ética pública",
+  "unitId": "up1-3-2",
+  "unitName": "Ética pública",
+  "examPart": "P1",
+  "editalRef": "P1.3.2",
+  "articleId": "art-fd2b1a968f294afe",
+  "section": "Obediência hierárquica × ordem manifestamente ilegal",
+  "theoryRefs": [
+   "article:art-fd2b1a968f294afe#Obediência hierárquica × ordem manifestamente ilegal"
+  ],
+  "conceptId": "obediencia-hierarquica",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O dever de obediência às ordens superiores não alcança as ordens manifestamente ilegais, de modo que o servidor que as cumpre não se exime de responsabilidade pelo argumento de que apenas obedeceu à hierarquia.",
+  "correctAnswer": "C",
+  "explanation": "A Lei nº 8.112/1990 impõe o dever de cumprir ordens superiores, exceto quando manifestamente ilegais. Ordem de ilegalidade evidente não protege quem a executa, que responde por seus atos. Ordens apenas questionáveis, por outro lado, devem ser cumpridas, com registro da divergência.",
+  "difficultyRationale": "Exige reconhecer o limite do dever de obediência.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-etic-025",
+  "concursoId": "cgu-2026",
+  "subjectId": "etica-publica",
+  "subjectName": "Ética pública",
+  "unitId": "up1-3-4",
+  "unitName": "Ética pública",
+  "examPart": "P1",
+  "editalRef": "P1.3.4",
+  "articleId": "art-21de38ab62904f1c",
+  "section": "Acolhimento × denúncia × apuração × responsabilização",
+  "theoryRefs": [
+   "article:art-21de38ab62904f1c#Acolhimento × denúncia × apuração × responsabilização"
+  ],
+  "conceptId": "assedio-acolhimento-apuracao",
+  "mechanism": "troca-funcao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O acolhimento da pessoa que relata assédio equivale à apuração da denúncia e dispensa instauração de procedimento próprio, uma vez que a escuta qualificada já permite concluir pela responsabilização.",
+  "correctAnswer": "E",
+  "explanation": "Acolher é receber, escutar e orientar a pessoa, protegendo-a e informando-a sobre os caminhos disponíveis. Apurar é investigar os fatos com contraditório e ampla defesa; responsabilizar é aplicar a sanção cabível ao final. O acolhimento não substitui a apuração nem antecipa a conclusão sobre a responsabilidade.",
+  "difficultyRationale": "Fusão de três etapas distintas; o erro está em tratar acolhimento como apuração.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-etic-026",
+  "concursoId": "cgu-2026",
+  "subjectId": "etica-publica",
+  "subjectName": "Ética pública",
+  "unitId": "up1-3-5",
+  "unitName": "Ética pública",
+  "examPart": "P1",
+  "editalRef": "P1.3.5",
+  "articleId": "art-19dc4c87d1f74e3b",
+  "section": "Sistema de Gestão da Ética: Decreto nº 6.029/2007",
+  "theoryRefs": [
+   "article:art-19dc4c87d1f74e3b#Sistema de Gestão da Ética: Decreto nº 6.029/2007"
+  ],
+  "conceptId": "comissao-etica-decreto6029",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "facil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "As comissões de ética integram o Sistema de Gestão da Ética do Poder Executivo Federal e atuam na orientação e na apuração de infrações éticas, e a aplicação de sanções disciplinares compete a outras instâncias.",
+  "correctAnswer": "C",
+  "explanation": "O Decreto nº 6.029/2007 organiza o Sistema de Gestão da Ética, e as comissões orientam e apuram desvios éticos, aplicando, quando cabível, a censura ética. Não substituem a corregedoria nem aplicam penalidades disciplinares da Lei nº 8.112/1990. O item descreve corretamente as funções e seu limite.",
+  "difficultyRationale": "Recuperação de função e limite das comissões de ética.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-etic-027",
+  "concursoId": "cgu-2026",
+  "subjectId": "etica-publica",
+  "subjectName": "Ética pública",
+  "unitId": "up1-3-1",
+  "unitName": "Ética pública",
+  "examPart": "P1",
+  "editalRef": "P1.3.1",
+  "articleId": "art-8a12cba7e42f4d61",
+  "section": "Ética × moral × moralidade administrativa",
+  "theoryRefs": [
+   "article:art-8a12cba7e42f4d61#Ética × moral × moralidade administrativa"
+  ],
+  "conceptId": "etica-legalidade",
+  "mechanism": "troca-definicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Um ato administrativo legal é sempre compatível com a moralidade administrativa, de modo que a observância formal da lei dispensa qualquer avaliação sobre a adequação ética da conduta do agente.",
+  "correctAnswer": "E",
+  "explanation": "A legalidade é condição necessária, mas não suficiente: um ato pode respeitar a forma legal e ainda violar a moralidade administrativa, por desvio de finalidade, favorecimento ou ausência de boa-fé. O princípio da moralidade exige conduta honesta e leal, e permite o controle de atos formalmente legais.",
+  "difficultyRationale": "Absolutização de legalidade ('sempre') com dispensa de moralidade.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-etic-028",
+  "concursoId": "cgu-2026",
+  "subjectId": "etica-publica",
+  "subjectName": "Ética pública",
+  "unitId": "up1-3-2",
+  "unitName": "Ética pública",
+  "examPart": "P1",
+  "editalRef": "P1.3.2",
+  "articleId": "art-fd2b1a968f294afe",
+  "section": "Sigilo × transparência",
+  "theoryRefs": [
+   "article:art-fd2b1a968f294afe#Sigilo × transparência"
+  ],
+  "conceptId": "sigilo-transparencia",
+  "mechanism": "duas-regras",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O dever de guardar sigilo sobre assuntos da repartição convive com o dever de comunicar irregularidades de que o servidor tenha conhecimento, o que deve ser feito pelos canais apropriados, ficando a apuração a cargo do órgão competente.",
+  "correctAnswer": "C",
+  "explanation": "O sigilo protege informações legitimamente restritas, mas não é escudo para ocultar irregularidades: o servidor deve comunicar o fato à autoridade competente ou aos canais de denúncia. Comunicar não é apurar nem acusar; a apuração fica a cargo do órgão competente, com contraditório.",
+  "difficultyRationale": "Combina dever de sigilo e dever de comunicação, sem conflito aparente.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-etic-029",
+  "concursoId": "cgu-2026",
+  "subjectId": "etica-publica",
+  "subjectName": "Ética pública",
+  "unitId": "up1-3-3",
+  "unitName": "Ética pública",
+  "examPart": "P1",
+  "editalRef": "P1.3.3",
+  "articleId": "art-2d79b55e1c2b4a9f",
+  "section": "Prevenção, consultas e competências",
+  "theoryRefs": [
+   "article:art-2d79b55e1c2b4a9f#Prevenção, consultas e competências"
+  ],
+  "conceptId": "consulta-conflito",
+  "mechanism": "troca-atribuicao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O agente público que tenha dúvida sobre a existência de conflito de interesses pode consultar a Comissão de Ética Pública ou a CGU, conforme sua competência, antes de praticar o ato, como medida de prevenção.",
+  "correctAnswer": "C",
+  "explanation": "A Lei nº 12.813/2013 prevê consulta prévia sobre situações potencialmente conflituosas, dirigida ao órgão competente. A consulta é instrumento de prevenção e não elimina a responsabilidade se o agente depois agir fora da orientação. O item descreve a finalidade preventiva da consulta.",
+  "difficultyRationale": "Recuperação de mecanismo de prevenção previsto na lei.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ },
+ {
+  "id": "cgu26-sim2-etic-030",
+  "concursoId": "cgu-2026",
+  "subjectId": "etica-publica",
+  "subjectName": "Ética pública",
+  "unitId": "up1-3-5",
+  "unitName": "Ética pública",
+  "examPart": "P1",
+  "editalRef": "P1.3.5",
+  "articleId": "art-19dc4c87d1f74e3b",
+  "section": "Medir a efetividade sem conclusões precipitadas",
+  "theoryRefs": [
+   "article:art-19dc4c87d1f74e3b#Medir a efetividade sem conclusões precipitadas"
+  ],
+  "conceptId": "integridade-efetividade",
+  "mechanism": "leitura-indicador",
+  "questionType": "autoral",
+  "cognitiveOperation": "A",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O aumento no número de denúncias registradas após a criação de um canal de integridade demonstra, por si só, piora da conduta dos servidores, e não aumento da confiança no canal.",
+  "correctAnswer": "E",
+  "explanation": "Mais denúncias podem refletir maior confiança no canal e menor subnotificação, e não necessariamente mais irregularidades. Medir efetividade exige comparar com outros indicadores e descrever o denominador. O item atribui uma única causa ao aumento sem evidência.",
+  "difficultyRationale": "Leitura de indicador com causa única; exige considerar subnotificação.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 02/12/2026, calibrado pela matriz de dificuldade do guia de análise de provas reais; sem pareamento individual com caderno oficial."
+  }
+ }
+]

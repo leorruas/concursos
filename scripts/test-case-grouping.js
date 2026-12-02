@@ -17,4 +17,20 @@ assert.deepStrictEqual(keep(['a', 'c']), ['a', 'c'], 'sem caso, mantém a ordem'
 assert.deepStrictEqual(keep([]), [], 'lista vazia');
 assert.strictEqual(keep(['b', 'x', 'd']).length, 3, 'id desconhecido é preservado e a quantidade não muda');
 assert.deepStrictEqual(keep(['b', 'a']), ['b', 'a'], 'um único item do caso não puxa os demais');
-console.log('Casos compartilhados na interface: 5 verificações aprovadas.');
+// groupSimuladoBySubject: simulado agrupa por matéria (e parte) sem mudar quantidade nem a ordem dos grupos.
+const gs = src.indexOf('function groupSimuladoBySubject(');
+assert(gs >= 0, 'groupSimuladoBySubject não encontrada');
+let gd = 0, ge = -1;
+for (let i = src.indexOf('{', gs); i < src.length; i++) {
+  if (src[i] === '{') gd++;
+  if (src[i] === '}' && --gd === 0) { ge = i + 1; break; }
+}
+const group = d => new Function('data', src.slice(gs, ge) + '\nreturn groupSimuladoBySubject;')(d);
+const sub = (id, subjectId) => [id, {id, subjectId}];
+const g = group({map: new Map([sub('a', 'x'), sub('b', 'y'), sub('c', 'x'), sub('d', 'y'), sub('e', 'x'), sub('f', 'x')])});
+assert.deepStrictEqual(g(['a', 'b', 'c', 'd', 'e'], true), ['a', 'c', 'e', 'b', 'd'], 'agrupa por matéria na ordem do primeiro aparecimento');
+assert.deepStrictEqual(g(['a', 'b', 'c'], false), ['a', 'b', 'c'], 'fora do simulado mantém a ordem');
+assert.deepStrictEqual(g(['a', 'b', 'f', 'e'], true, {a: 'P1', b: 'P1', f: 'P2', e: 'P2'}), ['a', 'b', 'f', 'e'], 'partes não se misturam: P1 antes de P2');
+assert.deepStrictEqual(g(['a', 'f', 'e', 'b'], true, {a: 'P1', f: 'P2', e: 'P2', b: 'P1'}), ['a', 'f', 'e', 'b'], 'mesma matéria em partes diferentes forma grupos separados, um por parte');
+assert.strictEqual(g(['a', 'zz'], true).length, 2, 'id desconhecido é preservado');
+console.log('Casos compartilhados e agrupamento de simulado na interface: 10 verificações aprovadas.');

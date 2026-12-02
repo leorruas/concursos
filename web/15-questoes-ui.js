@@ -419,7 +419,7 @@ function offerCguDiagnostic(list,offer,exam){
   list.append(elem('p','Simulado geral CGU indisponível: faltam questões sem exposição identificada em '+plan.missing.join('; ')+'.'));
   return;
  }
- offer('Simulado geral CGU · diagnóstico','170 itens: P1 40, P2 40, P3 90. Todas as 15 matérias, correção ao final e referência de 5 horas. Distribuição por matéria editorial; dificuldade não calibrada integralmente.',plan.ids,'simulado',{cguGeneralDiagnostic:true,cguPartById:plan.partById});
+ offer('Simulado geral CGU · diagnóstico','170 itens: P1 40, P2 40, P3 90. Todas as 15 matérias, correção ao final e referência de 5 horas. Itens agrupados por matéria, dentro de cada parte; dificuldade não calibrada integralmente.',plan.ids,'simulado',{cguGeneralDiagnostic:true,cguPartById:plan.partById});
 }
 async function updateSuggestions(){
  const request=++suggestionRequest, exam=contest()?.id;
@@ -562,8 +562,16 @@ function start(recommended, directedMode='aprendizagem',sessionMeta={}){
  const unitId=scope==='single'&&!directed?(singleSubjectRanges.get(selection)?.unitId??null):null;
  const c=contest(),sessionId=sessionMeta.weeklyCumulative
   ?'simulado-cumulativo-'+sessionMeta.weekStart+'-'+recommended.length+'-'+id():id();
- session={version:1,id:sessionId,concursoId:c.id,concursoName:c.nome,directed,mode:directed?directedMode:selected('qs-mode'),scope:directed||custom?'mixed':scope,subjectId:!directed&&selected('qs-scope')==='single'?$('qs-materia').value:null,unitId,questionSelection:!directed&&scope==='single'?(selected('qs-content-filter')||'algorithm'):'algorithm',...sessionMeta,startedAt:new Date().toISOString(),finishedAt:null,ids:keepCasesTogether(directed?recommended:choose(Math.min(n,availableCount),pool)),answers:[]};
+ session={version:1,id:sessionId,concursoId:c.id,concursoName:c.nome,directed,mode:directed?directedMode:selected('qs-mode'),scope:directed||custom?'mixed':scope,subjectId:!directed&&selected('qs-scope')==='single'?$('qs-materia').value:null,unitId,questionSelection:!directed&&scope==='single'?(selected('qs-content-filter')||'algorithm'):'algorithm',...sessionMeta,startedAt:new Date().toISOString(),finishedAt:null,ids:keepCasesTogether(groupSimuladoBySubject(directed?recommended:choose(Math.min(n,availableCount),pool),(directed?directedMode:selected('qs-mode'))==='simulado',sessionMeta.cguPartById)),answers:[]};
  storeWrite();toggle('qs-config',false);toggle('qs-play',true);toggle('qs-summary',false);playing(true);render();readingStart();status(session.cguGeneralDiagnostic?'Simulado iniciado. Correção ao final; tempo de referência: 5 horas.':'Bateria iniciada. Respostas registradas após cada envio.');
+}
+// Simulado: agrupa os itens por matéria (e por parte, no simulado geral da CGU), na ordem em que cada grupo aparece,
+// para evitar trocar de registro a cada item. Fora do simulado, mantém a ordem recebida.
+function groupSimuladoBySubject(ids,isSimulado,partById){
+ if(!isSimulado)return ids;
+ const keyOf=id=>(partById?.[id]||'')+'|'+(data.map.get(id)?.subjectId||''),order=[],groups=new Map();
+ for(const id of ids){const k=keyOf(id);if(!groups.has(k)){groups.set(k,[]);order.push(k);}groups.get(k).push(id);}
+ return order.flatMap(k=>groups.get(k));
 }
 function keepCasesTogether(ids){
  const caseOf=id=>data.map.get(id)?.caseId||null,orderOf=id=>{const n=data.map.get(id)?.caseOrder;return Number.isInteger(n)?n:0;};

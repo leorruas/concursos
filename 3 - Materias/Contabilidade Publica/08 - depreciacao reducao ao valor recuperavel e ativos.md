@@ -5,165 +5,224 @@ title: "Depreciação, amortização e redução ao valor recuperável de ativos
 type: "artigo"
 status: "ativo"
 created: 2026-11-04
-updated: 2026-11-05
+updated: 2026-12-02
 ---
 
 # Depreciação, amortização e redução ao valor recuperável de ativos
 
-## Núcleo do conceito
+## Qual é o problema?
 
-**Depreciação, amortização e exaustão** distribuem o valor do ativo ao longo da vida útil ou do consumo esperado. **Redução ao valor recuperável** (*impairment*) registra perda adicional quando o valor contábil excede o montante recuperável. **Reavaliação** modifica a mensuração conforme uma política contábil; **baixa** retira o ativo quando atendidos os critérios de desreconhecimento. São mecanismos com causas e limites diferentes.
+Um bem comprado hoje não vale a mesma coisa para sempre: ele é usado, envelhece, pode quebrar ou perder utilidade. A contabilidade precisa refletir isso no valor registrado do ativo. Há **dois movimentos diferentes**, que o aluno costuma misturar:
 
-A compra e o pagamento de equipamento são eventos orçamentários e financeiros; a depreciação acompanha o **consumo patrimonial por competência** e pode integrar o custo dos serviços. Ver [[3 - Materias/Contabilidade Publica/01 - patrimonio publico e regimes de reconhecimento|regimes de reconhecimento]], [[3 - Materias/Contabilidade Publica/03 - balanco patrimonial e demonstracao das variacoes patrimoniais|Balanço Patrimonial e DVP]] e [[3 - Materias/Contabilidade Publica/05 - custos publicos fundamentos e objetos de custo|custos públicos]].
+1. **O desgaste esperado, distribuído aos poucos.** Um computador comprado por R$ 15 mil e usado por cinco anos "consome" parte do seu valor a cada ano. Esse consumo previsto, repartido ao longo do tempo, é a **depreciação** (bens tangíveis), a **amortização** (bens intangíveis, como licença de software) ou a **exaustão** (recursos naturais que se esgotam, como uma mina).
+2. **A perda inesperada, reconhecida quando se descobre.** Se o computador cai e quebra, ou se a escola que usava um prédio é fechada, o bem passa a valer menos do que o saldo contábil mostra. A diferença é reconhecida de uma vez como **redução ao valor recuperável** (em inglês, *impairment*).
 
-**Versões para o exercício de 2026:** **Manual de Contabilidade Aplicada ao Setor Público (MCASP), 11ª edição**, e **Normas Brasileiras de Contabilidade Aplicadas ao Setor Público (NBC TSP) 07, 08, 09 e 10**, nas redações aplicáveis a 2026. A **NBC TSP 37, Ativo Imobilizado**, publicada em março de 2026, **substitui a NBC TSP 07 a partir de 01/01/2027**. As revisões **NBC TSP 08 (R1), 09 (R1) e 10 (R1)** também foram publicadas em 2026 para aplicação, em regra, aos exercícios iniciados em **2027**, ressalvadas normas nacionais com prazos específicos. **Publicação da norma não é sinônimo de aplicação antecipada ao exercício.**
+| Mecanismo | Pergunta que responde | Quando acontece | Exemplo |
+| :--- | :--- | :--- | :--- |
+| **Depreciação, amortização, exaustão** | Quanto do ativo foi consumido neste período? | Todo período, enquanto o bem é usado. | Computador de R$ 15 mil perde R$ 3 mil por ano. |
+| **Redução ao valor recuperável** | O ativo ainda vale pelo menos o que está registrado? | Quando há sinal de perda e o teste confirma. | Prédio de uma escola fechada passa a valer menos que o saldo contábil. |
+| **Reavaliação** | O valor registrado deve ser atualizado, segundo a política da entidade? | Se a norma e a política permitirem. | Imóvel reavaliado ao valor justo. |
+| **Baixa** | O bem deixou de existir ou de ser útil? | Venda, doação, perda ou fim dos benefícios. | Computador descartado. |
+
+Uma queda no preço de mercado, sozinha, não é depreciação.
+
+**Compra e depreciação são coisas diferentes.** Comprar e pagar o equipamento são fatos orçamentários e financeiros (saída de dinheiro). A depreciação acompanha o **consumo do bem ao longo do tempo** e não envolve caixa. Ver [[3 - Materias/Contabilidade Publica/01 - patrimonio publico e regimes de reconhecimento|regimes de reconhecimento]], [[3 - Materias/Contabilidade Publica/03 - balanco patrimonial e demonstracao das variacoes patrimoniais|Balanço Patrimonial e DVP]] e [[3 - Materias/Contabilidade Publica/05 - custos publicos fundamentos e objetos de custo|custos públicos]].
 
 ## Comece pelo computador: custo, depreciação e valor líquido
 
-Imagine que uma universidade receba computadores adquiridos por **R$ 15 mil**, reconhecidos como ativo. É importante separar três números: **custo registrado** (R$ 15 mil), **depreciação acumulada** (soma da parcela do potencial de serviços já apropriada) e **valor contábil líquido** (custo menos depreciação acumulada e eventuais perdas reconhecidas). Se, em uma hipótese didática, a depreciação acumulada for **R$ 1 mil**, o valor líquido será **R$ 14 mil**. O custo original não precisa ser apagado para que o valor líquido diminua.
+Uma universidade adquire computadores por **R$ 15 mil**. Três números convivem no balanço:
 
-O pagamento ao fornecedor apenas reduz o caixa e a dívida já registrada, nas condições do caso. O **início da depreciação** depende de o bem estar **disponível para uso** nas condições pretendidas, não da data em que é pago ou necessariamente da primeira vez em que alguém o utiliza. A depreciação é uma **alocação contábil sistemática** do valor depreciável ao longo da vida útil ou do consumo previsto; não representa uma medição automática do desgaste físico a cada dia. O encargo normalmente gera **Variação Patrimonial Diminutiva (VPD)**, ressalvados casos em que integra o custo de outro ativo.
+- **Custo registrado:** R$ 15 mil. Não é apagado com o tempo.
+- **Depreciação acumulada:** a soma do que já foi consumido. Suponha R$ 1 mil.
+- **Valor contábil líquido:** custo menos depreciação acumulada (e menos eventuais perdas por *impairment*). Aqui, R$ 14 mil.
 
-Antes de entrar nas normas e métodos, diferencie a **causa** de cada ajuste: a **depreciação** apropria o consumo esperado de bens tangíveis; a **amortização** faz função semelhante para intangíveis de vida útil definida; a **exaustão** acompanha recursos naturais exauríveis; a **redução ao valor recuperável** (*impairment*) responde a perda de recuperabilidade identificada por teste específico. Uma queda de preço de mercado não é, por si, sinônimo de depreciação.
+O pagamento ao fornecedor só reduz o caixa e a dívida. A depreciação **começa quando o bem está disponível para uso**, nas condições pretendidas, e não na data do pagamento nem, necessariamente, na do primeiro uso. Ela é uma **repartição contábil do valor ao longo da vida útil**, não uma medição do desgaste físico dia a dia. O encargo normalmente aparece na demonstração como **Variação Patrimonial Diminutiva (VPD)**, isto é, uma redução do patrimônio da entidade sem relação com pagamento; em alguns casos, é incorporado ao custo de outro ativo.
 
 ## Imobilizado × intangível × patrimônio cultural
 
-**Imobilizado** é ativo **tangível** destinado à produção/prestação de serviços, administração ou outras finalidades admitidas, utilizado por mais de um período (NBC TSP 07). Pode gerar **retorno financeiro** ou oferecer **potencial de serviços**. O reconhecimento exige atendimento aos critérios de benefícios/potencial de serviços e mensuração confiável. Equipamentos de laboratório e edifícios públicos são exemplos.
+A forma de apropriar o consumo depende de que tipo de ativo é.
 
-**Intangível** é ativo **não monetário, identificável e sem forma física**, com controle, benefícios/potencial de serviços e demais critérios da NBC TSP 08. Licenças e direitos de software podem se enquadrar. **Pesquisa × desenvolvimento:** gastos de pesquisa em regra são reconhecidos no resultado; desenvolvimento só pode produzir ativo se **todos os requisitos específicos** forem demonstrados. Não capitalizar indiscriminadamente contratos de tecnologia, pesquisa ou manutenção.
-
-**Terreno e construção** são examinados separadamente. Terrenos normalmente não são depreciados porque sua vida útil é ilimitada, **com exceções** relativas a pedreiras, aterros e componentes de restauração; edifícios têm vida limitada e são depreciáveis (NBC TSP 07, item 74). **Bens de patrimônio cultural** demandam análise de alcance e divulgação específica: classificação cultural não determina automaticamente regra única de depreciação para todos.
+- **Imobilizado** é ativo **tangível** (tem corpo físico), usado por mais de um período para prestar serviços ou administrar, conforme a NBC TSP 07. Edifícios e equipamentos de laboratório são exemplos. Pode gerar retorno financeiro ou apenas **potencial de serviços** (capacidade de prestar serviço público).
+- **Intangível** é ativo **sem forma física, identificável, não monetário**, controlado pela entidade (NBC TSP 08). Licença e direitos de software podem entrar. **Pesquisa × desenvolvimento:** gastos de pesquisa em regra vão para o resultado; desenvolvimento só gera ativo se todos os requisitos da norma forem demonstrados. Não se capitaliza qualquer contrato de tecnologia.
+- **Terrenos** normalmente **não são depreciados**, porque a vida útil é ilimitada, com exceções (pedreiras, aterros e componentes de restauração). **Edifícios** têm vida limitada e se depreciam (NBC TSP 07, item 74).
+- **Patrimônio cultural** exige análise própria de alcance e divulgação: ser bem cultural não define, por si só, uma regra única de depreciação.
 
 ## Depreciação: base, início, métodos e revisão
 
-A **depreciação** é a alocação sistemática do **valor depreciável** do imobilizado durante sua **vida útil**. Valor depreciável é a base contábil relevante **menos o valor residual estimado**. Valor residual é a quantia líquida esperada para alienação nas condições do fim da vida útil. Vida útil é o **período ou quantidade de unidades** que a entidade espera utilizar, podendo diferir da vida econômica física.
+Os termos que decidem o cálculo:
 
-Pelo **método linear**, se os parâmetros não mudarem:
+- **Valor depreciável** = valor do ativo menos o **valor residual** (quanto a entidade espera obter pela venda no fim da vida útil).
+- **Vida útil** = período ou quantidade de uso que a entidade espera tirar do bem; pode ser diferente da vida física.
+
+No **método linear**, se nada mudar, a parcela é igual todo ano:
 
 **Depreciação anual = (valor do ativo − valor residual) ÷ vida útil em anos.**
 
-O encargo **começa quando o ativo está disponível para uso**, no local e nas condições pretendidas pela administração (NBC TSP 07, item 71). **Compra, pagamento e primeiro uso efetivo podem ocorrer em datas distintas.** Bem em construção ou instalação ainda indisponível não começa a depreciar só porque foi empenhado.
+**Exemplo:** máquina de R$ 300.000, residual de R$ 30.000, vida útil de 5 anos, disponível no início do exercício. Valor depreciável: R$ 270.000. Depreciação: **R$ 54.000 por ano**. Após dois anos completos, o valor contábil é **R$ 192.000**. A compra não derrubou o patrimônio em R$ 300.000 no primeiro ano.
 
-**Ociosidade não suspende automaticamente a depreciação**. No método por unidades produzidas, o encargo pode ser zero enquanto não houver produção, resultado do método escolhido. Um bem totalmente depreciado **pode continuar fisicamente em uso** e não é baixado só por ter encerrado sua base depreciável.
+**Quando começa e quando para**
 
-A norma admite **depreciação por componentes** quando partes significativas têm vidas e padrões próprios (itens 59 a 63). Instalação de climatização de um edifício pode durar menos que a estrutura. Reparos rotineiros não suspendem o encargo; substituição de peça significativa pode exigir baixa da parte substituída e reconhecimento de novo componente.
+- Começa quando o ativo está **disponível para uso** no local e nas condições pretendidas (NBC TSP 07, item 71). Bem ainda em construção ou instalação não deprecia só porque foi empenhado.
+- **Ociosidade não suspende automaticamente** a depreciação. No método por unidades produzidas, o encargo pode ser zero sem produção, por efeito do método.
+- Bem **totalmente depreciado** pode continuar em uso e não é baixado só por isso.
 
-| Método | Forma de apropriação | Limite de interpretação |
+**Componentes.** Quando partes relevantes do bem têm vidas diferentes (por exemplo, a climatização de um prédio dura menos que a estrutura), a norma admite depreciar por componentes (itens 59 a 63). Reparo rotineiro não muda o encargo; a substituição de uma peça significativa pode exigir baixar a parte antiga e registrar a nova.
+
+| Método | Como apropria | Limite |
 | :--- | :--- | :--- |
-| **Linear** | Encargo constante ao longo do tempo, se os parâmetros não variarem. | Não depende necessariamente do volume de utilização. |
-| **Saldos decrescentes** | Encargos geralmente maiores nos primeiros períodos. | Exige padrão de consumo compatível. |
-| **Unidades produzidas** | Encargo conforme volume físico de uso. | Sem produção pode haver encargo zero. |
+| **Linear** | Parcela igual por período. | Não depende do volume de uso. |
+| **Saldos decrescentes** | Parcelas maiores no início. | Exige padrão de consumo compatível. |
+| **Unidades produzidas** | Conforme o volume de uso. | Sem produção, o encargo pode ser zero. |
 
-A **vida útil e o valor residual** são revisados pelo menos ao final de cada exercício (item 67); o **método** também é revisto quando muda o padrão de consumo (itens 76 a 78). Mudanças justificadas são **mudanças de estimativa**, normalmente refletidas prospectivamente, não correção automática de erro antigo. Depreciação pode integrar o valor de outro ativo se utilizada para produzi-lo, em vez de constituir sempre despesa direta do período.
-
-**Exemplo:** máquina de R$ 300.000, residual de R$ 30.000, vida útil de cinco anos, disponível no início do exercício. O valor depreciável é R$ 270.000; a depreciação linear é **R$ 54.000 por ano**. Após dois anos completos e sem perdas adicionais, o valor contábil é **R$ 192.000**. A compra não gerou redução patrimonial de R$ 300.000 no primeiro ano.
+**Revisão.** Vida útil e valor residual são revistos pelo menos ao fim de cada exercício (item 67); o método é revisto quando o padrão de consumo muda (itens 76 a 78). Mudança justificada é **mudança de estimativa**, aplicada daí em diante; não corrige erro antigo.
 
 ## Amortização e exaustão
 
-A **amortização** apropria sistematicamente o valor de **intangível com vida útil definida** durante a vida útil (NBC TSP 08, itens 87 a 105). Começa com a disponibilidade para uso e segue o padrão de consumo; quando esse padrão não puder ser estabelecido confiavelmente, utiliza-se o método linear. Licença contabilizável de R$ 60.000, vida útil definida de cinco anos e residual zero: **R$ 12.000 de amortização anual** em anos completos.
+**Amortização** é a depreciação dos intangíveis **com vida útil definida** (NBC TSP 08, itens 87 a 105). Começa quando o bem está disponível para uso; segue o padrão de consumo, ou o método linear se esse padrão não puder ser estabelecido. Licença de R$ 60.000, vida útil de 5 anos e residual zero: **R$ 12.000 por ano**.
 
-**Intangível com vida útil indefinida não é amortizado**, mas a estimativa de vida útil é revisada e a **recuperabilidade é avaliada**. Indefinida não significa infinita. Intangível de vida indefinida ou ainda não disponível para uso, segundo condições das NBC TSP 09/10, demanda teste **anual** mesmo sem outros indícios. Portanto, não amortizar não é não reconhecer eventuais perdas.
+**Intangível de vida útil indefinida não é amortizado**, mas sua recuperabilidade é avaliada, e o teste é **anual**, mesmo sem outro sinal de perda. "Indefinida" não significa "infinita". Não amortizar não dispensa o reconhecimento de perdas.
 
-**Exaustão** refere-se à apropriação do consumo de **recursos naturais exauríveis**, conforme o MCASP. Não confundir exaustão de depósito mineral com depreciação de máquina ou amortização de licença. A natureza do ativo condiciona a classificação contábil.
+**Exaustão** é o consumo de **recursos naturais exauríveis** (como depósito mineral), conforme o MCASP. É diferente da depreciação de uma máquina e da amortização de uma licença.
 
 ## Impairment: indício, mensuração, perda e reversão
 
-**Redução ao valor recuperável** reconhece perda além da depreciação ou amortização quando o valor contábil não pode ser recuperado pela utilização ou alienação, observada a norma específica. A sequência do teste é:
+O teste de recuperabilidade pergunta: **o valor registrado do ativo ainda é recuperável?** Para responder, comparam-se dois números:
 
-1. **Identificar a finalidade do ativo** e selecionar a norma: não gerador de caixa (**NBC TSP 09**) ou gerador de caixa (**NBC TSP 10**).
-2. **Avaliar indícios** de perda: dano, obsolescência, mudanças na demanda pública, interrupção de obra, alteração legal, ociosidade persistente ou desempenho inferior ao esperado.
-3. **Calcular valor recuperável** adequado quando requerido; para determinados intangíveis o teste é anual mesmo sem indício.
-4. **Comparar** valor contábil e recuperável. Reconhecer perda **somente se o contábil for maior**.
-5. **Recalcular** encargos futuros quando necessário e acompanhar possível reversão, que possui teto normativo.
+- **Valor contábil:** o que está registrado (custo menos depreciação acumulada e perdas anteriores).
+- **Valor recuperável:** o **maior** entre (a) o **valor justo líquido de despesas de venda** (quanto se obteria vendendo o bem, descontados os custos da venda) e (b) o **valor em uso** (quanto vale o bem pelo que ele ainda pode entregar: serviços ou fluxo de caixa).
 
-**Indício não equivale à perda já mensurada.** A queda de uso pode indicar necessidade de teste, mas o valor de serviço ainda pode superar o contábil. A perda reduz o ativo; **não cria automaticamente provisão-passivo**. Obrigação de reparar ou desmobilizar é questão própria, vinculada a [[3 - Materias/Contabilidade Publica/07 - provisoes e passivos e ativos contingentes|provisões e contingências]].
+A norma usa o **maior** dos dois porque a entidade escolheria o melhor caminho: vender ou continuar usando.
 
-**Perda = máximo(0; valor contábil − valor recuperável aplicável)**. Quando há modelo de reavaliação, o lançamento pode exigir tratamento específico dos saldos de reavaliação.
+**Perda = máximo(0; valor contábil − valor recuperável)**. Se o contábil não supera o recuperável, não há perda.
+
+**Sequência do teste**
+
+1. **Identificar a finalidade do ativo** e a norma: não gerador de caixa (**NBC TSP 09**) ou gerador de caixa (**NBC TSP 10**).
+2. **Procurar indícios de perda:** dano, obsolescência, queda da demanda pública, obra interrompida, mudança legal, ociosidade persistente, desempenho abaixo do esperado.
+3. **Calcular o valor recuperável**, quando exigido. Para certos intangíveis, o teste é anual mesmo sem indício.
+4. **Comparar** e reconhecer a perda **somente se o contábil for maior**.
+5. **Recalcular** os encargos futuros e acompanhar uma possível reversão, que tem teto.
+
+**Indício não é perda.** A queda de uso sugere fazer o teste, mas o valor de serviço do bem ainda pode superar o saldo contábil. Além disso, a perda **reduz o ativo**; ela não cria dívida. Uma obrigação de reparar ou desmobilizar é outro assunto: [[3 - Materias/Contabilidade Publica/07 - provisoes e passivos e ativos contingentes|provisões e contingências]].
 
 ## Ativo não gerador de caixa: potencial de serviços
 
-Pela **NBC TSP 09 de 2017**, os **não geradores de caixa** são ativos destinados principalmente a prestar serviços, sem objetivo principal de **retorno comercial**. Uma escola pública gratuita é exemplo. Cobrança acessória não transforma automaticamente todo bem em ativo comercial.
+**Não gerador de caixa** é o ativo mantido principalmente para **prestar serviço público**, sem objetivo central de retorno comercial (NBC TSP 09). Uma escola pública gratuita é exemplo. Uma cobrança acessória não transforma o bem em comercial.
 
-O **valor recuperável de serviço** é o **maior** entre **valor justo líquido de despesas de venda** e **valor em uso do potencial de serviços** (item 35). O valor em uso não equivale necessariamente a fluxos de caixa: considera, conforme o caso, três abordagens dos itens 44 a 50.
+Nele, o **valor em uso** não é feito de fluxos de caixa, e sim do **potencial de serviços** que o bem ainda oferece (itens 44 a 50). Há três abordagens:
 
 | Abordagem | Lógica | Exemplo |
 | :--- | :--- | :--- |
-| **Custo de reposição depreciado** | Repor o potencial de serviços considerando desgaste/uso. | Instalação pública equivalente. |
-| **Custo de recuperação** | Considerar o custo necessário à restauração do serviço. | Edifício público avariado. |
-| **Unidades de serviço** | Estimar proporção do serviço ainda disponível. | Equipamento com capacidade operacional reduzida. |
+| **Custo de reposição depreciado** | Quanto custaria repor o mesmo potencial de serviços, considerando o desgaste. | Instalação pública equivalente. |
+| **Custo de recuperação** | Quanto custaria restaurar o serviço. | Edifício público avariado. |
+| **Unidades de serviço** | Que parte da capacidade de serviço ainda resta. | Equipamento com capacidade reduzida. |
 
-Se uma máquina não geradora de caixa apresenta valor contábil **R$ 192.000**, venda líquida **R$ 125.000** e valor em uso de serviço **R$ 150.000**, o recuperável de serviço é **R$ 150.000**. Há **perda de R$ 42.000**. A norma utiliza o **maior valor**, não o menor nem a média.
+**Exemplo:** máquina não geradora, valor contábil **R$ 192.000**, venda líquida **R$ 125.000**, valor em uso de serviço **R$ 150.000**. O recuperável é o **maior**: R$ 150.000. Perda: **R$ 42.000**.
 
 ## Ativo gerador de caixa: retorno comercial
 
-Na **NBC TSP 10 de 2017**, ativo **gerador de caixa** é mantido principalmente para obter **retorno comercial**. O recuperável é o **maior** entre valor justo líquido de despesas de venda e **valor em uso baseado em fluxos de caixa futuros descontados**.
+**Gerador de caixa** é o ativo mantido principalmente para **retorno comercial** (NBC TSP 10). Seu valor em uso é o **valor presente dos fluxos de caixa futuros**, isto é, as entradas de caixa esperadas, trazidas a valor de hoje.
 
-Se o ativo não gera entradas de caixa amplamente independentes, o teste pode exigir **unidade geradora de caixa (UGC)**. A UGC é definida pela geração de caixa relativamente independente, **não por ser uma unidade administrativa ou centro de custos**.
+Se o ativo não gera entradas de caixa independentes das de outros ativos, o teste é feito na **unidade geradora de caixa (UGC)**: o menor grupo de ativos que gera entradas de caixa em boa parte independentes. A UGC é definida pela geração de caixa, **não** por ser uma unidade administrativa ou um centro de custo.
 
-Exemplo: instalação geradora de caixa tem valor contábil **R$ 500.000**, venda líquida **R$ 430.000** e valor presente de fluxos de caixa futuros **R$ 470.000**. Valor recuperável de **R$ 470.000** e perda de **R$ 30.000**.
+**Exemplo:** instalação geradora de caixa com valor contábil **R$ 500.000**, venda líquida **R$ 430.000** e valor presente dos fluxos **R$ 470.000**. Recuperável: **R$ 470.000**. Perda: **R$ 30.000**.
 
 | Critério | NBC TSP 09: não gerador | NBC TSP 10: gerador |
 | :--- | :--- | :--- |
 | Finalidade central | **Potencial de serviços**. | **Retorno comercial**. |
-| Base a comparar | **Valor recuperável de serviço**. | **Valor recuperável**. |
 | Valor em uso | Reposição depreciada, recuperação ou unidades de serviço. | Fluxos de caixa futuros descontados. |
-| Unidade de teste | Conforme possibilidade de mensurar o ativo e regras específicas. | Ativo ou **UGC** quando pertinente. |
+| Unidade de teste | Conforme a possibilidade de medir o ativo. | Ativo ou **UGC**. |
 
-A **finalidade principal**, e não apenas o tipo de órgão proprietário, importa. Nas **demonstrações societárias de estatais**, verificar o **Pronunciamento Técnico CPC 01 (R1)** e o **CPC 27** conforme o regime, sem aplicar automaticamente NBC TSP 09/10 a toda empresa controlada.
+Conta a **finalidade principal** do bem, não o tipo de órgão dono. Nas **demonstrações societárias de estatais**, olhar o **CPC 01 (R1)** e o **CPC 27**, conforme o regime, sem aplicar automaticamente a NBC TSP 09/10 a toda empresa controlada.
 
 ## Reversão: limite que muda a resposta da prova
 
-Perda reconhecida anteriormente pode ser **revertida** quando novas estimativas justificarem recuperação, conforme as condições da norma. O valor contábil após reversão **não pode ultrapassar o que teria sido registrado, líquido de depreciação/amortização, se nenhuma perda tivesse ocorrido** (NBC TSP 09, itens 65 a 70; NBC TSP 10, regras correspondentes). A reversão difere de uma reavaliação.
+Uma perda reconhecida pode ser **revertida** se novas estimativas mostrarem que o bem se recuperou. Mas há um **teto**: após a reversão, o valor contábil **não pode passar do valor que o bem teria hoje, líquido da depreciação, se a perda nunca tivesse ocorrido** (NBC TSP 09, itens 65 a 70; NBC TSP 10, regras correspondentes).
 
-**Caso progressivo:** a máquina de R$ 300.000, residual R$ 30.000, cinco anos de vida útil, chegou ao fim do segundo ano com **R$ 192.000**. O teste apontou recuperável de serviço de **R$ 150.000**, com perda de **R$ 42.000**. Restando três anos, a depreciação futura, sem outra mudança, passa a **(150.000 − 30.000) ÷ 3 = R$ 40.000/ano**.
+**Caso progressivo, com a máquina de R$ 300.000** (residual R$ 30.000, 5 anos, não geradora):
 
-Ao fim do terceiro ano, a máquina está contabilizada por **R$ 110.000**. Com evidências favoráveis, o recuperável foi reestimado em **R$ 170.000**. **Sem perda anterior**, o contábil seria **R$ 138.000** (300.000 − 3 × 54.000). A **reversão máxima é R$ 28.000**, até R$ 138.000, e **não** R$ 60.000 até R$ 170.000. Depois, revisar o encargo futuro conforme valor residual e vida restante.
+1. Fim do 2º ano: contábil **R$ 192.000**. Teste: recuperável de serviço **R$ 150.000**. Perda: **R$ 42.000**. Valor passa a R$ 150.000.
+2. Restam 3 anos: nova depreciação = (150.000 − 30.000) ÷ 3 = **R$ 40.000 por ano**.
+3. Fim do 3º ano: valor contábil **R$ 110.000** (150.000 − 40.000).
+4. Evidências favoráveis: recuperável reestimado em **R$ 170.000**.
+5. **Teto:** sem perda alguma, o valor seria 300.000 − 3 × 54.000 = **R$ 138.000**.
+6. **Reversão máxima = 138.000 − 110.000 = R$ 28.000**. Não são R$ 60.000 (até 170.000).
 
-**Reversão, reavaliação e mudança de estimativa de vida útil não são o mesmo evento.** A reversão segue teto e condições específicos; a reavaliação e a revisão da vida útil têm outras bases.
+**Reversão, reavaliação e mudança de vida útil não são o mesmo evento.** A reversão tem teto e condições próprias; a reavaliação e a revisão da vida útil têm outras bases.
 
 ## Mensuração subsequente, baixa e demonstrações
 
-**Reavaliação** de imobilizado pode ser permitida segundo modelo e critérios da NBC TSP 07, com tratamento próprio para ganhos e perdas e classes de ativos. A alta de preço de mercado não constitui automaticamente reversão de *impairment*. **Manutenção ordinária** geralmente é reconhecida como consumo, ao passo que substituição significativa ou melhoria com critérios de ativo pode ser capitalizada e exigir baixa do componente anterior.
+**Reavaliação** do imobilizado pode ser permitida segundo a NBC TSP 07, com tratamento próprio dos ganhos e perdas. A alta do preço de mercado não é, automaticamente, reversão de *impairment*. **Manutenção ordinária** geralmente vira consumo do período; substituição significativa ou melhoria que atenda aos critérios de ativo pode ser capitalizada, com baixa do componente anterior. **Baixa** exige alienação ou ausência de benefícios ou potencial de serviços futuros.
 
-**Ativo totalmente depreciado** pode continuar fisicamente útil e não é baixado automaticamente. Baixa exige alienação ou ausência de benefícios econômicos/potencial de serviços futuros, conforme o alcance da norma.
+Onde isso aparece:
 
-No **Balanço Patrimonial (BP)**, o valor contábil considera depreciação/amortização acumulada e perdas de recuperabilidade. A **Demonstração das Variações Patrimoniais (DVP)** apresenta normalmente efeitos nas **Variações Patrimoniais Diminutivas (VPD)**, observadas exceções de reavaliação ou inclusão do encargo no custo de outro ativo. A **Demonstração dos Fluxos de Caixa (DFC)** não registra depreciação como saída de caixa do exercício. A informação de custos pode incorporar a depreciação de bens que prestam serviços, mesmo sem desembolso contemporâneo.
+- **Balanço Patrimonial (BP):** o valor contábil já considera depreciação, amortização e perdas.
+- **Demonstração das Variações Patrimoniais (DVP):** o encargo aparece, em regra, como VPD (salvo reavaliação ou inclusão no custo de outro ativo).
+- **Demonstração dos Fluxos de Caixa (DFC):** depreciação **não** é saída de caixa.
+- **Custos:** a depreciação de bens usados para prestar serviço entra no custo, mesmo sem desembolso naquele período.
 
-**Caso societário complementar:** aplicar os critérios do **CPC 27** e **CPC 01 (R1)** às demonstrações da estatal no [[3 - Materias/Contabilidade Publica/09 - demonstracoes societarias das estatais#caso societário integrado de depreciação, impairment, provisões e partes relacionadas|caso societário integrado CPC 27, CPC 01, CPC 25 e CPC 05]]. O exercício calcula **depreciação de R$ 180 mil** sobre base depreciável e, em seguida, **perda adicional de R$ 160 mil** após comparar valor contábil com o maior entre valor em uso e valor justo líquido das despesas de alienação. É um recorte **societário**, distinto da classificação NBC TSP 09/10 dos ativos públicos por geração de caixa.
+**Caso societário complementar.** Para a estatal sob o regime societário, o [[3 - Materias/Contabilidade Publica/09 - demonstracoes societarias das estatais#caso societário integrado de depreciação, impairment, provisões e partes relacionadas|caso societário integrado CPC 27, CPC 01, CPC 25 e CPC 05]] calcula **depreciação de R$ 180 mil** e, depois, uma **perda adicional de R$ 160 mil** após comparar o valor contábil com o maior entre valor em uso e valor justo líquido. É um recorte **societário**, diferente da classificação por geração de caixa da NBC TSP 09/10.
+
+## Qual ferramenta usar?
+
+| Situação | Ferramenta |
+| :--- | :--- |
+| Bem tangível sendo usado normalmente | **Depreciação** |
+| Licença ou software de vida útil definida | **Amortização** |
+| Recurso natural que se esgota | **Exaustão** |
+| Dano, obsolescência, obra parada, mudança legal | **Teste de *impairment*** (possível perda) |
+| Intangível de vida indefinida | Sem amortização, mas **teste anual** |
+| Perda já reconhecida e bem recuperado | **Reversão**, até o teto |
+| Política de atualização de valor | **Reavaliação** |
+| Alienação ou fim dos benefícios | **Baixa** |
+
+## Qual norma vale em 2026
+
+- Para os exercícios de **2026**, valem o **MCASP (Manual de Contabilidade Aplicada ao Setor Público), 11ª edição**, e as **NBC TSP 07, 08, 09 e 10** (Normas Brasileiras de Contabilidade Aplicadas ao Setor Público) nas redações em vigor para 2026.
+- A **NBC TSP 37, Ativo Imobilizado**, publicada em março de 2026, **substitui a NBC TSP 07 a partir de 01/01/2027**. As revisões **NBC TSP 08 (R1), 09 (R1) e 10 (R1)** também foram publicadas em 2026 e, em regra, valem para exercícios iniciados em **2027**, salvo prazos nacionais específicos.
+- **Publicar uma norma não é o mesmo que aplicá-la ao exercício.**
 
 ## Como a Cebraspe pode cobrar: itens didáticos
 
-A **Controladoria-Geral da União (CGU) 2026** usa banca **Cebraspe**, formato **Certo/Errado (C/E)**. Os itens são **inéditos didáticos**, sem alegação de calibração por prova real.
+A **Controladoria-Geral da União (CGU) 2026** usa a banca **Cebraspe**, em formato **Certo/Errado (C/E)**. Os itens são **inéditos didáticos**, sem alegação de calibração por prova real.
 
-**Item 1.** “A depreciação de máquina pública começa quando ocorre o primeiro uso efetivo e cessa automaticamente em qualquer período de ociosidade.” **Errado.** Inicia **quando disponível para uso**; a ociosidade não interrompe automaticamente, embora método por unidades produzidas possa gerar encargo zero.
+**Item 1.** “A depreciação de máquina pública começa quando ocorre o primeiro uso efetivo e cessa automaticamente em qualquer período de ociosidade.” **Errado.** Começa quando o bem está **disponível para uso**; a ociosidade não interrompe automaticamente, embora o método por unidades produzidas possa gerar encargo zero.
 
 **Item 2.** “O valor recuperável de serviço de ativo não gerador de caixa corresponde ao maior entre o valor justo líquido de despesas de venda e o valor em uso do potencial de serviços.” **Certo.** É a regra central da NBC TSP 09.
 
-**Item 3.** “A reversão de perda por recuperabilidade permite elevar o valor contábil até o recuperável atual, mesmo que ele supere o valor que o bem teria sem a perda anterior.” **Errado.** Há **teto pelo valor hipotético sem a perda**, líquido dos encargos acumulados.
+**Item 3.** “A reversão de perda por recuperabilidade permite elevar o valor contábil até o recuperável atual, mesmo que ele supere o valor que o bem teria sem a perda anterior.” **Errado.** Há **teto pelo valor hipotético sem a perda**, já líquido dos encargos acumulados.
+
+## Armadilhas e roteiro de prova
+
+**Distinções que a prova explora:** depreciação × *impairment* (consumo sistemático × perda adicional); valor depreciável × valor contábil; disponível para uso × primeiro uso; ocioso × depreciação suspensa; intangível de vida indefinida × ativo livre de perda; gerador × não gerador (fluxo de caixa × potencial de serviço); **maior** × menor valor recuperável; reversão × reavaliação; norma publicada em 2026 × aplicável em 2027.
+
+**Roteiro para resolver um item:**
+
+1. Identifique a entidade, o exercício e a norma.
+2. Classifique o ativo (imobilizado, intangível, recurso natural) e sua finalidade (serviço ou retorno comercial).
+3. Veja se o bem está disponível para uso, a vida útil e o valor residual.
+4. Se há indício de perda, calcule o recuperável: o **maior** entre venda líquida e valor em uso.
+5. Compare com o contábil; perda só se o contábil for maior.
+6. Em reversão, reconstrua **quanto valeria o ativo sem a perda anterior** e use esse valor como teto.
+
+## Onde está na norma
+
+NBC TSP 07: início da depreciação, item 71; terrenos e edifícios, item 74; componentes, itens 59 a 63; revisão de vida útil e residual, item 67; revisão do método, itens 76 a 78. NBC TSP 08: amortização, itens 87 a 105. NBC TSP 09: valor recuperável de serviço, item 35; abordagens do valor em uso, itens 44 a 50; reversão, itens 65 a 70. NBC TSP 10: valor recuperável e UGC, com regras de reversão correspondentes.
 
 ## Relações com outros temas
 
-- [[3 - Materias/Contabilidade Publica/01 - patrimonio publico e regimes de reconhecimento|Patrimônio e regimes]]: pagamento versus consumo.
+- [[3 - Materias/Contabilidade Publica/01 - patrimonio publico e regimes de reconhecimento|Patrimônio e regimes]]: pagamento × consumo.
 - [[3 - Materias/Contabilidade Publica/03 - balanco patrimonial e demonstracao das variacoes patrimoniais|BP e DVP]]: redução do ativo e resultados.
 - [[3 - Materias/Contabilidade Publica/04 - fluxos de caixa notas explicativas e conciliacoes|DFC e conciliações]]: encargos sem saída de caixa.
 - [[3 - Materias/Contabilidade Publica/05 - custos publicos fundamentos e objetos de custo|Custos públicos]]: depreciação por serviço prestado.
 - [[3 - Materias/Contabilidade Publica/07 - provisoes e passivos e ativos contingentes|Provisões]]: perda de ativo não é obrigação-passivo.
-
-## Tensões e pegadinhas
-
-**Depreciação × impairment**: consumo sistemático versus perda adicional. **Valor depreciável × contábil**: base menos residual versus saldo líquido. **Disponível × primeiro uso**: datas diferentes. **Ocioso × suspenso**: depende do método, não é regra automática. **Intangível indefinido × ativo livre de perda**: ausência de amortização não dispensa recuperabilidade. **Gerador × não gerador**: fluxo de caixa versus potencial de serviço. **Maior × menor recuperável**: utiliza-se o maior entre as duas bases. **Reversão × reavaliação**: reversão tem limite. **Norma publicada em 2026 × aplicável em 2027**: conferir versão.
-
-## Heurísticas
-
-Em uma questão: **entidade → exercício → norma → tipo de ativo → disponibilidade → vida útil e residual → indícios → base de valor recuperável → reversão limitada**. Em ativo não gerador, observar **potencial de serviços**; em gerador, **retorno comercial e UGC**. Para reversão, reconstruir **quanto valeria o ativo sem a perda anterior**.
+- [[3 - Materias/Contabilidade Publica/09 - demonstracoes societarias das estatais|Demonstrações societárias das estatais e partes relacionadas]]: BP, DRE, notas e partes relacionadas.
 
 ## Fontes e limites
 
 1. [MCASP, 11ª edição, Tesouro Nacional](https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1): procedimentos patrimoniais, depreciação e recuperação.
-2. [NBC TSP 07, Ativo Imobilizado, 2017](https://www.legisweb.com.br/legislacao/?id=350750): depreciação, componentes, revisões e baixa. [NBC TSP 37, publicada em 2026](https://www.legisweb.com.br/legislacao/?id=492508): substituição da 07 a partir de 2027.
-3. [NBC TSP 08, Intangível, 2017](https://cosif.com.br/mostra.asp?arquivo=nbc-tsp-08): vida útil e amortização; [NBC TSP 08 (R1)](https://www.legisweb.com.br/legislacao/?id=492480): aplicação em 2027.
-4. [NBC TSP 09, não gerador de caixa, 2017](https://cosif.com.br/mostra.asp?arquivo=nbc-tsp-09): valor recuperável de serviço, técnicas e reversão; [NBC TSP 09 (R1)](https://www.legisweb.com.br/legislacao/?id=492481): revisão para 2027.
-5. [NBC TSP 10, gerador de caixa, 2017](https://cosif.com.br/mostra.asp?arquivo=nbc-tsp-10): valor recuperável e UGC; [NBC TSP 10 (R1)](https://www.legisweb.com.br/legislacao/?id=492482): revisão para 2027. [Catálogo do Conselho Federal de Contabilidade (CFC)](https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/).
-6. [CPC 27, Ativo Imobilizado](https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=58) e [CPC 01 (R1), Recuperabilidade](https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=2): comparação para demonstrações societárias, conforme o regime da estatal.
-
-**Cobertura editorial:** depreciação, amortização, impairment, ativos geradores e não geradores, perda e reversão, com um [[3 - Materias/Contabilidade Publica/09 - demonstracoes societarias das estatais#caso societário integrado de depreciação, impairment, provisões e partes relacionadas|caso societário integrado CPC 27, CPC 01, CPC 25 e CPC 05]]. O artigo [[3 - Materias/Contabilidade Publica/09 - demonstracoes societarias das estatais|Demonstrações societárias das estatais e partes relacionadas]] cobre BP, DRE, notas e partes relacionadas. **Validação normativa integral e estudo efetivo permanecem pendentes**.
+2. [NBC TSP 07, Ativo Imobilizado, 2017](https://www.legisweb.com.br/legislacao/?id=350750); [NBC TSP 37, publicada em 2026](https://www.legisweb.com.br/legislacao/?id=492508): substitui a 07 a partir de 2027.
+3. [NBC TSP 08, Intangível, 2017](https://cosif.com.br/mostra.asp?arquivo=nbc-tsp-08); [NBC TSP 08 (R1)](https://www.legisweb.com.br/legislacao/?id=492480): aplicação em 2027.
+4. [NBC TSP 09, não gerador de caixa, 2017](https://cosif.com.br/mostra.asp?arquivo=nbc-tsp-09); [NBC TSP 09 (R1)](https://www.legisweb.com.br/legislacao/?id=492481): revisão para 2027.
+5. [NBC TSP 10, gerador de caixa, 2017](https://cosif.com.br/mostra.asp?arquivo=nbc-tsp-10); [NBC TSP 10 (R1)](https://www.legisweb.com.br/legislacao/?id=492482): revisão para 2027. [Catálogo do Conselho Federal de Contabilidade (CFC)](https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/).
+6. [CPC 27, Ativo Imobilizado](https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=58) e [CPC 01 (R1), Recuperabilidade](https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=2): comparação para demonstrações societárias.

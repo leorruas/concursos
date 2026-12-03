@@ -362,6 +362,37 @@ function renderSuggestions(review,repeat,weekly){
  offer('Praticar caso compartilhado','Julgue itens sobre o mesmo cenário. A correção aparece após cada resposta.',
   loggedIn&&!seenByContest.has(exam.id)?[]:sharedCasePracticeIds(pool,seen),'aprendizagem');
  toggle('qs-suggestions',list.childElementCount>0);
+ renderDailyPlan();
+}
+function renderDailyPlan(){
+ const exam=contest();
+ if(!exam||exam.id==='dataprev-2026'||!globalThis.DailyPlan||!data?.map){toggle('qs-today',false);return;}
+ const attempts=storeRead().filter(s=>s.concursoId===exam.id).flatMap(s=>(s.answers||[]).filter(a=>a.mode!=='avaliacao'));
+ const pool=available().filter(q=>!q.annulled);
+ const plan=DailyPlan.dailyPlan({attempts,questions:data.map,pool,exam:exam.id,
+  pickNew:(fresh,n)=>QuestionVariety.pickVaried(fresh,n,{seenIds:new Set(),catalog:pool})});
+ const box=$('qs-today-actions');box.replaceChildren();
+ const add=(title,reason,ids,mode)=>{
+  if(!ids.length)return;
+  const b=elem('button'),n=ids.length+(ids.length===1?' questão':' questões'),d=elem('span',reason);
+  b.type='button';b.className='qs-suggestion';d.className='qs-suggestion-reason';
+  const c=elem('span',n);c.className='qs-meta';
+  b.append(elem('strong',title),c,d);
+  b.addEventListener('click',()=>start(ids,mode));
+  box.append(b);
+ };
+ add('Retestes de hoje','Conceitos errados antes, com questão diferente (1, 3 e 7 dias após o erro).',plan.retestIds,'reteste');
+ add('Questões novas','Ainda sem tentativa neste navegador, começando pelas matérias menos respondidas.',plan.newIds,'aprendizagem');
+ $('qs-today-summary').textContent=plan.dueTotal+' conceito(s) com reteste vencido; '+plan.retestIds.length+
+  ' com questão alternativa disponível. Histórico local deste navegador'+(loggedIn?'; a fila privada fica em Meus resultados':'')+
+  '. Discursiva do dia: ver propostas em Estratégia de estudo.';
+ const rows=$('qs-board-rows');rows.replaceChildren();
+ for(const r of plan.board){
+  rows.append(elem('p',r.subjectId+': '+r.answered+'/'+r.total+' respondidas ('+r.percentAnswered+'%) · líquida '+
+   (r.net>0?'+':'')+r.net+' · conceitos com erro repetido: '+r.recurring+
+   (r.answered<15?' · amostra pequena':'')));
+ }
+ toggle('qs-today',box.childElementCount>0||plan.board.length>0);
 }
 function cguDiagnosticPlan(questions,seen,mix){
  const parts={

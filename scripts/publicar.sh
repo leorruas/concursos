@@ -47,6 +47,7 @@ passo node scripts/build-site.js
 passo node scripts/test-quiz-insights.cjs
 passo node scripts/test-results-by-subject.cjs
 passo node scripts/test-results-retests.cjs
+passo node scripts/test-daily-plan.cjs
 passo node scripts/test-results-planner.cjs
 passo node scripts/test-public-privacy.js
 passo node scripts/validate-flashcards.js --site

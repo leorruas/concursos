@@ -101,5 +101,10 @@
   return {retestIds,retests,newIds:ordered.map(q=>q.id),pending:schedule.length,
    dueTotal:schedule.filter(x=>x.due).length,board};
  }
- root.DailyPlan={dayNumber,retestSchedule,subjectBoard,dailyPlan,STEPS};
+ /* Uma proposta por dia, em rodízio estável por data (sem estado gravado). */
+ function dailyDiscursive(proposals,now){
+  const list=(proposals||[]).filter(p=>p&&p.id&&p.command);
+  return list.length?list[((dayNumber(now)%list.length)+list.length)%list.length]:null;
+ }
+ root.DailyPlan={dailyDiscursive,dayNumber,retestSchedule,subjectBoard,dailyPlan,STEPS};
 })(typeof window!=='undefined'?window:globalThis);

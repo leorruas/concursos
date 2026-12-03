@@ -48,4 +48,9 @@ const board=subjectBoard([t('1','a1','incorrect','2026-11-10'),t('2','a1','corre
 const row=board.find(r=>r.subjectId==='s1');
 assert.equal(row.answered,4);assert.equal(row.correct,1);assert.equal(row.wrong,2);assert.equal(row.net,-1);
 assert.equal(row.sample,'amostra-pequena');
+const props=[{id:'p1',command:'x'},{id:'p2',command:'y'},{id:'p3',command:'z'},{id:'bad'}];
+const d1=ctx.DailyPlan.dailyDiscursive(props,at('2026-12-03')),d2=ctx.DailyPlan.dailyDiscursive(props,at('2026-12-04'));
+assert.ok(d1&&d2&&d1.id!==d2.id);
+assert.equal(ctx.DailyPlan.dailyDiscursive(props,at('2026-12-03')).id,d1.id);
+assert.equal(ctx.DailyPlan.dailyDiscursive([],at('2026-12-03')),null);
 console.log('daily-plan: ok');

@@ -364,6 +364,26 @@ function renderSuggestions(review,repeat,weekly){
  toggle('qs-suggestions',list.childElementCount>0);
  renderDailyPlan();
 }
+let discursiveProposals=null;
+function loadDiscursive(){
+ if(discursiveProposals!==null)return;
+ discursiveProposals=[];
+ fetch('data/propostas-discursivas-camara.json').then(r=>r.ok?r.json():null).then(j=>{
+  if(Array.isArray(j?.propostas)){discursiveProposals=j.propostas;renderDailyPlan();}
+ }).catch(()=>{});
+}
+function renderDiscursive(exam){
+ const box=$('qs-today-discursive');box.replaceChildren();
+ const p=exam.id==='camara-2026'?DailyPlan.dailyDiscursive(discursiveProposals,Date.now()):null;
+ box.hidden=!p;
+ if(!p)return;
+ const kind=p.tipo==='peca-tecnica'?'Peça técnica':'Questão discursiva';
+ box.append(elem('strong','Discursiva de hoje · '+kind+' · '+p.topic),elem('p',p.command),
+  elem('p','Escreva sem consulta, em até '+p.maxLines+' linhas, e só depois confira os quesitos. Nada é gravado aqui.'));
+ const d=elem('details');d.append(elem('summary','Conferir quesitos'));
+ const ul=elem('ul');for(const x of p.expectedElements||[])ul.append(elem('li',x));
+ d.append(ul);box.append(d);
+}
 function renderDailyPlan(){
  const exam=contest();
  if(!exam||exam.id==='dataprev-2026'||!globalThis.DailyPlan||!data?.map){toggle('qs-today',false);return;}
@@ -385,14 +405,15 @@ function renderDailyPlan(){
  add('Questões novas','Ainda sem tentativa neste navegador, começando pelas matérias menos respondidas.',plan.newIds,'aprendizagem');
  $('qs-today-summary').textContent=plan.dueTotal+' conceito(s) com reteste vencido; '+plan.retestIds.length+
   ' com questão alternativa disponível. Histórico local deste navegador'+(loggedIn?'; a fila privada fica em Meus resultados':'')+
-  '. Discursiva do dia: ver propostas em Estratégia de estudo.';
+  '.';
  const rows=$('qs-board-rows');rows.replaceChildren();
  for(const r of plan.board){
   rows.append(elem('p',r.subjectId+': '+r.answered+'/'+r.total+' respondidas ('+r.percentAnswered+'%) · líquida '+
    (r.net>0?'+':'')+r.net+' · conceitos com erro repetido: '+r.recurring+
    (r.answered<15?' · amostra pequena':'')));
  }
- toggle('qs-today',box.childElementCount>0||plan.board.length>0);
+ loadDiscursive();renderDiscursive(exam);
+ toggle('qs-today',box.childElementCount>0||plan.board.length>0||!$('qs-today-discursive').hidden);
 }
 function cguDiagnosticPlan(questions,seen,mix){
  const parts={
@@ -660,7 +681,8 @@ function render(){
 }
 function questionProvenance(q){
  const label=q.origin==='real'?'Questão oficial':q.calibration?.type==='autoral-calibrada'?
-  'Questão autoral calibrada':'Questão autoral de aprendizagem';
+  'Questão autoral calibrada (elaborada e revisada por IA; gabarito sem conferência de especialista)':
+  'Questão autoral de aprendizagem (elaborada e revisada por IA; gabarito sem conferência de especialista)';
  const origin=elem('small',label);
  if(!q.officialSource)return origin;
  const source=q.officialSource;

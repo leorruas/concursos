@@ -115,6 +115,36 @@ Considere Pc = 60 − q e Pp = 12 + q. Com tributo específico de R$ 12, igualam
 
 Agora suponha que a demanda mude para Pc = 72 − q, mantendo a oferta. O tributo específico continua sendo R$ 12 por unidade: q = 24, Pp = 36 e arrecadação = 288. O ad valorem exige resolver novamente 72 − q = 1,4 × (12 + q): q = 23, Pp = 35, tributo por unidade = 14 e arrecadação = 322. Os regimes coincidem no primeiro equilíbrio, mas a equivalência se rompe porque a cunha em reais do ad valorem acompanha o preço de sua base de cálculo.
 
+### Curva de Laffer: alíquota, base tributável e arrecadação
+
+A **Curva de Laffer**, popularizada pelo economista Arthur Laffer na década de 1970, representa a hipótese de que a arrecadação de determinado tributo pode inicialmente crescer com sua alíquota e, após um ponto de máximo, diminuir. O mecanismo é a reação da base tributável ao aumento da carga. Trata-se de uma relação teórica cuja forma e ponto de máximo dependem do tributo e das condições econômicas.
+
+Em um tributo proporcional simples, a arrecadação é **R = t × B(t)**, em que t é a alíquota em forma decimal e B(t) é a base tributável efetiva, em unidades monetárias, que pode variar quando a alíquota muda. Existem dois efeitos:
+
+- **Efeito mecânico:** uma alíquota maior aumenta o valor devido sobre cada unidade monetária tributada, mantida a base.
+- **Efeito comportamental:** a mudança de alíquota pode alterar trabalho, investimento, produção, consumo, planejamento tributário e cumprimento das obrigações. A base efetivamente tributada pode diminuir. A reação depende de incentivos, elasticidades, alternativas disponíveis, fiscalização e horizonte de tempo.
+
+Imagine um tributo proporcional hipotético, sem deduções:
+
+| Alíquota | Base tributável efetiva | Arrecadação |
+| :--- | ---: | ---: |
+| 0% | R$ 1.100 | R$ 0 |
+| 10% | R$ 1.000 | R$ 100 |
+| 20% | R$ 900 | R$ 180 |
+| 30% | R$ 800 | R$ 240 |
+| 40% | R$ 500 | R$ 200 |
+| 50% | R$ 300 | R$ 150 |
+
+Entre 20% e 30%, a base diminui, mas o aumento da alíquota mais que compensa essa redução. Entre 30% e 40%, a alíquota aumenta e a base cai de R$ 800 para R$ 500, provocando queda da arrecadação de R$ 240 para R$ 200. A redução da base, por si só, não garante queda de arrecadação. O resultado depende da magnitude relativa dos dois efeitos. A maior arrecadação **entre as alíquotas testadas** é R$ 240, a 30%; sem conhecer a função inteira, não se pode afirmar que 30% seja o máximo exato.
+
+Em um gráfico convencional, a alíquota está no eixo horizontal e a arrecadação no eixo vertical. A região ascendente representa a predominância do efeito mecânico; no ponto de máximo interior, os efeitos marginais se compensam; na região descendente, a contração da base supera o aumento da cobrança. A representação em forma de U invertido é estilizada: simetria, pico a 50% e arrecadação nula com alíquota de 100% não são resultados universais. Com alíquota zero, a arrecadação daquele tributo é zero; a 100%, arrecadação zero depende da hipótese de desaparecimento integral da base.
+
+**Relação com elasticidade.** Em um modelo diferenciável com alíquota e base positivas, a elasticidade da base em relação à alíquota é a variação percentual marginal da base dividida pela variação percentual marginal da alíquota. Se for maior que −1, a arrecadação aumenta localmente com a alíquota; se for menor que −1, diminui; se for igual a −1, a arrecadação é estacionária (condição necessária de um máximo interior diferenciável, mas não suficiente por si só). Essa elasticidade não é a mesma que a elasticidade-preço da oferta ou da demanda usada para repartir o ônus tributário.
+
+**Conexão com o exemplo de equilíbrio anterior.** Para as curvas Pc = 100 − 3q e Pp = 20 + q, um tributo específico t em reais por unidade gera quantidade q = (80−t)/4 enquanto 0 ≤ t ≤ 80. Logo, R(t) = t × (80−t)/4. Com t = 16 ou t = 64, a receita é 256. Com t = 40, q = 10 e R = 400, o máximo nesse modelo quadrático. Com t = 80, a quantidade transacionada é zero e a receita também. Este é um exemplo de relação análoga à Curva de Laffer, construído com um tributo por unidade, e não uma alíquota percentual. O segundo tributo que arrecada 256 produz maior peso morto porque elimina mais transações.
+
+**Arrecadação máxima não significa tributação socialmente ótima.** A alíquota que maximiza receita não é necessariamente a que melhor concilia eficiência alocativa, equidade, financiamento de serviços públicos e correção de externalidades. A hipótese de Laffer tampouco demonstra que um país esteja na região descendente da curva: afirmar que uma redução de alíquota aumentará a arrecadação exige estimar a resposta da base tributável no contexto em análise. Uma redução de alíquota na região ascendente tende, localmente, a reduzir a receita. Em sistemas progressivos, é preciso considerar a faixa afetada, a base correspondente e interações com outros tributos; não multiplicar a maior alíquota marginal por toda a renda.
+
 ## Desenvolvimento por conceito
 
 A análise distributiva é aprofundada no capítulo [[3 - Materias/Financas Publicas/06 - progressividade equidade e neutralidade tributaria|Progressividade, equidade e neutralidade tributária]]. A explicação de saldos e metodologia fiscal está em [[3 - Materias/Financas Publicas/07 - resultados fiscais nfsp e divida|Resultados fiscais, necessidades de financiamento do setor público (NFSP) e dívida]]. Esses temas complementam a análise de quem suporta os tributos e de como o Estado utiliza os recursos arrecadados.
@@ -145,7 +175,7 @@ São **itens inéditos didáticos**, não retirados ou calibrados por prova real
 
 ## Tensões e pegadinhas
 
-**Incidência legal × econômica:** quem recolhe versus quem perde renda. **Elasticidade maior × menor:** maior carga tende ao **lado menos elástico**. **Alíquota marginal × média:** unidade adicional versus carga total. **Progressividade × maior imposto em reais:** percentual da renda é o critério. **Proporcional ao consumo × proporcional à renda:** denominadores diferentes. **Equidade horizontal × vertical:** igualdade entre iguais versus tratamento por capacidade distinta. **Neutralidade × proporcionalidade:** distorções versus carga relativa. **Tributo isolado × resultado do sistema:** incidência conjunta e transferências modificam distribuição. **Primário × nominal:** juros mudam o resultado. **NFSP × títulos novos:** metodologia de financiamento não é emissão de dívida bruta. **Déficit × dívida:** fluxo versus estoque.
+**Incidência legal × econômica:** quem recolhe versus quem perde renda. **Elasticidade maior × menor:** maior carga tende ao **lado menos elástico**. **Alíquota marginal × média:** unidade adicional versus carga total. **Progressividade × maior imposto em reais:** percentual da renda é o critério. **Proporcional ao consumo × proporcional à renda:** denominadores diferentes. **Equidade horizontal × vertical:** igualdade entre iguais versus tratamento por capacidade distinta. **Neutralidade × proporcionalidade:** distorções versus carga relativa. **Tributo isolado × resultado do sistema:** incidência conjunta e transferências modificam distribuição. **Primário × nominal:** juros mudam o resultado. **NFSP × títulos novos:** metodologia de financiamento não é emissão de dívida bruta. **Déficit × dívida:** fluxo versus estoque. **Curva de Laffer:** alíquota maior não implica necessariamente arrecadação maior; a contração da base precisa superar o efeito mecânico para que a receita diminua. Maximização da receita e maximização do bem-estar são critérios diferentes.
 
 ## Heurísticas
 
@@ -159,5 +189,7 @@ Para cada tributo, identificar **base → obrigação legal → elasticidades �
 4. [BCB, *Manual de Estatísticas Fiscais*](https://www.bcb.gov.br/ftp/infecon/Estatisticasfiscais.pdf) e [notas metodológicas](https://www.bcb.gov.br/content/estatisticas/Documents/notas_metodologicas/estatisticas-fiscais/estatisticasfiscais.pdf): NFSP, método abaixo da linha, juros, dívida líquida e ajustes.
 5. [BCB, NFSP nominal do setor público consolidado](https://dadosabertos.bcb.gov.br/dataset/4583-nfsp-sem-desvalorizacao-cambial---fluxo-mensal-corrente---resultado-nominal---total---setor-pu); [Tesouro, Resultado do Tesouro Nacional](https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn): definições de séries e abrangência.
 6. [Constituição Federal compilada](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm): princípios jurídicos da tributação, distintos da classificação econômica.
+
+7. [New Zealand Treasury, *Revenue-Maximising Elasticities of Taxable Income in Multi-Rate Income Tax Structures* (WP 13/27)](https://www.treasury.govt.nz/publications/wp/revenue-maximising-elasticities-taxable-income-multi-rate-income-tax-structures-wp-13-27): elasticidade da base tributável e condições de receita máxima; [Congressional Research Service, *Corporate Taxation: The Revenue-Maximizing Tax Rate* (2026)](https://www.everycrsreport.com/reports/R48913.html): Curva de Laffer, hipóteses e evidência empírica. Os exemplos numéricos desta seção são construções didáticas, não estimativas de alíquotas ótimas reais.
 
 **Cobertura editorial:** o capítulo desenvolve **P3.2.1.2**: tributação, incidência econômica, equidade, neutralidade, resultados fiscais e necessidades de financiamento. O conjunto P3.2.1 tem notas substantivas em 01 e 02 e referências fiscais complementares, **sem validação normativa exaustiva ou comprovação de aprendizagem**. Os exemplos são hipotéticos.

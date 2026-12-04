@@ -5,7 +5,7 @@ title: "Tributação, incidência econômica e equidade"
 type: "artigo"
 status: "ativo"
 created: 2026-11-04
-updated: 2026-11-30
+updated: 2026-12-04
 ---
 
 # Tributação, incidência econômica e equidade
@@ -20,6 +20,8 @@ Recorte de estudo: **CGU 2026, Cargo 1, Cebraspe, Certo/Errado (C/E), P3.2.1.2**
 
 ## Categorias que não devem ser confundidas
 
+Um mesmo tributo pode ser analisado por todas as dimensões do quadro. A base diz o que é tributado; a incidência identifica quem recolhe e quem suporta o custo; a forma de cálculo determina o valor devido; as alíquotas média e marginal ajudam a estudar a distribuição da carga e os incentivos. Essas dimensões se relacionam com as funções econômicas do Estado: a alocativa, quando se financiam bens públicos ou se corrigem externalidades; a distributiva, quando se altera a distribuição da renda; e a estabilizadora, quando mudanças tributárias influenciam a demanda agregada e a atividade econômica.
+
 | Distinção | Pergunta específica | Limite |
 | :--- | :--- | :--- |
 | **Base renda, consumo, patrimônio** | Qual atividade ou capacidade é tributada? | Nome da base não identifica por si quem suporta o ônus final. |
@@ -29,15 +31,25 @@ Recorte de estudo: **CGU 2026, Cargo 1, Cebraspe, Certo/Errado (C/E), P3.2.1.2**
 | **Taxa média × marginal** | Parcela da renda total paga × custo tributário da unidade adicional. | Alíquota marginal alta não demonstra a carga efetiva total. |
 | **Progressividade × neutralidade** | Como varia a taxa média por renda × quanto as escolhas econômicas são alteradas. | São dimensões independentes. |
 
-**Alíquota específica:** R$ 4 por unidade de produto, por exemplo. **Alíquota ad valorem:** 10% do valor definido como base de cálculo. A definição legal da base, as deduções e o desenho da cadeia de tributação importam para a incidência; não presumir que o percentual de preço seja equivalente ao percentual de renda familiar.
+A **base tributária** identifica a manifestação de riqueza ou atividade alcançada: renda (Imposto de Renda da Pessoa Física, IRPF), consumo (Imposto sobre Circulação de Mercadorias e Serviços, ICMS) ou patrimônio (Imposto sobre a Propriedade Predial e Territorial Urbana, IPTU). Uma cobrança de 10% sobre consumo pode comprometer proporções diferentes da renda de duas famílias, conforme quanto cada uma consome.
 
-A classificação **direta/indireta** separa tributos sobre renda e patrimônio (por exemplo, o Imposto de Renda) de tributos sobre bens e serviços (por exemplo, o ICMS). É útil, mas insuficiente para concluir quem perde com o tributo. Mesmo impostos sobre bens e serviços podem ter diferentes efeitos conforme itens essenciais, alíquotas, substituição, padrão de consumo e políticas compensatórias. O efeito combinado dos tributos e gastos também pode diferir da incidência de um tributo isolado.
+A **incidência legal** é definida pela legislação: a obrigação de recolher pode caber a pessoa física ou jurídica, conforme o tributo e a operação. Já a incidência econômica resulta das mudanças de preços, rendimentos e quantidades no mercado. Se um bem custava R$ 100 e passa a custar R$ 106 após a criação de um tributo de R$ 10 por unidade, o comprador suporta R$ 6 e o vendedor recebe R$ 96 líquidos, suportando R$ 4 por unidade vendida. Também seriam possíveis, no modelo simples, repasse integral ou ausência de repasse. O fato de a empresa recolher os R$ 10 não permite escolher entre esses resultados.
+
+O **tributo específico** é calculado por unidade física; o **ad valorem**, por percentual do valor definido como base de cálculo. Em dois produtos de R$ 10 e R$ 50, um tributo específico de R$ 2 por unidade corresponde a 20% e 4% dos respectivos preços de referência. Já um tributo de 10% sobre esses valores corresponde a R$ 1 e R$ 5. O tributo específico pode, por exemplo, ser definido por litro de combustível, e o ad valorem pelo valor da operação. Base legal, deduções e cadeia de tributação importam para a incidência.
+
+A classificação **direta/indireta** separa tributos sobre renda e patrimônio (por exemplo, o Imposto de Renda) de tributos sobre bens e serviços (por exemplo, o ICMS). É útil, mas insuficiente para concluir quem perde com o tributo. Mesmo impostos sobre bens e serviços podem ter diferentes efeitos conforme itens essenciais, alíquotas, substituição, padrão de consumo e políticas compensatórias. O efeito combinado dos tributos e gastos também pode diferir da incidência de um tributo isolado. O proprietário de um imóvel alugado, por exemplo, pode conseguir repassar economicamente parte do IPTU ao inquilino, mesmo sendo classificado como tributo direto. A classificação convencional não substitui a análise do mercado.
+
+**Alíquota média e marginal.** A média é o imposto total dividido pela renda de referência; a marginal indica quanto de imposto adicional se deve por uma unidade adicional de renda. Imagine uma tabela fictícia com 0% sobre os primeiros R$ 2.000, 10% sobre os próximos R$ 2.000 e 20% sobre o excedente. Quem recebe R$ 5.000 paga R$ 400 (R$ 200 + R$ 200), ou 8% da renda. Se a renda aumenta para R$ 6.000, o imposto sobe para R$ 600: dos R$ 1.000 adicionais, R$ 200 vão para o imposto e R$ 800 permanecem com a pessoa. A alíquota média inicial é 8%; a marginal é 20% nessa faixa. A primeira permite medir a carga em relação à renda; a segunda ajuda a analisar o retorno líquido de trabalhar ou investir mais. A reação é uma hipótese: o menor retorno pode desestimular trabalho adicional (efeito substituição), mas a perda de renda também pode levar alguém a trabalhar mais (efeito renda), se o lazer for um bem normal. O IRPF brasileiro usa uma tabela progressiva, mas o exemplo é fictício e não reproduz suas deduções ou regras vigentes.
+
+Uma alíquota marginal também existe em um sistema proporcional: se toda a renda é tributada a 10%, média e marginal são iguais a 10%. Progressividade é a propriedade de a alíquota média aumentar com a renda, e neutralidade diz respeito ao grau em que o tributo altera escolhas econômicas. Um tributo ambiental, por exemplo, pode ser deliberadamente não neutro para reduzir poluição. O perfil distributivo precisa ser avaliado separadamente. Esses conceitos são desenvolvidos no [[3 - Materias/Financas Publicas/06 - progressividade equidade e neutralidade tributaria|capítulo sobre progressividade, equidade e neutralidade tributária]].
 
 ## Incidência econômica e elasticidades
 
 No modelo competitivo simples, um tributo por unidade gera diferença entre o **preço pago pelo consumidor (Pc)** e o **preço líquido recebido pelo ofertante (Pp)**:
 
 **Tributo por unidade = Pc − Pp.**
+
+Essa diferença é a **cunha tributária**. O comprador paga o preço bruto, Pc; o vendedor conserva o preço líquido, Pp, depois de descontado o tributo. A diferença entre os dois preços é o valor arrecadado por unidade. Para identificar o ônus de cada lado, é preciso comparar ambos com o preço de equilíbrio anterior ao tributo.
 
 A **elasticidade-preço** mede, em percentual, quanto a quantidade reage a uma mudança de preço: se o preço sobe 10% e a quantidade demandada cai 5%, a elasticidade da demanda é 0,5 (em módulo), isto é, os compradores reagem pouco. No modelo, **quem tem menor capacidade relativa de ajustar quantidades (menor elasticidade) costuma suportar mais do tributo**, porque tem menos como fugir dele.
 
@@ -48,23 +60,64 @@ A **elasticidade-preço** mede, em percentual, quanto a quantidade reage a uma m
 | Demanda perfeitamente inelástica | Consumidores, no modelo simples. | Quantidade demandada não muda com preço. |
 | Oferta perfeitamente inelástica | Ofertantes, no modelo simples. | Quantidade ofertada não muda com preço. |
 
+Imagine um medicamento necessário, com poucos substitutos, e fornecedores capazes de ajustar a produção: os consumidores têm menor capacidade relativa de reduzir compras e tendem a suportar mais do tributo. Imagine agora morangos já colhidos, com prazo curto de conservação, e consumidores que podem comprar outras frutas: a oferta pode ser relativamente mais inelástica e o produtor tende a suportar mais. São hipóteses ilustrativas de mercado, não afirmações empíricas sobre esses produtos.
+
+Nos casos extremos, se apenas a demanda é perfeitamente inelástica, os compradores suportam todo o tributo no modelo simples; se apenas a oferta é perfeitamente inelástica, o ônus recai integralmente sobre os ofertantes. Se as duas forem perfeitamente inelásticas, a regra isolada não determina a divisão.
+
 A regra vale em condições de **oferta e demanda competitivas**. Monopólio, mercado de trabalho, mobilidade de capital, diferenças regionais, regulação e **curto versus longo prazo** podem mudar a incidência. A guia de recolhimento continua sendo questão jurídica, não a medida econômica de quem arca com o custo.
 
 **Exemplo:** antes do tributo, o preço era **R$ 100**. Após um tributo específico de **R$ 12**, consumidores pagam **R$ 109**, fornecedores recebem **R$ 97**. Dos R$ 12, **R$ 9** recaem sobre compradores (75%) e **R$ 3** sobre ofertantes (25%), comparados com o preço inicial. A obrigação legal poderia ser de recolhimento do vendedor e isso não mudaria, por si, a distribuição econômica. **Sem a quantidade transacionada, não se calcula arrecadação total.**
 
-**Incidência marginal pelas elasticidades.** Para introdução de um pequeno tributo unitário em equilíbrio competitivo inicialmente sem imposto, com curvas diferenciáveis, preço e quantidade positivos e elasticidades avaliadas nesse equilíbrio, sejam Es a elasticidade da oferta e Ed o valor absoluto da elasticidade da demanda. Se Es + Ed > 0, a fração marginal do tributo suportada pelos compradores é Es/(Es+Ed), e a dos ofertantes é Ed/(Es+Ed). Por exemplo, com Es=3 e Ed=1, compradores suportam aproximadamente 75% e ofertantes 25%. A igualdade da variação de quantidade demandada e ofertada, junto da cunha marginal entre preços, determina essa divisão. A expressão é local: para tributo grande, elasticidades variáveis ou equilíbrio inicialmente tributado com preços distintos, não se deve aplicar automaticamente essas frações ao imposto total.
+**Incidência marginal pelas elasticidades.** A regra do lado menos elástico também permite calcular a divisão aproximada de um pequeno tributo por unidade. Es representa a elasticidade-preço da oferta, e Ed representa o valor absoluto da elasticidade-preço da demanda (usamos o módulo porque normalmente a quantidade demandada cai quando o preço sobe).
 
-**Peso morto (*deadweight loss*) × arrecadação:** a transferência de recursos ao Estado pela tributação não é o mesmo que a perda de ganhos de transação causada por alterações de quantidade. Distorções, custos de conformidade e evasão devem ser considerados. Um tributo que corrija uma **externalidade** pode melhorar eficiência mesmo alterando decisões de consumo ou produção.
+| Parcela marginal do tributo | Fórmula |
+| :--- | :--- |
+| Compradores | Es / (Es + Ed) |
+| Ofertantes | Ed / (Es + Ed) |
 
-**Equilíbrio após tributo e perda de excedente.** Com curvas inversas lineares de demanda Pc = a − bq e oferta Pp = c + dq, e b+d positivo, o equilíbrio sem imposto satisfaz Pc=Pp. Com tributo unitário t, deve satisfazer Pc−Pp=t: q=(a−c−t)/(b+d), para solução interior positiva. A arrecadação é t×q. Na ausência de outras distorções, a perda de excedente total é t×(q0−q)/2, onde q0 é a quantidade sem tributo. A fórmula triangular exige curvas lineares no intervalo e inclui a arrecadação como transferência, não como perda. Exemplo: Pc=100−3q, Pp=20+q, q0=20. Com t=16, q=16, arrecadação=256 e perda=32. Com t=64, q=4, arrecadação=256 e perda=512. Arrecadações iguais podem ter custos sociais diferentes.
+Com Es = 3 e Ed = 1, a oferta reage proporcionalmente três vezes mais ao preço do que a demanda, no equilíbrio inicial. Os compradores suportam 3/(3+1) = 75%; os ofertantes, 1/(3+1) = 25%. Se o preço original for R$ 100 e introduzirmos um pequeno tributo de R$ 1 por unidade, o preço pago pelo comprador sobe aproximadamente para R$ 100,75 e o preço líquido recebido pelo vendedor cai para R$ 99,75. A diferença é R$ 1.
 
-**Ônus agregado por mercado.** O encargo tributário dos compradores sobre as unidades que continuam comercializadas é a elevação do preço em relação ao equilíbrio anterior multiplicada pela quantidade posterior. Para combinar mercados, somar esses encargos e dividir pela soma das arrecadações, em vez de calcular a média simples das porcentagens de repasse. Exemplo: com tributo de 5 por unidade, dois mercados vendem respectivamente 100 e 300 unidades e os compradores arcam com 4 e 1 por unidade. O encargo dos compradores é 400+300=700, ou 35% da arrecadação de 2.000. A mudança na participação dos mercados pode alterar esse percentual agregado mesmo sem mudança na divisão por unidade dentro de cada mercado. Não confundir esse encargo com toda a perda de excedente.
+Por que a fórmula dos compradores usa a elasticidade da oferta? Para manter o equilíbrio, a redução da quantidade que os consumidores desejam comprar deve igualar a redução da quantidade que os produtores desejam vender. Se os ofertantes reagem mais a uma mudança de preço, uma pequena queda em seu preço líquido já reduz a oferta tanto quanto uma elevação maior do preço pago pelo comprador reduz a demanda. A cunha tributária é repartida de acordo com essas duas respostas.
 
-**Específico versus ad valorem no equilíbrio.** Para imposto fixo por unidade t, usar Pc−Pp=t e arrecadação t×q. Para ad valorem de alíquota τ expressamente incidente sobre o preço líquido Pp, usar Pc=(1+τ)Pp e arrecadação τ×Pp×q. Se a base fosse o preço bruto Pc, a relação seria diferente. Exemplo: Pc=60−q e Pp=12+q. Com t=12, q=18, Pp=30 e receita 216; com τ=40% sobre Pp, o mesmo equilíbrio satisfaz Pc=1,4Pp. Mudanças de demanda ou oferta podem romper essa equivalência inicial, pois a cunha ad valorem varia com Pp. Resolver novamente as curvas de equilíbrio e a receita de cada regime; não manter a cunha monetária inicial por hipótese.
+A expressão pressupõe equilíbrio competitivo inicialmente sem imposto, curvas diferenciáveis, preço e quantidade positivos, elasticidades medidas nesse equilíbrio e Es + Ed > 0. É **marginal e local** porque descreve uma pequena alteração nas condições iniciais. Se um tributo de R$ 50 modificar substancialmente os preços, a quantidade e as possibilidades de substituição, as elasticidades iniciais podem deixar de representar o mercado. Não aplicar automaticamente as frações ao imposto total nem a um equilíbrio previamente tributado com preços diferentes.
+
+**Peso morto (*deadweight loss*) × arrecadação.** A arrecadação é o recurso transferido ao Estado. O peso morto é a redução do excedente total do mercado (excedente dos consumidores, excedente dos produtores e arrecadação), no modelo sem outras distorções. Imagine uma unidade que um comprador valoriza em R$ 110 e que custa R$ 100 ao produtor. Sem imposto, a venda pode gerar R$ 10 de ganho conjunto. Com um tributo de R$ 20 por unidade, o comprador não aceita pagar o suficiente para cobrir o custo e o imposto: a transação deixa de ocorrer. Os R$ 10 de ganho potencial desaparecem e o Estado não arrecada sobre essa unidade. Essa perda é diferente do valor arrecadado nas transações que continuam ocorrendo. Custos de conformidade e evasão são outros efeitos a considerar. Se o tributo corrige uma externalidade negativa, a redução da quantidade pode melhorar a eficiência social, apesar da diminuição dos ganhos privados de transação.
+
+**Equilíbrio após tributo e perda de excedente.** Para calcular o efeito de um tributo, primeiro encontramos a quantidade na qual compradores e vendedores concordam em transacionar sem imposto; depois encontramos a nova quantidade, quando existe uma diferença entre seus preços igual ao tributo.
+
+Nas curvas inversas lineares, a quantidade q determina os preços: Pc = a − bq é a disposição a pagar dos compradores e Pp = c + dq é o preço necessário aos ofertantes. As letras a e c representam os preços quando q = 0; b e d indicam a variação dos preços por unidade de quantidade. Com b+d positivo, sem imposto fazemos Pc = Pp. Com tributo unitário t, fazemos Pc − Pp = t. A solução interior positiva é q = (a−c−t)/(b+d). A arrecadação é t × q. Se q0 for a quantidade original, a perda de excedente é t × (q0−q)/2, no modelo linear sem outras distorções. O fator 1/2 aparece porque a perda das transações eliminadas forma um triângulo entre as curvas.
+
+Exemplo: Pc = 100 − 3q e Pp = 20 + q. Sem imposto, 100 − 3q = 20 + q; então q0 = 20 e o preço é R$ 40. Com tributo t = 16, 100 − 3q − (20 + q) = 16; então q = 16, Pc = 52 e Pp = 36. Aplicando o mesmo procedimento para t = 64:
+
+| Resultado | Sem tributo | Tributo de R$ 16 | Tributo de R$ 64 |
+| :--- | ---: | ---: | ---: |
+| Quantidade comercializada | 20 | 16 | 4 |
+| Preço pago pelo consumidor | 40 | 52 | 88 |
+| Preço líquido do ofertante | 40 | 36 | 24 |
+| Arrecadação (t × q) | 0 | 256 | 256 |
+| Peso morto | 0 | 32 | 512 |
+
+Os dois tributos arrecadam o mesmo valor: 16 × 16 = 256 e 64 × 4 = 256. Entretanto, o segundo elimina 16 transações em vez de quatro, produzindo uma perda de excedente muito maior. A arrecadação isolada não informa o custo econômico de uma política. A expressão triangular é válida para curvas lineares no intervalo; o exemplo não pressupõe que qualquer mercado real apresente essa relação exata.
+
+**Ônus agregado por mercado.** Quando vários mercados são tributados, a parcela total do ônus dos compradores depende tanto do repasse por unidade quanto da quantidade vendida. Um mercado que vende mais unidades contribui mais para o total, mantido o mesmo tributo por unidade.
+
+| Mercado | Quantidade após tributo | Tributo por unidade | Ônus do comprador por unidade | Ônus dos compradores | Arrecadação |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| A | 100 | 5 | 4 | 400 | 500 |
+| B | 300 | 5 | 1 | 300 | 1.500 |
+| Total | 400 | | | 700 | 2.000 |
+
+Em A, os compradores suportam 80% do tributo; em B, 20%. A média simples daria 50%, mas o mercado B tem três vezes mais vendas. O cálculo correto é 700 ÷ 2.000 = 35%. A mudança na participação de cada mercado pode alterar essa fração agregada mesmo sem mudar as parcelas dentro de cada mercado. Esse cálculo mede o encargo tributário sobre as unidades ainda comercializadas, não toda a perda de excedente.
+
+**Específico versus ad valorem no equilíbrio.** No tributo específico de valor t por unidade, Pc − Pp = t e a arrecadação é t × q. No ad valorem, precisamos saber sobre qual preço o percentual incide. Se a alíquota τ incide sobre o preço líquido Pp, temos Pc = (1+τ)Pp e arrecadação τ × Pp × q. Se incidir sobre o preço bruto Pc, a relação é Pp = (1−τ)Pc e a arrecadação é τ × Pc × q.
+
+Considere Pc = 60 − q e Pp = 12 + q. Com tributo específico de R$ 12, igualamos (60 − q) − (12 + q) a 12. Obtemos q = 18, Pp = 30, Pc = 42 e arrecadação de 216. Um ad valorem de 40% sobre o preço líquido produz o mesmo equilíbrio inicial, pois 40% de R$ 30 são R$ 12.
+
+Agora suponha que a demanda mude para Pc = 72 − q, mantendo a oferta. O tributo específico continua sendo R$ 12 por unidade: q = 24, Pp = 36 e arrecadação = 288. O ad valorem exige resolver novamente 72 − q = 1,4 × (12 + q): q = 23, Pp = 35, tributo por unidade = 14 e arrecadação = 322. Os regimes coincidem no primeiro equilíbrio, mas a equivalência se rompe porque a cunha em reais do ad valorem acompanha o preço de sua base de cálculo.
 
 ## Desenvolvimento por conceito
 
-A classificação distributiva foi preservada em [[3 - Materias/Financas Publicas/06 - progressividade equidade e neutralidade tributaria|06: progressividade, equidade e neutralidade tributária]]. A explicação de saldos e metodologia fiscal está em [[3 - Materias/Financas Publicas/07 - resultados fiscais nfsp e divida|07: resultados fiscais, NFSP e dívida]]. Esta nota conserva incidência legal/econômica, elasticidades, as classificações gerais, o caso integrado, os itens didáticos e a bibliografia. A divisão é editorial, sem marcar estudo ou retenção.
+A análise distributiva é aprofundada no capítulo [[3 - Materias/Financas Publicas/06 - progressividade equidade e neutralidade tributaria|Progressividade, equidade e neutralidade tributária]]. A explicação de saldos e metodologia fiscal está em [[3 - Materias/Financas Publicas/07 - resultados fiscais nfsp e divida|Resultados fiscais, necessidades de financiamento do setor público (NFSP) e dívida]]. Esses temas complementam a análise de quem suporta os tributos e de como o Estado utiliza os recursos arrecadados.
 
 ## Caso integrado de auditoria
 
@@ -101,10 +154,10 @@ Para cada tributo, identificar **base → obrigação legal → elasticidades �
 ## Fontes e limites
 
 1. [CGU 2026, edital Cebraspe, item 15.2.4, Cargo 1](https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/90B861E07F72AFB1ECB1B3AE8974443779FFF17388907D1F7F5FDB621761295F.html); [[1 - Planejamento/Contabilidade Publica - Auditoria de cobertura CGU 2026|matriz P3.2]]. O código 1.2 é interno ao roteiro.
-2. [OpenStax, *Elasticity and Pricing*](https://openstax.org/books/principles-economics-2e/pages/5-3-elasticity-and-pricing): incidência e elasticidades; [OpenStax, *Price Elasticity*](https://openstax.org/books/principles-economics-3e/pages/5-1-price-elasticity-of-demand-and-price-elasticity-of-supply): conceitos de elasticidade.
+2. [OpenStax, *Elasticity and Pricing*](https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing): incidência e elasticidades; [OpenStax, *Price Elasticity*](https://openstax.org/books/principles-economics-3e/pages/5-1-price-elasticity-of-demand-and-price-elasticity-of-supply): conceitos de elasticidade.
 3. [OCDE, *Taxing Wages 2026: Progressivity of Labour Taxation*](https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/progressivity-of-labour-taxation-in-oecd-countries_80dc82f1.html): alíquotas média e marginal e limites de avaliação.
 4. [BCB, *Manual de Estatísticas Fiscais*](https://www.bcb.gov.br/ftp/infecon/Estatisticasfiscais.pdf) e [notas metodológicas](https://www.bcb.gov.br/content/estatisticas/Documents/notas_metodologicas/estatisticas-fiscais/estatisticasfiscais.pdf): NFSP, método abaixo da linha, juros, dívida líquida e ajustes.
 5. [BCB, NFSP nominal do setor público consolidado](https://dadosabertos.bcb.gov.br/dataset/4583-nfsp-sem-desvalorizacao-cambial---fluxo-mensal-corrente---resultado-nominal---total---setor-pu); [Tesouro, Resultado do Tesouro Nacional](https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn): definições de séries e abrangência.
 6. [Constituição Federal compilada](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm): princípios jurídicos da tributação, distintos da classificação econômica.
 
-**Cobertura editorial:** a F19 desenvolve **P3.2.1.2**: tributação, incidência econômica, equidade, neutralidade, resultados fiscais e necessidades de financiamento. O conjunto P3.2.1 tem notas substantivas em 01 e 02 e referências fiscais complementares, **sem validação normativa exaustiva ou comprovação de aprendizagem**. Os exemplos são hipotéticos.
+**Cobertura editorial:** o capítulo desenvolve **P3.2.1.2**: tributação, incidência econômica, equidade, neutralidade, resultados fiscais e necessidades de financiamento. O conjunto P3.2.1 tem notas substantivas em 01 e 02 e referências fiscais complementares, **sem validação normativa exaustiva ou comprovação de aprendizagem**. Os exemplos são hipotéticos.

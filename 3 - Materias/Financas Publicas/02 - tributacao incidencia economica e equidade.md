@@ -64,7 +64,7 @@ Imagine um medicamento necessário, com poucos substitutos, e fornecedores capaz
 
 Nos casos extremos, se apenas a demanda é perfeitamente inelástica, os compradores suportam todo o tributo no modelo simples; se apenas a oferta é perfeitamente inelástica, o ônus recai integralmente sobre os ofertantes. Se as duas forem perfeitamente inelásticas, a regra isolada não determina a divisão.
 
-A regra vale em condições de **oferta e demanda competitivas**. Monopólio, mercado de trabalho, mobilidade de capital, diferenças regionais, regulação e **curto versus longo prazo** podem mudar a incidência. A guia de recolhimento continua sendo questão jurídica, não a medida econômica de quem arca com o custo.
+A regra vale em condições de **oferta e demanda competitivas**. Monopólio, mercado de trabalho, mobilidade de capital, diferenças regionais, regulação e **curto versus longo prazo** podem mudar a incidência. A obrigação legal de recolher é uma questão jurídica; por si só, não identifica quem arca economicamente com o custo.
 
 **Exemplo:** antes do tributo, o preço era **R$ 100**. Após um tributo específico de **R$ 12**, consumidores pagam **R$ 109**, fornecedores recebem **R$ 97**. Dos R$ 12, **R$ 9** recaem sobre compradores (75%) e **R$ 3** sobre ofertantes (25%), comparados com o preço inicial. A obrigação legal poderia ser de recolhimento do vendedor e isso não mudaria, por si, a distribuição econômica. **Sem a quantidade transacionada, não se calcula arrecadação total.**
 

@@ -101,9 +101,13 @@ Para aprofundar os mecanismos, consultar as notas [[3 - Materias/Financas Public
 
 ## Exemplo comentado: um rio entre municípios
 
-**Caso hipotético:** indústria de A polui rio utilizado em B, que tem menor capacidade de arrecadação; uma rede de tratamento poderia atender ambos.
+**Caso hipotético:** uma indústria situada no município A polui um rio utilizado também pelo município B. B tem menor capacidade de arrecadação, e uma rede de tratamento poderia atender os dois municípios. O caso reúne problemas diferentes, que não devem receber o mesmo rótulo: a poluição que atravessa a fronteira é uma **externalidade interjurisdicional**; a diferença de capacidade fiscal entre A e B é **horizontal**, pois ambos são municípios.
 
-**Alocação:** controlar a externalidade negativa e evitar duplicação de rede quando houver monopólio natural. **Distribuição:** subsidiar tarifa para famílias vulneráveis, financiando a diferença. **Estabilização:** antecipar investimento numa recessão visando sustentar demanda. **Federalismo:** a externalidade atravessa território, enquanto a desigualdade de capacidade entre A e B é **horizontal**.
+**Como classificar o desequilíbrio fiscal?** Pergunte primeiro quais entes estão sendo comparados e em que nível federativo estão. Há **desequilíbrio vertical** quando receitas e responsabilidades de gasto estão distribuídas de modo descompassado entre níveis — por exemplo, União, estados e municípios. Há **desequilíbrio horizontal** quando entes do mesmo nível têm capacidades de arrecadação ou necessidades de gasto diferentes — por exemplo, um município com base tributária ampla e outro com pouca atividade econômica. “Vertical” não quer dizer apenas que há entes diferentes nem que o problema atravessa um território; o critério é a comparação entre níveis de governo.
+
+Uma transferência da União para um município é **vertical pela origem e pelo destino**, mas pode ter a finalidade de reduzir uma desigualdade **horizontal** entre municípios. Portanto, o eixo do desequilíbrio, a direção do repasse e o objetivo de equalização são perguntas relacionadas, mas distintas.
+
+**Alocação:** controlar a externalidade negativa e evitar duplicação de rede quando houver monopólio natural. **Distribuição:** subsidiar tarifa para famílias vulneráveis, financiando a diferença. **Estabilização:** antecipar investimento numa recessão visando sustentar demanda. **Federalismo:** coordenar a resposta à externalidade que atravessa território; analisar separadamente os desequilíbrios fiscais vertical e horizontal conforme os níveis comparados. Para aprofundar os critérios e os exemplos, ver [[3 - Materias/Financas Publicas/05 - federalismo fiscal e transferencias#Federalismo fiscal: responsabilidades, recursos e desigualdades|federalismo fiscal, responsabilidades, recursos e desigualdades]].
 
 Para auditar, testar **dano, custos e alternativas da rede, beneficiários, regras de rateio, metas, qualidade e financiamento**. A existência de falha de mercado não demonstra que a intervenção realizada resolveu o problema.
 

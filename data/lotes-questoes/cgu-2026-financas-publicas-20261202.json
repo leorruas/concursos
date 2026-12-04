@@ -456,7 +456,7 @@
   "origin": "inedita",
   "statement": "Se a indústria do município A polui o rio usado pelo município B, a diferença de capacidade fiscal entre A e B é desequilíbrio vertical, por envolver entes distintos.",
   "correctAnswer": "E",
-  "explanation": "Desequilíbrio vertical é o descompasso entre níveis de governo (União, estados, municípios). A e B são ambos municípios, entes do mesmo nível, de modo que a diferença de capacidade entre eles é horizontal. Entes distintos não bastam para tornar o desequilíbrio vertical: conta o nível federativo.",
+  "explanation": "A regra é comparar os níveis de governo envolvidos: o desequilíbrio vertical aparece no descompasso entre receitas e responsabilidades de níveis diferentes, como União e municípios; o horizontal aparece entre entes do mesmo nível, como municípios com bases tributárias ou necessidades de gasto diferentes. Como A e B são municípios, a diferença de capacidade fiscal entre eles é horizontal, e a afirmação está errada. A poluição do rio que atravessa municípios é outro problema — uma externalidade interjurisdicional — e não muda o eixo da comparação fiscal. Também não confunda transferência vertical da União com o tipo de desequilíbrio que ela pode tentar corrigir: o repasse pode ser vertical e buscar equalização horizontal.",
   "difficultyRationale": "Eixos dominantes: mecanismo de erro e armadilha de terminologia.",
   "reviewStatus": "revisada-ia",
   "calibration": {

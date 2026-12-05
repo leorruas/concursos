@@ -1,0 +1,86 @@
+[
+  {
+    "id": "cgu26-tcepr24-001",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-c0e4f8a2356b4d12",
+    "section": "Incidência econômica e elasticidades",
+    "theoryRefs": [
+      "article:art-c0e4f8a2356b4d12#Incidência econômica e elasticidades"
+    ],
+    "conceptId": "repasse-oferta-perfeitamente-elastica",
+    "mechanism": "incidencia-legal-versus-economica",
+    "questionType": "autoral",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em um mercado competitivo, a oferta é horizontal no intervalo relevante e a demanda é decrescente. Se o tributo por unidade for recolhido pelas empresas, o comprador ainda assim arcará com todo o ônus econômico.",
+    "correctAnswer": "C",
+    "explanation": "Incidência legal identifica quem recolhe o tributo; incidência econômica identifica quem perde poder de compra ou receita líquida. Com oferta horizontal, os produtores exigem o mesmo preço líquido por unidade. O preço pago pelo comprador sobe pelo valor integral do tributo. Com oferta crescente, parte do ônus pode recair sobre os ofertantes. Referência: capítulo de incidência econômica e elasticidades.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 2, 0, 1, 1, 1; soma 7. Eixos dominantes: mecanismo de erro e operação cognitiva.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Referência temática e operação conferidas; o caderno original é de múltipla escolha, não valida dificuldade competitiva em C/E."
+    },
+    "sourceRef": {
+      "banca": "Cebraspe",
+      "orgao": "TCE-PR",
+      "edital": 2024,
+      "aplicacao": "2024-08-10",
+      "caderno": "990_TCEPR_003_01",
+      "questao": 64,
+      "urlCaderno": "https://arquivos.qconcursos.com/prova/arquivo_prova/116169/cespe-cebraspe-2024-tce-pr-auditor-de-controle-externo-area-economica-prova.pdf",
+      "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_pr_24_auditor/arquivos/GAB_DEFINITIVO_990_TCEPR_003_01.PDF",
+      "operacaoTransferida": "incidencia-legal-versus-economica"
+    }
+  },
+  {
+    "id": "cgu26-tcepr24-002",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-a17c0a4f9de14b3e",
+    "section": "Função alocativa",
+    "theoryRefs": [
+      "article:art-a17c0a4f9de14b3e#Função alocativa"
+    ],
+    "conceptId": "funcao-pelo-problema-enfrentado",
+    "mechanism": "finalidade-versus-beneficiario",
+    "questionType": "autoral",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A União subsidia a fiscalização de emissões industriais para reduzir danos à saúde que as empresas deixam fora de seus cálculos privados. Por beneficiar proporcionalmente mais bairros pobres, a medida deve ser classificada apenas como distributiva.",
+    "correctAnswer": "E",
+    "explanation": "O efeito externo é um dano que atinge terceiros e não entra no cálculo privado de quem o gera. Ajustar a provisão ou a fiscalização para enfrentar essa falha é função alocativa. Beneficiar grupos pobres pode ter efeito distributivo, mas estabilização diz respeito a oscilações agregadas de atividade, preços ou emprego. Se o propósito fosse amortecer uma recessão, a finalidade seria estabilizadora. Referência: funções de Musgrave.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 2, 0, 1, 0, 0; soma 5. Eixos dominantes: mecanismo de erro e operação cognitiva.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Referência temática e operação conferidas; o caderno original é de múltipla escolha, não valida dificuldade competitiva em C/E."
+    },
+    "sourceRef": {
+      "banca": "Cebraspe",
+      "orgao": "TCE-PR",
+      "edital": 2024,
+      "aplicacao": "2024-08-10",
+      "caderno": "990_TCEPR_003_01",
+      "questao": 84,
+      "urlCaderno": "https://arquivos.qconcursos.com/prova/arquivo_prova/116169/cespe-cebraspe-2024-tce-pr-auditor-de-controle-externo-area-economica-prova.pdf",
+      "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_pr_24_auditor/arquivos/GAB_DEFINITIVO_990_TCEPR_003_01.PDF",
+      "operacaoTransferida": "finalidade-versus-beneficiario"
+    }
+  }
+]

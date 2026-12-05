@@ -1,0 +1,92 @@
+[
+  {
+    "id": "cgu26-tcepr24-005",
+    "concursoId": "cgu-2026",
+    "subjectId": "contabilidade-publica",
+    "subjectName": "Contabilidade Pública",
+    "unitId": "up3-2-4",
+    "unitName": "Contabilidade Pública",
+    "examPart": "P3",
+    "editalRef": "P3.2.4.2",
+    "articleId": "art-420d779b988c4cc8",
+    "section": "Restos a pagar: o elo que costuma confundir",
+    "theoryRefs": [
+      "article:art-420d779b988c4cc8#Restos a pagar: o elo que costuma confundir"
+    ],
+    "conceptId": "restos-processados-e-fase-verificada",
+    "mechanism": "liquidacao-versus-pagamento",
+    "questionType": "autoral",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A parcela da despesa relativa aos bens entregues e atestados entra no encerramento como restos a pagar processados, porque a verificação do direito do fornecedor já ocorreu e o desembolso ficou para depois.",
+    "correctAnswer": "C",
+    "explanation": "Restos a pagar processados são despesas empenhadas e liquidadas, mas não pagas no encerramento. Neste caso, a entrega atestada e a liquidação formal ocorreram para a primeira remessa; a parcela restante não compartilha esse estágio. Se a primeira entrega também estivesse pendente, essa parcela não seria processada. Fundamento: arts. 36 e 63 da Lei nº 4.320/1964 e seção de Restos a Pagar do Manual de Contabilidade Aplicada ao Setor Público, 11ª edição.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 1, 0, 1, 1, 1; soma 7. Eixos dominantes: operação cognitiva e densidade.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Referência temática e operação conferidas; o caderno original é de múltipla escolha, não valida dificuldade competitiva em C/E."
+    },
+    "sourceRef": {
+      "banca": "Cebraspe",
+      "orgao": "TCE-PR",
+      "edital": 2024,
+      "aplicacao": "2024-08-10",
+      "caderno": "990_TCEPR_CG1_01",
+      "questao": 37,
+      "urlCaderno": "https://arquivos.qconcursos.com/prova/arquivo_prova/116169/cespe-cebraspe-2024-tce-pr-auditor-de-controle-externo-area-economica-prova.pdf",
+      "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_pr_24_auditor/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF",
+      "operacaoTransferida": "liquidacao-versus-pagamento"
+    },
+    "caseId": "cgu26-tcepr24-remessas",
+    "caseText": "No encerramento do exercício, uma autarquia analisa um empenho para adquirir duas remessas de mobiliário. A primeira remessa chegou, teve o recebimento atestado e a liquidação foi registrada ainda em dezembro. A segunda remessa não chegou até o fim do mês e continua sob um empenho válido. A inscrição em restos a pagar das duas parcelas é regular nas respectivas espécies, e a tesouraria não pagou nenhuma delas.",
+    "caseOrder": 1
+  },
+  {
+    "id": "cgu26-tcepr24-006",
+    "concursoId": "cgu-2026",
+    "subjectId": "contabilidade-publica",
+    "subjectName": "Contabilidade Pública",
+    "unitId": "up3-2-4",
+    "unitName": "Contabilidade Pública",
+    "examPart": "P3",
+    "editalRef": "P3.2.4.2",
+    "articleId": "art-420d779b988c4cc8",
+    "section": "Restos a pagar: o elo que costuma confundir",
+    "theoryRefs": [
+      "article:art-420d779b988c4cc8#Restos a pagar: o elo que costuma confundir"
+    ],
+    "conceptId": "rap-ingresso-compensatorio-sem-caixa",
+    "mechanism": "natureza-do-ingresso-no-bf",
+    "questionType": "autoral",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "dificil",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A contrapartida da inscrição da segunda parcela em restos a pagar no Balanço Financeiro também representa recebimento de caixa no exercício e, por isso, configura entrada na Demonstração dos Fluxos de Caixa.",
+    "correctAnswer": "E",
+    "explanation": "A inscrição dos restos a pagar é apresentada no Balanço Financeiro como recebimento extraorçamentário compensatório, conforme o parágrafo único do art. 103 da Lei nº 4.320/1964. Nenhum dinheiro entrou por causa dessa inscrição: a Demonstração dos Fluxos de Caixa registra fluxos efetivos. Um pagamento posterior é saída de caixa no período do pagamento, e não entrada no período da inscrição.",
+    "difficultyRationale": "Matriz de nove eixos: 2, 1, 0, 2, 2, 0, 2, 2, 1; soma 12. Eixos dominantes: operação cognitiva e base normativa.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Referência temática e operação conferidas; o caderno original é de múltipla escolha, não valida dificuldade competitiva em C/E."
+    },
+    "sourceRef": {
+      "banca": "Cebraspe",
+      "orgao": "TCE-PR",
+      "edital": 2024,
+      "aplicacao": "2024-08-10",
+      "caderno": "990_TCEPR_CG1_01",
+      "questao": 37,
+      "urlCaderno": "https://arquivos.qconcursos.com/prova/arquivo_prova/116169/cespe-cebraspe-2024-tce-pr-auditor-de-controle-externo-area-economica-prova.pdf",
+      "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_pr_24_auditor/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF",
+      "operacaoTransferida": "natureza-do-ingresso-no-bf"
+    },
+    "caseId": "cgu26-tcepr24-remessas",
+    "caseText": "No encerramento do exercício, uma autarquia analisa um empenho para adquirir duas remessas de mobiliário. A primeira remessa chegou, teve o recebimento atestado e a liquidação foi registrada ainda em dezembro. A segunda remessa não chegou até o fim do mês e continua sob um empenho válido. A inscrição em restos a pagar das duas parcelas é regular nas respectivas espécies, e a tesouraria não pagou nenhuma delas.",
+    "caseOrder": 2
+  }
+]

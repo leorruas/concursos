@@ -1,0 +1,86 @@
+[
+  {
+    "id": "cgu26-tcepr24-007",
+    "concursoId": "cgu-2026",
+    "subjectId": "auditoria-governamental",
+    "subjectName": "Auditoria Governamental",
+    "unitId": "u03",
+    "unitName": "Auditoria Governamental",
+    "examPart": "P3",
+    "editalRef": "P3.1.2",
+    "articleId": "art-35f552e59d334020",
+    "section": "Materialidade, relevância e criticidade: três perguntas diferentes",
+    "theoryRefs": [
+      "article:art-35f552e59d334020#Materialidade, relevância e criticidade: três perguntas diferentes"
+    ],
+    "conceptId": "relevancia-na-selecao-objeto",
+    "mechanism": "fator-qualitativo-versus-valor",
+    "questionType": "autoral",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma unidade de auditoria interna compara dois programas: o mais caro apresenta controles estáveis; o mais barato é decisivo para a continuidade de um serviço essencial. O segundo pode receber prioridade, fundamentada na relevância e no risco.",
+    "correctAnswer": "C",
+    "explanation": "O planejamento de auditoria define prioridades com base em riscos. A dimensão financeira informa a análise, mas a importância do programa para um serviço e os controles existentes também importam. Portanto, o menor orçamento não elimina a prioridade. Se o serviço tivesse alternativas e a exposição fosse baixa, a avaliação poderia ser diferente. Fonte: Manual de Orientações Técnicas da atividade de auditoria interna federal, seção 4.1.4.3.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 1, 0, 1, 1, 1; soma 7. Eixos dominantes: operação cognitiva e densidade.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Referência temática e operação conferidas; o caderno original é de múltipla escolha, não valida dificuldade competitiva em C/E."
+    },
+    "sourceRef": {
+      "banca": "Cebraspe",
+      "orgao": "TCE-PR",
+      "edital": 2024,
+      "aplicacao": "2024-08-10",
+      "caderno": "990_TCEPR_CG1_01",
+      "questao": 30,
+      "urlCaderno": "https://arquivos.qconcursos.com/prova/arquivo_prova/116169/cespe-cebraspe-2024-tce-pr-auditor-de-controle-externo-area-economica-prova.pdf",
+      "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_pr_24_auditor/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF",
+      "operacaoTransferida": "fator-qualitativo-versus-valor"
+    }
+  },
+  {
+    "id": "cgu26-tcepr24-008",
+    "concursoId": "cgu-2026",
+    "subjectId": "auditoria-governamental",
+    "subjectName": "Auditoria Governamental",
+    "unitId": "u06",
+    "unitName": "Auditoria Governamental",
+    "examPart": "P3",
+    "editalRef": "P3.1.4",
+    "articleId": "art-2ac819ec38f94031",
+    "section": "Suficiência × adequação: estrutura normativa",
+    "theoryRefs": [
+      "article:art-2ac819ec38f94031#Suficiência × adequação: estrutura normativa"
+    ],
+    "conceptId": "quantidade-nao-substitui-fonte-adequada",
+    "mechanism": "fonte-repetida-e-evidencia",
+    "questionType": "autoral",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Ao verificar se equipamentos comprados foram instalados, a equipe reúne cópias do mesmo relatório gerencial, limitado ao registro de despesas. O volume de documentos torna a evidência adequada para concluir sobre a execução física.",
+    "correctAnswer": "E",
+    "explanation": "Suficiência trata da quantidade; adequação trata da qualidade da evidência para responder à pergunta de auditoria. Muitas cópias da mesma fonte não demonstram instalação. Uma inspeção documentada ou um termo de aceite cotejado com os bens elevaria a qualidade da evidência. Fonte: Manual de Orientações Técnicas da atividade de auditoria interna federal, seção sobre atributos das evidências.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 2, 0, 1, 1, 1; soma 8. Eixos dominantes: mecanismo de erro e operação cognitiva.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Referência temática e operação conferidas; o caderno original é de múltipla escolha, não valida dificuldade competitiva em C/E."
+    },
+    "sourceRef": {
+      "banca": "Cebraspe",
+      "orgao": "TCE-PR",
+      "edital": 2024,
+      "aplicacao": "2024-08-10",
+      "caderno": "990_TCEPR_CG1_01",
+      "questao": 34,
+      "urlCaderno": "https://arquivos.qconcursos.com/prova/arquivo_prova/116169/cespe-cebraspe-2024-tce-pr-auditor-de-controle-externo-area-economica-prova.pdf",
+      "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_pr_24_auditor/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF",
+      "operacaoTransferida": "fonte-repetida-e-evidencia"
+    }
+  }
+]

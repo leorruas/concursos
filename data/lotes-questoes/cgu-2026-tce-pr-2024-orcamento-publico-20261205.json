@@ -1,0 +1,86 @@
+[
+  {
+    "id": "cgu26-tcepr24-003",
+    "concursoId": "cgu-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "up3-2-3",
+    "unitName": "Orçamento Público",
+    "examPart": "P3",
+    "editalRef": "P3.2.3.1",
+    "articleId": "art-c85e29a3741f40bd",
+    "section": "Despesas de exercícios anteriores (DEA)",
+    "theoryRefs": [
+      "article:art-c85e29a3741f40bd#Despesas de exercícios anteriores (DEA)"
+    ],
+    "conceptId": "dea-credito-proprio-exercicio-atual",
+    "mechanism": "exercicio-e-continuidade",
+    "questionType": "autoral",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "dificil",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um órgão reconhece, após o encerramento do exercício, compromisso de ano anterior enquadrado no art. 37 da Lei nº 4.320/1964 e sem inscrição em restos a pagar. O pagamento deve correr por dotação do exercício que se encerrou.",
+    "correctAnswer": "E",
+    "explanation": "Despesas de Exercícios Anteriores são obrigações nas hipóteses legais pagas com dotação específica do orçamento vigente. Sem inscrição válida que dê continuidade à execução em restos a pagar, não se volta a usar a dotação encerrada. A obrigação enquadrada no art. 37 da Lei nº 4.320/1964 corre à conta de dotação do exercício atual. Com restos a pagar válidos, o rito seria o de sua execução.",
+    "difficultyRationale": "Matriz de nove eixos: 2, 1, 0, 2, 2, 0, 1, 1, 1; soma 10. Eixos dominantes: operação cognitiva e base normativa.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Referência temática e operação conferidas; o caderno original é de múltipla escolha, não valida dificuldade competitiva em C/E."
+    },
+    "sourceRef": {
+      "banca": "Cebraspe",
+      "orgao": "TCE-PR",
+      "edital": 2024,
+      "aplicacao": "2024-08-10",
+      "caderno": "990_TCEPR_CG1_01",
+      "questao": 37,
+      "urlCaderno": "https://arquivos.qconcursos.com/prova/arquivo_prova/116169/cespe-cebraspe-2024-tce-pr-auditor-de-controle-externo-area-economica-prova.pdf",
+      "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_pr_24_auditor/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF",
+      "operacaoTransferida": "exercicio-e-continuidade"
+    }
+  },
+  {
+    "id": "cgu26-tcepr24-004",
+    "concursoId": "cgu-2026",
+    "subjectId": "orcamento-publico",
+    "subjectName": "Orçamento Público",
+    "unitId": "up3-2-2",
+    "unitName": "Orçamento Público",
+    "examPart": "P3",
+    "editalRef": "P3.2.2.2",
+    "articleId": "art-6f2c1ae9d483457b",
+    "section": "Contingenciamento: a receita projetada ameaça a meta",
+    "theoryRefs": [
+      "article:art-6f2c1ae9d483457b#Contingenciamento: a receita projetada ameaça a meta"
+    ],
+    "conceptId": "limitacao-por-frustracao-de-receita",
+    "mechanism": "autorizacao-versus-execucao",
+    "questionType": "autoral",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "dificil",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Ao fim de um bimestre, a previsão de receitas mostra risco de descumprimento da meta fiscal. Mesmo com dotação vigente, despesas discricionárias sujeitas à limitação poderão sofrer restrições tanto de empenho quanto de movimentação financeira.",
+    "correctAnswer": "C",
+    "explanation": "O art. 9º da Lei Complementar nº 101/2000, a Lei de Responsabilidade Fiscal, disciplina a limitação de empenho e de movimentação financeira quando a realização da receita puder comprometer a meta. A dotação continua sendo autorização, não garantia de execução integral. Sem risco à meta por realização da receita, esse gatilho específico não se configura. As despesas legalmente protegidas seguem suas ressalvas.",
+    "difficultyRationale": "Matriz de nove eixos: 2, 1, 0, 2, 1, 0, 1, 0, 1; soma 8. Eixos dominantes: operação cognitiva e base normativa.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Referência temática e operação conferidas; o caderno original é de múltipla escolha, não valida dificuldade competitiva em C/E."
+    },
+    "sourceRef": {
+      "banca": "Cebraspe",
+      "orgao": "TCE-PR",
+      "edital": 2024,
+      "aplicacao": "2024-08-10",
+      "caderno": "990_TCEPR_CG1_01",
+      "questao": 40,
+      "urlCaderno": "https://arquivos.qconcursos.com/prova/arquivo_prova/116169/cespe-cebraspe-2024-tce-pr-auditor-de-controle-externo-area-economica-prova.pdf",
+      "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_pr_24_auditor/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF",
+      "operacaoTransferida": "autorizacao-versus-execucao"
+    }
+  }
+]

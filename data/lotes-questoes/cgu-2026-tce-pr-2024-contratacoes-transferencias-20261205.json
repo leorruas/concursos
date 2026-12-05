@@ -1,0 +1,86 @@
+[
+  {
+    "id": "cgu26-tcepr24-009",
+    "concursoId": "cgu-2026",
+    "subjectId": "contratacoes-transferencias",
+    "subjectName": "Contratações e transferências",
+    "unitId": "up3-4-3",
+    "unitName": "Contratações e transferências",
+    "examPart": "P3",
+    "editalRef": "P3.4.3",
+    "articleId": "art-2f5c8d19e4ab4061",
+    "section": "Estrutura interna e fronteiras",
+    "theoryRefs": [
+      "article:art-2f5c8d19e4ab4061#Estrutura interna e fronteiras"
+    ],
+    "conceptId": "repasse-legal-nao-voluntario",
+    "mechanism": "fundamento-versus-instrumentalizacao",
+    "questionType": "autoral",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma lei federal determina a entrega de recursos a municípios que preencham condições objetivas. O órgão define cronograma e exige relatórios. Essas exigências administrativas convertem a transferência prevista em lei em transferência voluntária.",
+    "correctAnswer": "E",
+    "explanation": "O art. 25 da Lei Complementar nº 101/2000 distingue o repasse cooperativo voluntário daquele decorrente de determinação constitucional ou legal. Aqui a lei impõe a entrega no caso descrito; cronograma e relatório organizam o controle, mas não mudam seu fundamento. Sem obrigação legal e presentes os demais elementos da definição, o enquadramento poderia ser voluntário.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 2, 0, 1, 0, 1; soma 7. Eixos dominantes: mecanismo de erro e operação cognitiva.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Referência temática e operação conferidas; o caderno original é de múltipla escolha, não valida dificuldade competitiva em C/E."
+    },
+    "sourceRef": {
+      "banca": "Cebraspe",
+      "orgao": "TCE-PR",
+      "edital": 2024,
+      "aplicacao": "2024-08-10",
+      "caderno": "990_TCEPR_CG1_01",
+      "questao": 39,
+      "urlCaderno": "https://arquivos.qconcursos.com/prova/arquivo_prova/116169/cespe-cebraspe-2024-tce-pr-auditor-de-controle-externo-area-economica-prova.pdf",
+      "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_pr_24_auditor/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF",
+      "operacaoTransferida": "fundamento-versus-instrumentalizacao"
+    }
+  },
+  {
+    "id": "cgu26-tcepr24-010",
+    "concursoId": "cgu-2026",
+    "subjectId": "contratacoes-transferencias",
+    "subjectName": "Contratações e transferências",
+    "unitId": "up3-4-3",
+    "unitName": "Contratações e transferências",
+    "examPart": "P3",
+    "editalRef": "P3.4.3",
+    "articleId": "art-c1d9e75a034b4c82",
+    "section": "Instrumentos, contrapartida e alterações",
+    "theoryRefs": [
+      "article:art-c1d9e75a034b4c82#Instrumentos, contrapartida e alterações"
+    ],
+    "conceptId": "finalidade-pactuada-do-repasse",
+    "mechanism": "origem-livre-versus-finalidade-pactuada",
+    "questionType": "autoral",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A União transferiu voluntariamente recursos para instalar laboratórios em escolas. Com sobra na compra, o município propõe usar o saldo para pavimentar ruas, fora do objeto pactuado. A origem livre dos recursos no concedente não autoriza o redirecionamento.",
+    "correctAnswer": "C",
+    "explanation": "Em transferência voluntária, os recursos devem financiar a finalidade pactuada, conforme o art. 25, § 2º, da Lei Complementar nº 101/2000. A flexibilidade da fonte no orçamento de origem não autoriza o convenente a aplicar o saldo em objeto distinto. Uma economia aplicada em despesa compatível com o próprio objeto é situação diferente, sujeita ao instrumento e a suas regras.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 2, 0, 1, 0, 1; soma 7. Eixos dominantes: mecanismo de erro e operação cognitiva.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Referência temática e operação conferidas; o caderno original é de múltipla escolha, não valida dificuldade competitiva em C/E."
+    },
+    "sourceRef": {
+      "banca": "Cebraspe",
+      "orgao": "TCE-PR",
+      "edital": 2024,
+      "aplicacao": "2024-08-10",
+      "caderno": "990_TCEPR_CG1_01",
+      "questao": 39,
+      "urlCaderno": "https://arquivos.qconcursos.com/prova/arquivo_prova/116169/cespe-cebraspe-2024-tce-pr-auditor-de-controle-externo-area-economica-prova.pdf",
+      "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_pr_24_auditor/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF",
+      "operacaoTransferida": "origem-livre-versus-finalidade-pactuada"
+    }
+  }
+]

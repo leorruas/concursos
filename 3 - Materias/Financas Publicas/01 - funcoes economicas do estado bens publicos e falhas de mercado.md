@@ -5,7 +5,7 @@ title: "Funções econômicas do Estado, bens públicos e falhas de mercado"
 type: "artigo"
 status: "ativo"
 created: 2026-11-04
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # Funções econômicas do Estado, bens públicos e falhas de mercado
@@ -88,6 +88,8 @@ A abordagem das falhas de mercado é uma referência da economia do bem-estar, n
 **Externalidade.** É o efeito da produção ou do consumo sobre terceiros que não está plenamente incorporado ao preço. A poluição de uma fábrica é negativa; a proteção adicional que a vacinação oferece às outras pessoas é positiva. Na ausência de correção e sob condições usuais, pode haver produção excessiva da atividade danosa ou oferta insuficiente da atividade benéfica. Tributos, subsídios e regulação podem aproximar custos e benefícios privados dos sociais.
 
 **Monopólio natural.** Existe quando atender à demanda com um único fornecedor custa menos que dividi-la entre dois ou mais, dadas as condições de custo e a escala relevante. Redes de abastecimento de água ilustram o caso: duplicar tubulações pode aumentar o custo total sem melhorar o serviço. A vantagem de custo de uma rede única não impede o fornecedor de cobrar preços excessivos ou reduzir a qualidade. Regulação tarifária, concessões com metas ou prestação direta são alternativas. Exclusividade criada apenas por lei não comprova monopólio natural.
+
+**Custo marginal e custo médio.** O custo marginal mede o quanto o custo total muda com uma unidade adicional. Se produzir 10 unidades custa R$ 50 e produzir 11 custa R$ 52, o custo marginal da 11ª é R$ 2; os R$ 5 por unidade do lote de 10 são o custo médio. Quando a questão dá o custo marginal, use o valor informado. Quando dá o custo total, compare os dois níveis de produção: em $C(q) = 30 + 2q$, $q$ é a quantidade e os R$ 30 fixos não mudam quando a produção sobe uma unidade, de modo que o acréscimo é de R$ 2. Numa rede com custo fixo alto, cobrar de cada unidade apenas o seu custo marginal pode não cobrir o custo total. [OpenStax, *Costs in the Short Run*](https://openstax.org/books/principles-microeconomics-3e/pages/7-3-costs-in-the-short-run).
 
 **Informação assimétrica.** Uma parte de uma transação dispõe de informação relevante que a outra não consegue observar adequadamente. Em um seguro, o cliente pode conhecer melhor seu risco do que a seguradora antes da contratação. Se o preço comum atrair sobretudo clientes de alto risco e afastar os de baixo risco, ocorre **seleção adversa**, relacionada a características ocultas antes da contratação. Depois de contratado o seguro, se a cobertura reduzir o incentivo do cliente a tomar cuidados que a seguradora não consegue observar, ocorre **risco moral**, relacionado a ações e incentivos. Transparência, inspeções, certificação e desenho contratual podem reduzir esses problemas; não basta que as partes tenham informações diferentes sobre algo irrelevante para a transação.
 

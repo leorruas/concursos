@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Meus resultados · concursos</title>
+  <script>
+    (function(){
+      try {
+        var saved=localStorage.getItem('tema-concursos');
+        var system=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+        document.documentElement.setAttribute('data-theme',saved==='light'||saved==='dark'?saved:system);
+      } catch(e){document.documentElement.setAttribute('data-theme','dark');}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css?v=cb620f850b58">
+  <style>
+    /* A mesma linguagem do Concursos: Archivo, IBM Plex Mono, linhas e âmbar. */
+    body{font-size:16px}
+    .results-layout{max-width:1000px;margin:0 auto;padding:26px 24px 100px}
+    .results-header{max-width:none;margin:0 0 82px;padding:0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px}
+    .results-wordmark{color:var(--accent-blue);font-size:15px;text-decoration:none;font-weight:700;letter-spacing:-.03em}
+    .results-wordmark span{color:var(--muted);font-weight:500}
+    .results-wordmark:hover,.results-link:hover{color:var(--text)}
+    .results-nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+    .results-nav a,.results-nav button{color:var(--accent-blue);text-decoration:none;font-size:13px;border:1px solid var(--accent-blue-alpha-30);padding:8px 12px;border-radius:18px;background:var(--accent-blue-alpha-05);font-family:inherit;cursor:pointer;line-height:1.2}
+    .results-nav a:hover,.results-nav button:hover{background:var(--accent-blue-alpha-15);color:var(--text)}
+    .results-kicker,.results-section-label{font:11px 'IBM Plex Mono',monospace;letter-spacing:.08em;color:var(--accent-blue);text-transform:uppercase}
+    .results-title{font-size:clamp(3.2rem,9vw,5.2rem);letter-spacing:-.065em;line-height:.96;font-weight:700;color:var(--text);margin:17px 0 18px;text-transform:lowercase}
+    .results-explain{font-size:15px;line-height:1.65;color:var(--muted);max-width:650px;margin:0 0 48px}
+    .results-controls{border-top:1px solid color-mix(in srgb,var(--text) 40%,transparent);border-bottom:1px solid color-mix(in srgb,var(--text) 18%,transparent);padding:19px 0;display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:0 0 20px}
+    .results-controls label,.results-caption,.results-meta{color:var(--muted);font-size:12px;line-height:1.5}
+    .results-controls label{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.04em;text-transform:uppercase}
+    .results-controls select{background:transparent;color:var(--text);border:0;border-bottom:1px solid var(--accent-blue);border-radius:0;padding:9px 16px 9px 0;font:15px 'Archivo',sans-serif;min-width:200px}
+    .results-controls button,.results-button{background:var(--accent-blue-alpha-05);color:var(--accent-blue);border:1px solid var(--accent-blue-alpha-30);border-radius:22px;padding:9px 15px;font:13px 'Archivo',sans-serif;cursor:pointer;text-decoration:none}
+    .results-button.primary{background:var(--accent-blue);color:var(--bg);border-color:var(--accent-blue);font-weight:600}
+    .results-controls button:hover,.results-button:hover{background:var(--accent-blue-alpha-15)}
+    .results-button.primary:hover{background:var(--accent-blue-hover)}
+    .study-topbar__links #results-nav-login,.study-topbar__links #results-nav-login:visited{color:var(--bg);background:var(--accent-blue);border-color:var(--accent-blue);font-weight:700;text-transform:none}
+    .study-topbar__links #results-nav-login:hover{color:var(--bg);background:var(--accent-blue-hover);border-color:var(--accent-blue-hover)}
+    .results-status{min-height:1.5em;color:var(--muted);font-size:13px;line-height:1.5;margin-bottom:28px}
+    .results-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid color-mix(in srgb,var(--text) 40%,transparent);margin:35px 0 75px}
+    .results-stat{padding:20px 12px 18px 0;background:transparent;border:0;border-bottom:1px solid color-mix(in srgb,var(--text) 20%,transparent);min-width:0}
+    .results-stat + .results-stat{padding-left:18px}
+    .results-stat strong{display:block;color:var(--text);font-size:clamp(25px,4vw,43px);line-height:1;letter-spacing:-.07em;font-variant-numeric:tabular-nums;font-weight:620;margin:12px 0 4px}
+    .results-section{margin:0 0 74px}
+    .results-subject-group{margin:0 0 28px}
+    .results-subject-heading{font-size:17px;font-weight:650;margin:26px 0 12px;color:var(--text);display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+    .results-subject-heading small{font-size:12px;font-weight:400;color:var(--muted)}
+    .results-subject-group .results-quiz-priority:first-of-type{border-top:1px solid color-mix(in srgb,var(--text) 18%,transparent)}
+
+    .results-section h2{font-size:clamp(27px,4vw,42px);line-height:1.1;letter-spacing:-.05em;font-weight:540;color:var(--text);margin:11px 0 15px;text-transform:lowercase}
+    .results-section > .results-caption{max-width:650px;margin:0 0 29px;font-size:14px}
+    .results-card{background:transparent;padding:20px 0 24px;margin:0;border:0;border-top:1px solid color-mix(in srgb,var(--text) 40%,transparent);border-radius:0}
+    .results-card:last-child{border-bottom:1px solid color-mix(in srgb,var(--text) 40%,transparent)}
+    details > summary{cursor:pointer;color:var(--text);font-weight:500}
+    details > summary::marker{color:var(--accent-blue)}
+    .results-card summary{padding:2px 0}
+    .results-card-top{display:flex;gap:20px;align-items:flex-start;justify-content:space-between;font-size:clamp(18px,2.6vw,25px);letter-spacing:-.035em;line-height:1.2}
+    .results-score{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0;color:var(--accent-blue);white-space:nowrap;font-weight:600}
+    .results-question{margin:18px 0 0;padding:16px 0 0;border-top:1px solid color-mix(in srgb,var(--text) 16%,transparent);font-size:14px}
+    .results-question p{line-height:1.6;margin:10px 0;font-size:14px}
+    .results-question summary{font-size:14px}
+    .results-meta{margin:12px 0}
+    .results-link{color:var(--accent-blue);text-underline-offset:3px;font-size:13px}
+    .results-concept{display:flex;gap:20px;justify-content:space-between;padding:15px 0;border-bottom:1px solid color-mix(in srgb,var(--text) 25%,transparent)}
+    .results-concept:first-child{border-top:1px solid color-mix(in srgb,var(--text) 40%,transparent)}
+    .results-concept strong:not(.results-score){color:var(--text);font-weight:530;font-size:16px}
+    .results-concept small{display:block;font-size:12px;color:var(--muted);margin-top:6px;line-height:1.5}
+    .results-article-links{display:flex;align-items:baseline;gap:7px 16px;flex-wrap:wrap;margin-top:9px}
+    .results-article-links .results-link{font-size:13px}
+    .results-method{border-top:1px solid color-mix(in srgb,var(--text) 25%,transparent);padding:14px 0;margin-bottom:22px;font-size:14px}
+    .results-method summary{font-family:'IBM Plex Mono',monospace;color:var(--accent-blue);font-size:12px}
+    .results-method p{color:var(--muted);max-width:740px;font-size:13px;line-height:1.65}
+    .results-table{width:100%;border-collapse:collapse;font-size:14px;border-top:1px solid color-mix(in srgb,var(--text) 40%,transparent)}
+    .results-table th,.results-table td{padding:14px 8px;border-bottom:1px solid color-mix(in srgb,var(--text) 20%,transparent);text-align:left;vertical-align:top}
+    .results-table th{font:11px 'IBM Plex Mono',monospace;letter-spacing:.04em;color:var(--muted);text-transform:uppercase}
+    .results-table td{color:var(--text)}
+    .results-privacy{border-left:2px solid var(--accent-blue);padding-left:16px;max-width:700px;line-height:1.65}
+    [hidden]{display:none!important}
+    @media(max-width:760px){
+      .results-layout{padding:20px 18px 60px}
+      .results-header{margin-bottom:62px;align-items:flex-start}
+      .results-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:56px}
+      .results-stat + .results-stat{padding-left:0}
+      .results-stat:nth-child(2n){padding-left:15px}
+      .results-section{margin-bottom:58px}
+      .results-card-top{font-size:19px}
+      .results-concept{gap:8px}
+      .results-score{white-space:normal;text-align:right;max-width:105px}
+    }
+    @media(max-width:440px){.results-header{flex-direction:column}.results-nav{gap:6px}.results-nav a,.results-nav button{font-size:12px;padding:8px 10px}}
+
+    .results-quiz-periods{display:flex;gap:14px 30px;flex-wrap:wrap;padding:8px 0 20px;border-bottom:1px solid color-mix(in srgb,var(--text) 16%,transparent);font-size:13px;color:var(--muted)}
+    .results-quiz-reading{padding:30px 0 6px}
+    .results-quiz-reading h3{font-size:clamp(1.3rem,3vw,1.8rem);letter-spacing:-.035em;color:var(--text);font-weight:620;margin:9px 0}
+    .results-quiz-priority{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;padding:21px 0;border-top:1px solid color-mix(in srgb,var(--text) 18%,transparent)}
+    .results-quiz-priority strong{font-size:1.05rem;color:var(--text);font-weight:610;line-height:1.45}
+    .results-quiz-priority small{display:block;margin-top:6px;line-height:1.55;font-size:13px;color:var(--muted)}
+    .results-quiz-priority a{color:var(--accent-blue);font-size:13px;white-space:nowrap;text-underline-offset:4px}
+    @media(max-width:600px){.results-quiz-priority{display:block}.results-quiz-priority a{display:inline-block;margin-top:10px;white-space:normal}}
+
+
+    /* Painel unificado, mesma hierarquia editorial do catálogo de estudos. */
+    .results-header{margin-bottom:44px}
+    .results-title{font-size:clamp(2.65rem,6vw,4.6rem);line-height:1;letter-spacing:-.062em;text-transform:lowercase}
+    .results-section{margin-bottom:54px}
+    .results-unified{margin-bottom:44px}
+    .results-origin-grid{display:flex;flex-wrap:wrap;gap:6px 22px;border-top:1px solid color-mix(in srgb,var(--text) 18%,transparent);padding:16px 0 0}
+    .results-origin-item{color:var(--muted);font-family:'IBM Plex Mono',monospace;font-size:12px}
+    .results-origin-item strong{color:var(--text);font-weight:650}
+    .results-quiz-priority{display:grid;grid-template-columns:32px minmax(0,1fr) auto;align-items:start;gap:14px;padding:20px 0;border-top:1px solid color-mix(in srgb,var(--text) 18%,transparent)}
+    .results-quiz-priority .results-order{font-family:'IBM Plex Mono',monospace;color:var(--accent-blue);font-size:12px;padding-top:4px}
+    .results-quiz-priority strong{display:block;color:var(--text);font-size:1.04rem;line-height:1.4}
+    .results-quiz-priority small{display:block;color:var(--muted);font-size:13px;margin-top:5px;line-height:1.5}
+    .results-quiz-priority a{color:var(--accent-blue);font-size:13px;text-decoration:none;padding-top:4px}
+    .results-quiz-priority a:hover{text-decoration:underline}
+    .results-revision-details{margin-top:20px;border-top:1px solid color-mix(in srgb,var(--text) 18%,transparent);padding-top:17px}
+    .results-revision-details>summary{color:var(--accent-blue);font-size:13px;cursor:pointer}
+    .results-revision-details #results-articles{margin-top:20px}
+    .results-difficulty-row{display:grid;grid-template-columns:minmax(130px,1.1fr) minmax(130px,1.5fr) minmax(115px,.9fr);gap:18px;align-items:center;border-top:1px solid color-mix(in srgb,var(--text) 18%,transparent);padding:17px 0}
+    .results-difficulty-row strong{color:var(--text);font-weight:600;font-size:15px}
+    .results-difficulty-row small{display:block;color:var(--muted);font-size:12px;margin-top:4px}
+    .results-difficulty-bar{height:5px;background:color-mix(in srgb,var(--text) 15%,transparent)}
+    .results-difficulty-bar>span{display:block;height:100%;background:var(--accent-blue)}
+    .results-difficulty-value{color:var(--text);font-size:14px;text-align:right}
+    .results-difficulty-value small{color:var(--muted)}
+
+    /* Revisões: índice compacto e navegável. Uma linha por conceito. */
+    #results-concepts{max-width:100%}
+    .results-concepts-toolbar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0;border-top:1px solid color-mix(in srgb,var(--text) 22%,transparent)}
+    .results-concept-count{color:var(--text);font-size:13px;line-height:1.4;margin:0}
+    .results-concept-search{color:var(--text);background:transparent;border:1px solid color-mix(in srgb,var(--text) 28%,transparent);border-radius:6px;padding:9px 12px;width:min(260px,100%);font:13px 'Archivo',sans-serif}
+    .results-concept-search:focus-visible,.results-concept-more:focus-visible{outline:2px solid var(--accent-blue);outline-offset:2px}
+    .results-concept-group{margin:12px 0 18px}
+    .results-concept-group-title{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:14px;font-weight:650;color:var(--text);padding:9px 0;margin:0;border-bottom:1px solid color-mix(in srgb,var(--text) 25%,transparent)}
+    .results-concept-group-count{color:var(--muted);font-size:12px;font-weight:400;white-space:nowrap}
+    .results-concept-compact{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--text) 12%,transparent)}
+    .results-concept-compact-copy{min-width:0}
+    .results-concept-compact strong{display:block;color:var(--text);font-size:13px;font-weight:550;line-height:1.3;overflow-wrap:anywhere}
+    .results-concept-compact small{display:block;color:var(--muted);font-size:11px;margin:3px 0;line-height:1.3}
+    .results-concept-compact .results-link{display:inline-block;font-size:11px;margin-top:3px}
+    .results-concept-compact .results-score{font-size:11px;white-space:nowrap;flex-shrink:0}
+    .results-concepts-footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 0}
+    .results-concept-more{border:1px solid color-mix(in srgb,var(--text) 35%,transparent);color:var(--accent-blue);background:transparent;border-radius:5px;padding:10px 14px;font:13px 'Archivo',sans-serif;cursor:pointer}
+    .results-concept-more:hover{background:var(--accent-blue-alpha-05)}
+    .results-concept-more:disabled{opacity:.55;cursor:not-allowed}
+    #results-quiz-priorities .results-quiz-priority{padding:10px 0;gap:10px}
+    #results-quiz-priorities .results-quiz-priority strong{font-size:13px;line-height:1.3}
+    #results-quiz-priorities .results-quiz-priority small{font-size:11px;line-height:1.35;margin-top:3px}
+    #results-quiz-priorities .results-subject-heading{margin:16px 0 8px;font-size:14px}
+    #results-quiz-priorities .results-quiz-priority[hidden],
+    #results-quiz-priorities .results-subject-group[hidden]{display:none!important}
+    @media(max-width:650px){.results-concepts-toolbar{align-items:stretch;flex-direction:column;gap:10px}.results-concept-search{width:100%}}
+    @media(max-width:650px){.results-quiz-priority{grid-template-columns:25px minmax(0,1fr)}.results-quiz-priority a{grid-column:2}.results-difficulty-row{grid-template-columns:minmax(110px,1fr) minmax(90px,1fr)}.results-difficulty-value{grid-column:1 / -1;text-align:left}}
+
+
+    /* Erros diarios: leitura e anotacao sem persistir dados pessoais. */
+    .results-daily-toolbar{display:flex;align-items:end;gap:12px 20px;flex-wrap:wrap;padding:12px 0 20px;border-bottom:1px solid color-mix(in srgb,var(--text) 28%,transparent)}
+    .results-daily-toolbar p{flex:1 1 100%;margin:0;color:var(--muted);font-size:13px}
+    .results-daily-toolbar label{font-size:12px;color:var(--muted)}
+    .results-daily-toolbar select{background:transparent;color:var(--text);border:1px solid color-mix(in srgb,var(--text) 28%,transparent);border-radius:4px;padding:9px 12px;font:13px 'Archivo',sans-serif;min-width:160px;max-width:100%}
+    .results-daily-group{margin:28px 0 38px}
+    .results-daily-group h3{font-size:17px;letter-spacing:-.025em;color:var(--text);font-weight:620;margin:0 0 10px}
+    .results-daily-card{border-top:1px solid color-mix(in srgb,var(--text) 23%,transparent);padding:20px 0 23px}
+    .results-daily-card-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px}
+    .results-daily-card-head strong{font-size:14px;font-weight:620;color:var(--text)}
+    .results-daily-card-head span{font:11px 'IBM Plex Mono',monospace;color:var(--muted)}
+    .results-daily-statement{font-size:15px;line-height:1.65;color:var(--text);margin:14px 0 17px;white-space:pre-wrap;overflow-wrap:anywhere}
+    .results-daily-answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;margin:0 0 14px}
+    .results-daily-answers p{font-size:13px;color:var(--text);line-height:1.55;margin:0}
+    .results-daily-answers strong{font-weight:650}
+    .results-daily-explanation{padding:13px 0;border-top:1px solid color-mix(in srgb,var(--text) 14%,transparent);margin-bottom:10px}
+    .results-daily-explanation strong{font-size:13px;color:var(--text);font-weight:650}
+    .results-daily-explanation p{font-size:13px;line-height:1.65;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0}
+    .results-daily-card .results-link{font-size:13px}
+    @media(max-width:600px){.results-daily-answers{grid-template-columns:1fr}.results-daily-card{padding:17px 0 19px}}
+  </style>
+</head>
+<body>
+  <main class="results-layout">
+    <nav class="study-topbar" data-active="results" aria-label="Ferramentas de estudo"><a class="study-topbar__brand" data-study-nav="library" href="index.html">concursos <span>• leorruas</span></a><div class="study-topbar__links"><a data-study-nav="library" href="index.html">biblioteca</a><a data-study-nav="glossary" href="index.html#/glossario?concurso=camara-2026">glossário</a><a data-study-nav="flashcards" href="flashcards.html">flashcards</a><a data-study-nav="questions" href="questoes.html">questões</a><a data-study-nav="results" href="resultados.html">meus resultados</a><button type="button" id="results-theme">modo claro</button></div></nav>
+    <p class="results-kicker">acompanhamento privado de estudo</p>
+    <h1 class="results-title">meus resultados</h1>
+    <p class="results-explain">Seu próximo estudo, suas revisões e seu progresso.</p>
+    <div class="results-controls">
+      <label for="results-contest">Concurso</label>
+      <select id="results-contest">
+        <option value="camara-2026">Câmara dos Deputados</option>
+        <option value="cgu-2026">CGU</option>
+        <option value="dataprev-2026">Dataprev</option>
+      </select>
+      <label for="results-subject-filter">Matéria</label>
+      <select id="results-subject-filter" aria-label="Filtrar revisões por matéria">
+        <option value="">Todas as matérias</option>
+      </select>
+      <a id="results-login" class="results-button primary" aria-label="Entrar ou renovar sessão com GitHub" title="Abre o login GitHub para iniciar ou renovar a sessão" href="https://concurso-estudo.leoruas.workers.dev/v1/login/github?return=%2Fresultados.html" hidden>Entrar / renovar sessão GitHub</a>
+      <button id="results-retry" class="results-button" type="button" hidden>Atualizar resultados</button>
+      <button id="results-logout" type="button" hidden>Sair da conta</button>
+    </div>
+    <p class="results-status" id="results-status" role="status" aria-live="polite">Verificando acesso privado…</p>
+    <div id="results-content" hidden>
+      <section class="results-section" id="results-adaptive" aria-labelledby="results-adaptive-title" hidden>
+        <h2 id="results-adaptive-title">O que estudar agora</h2>
+        <div id="results-adaptive-actions"></div>
+        <div id="results-discursive"></div>
+      </section>
+      <section class="results-section results-unified" id="results-legacy" aria-labelledby="results-unified-heading">
+        <p class="results-section-label">histórico integrado · armazenamento privado</p>
+        <h2 id="results-unified-heading">Meu progresso</h2>
+        <p class="results-caption" id="results-unified-method">Questões resolvidas no chat e no site, reunidas por concurso. Cada tentativa tem uma origem identificada e é contada uma única vez.</p>
+        <section id="results-question-stock" aria-live="polite" hidden></section>
+        <div class="results-grid" id="results-stats"></div>
+        <div class="results-grid" id="results-detailed-stats"></div>
+        <section aria-labelledby="results-progress-retests-title">
+          <h3 id="results-progress-retests-title">Retestes</h3>
+          <div id="results-progress-retests" aria-live="polite"></div>
+        </section>
+        <div id="results-study-modes" hidden></div>
+        <div id="results-competitive-simulations" hidden></div>
+        <div class="results-origin-grid" id="results-quiz-stats" aria-label="Origem das respostas"></div>
+        <section id="results-quiz-learning-section" aria-labelledby="results-quiz-learning-title">
+          <h3 id="results-quiz-learning-title">Como os acertos aconteceram</h3>
+          <div id="results-quiz-learning" aria-live="polite"></div>
+        </section>
+        <p class="results-caption" id="results-quiz-status" role="status" aria-live="polite"></p>
+      </section>
+      <section class="results-section" id="results-retention" aria-labelledby="results-retention-title" hidden>
+        <h2 id="results-retention-title">O que está melhorando</h2>
+        <div id="results-retention-signals"></div>
+      </section>
+      <section class="results-section" aria-labelledby="results-edital-coverage-title">
+        <p class="results-section-label">cobertura das matérias previstas</p>
+        <h2 id="results-edital-coverage-title">Referências do edital</h2>
+        <p class="results-caption">Cobertura acumulada, independente do filtro de período. Relaciona matérias do catálogo editorial do concurso às tentativas registradas no ChatGPT e no site. Uma matéria com tentativas pode continuar com diversos tópicos não avaliados. Este indicador não mede cobertura integral dos itens oficiais do edital.</p>
+        <div id="results-edital-coverage"></div>
+      </section>
+      <section class="results-section" id="results-question-stock-section" aria-labelledby="results-question-stock-title" hidden>
+        <p class="results-section-label">disponibilidade de avaliação</p>
+        <h2 id="results-question-stock-title">Questões inéditas disponíveis</h2>
+        <p class="results-caption">Contagem de questões autorais inéditas do catálogo atual sem tentativa identificada por ID no histórico unificado ou correspondência exata do enunciado no registro do chat. A contagem não prova que o conceito nunca foi estudado por outro meio; paráfrases não são detectadas. Itens reservados para avaliação independente não entram neste estoque.</p>
+        <div id="results-question-stock"></div>
+      </section>
+      <div class="results-history-content">
+        <section id="results-principle-history" class="results-section" hidden></section>
+      <section class="results-section" aria-labelledby="results-quiz-priority-title">
+        <p class="results-section-label">rota de revisão</p>
+        <h2 id="results-quiz-priority-title">artigos prioritários</h2>
+        <p class="results-caption" id="results-quiz-priority-description">Artigos separados por matéria. As ocorrências abaixo incluem erros e acertos inseguros, não necessariamente todas as tentativas. O filtro não altera o desempenho geral do concurso.</p>
+        <div id="results-quiz-priorities"></div>
+        <div id="results-articles"></div>
+      </section>
+      <section class="results-section" aria-labelledby="results-difficulty-heading">
+        <p class="results-section-label">desempenho e complexidade</p>
+        <h2 id="results-difficulty-heading">dificuldade</h2>
+        <p class="results-caption">Histórico acumulado, independente do filtro de período. A dificuldade estimada é definida na revisão editorial da questão. A taxa de acerto mostra como você respondeu a itens de cada faixa. Uma amostra pequena ainda não permite uma conclusão estável.</p>
+        <div id="results-difficulty" class="results-difficulty-list"></div>
+      </section>
+      <section class="results-section" aria-labelledby="title-subjects">
+        <p class="results-section-label">desempenho por matéria</p>
+        <h2 id="title-subjects">matérias</h2>
+        <div class="results-learning-toolbar"><label for="results-subject-period">Período</label><select id="results-subject-period"><option value="total">Total</option><option value="30">Últimos 30 dias</option><option value="60">Últimos 60 dias</option></select></div>
+        <p class="results-caption" id="results-subject-period-note" aria-live="polite">Todo o histórico registrado.</p>
+        <div id="results-subjects" class="results-subjects-list"></div>
+      </section>
+      <section class="results-section" aria-labelledby="title-concepts">
+        <p class="results-section-label">diagnóstico por conceito</p>
+        <h2 id="title-concepts">conceitos que pedem revisão</h2>
+        <p class="results-caption">Busque ou explore os conceitos por matéria. O total indica conceitos com sinais de revisão neste concurso.</p>
+        <div id="results-concepts"></div>
+      </section>
+      <section class="results-section" aria-labelledby="results-next-studies-title">
+        <p class="results-section-label">sequência sugerida</p>
+        <h2 id="results-next-studies-title">próximos estudos</h2>
+        <p class="results-caption">Até sete revisões ou diagnósticos, alternando matérias quando possível. A ordem segue os registros disponíveis e pode mudar com novas respostas. O sistema não cria lembretes nem marca estas atividades como realizadas.</p>
+        <div id="results-next-studies"></div>
+      </section>
+      <section class="results-section" aria-labelledby="results-review-queue-title">
+        <p class="results-section-label">orientação de estudo</p>
+        <h2 id="results-review-queue-title">revisão direcionada</h2>
+        <p class="results-caption">Fila sugerida a partir de erros, acertos inseguros e revisões previstas, por matéria. Prioridades são relativas ao histórico; a amostra pode ser pequena. Acesse os artigos associados para retomar o conteúdo.</p>
+        <div id="results-review-queue"></div>
+      </section>
+      <section class="results-section" aria-labelledby="results-coverage-title">
+        <p class="results-section-label">histórico de questões</p>
+        <h2 id="results-coverage-title">questões respondidas por matéria</h2>
+        <p class="results-caption">Contagem única das questões respondidas no ChatGPT e no site, com acertos e erros por matéria no período selecionado acima. Tentativas já conciliadas não são contadas duas vezes. O total representa questões respondidas, inclusive repetições em momentos diferentes, e não a porcentagem do edital estudada.</p>
+        <div id="results-coverage"></div>
+      </section>
+      <section class="results-section" aria-labelledby="results-concept-transfer-title">
+        <p class="results-section-label">aprendizagem em questões diferentes</p>
+        <h2 id="results-concept-transfer-title">evolução por conceito</h2>
+        <p class="results-caption" id="results-concept-transfer-description">As respostas de ChatGPT e do site são comparadas quando a API unificada oferece vínculos confiáveis de conceito, enunciados diferentes e dias distintos. Os resultados são sinais de aprendizagem, não certificação de domínio.</p>
+        <div id="results-concept-transfer"></div>
+      </section>
+      <section class="results-section" aria-labelledby="results-retests-title">
+        <p class="results-section-label">evolução nas questões do site</p>
+        <h2 id="results-retests-title">retestes em dias diferentes</h2>
+        <p class="results-caption">Compara a primeira e a última resposta à mesma questão em dias distintos. Mostra sinais limitados de melhora ou erros persistentes no site, sem somar respostas ao histórico unificado. Repetir uma questão pode envolver memória do gabarito e não comprova domínio do conceito.</p>
+        <div id="results-retests" aria-live="polite"></div>
+      </section>
+      </div>
+      <p class="results-caption results-privacy">O histórico do chat permanece no cofre GitHub privado, e o do site, no banco D1 privado. O painel combina as duas fontes apenas depois do login GitHub. Nenhuma resposta pessoal entra na biblioteca pública.</p>
+    </div>
+  </main>
+  <script src="web/16-study-nav.js?v=9595a9c81994" defer></script>
+  <script src="web/13a-results-retests.js?v=a7046336d847" defer></script>
+  <script src="web/13b-results-planner.js?v=37304bb3c89b" defer></script>
+  <script src="web/13-results-ui.js?v=986fc94d8a40" defer></script>
+  <script src="web/13c-results-pages.js?v=9fd54eaefa3d" defer></script>
+  <script src="web/13d-results-errors.js?v=2d6549004569" defer></script>
+</body>
+</html>

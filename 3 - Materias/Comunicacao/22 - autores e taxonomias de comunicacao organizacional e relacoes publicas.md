@@ -1,0 +1,122 @@
+---
+articleId: art-8f680037dea445fa
+articleAliases: ["3 - Materias/Comunicacao/22 - autores e taxonomias de comunicacao organizacional e relacoes publicas.md"]
+title: "🆕 Autores e taxonomias de comunicação organizacional e relações públicas"
+type: "mapa"
+status: "ativo"
+created: 2026-10-03
+updated: 2026-11-11
+---
+
+# 🆕 Autores e taxonomias de comunicação organizacional e relações públicas
+
+Esta página funciona como **mapa de estudo** para três classificações autorais cobradas pela FGV na prova da Dataprev 2024.
+
+O conteúdo foi desmembrado porque as três estruturas usam **critérios classificatórios diferentes**. Estudá-las juntas favorecia memorização mecânica e aumentava a chance de transpor uma categoria para o autor errado.
+
+## Trilha
+
+### [[22.1 - ehling white e grunig quatro teorias do gerenciamento de rp|🆕 Quatro teorias do gerenciamento de Relações Públicas — Ehling, White e Grunig]]
+
+Pergunta central:
+
+> **qual problema do gerenciamento de RP está sendo tratado?**
+
+Estrutura:
+
+**interorganizacional → administrativa**  
+**gerenciamento → estratégica**  
+**comunicação → mediadora**  
+**conflitos-resoluções → política**
+
+FGV Dataprev 2024: questão 62.
+
+### [[22.2 - cesca comunicacao dirigida e veiculos|🆕 Comunicação dirigida e classificação dos veículos — Cesca]]
+
+Pergunta central:
+
+> **que tipo de veículo de comunicação dirigida está sendo usado?**
+
+Estrutura:
+
+**escritos · orais · aproximativos · auxiliares**
+
+FGV Dataprev 2024: questão 63.
+
+### [[22.3 - paulo nassar comunicacao integrada virtual|🆕 Comunicação integrada virtual — Paulo Nassar]]
+
+Pergunta central:
+
+> **qual área da comunicação institucional corresponde àquela aplicação digital?**
+
+Fronteiras prioritárias:
+
+**jornalismo empresarial × relações com a imprensa**  
+**responsabilidade histórica × responsabilidade social**  
+**editoração multimídia × jornalismo empresarial**
+
+FGV Dataprev 2024: questão 67.
+
+## Como não confundir as três taxonomias
+
+| Autor / estrutura | O que está sendo classificado? | Exemplo de categoria |
+| :--- | :--- | :--- |
+| **Ehling, White e Grunig / Kunsch** | teorias e funções do gerenciamento de RP | conflitos-resoluções |
+| **Cesca / tradição de Andrade** | veículos de comunicação dirigida | aproximativos |
+| **Paulo Nassar** | áreas institucionais e aplicações virtuais | responsabilidade histórica |
+
+A pergunta de controle é:
+
+> **a questão está classificando uma função de RP, um veículo ou uma aplicação institucional digital?**
+
+Só depois disso tente recuperar as categorias.
+
+## Como a FGV cobra
+
+As três questões da Dataprev 2024 usaram mecanismos diferentes:
+
+- **Q62:** definição correta deslocada entre teorias próximas;
+- **Q63:** conjunto de exemplos, no qual basta um item de outra categoria para invalidar a alternativa;
+- **Q67:** correlação longa entre categorias e aplicações.
+
+Isso reforça uma regra de estudo:
+
+> **autor → critério de classificação → categorias → fronteiras**
+
+Decorar apenas palavras-chave é insuficiente quando a banca troca as descrições.
+
+## Heurísticas
+
+**Teoria/função de RP? → Ehling, White e Grunig/Kunsch.**  
+**Tipo de veículo dirigido? → Cesca/Andrade.**  
+**Aplicação digital de área institucional? → Nassar.**
+
+## Relações
+
+- [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional]]
+- [[3 - Materias/Comunicacao/15 - publicos e stakeholders|Públicos e stakeholders]]
+- [[3 - Materias/Comunicacao/06 - comunicacao digital|Comunicação digital]]
+- [[3 - Materias/Comunicacao/07 - gestao de crises|Gestão de crises]]
+
+## Auditoria de prova primária FGV Dataprev 2024: questões 62, 63 e 67 (11/11/2026)
+
+As questões foram confrontadas no [caderno oficial FGV Dataprev 2024, ATI Comunicação Social, **Tipo 1**, páginas 13 e 14](https://conhecimento.fgv.br/sites/default/files/concursos/ati-comunicacao-socialcns009-tipo-1.pdf) e no [gabarito oficial **definitivo**, página 11](https://conhecimento.fgv.br/sites/default/files/concursos/dataprev_gabarito_definitivo-1.pdf), visualizados em seus PDFs. **Data da aplicação: 17/11/2024**. Resultados: **Q62 = B; Q63 = A; Q67 = E**, todas válidas. A prova é **FGV, múltipla escolha**, não Cebraspe Certo/Errado; suas questões não devem aumentar a contagem das 143 questões históricas Cebraspe.
+
+| Questão | Resposta definitiva | Autor e pergunta | Chave conceitual |
+| ---: | :---: | --- | --- |
+| **62** | **B** | Ehling, White e Grunig (1992): qual das quatro teorias trata de *conflitos-resoluções*? | Crises, confrontos, disputas, controvérsias e seus efeitos sociais; distinguir da teoria de gerenciamento/planejamento |
+| **63** | **A** | Cesca (2009): quais são veículos de comunicação dirigida *aproximativos*? | **Ações de responsabilidade social, concursos e programas de visita**, e não boletins, fala ou recursos auxiliares |
+| **67** | **E** | Nassar, a partir de Kunsch: associar áreas de comunicação institucional a aplicações digitais | **5–2–3–1–6–4**: memória; agência de notícias; infoclipping; posicionamento perante públicos; programas sociais; webdesign |
+
+**Correção de proveniência:** o índice original desta página tinha os números de questão e temas, mas não vinculava diretamente **o caderno oficial, o tipo e o gabarito definitivo**. Isso foi sanado. A Q67 não define uma numeração universal das categorias de Nassar: os números são atribuições internas da própria questão. Na Q62, a enumeração de teorias é atribuída **a Ehling, White e Grunig pelo enunciado**; a associação entre quatro teorias e funções administrativa, estratégica, mediadora e política exposta nos artigos deve continuar tratada como síntese teórica que depende da bibliografia própria, pois a Q62 só pede a última teoria. A Q63 atribui a lista **a Cesca**, enquanto [[3 - Materias/Comunicacao/22.2 - cesca comunicacao dirigida e veiculos|🆕 Comunicação dirigida e classificação dos veículos — Cesca]] documenta a origem histórica anterior em Cândido Teobaldo de Andrade por fontes secundárias.
+
+**C/E inéditos de calibração para Câmara, sem confundir bancas:** **1.** “No quadro atribuído a Ehling, White e Grunig, a teoria de conflitos-resoluções concentra-se no tratamento de disputas e controvérsias, e não apenas na decisão operacional de planejamento.” **Certo.** **2.** “Na classificação de Cesca cobrada pela FGV, cartaz e filme sonorizado são exemplos de veículos aproximativos, pois tornam a mensagem visível ao público.” **Errado.** São **auxiliares** nessa classificação. **3.** “Na questão 67 da FGV Dataprev 2024, o número 5 identifica uma categoria fixa de Nassar aplicável a qualquer ordenação posterior.” **Errado.** O número corresponde apenas à lista numerada daquela questão.
+
+**Escopo:** esta conferência estabelece a **correspondência fiel entre enunciado, alternativa e gabarito** das três questões. A prova por si só não é verificação integral das obras de Ehling, White, Grunig, Cesca, Andrade, Kunsch ou Nassar; os artigos específicos mantêm seus limites de atribuição bibliográfica.
+
+## Fontes
+
+- FGV. *Dataprev 2024 — ATI Comunicação Social*, questões 62, 63 e 67.
+- KUNSCH, Margarida M. Krohling. *Planejamento de relações públicas na comunicação integrada*. São Paulo: Summus, 2003.
+- CESCA, Cleuza G. Gimenes. Comunicação dirigida e classificação de veículos.
+- NASSAR, Paulo. Comunicação integrada virtual.

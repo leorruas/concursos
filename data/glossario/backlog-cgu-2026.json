@@ -76,7 +76,7 @@
     {
       "subjectId": "financas-publicas",
       "label": "Finanças Públicas",
-      "count": 8,
+      "count": 10,
       "examBlock": "P3",
       "editorialPriority": "B"
     },
@@ -1713,6 +1713,24 @@
     {
       "id": "glo-custo-marginal",
       "term": "Custo marginal",
+      "subjectId": "financas-publicas",
+      "examBlock": "P3",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Financas Publicas/01 - funcoes economicas do estado bens publicos e falhas de mercado.md",
+      "status": "planned"
+    },
+    {
+      "id": "glo-custo-total",
+      "term": "Custo total",
+      "subjectId": "financas-publicas",
+      "examBlock": "P3",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Financas Publicas/01 - funcoes economicas do estado bens publicos e falhas de mercado.md",
+      "status": "planned"
+    },
+    {
+      "id": "glo-custo-medio",
+      "term": "Custo médio",
       "subjectId": "financas-publicas",
       "examBlock": "P3",
       "editorialPriority": "B",

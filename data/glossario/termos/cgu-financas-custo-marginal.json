@@ -28,6 +28,56 @@
           "url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-3-costs-in-the-short-run"
         }
       ]
+    },
+    {
+      "id": "glo-custo-total",
+      "term": "Custo total",
+      "status": "reviewed",
+      "subjectIds": [
+        "financas-publicas"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-a17c0a4f9de14b3e"
+      ],
+      "sources": [
+        {
+          "label": "OpenStax, Principles of Microeconomics 3e, seção 7.3: Costs in the Short Run",
+          "url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-3-costs-in-the-short-run"
+        }
+      ],
+      "definition": "Custo total é quanto custa produzir toda uma quantidade. Ele soma os custos fixos, que não variam no intervalo analisado, aos variáveis, que mudam com o volume produzido. Serve para comparar o gasto do lote inteiro com a receita.",
+      "example": "Se há R$ 30 de custo fixo e R$ 2 de custo variável por unidade, produzir 10 unidades custa R$ 30 + R$ 20 = R$ 50 no total. Produzir 11 custa R$ 52.",
+      "contrast": "O custo total é do lote inteiro (R$ 50 para 10 unidades). O custo médio divide esse total por 10 (R$ 5 por unidade). O custo marginal da 11ª é o que se acrescenta ao total (R$ 52 − R$ 50 = R$ 2).",
+      "cebraspeTrap": "Custo total não é só o gasto que cresce junto com a produção. Mesmo com produção zero, ainda pode haver custo fixo a pagar no curto prazo.",
+      "aliases": []
+    },
+    {
+      "id": "glo-custo-medio",
+      "term": "Custo médio",
+      "status": "reviewed",
+      "subjectIds": [
+        "financas-publicas"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-a17c0a4f9de14b3e"
+      ],
+      "sources": [
+        {
+          "label": "OpenStax, Principles of Microeconomics 3e, seção 7.3: Costs in the Short Run",
+          "url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-3-costs-in-the-short-run"
+        }
+      ],
+      "definition": "Custo médio é quanto cada unidade produzida custa em média. Divide-se o custo total pela quantidade produzida, desde que ela seja maior que zero. O resultado mostra quanto seria preciso receber por unidade, em média, para cobrir o custo daquela quantidade.",
+      "example": "Se produzir 10 unidades custa R$ 50, o custo médio é R$ 5 por unidade. Se produzir 11 custa R$ 52, a média cai para cerca de R$ 4,73 por unidade, mesmo com aumento do custo total.",
+      "contrast": "O custo médio reparte o gasto do lote inteiro entre as unidades; o custo marginal considera só o acréscimo de custo da próxima unidade. Aos 10 itens, a média é R$ 5, mas o 11º custa R$ 2 a mais.",
+      "cebraspeTrap": "O custo total pode subir e o médio cair: isso ocorre quando a unidade adicional custa menos que a média anterior. Cobrar R$ 2 por unidade de um lote de 10 arrecada R$ 20 e não cobre os R$ 50 do lote.",
+      "aliases": []
     }
   ]
 }

@@ -76,7 +76,7 @@
     {
       "subjectId": "financas-publicas",
       "label": "Finanças Públicas",
-      "count": 7,
+      "count": 8,
       "examBlock": "P3",
       "editorialPriority": "B"
     },
@@ -1708,6 +1708,15 @@
       "examBlock": "P3",
       "editorialPriority": "B",
       "articleCandidate": "3 - Materias/Financas Publicas/02 - tributacao incidencia economica e equidade.md",
+      "status": "planned"
+    },
+    {
+      "id": "glo-custo-marginal",
+      "term": "Custo marginal",
+      "subjectId": "financas-publicas",
+      "examBlock": "P3",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Financas Publicas/01 - funcoes economicas do estado bens publicos e falhas de mercado.md",
       "status": "planned"
     },
     {

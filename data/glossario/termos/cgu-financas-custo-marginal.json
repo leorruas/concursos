@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "financas-publicas",
+  "entries": [
+    {
+      "id": "glo-custo-marginal",
+      "term": "Custo marginal",
+      "status": "reviewed",
+      "definition": "Custo marginal é quanto o custo total aumenta ao produzir uma unidade a mais. Ele ajuda a decidir se vale a pena ampliar a produção, comparando o gasto adicional ao benefício dessa unidade.",
+      "example": "Se produzir 10 unidades custa R$ 50 e produzir 11 custa R$ 52, a 11ª custa R$ 2 a mais. Se o exercício já diz que o custo marginal é constante e igual a R$ 2, esse valor é dado. Se dá o custo total C(q) = 30 + 2q, com q igual à quantidade, o R$ 2 sai da diferença entre C(q + 1) e C(q).",
+      "contrast": "O custo médio divide o custo total pela quantidade e diz quanto cada unidade custa em média. No exemplo, 10 unidades custam R$ 5 em média, mas a 11ª acrescenta só R$ 2.",
+      "cebraspeTrap": "Um custo fixo entra no custo médio, mas se cancela na diferença entre os custos totais enquanto permanecer igual nos dois níveis de produção. Em C(q) = 30 + 2q, os R$ 30 não se somam ao custo marginal.",
+      "aliases": [
+        "CMg"
+      ],
+      "subjectIds": [
+        "financas-publicas"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-a17c0a4f9de14b3e"
+      ],
+      "sources": [
+        {
+          "label": "OpenStax, Principles of Microeconomics 3e, seção 7.3: Costs in the Short Run",
+          "url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-3-costs-in-the-short-run"
+        }
+      ]
+    }
+  ]
+}

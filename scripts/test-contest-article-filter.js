@@ -128,7 +128,7 @@ Object.assign(ctx, {
   window: { scrollTo() {} }
 });
 ctx.abrirDisciplina('Direito Administrativo', false);
-assert.match(cabecalho.innerHTML, /4 artigos/);
+assert.match(cabecalho.innerHTML, /7 artigos/);
 assert.deepEqual(indice.children.map(link => link.attrs['aria-label'].match(/^\d+/)?.[0]),
   [undefined, '01', '02', '03', '04']);
 assert.deepEqual(indice.children.map(link => link.href),

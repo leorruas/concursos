@@ -76,7 +76,7 @@
     {
       "subjectId": "financas-publicas",
       "label": "Finanças Públicas",
-      "count": 11,
+      "count": 12,
       "examBlock": "P3",
       "editorialPriority": "B"
     },
@@ -1740,6 +1740,15 @@
     {
       "id": "glo-custo-marginal-privado",
       "term": "Custo marginal privado",
+      "subjectId": "financas-publicas",
+      "examBlock": "P3",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Financas Publicas/04 - externalidades e monopolios naturais.md",
+      "status": "planned"
+    },
+    {
+      "id": "glo-custo-marginal-social",
+      "term": "Custo marginal social",
       "subjectId": "financas-publicas",
       "examBlock": "P3",
       "editorialPriority": "B",

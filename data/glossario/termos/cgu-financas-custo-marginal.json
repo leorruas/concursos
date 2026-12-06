@@ -106,6 +106,34 @@
           "url": "https://openstax.org/books/principles-economics-3e/pages/12-1-the-economics-of-pollution"
         }
       ]
+    },
+    {
+      "id": "glo-custo-marginal-social",
+      "term": "Custo marginal social",
+      "status": "reviewed",
+      "definition": "É o custo a mais de produzir uma unidade, contando o que ela custa a quem produz e o dano adicional que recai sobre terceiros. Serve para avaliar se produzir essa unidade vale a pena para a sociedade, e não só para a empresa.",
+      "example": "A fábrica gasta R$ 10 para fazer mais uma peça e a poluição dessa peça causa R$ 4 de dano aos vizinhos. O custo marginal social é R$ 14: R$ 10 da fábrica mais R$ 4 dos vizinhos.",
+      "contrast": "O custo marginal privado olha só o custo adicional de quem produz. Com dano externo de produção, o custo marginal social soma também esse dano; sem dano ou outro efeito externo sobre o custo, os dois coincidem.",
+      "cebraspeTrap": "Some o dano causado pela unidade a mais, não o dano total de toda a produção. Se o exercício dá um benefício externo de consumo, ele normalmente entra do lado do benefício marginal social, não como dano na conta do custo.",
+      "aliases": [
+        "CMS",
+        "CMgS"
+      ],
+      "subjectIds": [
+        "financas-publicas"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-76de9b15ca304e82"
+      ],
+      "sources": [
+        {
+          "label": "OpenStax, Principles of Economics 3e, seção 12.1: The Economics of Pollution",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/12-1-the-economics-of-pollution"
+        }
+      ]
     }
   ]
 }

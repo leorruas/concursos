@@ -5,7 +5,7 @@ title: "Resultados fiscais, NFSP e dívida"
 type: "artigo"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Resultados fiscais, NFSP e dívida
@@ -90,6 +90,33 @@ A dívida pode mudar por causa do resultado fiscal e também por ajustes de aval
 
 A dívida aumentou 62, dos quais 50 correspondem à necessidade nominal e 12 ao ajuste. Para recuperar a necessidade nominal a partir dos estoques, subtraia o ajuste: 362 − 300 − 12 = 50.
 
+**Exemplo guiado: três cálculos diferentes com os mesmos dados.** Uma economia inicia o exercício com dívida de 900 bilhões e Produto Interno Bruto (PIB) nominal de 1.500 bilhões. Os juros nominais pertinentes somam 72 bilhões, o superávit primário é 18 bilhões, os ajustes de avaliação aumentam a dívida em 6 bilhões e o PIB nominal final é 1.620 bilhões. Admita que esses sejam todos os fatores de variação do estoque no modelo simplificado.
+
+Primeiro, calcule o resultado fiscal do período. O superávit primário de 18 representa o excedente das receitas primárias sobre as despesas primárias. Os juros de 72 superam esse excedente: saldo nominal = 18 − 72 = −54. Há déficit nominal de 54, ou necessidade nominal de financiamento de +54 na convenção de déficit positivo.
+
+Segundo, calcule a dívida final. Parta do estoque inicial, acrescente os juros, desconte o superávit primário e acrescente os ajustes que aumentam a dívida. O ajuste de avaliação altera o valor do estoque, mas não integra o resultado nominal neste modelo.
+
+| Etapa | Cálculo | Resultado (bilhões) |
+| :--- | :--- | ---: |
+| Estoque inicial | | 900 |
+| Após juros | 900 + 72 | 972 |
+| Após superávit primário | 972 − 18 | 954 |
+| Após ajuste de avaliação | 954 + 6 | 960 |
+
+A dívida aumentou 60 bilhões: 54 de necessidade nominal mais 6 de ajustes. Não some novamente os juros se já estiver usando o resultado nominal, pois eles já foram incorporados. O superávit primário reduz a necessidade de financiamento; isso não demonstra que houve amortização efetiva de 18 bilhões em títulos. Em casos reais, caixa e outras operações financeiras também importam.
+
+Terceiro, calcule a relação dívida/PIB. O PIB representa a produção final da economia a preços correntes; não é a receita do governo nem o dinheiro disponível para pagar a dívida. Use o PIB correspondente a cada período como denominador. Não acrescente o superávit primário ao PIB nem deduza a variação do PIB do estoque da dívida.
+
+| Indicador | Inicial | Final |
+| :--- | ---: | ---: |
+| Dívida (bilhões) | 900 | 960 |
+| PIB nominal (bilhões) | 1.500 | 1.620 |
+| Dívida/PIB | 60% | 59,26% |
+
+A dívida cresceu 6,67%, enquanto o PIB nominal cresceu 8%. Por isso, a razão caiu aproximadamente 0,74 ponto percentual, apesar do aumento do estoque. Se o PIB tivesse permanecido em 1.500, a razão final seria 64%. O PIB pode influenciar receitas, despesas e juros por mecanismos econômicos, mas sua variação não entra diretamente na identidade do estoque apresentada.
+
+**Roteiro de prova:** identifique primeiro o que se pede. Para resultado nominal, use primário e juros; para estoque final, use dívida inicial, resultado nominal e ajustes; para dívida/PIB, divida estoque pelo PIB do período. Dados úteis para uma dessas operações podem ser desnecessários para outra.
+
 ### Caixa, liquidez e resultado fiscal
 
 **Caixa, saldo nominal e operações financeiras.** No modelo simplificado de caixa, o saldo nominal (superávit positivo) é o saldo primário menos juros nominais líquidos. O caixa final também depende de emissão, amortização e transações com ativos financeiros. Exemplo: caixa inicial 15, primário +9, juros líquidos 4, venda de ativos financeiros 7, emissão 20 e amortização 25. O nominal é +5 e o caixa final é 22. A variação do caixa (+7) difere do nominal (+5). Essa identidade hipotética não substitui a metodologia estatística oficial.
@@ -139,6 +166,18 @@ Se J = i × D0, em que i é a taxa efetiva nominal de juros sobre o estoque inic
 O produto potencial é uma estimativa do nível de produção sustentável em condições normais de utilização dos recursos produtivos, sem pressões inflacionárias persistentes. O hiato do produto é a diferença entre produto efetivo e potencial, frequentemente expressa como proporção do potencial. Em uma recessão, a arrecadação pode cair e certos benefícios podem aumentar mesmo sem novas decisões de política fiscal. Esses mecanismos são chamados estabilizadores automáticos: tendem a amortecer oscilações da atividade e afetam o resultado observado.
 
 O **saldo observado** é o resultado que de fato foi apurado no período para o agregado considerado, sem retirar nenhum efeito (por exemplo, um superávit de 12 continua sendo +12 mesmo que parte dele venha de uma receita que não se repetirá). O **saldo ajustado ao ciclo** procura estimar o resultado que ocorreria sob as políticas vigentes caso a economia estivesse no nível de produto potencial, descontando a parcela ligada às oscilações econômicas. O **saldo estrutural** costuma ir além do ajuste cíclico, excluindo efeitos não recorrentes e outros fatores transitórios relevantes conforme a metodologia adotada. No saldo primário, os juros nominais líquidos ficam fora da comparação.
+
+O **componente cíclico** é a parcela estimada do saldo fiscal atribuída à posição da economia no ciclo. Em uma expansão com produto acima do potencial, a arrecadação tende a ser favorecida e algumas despesas automáticas podem cair; o componente pode ser positivo. Em uma recessão com produto abaixo do potencial, pode ocorrer o contrário. Para retirar sua influência, subtraia o componente com seu sinal: saldo ajustado ao ciclo = saldo observado − componente cíclico. Subtrair um componente negativo aumenta o saldo ajustado. Para estimar o estrutural no modelo simplificado, retire também o efeito líquido das operações não recorrentes.
+
+| Valores hipotéticos (bilhões) | Primeiro exercício | Segundo exercício |
+| :--- | ---: | ---: |
+| Saldo primário observado | +12 | +8 |
+| Componente cíclico | +8 | −4 |
+| Receita não recorrente | +10 | 0 |
+| Saldo ajustado ao ciclo | +4 | +12 |
+| Saldo ajustado também pela receita extraordinária | −6 | +12 |
+
+No primeiro exercício, 12 − 8 − 10 = −6: o superávit observado foi favorecido pelo ciclo e pela receita extraordinária. No segundo, 8 − (−4) = 12: o ciclo prejudicou o resultado observado. O saldo observado caiu 4, mas o saldo ajustado pelos dois fatores melhorou 18, pois 12 − (−6) = 18. Esse resultado depende dos ajustes informados; o componente cíclico não é diretamente observado, mas estimado com hipóteses sobre produto potencial e sensibilidade fiscal à atividade. Uma melhora estrutural estimada não prova isoladamente a causa da melhora.
 
 Em um exemplo de decomposição, o resultado primário passa de superávit de 20 a déficit de 5, uma variação de −25. Se o caso informa perda de receitas de 12 causada pelo ciclo, aumento automático de benefícios de 5 e nova despesa discricionária de 3, esses efeitos explicam −20; permanecem −5 de outros movimentos. Atribuir os −25 integralmente à nova despesa de 3 confunde variação observada com causa. Sem dados de produto potencial, elasticidades e demais ajustes, o caso não permite estimar por si só o saldo estrutural oficial.
 

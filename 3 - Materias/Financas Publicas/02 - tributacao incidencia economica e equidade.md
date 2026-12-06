@@ -5,7 +5,7 @@ title: "Tributação, incidência econômica e equidade"
 type: "artigo"
 status: "ativo"
 created: 2026-11-04
-updated: 2026-12-04
+updated: 2026-12-06
 ---
 
 # Tributação, incidência econômica e equidade
@@ -109,11 +109,52 @@ Os dois tributos arrecadam o mesmo valor: 16 × 16 = 256 e 64 × 4 = 256. Entret
 
 Em A, os compradores suportam 80% do tributo; em B, 20%. A média simples daria 50%, mas o mercado B tem três vezes mais vendas. O cálculo correto é 700 ÷ 2.000 = 35%. A mudança na participação de cada mercado pode alterar essa fração agregada mesmo sem mudar as parcelas dentro de cada mercado. Esse cálculo mede o encargo tributário sobre as unidades ainda comercializadas, não toda a perda de excedente.
 
-**Específico versus ad valorem no equilíbrio.** No tributo específico de valor t por unidade, Pc − Pp = t e a arrecadação é t × q. No ad valorem, precisamos saber sobre qual preço o percentual incide. Se a alíquota τ incide sobre o preço líquido Pp, temos Pc = (1+τ)Pp e arrecadação τ × Pp × q. Se incidir sobre o preço bruto Pc, a relação é Pp = (1−τ)Pc e a arrecadação é τ × Pc × q.
+### Específico versus ad valorem no equilíbrio
 
-Considere Pc = 60 − q e Pp = 12 + q. Com tributo específico de R$ 12, igualamos (60 − q) − (12 + q) a 12. Obtemos q = 18, Pp = 30, Pc = 42 e arrecadação de 216. Um ad valorem de 40% sobre o preço líquido produz o mesmo equilíbrio inicial, pois 40% de R$ 30 são R$ 12.
+Ad valorem significa segundo o valor: o tributo é um percentual da base monetária. O específico é um valor fixo por unidade física. Por exemplo, um tributo específico de R$ 20 por unidade continua em R$ 20 se o preço líquido do produto subir de R$ 40 para R$ 60; um ad valorem de 50% sobre esse preço passa de R$ 20 para R$ 30.
 
-Agora suponha que a demanda mude para Pc = 72 − q, mantendo a oferta. O tributo específico continua sendo R$ 12 por unidade: q = 24, Pp = 36 e arrecadação = 288. O ad valorem exige resolver novamente 72 − q = 1,4 × (12 + q): q = 23, Pp = 35, tributo por unidade = 14 e arrecadação = 322. Os regimes coincidem no primeiro equilíbrio, mas a equivalência se rompe porque a cunha em reais do ad valorem acompanha o preço de sua base de cálculo.
+A **cunha tributária** é a diferença Pc − Pp entre o preço pago pelo consumidor e o preço líquido recebido pelo produtor. A arrecadação total é essa diferença multiplicada pela quantidade vendida. Para determinar a quantidade de equilíbrio, igualamos o preço que os consumidores aceitam pagar ao preço líquido exigido pelos produtores acrescido do tributo.
+
+- Específico de valor t: Pc = Pp + t; arrecadação = t × q.
+- Ad valorem de alíquota τ sobre o preço líquido: Pc = (1+τ) × Pp; arrecadação = τ × Pp × q.
+- Ad valorem sobre o preço bruto: Pp = (1−τ) × Pc; arrecadação = τ × Pc × q. É essencial identificar a base indicada no enunciado.
+
+**Exemplo resolvido: dois regimes com a mesma arrecadação inicial.** Considere um mercado competitivo com demanda inversa Pc = 100 − 2q e oferta inversa Pp = 20 + q. A letra q representa a quantidade comercializada. As curvas são inversas porque expressam o preço em função da quantidade: a cada unidade adicional, o preço que os compradores aceitam pagar cai R$ 2 e o preço líquido exigido pelos produtores sobe R$ 1. Compare um imposto específico de R$ 20 por unidade com um ad valorem de 50% sobre Pp.
+
+**Primeiro cenário: imposto específico.** O consumidor paga R$ 20 a mais que o produtor recebe. Substituímos as curvas na igualdade Pc = Pp + 20:
+
+1. 100 − 2q = 20 + q + 20.
+2. 60 = 3q.
+3. q = 20 unidades.
+
+O produtor recebe Pp = 20 + 20 = R$ 40; o consumidor paga Pc = 100 − 2 × 20 = R$ 60. A arrecadação é R$ 20 × 20 = R$ 400.
+
+**Primeiro cenário: ad valorem.** O consumidor paga o preço líquido do produtor mais 50% desse preço. Logo, Pc = 1,5 × Pp.
+
+1. 100 − 2q = 1,5 × (20 + q).
+2. 100 − 2q = 30 + 1,5q.
+3. 70 = 3,5q.
+4. q = 20 unidades.
+
+O produtor recebe R$ 40 e o consumidor paga R$ 60. O tributo unitário é 0,5 × 40 = R$ 20 e a arrecadação é R$ 400. Os dois regimes coincidem nesse equilíbrio.
+
+**Segundo cenário: aumento da demanda.** A demanda passa a Pc = 121 − 2q e a oferta permanece Pp = 20 + q. Para a mesma quantidade, os compradores agora aceitam pagar R$ 21 a mais.
+
+No específico, 121 − 2q = 20 + q + 20. Portanto, 81 = 3q e q = 27. O produtor recebe R$ 47, o consumidor paga R$ 67 e a arrecadação é 20 × 27 = R$ 540.
+
+No ad valorem, 121 − 2q = 1,5 × (20 + q). Desenvolvendo, 121 − 2q = 30 + 1,5q; então 91 = 3,5q e q = 26. O produtor recebe R$ 46, o consumidor paga R$ 69 e o imposto por unidade é 0,5 × 46 = R$ 23. A arrecadação é 23 × 26 = R$ 598.
+
+| Resultado | Específico inicial | Ad valorem inicial | Específico após aumento | Ad valorem após aumento |
+| :--- | ---: | ---: | ---: | ---: |
+| Quantidade | 20 | 20 | 27 | 26 |
+| Preço líquido do produtor | 40 | 40 | 47 | 46 |
+| Preço ao consumidor | 60 | 60 | 67 | 69 |
+| Tributo por unidade | 20 | 20 | 20 | 23 |
+| Arrecadação total | 400 | 400 | 540 | 598 |
+
+O ad valorem arrecada mais nesse exemplo porque o aumento do tributo por unidade compensa a quantidade menor em relação ao específico. **Uma igualdade inicial de arrecadação não garante igualdade após uma mudança de demanda.** Tampouco há superioridade arrecadatória universal: ela depende das curvas, das alíquotas e das quantidades. Como contraexemplo, se a demanda inicial cair para Pc = 79 − 2q, o específico gera q = 13 e receita de R$ 260, enquanto o ad valorem gera q = 14, Pp = 34 e receita de R$ 238.
+
+Para resolver questões desse tipo, identifique primeiro a base e a forma de cobrança; escreva a relação entre os dois preços; encontre q; calcule os preços e, só então, multiplique a cunha pela quantidade. Os números são hipotéticos e servem para demonstrar o mecanismo econômico.
 
 ### Curva de Laffer: alíquota, base tributável e arrecadação
 

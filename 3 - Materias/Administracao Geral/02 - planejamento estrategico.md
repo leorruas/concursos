@@ -118,6 +118,21 @@ Exemplo:
 - indicador: índice de satisfação;
 - meta: atingir 85% até determinado período.
 
+## Balanced Scorecard e Hoshin Kanri
+
+**Balanced Scorecard (BSC)**, de Robert Kaplan e David Norton, traduz a estratégia em objetivos, indicadores, metas e iniciativas distribuídos em quatro perspectivas: **financeira, clientes (ou usuários), processos internos e aprendizado e crescimento**. Seu núcleo é o **mapa estratégico**: as perspectivas se ligam por relações de causa e efeito (por exemplo, capacitação melhora processos, que melhoram a experiência do usuário e, por fim, o resultado financeiro ou de missão). Em organizações públicas, o resultado para a sociedade (valor público) costuma ocupar o topo, e não o lucro.
+
+**Hoshin Kanri** (também chamado de gestão pelas diretrizes ou desdobramento de políticas) é um método de origem japonesa para **alinhar a organização a poucas prioridades estratégicas**, desdobrando-as dos níveis superiores até as equipes. Combina o ciclo **PDCA** (planejar, executar, verificar, agir) com o **catchball**: negociação de ida e volta entre níveis, em que metas e meios são discutidos e ajustados, e não apenas impostos de cima para baixo. Os desdobramentos costumam ser registrados em uma matriz que liga objetivos, metas, meios e responsáveis, e revistos periodicamente.
+
+| Aspecto | Balanced Scorecard | Hoshin Kanri |
+| :--- | :--- | :--- |
+| Foco | Descrever e medir a estratégia em perspectivas ligadas por causa e efeito | Desdobrar e alinhar poucas prioridades por todos os níveis |
+| Ferramenta típica | Mapa estratégico e painel de indicadores | Desdobramento em cascata, catchball e PDCA |
+| Pergunta central | Que objetivos e indicadores representam a estratégia? | Como cada nível contribui, e quem faz o quê, para cumprir as prioridades? |
+| Pegadinha | Reduzi-lo a um painel de indicadores financeiros | Entendê-lo como ordem imposta de cima, sem negociação |
+
+São **complementares, não equivalentes**: o BSC ajuda a escolher o que medir; o Hoshin Kanri organiza o desdobramento e o acompanhamento. Ambos exigem indicadores, metas e iniciativas coerentes com a estratégia, e nenhum dispensa o diagnóstico e o controle.
+
 ## Como a banca cobra
 
 A FGV vem cobrando de forma direta e aplicada:

@@ -1,0 +1,250 @@
+[
+ {
+  "id": "cgu26-dez06g-ad-001",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-29baf79e652444a7",
+  "section": "Balanced Scorecard e Hoshin Kanri",
+  "theoryRefs": [
+   "article:art-29baf79e652444a7#Balanced Scorecard e Hoshin Kanri"
+  ],
+  "conceptId": "bsc-perspectivas",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O Balanced Scorecard organiza a estratégia em quatro perspectivas: financeira, clientes (ou usuários), processos internos e aprendizado e crescimento, ligadas por relações de causa e efeito no mapa estratégico.",
+  "correctAnswer": "C",
+  "explanation": "Kaplan e Norton propõem as quatro perspectivas e o mapa estratégico, no qual, por exemplo, capacitação melhora processos, que melhoram a experiência do usuário e o resultado final. Em organizações públicas, o valor público costuma ocupar o topo do mapa.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 1, 0, 1, 1, 0; soma 5. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06g-ad-002",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-29baf79e652444a7",
+  "section": "Balanced Scorecard e Hoshin Kanri",
+  "theoryRefs": [
+   "article:art-29baf79e652444a7#Balanced Scorecard e Hoshin Kanri"
+  ],
+  "conceptId": "hoshin-catchball",
+  "mechanism": "troca-de-conceito",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "No Hoshin Kanri, o catchball consiste em a alta direção fixar as metas e comunicá-las aos níveis inferiores, que apenas as executam, sem discussão sobre meios ou prazos.",
+  "correctAnswer": "E",
+  "explanation": "Catchball é a negociação de ida e volta entre níveis: metas e meios são discutidos e ajustados no desdobramento das prioridades. Entender o método como imposição de cima para baixo é a pegadinha. O Hoshin combina esse diálogo com o ciclo PDCA.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 2, 0, 1, 2, 0; soma 7. Eixos dominantes: mecanismo de erro e terminologia.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06g-ad-003",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-29baf79e652444a7",
+  "section": "Balanced Scorecard e Hoshin Kanri",
+  "theoryRefs": [
+   "article:art-29baf79e652444a7#Balanced Scorecard e Hoshin Kanri"
+  ],
+  "conceptId": "bsc-versus-hoshin",
+  "mechanism": "troca-de-categoria",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O Balanced Scorecard destaca-se por descrever e medir a estratégia em perspectivas ligadas por causa e efeito, ao passo que o Hoshin Kanri se destaca por desdobrar poucas prioridades por todos os níveis, com PDCA e catchball.",
+  "correctAnswer": "C",
+  "explanation": "Os métodos são complementares, não equivalentes: o BSC ajuda a escolher o que medir e a representar a estratégia; o Hoshin Kanri organiza o desdobramento, o alinhamento e o acompanhamento. Nenhum dispensa diagnóstico, indicadores e metas coerentes com a estratégia.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 1, 0, 2, 2, 0; soma 7. Eixos dominantes: amplitude conceitual e terminologia.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06g-ad-004",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-29baf79e652444a7",
+  "section": "Balanced Scorecard e Hoshin Kanri",
+  "theoryRefs": [
+   "article:art-29baf79e652444a7#Balanced Scorecard e Hoshin Kanri"
+  ],
+  "conceptId": "bsc-so-financeiro",
+  "mechanism": "consequencia-indevida",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Por ser um painel de indicadores, o Balanced Scorecard dispensa a definição de objetivos e iniciativas estratégicas, bastando acompanhar os resultados financeiros da organização.",
+  "correctAnswer": "E",
+  "explanation": "O BSC parte dos objetivos estratégicos e liga indicadores, metas e iniciativas em quatro perspectivas, entre elas clientes, processos e aprendizado. Reduzi-lo a um painel financeiro é a confusão que o modelo foi criado para evitar.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 2, 0, 1, 1, 0; soma 6. Eixos dominantes: mecanismo de erro e operação cognitiva.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06g-ad-005",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-0cc53d53f94f4fd2",
+  "section": "Hersey e Blanchard: liderança situacional",
+  "theoryRefs": [
+   "article:art-0cc53d53f94f4fd2#Hersey e Blanchard: liderança situacional"
+  ],
+  "conceptId": "hersey-estilos",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Na liderança situacional de Hersey e Blanchard, o estilo mais adequado ao liderado de baixa prontidão para a tarefa é determinar, com alta direção e baixo apoio, e ao liderado de alta prontidão é delegar, com baixa direção e baixo apoio.",
+  "correctAnswer": "C",
+  "explanation": "A teoria combina direção e apoio conforme a prontidão (competência e compromisso) do liderado: determinar para prontidão baixa, persuadir, participar e, por fim, delegar para prontidão alta. Nenhum estilo é superior em qualquer situação.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 1, 0, 1, 2, 0; soma 6. Eixos dominantes: terminologia e operação cognitiva.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06g-ad-006",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-0cc53d53f94f4fd2",
+  "section": "Hersey e Blanchard: liderança situacional",
+  "theoryRefs": [
+   "article:art-0cc53d53f94f4fd2#Hersey e Blanchard: liderança situacional"
+  ],
+  "conceptId": "hersey-estilo-unico",
+  "mechanism": "excecao-ignorada",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Segundo Hersey e Blanchard, o estilo de liderança participativo é sempre o mais eficaz, independentemente do nível de prontidão dos liderados.",
+  "correctAnswer": "E",
+  "explanation": "A premissa do modelo é a oposta: não existe estilo único eficaz, e o líder ajusta o estilo à prontidão do liderado. Dirigir um profissional experiente e motivado tende a desmotivá-lo, assim como delegar a quem ainda não tem competência gera risco.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 2, 0, 1, 1, 0; soma 6. Eixos dominantes: mecanismo de erro e operação cognitiva.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06g-ad-007",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-0cc53d53f94f4fd2",
+  "section": "Hersey e Blanchard: liderança situacional",
+  "theoryRefs": [
+   "article:art-0cc53d53f94f4fd2#Hersey e Blanchard: liderança situacional"
+  ],
+  "conceptId": "hersey-versus-motivacionais",
+  "mechanism": "troca-de-categoria",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A teoria de Hersey e Blanchard trata da adequação do estilo do líder à situação, enquanto as teorias de Maslow, Herzberg e McClelland tratam de motivação.",
+  "correctAnswer": "C",
+  "explanation": "Maslow (hierarquia de necessidades), Herzberg (dois fatores) e McClelland (necessidades adquiridas) explicam o que motiva as pessoas. Hersey e Blanchard explicam como o líder deve ajustar direção e apoio à prontidão do liderado. São objetos diferentes.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 1, 0, 2, 1, 0; soma 6. Eixos dominantes: amplitude conceitual e operação cognitiva.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06g-ad-008",
+  "concursoId": "cgu-2026",
+  "subjectId": "administracao-publica",
+  "subjectName": "Administração pública",
+  "unitId": "up1-4-2",
+  "unitName": "Administração pública",
+  "examPart": "P1",
+  "editalRef": "P1.4.2",
+  "articleId": "art-0cc53d53f94f4fd2",
+  "section": "Hersey e Blanchard: liderança situacional",
+  "theoryRefs": [
+   "article:art-0cc53d53f94f4fd2#Hersey e Blanchard: liderança situacional"
+  ],
+  "conceptId": "hersey-delegar-abandono",
+  "mechanism": "consequencia-indevida",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Delegar, no modelo situacional, equivale a abandonar o liderado, razão pela qual esse estilo é indicado para quem ainda não domina a tarefa.",
+  "correctAnswer": "E",
+  "explanation": "Delegar é o estilo indicado quando a prontidão é alta (competência e compromisso), com baixa direção e baixo apoio porque o liderado não precisa deles. Para quem ainda não domina a tarefa, a indicação é determinar ou persuadir, com alta direção.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 1, 1, 1, 1, 0; soma 6. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ }
+]

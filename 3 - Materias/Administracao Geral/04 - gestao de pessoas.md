@@ -136,6 +136,19 @@ O modelo destaca três necessidades aprendidas:
 
 A pegadinha típica é misturá-las com os níveis de Maslow ou com os fatores de Herzberg.
 
+### Hersey e Blanchard: liderança situacional
+
+Paul Hersey e Kenneth Blanchard propõem que **não existe um único estilo de liderança eficaz**: o líder ajusta o estilo ao **nível de prontidão (maturidade) do liderado para a tarefa**, que combina **competência (capacidade) e compromisso (disposição, confiança)**. Dois comportamentos do líder se combinam: **direção** (orientar, definir como e quando) e **apoio** (ouvir, encorajar, envolver).
+
+| Prontidão do liderado | Estilo indicado | Direção | Apoio |
+| :--- | :--- | :--- | :--- |
+| Baixa: sem competência e sem segurança ou disposição | **Determinar** (dirigir) | alta | baixa |
+| Baixa a moderada: ainda pouca competência, mas com compromisso | **Persuadir** (orientar) | alta | alta |
+| Moderada a alta: competência, porém inseguro ou pouco motivado | **Participar** (apoiar) | baixa | alta |
+| Alta: competente e comprometido | **Delegar** | baixa | baixa |
+
+A **pegadinha** é tratar um estilo como superior em qualquer caso, ou entender delegar como "abandonar": delegar é adequado quando há alta prontidão, e dirigir um profissional experiente e motivado tende a desmotivá-lo. A teoria também não é a de Maslow, Herzberg ou McClelland, que tratam de motivação, e sim de **adequação do estilo do líder à situação**. Como modelo prescritivo, tem apoio empírico limitado, e por isso a banca costuma cobrar seus conceitos, não evidências de eficácia.
+
 ## Equipes × grupos
 
 Um grupo de trabalho pode reunir pessoas que compartilham informações e responsabilidades sem elevada interdependência. Uma **equipe** pressupõe coordenação e interdependência em torno de resultado compartilhado.

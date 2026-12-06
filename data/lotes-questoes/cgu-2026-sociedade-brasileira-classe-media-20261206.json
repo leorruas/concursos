@@ -1,0 +1,95 @@
+[
+ {
+  "id": "cgu26-dez06h-so-001",
+  "concursoId": "cgu-2026",
+  "subjectId": "sociedade-brasileira",
+  "subjectName": "Sociedade brasileira",
+  "unitId": "up1-2-1",
+  "unitName": "Sociedade brasileira",
+  "examPart": "P1",
+  "editalRef": "P1.2.1",
+  "articleId": "art-44d0b13c6f8a47e2",
+  "section": "Classe média por renda e consumo × classe como estrutura",
+  "theoryRefs": [
+   "article:art-44d0b13c6f8a47e2#Classe média por renda e consumo × classe como estrutura"
+  ],
+  "conceptId": "classe-media-renda",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A delimitação de classes por faixas de renda familiar e consumo descreve posição de renda e poder de compra, e não demonstra, por si só, mudança na posição estrutural de classe.",
+  "correctAnswer": "C",
+  "explanation": "A abordagem da nova classe média usa faixas de renda e acesso a bens. É útil para descrever mercados, mas mede renda, não composição de capitais, ocupação e transmissão intergeracional. Por isso o consumo não basta para afirmar ascensão estrutural.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 1, 0, 1, 1, 0; soma 5. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06h-so-002",
+  "concursoId": "cgu-2026",
+  "subjectId": "sociedade-brasileira",
+  "subjectName": "Sociedade brasileira",
+  "unitId": "up1-2-1",
+  "unitName": "Sociedade brasileira",
+  "examPart": "P1",
+  "editalRef": "P1.2.1",
+  "articleId": "art-44d0b13c6f8a47e2",
+  "section": "Classe média por renda e consumo × classe como estrutura",
+  "theoryRefs": [
+   "article:art-44d0b13c6f8a47e2#Classe média por renda e consumo × classe como estrutura"
+  ],
+  "conceptId": "classe-media-estrutura",
+  "mechanism": "troca-de-autor",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Para os críticos da abordagem da nova classe média, como Jessé Souza, o aumento do consumo é prova suficiente de ascensão estrutural, pois a classe se define unicamente pela renda familiar.",
+  "correctAnswer": "E",
+  "explanation": "A crítica é a oposta: a classe envolve também capital cultural, trajetória e habitus transmitidos entre gerações. O advérbio \"unicamente\" e a ideia de prova suficiente invertem a posição do autor. Isso não nega que a renda importe.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 2, 0, 1, 1, 0; soma 6. Eixos dominantes: mecanismo de erro e operação cognitiva.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06h-so-003",
+  "concursoId": "cgu-2026",
+  "subjectId": "sociedade-brasileira",
+  "subjectName": "Sociedade brasileira",
+  "unitId": "up1-2-1",
+  "unitName": "Sociedade brasileira",
+  "examPart": "P1",
+  "editalRef": "P1.2.1",
+  "articleId": "art-44d0b13c6f8a47e2",
+  "section": "Classe média por renda e consumo × classe como estrutura",
+  "theoryRefs": [
+   "article:art-44d0b13c6f8a47e2#Classe média por renda e consumo × classe como estrutura"
+  ],
+  "conceptId": "classe-weber-marx-bourdieu",
+  "mechanism": "troca-de-categoria",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Em Marx a classe liga-se à posição nas relações de produção; em Weber, classe, status e poder são dimensões distintas; em Bourdieu, a composição dos capitais econômico, cultural, social e simbólico.",
+  "correctAnswer": "C",
+  "explanation": "Cada autor oferece um critério próprio, distinto do critério de renda e consumo. A comparação entre eles é a que a banca costuma cobrar, e não a escolha de um critério vencedor, pois cada um responde a uma pergunta diferente.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 1, 0, 2, 2, 0; soma 7. Eixos dominantes: amplitude conceitual e terminologia.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ }
+]

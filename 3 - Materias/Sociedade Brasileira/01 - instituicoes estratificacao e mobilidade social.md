@@ -33,6 +33,19 @@ updated: 2026-11-05
 
 **Mobilidade absoluta × relativa:** a primeira trata da distribuição de posições efetivamente alcançadas, que pode mudar com expansão de empregos e educação; a segunda investiga chances de pessoas de diferentes origens alcançarem posições, separando-as da mudança na estrutura de vagas. Uma sociedade pode aumentar escolarização e continuar reproduzindo desigualdades de acesso às posições mais valorizadas.
 
+### Classe média por renda e consumo × classe como estrutura
+
+A abordagem da chamada **"nova classe média"** (associada a estudos como os de Marcelo Neri) delimita classes por **faixas de renda familiar e acesso a bens de consumo**. Ela é útil para descrever mudanças de poder de compra e de acesso a mercados, mas mede **posição de renda**, não necessariamente posição de classe.
+
+Críticos como **Jessé Souza** afirmam que a classe se define também por **capital cultural, trajetória e habitus** transmitidos entre gerações, e por isso sustentam que **aumento de consumo não equivale a ascensão estrutural**. Em Weber, classe, status e poder são dimensões distintas; em Marx, a classe liga-se à posição nas relações de produção; em Bourdieu, à composição dos capitais.
+
+| Critério | O que conclui sobre o aumento de consumo | Risco de erro |
+| :--- | :--- | :--- |
+| Renda e consumo | Famílias podem passar a uma faixa de renda superior | Tratar a faixa como identidade de classe |
+| Estrutura (Souza, Bourdieu) | Consumo não basta: contam capitais, ocupação e transmissão intergeracional | Negar que a renda importe |
+
+Os dois enfoques descrevem aspectos diferentes e a banca costuma cobrar a **distinção**, não a escolha de um vencedor.
+
 ### Estrutura de classes e desigualdades contemporâneas no Brasil
 
 A formação da estrutura de classes no Brasil articula a herança da escravidão com a modernização capitalista periférica. Autores contemporâneos ressaltam que o acesso diferencial à educação formal de elite, o patrimônio herdado e os laços de sociabilidade operam como filtros que mantêm os estratos populares afastados dos círculos decisórios e dos postos do núcleo estatal e corporativo, mesmo diante de períodos de expansão de renda monetária mínima.

@@ -31,7 +31,7 @@ for (const concurso of ['cgu-2026', 'camara-2026']) {
 }
 const sequenciaCGU = sequencias['cgu-2026'];
 const sequenciaCamara = sequencias['camara-2026'];
-assert.deepEqual(sequenciaCGU.map(item => item.numero), ['', '01', '02', '03', '04']);
+assert.deepEqual(sequenciaCGU.map(item => item.numero), ['', '01', '02', '03', '04', '05', '06', '07']);
 assert.ok(sequenciaCamara.length > sequenciaCGU.length);
 assert.ok(sequenciaCGU.slice(1).every(item => item.tituloNumerado.startsWith(item.numero + ' · ')));
 assert.ok(sequenciaCGU.slice(1).some(item =>

@@ -676,8 +676,18 @@ function render(){
  $('qs-insecure').checked=false;$('qs-insecure').disabled=false;
  toggle('qs-blank-wrap',session.mode==='simulado'||session.mode==='avaliacao');toggle('qs-after',false);toggle('qs-feedback',false);toggle('qs-pending',false);toggle('qs-answer-form',true);toggle('qs-answer-metadata',true);toggle('qs-submit-row',true);
  toggle('qs-response-context',session.mode!=='avaliacao');
+ // Só no simulado: permite adiar a questão atual para o fim da fila (precisa haver outra questão pendente).
+ toggle('qs-skip',session.mode==='simulado'&&session.ids.length-session.answers.length>1);
  $('qs-consulted').checked=false;$('qs-feedback-before').checked=false;
  $('qs-consulted').disabled=session.mode==='avaliacao';$('qs-feedback-before').disabled=session.mode==='avaliacao';
+}
+function skipQuestion(){
+ if(!session||session.finishedAt||session.mode!=='simulado')return;
+ const pos=session.answers.length;
+ if(session.ids.length-pos<2)return;
+ session.ids.push(session.ids.splice(pos,1)[0]);
+ storeWrite();render();readingStart();
+ status('Questão enviada para o final do simulado.');
 }
 function questionProvenance(q){
  const label=q.origin==='real'?'Questão oficial':q.calibration?.type==='autoral-calibrada'?
@@ -1046,6 +1056,7 @@ async function init(){
  document.querySelectorAll('input[name="qs-scope"]').forEach(e=>e.addEventListener('change',availability));
  document.querySelectorAll('input[name="qs-content-filter"]').forEach(e=>e.addEventListener('change',availability));
  $('qs-start').addEventListener('click',()=>{try{start();}catch(error){console.error(error);status('Não foi possível iniciar a bateria: '+(error?.message||error));}});$('qs-answer-form').addEventListener('submit',answer);
+ $('qs-skip').addEventListener('click',skipQuestion);
  $('qs-next').addEventListener('click',()=>{const previous=session?.answers.length||0;render();if(session&&!session.finishedAt&&session.answers.length===previous)readingStart();});
  $('qs-finish').addEventListener('click',()=>{
   if(!session||session.finishedAt)return;

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "financas-publicas",
+  "entries": [
+    {
+      "id": "glo-solvencia",
+      "term": "Solvência",
+      "aliases": [
+        "Solvência fiscal",
+        "Solvência do governo"
+      ],
+      "definition": "É a capacidade de honrar a dívida e demais obrigações ao longo do tempo. No caso do governo, a análise compara a dívida atual com a capacidade de gerar sobras de receitas sobre despesas primárias no futuro, trazidas a valor de hoje.",
+      "example": "Se a dívida é de R$ 100 bilhões e as sobras primárias futuras valem R$ 120 bilhões em dinheiro de hoje, há capacidade de cobrir a dívida nesse cenário. Ainda assim, se vencem R$ 12 bilhões nesta semana e só há R$ 5 bilhões em caixa, pode faltar liquidez.",
+      "contrast": "Liquidez é ter ou conseguir dinheiro a tempo de pagar o próximo vencimento. Solvência é conseguir sustentar as obrigações ao longo do tempo. Um governo pode ser solvente e passar por falta de liquidez.",
+      "cebraspeTrap": "Ter caixa hoje, registrar superávit em um ano ou estabilizar a dívida em relação ao PIB por um período não prova solvência de longo prazo. O que importa é a trajetória futura, não só a fotografia do momento.",
+      "sources": [
+        {
+          "label": "FMI, Public Debt Sustainability, seção The Concept of Debt Sustainability",
+          "url": "https://www.imf.org/-/media/files/news/seminars/2018/091318sovdebt-conference/chapter-4-debt-sustainability.pdf#page=10"
+        },
+        {
+          "label": "FMI, Review of the Debt Sustainability Framework for Market Access Countries (2021)",
+          "url": "https://www.elibrary.imf.org/view/journals/007/2021/003/article-A001-en.xml"
+        }
+      ],
+      "status": "reviewed",
+      "subjectIds": [
+        "financas-publicas"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-59e3c20b6d784a1f"
+      ]
+    },
+    {
+      "id": "glo-falha-de-mercado",
+      "term": "Falha de mercado",
+      "aliases": [
+        "Falhas de mercado"
+      ],
+      "definition": "Acontece quando as decisões de compra e venda levam a um uso ineficiente dos recursos. Isso pode ocorrer porque o preço não leva em conta custos ou benefícios relevantes para pessoas de fora da transação, ou porque faltam concorrência ou informação.",
+      "example": "Uma peça extra vale R$ 50 para o comprador e custa R$ 30 à fábrica, mas a poluição dela causa R$ 40 de dano aos vizinhos. O negócio interessa a comprador e produtor, mas o custo para a sociedade é R$ 70, acima do benefício de R$ 50.",
+      "contrast": "A falha de mercado vem do funcionamento do mercado. A falha de governo vem do desenho ou da execução de uma ação pública. Uma pode coexistir com a outra.",
+      "cebraspeTrap": "Desigualdade, por si só, não é prova de ineficiência econômica. E identificar uma falha de mercado não basta para concluir que qualquer intervenção vai melhorar o resultado.",
+      "sources": [
+        {
+          "label": "CORE Econ, The Economy 1.0, seção 12.1: External effects of pollution",
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/12.html#121-market-failure-external-effects-of-pollution"
+        }
+      ],
+      "status": "reviewed",
+      "subjectIds": [
+        "financas-publicas"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-a17c0a4f9de14b3e"
+      ]
+    },
+    {
+      "id": "glo-falha-de-governo",
+      "term": "Falha de governo",
+      "aliases": [
+        "Falhas de governo"
+      ],
+      "definition": "Acontece quando o jeito de desenhar ou executar uma política pública cria ou deixa de evitar um desperdício que poderia ser reduzido. Isso pode decorrer de falta de informação, incentivos mal desenhados ou decisões que favorecem grupos particulares em vez do objetivo da política.",
+      "example": "Uma peça extra gera R$ 50 de benefício, custa R$ 30 à fábrica e causa R$ 10 de dano aos vizinhos. Produzi-la ainda vale a pena para a sociedade, pois o custo total é R$ 40. Se uma cobrança de R$ 40 por peça impedir essa produção, ela corta uma troca que ainda trazia ganho social.",
+      "contrast": "Na falha de mercado, o problema está nas decisões do mercado, como não considerar o dano da poluição. Na falha de governo, o problema está na resposta pública, como cobrar mais que o dano e barrar uma produção útil.",
+      "cebraspeTrap": "Uma política ter custos ou prejudicar um grupo não demonstra, por si só, falha de governo. Compare ganhos, custos e alternativas viáveis, inclusive a opção de não intervir.",
+      "sources": [
+        {
+          "label": "CORE Econ, The Economy 1.0, capítulo 22: Economics, politics, and public policy",
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/22.html"
+        }
+      ],
+      "status": "reviewed",
+      "subjectIds": [
+        "financas-publicas"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-a17c0a4f9de14b3e"
+      ]
+    }
+  ]
+}

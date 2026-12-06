@@ -76,7 +76,7 @@
     {
       "subjectId": "financas-publicas",
       "label": "Finanças Públicas",
-      "count": 12,
+      "count": 15,
       "examBlock": "P3",
       "editorialPriority": "B"
     },
@@ -1753,6 +1753,33 @@
       "examBlock": "P3",
       "editorialPriority": "B",
       "articleCandidate": "3 - Materias/Financas Publicas/04 - externalidades e monopolios naturais.md",
+      "status": "planned"
+    },
+    {
+      "id": "glo-solvencia",
+      "term": "Solvência",
+      "subjectId": "financas-publicas",
+      "examBlock": "P3",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Financas Publicas/07 - resultados fiscais nfsp e divida.md",
+      "status": "planned"
+    },
+    {
+      "id": "glo-falha-de-mercado",
+      "term": "Falha de mercado",
+      "subjectId": "financas-publicas",
+      "examBlock": "P3",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Financas Publicas/01 - funcoes economicas do estado bens publicos e falhas de mercado.md",
+      "status": "planned"
+    },
+    {
+      "id": "glo-falha-de-governo",
+      "term": "Falha de governo",
+      "subjectId": "financas-publicas",
+      "examBlock": "P3",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Financas Publicas/01 - funcoes economicas do estado bens publicos e falhas de mercado.md",
       "status": "planned"
     },
     {

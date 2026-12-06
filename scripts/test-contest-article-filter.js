@@ -130,7 +130,7 @@ Object.assign(ctx, {
 ctx.abrirDisciplina('Direito Administrativo', false);
 assert.match(cabecalho.innerHTML, /7 artigos/);
 assert.deepEqual(indice.children.map(link => link.attrs['aria-label'].match(/^\d+/)?.[0]),
-  [undefined, '01', '02', '03', '04']);
+  [undefined, '01', '02', '03', '04', '05', '06', '07']);
 assert.deepEqual(indice.children.map(link => link.href),
   sequenciaCGU.map(item => '/artigo/' + item.artigo.sourcePath));
 

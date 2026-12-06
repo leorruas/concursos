@@ -1,0 +1,467 @@
+[
+ {
+  "id": "cgu26-dez06b-tr-001",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-3",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.3",
+  "articleId": "art-c97e4b1d802f465a",
+  "section": "Tipos de manifestação e fronteiras",
+  "theoryRefs": [
+   "article:art-c97e4b1d802f465a#Tipos de manifestação e fronteiras"
+  ],
+  "conceptId": "classificacao-denuncia",
+  "mechanism": "aplicacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "A",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A ouvidoria classifica a manifestação pelo conteúdo e pela finalidade, de modo que o relato de que servidor exigiu vantagem indevida configura denúncia, e não reclamação.",
+  "correctAnswer": "C",
+  "explanation": "A denúncia comunica possível irregularidade ou ilícito à instância competente; a reclamação expressa insatisfação com serviço ou atendimento. O que define o tipo é o teor concreto do relato, e não o rótulo dado pelo usuário. Exigir vantagem indevida é fato que sugere ilícito.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 1, 1, 1, 1, 0; soma 7. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06b-tr-002",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-3",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.3",
+  "articleId": "art-c97e4b1d802f465a",
+  "section": "Tipos de manifestação e fronteiras",
+  "theoryRefs": [
+   "article:art-c97e4b1d802f465a#Tipos de manifestação e fronteiras"
+  ],
+  "conceptId": "classificacao-reclamacao",
+  "mechanism": "troca-de-categoria",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A manifestação em que o usuário expressa apenas insatisfação com a demora no atendimento caracteriza denúncia e deve ser encaminhada para apuração da responsabilidade do servidor.",
+  "correctAnswer": "E",
+  "explanation": "Insatisfação com serviço ou atendimento é reclamação, que busca melhoria ou providência. A denúncia exige a comunicação de possível irregularidade ou ilícito. A ouvidoria não presume infração funcional a partir de simples queixa de atraso.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 1, 0, 1, 1, 0; soma 6. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06b-tr-003",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-3",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.3",
+  "articleId": "art-c97e4b1d802f465a",
+  "section": "Núcleo do conceito",
+  "theoryRefs": [
+   "article:art-c97e4b1d802f465a#Núcleo do conceito"
+  ],
+  "conceptId": "ouvidoria-corregedoria",
+  "mechanism": "troca-de-ator",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Cabe à ouvidoria apurar a denúncia recebida e declarar a responsabilidade pessoal do servidor, pois ouvidoria e corregedoria exercem, na prática, a mesma função.",
+  "correctAnswer": "E",
+  "explanation": "A ouvidoria recebe, classifica, protege informações e encaminha a manifestação à unidade competente; receber a denúncia não equivale a apurá-la nem a declarar responsabilidade. A apuração cabe às instâncias próprias, como a corregedoria, no regime aplicável.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 2, 0, 1, 0, 0; soma 6. Eixos dominantes: mecanismo de erro e operação cognitiva.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06b-tr-004",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-3",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.3",
+  "articleId": "art-c97e4b1d802f465a",
+  "section": "Resposta conclusiva × resultado final do processo",
+  "theoryRefs": [
+   "article:art-c97e4b1d802f465a#Resposta conclusiva × resultado final do processo"
+  ],
+  "conceptId": "resposta-conclusiva",
+  "mechanism": "aplicacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A resposta conclusiva da ouvidoria pode informar que a denúncia foi encaminhada à unidade competente, o que é distinto da decisão final sobre o mérito da apuração.",
+  "correctAnswer": "C",
+  "explanation": "A devolutiva ao usuário, a apuração do fato e a responsabilização são etapas distintas. Concluir o tratamento da manifestação não equivale ao encerramento de PAD, auditoria ou processo judicial: a ouvidoria pode responder que o relato foi encaminhado e acompanhar o que couber.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 1, 1, 1, 1, 0; soma 7. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06b-tr-005",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-3",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.3",
+  "articleId": "art-c97e4b1d802f465a",
+  "section": "Tipos de manifestação e fronteiras",
+  "theoryRefs": [
+   "article:art-c97e4b1d802f465a#Tipos de manifestação e fronteiras"
+  ],
+  "conceptId": "lai-versus-ouvidoria",
+  "mechanism": "troca-de-regime",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O pedido de acesso à informação registrado na plataforma Fala.BR segue o prazo geral de resposta das manifestações de ouvidoria, por utilizar o mesmo canal digital.",
+  "correctAnswer": "E",
+  "explanation": "Compartilhar a plataforma não unifica o regime. O pedido de acesso à informação segue o procedimento e os prazos próprios da Lei nº 12.527/2011, distintos dos das manifestações de ouvidoria da Lei nº 13.460/2017.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 2, 1, 0, 1, 1, 0; soma 7. Eixos dominantes: base normativa e operação cognitiva.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06b-tr-006",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-3",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.3",
+  "articleId": "art-c97e4b1d802f465a",
+  "section": "Prazo e manifestação anônima",
+  "theoryRefs": [
+   "article:art-c97e4b1d802f465a#Prazo e manifestação anônima"
+  ],
+  "conceptId": "prazo-resposta-ouvidoria",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "R",
+  "estimatedDifficulty": "facil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Para as manifestações sujeitas ao regime geral das ouvidorias, o prazo de resposta conclusiva é de trinta dias, prorrogável uma vez, por igual período, mediante justificativa.",
+  "correctAnswer": "C",
+  "explanation": "O art. 16 da Lei nº 13.460/2017 fixa trinta dias para a decisão administrativa final, prorrogável de forma justificada uma única vez, por igual período. Esse prazo não se aplica ao pedido de acesso à informação, que tem regime próprio.",
+  "difficultyRationale": "Matriz de nove eixos: 0, 1, 1, 1, 0, 0, 0, 0, 0; soma 3. Eixos dominantes: densidade e extensão e dados numéricos.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06b-tr-007",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-3",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.3",
+  "articleId": "art-c97e4b1d802f465a",
+  "section": "Prazo e manifestação anônima",
+  "theoryRefs": [
+   "article:art-c97e4b1d802f465a#Prazo e manifestação anônima"
+  ],
+  "conceptId": "pseudonimizacao-protecao",
+  "mechanism": "consequencia-indevida",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A simples remoção do nome do denunciante basta para proteger sua identidade, ainda que o cargo e as circunstâncias descritas no relato permitam identificá-lo.",
+  "correctAnswer": "E",
+  "explanation": "Remover o nome não elimina o risco quando cargo, dados de contato, metadados ou o contexto identificam a fonte. A ouvidoria deve respeitar as competências de acesso e proteger o relato, sem prejuízo do encaminhamento à instância apuratória.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 2, 1, 1, 0, 0; soma 7. Eixos dominantes: mecanismo de erro e operação cognitiva.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06b-tr-008",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-3",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.3",
+  "articleId": "art-c97e4b1d802f465a",
+  "section": "Prazo e manifestação anônima",
+  "theoryRefs": [
+   "article:art-c97e4b1d802f465a#Prazo e manifestação anônima"
+  ],
+  "conceptId": "comunicacao-anonima",
+  "mechanism": "condicao-omitida",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A ausência de identificação do autor impede o acompanhamento individual da resposta, mas não obriga a ouvidoria a descartar automaticamente a comunicação anônima de irregularidade.",
+  "correctAnswer": "C",
+  "explanation": "A comunicação anônima de irregularidade pode ser tratada conforme as regras de denúncia. O anonimato limita o retorno individual ao autor, mas não implica descartar a informação: os indícios podem ser examinados e encaminhados.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 1, 1, 1, 0, 0; soma 6. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06b-tr-009",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-4",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.4",
+  "articleId": "art-e1c24b7f60934a8d",
+  "section": "Instrumentos e limites",
+  "theoryRefs": [
+   "article:art-e1c24b7f60934a8d#Instrumentos e limites"
+  ],
+  "conceptId": "consulta-publica-vinculacao",
+  "mechanism": "consequencia-indevida",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A consulta pública, como instrumento de participação social, vincula a decisão da Administração ao conteúdo majoritário das contribuições recebidas.",
+  "correctAnswer": "E",
+  "explanation": "Ouvir, consultar, deliberar e decidir são funções distintas. A consulta reúne contribuições sobre uma proposta, mas, em regra, não é deliberação vinculante. A Administração deve analisar as contribuições e dar devolutiva, sem se obrigar a seguir a maioria.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 2, 0, 1, 0, 0; soma 6. Eixos dominantes: mecanismo de erro e operação cognitiva.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06b-tr-010",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-4",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.4",
+  "articleId": "art-e1c24b7f60934a8d",
+  "section": "Instrumentos e limites",
+  "theoryRefs": [
+   "article:art-e1c24b7f60934a8d#Instrumentos e limites"
+  ],
+  "conceptId": "conselho-de-usuarios-amostra",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A amostra formada por conselheiros voluntários de um conselho de usuários não equivale automaticamente à população atendida, o que limita a generalização de suas avaliações.",
+  "correctAnswer": "C",
+  "explanation": "O conselho de usuários participa da avaliação de serviços, mas seus membros se autosselecionam. Sem desenho amostral, as opiniões não representam o conjunto de usuários, e a diversidade de participantes, embora importante, não garante amostra probabilística.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 1, 1, 1, 0, 0; soma 6. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06b-tr-011",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-4",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.4",
+  "articleId": "art-e1c24b7f60934a8d",
+  "section": "Escuta substantiva e barreiras",
+  "theoryRefs": [
+   "article:art-e1c24b7f60934a8d#Escuta substantiva e barreiras"
+  ],
+  "conceptId": "acesso-formal-efetivo",
+  "mechanism": "consequencia-indevida",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A abertura de formulário na internet para opinar sobre um serviço assegura o acesso efetivo de todos os usuários, inclusive dos sem conexão ou com baixa alfabetização digital.",
+  "correctAnswer": "E",
+  "explanation": "Acesso formal não é acesso efetivo. O canal digital pode excluir pessoas sem conexão, com deficiência, baixa alfabetização digital ou horários incompatíveis, além de gerar autosseleção. A escuta substantiva exige identificar e reduzir essas barreiras.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 2, 1, 1, 1, 0; soma 8. Eixos dominantes: mecanismo de erro e operação cognitiva.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06b-tr-012",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-4",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.4",
+  "articleId": "art-e1c24b7f60934a8d",
+  "section": "Escuta substantiva e barreiras",
+  "theoryRefs": [
+   "article:art-e1c24b7f60934a8d#Escuta substantiva e barreiras"
+  ],
+  "conceptId": "escuta-sem-inducao",
+  "mechanism": "aplicacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "A",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "Pergunta que pressupõe melhora do serviço, como \"em que medida o novo sistema melhorou seu atendimento?\", induz as respostas e distorce a avaliação feita pelo usuário.",
+  "correctAnswer": "C",
+  "explanation": "A pergunta já traz a conclusão que deveria medir. Uma formulação neutra, como \"como foi sua experiência no atendimento?\", admite respostas positivas, negativas ou neutras e preserva a validade da escuta.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 1, 1, 1, 1, 0; soma 6. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06b-tr-013",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-4",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.4",
+  "articleId": "art-e1c24b7f60934a8d",
+  "section": "Indicadores e erros de interpretação",
+  "theoryRefs": [
+   "article:art-e1c24b7f60934a8d#Indicadores e erros de interpretação"
+  ],
+  "conceptId": "aumento-de-reclamacoes",
+  "mechanism": "absoluto",
+  "questionType": "autoral",
+  "cognitiveOperation": "I",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "O aumento do número de reclamações registradas após a criação de canal mais acessível indica necessariamente piora na qualidade do serviço prestado.",
+  "correctAnswer": "E",
+  "explanation": "O aumento de registros pode refletir degradação do serviço, mas também a abertura de canal mais acessível, que torna visíveis problemas já existentes. O número de registros não corresponde diretamente à incidência do problema, e \"necessariamente\" elimina a segunda explicação.",
+  "difficultyRationale": "Matriz de nove eixos: 2, 1, 0, 0, 2, 1, 1, 1, 0; soma 8. Eixos dominantes: operação cognitiva e mecanismo de erro.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06b-tr-014",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-4",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.4",
+  "articleId": "art-e1c24b7f60934a8d",
+  "section": "Escuta substantiva e barreiras",
+  "theoryRefs": [
+   "article:art-e1c24b7f60934a8d#Escuta substantiva e barreiras"
+  ],
+  "conceptId": "devolutiva-participacao",
+  "mechanism": "recuperacao",
+  "questionType": "autoral",
+  "cognitiveOperation": "D",
+  "estimatedDifficulty": "media",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A participação social exige devolutiva sobre as propostas acolhidas e rejeitadas e acompanhamento da implementação, pois divulgar o resultado de uma consulta difere de entregar a mudança sugerida.",
+  "correctAnswer": "C",
+  "explanation": "Informar o que foi considerado, o que foi rejeitado e por quê aumenta a transparência e a confiança. Divulgar o resultado da escuta é diferente de implementar a melhoria; por isso é preciso acompanhar a entrega efetiva.",
+  "difficultyRationale": "Matriz de nove eixos: 1, 2, 0, 1, 1, 0, 1, 0, 0; soma 6. Eixos dominantes: densidade e extensão e operação cognitiva.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ },
+ {
+  "id": "cgu26-dez06b-tr-015",
+  "concursoId": "cgu-2026",
+  "subjectId": "transparencia-ouvidoria",
+  "subjectName": "Transparência e ouvidoria",
+  "unitId": "up2-2-4",
+  "unitName": "Transparência e ouvidoria",
+  "examPart": "P2",
+  "editalRef": "P2.2.4",
+  "articleId": "art-e1c24b7f60934a8d",
+  "section": "Indicadores e erros de interpretação",
+  "theoryRefs": [
+   "article:art-e1c24b7f60934a8d#Indicadores e erros de interpretação"
+  ],
+  "conceptId": "satisfacao-media-discriminacao",
+  "mechanism": "consequencia-indevida",
+  "questionType": "autoral",
+  "cognitiveOperation": "I",
+  "estimatedDifficulty": "dificil",
+  "format": "CE",
+  "origin": "inedita",
+  "statement": "A satisfação média elevada em pesquisa com usuários comprova a ausência de discriminação no acesso ao serviço, inclusive em grupos pequenos.",
+  "correctAnswer": "E",
+  "explanation": "Uma média alta pode esconder desigualdades entre subgrupos, sobretudo pequenos, cuja experiência pesa pouco no resultado agregado. A pesquisa também sofre viés de seleção e de não resposta. A conclusão causal sobre discriminação exige análise desagregada.",
+  "difficultyRationale": "Matriz de nove eixos: 2, 1, 0, 0, 2, 1, 1, 0, 0; soma 7. Eixos dominantes: operação cognitiva e mecanismo de erro.",
+  "reviewStatus": "revisada-ia",
+  "calibration": {
+   "type": "pendente",
+   "reason": "Item autoral de 06/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  }
+ }
+]

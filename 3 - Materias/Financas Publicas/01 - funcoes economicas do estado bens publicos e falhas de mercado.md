@@ -5,7 +5,7 @@ title: "Funções econômicas do Estado, bens públicos e falhas de mercado"
 type: "artigo"
 status: "ativo"
 created: 2026-11-04
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Funções econômicas do Estado, bens públicos e falhas de mercado
@@ -91,7 +91,24 @@ A abordagem das falhas de mercado é uma referência da economia do bem-estar, n
 
 **Custo total, custo médio e custo marginal.** O custo total soma tudo o que se gasta para produzir uma quantidade; o custo médio divide esse total pela quantidade produzida. Se produzir 10 unidades custa R$ 50 e produzir 11 custa R$ 52, a média do primeiro lote é R$ 5 por unidade. Já o custo marginal da 11ª unidade é só o acréscimo de R$ 2. Quando a questão dá o custo marginal, use o valor informado. Quando dá o custo total, compare os dois níveis de produção: em $C(q) = 30 + 2q$, $q$ é a quantidade e os R$ 30 fixos não mudam quando a produção sobe uma unidade. Nesse exemplo, cobrar R$ 2 por unidade venderia 10 unidades por R$ 20, abaixo do custo total de R$ 50; a tarifa de R$ 5 cobriria esse custo se a quantidade vendida permanecesse em 10. A demanda pode mudar com a tarifa. [OpenStax, *Costs in the Short Run*](https://openstax.org/books/principles-microeconomics-3e/pages/7-3-costs-in-the-short-run).
 
-**Informação assimétrica.** Uma parte de uma transação dispõe de informação relevante que a outra não consegue observar adequadamente. Em um seguro, o cliente pode conhecer melhor seu risco do que a seguradora antes da contratação. Se o preço comum atrair sobretudo clientes de alto risco e afastar os de baixo risco, ocorre **seleção adversa**, relacionada a características ocultas antes da contratação. Depois de contratado o seguro, se a cobertura reduzir o incentivo do cliente a tomar cuidados que a seguradora não consegue observar, ocorre **risco moral**, relacionado a ações e incentivos. Transparência, inspeções, certificação e desenho contratual podem reduzir esses problemas; não basta que as partes tenham informações diferentes sobre algo irrelevante para a transação.
+**Informação assimétrica.** Uma parte de uma transação dispõe de informação relevante que a outra não consegue observar adequadamente. Isso pode dificultar a avaliação da qualidade, do risco ou do comportamento e impedir transações vantajosas. Uma diferença de informação irrelevante para a transação não caracteriza, por si só, uma falha de mercado.
+
+**Seleção adversa:** problema associado a características ou tipos ocultos, tipicamente antes da contratação. Imagine uma seguradora que cobra o mesmo prêmio de motoristas de baixo e alto risco porque não consegue distingui-los. O seguro pode ser mais atraente para os motoristas de alto risco, enquanto os de baixo risco podem desistir por considerar o preço excessivo. A composição da carteira piora e a seguradora pode elevar os preços, afastando ainda mais clientes de baixo risco. A seleção adversa pode ocorrer mesmo sem mentira deliberada: a informação privada influencia quem aceita contratar.
+
+**Risco moral (moral hazard):** problema de incentivos associado a ações que a outra parte não consegue observar ou verificar adequadamente, tipicamente após a contratação. Imagine um motorista que, depois de contratar seguro integral, passa a investir menos em medidas de proteção porque parte das consequências financeiras de um acidente será suportada pela seguradora. A cobertura modifica o custo privado de assumir riscos. O risco moral pode decorrer de uma resposta racional aos incentivos, sem fraude, má-fé ou necessariamente negligência.
+
+| Critério | Seleção adversa | Risco moral |
+| :--- | :--- | :--- |
+| Momento típico | Antes do contrato | Depois do contrato |
+| Informação relevante | Tipo, qualidade ou risco preexistente | Ação, esforço ou comportamento pouco observável |
+| Problema econômico | Composição ou qualidade das transações | Incentivos e repartição das consequências das ações |
+| Instrumentos possíveis | Triagem, certificação e sinalização | Monitoramento, franquias e incentivos contratuais |
+
+A **triagem** ocorre quando a parte menos informada procura distinguir os tipos, por exemplo mediante inspeção de um veículo usado. A **sinalização** ocorre quando a parte mais informada oferece uma evidência crível de sua qualidade, como uma garantia que seria relativamente custosa para vendedores de produtos defeituosos. Uma franquia de seguro faz o segurado suportar parte do prejuízo, preservando incentivos à prevenção, mas também reduz a proteção financeira oferecida. Cada instrumento tem custos e limites.
+
+**Aplicação ao setor público.** Antes de contratar um prestador, a administração pode desconhecer sua capacidade técnica efetiva: há risco de seleção adversa se esse desconhecimento afetar a escolha do fornecedor. Durante a execução, o contratado pode reduzir esforços de qualidade que o órgão não consegue verificar, especialmente se receber o mesmo valor independentemente da qualidade entregue: há risco moral. Requisitos proporcionais de habilitação, critérios de seleção, fiscalização e indicadores contratuais podem mitigar problemas distintos. A adoção desses mecanismos também exige avaliar custos, concorrência e possibilidade de manipulação de indicadores.
+
+**Como distinguir na prova:** a regra temporal é um atalho útil, mas o mecanismo é decisivo. Características privadas que afetam quem contrata apontam para seleção adversa; ações pouco observáveis influenciadas pelos incentivos apontam para risco moral. Um defeito preexistente descoberto depois da compra continua sendo um problema de informação sobre qualidade anterior à transação; a descoberta tardia não o transforma em risco moral. Se o comportamento é plenamente observável e contratualmente verificável, o simples fato de ocorrer depois da assinatura não basta para caracterizar risco moral no modelo usual.
 
 **Falha de coordenação.** Decisões complementares podem ficar presas a um resultado inferior quando cada agente depende da decisão dos demais. Consumidores podem evitar carros elétricos por falta de estações de recarga, enquanto empresas evitam instalar estações por falta de demanda. Se a expansão simultânea for viável e vantajosa, a ausência de coordenação impede que ela ocorra. Padrões técnicos, planejamento e cooperação podem ajudar a alinhar decisões. A simples inexistência de demanda não demonstra uma falha de coordenação: é necessário verificar se existe uma alternativa conjunta melhor.
 
@@ -134,7 +151,7 @@ Itens **inéditos didáticos**, direcionados à **CGU 2026, Cargo 1 Auditoria, C
 
 ## Tensões e pegadinhas
 
-**Alocação × distribuição × estabilização:** oferta, repartição e ciclo. **Pareto × equidade:** eficiência não é justiça. **Bem público econômico × jurídico:** propriedade estatal não define rivalidade. **Gratuidade × não exclusão:** serviço gratuito ainda pode ser rival. **Carona × comuns:** subfinanciamento versus sobreuso. **Externalidade negativa × positiva:** dano versus benefício a terceiros. **Pigou × Coase:** incentivo corretivo versus negociação condicional. **Monopólio natural × legal:** custos versus exclusividade jurídica. **Custo marginal × médio:** no monopólio natural o marginal pode não cobrir o total. **Equalização horizontal × transferência horizontal:** finalidade não determina origem do recurso.
+**Alocação × distribuição × estabilização:** oferta, repartição e ciclo. **Pareto × equidade:** eficiência não é justiça. **Bem público econômico × jurídico:** propriedade estatal não define rivalidade. **Gratuidade × não exclusão:** serviço gratuito ainda pode ser rival. **Carona × comuns:** subfinanciamento versus sobreuso. **Externalidade negativa × positiva:** dano versus benefício a terceiros. **Pigou × Coase:** incentivo corretivo versus negociação condicional. **Monopólio natural × legal:** custos versus exclusividade jurídica. **Custo marginal × médio:** no monopólio natural o marginal pode não cobrir o total. **Equalização horizontal × transferência horizontal:** finalidade não determina origem do recurso. **Seleção adversa × risco moral:** características ocultas versus ações pouco observáveis; antes/depois do contrato é um atalho, não o único critério.
 
 ## Heurísticas
 

@@ -62,3 +62,13 @@ Tarefas podem exigir **vários guias**. Sempre abrir o guia 04 antes de uma alte
 ## Critério de conclusão
 
 Conteúdo correto no repositório, testes aprovados e publicação confirmada são condições diferentes. Quando uma delas não puder ser verificada, declarar exatamente qual é a pendência, sem dizer que a entrega está concluída.
+
+## Bibliotecas candidatas
+
+- [MarkItDown](https://github.com/microsoft/markitdown): triagem de provas, editais e gabaritos em PDF. Conferir tabelas, fórmulas e OCR no original.
+- [Pandoc](https://github.com/jgm/pandoc): exportar revisões em formato de leitura, preservando o Markdown como fonte.
+- [DuckDB](https://github.com/duckdb/duckdb): consultar exportações em SQL. Analisar resultados pessoais somente no ambiente autorizado, nunca no repositório público ou no Pages.
+- [RapidFuzz](https://github.com/rapidfuzz/RapidFuzz): triagem auxiliar de questões semelhantes; o agente confere os pares sinalizados sem substituir os validadores do projeto.
+- [Base dos Dados](https://github.com/basedosdados/sdk/tree/master/python-package): apoio a exemplos de orçamento com dados públicos. Conferir fonte primária, metodologia e período antes de citar.
+
+São referências não testadas neste projeto, não dependências nem autorização para instalar, publicar dados ou contornar o fluxo de validação.

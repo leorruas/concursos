@@ -946,7 +946,8 @@ $('qs-sync-retry').addEventListener('click',()=>void syncPending());
 window.addEventListener('online',()=>{if(loggedIn)void syncPending();});
 function theme(){const t=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=t;localStorage.setItem('tema-concursos',t);$('qs-theme').textContent=t==='light'?'modo escuro':'modo claro';}
 function saveBatchForLogin(){
- if(!privateOrigin||!new URLSearchParams(location.hash.slice(1)).has('questoes'))return;
+ const hashParams=new URLSearchParams(location.hash.slice(1));
+ if(!privateOrigin||!(hashParams.has('questoes')||hashParams.has('capitulo')))return;
  try{sessionStorage.setItem(LOGIN_BATCH,JSON.stringify({hash:location.hash,expiresAt:Date.now()+600000}));}
  catch{}
 }
@@ -989,6 +990,42 @@ function offerRecommendedBatch() {
   start(ids,'aprendizagem');
  });
  toggle('qs-recommended',true);
+}
+function offerChapterBatch() {
+ const params = new URLSearchParams(location.hash.slice(1));
+ const articleId = params.get('capitulo');
+ if (!articleId) return;
+ const exam = params.get('concurso');
+ if (!data.contests.some(c => c.id === exam) || exam === 'dataprev-2026') { status('Concurso do capítulo indisponível.'); return; }
+ $('qs-concurso').value = exam;
+ let ids = [];
+ for (const pool of ['geral', 'aprendizagem']) {
+  const poolSelect = $('qs-pool');
+  if ([...poolSelect.options].some(o => o.value === pool && !o.disabled)) poolSelect.value = pool;
+  ids = available().filter(q => q.articleId === articleId && !q.annulled).map(q => q.id);
+  if (ids.length) break;
+ }
+ updateSubjects();
+ const m = manifest.get(articleId), name = m?.tituloExibicao || m?.titulo || 'este capítulo';
+ if (!ids.length) {
+  status(privateOrigin && !loggedIn && exam === 'cgu-2026'
+   ? 'Entre com GitHub para abrir as questões deste capítulo da CGU.'
+   : 'Ainda não há questões revisadas para "' + name + '".');
+  return;
+ }
+ ids = shuffle(ids).slice(0, 20);
+ $('qs-recommended-title').textContent = 'Treino do capítulo';
+ $('qs-recommended-details').textContent = name + ' · ' + ids.length + (ids.length === 1 ? ' questão' : ' questões') + ' só deste capítulo';
+ const button = $('qs-recommended-start');
+ button.textContent = 'Iniciar treino do capítulo';
+ button.setAttribute('aria-label', 'Iniciar treino do capítulo ' + name + ' (' + ids.length + ')');
+ button.addEventListener('click', () => {
+  if (session && !session.finishedAt && !window.confirm('Começar o treino do capítulo e sair da bateria anterior?')) return;
+  toggle('qs-recommended', false);
+  history.replaceState(null, '', location.pathname + location.search);
+  start(ids, 'aprendizagem');
+ });
+ toggle('qs-recommended', true);
 }
 async function init(){
  $('qs-theme').textContent=document.documentElement.dataset.theme==='light'?'modo escuro':'modo claro';$('qs-theme').addEventListener('click',theme);
@@ -1052,7 +1089,7 @@ async function init(){
   const saved=localStorage.getItem('concurso_ativo_id');
   $('qs-concurso').value=options.some(o=>o.value===saved)?saved:options.find(o=>o.value==='camara-2026')?.value||options[0]?.value||'';
   updateSubjects();updateSuggestions();toggle('qs-config',true);status('');
-  restoreBatchAfterLogin();resume();offerRecommendedBatch();if(loggedIn)void syncPending();
+  restoreBatchAfterLogin();resume();offerRecommendedBatch();offerChapterBatch();if(loggedIn)void syncPending();
  }catch(e){status('Não foi possível abrir o banco: '+e.message);}
 }
 init();

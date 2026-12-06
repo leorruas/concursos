@@ -52,8 +52,12 @@
   const container=document.getElementById('artigo-corpo');
   if(!container)return;
   const contest=window.obterProgramaSelecionado?.()?.concursoId||'camara-2026';
+  const practice=el('p','erros-artigo-pratica');
+  const go=el('a','erros-artigo-link erros-artigo-treino','Fazer questões só deste capítulo');
+  go.href='questoes.html#capitulo='+encodeURIComponent(article.articleId)+'&concurso='+encodeURIComponent(contest);
+  practice.append(go);container.append(practice);
   const box=el('details','erros-artigo-caixa');
-  box.append(el('summary','','Questões que errei neste artigo'));
+  box.append(el('summary','','Questões'));
   const body=el('div','erros-artigo-corpo');
   const intro=el('p','erros-artigo-meta','Confira as tentativas registradas e volte ao trecho de teoria quando necessário.');
   body.append(intro);
@@ -93,7 +97,7 @@
   });
  }
  const style=document.createElement('style');
- style.textContent='.erros-artigo-caixa{margin:38px 0 24px;padding:16px 19px;border:1px solid color-mix(in srgb,var(--text) 23%,transparent);background:var(--surface);border-radius:9px}.erros-artigo-caixa>summary{color:var(--text);font-weight:650;cursor:pointer}.erros-artigo-caixa>summary::marker{color:var(--accent-blue)}.erros-artigo-corpo{padding-top:12px;font-size:.9em;line-height:1.5}.erros-artigo-item{padding:12px 0;border-top:1px solid color-mix(in srgb,var(--text) 16%,transparent)}.erros-artigo-item summary{cursor:pointer;color:var(--text)}.erros-artigo-item p{margin:10px 0}.erros-artigo-meta{color:var(--muted);font-size:.86em}.erros-artigo-link{color:var(--accent-blue);display:inline-block;margin:9px 12px 9px 0}';
+ style.textContent='.erros-artigo-pratica{margin:38px 0 0}.erros-artigo-treino{font-weight:650}.erros-artigo-pratica+.erros-artigo-caixa{margin-top:12px}.erros-artigo-caixa{margin:38px 0 24px;padding:16px 19px;border:1px solid color-mix(in srgb,var(--text) 23%,transparent);background:var(--surface);border-radius:9px}.erros-artigo-caixa>summary{color:var(--text);font-weight:650;cursor:pointer}.erros-artigo-caixa>summary::marker{color:var(--accent-blue)}.erros-artigo-corpo{padding-top:12px;font-size:.9em;line-height:1.5}.erros-artigo-item{padding:12px 0;border-top:1px solid color-mix(in srgb,var(--text) 16%,transparent)}.erros-artigo-item summary{cursor:pointer;color:var(--text)}.erros-artigo-item p{margin:10px 0}.erros-artigo-meta{color:var(--muted);font-size:.86em}.erros-artigo-link{color:var(--accent-blue);display:inline-block;margin:9px 12px 9px 0}';
  document.head.append(style);
  window.renderizarErrosPrivadosArtigo=render;
 })();

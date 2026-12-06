@@ -76,7 +76,7 @@
     {
       "subjectId": "financas-publicas",
       "label": "Finanças Públicas",
-      "count": 10,
+      "count": 11,
       "examBlock": "P3",
       "editorialPriority": "B"
     },
@@ -1735,6 +1735,15 @@
       "examBlock": "P3",
       "editorialPriority": "B",
       "articleCandidate": "3 - Materias/Financas Publicas/01 - funcoes economicas do estado bens publicos e falhas de mercado.md",
+      "status": "planned"
+    },
+    {
+      "id": "glo-custo-marginal-privado",
+      "term": "Custo marginal privado",
+      "subjectId": "financas-publicas",
+      "examBlock": "P3",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Financas Publicas/04 - externalidades e monopolios naturais.md",
       "status": "planned"
     },
     {

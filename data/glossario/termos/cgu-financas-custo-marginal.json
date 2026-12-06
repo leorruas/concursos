@@ -78,6 +78,34 @@
       "contrast": "O custo médio reparte o gasto do lote inteiro entre as unidades; o custo marginal considera só o acréscimo de custo da próxima unidade. Aos 10 itens, a média é R$ 5, mas o 11º custa R$ 2 a mais.",
       "cebraspeTrap": "O custo total pode subir e o médio cair: isso ocorre quando a unidade adicional custa menos que a média anterior. Cobrar R$ 2 por unidade de um lote de 10 arrecada R$ 20 e não cobre os R$ 50 do lote.",
       "aliases": []
+    },
+    {
+      "id": "glo-custo-marginal-privado",
+      "term": "Custo marginal privado",
+      "status": "reviewed",
+      "definition": "É o custo a mais que quem produz assume para fazer uma unidade adicional. Ele entra na decisão da empresa sobre quanto produzir, mas não inclui o dano dessa unidade que fica a cargo de terceiros.",
+      "example": "Se fabricar mais uma peça custa R$ 10 à fábrica e gera R$ 4 de dano por poluição aos vizinhos, o custo marginal privado é R$ 10. O custo marginal social dessa peça é R$ 14.",
+      "contrast": "O custo marginal privado olha só para quem produz. Com uma externalidade negativa, o custo marginal social soma ao custo privado o dano adicional imposto a terceiros.",
+      "cebraspeTrap": "Marginal quer dizer da unidade adicional, não do lote inteiro. Se a poluição custa R$ 4 a mais aos vizinhos por causa dessa peça e a fábrica não arca com esse dano, os R$ 4 não entram no custo marginal privado.",
+      "aliases": [
+        "CMP",
+        "CMgP"
+      ],
+      "subjectIds": [
+        "financas-publicas"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-76de9b15ca304e82"
+      ],
+      "sources": [
+        {
+          "label": "OpenStax, Principles of Economics 3e, seção 12.1: The Economics of Pollution",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/12-1-the-economics-of-pollution"
+        }
+      ]
     }
   ]
 }

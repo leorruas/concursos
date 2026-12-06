@@ -7,8 +7,9 @@ const statementFingerprint=question=>typeof question.statement==='string'&&quest
  ?createHash('sha256').update(question.statement.normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim(),'utf8').digest('hex')
  :null;
 
-// Sparse analysis rows (schema 3): `e` (editalRef) and `t` (section) are integer indexes into the top-level
-// `editalRefs` and `sections` tables; null stays null. Other field names follow schema 2. These optional fields have
+// Sparse analysis rows (schema 4): `e` (editalRef), `t` (section), `a` (articleId) and `h` (shardId) are integer
+// indexes into the top-level `editalRefs`, `sections`, `articleIds` and `shardIds` tables; null stays null. `m`
+// (mechanism) is omitted when it equals `n` (conceptId): readers restore m=n when `m` is absent and `n` is set. Other field names follow schema 2. These optional fields have
 // explicit defaults; readers may restore them with {...questionDefaults, ...row}.
 const questionDefaults={o:null,g:null,q:null,x:false};
 
@@ -33,6 +34,7 @@ export function buildPublicQuestionShards(bank){
   cognitiveOperation:'g',annulled:'x',statementFingerprint:'z',practiceStatus:'q'};
  const tableOf=values=>{const list=[...new Set(values.filter(v=>typeof v==='string'))];return {list,index:new Map(list.map((v,i)=>[v,i]))}};
  const editalRefTable=tableOf(bank.questions.map(q=>q.editalRef)),sectionTable=tableOf(bank.questions.map(q=>q.section));
+ const articleTable=tableOf(bank.questions.map(q=>q.articleId)),shardTable=tableOf(questions.map(q=>q.shardId));
  const analysisQuestions=bank.questions.map((question,index)=>{
   const item={...questions[index],examPart:question.examPart??null,editalRef:question.editalRef??null,
    officialEditalCode:question.officialEditalCode??null,articleId:question.articleId??null,
@@ -42,13 +44,16 @@ export function buildPublicQuestionShards(bank){
    statementFingerprint:statementFingerprint(question)};
   item.editalRef=editalRefTable.index.get(item.editalRef)??null;
   item.section=sectionTable.index.get(item.section)??null;
+  item.articleId=articleTable.index.get(item.articleId)??null;
+  item.shardId=shardTable.index.get(item.shardId)??null;
   return Object.fromEntries(Object.entries(analysisKeys).map(([key,short])=>[short,item[key]??null])
-   .filter(([short,value])=>!Object.hasOwn(questionDefaults,short)||value!==questionDefaults[short]));
+   .filter(([short,value])=>!Object.hasOwn(questionDefaults,short)||value!==questionDefaults[short])
+   .filter(([short,value])=>!(short==='m'&&value!==null&&value===item.conceptId)));
  });
  const shards=[...groups.values()].map(({shardId,questions})=>({shardId,
   text:JSON.stringify({version:1,catalogVersion,shardId,questions})}));
- const analysisText=JSON.stringify({version:1,analysisSchema:3,questionDefaults,catalogVersion,contests:bank.contests||[],
-  editalUnits:bank.editalUnits||[],editalRefs:editalRefTable.list,sections:sectionTable.list,questions:analysisQuestions});
+ const analysisText=JSON.stringify({version:1,analysisSchema:4,questionDefaults,catalogVersion,contests:bank.contests||[],
+  editalUnits:bank.editalUnits||[],editalRefs:editalRefTable.list,sections:sectionTable.list,articleIds:articleTable.list,shardIds:shardTable.list,questions:analysisQuestions});
  return {catalogVersion,indexText:JSON.stringify({version:1,catalogVersion,
   contests:bank.contests||[],editalUnits:bank.editalUnits||[],questions}),analysisText,shards};
 }

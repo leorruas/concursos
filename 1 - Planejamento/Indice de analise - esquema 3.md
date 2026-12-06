@@ -25,10 +25,29 @@ function decodeAnalysisQuestion(q,catalog){
 }
 ```
 
-No carregador, aceitar `analysisSchema` 1, 2 ou 3 (hoje o código verificado em `concurso-dados`, ramo `codex/camara-preparation-stage2-main`, exige `=== 1` e compara `raw.length > 2500000`).
+No carregador, aceitar `analysisSchema` 1, 2, 3 ou 4 (hoje o código verificado em `concurso-dados`, ramo `codex/camara-preparation-stage2-main`, exige `=== 1` e compara `raw.length > 2500000`).
 
 ## Ordem segura
 
 1. Atualizar e **implantar** o Worker com o decodificador acima.
 2. Só então mesclar `claude/indice-compacto` na `main` do repositório público.
 3. Depois liberar o lote do Regimento Comum (branch `claude/lote-regimento-comum-pendente`).
+
+
+## Esquema 4 (6 de dezembro de 2026)
+
+Com 6.290 questões o esquema 3 chegou a 2.509.497 bytes (limite de segurança: 2.500.000). Medição por campo: `z` (fingerprint) 447 KB, `m`+`n` 426 KB, `i` 251 KB, `a` 170 KB, `h` 170 KB. `a` tem só 339 valores distintos e `h` só 87; `m` é igual a `n` em 1.580 itens.
+
+O esquema 4 (`analysisSchema: 4`) acrescenta, sem remover campo nenhum: `articleIds` e `shardIds` no topo (`a` e `h` viram índices inteiros) e a omissão de `m` quando é igual a `n`. Resultado: **2.211.913 bytes** (−297.584), folga de ~288 KB, ou cerca de 800 itens (~350 B/item).
+
+Decodificação adicional para o Worker (acrescentar à função acima):
+
+```js
+if(catalog.analysisSchema>=4){
+ d.a=d.a==null?null:catalog.articleIds[d.a]??null;
+ d.h=d.h==null?null:catalog.shardIds[d.h]??null;
+ if(q.m===undefined&&d.n!=null)d.m=d.n;
+}
+```
+
+**Ordem segura:** o Worker (repositório `concurso-dados`) precisa aceitar `analysisSchema` 4 antes de o esquema 4 entrar na `main`; senão o carregamento do catálogo quebra. O limite de 2.500.000 não foi alterado.

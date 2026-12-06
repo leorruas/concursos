@@ -133,7 +133,7 @@ const admin=chapterIds(editorial,'camara-2026','direito-administrativo');
 assert.equal(admin.length,27,'capítulos de Administrativo seguem o catálogo, não o nome do arquivo');
 assert.equal(admin[9],'art-10a91f6bf9b53f1a','capítulo 10 é Classificações e espécies de atos administrativos');
 assert.equal(admin[20],'art-b3edb79bff314c93','arquivo 10 - serviços públicos é capítulo 21');
-assert.equal(chapterIds(editorial,'cgu-2026','direito-administrativo').length,4,'ordem própria de cada concurso');
+assert.equal(chapterIds(editorial,'cgu-2026','direito-administrativo').length,7,'ordem própria de cada concurso');
 assert.equal(chapterIds(editorial,'camara-2026','matéria-inexistente').length,0,'não inferir capítulos sem catálogo');
 assert.ok(quizHtml.includes('id="qs-unidade" hidden'),'dropdown técnico deve permanecer oculto');
 assert.ok(quizSource.includes('chapterIds.slice(0,n)'),'recorte deve incluir os primeiros n capítulos');

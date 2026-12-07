@@ -5054,6 +5054,8 @@
  },
  {
   "id": "cgu26-cont-dez02b-164",
+  "practiceStatus": "retirada-escopo-cgu",
+  "practiceStatusMotivo": "Enunciado remete a \"o mesmo caso\" sem trazer o caso: premissa omitida, item não julgável isoladamente.",
   "concursoId": "cgu-2026",
   "subjectId": "contabilidade-publica",
   "subjectName": "Contabilidade Pública",

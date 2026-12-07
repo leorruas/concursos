@@ -3,7 +3,7 @@ title: "CGU 2026: plano de matérias"
 type: "planejamento"
 status: "ativo"
 created: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-07
 ---
 
 # CGU 2026: plano de matérias
@@ -52,6 +52,12 @@ A ordenação A, B e C já estabelecida no plano prioriza auditoria, orçamento 
 Para um pedido como **“CGU: continuar Contabilidade Pública”**, consultar diretamente `data/contexto-estudo/cgu-2026/contabilidade-publica.json` e, em seguida, o hub ou a nota indicada pelo contexto. O mesmo vale para as outras 14 frentes, com seus próprios IDs e arquivos de contexto. O índice de aliases só é necessário para resolver ambiguidades.
 
 A **criação de uma pasta ou de um hub não significa cobertura integral do programa nem conclusão de aula**. Artigos novos surgirão progressivamente, com fontes, fronteiras e exemplos, quando o conteúdo for efetivamente trabalhado.
+
+## Reta final da CGU: seleção de questões (07/12/2026)
+
+Priorizar questões oficiais rastreáveis e autorais conceituais ou de aplicação calibradas pelo edital e por provas próximas. Em Finanças Públicas, focar incidência, elasticidade, progressividade, regressividade, neutralidade, peso morto e arrecadação; equações sucessivas de equilíbrio e comparações extensas entre regimes ficam como aprofundamento, salvo evidência documentada de cobrança. Em Orçamento e Contabilidade, preservar cálculos curtos e interpretação de demonstrativos quando necessários à competência examinada. Números por si só não justificam exclusão.
+
+Auditar simulados futuros por aderência ao edital, operação cognitiva, evidência de prova e tempo de resolução. Substituir na composição itens desproporcionais por itens equivalentes em tema e dificuldade conceitual, preservando IDs, artigos, banco histórico e tentativas. Priorizar retestes de erros e distinguir respostas assistidas de acertos independentes. Não declarar frequência de cobrança sem amostra verificada. Manter os validadores e o protocolo de publicação.
 
 ## Referências operacionais
 

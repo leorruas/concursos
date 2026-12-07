@@ -112,7 +112,7 @@ function markSynced(attemptIds){
 
 function shuffle(a){let x=a.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
 function contest(){return data?.contests.find(c=>c.id===$('qs-concurso').value);}
-function available(){const learning=selected('qs-pool')==='aprendizagem';return data?.questions.filter(q=>q.concursoId===contest()?.id&&q.format==='CE'&&!['supplemental-post-edital','retirada-escopo-cgu'].includes(q.practiceStatus)&&!reservedQuestionIds.has(q.id)&&(!q.officialSource||loggedIn)&&(learning?q.learningTrack==='aprendizagem-orcamento-camara-2026':!q.learningTrack))||[];}
+function available(){const learning=selected('qs-pool')==='aprendizagem';return data?.questions.filter(q=>q.concursoId===contest()?.id&&q.format==='CE'&&!['supplemental-post-edital','retirada-escopo-cgu','reservada-simulado-cgu'].includes(q.practiceStatus)&&!reservedQuestionIds.has(q.id)&&(!q.officialSource||loggedIn)&&(learning?q.learningTrack==='aprendizagem-orcamento-camara-2026':!q.learningTrack))||[];}
 function answeredQuestionIds(contestId){
  return new Set(storeRead().filter(s=>s.concursoId===contestId).flatMap(s=>(s.answers||[]).map(a=>a.questionId)));
 }
@@ -419,6 +419,14 @@ function renderDailyPlan(){
 // Itens de Finanças cujo cálculo é o centro e o método é periférico ao programa (edital 15.2.4, Cargo 1): tarifa em duas partes,
 // custo de abatimento, perda de bem-estar, divisão do ônus por elasticidades, equalização e projetos. Ficam no treino, fora do sorteio do simulado geral.
 function cguDiagnosticPlan(questions,seen,mix){
+ // Roteiro reservado: itens com practiceStatus 'reservada-simulado-cgu' ainda não vistos. Se completam 40/40/90, são o simulado.
+ const reserved=questions.filter(q=>q.practiceStatus==='reservada-simulado-cgu'&&!seen.has(q.id)&&['P1','P2','P3'].includes(q.examPart));
+ const byPart=p=>reserved.filter(q=>q.examPart===p);
+ if(byPart('P1').length===40&&byPart('P2').length===40&&byPart('P3').length===90){
+  const ids=[],partById={};
+  for(const p of ['P1','P2','P3'])for(const q of byPart(p)){ids.push(q.id);partById[q.id]=p;}
+  return {ids,partById,missing:[]};
+ }
  const CGU_GENERAL_HEAVY_CALC=new Set(["cgu26-fin-dez02-054", "cgu26-fin-dez02-070", "cgu26-fin-dez02-091", "cgu26-fin-dez02-115", "cgu26-fin-dez02-116", "cgu26-fin-dez06-021", "cgu26-fin-dez06-022", "cgu26-fin-dez06-045", "cgu26-fin-dez06-115", "cgu26-fin-nov29-005", "cgu26-fin-nov29-044r2", "cgu26-fin-nov29-083", "cgu26-fin-nov29-084", "cgu26-fin-nov29-091r2", "cgu26-fin-nov29-092", "cgu26-fin-nov29-093", "cgu26-fin-nov29-094r2", "cgu26-fin-nov29-097", "cgu26-fin-nov29-098", "cgu26-fin-nov29-103r2", "cgu26-fin-nov29-177r2", "cgu26-fin-nov29-180", "cgu26-fin-nov29-183", "cgu26-fin-nov29-189r2", "cgu26-fin-nov29-194", "cgu26-fin-nov29-195r2"]);
  const parts={
   P1:{n:40,subjects:['estado-democracia','sociedade-brasileira','etica-publica','administracao-publica']},
@@ -495,7 +503,7 @@ async function updateSuggestions(){
    typeof item.nextReview==='string'&&item.nextReview<=adaptive.asOf);
   const valid=id=>{
    const question=data.map.get(id);
-   return question?.concursoId===exam&&question.format==='CE'&&!question.annulled&&!['supplemental-post-edital','retirada-escopo-cgu'].includes(question.practiceStatus)&&!reservedQuestionIds.has(id);
+   return question?.concursoId===exam&&question.format==='CE'&&!question.annulled&&!['supplemental-post-edital','retirada-escopo-cgu','reservada-simulado-cgu'].includes(question.practiceStatus)&&!reservedQuestionIds.has(id);
   };
   const topics=pending.map(item=>({
    title:item.title,
@@ -556,7 +564,7 @@ function cumulativeWeeklySelection(adaptive,examId){
  const seen=new Set([...(seenByContest.get(examId)||[]),...answeredQuestionIds(examId)]);
  const questions=(data?.questions||[]).filter(q=>q.concursoId===examId&&q.format==='CE'&&q.unitId&&
   studied.has(q.subjectId+'::'+q.unitId)&&!reservedQuestionIds.has(q.id)&&!seen.has(q.id)&&
-  (!q.officialSource||loggedIn)&&!q.annulled&&!['supplemental-post-edital','retirada-escopo-cgu'].includes(q.practiceStatus));
+  (!q.officialSource||loggedIn)&&!q.annulled&&!['supplemental-post-edital','retirada-escopo-cgu','reservada-simulado-cgu'].includes(q.practiceStatus));
  const groups=new Map();
  for(const q of shuffle(questions)){
   const key=q.subjectId+'::'+q.unitId;
@@ -983,7 +991,7 @@ function offerRecommendedBatch() {
  const ids = [...new Set(params.get('questoes').split(','))];
  if (exam==='dataprev-2026' || ids.length > 10 || !ids.every(id => {
   const q = data.map.get(id);
-  return q?.concursoId === exam && q.format === 'CE' && !q.annulled && !['supplemental-post-edital','retirada-escopo-cgu'].includes(q.practiceStatus);
+  return q?.concursoId === exam && q.format === 'CE' && !q.annulled && !['supplemental-post-edital','retirada-escopo-cgu','reservada-simulado-cgu'].includes(q.practiceStatus);
  })) {
   status(privateOrigin&&!loggedIn&&exam==='cgu-2026'
    ?'Entre com GitHub para abrir esta bateria da CGU.'
@@ -1086,7 +1094,7 @@ async function init(){
   data.questions=data.questions.filter(q=>!reservedQuestionIds.has(q.id));
   data.map=new Map(data.questions.map(q=>[q.id,q]));
   for(const q of reservedFromActiveSessions)data.map.set(q.id,q);
-  const generalCount=data.questions.filter(q=>!q.learningTrack&&!['supplemental-post-edital','retirada-escopo-cgu'].includes(q.practiceStatus)).length;
+  const generalCount=data.questions.filter(q=>!q.learningTrack&&!['supplemental-post-edital','retirada-escopo-cgu','reservada-simulado-cgu'].includes(q.practiceStatus)).length;
   const learningCount=data.questions.filter(q=>q.learningTrack==='aprendizagem-orcamento-camara-2026').length;
   $('qs-pool').options[0].textContent='Banco geral ('+generalCount+')';
   $('qs-pool').options[1].textContent='Aprendizagem: Orçamento, capítulos 1–8 ('+learningCount+')';
@@ -1098,7 +1106,7 @@ async function init(){
   if(!Array.isArray(chapterCatalog?.contests))throw Error('Formato do catálogo editorial incompatível.');
   await auth();
   const options=data.contests.filter(c=>c.id!=='dataprev-2026').map(c=>{
-   const n=data.questions.filter(q=>q.concursoId===c.id&&!['supplemental-post-edital','retirada-escopo-cgu'].includes(q.practiceStatus)).length;
+   const n=data.questions.filter(q=>q.concursoId===c.id&&!['supplemental-post-edital','retirada-escopo-cgu','reservada-simulado-cgu'].includes(q.practiceStatus)).length;
    const count=c.id==='cgu-2026'&&!cguCatalogLoaded?n+' públicas':String(n);
    const option=elem('option',c.nome+' ('+count+')');option.value=c.id;return option;
   });

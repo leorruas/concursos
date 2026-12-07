@@ -1,0 +1,129 @@
+[
+  {
+    "concursoId": "cgu-2026",
+    "subjectId": "politicas-publicas",
+    "subjectName": "Políticas Públicas e avaliação",
+    "examPart": "P3",
+    "format": "CE",
+    "origin": "inedita",
+    "questionType": "autoral",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026 para cobrir subitens sem item disponível; sem pareamento com caderno oficial."
+    },
+    "id": "cgu26-poli-dez07-001",
+    "practiceStatus": "reservada-simulado-cgu",
+    "unitId": "up3-3-6",
+    "unitName": "Políticas Públicas e avaliação",
+    "editalRef": "P3.3.6",
+    "articleId": "art-21b7c6e3d90a4f58",
+    "section": "Alternativas e recomendações viáveis (6.1 e 6.2)",
+    "theoryRefs": [
+      "article:art-21b7c6e3d90a4f58#Alternativas e recomendações viáveis (6.1 e 6.2)"
+    ],
+    "conceptId": "entrega-versus-beneficio",
+    "mechanism": "aplicacao",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "statement": "A instalação de um sistema novo de agendamento comprova a entrega da ação, mas não, por si só, o benefício esperado; o plano de acompanhamento deve prever indicador de resultado, fonte e responsável para verificar se o tempo de espera diminuiu.",
+    "correctAnswer": "C",
+    "explanation": "A regra: ação concluída não equivale a benefício realizado. Entrega é o produto (o sistema funcionando); benefício é o resultado (menos tempo de espera). Quem acompanha a recomendação deve definir, no plano, linha de base quando pertinente, indicador, fonte, responsável e frequência. O enunciado aplica corretamente essa distinção. Exemplo: o órgão instala o sistema, mas a fila continua igual porque o gargalo está na falta de profissionais. Contraexemplo: um indicador de implementação (sistema em operação) mede o cumprimento da ação, e não a redução da espera.",
+    "difficultyRationale": "Aplicação da distinção entre produto e resultado a um caso simples."
+  },
+  {
+    "concursoId": "cgu-2026",
+    "subjectId": "politicas-publicas",
+    "subjectName": "Políticas Públicas e avaliação",
+    "examPart": "P3",
+    "format": "CE",
+    "origin": "inedita",
+    "questionType": "autoral",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026 para cobrir subitens sem item disponível; sem pareamento com caderno oficial."
+    },
+    "id": "cgu26-poli-dez07-002",
+    "unitId": "up3-3-6",
+    "unitName": "Políticas Públicas e avaliação",
+    "editalRef": "P3.3.6",
+    "articleId": "art-21b7c6e3d90a4f58",
+    "section": "Alternativas e recomendações viáveis (6.1 e 6.2)",
+    "theoryRefs": [
+      "article:art-21b7c6e3d90a4f58#Alternativas e recomendações viáveis (6.1 e 6.2)"
+    ],
+    "conceptId": "escuta-versus-viabilidade",
+    "mechanism": "distincao",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "dificil",
+    "statement": "Se beneficiários e gestores ouvidos convergem em apoiar a ampliação de um programa, essa convergência demonstra a viabilidade financeira da proposta e a representatividade da opinião de toda a população atendida.",
+    "correctAnswer": "E",
+    "explanation": "A regra: a escuta de beneficiários, trabalhadores e gestores revela barreiras que indicadores não captam, mas consenso entre interlocutores não prova viabilidade financeira nem representatividade. Cada pergunta tem sua evidência: viabilidade pede custo, recursos e competência; representatividade pede seleção adequada dos ouvidos, com cuidado com grupos sub-representados e relações de poder. O erro do enunciado é tratar o apoio dos ouvidos como prova de duas coisas distintas. Exemplo: grupo focal com usuários assíduos que apoiam a ampliação, sem ouvir quem desistiu do serviço. Contraexemplo: a escuta que identifica uma barreira de acesso é evidência legítima, ainda que não prove a extensão do problema.",
+    "difficultyRationale": "Dois conceitos (viabilidade e representatividade) confundidos com a escuta."
+  },
+  {
+    "concursoId": "cgu-2026",
+    "subjectId": "politicas-publicas",
+    "subjectName": "Políticas Públicas e avaliação",
+    "examPart": "P3",
+    "format": "CE",
+    "origin": "inedita",
+    "questionType": "autoral",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026 para cobrir subitens sem item disponível; sem pareamento com caderno oficial."
+    },
+    "id": "cgu26-poli-dez07-003",
+    "practiceStatus": "reservada-simulado-cgu",
+    "unitId": "up3-3-7",
+    "unitName": "Políticas Públicas e avaliação",
+    "editalRef": "P3.3.7",
+    "articleId": "art-8a54c2f17e3d469b",
+    "section": "Integridade de registros e autoria (7.2)",
+    "theoryRefs": [
+      "article:art-8a54c2f17e3d469b#Integridade de registros e autoria (7.2)"
+    ],
+    "conceptId": "selecao-indevida-evidencias",
+    "mechanism": "distincao",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "dificil",
+    "statement": "Excluir observações segundo critério definido antes da análise e registrado de modo transparente não configura, por si só, falsificação; já esconder as medições negativas para inflar o efeito de um programa configura seleção indevida de evidências.",
+    "correctAnswer": "C",
+    "explanation": "A regra: a integridade dos registros veda fabricação (criar dados inexistentes), falsificação (alterar registros para produzir conclusão enganosa) e seleção indevida de evidências. Correção documentada e exclusão com critério prévio e transparente não são, automaticamente, falsificação. O problema é simular representatividade ou independência que não existe, como escolher só os municípios de sucesso ou esconder medições negativas. O enunciado separa corretamente os dois casos. Exemplo: excluir respostas duplicadas segundo regra registrada antes da análise. Contraexemplo: descartar, depois de ver o resultado, os municípios em que o programa não funcionou, sem registrar o motivo.",
+    "difficultyRationale": "Duas condutas próximas com consequências diferentes."
+  },
+  {
+    "concursoId": "cgu-2026",
+    "subjectId": "politicas-publicas",
+    "subjectName": "Políticas Públicas e avaliação",
+    "examPart": "P3",
+    "format": "CE",
+    "origin": "inedita",
+    "questionType": "autoral",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026 para cobrir subitens sem item disponível; sem pareamento com caderno oficial."
+    },
+    "id": "cgu26-poli-dez07-004",
+    "practiceStatus": "reservada-simulado-cgu",
+    "unitId": "up3-3-7",
+    "unitName": "Políticas Públicas e avaliação",
+    "editalRef": "P3.3.7",
+    "articleId": "art-8a54c2f17e3d469b",
+    "section": "Auditoria, avaliação de gestão e pesquisa com pessoas (7.3)",
+    "theoryRefs": [
+      "article:art-8a54c2f17e3d469b#Auditoria, avaliação de gestão e pesquisa com pessoas (7.3)"
+    ],
+    "conceptId": "auditoria-versus-pesquisa",
+    "mechanism": "distincao",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "dificil",
+    "statement": "Se a equipe de auditoria colhe evidências por entrevistas com beneficiários, a atividade passa a ser pesquisa científica com seres humanos e deve ser submetida ao sistema CEP/CONEP, independentemente do mandato legal e da finalidade do trabalho.",
+    "correctAnswer": "E",
+    "explanation": "A regra: a auditoria governamental examina objetos da administração sob mandato legal, normas profissionais e critérios próprios, e pode usar entrevista, inspeção e análise de bases, com deveres de sigilo e respeito às pessoas. O uso de entrevista não transforma automaticamente a auditoria em pesquisa científica sujeita a CEP/CONEP. O que define o regime é a natureza, a finalidade e o escopo da atividade, conforme a Resolução CNS 510/2016. O erro do enunciado é deduzir a natureza da atividade do instrumento. Exemplo: auditoria que entrevista beneficiários para verificar a execução do programa, sob mandato. Contraexemplo: estudo com finalidade científica e protocolo de pesquisa, que pode exigir apreciação ética ainda que se chame auditoria.",
+    "difficultyRationale": "Auditoria e pesquisa distinguidas pela finalidade, e não pelo instrumento."
+  }
+]

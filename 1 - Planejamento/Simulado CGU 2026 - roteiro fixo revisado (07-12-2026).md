@@ -7,6 +7,8 @@ created: 2026-12-07
 
 # Simulado CGU 2026: roteiro fixo revisado (07/12/2026)
 
+> **Superado em 07/12/2026** pelo [[1 - Planejamento/Simulado CGU 2026 - roteiro reservado e auditoria geral (07-12-2026)|roteiro reservado]], que é o usado pela página de questões.
+
 **Uso:** os mesmos 170 itens de [[1 - Planejamento/Simulado CGU 2026 - composicao de 02-12-2026|composição de 02/12]] (P1 40, P2 40, P3 90, pesos 1/1/2, 5 horas), com **5 substituições**, todas em Finanças, que retiram cálculo cujo método é periférico ao programa (tarifa em duas partes, custo de abatimento, perda de bem-estar, divisão do ônus por elasticidades). Orçamento e Contabilidade não mudaram: seus cálculos são curtos e ligados à leitura de execução e demonstrativos (edital 15.2.4, subitens 3.1 e 4.1). Distribuição por matéria, 83 Certos e 87 Errados e a mistura de dificuldade (mesmo gabarito e mesma dificuldade em cada troca) estão preservados. Nenhum ID existente foi alterado; a composição de 02/12 permanece como registro. Auditoria: [[1 - Planejamento/Simulado CGU 2026 - auditoria de calculo (07-12-2026)|auditoria de cálculo]].
 
 ## Substituições

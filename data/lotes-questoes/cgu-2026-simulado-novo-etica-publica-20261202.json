@@ -94,6 +94,7 @@
  },
  {
   "id": "cgu26-sim2-etic-024",
+  "practiceStatus": "reservada-simulado-cgu",
   "concursoId": "cgu-2026",
   "subjectId": "etica-publica",
   "subjectName": "Ética pública",
@@ -218,6 +219,7 @@
  },
  {
   "id": "cgu26-sim2-etic-028",
+  "practiceStatus": "reservada-simulado-cgu",
   "concursoId": "cgu-2026",
   "subjectId": "etica-publica",
   "subjectName": "Ética pública",

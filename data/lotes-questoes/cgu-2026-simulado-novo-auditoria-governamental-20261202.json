@@ -156,6 +156,7 @@
  },
  {
   "id": "cgu26-sim2-audi-081",
+  "practiceStatus": "reservada-simulado-cgu",
   "concursoId": "cgu-2026",
   "subjectId": "auditoria-governamental",
   "subjectName": "Auditoria Governamental",
@@ -342,6 +343,7 @@
  },
  {
   "id": "cgu26-sim2-audi-087",
+  "practiceStatus": "reservada-simulado-cgu",
   "concursoId": "cgu-2026",
   "subjectId": "auditoria-governamental",
   "subjectName": "Auditoria Governamental",
@@ -466,6 +468,7 @@
  },
  {
   "id": "cgu26-sim2-audi-091",
+  "practiceStatus": "reservada-simulado-cgu",
   "concursoId": "cgu-2026",
   "subjectId": "auditoria-governamental",
   "subjectName": "Auditoria Governamental",

@@ -1,6 +1,7 @@
 [
  {
   "id": "cgu26-dez06c-ad-001",
+  "practiceStatus": "reservada-simulado-cgu",
   "concursoId": "cgu-2026",
   "subjectId": "administracao-publica",
   "subjectName": "Administração Pública",
@@ -342,6 +343,7 @@
  },
  {
   "id": "cgu26-dez06c-ad-012",
+  "practiceStatus": "reservada-simulado-cgu",
   "concursoId": "cgu-2026",
   "subjectId": "administracao-publica",
   "subjectName": "Administração Pública",
@@ -466,6 +468,7 @@
  },
  {
   "id": "cgu26-dez06c-ad-016",
+  "practiceStatus": "reservada-simulado-cgu",
   "concursoId": "cgu-2026",
   "subjectId": "administracao-publica",
   "subjectName": "Administração Pública",
@@ -500,6 +503,7 @@
  },
  {
   "id": "cgu26-dez06c-ad-017",
+  "practiceStatus": "reservada-simulado-cgu",
   "concursoId": "cgu-2026",
   "subjectId": "administracao-publica",
   "subjectName": "Administração Pública",
@@ -534,6 +538,7 @@
  },
  {
   "id": "cgu26-dez06c-ad-018",
+  "practiceStatus": "reservada-simulado-cgu",
   "concursoId": "cgu-2026",
   "subjectId": "administracao-publica",
   "subjectName": "Administração Pública",

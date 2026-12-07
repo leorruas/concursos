@@ -109,6 +109,15 @@ assert.equal(new Set(diagnostic.ids).size,170,'diagnóstico não repete questõe
 assert.ok(!diagnostic.ids.includes(diagnosticQuestions[0].id),'questão já exposta fica de fora');
 assert.deepEqual(['P1','P2','P3'].map(part=>diagnostic.ids.filter(id=>diagnostic.partById[id]===part).length),[40,40,90],
  'distribuição respeita os blocos do edital');
+// Roteiro reservado: 40/40/90 itens marcados entram como estão; um item visto quebra o roteiro e volta ao sorteio.
+const reservedCount={P1:0,P2:0,P3:0},reservedLimit={P1:40,P2:40,P3:90};
+const reservedPool=diagnosticQuestions.map(q=>({...q,practiceStatus:reservedCount[q.examPart]++<reservedLimit[q.examPart]?'reservada-simulado-cgu':undefined}));
+const reservedPlan=diagnosticPlan(reservedPool,new Set(),items=>items);
+assert.equal(reservedPlan.ids.length,170,'roteiro reservado completo é o simulado');
+assert.ok(reservedPlan.ids.every(id=>reservedPool.find(q=>q.id===id).practiceStatus==='reservada-simulado-cgu'),'só itens reservados');
+const brokenPlan=diagnosticPlan(reservedPool,new Set([reservedPlan.ids[0]]),items=>items);
+assert.equal(brokenPlan.ids.length,170,'item reservado já visto: sorteio completa o simulado');
+assert.ok(!brokenPlan.ids.includes(reservedPlan.ids[0]),'item visto fica de fora');
 const diagnosticAnswers=[];
 for(const [part,correctCount,wrongCount] of [['P1',30,10],['P2',35,5],['P3',70,20]]){
  const ids=diagnostic.ids.filter(id=>diagnostic.partById[id]===part);

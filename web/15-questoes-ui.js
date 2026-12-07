@@ -9,8 +9,7 @@ let cguCatalogLoaded=false;
 let data=null,session=null,loggedIn=false,manifest=new Map(),chapterCatalog=null,shownAt=null;
 let seenByContest=new Map(), retestsByContest=new Map(), reviewQueueLoaded=new Set(), suggestionRequest=0;
 let reservedQuestionIds=new Set();
-// Itens que continuam no banco (IDs, enunciados e histórico intactos), mas saem da oferta de treino, reteste, bateria e simulado.
-function practiceExcluded(q){return q?.practiceStatus==='supplemental-post-edital'||q?.practiceStatus==='retirada-escopo-cgu';}
+// practiceStatus 'retirada-escopo-cgu': item segue no banco (ID, enunciado e histórico intactos), mas sai do treino, reteste, bateria e simulado.
 const assessmentAvailabilityCache=new Map(),assessmentAvailabilityRequests=new Map();
 const singleSubjectRanges=new Map();
 const contentOrder=new Intl.Collator('pt-BR',{numeric:true});
@@ -113,7 +112,7 @@ function markSynced(attemptIds){
 
 function shuffle(a){let x=a.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
 function contest(){return data?.contests.find(c=>c.id===$('qs-concurso').value);}
-function available(){const learning=selected('qs-pool')==='aprendizagem';return data?.questions.filter(q=>q.concursoId===contest()?.id&&q.format==='CE'&&!practiceExcluded(q)&&!reservedQuestionIds.has(q.id)&&(!q.officialSource||loggedIn)&&(learning?q.learningTrack==='aprendizagem-orcamento-camara-2026':!q.learningTrack))||[];}
+function available(){const learning=selected('qs-pool')==='aprendizagem';return data?.questions.filter(q=>q.concursoId===contest()?.id&&q.format==='CE'&&!['supplemental-post-edital','retirada-escopo-cgu'].includes(q.practiceStatus)&&!reservedQuestionIds.has(q.id)&&(!q.officialSource||loggedIn)&&(learning?q.learningTrack==='aprendizagem-orcamento-camara-2026':!q.learningTrack))||[];}
 function answeredQuestionIds(contestId){
  return new Set(storeRead().filter(s=>s.concursoId===contestId).flatMap(s=>(s.answers||[]).map(a=>a.questionId)));
 }
@@ -470,7 +469,7 @@ function offerCguDiagnostic(list,offer,exam){
   return;
  }
  const seen=new Set([...answeredQuestionIds(exam.id),...(seenByContest.get(exam.id)||[]),...storeRead().filter(s=>s.concursoId===exam.id).flatMap(s=>s.ids||[])]);
- const pool=data.questions.filter(q=>q.concursoId===exam.id&&q.format==='CE'&&!q.annulled&&!q.learningTrack&&!practiceExcluded(q)&&!reservedQuestionIds.has(q.id));
+ const pool=data.questions.filter(q=>q.concursoId===exam.id&&q.format==='CE'&&!q.annulled&&!q.learningTrack&&!['supplemental-post-edital','retirada-escopo-cgu'].includes(q.practiceStatus)&&!reservedQuestionIds.has(q.id));
  const plan=cguDiagnosticPlan(pool,seen,shuffle);
  if(plan.missing.length){
   list.append(elem('p','Simulado geral CGU indisponível: faltam questões sem exposição identificada em '+plan.missing.join('; ')+'.'));
@@ -496,7 +495,7 @@ async function updateSuggestions(){
    typeof item.nextReview==='string'&&item.nextReview<=adaptive.asOf);
   const valid=id=>{
    const question=data.map.get(id);
-   return question?.concursoId===exam&&question.format==='CE'&&!question.annulled&&!practiceExcluded(question)&&!reservedQuestionIds.has(id);
+   return question?.concursoId===exam&&question.format==='CE'&&!question.annulled&&!['supplemental-post-edital','retirada-escopo-cgu'].includes(question.practiceStatus)&&!reservedQuestionIds.has(id);
   };
   const topics=pending.map(item=>({
    title:item.title,
@@ -557,7 +556,7 @@ function cumulativeWeeklySelection(adaptive,examId){
  const seen=new Set([...(seenByContest.get(examId)||[]),...answeredQuestionIds(examId)]);
  const questions=(data?.questions||[]).filter(q=>q.concursoId===examId&&q.format==='CE'&&q.unitId&&
   studied.has(q.subjectId+'::'+q.unitId)&&!reservedQuestionIds.has(q.id)&&!seen.has(q.id)&&
-  (!q.officialSource||loggedIn)&&!q.annulled&&!practiceExcluded(q));
+  (!q.officialSource||loggedIn)&&!q.annulled&&!['supplemental-post-edital','retirada-escopo-cgu'].includes(q.practiceStatus));
  const groups=new Map();
  for(const q of shuffle(questions)){
   const key=q.subjectId+'::'+q.unitId;
@@ -984,7 +983,7 @@ function offerRecommendedBatch() {
  const ids = [...new Set(params.get('questoes').split(','))];
  if (exam==='dataprev-2026' || ids.length > 10 || !ids.every(id => {
   const q = data.map.get(id);
-  return q?.concursoId === exam && q.format === 'CE' && !q.annulled && !practiceExcluded(q);
+  return q?.concursoId === exam && q.format === 'CE' && !q.annulled && !['supplemental-post-edital','retirada-escopo-cgu'].includes(q.practiceStatus);
  })) {
   status(privateOrigin&&!loggedIn&&exam==='cgu-2026'
    ?'Entre com GitHub para abrir esta bateria da CGU.'
@@ -1087,7 +1086,7 @@ async function init(){
   data.questions=data.questions.filter(q=>!reservedQuestionIds.has(q.id));
   data.map=new Map(data.questions.map(q=>[q.id,q]));
   for(const q of reservedFromActiveSessions)data.map.set(q.id,q);
-  const generalCount=data.questions.filter(q=>!q.learningTrack&&!practiceExcluded(q)).length;
+  const generalCount=data.questions.filter(q=>!q.learningTrack&&!['supplemental-post-edital','retirada-escopo-cgu'].includes(q.practiceStatus)).length;
   const learningCount=data.questions.filter(q=>q.learningTrack==='aprendizagem-orcamento-camara-2026').length;
   $('qs-pool').options[0].textContent='Banco geral ('+generalCount+')';
   $('qs-pool').options[1].textContent='Aprendizagem: Orçamento, capítulos 1–8 ('+learningCount+')';
@@ -1099,7 +1098,7 @@ async function init(){
   if(!Array.isArray(chapterCatalog?.contests))throw Error('Formato do catálogo editorial incompatível.');
   await auth();
   const options=data.contests.filter(c=>c.id!=='dataprev-2026').map(c=>{
-   const n=data.questions.filter(q=>q.concursoId===c.id&&!practiceExcluded(q)).length;
+   const n=data.questions.filter(q=>q.concursoId===c.id&&!['supplemental-post-edital','retirada-escopo-cgu'].includes(q.practiceStatus)).length;
    const count=c.id==='cgu-2026'&&!cguCatalogLoaded?n+' públicas':String(n);
    const option=elem('option',c.nome+' ('+count+')');option.value=c.id;return option;
   });

@@ -11,7 +11,7 @@ Programa: Edital nº 1 – CGU – AFFC (8/10/2026), versão do Edital nº 3 (6/
 
 ## Mecanismo de retirada
 
-`practiceStatus` do item, que o site já usa para tirar itens do treino sem apagá-los. Foi adicionado o valor `retirada-escopo-cgu` e a função `practiceExcluded` em `web/15-questoes-ui.js`, aplicada em treino por matéria e capítulo, retestes, baterias, recomendações, plano diário e simulado geral. O item mantém ID, enunciado, gabarito e explicação; só ganha `practiceStatus` e `practiceStatusMotivo`. Nada foi apagado e nenhuma sessão ou resposta foi tocada. Os próprios simulados continuam com a lista separada `CGU_GENERAL_HEAVY_CALC` (26 itens, só do sorteio).
+`practiceStatus` do item, que o site já usa para tirar itens do treino sem apagá-los. Foi adicionado o valor `retirada-escopo-cgu` e a função filtro `practiceStatus` em `web/15-questoes-ui.js`, aplicada em treino por matéria e capítulo, retestes, baterias, recomendações, plano diário e simulado geral. O item mantém ID, enunciado, gabarito e explicação; só ganha `practiceStatus` e `practiceStatusMotivo`. Nada foi apagado e nenhuma sessão ou resposta foi tocada. Os próprios simulados continuam com a lista separada `CGU_GENERAL_HEAVY_CALC` (26 itens, só do sorteio).
 
 ## O que foi auditado
 

@@ -41,6 +41,82 @@ function renderQuestion(q,article){
  }
  return details;
 }
+function renderCguSimulationReview(target,items){
+ target.replaceChildren();
+ if(!items.length){target.append(el('p','results-caption','Nenhum erro ou item em branco neste simulado.'));return;}
+ const groups=new Map();
+ for(const q of items){
+  const key=q.part+' · '+(q.subjectName||title(q.subjectId));
+  if(!groups.has(key))groups.set(key,[]);
+  groups.get(key).push(q);
+ }
+ for(const [name,rows] of [...groups].sort(([a],[b])=>a.localeCompare(b,'pt-BR'))){
+  const group=el('section','results-simulation-subject');
+  const wrong=rows.filter(q=>q.result==='incorrect').length;
+  group.append(el('h5','',name+' · '+wrong+' erro(s), '+(rows.length-wrong)+' em branco'));
+  const rank=q=>q.result==='blank'?2:q.confidence==='secure'?0:1;
+  for(const q of rows.sort((a,b)=>rank(a)-rank(b))){
+   const detail=el('details','results-question');
+   detail.append(el('summary','',q.result==='blank'?'Em branco':q.confidence==='secure'?'Erro marcado com segurança':'Erro'));
+   detail.append(el('p','',q.statement||'Enunciado não disponível no registro histórico.'));
+   detail.append(el('p','',(q.result==='blank'?'Sua resposta: em branco':'Sua resposta: '+(q.userAnswer||'não registrada'))+
+    ' · Gabarito: '+(q.correctAnswer||'não registrado')));
+   if(q.explanation)detail.append(el('p','',q.explanation));
+   if(q.articleId&&manifest.has(q.articleId)){
+    const link=el('a','results-link',q.section?'Ler na teoria: '+q.section:'Ler artigo relacionado');
+    link.href=articleLink(q,q.section);detail.append(link);
+   }
+   group.append(detail);
+  }
+  target.append(group);
+ }
+}
+function renderCguSimulations(target,sessions){
+ target.append(el('h3','','Simulados gerais da CGU'));
+ if(!sessions.length){target.append(el('p','results-caption','Nenhum simulado geral completo no histórico sincronizado. Baterias curtas ou interrompidas não entram.'));return;}
+ const delta=n=>n>0?'+'+n:String(n);
+ for(const [i,sample] of sessions.entries()){
+  const card=el('article','results-simulation-card');
+  card.append(el('h4','',fmtDate(sample.date)+' · '+sample.total+'/260 pontos líquidos'));
+  card.append(el('p','results-meta','P1 '+sample.P1+'/40 · P2 '+sample.P2+'/40 · P3 '+sample.P3+'/180 · '+
+   (sample.objectiveMinimumMet?'Atingiu os mínimos do simulado':'Abaixo de pelo menos um mínimo')));
+  card.append(el('p','results-meta',sample.correct+' acertos · '+sample.incorrect+' erros · '+sample.blank+' em branco'));
+  const previous=sessions[i+1];
+  if(previous)card.append(el('p','results-meta','Desde '+fmtDate(previous.date)+': '+previous.total+' → '+sample.total+
+   ' ('+delta(sample.total-previous.total)+') · P1 '+delta(sample.P1-previous.P1)+' · P2 '+delta(sample.P2-previous.P2)+' · P3 '+delta(sample.P3-previous.P3)));
+  const review=el('details','results-simulation-review');
+  review.append(el('summary','results-link','Revisar este simulado'));
+  const output=el('div','results-simulation-review-body');
+  const message=el('p','results-caption');message.setAttribute('role','status');
+  review.append(message,output);
+  let loaded=false,loading=false;
+  async function showReview(){
+   if(loaded||loading)return;
+   loading=true;message.textContent='Carregando erros e itens em branco…';output.replaceChildren();
+   try{
+    const res=await fetch('/v1/study/simulation-review',{method:'POST',credentials:'same-origin',cache:'no-store',
+     headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({sessionId:sample.sessionId})});
+    if(res.status===401){
+     message.textContent='Sua sessão expirou.';
+     const login=el('a','results-link','Entrar novamente com GitHub');
+     login.href=WORKER+'/v1/login/github?return='+encodeURIComponent(location.pathname+location.search);
+     output.append(login);return;
+    }
+    if(!res.ok)throw Error('Revisão indisponível.');
+    const data=await res.json();
+    if(!Array.isArray(data.review))throw Error('Revisão inválida.');
+    renderCguSimulationReview(output,data.review);message.textContent='';loaded=true;
+   }catch{
+    message.textContent='Não foi possível carregar a revisão agora.';
+    const retry=el('button','results-button','Tentar novamente');retry.type='button';
+    retry.addEventListener('click',showReview);output.append(retry);
+   }finally{loading=false;}
+  }
+  review.addEventListener('toggle',()=>{if(review.open)void showReview();});
+  card.append(review);target.append(card);
+ }
+ target.append(el('p','results-caption','Nota diagnóstica: acerto soma, erro subtrai e branco vale zero; P3 tem peso 2. Não é previsão de classificação.'));
+}
 function makeArticle(article){
  const meta=manifest.get(article.articleId),name=meta?.tituloExibicao||meta?.titulo||article.articleId;
  const row=el('article','results-history-article');
@@ -953,7 +1029,9 @@ function render(){
  );
  const competitive = $('results-competitive-simulations');
  competitive.replaceChildren();
- competitive.hidden = !Array.isArray(current.competitiveSimulations)&&!current.independentAssessments;
+ const cguSimulations=current.concursoId==='cgu-2026'&&Array.isArray(current.cguSimulations)?current.cguSimulations:null;
+ competitive.hidden = !cguSimulations&&!Array.isArray(current.competitiveSimulations)&&!current.independentAssessments;
+ if(cguSimulations)renderCguSimulations(competitive,cguSimulations);
  if (!competitive.hidden) {
   if(current.independentAssessments){
    competitive.append(el('h3','','Avaliações independentes'));
@@ -1034,7 +1112,7 @@ function render(){
     }
     competitive.append(list, el('p', 'results-caption', 'O saldo mede o desempenho nesta aplicação. A classificação e a correção da discursiva dependem das regras do concurso.'));
    }
-  } else {
+  } else if(!cguSimulations) {
    competitive.append(el('p','results-caption','Simulados integrais não estão disponíveis para este concurso.'));
   }
  }

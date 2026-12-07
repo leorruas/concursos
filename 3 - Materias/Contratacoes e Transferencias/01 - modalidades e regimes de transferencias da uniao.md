@@ -27,6 +27,12 @@ A **Lei de Responsabilidade Fiscal (LRF), art. 25**, considera transferência vo
 | Parceria com OSC | Relação com organização da sociedade civil sob regime próprio, quando aplicável | Tratar OSC como outro ente federativo |
 | Descentralização de créditos | Organização de execução orçamentária entre unidades | Equiparar sempre a transferência intergovernamental |
 
+### Como escolher o regime sem confundir os sinais
+
+Primeiro pergunte **de onde vem o dever ou a autorização para repassar**: Constituição, lei ou instrumento de cooperação. Depois identifique **quem recebe**. Para o art. 25 da LRF, a transferência voluntária é a **outro ente federativo**; recursos destinados ao SUS e repasses determinados pela Constituição ou por lei ficam fora dessa definição. Repassar a uma organização da sociedade civil (OSC) também não vira transferência voluntária do art. 25 só por depender de um ajuste.
+
+Por exemplo, uma parcela da repartição do Fundo de Participação dos Municípios (FPM) não se torna voluntária porque o município presta contas. E uma transferência especial do art. 166-A da Constituição não é um convênio disfarçado: é preciso aplicar sua disciplina própria, não importar automaticamente o rito de um convênio.
+
 **Transferência × contratação:** repassar recursos para um município executar política é diferente de comprar diretamente um bem de fornecedor. O município poderá contratar uma empresa para executar parte do objeto, formando **duas relações jurídicas distintas**.
 
 **Agentes do ajuste:** o órgão federal concedente pactua a transferência nas condições aplicáveis; o convenente assume deveres de execução; no contrato de repasse, a mandatária oficial federal atua em nome da União na operacionalização prevista. Não confundir mandatária, concedente, convenente e fornecedor.

@@ -26,7 +26,7 @@ A Controladoria-Geral da União (CGU) articula **auditoria e controle interno, o
 
 A estrutura nominal da CGU pode mudar. O [portal institucional](https://www.gov.br/cgu/pt-br/acesso-a-informacao/institucional) deve ser consultado para a organização vigente, sem atribuir a todas as secretarias os mesmos poderes.
 
-**Controle interno × externo:** a CGU atua no Poder Executivo federal como órgão central de controle interno, enquanto o Tribunal de Contas da União (TCU) exerce controle externo nas competências constitucionais. Não transformar recomendação de auditoria em julgamento de contas ou sanção disciplinar sem órgão e procedimento próprios.
+**Controle interno × externo:** a CGU é o órgão central do Sistema de Controle Interno do Poder Executivo Federal. No plano federal, o controle externo cabe ao Congresso Nacional, com auxílio do Tribunal de Contas da União (TCU), que tem competências constitucionais próprias (arts. 70 a 74 da Constituição). Prestar apoio ao controle externo não converte a CGU em órgão externo. Da mesma forma, um achado de auditoria interna não é julgamento de contas nem, por si só, sanção disciplinar.
 
 ## Processo possível, sem ordem obrigatória
 
@@ -41,6 +41,14 @@ O mesmo caso pode produzir **recomendação gerencial**, **processo disciplinar*
 ## Caso comentado
 
 Uma ouvidoria recebe denúncia sobre pagamento de serviço não realizado. Sua habilitação não conclui o mérito. Auditoria analisa contrato, medições e registros; identifica documentação frágil e recomenda controle. Para imputar infração a servidor, é preciso examinar autoria, materialidade, elemento subjetivo quando exigido e defesa no procedimento adequado. Nenhum desses resultados pode ser deduzido automaticamente do relato.
+
+### O que cada frente pode concluir nesse caso
+
+- **Ouvidoria:** o relato tem dados suficientes para ser encaminhado sob proteção. Isso ainda não prova que o pagamento foi indevido.
+- **Auditoria:** a documentação não comprova a entrega conforme o critério examinado. Pode recomendar que a gestão melhore os registros e a conferência do serviço. Ausência de prova de entrega não é, por si só, prova de fraude.
+- **Correição:** se houver elementos de possível infração funcional, a instância competente decide sobre sua admissibilidade e eventual apuração. Para responsabilizar uma pessoa, é preciso observar os requisitos e as garantias do procedimento próprio.
+
+**Para revisar:** em vez de decorar uma fila obrigatória entre essas áreas, pergunte quem pode agir, o que a evidência sustenta e qual efeito resulta da decisão.
 
 ## Como a Cebraspe pode cobrar
 
@@ -75,6 +83,8 @@ Confusões possíveis: ouvidoria como instância punitiva, CGU como controle ext
 Identifique **função, órgão competente, estágio da prova e efeito jurídico** antes de julgar se o ato pode ser praticado.
 
 ## Fontes
+
+- [Constituição Federal, arts. 70 a 74](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm).
 
 - [CGU: competências institucionais](https://www.gov.br/cgu/pt-br/acesso-a-informacao/institucional).
 - [CGU: Sistema de Controle Interno](https://www.gov.br/cgu/pt-br/assuntos/auditoria-e-fiscalizacao/sistema-de-controle-interno).

@@ -3338,6 +3338,69 @@
       "editorialPriority": "A",
       "articleCandidate": "3 - Materias/Orcamento Publico/07 - receitas publicas e estagios.md",
       "status": "planned"
+    },
+    {
+      "id": "glo-tributo-especifico",
+      "term": "Tributo específico",
+      "subjectId": "financas-publicas",
+      "examBlock": "P3",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Financas Publicas/02 - tributacao incidencia economica e equidade.md",
+      "status": "planned"
+    },
+    {
+      "id": "glo-tributo-ad-valorem",
+      "term": "Tributo ad valorem",
+      "subjectId": "financas-publicas",
+      "examBlock": "P3",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Financas Publicas/02 - tributacao incidencia economica e equidade.md",
+      "status": "planned"
+    },
+    {
+      "id": "glo-tributo-direto",
+      "term": "Tributo direto",
+      "subjectId": "financas-publicas",
+      "examBlock": "P3",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Financas Publicas/02 - tributacao incidencia economica e equidade.md",
+      "status": "planned"
+    },
+    {
+      "id": "glo-tributo-indireto",
+      "term": "Tributo indireto",
+      "subjectId": "financas-publicas",
+      "examBlock": "P3",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Financas Publicas/02 - tributacao incidencia economica e equidade.md",
+      "status": "planned"
+    },
+    {
+      "id": "glo-aliquota-nominal",
+      "term": "Alíquota nominal",
+      "subjectId": "financas-publicas",
+      "examBlock": "P3",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Financas Publicas/02 - tributacao incidencia economica e equidade.md",
+      "status": "planned"
+    },
+    {
+      "id": "glo-aliquota-media",
+      "term": "Alíquota média",
+      "subjectId": "financas-publicas",
+      "examBlock": "P3",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Financas Publicas/02 - tributacao incidencia economica e equidade.md",
+      "status": "planned"
+    },
+    {
+      "id": "glo-aliquota-marginal",
+      "term": "Alíquota marginal",
+      "subjectId": "financas-publicas",
+      "examBlock": "P3",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Financas Publicas/02 - tributacao incidencia economica e equidade.md",
+      "status": "planned"
     }
   ],
   "description": " Classificações adicionais de Orçamento Público ampliadas após a versão inicial de 200 termos."

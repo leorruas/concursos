@@ -5,7 +5,7 @@ title: "Tributação, incidência econômica e equidade"
 type: "artigo"
 status: "ativo"
 created: 2026-11-04
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # Tributação, incidência econômica e equidade
@@ -38,6 +38,8 @@ A **incidência legal** é definida pela legislação: a obrigação de recolher
 O **tributo específico** é calculado por unidade física; o **ad valorem**, por percentual do valor definido como base de cálculo. Em dois produtos de R$ 10 e R$ 50, um tributo específico de R$ 2 por unidade corresponde a 20% e 4% dos respectivos preços de referência. Já um tributo de 10% sobre esses valores corresponde a R$ 1 e R$ 5. O tributo específico pode, por exemplo, ser definido por litro de combustível, e o ad valorem pelo valor da operação. Base legal, deduções e cadeia de tributação importam para a incidência.
 
 A classificação **direta/indireta** separa tributos sobre renda e patrimônio (por exemplo, o Imposto de Renda) de tributos sobre bens e serviços (por exemplo, o ICMS). É útil, mas insuficiente para concluir quem perde com o tributo. Mesmo impostos sobre bens e serviços podem ter diferentes efeitos conforme itens essenciais, alíquotas, substituição, padrão de consumo e políticas compensatórias. O efeito combinado dos tributos e gastos também pode diferir da incidência de um tributo isolado. O proprietário de um imóvel alugado, por exemplo, pode conseguir repassar economicamente parte do IPTU ao inquilino, mesmo sendo classificado como tributo direto. A classificação convencional não substitui a análise do mercado.
+
+**Alíquota nominal.** É o percentual indicado pela regra para a base ou faixa. Na tabela fictícia abaixo, 20% é a alíquota nominal da última faixa e incide só sobre o excedente de R$ 4.000. Não é a porcentagem paga sobre a renda total.
 
 **Alíquota média e marginal.** A média é o imposto total dividido pela renda de referência; a marginal indica quanto de imposto adicional se deve por uma unidade adicional de renda. Imagine uma tabela fictícia com 0% sobre os primeiros R$ 2.000, 10% sobre os próximos R$ 2.000 e 20% sobre o excedente. Quem recebe R$ 5.000 paga R$ 400 (R$ 200 + R$ 200), ou 8% da renda. Se a renda aumenta para R$ 6.000, o imposto sobe para R$ 600: dos R$ 1.000 adicionais, R$ 200 vão para o imposto e R$ 800 permanecem com a pessoa. A alíquota média inicial é 8%; a marginal é 20% nessa faixa. A primeira permite medir a carga em relação à renda; a segunda ajuda a analisar o retorno líquido de trabalhar ou investir mais. A reação é uma hipótese: o menor retorno pode desestimular trabalho adicional (efeito substituição), mas a perda de renda também pode levar alguém a trabalhar mais (efeito renda), se o lazer for um bem normal. O IRPF brasileiro usa uma tabela progressiva, mas o exemplo é fictício e não reproduz suas deduções ou regras vigentes.
 

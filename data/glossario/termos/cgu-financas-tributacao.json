@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "financas-publicas",
+  "entries": [
+    {
+      "id": "glo-tributo-especifico",
+      "term": "Tributo específico",
+      "aliases": [
+        "Imposto específico",
+        "Tributo por unidade",
+        "Ad quantum"
+      ],
+      "definition": "Cobra um valor em dinheiro por unidade física, como um litro ou um quilo. Multiplica-se o valor por unidade pela quantidade tributada.",
+      "example": "A R$ 2 por litro, 10 litros geram R$ 20 de tributo, quer o litro custe R$ 5 ou R$ 8.",
+      "contrast": "O específico usa quantidade física; o ad valorem usa um percentual sobre um valor monetário.",
+      "cebraspeTrap": "O preço mudar, por si só, não muda o tributo em reais por unidade, mas muda o percentual do preço que ele representa.",
+      "sources": [
+        {
+          "label": "Fundo Monetário Internacional, cap. 7: Excise Taxes (2026)",
+          "url": "https://www.elibrary.imf.org/display/book/9798400281501/CH007.xml"
+        }
+      ],
+      "status": "reviewed",
+      "subjectIds": [
+        "financas-publicas"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-c0e4f8a2356b4d12"
+      ]
+    },
+    {
+      "id": "glo-tributo-ad-valorem",
+      "term": "Tributo ad valorem",
+      "aliases": [
+        "Imposto ad valorem",
+        "Ad valorem"
+      ],
+      "definition": "Cobra um percentual sobre o valor monetário escolhido como base de cálculo, como o valor da venda. Ad valorem significa ‘segundo o valor’.",
+      "example": "Com alíquota de 10% sobre o preço líquido, uma unidade de R$ 50 gera R$ 5 de tributo; uma de R$ 80 gera R$ 8.",
+      "contrast": "No ad valorem, o valor em reais por unidade acompanha a base monetária. No específico, ele é fixado por unidade física.",
+      "cebraspeTrap": "Não aplique o percentual automaticamente ao preço pago pelo comprador. Confira se o enunciado usa o preço com ou sem o tributo.",
+      "sources": [
+        {
+          "label": "Fundo Monetário Internacional, cap. 7: Excise Taxes (2026)",
+          "url": "https://www.elibrary.imf.org/display/book/9798400281501/CH007.xml"
+        }
+      ],
+      "status": "reviewed",
+      "subjectIds": [
+        "financas-publicas"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-c0e4f8a2356b4d12"
+      ]
+    },
+    {
+      "id": "glo-tributo-direto",
+      "term": "Tributo direto",
+      "aliases": [
+        "Imposto direto",
+        "Tributos diretos"
+      ],
+      "definition": "Na classificação econômica convencional, é o tributo cobrado diretamente sobre renda ou patrimônio, em vez de uma venda de bem ou serviço.",
+      "example": "O Imposto de Renda é direto: o que se tributa é a renda, inclusive quando outra pessoa ou empresa retém o imposto na fonte.",
+      "contrast": "O critério é o que se tributa, não quem repassa o dinheiro ao governo. O indireto recai tipicamente sobre produção, circulação ou consumo.",
+      "cebraspeTrap": "Ser direto não garante progressividade nem exclui repasse econômico: parte de um imposto sobre imóvel pode refletir no aluguel, conforme o mercado.",
+      "sources": [
+        {
+          "label": "OCDE, Understanding National Accounts, cap. 5, quadro Typology of taxes (2014)",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2014/10/understanding-national-accounts_g1g43f55/9789264214637-en.pdf#page=139"
+        }
+      ],
+      "status": "reviewed",
+      "subjectIds": [
+        "financas-publicas"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-c0e4f8a2356b4d12"
+      ]
+    },
+    {
+      "id": "glo-tributo-indireto",
+      "term": "Tributo indireto",
+      "aliases": [
+        "Imposto indireto",
+        "Tributos indiretos"
+      ],
+      "definition": "Na classificação econômica convencional, é o tributo que recai sobre produção, circulação ou consumo de bens e serviços. Quem recolhe pode repassar parte do custo pelo preço.",
+      "example": "Uma empresa recolhe um imposto sobre a venda. Se o preço ao comprador sobe R$ 6 e o valor líquido do vendedor cai R$ 4, os dois dividem o custo de um imposto de R$ 10 por unidade.",
+      "contrast": "O indireto tributa a operação ou o produto; o direto recai tipicamente sobre renda ou patrimônio. Recolher o tributo e suportar o custo são coisas diferentes.",
+      "cebraspeTrap": "Não presuma repasse de 100% ao consumidor. Em mercado competitivo, a parte que reage menos à mudança de preço tende a absorver mais do ônus.",
+      "sources": [
+        {
+          "label": "OCDE, Understanding National Accounts, cap. 5, quadro Typology of taxes (2014)",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2014/10/understanding-national-accounts_g1g43f55/9789264214637-en.pdf#page=139"
+        }
+      ],
+      "status": "reviewed",
+      "subjectIds": [
+        "financas-publicas"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-c0e4f8a2356b4d12"
+      ]
+    },
+    {
+      "id": "glo-aliquota-nominal",
+      "term": "Alíquota nominal",
+      "aliases": [
+        "Alíquota legal",
+        "Alíquota de tabela"
+      ],
+      "definition": "É o percentual que a regra tributária estabelece para uma base ou faixa, antes de medir quanto o tributo representa sobre o total da renda ou do valor de referência.",
+      "example": "Numa tabela fictícia, os primeiros R$ 2.000 são isentos e o excedente paga 20%. Com renda de R$ 2.500, a alíquota nominal da faixa é 20%, mas o imposto é R$ 100, ou 4% da renda total.",
+      "contrast": "Nominal é o percentual da regra; média é o imposto total dividido pelo valor de referência; marginal mede quanto o imposto cresce quando a base aumenta.",
+      "cebraspeTrap": "A alíquota nominal da faixa superior não se aplica à renda inteira. Num modelo simples ela coincide com a marginal dentro daquela faixa, não necessariamente com a média.",
+      "sources": [
+        {
+          "label": "OCDE, Taxing Wages 2026: Progressivity of Labour Taxation",
+          "url": "https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/progressivity-of-labour-taxation-in-oecd-countries_80dc82f1.html"
+        }
+      ],
+      "status": "reviewed",
+      "subjectIds": [
+        "financas-publicas"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-c0e4f8a2356b4d12"
+      ]
+    },
+    {
+      "id": "glo-aliquota-media",
+      "term": "Alíquota média",
+      "aliases": [
+        "Taxa média de tributação",
+        "Alíquota média de tributação"
+      ],
+      "definition": "É o imposto total dividido pelo valor total de referência, como a renda total. Mostra que parcela desse valor é paga em imposto.",
+      "example": "Se a renda de referência é R$ 5.000 e o imposto total é R$ 400, a alíquota média é 8%, mesmo que a faixa do último real tenha alíquota de 20%.",
+      "contrast": "A média olha para o total. A marginal olha para quanto o imposto muda quando a base aumenta. A média não é a média aritmética das porcentagens da tabela.",
+      "cebraspeTrap": "Confira o denominador: imposto dividido pela renda bruta e imposto dividido pela base após deduções podem dar percentuais diferentes.",
+      "sources": [
+        {
+          "label": "OCDE, Taxing Wages 2026: Progressivity of Labour Taxation",
+          "url": "https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/progressivity-of-labour-taxation-in-oecd-countries_80dc82f1.html"
+        }
+      ],
+      "status": "reviewed",
+      "subjectIds": [
+        "financas-publicas"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-c0e4f8a2356b4d12"
+      ]
+    },
+    {
+      "id": "glo-aliquota-marginal",
+      "term": "Alíquota marginal",
+      "aliases": [
+        "Taxa marginal",
+        "Taxa marginal de tributação",
+        "Alíquota marginal de tributação"
+      ],
+      "definition": "É a parcela de um pequeno aumento na base, como renda tributável adicional, que vira imposto a mais. Mede a mudança no imposto dividida pela mudança na base.",
+      "example": "Se, sem sair da faixa, R$ 100 extras de renda tributável aumentam o imposto em R$ 20, a alíquota marginal ali é 20%.",
+      "contrast": "A média compara o imposto total com a renda total; a marginal compara apenas os acréscimos. Em tabela progressiva simples, a marginal coincide com a alíquota prevista para a faixa do acréscimo.",
+      "cebraspeTrap": "Subir de faixa não faz a alíquota superior incidir sobre tudo. Se o acréscimo atravessar faixas, divida-o entre elas para calcular o imposto adicional.",
+      "sources": [
+        {
+          "label": "OCDE, Taxing Wages 2026: Progressivity of Labour Taxation",
+          "url": "https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/progressivity-of-labour-taxation-in-oecd-countries_80dc82f1.html"
+        }
+      ],
+      "status": "reviewed",
+      "subjectIds": [
+        "financas-publicas"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-c0e4f8a2356b4d12"
+      ]
+    }
+  ]
+}

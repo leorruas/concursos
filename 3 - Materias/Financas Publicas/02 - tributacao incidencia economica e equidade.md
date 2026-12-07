@@ -59,24 +59,24 @@ Imagine um mercado de pizzas. Antes da conta, veja o que cada letra mede:
 
 | Símbolo | O que significa aqui | Unidade |
 | :--- | :--- | :--- |
-| **P** | Preço de **uma** pizza | Reais por pizza (R$/pizza) |
-| **q** | Quantidade de pizzas. Na demanda, são as pizzas que os compradores querem comprar, mesmo que nem todas sejam vendidas. | Pizzas por período (por exemplo, por dia) |
+| `P` | Preço de **uma** pizza | Reais por pizza (R$/pizza) |
+| `q` | Quantidade de pizzas. Na demanda, são as pizzas que os compradores querem comprar, mesmo que nem todas sejam vendidas. | Pizzas por período (por exemplo, por dia) |
 
 A letra não tem um significado universal: confira sempre como o enunciado a define.
 
-**Demanda direta: entra o preço, sai a quantidade.** O modelo é **q = 100 − 2P**. O 100 é a quantidade que a fórmula prevê se a pizza for grátis. O 2 diz que, a cada R$ 1 a mais no preço, a quantidade demandada cai em duas pizzas por período.
+**Demanda direta: entra o preço, sai a quantidade.** O modelo é `q = 100 − 2P`. O 100 é a quantidade que a fórmula prevê se a pizza for grátis. O 2 diz que, a cada R$ 1 a mais no preço, a quantidade demandada cai em duas pizzas por período.
 
 Se cada pizza custa **R$ 20**, troque apenas a letra **P** por **20**:
 
-1. **Substituir o preço:** q = 100 − 2 × 20.
-2. **Multiplicar antes de subtrair:** q = 100 − 40. Nesse passo, 40 é a redução em pizzas em relação às 100 do modelo a preço zero; não são R$ 40.
-3. **Ler o resultado:** q = **60 pizzas por período**. O preço continua **R$ 20 por pizza**. A conta não informa quanto foi vendido nem quanto foi cobrado de tributo.
+1. **Substituir o preço:** `q = 100 − 2 × 20`.
+2. **Multiplicar antes de subtrair:** `q = 100 − 40`. Nesse passo, 40 é a redução em pizzas em relação às 100 do modelo a preço zero; não são R$ 40.
+3. **Ler o resultado:** `q = 60`, ou seja, **60 pizzas por período**. O preço continua **R$ 20 por pizza**. A conta não informa quanto foi vendido nem quanto foi cobrado de tributo.
 
 **Demanda inversa: entra a quantidade, sai o preço por unidade.** Agora a pergunta é: qual preço corresponde a uma quantidade demandada de 60 pizzas? Para responder, deixe P sozinho de um lado da igualdade:
 
-1. q = 100 − 2P.
-2. 2P = 100 − q.
-3. P = 50 − 0,5q.
+1. `q = 100 − 2P`
+2. `2P = 100 − q`
+3. `P = 50 − 0,5q`
 
 Agora trocamos **q** por **60**: P = 50 − 0,5 × 60 = 50 − 30 = **R$ 20 por pizza**. Nesse caminho, 60 é a quantidade dada e R$ 20 é o preço encontrado. As duas expressões representam a mesma curva, com a variável isolada diferente. O termo inversa indica essa troca de variável, independentemente de a curva ser decrescente. Em um gráfico econômico convencional, a quantidade fica no eixo horizontal e o preço no vertical.
 
@@ -88,6 +88,22 @@ Agora trocamos **q** por **60**: P = 50 − 0,5 × 60 = 50 − 30 = **R$ 20 por 
 | R$ 40 | 20 |
 
 A R$ 30, a quantidade é 40 unidades. O número 40 representa quantidade física; o preço é R$ 30 e o gasto total dos compradores, caso essas unidades sejam vendidas, é 40 × 30 = R$ 1.200. Nenhum desses valores é automaticamente o tributo.
+
+**O caminho em duas direções:** o diagrama resume o que entra e o que sai. A conta completa está no texto acima.
+
+```mermaid
+flowchart TD
+    D["Direta: entra o preço<br/>P = R$ 20 por pizza"] --> F["Troque P por 20<br/>q = 100 − 2 × 20"]
+    F --> Q["Sai a quantidade<br/>q = 60 pizzas"]
+    I["Inversa: entra a quantidade<br/>q = 60 pizzas"] --> G["Troque q por 60<br/>P = 50 − 0,5 × 60"]
+    G --> P1["Sai o preço<br/>P = R$ 20 por pizza"]
+    classDef raiz fill:#fff1c4,stroke:#926318,color:#241a09;
+    classDef criterio fill:#fffbeb,stroke:#926318,color:#241a09;
+    classDef opcao fill:#fde68a,stroke:#926318,color:#241a09;
+    class D,I raiz;
+    class F,G criterio;
+    class Q,P1 opcao;
+```
 
 ### O que significa analisar na margem?
 

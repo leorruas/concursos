@@ -679,18 +679,20 @@ function render(){
  $('qs-insecure').checked=false;$('qs-insecure').disabled=false;
  toggle('qs-blank-wrap',session.mode==='simulado'||session.mode==='avaliacao');toggle('qs-after',false);toggle('qs-feedback',false);toggle('qs-pending',false);toggle('qs-answer-form',true);toggle('qs-answer-metadata',true);toggle('qs-submit-row',true);
  toggle('qs-response-context',session.mode!=='avaliacao');
- // Só no simulado: permite adiar a questão atual para o fim da fila (precisa haver outra questão pendente).
- toggle('qs-skip',session.mode==='simulado'&&session.ids.length-session.answers.length>1);
+ // Adiar não cria resposta nem muda o progresso; requer outra questão na fila.
+ toggle('qs-skip',canSkipQuestion());
  $('qs-consulted').checked=false;$('qs-feedback-before').checked=false;
  $('qs-consulted').disabled=session.mode==='avaliacao';$('qs-feedback-before').disabled=session.mode==='avaliacao';
 }
+function canSkipQuestion(){
+ return Boolean(session&&!session.finishedAt&&['aprendizagem','reteste','simulado'].includes(session.mode)&&session.ids.length-session.answers.length>1);
+}
 function skipQuestion(){
- if(!session||session.finishedAt||session.mode!=='simulado')return;
+ if(!canSkipQuestion())return;
  const pos=session.answers.length;
- if(session.ids.length-pos<2)return;
  session.ids.push(session.ids.splice(pos,1)[0]);
  storeWrite();render();readingStart();
- status('Questão enviada para o final do simulado.');
+ status('Questão adiada para o fim da bateria. Nenhuma resposta foi registrada.');
 }
 function questionProvenance(q){
  const label=q.origin==='real'?'Questão oficial':q.calibration?.type==='autoral-calibrada'?

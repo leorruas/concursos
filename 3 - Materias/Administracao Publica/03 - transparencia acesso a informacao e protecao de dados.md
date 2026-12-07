@@ -414,6 +414,15 @@ O texto vigente do art. 20 **não exige expressamente revisão obrigatória por 
 > [!WARNING]
 > **Decisão automatizada não é proibida pela LGPD.** A pegadinha é transformar direito de revisão em proibição do uso de automação.
 
+<!-- concurso:cgu-2026 -->
+## Salvaguardas no uso de dados pessoais
+
+Comece pela **finalidade pública** e pelo mínimo de dados necessário. Restrinja acesso conforme a função, separe identificadores quando puder e confira se a combinação de campos ainda permite reidentificação. Antes de divulgar, entregue a parte pública e proteja apenas o trecho cuja restrição tem fundamento.
+
+Se houver incidente, diferencie **fragilidade detectada** de **evento confirmado** e avalie o risco ou dano a titulares. Corrigir o problema e registrar a ocorrência não equivale a cumprir eventual dever de comunicação. O objetivo aqui é reconhecer a salvaguarda adequada ao risco, não decorar o rito sancionador ou os prazos regulatórios.
+<!-- /concurso -->
+
+<!-- concurso:camara-2026 -->
 ## Sanções administrativas
 
 O art. 52 prevê, entre as sanções:
@@ -468,6 +477,7 @@ A comunicação ao titular deve empregar **linguagem simples e compreensível** 
 
 > [!IMPORTANT]
 > Gestão de crise comunicacional não substitui o dever jurídico de comunicar incidente quando os requisitos legais estiverem presentes.
+<!-- /concurso -->
 
 <!-- concurso:camara-2026 -->
 ## LGPD em pesquisa de comunicação e UX
@@ -533,7 +543,9 @@ Ver [[3 - Materias/Direito Administrativo/11 - controle da administracao publica
 
 **Item 2.** “O tratamento de dados pessoais fundamentado em competência legal de um órgão público dispensa o cumprimento do princípio da necessidade.” **Errado.** A base legal não afasta minimização e controles.
 
+<!-- concurso:cgu-2026 -->
 **Item 3.** “Alerta gerado por algoritmo pode orientar testes de auditoria, mas não equivale, sem validação, à comprovação de fraude.” **Certo.** É necessário examinar critérios e evidências.
+<!-- /concurso -->
 
 **Modalidade:** exercícios ilustrativos, não itens reais da banca nem diagnóstico para valer.
 

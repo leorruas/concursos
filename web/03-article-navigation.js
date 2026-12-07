@@ -73,6 +73,14 @@ function irParaSecaoArtigo(secao, comportamento = "smooth") {
     return true;
 }
 
+// Blocos editoriais de recorte. O conteúdo não é restrito nem privado.
+function filtrarMarkdownPorConcurso(markdown, concursoId) {
+    return markdown.replace(
+        /^<!-- concurso:([a-z0-9-]+) -->[ \t]*\r?\n([\s\S]*?)^<!-- \/concurso -->[ \t]*(?:\r?\n|$)/gm,
+        (_, escopo, corpo) => !concursoId || escopo === concursoId ? corpo : ""
+    );
+}
+
 async function abrirArtigo(artigo, atualizarRota = true, secao = "", origem = "") {
     if (window.CONCURSOS_MOSTRAR_TRANSICAO) {
         window.CONCURSOS_MOSTRAR_TRANSICAO();
@@ -138,6 +146,7 @@ async function abrirArtigo(artigo, atualizarRota = true, secao = "", origem = ""
     // Proteger código de conflitos com a sintaxe de comentários do Obsidian.
     const codigoProtegido = protegerBlocosCodigoMarkdown(markdownLimpo);
     markdownLimpo = codigoProtegido.markdown;
+    markdownLimpo = filtrarMarkdownPorConcurso(markdownLimpo, obterProgramaSelecionado()?.concursoId);
     
     // 1. Suporte a Highlights com comentário associado: ==texto== %% [comentário]: meu comentário %%
     markdownLimpo = markdownLimpo.replace(/==([^=]+)==\s*%%\s*\[(?:comentário|comentario|nota|obs)\]:?\s*([\s\S]*?)\s*%%/gi, (match, texto, comentario) => {

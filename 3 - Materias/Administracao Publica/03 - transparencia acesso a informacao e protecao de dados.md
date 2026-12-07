@@ -5,7 +5,7 @@ title: "Transparência, acesso à informação e proteção de dados pessoais"
 type: "conceito"
 status: "ativo"
 created: 2026-11-03
-updated: 2026-11-16
+updated: 2026-12-07
 ## Transparência ativa como governança: aplicação institucional da Câmara (CAM-AP-009)
 aliases:
   - "LAI e LGPD"
@@ -16,11 +16,19 @@ aliases:
 
 Um relatório de fiscalização pode conter valores de contratos públicos, nomes de servidores e informações de saúde de terceiros. **O que precisa ser divulgado e o que deve ser protegido?** A resposta exige aplicar a **Lei de Acesso à Informação (LAI), Lei nº 12.527/2011**, e a **Lei Geral de Proteção de Dados Pessoais (LGPD), Lei nº 13.709/2018**. A LAI disciplina o direito e os procedimentos de acesso; a LGPD estabelece condições para tratar dados pessoais. Quando apenas parte do documento está protegida, cabe avaliar **acesso parcial**, em vez de negar tudo.
 
+<!-- concurso:cgu-2026 -->
+**Recorte para a Controladoria-Geral da União (CGU), Cargo 1, Auditoria.** Este texto cobre sobretudo os itens 1 e 2 de Fundamentos de Transparência, Ouvidoria e Participação Social. Comece pela decisão que o órgão precisa tomar: **divulgar de ofício, responder a um pedido, conceder acesso parcial ou motivar a restrição**. Depois separe três competências: o órgão que responde ao pedido, a CGU como instância recursal e orientadora no Executivo federal, e a Agência Nacional de Proteção de Dados (ANPD) na regulação e fiscalização da proteção de dados pessoais.
+
+**Roteiro para a discursiva:** (1) identifique o interesse público da informação; (2) diga o que é divulgável e qual norma protege o trecho restrito; (3) proponha acesso parcial e comunique a decisão com fundamento e via de recurso. Para manifestações e proteção de denunciantes, siga também o [[3 - Materias/Transparencia e Ouvidoria/01 - ciclo das manifestacoes e resposta ao usuario|ciclo das manifestações]].
+<!-- /concurso -->
+
+<!-- concurso:camara-2026 -->
 **Recorte para a Câmara dos Deputados 2026, Cargo 1, Comunicação Social/Divulgação Institucional:** as normas gerais da LAI e da LGPD, o **Ato da Mesa nº 45/2012** e as competências distintas da Câmara, da CGU e da Agência Nacional de Proteção de Dados (ANPD).
+<!-- /concurso -->
 
 ## Caso-condutor: pedido de relatório de auditoria
 
-Uma pessoa solicita à Câmara relatório com despesas, dados de servidores, informações médicas e nome de denunciante. O atendimento exige: **localizar a informação; reconhecer seu interesse público; examinar a proteção de cada trecho; oferecer acesso às partes não protegidas; e fundamentar eventual restrição e o caminho recursal**. A proteção tem fundamento específico: a presença de um dado pessoal em uma célula da planilha não autoriza negar todo o documento, se for possível separar o conteúdo.
+Uma pessoa solicita a um órgão público um relatório com despesas, dados de servidores, informações médicas e nome de denunciante. O atendimento exige: **localizar a informação; reconhecer seu interesse público; examinar a proteção de cada trecho; oferecer acesso às partes não protegidas; e fundamentar eventual restrição e o caminho recursal**. A proteção tem fundamento específico: a presença de um dado pessoal em uma célula da planilha não autoriza negar todo o documento, se for possível separar o conteúdo.
 
 ## Transparência, prestação de contas e participação
 
@@ -32,7 +40,7 @@ A publicidade também decorre do art. 37 da Constituição, cujos cinco princíp
 
 ## Lei de Acesso à Informação: Lei nº 12.527/2011
 
-A LAI regula o direito assegurado na **Constituição, art. 5º, XXXIII**, e dialoga com os **arts. 37, § 3º, II, e 216, § 2º**. Abarca União, Estados, Distrito Federal e Municípios, nos âmbitos de seus Poderes e entes alcançados. **A Câmara dos Deputados é destinatária direta da LAI**, enquanto o Ato da Mesa nº 45/2012 disciplina seus procedimentos institucionais.
+A LAI regula o direito assegurado na **Constituição, art. 5º, XXXIII**, e dialoga com os **arts. 37, § 3º, II, e 216, § 2º**. Abarca União, Estados, Distrito Federal e Municípios, nos âmbitos de seus Poderes e entes alcançados.
 
 Estão submetidos ao seu regime, entre outros:
 
@@ -75,7 +83,7 @@ Os sítios oficiais devem possuir, entre outros requisitos, ferramenta de pesqui
 
 ### Exceções e regimes específicos de transparência ativa: LAI, arts. 8º, § 4º, 8º-A e 8º-B
 
-**Municípios com até 10 mil habitantes:** o **art. 8º, § 4º, da LAI** dispensa esses municípios da **divulgação obrigatória na internet prevista no § 2º**, mas **preserva** a obrigação de divulgação **em tempo real** de informações de execução orçamentária e financeira, nos critérios e prazos do art. 73-B da Lei de Responsabilidade Fiscal. A exceção é específica: não elimina o direito de acesso à informação ou torna facultativo responder aos pedidos da LAI. Também não se aplica à Câmara dos Deputados.
+**Municípios com até 10 mil habitantes:** o **art. 8º, § 4º, da LAI** dispensa esses municípios da **divulgação obrigatória na internet prevista no § 2º**, mas **preserva** a obrigação de divulgação **em tempo real** de informações de execução orçamentária e financeira, nos critérios e prazos do art. 73-B da Lei de Responsabilidade Fiscal. A exceção é específica: não elimina o direito de acesso à informação ou torna facultativo responder aos pedidos da LAI.
 
 **Serviços sociais autônomos:** o **art. 8º-A, incluído pela Lei nº 15.141/2025**, disciplina deveres de publicidade de informações relativas a empregados de entidades privadas constituídas como **serviços sociais autônomos**, quando destinatárias de **contribuições** ou **recursos públicos federais decorrentes de contrato de gestão**, conforme a hipótese legal. A lei prevê divulgação de **plano de cargos e salários e critérios de evolução/fixação salarial**, **quantitativo de empregados discriminado por cargo e faixas salariais com nomes e cargos**, **faixas de parcelas remuneratórias e indenizatórias** previstas no dispositivo e **quantitativo de funções gratificadas, critérios de ocupação e relação dos empregados que ocupam cada espécie de função gratificada** (inciso IV). **Serviço social autônomo não é sinônimo de organização social (OS), OSCIP ou autarquia**: cada figura exige identificação jurídica própria.
 
@@ -95,7 +103,7 @@ Os sítios oficiais devem possuir, entre outros requisitos, ferramenta de pesqui
 
 **5.** O art. 8º-A da LAI restringe a divulgação de serviços sociais autônomos a plano de cargos e salários, dispensando informação sobre funções gratificadas. **Gabarito: Errado.** O inciso IV exige quantitativo de funções, critérios de ocupação e rol dos empregados em cada espécie.
 
-**Fonte normativa atualizada:** [Lei 12.527/2011, arts. 8º, 8º-A e 8º-B, texto atualizado da Câmara](https://www2.camara.leg.br/legin/fed/lei/2011/lei-12527-18-novembro-2011-611802-normaatualizada-pl.html). Os itens são autorais, não retirados de provas oficiais.
+**Fonte normativa atualizada:** [Lei 12.527/2011, arts. 8º, 8º-A e 8º-B, texto atualizado](https://www2.camara.leg.br/legin/fed/lei/2011/lei-12527-18-novembro-2011-611802-normaatualizada-pl.html). Os itens são autorais, não retirados de provas oficiais.
 
 ### Transparência passiva
 
@@ -103,6 +111,7 @@ Surge quando o interessado apresenta pedido de acesso. O termo “passiva” nã
 
 O **art. 10 da LAI** exige identificar o requerente e especificar a informação, sem formalidades que inviabilizem a solicitação. **Não se pode exigir a justificativa pessoal de quem pede acesso**. Por outro lado, o **órgão precisa fundamentar sua própria negativa**. Pelo **art. 11, § 1º**, quando o acesso imediato não é possível, deve informar como obter o documento, justificar a restrição ou indicar/remeter o pedido à entidade competente quando souber quem possui a informação.
 
+<!-- concurso:camara-2026 -->
 <a id="transparencia-ativa-como-governanca-aplicacao-institucional-da-camara-cam-ap-009"></a>
 
 ## Transparência ativa na Câmara: responsabilidades e avaliação
@@ -128,6 +137,7 @@ O **art. 10 da LAI** exige identificar o requerente e especificar a informação
 **4.** Como a Câmara integra a União, o art. 1º do Decreto 9.203/2017 converte automaticamente esse decreto no regulamento próprio de governança da Casa. **Gabarito: Errado.** O âmbito do decreto é a administração direta, autárquica e fundacional do Poder Executivo federal.
 
 Exercícios **autorais**, sem atribuição à Cebraspe. **Fontes oficiais:** [LAI, art. 8º](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm); [Ato da Mesa 45/2012, versão atualizada](https://www2.camara.leg.br/legin/int/atomes/2012/atodamesa-45-16-julho-2012-773823-normaatualizada-cd-mesa.html); [orientação oficial sobre sítios e LAI](https://www.gov.br/acessoainformacao/pt-br/lai-para-sic/transparencia-ativa/copy_of_guia-de-transparencia-ativa/textos-complementares/requisitos-sitios-oficiais-do-governo-federal). Relações: [[3 - Materias/Administracao Publica/02 - governanca publica|Governança pública]] e [[3 - Materias/Administracao Publica/06 - coproducao de servicos publicos e participacao cidada|Coprodução]].
+<!-- /concurso -->
 
 ## Prazo para resposta
 
@@ -221,6 +231,7 @@ No Poder Executivo federal, o **Decreto nº 7.724/2012** disciplina a sequência
 
 **Ausência de resposta** ao pedido segue procedimento específico de **reclamação** à autoridade de monitoramento, podendo chegar à CGU; não se confunde com recurso contra negativa. A CGU atua como instância recursal no **Poder Executivo federal**, e não sobre qualquer pedido de todos os Poderes e entes federados.
 
+<!-- concurso:camara-2026 -->
 ## Recursos sobre acesso à informação na Câmara: Ato da Mesa nº 45/2012
 
 **Limite de competência:** a sequência recursal da **CGU/CMRI** descrita acima pertence ao **Poder Executivo federal**. Na **Câmara dos Deputados**, o **Ato da Mesa nº 45/2012, arts. 12 a 15**, disciplina caminho institucional próprio, distinguindo informação na esfera **administrativa** e na esfera **legislativa**. Isso afeta diretamente a preparação para Cargo 1.
@@ -249,6 +260,7 @@ O **art. 15** prevê aplicação subsidiária, no que couber, da Lei nº 9.784/1
 **4.** O Ato da Mesa nº 45/2012 prevê, nas condições nele fixadas, recurso ao Diretor-Geral da Câmara após indeferimento de recurso administrativo, com alternativa ao Primeiro-Secretário quando o Diretor-Geral já tiver decidido. **Gabarito: Certo.** Art. 13.
 
 Enunciados autorais, sem atribuição a questão real Cebraspe. **Fonte primária:** [Ato da Mesa nº 45/2012, arts. 12 a 15, versão atualizada](https://www2.camara.leg.br/legin/int/atomes/2012/atodamesa-45-16-julho-2012-773823-normaatualizada-cd-mesa.html). Relações: [[3 - Materias/Administracao Publica/02 - governanca publica|Governança pública]] e [[3 - Materias/Administracao Publica/07 - parcerias com setor privado e terceiro setor|Relações institucionais]].
+<!-- /concurso -->
 
 ## LGPD: aplicação e categorias fundamentais
 
@@ -453,6 +465,7 @@ A comunicação ao titular deve empregar **linguagem simples e compreensível** 
 > [!IMPORTANT]
 > Gestão de crise comunicacional não substitui o dever jurídico de comunicar incidente quando os requisitos legais estiverem presentes.
 
+<!-- concurso:camara-2026 -->
 ## LGPD em pesquisa de comunicação e UX
 
 Pesquisa com usuários não cria uma exceção geral à LGPD. Se houver tratamento de dados pessoais, é necessário definir finalidade, base legal, necessidade, segurança e retenção adequadas ao caso.
@@ -468,6 +481,7 @@ Boas práticas incluem:
 
 > [!WARNING]
 > **Pseudonimizar ≠ anonimizar.** E “agregar” dados também não garante anonimato se grupos muito pequenos permitirem reidentificação.
+<!-- /concurso -->
 
 ## Compatibilização LAI × LGPD: entendimentos da CGU
 
@@ -523,7 +537,7 @@ Ver [[3 - Materias/Direito Administrativo/11 - controle da administracao publica
 
 ## Síntese para resolver itens C/E
 
-Pela **LAI**, identifique órgão destinatário, informação solicitada, fundamento de eventual restrição, acesso parcial, prazo e recurso. Pela **LGPD**, identifique a pessoa, a natureza dos dados, a finalidade e a base legal, a necessidade e as medidas de segurança. Distinga a **obrigação literal de cada norma** de recomendações de boas práticas. Se a questão mencionar CGU, Câmara ou ANPD, verifique primeiro a **competência institucional**.
+Pela **LAI**, identifique órgão destinatário, informação solicitada, fundamento de eventual restrição, acesso parcial, prazo e recurso. Pela **LGPD**, identifique a pessoa, a natureza dos dados, a finalidade e a base legal, a necessidade e as medidas de segurança. Distinga a **obrigação literal de cada norma** de recomendações de boas práticas. Antes de indicar quem decide, identifique a **competência institucional** e o Poder ao qual pertence o órgão.
 
 ## Limites desta unidade
 
@@ -539,12 +553,15 @@ O procedimento completo de ouvidoria da Lei nº 13.460/2017, a proteção espec�
 ## Fontes
 
 - [Constituição Federal](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm), art. 37.
-- [Lei nº 12.527/2011 (LAI), texto atualizado da Câmara](https://www2.camara.leg.br/legin/fed/lei/2011/lei-12527-18-novembro-2011-611802-normaatualizada-pl.html), especialmente arts. 3º, 7º, 8º, 10 a 12, 24 e 31, inclusive regras específicas dos arts. 8º-A e 8º-B.
+- [Lei nº 12.527/2011 (LAI), texto atualizado](https://www2.camara.leg.br/legin/fed/lei/2011/lei-12527-18-novembro-2011-611802-normaatualizada-pl.html), especialmente arts. 3º, 7º, 8º, 10 a 12, 24 e 31, inclusive regras específicas dos arts. 8º-A e 8º-B.
 - [Decreto nº 7.724/2012](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7724.htm), recursos e reclamação.
-- [Lei nº 13.709/2018 (LGPD), texto atualizado da Câmara](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html), especialmente arts. 4º a 11, 18 a 20, 23 a 27, 41, 48 e 52.
+- [Lei nº 13.709/2018 (LGPD), texto atualizado](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html), especialmente arts. 4º a 11, 18 a 20, 23 a 27, 41, 48 e 52.
 - [Lei nº 15.352/2026](https://legis.senado.gov.br/norma/42835651/publicacao/42841343), ANPD.
 - [CGU: prazos e instâncias de recursos](https://www.gov.br/acessoainformacao/pt-br/assuntos/recursos/prazos) e [enunciados da LAI](https://www.gov.br/acessoainformacao/pt-br/entendimentos-e-estudos-sobre-a-lai/enunciados-da-lai/), nº 4/2022 e nº 12/2023.
 - [Resolução CD/ANPD nº 15/2024, arts. 3º a 10](https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html): comunicação de incidentes e critérios de relevância.
 - [Resolução CD/ANPD nº 18/2024](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/processo_integra_-resolucao_cd_anpd_no_18_2024.pdf): indicação e deveres do encarregado.
+<!-- concurso:camara-2026 -->
 - [Ato da Mesa nº 45/2012, texto atualizado da Câmara](https://www2.camara.leg.br/legin/int/atomes/2012/atodamesa-45-16-julho-2012-773823-normaatualizada-cd-mesa.html): regras institucionais de acesso e recursos.
+<!-- /concurso -->
+
 - Notas de origem consolidadas: [[3 - Materias/Direito Administrativo/01 - principios e lei de acesso a informacao|Direito Administrativo]] e [[3 - Materias/Comunicacao/03 - lai lgpd e transparencia|Comunicação]].

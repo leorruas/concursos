@@ -41,7 +41,17 @@ function renderQuestion(q,article){
  }
  return details;
 }
-function renderCguSimulationReview(target,items){
+function simulationNoteKey(sessionId,q){
+ // Local e exclusivo deste navegador. Sessão e questão não entram na URL.
+ const source=q.questionId||[q.part,q.subjectId,q.statement,q.correctAnswer].join('|');
+ let hash=2166136261;
+ for(const char of source)hash=Math.imul(hash^char.codePointAt(0),16777619);
+ return 'concursos:simulation-note:v1:'+sessionId+':'+(hash>>>0).toString(36);
+}
+function simulationAnswer(value){
+ return value==='C'?'Certo':value==='E'?'Errado':value??'Não registrada';
+}
+function renderCguSimulationReview(target,items,sample){
  target.replaceChildren();
  if(!items.length){target.append(el('p','results-caption','Nenhum erro ou item em branco neste simulado.'));return;}
  const groups=new Map();
@@ -50,26 +60,64 @@ function renderCguSimulationReview(target,items){
   if(!groups.has(key))groups.set(key,[]);
   groups.get(key).push(q);
  }
- for(const [name,rows] of [...groups].sort(([a],[b])=>a.localeCompare(b,'pt-BR'))){
-  const group=el('section','results-simulation-subject');
-  const wrong=rows.filter(q=>q.result==='incorrect').length;
-  group.append(el('h5','',name+' · '+wrong+' erro(s), '+(rows.length-wrong)+' em branco'));
-  const rank=q=>q.result==='blank'?2:q.confidence==='secure'?0:1;
-  for(const q of rows.sort((a,b)=>rank(a)-rank(b))){
-   const detail=el('details','results-question');
-   detail.append(el('summary','',q.result==='blank'?'Em branco':q.confidence==='secure'?'Erro marcado com segurança':'Erro'));
-   detail.append(el('p','',q.statement||'Enunciado não disponível no registro histórico.'));
-   detail.append(el('p','',(q.result==='blank'?'Sua resposta: em branco':'Sua resposta: '+(q.userAnswer||'não registrada'))+
-    ' · Gabarito: '+(q.correctAnswer||'não registrado')));
-   if(q.explanation)detail.append(el('p','',q.explanation));
+ const toolbar=el('div','results-simulation-subjects');
+ toolbar.setAttribute('role','group');toolbar.setAttribute('aria-label','Matérias do simulado');
+ const body=el('div','results-simulation-questions');
+ body.id='sim-review-questions-'+sample.sessionId;
+ const rank=q=>q.result==='blank'?2:q.confidence==='secure'?0:1;
+ const entries=[...groups].sort(([a],[b])=>a.localeCompare(b,'pt-BR'));
+ const buttons=[],drafts=new Map();
+ function showSubject(index){
+  buttons.forEach((btn,i)=>btn.setAttribute('aria-pressed',i===index?'true':'false'));
+  const [name,rows]=entries[index];body.replaceChildren(el('h5','',name));
+  for(const [i,q] of [...rows].sort((a,b)=>rank(a)-rank(b)).entries()){
+   const detail=el('details','results-question results-simulation-question');
+   const state=q.result==='blank'?'Em branco':q.confidence==='secure'?'Erro com segurança':'Erro';
+   detail.append(el('summary','','Questão '+(i+1)+' · '+state));
+   detail.append(el('p','results-simulation-statement',q.statement||'Enunciado não disponível no registro histórico.'));
+   detail.append(el('p','results-meta','O que marquei: '+(q.result==='blank'?'Em branco':simulationAnswer(q.userAnswer))));
+   const note=el('details','results-simulation-note');
+   note.append(el('summary','','Por que marquei isso?'));
+   const label=el('label','','Minha justificativa (opcional)');
+   const input=el('textarea');input.rows=3;input.maxLength=2500;
+   input.placeholder='Qual regra ou detalhe me fez marcar assim?';
+   label.append(input);
+   const key=simulationNoteKey(sample.sessionId,q);
+   try{input.value=drafts.get(key)??localStorage.getItem(key)??'';}catch{input.value=drafts.get(key)||'';}
+   const save=el('button','results-button','Salvar anotação');save.type='button';
+   const noteStatus=el('span','results-caption','Fica só neste navegador.');noteStatus.setAttribute('role','status');
+   save.addEventListener('click',()=>{
+    try{
+     if(input.value.trim())localStorage.setItem(key,input.value);
+     else localStorage.removeItem(key);
+     drafts.delete(key);
+     noteStatus.textContent=input.value.trim()?'Salva neste navegador.':'Anotação removida neste navegador.';
+    }catch{noteStatus.textContent='Não foi possível salvar a anotação neste navegador.';}
+   });
+   input.addEventListener('input',()=>{drafts.set(key,input.value);noteStatus.textContent='Alteração ainda não salva.';});
+   note.append(label,save,noteStatus);detail.append(note);
+   const correction=el('details','results-simulation-correction');
+   correction.append(el('summary','','Ver gabarito e explicação'),
+    el('p','','Gabarito: '+simulationAnswer(q.correctAnswer)),
+    el('p','',q.explanation||'Explicação não disponível no registro histórico.'));
    if(q.articleId&&manifest.has(q.articleId)){
-    const link=el('a','results-link',q.section?'Ler na teoria: '+q.section:'Ler artigo relacionado');
-    link.href=articleLink(q,q.section);detail.append(link);
+    const link=el('a','results-link',q.section?'Ir à teoria: '+q.section:'Ir ao artigo relacionado');
+    link.href=articleLink(q,q.section);correction.append(link);
    }
-   group.append(detail);
+   detail.append(correction);body.append(detail);
   }
-  target.append(group);
  }
+ entries.forEach(([name,rows],index)=>{
+  const errors=rows.filter(q=>q.result==='incorrect').length,blanks=rows.length-errors;
+  const button=el('button','results-simulation-subject');
+  button.type='button';button.setAttribute('aria-controls',body.id);
+  button.append(el('strong','',name),el('span','',errors+' erro'+(errors===1?'':'s')+(blanks?' · '+blanks+' em branco':'')));
+  button.addEventListener('click',()=>{showSubject(index);});
+  buttons.push(button);toolbar.append(button);
+ });
+ target.append(toolbar,body);
+ const first=entries.findIndex(([,rows])=>rows.some(q=>q.result==='incorrect'));
+ showSubject(Math.max(0,first));
 }
 function renderCguSimulations(target,sessions){
  target.append(el('h3','','Simulados gerais da CGU'));
@@ -105,7 +153,7 @@ function renderCguSimulations(target,sessions){
     if(!res.ok)throw Error('Revisão indisponível.');
     const data=await res.json();
     if(!Array.isArray(data.review))throw Error('Revisão inválida.');
-    renderCguSimulationReview(output,data.review);message.textContent='';loaded=true;
+    renderCguSimulationReview(output,data.review,sample);message.textContent='';loaded=true;
    }catch{
     message.textContent='Não foi possível carregar a revisão agora.';
     const retry=el('button','results-button','Tentar novamente');retry.type='button';
@@ -929,18 +977,25 @@ function renderSubjectPeriod(){
  const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo'}).format(new Date());
  const report=subjectPeriodData(current,subjectPeriod,today),all=subjectPeriod==='total';
  const subjectRows=report.rows.filter(x=>!selectedSubject||x.id===selectedSubject);
- const articleCounts=new Map(),conceptCounts=new Map(),concepts=current.concepts||[];
- for(const item of (current.articles||[]).filter(a=>a.mistakes?.length||a.uncertainCorrect?.length)){const key=articleSubject(item,concepts);articleCounts.set(key,(articleCounts.get(key)||0)+1);}
- for(const item of concepts.filter(c=>c.errors||c.uncertain||c.dueOn)){const key=item.subjectId||'sem-materia';conceptCounts.set(key,(conceptCounts.get(key)||0)+1);}
- const difficultyBySubject=new Map((current.difficulty?.bySubject||[]).map(x=>[x.id,x]));
- if(note)note.textContent=!report.available?'O histórico diário necessário para este período está indisponível.':all?'Todo o histórico registrado. Recomendações de revisão acumuladas.':fmtDate(report.start)+' a '+fmtDate(report.end)+' · inclui hoje'+(report.undated?' · registros sem data excluídos':'')+'. Recomendações e cobertura do edital continuam acumuladas.';
+ if(note)note.textContent=!report.available?'O histórico diário necessário para este período está indisponível.':
+  (all?'Todo o histórico registrado.':fmtDate(report.start)+' a '+fmtDate(report.end)+(report.undated?' · registros sem data excluídos':'')+'.')
+  +' O percentual considera acertos e erros; a barra inclui também os brancos.';
+ const percent=new Intl.NumberFormat('pt-BR',{maximumFractionDigits:1});
  root.replaceChildren(...subjectRows.map(sub=>{
-  const row=el('div','results-subject-row'),copy=el('div','results-subject-copy');
-  const judged=sub.correct+sub.incorrect,uncertain=all?(difficultyBySubject.get(sub.id)?.uncertain||0):null;
-  copy.append(el('strong','results-subject-name',title(sub.id)),el('small','results-subject-detail',sub.correct+' acertos · '+sub.incorrect+' erros'+(sub.blank?' · '+sub.blank+' em branco':'')+(uncertain?' · '+uncertain+' respostas inseguras':'')));
-  const figures=el('div','results-subject-figures');
-  figures.append(el('span','results-subject-total',sub.total+' '+(sub.total===1?'resposta':'respostas')),el('strong','results-subject-percentage',judged?Math.round(1000*sub.correct/judged)/10+'% de acerto':'Sem amostra'),el('small','results-subject-recommendations',(articleCounts.get(sub.id)||0)+' artigos com erro ou insegurança · '+(conceptCounts.get(sub.id)||0)+' conceitos para revisar (histórico)'));
-  row.append(copy,figures);return row;
+  const row=el('div','results-subject-row'),copy=el('div','results-subject-copy'),figures=el('div','results-subject-figures');
+  const parts=[['correct','acertos'],['incorrect','erros'],['blank','em branco']];
+  const segmentTotal=parts.reduce((n,[key])=>n+(Number(sub[key])||0),0),judged=sub.correct+sub.incorrect;
+  copy.append(el('strong','results-subject-name',title(sub.id)));
+  figures.append(el('span','results-subject-total',sub.total+' '+(sub.total===1?'resposta':'respostas')),
+   el('strong','results-subject-percentage',judged?percent.format(100*sub.correct/judged)+'% de acerto':'Sem respostas julgadas'));
+  const chart=el('div','results-subject-chart');chart.setAttribute('aria-hidden','true');
+  for(const [key] of parts){
+   const count=Number(sub[key])||0;
+   if(count&&segmentTotal){const seg=el('span','results-subject-segment is-'+key);seg.style.flexGrow=String(count);chart.append(seg);}
+  }
+  const legend=el('div','results-subject-legend');
+  for(const [key,label] of parts)legend.append(el('span','is-'+key,(Number(sub[key])||0)+' '+label));
+  row.append(copy,figures,chart,legend);return row;
  }));
  if(!root.children.length)root.append(el('p','results-caption',report.available?'Nenhuma resposta registrada neste período e matéria.':'Desempenho no período indisponível.'));
 }
@@ -1028,11 +1083,16 @@ function render(){
   ] : [])
  );
  const competitive = $('results-competitive-simulations');
- competitive.replaceChildren();
  const cguSimulations=current.concursoId==='cgu-2026'&&Array.isArray(current.cguSimulations)?current.cguSimulations:null;
+ const simulationSignature=cguSimulations?JSON.stringify(cguSimulations):'';
+ // A atualização periódica não fecha a revisão ou apaga texto em digitação.
+ if(!simulationSignature||competitive.dataset.simulationSignature!==simulationSignature){
+ competitive.replaceChildren();
+ competitive.dataset.simulationSignature=simulationSignature;
  competitive.hidden = !cguSimulations&&!Array.isArray(current.competitiveSimulations)&&!current.independentAssessments;
  if(cguSimulations)renderCguSimulations(competitive,cguSimulations);
- if (!competitive.hidden) {
+ if(competitive.hidden){competitive.hidden=false;competitive.append(el('p','results-caption','O histórico de simulados ainda não está disponível para este concurso.'));}
+ if (Array.isArray(current.competitiveSimulations)||current.independentAssessments) {
   if(current.independentAssessments){
    competitive.append(el('h3','','Avaliações independentes'));
    const sessions=current.independentAssessments.sessions||[];
@@ -1115,6 +1175,7 @@ function render(){
   } else if(!cguSimulations) {
    competitive.append(el('p','results-caption','Simulados integrais não estão disponíveis para este concurso.'));
   }
+ }
  }
  const origins=$('results-quiz-stats');
  const origin=(label,n)=>{const x=el('span','results-origin-item');x.append(el('strong','',n??0),' '+label);return x;};
@@ -1617,21 +1678,21 @@ const requestedContest=initialParams.get('concurso');
 if([...select.options].some(x=>x.value===requestedContest))select.value=requestedContest;
 selectedSubject=initialParams.get('materia')||'';
 
-subjectPeriod=['30','60'].includes(initialParams.get('periodo'))?initialParams.get('periodo'):'total';
+subjectPeriod=['30','60','total'].includes(initialParams.get('periodo'))?initialParams.get('periodo'):'30';
 const subjectPeriodControl=$('results-subject-period');
 if(subjectPeriodControl){subjectPeriodControl.value=subjectPeriod;subjectPeriodControl.addEventListener('change',()=>{subjectPeriod=['30','60'].includes(subjectPeriodControl.value)?subjectPeriodControl.value:'total';syncResultsFilters();renderSubjectPeriod();showCoverage();});}
 function syncResultsFilters(){
  const url=new URL(location.href);url.searchParams.set('concurso',select.value);
  if(selectedSubject)url.searchParams.set('materia',selectedSubject);
  else url.searchParams.delete('materia');
- if(subjectPeriod!=='total')url.searchParams.set('periodo',subjectPeriod);else url.searchParams.delete('periodo');
+ if(subjectPeriod!=='30')url.searchParams.set('periodo',subjectPeriod);else url.searchParams.delete('periodo');
  history.replaceState(history.state,'',url);
  
  for(const a of document.querySelectorAll('.results-views-nav a,#results-review-concept-link')){
   const target=new URL(a.href);target.searchParams.set('concurso',select.value);
   if(selectedSubject)target.searchParams.set('materia',selectedSubject);
   else target.searchParams.delete('materia');
-  if(subjectPeriod!=='total')target.searchParams.set('periodo',subjectPeriod);else target.searchParams.delete('periodo');
+  if(subjectPeriod!=='30')target.searchParams.set('periodo',subjectPeriod);else target.searchParams.delete('periodo');
   a.href=target.href;
  }
 }

@@ -83,9 +83,9 @@ assert.ok(source.includes("stat('Acerto observado · mês'"));
 console.log('OK: agrupamento por matéria, manifesto, amostra pequena e filtros de revisão.');
 
 const pages=fs.readFileSync(path.resolve(__dirname,'../web/13c-results-pages.js'),'utf8');
-assert.ok(pages.includes("id:'aprendizagem',label:'Aprendizagem'"));
+assert.ok(pages.includes("id:'aprendizagem',label:'Conceitos e retenção'"));
 assert.ok(pages.includes("region.id='results-learning-dashboard'"));
-assert.ok(pages.includes("['erros','semanas','aprendizagem'].includes(detail)"),'rota autenticada compartilhada reconhece a nova aba');
+assert.ok(pages.includes("queryViews.includes(detail)&&paths[detail]===location.pathname"),'rota autenticada compartilhada reconhece a nova aba');
 assert.ok(pages.includes("const learningDetail=document.getElementById('results-quiz-learning-section')"));
 assert.ok(pages.includes("drawWeeks();drawLearning();"));
 const learningContext={Map,Date,Number};
@@ -159,5 +159,12 @@ assert.ok(pages.includes('filtered.slice(0,retentionGroupsShown)'),'uma matéria
 assert.ok(pages.includes("retentionLimits.get(id)||8"));
 assert.ok(pages.includes("Ver próxima matéria: "));
 assert.ok(pages.includes("hidden.append(transferSection)"),'dados de transferência continuam acessíveis ao renderizador');
-assert.ok(pages.includes("label:'Aprendizagem',selectors:['#results-retention']"));
+assert.ok(pages.includes("label:'Conceitos e retenção',secondary:true,selectors:['#results-retention']"));
 console.log('OK: retenção por matéria, busca e expansão; evolução redundante retirada da interface.');
+
+assert.ok(pages.includes("label:'O que estudar'")&&pages.includes("moveDetail('results-competitive-simulations','simulados')"));
+assert.ok(pages.includes("location.hash==='#results-competitive-simulations'"));
+assert.ok(pages.includes("panels.get('historico').append(diagnostics)"));
+assert.ok(source.includes("results-subject-segment is-")&&source.includes("results-subject-legend"));
+assert.ok(source.includes("renderCguSimulationReview(output,data.review,sample)"));
+console.log('OK: navegação principal enxuta, link antigo de simulados e barras por matéria.');

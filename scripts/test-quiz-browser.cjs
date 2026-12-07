@@ -357,7 +357,7 @@ fs.mkdirSync(evidence,{recursive:true});
    assert.ok(await page.getByRole('navigation',{name:'Páginas dos resultados'}).isVisible(),
     'navegacao de paginas visivel');
    assert.ok(await page.locator('#results-adaptive-actions a').filter({hasText:'Ver todas as revisões'}).isVisible());
-   assert.ok(await page.getByRole('heading',{name:'Visão geral',exact:true}).isVisible(),
+   assert.ok(await page.getByRole('heading',{name:'O que estudar',exact:true}).isVisible(),
     'cada visao apresenta titulo proprio');
    assert.ok(await page.locator('#results-adaptive-actions').getByText('Bateria disponível',{exact:true}).isVisible());
    const navColors=await page.evaluate(()=>{
@@ -380,6 +380,7 @@ fs.mkdirSync(evidence,{recursive:true});
    await page.screenshot({path:path.join(evidence,preset.name+'-unified-results.png'),fullPage:true});
 
    await page.selectOption('#results-subject-filter','direito-constitucional');
+   await page.locator('.results-nav-more > summary').click();
    await page.getByRole('link',{name:'Histórico',exact:true}).click();
    assert.equal(new URL(page.url()).searchParams.get('visao'),'historico');
    assert.ok((await page.locator('#results-quiz-stats').innerText()).includes('ChatGPT'),'origem de estudo precisa aparecer');
@@ -396,6 +397,11 @@ fs.mkdirSync(evidence,{recursive:true});
     'sem accordion gigante de artigos');
    await page.screenshot({path:path.join(evidence,preset.name+'-historico-redesign.png'),fullPage:true});
    assert.equal(await page.locator('#results-adaptive').isVisible(),false,'historico nao repete resumo');
+   await page.getByText('Indicadores detalhados',{exact:true}).click();
+   assert.ok(await page.locator('#results-study-modes').isVisible(),'modo de estudo consultável no histórico secundário');
+   assert.ok(await page.locator('#results-difficulty').isVisible(),'dificuldade consultável no histórico secundário');
+   assert.ok(await page.locator('#results-edital-coverage').isVisible(),'referências preservadas no histórico secundário');
+
 
    await page.selectOption('#results-subject-filter','');
    await page.getByRole('link',{name:'Matérias',exact:true}).click();
@@ -405,39 +411,12 @@ fs.mkdirSync(evidence,{recursive:true});
     'desempenho apresentado em linhas');
    assert.equal(await page.locator('#results-subjects table').count(),0,
     'não reutilizar tabela de oito colunas no celular');
-   assert.match(await page.locator('#results-subjects').innerText(),/66.7% de acerto/);
-   assert.match(await page.locator('#results-subjects').innerText(),/13 conceitos para revisar/);
-   assert.equal(await page.locator('#results-study-modes .results-mode-row').count(),3);
-   assert.match(await page.locator('#results-study-modes').innerText(), /Aprendizagem/);
-   assert.match(await page.locator('#results-study-modes').innerText(), /2 tentativas/);
-   assert.match(await page.locator('#results-study-modes').innerText(), /Revisão/);
-   assert.match(await page.locator('#results-study-modes').innerText(), /1 tentativa/);
-   assert.match(await page.locator('#results-study-modes').innerText(), /Bateria histórica com correção ao final/);
-   assert.match(await page.locator('#results-competitive-simulations').innerText(), /54 pontos líquidos/);
-   assert.equal(await page.locator('.results-assessment-milestones .results-mode-row').count(),2,
-    'metas intermediárias exibidas sem misturar taxa de acerto e nota líquida');
-   assert.match(await page.locator('.results-assessment-milestones').innerText(),/83.3% na avaliação de 17\/11\/2026/);
-   assert.match(await page.locator('.results-assessment-milestones').innerText(),/Meta atingida antes do prazo/);
-   assert.ok((await page.locator('#results-difficulty').innerText()).includes('Acerto observado')||
-     (await page.locator('#results-difficulty').innerText()).includes('Amostra pequena'),'faixas de dificuldade');
-   assert.equal(await page.locator('#results-edital-coverage .results-edital-unit summary').count(),0,
-    'cobertura do edital apresentada diretamente em lista sem accordion');
-   assert.ok(await page.getByText('Estudo registrado em 13/11/2026. Sem respostas vinculadas a esta unidade.').isVisible());
-   assert.ok(await page.locator('#results-edital-coverage .results-edital-ref').getByText('Referência de teste').isVisible());
-   assert.ok(await page.locator('#results-edital-coverage .results-edital-state').getByText('Sem respostas vinculadas a esta referência').first().isVisible());
-   assert.ok(await page.getByText('1 de 3 referências com respostas vinculadas').isVisible());
-   const official = page.getByText('Programa oficial · 228 itens e subitens numerados',{exact:true});
-   await official.focus();
-   await page.keyboard.press('Enter');
-   const officialPage = page.getByRole('link',{name:'P2 · Ciência Política',exact:true});
-   assert.ok(await officialPage.isVisible());
-   assert.match(await officialPage.getAttribute('href'), /\.pdf#page=54$/);
-   const officialDivulgacao = page.getByRole('link',{name:'P2 · Divulgação Institucional',exact:true}).locator('..');
-   assert.ok(await officialDivulgacao.getByText('1.5 · 2 respostas registradas',{exact:true}).isVisible());
-   assert.ok(await officialDivulgacao.getByText('1.6 · Sem respostas registradas',{exact:true}).isVisible());
-   assert.ok(await officialDivulgacao.getByText('1.2 · Sem respostas registradas',{exact:true}).isVisible());
-   assert.ok(await officialDivulgacao.getByText('1.1 · Vínculo ainda não conferido',{exact:true}).isVisible());
-
+   await page.selectOption('#results-subject-period','total');
+   assert.match(await page.locator('#results-subjects').innerText(),/66,7% de acerto/);
+   assert.equal(await page.locator('#results-subjects .results-subject-chart').count(),1);
+   assert.equal(await page.locator('#results-study-modes').isVisible(),false,'modos não ocupam a tela Matérias');
+   assert.equal(await page.locator('#results-difficulty').isVisible(),false,'dificuldade não ocupa a tela Matérias');
+   assert.equal(await page.locator('#results-edital-coverage').isVisible(),false,'indicadores do edital ficam no histórico secundário');
 
    const align=await page.evaluate(()=>{
     const nav=document.querySelector('.results-layout>.study-topbar').getBoundingClientRect();
@@ -449,7 +428,14 @@ fs.mkdirSync(evidence,{recursive:true});
     'sem rolagem horizontal na pagina Matérias');
    await page.screenshot({path:path.join(evidence,preset.name+'-materias-redesign.png'),fullPage:true});
 
-   await page.getByRole('link',{name:'Revisões',exact:true}).click();
+   await page.getByRole('link',{name:'Simulados',exact:true}).click();
+   assert.match(await page.locator('#results-competitive-simulations').innerText(), /54 pontos líquidos/);
+   assert.equal(await page.locator('.results-assessment-milestones .results-mode-row').count(),2);
+   assert.match(await page.locator('.results-assessment-milestones').innerText(),/83.3% na avaliação de 17\/11\/2026/);
+   assert.match(await page.locator('.results-assessment-milestones').innerText(),/Meta atingida antes do prazo/);
+
+   await page.locator('.results-nav-more > summary').click();
+   await page.getByRole('link',{name:'Fila de revisão',exact:true}).click();
    assert.ok(await page.locator('#results-quiz-priorities a').count()>0,'link para leitura prioritaria');
    assert.match(await page.locator('#results-review-contest-name').innerText(),/Câmara dos Deputados/);
    assert.equal(await page.locator('#results-review-activity-count').innerText(),'9');
@@ -491,7 +477,7 @@ fs.mkdirSync(evidence,{recursive:true});
    assert.ok(await page.locator('#results-discursive > details').first().evaluate(node=>node.open),
     'secao de discursivas abre sob demanda');
 
-   await page.getByRole('link',{name:'Resumo',exact:true}).click();
+   await page.getByRole('link',{name:'O que estudar',exact:true}).click();
    assert.equal(new URL(page.url()).searchParams.get('visao'),'resumo');
    // O seletor de concurso limpa o painel anterior e consulta somente o concurso escolhido.
    await page.selectOption('#results-contest','cgu-2026');
@@ -551,11 +537,12 @@ fs.mkdirSync(evidence,{recursive:true});
     'o botão principal permite iniciar ou renovar a sessão');
    const workerResultsLogin=new URL(await workerPage.locator('#results-login').getAttribute('href'));
    assert.equal(workerResultsLogin.searchParams.get('return'),'/resultados-resumo.html?concurso=camara-2026');
-   assert.ok(await workerPage.getByRole('heading',{name:'Visão geral',exact:true}).isVisible());
+   assert.ok(await workerPage.getByRole('heading',{name:'O que estudar',exact:true}).isVisible());
    assert.equal(new URL(workerPage.url()).pathname,'/resultados-resumo.html');
    await workerPage.selectOption('#results-subject-filter','direito-constitucional');
+   await workerPage.locator('.results-nav-more > summary').click();
    const revisionUrl=workerPage.getByRole('navigation',{name:'Páginas dos resultados'})
-    .getByRole('link',{name:'Revisões',exact:true});
+    .getByRole('link',{name:'Fila de revisão',exact:true});
    await revisionUrl.click();
    assert.equal(new URL(workerPage.url()).pathname,'/resultados-revisoes.html',
     'Worker deve abrir documento independente de Revisoes');
@@ -563,7 +550,7 @@ fs.mkdirSync(evidence,{recursive:true});
     'Materia deve sobreviver a navegacao');
    assert.equal(new URL(workerPage.url()).searchParams.get('concurso'),'camara-2026');
    await workerPage.locator('#results-content').waitFor({state:'visible',timeout:15000});
-   assert.ok(await workerPage.getByRole('heading',{name:'Revisões',exact:true}).first().isVisible());
+   assert.ok(await workerPage.getByRole('heading',{name:'Fila de revisão',exact:true}).first().isVisible());
    await workerPage.goBack({waitUntil:'networkidle'});
    assert.equal(new URL(workerPage.url()).pathname,'/resultados-resumo.html','Voltar recupera o resumo');
    await workerPage.locator('#results-content').waitFor({state:'visible',timeout:15000});

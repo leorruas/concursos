@@ -219,6 +219,10 @@ A numeração dos nomes não basta: `08-provas.js` vem antes de `07-router-init.
 
 ### Páginas independentes de resultados e questões
 
+O menu principal de Meus resultados é **O que estudar, Matérias, Simulados, Por semana e Erros por dia**. Rotas anteriores de Fila de revisão, Conceitos e retenção e Histórico permanecem no menu Mais. O endereço antigo que aponta para o histórico de simulados em Matérias continua abrindo a área correspondente. Matérias usa o histórico agregado (total) ou as linhas diárias (30 e 60 dias), informa o denominador e não conta brancos no percentual de acerto. Indicadores detalhados ficam em Histórico.
+
+Simulados gerais da CGU usam os cadernos completos do endpoint autenticado. O botão de revisão busca só o caderno escolhido; a interface abre uma matéria por vez e mantém gabarito e explicação recolhidos. A anotação opcional é local, indexada por simulado e questão neste navegador; não regrava tentativas nem é enviada ao GitHub ou ao D1. Erros por dia usa os IDs dos cadernos completos para separar simulado de treino, preservando um filtro para incluir ambos. O teste `scripts/test-results-simplified-browser.cjs` cobre a interação com dados fictícios em desktop e celular.
+
 `resultados.html` carrega `web/13-results-ui.js`, que projeta as recomendações autenticadas em atividades de revisão e as filtra pela matéria selecionada. Na página de Revisões, a fila mostra seis itens inicialmente; “Mostrar mais” acrescenta seis, “Mostrar tudo” revela o restante e a bateria é montada em rodízio pelas atividades filtradas, sem repetir IDs, com até dez questões indicadas (itens novos e retestes). A ação só fica habilitada quando há dez IDs disponíveis. `questoes.html` carrega `web/15-questoes-ui.js`, que valida o concurso, formato e catálogo antes de abrir a bateria; a rota de bateria recomendada aceita até dez itens. Essas telas não alteram históricos ao simplesmente abrir a bateria; as respostas só são registradas pelo fluxo normal de resolução.
 
 ### JavaScript embutido em index.html

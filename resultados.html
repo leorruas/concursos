@@ -70,7 +70,28 @@
     .results-simulation-card .results-meta{margin:4px 0}
     .results-simulation-review{margin-top:8px}
     .results-simulation-review>summary{cursor:pointer;font-weight:650;padding:6px 0}
-    .results-simulation-subject{margin:14px 0 8px}
+    .results-simulation-subjects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:8px;margin:14px 0 12px}
+    .results-simulation-subject{appearance:none;display:grid;gap:4px;text-align:left;padding:10px 12px;border:1px solid color-mix(in srgb,var(--text) 23%,transparent);border-radius:5px;background:transparent;color:var(--text);font:inherit;cursor:pointer}
+    .results-simulation-subject span{font-size:12px;color:var(--muted)}
+    .results-simulation-subject[aria-pressed="true"]{border-color:var(--accent-blue);background:color-mix(in srgb,var(--accent-blue) 12%,transparent)}
+    .results-simulation-subject:focus-visible,.results-simulation-note :focus-visible{outline:2px solid var(--accent-blue);outline-offset:2px}
+    .results-simulation-questions h5{font-size:15px;margin:12px 0 4px}
+    .results-simulation-question>summary{font-weight:620}
+    .results-simulation-statement{line-height:1.6}
+    .results-simulation-note,.results-simulation-correction{margin:10px 0;padding:6px 0}
+    .results-simulation-note>summary,.results-simulation-correction>summary{cursor:pointer;color:var(--accent-blue);font-weight:620}
+    .results-simulation-note label{display:grid;gap:6px;margin:10px 0;font-size:13px}
+    .results-simulation-note textarea{box-sizing:border-box;resize:vertical;width:100%;max-width:650px;font:inherit;padding:9px;border:1px solid color-mix(in srgb,var(--text) 24%,transparent);border-radius:4px;background:transparent;color:var(--text)}
+    .results-simulation-note button{margin-right:8px}
+    .results-subject-row .results-subject-chart,.results-subject-row .results-subject-legend{grid-column:1/-1}
+    .results-subject-chart{height:9px;display:flex;overflow:hidden;border-radius:3px;background:color-mix(in srgb,var(--text) 11%,transparent)}
+    .results-subject-segment{flex-basis:0}
+    .results-subject-legend{display:flex;gap:10px 16px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+    .results-subject-legend span:before{content:'';display:inline-block;width:8px;height:8px;margin-right:5px}
+    .results-subject-segment.is-correct,.results-subject-legend .is-correct:before{background:var(--accent-blue)}
+    .results-subject-segment.is-incorrect,.results-subject-legend .is-incorrect:before{background:#ba5860}
+    .results-subject-segment.is-blank,.results-subject-legend .is-blank:before{background:#91939c}
+    .results-daily-scope{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 14px}
 
     .results-concept{display:flex;gap:20px;justify-content:space-between;padding:15px 0;border-bottom:1px solid color-mix(in srgb,var(--text) 25%,transparent)}
     .results-concept:first-child{border-top:1px solid color-mix(in srgb,var(--text) 40%,transparent)}
@@ -266,10 +287,9 @@
         <div id="results-difficulty" class="results-difficulty-list"></div>
       </section>
       <section class="results-section" aria-labelledby="title-subjects">
-        <p class="results-section-label">desempenho por matéria</p>
-        <h2 id="title-subjects">matérias</h2>
-        <div class="results-learning-toolbar"><label for="results-subject-period">Período</label><select id="results-subject-period"><option value="total">Total</option><option value="30">Últimos 30 dias</option><option value="60">Últimos 60 dias</option></select></div>
-        <p class="results-caption" id="results-subject-period-note" aria-live="polite">Todo o histórico registrado.</p>
+        <h3 id="title-subjects">Questões respondidas</h3>
+        <div class="results-learning-toolbar"><label for="results-subject-period">Período</label><select id="results-subject-period"><option value="30" selected>Últimos 30 dias</option><option value="60">Últimos 60 dias</option><option value="total">Total</option></select></div>
+        <p class="results-caption" id="results-subject-period-note" aria-live="polite">Últimos 30 dias.</p>
         <div id="results-subjects" class="results-subjects-list"></div>
       </section>
       <section class="results-section" aria-labelledby="title-concepts">

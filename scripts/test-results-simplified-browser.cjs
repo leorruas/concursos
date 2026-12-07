@@ -1,0 +1,104 @@
+/* Fluxo visual isolado com dados fictícios. Requer Playwright ou CHROME_TEST_PATH. */
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const {chromium}=require('playwright');
+const root=path.resolve(__dirname,'..');
+const origin='https://concurso-estudo.leoruas.workers.dev';
+const day='2026-02-08';
+const admin='direito-administrativo',finance='financas-publicas';
+const stat={id:admin,subjectId:admin,total:10,correct:6,incorrect:3,blank:1,retests:0};
+const practice={version:2,concursoId:'cgu-2026',summary:{valid:10,correct:6,incorrect:3,blank:1},
+ sources:{chat:{total:0},site:{total:10}},articles:[],concepts:[],bySubject:[stat],
+ weekly:{version:1,asOf:day,weeks:[{start:'2026-02-02',days:[{date:day,subjects:[stat]}]}]},
+ cguSimulations:[
+  {sessionId:'sim-fiction',date:day,total:136,P1:20,P2:22,P3:94,correct:120,incorrect:30,blank:20,objectiveMinimumMet:true},
+  {sessionId:'sim-earlier',date:'2026-02-01',total:121,P1:21,P2:20,P3:80,correct:115,incorrect:36,blank:19,objectiveMinimumMet:true}
+ ]};
+const review={review:[
+ {part:'P2',subjectId:admin,subjectName:'Direito Administrativo',result:'incorrect',confidence:'secure',
+  statement:'Questão fictícia de Direito Administrativo.',userAnswer:'C',correctAnswer:'E',
+  explanation:'Explicação de Administrativo.',articleId:'art-test',section:'Convalidação'},
+ {part:'P3',subjectId:finance,subjectName:'Finanças Públicas',result:'blank',
+  statement:'Questão fictícia de Finanças.',userAnswer:null,correctAnswer:'C',explanation:'Explicação de Finanças.'}
+]};
+const attempts=[
+ {id:'sim-error',sessionId:'sim-fiction',questionId:'qsim',concursoId:'cgu-2026',subjectId:admin,answer:'C',correctAnswer:'E',
+  result:'incorrect',confidence:'secure',answeredAt:Date.parse(day+'T15:00:00Z')},
+ {id:'train-error',sessionId:'train-fiction',questionId:'qtrain',concursoId:'cgu-2026',subjectId:admin,answer:'C',correctAnswer:'E',
+  result:'incorrect',confidence:'secure',answeredAt:Date.parse(day+'T15:00:00Z')}
+];
+async function test(){
+ const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_TEST_PATH});
+ try{
+ for(const width of [1280,390]){
+  const page=await browser.newPage({viewport:{width,height:820}});
+  const errors=[];page.on('pageerror',error=>errors.push(error.message));
+  let reviewCalls=0;
+  await page.route('**/*',async route=>{
+   const u=new URL(route.request().url());
+   if(u.origin!==origin)return route.abort();
+   const json=data=>route.fulfill({json:data});
+   if(u.pathname==='/v1/study/unified')return json(practice);
+   if(u.pathname==='/v1/session')return json({authenticated:true});
+   if(u.pathname==='/v1/study/simulation-review'){
+    reviewCalls++;assert.deepEqual(route.request().postDataJSON(),{sessionId:'sim-fiction'});return json(review);
+   }
+   if(u.pathname==='/v1/study/quiz')return json({version:1,attempts});
+   if(u.pathname==='/manifest.json')return json([{articleId:'art-test',articleSlug:'teste'}]);
+   if(u.pathname==='/data/questoes-publicas.json')return json({questions:[
+    {id:'qsim',statement:'Erro de simulado fictício.'},{id:'qtrain',statement:'Erro de treino fictício.'}
+   ]});
+   if(u.pathname.startsWith('/data/'))return json({});
+   const file=u.pathname.startsWith('/resultados')?'resultados.html':u.pathname.slice(1);
+   const local=path.resolve(root,file);
+   if(!local.startsWith(root+path.sep)||!fs.existsSync(local)||!fs.statSync(local).isFile())return route.fulfill({status:404});
+   return route.fulfill({path:local});
+  });
+  await page.clock.install({time:new Date(day+'T16:00:00Z')});
+  await page.goto(origin+'/resultados-materias.html?concurso=cgu-2026&visao=simulados');
+  await page.locator('#results-view-simulados').getByRole('heading',{name:'Simulados',exact:true}).waitFor();
+  assert.match(await page.locator('.results-simulation-card').first().innerText(),/121 → 136/);
+  assert.equal(reviewCalls,0);
+  await page.getByText('Revisar este simulado',{exact:true}).first().click();
+  const matter=page.getByRole('button',{name:/Direito Administrativo ·|Direito Administrativo 1 erro/}).first();
+  await matter.waitFor();
+  assert.equal(reviewCalls,1);
+  const first=page.locator('.results-simulation-question').first();
+  await first.getByText('Questão 1 · Erro com segurança',{exact:true}).click();
+  await first.getByText('Por que marquei isso?',{exact:true}).click();
+  await first.getByRole('textbox').fill('Eu confundi a hipótese.');
+  await first.getByRole('button',{name:'Salvar anotação'}).click();
+  assert.equal(await first.getByText('Salva neste navegador.').isVisible(),true);
+  assert.equal(await first.getByText('Explicação de Administrativo.').isVisible(),false);
+  await first.getByText('Ver gabarito e explicação',{exact:true}).click();
+  assert.equal(await first.getByText('Explicação de Administrativo.').isVisible(),true);
+  assert.match(await first.getByRole('link',{name:'Ir à teoria: Convalidação'}).getAttribute('href'),/secao=Convalida/);
+  await page.getByRole('button',{name:/Finanças Públicas/}).click();
+  assert.equal(await page.getByText('Questão 1 · Em branco',{exact:true}).isVisible(),true);
+  assert.equal(await page.getByText('Questão 1 · Erro com segurança',{exact:true}).count(),0);
+  await matter.click();
+  await first.getByText('Questão 1 · Erro com segurança',{exact:true}).click();
+  await first.getByText('Por que marquei isso?',{exact:true}).click();
+  assert.equal(await first.getByRole('textbox').inputValue(),'Eu confundi a hipótese.');
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false);
+  await page.getByRole('link',{name:'Matérias',exact:true}).click();
+  await page.locator('.results-subject-chart').first().waitFor();
+  assert.equal(await page.locator('#results-subject-period').inputValue(),'30');
+  await page.selectOption('#results-subject-period','60');
+  assert.match(await page.locator('#results-subjects').innerText(),/3 erros/);
+  await page.selectOption('#results-subject-period','total');
+  assert.match(await page.locator('#results-subjects').innerText(),/1 em branco/);
+  assert.equal(await page.locator('#results-study-modes').isVisible(),false);
+  await page.getByRole('link',{name:'Erros por dia',exact:true}).click();
+  await page.getByText('Erro de treino fictício.',{exact:true}).waitFor();
+  assert.equal(await page.getByText('Erro de simulado fictício.',{exact:true}).count(),0);
+  await page.getByRole('button',{name:'Incluir simulados',exact:true}).click();
+  await page.getByText('Erro de simulado fictício.',{exact:true}).waitFor();
+  assert.deepEqual(errors,[]);
+  await page.close();
+ }
+ }finally{await browser.close();}
+ console.log('OK: desktop e celular; simulado por matéria, gabarito sob demanda, anotação local, gráfico e filtro de treino.');
+}
+test().catch(error=>{console.error(error);process.exitCode=1;});

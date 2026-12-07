@@ -2,13 +2,14 @@
 (function(){
  'use strict';
  const views=[
-  {id:'resumo',label:'Resumo',selectors:['#results-adaptive','#results-legacy']},
-  {id:'aprendizagem',label:'Aprendizagem',selectors:['#results-retention']},
-  {id:'revisoes',label:'Revisões',selectors:['#results-adaptive-queue','[aria-labelledby="results-retests-title"]','[aria-labelledby="results-quiz-priority-title"]','[aria-labelledby="title-concepts"]']},
-  {id:'materias',label:'Matérias',selectors:['[aria-labelledby="title-subjects"]','[aria-labelledby="results-edital-coverage-title"]','#results-question-stock-section','[aria-labelledby="results-difficulty-heading"]','[aria-labelledby="results-coverage-title"]']},
-  {id:'semanas',label:'Por semana',selectors:[]}, 
-  {id:'historico',label:'Histórico',selectors:['#results-principle-history']},
-  {id:'erros',label:'Erros por dia',selectors:[]}
+  {id:'resumo',label:'O que estudar',selectors:['#results-adaptive','#results-legacy']},
+  {id:'materias',label:'Matérias',selectors:['[aria-labelledby="title-subjects"]']},
+  {id:'simulados',label:'Simulados',selectors:[]},
+  {id:'semanas',label:'Por semana',selectors:[]},
+  {id:'erros',label:'Erros por dia',selectors:[]},
+  {id:'revisoes',label:'Fila de revisão',secondary:true,selectors:['#results-adaptive-queue','[aria-labelledby="results-retests-title"]','[aria-labelledby="results-quiz-priority-title"]','[aria-labelledby="title-concepts"]']},
+  {id:'aprendizagem',label:'Conceitos e retenção',secondary:true,selectors:['#results-retention']},
+  {id:'historico',label:'Histórico',secondary:true,selectors:['#results-principle-history']}
  ];
  const root=document.getElementById('results-content');
  if(!root)return;
@@ -17,8 +18,9 @@
  const onWorker=location.origin==='https://concurso-estudo.leoruas.workers.dev';
  const paths={
   resumo:'/resultados-resumo.html',aprendizagem:'/resultados-historico.html',revisoes:'/resultados-revisoes.html',
-  materias:'/resultados-materias.html',historico:'/resultados-historico.html',erros:'/resultados-historico.html',semanas:'/resultados-historico.html'
+  materias:'/resultados-materias.html',simulados:'/resultados-materias.html',historico:'/resultados-historico.html',erros:'/resultados-historico.html',semanas:'/resultados-historico.html'
  };
+ const queryViews=['erros','semanas','aprendizagem','simulados'];
  const adaptiveQueue=document.createElement('section');
  adaptiveQueue.id='results-adaptive-queue';
  adaptiveQueue.className='results-section';
@@ -97,6 +99,11 @@
  @media(max-width:560px){.results-learning-kpis{gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}.results-learning-series-row{grid-template-columns:minmax(0,1fr);gap:9px}.results-learning-series-meta{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:5px 10px}.results-learning-series-line{gap:8px}.results-learning-retention{gap:5px;grid-template-columns:minmax(0,1fr) repeat(3,34px)}}
  /* Navegacao lateral: cada visao e uma pagina, nao uma pilha de accordions. */
  .results-layout{max-width:1180px}
+ .results-nav-more{min-width:0}
+ .results-nav-more>summary{cursor:pointer;padding:8px 11px;font:inherit;color:var(--muted)}
+ .results-nav-more>div{display:grid;gap:3px;margin:4px 0 0 8px}
+ .results-nav-more>div>a{display:block}
+
  /* Barra e conteudo usam as mesmas bordas e largura do projeto. */
  .results-layout>.study-topbar{max-width:none;width:100%;margin:0 0 28px;padding:14px 0 17px;box-sizing:border-box}
  .results-view-panel #results-edital-coverage{margin-top:14px}
@@ -302,9 +309,11 @@
  }
  @media(max-width:760px){
   #results-content:not([hidden]){display:block}
-  .results-views-nav{position:static;display:flex;flex-direction:row;gap:0;overflow-x:auto;margin:0 0 28px;border-bottom:1px solid color-mix(in srgb,var(--text) 18%,transparent)}
+  .results-views-nav{position:static;display:flex;flex-direction:row;flex-wrap:wrap;gap:0;overflow:visible;margin:0 0 28px;border-bottom:1px solid color-mix(in srgb,var(--text) 18%,transparent)}
   .results-views-nav a{white-space:nowrap;padding:12px 14px;border-left:0;border-bottom:2px solid transparent;font-size:14px}
   .results-views-nav a[aria-current="page"]{border-left:0;border-bottom-color:var(--accent-blue)}
+  .results-nav-more>summary{padding:12px 14px;font-size:14px}
+  .results-nav-more[open]{flex-basis:100%}
   .results-view-panel .results-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .results-layout{padding:20px 18px 64px}
   .results-title{font-size:clamp(2.3rem,8vw,3.2rem)}
@@ -333,22 +342,26 @@
  const nav=document.createElement('nav');
  nav.className='results-views-nav';nav.setAttribute('aria-label','Páginas dos resultados');
  const panels=new Map(), links=new Map();
+ const more=document.createElement('details');more.className='results-nav-more';
+ const moreLabel=document.createElement('summary');moreLabel.textContent='Mais';more.append(moreLabel);
+ const moreLinks=document.createElement('div');more.append(moreLinks);
  const descriptions={
-  resumo:['Visão geral','O que vale fazer agora e como seus estudos estão avançando.'],
-  aprendizagem:['Aprendizagem','Independência, transferência e retenção ao longo do tempo.'],
-  revisoes:['Revisões','Atividades pendentes, retestes e materiais para praticar.'],
-  materias:['Desempenho por matéria','Resultados e cobertura dos assuntos previstos no edital.'],
+  resumo:['O que estudar','O próximo passo, com base nas suas respostas e revisões.'],
+  aprendizagem:['Conceitos e retenção','Independência, transferência e retenção ao longo do tempo.'],
+  revisoes:['Fila de revisão','Atividades pendentes, retestes e materiais para praticar.'],
+  materias:['Matérias','Compare acertos, erros e brancos por matéria.'],
+  simulados:['Simulados','Compare suas notas e revise os erros por matéria.'],
   historico:['Histórico de estudo','Consulte a trajetória de cada conceito e as tentativas registradas.'],
   semanas:['Questões por semana','Respostas por dia e por matéria, com acertos, erros e retestes.'], 
-  erros:['Erros por dia','Erros e acertos inseguros, com respostas e explicações organizadas por data.']
+  erros:['Erros por dia','Reveja os erros e acertos inseguros de cada dia de treino.']
  };
  for(const view of views){
   const a=document.createElement('a');a.textContent=view.label;
-  const href=new URL(location.href);
-  if(onWorker){href.pathname=paths[view.id];if(['erros','semanas','aprendizagem'].includes(view.id))href.searchParams.set('visao',view.id);else href.searchParams.delete('visao');}
+  const href=new URL(location.href);href.hash='';
+  if(onWorker){href.pathname=paths[view.id];if(queryViews.includes(view.id))href.searchParams.set('visao',view.id);else href.searchParams.delete('visao');}
   else href.searchParams.set('visao',view.id);
   a.href=href.pathname+href.search+href.hash;
-  nav.append(a);links.set(view.id,a);
+  (view.secondary?moreLinks:nav).append(a);links.set(view.id,a);
   const panel=document.createElement('div');panel.className='results-view-panel';panel.id='results-view-'+view.id;
   panel.setAttribute('role','region');panel.setAttribute('aria-label',view.label);
   const heading=document.createElement('header');heading.className='results-page-heading';
@@ -373,6 +386,7 @@
   }
   panels.set(view.id,panel);
  }
+ nav.append(more);
  // Os blocos estão agora em regiões próprias, sem a longa seção de detalhes antiga.
  root.querySelectorAll('details.results-revision-details').forEach(details=>{
   if(details.parentElement===root && details.querySelector('summary')?.textContent.trim()==='Histórico e diagnóstico detalhado')details.remove();
@@ -415,12 +429,19 @@
   section.append(node);
   panels.get(view).append(section);
  }
- moveDetail('results-detailed-stats','materias','Outros indicadores · histórico acumulado');
- moveDetail('results-study-modes','materias','Modos de estudo · histórico acumulado');
- const modeSection=document.getElementById('results-study-modes')?.closest('.results-section');
- const subjectsSection=panels.get('materias').querySelector('[aria-labelledby="title-subjects"]');
- if(modeSection&&subjectsSection)subjectsSection.after(modeSection);
- moveDetail('results-competitive-simulations','materias','Simulados · histórico acumulado');
+ // A tela enxuta não exclui os nós exigidos pelo renderizador legado.
+ const diagnostics=document.createElement('details');diagnostics.className='results-learning-method';
+ const diagnosticsSummary=document.createElement('summary');diagnosticsSummary.textContent='Indicadores detalhados';diagnostics.append(diagnosticsSummary);
+ for(const selector of [
+  '#results-detailed-stats','#results-study-modes','[aria-labelledby="results-edital-coverage-title"]',
+  '#results-question-stock-section','[aria-labelledby="results-difficulty-heading"]',
+  '[aria-labelledby="results-coverage-title"]'
+ ]){
+  const node=root.querySelector(selector);
+  if(node)diagnostics.append(node);
+ }
+ panels.get('historico').append(diagnostics);
+ moveDetail('results-competitive-simulations','simulados');
  moveDetail('results-quiz-stats','historico','Origem dos registros');
  const sourceStatus=document.getElementById('results-quiz-status');
  if(sourceStatus)document.getElementById('results-quiz-stats')?.parentElement?.append(sourceStatus);
@@ -449,22 +470,26 @@
  function current(){
   if(onWorker){
    const detail=new URLSearchParams(location.search).get('visao');
-   if(location.pathname===paths.historico&&['erros','semanas','aprendizagem'].includes(detail))return detail;
-   const page=Object.keys(paths).find(id=>!['erros','semanas','aprendizagem'].includes(id)&&paths[id]===location.pathname);
+   if(queryViews.includes(detail)&&paths[detail]===location.pathname)return detail;
+   if(location.pathname===paths.materias&&location.hash==='#results-competitive-simulations')return 'simulados';
+   const page=Object.keys(paths).find(id=>!queryViews.includes(id)&&paths[id]===location.pathname);
    if(page)return page;
   }
   const p=new URLSearchParams(location.search).get('visao');
+  if(location.hash==='#results-competitive-simulations')return 'simulados';
   return panels.has(p)?p:'resumo';
  }
  function show(){
   const id=current();
   document.title=descriptions[id][0]+' · Meus resultados · concursos';
+  more.open=views.some(v=>v.id===id&&v.secondary);
   for(const [key,panel] of panels){
    panel.hidden=key!==id;
    const a=links.get(key);
    if(key===id)a.setAttribute('aria-current','page');
    else a.removeAttribute('aria-current');
   }
+  window.dispatchEvent(new CustomEvent('results:view',{detail:{id}}));
  }
  nav.addEventListener('click',event=>{
   const link=event.target.closest('a');if(!link||!nav.contains(link))return;
@@ -774,7 +799,7 @@
    matterBlock.append(newNode('p','results-week-method','A taxa considera acertos e erros. Questões em branco ficam fora do cálculo.'));
   }else matterBlock.append(newNode('p','results-week-error','Sem questões nesta matéria durante a semana selecionada.'));
   weekTarget.append(matterBlock);
-  const link=newNode('a','results-learning-link','Analisar independência, consulta e retenção em Aprendizagem');link.href=links.get('aprendizagem').href;weekTarget.append(link);
+  const link=newNode('a','results-learning-link','Ver conceitos e retenção');link.href=links.get('aprendizagem').href;weekTarget.append(link);
   weekTarget.append(newNode('p','results-week-method',
    'Reteste significa nova resposta à mesma questão identificada na mesma origem. Tentativas distintas são contadas separadamente. Revisar uma questão não comprova retenção independente. Dias sem informação têm indicação própria; os totais vêm da API autenticada, que concilia chat e site.'));
  }

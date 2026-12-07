@@ -5,7 +5,7 @@
  if(!target)return;
  const $=id=>document.getElementById(id);
  const worker='https://concurso-estudo.leoruas.workers.dev';
- let unified=null,records=[],loadedExam='',pending=0,errorMessage='',visibleDays=1;
+ let unified=null,records=[],loadedExam='',pending=0,errorMessage='',visibleDays=1,includeSimulations=false,classifying=false;
  const dayFormat=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'});
  const date=s=>/^\d{4}-\d{2}-\d{2}$/.test(s)?s.split('-').reverse().join('/'):'Data não registrada';
  const text=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=String(value);return n;};
@@ -27,14 +27,14 @@
     if(seen.has(key))continue;seen.add(key);
     // A API unificada já inclui respostas do D1, com IDs iniciados por site:.
     const fromSite=id.startsWith('site:');
-    rows.push({result,origin:fromSite?'Site':'ChatGPT',attemptId:fromSite?id.slice(5):'',day:validDate(q.date),subject:q.subjectId||a.subjectId||a.materiaId||'',
+    rows.push({result,origin:fromSite?'Site':'ChatGPT',simulation:fromSite?null:false,attemptId:fromSite?id.slice(5):'',day:validDate(q.date),subject:q.subjectId||a.subjectId||a.materiaId||'',
      statement:q.statement||'',mine:q.userAnswer,correct:q.correctAnswer,explanation:q.explanation||'',
      articleId:a.articleId,section:q.section||'',questionId:id,topic:q.topic||q.subtopic||''});
    }
   }
   return rows;
  }
- async function siteReviewRows(exam){
+ async function siteReviewRows(exam,simulationIds){
   const response=await fetch('/v1/study/quiz?concurso='+encodeURIComponent(exam),{credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}});
   if(!response.ok)throw Error('Não foi possível consultar as respostas do site.');
   const data=await response.json();
@@ -53,7 +53,7 @@
    if(seen.has(key))continue;seen.add(key);
    const q=questions.get(a.questionId)||{};
    const timestamp=Number(a.answeredAt);
-   out.push({result:a.result==='incorrect'?'incorrect':'uncertain',origin:'Site',attemptId:a.id||'',day:Number.isFinite(timestamp)&&timestamp>0?dayFormat.format(new Date(timestamp)):'',
+   out.push({result:a.result==='incorrect'?'incorrect':'uncertain',origin:'Site',simulation:simulationIds.has(a.sessionId),attemptId:a.id||'',day:Number.isFinite(timestamp)&&timestamp>0?dayFormat.format(new Date(timestamp)):'',
     subject:a.subjectId||q.subjectId||'',statement:q.statement||'',
     mine:a.answer,correct:a.correctAnswer??q.correctAnswer,explanation:q.explanation||'',
     articleId:q.articleId||'',section:q.section||'',questionId:a.questionId||'',topic:q.topic||q.subjectName||''});
@@ -70,10 +70,10 @@
    if(index!==undefined){
     const previous=rows[index];
     rows[index]={...previous,...row,
-     statement:row.statement||previous.statement,
-     explanation:row.explanation||previous.explanation,
-     articleId:row.articleId||previous.articleId,
-     section:row.section||previous.section,
+     statement:previous.statement||row.statement,
+     explanation:previous.explanation||row.explanation,
+     articleId:previous.articleId||row.articleId,
+     section:previous.section||row.section,
      subject:row.subject||previous.subject,
      topic:row.topic||previous.topic,
      correct:row.correct??previous.correct,
@@ -86,7 +86,7 @@
  function card(r,exam,manifest){
   const item=text('article','results-daily-card');
   const head=text('div','results-daily-card-head');
-  head.append(text('strong','',r.topic||r.subject||'Questão registrada'),text('span','',(r.result==='uncertain'?'Acerto inseguro':'Erro')+' · '+r.origin));
+  head.append(text('strong','',r.topic||r.subject||'Questão registrada'),text('span','',(r.result==='uncertain'?'Acerto inseguro':'Erro')+' · '+(r.simulation?'Simulado':r.origin)));
   item.append(head,text('p','results-daily-statement',r.statement||'Enunciado não disponível neste registro.'));
   const answers=text('div','results-daily-answers');
   const mine=text('p','');mine.append(text('strong','','Sua resposta: '),document.createTextNode(answer(r.mine)));
@@ -115,12 +115,28 @@
  function draw(){
   if(!unified)return;
   const exam=unified.concursoId,subject=$('results-subject-filter')?.value||'';
-  const rows=records.filter(r=>!subject||r.subject===subject);
+  const rows=records.filter(r=>(!subject||r.subject===subject)&&
+   (includeSimulations||r.simulation===false||(!classifying&&r.simulation===null&&!Array.isArray(unified.cguSimulations))));
   const today=dayFormat.format(new Date());
   const days=[today,...new Set(rows.map(r=>r.day||'sem-data').filter(d=>d!==today))]
    .sort((a,b)=>a===today?-1:b===today?1:a==='sem-data'?1:b==='sem-data'?-1:b.localeCompare(a));
   const count=Math.min(visibleDays,days.length);
   target.replaceChildren();
+  if(Array.isArray(unified.cguSimulations)){
+   const controls=text('div','results-daily-scope');
+   controls.setAttribute('role','group');controls.setAttribute('aria-label','Origem dos erros');
+   for(const [label,value] of [['Só treino',false],['Incluir simulados',true]]){
+    const button=text('button','results-button'+(includeSimulations===value?' primary':''),label);
+    button.type='button';button.setAttribute('aria-pressed',String(includeSimulations===value));
+    button.addEventListener('click',()=>{
+     includeSimulations=value;visibleDays=1;draw();
+     target.querySelectorAll('.results-daily-scope button')[value?1:0]?.focus();
+    });
+    controls.append(button);
+   }
+   target.append(controls);
+   if(classifying&&!includeSimulations)target.append(text('p','results-caption','Separando as respostas do site entre treino e simulado…'));
+  }
   const caption=text('p','results-caption',reviewCount(rows)+
    ' na matéria selecionada. Dias em ordem do mais recente para o mais antigo.');
   target.append(caption);
@@ -146,18 +162,29 @@
  async function load(data){
   unified=data;
   const exam=data.concursoId,seq=++pending;
-  errorMessage='';visibleDays=1;
+  errorMessage='';visibleDays=1;classifying=true;
+  if(loadedExam!==exam)includeSimulations=false;
   target.replaceChildren(text('p','results-caption','Consultando erros e acertos inseguros…'));
   // Mostra os erros do chat imediatamente, sem aguardar catálogo e D1.
   records=normalizeChat(data);
   loadedExam=exam;
   draw();
-  const [manifestResult,siteResult]=await Promise.allSettled([getManifest(),siteReviewRows(exam)]);
+  const simulationIds=new Set((data.cguSimulations||[]).map(sample=>sample.sessionId));
+  const [,siteResult]=await Promise.allSettled([getManifest(),siteReviewRows(exam,simulationIds)]);
   if(seq!==pending)return;
+  classifying=false;
   if(siteResult.status==='fulfilled')records=reconcileRows(records,siteResult.value);
-  else errorMessage='Não foi possível consultar as respostas do site. Os registros do ChatGPT continuam disponíveis.';
+  else errorMessage='Não foi possível separar as respostas do site. O filtro Só treino mostra apenas registros com origem confirmada.';
   draw();
  }
- window.addEventListener('results:data',e=>{if(e.detail?.data)void load(e.detail.data);});
- window.addEventListener('results:filter',()=>{visibleDays=1;if(unified)draw();});
+ let pendingData=null,drawnData=null;
+ function loadWhenVisible(){
+  const panel=$('results-view-erros');
+  if(panel?.hidden||!pendingData||pendingData===drawnData)return;
+  drawnData=pendingData;
+  void load(pendingData);
+ }
+ window.addEventListener('results:data',e=>{if(e.detail?.data){pendingData=e.detail.data;loadWhenVisible();}});
+ window.addEventListener('results:view',e=>{if(e.detail?.id==='erros')loadWhenVisible();});
+ window.addEventListener('results:filter',()=>{visibleDays=1;if(unified&&!$('results-view-erros')?.hidden)draw();});
 })();

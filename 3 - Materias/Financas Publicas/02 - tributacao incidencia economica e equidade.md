@@ -31,13 +31,19 @@ Um mesmo tributo pode ser analisado por todas as dimensões do quadro. A base di
 | **Taxa média × marginal** | Parcela da renda total paga × custo tributário da unidade adicional. | Alíquota marginal alta não demonstra a carga efetiva total. |
 | **Progressividade × neutralidade** | Como varia a taxa média por renda × quanto as escolhas econômicas são alteradas. | São dimensões independentes. |
 
+### Base tributária e obrigação de recolher
+
 A **base tributária** identifica a manifestação de riqueza ou atividade alcançada: renda (Imposto de Renda da Pessoa Física, IRPF), consumo (Imposto sobre Circulação de Mercadorias e Serviços, ICMS) ou patrimônio (Imposto sobre a Propriedade Predial e Territorial Urbana, IPTU). Uma cobrança de 10% sobre consumo pode comprometer proporções diferentes da renda de duas famílias, conforme quanto cada uma consome.
 
 A **incidência legal** é definida pela legislação: a obrigação de recolher pode caber a pessoa física ou jurídica, conforme o tributo e a operação. Já a incidência econômica resulta das mudanças de preços, rendimentos e quantidades no mercado. Se um bem custava R$ 100 e passa a custar R$ 106 após a criação de um tributo de R$ 10 por unidade, o comprador suporta R$ 6 e o vendedor recebe R$ 96 líquidos, suportando R$ 4 por unidade vendida. Também seriam possíveis, no modelo simples, repasse integral ou ausência de repasse. O fato de a empresa recolher os R$ 10 não permite escolher entre esses resultados.
 
+### Formas de cobrança: específico, ad valorem, direto e indireto
+
 O **tributo específico** é calculado por unidade física; o **ad valorem**, por percentual do valor definido como base de cálculo. Em dois produtos de R$ 10 e R$ 50, um tributo específico de R$ 2 por unidade corresponde a 20% e 4% dos respectivos preços de referência. Já um tributo de 10% sobre esses valores corresponde a R$ 1 e R$ 5. O tributo específico pode, por exemplo, ser definido por litro de combustível, e o ad valorem pelo valor da operação. Base legal, deduções e cadeia de tributação importam para a incidência.
 
 A classificação **direta/indireta** separa tributos sobre renda e patrimônio (por exemplo, o Imposto de Renda) de tributos sobre bens e serviços (por exemplo, o ICMS). É útil, mas insuficiente para concluir quem perde com o tributo. Mesmo impostos sobre bens e serviços podem ter diferentes efeitos conforme itens essenciais, alíquotas, substituição, padrão de consumo e políticas compensatórias. O efeito combinado dos tributos e gastos também pode diferir da incidência de um tributo isolado. O proprietário de um imóvel alugado, por exemplo, pode conseguir repassar economicamente parte do IPTU ao inquilino, mesmo sendo classificado como tributo direto. A classificação convencional não substitui a análise do mercado.
+
+### Alíquotas nominal, média e marginal
 
 **Alíquota nominal.** É o percentual indicado pela regra para a base ou faixa. Na tabela fictícia abaixo, 20% é a alíquota nominal da última faixa e incide só sobre o excedente de R$ 4.000. Não é a porcentagem paga sobre a renda total.
 
@@ -47,11 +53,54 @@ Uma alíquota marginal também existe em um sistema proporcional: se toda a rend
 
 ## Incidência econômica e elasticidades
 
+### Antes das fórmulas: quantidade, preço e demanda
+
+Imagine um mercado de pizzas. A quantidade (q) é o número de unidades compradas ou vendidas em determinado período; o preço (P) é o valor em reais por unidade. Uma função descreve como uma dessas variáveis depende da outra, mantendo os demais fatores constantes.
+
+**Demanda direta:** informa quanto se deseja comprar para cada preço. Por exemplo, q = 100 − 2P. Se P = 20, então q = 100 − 40 = 60 unidades. Cada aumento de R$ 1 no preço reduz a quantidade demandada em duas unidades nesse modelo.
+
+**Demanda inversa:** informa o preço associado a cada quantidade, interpretado como disposição marginal a pagar. Podemos obter a expressão inversa da mesma demanda:
+
+1. q = 100 − 2P.
+2. 2P = 100 − q.
+3. P = 50 − 0,5q.
+
+Se q = 60, então P = 50 − 30 = R$ 20 por unidade. As duas expressões representam a mesma curva, com a variável isolada diferente. O termo inversa indica essa troca de variável, independentemente de a curva ser decrescente. Em um gráfico econômico convencional, a quantidade fica no eixo horizontal e o preço no vertical.
+
+| Preço por unidade | Quantidade demandada |
+| :--- | ---: |
+| R$ 10 | 80 |
+| R$ 20 | 60 |
+| R$ 30 | 40 |
+| R$ 40 | 20 |
+
+A R$ 30, a quantidade é 40 unidades. O número 40 representa quantidade física; o preço é R$ 30 e o gasto total dos compradores, caso essas unidades sejam vendidas, é 40 × 30 = R$ 1.200. Nenhum desses valores é automaticamente o tributo.
+
+### O que significa analisar na margem?
+
+Na margem significa observar o efeito de uma pequena mudança, intuitivamente uma unidade adicional. Imagine que uma pessoa esteja disposta a pagar até R$ 20 pela primeira fatia de pizza, R$ 15 pela segunda, R$ 10 pela terceira e R$ 5 pela quarta. Esses valores são disposições marginais a pagar. A disposição total pelas três primeiras fatias é R$ 45. Se cada fatia custa R$ 10, comprar três é uma escolha possível (a terceira é indiferente, pois vale exatamente seu preço). O gasto é R$ 30 e a diferença de R$ 15 é o excedente do consumidor.
+
+A demanda inversa descreve a disposição a pagar pela unidade marginal em cada quantidade; não é a soma da disposição a pagar por todas as unidades. No exemplo contínuo P = 50 − 0,5q, quando q = 60, a disposição marginal é R$ 20. Em modelos contínuos, o conceito marginal se refere à taxa de variação local de uma grandeza total, frequentemente calculada por uma derivada.
+
+A mesma ideia aparece em custo marginal (custo de produzir mais uma unidade), receita marginal (receita adicional ao vender mais), benefício marginal (benefício adicional) e alíquota marginal (imposto adicional por unidade adicional da base). Marginal e médio respondem a perguntas distintas: quanto muda o total versus quanto corresponde, em média, a cada unidade.
+
+### Oferta e equilíbrio antes da tributação
+
+A oferta direta informa a quantidade que produtores desejam vender a cada preço; a oferta inversa indica o preço necessário para ofertar cada quantidade. Em um mercado competitivo sob as hipóteses usuais, a oferta inversa pode representar o custo marginal de produção. Por exemplo, Pp = 10 + 0,5q: a cada unidade adicional, o preço necessário aumenta R$ 0,50.
+
+Com demanda inversa Pc = 50 − 0,5q, sem imposto, compradores e produtores transacionam ao mesmo preço. Igualamos as curvas: 50 − 0,5q = 10 + 0,5q; portanto q = 40 e P = R$ 30. Se o preço fosse maior, nesse modelo haveria excesso de oferta; se menor, excesso de demanda.
+
+### Introdução da cunha tributária
+
 No modelo competitivo simples, um tributo por unidade gera diferença entre o **preço pago pelo consumidor (Pc)** e o **preço líquido recebido pelo ofertante (Pp)**:
 
 **Tributo por unidade = Pc − Pp.**
 
 Essa diferença é a **cunha tributária**. O comprador paga o preço bruto, Pc; o vendedor conserva o preço líquido, Pp, depois de descontado o tributo. A diferença entre os dois preços é o valor arrecadado por unidade. Para identificar o ônus de cada lado, é preciso comparar ambos com o preço de equilíbrio anterior ao tributo.
+
+Com um tributo específico de R$ 10 por unidade no mercado anterior, Pc − Pp = 10. Substituindo as curvas: 50 − 0,5q − (10 + 0,5q) = 10; então q = 30. O consumidor paga R$ 35 e o produtor recebe R$ 25. Em comparação com os R$ 30 iniciais, cada lado suporta R$ 5 por unidade. A arrecadação é R$ 10 × 30 = R$ 300. A quantidade caiu de 40 para 30, pois algumas transações deixaram de compensar após a cobrança.
+
+### Elasticidade e divisão do ônus
 
 A **elasticidade-preço** mede, em percentual, quanto a quantidade reage a uma mudança de preço: se o preço sobe 10% e a quantidade demandada cai 5%, a elasticidade da demanda é 0,5 (em módulo), isto é, os compradores reagem pouco. No modelo, **quem tem menor capacidade relativa de ajustar quantidades (menor elasticidade) costuma suportar mais do tributo**, porque tem menos como fugir dele.
 
@@ -70,7 +119,9 @@ A regra vale em condições de **oferta e demanda competitivas**. Monopólio, me
 
 **Exemplo:** antes do tributo, o preço era **R$ 100**. Após um tributo específico de **R$ 12**, consumidores pagam **R$ 109**, fornecedores recebem **R$ 97**. Dos R$ 12, **R$ 9** recaem sobre compradores (75%) e **R$ 3** sobre ofertantes (25%), comparados com o preço inicial. A obrigação legal poderia ser de recolhimento do vendedor e isso não mudaria, por si, a distribuição econômica. **Sem a quantidade transacionada, não se calcula arrecadação total.**
 
-**Incidência marginal pelas elasticidades.** A regra do lado menos elástico também permite calcular a divisão aproximada de um pequeno tributo por unidade. Es representa a elasticidade-preço da oferta, e Ed representa o valor absoluto da elasticidade-preço da demanda (usamos o módulo porque normalmente a quantidade demandada cai quando o preço sobe).
+### Incidência marginal pelas elasticidades
+
+ A regra do lado menos elástico também permite calcular a divisão aproximada de um pequeno tributo por unidade. Es representa a elasticidade-preço da oferta, e Ed representa o valor absoluto da elasticidade-preço da demanda (usamos o módulo porque normalmente a quantidade demandada cai quando o preço sobe).
 
 | Parcela marginal do tributo | Fórmula |
 | :--- | :--- |
@@ -83,7 +134,13 @@ Por que a fórmula dos compradores usa a elasticidade da oferta? Para manter o e
 
 A expressão pressupõe equilíbrio competitivo inicialmente sem imposto, curvas diferenciáveis, preço e quantidade positivos, elasticidades medidas nesse equilíbrio e Es + Ed > 0. É **marginal e local** porque descreve uma pequena alteração nas condições iniciais. Se um tributo de R$ 50 modificar substancialmente os preços, a quantidade e as possibilidades de substituição, as elasticidades iniciais podem deixar de representar o mercado. Não aplicar automaticamente as frações ao imposto total nem a um equilíbrio previamente tributado com preços diferentes.
 
+### Excedentes, arrecadação e peso morto
+
+No mercado competitivo, o excedente do consumidor é a diferença entre sua disposição a pagar e o preço efetivamente pago; o excedente do produtor é a diferença entre o preço líquido recebido e o custo marginal, somada sobre as unidades vendidas. A arrecadação é uma transferência ao Estado. No exemplo anterior, as dez unidades que deixam de ser vendidas geram perda de excedente de R$ 50 (10 × 10 ÷ 2), considerando curvas lineares e ausência de outras distorções. A arrecadação de R$ 300 não é esse peso morto.
+
 **Peso morto (*deadweight loss*) × arrecadação.** A arrecadação é o recurso transferido ao Estado. O peso morto é a redução do excedente total do mercado (excedente dos consumidores, excedente dos produtores e arrecadação), no modelo sem outras distorções. Imagine uma unidade que um comprador valoriza em R$ 110 e que custa R$ 100 ao produtor. Sem imposto, a venda pode gerar R$ 10 de ganho conjunto. Com um tributo de R$ 20 por unidade, o comprador não aceita pagar o suficiente para cobrir o custo e o imposto: a transação deixa de ocorrer. Os R$ 10 de ganho potencial desaparecem e o Estado não arrecada sobre essa unidade. Essa perda é diferente do valor arrecadado nas transações que continuam ocorrendo. Custos de conformidade e evasão são outros efeitos a considerar. Se o tributo corrige uma externalidade negativa, a redução da quantidade pode melhorar a eficiência social, apesar da diminuição dos ganhos privados de transação.
+
+### Cálculo do equilíbrio após tributo e da perda de excedente
 
 **Equilíbrio após tributo e perda de excedente.** Para calcular o efeito de um tributo, primeiro encontramos a quantidade na qual compradores e vendedores concordam em transacionar sem imposto; depois encontramos a nova quantidade, quando existe uma diferença entre seus preços igual ao tributo.
 
@@ -100,6 +157,8 @@ Exemplo: Pc = 100 − 3q e Pp = 20 + q. Sem imposto, 100 − 3q = 20 + q; então
 | Peso morto | 0 | 32 | 512 |
 
 Os dois tributos arrecadam o mesmo valor: 16 × 16 = 256 e 64 × 4 = 256. Entretanto, o segundo elimina 16 transações em vez de quatro, produzindo uma perda de excedente muito maior. A arrecadação isolada não informa o custo econômico de uma política. A expressão triangular é válida para curvas lineares no intervalo; o exemplo não pressupõe que qualquer mercado real apresente essa relação exata.
+
+### Ônus agregado por mercado
 
 **Ônus agregado por mercado.** Quando vários mercados são tributados, a parcela total do ônus dos compradores depende tanto do repasse por unidade quanto da quantidade vendida. Um mercado que vende mais unidades contribui mais para o total, mantido o mesmo tributo por unidade.
 

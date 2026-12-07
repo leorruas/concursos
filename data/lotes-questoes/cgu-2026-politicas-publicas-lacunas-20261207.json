@@ -125,5 +125,69 @@
     "correctAnswer": "E",
     "explanation": "A regra: a auditoria governamental examina objetos da administração sob mandato legal, normas profissionais e critérios próprios, e pode usar entrevista, inspeção e análise de bases, com deveres de sigilo e respeito às pessoas. O uso de entrevista não transforma automaticamente a auditoria em pesquisa científica sujeita a CEP/CONEP. O que define o regime é a natureza, a finalidade e o escopo da atividade, conforme a Resolução CNS 510/2016. O erro do enunciado é deduzir a natureza da atividade do instrumento. Exemplo: auditoria que entrevista beneficiários para verificar a execução do programa, sob mandato. Contraexemplo: estudo com finalidade científica e protocolo de pesquisa, que pode exigir apreciação ética ainda que se chame auditoria.",
     "difficultyRationale": "Auditoria e pesquisa distinguidas pela finalidade, e não pelo instrumento."
+  },
+  {
+    "concursoId": "cgu-2026",
+    "subjectId": "politicas-publicas",
+    "subjectName": "Políticas Públicas e avaliação",
+    "examPart": "P3",
+    "format": "CE",
+    "origin": "inedita",
+    "questionType": "autoral",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026 para cobrir subitens sem item disponível; sem pareamento com caderno oficial."
+    },
+    "id": "cgu26-poli-dez07-005",
+    "practiceStatus": "reservada-simulado-cgu",
+    "unitId": "up3-3-2",
+    "unitName": "Políticas Públicas e avaliação",
+    "editalRef": "P3.3.2",
+    "articleId": "art-aa994c593ec8460b",
+    "section": "Abordagens top-down e bottom-up",
+    "theoryRefs": [
+      "article:art-aa994c593ec8460b#Abordagens top-down e bottom-up"
+    ],
+    "conceptId": "top-down-limite",
+    "mechanism": "recuperacao",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "media",
+    "statement": "Na perspectiva top-down, a análise verifica se a execução seguiu as normas, as metas e os recursos formulados pelas autoridades, mas a execução fiel não assegura que o desenho resolva o problema público, pois uma política pode excluir um grupo relevante desde a formulação.",
+    "correctAnswer": "C",
+    "explanation": "A regra: a abordagem top-down parte das decisões formuladas e examina clareza de objetivos, responsabilidades, recursos e fidelidade da implementação ao desenho. Quem a aplica é o avaliador de implementação, quando a pergunta é de conformidade. O efeito é medir cumprimento, não adequação do desenho. O enunciado está certo ao apontar o limite: se os critérios de elegibilidade deixam de fora um grupo relevante, a execução fiel preserva a exclusão. Exemplo: transporte escolar entregue a todos os alunos de escolas urbanas, conforme as regras, mas sem prever alunos de comunidades ribeirinhas. Contraexemplo: a abordagem bottom-up parte dos agentes e dos usuários e não tem esse limite de origem, embora tenha o seu: compreender uma adaptação local não a legitima.",
+    "difficultyRationale": "Distinção entre duas abordagens, com o limite de uma delas."
+  },
+  {
+    "concursoId": "cgu-2026",
+    "subjectId": "politicas-publicas",
+    "subjectName": "Políticas Públicas e avaliação",
+    "examPart": "P3",
+    "format": "CE",
+    "origin": "inedita",
+    "questionType": "autoral",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026 para cobrir subitens sem item disponível; sem pareamento com caderno oficial."
+    },
+    "id": "cgu26-poli-dez07-006",
+    "practiceStatus": "reservada-simulado-cgu",
+    "unitId": "up3-3-2",
+    "unitName": "Políticas Públicas e avaliação",
+    "editalRef": "P3.3.2",
+    "articleId": "art-aa994c593ec8460b",
+    "section": "Michael Lipsky: burocracia de nível de rua",
+    "theoryRefs": [
+      "article:art-aa994c593ec8460b#Michael Lipsky: burocracia de nível de rua"
+    ],
+    "conceptId": "discricionariedade-nivel-rua",
+    "mechanism": "distincao",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "dificil",
+    "statement": "Como a discricionariedade dos agentes de linha de frente pode gerar tratamento desigual, toda adaptação que esses agentes façam do procedimento previsto deve ser tratada como desvio irregular, ainda que preserve o atendimento e respeite os critérios do programa.",
+    "correctAnswer": "E",
+    "explanation": "A regra: burocratas de nível de rua (professores, profissionais de saúde, assistentes sociais) têm contato direto com o público e exercem discricionariedade, que pode ser necessária à realização dos objetivos e também gerar riscos de tratamento desigual. Discricionariedade não é arbitrariedade: a margem legítima continua sujeita a competências, finalidade pública, motivação e controle. O erro do enunciado é universalizar: nem toda adaptação é desvio. Exemplo: reorganizar temporariamente rotas escolares em uma enchente, dentro das regras, para manter o atendimento. Contraexemplo: exigir documento não previsto nos critérios e excluir estudantes elegíveis, que é barreira indevida.",
+    "difficultyRationale": "Universalização (\"toda adaptação\") sobre conceito de duas faces."
   }
 ]

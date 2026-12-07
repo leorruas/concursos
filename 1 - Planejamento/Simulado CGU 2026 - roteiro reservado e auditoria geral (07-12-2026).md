@@ -30,7 +30,7 @@ Complementa a [[1 - Planejamento/Auditoria do banco CGU - Financas, Orcamento e 
 | P3 | financas-publicas | 13 | F1×6, F2×7 | 3/6/4 | 7 | 8 | 3 |
 | P3 | orcamento-publico | 13 | 2.2×7, 2.3×6 | 3/5/5 | 6 | 9 | 1 |
 | P3 | contabilidade-publica | 13 | 2.4×7, 2.5×4, 2.6×2 | 2/7/4 | 7 | 9 | 3 |
-| P3 | politicas-publicas | 13 | 3.1×2, 3.3×2, 3.4×1, 3.5×4, 3.6×2, 3.7×2 | 1/4/8 | 7 | 12 | 0 |
+| P3 | politicas-publicas | 13 | 3.1×2, 3.2×2, 3.3×2, 3.4×1, 3.5×2, 3.6×2, 3.7×2 | 1/4/8 | 7 | 12 | 0 |
 | P3 | contratacoes-transferencias | 13 | 4.1×2, 4.2×2, 4.3×3, 4.4×3, 4.5×3 | 1/7/5 | 7 | 9 | 0 |
 | P3 | integridade-responsabilizacao | 12 | 5.1×1, 5.2×2, 5.3×2, 5.4×2, 5.5×2, 5.6×2, 5.7×1 | 2/6/4 | 6 | 8 | 0 |
 | **Total** | | 170 | | 22/86/62 | 87 | 120 | 8 |
@@ -50,7 +50,7 @@ Complementa a [[1 - Planejamento/Auditoria do banco CGU - Financas, Orcamento e 
 - **P3 financas-publicas:** `fin-dez02-018`, `fin-dez02-093`, `fin-nov29-147`, `fin-dez06-029`, `fin-dez06-095`, `fin-dez02-007`, `fin-dez06-082`, `fin-dez07-008`, `fin-dez02-163`, `fin-dez02-187`, `fin-dez02-143`, `fin-dez02-131`, `fin-nov29-052`
 - **P3 orcamento-publico:** `orc-dez01-029`, `orc-dez01-097`, `orc-dez01-080`, `orc-dez01-020`, `orc-dez01-032`, `orc-dez01-063`, `orc-dez01-070`, `orc-dez01-179`, `orc-dez01-142`, `orc-dez01-157`, `orc-dez01-197`, `orc-dez01-161`, `orc-dez01-178`
 - **P3 contabilidade-publica:** `cont-dez01-052`, `cont-dez02b-194`, `cont-dez01-123`, `cont-dez02b-102`, `cont-dez02b-167`, `cont-dez01-142`, `cont-dez02b-140`, `cont-dez01-177`, `cont-dez01-159`, `cont-dez01-169`, `cont-dez01-194`, `cont-dez02-029`, `cont-dez02-026`
-- **P3 politicas-publicas:** `sim2-poli-095`, `sim2-poli-094`, `sim2-poli-096`, `sim2-poli-097`, `sim2-poli-099`, `sim2-poli-100`, `sim2-poli-102`, `sim2-poli-103`, `sim2-poli-101`, `sim2-poli-104`, `poli-dez07-001`, `poli-dez07-003`, `poli-dez07-004`
+- **P3 politicas-publicas:** `sim2-poli-095`, `sim2-poli-094`, `sim2-poli-096`, `sim2-poli-097`, `sim2-poli-099`, `poli-dez07-005`, `sim2-poli-102`, `sim2-poli-103`, `poli-dez07-006`, `sim2-poli-104`, `poli-dez07-001`, `poli-dez07-003`, `poli-dez07-004`
 - **P3 contratacoes-transferencias:** `con-dez02-045`, `con-dez02-031`, `con-dez02-090`, `con-dez02-065`, `con-dez02-126`, `con-dez02-128`, `con-dez02-144`, `sim2-cont-115`, `con-dez02-149`, `sim2-cont-117`, `con-dez02-175`, `con-dez02-170`, `con-dez02-166`
 - **P3 integridade-responsabilizacao:** `int-dez02-010`, `int-dez02-199`, `int-dez02-201`, `int-dez02-032`, `int-dez02-033`, `int-dez02-052`, `int-dez02-048`, `int-dez02-075`, `int-dez02-159`, `int-dez02-089`, `int-dez02-096`, `int-dez02-139`
 
@@ -62,8 +62,8 @@ Complementa a [[1 - Planejamento/Auditoria do banco CGU - Financas, Orcamento e 
 
 ## Lacunas e pendências
 
-- **Políticas Públicas:** o banco só tinha 10 itens inéditos; foram escritos 4 itens novos (`poli-dez07-001` a `004`, subitens 6.1, 6.2, 7.2 e 7.3) para chegar a 14. Há só 1 item de reserva além dos 13. Não há itens do bloco 2 (implementação): o capítulo não está ligado à matéria no catálogo (ver abaixo).
-- **Catálogo de Políticas Públicas:** `data/catalogo-materias-por-concurso.json` lista para a matéria dois artigos que não são de políticas públicas (`art-553db0a4633f46c6`, de Comunicação, e `art-2abbed45a7b04a21`, de Atualidades) e omite os capítulos de implementação (`art-aa994c593ec8460b`) e de monitoramento e avaliação (`art-d4eb46e628944cd7`). Isso impede novos itens ligados a esses capítulos. Não alterei o arquivo (de coordenação); precisa de decisão.
+- **Políticas Públicas:** o banco só tinha 10 itens inéditos; foram escritos 6 novos (`poli-dez07-001` a `006`, subitens 2.1, 6.1, 6.2, 7.2 e 7.3), que chegam a 16. Só 3 itens de reserva além dos 13.
+- **Catálogo de Políticas Públicas (corrigido):** `data/catalogo-materias-por-concurso.json` não ligava à matéria os capítulos de implementação (`art-aa994c593ec8460b`) e de monitoramento e avaliação (`art-d4eb46e628944cd7`), o que impedia itens ligados a eles. Os dois foram acrescentados à lista; nada foi removido (os artigos de Comunicação e Atualidades que a lista já trazia podem ser leitura compartilhada intencional, e não confirmei).
 - **Subitens sem item no banco:** Estado e democracia 1.4, Transparência e ouvidoria 2.5, Direito público 2.4 e 2.5 e Administração pública (todo o banco usa um só código, P1.4.2).
 - **Itens oficiais** (`cebraspe-*`, aparecem no D1) não são visíveis no repositório público; não entram na reserva.
 - **Respostas privadas:** não li o cofre `concurso-dados`; vale só o D1.

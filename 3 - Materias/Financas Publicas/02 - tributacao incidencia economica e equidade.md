@@ -55,17 +55,30 @@ Uma alíquota marginal também existe em um sistema proporcional: se toda a rend
 
 ### Antes das fórmulas: quantidade, preço e demanda
 
-Imagine um mercado de pizzas. A quantidade (q) é o número de unidades compradas ou vendidas em determinado período; o preço (P) é o valor em reais por unidade. Uma função descreve como uma dessas variáveis depende da outra, mantendo os demais fatores constantes.
+Imagine um mercado de pizzas. Antes da conta, veja o que cada letra mede:
 
-**Demanda direta:** informa quanto se deseja comprar para cada preço. Por exemplo, q = 100 − 2P. Se P = 20, então q = 100 − 40 = 60 unidades. Cada aumento de R$ 1 no preço reduz a quantidade demandada em duas unidades nesse modelo.
+| Símbolo | O que significa aqui | Unidade |
+| :--- | :--- | :--- |
+| **P** | Preço de **uma** pizza | Reais por pizza (R$/pizza) |
+| **q** | Quantidade de pizzas. Na demanda, são as pizzas que os compradores querem comprar, mesmo que nem todas sejam vendidas. | Pizzas por período (por exemplo, por dia) |
 
-**Demanda inversa:** informa o preço associado a cada quantidade, interpretado como disposição marginal a pagar. Podemos obter a expressão inversa da mesma demanda:
+A letra não tem um significado universal: confira sempre como o enunciado a define.
+
+**Demanda direta: entra o preço, sai a quantidade.** O modelo é **q = 100 − 2P**. O 100 é a quantidade que a fórmula prevê se a pizza for grátis. O 2 diz que, a cada R$ 1 a mais no preço, a quantidade demandada cai em duas pizzas por período.
+
+Se cada pizza custa **R$ 20**, troque apenas a letra **P** por **20**:
+
+1. **Substituir o preço:** q = 100 − 2 × 20.
+2. **Multiplicar antes de subtrair:** q = 100 − 40. Nesse passo, 40 é a redução em pizzas em relação às 100 do modelo a preço zero; não são R$ 40.
+3. **Ler o resultado:** q = **60 pizzas por período**. O preço continua **R$ 20 por pizza**. A conta não informa quanto foi vendido nem quanto foi cobrado de tributo.
+
+**Demanda inversa: entra a quantidade, sai o preço por unidade.** Agora a pergunta é: qual preço corresponde a uma quantidade demandada de 60 pizzas? Para responder, deixe P sozinho de um lado da igualdade:
 
 1. q = 100 − 2P.
 2. 2P = 100 − q.
 3. P = 50 − 0,5q.
 
-Se q = 60, então P = 50 − 30 = R$ 20 por unidade. As duas expressões representam a mesma curva, com a variável isolada diferente. O termo inversa indica essa troca de variável, independentemente de a curva ser decrescente. Em um gráfico econômico convencional, a quantidade fica no eixo horizontal e o preço no vertical.
+Agora trocamos **q** por **60**: P = 50 − 0,5 × 60 = 50 − 30 = **R$ 20 por pizza**. Nesse caminho, 60 é a quantidade dada e R$ 20 é o preço encontrado. As duas expressões representam a mesma curva, com a variável isolada diferente. O termo inversa indica essa troca de variável, independentemente de a curva ser decrescente. Em um gráfico econômico convencional, a quantidade fica no eixo horizontal e o preço no vertical.
 
 | Preço por unidade | Quantidade demandada |
 | :--- | ---: |
@@ -96,7 +109,7 @@ No modelo competitivo simples, um tributo por unidade gera diferença entre o **
 
 **Tributo por unidade = Pc − Pp.**
 
-Essa diferença é a **cunha tributária**. O comprador paga o preço bruto, Pc; o vendedor conserva o preço líquido, Pp, depois de descontado o tributo. A diferença entre os dois preços é o valor arrecadado por unidade. Para identificar o ônus de cada lado, é preciso comparar ambos com o preço de equilíbrio anterior ao tributo.
+Essa diferença é a **cunha tributária**. O comprador paga o preço bruto, Pc; o vendedor conserva o preço líquido, Pp, depois de descontado o tributo. A diferença entre os dois preços é o valor arrecadado **por unidade**, em R$/pizza. Para achar a arrecadação total no período, multiplique esse valor pelo número de pizzas vendidas no período: R$/pizza × pizzas por período = R$ por período. Para identificar o ônus de cada lado, é preciso comparar ambos com o preço de equilíbrio anterior ao tributo.
 
 Com um tributo específico de R$ 10 por unidade no mercado anterior, Pc − Pp = 10. Substituindo as curvas: 50 − 0,5q − (10 + 0,5q) = 10; então q = 30. O consumidor paga R$ 35 e o produtor recebe R$ 25. Em comparação com os R$ 30 iniciais, cada lado suporta R$ 5 por unidade. A arrecadação é R$ 10 × 30 = R$ 300. A quantidade caiu de 40 para 30, pois algumas transações deixaram de compensar após a cobrança.
 
@@ -144,7 +157,11 @@ No mercado competitivo, o excedente do consumidor é a diferença entre sua disp
 
 **Equilíbrio após tributo e perda de excedente.** Para calcular o efeito de um tributo, primeiro encontramos a quantidade na qual compradores e vendedores concordam em transacionar sem imposto; depois encontramos a nova quantidade, quando existe uma diferença entre seus preços igual ao tributo.
 
-Nas curvas inversas lineares, a quantidade q determina os preços: Pc = a − bq é a disposição a pagar dos compradores e Pp = c + dq é o preço necessário aos ofertantes. As letras a e c representam os preços quando q = 0; b e d indicam a variação dos preços por unidade de quantidade. Com b+d positivo, sem imposto fazemos Pc = Pp. Com tributo unitário t, fazemos Pc − Pp = t. A solução interior positiva é q = (a−c−t)/(b+d). A arrecadação é t × q. Se q0 for a quantidade original, a perda de excedente é t × (q0−q)/2, no modelo linear sem outras distorções. O fator 1/2 aparece porque a perda das transações eliminadas forma um triângulo entre as curvas.
+Nas fórmulas abaixo, **q** é a quantidade negociada no cenário analisado, **q0** é a quantidade negociada antes do imposto, **Pc** é o preço pago pelo comprador e **Pp** é o preço líquido recebido pelo produtor (ambos em R$ por unidade). **t** é o tributo em R$ por unidade. As letras **a** e **c** são os preços das curvas quando a quantidade é zero; **b** mede quanto Pc cai a cada unidade adicional e **d** mede quanto Pp sobe.
+
+- **Curvas inversas:** Pc = a − bq (demanda) e Pp = c + dq (oferta).
+- **Sem imposto:** Pc = Pp. **Com imposto de t por unidade:** Pc − Pp = t. Substitua as duas curvas e isole q. Se b + d for positivo e o resultado for uma quantidade positiva, q = (a−c−t)/(b+d).
+- **Arrecadação total:** t × q. **Peso morto:** t × (q0−q)/2, se as curvas forem lineares e não houver outras distorções. Aqui q0−q conta quantas vendas deixaram de acontecer. A divisão por dois vem da área do triângulo entre as curvas.
 
 Exemplo: Pc = 100 − 3q e Pp = 20 + q. Sem imposto, 100 − 3q = 20 + q; então q0 = 20 e o preço é R$ 40. Com tributo t = 16, 100 − 3q − (20 + q) = 16; então q = 16, Pc = 52 e Pp = 36. Aplicando o mesmo procedimento para t = 64:
 
@@ -175,6 +192,8 @@ Em A, os compradores suportam 80% do tributo; em B, 20%. A média simples daria 
 Ad valorem significa segundo o valor: o tributo é um percentual da base monetária. O específico é um valor fixo por unidade física. Por exemplo, um tributo específico de R$ 20 por unidade continua em R$ 20 se o preço líquido do produto subir de R$ 40 para R$ 60; um ad valorem de 50% sobre esse preço passa de R$ 20 para R$ 30.
 
 A **cunha tributária** é a diferença Pc − Pp entre o preço pago pelo consumidor e o preço líquido recebido pelo produtor. A arrecadação total é essa diferença multiplicada pela quantidade vendida. Para determinar a quantidade de equilíbrio, igualamos o preço que os consumidores aceitam pagar ao preço líquido exigido pelos produtores acrescido do tributo.
+
+**Antes de substituir:** q é a quantidade vendida; Pc e Pp são preços em R$ por unidade; t é o valor do tributo específico em R$ por unidade; **τ** (leia-se *tau*) é a alíquota do ad valorem escrita como decimal. Assim, 50% vira 0,50; não coloque 50 no lugar de τ. Confira se a porcentagem incide sobre o preço líquido (Pp) ou o bruto (Pc).
 
 - Específico de valor t: Pc = Pp + t; arrecadação = t × q.
 - Ad valorem de alíquota τ sobre o preço líquido: Pc = (1+τ) × Pp; arrecadação = τ × Pp × q.

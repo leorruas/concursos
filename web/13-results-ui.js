@@ -42,11 +42,40 @@ function renderQuestion(q,article){
  return details;
 }
 function simulationNoteKey(sessionId,q){
- // Local e exclusivo deste navegador. Sessão e questão não entram na URL.
- const source=q.questionId||[q.part,q.subjectId,q.statement,q.correctAnswer].join('|');
+ // A primeira versão usava o texto, não o ID agora devolvido pela API.
+ const legacy=[q.part,q.subjectId,q.statement,q.correctAnswer].join('|');
  let hash=2166136261;
- for(const char of source)hash=Math.imul(hash^char.codePointAt(0),16777619);
+ for(const char of legacy)hash=Math.imul(hash^char.codePointAt(0),16777619);
  return 'concursos:simulation-note:v1:'+sessionId+':'+(hash>>>0).toString(36);
+}
+function readLocalSimulationNote(key){try{return localStorage.getItem(key);}catch{return null;}}
+function storeLocalSimulationNote(key,value){try{localStorage.setItem(key,value);return true;}catch{return false;}}
+function clearImportedSimulationNote(key,note){
+ try{if(localStorage.getItem(key)===note)localStorage.removeItem(key);}catch{}
+}
+async function writeSimulationNotes(sessionId,action,notes){
+ const response=await fetch('/v1/study/simulation-notes',{method:'POST',credentials:'same-origin',cache:'no-store',
+  headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({sessionId,action,notes})});
+ if(!response.ok)throw Error('Anotações indisponíveis: '+response.status);
+ const data=await response.json();
+ if(!Array.isArray(data.notes))throw Error('Não foi possível confirmar o salvamento.');
+ return data.notes;
+}
+async function importSimulationNotes(sessionId,items){
+ const pending=items.map(q=>({q,key:simulationNoteKey(sessionId,q),note:readLocalSimulationNote(simulationNoteKey(sessionId,q))}))
+  .filter(x=>x.q.questionId&&x.note?.trim());
+ for(let i=0;i<pending.length;i+=40){
+  const batch=pending.slice(i,i+40);
+  try{
+   const saved=await writeSimulationNotes(sessionId,'import',batch.map(({q,note})=>({questionId:q.questionId,note})));
+   const byId=new Map(saved.map(n=>[n.questionId,n.note]));
+   for(const {q,key,note} of batch){
+    if(!byId.has(q.questionId))continue;
+    q.note=byId.get(q.questionId);
+    if(q.note===note)clearImportedSimulationNote(key,note);
+   }
+  }catch{/* O texto local permanece para nova tentativa. */}
+ }
 }
 function simulationAnswer(value){
  return value==='C'?'Certo':value==='E'?'Errado':value??'Não registrada';
@@ -60,6 +89,8 @@ function renderCguSimulationReview(target,items,sample){
   if(!groups.has(key))groups.set(key,[]);
   groups.get(key).push(q);
  }
+ const subjectArea=el('div','results-simulation-subject-area');
+ subjectArea.append(el('p','results-simulation-kicker','Revisar por matéria'));
  const toolbar=el('div','results-simulation-subjects');
  toolbar.setAttribute('role','group');toolbar.setAttribute('aria-label','Matérias do simulado');
  const body=el('div','results-simulation-questions');
@@ -75,7 +106,9 @@ function renderCguSimulationReview(target,items,sample){
    const state=q.result==='blank'?'Em branco':q.confidence==='secure'?'Erro com segurança':'Erro';
    detail.append(el('summary','','Questão '+(i+1)+' · '+state));
    detail.append(el('p','results-simulation-statement',q.statement||'Enunciado não disponível no registro histórico.'));
-   detail.append(el('p','results-meta','O que marquei: '+(q.result==='blank'?'Em branco':simulationAnswer(q.userAnswer))));
+   const chosen=el('div','results-simulation-choice');
+   chosen.append(el('span','','O que marquei'),el('strong','',q.result==='blank'?'Em branco':simulationAnswer(q.userAnswer)));
+   detail.append(chosen);
    const note=el('details','results-simulation-note');
    note.append(el('summary','','Por que marquei isso?'));
    const label=el('label','','Minha justificativa (opcional)');
@@ -83,16 +116,34 @@ function renderCguSimulationReview(target,items,sample){
    input.placeholder='Qual regra ou detalhe me fez marcar assim?';
    label.append(input);
    const key=simulationNoteKey(sample.sessionId,q);
-   try{input.value=drafts.get(key)??localStorage.getItem(key)??'';}catch{input.value=drafts.get(key)||'';}
-   const save=el('button','results-button','Salvar anotação');save.type='button';
-   const noteStatus=el('span','results-caption','Fica só neste navegador.');noteStatus.setAttribute('role','status');
-   save.addEventListener('click',()=>{
+   const local=readLocalSimulationNote(key);
+   input.value=drafts.get(key)??local??q.note??'';
+   const save=el('button','results-button primary','Salvar anotação');save.type='button';
+   const localConflict=local!==null&&q.note!==null&&q.note!==undefined&&local!==q.note;
+   const noteStatus=el('span','results-caption',localConflict?
+    'Este navegador tem uma versão diferente da salva na conta. Confira antes de substituir.':
+    local!==null?'Há uma cópia local ainda não confirmada na conta.':'Privada e sincronizada na sua conta.');
+   noteStatus.setAttribute('role','status');
+   if(localConflict){
+    const serverCopy=el('details','results-simulation-saved-copy');
+    serverCopy.append(el('summary','','Ver a versão já salva na conta'),el('p','',q.note||'Sem texto salvo na conta.'));
+    note.append(serverCopy);
+   }
+   save.addEventListener('click',async()=>{
+    const value=input.value;
+    // Preserva o que a pessoa escreveu se perder conexão ou mudar de aba.
+    const localSaved=storeLocalSimulationNote(key,value);
+    if(!q.questionId){noteStatus.textContent=localSaved?'Guardada neste navegador. Ainda não sincronizou.':'Não foi possível salvar.';return;}
+    save.disabled=true;noteStatus.textContent='Salvando na sua conta…';
     try{
-     if(input.value.trim())localStorage.setItem(key,input.value);
-     else localStorage.removeItem(key);
-     drafts.delete(key);
-     noteStatus.textContent=input.value.trim()?'Salva neste navegador.':'Anotação removida neste navegador.';
-    }catch{noteStatus.textContent='Não foi possível salvar a anotação neste navegador.';}
+     const result=await writeSimulationNotes(sample.sessionId,'save',[{questionId:q.questionId,note:value}]);
+     const saved=result.find(n=>n.questionId===q.questionId);
+     if(!saved||saved.note!==(value.trim()?value:''))throw Error('Salvamento não confirmado.');
+     q.note=saved.note;clearImportedSimulationNote(key,value);
+     if(input.value===value)drafts.delete(key);
+     noteStatus.textContent=value.trim()?'Salva na sua conta.':'Anotação limpa na sua conta.';
+    }catch{noteStatus.textContent=localSaved?'Não sincronizou. Sua cópia está guardada neste navegador.':'Não foi possível salvar. Não feche a página.';}
+    finally{save.disabled=false;}
    });
    input.addEventListener('input',()=>{drafts.set(key,input.value);noteStatus.textContent='Alteração ainda não salva.';});
    note.append(label,save,noteStatus);detail.append(note);
@@ -115,7 +166,9 @@ function renderCguSimulationReview(target,items,sample){
   button.addEventListener('click',()=>{showSubject(index);});
   buttons.push(button);toolbar.append(button);
  });
- target.append(toolbar,body);
+ subjectArea.append(toolbar);
+ const layout=el('div','results-simulation-layout');layout.append(subjectArea,body);
+ target.append(layout);
  const first=entries.findIndex(([,rows])=>rows.some(q=>q.result==='incorrect'));
  showSubject(Math.max(0,first));
 }
@@ -125,7 +178,10 @@ function renderCguSimulations(target,sessions){
  const delta=n=>n>0?'+'+n:String(n);
  for(const [i,sample] of sessions.entries()){
   const card=el('article','results-simulation-card');
-  card.append(el('h4','',fmtDate(sample.date)+' · '+sample.total+'/260 pontos líquidos'));
+  const header=el('header','results-simulation-card-head');
+  header.append(el('span','results-simulation-kicker','Simulado de '+fmtDate(sample.date)),
+   el('h4','',sample.total+'/260 pontos líquidos'));
+  card.append(header);
   card.append(el('p','results-meta','P1 '+sample.P1+'/40 · P2 '+sample.P2+'/40 · P3 '+sample.P3+'/180 · '+
    (sample.objectiveMinimumMet?'Atingiu os mínimos do simulado':'Abaixo de pelo menos um mínimo')));
   card.append(el('p','results-meta',sample.correct+' acertos · '+sample.incorrect+' erros · '+sample.blank+' em branco'));
@@ -153,6 +209,7 @@ function renderCguSimulations(target,sessions){
     if(!res.ok)throw Error('Revisão indisponível.');
     const data=await res.json();
     if(!Array.isArray(data.review))throw Error('Revisão inválida.');
+    if(data.notesAvailable)await importSimulationNotes(sample.sessionId,data.review);
     renderCguSimulationReview(output,data.review,sample);message.textContent='';loaded=true;
    }catch{
     message.textContent='Não foi possível carregar a revisão agora.';

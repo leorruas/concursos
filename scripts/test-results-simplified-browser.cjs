@@ -16,10 +16,10 @@ const practice={version:2,concursoId:'cgu-2026',summary:{valid:10,correct:6,inco
   {sessionId:'sim-earlier',date:'2026-02-01',total:121,P1:21,P2:20,P3:80,correct:115,incorrect:36,blank:19,objectiveMinimumMet:true}
  ]};
 const review={review:[
- {part:'P2',subjectId:admin,subjectName:'Direito Administrativo',result:'incorrect',confidence:'secure',
+ {questionId:'qsim',part:'P2',subjectId:admin,subjectName:'Direito Administrativo',result:'incorrect',confidence:'secure',
   statement:'Questão fictícia de Direito Administrativo.',userAnswer:'C',correctAnswer:'E',
   explanation:'Explicação de Administrativo.',articleId:'art-test',section:'Convalidação'},
- {part:'P3',subjectId:finance,subjectName:'Finanças Públicas',result:'blank',
+ {questionId:'qfinance',part:'P3',subjectId:finance,subjectName:'Finanças Públicas',result:'blank',
   statement:'Questão fictícia de Finanças.',userAnswer:null,correctAnswer:'C',explanation:'Explicação de Finanças.'}
 ]};
 const attempts=[
@@ -34,7 +34,8 @@ async function test(){
  for(const width of [1280,390]){
   const page=await browser.newPage({viewport:{width,height:820}});
   const errors=[];page.on('pageerror',error=>errors.push(error.message));
-  let reviewCalls=0;
+  let reviewCalls=0,importCalls=0;
+  const database=new Map();
   await page.route('**/*',async route=>{
    const u=new URL(route.request().url());
    if(u.origin!==origin)return route.abort();
@@ -42,7 +43,13 @@ async function test(){
    if(u.pathname==='/v1/study/unified')return json(practice);
    if(u.pathname==='/v1/session')return json({authenticated:true});
    if(u.pathname==='/v1/study/simulation-review'){
-    reviewCalls++;assert.deepEqual(route.request().postDataJSON(),{sessionId:'sim-fiction'});return json(review);
+    reviewCalls++;assert.deepEqual(route.request().postDataJSON(),{sessionId:'sim-fiction'});return json({notesAvailable:true,review:review.review.map(q=>({...q,note:database.get(q.questionId)??null}))});
+   }
+   if(u.pathname==='/v1/study/simulation-notes'){
+    const body=route.request().postDataJSON();assert.equal(body.sessionId,'sim-fiction');
+    if(body.action==='import')importCalls++;
+    for(const n of body.notes)if(body.action!=='import'||!database.has(n.questionId))database.set(n.questionId,n.note);
+    return json({notes:body.notes.map(({questionId})=>({questionId,note:database.get(questionId)}))});
    }
    if(u.pathname==='/v1/study/quiz')return json({version:1,attempts});
    if(u.pathname==='/manifest.json')return json([{articleId:'art-test',articleSlug:'teste'}]);
@@ -60,20 +67,35 @@ async function test(){
   await page.locator('#results-view-simulados').getByRole('heading',{name:'Simulados',exact:true}).waitFor();
   assert.match(await page.locator('.results-simulation-card').first().innerText(),/121 → 136/);
   assert.equal(reviewCalls,0);
+  await page.evaluate(q=>{
+   let hash=2166136261;
+   for(const char of [q.part,q.subjectId,q.statement,q.correctAnswer].join('|'))hash=Math.imul(hash^char.codePointAt(0),16777619);
+   localStorage.setItem('concursos:simulation-note:v1:sim-fiction:'+(hash>>>0).toString(36),'Uma justificativa da versão anterior.');
+  },review.review[0]);
+
   await page.getByText('Revisar este simulado',{exact:true}).first().click();
   const matter=page.getByRole('button',{name:/Direito Administrativo ·|Direito Administrativo 1 erro/}).first();
   await matter.waitFor();
   assert.equal(reviewCalls,1);
+  assert.equal(importCalls,1);
+  assert.equal(database.get('qsim'),'Uma justificativa da versão anterior.');
   const first=page.locator('.results-simulation-question').first();
   await first.getByText('Questão 1 · Erro com segurança',{exact:true}).click();
   await first.getByText('Por que marquei isso?',{exact:true}).click();
+  assert.equal(await first.getByRole('textbox').inputValue(),'Uma justificativa da versão anterior.');
   await first.getByRole('textbox').fill('Eu confundi a hipótese.');
   await first.getByRole('button',{name:'Salvar anotação'}).click();
-  assert.equal(await first.getByText('Salva neste navegador.').isVisible(),true);
+  await first.getByText('Salva na sua conta.',{exact:true}).waitFor();
+  assert.equal(database.get('qsim'),'Eu confundi a hipótese.');
   assert.equal(await first.getByText('Explicação de Administrativo.').isVisible(),false);
   await first.getByText('Ver gabarito e explicação',{exact:true}).click();
   assert.equal(await first.getByText('Explicação de Administrativo.').isVisible(),true);
   assert.match(await first.getByRole('link',{name:'Ir à teoria: Convalidação'}).getAttribute('href'),/secao=Convalida/);
+  const rail=await page.locator('.results-simulation-subject-area').boundingBox();
+  const questions=await page.locator('.results-simulation-questions').boundingBox();
+  assert.ok(width>680?questions.x>rail.x+rail.width:questions.y>rail.y+rail.height);
+  if(process.env.RESULTS_TEST_SCREENSHOTS)
+   await page.screenshot({path:path.join(process.env.RESULTS_TEST_SCREENSHOTS,'simulado-'+width+'.png')});
   await page.getByRole('button',{name:/Finanças Públicas/}).click();
   assert.equal(await page.getByText('Questão 1 · Em branco',{exact:true}).isVisible(),true);
   assert.equal(await page.getByText('Questão 1 · Erro com segurança',{exact:true}).count(),0);
@@ -99,6 +121,6 @@ async function test(){
   await page.close();
  }
  }finally{await browser.close();}
- console.log('OK: desktop e celular; simulado por matéria, gabarito sob demanda, anotação local, gráfico e filtro de treino.');
+ console.log('OK: desktop e celular; simulado por matéria, gabarito sob demanda, migração da justificativa, nota sincronizada, gráfico e filtro de treino.');
 }
 test().catch(error=>{console.error(error);process.exitCode=1;});

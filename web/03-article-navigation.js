@@ -171,7 +171,7 @@ async function abrirArtigo(artigo, atualizarRota = true, secao = "", origem = ""
 
     renderizarContextoConcursoArtigo(artigo);
 
-    renderizarDiagramasMermaid();
+    if (typeof renderizarDiagramasMermaid === "function") renderizarDiagramasMermaid();
     if (window.renderizarBlueprintsServicos) window.renderizarBlueprintsServicos(artigo);
     gerarTableOfContents();
     if (window.renderizarErrosPrivadosArtigo) window.renderizarErrosPrivadosArtigo(artigo);

@@ -2,7 +2,7 @@
 (function(){
  'use strict';
  const WORKER='https://concurso-estudo.leoruas.workers.dev';
- let historyPromise=null,historyContest='';
+ const historyRequests=new Map();
  const el=(tag,cls,text)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(text!==undefined)x.textContent=String(text);return x;};
  const date=s=>/^\d{4}-\d{2}-\d{2}$/.test(String(s||''))?s.slice(8,10)+'/'+s.slice(5,7)+'/'+s.slice(0,4):'data não registrada';
  function makeItem(q,article,contest){
@@ -33,17 +33,22 @@
   }
   return d;
  }
- async function load(concursoId){
-  if(historyPromise&&historyContest===concursoId)return historyPromise;
-  historyContest=concursoId;
-  historyPromise=fetch('/v1/study/results?concurso='+encodeURIComponent(concursoId),{
+ function load(concursoId){
+  if(historyRequests.has(concursoId))return historyRequests.get(concursoId);
+  const request=fetch('/v1/study/unified?concurso='+encodeURIComponent(concursoId),{
    credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}
-  }).then(async r=>{if(r.status===401)return {unauthorized:true};if(!r.ok)throw Error('indisponível');return await r.json();})
-    .catch(()=>({offline:true}));
-  return historyPromise;
+  }).then(async r=>{
+   if(r.status===401)return {unauthorized:true};
+   if(!r.ok)throw Error('indisponível');
+   const data=await r.json();
+   if(!Array.isArray(data.articles))throw Error('histórico incompleto');
+   return data;
+  }).catch(()=>({offline:true})).finally(()=>historyRequests.delete(concursoId));
+  historyRequests.set(concursoId,request);
+  return request;
  }
  function addLink(into,article,contest){
-  const url=WORKER+'/estudo/#/artigo/'+encodeURIComponent(article.articleSlug||article.articleId)+'?concurso='+encodeURIComponent(contest);
+  const url=WORKER+'/estudo/#/artigo/'+encodeURIComponent(article.articleId)+'?concurso='+encodeURIComponent(contest);
   const a=el('a','erros-artigo-link','Abrir este artigo com meu histórico privado');
   a.href=url;a.rel='noreferrer';into.append(a);
  }
@@ -67,9 +72,10 @@
    if(!box.open||box.dataset.loaded)return;
    box.dataset.loaded='loading';
    if(location.origin!==WORKER){
-    body.append(el('p','','O histórico é privado e exige login no site de estudo.'));
+    body.append(el('p','','Esta é a cópia pública. Seus erros só aparecem no site de estudo, com login.'));
     addLink(body,article,contest);box.dataset.loaded='done';return;
    }
+   body.replaceChildren(intro);
    const feedback=el('p','erros-artigo-meta','Consultando histórico privado…');body.append(feedback);
    const data=await load(contest);
    if(!box.isConnected)return;
@@ -80,7 +86,9 @@
     const a=el('a','erros-artigo-link','Entrar com GitHub');
     a.href='/v1/login/github?return='+encodeURIComponent(target);body.append(a);
    }else if(data.offline){
-    body.append(el('p','','O histórico privado está indisponível neste momento.'));
+    body.append(el('p','','O histórico privado está indisponível neste momento. Feche e reabra “Questões” para tentar de novo.'));
+    delete box.dataset.loaded;
+    return;
    }else{
     const info=(data.articles||[]).find(item=>item.articleId===article.articleId);
     if(!info||!(info.mistakes?.length||info.uncertainCorrect?.length)){
@@ -91,7 +99,7 @@
      for(const q of info.uncertainCorrect)body.append(makeItem(q,article,contest));
     }
     const more=el('a','erros-artigo-link','Ver todas as prioridades de estudo');
-    more.href='/resultados.html?artigo='+encodeURIComponent(article.articleId);body.append(more);
+    more.href='/resultados.html?concurso='+encodeURIComponent(contest)+'&artigo='+encodeURIComponent(article.articleId);body.append(more);
    }
    box.dataset.loaded='done';
   });

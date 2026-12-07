@@ -115,7 +115,7 @@ A expressão **repasse** exige identificar os sujeitos e o fundamento:
 
 Portanto, **União → estado → município → autarquia** não é uma sequência geral de liberação financeira. Os entes são politicamente autônomos e recebem transferências conforme o tipo de receita ou instrumento. Já a liberação financeira para uma autarquia é operação na estrutura orçamentária do **ente a que ela pertence**, com regras próprias de execução. Uma entidade de outro ente também pode ser destinatária de transferência intergovernamental quando o instrumento legal permitir: a classificação decorre da operação, não somente do nome da entidade.
 
-**Fronteiras para itens C/E (CGU 2026):** aprovação de dotação × arrecadação efetiva; programação mensal × caixa já existente; **cota/repasse/sub-repasse** no sistema federal × **FPM/FPE**; **autarquia (administração indireta)** × **estado ou município (ente federativo)**; liberação de limite de saque × transferência bancária ao fornecedor.
+**Fronteiras para itens C/E:** aprovação de dotação × arrecadação efetiva; programação mensal × caixa já existente; **cota/repasse/sub-repasse** no sistema federal × **FPM/FPE**; **autarquia (administração indireta)** × **estado ou município (ente federativo)**; liberação de limite de saque × transferência bancária ao fornecedor.
 
 ## SIAFI: papel e limites da informação
 

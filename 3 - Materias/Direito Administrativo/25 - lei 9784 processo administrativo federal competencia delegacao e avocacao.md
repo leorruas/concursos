@@ -21,7 +21,7 @@ reviewedBy: "Auditoria Editorial e Dogmática"
 
 # Lei nº 9.784/1999: processo administrativo federal, competência, delegação e avocação
 
-Imagine que um cidadão pede à Câmara dos Deputados a revisão de uma decisão administrativa. Quem pode decidir o pedido? A autoridade que recebeu o processo pode pedir que outra decida? E um superior pode assumir a decisão? Essas perguntas envolvem **competência administrativa**, isto é, a atribuição dada por norma a um órgão ou agente para praticar determinado ato. A Lei nº 9.784, de 29 de janeiro de 1999, estabelece regras para responder a elas.
+Imagine que um cidadão pede a um órgão público federal a revisão de uma decisão administrativa. Quem pode decidir o pedido? A autoridade que recebeu o processo pode pedir que outra decida? E um superior pode assumir a decisão? Essas perguntas envolvem **competência administrativa**, isto é, a atribuição dada por norma a um órgão ou agente para praticar determinado ato. A Lei nº 9.784, de 29 de janeiro de 1999, estabelece regras para responder a elas.
 
 A lei se aplica à Administração Pública federal direta e indireta. Também alcança a Câmara e os demais órgãos dos Poderes Legislativo e Judiciário da União **quando exercem função administrativa**, como gerir pessoal ou contratos, e não quando legislam ou julgam processos judiciais (art. 1º, § 1º). Para a prova, diferencie **órgão** (unidade sem personalidade jurídica própria), **entidade** (unidade com personalidade jurídica) e **autoridade** (agente público dotado de poder de decisão), conforme o art. 1º, § 2º. Processos federais com lei específica seguem primeiro essa lei especial; a Lei nº 9.784/1999 atua de forma subsidiária no que for compatível (art. 69). Isso não torna a lei automaticamente obrigatória para todos os processos estaduais e municipais.
 
@@ -193,6 +193,7 @@ A diferença para delegação e avocação é importante: na decisão coordenada
 
 ---
 
+<!-- concurso:camara-2026 -->
 ## 7. Questões comentadas
 
 *(Inédita: estilo Cebraspe / Câmara dos Deputados – Analista Legislativo)*  
@@ -230,3 +231,4 @@ A diferença para delegação e avocação é importante: na decisão coordenada
 
 > **Gabarito: ERRADO**  
 > **Comentário:** O gabarito é ERRADO. O art. 49-A, **§ 6º, I e II**, da Lei nº 9.784/1999 impede decisão coordenada em licitações e processos sancionadores. O § 6º, III, também afasta processos com autoridades de Poderes distintos. O caput ainda exige **três ou mais setores, órgãos ou entidades**, relevância da matéria e discordância que atrase a decisão. O § 1º define o mecanismo, e não as vedações.
+<!-- /concurso -->

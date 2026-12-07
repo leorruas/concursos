@@ -193,6 +193,7 @@ Há evidência recente e direta:
 
 Os melhores distratores deslocam partes verdadeiras entre os quatro eixos ou transformam comunicação pública em sinônimo de comunicação estatal, publicidade institucional ou simples divulgação.
 
+<!-- concurso:camara-2026 -->
 ## Aplicação à Câmara 2026: itens inéditos C/E
 
 **Recorte:** distinguir o conceito teórico amplo de comunicação pública, em Jorge Duarte, das definições institucionais do Anexo Único do Ato da Mesa nº 218/2025. Este bloco serve ao programa da Câmara; as questões FGV acima permanecem como histórico de outra banca.
@@ -202,6 +203,7 @@ Os melhores distratores deslocam partes verdadeiras entre os quatro eixos ou tra
 - **Item 3.** Uma campanha institucional sobre serviços da Câmara pode atender ao interesse público e ainda precisar observar regras próprias de identidade, impessoalidade e competência do órgão. **Certo.** Finalidade pública e conformidade normativa são dimensões que devem ser verificadas conjuntamente.
 
 **Conexões de revisão:** [[3 - Materias/Comunicacao/71 - comunicacao publica governamental e politico partidaria|Distinções entre comunicação pública, governamental e político-partidária]]; [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Ato nº 218/2025]]. **Classificação:** questões originais de treino, sem alegação de incidência histórica no Cebraspe. A conferência autoral integral de Duarte permanece pendente.
+<!-- /concurso -->
 
 ## Relações com outros temas
 

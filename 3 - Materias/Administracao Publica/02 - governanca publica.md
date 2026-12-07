@@ -94,7 +94,7 @@ Questões **autorais**, não retiradas de provas Cebraspe. **Fontes acadêmicas:
 
 **Problema:** um serviço pode cumprir metas de produtividade e entregar produtos sem resolver a necessidade pública. Para verificar a relação entre meios, entregas e valor, é útil construir uma **cadeia lógica**. O detalhamento metodológico completo já está em [[3 - Materias/Avaliacao de Politicas Publicas/01 - teoria da mudanca|Teoria da mudança]] e [[3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas|Monitoramento e avaliação]]; esta seção acrescenta a pergunta específica da governança: **qual benefício público, para quem, sob quais condições e com que responsabilidades?**
 
-| Etapa | Pergunta de governança | Exemplo hipotético: acesso à informação da Câmara |
+| Etapa | Pergunta de governança | Exemplo hipotético: acesso à informação de um órgão público |
 | --- | --- | --- |
 | **Insumos** | Que recursos são mobilizados e quem responde por eles? | Equipe, orçamento e infraestrutura digital |
 | **Atividades ou processos** | O que a instituição faz com esses recursos? | Revisar conteúdos, testar acessibilidade, publicar bases |
@@ -210,6 +210,7 @@ O **controle**, no art. 5º, III, reúne processos para reduzir riscos e garanti
 > [!TIP]
 > **LEC = Liderança, Estratégia, Controle.** Se a banca trocar um deles por “execução”, “estrutura” ou “eficiência”, confira a literalidade do Decreto.
 
+<!-- concurso:camara-2026 -->
 <a id="caso-progressivo-integrado-lideranca-estrategia-e-controle-cam-ap-013-e-cam-ap-014"></a>
 
 ## Caso progressivo integrado: liderança, estratégia e controle
@@ -235,6 +236,7 @@ O **controle**, no art. 5º, III, reúne processos para reduzir riscos e garanti
 **3.** A gestão pública deixa de exercer planejamento ou monitoramento quando uma instituição estabelece mecanismos formais de governança. **Gabarito: Errado.** Gestão conserva funções de planejar, executar, acompanhar e melhorar operações; governança direciona, avalia e monitora a gestão.
 
 Itens autorais didáticos, não recuperados de prova oficial Cebraspe. Referências: [Decreto 9.203/2017, arts. 1º–5º](https://www2.camara.leg.br/legin/fed/decret/2017/decreto-9203-22-novembro-2017-785782-normaatualizada-pe.pdf) e [TCU, Referencial Básico de Governança](https://portal.tcu.gov.br/imprensa/noticias/tcu-publica-a-3%C2%AA-edicao-do-referencial-basico-de-governanca-organizacional).
+<!-- /concurso -->
 
 ## Gestão de riscos e controles internos
 

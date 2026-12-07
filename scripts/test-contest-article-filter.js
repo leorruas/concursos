@@ -159,3 +159,29 @@ ctx.selecionarBibliotecaCompleta=()=>{};
 vm.runInContext('modoBibliotecaCompleta = true',ctx);ctx.renderizarContextoConcursoArtigo(budget);
 assert.equal(strip.hidden,true);assert.equal(strip.children.length,0,'Troca de escopo não deixa nome antigo na faixa');
 console.log('SUCESSO: faixa identifica concurso ativo, vínculo de matéria e artigo fora do programa, sem contexto residual.');
+
+const recorte=(markdown,id)=>vm.runInContext('filtrarMarkdownPorConcurso',ctx)(markdown,id);
+const artigosCGU = new Set(catalogo.contests.find(c => c.concursoId === 'cgu-2026').subjects.flatMap(s => [s.hubSourcePath, ...s.articleSourcePaths]));
+const artigosCamara = new Set(catalogo.contests.find(c => c.concursoId === 'camara-2026').subjects.flatMap(s => [s.hubSourcePath, ...s.articleSourcePaths]));
+for (const artigo of new Set([...artigosCGU, ...artigosCamara])) {
+  const markdown=fs.readFileSync(new URL('../'+artigo,import.meta.url),'utf8');
+  let aberto=null;
+  for (const linha of markdown.split(/\r?\n/)) {
+    const abre=/^<!-- concurso:(cgu-2026|camara-2026) -->$/.exec(linha);
+    if(abre){assert.equal(aberto,null,'Recorte aninhado: '+artigo);aberto=abre[1];}
+    if(linha==='<!-- /concurso -->'){assert.ok(aberto,'Fechamento sem abertura: '+artigo);aberto=null;}
+  }
+  assert.equal(aberto,null,'Recorte sem fechamento: '+artigo);
+  assert.doesNotMatch(recorte(markdown,null),/^<!-- (?:\/concurso|concurso:)/m,'Marcador inválido: '+artigo);
+}
+const caminhoTransparencia=[...artigosCGU].find(a=>a.endsWith('03 - transparencia acesso a informacao e protecao de dados.md'));
+assert(artigosCamara.has(caminhoTransparencia));
+const textoTransparencia=fs.readFileSync(new URL('../'+caminhoTransparencia,import.meta.url),'utf8').split(/^---\s*$/m).slice(2).join('');
+const cguTransparencia=recorte(textoTransparencia,'cgu-2026');
+const camaraTransparencia=recorte(textoTransparencia,'camara-2026');
+assert.match(cguTransparencia,/Roteiro para a discursiva/);
+assert.doesNotMatch(cguTransparencia,/Ato da Mesa|CAM-AP-009/);
+assert.match(camaraTransparencia,/Recursos sobre acesso à informação na Câmara/);
+assert.doesNotMatch(camaraTransparencia,/Roteiro para a discursiva/);
+assert.match(recorte(textoTransparencia,null),/Roteiro para a discursiva[\s\S]*Recursos sobre acesso à informação na Câmara/);
+console.log('SUCESSO: recortes equilibrados em todo o catálogo e leitura distinta de Transparência.');

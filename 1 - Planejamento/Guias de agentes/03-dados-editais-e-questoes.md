@@ -11,6 +11,14 @@
 **Compatibilidade:** não mover nem renomear arquivo canônico sem análise de URLs e referências. Para derivar versão, usar ID novo e origem documentada (`derivedFromArticleId` no planejamento; frontmatter novo apenas após validar parser). Preservar caminho, ID e aliases antigos; reconciliar `theoryRefs`, glossário, flashcards, índices e `data/planos-estudo/cgu-2026.json` antes da substituição atômica no catálogo. Não editar `data/questoes-camara.json`; se necessário, abrir etapa técnica separada. Não gerar EPUB nesta missão.
 
 
+## Recortes editoriais de CGU e Câmara por artigo
+
+O catálogo vincula cada artigo à matéria e ao concurso pelo `articleId`. O núcleo teórico comum pode continuar no mesmo artigo, sem duplicar identidades. Recortes de edital, atos internos, exercícios institucionais e fontes exclusivas devem ficar na trilha que os usa. Uma citação à Câmara como editora de uma lei, ou como Poder em uma regra geral, não torna o conteúdo exclusivo.
+
+No artigo compartilhado, delimite o bloco exclusivo com `<!-- concurso:cgu-2026 -->` ou `<!-- concurso:camara-2026 -->` em linha própria e encerre com `<!-- /concurso -->`. Não aninhe blocos nem os insira dentro de tabelas ou código. O leitor aplica o recorte antes de montar o sumário; a biblioteca geral continua com as duas partes. É um recorte de leitura, não um controle de acesso ou segregação do índice de busca. Se o escopo exigir artigos independentes, não troque IDs nem referências sem seguir o contrato de compatibilidade acima.
+
+Antes de publicar, confira os dois recortes e a leitura geral, valide âncoras usadas em cada trilha e preserve os registros históricos. O [inventário por artigo](../CGU%20e%20Camara%20-%20Inventario%20de%20recortes.md) é o ponto de partida, não certificação integral de conteúdo.
+
 ## Gate preventivo da gravação privada: vale para todos os agentes
 
 **Lição do incidente Câmara 11/11/2026:** uma sessão no cofre privado pode estar salva, mas seu workflow de consolidação falhar por falta de metadados ou referência incorreta. Nas sessões da Câmara, conferir previamente **cada questão** contra `data/questoes-camara.json > subjects`: `subjectId`, `unitId`, `examPart` (P1/P2) e `editalRef`, inclusive questões elaboradas no chat. Conferir `theoryRefs` em dois níveis: `articleId` pertencente à matéria no catálogo da Câmara e subtítulo idêntico ao Markdown atual. A mera existência da nota não valida o subtítulo nem a aderência ao edital.

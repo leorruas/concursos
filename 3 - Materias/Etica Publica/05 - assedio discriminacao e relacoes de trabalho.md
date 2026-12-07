@@ -17,7 +17,11 @@ aliases:
 
 ## Problema de entrada
 
-Uma chefia cobra correção de problemas técnicos com firmeza e respeito. Outra expõe servidores ao ridículo e exige tarefas humilhantes para melhorar indicadores. Em ambos os casos há cobrança, mas a classificação depende **da conduta, do contexto, do poder e da violação à dignidade**, não do simples desconforto de receber crítica. Este artigo prepara a unidade P1.3.4 da CGU 2026.
+Uma chefia cobra correção de problemas técnicos com firmeza e respeito. Outra expõe servidores ao ridículo e exige tarefas humilhantes para melhorar indicadores. Em ambos os casos há cobrança, mas a classificação depende **da conduta, do contexto, do poder e da violação à dignidade**, não do simples desconforto de receber crítica.
+
+<!-- concurso:cgu-2026 -->
+Este artigo prepara a unidade P1.3.4 da CGU 2026.
+<!-- /concurso -->
 
 ## Núcleo do conceito
 
@@ -110,6 +114,8 @@ Identificar **qual conduta**, **quem a praticou**, **como a hierarquia opera**, 
 - [Marco regulatório do programa federal, MGI](https://www.gov.br/gestao/pt-br/assuntos/prevencao-e-enfrentamento-do-assedio/marco-regulatorio/legislacao/).
 - [Programa Federal de Prevenção e Enfrentamento, CGU/OGU](https://www.gov.br/ouvidorias/pt-br/prevencao-e-enfretamento-assedio-discriminacao/pfpead).
 - [Lei nº 14.540/2023](https://www.gov.br/mds/pt-br/acesso-a-informacao/legislacao/leis/lei-no-14-540-de-3-de-abril-de-2023).
+<!-- concurso:cgu-2026 -->
 - [[2 - Editais/CGU 2026 - Auditoria|Checklist CGU, P1.3.4]].
+<!-- /concurso -->
 
 **Limite editorial:** guia para identificar conceitos e funções institucionais; sanções e procedimentos concretos dependem da norma aplicável. Material publicado, sem exposição registrada.

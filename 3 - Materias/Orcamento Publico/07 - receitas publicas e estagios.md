@@ -194,6 +194,8 @@ Sempre separar **natureza da entrada**, **momento da receita** e **reconheciment
 - [Lei nº 4.320/1964, arts. 3º, 35 e 52 a 57](https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-4320-17-marco-1964-376590-normaatualizada-pl.html).
 - [MCASP 11ª edição, Parte I: receita orçamentária e etapas](https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1).
 - [Código Tributário Nacional, art. 142](https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm).
+<!-- concurso:cgu-2026 -->
 - [[2 - Editais/CGU 2026 - Auditoria|Programa CGU 2026, P3.2.3]].
+<!-- /concurso -->
 
 **Limites:** os procedimentos básicos de dedução, restituição, retificação e estorno foram introduzidos neste artigo. A escrituração completa em contas contábeis e os casos especiais de restituição seguem o MCASP e as normas específicas. A publicação deste artigo não registra estudo nem desempenho individual.

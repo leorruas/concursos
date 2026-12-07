@@ -204,6 +204,8 @@ As quatro afirmações são **inéditas e didáticas**, sem alegação de equiva
 - Congresso Nacional, *Glossário de Termos Orçamentários*, verbete Meta Física: https://www.congressonacional.leg.br/en_US/legislacao-e-publicacoes/glossario-orcamentario/-/orcamentario/lista/_
 - Secretaria de Orçamento Federal, *Manual Técnico de Orçamento 2026*, capítulo de elaboração da proposta: https://www1.siop.planejamento.gov.br/mto/doku.php
 - Senado Federal, *Entenda o Orçamento*: https://www25.senado.leg.br/web/orcamento/entenda
+<!-- concurso:cgu-2026 -->
 - Base local de programa: [[2 - Editais/CGU 2026 - Auditoria#Checklist completo de estudos por bloco|Checklist CGU 2026]], P3.2.2 e P3.2.3.
+<!-- /concurso -->
 
 Este artigo introduz a arquitetura. **Não substitui** as notas futuras sobre princípios, classificações, créditos, emendas, programação, receitas, despesas e responsabilidade fiscal. A leitura não comprova exposição nem aprendizagem; esses registros pertencem às sessões do concurso.

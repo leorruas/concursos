@@ -154,6 +154,7 @@ Extinção que decorre da **manifestação expressa de vontade do administrado b
 
 ---
 
+<!-- concurso:camara-2026 -->
 ## Questões Comentadas (Estilo Cebraspe)
 
 ### Questão 1
@@ -239,6 +240,7 @@ Julgue o item a seguir, referente à extinção por contraposição e aos atos a
 > **Comentário:** A exoneração de ocupante de cargo em comissão encerra os efeitos do ato anterior de nomeação e serve de exemplo doutrinário de **contraposição**. Essa classificação não transforma a exoneração em sanção disciplinar: a exoneração ad nutum do cargo em comissão distingue-se de demissão punitiva.
 
 ---
+<!-- /concurso -->
 
 ## Relações com outros temas
 

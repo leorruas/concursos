@@ -19,7 +19,11 @@ aliases:
 
 Um servidor federal elabora critérios técnicos para contratar uma solução. Ao mesmo tempo, presta serviços privados a uma empresa interessada na decisão. Pode haver conflito mesmo que a proposta da empresa não seja escolhida e que ninguém tenha recebido vantagem indevida. **O problema é a relação entre interesse privado e função pública, não apenas a ocorrência de dano.**
 
-Este artigo aprofunda o recorte **P1.3.3** da preparação CGU 2026. Ele é reutilizável entre editais: a vinculação específica de prova pertence ao catálogo, não ao nome da pasta. Para a questão diversa de quem pode atuar em um processo, consultar [[3 - Materias/Etica Publica/04 - impedimento e suspeicao processo administrativo|Impedimento e suspeição]].
+Para a questão diversa de quem pode atuar em um processo, consultar [[3 - Materias/Etica Publica/04 - impedimento e suspeicao processo administrativo|Impedimento e suspeição]].
+
+<!-- concurso:cgu-2026 -->
+Este artigo aprofunda o recorte **P1.3.3** da preparação CGU 2026.
+<!-- /concurso -->
 
 ## Núcleo do conceito
 
@@ -136,6 +140,8 @@ Localizar **quem** é o agente (art. 2º × art. 10), **quando** ocorreu o fato 
 - [CGU: Sistema de Prevenção de Conflitos de Interesses (SeCI)](https://seci.cgu.gov.br/), consulta e prevenção.
 - [CGU: legislação de integridade](https://www.gov.br/cgu/pt-br/assuntos/integridade-privada/avaliacao-e-promocao-da-integridade-privada/legislacao), para atos complementares.
 - [Decreto nº 10.889/2021: regulamentação de presentes e agendas](https://legis.senado.leg.br/norma/35274443/publicacao/35274591).
+<!-- concurso:cgu-2026 -->
 - [[2 - Editais/CGU 2026 - Auditoria|Recorte de Ética Pública da CGU 2026]].
+<!-- /concurso -->
 
 **Cobertura editorial:** estrutura legal da unidade P1.3.3, com ênfase nas fronteiras e nos dispositivos priorizados pelo plano. Não substitui análise do caso concreto nem atualização das normas de execução e responsabilização. Artigo disponível não equivale a estudo, treino ou retenção.

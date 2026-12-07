@@ -170,6 +170,7 @@ A doutrina e a jurisprudência fixam o quadro de sanabilidade dos elementos:
 
 ---
 
+<!-- concurso:camara-2026 -->
 ## Questões Comentadas (Estilo Cebraspe)
 
 ### Questão 1
@@ -255,6 +256,7 @@ Acerca dos vícios de competência e do regime do agente de fato, julgue o item.
 > **Comentário:** Trata-se da clássica aplicação da **Teoria do Agente de Fato** (vinculada à Teoria da Aparência e ao princípio da proteção da confiança legítima e da segurança jurídica). A teoria da aparência e a proteção da confiança podem resguardar efeitos de atos praticados perante terceiros de boa-fé, conforme o caso. A irregularidade da investidura não impõe automaticamente a inexistência de toda manifestação do agente, e a proteção depende das circunstâncias.
 
 ---
+<!-- /concurso -->
 
 ## Relações com outros temas
 

@@ -18,7 +18,13 @@ aliases:
 
 Uma autoridade pode ser tecnicamente competente para decidir um processo e, mesmo assim, não estar em condição de atuar nele. A competência determina **a atribuição do órgão ou agente**; impedimento e suspeição protegem **a imparcialidade na participação em um caso concreto**.
 
-Este artigo desenvolve os **arts. 18 a 21 da Lei nº 9.784/1999**. É parte da unidade P1.3.3 da preparação CGU 2026 e dialoga com [[3 - Materias/Etica Publica/03 - conflito de interesses lei 12813|Conflito de interesses]], que possui hipóteses e objeto legal diferentes.
+Este artigo desenvolve os **arts. 18 a 21 da Lei nº 9.784/1999**.
+
+<!-- concurso:cgu-2026 -->
+É parte da unidade P1.3.3 da preparação CGU 2026.
+<!-- /concurso -->
+
+Para a distinção em relação a outro instituto, leia [[3 - Materias/Etica Publica/03 - conflito de interesses lei 12813|Conflito de interesses]], que possui hipóteses e objeto legal diferentes.
 
 ## Núcleo do conceito
 
@@ -138,6 +144,8 @@ Primeiro identificar **qual é a relação pessoal ou material** e **em que proc
 
 - [Lei nº 9.784/1999: texto atualizado, Câmara dos Deputados](https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html), especialmente arts. 18 a 21. Verificado em 04/11/2026.
 - [Lei nº 12.813/2013: texto atualizado](https://www2.camara.leg.br/legin/fed/lei/2013/lei-12813-16-maio-2013-776005-normaatualizada-pl.html), para a distinção com conflitos de interesses.
+<!-- concurso:cgu-2026 -->
 - [[2 - Editais/CGU 2026 - Auditoria|Checklist CGU 2026: Ética e responsabilidade profissional]].
+<!-- /concurso -->
 
 **Cobertura editorial:** condições e efeitos legais dos arts. 18 a 21, com hipóteses contrastadas. Outros regimes especiais de impedimento ou suspeição demandam suas próprias fontes; a existência deste artigo não significa estudo concluído.

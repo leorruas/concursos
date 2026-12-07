@@ -19,7 +19,11 @@ aliases:
 
 Um órgão adota código de ética, publica um plano e cria canal de denúncia. Ainda assim, servidores temem represálias e gestores não tratam riscos. A existência formal de instrumentos não prova sua implementação ou efetividade. **Integridade institucional** exige coerência entre normas, incentivos, decisões, mecanismos e comportamento real.
 
-Este artigo desenvolve a unidade P1.3.5 da preparação CGU 2026, com foco nas instâncias e distinções que permitem resolver questões. Para gestão de riscos em geral, consultar [[3 - Materias/Governanca Riscos e Integridade/governanca-riscos-e-integridade|Governança, riscos e integridade]].
+Para gestão de riscos em geral, consultar [[3 - Materias/Governanca Riscos e Integridade/governanca-riscos-e-integridade|Governança, riscos e integridade]].
+
+<!-- concurso:cgu-2026 -->
+Este artigo desenvolve a unidade P1.3.5 da preparação CGU 2026, com foco nas instâncias e distinções que permitem resolver questões.
+<!-- /concurso -->
 
 ## Núcleo do conceito: programa, plano e código
 
@@ -144,6 +148,8 @@ Classificar cada caso por **sistema → instância → instrumento → etapa**. 
 - [CGU: Programa de Integridade e plano vigente](https://www.gov.br/cgu/pt-br/acesso-a-informacao/governanca/programa-de-integridade-da-cgu).
 - [Portaria Normativa CGU nº 239/2025](https://basedeconhecimento.cgu.gov.br/items/71b30979-38b6-4b5a-b4ff-980dd71ff4ec).
 - [Portaria Normativa CGU nº 283/2026](https://basedeconhecimento.cgu.gov.br/items/10ec3d73-ee56-40e0-86a4-d09f800edf91).
+<!-- concurso:cgu-2026 -->
 - [[2 - Editais/CGU 2026 - Auditoria|Checklist CGU P1.3.5]].
+<!-- /concurso -->
 
 **Limite editorial:** recorte institucional e principais normas. Sanções e procedimentos específicos devem ser conferidos em seus regimes próprios. Artigo publicado não significa unidade estudada.

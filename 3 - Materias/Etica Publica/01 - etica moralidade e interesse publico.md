@@ -18,7 +18,11 @@ aliases:
 
 Um gestor descobre uma falha em um serviço público. Para corrigi-la, deve considerar direitos dos usuários, orçamento, competências e consequências. Mesmo que o resultado desejado seja legítimo, os meios empregados precisam de justificativa. Esse é o núcleo de um problema **ético**, e a razão de estudar a matéria por decisões, não por uma lista isolada de virtudes.
 
-Este artigo é a entrada para a unidade P1.3.1 do percurso CGU 2026. O artigo [[3 - Materias/Etica Publica/02 - deveres e conduta profissional|Deveres e conduta profissional no serviço público]] transforma os princípios em situações de trabalho. A teoria aqui é reutilizável em outros editais.
+O artigo [[3 - Materias/Etica Publica/02 - deveres e conduta profissional|Deveres e conduta profissional no serviço público]] transforma os princípios em situações de trabalho. A teoria aqui é reutilizável em outros editais.
+
+<!-- concurso:cgu-2026 -->
+Este artigo é a entrada para a unidade P1.3.1 do percurso CGU 2026.
+<!-- /concurso -->
 
 ## Núcleo do conceito
 
@@ -111,6 +115,8 @@ Separar **finalidade, meio, interesses envolvidos e consequências**. Se o item 
 
 - [Constituição Federal: art. 37](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm).
 - [Decreto nº 1.171/1994](https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm).
+<!-- concurso:cgu-2026 -->
 - [[2 - Editais/CGU 2026 - Auditoria|Recorte P1.3 no checklist CGU]].
+<!-- /concurso -->
 
 **Cobertura editorial:** fundamentos e fronteiras da unidade P1.3.1. Publicação não equivale à exposição em aula, treino ou retenção.

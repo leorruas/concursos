@@ -24,7 +24,7 @@ O art. 165 da Constituição Federal (CF) estabelece três leis de iniciativa do
 
 Imagine uma política de expansão da rede de atendimento à saúde. O **PPA** estrutura objetivos e metas de médio prazo; a **LDO** define prioridades e diretrizes para a preparação do orçamento de cada exercício; a **LOA** estima receitas e fixa despesas para ações naquele ano. A execução e o controle são passos posteriores e transversais. A relação serve para lembrar os instrumentos, mas o conteúdo jurídico de cada um vai além desse resumo.
 
-O artigo introdutório [[3 - Materias/Orcamento Publico/01 - orcamento publico e ciclo orcamentario|Orçamento público e ciclo orçamentário]] distingue autorização, execução, pagamentos e resultados. Esta nota aprofunda o recorte **P3.2.2** do programa local da Controladoria-Geral da União (CGU), com conhecimento reutilizável para outros editais.
+O artigo introdutório [[3 - Materias/Orcamento Publico/01 - orcamento publico e ciclo orcamentario|Orçamento público e ciclo orçamentário]] distingue autorização, execução, pagamentos e resultados. Esta nota aprofunda as finalidades e relações entre os três instrumentos.
 
 ## Três leis, três perguntas e uma mesma política
 
@@ -277,7 +277,9 @@ Para a vigência do PPA, lembrar: **segundo ano de um mandato → primeiro ano d
 - Senado, *Legislação Orçamentária*: https://www12.senado.leg.br/orcamento/legislacao-orcamentaria
 - Manual Técnico de Orçamento (MTO 2027, 3ª versão publicada em 07/07/2026), capítulo 5: elaboração da LDO; a atualização também inclui capítulo 7, Orçamentação de Médio Prazo: https://www1.siop.planejamento.gov.br/mto/doku.php/mto2027
 - Plano Plurianual 2024–2027, Lei nº 14.802/2024: https://legis.senado.leg.br/norma/38150943/publicacao/38151432
+<!-- concurso:cgu-2026 -->
 - Programa de referência: [[2 - Editais/CGU 2026 - Auditoria#Checklist completo de estudos por bloco|CGU 2026, P3.2.2]]; o resumo local não substitui o edital oficial e suas retificações.
+<!-- /concurso -->
 
 ### Continuação por artigos especializados
 

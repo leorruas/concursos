@@ -211,6 +211,7 @@ flowchart LR
 
 ---
 
+<!-- concurso:camara-2026 -->
 ## 5. Questões comentadas
 
 *(Inédita: estilo Cebraspe / Câmara dos Deputados – Analista Legislativo)*  
@@ -248,7 +249,7 @@ flowchart LR
 
 > **Gabarito: CERTO**  
 > **Comentário:** A Súmula Vinculante nº 21 do STF considera inconstitucional exigir depósito ou arrolamento prévio de dinheiro ou bens para admitir recurso administrativo. Isso deve ser distinguido de despesas processuais expressamente previstas em lei (art. 2º, parágrafo único, XI), que não autorizam condicionar a admissibilidade do recurso à garantia patrimonial proibida pela súmula.
-
+<!-- /concurso -->
 
 ## Fontes oficiais e critério de leitura
 

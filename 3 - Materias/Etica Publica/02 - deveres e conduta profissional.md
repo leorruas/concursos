@@ -18,7 +18,11 @@ aliases:
 
 Um servidor recebe ordem para alterar uma conclusão técnica com a finalidade de evitar críticas ao órgão. Ele deve respeitar a hierarquia, mas também tem obrigações de legalidade, lealdade institucional e objetividade. A fronteira relevante é: **respeito à autoridade não equivale a submissão incondicional a qualquer determinação.**
 
-Este artigo é a base da unidade P1.3.2 da CGU 2026. Deve ser lido depois de [[3 - Materias/Etica Publica/01 - etica moralidade e interesse publico|Ética, moralidade e interesse público]]. As regras gerais podem ser reaproveitadas em outras provas; as condutas específicas da CGU têm alcance próprio.
+Deve ser lido depois de [[3 - Materias/Etica Publica/01 - etica moralidade e interesse publico|Ética, moralidade e interesse público]]. As regras gerais podem ser reaproveitadas em outras provas; as condutas específicas da CGU têm alcance próprio.
+
+<!-- concurso:cgu-2026 -->
+Este artigo é a base da unidade P1.3.2 da CGU 2026.
+<!-- /concurso -->
 
 ## Núcleo do conceito
 
@@ -127,6 +131,8 @@ Em cada item, localizar **quem deve agir, qual norma se aplica, qual condição 
 - [Decreto nº 1.171/1994](https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm).
 - [Código da CGU na Base de Conhecimento: Portaria CGU nº 2.425/2009](https://basedeconhecimento.cgu.gov.br/items/11f59f50-f5c7-45c7-9d97-5cf6b0b10569).
 - [Comissão de Ética da CGU](https://www.gov.br/cgu/pt-br/acesso-a-informacao/governanca/comissao-de-etica).
+<!-- concurso:cgu-2026 -->
 - [[2 - Editais/CGU 2026 - Auditoria|Checklist P1.3 da CGU 2026]].
+<!-- /concurso -->
 
 **Cobertura editorial:** núcleo e fronteiras da unidade P1.3.2; conferir texto normativo integral ao estudar sanções e exceções. Publicação não significa aula concluída.

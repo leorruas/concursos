@@ -248,6 +248,8 @@ A interpretação correta exige separar **autorização, limite de empenho, disp
 - [LRF, arts. 4º, 8º, 9º e 13](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm).
 - [Tesouro Nacional: cronograma de pagamento dos órgãos](https://www.gov.br/tesouronacional/pt-br/execucao-orcamentaria-e-financeira/programacao-financeira/cronograma-de-pagamento-dos-orgaos).
 - [Lei Complementar nº 200/2023](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm).
+<!-- concurso:cgu-2026 -->
 - [[2 - Editais/CGU 2026 - Auditoria|Programa CGU, P3.2.2]].
+<!-- /concurso -->
 
 **Aprofundamentos já disponíveis:** [[3 - Materias/Orcamento Publico/10 - conta unica e execucao financeira|Conta Única e execução financeira]], [[3 - Materias/Orcamento Publico/11 - responsabilidade fiscal e controle orcamentario|relatórios fiscais e responsabilidade fiscal]] e [[3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos|restos a pagar]]. Os **limites e bloqueios concretos de cada exercício** exigem consulta aos atos vigentes. Este artigo está preparado editorialmente; sua leitura não comprova domínio ou retenção.

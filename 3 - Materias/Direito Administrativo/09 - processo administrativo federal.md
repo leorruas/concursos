@@ -10,7 +10,7 @@ updated: 2026-11-16
 
 # Processo administrativo federal
 
-**Imagine a situação:** uma pessoa solicita à Câmara dos Deputados uma providência administrativa. O setor recebe o pedido, pede documentos, consulta uma área técnica e decide. A decisão pode ser contestada. Quem deve produzir as provas? Quando começa o prazo? A ausência da pessoa a uma convocação equivale a confessar os fatos? Essas perguntas são respondidas pelo **processo administrativo**, que organiza a atuação da Administração e garante participação ao interessado.
+**Imagine a situação:** uma pessoa solicita a um órgão federal uma providência administrativa. O setor recebe o pedido, pede documentos, consulta uma área técnica e decide. A decisão pode ser contestada. Quem deve produzir as provas? Quando começa o prazo? A ausência da pessoa a uma convocação equivale a confessar os fatos? Essas perguntas são respondidas pelo **processo administrativo**, que organiza a atuação da Administração e garante participação ao interessado.
 
 A **Lei nº 9.784/1999** estabelece normas básicas para a **Administração Pública federal direta e indireta**. Ela também alcança os órgãos dos Poderes **Legislativo e Judiciário da União quando exercem função administrativa** (art. 1º, § 1º). Assim, a Câmara pode aplicá-la ao gerir procedimentos administrativos, mas a lei não substitui o **Regimento Interno da Câmara** na tramitação de proposições legislativas nem o rito judicial dos tribunais.
 
@@ -159,7 +159,9 @@ O art. 49-A exige **três ou mais setores, órgãos ou entidades** e, cumulativa
 
 O interessado pode habilitar-se como **ouvinte**, por decisão de quem convoca, que pode permitir manifestação oral (art. 49-B). Cada órgão fornece documentação sobre sua competência, dissensos devem ser expostos e fundamentados nas reuniões e as conclusões ficam registradas em **ata**, cuja publicação oficial ocorre por **extrato** (arts. 49-D a 49-G).
 
+<!-- concurso:camara-2026 -->
 **Fronteira relevante para a Câmara:** reunir setores administrativos da própria Casa é juridicamente diferente de tentar incluir autoridades decisórias de Poderes diferentes, hipótese legalmente excluída.
+<!-- /concurso -->
 
 ## Anulação, revogação e convalidação
 

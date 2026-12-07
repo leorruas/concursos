@@ -177,6 +177,8 @@ Ao ler “**nota fiscal emitida**”, não deduzir “**objeto entregue**”. Ao
 - [Lei nº 14.133/2021, art. 140, recebimento do objeto](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14133-1-abril-2021-791222-publicacaooriginal-162591-pl.html).
 - [MCASP 11ª edição, Parte I, despesa orçamentária](https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1).
 - [Tesouro Nacional: programação financeira](https://www.gov.br/tesouronacional/pt-br/execucao-orcamentaria-e-financeira/programacao-financeira/cronograma-de-pagamento-dos-orgaos).
+<!-- concurso:cgu-2026 -->
 - [[2 - Editais/CGU 2026 - Auditoria|Programa CGU 2026, P3.2.3]].
+<!-- /concurso -->
 
 **Continuidade já disponível:** [[3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos|restos a pagar, DEA e suprimento de fundos]] e [[3 - Materias/Orcamento Publico/10 - conta unica e execucao financeira|Conta Única e execução financeira]]. Artigo preparado não comprova que foi estudado.

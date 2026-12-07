@@ -18,7 +18,7 @@ aliases:
 
 Um servidor recebe ordem para alterar uma conclusão técnica com a finalidade de evitar críticas ao órgão. Ele deve respeitar a hierarquia, mas também tem obrigações de legalidade, lealdade institucional e objetividade. A fronteira relevante é: **respeito à autoridade não equivale a submissão incondicional a qualquer determinação.**
 
-Deve ser lido depois de [[3 - Materias/Etica Publica/01 - etica moralidade e interesse publico|Ética, moralidade e interesse público]]. As regras gerais podem ser reaproveitadas em outras provas; as condutas específicas da CGU têm alcance próprio.
+Deve ser lido depois de [[3 - Materias/Etica Publica/01 - etica moralidade e interesse publico|Ética, moralidade e interesse público]].
 
 <!-- concurso:cgu-2026 -->
 Este artigo é a base da unidade P1.3.2 da CGU 2026.
@@ -28,13 +28,12 @@ Este artigo é a base da unidade P1.3.2 da CGU 2026.
 
 **Conduta profissional ética** é o exercício diligente das atribuições, com respeito às pessoas, às leis, à instituição, às evidências e ao patrimônio público. A **lealdade institucional** se dirige à finalidade da instituição, não aos interesses privados ou à reputação pessoal da chefia.
 
-Três conjuntos normativos devem ser distinguidos:
+Os deveres funcionais e as orientações éticas têm alcances distintos:
 
 | Fonte | Objeto | Cuidado ao interpretar |
 | :--- | :--- | :--- |
 | **Lei nº 8.112/1990, arts. 116 e 117** | Deveres e proibições do regime estatutário federal em seu âmbito | Dever, proibição e sanção são categorias distintas. |
 | **Decreto nº 1.171/1994** | Ética profissional dos servidores civis do Poder Executivo federal | Violação ética não se confunde automaticamente com toda infração disciplinar. |
-| **Código de Conduta Profissional da CGU, Portaria nº 2.425/2009** | Padrões de trabalho dos agentes abrangidos pelo Código | Aplicação específica, inclusive a outras categorias previstas no documento, no que couber. |
 
 ### Deveres na Lei nº 8.112/1990
 
@@ -52,7 +51,11 @@ O art. 116, IV, determina cumprir ordens superiores **exceto quando manifestamen
 
 ### Lealdade institucional × fidelidade pessoal
 
-Lealdade à instituição inclui preservar sua missão e os direitos que deve atender. Proteger um superior contra responsabilização não decorre desse dever. O **Código da CGU** combina respeito às alçadas decisórias com compromisso com a verdade, zelo e objetividade.
+Lealdade à instituição inclui preservar sua missão e os direitos que deve atender. Proteger um superior contra responsabilização não decorre desse dever.
+
+<!-- concurso:cgu-2026 -->
+O **Código da CGU** combina respeito às alçadas decisórias com compromisso com a verdade, zelo e objetividade.
+<!-- /concurso -->
 
 ### Autonomia técnica × decisão institucional
 
@@ -62,29 +65,47 @@ O profissional deve formar conclusões de modo independente, com base em documen
 
 O art. 116, VIII, da Lei nº 8.112/1990 exige sigilo devido; o inciso V trata do atendimento ao público e ressalva as informações protegidas. A Lei de Acesso à Informação e as regras sobre dados pessoais também importam.
 
-**Nem toda informação interna é sigilosa.** Por outro lado, a transparência não autoriza divulgação indiscriminada. Para responder um pedido, verificar competência, classificação da informação, direitos envolvidos e via apropriada. O Código da CGU estabelece deveres de zelo e condições para divulgação institucional.
+**Nem toda informação interna é sigilosa.** Por outro lado, a transparência não autoriza divulgação indiscriminada. Para responder um pedido, verificar competência, classificação da informação, direitos envolvidos e via apropriada.
+
+<!-- concurso:cgu-2026 -->
+O Código da CGU estabelece deveres de zelo e condições para divulgação institucional.
+<!-- /concurso -->
 
 ### Comunicação de irregularidades × apuração
 
 O art. 116, VI, prevê levar irregularidades conhecidas em razão do cargo à autoridade superior ou, havendo suspeita de envolvimento desta, a **outra autoridade competente para apuração**. Comunicar um indício e provar a responsabilidade de alguém são atos diferentes.
 
+<!-- concurso:cgu-2026 -->
 O Código da CGU também orienta agir com cortesia diante de erro e representar desvios comprometedores da boa gestão. A urbanidade não exige omissão. O acolhimento, a investigação e eventual sanção seguem responsabilidades distintas.
+<!-- /concurso -->
 
 ### Zelo pelos recursos × apropriação privada
 
-O Código da CGU exige cuidado com materiais, equipamentos, serviços e veículos públicos, considerando economicidade e responsabilidade socioambiental. A facilidade de acesso a um recurso no local de trabalho não significa autorização para utilizá-lo como benefício particular.
+A facilidade de acesso a um recurso no local de trabalho não significa autorização para utilizá-lo como benefício particular.
 
+<!-- concurso:cgu-2026 -->
+O Código da CGU exige cuidado com materiais, equipamentos, serviços e veículos públicos, considerando economicidade e responsabilidade socioambiental.
+<!-- /concurso -->
+
+<!-- concurso:cgu-2026 -->
 ## Princípios e valores próprios da CGU
+
+A Portaria nº 2.425/2009 estabelece padrões de conduta próprios dos agentes abrangidos pelo Código.
 
 O Código de Conduta Profissional do Servidor da CGU destaca **imparcialidade, independência funcional e moralidade**, além de justiça, honestidade, cooperação, responsabilidade, transparência, civilidade, respeito e igualdade. Entre as condutas profissionais estão a objetividade com base em evidências, o cumprimento tempestivo dos deveres, a comunicação de dificuldades para cumprir prazos, a capacitação permanente e a atenção a situações de conflito de interesses.
 
 O Código tem previsão de aplicação, **no que couber**, a agentes de outros vínculos em exercício na CGU, como servidores de outras carreiras, estagiários, terceirizados e prestadores de serviços. A extensão da norma de conduta não significa identidade de regimes disciplinares.
+<!-- /concurso -->
 
 A [[3 - Materias/Etica Publica/etica-publica|matéria de Ética Pública]] reservará artigo específico para comissões de ética e mecanismos de prevenção. **Censura ética** e **sanção disciplinar** podem coexistir conforme os regimes aplicáveis, mas não são a mesma consequência jurídica.
 
 ## Como pode ser cobrado
 
-Em julgamentos C/E, possíveis distratores são: a obediência hierárquica seria absoluta; a lealdade permitiria distorcer fatos para proteger a chefia; guardar sigilo justificaria ocultar qualquer informação; a aplicação do Código a colaboradores importaria o regime estatutário completo. Estas são **hipóteses de cobrança didática**, sem alegação de frequência em provas reais.
+Em julgamentos C/E, possíveis distratores são: a obediência hierárquica seria absoluta; a lealdade permitiria distorcer fatos para proteger a chefia; guardar sigilo justificaria ocultar qualquer informação. Estas são **hipóteses de cobrança didática**, sem alegação de frequência em provas reais.
+
+<!-- concurso:cgu-2026 -->
+A aplicação do Código a colaboradores **não importa** o regime estatutário completo.
+<!-- /concurso -->
 
 ## Tensões e pegadinhas
 
@@ -129,8 +150,12 @@ Em cada item, localizar **quem deve agir, qual norma se aplica, qual condição 
 
 - [Lei nº 8.112/1990, arts. 116 e 117](https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm).
 - [Decreto nº 1.171/1994](https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm).
+<!-- concurso:cgu-2026 -->
 - [Código da CGU na Base de Conhecimento: Portaria CGU nº 2.425/2009](https://basedeconhecimento.cgu.gov.br/items/11f59f50-f5c7-45c7-9d97-5cf6b0b10569).
+<!-- /concurso -->
+<!-- concurso:cgu-2026 -->
 - [Comissão de Ética da CGU](https://www.gov.br/cgu/pt-br/acesso-a-informacao/governanca/comissao-de-etica).
+<!-- /concurso -->
 <!-- concurso:cgu-2026 -->
 - [[2 - Editais/CGU 2026 - Auditoria|Checklist P1.3 da CGU 2026]].
 <!-- /concurso -->

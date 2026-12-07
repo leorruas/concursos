@@ -240,6 +240,6 @@ Quando um item mencionar “vedado”, localizar o **inciso constitucional e sua
 - [[3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares|Créditos adicionais]]: exclusividade, anualidade e art. 167.
 - [[3 - Materias/Financas Publicas/financas-publicas|Finanças Públicas]]: resultado primário e dívida, que são objetos diferentes da regra de ouro.
 
-Fontes normativas: [Lei nº 4.320/1964, arts. 2º a 8º e 34](https://legis.senado.leg.br/norma/546169/publicacao/34620275), [Constituição Federal, arts. 165 e 167](https://legis.senado.leg.br/norma/579494/publicacao/16434817), [MCASP 11ª edição, Parte I](https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1). Recorte inicial: P3.2.2 da síntese local CGU. Exceções específicas e regimes especiais exigem consulta ao dispositivo vigente na aula.
+Fontes normativas: [Lei nº 4.320/1964, arts. 2º a 8º e 34](https://legis.senado.leg.br/norma/546169/publicacao/34620275), [Constituição Federal, arts. 165 e 167](https://legis.senado.leg.br/norma/579494/publicacao/16434817), [MCASP 11ª edição, Parte I](https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1). Exceções específicas e regimes especiais exigem consulta ao dispositivo vigente na aula.
 
 **Estado:** artigo preparado; nenhuma sessão de estudo, retenção ou resultado competitivo foi inferido.

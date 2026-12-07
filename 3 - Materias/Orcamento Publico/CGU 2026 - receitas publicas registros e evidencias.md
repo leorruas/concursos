@@ -14,7 +14,7 @@ updated: 2026-11-17
 
 Uma unidade pública registra três entradas: um tributo recebido, uma caução de empresa contratada e o valor da venda de um terreno. O saldo bancário aumentou em todas as situações. **As três entradas representam receita orçamentária?** E quais documentos mostram que os valores foram efetivamente arrecadados e recolhidos? Essas perguntas exigem separar a natureza do ingresso das etapas do fluxo financeiro.
 
-Este artigo integra o programa de Finanças públicas, orçamento e contabilidade pública da Controladoria-Geral da União (CGU) 2026, especialidade Auditoria, banca Cebraspe, com foco nas etapas da receita do item 3.1 e nas classificações do item 2.1. É versão exclusiva derivada de [[3 - Materias/Orcamento Publico/07 - receitas publicas e estagios|Receitas públicas e estágios]], preservado na Câmara. Os exemplos e itens Certo ou Errado (C/E) são autorais.
+Este artigo integra o programa de Finanças públicas, orçamento e contabilidade pública da Controladoria-Geral da União (CGU) 2026, especialidade Auditoria, banca Cebraspe, com foco nas etapas da receita do item 3.1 e nas classificações do item 2.1. Os exemplos e itens Certo ou Errado (C/E) são autorais.
 
 ## Primeiro: ingresso não é necessariamente receita do orçamento
 
@@ -165,5 +165,3 @@ Para a estrutura de natureza, fonte de recursos, resultado primário e classific
 - [Código Tributário Nacional, Lei nº 5.172/1966](https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm): art. 142, lançamento tributário.
 - [MCASP, 11ª edição: Secretaria do Tesouro Nacional](https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1): Parte I, procedimentos contábeis orçamentários, etapas da receita.
 - [Edital CGU 2026 atualizado, Auditoria](https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/9F208573B5EE30224B402D22562A44BD2F387D5E7FBD78CA8A15212F1DE98E7D.pdf): Finanças públicas, orçamento e contabilidade pública, itens 2.1 e 3.1.
-
-**Estado deste arquivo:** nota específica da CGU preparada para auditoria didática, jurídica, técnica e visual própria. A existência deste arquivo não transfere a certificação histórica da Câmara nem altera as referências antigas sem validação.

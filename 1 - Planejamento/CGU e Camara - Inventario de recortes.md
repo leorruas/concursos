@@ -470,3 +470,76 @@
 | [01 - ciclo das manifestacoes e resposta ao usuario](../3%20-%20Materias/Transparencia%20e%20Ouvidoria/01%20-%20ciclo%20das%20manifestacoes%20e%20resposta%20ao%20usuario.md) | Transparência e ouvidoria |  | Não | Não |
 | [02 - participacao social escuta e melhoria de servicos](../3%20-%20Materias/Transparencia%20e%20Ouvidoria/02%20-%20participacao%20social%20escuta%20e%20melhoria%20de%20servicos.md) | Transparência e ouvidoria |  | Não | Não |
 | [transparencia-e-ouvidoria](../3%20-%20Materias/Transparencia%20e%20Ouvidoria/transparencia-e-ouvidoria.md) | Transparência e ouvidoria |  | Não | Não |
+
+## Revisão do conteúdo em parágrafos
+
+Separar pelo objeto explicado, não pela ocorrência da palavra “Câmara” ou “CGU”. Regra geral com exemplo institucional pertinente fica. Atos internos, procedimentos próprios, instruções de outro edital e links que existem só para retomar a outra trilha recebem recorte próprio.
+
+Aplicado nesta rodada a recursos de acesso e ao caso de auditoria em Transparência, ao Código de Conduta e aos arranjos específicos do Executivo federal em Ética e Integridade, e às notas editoriais nas duas trilhas de Orçamento. A revisão rastreou sinais em parágrafos em todo o catálogo e examinou os casos sinalizados; não equivale à releitura jurídica integral de todos os parágrafos.
+
+### Notas de origem retiradas da leitura de estudo em Orçamento
+
+**CGU 2026 - ciclo orcamentario e evidencias de auditoria**
+
+- O texto é independente do percurso da Câmara dos Deputados. A versão histórica utilizada como referência permanece preservada.
+- **Relação editorial:** este capítulo deriva conceitualmente de `art-f6cfe9fbcc764554`, preservado como legado da Câmara. Sua versão CGU foi integrada ao catálogo, índice, hub e percurso pelo PR #363. Dois flashcards CGU tiveram seus vínculos e seções reconciliados com esta versão. Ainda dependem de comprovação o deploy no Pages e o encerramento editorial por SHA. O capítulo não registra desempenho pessoal.
+
+**CGU 2026 - classificacao da despesa e rastreamento**
+
+- É versão própria derivada de [[3 - Materias/Orcamento Publico/04b - classificacao da despesa|Classificação da despesa]], original da Câmara, preservado com seu `articleId` e referências.
+
+**CGU 2026 - classificacoes de receitas e despesas**
+
+- É uma versão específica derivada de material histórico, preservado para a Câmara dos Deputados.
+- **Situação editorial:** artigo exclusivo da CGU derivado de `art-d8b1c5e6037249fa`. Os legados especializados `art-f13b65a28d8c4e91` e `art-28b3d9ef86aa4510` continuam disponíveis e não foram alterados. O catálogo, o índice, o hub e o percurso da CGU foram integrados pelo PR #363; o CI do PR foi aprovado. Ainda é necessário confirmar o deploy no Pages e concluir a revisão jurídica e didática por SHA antes da certificação.
+
+**CGU 2026 - conta unica e execucao financeira**
+
+- É uma versão própria do artigo histórico [[3 - Materias/Orcamento Publico/10 - conta unica e execucao financeira|Conta Única e execução financeira]], preservado para a Câmara.
+
+**CGU 2026 - creditos adicionais e evidencias de auditoria**
+
+- É uma derivação editorial própria do artigo histórico [[3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares|Créditos adicionais: espécies, abertura e fontes]], que permanece na trilha da Câmara.
+
+**CGU 2026 - despesa empenho liquidacao e evidencias**
+
+- É uma versão própria derivada do capítulo histórico [[3 - Materias/Orcamento Publico/08 - despesas publicas e estagios|Despesas públicas e estágios]], preservado para a Câmara dos Deputados.
+
+**CGU 2026 - emendas rastreabilidade e controle**
+
+- É versão própria derivada de [[3 - Materias/Orcamento Publico/05a - emendas parlamentares e orcamento impositivo|Emendas parlamentares e orçamento impositivo]], cuja versão histórica permanece na Câmara.
+
+**CGU 2026 - esferas da loa e estatais dependentes**
+
+- Este artigo utiliza conceitos do texto histórico sobre esferas orçamentárias, preservado para a Câmara, mas possui identidade e revisão próprias.
+- **Relação com a Câmara:** versão derivada do artigo `art-74d90e9fa1b3452c`, preservado em seu caminho original. O novo `articleId` foi integrado ao catálogo e à navegação da CGU pelo PR #363, sem modificar a lista da Câmara. A distinção jurídica e orçamentária de estatais foi revisada; a publicação no Pages e a certificação editorial final continuam sujeitas à verificação.
+
+**CGU 2026 - natureza fonte e resultado da receita**
+
+- É versão própria aprofundada, derivada de [[3 - Materias/Orcamento Publico/04a - classificacao da receita|Classificação da receita]], texto histórico da Câmara.
+
+**CGU 2026 - ppa ldo e loa**
+
+- **Escopo editorial:** este artigo é exclusivo da CGU. Os dois aprofundamentos acima também possuem versões CGU, agora integradas ao catálogo, índice, hub e percurso por meio do PR #363 (merge `2c26b3219101bae1686136fa66e70b91af0e70c4`). A aprovação do CI do PR não substitui a comprovação do GitHub Pages nem a certificação jurídica e didática do artigo.
+
+**CGU 2026 - principios orcamentarios e vedacoes**
+
+- A versão da Câmara permanece preservada.
+- **Relação editorial:** artigo derivado do legado `art-a2f47c0d6e184e93`, preservado sem alterações. O `articleId` CGU e a navegação foram integrados pelo PR #363. Nove flashcards exclusivos da CGU foram redirecionados para seções existentes deste artigo, com CI de PR aprovado. A comprovação do Pages e a certificação editorial final ainda estão pendentes. O artigo não registra desempenho pessoal.
+
+**CGU 2026 - programacao financeira contingenciamento e bloqueio**
+
+- É versão própria derivada de [[3 - Materias/Orcamento Publico/06 - programacao orcamentaria e contingenciamento|Programação orçamentária e contingenciamento]], que permanece na Câmara.
+
+**CGU 2026 - receitas publicas registros e evidencias**
+
+- É versão exclusiva derivada de [[3 - Materias/Orcamento Publico/07 - receitas publicas e estagios|Receitas públicas e estágios]], preservado na Câmara.
+
+**CGU 2026 - responsabilidade fiscal riscos e controle**
+
+- É uma versão própria do capítulo histórico [[3 - Materias/Orcamento Publico/11 - responsabilidade fiscal e controle orcamentario|Responsabilidade fiscal e controle orçamentário]], mantido para a Câmara.
+
+**CGU 2026 - restos a pagar dea e suprimento de fundos**
+
+- É uma versão própria do artigo histórico [[3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos|Restos a pagar, despesas de exercícios anteriores e suprimento de fundos]].
+- A trilha da Câmara conserva sua versão original.

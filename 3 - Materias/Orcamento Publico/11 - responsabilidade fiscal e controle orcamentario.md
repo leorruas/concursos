@@ -25,7 +25,7 @@ A **Lei Complementar nº 101/2000**, Lei de Responsabilidade Fiscal (**LRF**), e
 
 **Dois relatórios respondem a perguntas diferentes.** Para saber quanto o governo arrecadou e executou de seu orçamento, consulta-se o **Relatório Resumido da Execução Orçamentária (RREO)**, que reúne informações do ente federativo, abrangendo seus Poderes e o Ministério Público. Para verificar se os responsáveis de cada Poder ou órgão estão respeitando limites e condições fiscais, consulta-se o **Relatório de Gestão Fiscal (RGF)**. O RREO decorre do art. 165, § 3º, da Constituição e dos arts. 52 e 53 da LRF; o RGF, dos arts. 54 e 55. **Ente federativo** significa União, estado, Distrito Federal ou município. As seções seguintes explicam quem publica cada relatório, quando e com quais dados.
 
-Este artigo encerra o **roteiro editorial** de [[3 - Materias/Orcamento Publico/orcamento-publico|Orçamento Público]], conectando os fundamentos jurídicos à execução e ao controle. A incidência e o grau de aprofundamento exigidos no edital da CGU devem ser confirmados no documento oficial e em provas-espelho. Preparação editorial **não equivale à conclusão didática** da matéria.
+Este artigo encerra o **roteiro editorial** de [[3 - Materias/Orcamento Publico/orcamento-publico|Orçamento Público]], conectando os fundamentos jurídicos à execução e ao controle. Preparação editorial **não equivale à conclusão didática** da matéria.
 
 ## Planejamento fiscal: PPA, LDO, LOA e LRF
 
@@ -317,8 +317,6 @@ Para explicar controle orçamentário federal, apresentar **objeto do art. 70 �
 **Heurística final:** **contas presidenciais → TCU opina, Congresso julga; contas dos gestores → TCU julga; ilegalidade em ato → TCU pode sustar; contrato → Congresso inicialmente, TCU após condições do § 2º; despesa não autorizada → CMO pede esclarecimento em 5 dias, TCU se pronuncia em 30, CMO pode propor sustação ao Congresso; controle interno → comunica irregularidade ao TCU**.
 
 **Fontes oficiais verificadas em 07/11/2026:** [Constituição atualizada, arts. 49, 51 e 70 a 74, Câmara dos Deputados](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html); [Congresso, contas presidenciais e rito do parecer prévio](https://www.congressonacional.leg.br/materias/materias-orcamentarias/contas-da-presidencia); [Câmara, mecanismos de fiscalização do Executivo](https://www2.camara.leg.br/comunicacao/assessoria-de-imprensa/guia-para-jornalistas/fiscalizacao-do-executivo); [Congresso, rito orçamentário e fiscalização](https://www.congressonacional.leg.br/materias/materias-orcamentarias/entenda-o-orcamento).
-
-**Decisão editorial:** reutilizar e refinar esta nota canônica sem criar arquivo ou articleId duplicado; o vínculo com a Câmara integra o catálogo de seu concurso, sem alterar histórico de aprendizagem nem os dados do concurso CGU.
 
 ## Como pode ser cobrado
 

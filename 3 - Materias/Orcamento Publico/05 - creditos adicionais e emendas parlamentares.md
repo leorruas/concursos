@@ -182,8 +182,6 @@ O Congresso também aprecia [[3 - Materias/Orcamento Publico/13 - tramitacao leg
 
 **Fontes verificadas em 07/11/2026:** [Lei nº 4.320/1964, arts. 40 a 46, texto atualizado da Câmara](https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-4320-17-marco-1964-376590-normaatualizada-pl.html); [CF, art. 167, §§ 2º e 3º, texto e jurisprudência do STF](https://portal.stf.jus.br/Constituicao-Supremo/artigo.asp?abrirArtigo=167&abrirBase=CF); [Glossário de Termos Orçamentários do Congresso](https://www.congressonacional.leg.br/legislacao-e-publicacoes/glossario-orcamentario/-/orcamentario/lista/C); [CMO, tramitação de créditos em 2026](https://www.congressonacional.leg.br/web/cmo/materias/quadro-de-tramitacao/-/quadro/creditos/2026).
 
-**Decisão editorial:** **refinar e reutilizar**, sem gerar arquivo duplicado ou novo articleId. A vinculação ao concurso Câmara não significa leitura, domínio nem atualização do estado da CGU.
-
 ## Como a banca pode cobrar
 
 As principais inversões envolvem **suplementar × especial**, tratar pressa administrativa como urgência imprevisível, confundir **superávit financeiro do exercício anterior × excesso de arrecadação do exercício corrente**, supor que anulação de dotação produz caixa e estender a reabertura constitucional aos créditos suplementares. A escolha da espécie, a fonte de recurso, a autorização e a efetiva execução devem ser examinadas separadamente.

@@ -14,7 +14,7 @@ updated: 2026-11-17
 
 Um órgão federal compra 50 computadores por R$ 300 mil. O sistema indica que o valor foi **empenhado** em março, **liquidado** em abril e **pago** em maio. O registro prova que os computadores foram entregues de acordo com o contrato? A existência das três etapas ajuda a rastrear a operação, mas o auditor ainda deve avaliar se os documentos que sustentaram a liquidação correspondem aos bens recebidos.
 
-Este artigo pertence à trilha da Controladoria-Geral da União (CGU) 2026, especialidade Auditoria, Cebraspe, em Finanças públicas, orçamento e contabilidade pública, item 3.1. É uma versão própria derivada do capítulo histórico [[3 - Materias/Orcamento Publico/08 - despesas publicas e estagios|Despesas públicas e estágios]], preservado para a Câmara dos Deputados. Os casos e itens Certo ou Errado (C/E) são autorais.
+Este artigo pertence à trilha da Controladoria-Geral da União (CGU) 2026, especialidade Auditoria, Cebraspe, em Finanças públicas, orçamento e contabilidade pública, item 3.1. Os casos e itens Certo ou Errado (C/E) são autorais.
 
 ## Autorização, gasto e obrigação são informações diferentes
 

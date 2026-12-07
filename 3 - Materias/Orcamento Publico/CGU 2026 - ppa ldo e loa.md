@@ -116,5 +116,3 @@ As oito questões são exemplos didáticos construídos a partir das normas; nã
 - [Lei Complementar nº 239/2026](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm): altera o regime fiscal federal e preserva a distinção entre o art. 9º da LRF e a medida adicional autorizada no art. 6º-C da LC 200/2023.
 - [[3 - Materias/Orcamento Publico/CGU 2026 - ciclo orcamentario e evidencias de auditoria|CGU 2026: ciclo orçamentário e evidências de auditoria]]: aprofundamento sobre autorização, execução e comprovação de entregas.
 - [[3 - Materias/Orcamento Publico/CGU 2026 - esferas da loa e estatais dependentes|CGU 2026: esferas da LOA e empresas estatais dependentes]]: distinção entre fiscal, seguridade e investimento, com análise de dependência financeira.
-
-**Escopo editorial:** este artigo é exclusivo da CGU. Os dois aprofundamentos acima também possuem versões CGU, agora integradas ao catálogo, índice, hub e percurso por meio do PR #363 (merge `2c26b3219101bae1686136fa66e70b91af0e70c4`). A aprovação do CI do PR não substitui a comprovação do GitHub Pages nem a certificação jurídica e didática do artigo.

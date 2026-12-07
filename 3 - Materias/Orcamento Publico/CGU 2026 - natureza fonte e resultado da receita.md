@@ -14,7 +14,7 @@ updated: 2026-11-17
 
 Um órgão federal registra quatro ingressos: arrecadação tributária, aluguel de imóvel, alienação de bem e financiamento contratado. Todos aumentam disponibilidades naquele momento, mas **não pertencem necessariamente à mesma categoria econômica nem têm o mesmo efeito no resultado primário**. Uma auditoria precisa identificar a natureza de cada ingresso, sua fonte/destinação e os limites de uso, sem misturar critérios.
 
-Este artigo faz parte da trilha da Controladoria-Geral da União (CGU) 2026, especialidade Auditoria, Cebraspe, Finanças públicas, orçamento e contabilidade pública, itens 2.1 e 3.1. É versão própria aprofundada, derivada de [[3 - Materias/Orcamento Publico/04a - classificacao da receita|Classificação da receita]], texto histórico da Câmara. A visão integrada de receita e despesa está em [[3 - Materias/Orcamento Publico/CGU 2026 - classificacoes de receitas e despesas|Classificações para a auditoria]]. Os casos e itens Certo ou Errado (C/E) são autorais.
+Este artigo faz parte da trilha da Controladoria-Geral da União (CGU) 2026, especialidade Auditoria, Cebraspe, Finanças públicas, orçamento e contabilidade pública, itens 2.1 e 3.1. A visão integrada de receita e despesa está em [[3 - Materias/Orcamento Publico/CGU 2026 - classificacoes de receitas e despesas|Classificações para a auditoria]]. Os casos e itens Certo ou Errado (C/E) são autorais.
 
 ## Quatro perguntas que não devem ser confundidas
 

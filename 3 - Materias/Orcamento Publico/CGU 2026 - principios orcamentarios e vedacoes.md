@@ -14,7 +14,7 @@ updated: 2026-11-17
 
 Uma equipe de auditoria encontra três problemas em um orçamento: parte das receitas foi apresentada somente pelo saldo após deduções; uma dotação autoriza gastos sem detalhar adequadamente sua finalidade; e uma receita de imposto foi vinculada a determinada despesa. Os três fatos exigem testes diferentes. A finalidade deste capítulo é identificar o **critério legal**, os **documentos necessários** e a **exceção aplicável** antes de concluir pela irregularidade.
 
-Este material pertence à trilha **CGU 2026, Auditoria, banca Cebraspe**, especialmente ao bloco de Finanças públicas, orçamento e contabilidade pública, item 2.1 do edital. A versão da Câmara permanece preservada. As questões ao final são didáticas e não representam itens oficiais.
+Este material pertence à trilha **CGU 2026, Auditoria, banca Cebraspe**, especialmente ao bloco de Finanças públicas, orçamento e contabilidade pública, item 2.1 do edital. As questões ao final são didáticas e não representam itens oficiais.
 
 ## Qual princípio orienta cada verificação?
 
@@ -137,5 +137,3 @@ As doze questões são originais e didáticas, não itens oficiais nem evidênci
 - [Lei Complementar nº 101/2000, art. 5º](https://www2.camara.leg.br/legin/fed/leicom/2000/leicomplementar-101-4-maio-2000-351480-normaatualizada-pl.html): reserva de contingência.
 - [[3 - Materias/Orcamento Publico/CGU 2026 - ppa ldo e loa|CGU 2026: PPA, LDO e LOA na fiscalização do orçamento federal]]: instrumentos de planejamento e lei anual.
 - [[3 - Materias/Orcamento Publico/CGU 2026 - esferas da loa e estatais dependentes|CGU 2026: esferas da LOA e empresas estatais dependentes]]: orçamentos fiscal, seguridade e estatais.
-
-**Relação editorial:** artigo derivado do legado `art-a2f47c0d6e184e93`, preservado sem alterações. O `articleId` CGU e a navegação foram integrados pelo PR #363. Nove flashcards exclusivos da CGU foram redirecionados para seções existentes deste artigo, com CI de PR aprovado. A comprovação do Pages e a certificação editorial final ainda estão pendentes. O artigo não registra desempenho pessoal.

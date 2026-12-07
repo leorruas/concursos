@@ -14,7 +14,7 @@ updated: 2026-11-27
 
 Uma unidade federal tinha **R$ 3 milhões** autorizados para adquirir equipamentos, mas a compra passou a exigir **R$ 3,6 milhões**. Em outro órgão, um serviço novo precisa funcionar sem que exista dotação específica no orçamento. Em uma terceira situação, uma calamidade exige gasto urgente e imprevisível. A equipe da Controladoria-Geral da União (CGU) deve verificar se houve autorização válida, quais recursos sustentam a mudança, quando o crédito foi aberto e se a execução respeitou o objeto aprovado. O nome do crédito depende da **natureza da necessidade**, não apenas do valor.
 
-Este capítulo atende ao recorte de créditos e alterações orçamentárias do item 2.1 de Finanças públicas, orçamento e contabilidade pública do edital CGU 2026, especialidade Auditoria, Cebraspe. É uma derivação editorial própria do artigo histórico [[3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares|Créditos adicionais: espécies, abertura e fontes]], que permanece na trilha da Câmara. Os casos e itens de Certo ou Errado (C/E) abaixo são **autorais**, não itens oficiais do concurso.
+Este capítulo atende ao recorte de créditos e alterações orçamentárias do item 2.1 de Finanças públicas, orçamento e contabilidade pública do edital CGU 2026, especialidade Auditoria, Cebraspe. Os casos e itens de Certo ou Errado (C/E) abaixo são **autorais**, não itens oficiais do concurso.
 
 ## Primeira distinção: autorização, recurso e gasto
 

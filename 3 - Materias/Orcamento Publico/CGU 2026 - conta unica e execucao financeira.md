@@ -14,7 +14,7 @@ updated: 2026-11-17
 
 Um órgão federal tem R$ 2 milhões autorizados para adquirir equipamentos. O registro contábil mostra empenho, mas o fornecedor ainda não recebeu pagamento. A existência de **crédito orçamentário** demonstra autorização da despesa; o **recurso financeiro** e seu limite disciplinam o desembolso. É necessário verificar se houve liquidação regular e qual ato liberou o pagamento. Essas perguntas são centrais para a auditoria do orçamento federal.
 
-Este capítulo integra o programa da Controladoria-Geral da União (CGU) 2026, especialidade Auditoria, banca Cebraspe, item 3.1 de Finanças públicas, orçamento e contabilidade pública. É uma versão própria do artigo histórico [[3 - Materias/Orcamento Publico/10 - conta unica e execucao financeira|Conta Única e execução financeira]], preservado para a Câmara. Os exemplos e itens Certo ou Errado (C/E) são autorais.
+Este capítulo integra o programa da Controladoria-Geral da União (CGU) 2026, especialidade Auditoria, banca Cebraspe, item 3.1 de Finanças públicas, orçamento e contabilidade pública. Os exemplos e itens Certo ou Errado (C/E) são autorais.
 
 ## Crédito e recurso: duas dimensões independentes
 

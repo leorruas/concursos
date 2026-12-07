@@ -14,7 +14,7 @@ updated: 2026-11-17
 
 Um órgão federal recebe recursos para realizar uma ação de saúde. No orçamento aparecem um órgão responsável, uma função, uma ação, um grupo de natureza da despesa e uma fonte de recursos. A equipe de auditoria precisa entender que cada informação responde a uma pergunta distinta: **quem**, **para quê**, **que tipo de gasto**, **com que recursos** e **sob quais restrições**.
 
-Este texto integra a trilha da Controladoria-Geral da União (CGU) 2026, cargo de Auditoria, banca Cebraspe, com foco no bloco de Finanças públicas, orçamento e contabilidade pública, especialmente a classificação orçamentária exigida no item 2.1 do programa. É uma versão específica derivada de material histórico, preservado para a Câmara dos Deputados. Os exercícios são autorais e não representam itens oficiais.
+Este texto integra a trilha da Controladoria-Geral da União (CGU) 2026, cargo de Auditoria, banca Cebraspe, com foco no bloco de Finanças públicas, orçamento e contabilidade pública, especialmente a classificação orçamentária exigida no item 2.1 do programa. Os exercícios são autorais e não representam itens oficiais.
 
 ## Primeiro: qual informação a auditoria precisa obter?
 
@@ -183,5 +183,3 @@ Estes quatorze itens são exemplos autorais de estudo, sem equivalência comprov
 - [Lei Complementar nº 101/2000, art. 44](https://www2.camara.leg.br/legin/fed/leicom/2000/leicomplementar-101-4-maio-2000-351480-normaatualizada-pl.html): limitação de uso das receitas de alienação de bens.
 - [[3 - Materias/Orcamento Publico/CGU 2026 - esferas da loa e estatais dependentes|CGU 2026: esferas da LOA e empresas estatais dependentes]]: diferença entre esfera e natureza.
 - [[3 - Materias/Orcamento Publico/CGU 2026 - ciclo orcamentario e evidencias de auditoria|CGU 2026: ciclo orçamentário e evidências de auditoria]]: autorização e execução física e financeira.
-
-**Situação editorial:** artigo exclusivo da CGU derivado de `art-d8b1c5e6037249fa`. Os legados especializados `art-f13b65a28d8c4e91` e `art-28b3d9ef86aa4510` continuam disponíveis e não foram alterados. O catálogo, o índice, o hub e o percurso da CGU foram integrados pelo PR #363; o CI do PR foi aprovado. Ainda é necessário confirmar o deploy no Pages e concluir a revisão jurídica e didática por SHA antes da certificação.

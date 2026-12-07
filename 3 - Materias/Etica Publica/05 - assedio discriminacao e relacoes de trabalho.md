@@ -61,9 +61,13 @@ A **Lei nº 8.112/1990** e as normas de conduta completam o enquadramento funcio
 
 **Acolhimento** exige escuta respeitosa, orientação, atenção a dados pessoais e prevenção de revitimização e retaliação. Pode ocorrer antes de haver provas completas ou apuração. **Acolher o relato não significa declarar antecipadamente a culpa de alguém.**
 
-**Recepção e tratamento de denúncia** são funções da **ouvidoria**, que recebe manifestações e as encaminha segundo o fluxo competente. **Fala.BR** é plataforma relevante da administração federal. A denúncia pode conduzir a procedimentos próprios, mas seu simples recebimento não equivale à instauração automática de processo sancionador.
+**Recepção e tratamento de denúncia** são funções da **ouvidoria**, que recebe manifestações e as encaminha segundo o fluxo competente. A denúncia pode conduzir a procedimentos próprios, mas seu simples recebimento não equivale à instauração automática de processo sancionador.
 
 **Juízo de admissibilidade e apuração** competem à corregedoria ou outra instância legalmente responsável. O objetivo é verificar fatos e produzir elementos sob garantias de devido processo. **Responsabilização** exige decisão da autoridade competente, conforme regime e provas. Medidas de proteção podem ser necessárias antes do encerramento da apuração, nas condições legalmente cabíveis.
+
+<!-- concurso:cgu-2026 -->
+No Executivo federal, o **Fala.BR** é a plataforma de acesso aos fluxos de manifestação. O encaminhamento e a proteção da identidade são detalhados no [[3 - Materias/Transparencia e Ouvidoria/01 - ciclo das manifestacoes e resposta ao usuario|ciclo das manifestações]].
+<!-- /concurso -->
 
 ### Por que essa separação importa?
 

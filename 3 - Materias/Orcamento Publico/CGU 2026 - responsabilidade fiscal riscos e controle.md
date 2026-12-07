@@ -14,7 +14,7 @@ updated: 2026-11-27
 
 Um órgão federal encerra o bimestre com arrecadação menor do que a projetada. Ao mesmo tempo, a despesa com pessoal cresce, aumentam as obrigações de pagamento e há riscos de execução de obras. **Quais indicadores devem ser examinados, quais relatórios revelam a situação e que limites são aplicáveis?** A auditoria fiscal deve confrontar planejamento, execução, dívida, riscos e transparência com critérios legais específicos.
 
-Este artigo atende ao recorte de limites, metas, transparência, dívida e riscos fiscais no programa da Controladoria-Geral da União (CGU) 2026, especialidade Auditoria, banca Cebraspe, em Finanças públicas, orçamento e contabilidade pública, item 3.2. É uma versão própria do capítulo histórico [[3 - Materias/Orcamento Publico/11 - responsabilidade fiscal e controle orcamentario|Responsabilidade fiscal e controle orçamentário]], mantido para a Câmara. Os exemplos e itens Certo ou Errado (C/E) são autorais.
+Este artigo atende ao recorte de limites, metas, transparência, dívida e riscos fiscais no programa da Controladoria-Geral da União (CGU) 2026, especialidade Auditoria, banca Cebraspe, em Finanças públicas, orçamento e contabilidade pública, item 3.2. Os exemplos e itens Certo ou Errado (C/E) são autorais.
 
 ## Responsabilidade fiscal: planejamento, limites e transparência
 

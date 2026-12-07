@@ -31,7 +31,9 @@ Este artigo desenvolve a unidade P1.3.5 da preparação CGU 2026, com foco nas i
 
 Os instrumentos são complementares, mas não equivalentes. A aprovação de um plano não comprova que suas ações foram executadas, e o cumprimento de capacitações não comprova transformação das práticas.
 
+<!-- concurso:cgu-2026 -->
 Na CGU, a **Portaria Normativa nº 239/2025** instituiu o programa **CGU+Integridade**. A **Portaria Normativa CGU nº 283/2026** aprovou o **Plano de Integridade 2026–2027**. O programa é o arranjo institucional; o plano é um de seus instrumentos de execução para determinado período.
+<!-- /concurso -->
 
 ## Estrutura operacional da integridade
 
@@ -54,13 +56,17 @@ A **CEP** funciona como instância consultiva de ética para o Presidente da Rep
 
 As **comissões de ética dos órgãos e entidades** orientam dirigentes e servidores, interpretam regras, examinam possíveis desvios, disseminam padrões e comunicam à CEP situações da alta administração. A comissão prevista no art. 5º é composta por **três titulares e três suplentes** do quadro permanente, designados para **mandatos não coincidentes de três anos**.
 
+<!-- concurso:cgu-2026 -->
 A **Comissão de Ética da CGU (CE/CGU)** integra o sistema e atua também nas análises preliminares das consultas e dos pedidos de autorização sobre possíveis conflitos de interesses dos servidores abrangidos, segundo atos internos. **Comissão setorial não é sinônimo de CEP.**
+<!-- /concurso -->
 
+<!-- concurso:cgu-2026 -->
 ## Sitai: Decreto nº 11.529/2023
 
 O **Sistema de Integridade, Transparência e Acesso à Informação da Administração Pública Federal (Sitai)** coordena integridade, transparência e acesso à informação no âmbito **federal direto, autárquico e fundacional**. A **CGU é órgão central** e há unidades setoriais responsáveis por essas matérias nos órgãos e entidades.
 
 O Sistema de Gestão da Ética, de 2007, e o Sitai, de 2023, possuem **objetos e atribuições diferentes**, embora possam cooperar. Atribuir à CEP a função de órgão central do Sitai é transposição de uma competência verdadeira para a estrutura errada.
+<!-- /concurso -->
 
 ## Funções institucionais e limites
 
@@ -107,15 +113,19 @@ Itens Cebraspe podem trocar **Sistema de Gestão da Ética** por **Sitai**; conf
 
 **Caso 1:** a comissão de ética verifica indícios de infração disciplinar durante uma apuração. Ela mantém sua atribuição ética e encaminha a questão à instância competente; não aplica automaticamente demissão.
 
+<!-- concurso:cgu-2026 -->
 **Caso 2:** a CGU aprova plano de integridade para 2026 e 2027. Isso documenta uma estratégia operacional, cujo cumprimento e efetividade precisam ser examinados posteriormente.
+<!-- /concurso -->
 
 **Caso 3:** o órgão divulga redução de denúncias, sem verificar confiança no canal. A queda pode refletir melhora real ou subnotificação e, sozinha, não demonstra resultado.
 
 ## Questões comentadas: treino de aprendizagem C/E
 
+<!-- concurso:cgu-2026 -->
 **Item 1.** A Comissão de Ética Pública exerce a função de órgão central do Sistema de Integridade, Transparência e Acesso à Informação da Administração Pública Federal.
 
 **Gabarito: Errado.** A **CGU** é órgão central do **Sitai**; a CEP coordena o **Sistema de Gestão da Ética**.
+<!-- /concurso -->
 
 **Item 2.** O Decreto nº 6.029/2007 prevê contraditório e ampla defesa nos procedimentos de apuração ética e permite encaminhamento de possíveis ilícitos disciplinares à autoridade competente.
 
@@ -137,17 +147,27 @@ Questões **inéditas e didáticas**, sem atribuição de desempenho ao estudant
 
 ## Heurísticas
 
-Classificar cada caso por **sistema → instância → instrumento → etapa**. **Decreto 6.029**: ética e suas comissões. **Decreto 11.529**: Sitai, órgão central CGU. **Programa**: estrutura contínua. **Plano**: ações para período. **Ouvidoria recebe**, **comissão analisa sua esfera**, **corregedoria apura disciplina**, **gestores respondem pela gestão**.
+Classificar cada caso por **sistema → instância → instrumento → etapa**. **Decreto 6.029**: ética e suas comissões. **Programa**: estrutura contínua. **Plano**: ações para período. **Ouvidoria recebe**, **comissão analisa sua esfera**, **corregedoria apura disciplina**, **gestores respondem pela gestão**.
 
 ## Fontes
 
 - [Decreto nº 6.029/2007: Senado Federal](https://legis.senado.leg.br/norma/566597/publicacao/15735475).
 - [Decreto nº 1.171/1994](https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm).
+<!-- concurso:cgu-2026 -->
 - [CGU: Sitai](https://www.gov.br/cgu/pt-br/assuntos/integridade-publica/sitai).
+<!-- /concurso -->
+<!-- concurso:cgu-2026 -->
 - [CGU: Comissão de Ética](https://www.gov.br/cgu/pt-br/acesso-a-informacao/governanca/comissao-de-etica).
+<!-- /concurso -->
+<!-- concurso:cgu-2026 -->
 - [CGU: Programa de Integridade e plano vigente](https://www.gov.br/cgu/pt-br/acesso-a-informacao/governanca/programa-de-integridade-da-cgu).
+<!-- /concurso -->
+<!-- concurso:cgu-2026 -->
 - [Portaria Normativa CGU nº 239/2025](https://basedeconhecimento.cgu.gov.br/items/71b30979-38b6-4b5a-b4ff-980dd71ff4ec).
+<!-- /concurso -->
+<!-- concurso:cgu-2026 -->
 - [Portaria Normativa CGU nº 283/2026](https://basedeconhecimento.cgu.gov.br/items/10ec3d73-ee56-40e0-86a4-d09f800edf91).
+<!-- /concurso -->
 <!-- concurso:cgu-2026 -->
 - [[2 - Editais/CGU 2026 - Auditoria|Checklist CGU P1.3.5]].
 <!-- /concurso -->

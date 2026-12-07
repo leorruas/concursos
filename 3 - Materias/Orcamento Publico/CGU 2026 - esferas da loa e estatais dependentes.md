@@ -14,7 +14,7 @@ updated: 2026-11-17
 
 Uma universidade federal compra equipamentos para um laboratório, um hospital público amplia a área de atendimento e uma empresa estatal federal adquire máquinas para sua operação. As três despesas podem ser classificadas como **investimentos** quanto à natureza do gasto, mas isso não significa que pertençam ao mesmo orçamento. Para avaliar a regularidade da classificação, o auditor precisa identificar **quem realiza a despesa, qual é sua finalidade e em que regime orçamentário a entidade se enquadra**.
 
-O recorte é a CGU 2026, cargo de Auditoria, banca Cebraspe, com foco na Lei Orçamentária Anual (LOA), nas empresas estatais e na análise de evidências. Este artigo utiliza conceitos do texto histórico sobre esferas orçamentárias, preservado para a Câmara, mas possui identidade e revisão próprias.
+O recorte é a CGU 2026, cargo de Auditoria, banca Cebraspe, com foco na Lei Orçamentária Anual (LOA), nas empresas estatais e na análise de evidências.
 
 ## Três orçamentos dentro da mesma lei
 
@@ -139,5 +139,3 @@ Estes itens são autorais e didáticos. Não são questões oficiais nem evidên
 - [LDO federal 2026, Lei nº 15.321/2025, arts. 6º, §§ 2º e 4º, e 52, §§ 6º, 7º e 9º a 12](https://www2.camara.leg.br/legin/fed/lei/2025/lei-15321-31-dezembro-2025-798617-publicacaooriginal-179567-pl.html): tratamento das estatais no Orçamento de Investimento e requisitos da transição.
 - [Manual Técnico de Orçamento, classificação por esfera](https://www1.siop.planejamento.gov.br/mto/doku.php?id=mto%3Acap4): categorias e códigos do orçamento federal.
 - [[3 - Materias/Orcamento Publico/CGU 2026 - ppa ldo e loa|CGU 2026: PPA, LDO e LOA na fiscalização do orçamento federal]]: instrumentos de planejamento e autorização.
-
-**Relação com a Câmara:** versão derivada do artigo `art-74d90e9fa1b3452c`, preservado em seu caminho original. O novo `articleId` foi integrado ao catálogo e à navegação da CGU pelo PR #363, sem modificar a lista da Câmara. A distinção jurídica e orçamentária de estatais foi revisada; a publicação no Pages e a certificação editorial final continuam sujeitas à verificação.

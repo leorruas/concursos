@@ -218,6 +218,7 @@ Sigilos previstos em legislação específica, como bancário e fiscal, não dep
 
 Quando apenas um trecho é protegido, a LAI assegura acesso à parte não sigilosa por **certidão, extrato ou cópia com ocultação** (art. 7º, § 2º). Tarjamento é técnica de ocultação, não fundamento autônomo para negar o documento.
 
+<!-- concurso:cgu-2026 -->
 ## Recursos e reclamação na LAI: atuação da CGU
 
 No Poder Executivo federal, o **Decreto nº 7.724/2012** disciplina a sequência do recurso contra a negativa de acesso. O prazo para o solicitante recorrer é, em regra, **10 dias** da ciência da decisão, em cada etapa cabível.
@@ -230,11 +231,14 @@ No Poder Executivo federal, o **Decreto nº 7.724/2012** disciplina a sequência
 | Quarto recurso | Comissão Mista de Reavaliação de Informações (CMRI), nas hipóteses cabíveis | Até a terceira reunião após recebimento, segundo orientação oficial |
 
 **Ausência de resposta** ao pedido segue procedimento específico de **reclamação** à autoridade de monitoramento, podendo chegar à CGU; não se confunde com recurso contra negativa. A CGU atua como instância recursal no **Poder Executivo federal**, e não sobre qualquer pedido de todos os Poderes e entes federados.
+<!-- /concurso -->
 
 <!-- concurso:camara-2026 -->
+<a id="recursos-e-reclamacao-na-lai-atuacao-da-cgu"></a>
+
 ## Recursos sobre acesso à informação na Câmara: Ato da Mesa nº 45/2012
 
-**Limite de competência:** a sequência recursal da **CGU/CMRI** descrita acima pertence ao **Poder Executivo federal**. Na **Câmara dos Deputados**, o **Ato da Mesa nº 45/2012, arts. 12 a 15**, disciplina caminho institucional próprio, distinguindo informação na esfera **administrativa** e na esfera **legislativa**. Isso afeta diretamente a preparação para Cargo 1.
+**Limite de competência:** a sequência recursal com **CGU e Comissão Mista de Reavaliação de Informações (CMRI)** pertence ao **Poder Executivo federal**. Na **Câmara dos Deputados**, o **Ato da Mesa nº 45/2012, arts. 12 a 15**, disciplina caminho institucional próprio, distinguindo informação na esfera **administrativa** e na esfera **legislativa**. Isso afeta diretamente a preparação para Cargo 1.
 
 | Hipótese na Câmara | Via prevista no Ato da Mesa 45 | Prazo ou ressalva |
 | --- | --- | --- |
@@ -483,22 +487,31 @@ Boas práticas incluem:
 > **Pseudonimizar ≠ anonimizar.** E “agregar” dados também não garante anonimato se grupos muito pequenos permitirem reidentificação.
 <!-- /concurso -->
 
+<!-- concurso:cgu-2026 -->
 ## Compatibilização LAI × LGPD: entendimentos da CGU
 
 O **Enunciado CGU nº 4/2022** orienta que decisões sobre publicidade de dados pessoais nos pedidos e recursos sejam fundamentadas nos **arts. 3º e 31 da LAI**, em compatibilidade com a LGPD e a Lei nº 14.129/2021 (Lei de Governo Digital). O **Enunciado CGU nº 12/2023** impede a negativa integral baseada apenas na presença de dados pessoais quando for possível apresentar o conteúdo público com tarjas, em extrato ou certidão.
+<!-- /concurso -->
 
 **Resultado de auditoria × papéis de trabalho:** o direito de acesso alcança resultados de inspeções, auditorias, prestações e tomadas de contas, inclusive de exercícios anteriores (LAI, art. 7º, VII, b). Isso não implica disponibilização irrestrita de cada documento de suporte nem autoriza sigilo geral sem fundamentação.
 
+<!-- concurso:cgu-2026 -->
 **Controle social × competência de auditor:** uma pessoa pode analisar relatórios, acompanhar gastos e informar indícios. A requisição de documentos por auditores no exercício da CGU decorre de suas atribuições institucionais, não da condição de requerentes comuns da LAI.
+<!-- /concurso -->
 
 ## Ouvidoria, denúncia e participação social: conexões e limites
 
-O **Serviço de Informações ao Cidadão (SIC)** atende pedidos de informação no regime da LAI; a **ouvidoria** recebe e trata manifestações como denúncias, reclamações, sugestões, elogios e solicitações conforme legislação específica. O sistema **Fala.BR** concentra fluxos no Executivo federal, mas pedido de informação e manifestação de ouvidoria não possuem objeto e procedimento idênticos. **Aprofundar o regime de ouvidoria da Lei nº 13.460/2017 e normas de proteção de denunciantes continua pendente**; esta nota contém a interface com transparência e proteção de dados.
+O **Serviço de Informações ao Cidadão (SIC)** atende pedidos de informação no regime da LAI; a **ouvidoria** recebe e trata manifestações como denúncias, reclamações, sugestões, elogios e solicitações conforme legislação específica. Pedido de informação e manifestação de ouvidoria não possuem objeto nem procedimento idênticos.
+
+<!-- concurso:cgu-2026 -->
+No Executivo federal, o **Fala.BR** reúne os dois fluxos sem unificá-los. Para o acolhimento, o encaminhamento e a proteção de denunciantes, consulte o [[3 - Materias/Transparencia e Ouvidoria/01 - ciclo das manifestacoes e resposta ao usuario|ciclo das manifestações]].
+<!-- /concurso -->
 
 Uma denúncia exige proteção da identidade e cuidados contra retaliação. **Acolhimento, encaminhamento, investigação e sanção** são etapas e competências distintas. O volume de denúncias não indica automaticamente a incidência real de irregularidades: também depende de confiança no canal, detecção e subnotificação. Conselhos, audiências e consultas envolvem participação em graus diversos; divulgar uma decisão pronta não garante participação substantiva.
 
 Ver [[3 - Materias/Direito Administrativo/11 - controle da administracao publica|Controle da Administração Pública]] e [[3 - Materias/Administracao Publica/02 - governanca publica|Governança pública]].
 
+<!-- concurso:cgu-2026 -->
 ## Caso integrado: auditoria com dados pessoais e inteligência artificial
 
 **Situação:** uma auditoria da CGU identifica, por cruzamento automatizado de bases, pagamentos suspeitos de um benefício. O relatório inclui indicadores, dados pessoais e relato de um denunciante. Uma pessoa solicita acesso ao relatório e às planilhas.
@@ -512,6 +525,7 @@ Ver [[3 - Materias/Direito Administrativo/11 - controle da administracao publica
 **4. Evidência:** alerta de algoritmo é indício, não prova conclusiva de fraude. Falsos positivos e negativos requerem validação, rastreabilidade e testes de auditoria.
 
 **5. Competência:** receber denúncia não equivale a apurar ou sancionar; o cidadão que consulta o resultado exerce controle social, não controle interno institucional.
+<!-- /concurso -->
 
 ## Como o Cebraspe pode cobrar: itens inéditos de aprendizagem
 
@@ -548,7 +562,9 @@ O procedimento completo de ouvidoria da Lei nº 13.460/2017, a proteção espec�
 - [[3 - Materias/Direito Administrativo/01 - principios e lei de acesso a informacao|Princípios da Administração Pública]]: artigo 37 e limites da publicidade.
 - [[3 - Materias/Comunicacao/02 - comunicacao publica|Comunicação pública]] e [[3 - Materias/Comunicacao/10 - linguagem simples|Linguagem simples]]: encontrabilidade e clareza.
 - [[3 - Materias/Auditoria Governamental/01 - finalidades e tres linhas|Finalidades da auditoria]]: avaliação, consultoria e apuração.
+<!-- concurso:cgu-2026 -->
 - [[2 - Editais/CGU 2026 - Auditoria|Edital CGU 2026]]: P2, P3 e critérios de estudo.
+<!-- /concurso -->
 
 ## Fontes
 
@@ -557,7 +573,9 @@ O procedimento completo de ouvidoria da Lei nº 13.460/2017, a proteção espec�
 - [Decreto nº 7.724/2012](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7724.htm), recursos e reclamação.
 - [Lei nº 13.709/2018 (LGPD), texto atualizado](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html), especialmente arts. 4º a 11, 18 a 20, 23 a 27, 41, 48 e 52.
 - [Lei nº 15.352/2026](https://legis.senado.gov.br/norma/42835651/publicacao/42841343), ANPD.
+<!-- concurso:cgu-2026 -->
 - [CGU: prazos e instâncias de recursos](https://www.gov.br/acessoainformacao/pt-br/assuntos/recursos/prazos) e [enunciados da LAI](https://www.gov.br/acessoainformacao/pt-br/entendimentos-e-estudos-sobre-a-lai/enunciados-da-lai/), nº 4/2022 e nº 12/2023.
+<!-- /concurso -->
 - [Resolução CD/ANPD nº 15/2024, arts. 3º a 10](https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html): comunicação de incidentes e critérios de relevância.
 - [Resolução CD/ANPD nº 18/2024](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/processo_integra_-resolucao_cd_anpd_no_18_2024.pdf): indicação e deveres do encarregado.
 <!-- concurso:camara-2026 -->

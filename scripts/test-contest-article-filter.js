@@ -185,3 +185,16 @@ assert.match(camaraTransparencia,/Recursos sobre acesso à informação na Câma
 assert.doesNotMatch(camaraTransparencia,/Roteiro para a discursiva/);
 assert.match(recorte(textoTransparencia,null),/Roteiro para a discursiva[\s\S]*Recursos sobre acesso à informação na Câmara/);
 console.log('SUCESSO: recortes equilibrados em todo o catálogo e leitura distinta de Transparência.');
+
+assert.match(cguTransparencia,/Recursos e reclamação na LAI: atuação da CGU/);
+assert.doesNotMatch(camaraTransparencia,/^## Recursos e reclamação na LAI: atuação da CGU$/m);
+assert.match(camaraTransparencia, /id="recursos-e-reclamacao-na-lai-atuacao-da-cgu"/);
+assert.doesNotMatch(camaraTransparencia,/^## Caso integrado: auditoria com dados pessoais/m);
+assert.match(camaraTransparencia,/acesso parcial/i);
+const conduta = [...artigosCGU].find(a => a.endsWith('/02 - deveres e conduta profissional.md'));
+assert(artigosCamara.has(conduta));
+const textoConduta=fs.readFileSync(new URL('../'+conduta,import.meta.url),'utf8').split(/^---\s*$/m).slice(2).join('');
+assert.match(recorte(textoConduta,'cgu-2026'),/Portaria nº 2\.425/);
+assert.doesNotMatch(recorte(textoConduta,'camara-2026'),/Código da CGU|Portaria nº 2\.425/);
+assert.match(recorte(textoConduta,'camara-2026'),/art\. 116/);
+console.log('SUCESSO: procedimentos internos por concurso e normas gerais preservadas.');

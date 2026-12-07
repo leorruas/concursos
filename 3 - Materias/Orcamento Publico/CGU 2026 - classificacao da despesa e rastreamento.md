@@ -14,7 +14,7 @@ updated: 2026-11-17
 
 Uma ação de saúde compra equipamentos, contrata serviços e remunera profissionais. A despesa pode ser examinada por **órgão responsável, função de governo, programa, ação, categoria econômica, grupo de natureza, fonte e identificadores fiscais**. Cada classificação responde a uma pergunta distinta. Na auditoria, confundi-las pode esconder gastos em finalidade indevida ou produzir indicadores incorretos.
 
-Este capítulo integra a trilha da Controladoria-Geral da União (CGU) 2026, especialidade Auditoria, Cebraspe, no programa de Finanças públicas, orçamento e contabilidade pública, itens 2.1 e 3.1. É versão própria derivada de [[3 - Materias/Orcamento Publico/04b - classificacao da despesa|Classificação da despesa]], original da Câmara, preservado com seu `articleId` e referências. O panorama de ambos os lados do orçamento está em [[3 - Materias/Orcamento Publico/CGU 2026 - classificacoes de receitas e despesas|Classificações de receitas e despesas na auditoria]]. Exemplos e itens Certo ou Errado (C/E) são autorais.
+Este capítulo integra a trilha da Controladoria-Geral da União (CGU) 2026, especialidade Auditoria, Cebraspe, no programa de Finanças públicas, orçamento e contabilidade pública, itens 2.1 e 3.1. O panorama de ambos os lados do orçamento está em [[3 - Materias/Orcamento Publico/CGU 2026 - classificacoes de receitas e despesas|Classificações de receitas e despesas na auditoria]]. Exemplos e itens Certo ou Errado (C/E) são autorais.
 
 ## Primeiro, identifique a pergunta
 

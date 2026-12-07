@@ -14,7 +14,7 @@ updated: 2026-11-17
 
 Uma secretaria federal planeja ampliar o atendimento em hospitais. O orçamento autoriza recursos, o órgão contrata equipamentos e, ao fim do ano, informa que executou quase toda a dotação. Essa informação, sozinha, permite concluir que os pacientes foram atendidos? Para responder, o auditor precisa localizar o fato no ciclo orçamentário e identificar qual evidência demonstra cada etapa.
 
-Este capítulo atende à **CGU 2026, cargo de Auditoria, banca Cebraspe, itens Certo/Errado**. Seu recorte principal é o bloco de **Finanças públicas, orçamento e contabilidade pública**, especialmente os itens 2.1, 3.1 e 5.1 do edital. A leitura do orçamento deve ser combinada com documentos de execução e evidências sobre entregas. O texto é independente do percurso da Câmara dos Deputados. A versão histórica utilizada como referência permanece preservada.
+Este capítulo atende à **CGU 2026, cargo de Auditoria, banca Cebraspe, itens Certo/Errado**. Seu recorte principal é o bloco de **Finanças públicas, orçamento e contabilidade pública**, especialmente os itens 2.1, 3.1 e 5.1 do edital. A leitura do orçamento deve ser combinada com documentos de execução e evidências sobre entregas.
 
 ## O que é orçamento e o que ele permite concluir
 
@@ -108,5 +108,3 @@ Os oito itens são originais e didáticos. Não representam questões oficiais, 
 - [Lei nº 4.320/1964, arts. 2º e 58 a 65](https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-4320-17-marco-1964-376590-normaatualizada-pl.html): lei orçamentária e execução da despesa.
 - [Lei Complementar nº 101/2000, arts. 8º e 9º](https://www2.camara.leg.br/legin/fed/leicom/2000/leicomplementar-101-4-maio-2000-351480-normaatualizada-pl.html): programação financeira e limitação de empenho.
 - [[3 - Materias/Orcamento Publico/CGU 2026 - ppa ldo e loa|CGU 2026: PPA, LDO e LOA na fiscalização do orçamento federal]]: funções e aplicação dos instrumentos de planejamento.
-
-**Relação editorial:** este capítulo deriva conceitualmente de `art-f6cfe9fbcc764554`, preservado como legado da Câmara. Sua versão CGU foi integrada ao catálogo, índice, hub e percurso pelo PR #363. Dois flashcards CGU tiveram seus vínculos e seções reconciliados com esta versão. Ainda dependem de comprovação o deploy no Pages e o encerramento editorial por SHA. O capítulo não registra desempenho pessoal.

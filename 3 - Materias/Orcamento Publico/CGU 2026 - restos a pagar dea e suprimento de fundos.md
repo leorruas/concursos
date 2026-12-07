@@ -14,7 +14,7 @@ updated: 2026-11-27
 
 Uma unidade federal empenhou a compra de equipamentos em dezembro, mas não fez o pagamento antes de 31 de dezembro. No exercício seguinte, recebe uma fatura por serviço prestado no ano anterior que não foi processada oportunamente. Ao mesmo tempo, um servidor recebe adiantamento para despesas pequenas e urgentes, submetidas a prestação de contas. **Essas três situações usam o mesmo mecanismo?** A resposta depende do momento do empenho, da existência de dotação, da liquidação e do regime do adiantamento.
 
-Este capítulo integra a preparação para a Controladoria-Geral da União (CGU) 2026, Auditoria, Cebraspe, no item 3.1 de Finanças públicas, orçamento e contabilidade pública. É uma versão própria do artigo histórico [[3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos|Restos a pagar, despesas de exercícios anteriores e suprimento de fundos]]. A trilha da Câmara conserva sua versão original. Todos os exemplos e itens Certo ou Errado (C/E) são autorais.
+Este capítulo integra a preparação para a Controladoria-Geral da União (CGU) 2026, Auditoria, Cebraspe, no item 3.1 de Finanças públicas, orçamento e contabilidade pública. Todos os exemplos e itens Certo ou Errado (C/E) são autorais.
 
 ## Despesa de um exercício, pagamento de outro: qual foi a etapa alcançada?
 

@@ -14,7 +14,7 @@ updated: 2026-11-17
 
 Uma emenda parlamentar reserva recursos para equipar unidades de saúde. O sistema indica autorização orçamentária, empenho e pagamento, mas a equipe de controle ainda não consegue identificar com segurança o proponente, o beneficiário final e o objeto entregue. **A execução financeira é suficiente para concluir que a emenda foi regular?** É preciso verificar também finalidade, requisitos constitucionais, decisões judiciais aplicáveis, rastreabilidade e resultado.
 
-Este capítulo é destinado à Controladoria-Geral da União (CGU) 2026, especialidade Auditoria, Cebraspe, no recorte de emendas e alterações do orçamento do item 2.1 de Finanças públicas, orçamento e contabilidade pública. É versão própria derivada de [[3 - Materias/Orcamento Publico/05a - emendas parlamentares e orcamento impositivo|Emendas parlamentares e orçamento impositivo]], cuja versão histórica permanece na Câmara. Os exercícios são autorais.
+Este capítulo é destinado à Controladoria-Geral da União (CGU) 2026, especialidade Auditoria, Cebraspe, no recorte de emendas e alterações do orçamento do item 2.1 de Finanças públicas, orçamento e contabilidade pública. Os exercícios são autorais.
 
 ## Primeiro: emenda parlamentar não é espécie de crédito adicional
 

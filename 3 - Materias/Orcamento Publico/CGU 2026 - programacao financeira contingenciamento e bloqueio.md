@@ -14,7 +14,7 @@ updated: 2026-11-27
 
 Uma unidade federal tem R$ 20 milhões autorizados no orçamento para manter e ampliar seus serviços. O gestor consulta o sistema e descobre que só pode empenhar R$ 16 milhões naquele momento, enquanto os pagamentos também seguem limites próprios. **O que aconteceu com os R$ 4 milhões?** A resposta exige distinguir dotação, limite de empenho, cronograma de desembolso, contingenciamento e bloqueio. Os números deste caso são hipotéticos.
 
-Este artigo integra a trilha da Controladoria-Geral da União (CGU) 2026, especialidade Auditoria, banca Cebraspe. O programa oficial trata de **programação orçamentária e financeira, limites de empenho e pagamento, contingenciamento e bloqueio** no item 2.2 de Finanças públicas, orçamento e contabilidade pública. É versão própria derivada de [[3 - Materias/Orcamento Publico/06 - programacao orcamentaria e contingenciamento|Programação orçamentária e contingenciamento]], que permanece na Câmara. Os itens Certo ou Errado (C/E) são autorais e não representam questões oficiais.
+Este artigo integra a trilha da Controladoria-Geral da União (CGU) 2026, especialidade Auditoria, banca Cebraspe. O programa oficial trata de **programação orçamentária e financeira, limites de empenho e pagamento, contingenciamento e bloqueio** no item 2.2 de Finanças públicas, orçamento e contabilidade pública. Os itens Certo ou Errado (C/E) são autorais e não representam questões oficiais.
 
 ## Quatro valores diferentes
 

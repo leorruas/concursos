@@ -1,0 +1,622 @@
+[
+  {
+    "id": "cgu26-fin-dez07-001",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "nominal-x-media",
+    "mechanism": "troca-de-conceito",
+    "questionType": "autoral",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A alíquota nominal é a taxa prevista nas regras do imposto, ao passo que a taxa média efetiva relaciona o ônus total suportado à renda de referência; por isso as duas medidas podem divergir para o mesmo contribuinte.",
+    "correctAnswer": "C",
+    "explanation": "Regra: a alíquota nominal é o percentual escrito na lei; a taxa média efetiva é o imposto realmente suportado dividido pela renda de referência. Vale para qualquer contribuinte de um imposto com isenção, dedução ou crédito, e o efeito é que o percentual da lei não informa, sozinho, quanto da renda fica comprometido. O item está certo porque separa uma taxa de texto legal de uma razão entre valores pagos. Exemplo: com isenção de 2.000 e 20% sobre o excedente, quem ganha 4.000 paga 400 e tem taxa média de 10%. Contraexemplo: em um imposto de 10% sobre toda a renda, as duas taxas coincidem.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 1, 0, 1, 1, 0; soma 6. Eixos dominantes: operação cognitiva e densidade e extensão.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-002",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "nominal-confundida-com-media",
+    "mechanism": "troca-de-conceito",
+    "questionType": "autoral",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Se um imposto prevê alíquota nominal de 20% sobre o excedente de uma isenção, o contribuinte com renda acima da isenção suporta taxa média efetiva de 20% sobre toda a sua renda.",
+    "correctAnswer": "E",
+    "explanation": "Regra: a alíquota nominal de 20% incide só sobre o excedente da isenção; a taxa média efetiva divide o imposto total por toda a renda. O item iguala as duas e erra porque ignora que a parcela isenta entra no denominador e não gera imposto. Exemplo: isenção de 2.000 e renda de 3.000 geram imposto de 200 e taxa média de 6,67%, não de 20%. Contraexemplo: se não houvesse isenção, o imposto de 20% sobre toda a renda produziria taxa média de 20%.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 1, 1, 1, 1, 0; soma 7. Eixos dominantes: operação cognitiva e densidade e extensão.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-003",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "marginal-por-faixa",
+    "mechanism": "recuperacao",
+    "questionType": "autoral",
+    "cognitiveOperation": "R",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em um imposto por faixas, a alíquota legal marginal de cada faixa incide sobre a parcela de renda nela abrangida, de modo que a faixa superior alcança apenas o excedente, em vez de toda a renda do contribuinte.",
+    "correctAnswer": "C",
+    "explanation": "Regra: em tabela por faixas, a alíquota legal marginal é o percentual aplicado à parcela adicional de renda que cai dentro da faixa. Quem ultrapassa o limite de uma faixa passa a pagar a alíquota maior somente sobre o que excede esse limite; a renda situada nas faixas inferiores continua tributada pelas alíquotas dessas faixas. Exemplo: com 10% até 3.000 e 20% acima, quem ganha 4.000 paga 10% sobre 3.000 e 20% sobre 1.000. Contraexemplo: um regime em que a alíquota maior se estendesse a toda a renda geraria saltos de imposto, o que não é o modelo de faixas descrito.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 1, 0, 0, 1, 0; soma 5. Eixos dominantes: operação cognitiva e densidade e extensão.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-004",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "marginal-sobre-renda-total",
+    "mechanism": "troca-de-criterio",
+    "questionType": "autoral",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Ao ultrapassar o limite da faixa de 25%, o contribuinte passa a pagar 25% sobre toda a renda, inclusive sobre a parcela situada nas faixas inferiores, o que explica a progressividade do imposto.",
+    "correctAnswer": "E",
+    "explanation": "Regra: a alíquota marginal alcança a parcela adicional de renda, e não a renda inteira. Aplica-se a todo contribuinte que cruza o limite de uma faixa, e o efeito é elevar o imposto apenas sobre o excedente. O item erra ao estender os 25% às faixas inferiores, o que transformaria a alíquota marginal em média. Exemplo: com 10% até 8.000 e 25% acima, quem ganha 10.000 paga 25% apenas sobre 2.000. Contraexemplo: o imposto continua progressivo porque a taxa média sobe com a renda, não porque a alíquota maior atinja tudo.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 1, 1, 0, 1, 0; soma 6. Eixos dominantes: operação cognitiva e densidade e extensão.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-005",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "media-tende-a-marginal",
+    "mechanism": "aplicacao",
+    "questionType": "autoral",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "dificil",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Um imposto isenta os primeiros R$ 2.000 e cobra 20% do excedente, com deduções ausentes. A taxa média cresce com a renda e permanece abaixo de 20%, embora a alíquota marginal acima da isenção seja constante.",
+    "correctAnswer": "C",
+    "explanation": "Regra: a taxa média é imposto total dividido pela renda; a marginal é o percentual sobre o real adicional. Neste imposto a marginal é 20% em toda a faixa tributada, mas a parcela isenta reduz a média. Como o imposto é 20% × (renda − 2.000), a taxa média é 20% × (1 − 2.000/renda): sobe com a renda e fica abaixo de 20%. Exemplo: renda de 4.000 tem média de 10% e renda de 10.000, de 16%. O item está certo porque alíquota marginal constante convive com progressividade. Contraexemplo: sem a isenção, a média seria 20% para todos e o imposto seria proporcional.",
+    "difficultyRationale": "Matriz de nove eixos: 2, 1, 0, 1, 2, 0, 0, 1, 1; soma 8. Eixos dominantes: operação cognitiva e mecanismo de erro.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-006",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "marginal-constante-x-progressividade",
+    "mechanism": "consequencia-indevida",
+    "questionType": "autoral",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "dificil",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Alíquota marginal constante em toda a faixa tributada impede que o imposto seja progressivo, pois a taxa média efetiva só pode aumentar com a renda se a alíquota marginal também aumentar de uma faixa para outra.",
+    "correctAnswer": "E",
+    "explanation": "Regra: a progressividade é medida pela taxa média efetiva, e a marginal é apenas um dos mecanismos que a produzem. Aplica-se ao imposto como um todo, considerando isenções, deduções e créditos, e o efeito é que a marginal constante não impede uma média crescente. O item erra ao transformar um mecanismo frequente em condição necessária. Exemplo: com isenção de 2.000 e marginal fixa de 20%, a média vai de 6,67% (renda de 3.000) a 16% (renda de 10.000). Contraexemplo: se não houvesse isenção nem crédito, a marginal constante geraria taxa média constante, ou seja, imposto proporcional.",
+    "difficultyRationale": "Matriz de nove eixos: 2, 1, 0, 0, 2, 1, 0, 1, 0; soma 7. Eixos dominantes: operação cognitiva e mecanismo de erro.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-007",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "media-nao-revela-marginal",
+    "mechanism": "inferencia",
+    "questionType": "autoral",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Se o imposto de um contribuinte é de R$ 600 sobre uma renda de R$ 4.000, a taxa média é de 15%, o que ainda deixa em aberto qual alíquota marginal se aplica ao próximo real de renda.",
+    "correctAnswer": "C",
+    "explanation": "Regra: a taxa média é o imposto dividido pela renda (600 ÷ 4.000 = 15%); a marginal é o percentual sobre o acréscimo de renda. São informações diferentes, e a primeira não permite deduzir a segunda sem conhecer a estrutura do imposto. O item está certo porque o dado dado é só uma razão entre totais. Exemplo: com isenção, a marginal pode ser 20% e a média 15%. Contraexemplo: em um imposto de 15% sobre toda a renda, sem isenção ou crédito, as duas taxas coincidem; por isso é preciso conhecer a tabela.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 1, 0, 1, 0, 1, 1, 1; soma 7. Eixos dominantes: operação cognitiva e densidade e extensão.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-008",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "marginal-x-media-troca-de-definicao",
+    "mechanism": "troca-de-conceito",
+    "questionType": "autoral",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A taxa marginal indica a fração da renda total que o tributo compromete, ao passo que a taxa média mede apenas a parcela do último real de renda absorvida pelo imposto.",
+    "correctAnswer": "E",
+    "explanation": "Regra: a taxa média relaciona o ônus total à renda total; a taxa marginal relaciona o ônus adicional ao acréscimo de renda. O item troca as definições: atribui à marginal o papel da média e vice-versa. Quem decide ganhar mais um real se interessa pela marginal; quem avalia o peso global do imposto na renda usa a média. Exemplo: com isenção de 2.000 e 20% sobre o excedente, a renda de 4.000 tem média de 10% e marginal de 20%. Contraexemplo: em imposto proporcional sem isenção, a troca passaria despercebida porque as duas taxas coincidem.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 1, 0, 1, 1, 0; soma 5. Eixos dominantes: operação cognitiva e densidade e extensão.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-009",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "taxa-sobre-acrescimo",
+    "mechanism": "aplicacao",
+    "questionType": "autoral",
+    "cognitiveOperation": "Q",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Se a renda de um contribuinte aumenta em R$ 1.000 e o imposto aumenta em R$ 200, a taxa sobre o acréscimo é de 20%, valor que pode diferir da taxa média desse contribuinte.",
+    "correctAnswer": "C",
+    "explanation": "Regra: a taxa sobre o acréscimo é a variação do imposto dividida pela variação da renda (200 ÷ 1.000 = 20%), uma medida marginal em intervalo finito. A taxa média usa os totais, não a variação. Por isso as duas podem divergir. Exemplo: quem passa de 3.000 para 4.000 de renda com isenção de 2.000 e 20% sobre o excedente tem taxa sobre o acréscimo de 20% e média final de 10%. Contraexemplo: em imposto proporcional sem isenção, o acréscimo e a média coincidem.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 1, 0, 1, 0, 1, 1, 1; soma 7. Eixos dominantes: operação cognitiva e densidade e extensão.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-010",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "so-marginais-nao-bastam",
+    "mechanism": "consequencia-indevida",
+    "questionType": "autoral",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Para classificar um imposto como progressivo, basta verificar que suas alíquotas marginais são crescentes, pois créditos, deduções e isenções não afetam a taxa média efetiva nem o perfil da carga em relação à renda.",
+    "correctAnswer": "E",
+    "explanation": "Regra: a classificação distributiva examina a taxa média efetiva em relação à renda, e isenções, deduções, limites, créditos e a incidência real podem alterar o perfil que as alíquotas marginais sugerem. Por isso observar só as marginais é insuficiente para um sistema inteiro. O item erra duas vezes: trata a marginal crescente como prova suficiente e afirma que créditos e deduções não afetam a taxa média. Exemplo: um crédito fixo elevado reduz a taxa média das rendas baixas. Contraexemplo: se não houvesse deduções ou créditos, a marginal crescente indicaria progressividade.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 1, 1, 1, 0, 0; soma 6. Eixos dominantes: operação cognitiva e densidade e extensão.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-011",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "marginal-alta-nao-prova-carga",
+    "mechanism": "limite-da-inferencia",
+    "questionType": "autoral",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma alíquota marginal elevada na faixa superior não demonstra, por si só, que a taxa média efetiva sobre a renda total seja alta, pois essa taxa depende de todo o imposto suportado e da renda de referência.",
+    "correctAnswer": "C",
+    "explanation": "Regra: a marginal elevada afeta só a renda que cai na faixa superior; a média combina todas as faixas, a isenção e o denominador. Em quem tem renda um pouco acima do limite, a marginal alta atinge apenas pequena parcela, e a média permanece baixa. Exemplo: com marginal de 27,5% apenas acima de 8.000, quem ganha 8.500 paga 27,5% só sobre 500. Contraexemplo: para renda muito acima do limite, a média tende a se aproximar da marginal, mas ainda permanece abaixo dela quando há isenção.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 1, 0, 1, 1, 0; soma 6. Eixos dominantes: operação cognitiva e densidade e extensão.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-012",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "credito-fixo-media-abaixo-da-nominal",
+    "mechanism": "aplicacao",
+    "questionType": "autoral",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "dificil",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em um imposto de 10% da renda com crédito fiscal fixo, que apenas reduz o imposto apurado até zero, a taxa média cresce com a renda e permanece abaixo da alíquota nominal enquanto o imposto for positivo, o que configura progressividade.",
+    "correctAnswer": "C",
+    "explanation": "Regra: crédito fiscal é valor abatido do imposto apurado. Com alíquota de 10% e crédito c, o imposto é 10% × renda − c, e a taxa média é 10% − c/renda. O termo c/renda diminui quando a renda aumenta, então a média sobe, sem nunca atingir 10%. Exemplo: crédito de 100 gera média de 5% para renda de 2.000 e de 7,5% para 4.000. O item está certo: a alíquota nominal é constante, a média cresce e o perfil é progressivo. Contraexemplo: um crédito proporcional à renda manteria a média constante.",
+    "difficultyRationale": "Matriz de nove eixos: 2, 1, 0, 1, 2, 1, 1, 0, 1; soma 9. Eixos dominantes: operação cognitiva e mecanismo de erro.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-013",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "credito-fixo-media-igual-nominal",
+    "mechanism": "troca-de-conceito",
+    "questionType": "autoral",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em um imposto de 10% da renda com crédito fiscal fixo que reduz o imposto apurado, a taxa média efetiva é igual a 10% para todos os contribuintes, porque a alíquota nominal é única e constante.",
+    "correctAnswer": "E",
+    "explanation": "Regra: a taxa média é o imposto efetivamente devido sobre a renda, e o crédito abatido reduz esse imposto. Com crédito fixo, o imposto é 10% × renda − crédito, e a média é inferior a 10% e varia com a renda. O item erra ao concluir que alíquota nominal única implica média única. Exemplo: com crédito de 100, renda de 2.000 gera média de 5% e renda de 4.000, de 7,5%. Contraexemplo: sem crédito, isenção ou dedução, a média seria igual a 10% para todos.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 1, 1, 1, 1, 0; soma 7. Eixos dominantes: operação cognitiva e densidade e extensão.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-014",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "retirada-abrupta-acima-de-100",
+    "mechanism": "condicao-omitida",
+    "questionType": "autoral",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Quando um benefício é retirado de forma abrupta ao ultrapassar certo limite de renda, a taxa efetiva sobre o acréscimo naquele intervalo pode superar 100%, ainda que a alíquota legal do imposto seja de 20%.",
+    "correctAnswer": "C",
+    "explanation": "Regra: a taxa efetiva sobre o acréscimo é a variação do ônus líquido (tributo menos benefício) dividida pela variação da renda bruta. Aplica-se a quem ultrapassa o limite de elegibilidade e perde o benefício de uma só vez, e o efeito é uma taxa efetiva que pode superar 100% sem que a alíquota legal supere 100%. Exemplo: de 1.900 para 2.100, com imposto de 20% e perda de benefício de 300, o ônus líquido sobe 340 e a taxa é 170%. Contraexemplo: se a retirada fosse gradual, a taxa tenderia a ser menor.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 1, 1, 2, 1, 0; soma 8. Eixos dominantes: amplitude conceitual e operação cognitiva.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-015",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "taxa-efetiva-igual-aliquota-legal",
+    "mechanism": "troca-de-conceito",
+    "questionType": "autoral",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A taxa efetiva sobre o acréscimo de renda, em um intervalo com perda de benefício, coincide com a alíquota marginal legal do imposto, porque o benefício retirado fica fora do ônus líquido.",
+    "correctAnswer": "E",
+    "explanation": "Regra: o ônus líquido é tributos menos benefícios, de modo que a perda de benefício aumenta o ônus e entra na taxa efetiva sobre o acréscimo. O item afirma o contrário e iguala a taxa efetiva à alíquota legal. Aplica-se ao contribuinte que cruza um limite de elegibilidade. Exemplo: renda de 1.900 para 2.100, imposto de 20% e perda de benefício de 300 elevam o ônus líquido em 340, e a taxa efetiva é 170%, não 20%. Contraexemplo: sem benefício condicionado, a taxa efetiva sobre o acréscimo coincide com a marginal legal.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 1, 1, 1, 1, 1, 0; soma 7. Eixos dominantes: operação cognitiva e densidade e extensão.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-016",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "variacao-finita-x-derivada",
+    "mechanism": "terminologia",
+    "questionType": "autoral",
+    "cognitiveOperation": "D",
+    "estimatedDifficulty": "dificil",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "A taxa efetiva sobre um acréscimo finito de renda deve ser distinguida da taxa média e da derivada no ponto de descontinuidade, onde a perda abrupta de benefício torna o ônus líquido indiferenciável.",
+    "correctAnswer": "C",
+    "explanation": "Regra: a taxa efetiva sobre acréscimo é a razão entre a variação do ônus líquido e a variação da renda bruta em um intervalo finito. A taxa média usa os totais, e a taxa marginal em sentido de derivada exige função diferenciável. Quando o benefício some de uma vez, a função tem um salto e não há derivada nesse ponto, só a medida finita. O item distingue as três e está certo. Exemplo: de 1.900 para 2.100, a taxa efetiva é 170%. Contraexemplo: em imposto sem salto, derivada e variação pequena coincidem em boa aproximação.",
+    "difficultyRationale": "Matriz de nove eixos: 2, 1, 0, 1, 2, 1, 2, 2, 0; soma 11. Eixos dominantes: operação cognitiva e mecanismo de erro.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-017",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "aliquota-uniforme-neutralidade",
+    "mechanism": "consequencia-indevida",
+    "questionType": "autoral",
+    "cognitiveOperation": "A",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Como a alíquota nominal é uniforme para todos os contribuintes, o imposto não pode alterar a escolha entre trabalho e lazer, pois a distorção depende apenas da taxa média e não da taxa sobre o acréscimo.",
+    "correctAnswer": "E",
+    "explanation": "Regra: uma taxa uniforme pode modificar escolhas, como trabalho versus lazer, porque reduz o retorno líquido do esforço adicional. A decisão marginal se apoia no que o tributo absorve do acréscimo de renda, não só na taxa média. O item erra ao tratar uniformidade como garantia de neutralidade. Exemplo: um imposto de 20% sobre o rendimento reduz o ganho líquido de cada hora extra e pode induzir a menos horas. Contraexemplo: um tributo fixo, independente da atividade, tende a distorcer menos a decisão marginal, embora possa ter efeitos de renda e perfil regressivo.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 1, 1, 1, 1, 0; soma 6. Eixos dominantes: operação cognitiva e densidade e extensão.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-018",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "consumo-nominal-igual-media-regressiva",
+    "mechanism": "aplicacao",
+    "questionType": "autoral",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "dificil",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Embora a alíquota nominal sobre o consumo seja idêntica para famílias ricas e pobres, a taxa média sobre a renda pode ser menor para a família de maior renda, que consome menor fração dela, o que caracteriza regressividade.",
+    "correctAnswer": "C",
+    "explanation": "Regra: a alíquota nominal é o percentual da lei sobre o consumo; a classificação distributiva usa a taxa média sobre a renda. Se a família de renda maior destina menor parte da renda ao consumo tributado, sua taxa média cai, e o tributo é regressivo, ainda que pague mais em reais. Exemplo: com alíquota efetiva de 10% no consumo, quem ganha 2.000 e gasta 1.600 suporta 8% da renda; quem ganha 10.000 e gasta 5.000 suporta 5%. Contraexemplo: se ambos consumissem a mesma fração da renda, o tributo seria proporcional.",
+    "difficultyRationale": "Matriz de nove eixos: 2, 1, 0, 0, 1, 1, 2, 2, 0; soma 9. Eixos dominantes: operação cognitiva e amplitude conceitual.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-019",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "media-crescente-nao-implica-nominal-crescente",
+    "mechanism": "consequencia-indevida",
+    "questionType": "autoral",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "dificil",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Se a taxa média efetiva de um imposto é de 5% para a renda de 3.000 e de 15% para a de 12.000, a alíquota nominal prevista em lei é necessariamente crescente com a renda.",
+    "correctAnswer": "E",
+    "explanation": "Regra: a taxa média crescente mostra progressividade, mas não revela como a lei estrutura a alíquota nominal. A progressividade pode vir de isenção, dedução ou crédito, com alíquota nominal constante. O item erra por inferir a estrutura legal a partir de uma razão entre totais. Exemplo: 150 sobre 3.000 e 1.800 sobre 12.000 podem resultar de alíquota nominal constante com isenção ou dedução. Contraexemplo: quando a lei prevê faixas com alíquotas crescentes, a média também tende a crescer, mas o resultado exige conhecer toda a estrutura.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 1, 0, 2, 2, 1, 2, 0; soma 10. Eixos dominantes: mecanismo de erro e premissas e ambiguidade.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  },
+  {
+    "id": "cgu26-fin-dez07-020",
+    "concursoId": "cgu-2026",
+    "subjectId": "financas-publicas",
+    "subjectName": "Finanças Públicas",
+    "unitId": "up3-2-1",
+    "unitName": "Finanças Públicas",
+    "examPart": "P3",
+    "editalRef": "P3.2.1",
+    "articleId": "art-3f57c19a8e6d42b0",
+    "section": "Alíquota nominal, média e marginal",
+    "theoryRefs": [
+      "article:art-3f57c19a8e6d42b0#Alíquota nominal, média e marginal"
+    ],
+    "conceptId": "isencao-media-menor-que-marginal",
+    "mechanism": "aplicacao",
+    "questionType": "autoral",
+    "cognitiveOperation": "I",
+    "estimatedDifficulty": "media",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Em um imposto que isenta os primeiros R$ 2.000 e tributa o excedente a 20%, quem ganha R$ 1.000 tem taxa média nula, e quem ganha R$ 3.000 tem taxa média positiva, porém inferior à alíquota marginal de 20%.",
+    "correctAnswer": "C",
+    "explanation": "Regra: a parcela isenta compõe a renda de referência, mas não gera imposto; por isso, acima da isenção, a taxa média é positiva e menor que a marginal. Abaixo da isenção, imposto, média e marginal são nulos. Aplica-se a qualquer contribuinte desse imposto. Exemplo: renda de 3.000 gera imposto de 200 e média de 6,67%, enquanto cada real adicional é tributado em 20%. Contraexemplo: se a isenção fosse zero, a média de quem tem renda positiva seria igual à marginal de 20%.",
+    "difficultyRationale": "Matriz de nove eixos: 1, 1, 0, 0, 1, 0, 1, 1, 0; soma 5. Eixos dominantes: operação cognitiva e densidade e extensão.",
+    "reviewStatus": "revisada-ia",
+    "calibration": {
+      "type": "pendente",
+      "reason": "Item autoral de 07/12/2026, pontuado na matriz de nove eixos do guia de análise de provas reais; a operação cognitiva segue o padrão descrito nesse guia, sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+    }
+  }
+]

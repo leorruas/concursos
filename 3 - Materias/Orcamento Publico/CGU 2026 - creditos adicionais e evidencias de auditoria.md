@@ -7,7 +7,7 @@ status: "ativo"
 concursoId: cgu-2026
 derivedFromArticleId: art-87b69e1d4ac54f20
 created: 2026-11-17
-updated: 2026-11-27
+updated: 2026-12-08
 ---
 
 # CGU 2026: créditos adicionais e evidências de auditoria
@@ -46,7 +46,7 @@ A **emenda parlamentar** é uma proposta de alteração de projeto durante a tra
 
 O art. 12 da **Lei Complementar nº 239/2026** autoriza o **Poder Executivo** a abrir, por ato, crédito adicional para investimentos estruturantes se, no exercício anterior, (1) o resultado primário, computadas as deduções à meta, tiver superado o intervalo inferior de tolerância da meta e (2) tiverem sido adotadas medidas do art. 6º-C da **LC nº 200/2023**. O crédito não pode exceder o contingenciamento resultante dessas medidas; não é computado no limite do art. 3º da LC 200; e deve observar a meta primária do exercício em que for aberto. A autorização pode considerar investimentos definidos por bancadas estaduais no processo legislativo, mas isso não elimina os outros requisitos.
 
-**Caso:** para examinar em 2027 uma abertura de crédito fundada nessa regra, o auditor deve recuperar o RARDP e os atos de 2026, verificar o cálculo do resultado incluindo as deduções à meta, confirmar as medidas do art. 6º-C e conciliar o valor proposto com o contingenciamento que as gerou. A remissão para entender o gatilho vai ao capítulo CGU sobre [[3 - Materias/Orcamento Publico/CGU 2026 - programacao financeira contingenciamento e bloqueio#Autorização adicional federal da LC nº 239/2026|programação e contingenciamento]], sem depender da explicação da Câmara.
+**Caso:** para examinar em 2027 uma abertura de crédito fundada nessa regra, o auditor deve recuperar o Relatório de Avaliação de Receitas e Despesas Primárias (RARDP) e os atos de 2026, verificar o cálculo do resultado incluindo as deduções à meta, confirmar as medidas do art. 6º-C e conciliar o valor proposto com o contingenciamento que as gerou. A remissão para entender o gatilho vai ao capítulo CGU sobre [[3 - Materias/Orcamento Publico/CGU 2026 - programacao financeira contingenciamento e bloqueio#Autorização adicional federal da LC nº 239/2026|programação e contingenciamento]].
 
 Fonte primária: [LC nº 239/2026, art. 12](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm).
 
@@ -136,7 +136,7 @@ Uma secretaria recebeu crédito especial para criar uma central de atendimento. 
 
 ## Fronteiras e continuidade
 
-Este capítulo trata de **alteração da autorização de despesa**. Para avaliar a execução posterior e os limites de caixa, consulte [[3 - Materias/Orcamento Publico/CGU 2026 - programacao financeira contingenciamento e bloqueio|Programação orçamentária e contingenciamento]]. Para compreender classificação da despesa, fonte e identificadores aplicados à CGU, leia [[3 - Materias/Orcamento Publico/CGU 2026 - classificacoes de receitas e despesas|Classificações na auditoria]]. Para o rito legislativo específico da Câmara, consulte [[3 - Materias/Orcamento Publico/13 - tramitacao legislativa das leis orcamentarias|Tramitação legislativa]], que é apoio contextual, não capítulo obrigatório da CGU.
+Este capítulo trata de **alteração da autorização de despesa**. Para avaliar a execução posterior e os limites de caixa, consulte [[3 - Materias/Orcamento Publico/CGU 2026 - programacao financeira contingenciamento e bloqueio|Programação orçamentária e contingenciamento]]. Para compreender classificação da despesa, fonte e identificadores aplicados à CGU, leia [[3 - Materias/Orcamento Publico/CGU 2026 - classificacoes de receitas e despesas|Classificações na auditoria]]. Para o tratamento das emendas sob a ótica da auditoria, consulte [[3 - Materias/Orcamento Publico/CGU 2026 - emendas rastreabilidade e controle|Emendas parlamentares, rastreabilidade e controle]].
 
 ## Fontes para conferência
 

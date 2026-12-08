@@ -7,7 +7,7 @@ status: "ativo"
 concursoId: cgu-2026
 derivedFromArticleId: art-0fb9b88e4d6c4151
 created: 2026-11-17
-updated: 2026-11-27
+updated: 2026-12-08
 ---
 
 # CGU 2026: programação financeira, contingenciamento e bloqueio
@@ -39,7 +39,7 @@ O **decreto federal de programação orçamentária e financeira** concretiza li
 
 ### Caminho de um gasto
 
-A unidade consulta a dotação e os limites de sua programação, realiza os atos preparatórios, empenha dentro das autorizações aplicáveis, verifica a entrega na liquidação e paga segundo condições legais e limites financeiros. **Empenho** reserva contabilmente a despesa dentro do crédito concedido; **liquidação** verifica o direito do credor e a entrega ou prestação; **pagamento** efetiva a saída financeira. Essas etapas são distintas de liberar limite orçamentário ou financeiro.
+A unidade consulta a dotação e os limites de sua programação, realiza os atos preparatórios, empenha dentro das autorizações aplicáveis, verifica a entrega na liquidação e paga segundo condições legais e limites financeiros. **Empenho** compromete parte da dotação disponível, sem movimentar o caixa por si só; **liquidação** verifica o direito do credor e a entrega ou prestação; **pagamento** efetiva a saída financeira. Essas etapas são distintas de liberar limite orçamentário ou financeiro.
 
 O auditor deve pedir dados em **datas comparáveis**. Um empenho de março não pode ser avaliado automaticamente com o limite de pagamento de setembro. E limites de órgãos distintos não são intercambiáveis sem verificar sua disciplina.
 
@@ -63,7 +63,7 @@ A **Lei Complementar nº 239/2026** inseriu os arts. 6º-C a 6º-E na **LC nº 2
 
 Para os fins dos arts. 6º-C e 9º, o art. 6º-D permite limitar determinadas despesas primárias do Executivo sujeitas a disponibilidade orçamentária/financeira ou limite específico, preservadas as obrigações constitucionais, o serviço da dívida, a inovação e o desenvolvimento científico e tecnológico custeados por fundo próprio e as exceções da LDO. Redução ou cancelamento de dotação requer procedimento conforme a LOA, com indicação das dotações e valores. Eventual excedente de contingenciamento do art. 6º-C é deduzido do limite individualizado apenas no exercício e não recompõe dotação no mesmo ano (art. 6º-E).
 
-**Caso:** em uma avaliação bimestral, o resultado projetado cai para a faixa inferior de tolerância, mas permanece dentro dela. Para a CGU, a equipe deve identificar o ato do Executivo federal e o RARDP que sustenta a medida do art. 6º-C, conferir exceções do art. 6º-D e evitar classificá-la automaticamente como bloqueio da LDO ou como o próprio contingenciamento obrigatório do art. 9º. A regra correspondente na trilha da Câmara está explicada em [[3 - Materias/Orcamento Publico/06 - programacao orcamentaria e contingenciamento#Medida adicional da LC nº 239/2026: intervalo inferior da meta|seção específica da Câmara sobre a LC 239/2026]].
+**Caso:** em uma avaliação bimestral, o resultado projetado cai para a faixa inferior de tolerância, mas permanece dentro dela. Para a CGU, a equipe deve identificar o ato do Executivo federal e o RARDP que sustenta a medida do art. 6º-C, conferir exceções do art. 6º-D e evitar classificá-la automaticamente como bloqueio da LDO ou como o próprio contingenciamento obrigatório do art. 9º. A eventual abertura de crédito para investimentos estruturantes é uma etapa distinta, com requisitos próprios: veja [[3 - Materias/Orcamento Publico/CGU 2026 - creditos adicionais e evidencias de auditoria#Autorização especial da LC nº 239/2026 para investimento estruturante|a autorização do art. 12]].
 
 ## Bloqueio orçamentário: outro motivo de indisponibilidade
 

@@ -7,7 +7,7 @@ status: "ativo"
 concursoId: cgu-2026
 derivedFromArticleId: art-715e2d16a93446cb
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-08
 ---
 
 # CGU 2026: emendas parlamentares, rastreabilidade e controle
@@ -18,7 +18,7 @@ Este capítulo é destinado à Controladoria-Geral da União (CGU) 2026, especia
 
 ## Primeiro: emenda parlamentar não é espécie de crédito adicional
 
-A **emenda parlamentar** é uma proposta de alteração apresentada ao projeto legislativo orçamentário, conforme as competências e condições do processo. Quando incorporada à lei orçamentária, pode gerar programação orçamentária com finalidade e autor identificáveis.
+A **emenda parlamentar** é uma proposta de alteração de projeto de lei orçamentária, como o da **Lei Orçamentária Anual (LOA)**, conforme as competências e condições do processo. Quando incorporada à lei orçamentária, pode gerar programação orçamentária com finalidade e autor identificáveis.
 
 **Crédito adicional** é outro mecanismo: reforça ou cria autorização de despesa durante o exercício nas condições legais. Uma proposta de emenda a projeto de crédito adicional não cria uma quarta espécie de crédito. Consulte [[3 - Materias/Orcamento Publico/CGU 2026 - creditos adicionais e evidencias de auditoria|Créditos adicionais e evidências de auditoria]].
 
@@ -31,7 +31,8 @@ Na auditoria, separar **origem da programação**, **aprovação legislativa**, 
 | Emenda individual | Quem apresentou e qual destinação foi incorporada? | Autor, finalidade, beneficiários, condições constitucionais e registros públicos |
 | Emenda de bancada estadual | Qual projeto ou ação estruturante interessa à unidade federativa? | Deliberação coletiva, finalidade, vedação de individualização indevida e critérios de execução |
 | Emenda de comissão | Como a programação se relaciona à competência e à decisão coletiva da comissão? | Proposta, deliberação, objeto, documentação e rastreabilidade |
-| Transferência especial, quando cabível | Como o recurso chegou ao ente beneficiário e como seu uso pode ser acompanhado? | Regras constitucionais, identificação do destino, plano de trabalho e prestação de contas aplicável |
+
+**Autoria da emenda e forma de repasse são classificações distintas.** O [art. 166-A da Constituição](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc105.htm) permite que emendas **individuais impositivas** destinem recursos a estados, ao Distrito Federal ou a municípios por **transferência especial** ou **transferência com finalidade definida**. Na segunda, os recursos ficam vinculados à programação estabelecida na emenda. A transferência especial tem regras próprias de aplicação, incluindo pelo menos **70% em despesas de capital**, observadas as vedações constitucionais. Em ambos os casos, a auditoria precisa identificar o destino, o objeto e os controles exigíveis.
 
 A **Constituição Federal, art. 166**, disciplina o processo de emendas e regimes de execução obrigatória de determinadas programações. A **Lei Complementar nº 210/2024** regula a proposição e a execução das emendas à despesa na Lei Orçamentária Anual da União, com regras específicas por modalidade. Sua redação vigente, eventuais alterações e atos de execução precisam ser consultados no exercício analisado.
 
@@ -134,7 +135,7 @@ A análise deve começar pela legislação aplicável à modalidade e pelo instr
 
 ## Fontes e continuidade
 
-A [[3 - Materias/Orcamento Publico/CGU 2026 - creditos adicionais e evidencias de auditoria|aula de créditos adicionais]] diferencia autorização e alteração do orçamento. A [[3 - Materias/Orcamento Publico/CGU 2026 - despesa empenho liquidacao e evidencias|aula de despesa]] explica empenho, liquidação e pagamento. Para a tramitação própria da Câmara, consulte [[3 - Materias/Orcamento Publico/15 - emendas parlamentares deliberacao e rastreabilidade|Emendas: deliberação e rastreabilidade]], sem presumir que seus detalhes processuais integrem integralmente o edital da CGU.
+A [[3 - Materias/Orcamento Publico/CGU 2026 - creditos adicionais e evidencias de auditoria|aula de créditos adicionais]] diferencia autorização e alteração do orçamento. A [[3 - Materias/Orcamento Publico/CGU 2026 - despesa empenho liquidacao e evidencias|aula de despesa]] explica empenho, liquidação e pagamento. Para distinguir as formas de repasse e as evidências de sua execução, consulte [[3 - Materias/Contratacoes e Transferencias/01 - modalidades e regimes de transferencias da uniao|Modalidades e regimes de transferências da União]].
 
 - [Constituição Federal, art. 166, Supremo Tribunal Federal](https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=166&abrirBase=CF): emendas e execução obrigatória.
 - [Lei Complementar nº 210/2024, Senado Federal](https://legis.senado.gov.br/norma/39857130/publicacao/39857348): disciplina específica das emendas.

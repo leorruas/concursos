@@ -7,7 +7,7 @@ status: "ativo"
 concursoId: cgu-2026
 derivedFromArticleId: art-91ab320cdfb64b8a
 created: 2026-11-17
-updated: 2026-11-27
+updated: 2026-12-08
 ---
 
 # CGU 2026: responsabilidade fiscal, riscos e controle
@@ -44,7 +44,7 @@ A **Lei Complementar nº 200/2023** instituiu o regime fiscal sustentável feder
 
 ## Receita Corrente Líquida: indicador de referência
 
-A **Receita Corrente Líquida (RCL)** é base relevante para aferir limites legais, inclusive despesa com pessoal. A LRF, art. 2º, IV, estabelece critérios de cálculo com receitas correntes e deduções específicas. Não se confunde **receita arrecadada total**, **receita orçamentária de capital**, **resultado primário** ou **saldo de caixa** com RCL.
+A **Receita Corrente Líquida (RCL)** é base relevante para aferir limites legais, inclusive despesa com pessoal. A LRF, art. 2º, IV e § 3º, define as receitas incluídas e as deduções. A base é móvel: soma-se o mês de referência aos 11 meses anteriores, sem duplicidades. Em agosto, por exemplo, a janela começa em setembro do ano anterior. Não se confunde **receita arrecadada total**, **receita orçamentária de capital**, **resultado primário** ou **saldo de caixa** com RCL.
 
 O auditor deve examinar **período de apuração, receitas incluídas, deduções legais, transferências e consistência das bases**. Um percentual de despesa com pessoal divulgado sem a memória de cálculo da RCL não é prova suficiente de observância do limite.
 
@@ -56,7 +56,7 @@ A LRF diferencia limites por **ente federativo** e distribuição por **Poder ou
 
 ## Gatilhos fiscais e obrigações continuadas
 
-Na fiscalização de despesa com pessoal, **alerta, limite prudencial e limite máximo** correspondem a patamares diferentes, relacionados ao **limite próprio** do Poder ou órgão, e não diretamente à totalidade da Receita Corrente Líquida do ente. O art. 59, § 1º, da LRF prevê a atuação de alerta dos Tribunais de Contas quando a despesa total com pessoal ultrapassa **90% do limite aplicável**. O art. 22, parágrafo único, estabelece restrições específicas quando se ultrapassa **95%**, chamado patamar prudencial. O **máximo de 100%** do limite aciona providências de recondução, nos termos do art. 23 e das ressalvas legais. Não confundir o percentual de um gatilho com 90% ou 95% da própria RCL: os percentuais incidem **sobre o limite**, e os efeitos possuem exceções previstas em lei.
+Na fiscalização de despesa com pessoal, **alerta, limite prudencial e limite máximo** correspondem a patamares diferentes, relacionados ao **limite próprio** do Poder ou órgão, e não diretamente à totalidade da Receita Corrente Líquida do ente. O art. 59, § 1º, da LRF prevê a atuação de alerta dos Tribunais de Contas quando a despesa total com pessoal ultrapassa **90% do limite aplicável**. O art. 22, parágrafo único, estabelece restrições específicas quando se ultrapassa **95%**, chamado patamar prudencial. A recondução do art. 23 é exigida quando a despesa **ultrapassa o limite máximo**, observadas as ressalvas legais. Atingir exatamente esse limite não constitui excesso para esse artigo, embora já seja superior ao patamar prudencial. Não confundir o percentual de um gatilho com 90% ou 95% da própria RCL: os percentuais incidem **sobre o limite**, e os efeitos possuem exceções previstas em lei.
 
 **Recondução:** nos termos gerais do art. 23, o excesso acima do limite máximo de pessoal deve ser eliminado nos **dois quadrimestres seguintes**, com **ao menos um terço no primeiro**, observadas as hipóteses legais de suspensão/ajuste e as decisões judiciais aplicáveis. O início e os efeitos de prazos concretos requerem verificar o período de apuração e a redação vigente, sem tratar a extrapolação do prudencial como extrapolação automática do máximo.
 
@@ -97,7 +97,7 @@ O resultado primário compara receitas e despesas primárias segundo a metodolog
 
 ## Contingenciamento e recomposição
 
-A regra geral do art. 9º da LRF permanece distinta da autorização incluída pela **LC nº 239/2026** no art. 6º-C da **LC nº 200/2023**. A segunda permite ao Executivo federal limitar empenho e movimentação financeira quando o RARDP apura resultado dentro do intervalo inferior de tolerância da meta; se também houver contingenciamento pelo art. 9º, as medidas podem ser acumuladas. Para sujeitos, exceções, limite de despesas e efeitos sobre o teto, veja [[3 - Materias/Orcamento Publico/CGU 2026 - programacao financeira contingenciamento e bloqueio#Autorização adicional federal da LC nº 239/2026|a explicação específica na trilha CGU]].
+A regra geral do art. 9º da LRF permanece distinta da autorização incluída pela **LC nº 239/2026** no art. 6º-C da **LC nº 200/2023**. A segunda permite ao Executivo federal limitar empenho e movimentação financeira quando o Relatório de Avaliação de Receitas e Despesas Primárias (RARDP) apura resultado dentro do intervalo inferior de tolerância da meta; se também houver contingenciamento pelo art. 9º, as medidas podem ser acumuladas. Para sujeitos, exceções, limite de despesas e efeitos sobre o teto, veja [[3 - Materias/Orcamento Publico/CGU 2026 - programacao financeira contingenciamento e bloqueio#Autorização adicional federal da LC nº 239/2026|a explicação específica na trilha CGU]].
 
 Fonte primária: [LC nº 239/2026, art. 1º](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm).
 
@@ -110,7 +110,7 @@ O capítulo próprio [[3 - Materias/Orcamento Publico/CGU 2026 - programacao fin
 ## Roteiro de auditoria do controle fiscal
 
 1. Identificar **ente, Poder, órgão, período** e critérios legais aplicáveis.
-2. Obter LDO, Anexo de Metas Fiscais, Anexo de Riscos Fiscais, LOA e alterações.
+2. Obter LDO, Anexo de Metas Fiscais, Anexo de Riscos Fiscais, Lei Orçamentária Anual (LOA) e alterações.
 3. Verificar memórias de cálculo de RCL, despesa com pessoal, resultados fiscais e dívida.
 4. Reconciliar informações de RREO e RGF com registros orçamentários, financeiros e patrimoniais.
 5. Examinar os relatórios de avaliação fiscal, medidas de contingenciamento, bloqueios e respectivas justificativas.

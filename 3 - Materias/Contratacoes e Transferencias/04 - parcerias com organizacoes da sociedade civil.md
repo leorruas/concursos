@@ -14,7 +14,7 @@ updated: 2026-11-05
 
 O **Marco Regulatório das Organizações da Sociedade Civil (MROSC)**, Lei nº 13.019/2014, disciplina parcerias entre Administração Pública e organizações da sociedade civil (OSC) em seu âmbito de aplicação, com instrumentos e procedimentos próprios. **Termo de colaboração**, **termo de fomento** e **acordo de cooperação** não são sinônimos.
 
-O critério central para o primeiro contraste é a **proposição do plano** e o repasse de recursos: termos de colaboração e fomento envolvem transferência de recursos financeiros, com distinções de iniciativa; o acordo de cooperação é, em regra, sem transferência financeira, ressalvadas condições específicas previstas em lei.
+Primeiro, veja **se haverá transferência de recursos financeiros**. Sem repasse financeiro, cabe examinar o **acordo de cooperação**, que não envolve esse repasse por definição (art. 2º, VIII-A). Com repasse, veja **quem propôs o plano**: a Administração, no termo de colaboração; a organização da sociedade civil, no termo de fomento.
 
 ## Classificações e fronteiras
 
@@ -26,6 +26,8 @@ O critério central para o primeiro contraste é a **proposição do plano** e o
 | Convênio de transferências | Outro enquadramento jurídico quando aplicável | Chamar todo ajuste com OSC de convênio regido pelas mesmas regras |
 
 **Chamamento público:** mecanismo de seleção conforme regras e hipóteses de dispensa/inexigibilidade previstas no MROSC. A ausência de chamamento pode ser legítima em hipóteses legais, mas exige fundamento; a mera invocação da boa reputação da entidade não demonstra dispensa válida. **Plano de trabalho:** objeto, metas, atividades, custos, critérios e acompanhamento. **Monitoramento e contas:** focalizam cumprimento da parceria e demonstração exigida conforme a lei e o decreto aplicável.
+
+**Compartilhar um bem não é repassar dinheiro.** Se a parceria prevê o comodato de um imóvel público para oficinas, sem repasse financeiro, ela pode continuar sendo um acordo de cooperação. O comodato, a doação e outras formas de compartilhamento de recurso patrimonial afastam a regra geral de celebração do acordo sem chamamento público (art. 29), mas não mudam a definição do instrumento.
 
 **Parceria × contratação pública:** parceria pressupõe colaboração para finalidade pública, não simples remuneração por prestação contratual de um bem ou serviço. Uma OSC também pode participar de contratação em outra condição; o nome da entidade não decide o regime.
 

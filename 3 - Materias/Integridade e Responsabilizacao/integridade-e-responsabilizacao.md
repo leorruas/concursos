@@ -51,7 +51,7 @@ Prevenção × detecção × apuração × responsabilização; autoria × mater
 - [[3 - Materias/Direito Administrativo/09 - processo administrativo federal|Processo administrativo federal]]: material relacionado, sem presumir cobertura completa deste recorte do edital.
 - [[3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados|Transparência e dados pessoais]]: material relacionado, sem presumir cobertura completa deste recorte do edital.
 
-**Auditoria normativa de 05/11/2026:** [[1 - Planejamento/CGU 2026 - Auditoria normativa e provas-espelho - lote 2|lote 2 de PAD, PAR, prescrição, TAC e dosimetria]], com cotejo pontual de fontes oficiais, questões C/E inéditas e pendência de prova real com gabarito definitivo.
+**Auditoria normativa de 05/11/2026:** [[1 - Planejamento/CGU 2026 - Auditoria normativa e provas-espelho - lote 2|lote 2 de PAD, PAR, prescrição, TAC e dosimetria]], com cotejo pontual de fontes oficiais e questões inéditas de Certo ou Errado. Como referência de cobrança, o artigo 05 também indica o [caderno da Agência Nacional de Mineração (ANM)](https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/038_ANM_019_01.PDF) e o [gabarito definitivo](https://cdn.cebraspe.org.br/concursos/anm_24/arquivos/Gab_Definitivo_038_ANM_019_01.PDF). Esse exemplo mostra como o Cebraspe cobra responsabilização e leniência; não cobre todos os instrumentos da unidade.
 
 ## Continuidade e próximos passos
 

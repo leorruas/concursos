@@ -7,7 +7,7 @@ status: "ativo"
 concursoId: cgu-2026
 derivedFromArticleId: art-f13b65a28d8c4e91
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-08
 ---
 
 # CGU 2026: natureza, fonte e resultado fiscal da receita
@@ -43,7 +43,7 @@ A Lei nº 4.320/1964, art. 11, distingue **receitas correntes** e **receitas de 
 
 | Fato | Natureza típica | Por quê? |
 | :--- | :--- | :--- |
-| Recebimento de imposto | Corrente: impostos | Ingresso tributário |
+| Recebimento de imposto | Categoria: receita corrente; origem: impostos, taxas e contribuições de melhoria; espécie: impostos | Os três primeiros dígitos da natureza são `1.1.1`, conforme o [MTO 2026, tabela de categorias, origens e espécies](https://www1.siop.planejamento.gov.br/mto/lib/exe/fetch.php/mto2026%3Amto_2026_-_versao_5_.pdf#page=233). |
 | Exploração de imóvel por aluguel | Corrente: patrimonial | Exploração econômica do bem sem alienação |
 | Venda do mesmo imóvel | Capital: alienação de bens | Conversão de bem em recurso financeiro |
 | Contratação de empréstimo comum | Capital: operações de crédito | Constituição de dívida em troca de ingresso |

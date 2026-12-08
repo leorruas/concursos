@@ -7,7 +7,7 @@ status: "ativo"
 concursoId: cgu-2026
 derivedFromArticleId: art-6e4e79c7f4bb4aa3
 created: 2026-11-17
-updated: 2026-11-27
+updated: 2026-12-08
 ---
 
 # CGU 2026: restos a pagar, despesas anteriores e suprimento de fundos
@@ -35,9 +35,9 @@ O art. 36 define **restos a pagar** como despesas **empenhadas e não pagas** at
 
 Em **restos a pagar processados**, a despesa já foi liquidada: o direito do credor foi verificado e falta pagar. Em **não processados**, há empenho, mas a liquidação ainda não ocorreu. A etapa de recebimento do objeto pode estar pendente, em andamento ou exigir regularização, segundo condições específicas de inscrição.
 
-A classificação deve ser verificada nos registros, e não inferida apenas da descrição textual. Um pagamento feito em janeiro de obrigação empenhada em dezembro pode ocorrer com recursos financeiros do novo ano, mas a despesa orçamentária pertence ao exercício do **empenho**, observados os requisitos aplicáveis.
+A classificação deve ser verificada nos registros, e não inferida apenas da descrição textual. Se um saldo empenhado em dezembro foi regularmente inscrito em restos a pagar e continua válido, pagá-lo em janeiro usa caixa naquele momento, **sem novo empenho no orçamento de janeiro**. A despesa orçamentária pertence ao exercício do empenho original (arts. 35, II, e 36 da Lei nº 4.320/1964). Já se a obrigação se enquadra como despesa de exercício anterior, o art. 37 prevê o uso de dotação própria do exercício atual.
 
-**Exemplo:** o governo empenhou R$ 200 mil em dezembro. Até 31 de dezembro, foram entregues e liquidados R$ 120 mil; o restante depende de entrega posterior. Não se pode classificar os R$ 200 mil integralmente como processados só porque existe empenho único. O auditor deve examinar valores e saldos efetivamente liquidados e as condições de inscrição.
+**Exemplo:** o governo empenhou R$ 200 mil em dezembro. Até 31 de dezembro, foram entregues e liquidados R$ 120 mil; o restante depende de entrega posterior. Se todo o saldo continuou sem pagamento e foi regularmente inscrito, são **R$ 120 mil processados** e **R$ 80 mil não processados**. Um único empenho pode ter saldos em etapas diferentes. O auditor verifica o que foi liquidado, o que ficou sem pagamento e as condições de inscrição de cada saldo.
 
 ### Inscrição, cancelamento e permanência
 

@@ -32,7 +32,7 @@ A diversidade social envolve diferenças de **raça e cor, gênero, idade, defic
 
 A Constituição prevê **igualdade e objetivos de redução de desigualdades e combate à discriminação**. A **Lei Brasileira de Inclusão, Lei nº 13.146/2015**, estabelece direitos e instrumentos de acessibilidade e inclusão das pessoas com deficiência. A legislação pode impor deveres distintos ao poder público e a agentes privados, exigindo atenção ao objeto.
 
-**Acesso formal × efetivo:** um serviço eletrônico oferecido a todos pode excluir pessoas sem internet, com leitores de tela incompatíveis ou que não compreendem a linguagem usada. Publicar formulário acessível não comprova, por si só, que o serviço chegou a quem precisava dele.
+**Acesso formal × efetivo:** um serviço eletrônico oferecido a todos pode excluir pessoas sem internet, com leitores de tela incompatíveis ou que não compreendem a linguagem usada. Publicar formulário acessível não comprova, por si só, que o serviço chegou a quem precisava dele. Para avaliar um aplicativo, compare em cada grupo a proporção de elegíveis que conseguiu concluir a inscrição. Contar apenas quem chegou ao fim oculta quem não conseguiu sequer iniciar.
 
 **Povos e comunidades tradicionais:** políticas devem considerar diferenças territoriais, culturais, linguísticas e de organização social, evitando padronização que destrua acesso ou participação. A categoria ampla não substitui direitos e regimes próprios de povos indígenas, quilombolas e outros grupos.
 

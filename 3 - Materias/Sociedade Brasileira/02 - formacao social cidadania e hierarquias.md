@@ -14,7 +14,7 @@ updated: 2026-11-05
 
 A formação da sociedade brasileira envolve **colonização, escravidão, estrutura fundiária, relações de trabalho, hierarquias raciais e de gênero, urbanização, migrações e construção desigual da cidadania**. A abolição legal da escravidão, em 1888, foi mudança jurídica decisiva, sem distribuição automática de terra, renda, escolarização e direitos materiais. A Constituição de 1988 ampliou garantias e mecanismos de participação, porém a realização concreta de direitos depende de instituições, políticas e condições de acesso.
 
-**Cidadania formal** é reconhecimento jurídico de direitos e deveres. **Cidadania substantiva** examina se as pessoas conseguem exercê-los efetivamente. Um direito social previsto na Constituição pode coexistir com barreiras territoriais e administrativas de acesso.
+**Cidadania formal** é reconhecimento jurídico de direitos e deveres. **Cidadania substantiva** examina se as pessoas conseguem exercê-los efetivamente. Um direito social previsto na Constituição pode coexistir com barreiras territoriais e administrativas de acesso. Em uma questão, separe o marco jurídico da evidência de acesso: reconhecer o direito à matrícula não mostra se existem vagas, transporte e horários que permitam frequentar a escola.
 
 ## Autores e distinções
 

@@ -33,7 +33,7 @@ Expressa uma **situação futura desejada**, indicando como a organização pret
 São princípios e crenças que orientam decisões, comportamentos e prioridades organizacionais.
 
 > [!WARNING]
-> **Missão não é meta de curto prazo. Visão não é descrição do presente. Valores não são slogans decorativos.** A FGV explora diretamente essas trocas de função.
+> **Missão não é meta de curto prazo. Visão não é descrição do presente. Valores não são slogans decorativos.** Classifique a frase pela função que ela desempenha, não pela palavra que abre o enunciado.
 
 ## Objetivo × meta
 
@@ -77,7 +77,7 @@ Meta: reduzir o tempo médio de 12 para 8 minutos até dezembro.
 
 ## Análise SWOT
 
-A matriz SWOT organiza diagnóstico em quatro categorias:
+A sigla SWOT vem de *strengths* (forças), *weaknesses* (fraquezas), *opportunities* (oportunidades) e *threats* (ameaças). A matriz organiza o diagnóstico em quatro categorias:
 
 | Ambiente | Favorável | Desfavorável |
 |---|---|---|
@@ -135,7 +135,7 @@ São **complementares, não equivalentes**: o BSC ajuda a escolher o que medir; 
 
 ## Como a banca cobra
 
-A FGV vem cobrando de forma direta e aplicada:
+No recorte da Controladoria-Geral da União (CGU), use estas distinções para classificar decisões e instrumentos de planejamento:
 
 - missão × visão × valores;
 - ambiente interno × externo na SWOT;
@@ -145,7 +145,7 @@ A FGV vem cobrando de forma direta e aplicada:
 - formulação da estratégia × controle;
 - transformar missão em resultados por meio de metas e desdobramento.
 
-Em questões recentes, a FGV associou missão à razão de existência, visão ao futuro desejado e valores aos princípios que orientam decisões; também cobrou SWOT e coerência entre níveis do planejamento.
+Exemplo: um órgão define como prioridade reduzir a espera por atendimento (estratégico). Uma diretoria planeja redistribuir equipes (tático). A unidade monta a escala semanal (operacional). O que distingue os níveis é o alcance de cada decisão, não só quem a tomou.
 
 ## Relações com outros temas
 

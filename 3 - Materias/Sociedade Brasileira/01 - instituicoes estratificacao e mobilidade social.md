@@ -31,7 +31,7 @@ updated: 2026-11-05
 
 **Crítica de Jessé Souza à estratificação economicista:** Em obras como *A Ralé Brasileira* e *A Classe Média no Espelho*, Jessé Souza critica a categorização estritamente estatística e mercadológica de "nova classe média" baseada unicamente no poder de compra de bens de consumo. Para o autor, a verdadeira reprodução de classes assenta-se na transmissão intergeracional de privilégios culturais e disposições corporais e cognitivas (habitus valorizado pelo mercado e pelo Estado), relegando a "ralé" a trabalhos desqualificados e à privação de pré-condições sociais e morais básicas para a competição meritocrática.
 
-**Mobilidade absoluta × relativa:** a primeira trata da distribuição de posições efetivamente alcançadas, que pode mudar com expansão de empregos e educação; a segunda investiga chances de pessoas de diferentes origens alcançarem posições, separando-as da mudança na estrutura de vagas. Uma sociedade pode aumentar escolarização e continuar reproduzindo desigualdades de acesso às posições mais valorizadas.
+**Mobilidade absoluta × relativa:** a primeira trata da distribuição de posições efetivamente alcançadas, que pode mudar com expansão de empregos e educação; a segunda investiga chances de pessoas de diferentes origens alcançarem posições, separando-as da mudança na estrutura de vagas. Uma sociedade pode aumentar escolarização e continuar reproduzindo desigualdades de acesso às posições mais valorizadas. Uma expansão do número de vagas pode elevar a mobilidade absoluta sem igualar as chances. Para distinguir as duas, compare também a probabilidade de acesso para pessoas de origens diferentes.
 
 ### Classe média por renda e consumo × classe como estrutura
 

@@ -163,7 +163,7 @@ Em gestão do desempenho, feedback contínuo permite corrigir desvios e apoiar d
 
 ## Como a banca cobra
 
-FGV e Cebraspe costumam explorar:
+No recorte da CGU, use estas distinções para identificar a necessidade do órgão e o instrumento de gestão adequado:
 
 - recrutamento × seleção;
 - treinamento × desenvolvimento;
@@ -177,7 +177,7 @@ FGV e Cebraspe costumam explorar:
 - grupo × equipe;
 - desenvolvimento de pessoas desconectado da estratégia.
 
-Editais recentes do Cebraspe continuam cobrando conjuntamente processos de gestão de pessoas, treinamento e desenvolvimento, gestão do desempenho, motivação, competências, equipes e conflitos.
+Exemplo: se a equipe conhece o procedimento, mas não tem acesso ao sistema necessário, o problema não é necessariamente de competência. Antes de recomendar treinamento, verifique se há barreiras de acesso, de recursos ou de organização do trabalho.
 
 ## Relações com outros temas
 

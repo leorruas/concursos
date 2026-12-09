@@ -28,7 +28,7 @@ updated: 2026-11-05
 | Taxa de informalidade | Pessoas ocupadas em posições classificadas como informais / ocupados, conforme definição | Não equivale a taxa de desemprego |
 | Indicador ambiental | Exposição a riscos ou danos ambientais definidos | Média regional pode esconder vulnerabilidade local |
 
-**Mudança em pontos percentuais × variação relativa:** se a taxa de pobreza cai de 30% para 24%, a queda é de **6 pontos percentuais**, equivalente a **20% relativamente à taxa inicial**. A queda da taxa não permite concluir, sem verificar população e bases, quantas pessoas saíram da pobreza.
+**Mudança em pontos percentuais × variação relativa:** se a taxa de pobreza cai de 30% para 24%, a queda é de **6 pontos percentuais**, equivalente a **20% relativamente à taxa inicial**. A queda da taxa não permite concluir, sem verificar população e bases, quantas pessoas saíram da pobreza. Exemplo: se a taxa cai de 30% para 24%, mas a população passa de 100 mil para 150 mil, o número de pessoas abaixo da linha sobe de 30 mil para 36 mil. A taxa e a contagem não respondem à mesma pergunta.
 
 ### Evidência do IBGE, com período declarado
 

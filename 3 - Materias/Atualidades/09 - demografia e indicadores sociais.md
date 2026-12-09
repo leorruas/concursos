@@ -43,6 +43,12 @@ A banca pode transformar projeção em certeza, atribuir o envelhecimento apenas
 
 Também pode apresentar crescimento do número absoluto de idosos e tratá-lo como equivalente ao crescimento da proporção de idosos. Valor absoluto e participação percentual são medidas diferentes.
 
+<!-- concurso:cgu-2026 -->
+## CGU: interpretar o indicador antes de concluir
+
+Em Certo ou Errado, identifique se a afirmação descreve uma contagem, uma proporção ou uma projeção. Se um município passa de 1.000 idosos entre 10 mil habitantes para 1.200 entre 15 mil, a contagem aumenta, mas a participação cai de 10% para 8%. Para planejar atendimento, o total ajuda a dimensionar a demanda; a proporção descreve a composição da população. Nenhum dos dois, sozinho, comprova a causa da mudança.
+<!-- /concurso -->
+
 ## Relações com outros temas
 
 - [[05 - mercado de trabalho desemprego e informalidade|Mercado de trabalho]]

@@ -47,6 +47,6 @@ Desigualdade × pobreza; correlação entre características sociais × explica�
 
 ## Continuidade e próximos passos
 
-A sequência sugerida é iniciar pela primeira unidade listada, verificar os pré-requisitos e as fontes correspondentes, explicar conceitos e fronteiras, testar com itens didáticos e consolidar as notas próprias conforme a necessidade. O estado real de exposição, as dúvidas, os erros e a próxima atividade devem ser lidos no contexto **`data/contexto-estudo/cgu-2026/sociedade-brasileira.json`**, que é gerado a partir das sessões. Não copiar números de acertos para este hub.
+Se a questão descreve uma mudança de posição social, comece pela unidade 01. Se descreve um direito que existe no papel, mas não chega a todos, compare as unidades 02 e 04. Se apresenta taxas de pobreza, trabalho ou população, consulte primeiro o denominador e depois a interpretação nas unidades 03 e 05.
 
 O planejamento geral das 15 frentes está em [[1 - Planejamento/CGU 2026 - Plano de materias|CGU 2026: plano de matérias]]. O formato de avaliação é **Cebraspe, Certo ou Errado**, com regras de pontuação específicas por prova.

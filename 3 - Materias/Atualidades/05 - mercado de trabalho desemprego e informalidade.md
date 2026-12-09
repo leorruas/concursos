@@ -35,6 +35,12 @@ Uma queda da taxa de desemprego pode resultar do aumento da ocupação, mas tamb
 
 Aumento do número de ocupados não significa, por si só, melhora uniforme da qualidade dos empregos. É preciso observar formalização, rendimento, horas trabalhadas e composição setorial.
 
+<!-- concurso:cgu-2026 -->
+## CGU: compare os denominadores
+
+A taxa de desocupação usa a força de trabalho como denominador; a de informalidade usa as pessoas ocupadas. Se a desocupação caiu, verifique se mais pessoas encontraram trabalho ou se parte delas deixou de procurá-lo. A taxa sozinha não distingue os dois movimentos.
+<!-- /concurso -->
+
 ## Como a FGV pode cobrar
 
 A FGV pode afirmar que toda pessoa sem emprego é desempregada, ignorando o critério de procura por trabalho. Pode também apresentar uma taxa de desocupação em queda e concluir que a informalidade necessariamente caiu, ou confundir desalento com desemprego.

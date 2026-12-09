@@ -78,12 +78,7 @@ flowchart LR
 
 ## 4. Dinâmicas de Informação: Tema versus Rema (Dado versus Novo)
 
-A teoria funcionalista da linguagem (Escola de Praga e Halliday) demonstra que cada oração em um texto bem construído articula dois polos de informação:
-
-$$\text{Oração} = \text{Tema (Dado / Conhecido)} + \text{Rema (Novo / Informativo)}$$
-
-- **Tema (*Topic*)**: O ponto de partida da mensagem; aquilo que já é conhecido do leitor pelo cotexto anterior ou pela situação. Ancoragem informacional.
-- **Rema (*Focus / Comment*)**: A informação nova que se acrescenta sobre o tema; o núcleo informativo que faz a comunicação avançar.
+Na análise funcional, **tema** é o ponto de partida da oração e **rema** é o que se apresenta a partir desse ponto. Na progressão linear, é comum que o tema retome uma informação dada e o rema introduza outra, mas não são duas classificações idênticas: **tema e rema** dizem respeito à organização da oração; **dado e novo**, ao que se apresenta como recuperável ou novo para o leitor. Assim, em *“Na sessão de hoje, a comissão apresentou a proposta”*, a expressão inicial pode funcionar como tema mesmo que a sessão ainda não tenha sido mencionada. Ver [Halliday e Matthiessen, *An Introduction to Functional Grammar*](https://www.uel.br/projetos/ppcat/pages/arquivos/RESOURCES/2004_HALLIDAY_MATTHIESSEN_An_Introduction_to_Functional_Grammar.pdf#page=104).
 
 ```mermaid
 flowchart LR
@@ -204,7 +199,7 @@ flowchart TD
     classDef dest fill:#faedcd,stroke:#d4a373,stroke-width:2px,color:#2b2b2b;
 
     A1["1. HIERARQUIA TEMÁTICA<br>Assunto (Geral) → Tema (Recorte delimitado) → Tese (Posição defendida)"]
-    A2["2. TEMA e REMA<br>Tema = Dado / Conhecido / Ponto de partida<br>Rema = Novo / Informativo / Foco que faz avançar"]
+    A2["2. TEMA e REMA<br>Tema: ponto de partida da oração<br>Rema: o que se diz a partir dele"]
     A3["3. MODOS DE PROGRESSÃO<br>• Constante (mesmo tema, novos remas)<br>• Linear (rema vira tema da próxima)<br>• Derivada (hipertema desdobrado em partes)"]:::dest
     A4["4. MACRORREGRAS (Van Dijk)<br>Apagamento, Seleção, Generalização e Construção"]
     A5["5. PATOLOGIAS NO CEBRASPE<br>Circularidade (sem rema novo), Ruptura (sem tema dado) e Deriva (perda do foco)"]
@@ -212,7 +207,7 @@ flowchart TD
     A1 --> A2 --> A3 --> A4 --> A5
 ```
 
-- **Assunto vs. Tema vs. Tese**: Assunto é amplo; tema é o recorte; tese é o juízo de valor sustentado.
-- **Dado + Novo**: Todo parágrafo eficaz se apoia em uma base já partilhada (tema) e injeta novidade informacional (rema).
+- **Assunto vs. Tema vs. Tese**: Assunto é o campo geral; tema é o recorte; tese é a posição defendida, técnica ou avaliativa.
+- **Dado + Novo**: A retomada de algo já apresentado pode ajudar a introduzir informação nova; não trate essa dinâmica como sinônimo de tema e rema.
 - **Progressão Linear**: A esteira mais dinâmica do texto técnico — o dado novo de uma frase alimenta o ponto de partida da seguinte.
 - **Macrorregras**: Resumir mentalmente o texto aplicando apagamento de pormenores, seleção do essencial e generalização por hiperônimos para encontrar a macroestrutura.

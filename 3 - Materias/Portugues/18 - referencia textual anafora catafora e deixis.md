@@ -12,7 +12,7 @@ updated: 2026-11-09
 
 ## 1. Situação concreta e a tessitura referencial no discurso legislativo
 
-Em peças institucionais e proposições legislativas na Câmara dos Deputados, a clareza e a precisão das remissões textuais são determinantes para evitar antinomias e ambiguidades interpretativas. Considere o trecho de um relatório de comissão:
+Em peças institucionais e proposições legislativas na Câmara dos Deputados, a clareza e a precisão das remissões textuais são determinantes para evitar antinomias e ambiguidades interpretativas. Considere este trecho hipotético de um relatório de comissão:
 
 > *"O relator reuniu-se com o presidente da Mesa Diretora para avaliar as emendas apresentadas ao projeto de lei orçamentária. **Este** manifestou preocupação com o teto de gastos; **aquele**, com os prazos de tramitação regimental. O parecer final contemplou **estas medidas**: contingenciamento preventivo e remanejamento de dotações."*
 
@@ -111,14 +111,11 @@ flowchart LR
 | **Aquele, aquela, aquilo** | Distante de ambos os interlocutores (3ª pessoa): *"aquele painel eletrônico no fundo do plenário"*. | Tempo passado remoto ou época distante: *"naquela legislatura constituinte de 1988"*. | **Referente mais distante**: no confronto com termo citado anteriormente (*"O Senado e a Câmara divergiram; **esta** (Câmara) aprovou, **aquele** (Senado) rejeitou"*). |
 
 ### 3.2. A Regra do Confronto de Termos Antecedentes: Este $\times$ Aquele $\times$ Esse
-Quando dois ou três elementos foram mencionados anteriormente e precisam ser retomados sem ambiguidade:
+A correlação **este/aquele** é útil para retomar em contraste dois antecedentes já nomeados. A convenção não é uma regra geral para todo pronome; examine a construção e o contexto.
 - **Dois elementos citados**:
   - **Este** retoma o termo **mais próximo** (o último citado).
   - **Aquele** retoma o termo **mais distante** (o primeiro citado).
-- **Três elementos citados**:
-  - **Aquele** retoma o **primeiro** (mais distante);
-  - **Esse** retoma o **do meio** (intermediário);
-  - **Este** retoma o **último** (mais recente).
+- **Três ou mais elementos**: não presuma que *esse* designa automaticamente o elemento do meio. Em redação oficial, repita o nome do referente ou use uma expressão inequívoca quando a retomada puder gerar dúvida. Veja o [Manual de Comunicação do Senado](https://www12.senado.leg.br/manualdecomunicacao/estilos/este-esse-esta-essa-isto-isso).
 
 ---
 
@@ -146,7 +143,7 @@ Ocorre quando um termo é introduzido no texto como conhecido (com artigo defini
 - **A Questão da Banca**: O pronome "ela" refere-se obrigatoriamente a "nota técnica", por ser este o sintagma substantivo mais próximo na oração anterior.
 - **Análise Cebraspe**:
   - *Mecanismo Linguístico*: O pronome reto feminino singular *ela* é sintática e morfologicamente compatível tanto com *a Consultoria da Câmara*, quanto com *a liderança partidária* e *a nota técnica*.
-  - *Critério Semântico e Pragmático*: No contexto regimental da Câmara dos Deputados, uma *nota técnica* não tem personalidade jurídica nem capacidade para "apresentar destaque em votação separada" (destaques são prerrogativa de partidos e líderes!). Quem apresenta destaque é *a liderança partidária* (ou a Consultoria em subsídio). Portanto, *ela* remete funcionalmente à liderança partidária, e não ao termo inanimado mais próximo.
+  - *Critério Semântico e Pragmático*: No contexto regimental da Câmara dos Deputados, o verbo *apresentar* pede um agente: a nota técnica não apresenta um destaque. A liderança partidária é a leitura mais plausível nesse contexto. Para eliminar a ambiguidade no texto, seria melhor escrever *antes que a liderança apresentasse o destaque*.
   - *Conclusão*: O item é julgado **ERRADO**. Proximidade linear não substitui coerência semântica e competência sintática.
 
 ### Caso 2: Emprego de "Este" versus "Esse" na Redação Oficial

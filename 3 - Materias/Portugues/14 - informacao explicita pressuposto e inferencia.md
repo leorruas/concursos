@@ -14,7 +14,7 @@ updated: 2026-11-09
 
 Na análise de documentos parlamentares, relatórios de auditoria governamental e coberturas jornalísticas do Congresso Nacional, a mensagem transmitida raramente se esgota no que está expressamente grafado na superfície das frases. Um parecer conclusivo de comissão ou uma declaração de liderança partidária frequentemente comunica sentidos tácitos, ressalvas veladas e premissas implícitas que orientam a interpretação jurídica e política dos atos do Estado.
 
-Nas provas do **Cebraspe**, o domínio da distinção entre **o explícito**, **o pressuposto** e **o subentendido** é o mais decisivo divisor de águas entre o candidato amador e o analista de alto rendimento. A banca constrói itens ardilosos que testam se o leitor é capaz de identificar premissas incontestáveis ancoradas em marcas gramaticais (*pressupostos*), distinguir deduções lógicas autorizadas (*inferências legítimas*) e repudiar deduções capciosas baseadas em suposições ou opiniões pessoais não respaldadas pelo texto (*extrapolações*).
+Nas provas do **Cebraspe**, o domínio da distinção entre **o explícito**, **o pressuposto** e **o subentendido** é o mais decisivo divisor de águas entre o candidato amador e o analista de alto rendimento. A banca constrói itens ardilosos que testam se o leitor é capaz de identificar informações tratadas como dadas por marcas linguísticas (*pressupostos*), distinguir deduções lógicas autorizadas (*inferências legítimas*) e repudiar deduções capciosas baseadas em suposições ou opiniões pessoais não respaldadas pelo texto (*extrapolações*).
 
 ```mermaid
 flowchart TD
@@ -26,14 +26,11 @@ flowchart TD
     TEXTO["ENUNCIADO TEXTUAL<br>(Materialidade verbal das frases)"]
 
     EXP["1. INFORMAÇÃO EXPLÍCITA<br>• Literalmente declarada na superfície<br>• Verificável por leitura direta ou paráfrase"]:::certo
-    PRES["2. PRESSUPOSTO (Dado Incontestável)<br>• Implícito ancorado em MARCA LINGUÍSTICA formal<br>• Não pode ser negado sem destruir o sentido"]:::certo
+    PRES["2. PRESSUPOSTO (Premissa tratada como dada)<br>• Implícito ancorado em MARCA LINGUÍSTICA formal<br>• Costuma permanecer quando se nega a afirmação principal"]:::certo
     SUB["3. SUBENTENDIDO (Inferência Pragmática)<br>• Implícito dependente do CONTEXTO e da intenção<br>• Pode ser negado pelo enunciador (cancelável)"]:::alerta
     EXT["4. EXTRAPOLAÇÃO INDEVIDA<br>• Julgamento baseado em senso comum ou opinião<br>• NÃO autorizado pelas premissas do texto"]:::perigo
 
-    TEXTO --> EXP
-    TEXTO --> PRES
-    TEXTO --> SUB
-    TEXTO -.->|Erro de leitura| EXT
+    TEXTO ~~~ EXP ~~~ PRES ~~~ SUB ~~~ EXT
 ```
 
 ---
@@ -47,15 +44,15 @@ A comunicação opera em duas camadas simultâneas:
 | Dimensão | Informação Explícita | Pressuposto | Subentendido |
 | :--- | :--- | :--- | :--- |
 | **Localização** | Na superfície visível das frases. | Ancorado em marcadores linguísticos formais no texto. | Fora da superfície estrita; construído na situação pragmática. |
-| **Responsabilidade** | Integralmente do enunciador. | Assumida pelo enunciador como premissa dada e indiscutível. | Deixada a cargo da interpretação do interlocutor. |
+| **Responsabilidade** | Integralmente do enunciador. | Apresentada pelo enunciador como ponto de partida. | Deixada a cargo da interpretação do interlocutor. |
 | **Gatilho / Pista** | Termos literais. | Verbos de mudança, advérbios, orações adjetivas, conectores. | Conhecimento de mundo, contexto situacional, ironia. |
-| **Cancelabilidade** | Não cancelável. | **Não cancelável** (a negação da frase preserva o pressuposto). | **Cancelável** (o enunciador pode refutar a insinuação). |
+| **Cancelabilidade** | Não cancelável. | Tende a persistir sob negação da afirmação principal. | **Cancelável** (o enunciador pode refutar a insinuação). |
 
 ---
 
 ## 3. Os Ativadores (Gatilhos) de Pressuposição
 
-O pressuposto é uma verdade tácita sobre a qual o enunciado se apoia para poder ser formulado. Conforme os postulados semânticos de Oswald Ducrot, a pressuposição resiste ao **teste da negação** e da **interrogação**: se a frase for negada ou transformada em pergunta, a informação pressuposta continua verdadeira.
+O pressuposto é uma premissa que o enunciador trata como dada, não uma prova de que o fato ocorreu. Um diagnóstico útil é o **teste da negação** ou da **interrogação**: a premissa costuma permanecer quando se nega ou se interroga a afirmação principal. Em estruturas mais complexas, verifique o contexto em vez de aplicar o teste como regra sem exceção. Ver [Irene Heim, estudo sobre projeção de pressupostos](https://web.mit.edu/heimarchive/docs/Heim-1983-On_the_Projection_Problem_for_Presuppositions.pdf).
 
 Principais classes gramaticais que atuam como ativadores formais de pressuposição:
 
@@ -111,16 +108,15 @@ Diferentemente do pressuposto (que é marcado gramaticalmente no texto), o **sub
 - **Mecanismo de Geração**: Ocorre predominantemente pela quebra calculada das Máximas Conversacionais de Grice (relevância, modo, quantidade ou qualidade).
 
 ```mermaid
-flowchart LR
+flowchart TD
     classDef default fill:#fff8e7,stroke:#d4a373,stroke-width:1.5px,color:#2b2b2b;
     classDef alerta fill:#faedcd,stroke:#d4a373,stroke-width:2px,color:#2b2b2b;
 
-    EN["ENUNCIADO: 'O novo líder partidário não tem processos criminais no STF.'"]
-    L1["PRESSUPOSTO (Léxico):<br>Existem parlamentares que possuem processos no STF."]
-    L2["SUBENTENDIDO (Pragmático/Contextual):<br>O líder anterior ou seus adversários políticos possuem processos criminais."]:::alerta
+    EN["ENUNCIADO: 'O líder partidário voltou a participar das reuniões.'"]
+    L1["PRESSUPOSTO (voltar a):<br>Ele já participava das reuniões em um período anterior."]
+    L2["POSSÍVEL SUBENTENDIDO:<br>Se responde a uma pergunta sobre a crise,<br>pode sugerir reaproximação."]:::alerta
 
-    EN --> L1
-    EN --> L2
+    EN ~~~ L1 ~~~ L2
 ```
 
 ---
@@ -185,9 +181,9 @@ flowchart TD
 * **Análise**: O discurso mobiliza um **subentendido** crítico contra adversários políticos, mas **não afirma explicitamente** que a oposição comete desvio ilícito. A assertiva comete dois erros capitais: classifica como "explícito" aquilo que é tácito/subentendido e extrapola a crítica política para acusação penal de "vantagens pessoais ilícitas". **Gabarito: ERRADO**.
 
 ### Caso 3: Restritiva versus Explicativa em Dispositivo Normativo
-* **Trecho Regimental**: *"Os servidores efetivos da Casa **que concluírem o curso de formação legislativa** perceberão gratificação de qualificação técnica"*.
+* **Trecho normativo hipotético**: *"Os servidores efetivos da Casa **que concluírem o curso de formação legislativa** perceberão gratificação de qualificação técnica"*.
 * **Assertiva de Prova**: *Depreende-se do dispositivo que a totalidade dos servidores efetivos da Câmara dos Deputados terá direito ao recebimento da aludida gratificação, independentemente da participação em programas de treinamento.*
-* **Análise**: A oração adjetiva introduzida por *"que concluírem..."* é **restritiva** (ausência de vírgulas). Ela restringe o benefício apenas à parcela dos servidores que cumprir o requisito do curso, pressupondo a existência de servidores que não o concluirão. A assertiva converte a restrição em regra universal e viola o pressuposto gramatical do texto. **Gabarito: ERRADO**.
+* **Análise**: A oração adjetiva introduzida por *"que concluírem..."* é **restritiva** (ausência de vírgulas). A oração delimita os destinatários pelo requisito de conclusão do curso. Não permite ignorar essa condição nem afirmar que alguém ficará de fora: é possível que todos concluam o curso. **Gabarito: ERRADO**.
 
 ---
 
@@ -255,7 +251,7 @@ flowchart TD
     classDef dest fill:#faedcd,stroke:#d4a373,stroke-width:2px,color:#2b2b2b;
 
     N1["1. EXPLÍCITO<br>Dito claramente nas palavras do texto. Verificável por leitura direta."]
-    N2["2. PRESSUPOSTO<br>Inscrito em MARCADOR GRAMATICAL (verbos de mudança, advérbios, explicativas).<br>Resiste ao teste da negação. Não cancelável."]:::dest
+    N2["2. PRESSUPOSTO<br>Inscrito em MARCADOR GRAMATICAL (verbos de mudança, advérbios, explicativas).<br>Tende a persistir sob negação da afirmação principal."]:::dest
     N3["3. SUBENTENDIDO<br>Depende do CONTEXTO e de quebras de máximas. Insinuado. Cancelável pelo autor."]
     N4["4. INFERÊNCIA VÁLIDA<br>Dedução lógica autorizada pelas premissas do texto. Ancorada em fatos lidos."]
     N5["5. EXTRAPOLAÇÃO (ERRO CEBRASPE)<br>Afirmação verossímil 'na vida real', mas sem respaldo nas frases do texto-base."]
@@ -263,7 +259,7 @@ flowchart TD
     N1 --> N2 --> N3 --> N4 --> N5
 ```
 
-- **Teste da Negação**: Negue a frase; se a informação continuar obrigatoriamente verdadeira, ela é um **pressuposto**.
+- **Teste da Negação**: Negue a afirmação principal e veja se a premissa continua tratada como dada. Esse é um indício de pressuposição, não uma prova de verdade no mundo.
 - **Gatilhos Clássicos**: *Deixar de*, *parar de*, *passar a*, *já*, *ainda*, *novamente*, adjetivas explicativas.
-- **Explicativa vs. Restritiva**: Com vírgula = generaliza para todos (pressuposto universal); Sem vírgula = restringe a uma parte (pressuposto particular).
+- **Explicativa vs. Restritiva**: Com vírgulas, acrescenta-se informação sobre o grupo já identificado. Sem vírgulas, o atributo delimita o grupo a que se aplica a afirmação, sem provar que existam pessoas fora dele.
 - **Regra de Ouro do Cebraspe**: Nunca marque CERTO para uma proposição apenas porque ela é "verdadeira no Brasil". Verifique se o texto-base contém as premissas que autorizam a inferência.

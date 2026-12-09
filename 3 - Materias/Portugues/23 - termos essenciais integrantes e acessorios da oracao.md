@@ -12,11 +12,11 @@ updated: 2026-11-09
 
 ## 1. Situação concreta e a análise sintática de alto nível no Cebraspe
 
-Na elaboração e na interpretação de textos legislativos e pareceres da Câmara dos Deputados, a identificação exata das funções sintáticas é a chave que destrava três dos temas mais decisivos da prova: **concordância verbal** (achar o verdadeiro núcleo do sujeito posposto), **pontuação** (proibição de separar com vírgula o sujeito do verbo e o verbo de seus complementos) e **crase** (distinguir objeto direto de objeto indireto). Considere o período extraído de um parecer regimental:
+Na elaboração e na interpretação de textos legislativos e pareceres da Câmara dos Deputados, a identificação exata das funções sintáticas é a chave que destrava três dos temas mais decisivos da prova: **concordância verbal** (achar o verdadeiro núcleo do sujeito posposto), **pontuação** (proibição de separar com vírgula o sujeito do verbo e o verbo de seus complementos) e **crase** (distinguir objeto direto de objeto indireto). Considere o período fictício, inspirado em pareceres regimentais:
 
 > *"Aos relatores da comissão cabem, nesta fase processual, **a análise das emendas** e **o envio do parecer ao Plenário**."*
 
-Um leitor desatento suporia que *Aos relatores da comissão* é o sujeito porque inicia a frase. Contudo, **nenhum núcleo de sujeito pode ser regido por preposição!** Ao inverter a ordem para a forma direta, revela-se a estrutura sintática: *"A análise das emendas e o envio do parecer ao Plenário (Sujeito Composto Posposto) cabem (Verbo Transitivo Indireto no plural) aos relatores da comissão (Objeto Indireto)"*. Além disso, em *a análise **das emendas***, o termo preposicionado sofre a ação de ser analisado (**Complemento Nominal**), diferentemente de *os relatores **da comissão***, onde o termo indica pertencimento/origem (**Adjunto Adnominal**).
+Um leitor desatento suporia que *Aos relatores da comissão* é o sujeito porque inicia a frase. Nesse exemplo, porém, a preposição *a* é selecionada por *caber* e introduz **a quem cabe a atribuição**, não o que cabe. Ao inverter a ordem para a forma direta, revela-se a estrutura sintática: *"A análise das emendas e o envio do parecer ao Plenário (Sujeito Composto Posposto) cabem (Verbo Transitivo Indireto no plural) aos relatores da comissão (Objeto Indireto)"*. Além disso, em *a análise **das emendas***, o termo preposicionado sofre a ação de ser analisado (**Complemento Nominal**), diferentemente de *os relatores **da comissão***, onde o termo indica pertencimento/origem (**Adjunto Adnominal**).
 
 Nas provas do **Cebraspe**, a sintaxe da oração é cobrada exatamente nessas fronteiras de alta precisão:
 1. **Identificação do sujeito posposto, oracional e inexistente** (verbos impessoais *haver* e *fazer*);
@@ -63,7 +63,7 @@ flowchart TD
 | **Determinado Oculto (Elíptico / Desinencial)** | Não está materialmente expresso na oração, mas **é perfeitamente identificado** pela desinência verbal ou pelo texto anterior. | *"Os deputados encerraram os debates e $\varnothing$ **iniciaram** a votação."* | **Sujeito oculto é determinado!** O Cebraspe tenta classificá-lo como indeterminado; o item é **ERRADO**. |
 | **Sujeito Oracional** | O sujeito é uma **oração inteira** (subordinada substantiva subjetiva, reduzida ou desenvolvida). | *"É indispensável **que a comissão vote o parecer hoje**."* / *"Cabe à Mesa **conduzir os trabalhos**."* | Quando o sujeito é oracional, o verbo da oração principal fica **obrigatoriamente na 3ª pessoa do singular**! |
 | **Sujeito Indeterminado** | Existe um agente da ação, mas não se pode (ou não se quer) identificá-lo nem pelo contexto nem pela desinência. | 1. 3ª pessoa do plural sem antecedente (*"**Protocolaram** denúncia anônima"*);<br>2. VTI/VI/VL + **SE** (*"**Precisa-se** de assessores"*). | Se houver referente expresso no período anterior para o verbo na 3ª pessoa do plural, o sujeito passa a ser **oculto/elíptico**, e não indeterminado! |
-| **Oração Sem Sujeito (Sujeito Inexistente)** | Verbos **impessoais**, cujo processo não é atribuído a nenhum ser. O verbo é **intransigente na 3ª pessoa do singular**. | 1. **Haver** (= existir, ocorrer ou tempo decorrido): *"Havia **muitas emendas**"*;<br>2. **Fazer** (tempo ou clima): *"Faz **dois anos** que a lei vigora"*. | **Existir, Ocorrer e Acontecer NÃO são impessoais!** *"Existiam muitas emendas"* (*muitas emendas* é sujeito plural!). |
+| **Oração Sem Sujeito (Sujeito Inexistente)** | Verbos **impessoais**, cujo processo não é atribuído a nenhum ser. Nesses usos, o verbo **fica na 3ª pessoa do singular**. | 1. **Haver** (= existir, ocorrer ou tempo decorrido): *"Havia **muitas emendas**"*;<br>2. **Fazer** (tempo ou clima): *"Faz **dois anos** que a lei vigora"*. | **Existir, Ocorrer e Acontecer NÃO são impessoais!** *"Existiam muitas emendas"* (*muitas emendas* é sujeito plural!). |
 
 ---
 
@@ -78,7 +78,7 @@ flowchart TD
 
 ### 3.1. Objeto Direto (OD) e Objeto Indireto (OI)
 - **Objeto Direto**: Completa um Verbo Transitivo Direto (VTD) **sem preposição obrigatória**. Substitui-se pelos pronomes oblíquos átonos **o, a, os, as** (e variantes **lo, la, no, na**).
-  - *Caso Especial — Objeto Direto Preposicionado*: Por razões estilísticas, de clareza ou diante de pronomes oblíquos tônicos, o OD pode vir precedido de preposição facultativa: *"O projeto beneficia **a todos**"* / *"Amava **a Deus**"* / *"Cumpriu **com o dever**"*.
+  - *Caso Especial — Objeto Direto Preposicionado*: Por razões estilísticas, de clareza ou diante de pronomes oblíquos tônicos, o OD pode vir precedido de preposição facultativa: *"O projeto beneficia **a todos**"* / *"Amava **a Deus**"* / *"O regimento protege **a mim**"*.
 - **Objeto indireto**: Completa verbo que seleciona preposição, como *necessitar de informações* ou *obedecer ao regimento*. A substituição pronominal **depende da regência e do referente**: em alguns casos cabe *lhe/lhes* (*obedecer-lhe*); em outros é necessária forma preposicionada (*necessitar delas*, *confiar nelas*). Não se deve ensinar *lhe* como substituto universal de todo objeto indireto.
   - *Atenção aos pronomes átonos*: **o, a, os, as** retomam tipicamente objetos diretos (*"Eu **o** convidei"*). **Lhe/lhes** podem realizar complemento indireto em determinadas regências (*"Obedecemos-**lhes**"*) e expressar posse afetada (*"Roubaram-**lhe** a carteira"* = roubaram a carteira *dele*). A função depende do verbo e da construção, e o pronome **não substitui indiscriminadamente qualquer complemento com preposição**.
 
@@ -134,7 +134,7 @@ O **aposto** é um termo de base substantiva que explica, resume, enumera ou esp
 1. **Aposto Explicativo** (sempre isolado por vírgulas, travessões ou parênteses): *"Ulysses Guimarães, **presidente da Assembleia Constituinte**, promulgou a Carta de 1988."*
 2. **Aposto Enumerativo** (após dois-pontos ou travessão): *"Três princípios regem a despesa: **legalidade, economicidade e transparência**."*
 3. **Aposto Resumitivo / Recapitulativo** (expresso por pronome indefinido como *tudo, nada, ninguém* após enumeração): *"Emendas, destaques, requerimentos, **tudo** foi apreciado na sessão."*
-4. **Aposto Especificativo (Restritivo)** (**NÃO tem vírgula!** Liga-se a um substantivo genérico por meio de nome próprio, especificando-o): *"O deputado **João Silva** discursou no plenário"*; *"A Lei Complementar **nº 101/2000** rege as finanças"*; *"O rio **São Francisco**."*
+4. **Aposto Especificativo (Restritivo)** (**não se isola por vírgulas nessa construção** Liga-se a um substantivo genérico por meio de nome próprio, especificando-o): *"O deputado **João Silva** discursou no plenário"*; *"A Lei Complementar **nº 101/2000** rege as finanças"*; *"O rio **São Francisco**."*
 
 ### 5.2. Vocativo
 É um termo isolado (sempre separado por vírgula) que serve exclusivamente para **interpelar, chamar ou invocar o interlocutor** no discurso direto:
@@ -150,7 +150,7 @@ O **aposto** é um termo de base substantiva que explica, resume, enumera ou esp
   > *"Couberam às comissões permanentes da Câmara o exame preliminar e a votação terminativa das propostas."*
 - **Questão da Banca**: A forma verbal "Couberam" está flexionada no plural para concordar com o termo "às comissões permanentes da Câmara", que exerce a função de sujeito da oração.
 - **Análise Cebraspe**:
-  - *às comissões permanentes* inicia-se com preposição (*a + as = às*). Sujeito jamais é regido por preposição! Esse termo é o **objeto indireto** do verbo *caber*.
+  - *às comissões permanentes* inicia-se com preposição (*a + as = às*). A preposição marca o destinatário da atribuição (*a quem cabe?*); o termo é o **objeto indireto** de *caber*.
   - O verdadeiro sujeito da oração está posposto e é composto: **o exame preliminar e a votação terminativa das propostas** (núcleos: *exame* e *votação*). É com esse sujeito composto que o verbo *Couberam* concorda!
   - *Julgamento*: Item **ERRADO**.
 

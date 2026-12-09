@@ -12,7 +12,7 @@ updated: 2026-11-09
 
 ## 1. Situação concreta e o valor semântico das formas verbais no discurso legislativo
 
-Na elaboração de pareceres, relatórios de auditoria e projetos de lei na Câmara dos Deputados, a escolha de um tempo e modo verbal contribui para a **perspectiva enunciativa, a organização temporal e o aspecto** das ações narradas; não comprova, por si só, a realidade dos fatos jurídicos. Observe três formulações em um relatório de comissão parlamentar de inquérito (CPI):
+Na elaboração de pareceres, relatórios de auditoria e projetos de lei na Câmara dos Deputados, a escolha de um tempo e modo verbal contribui para a **perspectiva enunciativa, a organização temporal e o aspecto** das ações narradas; não comprova, por si só, a realidade dos fatos jurídicos. Observe três formulações hipotéticas para um relatório de comissão parlamentar de inquérito (CPI):
 
 > **Formulação 1**: *"O gestor **autorizou** o repasse no exercício de 2023."* (Pretérito Perfeito do Indicativo: evento apresentado como globalmente concluído, **sem prova linguística de sua veracidade nem exigência de duração pontual**).  
 > **Formulação 2**: *"O gestor **autorizava** repasses sem parecer jurídico prévio."* (Pretérito Imperfeito do Indicativo: ação apresentada em curso ou como habitual no passado; o tempo verbal **não comprova sozinho uma prática sistemática**).  
@@ -64,9 +64,9 @@ Diferente do tempo (que localiza o evento em relação ao momento da fala), o **
 2. **Aspecto Imperfectivo (Inconcluso / Durativo / Cursivo)**: A ação é apresentada em seu curso, em desenvolvimento contínuo ou como hábito passado, sem foco em seu término. Típico do **Pretérito Imperfeito** (*"A comissão **debatia** o projeto quando a sessão foi suspensa"*) e das perífrases com gerúndio (*"estava debatendo"*).
 3. **Aspecto Incoativo**: Marca o início de um processo (*"**Começou a vigorar** o novo regimento"*; *"**Amanheceu**"*).
 4. **Aspecto Cessativo (Terminativo)**: Marca a interrupção ou término de uma ação que vinha ocorrendo (*"**Deixou de existir** a rubrica"*).
-5. **Aspecto Iterativo (Frequentativo)**: Indica uma ação que se repete ao longo de um intervalo que se estende do passado até o presente. É a marca registrada do **Pretérito Perfeito Composto do Indicativo** em português (*"O Parlamento **tem aperfeiçoado** os mecanismos de transparência nos últimos anos"*).
+5. **Aspecto Iterativo (Frequentativo)**: Indica uma ação que se repete ao longo de um intervalo que se estende do passado até o presente. É uma leitura frequente do **Pretérito Perfeito Composto do Indicativo** em português (*"O Parlamento **tem aperfeiçoado** os mecanismos de transparência nos últimos anos"*).
 
-> **Armadilha Clássica do Cebraspe**: A banca frequentemente afirma que *"a forma composta 'tem aperfeiçoado' equivale semanticamente a 'aperfeiçoou', indicando ação totalmente concluída no passado"*. **Item ERRADO!** Em língua portuguesa, *tem feito / tem aprovado* indica **ação iterativa continuada** (começou no passado e continua se repetindo até o presente), jamais ação pontual encerrada!
+> **Armadilha Clássica do Cebraspe**: A banca frequentemente afirma que *"a forma composta 'tem aperfeiçoado' equivale semanticamente a 'aperfeiçoou', indicando ação totalmente concluída no passado"*. **Item errado.** Nesse exemplo, *tem aperfeiçoado* apresenta uma série de ocorrências num intervalo que alcança o presente, sem afirmar que a ação ocorre continuamente. Com verbos de estado, a mesma forma pode expressar continuidade em vez de repetição: *A plataforma tem estado indisponível desde ontem*.
 
 ---
 
@@ -75,9 +75,9 @@ Diferente do tempo (que localiza o evento em relação ao momento da fala), o **
 ### 3.1. Valores Discursivos do Presente do Indicativo
 Além de indicar um fato que ocorre no exato momento da fala (*presente momentâneo*), o presente do indicativo assume quatro funções nobres em textos de concurso:
 - **Presente Gnômico (Atemporal / Universal / Científico)**: Enuncia verdades científicas, máximas filosóficas, dogmas jurídicos e disposições legais permanentes (*"Todo o poder **emana** do povo"*; *"A lei não **prejudica** o direito adquirido"*).
-- **Presente Histórico (Narrativo)**: Empregado para narrar fatos do passado como se estivessem ocorrendo diante do leitor, conferindo **vivacidade, dinamismo e proximidade** ao relato (*"Em outubro de 1988, Ulysses Guimarães **promulga** a Constituição Cidadã"*).
+- **Presente Histórico (Narrativo)**: Empregado para narrar fatos do passado como se estivessem ocorrendo diante do leitor, conferindo **vivacidade, dinamismo e proximidade** ao relato (*"Em 5 de outubro de 1988, a Assembleia Nacional Constituinte **promulga** a Constituição"* (exemplo didático baseado no [Diário da Constituinte](https://imagem.camara.leg.br/Imagem/d/pdf/308anc05out1988.pdf#page=3))).
 - **Presente Habitual (Frequente)**: Indica ações rotineiras ou costumes regulares (*"As comissões permanentes **reúnem-se** às quartas-feiras"*).
-- **Presente pelo Futuro**: Indica um fato futuro próximo dado como absolutamente certo (*"A sessão solene **começa** amanhã às nove horas"*).
+- **Presente pelo Futuro**: Apresenta um evento futuro como previsto ou programado; o presente verbal não garante que ele aconteça (*"A sessão solene **começa** amanhã às nove horas"*).
 
 ---
 
@@ -101,7 +101,7 @@ flowchart LR
 | Tempo do Pretérito | Valor Semântico e Aspectual | Equivalência Autorizada pelo Cebraspe | Substituição Proibida (Altera Sentido) |
 | :--- | :--- | :--- | :--- |
 | **Pretérito Perfeito Simples** (*aprovou, fez, disse*) | Evento apresentado globalmente como situado no passado (aspecto perfectivo); pode ter duração longa e não é necessariamente comprovado. | — | Não equivale a *aprovava* (imperfeito) nem a *aprovara* (mais-que-perfeito). |
-| **Pretérito Imperfeito** (*aprovava, fazia, dizia*) | 1. Fato **habitual/contínuo** no passado;<br>2. Ação em curso quando outra sobreveio;<br>3. Descrição de cenário no passado. | Em contextos condicionais ou de polidez coloquial, pode equivaler ao futuro do pretérito (*podia = poderia*). | **Jamais equivale ao Pretérito Perfeito**: trocar *aprovava* por *aprovou* destrói a ideia de continuidade/hábito! |
+| **Pretérito Imperfeito** (*aprovava, fazia, dizia*) | 1. Fato **habitual/contínuo** no passado;<br>2. Ação em curso quando outra sobreveio;<br>3. Descrição de cenário no passado. | Em contextos condicionais ou de polidez coloquial, pode equivaler ao futuro do pretérito (*podia = poderia*). | Trocar *aprovava* por *aprovou* altera o ponto de vista aspectual. O perfeito ainda pode abranger várias ocorrências: *A comissão aprovou dez pareceres naquele ano*. |
 | **Pretérito Mais-Que-Perfeito** (*aprovara, fizera, dissera*) | **Passado do passado**: ação ocorrida **antes** de outra ação também passada. | **Equivale perfeitamente à forma composta** com *ter* ou *haver*: **aprovara = tinha aprovado = havia aprovado**. | Não equivale ao futuro do presente (*aprovará*) nem ao pretérito perfeito (*aprovou*) em rigor cronológico. |
 
 ---

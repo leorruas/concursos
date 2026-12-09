@@ -54,13 +54,13 @@ flowchart TD
 
 ## 2. A Oposição Decisiva no Cebraspe: Adversidade $\times$ Concessão
 
-O confronto entre **coordenação adversativa** e **subordinação concessiva** é o tema mais recorrente em reescrita e interpretação de texto no Cebraspe:
+O contraste entre **coordenação adversativa** e **subordinação concessiva** ajuda a julgar reescritas: compare a estrutura sintática, o modo verbal e a informação que recebe destaque.
 
 | Critério de Comparação | Coordenação Adversativa | Subordinação Concessiva |
 | :--- | :--- | :--- |
 | **Conectivos Canônicos** | *mas, porém, contudo, todavia, entretanto, no entanto, não obstante (coordenativo)*. | *embora, conquanto, ainda que, mesmo que, se bem que, posto que, apesar de (que), não obstante (concessivo)*. |
 | **Estrutura Sintática** | Liga orações sintaticamente independentes. | Liga oração dependente à oração principal. |
-| **Modo Verbal Requerido** | Verbo no **Modo Indicativo** (*O relator alertou, mas a Mesa aprovou*). | Verbo no **Modo Subjuntivo** (*Embora o relator tenha alertado, a Mesa aprovou*). |
+| **Modo Verbal** | *Mas* não exige um modo específico; aqui, as duas formas estão no indicativo (*O relator alertou, mas a Mesa aprovou*). | Na oração desenvolvida com *embora*, emprega-se o subjuntivo (*Embora o relator tenha alertado, a Mesa aprovou*). |
 | **Peso Argumentativo** | O argumento **mais forte** (decisivo para a tese) é introduzido pelo conector adversativo. | O conector concessivo introduz um argumento **mais fraco** (uma ressalva que não impede a oração principal). |
 | **Mobilidade Oracional** | A oração adversativa introduzida por *mas* **não pode ser anteposta** à primeira oração. | A oração subordinada concessiva **possui mobilidade total** (pode vir anteposta, intercalada ou posposta). |
 
@@ -78,7 +78,7 @@ flowchart LR
     end
 ```
 
-> **Atenção no Cebraspe**: Quando a banca propõe reescrever *"O projeto é oportuno, **mas** acarreta impacto orçamentário"* por *"**Embora** o projeto seja oportuno, acarreta impacto orçamentário"*, a reescrita preserva o sentido original e a tese central (o impacto orçamentário continua prevalecendo). No entanto, se a proposta inverter as orações (*"**Embora** acarrete impacto orçamentário, o projeto é oportuno"*), **o sentido é substancialmente alterado**: o projeto passou de inviável a aprovável!
+> **Atenção no Cebraspe**: Quando a banca propõe reescrever *"O projeto é oportuno, **mas** acarreta impacto orçamentário"* por *"**Embora** o projeto seja oportuno, acarreta impacto orçamentário"*, a reescrita preserva o sentido original e a tese central (o impacto orçamentário continua prevalecendo). No entanto, se a proposta inverter as orações (*"**Embora** acarrete impacto orçamentário, o projeto é oportuno"*), **o sentido é alterado** no plano argumentativo: o texto mantém a oportunidade e o impacto, mas agora destaca a oportunidade. Nenhuma das versões, por si só, diz se o projeto pode ser aprovado.
 
 ---
 
@@ -97,7 +97,7 @@ A confusão entre causa, explicação e consequência é intensamente explorada 
   *Exemplo*: *"Fechem as portas do plenário, **porque** a votação nominal vai começar."* (O início da votação não é a causa física do fechamento das portas, mas a justificativa lógica da ordem!).
 
 ### 3.2. Relação de Condição
-Introduz uma hipótese necessária para a realização da oração principal.
+Introduz uma hipótese sob a qual se afirma a oração principal. Em *“Se houver quórum, o presidente poderá abrir a sessão”*, a construção com *se* não é, sozinha, prova de que a condição é suficiente em todos os contextos ou de que a recíproca vale.
 - *Conectivos*: *se, caso (exige verbo no subjuntivo!), desde que, contanto que, a menos que, a não ser que*.
 - *Armadilha do modo verbal*: Substituir *se* por *caso* exige ajustar o tempo verbal:  
   *"**Se** o Plenário **aprovar**..."* $\rightarrow$ *"**Caso** o Plenário **aprove**..."* (a substituição sem ajuste do verbo acarreta erro gramatical grave no Cebraspe!).
@@ -116,7 +116,7 @@ Expressa variação simultânea e concomitante entre dois fatos.
 
 ## 4. Conectivos Polissêmicos em Destaque no Cebraspe
 
-| Conector | Sentido 1 | Sentido 2 | Sentido 3 | Teste de Substituição Infalível |
+| Conector | Sentido 1 | Sentido 2 | Sentido 3 | Pista de substituição (conferir no contexto) |
 | :--- | :--- | :--- | :--- | :--- |
 | **como** | **Causa** (*"Como a sessão era secreta, não houve transmissão."*) | **Conformidade** (*"A comissão agiu como determina a lei."*) | **Comparação** (*"O deputado discursou como um tribuno clássico."*) | Causa = *já que*; Conformidade = *conforme*; Comparação = *tal qual*. |
 | **se** | **Condição** (*"Se houver quórum, haverá votação."*) | **Conjunção Integrante** (*"O presidente não sabe se haverá sessão."*) | **Causa** (*"Se todos concordam, encerremos a reunião."*) | Condição = *caso*; Integrante = substitui por *isso*; Causa = *já que*. |

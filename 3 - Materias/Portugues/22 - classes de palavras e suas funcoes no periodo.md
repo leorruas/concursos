@@ -12,7 +12,7 @@ updated: 2026-11-09
 
 ## 1. Situação concreta e a visão morfossintática exigida pelo Cebraspe
 
-Na análise linguística de proposições legislativas e peças administrativas da Câmara dos Deputados, uma palavra não pode ser classificada isoladamente como peça estática de dicionário. Sua natureza morfológica interage diretamente com o papel sintático que desempenha na oração — relação denominada **morfossintaxe**. Observe o seguinte par de enunciados em um debate de comissão:
+Na análise linguística de proposições legislativas e peças administrativas da Câmara dos Deputados, uma palavra não pode ser classificada isoladamente como peça estática de dicionário. Sua natureza morfológica interage diretamente com o papel sintático que desempenha na oração — relação denominada **morfossintaxe**. Observe os dois enunciados fictícios, inspirados em debates de comissão:
 
 > **Enunciado 1**: *"O **projeto** que a bancada apresentou recebeu parecer **bastante** favorável."*  
 > **Enunciado 2**: *"Exigimos que a Mesa **projete** os gastos e apresente **bastantes** justificativas."*
@@ -26,7 +26,7 @@ Nas provas do **Cebraspe**, o domínio das **10 classes de palavras** concentra-
 2. **Adjetivo $\times$ Advérbio** (palavras invariáveis que modificam verbos versus variáveis que qualificam nomes);
 3. **As múltiplas faces morfossintáticas da palavra "QUE"** (pronome relativo, conjunção integrante, conjunção explicativa/causal/consecutiva, preposição acidental e partícula expletiva);
 4. **As funções da palavra "SE"** (pronome apassivador, índice de indeterminação do sujeito, parte integrante do verbo, pronome reflexivo e conjunção);
-5. **Preposições essenciais $\times$ relacionais (nocionais)**.
+5. **Usos relacionais $\times$ nocionais das preposições** (regência e circunstância).
 
 ```mermaid
 flowchart TD
@@ -56,8 +56,8 @@ flowchart TD
 
 ### 2.1. Substantivo $\times$ Adjetivo e o Efeito Semântico da Posição
 - **Substantivo**: É a classe que nomeia seres, conceitos, ações ou estados, exercendo a função primordial de **núcleo** das funções sintáticas nominais (sujeito, objeto direto, objeto indireto, complemento nominal, aposto).
-  - *Derivação Imprópria (Substantivação)*: Qualquer palavra da língua antecedida por um artigo (ou outro determinante) converte-se em substantivo: *"O **não** da oposição obstruiu a pauta"* (*não*, originalmente advérbio, foi substantivado pelo artigo *o*).
-- **Adjetivo**: Qualifica, restringe ou caracteriza o substantivo, exercendo apenas **duas funções sintáticas possíveis** na língua portuguesa: **Adjunto Adnominal** (dentro do sintagma nominal) ou **Predicativo** (do sujeito ou do objeto).
+  - *Derivação Imprópria (Substantivação)*: Uma palavra de outra classe pode ser empregada como substantivo. O artigo pode sinalizar essa mudança quando a palavra passa a funcionar como núcleo do grupo nominal: *"O **não** da oposição obstruiu a pauta"* (*não*, originalmente advérbio, foi substantivado pelo artigo *o*).
+- **Adjetivo**: Qualifica, restringe ou caracteriza o substantivo, exercendo, nos usos apresentados aqui, **duas funções sintáticas típicas**: **Adjunto Adnominal** (dentro do sintagma nominal) ou **Predicativo** (do sujeito ou do objeto).
 - **Mudança de Posição (Anteposição $\times$ Posposição)**: O Cebraspe cobra intensamente a mudança de sentido e de classe gramatical provocada pela inversão entre substantivo e adjetivo:
 
 | Expressão com Adjetivo Posposto | Sentido Literal / Objetivo | Expressão com Adjetivo Anteposto | Sentido Figurado / Subjetivo |
@@ -77,7 +77,7 @@ Uma das questões clássicas da banca envolve palavras homônimas que ora atuam 
 | :--- | :--- | :--- | :--- |
 | **Bastante(s)** | *"Havia **bastantes** deputados no plenário."* (= muitos deputados; modifica substantivo). | *"Os deputados estavam **bastante** cansados."* (= muito cansados; modifica adjetivo). | Se puder trocar por **muito(s)/muita(s)** no plural, varia! Se modificar verbo ou adjetivo, é invariável! |
 | **Meio(a)** | *"O relator bebeu **meia** xícara de café."* (numeral fracionário: metade). | *"A relatora parecia **meio** preocupada."* (advérbio de intensidade: um pouco). | *Meio* = *um pouco* é advérbio e **nunca varia** (*meio preocupada*, jamais "meia preocupada"!). |
-| **Caro / Barato** | *"As obras públicas tiveram custos **caros**."* (adjetivo qualificando *custos*). | *"Aqueles contratos custaram **caro** aos cofres."* (advérbio modificando o verbo *custar*). | Modificando o verbo (*custar caro, falar alto*), permanece invariável. |
+| **Caro / Barato** | *"As obras públicas ficaram **caras**."* (adjetivo caracterizando *obras públicas*). | *"Aqueles contratos custaram **caro** aos cofres."* (advérbio modificando o verbo *custar*). | Modificando o verbo (*custar caro, falar alto*), permanece invariável. |
 | **Anexo / Incluso** | *"Seguem **anexas** as planilhas orçamentárias."* (Adjetivo: concorda em gênero e número!). | **Em anexo** (locução adverbial invariável: *"Seguem **em anexo** as planilhas"*). | *Anexo* isolado é adjetivo e concorda; *em anexo* é invariável (embora o MRPR recomende evitar *em anexo*). |
 
 ---
@@ -104,13 +104,13 @@ Além de pronome relativo e conjunção integrante, o *que* pode atuar como:
 - **Conjunção Coordenativa Explicativa**: *"Votem logo, **que** (= pois/porque) a sessão será encerrada."*
 - **Conjunção Subordinativa Consecutiva**: *"A repercussão foi **tão** intensa **que** o projeto foi retirado de pauta."* (antecedido por intensificador *tão, tanto, tal, tamanho*).
 - **Preposição Acidental** (equivale à preposição *de* em locuções com *ter* ou *haver*): *"A comissão **tem que** (= tem de) votar o parecer hoje."*
-- **Partícula Expletiva ou de Realce** (pode ser retirada sem qualquer prejuízo sintático ou semântico, frequentemente na locução **é que**): *"Os parlamentares **é que** decidem a pauta"* $\rightarrow$ *"Os parlamentares decidem a pauta"*.
+- **Partícula Expletiva ou de Realce** (pode ser retirada sem comprometer a estrutura básica, mas sua retirada elimina o realce; observe a locução **é que**): *"Os parlamentares **é que** decidem a pauta"* $\rightarrow$ *"Os parlamentares decidem a pauta"*.
 
 ---
 
 ## 4. Morfossintaxe da Partícula "SE": As Cinco Funções Essenciais
 
-A partícula **se** é a campeã absoluta de cobrança morfossintática no Cebraspe:
+Para classificar **se**, verifique se ele introduz uma oração ou acompanha um verbo; neste último caso, teste a leitura passiva, a regência e o sentido:
 
 | Classificação do "SE" | Estrutura Gramatical Típica | Papel Sintático e Efeito na Concordância | Exemplo no Contexto da Câmara |
 | :--- | :--- | :--- | :--- |
@@ -125,7 +125,7 @@ A partícula **se** é a campeã absoluta de cobrança morfossintática no Cebra
 ## 5. Preposições: Nocionais (Lexicais) $\times$ Relacionais (Gramaticais)
 
 O Cebraspe distingue as preposições conforme a origem e a carga semântica:
-1. **Preposição Relacional (Gramatical / Funcional)**: É exigida obrigatoriamente pela **regência** de um verbo ou de um nome. É vazia de sentido próprio e atua apenas como elo sintático (*"O deputado concorda **com** o relator"*; *"A obediência **ao** regimento"*). Sua retirada acarreta **erro gramatical**.
+1. **Preposição Relacional (Gramatical / Funcional)**: É exigida obrigatoriamente pela **regência** de um verbo ou de um nome. Nesse uso, sua escolha depende da palavra que a rege (*"O deputado concorda **com** o relator"*; *"A obediência **ao** regimento"*). Sua retirada acarreta **erro gramatical**.
 2. **Preposição Nocional (Lexical)**: Introduz adjuntos adverbiais ou adnominais e possui **conteúdo semântico próprio** (posse, matéria, causa, companhia, instrumento, lugar). Ex.: *"A mesa **de** madeira do plenário"* (matéria); *"Falaram **sobre** a inflação"* (assunto).
 
 ---

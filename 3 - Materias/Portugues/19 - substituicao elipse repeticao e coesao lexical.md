@@ -12,7 +12,7 @@ updated: 2026-11-09
 
 ## 1. Situação concreta e os recursos de tessitura lexical no texto oficial
 
-Na elaboração de textos normativos e pronunciamentos na Câmara dos Deputados, a manutenção do fluxo informativo exige um equilíbrio delicado entre **clareza terminológica e concisão estilística** (Manual de Redação da Presidência da República). A repetição desordenada de um mesmo substantivo produz monotonia e cansaço visual; por outro lado, a substituição leviana de termos jurídicos precisos por sinônimos imprecisos gera insegurança conceitual. Observe o fragmento adaptado de um debate em plenário:
+Na elaboração de textos normativos e pronunciamentos na Câmara dos Deputados, a manutenção do fluxo informativo exige um equilíbrio delicado entre **clareza terminológica e concisão estilística** (Manual de Redação da Presidência da República). A repetição desordenada de um mesmo substantivo produz monotonia e cansaço visual; por outro lado, a substituição leviana de termos jurídicos precisos por sinônimos imprecisos gera insegurança conceitual. Observe o fragmento hipotético inspirado em debates em plenário:
 
 > *"A Comissão de Fiscalização Financeira e Controle realizou a **auditoria** nos contratos de tecnologia da informação. Essa **fiscalização** revelou sobrepreço em licenças de software. Os técnicos constataram irregularidades nos pagamentos e $\varnothing$ apontaram a responsabilidade dos gestores. Para solucionar o impasse, o Tribunal de Contas da União sugeriu a anulação do certame; a Mesa Diretora da Câmara fez **o mesmo**."*
 
@@ -64,7 +64,7 @@ A **elipse** consiste na **omissão deliberada de um termo gramatical** cuja ide
 
 ### 2.2. A Substituição e as Formas Vicárias
 Diferente da elipse (que apaga o termo), a **substituição** introduz um elemento gramatical substituto (*forma vicária* ou *pró-forma*) no lugar de um nome, verbo ou oração inteira:
-- **Substituição Nominal**: *"Muitos servidores apoiaram a proposta; **outros**, a rejeitaram."* (*outros* atua como pró-forma nominal).
+- **Substituição Nominal**: *"Muitos servidores apoiaram a proposta; **outros** a rejeitaram."* (*outros* atua como pró-forma nominal).
 - **Substituição Verbal (Verbo Vicário *Fazer*)**: *"O presidente do colegiado solicitou vista dos autos, e o líder da minoria fez **o mesmo**."* (A expressão *fez o mesmo* substitui o sintagma verbal *solicitou vista dos autos*).
 - **Substituição Frasal/Oracional (Pronomes Neutros *o*, *isso*)**: *"O regimento proíbe a votação de matéria sem parecer de mérito, mas os líderes não **o** sabiam."* (O pronome oblíquo átono *o* substitui toda a oração antecedente).
 
@@ -108,7 +108,7 @@ A **nominalização** consiste na transformação de um verbo (ou adjetivo) em u
 - *Função no discurso*: Converte a ação verbal (*reorganizou*) em fato consolidado (*reorganização*), permitindo a progressão temática sem redundância frasal.
 
 ### 3.4. Repetição Vocabular: Vício $\times$ Recurso Legítimo
-A repetição de palavras é historicamente estigmatizada no ensino escolar tradicional. No entanto, na redação oficial e na jurisprudência do Cebraspe, a repetição é reconhecida como **plenamente legítima e necessária** quando:
+A repetição não é um defeito por si só. Na redação oficial e na análise de questões, pode ser útil quando:
 1. **Garante a precisão técnica e jurídica**: evitar confusão entre categorias regimentalmente distintas (*ordem do dia, questão de ordem, destaque*);
 2. **Assegura a ênfase retórica e persuasiva**: em discursos parlamentares e petições orais;
 3. **Evita a ambiguidade produzida por sinônimos imperfeitos**.
@@ -136,8 +136,8 @@ A repetição de palavras é historicamente estigmatizada no ensino escolar trad
   > *"O parlamentar entregou o parecer à Mesa e solicitou que **o mesmo** fosse lido no expediente."*
 - **A Questão da Banca**: O emprego da expressão "o mesmo" está plenamente adequado às normas do Manual de Redação da Presidência da República (MRPR), funcionando como mecanismo legítimo de coesão anafórica.
 - **Análise Cebraspe**:
-  - *Norma Culta e Redação Oficial*: O Manual de Redação da Presidência da República condena expressamente o uso de *o mesmo* como pronome pessoal substituto de substantivo antecedente. Para retomar *o parecer*, a redação oficial exige o pronome pessoal oblíquo átono (*solicitou que **ele** fosse lido* ou *solicitou **sua** leitura*).
-  - *Julgamento*: Item considerado **ERRADO**. A substituição por *o mesmo* só é gramaticalmente aceitável quando atua em construções de identidade estrita ou reforço enfático (*"fez o mesmo que o colega"*), nunca como pronome pessoal puro.
+  - *Norma Culta e Redação Oficial*: O [Manual de Redação da Presidência da República](https://portaldalegislacao-classico.presidencia.gov.br/assets/docs/manual-de-redacao.pdf#page=98) orienta a não usar *o mesmo* no lugar de pronome pessoal. Para retomar *o parecer*, use o pronome reto em *solicitou que **ele** fosse lido* ou o possessivo em *solicitou **sua** leitura*, quando o referente estiver claro.
+  - *Julgamento*: Item considerado **ERRADO**. O problema é usar *o mesmo* no lugar de *ele*. Em *“fez o mesmo que o colega”*, a expressão equivale a *a mesma coisa* e retoma a ação, não a pessoa nem o documento.
 
 ### Caso 2: Hiperonímia e o Limite da Dedução Lógica no Parecer
 - **Texto analisado**:  

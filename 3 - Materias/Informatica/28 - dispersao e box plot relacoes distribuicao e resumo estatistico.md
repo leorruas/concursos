@@ -16,7 +16,7 @@ Na análise de dados legislativos e políticas públicas da Câmara dos Deputado
 
 A análise exploratória de dados (*Exploratory Data Analysis* - EDA) recorre a dois instrumentos gráficos canônicos de alto poder diagnóstico, relevantes para o conteúdo de análise de dados previsto na preparação para o **Cebraspe**:
 1. O **Gráfico de Dispersão (*Scatter Plot*)**: projetado para investigar a relação bivariada (associação linear ou não linear, sentido e dispersão) entre duas variáveis quantitativas (contínuas ou discretas, quando a representação por pares fizer sentido).
-2. O **Diagrama de Caixas (*Box Plot*)**: projetado para sumarizar a distribuição univariada de uma variável contínua por meio do **resumo dos cinco números** de Tukey, evidenciando simultaneamente mediana, dispersão interquartílica, assimetria e presença de valores atípicos.
+2. O **Diagrama de Caixas (*Box Plot*)**: projetado para sumarizar a distribuição univariada de uma variável contínua por meio dos quartis, da mediana e das hastes, evidenciando a dispersão e sugerindo assimetria. Na versão modificada de Tukey, os pontos fora das cercas são mostrados à parte.
 
 ---
 
@@ -52,7 +52,7 @@ O gráfico de dispersão plota pares de observações $(x_i, y_i)$ em um plano c
 
 ## 3. O box plot: o resumo dos cinco números de Tukey
 
-O **Box Plot** (ou diagrama de caixa) foi desenvolvido pelo estatístico John Tukey para representar a distribuição empírica dos dados sem depender da premissa de distribuição normal.
+O **Box Plot** (ou diagrama de caixa) representa a distribuição dos dados sem exigir normalidade. O resumo convencional dos cinco números reúne mínimo, primeiro quartil, mediana, terceiro quartil e máximo. No box plot modificado de Tukey, as hastes mostram os extremos **não atípicos** segundo a regra adotada, não necessariamente o mínimo e o máximo de toda a amostra. Veja as [duas convenções de box plot descritas pelo NIST](https://www.itl.nist.gov/div898/handbook/eda/section3/boxplot.htm).
 
 ```
    Mínimo observado        Q1          Mediana          Q3       Máximo observado     Outlier

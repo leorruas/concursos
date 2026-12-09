@@ -74,8 +74,8 @@ O estatístico e pioneiro da visualização Edward Tufte formulou princípios qu
 
 ### 3.1. Razão Dado-Tinta (*Data-Ink Ratio*)
 $$\text{Data-Ink Ratio} = \frac{\text{Tinta dedicada à representação dos dados}}{\text{Tinta total utilizada para imprimir o gráfico}}$$
-- O objetivo do comunicador público deve ser **maximizar** essa razão, aproximando-a de 1,0.
-- Tudo o que não transmite informação deve ser eliminado: linhas de grade pesadas, fundos coloridos, bordas ornamentais desnecessárias e redundâncias visuais.
+- Reduza elementos que não ajudam a interpretar os dados, como bordas decorativas e fundos pesados.
+- Preserve unidades, rótulos, escalas e linhas de referência quando ajudarem o cidadão a ler ou comparar os valores. A razão dado-tinta é um critério de design, não uma meta numérica obrigatória.
 
 ### 3.2. Eliminação do Lixo Gráfico (*Chartjunk*)
 - **Chartjunk** é qualquer elemento visual que distrai, decora superficialmente ou dificulta a leitura dos dados sem acrescentar informação substantiva:

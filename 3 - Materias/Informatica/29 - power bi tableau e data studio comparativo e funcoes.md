@@ -112,7 +112,7 @@ DAX é a linguagem funcional de fórmulas do Power BI (e do Analysis Services). 
 
 ### 3.3. A Função Rainha: `CALCULATE`
 - `CALCULATE(<expressão>, <filtro1>, <filtro2>, ...)` avalia uma **expressão escalar** sob contexto de filtro modificado. `CALCULATETABLE(<expressão_tabela>, ...)` faz o mesmo para uma **expressão tabular**. Logo, `CALCULATE` **não é a única função capaz de modificar contexto de filtro**.
-- Executa a **transição de contexto** (*Context Transition*), convertendo um contexto de linha em um contexto de filtro equivalente.
+- Quando existe **contexto de linha**, `CALCULATE` sem argumentos de filtro pode fazer a **transição de contexto** (*Context Transition*): a linha atual passa a filtrar a avaliação da expressão. Sem contexto de linha, não há linha a converter. Veja a [documentação do Microsoft Learn](https://learn.microsoft.com/pt-br/dax/calculate-function-dax).
 
 ---
 
@@ -122,9 +122,8 @@ O **Tableau** fundamenta-se na tecnologia patenteada **VizQL** (*Visual Query La
 
 ### 4.1. Pilares Arquiteturais do Tableau
 - **Dimensões versus Medidas:**
-  - *Dimensões (Campos Azuis por padrão):* Campos qualitativos discretos que dividem e fatiam os dados em níveis de detalhe.
-  - *Medidas (Campos Verdes por padrão):* Campos quantitativos contínuos que podem ser agregados matematicamente.
-  - *Atenção de Prova:* No Tableau, "azul" significa **discreto** e "verde" significa **contínuo**; não confundir cor com dimensão/medida (uma dimensão numérica como ano pode ser contínua/verde, e uma medida agregada pode ser discreta/azul).
+  - *Papel do campo:* **dimensões** agrupam ou segmentam os dados; **medidas** costumam ser valores numéricos agregados.
+  - *Forma de exibição:* quando colocado em Linhas ou Colunas, um campo **discreto** (azul) cria cabeçalhos; um **contínuo** (verde) cria um eixo. A cor não identifica o papel: uma dimensão de data pode ser contínua e uma medida agregada pode ser discreta. Veja a [documentação do Tableau](https://help.tableau.com/current/pro/desktop/pt-br/datafields_typesandroles.htm).
 - **Cálculos de Nível de Detalhe (LOD - *Level of Detail Expressions*):**
   - Permitem computar valores em níveis de granularidade diferentes do nível exibido na visualização:
     1. `FIXED`: Calcula com as dimensões especificadas, independentemente da granularidade da visualização. Em regra, ignora filtros comuns de dimensão, **mas é afetado por filtros de contexto, extração e fonte de dados** (segundo a ordem de operações do Tableau).

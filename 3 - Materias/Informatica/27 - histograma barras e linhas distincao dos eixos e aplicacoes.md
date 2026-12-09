@@ -61,7 +61,7 @@ Para construir um histograma a partir de uma amostra de tamanho $n$:
 
 ### 3.2. Formas da Distribuição de Frequências no Histograma
 O perfil visual do histograma revela o comportamento probabilístico da população:
-- **Simétrico / Em Forma de Sino (Gaussiano):** A distribuição aproxima-se da Normal ($\text{Média} \approx \text{Mediana} \approx \text{Moda}$).
+- **Simétrico / Em Forma de Sino:** Um único pico central e caudas aproximadamente espelhadas são compatíveis com a distribuição normal, mas não a comprovam. A simetria sozinha também não basta: um histograma pode ser simétrico e ter dois picos. Veja os [exemplos de interpretação do NIST](https://www.itl.nist.gov/div898/handbook/eda/section3/eda33e.htm).
 - **Assimétrico à Direita (Positiva):** Cauda mais longa estendida para valores elevados. Em exemplos didáticos **unimodais**, pode ocorrer $\text{média} > \text{mediana} > \text{moda}$; essa ordem **não é teorema geral** e depende da distribuição.
 - **Assimétrico à Esquerda (Negativa):** Cauda mais longa para valores baixos. Em distribuições **unimodais didáticas**, pode aparecer $\text{moda} > \text{mediana} > \text{média}$, sem que a desigualdade valha para toda distribuição.
 - **Bimodal:** Dois picos nítidos, evidenciando que a amostra pode ser composta por duas populações distintas misturadas (ex.: servidores de nível médio versus consultores de nível superior).
@@ -116,7 +116,7 @@ Diferentemente da recomendação padrão para gráficos de barras, **em gráfico
 
 ### Caso 3: Execução orçamentária mensal da Câmara dos Deputados
 - *Cenário:* Acompanhamento dos empenhos realizados mês a mês de janeiro a dezembro de 2026.
-- *Aplicação Correta:* **Gráfico de Linhas**. O eixo $X$ representa a escala contínua temporal (meses) e o eixo $Y$ o valor em milhões de reais, permitindo identificar com precisão a sazonalidade e o pico clássico de empenhos no mês de dezembro.
+- *Aplicação Correta:* **Gráfico de Linhas**. O eixo $X$ representa a escala contínua temporal (meses) e o eixo $Y$ o valor em milhões de reais, permitindo localizar o mês de maior empenho na série observada. Para saber se esse pico é sazonal, compare o mesmo período em vários anos; um único dezembro não estabelece recorrência.
 
 ---
 

@@ -101,7 +101,7 @@ Esta é uma das distinções com maior taxa de erro em provas de controle, comun
 | :--- | :--- | :--- |
 | **Definição** | Medida quantitativa de um fenômeno, direta ou calculada. | Medida selecionada para representar e acompanhar uma condição, objetivo ou resultado; pode ser simples ou composta. Um **KPI** é um indicador-chave escolhido para acompanhar prioridades de desempenho. |
 | **Vinculação a Metas** | Pode ter meta, dependendo do uso. | Indicadores podem ser descritivos e existir sem meta; indicadores de desempenho podem receber metas e referências para avaliação. |
-| **Significado Decisório** | Isoladamente, não expressa sucesso ou fracasso. | Expressa julgamento qualitativo sobre o rumo da organização (aponta se o resultado é satisfatório ou insatisfatório). |
+| **Significado Decisório** | Isoladamente, não expressa sucesso ou fracasso. | Mostra a condição acompanhada. Para julgar o resultado, compare o valor com uma referência pertinente, como a meta ou a linha de base. |
 | **Polaridade** | A direção desejável depende do contexto. | Em indicadores de desempenho, convém explicitar a direção desejável quando houver, inclusive situações em que o melhor resultado esteja em uma faixa ou próximo de um valor-alvo. |
 | **Fórmula de Construção** | Geralmente é uma contagem, soma ou cálculo matemático simples. | Frequentemente é uma taxa, razão, índice composto ou proporção que pondera esforço por resultado. |
 | **Exemplo na Câmara** | *"A Agência Câmara publicou 1.250 matérias jornalísticas no mês de outubro"*. | *"Taxa de alcance e engajamento cidadão nas matérias institucionais da Câmara, com meta de 80% de aprovação"*. |

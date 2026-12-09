@@ -16,7 +16,7 @@ No setor público, órgãos como a Câmara dos Deputados, o Tribunal de Contas d
 
 Raramente os dados brutos chegam prontos para consumo analítico direto. Eles contêm inconsistências cadastrais, valores omissos (*missing values*), duplicidades, erros de digitação e formatações divergentes.
 
-Se a equipe de análise ou comunicação alimentar painéis gerenciais (*dashboards*), relatórios de auditoria ou modelos preditivos com dados corrompidos, as conclusões serão inevitavelmente falaciosas. Esse fenômeno é sintetizado pelo princípio clássico da ciência da computação:
+Se a equipe de divulgação alimentar um painel legislativo com registros duplicados de votação, o painel pode inflar a participação exibida. O tratamento depende da unidade de análise: dois registros iguais podem ser duplicatas ou eventos distintos, conforme a chave da base. Esse fenômeno é sintetizado pelo princípio clássico da ciência da computação:
 $$\textbf{GIGO} \quad (\textit{Garbage In, Garbage Out} - \text{Se entra lixo, sai lixo})$$
 
 A **preparação de dados** (*data preparation/wrangling*) costuma demandar esforço significativo, mas a proporção varia entre projetos e não há base para afirmar que corresponda a 70% a 80% de **qualquer** projeto. A transformação e a qualidade dos dados são relevantes para questões de análise de dados.

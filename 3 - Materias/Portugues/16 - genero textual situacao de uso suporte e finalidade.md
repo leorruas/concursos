@@ -78,7 +78,7 @@ Luiz Antônio Marcuschi (2002) delimitou com rigor as fronteiras conceituais fun
 
 ## 3. Dinâmica dos Gêneros na Esfera Pública e Legislativa
 
-Na esfera parlamentar e administrativa, os gêneros textuais cumprem funções regulatórias, deliberativas e comunicativas precisas. A tabela abaixo sintetiza os principais gêneros cobrados em provas do Cebraspe para o Legislativo:
+Na esfera parlamentar e administrativa, os gêneros textuais cumprem funções regulatórias, deliberativas e comunicativas precisas. A tabela apresenta usos frequentes no Legislativo. A sequência dominante indicada é típica, não fixa: um ofício que encaminha informações e um ofício que solicita uma providência podem ter organizações diferentes.
 
 | Gênero Textual | Finalidade Sociocomunicativa Principal | Interlocutores Típicos | Sequência Prototípica Dominante | Suporte Canônico |
 | :--- | :--- | :--- | :--- | :--- |
@@ -97,11 +97,11 @@ Um dos temas mais sofisticados cobrados pelo Cebraspe envolve a plasticidade dos
 
 ### 4.1. Intergenericidade (Hibridismo de Gêneros)
 Ocorre quando um determinado gênero **adota a forma composicional ou recursos expressivos de outro gênero**, sem perder sua função sociocomunicativa primordial.
-- *Exemplo institucional*: Uma campanha de comunicação da Câmara dos Deputados no combate à desinformação veiculada em cartazes que imitam a estrutura de uma *Bula de Remédio* (com tópicos "Composição: fatos verificados", "Contraindicações: compartilhar sem checar a fonte", "Posologia: consulte sempre os canais oficiais"). Trata-se de uma **peça publicitária institucional** que recorre à forma de uma **bula médica** para ampliar a eficácia persuasiva.
+- *Exemplo institucional hipotético*: Uma campanha de comunicação da Câmara dos Deputados no combate à desinformação veiculada em cartazes que imitam a estrutura de uma *Bula de Remédio* (com tópicos "Composição: fatos verificados", "Contraindicações: compartilhar sem checar a fonte", "Posologia: consulte sempre os canais oficiais"). Trata-se de uma **peça publicitária institucional** que recorre à forma de uma **bula médica** para ampliar a eficácia persuasiva.
 
 ### 4.2. Relação entre Gênero e Autonomia de Sentido
 O Cebraspe frequentemente formula itens questionando se a mudança de suporte altera a essência do gênero textual.
-- *Regra de julgamento*: A transposição de uma ata taquigráfica de sessão deliberativa do suporte físico em papel para um banco de dados digital em PDF pesquisável na internet **não altera o gênero textual** (continua sendo uma ata taquigráfica dotada de fé pública); contudo, se a assessoria de imprensa toma as notas taquigráficas e redige um texto resumido com manchete, subtítulo e aspas para o portal, **houve transmutação de gênero**: produziu-se uma *notícia jornalística*.
+- *Regra de julgamento*: A transposição de uma ata taquigráfica de sessão deliberativa do suporte físico em papel para um banco de dados digital em PDF pesquisável na internet **não altera o gênero textual** (continua sendo um registro taquigráfico; a natureza do gênero não depende do papel ou do PDF); contudo, se a assessoria de imprensa toma as notas taquigráficas e redige um texto resumido com manchete, subtítulo e aspas para o portal, **houve transmutação de gênero**: produziu-se uma *notícia jornalística*.
 
 ```mermaid
 flowchart LR
@@ -128,7 +128,7 @@ flowchart LR
   - *Armadilha Cebraspe*: A banca propõe item afirmando que, "por abrir com o relato dos fatos da tramitação e detalhar cronologicamente as sessões anteriores, o parecer enquadra-se tipologicamente como texto estritamente narrativo". **Item ERRADO**. A sequência narrativa atua como subsídio subordinado; o objetivo nuclear do parecer é sustentar a tese jurídica de compatibilidade constitucional para persuadir os membros do colegiado a aprovarem o voto do relator.
 
 ### Caso 2: Campanha Institucional e a Intergenericidade Pedagógica
-- **Situação**: A Secretaria de Comunicação Social da Câmara publica em sua rede social oficial uma postagem com o formato visual de uma *Receita Culinária*:
+- **Situação hipotética**: A Secretaria de Comunicação Social da Câmara publica em sua rede social oficial uma postagem com o formato visual de uma *Receita Culinária*:
   - *"Ingredientes: 1 projeto de lei de iniciativa popular; 1% do eleitorado nacional subscritor; 5 estados participantes com ao menos 0,3% dos eleitores cada. Modo de preparo: Misture as assinaturas válidas, protocole na Mesa Diretora da Câmara e acompanhe a tramitação nas comissões temáticas."*
 - **Análise Enunciativa**:
   - *Gênero Textual Primário na Forma*: Receita culinária (sequência injuntiva/instrucional).
@@ -138,7 +138,7 @@ flowchart LR
 ### Caso 3: Ata de Sessão Plenária e Notas Taquigráficas
 - **Situação**: Um pesquisador acessa as notas taquigráficas de uma sessão solene da Câmara. O texto transcreve fielmente apartes, aplausos, risos em plenário e a fala oral espontânea de deputados.
 - **Análise Enunciativa**:
-  - Embora a fala oral original contivesse marcas conversacionais espontâneas típicas de gêneros primários (hesitações, repetições, vocativos informais), o processo de registro estenotípico e publicação oficial constitui um **gênero secundário institucional** regulamentado pelo Regimento Interno, cujo suporte canônico confere autenticidade jurídica aos atos parlamentares.
+  - Embora a fala oral original contivesse marcas conversacionais espontâneas típicas de gêneros primários (hesitações, repetições, vocativos informais), a elaboração e a publicação das notas produzem um **gênero secundário institucional**. O registro documenta o que se disse na sessão; o suporte, por si só, não confere validade jurídica aos atos mencionados.
 
 ---
 

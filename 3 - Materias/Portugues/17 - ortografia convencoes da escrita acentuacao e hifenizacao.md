@@ -12,7 +12,7 @@ updated: 2026-11-09
 
 ## 1. Situação concreta e a normatização oficial da escrita
 
-Na atividade legislativa e na redação dos atos oficiais da Câmara dos Deputados, a obediência às convenções ortográficas e às regras de acentuação gráfica não é mero capricho estético: é uma imposição da **segurança jurídica e do princípio da clareza** (Lei Complementar nº 95/1998 e Manual de Redação da Presidência da República). Uma oscilação gráfica em termos técnicos, a omissão de um acento que diferencie classes gramaticais (como *pode* no presente do indicativo versus *pôde* no pretérito perfeito) ou a hifenização incorreta de compostos e prefixos em ementas legislativas comprometem a padronização oficial e a inteligibilidade do texto normativo.
+Na atividade legislativa e na redação dos atos oficiais da Câmara dos Deputados, a obediência às convenções ortográficas e às regras de acentuação gráfica não é mero capricho estético: é uma imposição da **segurança jurídica e do princípio da clareza** (Lei Complementar nº 95/1998 e Manual de Redação da Presidência da República). Uma oscilação gráfica em termos técnicos, a omissão de um acento que diferencie tempos verbais (como *pode* no presente do indicativo versus *pôde* no pretérito perfeito) ou a hifenização incorreta de compostos e prefixos em ementas legislativas comprometem a padronização oficial e a inteligibilidade do texto normativo.
 
 Nas provas do **Cebraspe**, a cobrança de **ortografia e convenções da escrita** não se restringe a listas de decoreba. A banca avalia:
 1. **A justificativa fonológica e estrutural do acento**: se duas palavras são acentuadas com base na mesma regra ou em regras distintas (ex.: paroxítona terminada em ditongo crescente $\times$ proparoxítona eventual);
@@ -50,7 +50,7 @@ A acentuação gráfica em língua portuguesa orienta a pronúncia correta (*ort
 
 | Posição Tônica | Regra Geral de Acentuação | Exemplos Canônicos no Serviço Público | Armadilha Clássica do Cebraspe |
 | :--- | :--- | :--- | :--- |
-| **Proparoxítonas** (antepenúltima) | **Todas** são acentuadas graficamente sem exceção. | *câmara, público, déficit, trâmite, regimento, código, rubrica* (esta última é paroxítona: pronuncia-se *ru-BRI-ca*, sem acento!). | Induzir o candidato a considerar *rubrica* ou *filantropo* como proparoxítonas. |
+| **Proparoxítonas** (antepenúltima) | **Todas** são acentuadas graficamente sem exceção. | *câmara, público, déficit, trâmite, código*. *Regimento* e *rubrica* são contraexemplos: paroxítonas sem acento gráfico. | Induzir o candidato a considerar *rubrica* ou *filantropo* como proparoxítonas. |
 | **Paroxítonas** (penúltima) | Acentuam-se as terminadas em: **-r, -x, -n, -l**; **-i(s), -us**; **-um, -uns**; **-ã(s), -ão(s)**; **-ps**; e **ditongos orais** (crescentes ou decrescentes, seguidos ou não de -s). | *caráter, tórax, hífen (mas hifens não leva!), fóssil, júri, vírus, fórum, álbuns, órfã, órgão, bíceps, relatório, matéria, previdenciário*. | Afirmar que *hífen* e *hifens* recebem acento pela mesma regra (o plural *hifens* não é acentuado). |
 | **Oxítonas** (última) | Acentuam-se as terminadas em: **-a(s), -e(s), -o(s)**; **-em, -ens**; e nos **ditongos abertos oxítonos -éi(s), -éu(s), -ói(s)**. | *estará, você, proporá, também, parabéns, desdém, troféu, herói, papéis, chapéu*. | Confundir oxítonas terminadas em -em (*contém*) com monossílabos ou paroxítonas. |
 | **Monossílabos Tônicos** | Acentuam-se os terminados em: **-a(s), -e(s), -o(s)** e nos ditongos abertos **-éi(s), -éu(s), -ói(s)**. | *pá, três, dó, céu, réu, dói, há (verbo)*. | Afirmar que *pá* e *estará* são acentuadas pela mesma regra (monossílabo tônico $\neq$ oxítona). |
@@ -59,11 +59,11 @@ A acentuação gráfica em língua portuguesa orienta a pronúncia correta (*ort
 
 ### 2.2. A Questão Controversa do Cebraspe: Paroxítonas Terminadas em Ditongo Crescente $\times$ Proparoxítonas Eventuais
 
-Um dos temas mais frequentes em provas do Cebraspe envolve vocábulos como *relatório, câmara, secretária, estratégia, judiciário, série, história*.
+A distinção envolve palavras com encontro vocálico pós-tônico, como *relatório, secretária, estratégia, judiciário, série, história*. *Câmara* é proparoxítona real (*câ-ma-ra*), não um caso dessa classificação dupla.
 - **Posição Tradicional (Cegalla, Bechara)**: São palavras **paroxítonas terminadas em ditongo oral crescente** (*re-la-tó-rio*, *es-tra-té-gia*).
 - **Posição Fonológica Complementar (Câmara Júnior, Rocha Lima)**: Admitem dupla pronúncia na prosódia culta, podendo ser tratadas como **proparoxítonas eventuais, aparentes ou relativas**, caso o encontro vocálico final seja pronunciado em hiato (*re-la-tó-ri-o*, *es-tra-té-gi-a*).
 
-> **Atenção no Cebraspe**: A banca aceita **ambas** as classificações em seus itens. Quando o Cebraspe afirma que *"as palavras 'relatório' e 'previdenciário' são acentuadas com base na mesma justificativa gramatical"*, o item está **CERTO** (ambas são paroxítonas terminadas em ditongo crescente, ou ambas são proparoxítonas eventuais). Contudo, se a banca comparar *relatório* (paroxítona terminada em ditongo) com *público* (proparoxítona real/estrita), afirmando que possuem a **mesma regra**, o item é considerado **ERRADO** pela regra estrita tradicional, salvo se a assertiva explicitar expressamente a teoria das proparoxítonas aparentes.
+> **Atenção no Cebraspe**: O [Acordo Ortográfico, Base XI](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm) reconhece a categoria de **proparoxítonas aparentes**. Para julgar o item, observe qual enquadramento o enunciado adota; não suponha que todo gabarito use a mesma análise. Quando o Cebraspe afirma que *"as palavras 'relatório' e 'previdenciário' são acentuadas com base na mesma justificativa gramatical"*, o item está **CERTO** (ambas são paroxítonas terminadas em ditongo crescente, ou ambas são proparoxítonas eventuais). Contudo, se a banca comparar *relatório* (paroxítona terminada em ditongo) com *público* (proparoxítona real/estrita), afirmando que possuem a **mesma regra**, o item é considerado **ERRADO** pela regra estrita tradicional, salvo se a assertiva explicitar expressamente a teoria das proparoxítonas aparentes.
 
 ---
 

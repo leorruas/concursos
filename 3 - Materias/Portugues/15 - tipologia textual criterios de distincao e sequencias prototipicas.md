@@ -42,8 +42,8 @@ flowchart TD
 Segundo o modelo da linguística textual consagrado por **Jean-Michel Adam** (*Les textes: types et prototypes*), os textos não são puros, mas compostos por **sequências textuais prototípicas**. A classificação tipológica repousa sobre três critérios linguísticos estruturais:
 
 1. **Temporalidade e Dinâmica de Estados**: se o texto opera com progressão cronológica orientada (transformação de um estado inicial em um estado final) ou com simultaneidade estática.
-2. **Postura Enunciativa (Objetividade $\times$ Subjetividade Avaliativa)**: se o enunciador se limita a expor dados e conceitos universais aceitos ou se assume a autoria de uma tese controversa que requer convencimento e adesão.
-3. **Direcionalidade Ilucucionária**: se a mensagem tem finalidade representativa (relatar, descrever, explicar) ou diretiva (induzir o interlocutor a uma ação obrigatória ou recomendada).
+2. **Postura Enunciativa (Objetividade $\times$ Subjetividade Avaliativa)**: se o enunciador busca explicar ou organizar informações, ou se sustenta uma conclusão com razões. Uma exposição pode conter avaliações secundárias, e uma tese técnica não precisa ser controversa.
+3. **Direcionalidade ilocucionária**: se a mensagem tem finalidade representativa (relatar, descrever, explicar) ou diretiva (induzir o interlocutor a uma ação obrigatória ou recomendada).
 
 | Critério Estrutural | Narração | Descrição | Exposição (Dissertação Expositiva) | Argumentação (Dissertação Argumentativa) | Injunção (Instrução / Prescrição) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -71,7 +71,7 @@ flowchart LR
 ```
 
 ### 3.1. Sequência Narrativa
-- **Núcleo Constitutivo**: Exige obrigatoriamente a passagem de um estado inicial para um estado final por meio de uma complicação e de uma transformação no tempo conduzida por agentes (personagens).
+- **Núcleo Constitutivo**: Organiza acontecimentos no tempo. Uma narrativa prototípica pode apresentar situação inicial, complicação, transformação e desfecho; um trecho narrativo em notícia ou relatório não precisa exibir todas essas etapas.
 - **Padrão em Concurso**: Trechos de relatórios de comissões que reconstituem a ordem cronológica dos fatos apurados em investigações parlamentares ou notícias institucionais sobre o desenrolar das votações em plenário.
 
 ### 3.2. Sequência Descritiva
@@ -91,7 +91,7 @@ flowchart LR
 ### 3.5. Sequência Injuntiva versus Prescritiva
 A moderna linguística textual distingue duas gradações na injunção:
 - **Injunção Instrucional**: Oferece orientações, sugestões e conselhos cuja adesão é voluntária (manuais de redação jornalística, tutoriais de sistemas, bulas de remédio, receitas).
-- **Injunção Prescritiva**: Estabelece normas mandatórias, ordens e proibições cuja inobservância acarreta sanção jurídica (leis, decretos, regimentos internos, editais de licitação e portarias administrativas).
+- **Injunção Prescritiva**: Estabelece obrigações, ordens ou proibições. Uma sanção jurídica, quando houver, depende da norma aplicável (leis, decretos, regimentos internos, editais de licitação e portarias administrativas).
 
 ---
 
@@ -124,13 +124,13 @@ flowchart TD
 ## 5. Casos Práticos no Contexto Institucional da Câmara dos Deputados
 
 ### Caso 1: Identificação de Tipologia em Parecer da CCJC
-* **Excerto**: *"A proposição em exame, Projeto de Lei nº 1.234/2025, foi apresentada em 15 de março, distribuída a este colegiado e autuada no sistema de processo eletrônico. [...] A matéria não padece de vícios formais de iniciativa, uma vez que a matéria orçamentária foi estritamente preservada pelo autor, nos moldes do art. 61, § 1º, da Carta Magna. Ademais, sob o prisma material, o conteúdo proposto harmoniza-se plenamente com os direitos e garantias fundamentais consagrados na ordem constitucional. [...] Ante o exposto, vota-se pela constitucionalidade, juridicidade e boa técnica legislativa da matéria"*.
+* **Excerto hipotético**: *"A proposição em exame, Projeto de Lei nº 1.234/2025, foi apresentada em 15 de março, distribuída a este colegiado e autuada no sistema de processo eletrônico. [...] A matéria não padece de vícios formais de iniciativa, uma vez que a matéria orçamentária foi estritamente preservada pelo autor, nos moldes do art. 61, § 1º, da Carta Magna. Ademais, sob o prisma material, o conteúdo proposto harmoniza-se plenamente com os direitos e garantias fundamentais consagrados na ordem constitucional. [...] Ante o exposto, vota-se pela constitucionalidade, juridicidade e boa técnica legislativa da matéria"*.
 * **Item Inédito Cebraspe**: *No excerto apresentado, embora o primeiro período contenha uma sequência narrativa introdutória, constata-se a predominância da tipologia dissertativo-argumentativa, estruturada para fundamentar juridicamente o voto do relator.*
 * **Análise**: O primeiro período relata fatos cronológicos (distribuição, autuação). Contudo, o corpo nuclear do texto articula argumentos constitucionais (adequação formal e material) que convergem logicamente para o julgamento final (*"vota-se pela..."*). A argumentação é a sequência dominante que subordina os fatos narrados. **Gabarito: CERTO**.
 
 ### Caso 2: Diferenciação entre Exposição e Injunção em Edital
 * **Excerto A**: *"A Câmara dos Deputados é o órgão de representação popular do Poder Legislativo federal, composta por 513 deputados eleitos pelo sistema proporcional em cada estado e no Distrito Federal"*.
-* **Excerto B**: *"Os candidatos deverão comparecer ao local de prova com antecedência mínima de uma hora do horário fixado para o fechamento dos portões, munidos de caneta esferográfica de tinta preta fabricada em material transparente"*.
+* **Excerto B (edital hipotético, não instrução para a prova)**: *"Os candidatos deverão comparecer ao local de prova com antecedência mínima de uma hora do horário fixado para o fechamento dos portões, munidos de caneta esferográfica de tinta preta fabricada em material transparente"*.
 * **Análise Tipológica**:
   - O Excerto A é estritamente **expositivo**: define a instituição, expõe sua composição e o método eleitoral de forma neutra, sem ordenar condutas.
   - O Excerto B é estritamente **injuntivo-prescritivo**: utiliza verbos de obrigatoriedade (*"deverão comparecer"*) e estabelece regras mandatórias imperativas que condicionam a participação no certame.

@@ -18,7 +18,7 @@ aliases:
 
 Investigações e avaliações de políticas públicas podem expor pessoas a **risco de identificação, retaliação, constrangimento, perda de direitos e uso indevido de informações**. A qualidade metodológica exige proteção das pessoas, integridade da evidência e clareza sobre as finalidades de pesquisa, auditoria e gestão. Uma entrevista considerada "anônima" por omitir o nome pode identificar a pessoa por cargo, território, evento e contexto.
 
-Os subitens **7.1, 7.2 e 7.3** da CGU 2026 (Cebraspe, Certo/Errado) envolvem dignidade, segurança, privacidade, informação/consentimento conforme o regime aplicável, integridade de registros, autoria e distinções entre auditoria e pesquisa com seres humanos. A disciplina se articula com [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|Pesquisa em comunicação]] e [[3 - Materias/Auditoria Governamental/auditoria-governamental|Auditoria Governamental]].
+Os subitens **7.1, 7.2 e 7.3** da CGU 2026 (Cebraspe, Certo/Errado) envolvem dignidade, segurança, privacidade, informação/consentimento conforme o regime aplicável, integridade de registros, autoria e distinções entre auditoria e pesquisa com seres humanos. Na trilha da CGU, essa distinção se aplica aos [[3 - Materias/Avaliacao de Politicas Publicas/04 - metodos qualitativos e mistos na avaliacao|métodos de investigação e avaliação]] e aos procedimentos de [[3 - Materias/Auditoria Governamental/auditoria-governamental|Auditoria Governamental]].
 
 **Base normativa com escopo delimitado:** a [Resolução CNS nº 510/2016](https://bvsms.saude.gov.br/bvs/saudelegis/cns/2016/res0510_07_04_2016.html), indicada como vigente no portal oficial, trata de pesquisas em Ciências Humanas e Sociais com dados diretamente obtidos dos participantes, informações identificáveis ou riscos nas hipóteses nela previstas. Suas condições de submissão ao sistema CEP/CONEP e exceções **não devem ser transplantadas automaticamente** a toda auditoria administrativa. Também se aplicam, conforme o caso, deveres de sigilo, proteção de dados, normas internas e regras de atuação da autoridade competente.
 
@@ -135,7 +135,7 @@ Itens C/E podem transferir uma exceção específica do art. 1º da Resolução 
 
 - [[3 - Materias/Avaliacao de Politicas Publicas/04 - metodos qualitativos e mistos na avaliacao|Métodos qualitativos e mistos]]: seleção, escuta, grupos vulneráveis e riscos.
 - [[3 - Materias/Avaliacao de Politicas Publicas/06 - conclusoes e recomendacoes de avaliacoes|Conclusões e recomendações]]: limites da inferência, incerteza e atribuição responsável.
-- [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|Pesquisa em comunicação]]: dados pessoais, pseudonimização, riscos de reidentificação.
+- [[3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados#Dado anonimizado × pseudonimizado|Dado anonimizado e pseudonimizado]]: distinção na Lei Geral de Proteção de Dados Pessoais.
 - [[3 - Materias/Auditoria Governamental/auditoria-governamental|Auditoria Governamental]]: evidência, documentação, sigilo e responsabilidades.
 
 ## Tensões e pegadinhas

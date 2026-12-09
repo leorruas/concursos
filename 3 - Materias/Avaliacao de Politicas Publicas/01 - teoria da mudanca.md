@@ -128,9 +128,9 @@ O **monitoramento** acompanha continuamente ou periodicamente o funcionamento e 
 
 A **avaliação** examina questões mais amplas ou específicas sobre desenho, implementação, resultados, eficiência, efetividade, equidade e mecanismos de mudança, com método apropriado à pergunta. Pode empregar dados do monitoramento, mas não se resume a observar indicadores.
 
-Exemplo: o registro mensal de 200 encontros e 60 participantes permite acompanhar produtos e cobertura. Um estudo sobre por que os estudantes participam pouco examina implementação e mecanismos. Um desenho capaz de comparar, de modo válido, o desempenho com e sem a intervenção busca identificar seu efeito causal.
+Exemplo: os 200 encontros e os 60 participantes informam entregas e alcance. Para calcular a cobertura, compare o número de estudantes atendidos com o total de elegíveis do mesmo período. Se forem 100 elegíveis, 60 atendidos correspondem a 60% de cobertura. Um estudo sobre por que os estudantes participam pouco examina implementação e mecanismos. Um desenho capaz de comparar, de modo válido, o desempenho com e sem a intervenção busca identificar seu efeito causal.
 
-Uma associação entre participação e boas notas não comprova, por si só, causalidade: estudantes mais motivados ou com maior apoio familiar podem frequentar mais o reforço e melhorar independentemente dele.
+Uma associação entre participação e boas notas não comprova, por si só, causalidade: estudantes mais motivados ou com maior apoio familiar podem frequentar mais o reforço e melhorar independentemente dele. Veja [[3 - Materias/Avaliacao de Politicas Publicas/05 - identificacao causal e avaliacao economica|Identificação causal e avaliação econômica]].
 
 ## Análise ex ante e avaliação ex post
 

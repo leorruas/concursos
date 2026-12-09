@@ -63,7 +63,7 @@ Quando uma situação encontrada diverge de um critério aplicável, pode surgir
 
 Um relato ou uma suspeita não substitui evidência. Um teste isolado também não autoriza uma conclusão mais ampla que o escopo ou a amostra permitem. A qualidade da evidência precisa ser considerada: **suficiência**, **confiabilidade**, **relevância** e utilidade para sustentar as conclusões.
 
-**Fronteira:** testar o funcionamento de um controle (ex.: verificar se o sistema bloqueia pagamento sem documentação) é diferente de testar diretamente uma operação ou saldo (ex.: verificar a existência de pagamento indevido). As diferenças entre **testes de controle e procedimentos substantivos** integram a unidade 07, ainda em estudo. Para os critérios de qualidade das evidências, veja [[3 - Materias/Auditoria Governamental/evidencias-e-documentacao#Suficiência × adequação: estrutura normativa|suficiência e adequação]].
+**Fronteira:** testar o funcionamento de um controle (ex.: verificar se o sistema bloqueia pagamento sem documentação) é diferente de testar diretamente uma operação ou saldo (ex.: verificar a existência de pagamento indevido). As diferenças entre **testes de controle e procedimentos substantivos** são detalhadas em [[3 - Materias/Auditoria Governamental/procedimentos-e-testes-de-auditoria|Procedimentos e testes de auditoria]]. Para os critérios de qualidade das evidências, veja [[3 - Materias/Auditoria Governamental/evidencias-e-documentacao#Suficiência × adequação: estrutura normativa|suficiência e adequação]].
 
 ### 3. Comunicação: transformar evidências em conclusões úteis
 

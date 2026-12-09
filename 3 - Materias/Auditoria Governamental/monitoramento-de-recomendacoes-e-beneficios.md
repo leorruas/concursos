@@ -105,7 +105,7 @@ Benefícios **não financeiros** também exigem demonstração de impacto estrut
 
 ### Atendimento sem benefício contabilizável
 
-A equipe verifica que o novo bloqueio foi instalado e funcionou nos testes aplicados: pode haver evidência de **atendimento da recomendação**. Se ainda não for possível demonstrar um **impacto positivo efetivo e atribuível**, não se deve inventar benefício monetário. **Atendimento e benefício contabilizado não são sinônimos.**
+A equipe verifica que o novo bloqueio foi instalado e funcionou nos testes aplicados: pode haver evidência de **atendimento da recomendação**. Se ainda não for possível demonstrar um **impacto positivo efetivo e atribuível**, não se deve inventar benefício monetário. **Atendimento e benefício contabilizado não são sinônimos.** Por exemplo: o teste mostra que o sistema barra pagamentos sem checagem de elegibilidade, mas isso não informa quantos pagamentos indevidos teriam ocorrido sem o bloqueio nem quanto foi economizado.
 
 ## Três monitoramentos com objetos diferentes
 
@@ -113,7 +113,7 @@ A equipe verifica que o novo bloqueio foi instalado e funcionou nos testes aplic
 | :--- | :--- | :--- |
 | Monitoramento de **controles internos** | Riscos e controles do processo auditado | Gestão |
 | Monitoramento de **recomendações** | Providências corretivas decorrentes da auditoria | UAIG verifica; gestão executa |
-| Monitoramento contínuo do **PGMQ** | Desempenho e qualidade da própria atividade de auditoria | UAIG |
+| Monitoramento contínuo do **Programa de Gestão e Melhoria da Qualidade (PGMQ)** | Desempenho e qualidade da própria atividade de auditoria | UAIG |
 
 O terceiro integra [[3 - Materias/Auditoria Governamental/supervisao-e-qualidade-da-auditoria|Supervisão e qualidade da auditoria]].
 

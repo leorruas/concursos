@@ -31,4 +31,4 @@ Resumo de navegação exclusivo para **CGU 2026** — Auditor Federal de Finanç
 
 ## Como usar
 
-Use esta lista para localizar a explicação correspondente ao tópico da questão. Ela não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.
+Para conduta de servidor, comece em **Deveres e conduta profissional**. Se houver interesse privado em jogo, compare **Conflito de interesses** com **Impedimento e suspeição**: use este último para saber quem pode atuar num processo específico. Para a estrutura de orientação ética do órgão, vá a **Integridade institucional e comissões de ética**. Esta lista não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.

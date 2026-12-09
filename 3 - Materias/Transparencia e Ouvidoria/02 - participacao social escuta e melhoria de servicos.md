@@ -23,7 +23,7 @@ A **Lei nº 13.460/2017** prevê participação na avaliação de serviços e **
 | Conselho de usuários | Participar da avaliação de serviços e propor melhorias | Amostra de conselheiros voluntários não equivale automaticamente à população |
 | Consulta pública | Reunir contribuições sobre proposta | Consulta não é deliberação vinculante em qualquer caso |
 | Audiência pública | Promover escuta em evento público | Presença física pode excluir pessoas com barreiras de mobilidade |
-| Pesquisa de satisfação | Captar avaliação dos participantes | Respondentes podem sofrer viés de seleção e não resposta |
+| Pesquisa de satisfação | Captar avaliação dos participantes | O resultado pode ficar enviesado se quem responde diferir sistematicamente de quem não responde |
 | Manifestação de ouvidoria | Registrar relato, sugestão, elogio, reclamação ou denúncia | Número de registros não corresponde diretamente à incidência de problemas |
 | Transparência ativa | Disponibilizar informações sem pedido individual | Dado publicado pode ser incompreensível, incompleto ou de difícil acesso |
 
@@ -39,7 +39,7 @@ A **Lei nº 13.460/2017** prevê participação na avaliação de serviços e **
 
 Métricas úteis incluem perfil dos participantes, cobertura do público elegível, tempo de resposta, temas recorrentes, proporção de sugestões respondidas, barreiras de acesso, satisfação, e entrega de melhorias. **Aumento de reclamações** pode refletir degradação do serviço ou abertura de canal mais acessível. **Satisfação média elevada** não prova ausência de discriminação em grupos pequenos.
 
-Em avaliação de serviço, distinguir **resultado observado** (por exemplo, redução de espera) de **efeito causal atribuível** à participação. Para esta última conclusão, exige-se estratégia adicional de comparação.
+Em avaliação de serviço, distinguir **resultado observado** (por exemplo, redução de espera) de **efeito causal atribuível** à participação. Para atribuir a redução da espera à medida adotada, é preciso verificar o que teria acontecido sem ela, inclusive mudanças de demanda ou de capacidade no mesmo período. Veja [[3 - Materias/Avaliacao de Politicas Publicas/05 - identificacao causal e avaliacao economica|Identificação causal e avaliação econômica]].
 
 ## Caso comentado: inscrição em benefício
 

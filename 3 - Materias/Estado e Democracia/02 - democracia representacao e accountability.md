@@ -32,7 +32,7 @@ Na democracia representativa, decisões são tomadas por autoridades e institui�
 
 ## Caso comentado
 
-Um município realiza audiência para decidir prioridades de mobilidade e publica os registros. A participação amplia a escuta, mas não comprova que grupos com dificuldades de deslocamento foram representados nem que o orçamento suporta todas as propostas. O Legislativo exerce controle político e orçamentário; o Executivo decide e executa conforme suas competências; órgãos de controle examinam atos segundo o regime. A audiência e a publicidade fazem parte da accountability, mas não substituem esses mecanismos.
+Um município realiza audiência para decidir prioridades de mobilidade e publica os registros. A participação amplia a escuta, mas não comprova que grupos com dificuldades de deslocamento foram representados nem que o orçamento suporta todas as propostas. O Legislativo exerce controle político e orçamentário; o Executivo decide e executa conforme suas competências; órgãos de controle examinam atos segundo o regime. A audiência e a publicidade ajudam a cobrar explicações, mas não substituem esses mecanismos. Para verificar se a escuta influenciou a decisão, compare as propostas registradas com a decisão final e a justificativa dada às propostas não adotadas.
 
 ## Como a Cebraspe pode cobrar
 

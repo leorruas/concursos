@@ -42,4 +42,4 @@ Resumo de navegação exclusivo para **CGU 2026** — Auditor Federal de Finanç
 
 ## Como usar
 
-Use esta lista para localizar a explicação correspondente ao tópico da questão. Ela não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.
+Use esta lista para localizar a explicação correspondente ao tópico da questão. Para revisar um caso de despesa, comece por empenho, liquidação e evidências; se o enunciado virar o exercício ou questionar pagamentos pendentes, passe para restos a pagar. Se perguntar por uma restrição à execução da despesa, siga para a comparação entre contingenciamento e bloqueio. O resumo não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.

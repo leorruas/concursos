@@ -149,7 +149,7 @@ Na **Controladoria-Geral da União (CGU) 2026**, a banca é **Cebraspe** e os it
 - [[3 - Materias/Contabilidade Publica/05 - custos publicos fundamentos e objetos de custo|Fundamentos de custos]]: objetos e métodos de atribuição.
 - [[3 - Materias/Contabilidade Publica/01 - patrimonio publico e regimes de reconhecimento|Regimes e patrimônio]]: consumo, VPD, empenho e pagamento.
 - [[3 - Materias/Contabilidade Publica/04 - fluxos de caixa notas explicativas e conciliacoes|DFC e conciliações]]: fluxo financeiro e informações patrimoniais.
-- [[3 - Materias/Orcamento Publico/06 - programacao orcamentaria e contingenciamento|Programação e contingenciamento]]: decisões sobre recursos e efeitos sobre entregas.
+- [[3 - Materias/Orcamento Publico/CGU 2026 - programacao financeira contingenciamento e bloqueio|Programação e contingenciamento]]: decisões sobre recursos e efeitos sobre entregas.
 - [[3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas|Avaliação de políticas públicas]]: produto, resultado e causalidade.
 - [[3 - Materias/Auditoria Governamental/evidencias-e-documentacao|Evidências]]: rastreabilidade e confiabilidade das fontes.
 

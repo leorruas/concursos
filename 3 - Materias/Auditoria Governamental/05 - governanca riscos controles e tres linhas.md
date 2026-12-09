@@ -22,7 +22,7 @@ Esta nota aprofunda a **unidade 03** de Auditoria Governamental, com base na **I
 
 ### Um mesmo controle: risco, desenho e funcionamento
 
-Considere um caso hipotético de **pagamentos duplicados** em um programa de bolsas. Três perguntas precisam permanecer separadas:
+Considere um caso hipotético de **pagamentos duplicados** em um programa de bolsas. Quatro perguntas precisam permanecer separadas:
 
 | Pergunta | Conceito | Evidência que seria necessária |
 | :--- | :--- | :--- |
@@ -96,7 +96,7 @@ Os principais mecanismos de distração são **transposição de componentes** (
 
 ## Diagnóstico e próximo aprofundamento
 
-Treino inédito da **unidade 03** em 30/10/2026: **2/3 aprendizagem**, **4/5 para valer**, **6/8 itens válidos**, além de **uma questão anulada e substituída**, não contabilizada. Erros nas fronteiras **resposta a risco × atividade de controle** e **inerente × residual**. Resultado insuficiente para inferir prontidão em prova; revisar essas distinções em situações novas. Próxima unidade: **planejamento da Unidade de Auditoria Interna Governamental (UAIG) baseado em riscos**, com universo auditável e critérios de priorização.
+Treino inédito da **unidade 03** em 30/10/2026: **2/3 aprendizagem**, **4/5 para valer**, **6/8 itens válidos**, além de **uma questão anulada e substituída**, não contabilizada. Erros nas fronteiras **resposta a risco × atividade de controle** e **inerente × residual**. Resultado insuficiente para inferir prontidão em prova; revisar essas distinções em situações novas. Veja também [[3 - Materias/Auditoria Governamental/planejamento-baseado-em-riscos|Planejamento baseado em riscos]] para entender universo auditável e critérios de priorização da Unidade de Auditoria Interna Governamental (UAIG).
 
 ## Fontes primárias
 

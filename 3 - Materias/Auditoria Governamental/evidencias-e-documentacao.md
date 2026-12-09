@@ -49,6 +49,8 @@ O MOT, **5.3.1**, e a IN SFC nº 3/2017, **item 150**, exigem evidências **sufi
 
 **Corroborar** é buscar informação de fonte diferente capaz de confirmar ou contrariar o registro original, não simplesmente copiar duas vezes o mesmo cadastro. Uma fonte externa não se torna automaticamente irrepreensível; a confiabilidade depende de contexto, integridade e condições de obtenção.
 
+No caso das bolsas, os comprovantes bancários podem ajudar a verificar se houve dois desembolsos; o cadastro indica o que foi lançado e o regulamento diz se os benefícios são compatíveis. As três fontes respondem a perguntas diferentes. Um segundo relatório extraído do mesmo cadastro não oferece, por si só, a confirmação independente de um pagamento.
+
 ## Papéis de trabalho: finalidade e responsabilidades
 
 Os **papéis de trabalho** (MOT **5.7**) são a documentação que permite reconstituir planejamento, procedimentos, fontes, dados, testes, avaliações e conclusões. Devem permitir a um auditor experiente, que não participou do trabalho, compreender **natureza, época, escopo, resultados dos testes, evidências e raciocínio**. Abrangem documentos preparados pelo auditor, pela unidade auditada ou por terceiros, desde que componham documentação útil de auditoria.

@@ -39,7 +39,7 @@ Uma avaliação responsável usa **múltiplas evidências, denominadores, série
 
 ## Exemplo comentado
 
-Um órgão possui matriz de risco e política de aprovação dupla. Em teste de 40 processos, 12 receberam segunda aprovação apenas depois do pagamento. A existência formal do controle não equivale à efetividade preventiva. O problema é de **temporização e funcionamento**. Corrigir o sistema para impedir pagamento sem aprovação pode ser mais útil que ampliar treinamento genérico.
+Um órgão possui matriz de risco e política de aprovação dupla. Em teste de 40 processos, 12 receberam segunda aprovação apenas depois do pagamento. A existência formal do controle não equivale à efetividade preventiva. Uma segunda aprovação depois do pagamento não impediu que o valor saísse sem a autorização exigida; ela pode servir à detecção posterior, mas não substitui o controle preventivo previsto. Corrigir o sistema para impedir pagamento sem aprovação pode ser mais útil que ampliar treinamento genérico.
 
 O percentual 12/40 = 30% refere-se aos processos examinados; se a amostra foi selecionada por risco, não se pode automaticamente extrapolar 30% para todos os processos do órgão.
 

@@ -33,7 +33,7 @@ Integridade privada abrange compromisso da alta direção, cultura ética, gest�
 
 O conjunto de políticas deve ser **adequado aos riscos e ao porte da organização**. Um código, um canal e uma planilha são indícios de desenho; efetividade exige apurar funcionamento, treinamento relevante, atuação da liderança, confiança nos relatos e respostas documentadas. **Alto número de denúncias** pode refletir aumento de ocorrências ou maior capacidade de detecção.
 
-**Responsabilidade objetiva da pessoa jurídica × responsabilidade de indivíduos:** a primeira dispensa demonstração de culpabilidade da pessoa jurídica como requisito geral nos casos da Lei 12.846, mas não dispensa prova dos elementos do ato lesivo. A responsabilidade individual segue requisitos próprios, conforme art. 3º.
+**Responsabilidade objetiva da pessoa jurídica × responsabilidade de indivíduos:** a primeira não exige demonstrar culpa da pessoa jurídica, mas não dispensa provar o ato lesivo e que foi praticado em seu interesse ou benefício, ainda que não exclusivo. Isso não torna objetiva a responsabilidade de dirigentes e administradores: eles respondem na medida de sua culpabilidade, conforme os [arts. 2º e 3º da Lei nº 12.846/2013](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm).
 
 ## Caso comentado
 

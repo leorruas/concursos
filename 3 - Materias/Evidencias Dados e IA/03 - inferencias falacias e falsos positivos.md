@@ -33,7 +33,7 @@ updated: 2026-11-05
 
 **Sensibilidade** é a proporção de casos verdadeiramente positivos que o teste detecta. **Especificidade** é a proporção de negativos reais corretamente descartados. **Valor preditivo positivo** é a proporção de alertas positivos que de fato correspondem a casos positivos. O último depende também da prevalência na população examinada.
 
-**Exemplo de triagem hipotética:** entre 10.000 contratos, 100 têm problema real (1%). Um detector encontra 90 desses (sensibilidade 90%) e classifica como suspeitos 495 contratos regulares (especificidade 95%). Há **585 alertas**, mas apenas **90 confirmados**: valor preditivo positivo = 90/585 ≈ **15,4%**. Um algoritmo com boa sensibilidade pode gerar muitos falsos positivos quando a ocorrência é rara. As proporções pressupõem universo conhecido e são usadas aqui apenas como ilustração.
+**Exemplo de triagem hipotética:** entre 10.000 contratos, 100 têm problema real (1%). Um detector encontra 90 desses (sensibilidade 90%) e classifica como suspeitos 495 contratos regulares (especificidade 95%). Há **585 alertas**, mas apenas **90 confirmados**: valor preditivo positivo = 90/585 ≈ **15,4%**. Os 5% de falsos positivos são calculados sobre os **9.900 contratos regulares** (495/9.900). Já a proporção de alertas que são falsos usa **585 alertas** como denominador (495/585 ≈ 84,6%). Um algoritmo com boa sensibilidade pode gerar muitos falsos positivos quando a ocorrência é rara. As proporções pressupõem universo conhecido e são usadas aqui apenas como ilustração.
 
 **Revisão humana** pode examinar documentos, mas não corrige automaticamente viés se os revisores só veem registros selecionados por modelo. **Precisão de classificação ≠ prova jurídica.**
 

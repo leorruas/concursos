@@ -85,9 +85,9 @@ Uma conclusão pode justificar **manter, ajustar, testar, expandir, reduzir, sub
 
 ## Exemplo integrado: programa de reforço escolar
 
-Um programa realiza **90% das aulas previstas**, atinge apenas **60% dos estudantes elegíveis** e registra melhora de **12 pontos** no índice de leitura dos atendidos. Escolas comparáveis sem intervenção melhoraram **9 pontos**; uma análise de diferenças em diferenças estima **3 pontos**, sob pressuposto plausível de tendências paralelas. O intervalo de confiança é de **−1 a +7** pontos.
+Um programa realiza **90% das aulas previstas** e atende apenas **60% dos estudantes elegíveis**. O índice médio de leitura subiu **12 pontos entre os elegíveis das escolas com oferta**, incluindo quem não aderiu, e **9 pontos entre os elegíveis de escolas comparáveis sem oferta**. Com medidas comparáveis antes e depois e sob a hipótese de tendências paralelas, diferenças em diferenças estima **3 pontos** de efeito da oferta. O intervalo de confiança é de **−1 a +7** pontos. Isso não isola o efeito de frequentar as aulas.
 
-**Conclusões distintas:** houve execução física elevada entre aulas programadas; a cobertura do público elegível é baixa; houve melhora observada entre atendidos; a estimativa causal é **incerta** e não sustenta afirmação categórica de efeito positivo. Nada disso, isoladamente, autoriza expansão.
+**Conclusões distintas:** houve execução física elevada entre aulas programadas; a cobertura do público elegível é baixa; houve melhora observada entre os estudantes elegíveis das escolas com oferta; a estimativa do efeito da oferta é **incerta** e não sustenta afirmação categórica de efeito positivo. Nada disso, isoladamente, autoriza expansão.
 
 **Hipóteses para investigar:** custo de deslocamento, horários incompatíveis, maior desistência em bairros afastados, mudança simultânea no currículo e diferenças de qualidade das escolas. Entrevistas e análise de registro podem revelar mecanismos, mas não substituem o contrafactual.
 

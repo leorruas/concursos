@@ -54,7 +54,7 @@ O GuIA e a [Matriz RACI de IA para o setor público](https://www.gov.br/governod
 
 ## Caso comentado: priorização de auditorias
 
-Sistema de IA classifica 1.000 pagamentos como suspeitos. A auditoria identifica que dois órgãos usam campos de data com convenções diferentes. Parte dos alertas decorre do problema de integração. A equipe deve avaliar qualidade da base, recalcular alertas, examinar amostra dos resultados e não confundir pontuação de risco com conclusão de infração. Se o modelo orienta decisões que impactam usuários, deve avaliar efeitos sobre grupos, mecanismos de revisão e critérios legais.
+Sistema de IA classifica 1.000 pagamentos como suspeitos. A auditoria identifica que dois órgãos usam campos de data com convenções diferentes. Parte dos alertas decorre do problema de integração. A equipe deve padronizar as datas e validar as transformações antes de recalcular os alertas. Examinar casos sinalizados ajuda a identificar falsos positivos; examinar casos não sinalizados ajuda a detectar problemas que o sistema deixou passar. A pontuação de risco serve à triagem, não à conclusão de infração. Se o modelo orienta decisões que impactam usuários, deve avaliar efeitos sobre grupos, mecanismos de revisão e critérios legais.
 
 ## Como a Cebraspe cobra
 
@@ -91,7 +91,7 @@ Pergunte **se IA é necessária**, **qual é a fonte da resposta**, **qual é a 
 
 ## Fontes
 
-- [MGI, Guia Unificado de Inteligência Artificial para o Setor Público, 2026](https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial-1/publicacoes/guia-unificado-de-inteligencia-artificial-para-o-setor-publico-1/guia-unificado-de-inteligencia-artificial-para-o-setor-publico).
+- [MGI, Guia Unificado de Inteligência Artificial para o Setor Público, 2026, p. 7: ciclo de vida](https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-unificado-de-inteligencia-artificial-para-o-setor-publico/guia-unificado-de-ia_def.pdf#page=7).
 - [MGI, notícia de lançamento e finalidade do GuIA, 03/07/2026](https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/Julho/guia-unificado-de-inteligencia-artificial-guia-orienta-o-desenvolvimento-de-solucoes-de-ia-no-servico-publico).
 - [MGI, Guia de introdução ao RAG no setor público](https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial-1/publicacoes/guia-de-rag).
 - [Edital CGU 2026, Evidências, item 5](https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/90B861E07F72AFB1ECB1B3AE8974443779FFF17388907D1F7F5FDB621761295F.html).

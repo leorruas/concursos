@@ -12,7 +12,7 @@ updated: 2026-11-05
 
 Patrimônio público, informação orçamentária, financeira e patrimonial, custos e demonstrações contábeis das entidades públicas e das estatais. Este hub organiza o estudo do recorte **P3.2** da Controladoria-Geral da União (CGU) 2026, banca **Cebraspe**, com itens de **Certo ou Errado (C/E)**. É uma rota de aprendizagem que pode apontar para conceitos canônicos de outras matérias sem reproduzir seus textos.
 
-Demonstração das Variações Patrimoniais (DVP); Manual de Contabilidade Aplicada ao Setor Público (MCASP); Manual de Informações do Sistema de Custos (MIC); Demonstração do Resultado do Exercício (DRE).
+**Siglas do roteiro:** Balanço Orçamentário (BO), Balanço Financeiro (BF), Balanço Patrimonial (BP), Demonstração das Variações Patrimoniais (DVP), Demonstração dos Fluxos de Caixa (DFC) e Demonstração do Resultado do Exercício (DRE). As referências são o Manual de Contabilidade Aplicada ao Setor Público (MCASP) e o Manual de Informações do Sistema de Custos do Governo Federal (MIC).
 
 **Prioridade pedagógica:** Alta (A), segundo o plano interno, não como classificação oficial de incidência na prova. **Escopo:** 5 unidades.
 

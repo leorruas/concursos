@@ -89,7 +89,7 @@ Um exemplo hipotético ajuda a separar **finalidade** de **técnica**. Uma insti
 
 A técnica **inspeção documental** pode aparecer nos dois primeiros exames. O que determina o tipo de teste é a **afirmação examinada**: execução de um controle ou regularidade de transações. A diferença de R$ 15 mil na comparação é um ponto para investigação, e não prova de fraude; a expectativa pode precisar de ajustes por bolsas retroativas ou parcelas não devidas.
 
-Uma comparação semelhante pode servir apenas para **escolher o objeto da auditoria no planejamento**, sem constituir evidência substantiva sobre valores. E **observar** um servidor executar a checagem não é **reexecutar** o procedimento independentemente. Observar uma ocorrência não permite afirmar que o controle operou durante todo o exercício.
+Uma comparação semelhante pode servir apenas para **avaliar riscos no planejamento**, sem constituir evidência substantiva sobre valores. Nesse caso, a diferença ajuda a decidir o que testar; ainda não responde se o valor registrado está correto. E **observar** um servidor executar a checagem não é **reexecutar** o procedimento independentemente. Observar uma ocorrência não permite afirmar que o controle operou durante todo o exercício.
 
 **Como recuperar na prova:** primeiro identifique *para quê* o auditor examina; depois *como* ele examina; por último, pergunte o que o resultado permite concluir e quais limites permanecem.
 

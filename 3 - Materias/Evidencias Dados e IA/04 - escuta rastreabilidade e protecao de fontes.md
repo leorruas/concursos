@@ -38,7 +38,7 @@ Uma pergunta como "**Qual foi a fraude que seu gestor cometeu?**" pressupõe fat
 
 Remover nomes não elimina todos os identificadores. Uma frase como "sou a única técnica da unidade que foi transferida após denunciar" pode expor a pessoa. Metadados de arquivos, fotografias, cargos raros e datas permitem associação. **Pseudonimização** mantém uma possível chave de associação; **anonimização efetiva** exige avaliar técnicas razoáveis e risco de reidentificação no contexto.
 
-**Preservação de evidência × publicidade:** manter documentos e trilha de revisão sob controles adequados não implica disponibilizá-los integralmente ao público. Um relatório pode explicar método e evidências agregadas, preservando informações legalmente protegidas.
+**Preservação de evidência × publicidade:** manter documentos e trilha de revisão sob controles adequados não implica disponibilizá-los integralmente ao público. Um relatório pode explicar método e evidências agregadas, preservando informações legalmente protegidas. A trilha interna precisa permitir que pessoas autorizadas reconstruam o que foi coletado, quais documentos corroboram o relato e o que ficou sem confirmação; a versão pública não precisa reproduzir os dados brutos para demonstrar esse método.
 
 ## Caso comentado
 

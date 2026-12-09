@@ -83,7 +83,7 @@ Esses são exemplos de mecanismos possíveis; não representam frequência medid
 - [[3 - Materias/Auditoria Governamental/sigilo-e-transparencia-em-auditoria|Sigilo e transparência em auditoria]]: acesso à informação e proteção de documentos.
 - [[3 - Materias/Administracao Publica/02 - governanca publica#Governança × gestão|Governança versus gestão]]: direção e execução são responsabilidades distintas.
 - [[3 - Materias/Direito Administrativo/11 - controle da administracao publica#Controle interno × externo|Controle interno e externo]]: classificações institucionais diferentes das três linhas.
-- [[3 - Materias/Auditoria Governamental/auditoria-governamental|Ciclo e técnicas de auditoria]]: etapas e instrumentos que serão estudados nas próximas notas.
+- [[3 - Materias/Auditoria Governamental/02 - ciclo de auditoria|Ciclo de auditoria]]: planejamento, execução, comunicação e monitoramento.
 - [[3 - Materias/Estrategia de Prova/Cebraspe - CGU 2026 Auditoria e metodo C E#Fronteiras que rendem pontuação|Distinções para a prova discursiva]].
 
 ## Tensões e pegadinhas

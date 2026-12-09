@@ -71,7 +71,7 @@ A DFC apresenta exclusivamente **fluxos de caixa efetivos**. Inscrever R$ 20 de 
 
 ## Notas explicativas: parte integrante das DCASP
 
-O **MCASP 11, Parte V, capítulo 8**, considera as **notas explicativas** parte integrante das Demonstrações Contábeis Aplicadas ao Setor Público. Elas tornam compreensíveis escolhas contábeis e eventos cuja leitura exige dados além do número consolidado. Devem ser **claras, sintéticas, objetivas e ligadas por referência cruzada** aos itens relevantes das demonstrações.
+O **MCASP 11, Parte V, capítulo 8**, considera as **notas explicativas** parte integrante das Demonstrações Contábeis Aplicadas ao Setor Público (DCASP). Elas tornam compreensíveis escolhas contábeis e eventos cuja leitura exige dados além do número consolidado. Devem ser **claras, sintéticas, objetivas e ligadas por referência cruzada** aos itens relevantes das demonstrações.
 
 O manual sugere a sequência:
 
@@ -157,7 +157,7 @@ São itens **inéditos de estudo**, sem alegação de reprodução de caderno Ce
 
 - [[3 - Materias/Contabilidade Publica/02 - balanco orcamentario e balanco financeiro|BO e BF]]: inscrição compensatória de RPP.
 - [[3 - Materias/Contabilidade Publica/03 - balanco patrimonial e demonstracao das variacoes patrimoniais|BP/DVP]]: estoques patrimoniais e competência.
-- [[3 - Materias/Orcamento Publico/08 - despesas publicas e estagios|Estágios da despesa]]: empenhar, liquidar e pagar não são sinônimos.
+- [[3 - Materias/Orcamento Publico/CGU 2026 - despesa empenho liquidacao e evidencias|Empenho, liquidação e pagamento na CGU]]: empenhar, liquidar e pagar não são sinônimos.
 - [[3 - Materias/Auditoria Governamental/evidencias-e-documentacao|Evidências de auditoria]]: comprovante bancário não prova entrega.
 - [[3 - Materias/Avaliacao de Politicas Publicas/01 - teoria da mudanca|Teoria da mudança]]: gasto não comprova resultado social.
 

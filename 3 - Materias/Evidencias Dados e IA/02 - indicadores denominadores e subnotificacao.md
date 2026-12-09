@@ -28,7 +28,7 @@ Uma taxa responde a uma pergunta com **numerador, denominador, população e per
 
 **Exemplo 1: denominador.** Órgão A recebeu 60 denúncias com 12 mil servidores; órgão B recebeu 45 denúncias com 3 mil servidores. Em números absolutos, A tem mais relatos. Em taxa por mil servidores: A = 60/12.000 × 1.000 = **5**; B = 45/3.000 × 1.000 = **15**. A comparação ainda requer checar exposição, período, canais e padrões de registro.
 
-**Exemplo 2: mudança de cobertura.** Em 2025, 200 manifestações foram registradas por canal restrito; em 2026, 400 após ampliar o acesso. O total dobrou, mas isso não prova duplicação da incidência de ilícitos. A propensão a denunciar provavelmente mudou.
+**Exemplo 2: mudança de cobertura.** Em 2025, 200 manifestações foram registradas por canal restrito; em 2026, 400 após ampliar o acesso. O total dobrou, mas isso não prova duplicação da incidência de ilícitos. A ampliação do canal pode ter mudado a propensão a denunciar. Para comparar os anos, verifique quais canais e públicos cada total cobre e se as regras de registro permaneceram iguais.
 
 **Subnotificação** ocorre quando eventos deixam de ser registrados. Pode variar por medo, barreiras, acesso, confiança, conhecimento e classificação do relato. **Viés de detecção:** órgãos com fiscalizações mais intensas podem encontrar mais ocorrências apesar de menor incidência real.
 

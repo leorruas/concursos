@@ -28,4 +28,4 @@ Resumo de navegação exclusivo para **CGU 2026** — Auditor Federal de Finanç
 
 ## Como usar
 
-Use esta lista para localizar a explicação correspondente ao tópico da questão. Ela não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.
+Para identificar um vício, comece em **Elementos e requisitos de validade do ato**. Se a questão perguntar quem pode revisar o ato e até onde vai essa revisão, abra **Controle da Administração Pública**. Para rito, defesa, recursos e prazos, consulte **Processo administrativo federal**. Esta lista não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.

@@ -32,7 +32,7 @@ A classificação distributiva usual examina a **taxa média efetiva** do tribut
 
 ### Alíquota nominal, média e marginal
 
-A alíquota nominal é a taxa prevista nas regras do imposto. A taxa média efetiva indica quanto da renda de referência é comprometido pelo ônus total. A taxa marginal indica quanto do acréscimo de renda é absorvido pelo tributo, quando a função é diferenciável; em uma tabela por faixas, a alíquota legal marginal se aplica à parcela adicional abrangida pela faixa.
+A alíquota nominal é a taxa prevista nas regras do imposto. A taxa média efetiva indica quanto da renda de referência é comprometido pelo ônus total. A taxa marginal indica quanto de um pequeno acréscimo de renda é absorvido pelo tributo. Em uma tabela por faixas, a alíquota legal marginal se aplica à parcela adicional abrangida por aquela faixa; se o acréscimo atravessar a fronteira, cada parcela segue a sua alíquota. A média, em contraste, divide o tributo total pela renda de referência.
 
 Imagine um imposto hipotético que isenta os primeiros R$ 2.000 e cobra 20% sobre o excedente, sem outras deduções.
 
@@ -49,7 +49,7 @@ A pessoa que ganha R$ 4.000 paga 20% apenas sobre os R$ 2.000 que excedem a isen
 
 **Exemplo progressivo:** renda de R$ 3.000 com tributo suportado R$ 150 resulta em **5%**. Renda de R$ 12.000 com tributo R$ 1.800 resulta em **15%**. A taxa média cresce, portanto o recorte do exemplo é progressivo.
 
-**Exemplo regressivo sobre consumo:** família A ganha **R$ 2.000** e gasta **R$ 1.600** em bens tributados à carga efetiva hipotética de 10%, suportando **R$ 160, ou 8% da renda**. Família B ganha **R$ 10.000** e gasta **R$ 5.000** nas mesmas condições, suportando **R$ 500, ou 5% da renda**. Embora B pague mais reais e a taxa sobre consumo seja idêntica, o peso **em relação à renda** é regressivo. O resultado depende das hipóteses de gasto, renda e horizonte de análise; não é valor empírico do Brasil.
+**Exemplo regressivo sobre consumo:** família A ganha **R$ 2.000** e gasta **R$ 1.600** em bens tributados à carga efetiva hipotética de 10%, suportando **R$ 160, ou 8% da renda**. Família B ganha **R$ 10.000** e gasta **R$ 5.000** nas mesmas condições, suportando **R$ 500, ou 5% da renda**. Embora B pague mais reais e a taxa sobre consumo seja idêntica, o peso **em relação à renda** é regressivo. O resultado depende das hipóteses de gasto, renda e horizonte de análise; não é valor empírico do Brasil. Ser indireto não torna o tributo necessariamente regressivo: se A e B destinassem a mesma proporção da renda aos mesmos bens tributados, sob a mesma carga efetiva, a proporção da renda comprometida seria igual neste modelo.
 
 **Tributo isolado × sistema tributário:** identificar regressividade de determinado imposto não comprova regressividade de toda a tributação. Também é preciso considerar benefícios e **incidência dos gastos públicos** para estimar o efeito redistributivo líquido do Estado. O imposto pode ser regressivo e uma transferência financiada por ele ser progressiva.
 

@@ -49,7 +49,7 @@ O edital da CGU pede comparação de **alternativas institucionais à luz de obj
 
 Municípios dispersos podem ter custo unitário alto de rede de saneamento. O gestor compara prestação direta, cooperação regional e concessão, considerando investimento, regras de tarifa, subsídio, universalização, fiscalização e capacidade local. A opção de menor gasto inicial pode gerar custo de longo prazo maior ou deixar populações sem atendimento. Também pode haver falhas em prestação pública direta se não houver equipe e planejamento.
 
-A análise deve ponderar **objeto, horizonte temporal, distribuição, capacidade e controle**, em vez de decidir apenas pelo rótulo "público" ou "privado".
+A análise deve ponderar **objeto, horizonte temporal, distribuição, capacidade e controle**, em vez de decidir apenas pelo rótulo "público" ou "privado". Para comparar as alternativas, estime o custo de implantação e manutenção no mesmo horizonte, verifique quantos domicílios seriam atendidos e identifique quem financiaria, operaria e fiscalizaria cada arranjo.
 
 ## Como a Cebraspe cobra
 

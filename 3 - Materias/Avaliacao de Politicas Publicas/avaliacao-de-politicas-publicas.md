@@ -10,7 +10,7 @@ updated: 2026-11-05
 
 # Avaliação de políticas públicas
 
-Matéria canônica para compreender **por que uma intervenção pública deveria funcionar, como ela é implementada e como se investigam seus resultados**. O conteúdo é reutilizável entre editais; a aplicação inicial atende ao programa da Controladoria-Geral da União (CGU) 2026, prova de **Certo ou Errado da Cebraspe**.
+Roteiro de **Avaliação de Políticas Públicas** para a Controladoria-Geral da União (CGU) 2026, prova de **Certo ou Errado da Cebraspe**. As sete unidades separam três perguntas: por que a intervenção deveria funcionar, como foi implementada e o que as evidências mostram sobre seus resultados.
 
 ## Começar por aqui
 

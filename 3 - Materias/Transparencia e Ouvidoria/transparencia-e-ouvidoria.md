@@ -21,7 +21,7 @@ Lei de Acesso à Informação (LAI) e Lei Geral de Proteção de Dados Pessoais 
 - [[3 - Materias/Transparencia e Ouvidoria/01 - ciclo das manifestacoes e resposta ao usuario|01. Ciclo das manifestações e resposta ao usuário]]: desenvolvimento do subitem P2.2.3.
 - [[3 - Materias/Transparencia e Ouvidoria/02 - participacao social escuta e melhoria de servicos|02. Participação social, escuta e melhoria dos serviços]]: desenvolvimento do subitem P2.2.4.
 
-Unidades 01, 02 e 05 reutilizam as notas canônicas de LAI/LGPD e Comunicação Pública. Validação de fontes e prova real ainda pendentes.
+As unidades 01 e 02 retomam [[3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados|o artigo de LAI e LGPD]]; a unidade 05 remete a [[3 - Materias/Comunicacao/02 - comunicacao publica|Comunicação pública]]. As duas referências fazem parte da trilha CGU. Validação de fontes e prova real ainda pendentes.
 
 ## Planejamento das unidades
 

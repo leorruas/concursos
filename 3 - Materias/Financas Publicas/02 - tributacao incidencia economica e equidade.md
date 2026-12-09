@@ -150,14 +150,16 @@ A regra vale em condições de **oferta e demanda competitivas**. Monopólio, me
 
 ### Incidência marginal pelas elasticidades
 
-A regra do lado menos elástico também permite calcular a divisão aproximada de um pequeno tributo por unidade. Es representa a elasticidade-preço da oferta, e Ed representa o valor absoluto da elasticidade-preço da demanda (usamos o módulo porque normalmente a quantidade demandada cai quando o preço sobe).
+Antes da conta, pergunte **qual lado reage menos à variação de preço**. No modelo competitivo, é esse lado que tende a suportar a parcela maior de um pequeno tributo. Se um item só inverte quem suporta mais, essa comparação já permite julgá-lo. Para calcular as parcelas, `Es` é a elasticidade-preço da oferta, e `Ed` é o valor absoluto da elasticidade-preço da demanda. Usamos o módulo porque normalmente a quantidade demandada cai quando o preço sobe.
 
 | Parcela marginal do tributo | Fórmula |
 | :--- | :--- |
-| Compradores | Es / (Es + Ed) |
-| Ofertantes | Ed / (Es + Ed) |
+| Compradores | `Es / (Es + Ed)` |
+| Ofertantes | `Ed / (Es + Ed)` |
 
 Com Es = 3 e Ed = 1, a oferta reage proporcionalmente três vezes mais ao preço do que a demanda, no equilíbrio inicial. Os compradores suportam 3/(3+1) = 75%; os ofertantes, 1/(3+1) = 25%. Se o preço original for R$ 100 e introduzirmos um pequeno tributo de R$ 1 por unidade, o preço pago pelo comprador sobe aproximadamente para R$ 100,75 e o preço líquido recebido pelo vendedor cai para R$ 99,75. A diferença é R$ 1.
+
+**Exemplo com oferta mais elástica:** `Es = 2` e `Ed = 0,5`. Como a demanda reage menos, os consumidores ficam com a parcela maior. A conta confirma: `2 / (2 + 0,5) = 0,8`, ou **80% para compradores**; `0,5 / (2 + 0,5) = 0,2`, ou **20% para ofertantes**. No mesmo modelo, para retirar um pequeno tributo a partir de condições comparáveis às do equilíbrio sem imposto, a lógica local se inverte no preço: compradores recebem a maior parte do alívio, e isso não quer dizer que recebam tudo.
 
 Por que a fórmula dos compradores usa a elasticidade da oferta? Para manter o equilíbrio, a redução da quantidade que os consumidores desejam comprar deve igualar a redução da quantidade que os produtores desejam vender. Se os ofertantes reagem mais a uma mudança de preço, uma pequena queda em seu preço líquido já reduz a oferta tanto quanto uma elevação maior do preço pago pelo comprador reduz a demanda. A cunha tributária é repartida de acordo com essas duas respostas.
 
@@ -290,7 +292,7 @@ A análise distributiva é aprofundada no capítulo [[3 - Materias/Financas Publ
 
 Uma proposta de tributo de **R$ 12 por unidade** tem, sob modelo simplificado, **incidência econômica de R$ 9 sobre consumidores e R$ 3 sobre ofertantes**. Famílias de renda baixa consomem mais desse serviço como fração de suas rendas. A cobrança pode ser **regressiva em relação à renda**, mesmo que a empresa recolha o tributo. A prova da regressividade exige dados sobre **consumo, repasse, renda e substituição**, não apenas a lei.
 
-O governo quer financiar novos serviços com a arrecadação. Para aferir resultados, verificar **volume efetivamente tributado, arrecadação primária, custos, entregas e beneficiários**. Se a arrecadação melhora o primário, isso não demonstra melhora idêntica do nominal ou trajetória da dívida, pois juros e outros eventos afetam esses indicadores. **Resultado fiscal** (quanto o governo arrecadou e gastou), **incidência econômica** (quem de fato suporta o tributo) e **efetividade da política** (se o serviço financiado chegou aos beneficiários) **são três objetos diferentes de auditoria.**
+O governo quer financiar novos serviços com a arrecadação. Para aferir resultados, verificar **volume efetivamente tributado, arrecadação primária, custos, entregas e beneficiários**. Se a arrecadação melhora o primário, isso não demonstra melhora idêntica do nominal ou trajetória da dívida, pois juros e outros eventos afetam esses indicadores. **Resultado fiscal** (quanto o governo arrecadou e gastou no recorte), **incidência econômica** (quem de fato suporta o tributo) e **efetividade da política** (se o objetivo finalístico foi alcançado e qual foi a contribuição da política) **são três objetos diferentes de auditoria**. Entregar o serviço aos beneficiários é evidência de implementação ou cobertura; não comprova, por si só, a efetividade.
 
 ## Como a Cebraspe pode cobrar: itens didáticos C/E
 

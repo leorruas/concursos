@@ -24,7 +24,7 @@ O modelo diz **quem faz qual papel na governança e na gestão dos riscos**, nã
 
 ### De onde veio e por que aparece na CGU?
 
-O modelo foi desenvolvido e difundido pelo **Institute of Internal Auditors (IIA)**, o Instituto dos Auditores Internos. Evoluiu do antigo modelo das **Três Linhas de Defesa**, com ênfase ampliada em colaboração, responsabilidades de gestão, governança e avaliação independente. O IIA atualizou seu posicionamento também em 2026.
+O modelo foi desenvolvido e difundido pelo **Institute of Internal Auditors (IIA)**, o Instituto dos Auditores Internos. Evoluiu do antigo modelo das **Três Linhas de Defesa**, com ênfase ampliada em colaboração, responsabilidades de gestão, governança e avaliação independente. Em 8 de julho de 2026, o IIA publicou uma [nova declaração de posicionamento sobre o Modelo das Três Linhas](https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_br.pdf). Essa atualização do IIA não altera, por si, as normas do Poder Executivo federal.
 
 O Poder Executivo federal brasileiro **incorporou a abordagem** à gestão de riscos e controles internos, especialmente pela **Instrução Normativa (IN) Conjunta nº 1/2016**, do **Ministério do Planejamento, Orçamento e Gestão (MP)** e da CGU, que descreve a auditoria interna como terceira linha. A CGU utiliza e orienta sua aplicação, mas **não criou o modelo**.
 

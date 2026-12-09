@@ -60,7 +60,7 @@ O supervisor pode rejeitar cálculo incorreto, pedir novos testes, apontar crit�
 
 Uma ordem para excluir irregularidade bem demonstrada **apenas por conveniência política ou por preocupação com a imagem da gestão**, sem fundamento técnico, ameaça a independência da atividade. Supervisão legítima exige razões relacionadas a evidências, critérios e normas, não alteração artificial da conclusão.
 
-**Exemplo:** a equipe informa 40 pagamentos duplicados. O supervisor verifica que 12 casos foram estornados, com documentos confiáveis, e solicita correção para 28 casos a confirmar: revisão técnica. Apagar todos os 40 sem exame, para reduzir desconforto institucional, é situação de interferência. Ver [[3 - Materias/Auditoria Governamental/03 - independencia objetividade e sigilo|Independência e objetividade]].
+**Exemplo:** a equipe informa 40 pagamentos duplicados. O supervisor verifica, com documentos confiáveis, que 12 casos foram estornados e pede que a equipe separe os 12 estornos dos 28 casos ainda a confirmar. O estorno pode mudar o saldo financeiro, mas não apaga, por si só, a falha de controle. Isso é revisão técnica. Apagar todos os 40 sem exame, para reduzir desconforto institucional, é situação de interferência. Ver [[3 - Materias/Auditoria Governamental/03 - independencia objetividade e sigilo|Independência e objetividade]].
 
 ## PGMQ: responsabilidade, abrangência e propósito
 

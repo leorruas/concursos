@@ -29,7 +29,7 @@ A **Unidade de Auditoria Interna Governamental (UAIG)** preserva a independênci
 | :--- | :--- | :--- |
 | Antes dos levantamentos e testes | Documento de formalização e reunião de abertura | Informar finalidade, equipe, escopo, cronograma e acesso às informações |
 | Durante os exames | Solicitação de Auditoria (SA), reuniões e esclarecimentos | Obter documentos, dados e respostas |
-| Situação urgente ou de baixa materialidade nas condições previstas | Nota de Auditoria (NA) | Comunicar achado e providência enquanto o exame ocorre |
+| Providência imediata ou saneamento de falha formal ou de baixa materialidade que não deva constar no relatório | Nota de Auditoria (NA) | Comunicar achado e providência enquanto o exame ocorre |
 | Ao estruturar achados | Revisão e aprovação pelo supervisor; discussão com a unidade | Conferir evidências, ouvir explicações e discutir soluções |
 | Ao comunicar os resultados | Relatório ou outro instrumento admitido | Registrar achados, conclusões, recomendações e planos de ação |
 | Depois da comunicação | Monitoramento de recomendações | Verificar cumprimento e efetividade de medidas corretivas |
@@ -40,7 +40,7 @@ O MOT **5.1.1** orienta comunicação formal antes dos levantamentos ou testes; 
 
 A **SA** solicita documentos, informações e esclarecimentos, fixando destinatário, prazo e forma de fornecimento. Pode ser emitida **antes, durante ou depois dos trabalhos de campo** (MOT **5.1.4**).
 
-A **NA** é documento emitido **durante os exames** para recomendar providência imediata quando aguardar o relatório poderia causar dano a cidadãos ou à administração. O MOT **5.1.5** também prevê nota para falhas de baixa materialidade em suas condições. Deve conter achado fundamentado, recomendação e prazo, sendo posteriormente registrada na comunicação final quando se tratar de providência urgente.
+A **NA** é documento emitido **durante os exames** para recomendar providência imediata quando aguardar o relatório poderia causar dano a cidadãos ou à administração. O MOT **5.1.5** também prevê nota para falha meramente formal ou de baixa materialidade que, embora não deva constar no relatório, precise ser corrigida. Deve conter achado fundamentado, recomendação e prazo, sendo posteriormente registrada na comunicação final quando se tratar de providência urgente.
 
 **Fronteira:** SA busca informações; NA comunica situação e recomendação. Um **relatório progressivo**, diferente de ambos, apresenta resultados parciais relevantes de trabalhos longos ou complexos.
 

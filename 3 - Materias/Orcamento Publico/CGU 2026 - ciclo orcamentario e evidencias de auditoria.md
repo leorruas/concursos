@@ -29,7 +29,7 @@ Há quatro perguntas que devem permanecer separadas:
 | Execução orçamentária e financeira | Qual valor foi empenhado, liquidado e pago? | Pagamento por equipamentos | Funcionamento dos equipamentos e serviços prestados |
 | Entrega e resultado | O que foi produzido e qual efeito observado? | Equipamentos instalados e atendimentos realizados | Qualidade dos dados e vínculo entre a ação e o resultado |
 
-**Exemplo progressivo:** um órgão recebeu dotação de R$ 2 milhões e empenhou R$ 1,5 milhão para equipamentos. Ao final do exercício, R$ 1 milhão havia sido liquidado e R$ 800 mil, pago. Esses valores medem etapas diferentes. É necessário verificar quantos equipamentos foram entregues, instalados e efetivamente utilizados. Uma taxa elevada de execução financeira pode coexistir com uma entrega incompleta.
+**Exemplo progressivo:** um órgão recebeu dotação de R$ 2 milhões e empenhou R$ 1,5 milhão para equipamentos. Ao final do exercício, R$ 1 milhão havia sido liquidado e R$ 800 mil, pago. Os R$ 500 mil entre a dotação e o empenhado mostram a parcela daquela dotação não empenhada no exemplo. Entre o empenhado e o liquidado, há outros R$ 500 mil ainda não liquidados. Dos valores liquidados, R$ 200 mil ainda não foram pagos. Essas diferenças não demonstram, por si sós, quanto foi entregue nem se houve inscrição em restos a pagar. Para verificar a entrega, confronte atestos, registros patrimoniais e, quando necessário, a situação física dos bens. Uma taxa elevada de execução financeira pode coexistir com uma entrega incompleta.
 
 ## As quatro fases do ciclo orçamentário
 

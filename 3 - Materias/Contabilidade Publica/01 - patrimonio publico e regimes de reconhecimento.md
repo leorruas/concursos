@@ -14,13 +14,13 @@ updated: 2026-12-02
 
 Uma universidade pública compra computadores de R$ 15 mil. Para a contabilidade pública, essa compra gera **três registros diferentes**, em momentos que podem ser diferentes:
 
-1. **O compromisso orçamentário.** O gestor reserva o dinheiro no orçamento para aquela compra (**empenho**).
+1. **O compromisso orçamentário.** O gestor compromete parte da dotação autorizada para aquela compra (**empenho**). Isso não separa nem movimenta dinheiro no caixa.
 2. **A entrega.** Os computadores chegam e passam a pertencer à universidade, que também passa a dever ao fornecedor (**fato patrimonial**).
 3. **O pagamento.** O dinheiro sai do caixa.
 
 A Contabilidade Aplicada ao Setor Público (CASP) mantém essas três visões separadas porque cada uma responde a uma pergunta diferente: *quanto do orçamento foi usado?* (orçamento), *o que a entidade tem e deve?* (patrimônio) e *quanto dinheiro entrou e saiu?* (caixa). A separação se apoia na Lei nº 4.320/1964 (especialmente os arts. 35, 85, 89, 100 e 104) e no **Manual de Contabilidade Aplicada ao Setor Público (MCASP), 11ª edição**.
 
-A chave do capítulo é: **o fato econômico, a etapa do orçamento e o movimento de dinheiro podem coincidir, mas não são equivalentes.** Pagar uma dívida não reduz o patrimônio; empenhar não prova que o bem chegou; arrecadar um tributo nem sempre cria o direito no mesmo momento.
+A chave do capítulo é: **o fato econômico, a etapa do orçamento e o movimento de dinheiro podem coincidir, mas não são equivalentes.** Quitar uma dívida já registrada reduz o caixa e a obrigação no mesmo valor, sem reduzir o patrimônio líquido por esse pagamento; empenhar não prova que o bem chegou; arrecadar um tributo nem sempre cria o direito no mesmo momento.
 
 ## Antes das classificações: o que é patrimônio público?
 
@@ -136,7 +136,7 @@ O BP traz outro quadro que separa os valores por critério da lei (**financeiro*
 | Pagamento ao fornecedor | despesa paga; se de exercício anterior, pagamento de restos a pagar | baixa da obrigação e do caixa, sem VPD nova pelo pagamento | sim |
 | Uso/depreciação do equipamento | não equivale a novo empenho | pode gerar VPD pela apropriação periódica do consumo | não |
 
-As etapas da despesa têm disciplina própria: [[3 - Materias/Orcamento Publico/08 - despesas publicas e estagios|empenho, liquidação e pagamento]] e [[3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos|restos a pagar]]. O MCASP diferencia restos a pagar não processados **a liquidar** e **em liquidação**, conforme o fato gerador tenha ocorrido antes da liquidação formal.
+As etapas da despesa têm disciplina própria: [[3 - Materias/Orcamento Publico/CGU 2026 - despesa empenho liquidacao e evidencias|empenho, liquidação e pagamento]] e [[3 - Materias/Orcamento Publico/CGU 2026 - restos a pagar dea e suprimento de fundos|restos a pagar]]. O MCASP diferencia restos a pagar não processados **a liquidar** e **em liquidação**, conforme o fato gerador tenha ocorrido antes da liquidação formal.
 
 ### fato gerador antes da liquidação
 
@@ -203,8 +203,8 @@ Estes itens são **criados para ensino**, sem alegação de serem questões reai
 ## Relações com outros temas
 
 - [[3 - Materias/Contabilidade Publica/02 - balanco orcamentario e balanco financeiro|Balanço Orçamentário e Balanço Financeiro]]: a mesma compra sob as duas demonstrações.
-- [[3 - Materias/Orcamento Publico/07 - receitas publicas e estagios|Receitas públicas]]: arrecadação × reconhecimento patrimonial.
-- [[3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos|Restos a pagar]]: exercício do empenho × exercício do pagamento.
+- [[3 - Materias/Orcamento Publico/CGU 2026 - receitas publicas registros e evidencias|Receitas públicas]]: arrecadação × reconhecimento patrimonial.
+- [[3 - Materias/Orcamento Publico/CGU 2026 - restos a pagar dea e suprimento de fundos|Restos a pagar]]: exercício do empenho × exercício do pagamento.
 - [[3 - Materias/Auditoria Governamental/evidencias-e-documentacao|Evidências de auditoria]]: empenho não substitui prova de entrega do objeto.
 
 ## Fontes e limites

@@ -84,7 +84,7 @@ Na primeira fórmula, o aumento de 10 na arrecadação gera apenas 5 de recursos
 
 Imagine um programa de construção de creches em que a União repasse três unidades monetárias para cada unidade investida pelo município, até um teto federal de 12. A contrapartida é o recurso próprio municipal. O teto limita o repasse da União, não necessariamente o gasto total.
 
-Repasse federal = menor valor entre (3 × gasto próprio municipal) e 12.
+Neste exemplo, `M` é o gasto financiado com recursos próprios do município, e `R` é o repasse federal, ambos na mesma unidade monetária. A regra é `R = mín(3 × M; 12)`: calcule três vezes `M` e compare com o teto de 12; vale o menor resultado. O investimento total é `M + R`.
 
 | Gasto municipal | Repasse federal | Recursos totais |
 | ---: | ---: | ---: |
@@ -160,7 +160,7 @@ A análise de itens da banca exige identificar qual dimensão está sendo examin
 
 ## Relações com outros temas
 
-- [[3 - Materias/Estado e Democracia/03 - federalismo e capacidades estatais|Federalismo e capacidades estatais]]: dimensão institucional.
+- [[3 - Materias/Estado e Democracia/03 - federalismo e capacidades estatais|Federalismo e capacidades estatais]]: coordenação entre entes e capacidade de executar políticas públicas.
 - [[3 - Materias/Contratacoes e Transferencias/01 - modalidades e regimes de transferencias da uniao|Regimes jurídicos de transferências]]: distinções legais.
 
 ## Fontes

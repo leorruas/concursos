@@ -28,7 +28,7 @@ Para uma unidade, denote por **Y(1)** o resultado com a política e por **Y(0)**
 
 **Viés de seleção:** participantes e não participantes podem ter características diferentes antes da política. Exemplo: famílias mais motivadas procuram reforço escolar e, independentemente do programa, tenderiam a ter maior presença em aulas. Comparar médias finais confundiria motivação com efeito do reforço.
 
-**Confundimento:** uma variável afeta tanto o recebimento da política quanto o resultado, produzindo associação sem a interpretação causal pretendida. Um novo diretor pode aumentar simultaneamente adesão ao programa e qualidade do ensino. **Causalidade reversa** é outro risco: municípios com indicadores ruins podem ser escolhidos justamente para receber intervenção.
+**Confundimento:** uma variável afeta tanto o recebimento da política quanto o resultado, produzindo associação sem a interpretação causal pretendida. Um novo diretor pode aumentar simultaneamente adesão ao programa e qualidade do ensino. **Seleção em resposta ao resultado** é outro risco: municípios com indicadores ruins podem ser escolhidos justamente por esse desempenho. A direção da relação importa: o indicador anterior influenciou a entrada no programa, de modo que a diferença posterior entre grupos não pode ser atribuída automaticamente à intervenção.
 
 **Regressão à média:** unidades selecionadas após resultado excepcionalmente ruim tendem a apresentar valores menos extremos mesmo sem intervenção. **Tendência temporal e choques externos:** um aumento geral de renda ou mudança de regra pode alterar os resultados no mesmo período. Medir antes e depois ajuda a compreender tendências, mas **não resolve sozinho** a ausência de contrafactual.
 
@@ -51,7 +51,7 @@ Para uma unidade, denote por **Y(1)** o resultado com a política e por **Y(0)**
 | Com programa | 40 | 58 | +18 |
 | Sem programa | 35 | 45 | +10 |
 
-O estimador DiD é **18 - 10 = 8 pontos**. A diferença final entre grupos é 13 pontos (58 - 45), e a diferença inicial é 5 pontos (40 - 35); **13 - 5 = 8**. Dizer que o impacto é 18 ou 13 confunde mudança bruta ou diferença final com mudança líquida.
+Na fórmula, `Y` é o resultado médio no grupo e momento indicados. Para interpretar a tabela, suponha que `Y` seja a taxa de frequência, expressa em porcentagem. O estimador DiD é **18 - 10 = 8 pontos percentuais**. A diferença final entre grupos é de 13 pontos percentuais (58 - 45), e a inicial é de 5 pontos percentuais (40 - 35); **13 - 5 = 8**. Dizer que o impacto é 18 ou 13 confunde mudança bruta ou diferença final com mudança líquida.
 
 **Hipótese decisiva: tendências paralelas contrafactuais.** Na ausência da política, a evolução média dos tratados teria acompanhado a evolução dos controles. Não é necessário que os níveis iniciais sejam iguais. Observar tendências semelhantes **antes** reforça a plausibilidade, mas não prova que continuariam paralelas sem a política.
 
@@ -233,7 +233,7 @@ A indicação de cobrança é **hipótese pedagógica baseada nas fronteiras do 
 - [[3 - Materias/Avaliacao de Politicas Publicas/01 - teoria da mudanca|Teoria da mudança]]: explicação do mecanismo esperado; não substitui identificação causal.
 - [[3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas|Monitoramento e avaliação]]: produto, resultado, impacto e atribuição.
 - [[3 - Materias/Contabilidade Publica/05 - custos publicos fundamentos e objetos de custo|Custos públicos]]: identificação de custos e objetos, sem equivalência automática a custo-benefício social.
-- [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|Pesquisa em comunicação]]: seleção, medida, amostras e vieses.
+- [[3 - Materias/Avaliacao de Politicas Publicas/04 - metodos qualitativos e mistos na avaliacao|Métodos qualitativos e mistos]]: seleção de casos, mecanismos da intervenção, triangulação e limites de inferência.
 
 ## Tensões e pegadinhas
 

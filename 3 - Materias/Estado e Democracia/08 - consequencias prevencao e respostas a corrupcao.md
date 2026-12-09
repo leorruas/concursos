@@ -37,7 +37,7 @@ Controles excessivamente burocráticos podem atrasar pagamentos legítimos e pre
 
 ## Caso comentado: ambulâncias e contratações
 
-Auditoria identifica pagamentos por ambulâncias que não chegaram. Isso pode afetar acesso à saúde, mas a equipe deve separar: valor pago e bens não entregues; dano comprovado; possíveis efeitos sobre atendimento; autoria e elemento subjetivo a apurar; medidas de correção que permitam manter serviço. Encerrar todas as entregas sem avaliar urgência pode produzir outro prejuízo. A decisão deve preservar competências e garantias.
+Auditoria identifica pagamentos por ambulâncias que não chegaram. Isso pode afetar acesso à saúde, mas a equipe deve separar: valor pago e bens não entregues; dano comprovado; possíveis efeitos sobre atendimento; autoria e elemento subjetivo a apurar; medidas de correção que permitam manter serviço. Encerrar todas as entregas sem avaliar urgência pode produzir outro prejuízo. Por exemplo, a equipe pode apurar os pagamentos questionados e, separadamente, verificar com a gestão como preservar o atendimento enquanto se tomam as providências cabíveis. A decisão deve preservar competências e garantias.
 
 ## Como a Cebraspe cobra
 

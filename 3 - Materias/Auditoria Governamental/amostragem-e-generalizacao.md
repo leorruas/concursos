@@ -12,7 +12,7 @@ updated: 2026-11-07
 
 ## Núcleo do conceito
 
-Uma auditoria sobre 1.200 pagamentos seleciona 60 para exame. Encontrar 12 operações problemáticas permite afirmar que houve **12 ocorrências nos 60 itens examinados**, mas **não basta**, por si só, para concluir que 20% dos 1.200 pagamentos são irregulares. O alcance da conclusão depende da população, do modo de seleção e da incerteza.
+Uma auditoria sobre 1.200 pagamentos seleciona 60 para exame. Encontrar 12 operações problemáticas permite afirmar que houve **12 ocorrências nos 60 itens examinados**, mas **não basta**, por si só, para concluir que 20% dos 1.200 pagamentos são irregulares. Os 20% descrevem os itens examinados. Projetar esse número para a população inteira exige verificar quem pôde ser selecionado, como se deu a seleção e qual é a incerteza da estimativa.
 
 A **amostragem** utiliza o exame de parte de uma população para produzir informações. O Manual de Orientações Técnicas (MOT) da Controladoria-Geral da União (CGU), seção **4.3.4.7**, exige definir corretamente a população, escolher método compatível com o objetivo e declarar se os resultados podem ser generalizados.
 

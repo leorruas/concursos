@@ -42,6 +42,8 @@ Não confundir o critério com o **escopo**, que estabelece limites de período,
 
 A ausência de registro encontrado num sistema é diferente da ausência de autorização efetivamente realizada. O auditor precisa considerar outras fontes que possam comprovar ou infirmar a situação.
 
+Para escrever o achado, descreva a condição no limite do que foi examinado: **“não localizamos o registro da autorização no sistema consultado”** não equivale a **“a autorização não foi emitida”**. Só avance para a segunda frase se outras evidências também sustentarem essa conclusão.
+
 ### Causa, causa raiz e causa intermediária
 
 **Causa** explica a diferença entre padrão esperado e situação encontrada. O MOT recomenda procurar a **causa raiz**, que pode orientar uma solução duradoura, mas reconhece que ela pode ser difícil de determinar. Às vezes só se identificam **causas intermediárias** ou múltiplos fatores combinados.

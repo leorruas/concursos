@@ -33,7 +33,7 @@ A corrupção pode ocorrer em decisões políticas, práticas administrativas ou
 
 ### Participação legítima × captura
 
-Empresas, sindicatos, coletivos e organizações podem apresentar propostas e argumentos ao Estado por canais legítimos. **Influência é parte da disputa democrática**, sujeita a normas de transparência, conflito de interesses e prevenção do favorecimento. Fala-se em risco de captura quando mecanismos de poder e informação deslocam sistematicamente decisões da finalidade pública para interesses indevidos ou desproporcionais. Presença de interessado em consulta pública, isoladamente, não comprova captura.
+Empresas, sindicatos, coletivos e organizações podem apresentar propostas e argumentos ao Estado por canais legítimos. **Influência é parte da disputa democrática**, sujeita a normas de transparência, conflito de interesses e prevenção do favorecimento. Fala-se em risco de captura quando mecanismos de poder e informação deslocam sistematicamente decisões da finalidade pública para interesses indevidos ou desproporcionais. A presença de interessado em consulta pública, isoladamente, não comprova captura. Por exemplo, se uma exigência defendida por um setor passou para a regra final, procure a justificativa técnica, as alternativas avaliadas e quem pôde participar. A coincidência é um ponto de partida, não uma prova.
 
 ## Caso comentado: três contratos e um parente
 

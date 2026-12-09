@@ -13,11 +13,11 @@ concursoId: cgu-2026
 
 Uma equipe de auditoria da Controladoria-Geral da União (CGU) examina um programa federal para ampliar o atendimento de saúde. O governo anunciou uma meta de construir unidades, aprovou recursos para o ano e, meses depois, algumas obras ainda não começaram. Qual documento informa o objetivo de médio prazo? Qual orienta o orçamento anual? Qual autoriza a despesa daquele exercício? E o que o auditor precisa verificar antes de concluir que houve falha?
 
-São quatro perguntas diferentes. Confundi-las leva a atribuir à lei orçamentária uma obrigação de entregar imediatamente a obra, ou a tratar uma previsão de médio prazo como dinheiro já disponível. O recorte desta nota é **CGU 2026, especialidade Auditoria, Cebraspe, bloco “Finanças públicas, orçamento e contabilidade pública”, item 2.1 do edital**. A classificação P3.2.2 do antigo plano de estudos é apenas uma referência pedagógica interna. O foco aqui é a aplicação das normas e a análise de evidências, não a memorização isolada das siglas.
+São quatro perguntas diferentes. Confundi-las leva a atribuir à lei orçamentária uma obrigação de entregar imediatamente a obra, ou a tratar uma previsão de médio prazo como dinheiro já disponível. O recorte desta nota é **CGU 2026, especialidade Auditoria, Cebraspe, bloco “Finanças públicas, orçamento e contabilidade pública”, item 2.1 do edital**. O foco aqui é a aplicação das normas e a análise de evidências, não a memorização isolada das siglas.
 
 ## Três instrumentos, três funções
 
-Esta nota explica as funções legais de PPA, LDO e LOA e a diferença entre planejamento plurianual e autorização anual. As orientações operacionais específicas para um exercício devem ser conferidas no MTO e na documentação oficial vigente do SIOP; elas não alteram as competências legais desses instrumentos.
+Esta nota explica as funções legais de PPA, LDO e LOA e a diferença entre planejamento plurianual e autorização anual. As orientações operacionais específicas para um exercício devem ser conferidas no Manual Técnico de Orçamento (MTO) e na documentação oficial vigente do Sistema Integrado de Planejamento e Orçamento (SIOP); elas não alteram as competências legais desses instrumentos.
 
 A Constituição Federal (CF), art. 165, prevê leis de iniciativa do Poder Executivo. O Executivo propõe os projetos; no âmbito federal, o Congresso Nacional os aprecia e vota. A iniciativa do projeto e a aprovação da lei são etapas distintas.
 

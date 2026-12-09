@@ -64,7 +64,7 @@ O **parecer da auditoria interna sobre a prestação de contas anual** é distin
 
 **Diferenças essenciais para o Cebraspe:** PAINT = **previsto**; RAINT = **efetivamente executado**; programa individual = **como auditar um objeto**; parecer sobre contas = **opinião geral fundamentada**. Supervisão técnica **aprecia proposta e recebe documentos**, mas conselho/dirigente **aprova PAINT**. Capacitação: **40 h por auditor**, não por unidade. RAINT reporta **não previstos**, além dos planejados. Alteração significativa do PAINT requer apreciação interna e comunicação posterior. Esses contrastes são mais importantes que memorizar as siglas isoladamente.
 
-**Fontes normativas:** [IN SFC/CGU nº 5/2021, texto na Wiki CGU](https://wiki.cgu.gov.br/index.php/Instru%C3%A7%C3%A3o_Normativa_n%C2%BA_5%2C_de_27_de_agosto_de_20218); [CGU, perguntas frequentes sobre o PAINT](https://www.gov.br/cgu/pt-br/assuntos/auditoria-e-fiscalizacao/uaig/perguntas-frequentes); [CGU, PAINT e RAINT publicados](https://www.gov.br/cgu/pt-br/assuntos/auditoria-e-fiscalizacao/PAINT-e-RAINT).
+**Fontes normativas:** [IN SFC/CGU nº 5/2021, texto oficial na base de conhecimento da CGU](https://basedeconhecimento.cgu.gov.br/items/7af55278-d9cc-4c91-8e9c-26823802ad0b); [CGU, perguntas frequentes sobre o PAINT](https://www.gov.br/cgu/pt-br/assuntos/auditoria-e-fiscalizacao/uaig/perguntas-frequentes); [CGU, PAINT e RAINT publicados](https://www.gov.br/cgu/pt-br/assuntos/auditoria-e-fiscalizacao/PAINT-e-RAINT).
 
 
 ## Relações com outros temas

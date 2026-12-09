@@ -26,9 +26,8 @@ O ciclo pode ser reconstruído como **receber → classificar e verificar requis
 | Elogio | Reconhecer qualidade de serviço ou atendimento | Atendimento adequado |
 | Denúncia | Comunicar possível irregularidade/ilícito a instância competente | Pagamento por serviço não entregue |
 | Simplifique! | Propor simplificação de serviço excessivamente burocrático | Reduzir exigências desnecessárias |
-| Pedido de acesso à informação | Obter informação pública pela LAI | Solicitar relatório ou planilha pública |
 
-**Pedido de acesso à informação** pode usar a mesma plataforma digital Fala.BR, mas segue **procedimento e prazos próprios da Lei nº 12.527/2011**, distintos do regime geral das manifestações de ouvidoria. **Reclamação × denúncia:** insatisfação com atendimento não é necessariamente notícia de infração; classificação deve seguir o teor concreto.
+**Pedido de acesso à informação não é um tipo de manifestação de ouvidoria.** Um pedido de relatório ou planilha pública pode usar a mesma plataforma digital Fala.BR, mas segue **procedimento e prazos próprios da Lei nº 12.527/2011 (Lei de Acesso à Informação, LAI)**. **Reclamação × denúncia:** insatisfação com atendimento não é necessariamente notícia de infração; classificação deve seguir o teor concreto.
 
 ### Prazo e manifestação anônima
 

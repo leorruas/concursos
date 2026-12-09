@@ -44,7 +44,7 @@ A NBC TSP 34 estabelece as definições de gasto, desembolso, investimento, cust
 
 Um órgão empenha R$ 10.000 de materiais, recebe o estoque em setembro, paga em outubro e utiliza R$ 4.000 em novembro. **Empenho** é execução orçamentária; **pagamento** é movimento financeiro; **recebimento** pode incorporar estoque; **consumo de R$ 4.000** é a referência para custo dos serviços de novembro. Os R$ 6.000 restantes em estoque não foram consumidos nesse mês. Custos por competência podem surgir inclusive sem novo pagamento ou empenho no período.
 
-Revisar as fronteiras em [[3 - Materias/Contabilidade Publica/01 - patrimonio publico e regimes de reconhecimento|regimes de reconhecimento]], [[3 - Materias/Orcamento Publico/08 - despesas publicas e estagios|estágios da despesa]] e [[3 - Materias/Contabilidade Publica/03 - balanco patrimonial e demonstracao das variacoes patrimoniais|BP e DVP]].
+Revisar as fronteiras em [[3 - Materias/Contabilidade Publica/01 - patrimonio publico e regimes de reconhecimento|regimes de reconhecimento]], [[3 - Materias/Orcamento Publico/CGU 2026 - despesa empenho liquidacao e evidencias|estágios da despesa]] e [[3 - Materias/Contabilidade Publica/03 - balanco patrimonial e demonstracao das variacoes patrimoniais|BP e DVP]].
 
 ## Objetos finais, intermediários e centros de responsabilidade
 
@@ -130,7 +130,7 @@ Imagine dotação de R$ 130.000, empenhos de R$ 120.000, pagamentos de R$ 110.00
 
 ## comprovação da despesa e teste físico-financeiro
 
-A **Lei nº 4.320/1964, arts. 62 e 63**, exige **liquidação regular antes do pagamento**. Liquidar é **verificar o direito adquirido pelo credor**, apurando **origem e objeto, importância exata e pessoa a quem pagar**. Para fornecimentos e serviços, a verificação considera **contrato/ajuste, nota de empenho e comprovantes de entrega ou prestação efetiva** (§ 2º). Essa é a **evidência do crédito**, distinta da execução financeira, do custo e da entrega da política pública. **Recebimento provisório e definitivo** do objeto obedecem às regras próprias do **art. 140 da Lei nº 14.133/2021** e do contrato, conforme a natureza de obra, serviço ou compra. **Recebimento, liquidação e pagamento não são sinônimos nem a mesma decisão administrativa**: confrontar os documentos e o aceite aplicável antes de afirmar que toda quantidade faturada virou dívida liquidável. Ver [[3 - Materias/Orcamento Publico/08 - despesas publicas e estagios|estágios da despesa]].
+A **Lei nº 4.320/1964, arts. 62 e 63**, exige **liquidação regular antes do pagamento**. Liquidar é **verificar o direito adquirido pelo credor**, apurando **origem e objeto, importância exata e pessoa a quem pagar**. Para fornecimentos e serviços, a verificação considera **contrato/ajuste, nota de empenho e comprovantes de entrega ou prestação efetiva** (§ 2º). Essa é a **evidência do crédito**, distinta da execução financeira, do custo e da entrega da política pública. **Recebimento provisório e definitivo** do objeto obedecem às regras próprias do **art. 140 da Lei nº 14.133/2021** e do contrato, conforme a natureza de obra, serviço ou compra. **Recebimento, liquidação e pagamento não são sinônimos nem a mesma decisão administrativa**: confrontar os documentos e o aceite aplicável antes de afirmar que toda quantidade faturada virou dívida liquidável. Ver [[3 - Materias/Orcamento Publico/CGU 2026 - despesa empenho liquidacao e evidencias|estágios da despesa]].
 
 | Registro ou evidência | Que inferência pode sustentar | O que não comprova isoladamente |
 | :--- | :--- | :--- |
@@ -168,7 +168,7 @@ No concurso da **Controladoria-Geral da União (CGU) 2026**, o formato é **Cebr
 
 - [[3 - Materias/Contabilidade Publica/01 - patrimonio publico e regimes de reconhecimento|Patrimônio e regimes]]: competência, orçamento e caixa.
 - [[3 - Materias/Contabilidade Publica/03 - balanco patrimonial e demonstracao das variacoes patrimoniais|BP e DVP]]: estoque, depreciação e VPD.
-- [[3 - Materias/Orcamento Publico/08 - despesas publicas e estagios|Execução da despesa]]: empenho, liquidação e pagamento.
+- [[3 - Materias/Orcamento Publico/CGU 2026 - despesa empenho liquidacao e evidencias|Execução da despesa]]: empenho, liquidação e pagamento.
 - [[3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas|Avaliação de políticas públicas]]: eficiência, eficácia e efetividade.
 - [[3 - Materias/Auditoria Governamental/evidencias-e-documentacao|Evidências]]: registros e critérios que sustentam custos e entregas.
 

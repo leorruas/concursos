@@ -37,7 +37,7 @@ Triangular é confrontar evidências pertinentes, preferencialmente **independen
 
 ## Exemplo comentado
 
-Uma tabela apresenta 80% de pagamentos no prazo; entrevistas indicam atrasos frequentes. Antes de escolher uma versão, verifique se o sistema mede **ordem bancária emitida** e os usuários relatam **crédito disponível**. As duas afirmações podem coexistir, porque seus eventos são diferentes. Ajustar denominadores e conceitos pode ser mais importante do que coletar mais entrevistas.
+Uma tabela apresenta 80% de pagamentos no prazo; entrevistas indicam atrasos frequentes. Antes de escolher uma versão, verifique se o sistema mede **ordem bancária emitida** e os usuários relatam **crédito disponível**. As duas afirmações podem coexistir, porque medem eventos diferentes. Compare, para os mesmos pagamentos e o mesmo prazo, a data da ordem bancária e a data em que o crédito ficou disponível. Verifique também se o percentual do sistema cobre todos os pagamentos ou só os que já tiveram ordem emitida. Ajustar o evento e o denominador pode ser mais útil do que coletar mais entrevistas.
 
 ## Como a Cebraspe cobra
 

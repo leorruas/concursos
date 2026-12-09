@@ -29,7 +29,7 @@ São modelos complementares, não leis universais de causalidade. Um mesmo fenô
 
 **Seleção adversa × risco moral:** a primeira se refere a informação privada relevante antes do vínculo, enquanto o segundo ocorre pela possibilidade de conduta não observada após a delegação. A diferença temporal é útil, mas depende de qual informação ou ação se tornou oculta no caso.
 
-**Múltiplos principais:** no governo, um agente pode responder a eleitores, superiores, lei, órgãos de controle e usuários, que nem sempre têm objetivos perfeitamente coincidentes. **Mais fiscalização** pode reduzir oportunidade de desvio, mas também pode aumentar custo administrativo e reduzir discricionariedade necessária para adaptar serviços. A solução requer proporcionalidade e evidência.
+**Múltiplos principais:** no governo, diferentes atores podem delegar tarefas ou cobrar resultados de um mesmo agente, com objetivos nem sempre coincidentes. A lei delimita a atuação de todos eles; não é ela própria um ator que delega ou fiscaliza. **Mais fiscalização** pode reduzir oportunidade de desvio, mas também pode aumentar custo administrativo e reduzir discricionariedade necessária para adaptar serviços. A solução requer proporcionalidade e evidência.
 
 ### Ação coletiva e normas organizacionais
 

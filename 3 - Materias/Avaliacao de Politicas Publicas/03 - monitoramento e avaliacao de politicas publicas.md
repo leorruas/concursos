@@ -62,7 +62,7 @@ Outras mudanças podem influenciar a evasão: melhora na renda das famílias, no
 
 **Metas operacionais cumpridas não resolvem esse problema.** É possível transportar todos os alunos previstos e não reduzir a evasão; também é possível observar queda da evasão sem demonstrar que o transporte foi sua causa. Mesmo o cumprimento simultâneo das metas e a observação do resultado final não estabelece automaticamente o nexo causal.
 
-Na avaliação de impacto, o foco é identificar efeitos atribuíveis à intervenção com grau de confiança compatível com o método e os dados. Os instrumentos específicos de inferência causal, como experimentos e quase experimentos, são aprofundados em unidade própria. Aqui importa dominar a fronteira lógica entre **descrição de mudança e atribuição de causa**.
+Na avaliação de impacto, o foco é identificar efeitos atribuíveis à intervenção com grau de confiança compatível com o método e os dados. Os instrumentos específicos de inferência causal, como experimentos e quase experimentos, são aprofundados em [[3 - Materias/Avaliacao de Politicas Publicas/05 - identificacao causal e avaliacao economica|Identificação causal e avaliação econômica]]. Aqui importa dominar a fronteira lógica entre **descrição de mudança e atribuição de causa**.
 
 ### Três conclusões possíveis para o mesmo indicador
 
@@ -152,7 +152,7 @@ Os *Guias Práticos de Análise Ex Ante e Ex Post* do governo federal são **ref
 
 ## Exemplo comentado: o mesmo programa sob quatro avaliações
 
-No primeiro ano do programa de transporte escolar, 100% dos estudantes previstos foram atendidos, as despesas superaram o padrão comparável e a evasão caiu. Ao mesmo tempo, municípios rurais mantiveram barreiras que não ocorreram nos urbanos.
+No primeiro ano do programa de transporte escolar, foram atendidos os 500 estudantes previstos na meta, as despesas superaram o padrão comparável e a evasão caiu. O cadastro de elegíveis, porém, registrava 650 estudantes, e as barreiras de acesso se concentravam em municípios rurais. Assim, alcançar 100% da meta não significou cobrir toda a população elegível.
 
 **Pela eficácia**, o programa alcançou a meta operacional de atendimento. **Pela eficiência**, é necessário comparar insumos consumidos e serviços produzidos em condições semelhantes: o cumprimento da meta não garante boa relação custo-entrega. **Pela efetividade**, a queda da evasão é compatível com o objetivo finalístico, mas exige estudo sobre a contribuição real do transporte. **Pela equidade**, devem ser investigadas as diferenças territoriais de acesso e as razões de sua persistência.
 

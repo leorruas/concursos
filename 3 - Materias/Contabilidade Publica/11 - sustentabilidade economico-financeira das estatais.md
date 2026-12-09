@@ -20,7 +20,7 @@ A ordem de leitura é **identificar a missão e as obrigações**, examinar demo
 
 **Sustentabilidade econômico-financeira** de uma empresa estatal é sua capacidade de **manter serviços e obrigações ao longo do tempo, financiar operações, renovar ativos, investir e enfrentar riscos**, dentro da finalidade pública e das restrições legais e institucionais. É análise **dinâmica**, não resultado de um ano ou um índice isolado. A necessidade de apoio do controlador, a forma de remuneração do serviço e a viabilidade dos investimentos precisam ser identificadas.
 
-Uma estatal pode **apurar lucro e enfrentar insuficiência de caixa** para investir e pagar dívidas; pode registrar prejuízo devido a investimentos, depreciação ou obrigações públicas sem que, isoladamente, isso prove ineficiência; e pode ter **boa liquidez temporária sustentada por endividamento**, sem sustentabilidade duradoura. A avaliação deve combinar **resultado societário, caixa, dívida, investimentos, qualidade do serviço e obrigação pública explicitada**.
+Uma estatal pode **apurar lucro e enfrentar insuficiência de caixa** para investir e pagar dívidas; pode registrar prejuízo por encargos como depreciação ou custos de obrigações públicas sem que, isoladamente, isso prove ineficiência; e pode ter **boa liquidez temporária sustentada por endividamento**, sem sustentabilidade duradoura. A avaliação deve combinar **resultado societário, caixa, dívida, investimentos, qualidade do serviço e obrigação pública explicitada**.
 
 Para a **CGU 2026 (Cebraspe, Certo/Errado)**, este artigo trata da fronteira entre **finalidade pública, autonomia empresarial, financiamento, riscos fiscais e prestação de contas**. A nota [[3 - Materias/Contabilidade Publica/10 - governanca transparencia e finalidade publica das estatais|Governança e finalidade pública]] explica os deveres dos órgãos e documentos; [[3 - Materias/Contabilidade Publica/09 - demonstracoes societarias das estatais|Demonstrações societárias]] explica BP, DRE e DFC. Aqui, o objeto é **como cruzar essas evidências em decisões e auditoria de sustentabilidade**.
 
@@ -99,7 +99,7 @@ Se a mesma empresa seguisse a **classificação fortemente encorajada**, o fluxo
 
 **Três cenários para o próximo exercício, mantendo os demais dados:**
 
-- **A operação gera mais caixa:** melhora a capacidade de financiar renovação, mas é preciso avaliar se decorreu de aumento sustentável de arrecadação, postergação de manutenção ou inadimplência de fornecedores.
+- **A operação gera mais caixa:** melhora a capacidade de financiar renovação, mas é preciso avaliar se decorreu de aumento sustentável de arrecadação, postergação de manutenção ou atraso da própria estatal em pagar fornecedores.
 - **O controlador repete capitalização para fechar a lacuna:** pode manter o plano no curto prazo, porém revela **necessidade recorrente de aporte** e custo de oportunidade público, não solução automática.
 - **A empresa toma nova dívida sem elevar caixa operacional:** posterga a necessidade de aporte, eleva passivos e pode concentrar vencimentos. A medida pode ser sustentável se o investimento gerar fluxos futuros suficientes, mas o exemplo não prova isso.
 
@@ -132,8 +132,8 @@ Os itens são **inéditos didáticos**, dirigidos à CGU 2026, Cebraspe, Certo/E
 - [[3 - Materias/Contabilidade Publica/10 - governanca transparencia e finalidade publica das estatais|Governança e finalidade pública]]: carta anual, obrigações distintas de mercado, conselhos e controle.
 - [[3 - Materias/Contabilidade Publica/09 - demonstracoes societarias das estatais|DRE/BP/DFC societários]]: competência, caixa, capital, dívida e notas.
 - [[3 - Materias/Contabilidade Publica/05 - custos publicos fundamentos e objetos de custo|Custos dos serviços]] e [[3 - Materias/Contabilidade Publica/06 - mic sic e informacoes gerenciais de custos|indicadores]]: objetos comparáveis, custo por entrega e qualidade.
-- [[3 - Materias/Financas Publicas/02 - tributacao incidencia economica e equidade|Financiamento e indicadores fiscais]]: déficit, dívida e necessidade de financiamento são conceitos de universo diferente do caixa da estatal.
-- [[3 - Materias/Orcamento Publico/11 - responsabilidade fiscal e controle orcamentario|Responsabilidade fiscal]]: empresa dependente e repercussões no orçamento e no risco fiscal.
+- [[3 - Materias/Financas Publicas/07 - resultados fiscais nfsp e divida|Resultados fiscais e dívida pública]]: déficit, dívida e necessidade de financiamento são conceitos de universo diferente do caixa da estatal.
+- [[3 - Materias/Orcamento Publico/CGU 2026 - responsabilidade fiscal riscos e controle|Responsabilidade fiscal]]: empresa dependente e repercussões no orçamento e no risco fiscal.
 - [[3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas|Avaliação de políticas públicas]]: efetividade da missão e causalidade não se inferem do lucro.
 
 **Roteiro:** se o enunciado disser **“a estatal deu lucro”**, procurar **DFC, CAPEX, dívida, caixa futuro e entrega física**. Se disser **“recebeu recursos do controlador”**, perguntar **qual a natureza e finalidade do repasse**: receita de serviço, custeio, dívida, capitalização ou garantia. Se disser **“cumpriu sua finalidade pública”**, exigir **meta, denominador, qualidade e evidência**. Para concluir sobre sustentabilidade, observar **continuidade do serviço e financiamento em vários períodos**, não apenas a fotografia de um balanço.

@@ -40,7 +40,7 @@ Dado × evidência × interpretação; associação × causalidade; indicadores 
 
 ## Referências já disponíveis no vault
 
-- [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|Pesquisa em comunicação]]: material relacionado, sem presumir cobertura completa deste recorte do edital.
+- [[3 - Materias/Avaliacao de Politicas Publicas/04 - metodos qualitativos e mistos na avaliacao|Métodos qualitativos e mistos]]: estudos de caso, escuta, seleção e triangulação no recorte da CGU.
 - [[3 - Materias/Atualidades/01 - inteligencia artificial|Inteligência artificial]]: material relacionado, sem presumir cobertura completa deste recorte do edital.
 - [[3 - Materias/Auditoria Governamental/evidencias-e-documentacao|Evidências e documentação]]: material relacionado, sem presumir cobertura completa deste recorte do edital.
 

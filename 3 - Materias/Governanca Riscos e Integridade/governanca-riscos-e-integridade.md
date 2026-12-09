@@ -20,7 +20,7 @@ Direção, gestão, riscos, controles e efetividade dos mecanismos de integridad
 - [[3 - Materias/Governanca Riscos e Integridade/02 - integridade privada e diligencia de terceiros|02. Integridade privada e diligência de terceiros]]: desenvolvimento do subitem P2.1.4.
 - [[3 - Materias/Governanca Riscos e Integridade/03 - maturidade controles e incentivos|03. Maturidade de controles, incentivos e efetividade]]: desenvolvimento do subitem P2.1.5.
 
-Unidades 01 e 02 reutilizam as notas canônicas de Administração Pública e Auditoria Governamental. Validação de fontes e prova real ainda pendentes.
+Na tabela abaixo, as unidades 01 e 02 usam as notas de Administração Pública e Auditoria Governamental. Os três artigos próprios acima correspondem às unidades 03 a 05: a numeração dos arquivos começa em 01, mas não substitui a ordem do conteúdo no edital.
 
 ## Planejamento das unidades
 

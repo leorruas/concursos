@@ -91,9 +91,9 @@ Exemplo: a entidade processa um fornecedor para ser ressarcida e há parecer de 
 | **Remota** | Nada | Nada |
 | **Possível** | **Divulga** (passivo contingente) | Nada |
 | **Provável** | **Provisão**, se houver obrigação presente e valor estimável | **Divulga** (ativo contingente) |
-| **Virtualmente certa** | Provisão | **Reconhece o ativo** |
+| **Virtualmente certa** | **Reconhece o passivo**. Se o prazo ou valor for significativamente incerto e houver estimativa confiável, é **provisão**; se prazo e valor forem conhecidos, é **conta a pagar**. | **Reconhece o ativo** |
 
-**Regra para memorizar:** para dívida, “provável” já obriga a registrar; para direito, “provável” só obriga a avisar. Só a quase certeza permite registrar o ganho. A mesma palavra “provável” produz tratamentos diferentes para passivo e para ativo.
+**Regra para memorizar:** na provisão, a saída provável é um dos três requisitos, junto de obrigação presente e estimativa confiável; para ativo contingente, a entrada provável pede divulgação, não reconhecimento. Só a quase certeza permite registrar o ganho. A mesma palavra “provável” produz tratamentos diferentes para passivo e para ativo.
 
 ## Mensuração: probabilidade não é valor contábil
 

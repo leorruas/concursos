@@ -16,7 +16,7 @@ aliases:
 
 ## Núcleo do conceito
 
-**Comece por uma situação:** dois municípios receberam recursos para oferecer transporte escolar. No primeiro, quase todos os estudantes conseguem chegar à escola; no segundo, muitos continuam faltando. O número de alunos atendidos mostra **quanto** o serviço alcançou, mas não explica **por que** os resultados diferem. Para investigar, a equipe pode entrevistar famílias e motoristas, observar as rotas e comparar registros de frequência. Se descobrir que o segundo município exige um cadastro difícil de obter, terá uma **hipótese explicativa** apoiada em evidências. Ainda precisará verificar se essa exigência realmente explica as faltas e se há outras causas, como distância, condições das estradas ou horários.
+**Comece por uma situação:** dois municípios receberam recursos para oferecer transporte escolar. No primeiro, quase todos os estudantes conseguem chegar à escola; no segundo, muitos continuam faltando. A proporção de estudantes elegíveis atendidos mostra **quanto** o serviço alcançou em cada município, mas não explica **por que** os resultados diferem. Para investigar, a equipe pode entrevistar famílias e motoristas, observar as rotas e comparar registros de frequência. Se descobrir que o segundo município exige um cadastro difícil de obter, terá uma **hipótese explicativa** apoiada em evidências. Ainda precisará verificar se essa exigência realmente explica as faltas e se há outras causas, como distância, condições das estradas ou horários.
 
 Nesse exemplo, **método qualitativo** significa investigar experiências, decisões e etapas do serviço para compreender como o problema acontece. **Método quantitativo** significa trabalhar com medidas, como a proporção de estudantes atendidos em cada município. **Métodos mistos** combinam essas informações de maneira planejada: os números localizam a diferença e as entrevistas e observações ajudam a investigá-la. A combinação de métodos, por si só, não prova que o transporte causou uma mudança na frequência escolar.
 
@@ -24,7 +24,7 @@ Avaliações de políticas públicas precisam explicar **o que ocorreu, em que c
 
 **A escolha depende da pergunta e do desenho de inferência, não de uma suposta superioridade universal de um método.** Entrevistar usuários pode revelar por que um benefício não chegou ao público-alvo; a taxa de cobertura pode indicar a dimensão dessa falha; uma comparação causal adequada pode investigar se o programa mudou resultados. Nenhum desses resultados implica automaticamente os demais.
 
-Esta nota aprofunda **4.1 e 4.2** de Políticas públicas e métodos de investigação e avaliação da CGU 2026, Cebraspe (Certo/Errado). Conceitos gerais de pesquisa, amostragem e grupos focais permanecem reutilizados da [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|nota de pesquisa em comunicação]].
+Esta nota aprofunda **4.1 e 4.2** de Políticas públicas e métodos de investigação e avaliação da CGU 2026, Cebraspe (Certo/Errado). Para a CGU, o foco aqui é escolher evidências adequadas à pergunta avaliativa e deixar claro o que cada fonte permite concluir. Os exemplos abaixo trabalham seleção de casos, entrevistas, observação, grupos focais e integração de métodos em políticas públicas.
 
 ## Pergunta avaliativa, unidade de análise e seleção
 
@@ -105,7 +105,7 @@ A divergência não é algo a apagar por média das fontes. Pode revelar **defin
 | :--- | :--- | :--- |
 | **Convergente** | Qualitativo e quantitativo em paralelo, depois integrados | Taxas de acesso + entrevistas para explicar discrepâncias por território |
 | **Sequencial explicativo** | Quantitativo → qualitativo | Identificar queda em indicadores e entrevistar unidades divergentes |
-| **Sequencial exploratório** | Qualitativo → quantitativo | Entrevistas revelam tipos de barreira; survey mede prevalência dos tipos |
+| **Sequencial exploratório** | Qualitativo → quantitativo | Entrevistas revelam tipos de barreira; uma pesquisa amostral com desenho adequado estima sua prevalência |
 | **Incorporado (embedded)** | Um método dentro do desenho dominante | Entrevistas de processo durante avaliação quantitativa de impacto |
 
 **Coleta de dois tipos de dados não basta para caracterizar integração de métodos mistos:** é preciso explicar em qual etapa as evidências dialogam, como discrepâncias serão analisadas e que inferência conjunta se pretende sustentar. Um indicador pode mostrar *onde* procurar; entrevistas podem sugerir *por que*; um novo teste pode confirmar ou refutar a explicação proposta. A integração pode ocorrer no desenho, amostragem, análise e interpretação final.
@@ -142,7 +142,6 @@ No formato C/E, são plausíveis afirmações que transformem saturação em rep
 
 ## Relações com outros temas
 
-- [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|Pesquisa em comunicação]]: amostragem, entrevista, grupos focais e vieses gerais.
 - [[3 - Materias/Avaliacao de Politicas Publicas/01 - teoria da mudanca|Teoria da mudança]]: mecanismos esperados, pressupostos e hipóteses.
 - [[3 - Materias/Avaliacao de Politicas Publicas/02 - implementacao de politicas publicas|Implementação]]: arranjos, burocracias e barreiras reais.
 - [[3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas|Monitoramento e avaliação]]: definição de indicadores, critérios e resultados.
@@ -162,6 +161,5 @@ Identifique o verbo da pergunta: **medir frequência** requer amostragem e dados
 - [Casa Civil, Avaliação de Políticas Públicas](https://www.gov.br/casacivil/pt-br/assuntos/governanca/avaliacao-de-politicas): guias de avaliação ex ante/ex post e orientação metodológica federal.
 - [CGU, Guia Prático de Avaliação Ex Post](https://www.gov.br/cgu/pt-br/centrais-de-conteudo/publicacoes/auditoria-e-fiscalizacao/arquivos/guiaexpost.pdf): seleção de estudos de caso, técnicas, evidências e limitações de generalização.
 - [ENAP, Avaliação e organização de evidências](https://www.enap.gov.br/pesquisa-e-conhecimento/avaliacao-e-organizacao-de-evidencias/): tipos de avaliação e uso das evidências.
-- [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|Pesquisa em comunicação]]: base canônica compartilhada.
 
 **Status da fonte:** referências oficiais identificadas, casos didáticos inéditos. Ainda falta checagem externa detalhada de cada formulação de metodologia, prática com itens C/E calibrados e evidência de retenção.

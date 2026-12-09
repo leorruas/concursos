@@ -18,7 +18,7 @@ Depois de selecionado um trabalho anual, a **Unidade de Auditoria Interna Govern
 
 ### Distinção em relação ao PAINT
 
-O PAINT seleciona **quais trabalhos** a UAIG pretende realizar no exercício. O planejamento individual determina **como um trabalho selecionado responderá às questões de auditoria**, com objetivos, limites, métodos, equipe e cronograma. Pelo item 122 do Referencial Técnico, contempla análise preliminar do objeto, definição de objetivos e escopo à luz de riscos e controles, programa de trabalho, alocação da equipe e coordenação. Esses passos podem ser refinados no decorrer da preparação, sem confundir a escolha anual do objeto com o desenho de seus testes.
+O **Plano Anual de Auditoria Interna (PAINT)** seleciona **quais trabalhos** a UAIG pretende realizar no exercício. O planejamento individual determina **como um trabalho selecionado responderá às questões de auditoria**, com objetivos, limites, métodos, equipe e cronograma. Pelo item 122 do Referencial Técnico, contempla análise preliminar do objeto, definição de objetivos e escopo à luz de riscos e controles, programa de trabalho, alocação da equipe e coordenação. Esses passos podem ser refinados no decorrer da preparação, sem confundir a escolha anual do objeto com o desenho de seus testes.
 
 **Formalização** (MOT, seção 4.2): o trabalho é formalizado internamente, usualmente por **Ordem de Serviço**, com unidade auditada, objeto, objetivo, equipe, responsáveis e prazo. A ordem de serviço pode anteceder o programa de trabalho e **não é sinônimo deste**; nome e forma variam conforme normas internas da UAIG.
 

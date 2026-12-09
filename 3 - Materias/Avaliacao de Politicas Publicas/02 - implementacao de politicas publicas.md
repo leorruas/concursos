@@ -21,7 +21,7 @@ Esse exemplo ajuda a separar quatro perguntas que uma avaliação deve fazer:
 
 - **Formulação:** qual problema o governo decidiu enfrentar e que solução escolheu?
 - **Implementação:** quem transformou a decisão em atividades e serviços, com quais recursos e dificuldades?
-- **Resultado:** o transporte passou a funcionar para os estudantes que deveriam ser atendidos?
+- **Resultado:** os estudantes elegíveis passaram a chegar à escola com mais regularidade?
 - **Impacto:** houve mudança na evasão escolar que possa ser atribuída ao programa, considerando outras causas possíveis?
 
 O avaliador precisa acompanhar o caminho entre a regra escrita e o atendimento real. Uma rota prevista em contrato é um plano; uma rota efetivamente realizada é uma entrega; a presença regular do estudante é um resultado a investigar. Esses fatos não comprovam, isoladamente, que o programa causou uma redução da evasão.
@@ -186,7 +186,7 @@ A fronteira mais difícil combina duas afirmações parcialmente verdadeiras: **
 ## Relações com outros temas
 
 - [[3 - Materias/Avaliacao de Politicas Publicas/01 - teoria da mudanca|Teoria da mudança]]: mecanismos e pressupostos previstos no desenho devem ser confrontados com a execução concreta.
-- [[3 - Materias/Avaliacao de Politicas Publicas/avaliacao-de-politicas-publicas|Avaliação de políticas públicas]]: monitoramento, avaliação de implementação, resultados e impactos.
+- [[3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas|Monitoramento e avaliação de políticas públicas]]: indicadores de execução, resultados e impactos.
 - [[3 - Materias/Administracao Publica/02 - governanca publica|Governança pública]]: articulação institucional, responsabilidades e participação.
 - [[3 - Materias/Auditoria Governamental/auditoria-governamental|Auditoria governamental]]: riscos, evidências, critérios, conformidade e recomendações.
 

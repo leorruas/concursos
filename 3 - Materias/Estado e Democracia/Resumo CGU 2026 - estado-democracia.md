@@ -35,4 +35,4 @@ Resumo de navegação exclusivo para **CGU 2026** — Auditor Federal de Finanç
 
 ## Como usar
 
-Use esta lista para localizar a explicação correspondente ao tópico da questão. Ela não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.
+Se a questão pede distinguir Estado, governo e Administração, comece pelo primeiro artigo de Estado. Se apresenta favorecimento, leia a tipologia para dar nome ao mecanismo e, em seguida, as respostas à corrupção para diferenciar prevenção, apuração e reparação. Nos casos de prestação de serviços, compare federalismo e capacidades estatais com regulação e modelos de desenvolvimento. Ela não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.

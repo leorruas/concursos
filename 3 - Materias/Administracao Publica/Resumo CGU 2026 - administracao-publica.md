@@ -26,4 +26,4 @@ Resumo de navegação exclusivo para **CGU 2026** — Auditor Federal de Finanç
 
 ## Como usar
 
-Use esta lista para localizar a explicação correspondente ao tópico da questão. Ela não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.
+Se a questão compara modelos de administração, comece em **Evolução da Administração Pública**. Se pergunta quem direciona, executa e acompanha uma política, abra **Governança pública** e distinga direção e supervisão de gestão cotidiana. Esta lista não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.

@@ -15,7 +15,7 @@ updated: 2026-12-02
 Duas demonstrações do setor público parecem falar do mesmo dinheiro, mas respondem a perguntas diferentes:
 
 - O **Balanço Orçamentário (BO)** compara **o que a lei autorizou com o que foi executado**: receita prevista × arrecadada; despesa autorizada × empenhada, liquidada e paga.
-- O **Balanço Financeiro (BF)** mostra **o que entrou e saiu do caixa no exercício** (inclusive operações fora do orçamento) e **quanto dinheiro sobrou**.
+- O **Balanço Financeiro (BF)** reúne **receitas, despesas, transferências, recebimentos e pagamentos extraorçamentários** e os **saldos de caixa** inicial e final. Nem todo registro é dinheiro movimentado: a inscrição dos restos a pagar entra como compensação.
 
 Ambas são **Demonstrações Contábeis Aplicadas ao Setor Público (DCASP)**. A Lei nº 4.320/1964 fundamenta o **BO no art. 102** e o **BF no art. 103**; o **Manual de Contabilidade Aplicada ao Setor Público (MCASP), 11ª edição, Parte V**, detalha a estrutura. Atenção a uma armadilha de nome: o **resultado financeiro do exercício** do BF **não é** o **superávit financeiro** apurado no Balanço Patrimonial (BP).
 
@@ -54,7 +54,7 @@ Depois, compare três cálculos com bases diferentes: *resultado orçamentário*
 
 **BO: para que serve?** Compara o que a lei orçamentária autorizou (receita prevista e dotações) com o que aconteceu (receita arrecadada; despesa empenhada, liquidada e paga). Mostra, por exemplo, se uma receita prevista de R$ 100 chegou a R$ 100 ou ficou em R$ 90. O **resultado orçamentário** (receita arrecadada menos despesa empenhada) não corresponde necessariamente ao dinheiro que sobrou no banco.
 
-**BF: para que serve?** Organiza o que entrou e saiu do caixa no ano, tanto do orçamento (receitas arrecadadas e despesas pagas) quanto de fora dele, além das transferências financeiras, e termina com o saldo de caixa do início e do fim do exercício. Não é um extrato bancário: inclui compensações contábeis, como a inscrição de RP.
+**BF: para que serve?** Organiza receitas arrecadadas e despesas orçamentárias executadas, além das transferências financeiras e dos recebimentos e pagamentos extraorçamentários. Também informa os saldos de caixa do início e do fim do exercício. Não é um extrato bancário: inclui compensações contábeis, como a inscrição de RP.
 
 **Aparecem sempre juntos?** BO e BF integram as DCASP, normalmente apresentadas na prestação de contas anual, mas são **independentes** e podem ser analisados separadamente. Não se confundem com o **Balanço Patrimonial (BP)**, que permite apurar ativo financeiro menos passivo financeiro (valores usáveis sem nova autorização orçamentária, menos as dívidas pagáveis nas mesmas condições), nem com a **Demonstração dos Fluxos de Caixa (DFC)**, que evidencia os movimentos efetivos de caixa.
 
@@ -118,7 +118,7 @@ O **art. 103, parágrafo único**, da Lei nº 4.320/1964 determina que **os rest
 
 A despesa empenhada em 2026, ainda que não paga, integra a despesa orçamentária de 2026. A **inscrição em RP** cria, no BF, o lançamento compensatório no campo extraorçamentário. Quando um RP de exercício anterior é pago depois, o desembolso é **pagamento extraorçamentário** do novo exercício, e não nova despesa orçamentária empenhada.
 
-**Processados × não processados.** RP **processados** foram empenhados e liquidados, mas não pagos. Os **não processados** estão pendentes de liquidação. O MCASP distingue, entre estes, **a liquidar** e **em liquidação**, conforme o fato gerador tenha ou não ocorrido. A regra do art. 103 alcança a inscrição regular de **ambos**: o critério é ter sido **empenhado e não pago**, observadas as condições de inscrição, e não obrigatoriamente ter sido liquidado. Releia [[3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos|Restos a pagar e estágios]].
+**Processados × não processados.** RP **processados** foram empenhados e liquidados, mas não pagos. Os **não processados** estão pendentes de liquidação. O MCASP distingue, entre estes, **a liquidar** e **em liquidação**, conforme o fato gerador tenha ou não ocorrido. A regra do art. 103 alcança a inscrição regular de **ambos**: o critério é ter sido **empenhado e não pago**, observadas as condições de inscrição, e não obrigatoriamente ter sido liquidado. Releia [[3 - Materias/Orcamento Publico/CGU 2026 - restos a pagar dea e suprimento de fundos|Restos a pagar e estágios]].
 
 ## Exemplo comentado: o mesmo equipamento nos dois balanços
 
@@ -215,9 +215,9 @@ Os três itens são **exercícios didáticos inéditos**, sem alegação de prov
 ## Relações com outros temas
 
 - [[3 - Materias/Contabilidade Publica/01 - patrimonio publico e regimes de reconhecimento|Patrimônio e regimes]]: explica por que BO, BF e resultado patrimonial diferem.
-- [[3 - Materias/Orcamento Publico/05 - creditos adicionais e emendas parlamentares|Créditos adicionais]]: superávit financeiro anterior como fonte, não nova receita do exercício.
-- [[3 - Materias/Orcamento Publico/08 - despesas publicas e estagios|Estágios da despesa]]: empenho × liquidação × pagamento.
-- [[3 - Materias/Orcamento Publico/09 - restos a pagar dea e suprimento de fundos|Restos a pagar]]: quadros e classificação dos saldos.
+- [[3 - Materias/Orcamento Publico/CGU 2026 - creditos adicionais e evidencias de auditoria|Créditos adicionais]]: superávit financeiro anterior como fonte, não nova receita do exercício.
+- [[3 - Materias/Orcamento Publico/CGU 2026 - despesa empenho liquidacao e evidencias|Estágios da despesa]]: empenho × liquidação × pagamento.
+- [[3 - Materias/Orcamento Publico/CGU 2026 - restos a pagar dea e suprimento de fundos|Restos a pagar]]: quadros e classificação dos saldos.
 - [[3 - Materias/Contabilidade Publica/contabilidade-publica|Hub de Contabilidade Pública]]: as próximas notas tratam de BP, DVP, DFC e conciliações.
 
 ## Fontes e limites

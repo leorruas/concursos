@@ -10,11 +10,11 @@ updated: 2026-11-04
 
 # Auditoria governamental
 
-Estudo canônico e reutilizável sobre auditoria interna governamental, com ênfase nos referenciais técnicos da Controladoria-Geral da União (CGU). A disciplina atende tanto aos fundamentos quanto ao conteúdo técnico da especialidade Auditoria.
+Roteiro de Auditoria Governamental para a Controladoria-Geral da União (CGU) 2026. Reúne os fundamentos e os conhecimentos específicos da especialidade Auditoria, com foco na auditoria interna do Poder Executivo federal.
 
 ## Notas
 
-- [[3 - Materias/Auditoria Governamental/01 - finalidades e tres linhas|01. Finalidades e modalidades de auditoria]]: avaliação, consultoria, apuração e limites entre serviços.
+- [[3 - Materias/Auditoria Governamental/01 - finalidades e tres linhas|01. Finalidades e modalidades de auditoria]]: serviços de avaliação e consultoria e competência de apuração.
 - [[3 - Materias/Auditoria Governamental/modelo-das-tres-linhas-e-controle|Modelo das três linhas e sistema de controle]]: responsabilidades da gestão e da auditoria, sistema de controle interno e controle externo.
 - [[3 - Materias/Auditoria Governamental/02 - ciclo de auditoria|02. Ciclo de auditoria: planejamento, execução, comunicação e monitoramento]]: visão geral das quatro etapas.
 - [[3 - Materias/Auditoria Governamental/planejamento-baseado-em-riscos|Planejamento baseado em riscos]]: universo auditável, maturidade de riscos, seleção direta e fatores indiretos.

@@ -103,7 +103,7 @@ Fonte: [Tratamento de dados pessoais na CGU](https://www.gov.br/cgu/pt-br/acesso
 
 Em 1.200 pagamentos disponíveis, uma regra emite 180 alertas. A revisão encontra 145 divergências explicadas por cadastros e datas diferentes. Os 35 restantes exigem exame de autorização, comprovantes e elegibilidade.
 
-**Conclusão sustentada:** foram identificadas 180 divergências iniciais; após verificações, 35 situações seguem sem explicação suficiente. **Conclusões indevidas:** que os 35 casos são fraudes, que todos os demais pagamentos são regulares ou que uma proporção observada equivale à taxa de falhas de toda a política.
+**Conclusão sustentada:** dos 1.200 pagamentos da base, 180 geraram alertas; após verificações, 35 situações seguem sem explicação suficiente. O denominador é o arquivo analisado, não necessariamente todos os pagamentos da política. **Conclusões indevidas:** que os 35 casos são fraudes, que todos os demais pagamentos são regulares ou que uma proporção observada equivale à taxa de falhas de toda a política.
 
 Se novos documentos mudam a situação, o achado deve ser reavaliado. Ver [[3 - Materias/Auditoria Governamental/achados-causas-e-indicios-de-fraude|Achados]] e [[3 - Materias/Auditoria Governamental/evidencias-e-documentacao|Evidências]].
 

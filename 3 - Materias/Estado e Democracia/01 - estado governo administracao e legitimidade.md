@@ -12,7 +12,7 @@ updated: 2026-11-05
 
 ## Núcleo do conceito
 
-**Estado** é organização política com instituições, território, população e poder soberano, no plano das relações internacionais e da organização constitucional. **Governo** é a direção política que conduz escolhas e prioridades em determinado período. **Administração Pública** é o aparato institucional e a atividade que executam funções públicas e prestam serviços sob o regime jurídico aplicável. A troca de governo não extingue automaticamente o Estado, seus deveres ou contratos.
+**Estado** é organização política com instituições, território, população e poder soberano, no plano das relações internacionais e da organização constitucional. **Governo** é a direção política que conduz escolhas e prioridades em determinado período. **Administração Pública** é o aparato institucional e a atividade que executam funções públicas e prestam serviços sob o regime jurídico aplicável. A troca de governo não extingue automaticamente o Estado, seus deveres ou contratos. Por exemplo: uma nova gestão pode mudar a prioridade de mobilidade, mas o município continua obrigado a respeitar os contratos vigentes e os direitos dos usuários.
 
 **Poder** é capacidade de influenciar ou determinar condutas; **autoridade** é poder institucionalmente reconhecido; **legitimidade** refere-se à aceitação ou justificação do exercício do poder segundo valores e critérios políticos e jurídicos. **Legalidade** pergunta conformidade com normas; **legitimidade política** envolve fundamentos de aceitação que não se esgotam no mero cumprimento formal.
 

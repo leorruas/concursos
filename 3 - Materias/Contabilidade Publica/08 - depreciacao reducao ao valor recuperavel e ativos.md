@@ -19,14 +19,14 @@ Um bem comprado hoje não vale a mesma coisa para sempre: ele é usado, envelhec
 
 | Mecanismo | Pergunta que responde | Quando acontece | Exemplo |
 | :--- | :--- | :--- | :--- |
-| **Depreciação, amortização, exaustão** | Quanto do ativo foi consumido neste período? | Todo período, enquanto o bem é usado. | Computador de R$ 15 mil perde R$ 3 mil por ano. |
+| **Depreciação, amortização, exaustão** | Quanto do ativo foi consumido neste período? | Apropriação sistemática conforme a vida útil e o método aplicável; não depende do primeiro uso efetivo. | Computador de R$ 15 mil, residual zero e vida útil de cinco anos: depreciação linear de R$ 3 mil por ano. |
 | **Redução ao valor recuperável** | O ativo ainda vale pelo menos o que está registrado? | Quando há sinal de perda e o teste confirma. | Prédio de uma escola fechada passa a valer menos que o saldo contábil. |
 | **Reavaliação** | O valor registrado deve ser atualizado, segundo a política da entidade? | Se a norma e a política permitirem. | Imóvel reavaliado ao valor justo. |
 | **Baixa** | O bem deixou de existir ou de ser útil? | Venda, doação, perda ou fim dos benefícios. | Computador descartado. |
 
 Uma queda no preço de mercado, sozinha, não é depreciação.
 
-**Compra e depreciação são coisas diferentes.** Comprar e pagar o equipamento são fatos orçamentários e financeiros (saída de dinheiro). A depreciação acompanha o **consumo do bem ao longo do tempo** e não envolve caixa. Ver [[3 - Materias/Contabilidade Publica/01 - patrimonio publico e regimes de reconhecimento|regimes de reconhecimento]], [[3 - Materias/Contabilidade Publica/03 - balanco patrimonial e demonstracao das variacoes patrimoniais|Balanço Patrimonial e DVP]] e [[3 - Materias/Contabilidade Publica/05 - custos publicos fundamentos e objetos de custo|custos públicos]].
+**Compra e depreciação são coisas diferentes.** O empenho compromete a dotação; o recebimento pode gerar o reconhecimento do ativo e da obrigação; o pagamento reduz o caixa e quita a obrigação. A depreciação distribui o **valor depreciável ao longo da vida útil**, sem nova saída de caixa. Ver [[3 - Materias/Contabilidade Publica/01 - patrimonio publico e regimes de reconhecimento|regimes de reconhecimento]], [[3 - Materias/Contabilidade Publica/03 - balanco patrimonial e demonstracao das variacoes patrimoniais|Balanço Patrimonial e DVP]] e [[3 - Materias/Contabilidade Publica/05 - custos publicos fundamentos e objetos de custo|custos públicos]].
 
 ## Comece pelo computador: custo, depreciação e valor líquido
 
@@ -150,7 +150,7 @@ Uma perda reconhecida pode ser **revertida** se novas estimativas mostrarem que 
 5. **O teto.** Se a perda do passo 2 nunca tivesse acontecido, a depreciação teria seguido em R$ 54.000 por ano e os livros mostrariam hoje 300.000 − 3 × 54.000 = **R$ 138.000**. Esse é o limite máximo.
 6. **A reversão.** Os livros sobem de 110.000 até 138.000, ou seja, **R$ 28.000**. Os R$ 170.000 ficam ignorados, porque estão acima do teto. **Não são R$ 60.000** (a diferença até 170.000).
 
-**Por que 28 mil, e não os 42 mil da perda original?** Porque, ao cair o valor, a depreciação anual também caiu (de 54.000 para 40.000), o que devolveu R$ 14.000 por ano. Em um ano: 42.000 − 14.000 = 28.000.
+**Por que 28 mil, e não os 42 mil da perda original?** Porque, ao cair o valor, a depreciação anual também caiu (de 54.000 para 40.000), uma diferença de R$ 14.000 na despesa anual, sem entrada de dinheiro. Em um ano: 42.000 − 14.000 = 28.000.
 
 **Como resolver em prova:** (1) calcule quanto os livros mostrariam hoje se a perda nunca tivesse existido; (2) compare esse valor com o novo valor recuperável e fique com o **menor**; (3) a reversão é esse valor menos o valor contábil atual.
 

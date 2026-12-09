@@ -12,7 +12,7 @@ updated: 2026-12-06
 
 ## Núcleo do conceito
 
-O capítulo examina três dimensões da situação fiscal: o resultado das operações durante um período, a forma de financiamento desse resultado e a evolução do endividamento. É um desdobramento da nota [[3 - Materias/Financas Publicas/02 - tributacao incidencia economica e equidade|Tributação, incidência e equidade]]. Esta seção trata de indicadores fiscais econômicos, diferentes de etapas de receita/despesa orçamentária.
+Na trilha da CGU, este capítulo separa três perguntas: qual foi o resultado fiscal do período, como ele foi financiado e o que aconteceu com o estoque da dívida. As **Necessidades de Financiamento do Setor Público (NFSP)** registram o resultado pela ótica do financiamento; não designam um empréstimo específico. Esses indicadores fiscais não são etapas da execução de receitas e despesas orçamentárias.
 
 ## Resultado fiscal e necessidades de financiamento: conexão indispensável
 
@@ -139,7 +139,7 @@ Em um modelo simplificado, com estoques e fluxos do mesmo agregado e período, a
 
 Se o PIB nominal inicial é Y0 e cresce à taxa g, o PIB final é `Y1 = Y0 × (1 + g)`. Para manter a razão inicial D0/Y0, a dívida final precisa ser `D0 × (1 + g)`. Igualando esse estoque à identidade anterior, obtém-se o saldo primário estabilizador em unidades monetárias:
 
-**S* = J + A − D0 × g.**
+O símbolo `S*` indica o saldo primário que mantém a razão dívida/PIB constante, em unidades monetárias. Use `S* = J + A − D0 × g`: `J + A` é o que aumenta a dívida no modelo antes do saldo primário; `D0 × g` é quanto a dívida pode crescer sem aumentar a razão, dado o crescimento nominal do PIB.
 
 Exemplo: dívida inicial de 400 bilhões, PIB inicial de 800 bilhões, juros de 32 bilhões, crescimento nominal do PIB de 5% e ajuste positivo de 4 bilhões. O superávit estabilizador é 32 + 4 − 400 × 0,05 = 16 bilhões. A dívida final será 420 bilhões e o PIB final 840 bilhões: a razão permanece em 50%. Para manter o estoque nominal em 400 bilhões, seriam necessários 36 bilhões de superávit. Se o superávit fosse de 12 bilhões, a dívida final seria 424 bilhões e a razão subiria para aproximadamente 50,48%.
 

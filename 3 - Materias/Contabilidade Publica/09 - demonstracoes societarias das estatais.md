@@ -12,7 +12,7 @@ updated: 2026-11-05
 
 ## Núcleo do conceito
 
-**Por que existe outro conjunto de demonstrações?** Nos artigos anteriores, o exemplo era uma universidade federal, que usa a contabilidade do setor público (Balanço Patrimonial, Demonstração das Variações Patrimoniais, balanços orçamentário e financeiro). Uma **empresa estatal** é diferente: é uma empresa sob controle do poder público que **vende serviços e mantém demonstrações societárias**, no regime das empresas. Antes de ler qualquer norma, pergunte **que tipo de entidade e que conjunto de demonstrações** estão em jogo. Ser controlada pelo Estado não torna todos os relatórios equivalentes.
+**Por que existe outro conjunto de demonstrações?** Nos artigos anteriores, o exemplo era uma universidade federal, que usa a contabilidade do setor público (Balanço Patrimonial, Demonstração das Variações Patrimoniais, balanços orçamentário e financeiro). Uma **empresa estatal** é diferente: é uma empresa sob controle do poder público. Ela mantém **demonstrações societárias** conforme o regime aplicável, inclusive quando presta serviços públicos. O que define esse conjunto de demonstrações não é a venda de serviços. Antes de ler qualquer norma, pergunte **que tipo de entidade e que conjunto de demonstrações** estão em jogo. Ser controlada pelo Estado não torna todos os relatórios equivalentes.
 
 **O que muda na prática.** A **Demonstração do Resultado do Exercício (DRE)** é a que mostra o **lucro ou prejuízo** da empresa: receitas menos custos e despesas, por competência. No exemplo, a estatal presta serviços e reconhece **R$ 100 mil de receitas**, com **R$ 70 mil de custos e despesas**: a DRE apresenta lucro de R$ 30 mil. Isso **não significa R$ 30 mil de entrada líquida em caixa**, pois clientes podem não ter pago e obrigações podem estar pendentes. Já a **DVP** da contabilidade pública trabalha com **Variações Patrimoniais Aumentativas (VPA)** e **Diminutivas (VPD)**. Os dois relatórios têm funções relacionadas, mas **não são intercambiáveis**.
 
@@ -159,7 +159,7 @@ Para a **Controladoria-Geral da União (CGU) 2026**, banca **Cebraspe**, formato
 
 **Item 3.** “Operações entre controladora e controlada podem constar nas demonstrações individuais e exigir eliminação nas consolidadas.” **Certo.** O CPC 36 apresenta o grupo como unidade econômica.
 
-**Nova conexão:** [[3 - Materias/Contabilidade Publica/11 - sustentabilidade economico-financeira das estatais|Sustentabilidade econômico-financeira das estatais]] analisa o uso conjunto de **DRE, DFC, BP, metas de serviço e riscos fiscais** para verificar a continuidade da estatal. Resultado societário positivo não equivale a cobertura de CAPEX e serviço da dívida nem à eficácia da missão pública.
+**Nova conexão:** [[3 - Materias/Contabilidade Publica/11 - sustentabilidade economico-financeira das estatais|Sustentabilidade econômico-financeira das estatais]] analisa o uso conjunto de **DRE, DFC, BP, metas de serviço e riscos fiscais** para verificar a continuidade da estatal. Resultado societário positivo não comprova que há caixa para cobrir despesas de capital (CAPEX) e o serviço da dívida, nem que as metas públicas foram cumpridas.
 
 ## Relações e armadilhas
 

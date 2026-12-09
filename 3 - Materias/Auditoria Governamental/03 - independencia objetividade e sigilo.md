@@ -84,7 +84,7 @@ O MOT, seção 3.4, descreve ameaças que podem aparecer individualmente ou comb
 | Envolvimento anterior / autorrevisão | Avaliar algo que o próprio auditor geriu ou executou | Revisão de pagamentos que ele autorizou |
 | Pressão externa | Expectativas de terceiros influenciam o trabalho | Direção pede resultado favorável |
 | Intimidação | Ameaças ou receio de represália afetam a análise | Gestor ameaça prejudicar a carreira do auditor |
-| Inclinações cognitivas / conduta tendenciosa | Viés na seleção ou leitura das evidências | Apenas dados contrários à hipótese são descartados |
+| Inclinações cognitivas / conduta tendenciosa | Viés na seleção ou leitura das evidências | O auditor descarta dados contrários à sua hipótese para preservar a conclusão inicial |
 
 O **viés de confirmação** é especialmente perigoso: o auditor pode ignorar evidências favoráveis à gestão porque já formulou uma hipótese negativa. A avaliação deve permanecer aberta à revisão das próprias conclusões.
 
@@ -144,8 +144,8 @@ No estudo dialogado, foram realizadas **três questões didáticas sobre sigilo 
 
 - [[3 - Materias/Auditoria Governamental/01 - finalidades e tres linhas#Estrutura interna: três modalidades de serviço|Avaliação, consultoria e apuração]]: aconselhar e recomendar sem operar controles.
 - [[3 - Materias/Auditoria Governamental/02 - ciclo de auditoria#3. Comunicação: transformar evidências em conclusões úteis|Comunicação no ciclo de auditoria]]: revisão dos resultados e comunicação fundamentada.
-- **Governança, riscos e três linhas:** gestão responde pelo controle; a auditoria avalia e orienta.
-- **Evidências e documentação:** papéis de trabalho, rastreabilidade, revisão técnica, suficiência e adequação.
+- [[3 - Materias/Auditoria Governamental/05 - governanca riscos controles e tres linhas|Governança, riscos e três linhas]]: gestão responde pelo controle; a auditoria avalia e orienta.
+- [[3 - Materias/Auditoria Governamental/evidencias-e-documentacao|Evidências e documentação]]: papéis de trabalho, rastreabilidade, revisão técnica, suficiência e adequação.
 - [[3 - Materias/Auditoria Governamental/sigilo-e-transparencia-em-auditoria|Sigilo, acesso e transparência]]: dever profissional, comunicação institucional e LAI; proteção de dados conforme regras legais aplicáveis.
 
 ## Heurísticas de prova

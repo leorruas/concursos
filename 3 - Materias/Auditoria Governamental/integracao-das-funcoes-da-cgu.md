@@ -36,7 +36,7 @@ As seis unidades finalísticas divulgadas pela CGU têm objetos distintos, embor
 
 **Atenção ao nome histórico:** algumas páginas oficiais ainda usam “Secretaria Nacional de Acesso à Informação”, enquanto o diretório **Quem é Quem** de 2026 apresenta **Secretaria Nacional de Transparência e Acesso à Informação**. A sigla **SNAI** permanece. Para questões de legislação, conferir a **redação vigente do ato citado no enunciado**, e não deduzir automaticamente competência pela abreviação usada em documento antigo.
 
-As competências específicas de cada diretoria dependem do regimento e de alterações normativas. O quadro é **visão funcional**, não delegação irrestrita de atos a todas as unidades. A estrutura geral consta na [CGU: Competências e Organograma](https://www.gov.br/cgu/pt-br/acesso-a-informacao/institucional/historico/competencias-e-organograma) e no [Quem é Quem](https://www.gov.br/cgu/pt-br/acesso-a-informacao/institucional/quem-e-quem).
+As competências específicas de cada diretoria dependem do regimento e de alterações normativas. O quadro é **visão funcional**, não delegação irrestrita de atos a todas as unidades. A denominação da SNAI consta na [página oficial da Secretaria](https://www.gov.br/cgu/pt-br/acesso-a-informacao/institucional/quem-e-quem/secretaria-nacional-de-transparencia-e-acesso-a-informacao). A estrutura geral consta na [CGU: Competências e Organograma](https://www.gov.br/cgu/pt-br/acesso-a-informacao/institucional/historico/competencias-e-organograma) e no [Quem é Quem](https://www.gov.br/cgu/pt-br/acesso-a-informacao/institucional/quem-e-quem).
 
 ## Sistemas de controle e coordenação: órgão central não é atividade única
 
@@ -76,7 +76,7 @@ O **Fala.BR** suporta tanto manifestações de ouvidoria quanto pedidos de acess
 | Situação | Classificação inicial | Encaminhamento funcional |
 | :--- | :--- | :--- |
 | “Há suspeita de favorecimento na seleção de fornecedor” | **Denúncia** | Ouvidoria recebe e trata; instâncias competentes avaliam apuração e providências |
-| “Quero a relação de contratos publicada pelo órgão” | **Pedido de acesso à informação**, salvo informação já disponibilizada | Fluxo de LAI e eventual recurso conforme regime aplicável |
+| “Quero a relação de contratos do órgão” | **Pedido de acesso à informação** | Se já estiver pública, indicar por escrito onde e como acessá-la; se a pessoa declarar que não dispõe de meios, essa indicação não substitui o fornecimento direto (LAI, art. 11, § 6º) |
 | “O serviço de bolsas não responde no prazo” | **Reclamação de usuário** | Ouvidoria para tratamento e melhoria do serviço |
 | “O órgão deve divulgar regularmente os contratos e seus valores” | **Transparência ativa** | Gestão e instâncias de transparência promovem divulgação |
 | “Solicito dados ainda não divulgados” | **Transparência passiva** | Resposta a pedido de acesso, observados prazos e exceções legais |

@@ -12,7 +12,7 @@ updated: 2026-12-05
 
 ## Núcleo do conceito
 
-Continuação da [[3 - Materias/Financas Publicas/01 - funcoes economicas do estado bens publicos e falhas de mercado|síntese das funções estatais]]. As duas estruturas abaixo foram preservadas do artigo original.
+Na trilha da CGU, este capítulo aprofunda duas falhas de mercado: efeitos sobre terceiros que não entram no preço e situações em que uma única empresa consegue atender a demanda a menor custo. A [[3 - Materias/Financas Publicas/01 - funcoes economicas do estado bens publicos e falhas de mercado|síntese das funções estatais]] apresenta o motivo da intervenção; aqui, o foco é comparar seus instrumentos e limites.
 
 ## Externalidades: privado versus social
 
@@ -32,7 +32,7 @@ A origem da externalidade é a atividade que causa o efeito (produção ou consu
 - **Positiva de produção:** uma pesquisa custa 100 mil, proporciona retorno privado de 80 mil e benefício externo de 60 mil pela difusão de conhecimento. O saldo privado é −20 mil; o social, +40 mil. A empresa pode desistir de um investimento socialmente vantajoso.
 - **Positiva de consumo:** uma vacina custa 100, beneficia quem a recebe em 80 e terceiros em 60 pela menor transmissão. O saldo privado é −20; o social, +40. Sem incentivo, pode haver vacinação insuficiente.
 
-Com dano externo, **custo marginal social (CMS) = custo marginal privado (CMP) + dano marginal externo**. Com benefício externo, **benefício marginal social (BMS) supera o benefício marginal privado**. A quantidade eficiente também depende da curva de benefícios/custos.
+Com dano externo, o **custo marginal social (CMS)** é o custo de uma unidade adicional para a sociedade. Some ao **custo marginal privado (CMP)**, que recai sobre quem produz ou consome, o dano adicional causado aos terceiros: `CMS = CMP + dano marginal externo`. Com benefício externo, some o ganho adicional dos terceiros ao benefício de quem toma a decisão: `BMS = benefício marginal privado + benefício marginal externo`. `BMS` é o benefício marginal social. Saber que há dano ou benefício não basta para calcular a quantidade eficiente: ela depende de como esses valores variam com a quantidade.
 
 **Pigou:** tributo corretivo para dano ou subsídio para benefício externo, idealmente calibrado à **externalidade marginal na quantidade eficiente**. **Padrões** controlam quantidade/comportamento; **licenças negociáveis** podem dar preço à emissão sob teto e fiscalização.
 
@@ -98,7 +98,7 @@ A remuneração efetiva no regime de custo do serviço pode incidir sobre o capi
 
 ## Como a Cebraspe cobra
 
-Distinguir externalidade positiva/negativa, custo privado/social, monopólio natural/econômico e objetivos distintos de regulação. Os itens integrados e as referências continuam no artigo original.
+Distinguir externalidade positiva/negativa, custo privado/social, monopólio natural/legal e objetivos distintos de regulação. Os itens integrados e as referências continuam no artigo original.
 
 ## Relações com outros temas
 

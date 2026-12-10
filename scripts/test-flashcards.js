@@ -108,6 +108,29 @@ const chapterArticleIds=JSON.parse(fs.readFileSync(new URL('../data/questoes-apr
 const chapterScope={exam:'camara-2026',subject:'orcamento-publico',mode:'new',direction:'forward',articleIds:chapterArticleIds,chapterThrough:4};
 let chapterSession=F.start(cards,F.empty(),chapterScope,now,()=>.5);
 assert.equal(chapterSession.session.chapterThrough,4);
+{
+
+ // Um cartão pode mudar de capítulo enquanto a sessão ainda está salva no navegador.
+ const moveCards=['avaliado','pendente','mantido'].map(id=>({
+  id, examIds:['camara-2026'], subjectIds:['orcamento-publico'], note:{articleId:'art-antigo'}
+ }));
+ const opts={...chapterScope,articleIds:['art-antigo'],chapterThrough:1};
+ let beforeMove=F.start(moveCards,F.empty(),opts,now,()=>.5);
+ beforeMove=F.rate(beforeMove,'again',now);
+ const answered=beforeMove.session.queue[0].id;
+ const pendingId=beforeMove.session.queue[1].id;
+ const reclassified=moveCards.map(c=>c.id===answered||c.id===pendingId?{...c,note:{articleId:'art-novo'}}:c);
+ const recovered=F.validateState(JSON.parse(JSON.stringify(beforeMove)),reclassified);
+ assert.deepEqual(recovered.reviews,beforeMove.reviews,'O cartão realocado conserva a avaliação');
+ assert.equal(recovered.session.position,1);
+ assert.equal(recovered.session.graded,1);
+ assert.equal(recovered.session.queue[0].id,answered);
+ assert.equal(recovered.session.queue.length,2,'O cartão pendente fora do recorte sai da fila');
+ assert.notEqual(recovered.session.queue[1].id,pendingId);
+ assert.equal(recovered.session.retries.length,0,'O cartão realocado não reaparece como retorno no recorte antigo');
+ assert.equal(F.validateState(JSON.parse(JSON.stringify(recovered)),reclassified).session.graded,1);
+}
+
 assert.deepEqual(Array.from(chapterSession.session.articleIds),chapterArticleIds);
 assert(chapterSession.session.queue.length>0,'Capítulos 1–4 devem oferecer cartões Câmara.');
 assert(chapterSession.session.queue.every(q=>chapterArticleIds.includes(cards.find(c=>c.id===q.id).note.articleId)),

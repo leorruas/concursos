@@ -108,6 +108,29 @@ const chapterArticleIds=JSON.parse(fs.readFileSync(new URL('../data/questoes-apr
 const chapterScope={exam:'camara-2026',subject:'orcamento-publico',mode:'new',direction:'forward',articleIds:chapterArticleIds,chapterThrough:4};
 let chapterSession=F.start(cards,F.empty(),chapterScope,now,()=>.5);
 assert.equal(chapterSession.session.chapterThrough,4);
+{
+
+ // Um cartão pode mudar de capítulo enquanto a sessão ainda está salva no navegador.
+ const moveCards=['avaliado','pendente','mantido'].map(id=>({
+  id, examIds:['camara-2026'], subjectIds:['orcamento-publico'], note:{articleId:'art-antigo'}
+ }));
+ const opts={...chapterScope,articleIds:['art-antigo'],chapterThrough:1};
+ let beforeMove=F.start(moveCards,F.empty(),opts,now,()=>.5);
+ beforeMove=F.rate(beforeMove,'again',now);
+ const answered=beforeMove.session.queue[0].id;
+ const pendingId=beforeMove.session.queue[1].id;
+ const reclassified=moveCards.map(c=>c.id===answered||c.id===pendingId?{...c,note:{articleId:'art-novo'}}:c);
+ const recovered=F.validateState(JSON.parse(JSON.stringify(beforeMove)),reclassified);
+ assert.deepEqual(recovered.reviews,beforeMove.reviews,'O cartão realocado conserva a avaliação');
+ assert.equal(recovered.session.position,1);
+ assert.equal(recovered.session.graded,1);
+ assert.equal(recovered.session.queue[0].id,answered);
+ assert.equal(recovered.session.queue.length,2,'O cartão pendente fora do recorte sai da fila');
+ assert.notEqual(recovered.session.queue[1].id,pendingId);
+ assert.equal(recovered.session.retries.length,0,'O cartão realocado não reaparece como retorno no recorte antigo');
+ assert.equal(F.validateState(JSON.parse(JSON.stringify(recovered)),reclassified).session.graded,1);
+}
+
 assert.deepEqual(Array.from(chapterSession.session.articleIds),chapterArticleIds);
 assert(chapterSession.session.queue.length>0,'Capítulos 1–4 devem oferecer cartões Câmara.');
 assert(chapterSession.session.queue.every(q=>chapterArticleIds.includes(cards.find(c=>c.id===q.id).note.articleId)),
@@ -203,8 +226,10 @@ gaps[24].status='pendente';gaps[24].recurrences=4;outputs.set(page,JSON.stringif
 assert.equal(JSON.stringify(outputs.get(contextPath)),snapshot,'Projeção não altera contexto de origem');
 console.log('SUCESSO: erros recorrentes, retenção, reincidência, filas completas, importação compatível e independência dos resultados.');
 
-const prioritySnapshot=JSON.parse(fs.readFileSync(new URL('../data/contexto-estudo/flashcards-prioridades.json',import.meta.url)));
+// O checkout público não inclui os dados de estudo privados. Use a projeção da fixture acima.
+const prioritySnapshot=generated;
 const pendingEditorial=(prioritySnapshot.unmapped||[]).filter(gap=>gap.examId==='cgu-2026');
+assert.equal(pendingEditorial.length,24,'A fixture exercita lacunas editoriais não mapeadas');
 for(const gap of pendingEditorial) {
     const matches=cards.filter(c=>c.examIds.includes(gap.examId)&&c.subjectIds.includes(gap.subjectId)&&c.conceptIds.includes(gap.conceptId));
     assert.equal(matches.length,0,'Conceito listado como unmapped já possui cartão: '+gap.conceptId);
@@ -216,14 +241,19 @@ console.log('SUCESSO: '+pendingEditorial.length+' lacunas editoriais sem cartão
 
 
 
-const priorLegacy=JSON.parse(fs.readFileSync(new URL('../data/erros-recorrentes.json',import.meta.url)));
-const legacyProfile=buildFlashcardPriorities(outputs,data,'2026-11-04',priorLegacy);
+// IDs e ocorrências fictícios; os vínculos existem apenas nesta cópia da coleção em memória.
+const legacyIds=['fixture-legado-a','fixture-legado-b','fixture-legado-c','fixture-legado-d'];
+const legacyFixtureCollection={...data,cards:cards.map(card=>card.id==='dp-marco-prazos-registros'
+    ? {...card,legacyErrorIds:[...legacyIds,'fixture-legado-superado']} : card)};
+const simulatedLegacy=(id,status='pendente')=>({id,status,concursoId:'dataprev-2026',notaPath:'3 - Materias/Informatica/fixture.md'});
+const priorLegacy=[...legacyIds.map(id=>simulatedLegacy(id)),simulatedLegacy('fixture-legado-superado','superado'),simulatedLegacy('fixture-legado-sem-cartao')];
+const legacyProfile=buildFlashcardPriorities(outputs,legacyFixtureCollection,'2026-11-04',priorLegacy);
 const marco=legacyProfile.entries.find(x=>x.cardId==='dp-marco-prazos-registros');
 assert.equal(marco.examId,'dataprev-2026');
 assert.equal(marco.recurrences,4,'Erros históricos repetidos alimentam prioridade sem duplicar cartão');
-assert(!legacyProfile.entries.some(x=>x.conceptIds.includes('legado-err-sim02-q15')),
+assert(!legacyProfile.entries.some(x=>x.conceptIds.includes('legado-fixture-legado-superado')),
     'Erros históricos superados não devem ser reabertos');
-assert(legacyProfile.unmapped.some(x=>x.examId==='dataprev-2026'),'Lacunas do legado sem cartão continuam visíveis');
+assert(legacyProfile.unmapped.some(x=>x.examId==='dataprev-2026'&&x.conceptId==='legado-fixture-legado-sem-cartao'),'Lacunas do legado sem cartão continuam visíveis');
 const legacyImported={...F.empty(),priorities:F.validatePriorities(legacyProfile,cards)};
 const legacyQueue=F.select(cards,legacyImported,{exam:'dataprev-2026',subject:'informatica',mode:'errors',direction:'forward'},now,()=>.5);
 assert.equal(legacyQueue[0].id,'dp-marco-prazos-registros','Importação ativa prioridades históricas no concurso original');

@@ -37,15 +37,20 @@
         const s = value.session;
         if (s != null) {
             if (!validSessionScope(s) || !Array.isArray(s.queue) || s.queue.length > 10 ||
-                !validInteger(s.position) || s.position > s.queue.length || s.queue.some(q => !validScopedPair(q,s)))
+                !validInteger(s.position) || s.position > s.queue.length || s.queue.some(q => !validPair(q)))
                 throw Error('Sessão salva inválida.');
+            // Uma mudança editorial pode realocar um cartão sem mudar seu ID.
+            // Valide a estrutura, preserve o que foi avaliado e filtre só a fila futura.
+            if (s.articleIds && s.queue.some(q=>!validScopedPair(q,s)) &&
+                !cards.some(c=>s.articleIds.includes(c.note?.articleId))) throw Error('Recorte da sessão salva inválido.');
+            const pending=s.queue.slice(s.position).filter(q=>validScopedPair(q,s));
             if (value.version === 1) {
                 // A rodada antiga pode conter retornos de erros; preservar somente sua fila não avaliada.
-                if (s.position < s.queue.length) {
+                if (pending.length) {
                     const completed=s.queue.slice(0,s.position);
                     out.session = {
                         exam:s.exam, subject:s.subject, mode:s.mode, direction:s.direction,
-                        queue:s.queue.slice(s.position).map(q=>({id:q.id,direction:q.direction})), position:0,
+                        queue:pending.map(q=>({id:q.id,direction:q.direction})), position:0,
                         graded:s.position, grades:{again:0,hard:0,good:0}, legacyGraded:s.position,
                         seen:[...new Set(completed.map(q=>q.id))], recent:completed.slice(-3).map(q=>q.id),
                         retries:[], retried:[]
@@ -54,19 +59,19 @@
             } else {
                 if (!validInteger(s.graded) || !s.grades || !['again','hard','good'].every(k=>validInteger(s.grades[k])) ||
                     !validInteger(s.legacyGraded) || s.graded !== s.legacyGraded + s.grades.again + s.grades.hard + s.grades.good ||
-                    !Array.isArray(s.seen) || s.seen.length > ids.size || s.seen.some(id=>!ids.has(id)||!inArticleScope(s,id)) ||
+                    !Array.isArray(s.seen) || s.seen.length > ids.size || s.seen.some(id=>!ids.has(id)) ||
                     new Set(s.seen).size !== s.seen.length || !Array.isArray(s.recent) || s.recent.length > 3 ||
                     s.recent.some(id=>!ids.has(id)) || !Array.isArray(s.retries) || s.retries.length > ids.size ||
-                    s.retries.some(q=>!validScopedPair(q,s)||!validInteger(q.after)) || !Array.isArray(s.retried) ||
+                    s.retries.some(q=>!validPair(q)||!validInteger(q.after)) || !Array.isArray(s.retried) ||
                     s.retried.length > ids.size*3 || new Set(s.retried).size !== s.retried.length ||
                     s.retried.some(key=>{const i=key.lastIndexOf(':');return !ids.has(key.slice(0,i))||!directions.includes(key.slice(i+1));}))
                     throw Error('Sessão contínua inválida.');
                 out.session = {
                     exam:s.exam, subject:s.subject, mode:s.mode, direction:s.direction,
-                    queue:s.queue.map(q=>({id:q.id,direction:q.direction})), position:s.position,
+                    queue:[...s.queue.slice(0,s.position),...pending].map(q=>({id:q.id,direction:q.direction})), position:s.position,
                     graded:s.graded, grades:{...s.grades}, legacyGraded:s.legacyGraded,
                     seen:[...s.seen], recent:[...s.recent],
-                    retries:s.retries.map(q=>({id:q.id,direction:q.direction,after:q.after})), retried:[...s.retried],
+                    retries:s.retries.filter(q=>validScopedPair(q,s)).map(q=>({id:q.id,direction:q.direction,after:q.after})), retried:[...s.retried],
                     ...(s.articleIds ? {articleIds:[...s.articleIds],chapterThrough:s.chapterThrough} : {})
                 };
             }

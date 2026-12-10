@@ -36,6 +36,8 @@ Este arquivo é a entrada obrigatória para **qualquer tarefa no repositório**.
 
 **Questões Cebraspe:** antes de criar ou revisar questões do site ou do chat, abrir obrigatoriamente o guia 02, seção **Fórmula de elaboração de questões contextualizadas Cebraspe**, além do guia 03 para banco, provas-espelho e registro. Abrir também [Como a Cebraspe monta os itens: análise de provas reais](1%20-%20Planejamento/Como%20a%20Cebraspe%20monta%20os%20itens%20-%20analise%20de%20provas%20reais.md), que registra como a banca estrutura comandos, casos e itens em cadernos reais e traz o procedimento de redação a seguir. Reproduzir o enunciado completo e a operação de julgamento quando a modalidade exigir aplicação; não converter casos em afirmações isoladas.
 
+**Portão de validade da questão:** antes de aprovar um item, confira se o candidato consegue julgar apenas com o que aparece na tela e com a matéria do edital. Caso ausente, dado decisivo omitido, duas leituras plausíveis com gabaritos diferentes ou requisito apresentado como suficiente sem sê-lo bloqueiam o uso em simulado. Para casos compartilhados, a revisão inclui a tela real antes e depois de pular/retomar. Veja o checklist e a política para itens já respondidos no [guia 05](1%20-%20Planejamento/Guias%20de%20agentes/05-arquitetura-questoes-e-resultados.md).
+
 **Correções de questões:** ao criar ou revisar questões, aplicar a seção **Correções didáticas no site e no chat** do guia 02. Explicar a regra, aplicá-la ao fato decisivo e localizar o fundamento na própria correção exibida.
 
 ## Arquitetura de questões, Meus Resultados e regras de lote

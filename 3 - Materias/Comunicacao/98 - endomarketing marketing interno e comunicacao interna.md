@@ -5,12 +5,14 @@ title: "Endomarketing, marketing interno e comunicação interna"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-11
 ---
 
 # Endomarketing, marketing interno e comunicação interna
 
 ## Núcleo do conceito
+
+**Pergunta central:** o que muda quando a organização troca uma circular interna por um programa para melhorar a entrega do serviço? Compare finalidade, base teórica e limites institucionais.
 
 A comunicação interna abrange fluxos de informação, diálogo e escuta com os integrantes da organização. Marketing interno aplica princípios de marketing à integração de equipes, à experiência de trabalho e à qualidade do serviço. Endomarketing é expressão brasileira associada a Saul Bekin e frequentemente utilizada como equivalente de marketing interno.
 
@@ -22,7 +24,7 @@ As distinções dependem do referencial. Comunicação administrativa organiza n
 
 **Christian Grönroos**: marketing interno orientado à motivação, preparação e atitude das equipes na entrega do serviço ao público.
 
-**Mohammed Rafiq e Pervaiz Ahmed (2000)**: descrevem três fases de evolução do conceito: satisfação e motivação dos trabalhadores; orientação para o cliente; implementação de estratégias e gestão de mudança com integração interfuncional. As fases caracterizam a literatura, não etapas obrigatórias para toda organização.
+**Mohammed Rafiq e Pervaiz Ahmed.** Em [1993](https://doi.org/10.1080/0267257X.1993.9964234), o problema é a fronteira entre marketing interno e gestão de pessoas. Em [2000](https://doi.org/10.1108/08876040010347589), os autores descrevem três fases **da literatura**: satisfação e motivação dos trabalhadores; orientação para o cliente; implementação de estratégias e gestão da mudança com integração entre áreas. O segundo trabalho não é um roteiro de implantação. Uma equipe pode precisar corrigir a passagem de chamados entre setores agora, sem ter de demonstrar que completou duas fases antes.
 
 **Saul Bekin**: referência brasileira do endomarketing, articulando integração entre unidades, conhecimento dos valores institucionais e orientação ao público externo. A existência do termo brasileiro não significa que a teoria internacional de marketing interno tenha se iniciado com esse autor.
 
@@ -36,7 +38,7 @@ As distinções dependem do referencial. Comunicação administrativa organiza n
 | Gestão de pessoas | Gerir vínculo, carreira, condições e desempenho | Política de formação e avaliação |
 | Employer branding | Construir reputação como lugar de trabalho | Comunicação de experiência empregadora a candidatos |
 
-Comunicação interna e administrativa podem usar o mesmo canal. Uma campanha interna não comprova mudança cultural apenas porque teve boa distribuição.
+Um mesmo canal atende a finalidades diferentes. Para ver como diagnosticar uma barreira, propor ação e escolher a evidência de resultado, use [[3 - Materias/Comunicacao/49 - endomarketing fundamentos objetivos e fronteiras|Endomarketing: diagnóstico, ações e limites]].
 
 ## Comunicação e cultura
 
@@ -46,13 +48,13 @@ Cultura, clima, satisfação e engajamento são conceitos distintos. Na estrutur
 
 ## Aplicação na Câmara
 
-O **Ato da Mesa nº 218/2025**, em seu **art. 6º, VIII**, prevê auxiliar a gestão pela comunicação com públicos internos. O **art. 8º, parágrafo único**, contempla mapeamento de públicos externos e internos. O **art. 9º** prevê avaliação de canais e processos adequados, e o **art. 14, III**, prevê supervisão da comunicação com públicos internos e externos pelas áreas institucionais designadas.
+O [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html) distingue quatro tarefas. O **art. 6º, VIII**, dá o objetivo: auxiliar a gestão pela comunicação com públicos internos. O **art. 8º, parágrafo único**, atribui à Diretoria Executiva de Comunicação e Mídias Digitais (Direx) o mapeamento e o relacionamento com públicos específicos. O **art. 9º** prevê avaliar continuamente processos e canais. Pelo **art. 14, III**, a supervisão da comunicação com públicos internos e externos cabe à Secretaria de Comunicação Social (Secom) e à Secretaria de Participação, Interação e Mídias Digitais (Semid), por meio da Direx.
 
-Essas disposições reconhecem a relevância de comunicação interna, mas não transformam a Secom em órgão de gestão de pessoal, nem atribuem às campanhas competência para modificar direitos ou deveres funcionais. A metáfora do cliente interno tem limites: servidor público tem deveres e garantias próprios, e cidadão é titular de direitos.
+Essas disposições reconhecem a relevância de comunicação interna, mas não transformam as áreas de comunicação em unidades de gestão de pessoal, nem atribuem às campanhas competência para modificar direitos ou deveres funcionais. A metáfora do cliente interno tem limites: servidor público tem deveres e garantias próprios, e cidadão é titular de direitos.
 
 ## Casos comentados
 
-**Caso A:** enviar uma nova regra de trabalho é comunicação administrativa, dentro do ambiente da comunicação interna, sem constituir automaticamente programa de marketing interno.
+**Caso A:** uma circular comunica o prazo de uma etapa de trabalho. É comunicação administrativa. Se o prazo falha porque duas áreas tratam chamados de forma incompatível, redesenhar o fluxo com essas equipes é uma intervenção distinta, que pode integrar marketing interno. A relevância está na finalidade e nas condições do serviço, não no meio usado para divulgar a circular.
 
 **Caso B:** divulgar cartazes sobre cooperação sem alterar processos que impedem colaboração não comprova integração organizacional.
 
@@ -74,13 +76,7 @@ Essas disposições reconhecem a relevância de comunicação interna, mas não 
 
 **Item 4.** A classificação entre comunicação interna, administrativa e endomarketing depende exclusivamente do meio utilizado. **Errado.** Finalidade e tipo de atividade são centrais; um mesmo canal pode servir a todas.
 
-## Cotejo autoral: Rafiq e Ahmed, 1993 versus 2000 (11/11/2026)
-
-**Correção de proveniência:** o artigo de **Rafiq e Ahmed (1993)**, [*The scope of internal marketing: Defining the boundary between marketing and human resource management*](https://doi.org/10.1080/0267257X.1993.9964234), examina a fronteira entre marketing interno e gestão de pessoas e os problemas da metáfora do cliente interno. Já a enumeração de **três fases históricas** (satisfação/motivação de empregados, orientação ao cliente, implementação de estratégia/gestão de mudança) é explicitamente formulada em **Rafiq e Ahmed (2000)**, [*Advances in the internal marketing concept: definition, synthesis and extension*](https://doi.org/10.1108/08876040010347589), conforme o resumo autoral de [Monash University](https://research.monash.edu/en/publications/advances-in-the-internal-marketing-concept-definition-synthesis-a/). O artigo didático não distinguia as duas obras na lista de fontes.
-
-**Item 2 preexistente, Errado: confirmado pela obra de 2000**, que inclui mudança e implementação estratégica. **Item 1, Certo:** a metáfora de clientes internos ligada a Berry é compatível com a discussão histórica, mas a obra original de Berry não foi cotejada nesta rodada. **Item 3, Certo:** permanece fundamentado no Ato da Mesa 218/2025, sem inferir que comunicação interna seja equivalente a gestão de pessoas. **Item 4, Errado:** distinção conceitual interna, que não exige um canal exclusivo para cada função.
-
-**Novo item C/E inédito:** “As três fases do marketing interno descritas por Rafiq e Ahmed, em 2000, são três etapas de execução obrigatórias para qualquer órgão público, devendo ocorrer sucessivamente sem adaptações.” **Errado.** São uma revisão da evolução da literatura, não fases compulsórias do trabalho de uma organização.
+**Item 5, inédito.** “As três fases do marketing interno descritas por Rafiq e Ahmed, em 2000, são três etapas de execução obrigatórias para qualquer órgão público, devendo ocorrer sucessivamente sem adaptações.” **Errado.** São uma revisão da evolução da literatura, não fases compulsórias do trabalho de uma organização.
 
 ## Relações e heurísticas
 

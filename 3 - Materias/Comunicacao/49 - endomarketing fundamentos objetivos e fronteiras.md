@@ -5,7 +5,7 @@ title: "Endomarketing: objetivos, ações, públicos e fronteiras com comunicaç
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-11
 ---
 
 # Endomarketing: objetivos, ações, públicos e fronteiras com comunicação interna
@@ -24,7 +24,9 @@ Pré-requisitos: [[3 - Materias/Comunicacao/09 - comunicacao interna|Comunicaç�
 
 ## Autor, conceito e limites: Saul Bekin
 
-Bekin desenvolve o endomarketing a partir da ideia de levar a preocupação de marketing também às relações com o público interno. Obras de referência incluem *Conversando sobre endomarketing* (1990) e *Endomarketing: como praticá-lo com sucesso* (2004 e edições posteriores). Seus fundamentos ligam **relacionamento interno**, **valorização e capacitação**, **objetivos compartilhados**, **integração das atividades** e **qualidade dos serviços**.
+Bekin desenvolve o endomarketing a partir da ideia de levar a preocupação de marketing também às relações com o público interno. Obras de referência incluem [*Conversando sobre endomarketing* (1995)](https://www.endomarketing.com.br/site.php?lang=&opt=edicao01) e *Endomarketing: como praticá-lo com sucesso*. Seus fundamentos ligam **relacionamento interno**, **valorização e capacitação**, **objetivos compartilhados**, **integração das atividades** e **qualidade dos serviços**.
+
+**Da prática à publicação.** No [relato autobiográfico de Bekin](https://abramark.com.br/hall-da-fama/saul-faingaus-bekin/), 1975 marca o início da prática que associa ao conceito, e 1991 é o ano em que afirma ter feito o registro no Instituto Nacional da Propriedade Industrial (INPI). A primeira edição de *Conversando sobre endomarketing* foi lançada em **1995**, segundo a ficha do autor. A experiência, o registro alegado do termo e a publicação do livro são fatos distintos; não demonstram que toda a literatura internacional sobre marketing interno partiu dele. Veja [[3 - Materias/Comunicacao/98 - endomarketing marketing interno e comunicacao interna|Marketing interno: autores e aplicação à Câmara]] para comparar essas tradições.
 
 O objetivo de “tratar os colaboradores como clientes internos” é uma metáfora gerencial: pode servir para enfatizar cuidado com as pessoas e com a experiência de trabalho. **Não implica** que trabalhadores se tornem consumidores sem direitos, que discordâncias devam ser eliminadas ou que uma organização pública exista para vender seus próprios interesses.
 
@@ -112,16 +114,6 @@ Em organizações públicas, é importante distinguir **finalidade do serviço a
 
 **Gabarito: Errado.** **Conhecimento, habilidade e condições materiais** são objetos diferentes. Mecanismo: inferência de resultados não observados.
 
-## Cotejo autoral: Bekin, data e fronteiras (11/11/2026)
-
-O [perfil autobiográfico de Saul Faingaus Bekin na Academia Brasileira de Marketing](https://abramark.com.br/hall-da-fama/saul-faingaus-bekin/) atribui ao autor a origem do conceito em **1975** e registra reivindicação de registro no INPI em **1991**. O [site do próprio autor, seção Fundamentos](https://www.endomarketing.com.br/site.php?lang=1&opt=endomarketing), apresenta fundamentos desenvolvidos em **1990**, com prática desde 1975. **Origem relatada, formulação publicada e registro são eventos diferentes**; as datas do relato autobiográfico não provam, por si, autoria exclusiva de toda a tradição internacional de marketing interno.
-
-A [apresentação editorial da obra de Bekin](https://www.endomarketing.com.br/site.php?lang=1&opt=edicao02) relaciona endomarketing a valorização e capacitação de trabalhadores, integração e qualidade de serviços oferecidos aos clientes. A mesma fonte dá o lançamento da edição ali apresentada como **outubro de 2003**, enquanto outras edições e registros bibliográficos mencionam **2004**; deve-se identificar a edição quando o ano fizer diferença, sem converter uma data de catálogo em cronologia universal.
-
-**Cotejo dos itens C/E inéditos:** item 1 **Certo**: o foco interno e a finalidade de relacionamento/serviço são compatíveis com a apresentação do autor, enquanto a distinção para mera instrução operacional é uma **inferência editorial**; item 2 **Errado**: os três níveis nomeados pertencem ao modelo cultural de Schein, não aos fundamentos apresentados por Bekin; item 3 **Errado**: conhecer a missão é diferente de demonstrar capacidades e condições de execução. **Gabaritos mantidos**, sem atribuir os três itens à banca real.
-
-**Ressalvas:** a origem e a edição foram cotejadas em fontes autorais e editoriais disponíveis; **não houve leitura integral dos livros de 1990 ou 2004**, nem validação das relações com gestão de pessoas e resultados no setor público. Este artigo permanece **Corrigido no recorte bibliográfico e didático**, sem certificação integral, testes de links internos ou renderização.
-
 ## Aplicação discursiva
 
 Em um plano institucional, identificar problema, públicos, objetivo, ações de comunicação, decisões gerenciais necessárias e indicadores correspondentes. Propor participação com retorno efetivo, respeitar funções e jornadas distintas e examinar a qualidade dos serviços sem inferir melhorias apenas por volume de mensagens.
@@ -132,9 +124,9 @@ Em um plano institucional, identificar problema, públicos, objetivo, ações de
 
 ## Fontes e limites
 
-- Saul Faingaus Bekin, *Conversando sobre endomarketing* (1990); *Endomarketing: como praticá-lo com sucesso* (2004 e edições posteriores). [Apresentação bibliográfica e editorial](https://www.endomarketing.com.br/site.php?lang=1&opt=edicao02).
+- Saul Faingaus Bekin, [*Conversando sobre endomarketing* (1995)](https://www.endomarketing.com.br/site.php?lang=&opt=edicao01); *Endomarketing: como praticá-lo com sucesso*. [Apresentação bibliográfica e editorial](https://www.endomarketing.com.br/site.php?lang=1&opt=edicao02).
 - Margarida M. Krohling Kunsch, *Planejamento de relações públicas na comunicação integrada* (2003); verbete “Comunicação Integrada” no *Dicionário de Comunicação Organizacional* (UFSM, 2018).
 - Mary Welch e Paul R. Jackson, [*Rethinking internal communication: a stakeholder approach* (2007)](https://doi.org/10.1108/13563280710744847).
-- [[3 - Materias/Comunicacao/09 - comunicacao interna|Comunicação interna: definições e recorte FGV preservados]]; [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional]]; [[3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras|Cultura e clima]].
+- [[3 - Materias/Comunicacao/09 - comunicacao interna|Comunicação interna: funções e canais]]; [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional]]; [[3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras|Cultura e clima]].
 
 **Limites:** as tabelas e etapas de decisão são didáticas, não uma sequência literal do autor. Os exemplos são hipotéticos e os itens C/E são inéditos.

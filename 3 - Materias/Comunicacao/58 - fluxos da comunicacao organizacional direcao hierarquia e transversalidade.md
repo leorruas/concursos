@@ -18,7 +18,7 @@ Uma diretoria comunica nova regra às equipes, recebe relatórios dos servidores
 
 A pergunta central é: **quem comunica com quem, em relação ao nível hierárquico e às áreas envolvidas?**
 
-Pré-requisitos: [[3 - Materias/Comunicacao/09 - comunicacao interna|Comunicação interna]], [[3 - Materias/Comunicacao/57 - comunicacao integrada modalidades articulacao e governanca|Comunicação integrada]] e [[3 - Materias/Comunicacao/59 - redes formais informais grapevine e circulacao da informacao|Redes de comunicação]].
+Pré-requisitos: [[3 - Materias/Comunicacao/09 - comunicacao interna|Comunicação interna]], [[3 - Materias/Comunicacao/57 - comunicacao integrada modalidades articulacao e governanca|Comunicação integrada]].
 
 ## Os quatro fluxos de Curvello
 
@@ -27,7 +27,7 @@ Pré-requisitos: [[3 - Materias/Comunicacao/09 - comunicacao interna|Comunicaç�
 | Descendente | Superior para subordinado | Direção orienta funcionários | Enviar não prova compreensão |
 | Ascendente | Subordinado para superior | Equipe relata problema à chefia | Canal aberto não prova participação decisória |
 | Horizontal ou lateral | Pessoas ou unidades de patamar equivalente | Duas coordenações negociam prazo | Pode ser formal ou informal |
-| Transversal | Comunicação atravessa áreas e barreiras hierárquicas | Técnica de uma área colabora diretamente com gestor de outra | Não elimina responsabilidades institucionais |
+| Transversal | Comunicação cruza fronteiras de áreas e pode cruzar níveis | Técnica de uma área colabora diretamente com gestor de outra | Não elimina responsabilidades institucionais |
 
 ### Descendente
 
@@ -55,11 +55,11 @@ A comunicação **horizontal** conecta participantes de posição equivalente. P
 
 ### Transversal
 
-A comunicação **transversal** atravessa departamentos e separações hierárquicas, especialmente em atividades intersetoriais. Não depende do uso de tecnologia: pode ocorrer em reunião de projeto, conversa ou documento compartilhado.
+A comunicação **transversal** atravessa fronteiras entre áreas e pode chegar a níveis hierárquicos diferentes, sobretudo em projetos interdepartamentais. [Curvello (2012, p. 23–24)](https://biblioteca.faculdadeunimed.edu.br/phl84/pdf/Comunicacaointernaeculturaorganizacional.pdf) relaciona essa possibilidade a tecnologias como e-mail e intranet, que facilitam o contato direto. O meio facilita a troca, mas não é o critério de classificação: um aviso da direção a sua equipe continua descendente, mesmo por e-mail.
 
 **Exemplo:** uma servidora de atendimento e o responsável por tecnologia de outro departamento trocam informações diretamente para corrigir procedimento, sem percorrer toda a cadeia de chefias.
 
-**Limite:** atravessar níveis não significa eliminar competências, responsabilidades ou procedimentos. A comunicação pode ser transversal e formal.
+**Limite:** atravessar uma fronteira não elimina competências. Se duas gerências de mesmo nível trocam informações, o recorte hierárquico permite chamar a troca de horizontal; o recorte interdepartamental pode destacar a transversalidade de um projeto. Não trate setor diferente ou aplicativo como resposta automática: observe o que o enunciado põe em primeiro plano e qual autor adota.
 
 ## Diagonal e circular: categorias de outras classificações
 
@@ -109,18 +109,6 @@ A mudança de canal para reunião presencial não altera automaticamente a dire�
 
 **Gabarito: Certo.** A categoria horizontal considera a equivalência entre as posições.
 
-## Prova real Cebraspe DPDF, edital 2020, aplicação 2022: fluxos e ambientes (11/11/2026)
-
-O [caderno oficial DPDF 548_DPDF_005_01](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/548_DPDF_005_01.PDF), aplicado em **13/02/2022** apesar da identificação “Edital: 2020”, cobra, no **item 57 (Errado)**, uma definição de **ambiente setorial** que descreve, na verdade, fatores **internos**: pessoas, competências e infraestrutura da própria organização. O **item 60 (Errado)** nega influência da comunicação interna na trajetória da organização. Ambos foram confrontados diretamente com o [gabarito oficial definitivo](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/GAB_DEFINITIVO_548_DPDF_005_01.PDF).
-
-**Lição:** ambiente **interno** descreve recursos, capacidades e dinâmicas organizacionais; ambiente **setorial** examina relações externas pertinentes ao setor. Comunicação interna e externa podem produzir efeitos interdependentes, mas um fluxo descendente, ascendente, horizontal ou diagonal não demonstra por si impacto causal ou qualidade da estratégia. O julgamento dos itens 57 e 60 decorre do contexto da prova histórica e não substitui definição autoral das categorias de fluxo.
-
-## Oficina aplicada: o mesmo assunto em quatro direções de fluxo (11/11/2026)
-
-**Situação hipotética:** a Câmara altera uma rotina de atendimento e precisa comunicar a mudança entre equipes, diretorias e unidades responsáveis. **Primeiro, a direção divulga nova orientação aos atendentes**: fluxo **descendente**. **Segundo, os atendentes relatam falhas e propõem ajustes à chefia**: fluxo **ascendente**. **Terceiro, duas equipes do mesmo nível coordenam a atualização dos materiais**: fluxo **horizontal**. **Quarto, uma técnica de atendimento aciona diretamente a chefia de outra unidade para resolver falha interdepartamental**: fluxo **transversal**, na formulação de Curvello, pois cruza unidades e níveis de hierarquia. A troca pode ocorrer por e-mail, reunião, sistema de processo ou mensagem espontânea: **o canal e a formalidade não definem, por si, o sentido do fluxo**.
-
-**Fronteira autoral:** [Curvello (2012, p. 23–24), em reprodução acadêmica publicada pelo Ifes](https://revistas.ifes.edu.br/index.php/ric/pt_BR/article/download/258/232), considera a expansão de tecnologias como e-mail e intranet no surgimento de condições para o fluxo transversal, **sem defini-lo simplesmente como toda mensagem eletrônica**. Sua marca é atravessar fronteiras entre setores e, inclusive, níveis hierárquicos. Algumas classificações de outros autores distinguem fluxos diagonais ou circulares: antes de julgar uma assertiva, identificar a fonte nomeada.
-
 **Item 4, inédito.** Uma comunicação enviada pela diretoria por aplicativo de mensagens aos seus subordinados é, necessariamente, transversal, porque o uso de tecnologia digital descaracteriza o fluxo descendente.
 
 **Gabarito: Errado.** O destinatário subordinado mantém o sentido **descendente**. O meio digital é variável de canal, não a direção hierárquica.
@@ -129,17 +117,16 @@ O [caderno oficial DPDF 548_DPDF_005_01](https://cdn.cebraspe.org.br/concursos/d
 
 **Gabarito: Certo.** Os fluxos descrevem os deslocamentos em momentos diferentes. A formalização não é requisito exclusivo de um único fluxo.
 
-**Referências:** [Curvello, *Comunicação Interna*](https://www.acaocomunicativa.pro.br/comintnew.pdf) e [reprodução de 2016 em revista acadêmica do Ifes](https://revistas.ifes.edu.br/index.php/ric/pt_BR/article/download/258/232). Exercícios 4–5 são autorais e não foram extraídos da prova DPDF citada na seção anterior. A situação de atendimento é didática.
-
 ## Heurísticas
 
-**Superior para equipe:** descendente. **Equipe para superior:** ascendente. **Pares:** horizontal. **Fronteiras entre áreas e níveis:** transversal ou diagonal segundo a fonte. **Curvello:** quatro fluxos. **Circular:** categoria em outras formulações. **Formalidade, modalidade e canal não determinam o fluxo**.
+**Superior para equipe:** descendente. **Equipe para superior:** ascendente. **Pares:** horizontal. **Fronteiras entre setores, inclusive entre níveis:** verificar o critério transversal ou diagonal segundo a fonte. **Curvello:** quatro fluxos. **Circular:** categoria em outras formulações. **Formalidade, modalidade e canal não determinam o fluxo**.
 
 ## Fontes e limites
 
-- CURVELLO, João José Azevedo. [*Comunicação Interna*](https://www.acaocomunicativa.pro.br/comintnew.pdf); *Comunicação interna e cultura organizacional* (2002; edições posteriores).
+- CURVELLO, João José Azevedo. [*Comunicação interna e cultura organizacional*, 2ª ed. (2012), p. 23–24](https://biblioteca.faculdadeunimed.edu.br/phl84/pdf/Comunicacaointernaeculturaorganizacional.pdf).
+- Para a distinção entre ambiente interno e setorial, em vez de direção de fluxos: itens 57 e 60 do [caderno da Defensoria Pública do Distrito Federal (DPDF), edital 2020, aplicado em 2022](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/548_DPDF_005_01.PDF), ambos errados no [gabarito definitivo](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/GAB_DEFINITIVO_548_DPDF_005_01.PDF).
 - FAYOL, Henri. *Administration Industrielle et Générale* (1916).
 - [*Formal Communication Networks*, livro aberto sobre comunicação organizacional](https://open.library.okstate.edu/orgcomm/chapter/5-2-formal-communication-networks/).
 - [*Avaliação dos espaços de construção de conhecimento*, revisão de fluxos e redes](https://www.scielo.br/j/pci/a/L56Mm8fwpxqpbkzD5hF6RBk/).
 
-As tabelas, os casos e os itens de prova são construções didáticas. Autores podem diferir sobre a terminologia de fluxos diagonal, transversal e circular. O conteúdo anterior de FGV da nota Comunicação Interna continua preservado. Publicação editorial não comprova estudo individual.
+As tabelas, os casos e os itens de prova são construções didáticas. Autores podem diferir sobre a terminologia de fluxos diagonal, transversal e circular.

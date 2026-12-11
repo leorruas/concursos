@@ -89,7 +89,7 @@ A rede informal surge de interações e laços sociais que não foram necessaria
 
 Uma informação pode ser **correta** e chegar por rede informal. Uma orientação **incorreta** pode ser publicada formalmente por engano. Um rumor pode surgir de evidências incompletas sem plano deliberado de enganar.
 
-**Exemplo:** antes da publicação oficial, colegas comentam a possível mudança de turno. A rede é informal e a notícia ainda necessita verificação. Quando a direção publica horário diferente, torna-se possível corrigir a informação. O fato de a primeira conversa ter sido informal não determina sua veracidade a priori.
+**Exemplo:** antes da publicação oficial, colegas comentam a possível mudança de turno. A rede é informal e a notícia ainda necessita verificação. Antes de repetir ou desmentir a notícia, confira quem pode decidir a mudança, qual é a versão em vigor e desde quando. A conversa informal é uma pista sobre a dúvida; a publicação formal dá referência para conferi-la. Se a publicação contiver erro, também precisa ser corrigida.
 
 Conexão: [[3 - Materias/Comunicacao/18 - fact checking e desinformacao|Desinformação, rumor e fact-checking]].
 
@@ -111,7 +111,7 @@ Em **rede formal**, verificar se regras e procedimentos estão atualizados, se h
 
 Em **rede informal**, compreender quais dúvidas, experiências e necessidades aparecem, verificando conteúdos antes de adotar conclusões. Tentar extinguir contatos espontâneos pode dificultar a circulação de informações relevantes. Ao mesmo tempo, decisões com efeitos formais precisam ser registradas pelo procedimento competente.
 
-**Fronteira de gestão:** rede informal pode sinalizar problema real, mas não substitui a publicação oficial de norma. Rede formal pode registrar corretamente a decisão, mas não prova por si que todos foram informados e entenderam.
+**Aplicação:** se um boato sobre o prazo estiver produzindo orientações divergentes, valide o prazo com a área responsável, publique o esclarecimento datado e alinhe a versão usada no atendimento. Não exponha quem trouxe a dúvida. Depois, verifique separadamente se as equipes receberam a orientação, se conseguem explicar a regra e se orientam o público corretamente. Contar quantos avisos foram enviados não mede nenhum dos dois últimos resultados.
 
 ## Exemplos progressivos
 
@@ -145,20 +145,6 @@ Em **rede informal**, compreender quais dúvidas, experiências e necessidades a
 
 **Gabarito: Errado.** Informal refere-se aos vínculos; informação verdadeira ou falsa e direção do fluxo são outros critérios.
 
-## Prova real Cebraspe DPDF, edital 2020, aplicação 2022: rede informal (11/11/2026)
-
-No [item 63 da prova oficial DPDF, cargo Comunicação Social](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/548_DPDF_005_01.PDF), o enunciado atribui ao sistema **informal** de comunicação interna uma circulação de conteúdos de trabalho com disseminação **restrita e predeterminada**, características ligadas a canais e procedimentos **formais**. O [gabarito definitivo oficial](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/GAB_DEFINITIVO_548_DPDF_005_01.PDF) indica **Errado**.
-
-**Mecanismo:** troca de atributos entre categorias vizinhas. Rede informal não é sinônimo de informação falsa, ausência de vínculo com o trabalho ou impossibilidade de controle parcial: distingue-se sobretudo pela origem e regulação social das relações, ao contrário do canal institucional previamente estabelecido. **C/E inédito, calibrado por esta prova:** “A característica central da rede informal de comunicação é a disseminação exclusivamente autorizada e predeterminada no organograma.” **Errado**. Este último é exercício criado para estudo, distinto do item histórico 63. A prova foi aplicada em **2022**, sob edital identificado como 2020.
-
-## Oficina aplicada: procedência da mensagem, circulação e controle de boatos (11/11/2026)
-
-**Situação:** uma alteração de prazo é anunciada por ato oficial. Em seguida, trabalhadores comentam espontaneamente que outra mudança ocorrerá. O **ato publicado e o canal institucional estabelecido** pertencem à rede **formal**; a conversa espontânea entre colegas pertence à rede **informal**, mesmo que parte dela seja verdadeira. A direção desse fluxo pode ser ascendente, descendente ou horizontal: rede e fluxo são critérios independentes. O gestor deve verificar a **fonte, o conteúdo, a versão e a data**, sem presumir falsidade de toda rede informal nem aceitar como correta toda mensagem formal.
-
-**Quatro padrões de Keith Davis:** *single strand* corresponde a retransmissão sucessiva de pessoa para pessoa; *gossip* ocorre quando alguém conta a muitos diretamente; *probability* descreve seleção aleatória de contatos para retransmissão; *cluster* envolve comunicação com contatos selecionados que podem redistribuir a outros de sua rede. A [obra aberta de comunicação organizacional da Oklahoma State University](https://open.library.okstate.edu/orgcomm/chapter/5-3-informal-communication-networks/) apresenta a tipologia de Davis (1969). Esses padrões descrevem **mecanismos de circulação**, não classes de verdade da informação. O mesmo grupo pode adotar padrões diferentes ao longo do tempo.
-
-**Caso progressivo de resposta institucional:** (A) uma informação circula informalmente e ainda não é confirmada: identificar fato verificável e dúvidas; (B) a equipe publica esclarecimento com versão e responsável, sem expor indevidamente trabalhadores; (C) relatos mostram divergência persistente no atendimento: corrigir o processo e os canais formais; (D) a instituição quer avaliar se a correção chegou a públicos internos: medir recebimento, compreensão e execução, evitando deduzir aprendizagem pelo mero número de comunicados.
-
 **Item 4, inédito.** Se uma informação circula em rede informal segundo o padrão *cluster* de Davis, ela é necessariamente falsa porque a seleção de contatos é uma característica exclusiva de boatos.
 
 **Gabarito: Errado.** *Cluster* identifica **a escolha seletiva dos contatos** na disseminação, não a veracidade do conteúdo.
@@ -167,7 +153,11 @@ No [item 63 da prova oficial DPDF, cargo Comunicação Social](https://cdn.cebra
 
 **Gabarito: Certo.** Uma estrutura oficial não torna automaticamente cada informação verdadeira, assim como a circulação espontânea não implica falsidade. São exercícios autorais, separados da prova real DPDF descrita no artigo.
 
-**Fontes:** [Keith Davis, padrões de redes informais, síntese universitária](https://open.library.okstate.edu/orgcomm/chapter/5-3-informal-communication-networks/); [[3 - Materias/Comunicacao/58 - fluxos da comunicacao organizacional direcao hierarquia e transversalidade|Fluxos organizacionais]]; [[3 - Materias/Comunicacao/51 - gestao do clima pela comunicacao alcance limites e avaliacao|Escuta e clima]]. Os exemplos e respostas operacionais são didáticos e não descrevem eventos reais na Câmara.
+### Prova real Cebraspe: rede informal
+
+No [item 63 da prova de Comunicação Social da Defensoria Pública do Distrito Federal (DPDF)](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/548_DPDF_005_01.PDF), o enunciado atribui ao sistema **informal** de comunicação interna uma circulação de conteúdos de trabalho com disseminação **restrita e predeterminada**, características ligadas a canais e procedimentos **formais**. O [gabarito definitivo oficial](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/GAB_DEFINITIVO_548_DPDF_005_01.PDF) indica **Errado**.
+
+**Mecanismo:** troca de atributos entre categorias vizinhas. Rede informal não é sinônimo de informação falsa, ausência de vínculo com o trabalho ou impossibilidade de controle parcial: distingue-se sobretudo pela origem e regulação social das relações, ao contrário do canal institucional previamente estabelecido. **C/E inédito, calibrado por esta prova:** “A característica central da rede informal de comunicação é a disseminação exclusivamente autorizada e predeterminada no organograma.” **Errado**. Este último é exercício criado para estudo, distinto do item histórico 63. A prova foi aplicada em **2022**, sob edital identificado como 2020.
 
 ## Heurísticas e relações
 
@@ -177,9 +167,9 @@ Veja [[3 - Materias/Comunicacao/58 - fluxos da comunicacao organizacional direca
 
 ## Fontes e limites
 
-- CURVELLO, João José Azevedo. [*Comunicação Interna*](https://www.acaocomunicativa.pro.br/comintnew.pdf); *Comunicação interna e cultura organizacional* (2002; edição posterior).
+- CURVELLO, João José Azevedo. [*Comunicação interna e cultura organizacional*, 2ª ed. (2012), p. 23–24](https://biblioteca.faculdadeunimed.edu.br/phl84/pdf/Comunicacaointernaeculturaorganizacional.pdf).
 - DAVIS, Keith. *Grapevine Communication Among Lower and Middle Managers* (1969), *Personnel Journal*, 48, p. 269–272.
 - [*Informal Communication Networks*, livro aberto de comunicação organizacional](https://open.library.okstate.edu/orgcomm/chapter/5-3-informal-communication-networks/).
 - [*Formal Communication Networks*, mesmo livro aberto](https://open.library.okstate.edu/orgcomm/chapter/5-2-formal-communication-networks/).
 
-As tabelas, aplicações e questões são didáticas. Os padrões de Davis são modelos de difusão e não garantem que cada rede real siga apenas uma forma. Publicação editorial não equivale a aprendizagem pessoal.
+As tabelas, aplicações e questões são didáticas. Os padrões de Davis são modelos de difusão e não garantem que cada rede real siga apenas uma forma.

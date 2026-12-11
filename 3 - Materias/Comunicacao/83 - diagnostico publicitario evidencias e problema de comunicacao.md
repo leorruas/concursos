@@ -105,6 +105,8 @@ O [Apêndice I da Portaria Secom/PR nº 35/2025](https://www.gov.br/secom/pt-br/
 
 ## Casos progressivos
 
+Hipótese testável: usuários abandonam a consulta à pauta porque o botão recebe o rótulo genérico “Documentos”. Em um teste de tarefa, distribua aleatoriamente duas versões que diferem apenas no rótulo e compare a proporção de pessoas que localizam a pauta correta. Registre também falhas de carregamento. Se a troca de rótulo pouco alterar o resultado e o abandono acompanhar os erros técnicos nas duas versões, investigue a disponibilidade da página antes de recomendar uma campanha.
+
 **Caso A, sintoma:** há menos inscrições que no período anterior. A única conclusão disponível é a mudança observada, sujeita à qualidade do registro.
 
 **Caso B, hipótese de comunicação:** gestores dizem que o público desconhece a ação. Essa é explicação a testar, e não resultado do diagnóstico.

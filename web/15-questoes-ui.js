@@ -364,58 +364,6 @@ function renderSuggestions(review,repeat,weekly){
  offer('Praticar caso compartilhado','Julgue itens sobre o mesmo cenário. A correção aparece após cada resposta.',
   loggedIn&&!seenByContest.has(exam.id)?[]:sharedCasePracticeIds(pool,seen),'aprendizagem');
  toggle('qs-suggestions',list.childElementCount>0);
- renderDailyPlan();
-}
-let discursiveProposals=null;
-function loadDiscursive(){
- if(discursiveProposals!==null)return;
- discursiveProposals=[];
- fetch('data/propostas-discursivas-camara.json').then(r=>r.ok?r.json():null).then(j=>{
-  if(Array.isArray(j?.propostas)){discursiveProposals=j.propostas;renderDailyPlan();}
- }).catch(()=>{});
-}
-function renderDiscursive(exam){
- const box=$('qs-today-discursive');box.replaceChildren();
- const p=exam.id==='camara-2026'?DailyPlan.dailyDiscursive(discursiveProposals,Date.now()):null;
- box.hidden=!p;
- if(!p)return;
- const kind=p.tipo==='peca-tecnica'?'Peça técnica':'Questão discursiva';
- box.append(elem('strong','Discursiva de hoje · '+kind+' · '+p.topic),elem('p',p.command),
-  elem('p','Escreva sem consulta, em até '+p.maxLines+' linhas, e só depois confira os quesitos. Nada é gravado aqui.'));
- const d=elem('details');d.append(elem('summary','Conferir quesitos'));
- const ul=elem('ul');for(const x of p.expectedElements||[])ul.append(elem('li',x));
- d.append(ul);box.append(d);
-}
-function renderDailyPlan(){
- const exam=contest();
- if(!exam||exam.id==='dataprev-2026'||!globalThis.DailyPlan||!data?.map){toggle('qs-today',false);return;}
- const attempts=storeRead().filter(s=>s.concursoId===exam.id).flatMap(s=>(s.answers||[]).filter(a=>a.mode!=='avaliacao'));
- const pool=available().filter(q=>!q.annulled);
- const plan=DailyPlan.dailyPlan({attempts,questions:data.map,pool,exam:exam.id,
-  pickNew:(fresh,n)=>QuestionVariety.pickVaried(fresh,n,{seenIds:new Set(),catalog:pool})});
- const box=$('qs-today-actions');box.replaceChildren();
- const add=(title,reason,ids,mode)=>{
-  if(!ids.length)return;
-  const b=elem('button'),n=ids.length+(ids.length===1?' questão':' questões'),d=elem('span',reason);
-  b.type='button';b.className='qs-suggestion';d.className='qs-suggestion-reason';
-  const c=elem('span',n);c.className='qs-meta';
-  b.append(elem('strong',title),c,d);
-  b.addEventListener('click',()=>start(ids,mode));
-  box.append(b);
- };
- add('Retestes de hoje','Conceitos errados antes, com questão diferente (1, 3 e 7 dias após o erro).',plan.retestIds,'reteste');
- add('Questões novas','Ainda sem tentativa neste navegador, começando pelas matérias menos respondidas.',plan.newIds,'aprendizagem');
- $('qs-today-summary').textContent=plan.dueTotal+' conceito(s) com reteste vencido; '+plan.retestIds.length+
-  ' com questão alternativa disponível. Histórico local deste navegador'+(loggedIn?'; a fila privada fica em Meus resultados':'')+
-  '.';
- const rows=$('qs-board-rows');rows.replaceChildren();
- for(const r of plan.board){
-  rows.append(elem('p',r.subjectId+': '+r.answered+'/'+r.total+' respondidas ('+r.percentAnswered+'%) · líquida '+
-   (r.net>0?'+':'')+r.net+' · conceitos com erro repetido: '+r.recurring+
-   (r.answered<15?' · amostra pequena':'')));
- }
- loadDiscursive();renderDiscursive(exam);
- toggle('qs-today',box.childElementCount>0||plan.board.length>0||!$('qs-today-discursive').hidden);
 }
 // Itens de Finanças cujo cálculo é o centro e o método é periférico ao programa (edital 15.2.4, Cargo 1): tarifa em duas partes,
 // custo de abatimento, perda de bem-estar, divisão do ônus por elasticidades, equalização e projetos. Ficam no treino, fora do sorteio do simulado geral.

@@ -64,6 +64,8 @@ O **art. 37, § 1º, da Constituição Federal** prevê que publicidade dos atos
 
 ## Casos progressivos: mudar uma variável
 
+Em entrevista sobre uma votação, a repórter pode perguntar a defensores e críticos quais efeitos esperam de uma emenda. O art. 11, parágrafo único, permite perguntas que esclareçam as posições em debate. O inciso I veda a manifestação de opinião própria de quem produz o conteúdo institucional. Ao editar as respostas, preservar o contexto evita a distorção vedada pelo inciso IV. O art. 12 exige observar a proporcionalidade da representação partidária e veda favorecer posições políticas. O dispositivo não fixa uma divisão aritmética do tempo de cada entrevista. Na distribuição da reportagem, o art. 9º prevê canais próprios abertos ao público e admite plataformas privadas complementares.
+
 **Caso A: informação institucional.** O portal da Câmara publica ordem do dia, tramitação e documentação de uma proposição. A finalidade predominante é informar o trabalho legislativo e favorecer acesso e controle social, com suporte da comunicação institucional e pública.
 
 **Caso B: mesma proposição, novo enquadramento.** Um canal oficial publica explicação das posições apresentadas no debate, com fontes verificáveis e sem privilegiar uma bancada. O tema continua político, mas o **tratamento editorial** pode permanecer institucional, compatível com pluralismo e precisão.

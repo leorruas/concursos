@@ -80,6 +80,8 @@ Quando parte do documento estiver legitimamente protegida, o art. 4º, § 2º, d
 
 ## Casos progressivos e fronteiras
 
+No atendimento a um pedido, o art. 8º determina acesso imediato à informação disponível sob responsabilidade do órgão. Quando isso for inviável, o Serviço de Informação ao Cidadão tem até 20 dias para indicar como consultar, fundamentar eventual recusa ou informar que a Câmara não possui o registro. A prorrogação por até dez dias exige justificativa expressa e ciência do requerente. Se a informação já for pública, o § 6º permite indicar por escrito onde e como obtê-la, ressalvada a declaração de que o interessado não dispõe dos meios necessários. Ao indicar a página de uma proposição, confira se o registro corresponde à fase solicitada: o parecer do relator e a deliberação da comissão documentam atos diferentes.
+
 **Caso A, divulgação ativa:** há uma votação nominal e resultado oficial disponível. A equipe prepara síntese com link para a votação e identifica o objeto e a data. A postagem favorece descoberta, mas a obrigação de disponibilização do resultado oficial possui fundamento próprio.
 
 **Caso B, conteúdo técnico:** o público não entende a diferença entre aprovação na comissão e aprovação final. A equipe acrescenta explicação sobre a fase legislativa com referência à tramitação. A variável alterada é a **inteligibilidade**, mantendo o documento original acessível.

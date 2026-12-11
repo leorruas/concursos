@@ -49,7 +49,7 @@ Este é o roteiro de **Comunicação Social para Divulgação Institucional (Car
 - [[3 - Materias/Comunicacao/57 - comunicacao integrada modalidades articulacao e governanca|Comunicação integrada: modalidades de Kunsch, articulação e governança]]
 - [[3 - Materias/Comunicacao/58 - fluxos da comunicacao organizacional direcao hierarquia e transversalidade|Fluxos de comunicação organizacional: direção e hierarquia]]
 - [[3 - Materias/Comunicacao/59 - redes formais informais grapevine e circulacao da informacao|Redes formais e informais: grapevine e circulação da informação]]
-- [[3 - Materias/Comunicacao/02 - comunicacao publica|🔄 Comunicação pública]]
+- [[3 - Materias/Comunicacao/02 - comunicacao publica|Comunicação pública]]
 - [[3 - Materias/Comunicacao/03 - lai lgpd e transparencia|LAI, LGPD e transparência (nota transferida)]]
 - [[3 - Materias/Comunicacao/06 - comunicacao digital|Comunicação digital]]
 - [[3 - Materias/Comunicacao/07 - gestao de crises|Gestão de crises]]

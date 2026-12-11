@@ -22,7 +22,7 @@ Resumo de navegação exclusivo para **Dataprev 2026** — Analista de Tecnologi
 ## Artigos desta trilha
 
 - [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional]]
-- [[3 - Materias/Comunicacao/02 - comunicacao publica|🔄 Comunicação pública]]
+- [[3 - Materias/Comunicacao/02 - comunicacao publica|Comunicação pública]]
 - [[3 - Materias/Comunicacao/03 - lai lgpd e transparencia|LAI, LGPD e transparência (nota transferida)]]
 - [[3 - Materias/Comunicacao/04 - criterios de noticiabilidade|Critérios de noticiabilidade]]
 - [[3 - Materias/Comunicacao/05 - lead piramide invertida e storytelling|Lead, pirâmide invertida e storytelling]]

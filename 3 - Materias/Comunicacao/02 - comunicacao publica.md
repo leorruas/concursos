@@ -1,13 +1,13 @@
 ---
 articleId: art-aa982758b945496d
 articleAliases: ["3 - Materias/Comunicacao/02 - comunicacao publica.md"]
-title: "🔄 Comunicação pública"
+title: "Comunicação pública"
 type: "conceito"
 status: "ativo"
 created: 2026-07-06
 updated: 2026-11-11
 ---
-# 🔄 Comunicação pública
+# Comunicação pública
 
 Na formulação de **Jorge Duarte**, comunicação pública ocorre no espaço dos fluxos de informação e interação entre agentes públicos e atores sociais em temas de interesse público. Seu eixo normativo é a perspectiva cidadã: direito ao diálogo, à informação, à expressão e à participação em questões de relevância coletiva.
 
@@ -57,7 +57,9 @@ Também não é uma fronteira absoluta. O próprio Duarte ressalta que as interf
 > [!TIP]
 > **Pergunta de prova:** o que define o enquadramento é apenas “quem fala” ou também **para quê, sobre que tema e com que relação com o cidadão**?
 
+<!-- concurso:dataprev-2026 -->
 A FGV NAV Brasil 2026 explorou exatamente essa fronteira, considerando incorreta a equivalência entre comunicação pública e governamental e valorizando cidadão, interesse coletivo, diálogo e participação.
+<!-- /concurso -->
 
 ### Explicação de políticas públicas × neutralidade absoluta
 
@@ -154,7 +156,9 @@ Assim:
 
 Um mesmo instrumento pode contribuir para mais de um eixo. A diferença está na **função que ele cumpre no caso concreto**.
 
+<!-- concurso:dataprev-2026 -->
 A FGV MPU 2025 cobrou diretamente esses quatro eixos e descreveu corretamente `ouvidoria social` como interesse em conhecer e compreender a opinião pública e seus segmentos.
+<!-- /concurso -->
 
 ## 4. Sete categorias de informação em comunicação pública
 
@@ -182,6 +186,7 @@ Duarte não reduz comunicação pública a canais. Entre instrumentos básicos e
 
 Na formulação de Duarte, política de comunicação é um conjunto integrado e relativamente duradouro de definições, parâmetros, princípios e normas para orientar processos comunicacionais. A inexistência de política formal não significa ausência de política: práticas recorrentes podem revelar uma política implícita.
 
+<!-- concurso:dataprev-2026 -->
 ## Como a FGV cobra
 
 Há evidência recente e direta:
@@ -192,11 +197,12 @@ Há evidência recente e direta:
 - **ALERJ 2026**: texto de Jorge Duarte sobre falha de comunicação pública no caso INSS usado para cobrar gênero jornalístico.
 
 Os melhores distratores deslocam partes verdadeiras entre os quatro eixos ou transformam comunicação pública em sinônimo de comunicação estatal, publicidade institucional ou simples divulgação.
+<!-- /concurso -->
 
 <!-- concurso:camara-2026 -->
 ## Aplicação à Câmara 2026: itens inéditos C/E
 
-**Recorte:** distinguir o conceito teórico amplo de comunicação pública, em Jorge Duarte, das definições institucionais do Anexo Único do Ato da Mesa nº 218/2025. Este bloco serve ao programa da Câmara; as questões FGV acima permanecem como histórico de outra banca.
+**Recorte:** distinguir o conceito teórico amplo de comunicação pública, em Jorge Duarte, das definições institucionais do Anexo Único do Ato da Mesa nº 218/2025. Este bloco serve ao programa da Câmara e usa questões inéditas para praticar essa diferença.
 
 - **Item 1.** A comunicação pública pode envolver agentes não estatais em temas de interesse coletivo, de modo que a identidade do emissor, por si só, não determina seu caráter público. **Certo.** A formulação estudada de Duarte privilegia temas de interesse público e relações comunicacionais, não apenas a origem institucional.
 - **Item 2.** A divulgação unilateral de grande volume de informações constitui evidência suficiente de interação e ouvidoria social. **Errado.** Disponibilizar informação não comprova escuta, diálogo ou apropriação social.
@@ -252,8 +258,10 @@ Os melhores distratores deslocam partes verdadeiras entre os quatro eixos ou tra
 **Fonte bruta prioritária:**
 - [[3 - Materias/Comunicacao/referencias/Comunicacao publica - Jorge Duarte|Comunicação Pública — Jorge Duarte]]
 
+<!-- concurso:dataprev-2026 -->
 **Evidência de banca usada na revisão:**
 - FGV, MPU, Analista — Comunicação Social, 2025.
 - FGV, AL-AM, Analista Legislativo — Jornalista, 2025.
 - FGV, NAV Brasil, Analista de Comunicação e Marketing, 2026.
 - FGV, ALERJ, Especialista Legislativo — Comunicação Social, 2026.
+<!-- /concurso -->

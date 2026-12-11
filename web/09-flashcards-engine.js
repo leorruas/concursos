@@ -25,7 +25,11 @@
                 new Set(a.articleIds).size===a.articleIds.length && validInteger(a.chapterThrough) && a.chapterThrough>0 && a.chapterThrough<=100));
         };
         const inArticleScope = (a,id) => !a.articleIds || a.articleIds.includes(cards.find(c=>c.id===id)?.note?.articleId);
-        const validScopedPair = (q,a) => validPair(q) && inArticleScope(a,q.id);
+        const validScopedPair = (q,a) => {
+            const card=cards.find(c=>c.id===q.id);
+            return validPair(q) && inArticleScope(a,q.id) && card.examIds.includes(a.exam) &&
+                (!a.subject || card.subjectIds.includes(a.subject));
+        };
         const validSessionScope = a => a && typeof a.exam === 'string' && typeof a.subject === 'string' &&
             ['mixed','new','difficult','due','errors'].includes(a.mode) && ['forward','reverse','alternate','contrast'].includes(a.direction) && validArticleScope(a);
         for (const [key, r] of Object.entries(value.reviews)) {
@@ -41,9 +45,10 @@
                 throw Error('Sessão salva inválida.');
             // Uma mudança editorial pode realocar um cartão sem mudar seu ID.
             // Valide a estrutura, preserve o que foi avaliado e filtre só a fila futura.
-            if (s.articleIds && s.queue.some(q=>!validScopedPair(q,s)) &&
+            if (s.articleIds && s.queue.some(q=>!inArticleScope(s,q.id)) &&
                 !cards.some(c=>s.articleIds.includes(c.note?.articleId))) throw Error('Recorte da sessão salva inválido.');
-            const pending=s.queue.slice(s.position).filter(q=>validScopedPair(q,s));
+            const futurePair = q => cards.find(c=>c.id===q.id)?.caseOnly ? {...q,direction:'contrast'} : q;
+            const pending=s.queue.slice(s.position).filter(q=>validScopedPair(q,s)).map(futurePair);
             if (value.version === 1) {
                 // A rodada antiga pode conter retornos de erros; preservar somente sua fila não avaliada.
                 if (pending.length) {
@@ -71,12 +76,12 @@
                     queue:[...s.queue.slice(0,s.position),...pending].map(q=>({id:q.id,direction:q.direction})), position:s.position,
                     graded:s.graded, grades:{...s.grades}, legacyGraded:s.legacyGraded,
                     seen:[...s.seen], recent:[...s.recent],
-                    retries:s.retries.filter(q=>validScopedPair(q,s)).map(q=>({id:q.id,direction:q.direction,after:q.after})), retried:[...s.retried],
+                    retries:s.retries.filter(q=>validScopedPair(q,s)).map(futurePair).map(q=>({id:q.id,direction:q.direction,after:q.after})), retried:[...s.retried],
                     ...(s.articleIds ? {articleIds:[...s.articleIds],chapterThrough:s.chapterThrough} : {})
                 };
             }
         }
-        if (value.priorities) out.priorities=validatePriorities(value.priorities,cards);
+        if (value.priorities) out.priorities=validatePriorities(value.priorities,cards,{saved:true});
         if (value.version===2 && value.lastSession!=null) {
             const x=value.lastSession;
             if (!x || !validInteger(x.graded) || !validInteger(x.distinct) || x.distinct>ids.size ||
@@ -97,13 +102,16 @@
         const interval = grade === 'again' ? 10 * 60000 : grade === 'hard' ? DAY : [DAY, 3*DAY, 7*DAY, 14*DAY, 30*DAY][Math.max(0,streak-1)];
         return { grade, streak, attempts: old.attempts + 1, last:now, due:now + interval };
     }
-    function validatePriorities(value,cards) {
+    function validatePriorities(value,cards,{saved=false}={}) {
         if(!value || value.version!==1 || value.type!=='study-errors' || !/^\d{4}-\d{2}-\d{2}$/.test(value.cut) || !Array.isArray(value.entries) || value.entries.length>10000)throw Error('Arquivo de prioridades inválido.');
         const seen=new Set(),entries=[];
         for(const p of value.entries){
             if(!p || ![100,200,300,400].includes(p.priority) || !['pendente','recuperacao-imediata'].includes(p.status) || !Number.isSafeInteger(p.recurrences)||p.recurrences<1||!/^\d{4}-\d{2}-\d{2}$/.test(p.dueOn))throw Error('Prioridade inválida.');
             const card=cards.find(c=>c.id===p.cardId);if(!card)continue;
-            if(!card.examIds.includes(p.examId)||!card.subjectIds.includes(p.subjectId))throw Error('Prioridade fora do concurso/matéria do cartão.');
+            if(!card.examIds.includes(p.examId)||!card.subjectIds.includes(p.subjectId)) {
+                if (saved) continue;
+                throw Error('Prioridade fora do concurso/matéria do cartão.');
+            }
             const key=[p.examId,p.subjectId,p.cardId].join('/');if(seen.has(key))throw Error('Prioridade duplicada.');seen.add(key);
             entries.push({examId:p.examId,subjectId:p.subjectId,cardId:p.cardId,priority:p.priority,status:p.status,recurrences:p.recurrences,dueOn:p.dueOn});
         }
@@ -123,14 +131,18 @@
         const date=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(now));
         return (state.priorities?.entries||[]).filter(p=>p.cardId===cardId&&p.examId===options.exam&&(!options.subject||p.subjectId===options.subject)&&(p.status!=='recuperacao-imediata'||p.dueOn<=date)).sort((a,b)=>b.priority-a.priority||b.recurrences-a.recurrences)[0]||null;
     }
+    function studyDirections(card,direction) {
+        if (card.caseOnly) return ['contrast'];
+        if (direction==='alternate') return ['forward','reverse'];
+        return direction==='contrast' && !card.contrast ? [] : [direction];
+    }
     function select(cards, state, options, now=Date.now(), random=Math.random) {
         let candidates=[];
         for (const card of cards) {
             if (!card.examIds.includes(options.exam) || (options.subject && !card.subjectIds.includes(options.subject)) ||
                 (options.articleIds && !options.articleIds.includes(card.note?.articleId))) continue;
             const priority=studyPriority(card.id,state,options,now);
-            let ds = options.direction === 'alternate' ? ['forward','reverse'] : [options.direction];
-            if (options.direction === 'contrast' && !card.contrast) continue;
+            const ds=studyDirections(card,options.direction);
             const variants=ds.map(direction => ({id:card.id,direction,r:state.reviews[reviewKey(card.id,direction)]}));
             const eligible=variants.filter(q => options.mode === 'new' ? !q.r : options.mode === 'due' ? q.r && q.r.due <= now : options.mode === 'errors' ? !!priority : options.mode === 'difficult' ? (q.r && q.r.grade !== 'good') || !!priority : !q.r || q.r.due <= now || (priority?.priority>=200));
             if (!eligible.length) continue;
@@ -151,11 +163,11 @@
     function stats(cards,state,now=Date.now()) {
         const result={unseen:0,learning:0,known:0,due:0,unknown:0};
         for (const c of cards) {
-            const rs=['forward','reverse'].map(d=>state.reviews[reviewKey(c.id,d)]);
+            const rs=studyDirections(c,'alternate').map(d=>state.reviews[reviewKey(c.id,d)]);
             if (!rs.some(Boolean)) result.unseen++;
             else if (rs.every(r=>r && r.streak>=3)) result.known++;
             else result.learning++;
-            if (directions.some(d=>state.reviews[reviewKey(c.id,d)]?.due <= now)) result.due++;
+            if ((c.caseOnly ? rs.some(r=>r?.due <= now) : directions.some(d=>state.reviews[reviewKey(c.id,d)]?.due <= now))) result.due++;
             if (rs.some(r=>r?.grade === 'again')) result.unknown++;
         }
         return result;
@@ -212,13 +224,11 @@
         return out;
     }
     function nextReview(cards,state,options,now=Date.now()) {
-        const ds=options.direction==='alternate'?['forward','reverse']:[options.direction];
         let next=null;
         for(const c of cards) {
             if(!c.examIds.includes(options.exam) || (options.subject&&!c.subjectIds.includes(options.subject)) ||
                 (options.articleIds && !options.articleIds.includes(c.note?.articleId)))continue;
-            for(const d of ds) {
-                if(d==='contrast'&&!c.contrast)continue;
+            for(const d of studyDirections(c,options.direction)) {
                 const due=state.reviews[reviewKey(c.id,d)]?.due;
                 if(due>now && (next===null || due<next))next=due;
             }

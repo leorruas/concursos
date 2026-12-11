@@ -38,6 +38,7 @@ export function validateFlashcards(data,root) {
         const text=fs.readFileSync(path.join(root,article.sourcePath),'utf8');
         assert.ok(text.split(/\r?\n/).some(l=>/^#{1,6} /.test(l)&&l.replace(/^#{1,6} /,'').trim()===c.note.section),c.id+': seção inexistente');
         assert.ok(new URL(c.source.url).protocol==='https:');assert.ok(c.source.locator&&c.source.title);
+        if(c.caseOnly!==undefined) assert.ok(c.caseOnly===true && c.contrast,'Caso aplicado incompleto: '+c.id);
         if(c.contrast)for(const k of ['prompt','answer'])assert.ok(typeof c.contrast[k]==='string'&&c.contrast[k].length>10&&c.contrast[k].length<600);
     }
     return data.cards.length;

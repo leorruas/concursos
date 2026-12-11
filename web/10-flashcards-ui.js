@@ -211,7 +211,12 @@
         $('exam').addEventListener('change',subjects);
         $('subject').addEventListener('change',()=>{updateChapterFilter();dashboard();});
         $('chapter-through').addEventListener('input',()=>{updateChapterFilter();dashboard();});
-        $('resume').addEventListener('click',render);
+        $('resume').addEventListener('click',()=>{
+            if (state.session && state.session.position>=state.session.queue.length) {
+                save(F.refill(cards,state));
+            }
+            render();
+        });
         $('pause').addEventListener('click',()=>{save(F.finish(state));render();});
         $('summary-end').addEventListener('click',()=>{save(F.finish(state));render();});
         $('reveal').addEventListener('click',reveal);

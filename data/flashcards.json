@@ -1286,9 +1286,9 @@
     {
       "id": "universalidade",
       "term": "Princípio da universalidade",
-      "definition": "Exige a inclusão das receitas e despesas abrangidas pela lei orçamentária, conforme as regras aplicáveis.",
+      "definition": "A Lei Orçamentária Anual (LOA) deve prever todas as receitas orçamentárias e fixar todas as despesas orçamentárias do ente. Uma caução em dinheiro recebida sob guarda e sujeita à devolução fica fora da receita orçamentária.",
       "example": "A LOA registra a receita de impostos e as despesas dos órgãos. Uma caução de licitante recebida temporariamente, que deverá ser devolvida, não vira receita orçamentária apenas por entrar no caixa.",
-      "confusion": "A abrangência não transforma cauções temporárias em receita orçamentária.",
+      "confusion": "Universalidade pergunta o que entra na LOA. Orçamento bruto pergunta por qual valor: o total, sem deduções.",
       "topic": "Princípios",
       "subjectIds": [
         "orcamento-publico"
@@ -1306,11 +1306,11 @@
       "source": {
         "title": "Referência de estudo",
         "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-4320-17-marco-1964-376590-normaatualizada-pl.html",
-        "locator": "Lei nº 4.320/1964, arts. 2º e 34"
+        "locator": "Lei nº 4.320/1964, arts. 2º a 4º e 6º."
       },
       "status": "validated",
-      "reviewedAt": "2026-11-09",
-      "revision": 4,
+      "reviewedAt": "2026-12-11",
+      "revision": 5,
       "conceptIds": [
         "universalidade-abrangencia-sem-limite-valor"
       ],
@@ -5410,9 +5410,9 @@
     {
       "id": "cgu-informalidade-desocupacao",
       "term": "Informalidade × desocupação",
-      "definition": "Informalidade descreve características de ocupações e vínculos de trabalho, enquanto desocupação descreve situação de busca e disponibilidade sem ocupação.",
+      "definition": "Para o IBGE, o empregado sem carteira assinada é um trabalhador ocupado em situação de informalidade. A desocupação inclui quem estava sem trabalho, procurou trabalho e estava disponível para começar.",
       "example": "Pessoa que trabalha sem registro pode estar ocupada e informal; não integra automaticamente a população desocupada.",
-      "confusion": "Taxa de desemprego baixa não implica informalidade baixa; os indicadores observam dimensões diferentes.",
+      "confusion": "Quem trabalha sem carteira e procura emprego formal continua ocupado.",
       "topic": "Mercado de trabalho",
       "subjectIds": [
         "sociedade-brasileira"
@@ -5433,8 +5433,8 @@
         "locator": "Glossário e conceitos de força de trabalho e desocupação"
       },
       "status": "validated",
-      "reviewedAt": "2026-11-09",
-      "revision": 2,
+      "reviewedAt": "2026-12-11",
+      "revision": 3,
       "conceptIds": [
         "informalidade-versus-desocupacao"
       ],
@@ -5915,15 +5915,16 @@
         "locator": "Arts. 5º, 28, 33, 72, 74 e 75"
       },
       "status": "validated",
-      "reviewedAt": "2026-11-09",
-      "revision": 2,
+      "reviewedAt": "2026-12-11",
+      "revision": 3,
       "conceptIds": [
         "contratacao-direta-instrucao-art72"
       ],
       "contrast": {
-        "prompt": "Inexigibilidade dispensa licitação. O gestor pode contratar sem justificar preço ou escolha?",
-        "answer": "Não. Contratação direta exige processo instruído e justificativas conforme art. 72 da Lei 14.133."
-      }
+        "prompt": "O órgão alegou inexigibilidade e não justificou o preço nem a escolha do fornecedor. O processo está completo?",
+        "answer": "Não. Mesmo quando a licitação é inexigível, o processo deve indicar a razão da escolha do contratado (art. 72, VI) e a justificativa de preço (art. 72, VII, da Lei nº 14.133/2021)."
+      },
+      "caseOnly": true
     },
     {
       "id": "cgu-segregacao-contratacoes",

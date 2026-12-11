@@ -131,6 +131,39 @@ assert.equal(chapterSession.session.chapterThrough,4);
  assert.equal(F.validateState(JSON.parse(JSON.stringify(recovered)),reclassified).session.graded,1);
 }
 
+{
+ const original=['avaliado','retorno','realocado','mantido'].map(id=>({id,examIds:['cgu-2026'],subjectIds:['orcamento-publico']}));
+ const opts={...options,subject:'',direction:'forward'};
+ let prior=F.start(original,F.empty(),opts,now,()=>.5);
+ prior=F.rate(F.rate(prior,'again',now),'again',now);
+ const [removed,retry,pending,keep]=Array.from(prior.session.queue,q=>q.id);
+ const changed=original.map(c=>[removed,pending].includes(c.id)?{...c,examIds:['camara-2026']}:c);
+ prior.priorities={version:1,type:'study-errors',cut:'2026-12-11',entries:[{examId:opts.exam,subjectId:'orcamento-publico',cardId:removed,priority:200,status:'pendente',recurrences:1,dueOn:'2026-12-11'}]};
+ const recovered=F.validateState(JSON.parse(JSON.stringify(prior)),changed);
+ assert.deepEqual(recovered.reviews,prior.reviews);
+ assert.equal(recovered.session.position,2);
+ assert.equal(recovered.session.graded,2);
+ assert.deepEqual(Array.from(recovered.session.queue,q=>q.id),[removed,retry,keep]);
+ assert.deepEqual(Array.from(recovered.session.retries,q=>q.id),[retry]);
+ assert.equal(recovered.priorities.entries.length,0);
+ assert.throws(()=>F.applyPrioritySnapshot(F.empty(),prior.priorities,changed),/fora do concurso/);
+}
+
+{
+ const card=cards.find(c=>c.id==='cgu-contratacao-direta-processo');
+ const prior={...card,caseOnly:false};
+ const opts={...options,subject:'',direction:'reverse'};
+ const old=F.rate(F.start([prior],F.empty(),opts,now),'again',now);
+ const resumed=F.validateState(JSON.parse(JSON.stringify(old)),[card]);
+ assert.deepEqual(resumed.reviews,old.reviews);
+ assert.equal(resumed.session.queue[0].direction,'reverse');
+ assert.equal(resumed.session.retries[0].direction,'contrast');
+ for(const direction of ['forward','reverse','alternate','contrast']) {
+   assert.equal(F.start([card],F.empty(),{...opts,direction},now).session.queue[0].direction,'contrast');
+ }
+ assert.match(card.contrast.answer,/art. 72, VI/);
+}
+
 assert.deepEqual(Array.from(chapterSession.session.articleIds),chapterArticleIds);
 assert(chapterSession.session.queue.length>0,'Capítulos 1–4 devem oferecer cartões Câmara.');
 assert(chapterSession.session.queue.every(q=>chapterArticleIds.includes(cards.find(c=>c.id===q.id).note.articleId)),

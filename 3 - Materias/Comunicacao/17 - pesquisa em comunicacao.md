@@ -9,10 +9,14 @@ updated: 2026-11-11
 ---
 # Pesquisa em comunicação
 
+**Pergunta central:** quando os dados descrevem quem respondeu e quando permitem falar sobre o público que se queria estudar?
+
 A pesquisa em comunicação produz evidências para diagnóstico, planejamento, monitoramento e avaliação. Seu papel não é confirmar intuitivamente uma decisão já tomada, mas reduzir incerteza por meio de um desenho coerente entre **problema, objetivo, método, amostra, coleta, análise e limite de inferência**.
 
+<!-- concurso:dataprev-2026 -->
 > [!IMPORTANT]
 > A FGV cobra pesquisa em Comunicação de forma mais ampla que a oposição qualitativa × quantitativa. Na própria Dataprev 2024, cobrou a classificação de Mattar em seis dimensões; em provas posteriores voltou a amostragem probabilística/não probabilística, painel, pesquisa de opinião e auditoria de opinião.
+<!-- /concurso -->
 
 ## 1. Qualitativa × quantitativa
 
@@ -23,7 +27,7 @@ Trabalha predominantemente com variáveis passíveis de mensuração e tratament
 Exemplos: survey estruturado, audiência, analytics, contagem de chamados, taxas de conversão e experimentos quantitativos.
 
 > [!WARNING]
-> **Quantitativa ≠ necessariamente amostra representativa.** Um censo, uma análise completa de logs, um experimento com amostra de conveniência ou um estudo descritivo de uma base disponível podem ser quantitativos. A representatividade é necessária quando se pretende **generalizar estatisticamente da amostra para uma população** nas condições que exigem esse tipo de inferência.
+> **Quantitativa ≠ necessariamente amostra representativa.** Um censo, uma análise completa de logs, um experimento com amostra de conveniência ou um estudo descritivo de uma base disponível podem ser quantitativos. Para **estimar algo sobre uma população**, declare quem está coberto, como houve seleção e sob quais pressupostos a inferência é defensável. O tamanho da base não responde a essas perguntas.
 
 ### Pesquisa qualitativa
 
@@ -31,11 +35,14 @@ Busca compreender significados, experiências, práticas, motivações e interpr
 
 Exemplos: entrevistas em profundidade, grupos focais, observação, etnografia e análise qualitativa de conteúdo.
 
+<!-- concurso:dataprev-2026 -->
 A FGV já cobrou como características da abordagem qualitativa a investigação do fenômeno em contexto, a atenção à perspectiva dos atores e a predominância de interpretação sobre mensuração estatística.
+<!-- /concurso -->
 
 > [!TIP]
 > Quantitativa pergunta principalmente **quanto/com que frequência/como se distribui**. Qualitativa pergunta principalmente **como/por quê/o que significa**. A fronteira é metodológica, não simplesmente “números versus palavras”.
 
+<!-- concurso:dataprev-2026 -->
 ## 2. Classificações de Mattar cobradas na Dataprev 2024
 
 Na prova Dataprev 2024, a FGV apresentou seis possibilidades de classificação de pesquisa de marketing atribuídas a Mattar (2013) e pediu que fossem relacionadas ao critério que varia em cada classificação.
@@ -53,12 +60,13 @@ Na prova Dataprev 2024, a FGV apresentou seis possibilidades de classificação 
 > **Heurística para Mattar:** natureza → quali/quanti; relação → descritiva/explicativa; objetivo → exploratória/conclusiva; coleta → comunicação/observação; escopo → caso/campo/levantamento; tempo → ocasional/evolutiva.
 
 Essa classificação não significa que os pares sejam sinônimos entre si. Uma pesquisa pode, por exemplo, ser quantitativa, descritiva, conclusiva, por comunicação, amostral e ocasional ao mesmo tempo, porque cada eixo responde a uma dimensão diferente do desenho.
+<!-- /concurso -->
 
 ## 3. Amostragem
 
 ### Probabilística
 
-Na amostragem probabilística, as unidades da população têm probabilidade de seleção conhecida conforme o plano amostral. Entre tipos clássicos cobrados pela FGV estão:
+Na amostragem probabilística, as unidades da população têm probabilidade de seleção conhecida conforme o plano amostral. Entre os desenhos clássicos estão:
 
 - **aleatória simples**;
 - **sistemática**;
@@ -70,7 +78,7 @@ Na amostragem probabilística, as unidades da população têm probabilidade de 
 | Tipo | Lógica do desenho | Pegadinha provável |
 |---|---|---|
 | **Aleatória simples** | unidades são sorteadas diretamente a partir da população, conforme o plano amostral | não cria grupos prévios para garantir representação |
-| **Sistemática** | escolhe-se ponto inicial e depois unidades em intervalo regular definido pelo desenho | regularidade de seleção não significa amostra por conveniência |
+| **Sistemática** | sorteia-se o ponto inicial conforme o plano e selecionam-se as unidades em intervalo regular | uma lista com padrão periódico pode comprometer a seleção; o intervalo regular não substitui o sorteio inicial |
 | **Estratificada** | divide-se a população em estratos relevantes e realiza-se seleção dentro de cada estrato | usada quando é importante garantir representação de subgrupos, como regiões ou categorias |
 | **Conglomerados** | a população é dividida em grupos naturais e selecionam-se conglomerados para observação total ou amostragem posterior | seleciona grupos como unidades do desenho; não é a mesma lógica de garantir amostra em todos os estratos |
 
@@ -81,7 +89,9 @@ Exemplo: se uma organização possui regiões muito diferentes e quer assegurar 
 > [!WARNING]
 > **Cotas ≠ estratificada.** Ambas podem organizar participantes por categorias, mas a amostragem por cotas é não probabilística quando a seleção dentro das cotas não segue um mecanismo probabilístico conhecido.
 
+<!-- concurso:dataprev-2026 -->
 A FGV já apresentou **amostragem por julgamento** como distrator quando perguntou qual não pertencia ao grupo probabilístico.
+<!-- /concurso -->
 
 ### Não probabilística
 
@@ -92,7 +102,9 @@ Não depende de seleção probabilística conhecida. Tipos frequentes incluem:
 - **cotas**;
 - **bola de neve**, conforme o desenho adotado.
 
+<!-- concurso:dataprev-2026 -->
 Na prova do MPU 2025, a FGV cobrou **amostragem por cotas** como integrante do grupo não probabilístico.
+<!-- /concurso -->
 
 > [!WARNING]
 > **Amostra grande ≠ amostra probabilística.** Aumentar o número de respostas não corrige automaticamente viés de seleção.
@@ -102,7 +114,9 @@ Na prova do MPU 2025, a FGV cobrou **amostragem por cotas** como integrante do g
 - **Erro amostral** decorre do fato de observar uma amostra em vez de toda a população e pode ser estimado sob desenhos probabilísticos adequados.
 - **Erro não amostral** pode surgir de questionário mal formulado, não resposta, cobertura inadequada, erro de registro, coleta ou processamento.
 
+<!-- concurso:dataprev-2026 -->
 A FGV já cobrou que erros de elaboração do questionário/coleta são **não amostrais**, não sendo eliminados simplesmente pelo aumento do tamanho da amostra.
+<!-- /concurso -->
 
 ## 4. Pesquisa de opinião, painel e auditoria de opinião
 
@@ -115,11 +129,11 @@ Busca mensurar opiniões, atitudes ou percepções de um público. Quando o obje
 Um **painel** acompanha as mesmas unidades ou um conjunto definido de participantes ao longo do tempo. Portanto, é apropriado para observar mudança e evolução; não é um simples corte estático de um único momento.
 
 > [!WARNING]
-> **Painel ≠ pesquisa transversal.** A FGV NAV Brasil 2026 usou exatamente essa inversão como afirmação falsa.
+> **Painel ≠ pesquisa transversal.** Em levantamentos transversais repetidos em datas diferentes, não se acompanham necessariamente as mesmas pessoas.
 
 ### Auditoria de opinião
 
-Na tradição de Relações Públicas cobrada pela FGV, a auditoria de opinião é um levantamento qualitativo com públicos estratégicos, líderes ou formadores de opinião, em que a profundidade e a qualificação dos participantes importam mais que a quantidade de respostas.
+Em Relações Públicas, a auditoria de opinião é um levantamento qualitativo com públicos estratégicos, líderes ou formadores de opinião, em que a profundidade e a qualificação dos participantes importam mais que a quantidade de respostas.
 
 > [!TIP]
 > Pesquisa de opinião tende à **mensuração**; auditoria de opinião tende à **compreensão qualificada de públicos estratégicos**.
@@ -157,7 +171,9 @@ Uma formulação mais neutra seria: `Como você avalia o atendimento após a imp
 
 Grupo focal é técnica qualitativa baseada em interação orientada entre participantes. Não produz generalização estatística apenas porque reúne várias pessoas. Seu valor está nos argumentos, percepções, consensos, divergências e interações que emergem do grupo.
 
+<!-- concurso:dataprev-2026 -->
 A FGV já usou como distrator a ideia de que grupos focais teriam tratamento estatístico capaz de tornar seus achados quantitativamente generalizáveis.
+<!-- /concurso -->
 
 ### Entrevista
 
@@ -179,6 +195,7 @@ Dados agregados podem continuar permitindo identificação indireta quando o gru
 
 A conservação deve ser compatível com a finalidade e com as hipóteses legais de retenção. Encerrar a pesquisa **não implica necessariamente eliminação imediata de todo dado**: a LGPD prevê hipóteses de conservação. O erro é manter dados indefinidamente por mera conveniência, sem finalidade ou fundamento.
 
+<!-- concurso:dataprev-2026 -->
 ## Como a FGV cobra
 
 Há evidência direta e recorrente de cobrança:
@@ -191,22 +208,25 @@ Há evidência direta e recorrente de cobrança:
 - **ALE-RO 2026**: técnicas qualitativas, com entrevista em profundidade e observação de campo.
 
 O mecanismo de distração predominante é **transposição conceitual**: uma característica verdadeira de um método é atribuída a outro.
+<!-- /concurso -->
 
 <!-- concurso:camara-2026 -->
 ## Aplicação à Câmara 2026: itens inéditos C/E
 
-**Recorte:** avaliar método, amostra, limite de inferência e relação entre métricas e resultados, sem atribuir à Cebraspe as questões históricas da FGV.
+**Recorte:** avaliar método, amostra, limite de inferência e relação entre métricas e resultados, diferenciando a opinião de quem respondeu de uma estimativa sobre o público-alvo.
+
+**Caso: avaliar como o público entende a cobertura de uma comissão.** O [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html) prevê pesquisa sobre percepção do trabalho legislativo e acesso aos produtos de comunicação (art. 7º, XIII). Um formulário aberto no portal ajuda a localizar dúvidas de quem respondeu, mas não estima por si só a opinião de todos os cidadãos. Para estimar proporções, defina a população e quem ficou fora da lista de seleção, e escolha um desenho compatível com o alcance da conclusão. Use entrevistas para entender por que certas informações não ficam claras, não para estimar a frequência do problema. O desenho precisa responder à pergunta, não apenas gerar muitas respostas.
 
 - **Item 1.** A seleção por cotas pode melhorar o controle de características observadas de uma amostra, mas não a transforma automaticamente em amostragem probabilística. **Certo.** O controle de cotas não garante probabilidades conhecidas de inclusão.
 - **Item 2.** A observação de aumento nas visitas de uma página institucional após uma campanha prova, isoladamente, que a campanha causou esse crescimento. **Errado.** A variação temporal também pode refletir outros fatores; é necessário desenho de avaliação compatível para sustentar causalidade.
 - **Item 3.** Entrevistas em profundidade podem revelar interpretações e experiências relevantes mesmo quando seus participantes não constituem amostra estatisticamente representativa da população. **Certo.** Profundidade analítica e representatividade estatística são atributos distintos.
 
-**Conexões de revisão:** [[3 - Materias/Comunicacao/102 - perguntas de pesquisa abordagens e metodos mistos|Métodos de pesquisa]]; [[3 - Materias/Comunicacao/104 - pesquisa de opiniao publica objeto perguntas e limites|Opinião e públicos]]. **Classificação:** itens inéditos, não um levantamento de questões Cebraspe. A atribuição autoral da classificação de Mattar requer checagem independente.
+**Conexões de revisão:** [[3 - Materias/Comunicacao/102 - perguntas de pesquisa abordagens e metodos mistos|Métodos de pesquisa]]; [[3 - Materias/Comunicacao/104 - pesquisa de opiniao publica objeto perguntas e limites|Opinião e públicos]]. **Classificação:** itens inéditos, não um levantamento de questões Cebraspe.
 <!-- /concurso -->
 
 ## Cotejo metodológico: desenho amostral e inferência (11/11/2026)
 
-A [AAPOR, *Best Practices for Survey Research*](https://aapor.org/standards-and-ethics/best-practices/) distingue amostras **probabilísticas** (quadro e seleção por mecanismos conhecidos) das **não probabilísticas** (por adesão, conveniência, contatos ou outros métodos). O fato de uma coleta ocorrer **online** não determina seu tipo: há amostras online recrutadas probabilisticamente, assim como painéis por adesão. A [AAPOR, *Disclosure Standards*](https://aapor.org/standards-and-ethics/disclosure-standards/) solicita divulgar seleção, recrutamento, cobertura e limitações do desenho; uma amostra extensa obtida por convite aberto não passa automaticamente a representar estatisticamente todos os cidadãos.
+A [Associação Americana de Pesquisa de Opinião Pública (AAPOR), *Best Practices for Survey Research*](https://aapor.org/standards-and-ethics/best-practices/) distingue amostras **probabilísticas** (quadro e seleção por mecanismos conhecidos) das **não probabilísticas** (por adesão, conveniência, contatos ou outros métodos). O fato de uma coleta ocorrer **online** não determina seu tipo: há amostras online recrutadas probabilisticamente, assim como painéis por adesão. A [AAPOR, *Disclosure Standards*](https://aapor.org/standards-and-ethics/disclosure-standards/) solicita divulgar seleção, recrutamento, cobertura e limitações do desenho; uma amostra extensa obtida por convite aberto não passa automaticamente a representar estatisticamente todos os cidadãos.
 
 **Ressalva inferencial:** em levantamentos não probabilísticos, não se deve apresentar a margem de erro amostral **clássica do desenho probabilístico** como se derivasse apenas do tamanho da amostra. A [AAPOR diferencia explicitamente intervalos de credibilidade modelados e margens clássicas](https://aapor.org/statements/understanding-a-credibility-interval-and-how-it-differs-from-the-margin-of-sampling-error-in-a-public-opinion-poll/). Existem procedimentos de inferência **baseados em modelos** para dados não probabilísticos, com pressupostos próprios que precisam ser descritos. Portanto, “não probabilístico” não é sinônimo de “todo cálculo quantitativo é impossível”.
 
@@ -214,7 +234,9 @@ A [AAPOR, *Best Practices for Survey Research*](https://aapor.org/standards-and-
 
 **Novo C/E inédito:** “O recrutamento online torna uma amostra necessariamente não probabilística, independentemente da forma pela qual seus participantes foram sorteados.” **Errado.** A modalidade digital não define o mecanismo de seleção.
 
+<!-- concurso:dataprev-2026 -->
 **Pendência preservada:** a atribuição dos **seis eixos de classificação a Mattar (2013)** deriva do material previamente registrado sobre Dataprev/FGV, mas nesta etapa **não foi confrontada a edição integral do autor e a questão oficial**, portanto não recebe novo status de verificação autoral. Menções a outras incidências FGV permanecem exigindo identificação de caderno, item e gabarito.
+<!-- /concurso -->
 
 ## Relações com outros temas
 
@@ -251,13 +273,17 @@ A [AAPOR, *Best Practices for Survey Research*](https://aapor.org/standards-and-
 - Probabilística: aleatória simples, sistemática, estratificada, conglomerados.
 - Não probabilística: conveniência, julgamento, cotas, bola de neve.
 - Painel = acompanhar ao longo do tempo.
+<!-- concurso:dataprev-2026 -->
 - Mattar: natureza / relação / objetivo / coleta / escopo / tempo.
+<!-- /concurso -->
+
 - Grupo focal produz profundidade e interação, não generalização estatística automática.
 
 ---
 **Fontes Brutas:**
 - [[00 inbox/00 ingestão]]
 
+<!-- concurso:dataprev-2026 -->
 **Referência teórica de prova:**
 - Mattar, F. N. (2013), classificação de pesquisas de marketing usada pela FGV na Dataprev 2024.
 
@@ -268,3 +294,4 @@ A [AAPOR, *Best Practices for Survey Research*](https://aapor.org/standards-and-
 - FGV, MPU, Analista — Comunicação Social, 2025.
 - FGV, NAV Brasil, Analista de Comunicação e Marketing, 2026.
 - FGV, ALE-RO, Comunicação Social/Relações Públicas, 2026.
+<!-- /concurso -->

@@ -9,9 +9,13 @@ updated: 2026-11-11
 ---
 # Produção editorial e design
 
-O bloco de produção editorial, design e audiovisual reúne técnicas diferentes, mas ligadas por uma mesma finalidade: **transformar conteúdo em uma forma visual, gráfica ou audiovisual adequada ao suporte, ao público e à finalidade comunicacional**. Para prova, o ganho não está em decorar softwares isolados, e sim em distinguir níveis que a FGV costuma misturar: planejamento editorial, projeto gráfico, editoração, pré-impressão, produção gráfica, princípios de design, visualização de informação e linguagem audiovisual.
+**Pergunta central:** o mesmo conteúdo vai virar cartaz e página digital. O que deve permanecer coerente e o que precisa mudar em cada entrega?
 
+O bloco de produção editorial, design e audiovisual reúne técnicas diferentes, mas ligadas por uma mesma finalidade: **transformar conteúdo em uma forma visual, gráfica ou audiovisual adequada ao suporte, ao público e à finalidade comunicacional**. Para prova, o ganho não está em decorar softwares isolados, e sim em distinguir decisões que pertencem a etapas diferentes: planejamento editorial, projeto gráfico, editoração, pré-impressão, produção gráfica, princípios de design, visualização de informação e linguagem audiovisual.
+
+<!-- concurso:dataprev-2026 -->
 A prova-espelho da Dataprev de 2024 cobrou diretamente **classificação tipográfica** e **sangria**. Em provas recentes de comunicação visual e design, a FGV também cobrou RGB × CMYK, acabamentos gráficos e princípio da proximidade. Isso torna especialmente importantes as fronteiras técnicas desta nota.
+<!-- /concurso -->
 
 ## 1. Produção editorial e gráfica
 
@@ -78,7 +82,7 @@ Para impressão de leitura próxima, **300 PPI no tamanho final** é uma referê
 
 **Sangria (*bleed*)** é a extensão de fundos, imagens ou outros elementos para além da linha de corte final. Ela compensa pequenas variações de impressão e acabamento e evita filetes brancos indesejados nas bordas.
 
-A sangria comercial costuma ser configurada em torno de **3 mm**, mas o valor deve ser confirmado com o fornecedor. A prova Dataprev 2024 descreveu exatamente esse conceito ao perguntar pela área extra além da linha de corte.
+A sangria comercial costuma ser configurada em torno de **3 mm**, mas o valor deve ser confirmado com o fornecedor.
 
 **Margem de segurança** é outra coisa: mantém textos, logotipos, QR codes e elementos essenciais afastados do corte para evitar perda acidental. Sangria ultrapassa o corte; margem de segurança recua para dentro dele.
 
@@ -90,7 +94,7 @@ Um PDF comum pode conter problemas de impressão, como imagem de baixa resoluç�
 
 **Incorporar fontes** no PDF preserva os recursos tipográficos necessários para a reprodução. **Converter texto em contornos/curvas** é uma operação diferente: transforma glifos em formas vetoriais. Pode ser útil em fluxos específicos, mas elimina propriedades de texto e não deve ser tratado como sinônimo de incorporação de fontes nem como procedimento obrigatório universal.
 
-**Preflight** é a checagem técnica do arquivo antes da saída. Pode verificar fontes, imagens de baixa resolução, overset text, espaços de cor, transparências, sangria e outros requisitos.
+**Preflight** é a checagem técnica do arquivo antes da saída. Pode verificar fontes, imagens de baixa resolução, texto que ultrapassa a caixa e não aparece, espaços de cor, transparências, sangria e outros requisitos.
 
 ### 1.7 Papel, impressão e acabamentos
 
@@ -105,7 +109,9 @@ Acabamentos comuns incluem:
 - **corte especial/faca**: recorte em formato não obtido apenas pelo refile reto;
 - **vinco**: marca que orienta dobra e reduz risco de quebra do material.
 
+<!-- concurso:dataprev-2026 -->
 A FGV costuma explorar a finalidade física do acabamento, oferecendo técnicas reais aplicadas ao objetivo errado.
+<!-- /concurso -->
 
 ## 2. Design editorial, tipografia e hierarquia
 
@@ -127,7 +133,9 @@ Robin Williams popularizou no ensino de design os quatro princípios conhecidos 
 
 **Contraste** torna diferenças visíveis e ajuda a criar hierarquia. **Repetição** cria consistência e unidade. **Alinhamento** estabelece relações visuais por eixos comuns. **Proximidade** agrupa espacialmente elementos relacionados, dialogando com princípios perceptivos da Gestalt.
 
+<!-- concurso:dataprev-2026 -->
 A FGV já cobrou diretamente o princípio da **proximidade**, descrevendo a necessidade de aproximar elementos relacionados para formar unidades visuais coerentes.
+<!-- /concurso -->
 
 ### 2.4 Espaço em branco
 
@@ -139,19 +147,21 @@ Alinhamento cria eixos previsíveis. Em alfabetos lidos da esquerda para a direi
 
 ### 2.6 Tipografia: categoria, família, fonte e estilo
 
-Em prova, a FGV pode misturar **categoria tipográfica** e **nome de família**.
+O primeiro passo é distinguir **categoria tipográfica** (por exemplo, sem serifa) de **nome de família** (por exemplo, Helvetica).
 
 - **Serifada (*serif*)**: possui serifas nas terminações dos traços. Exemplos de famílias incluem Garamond e Times New Roman.
 - **Sem serifa (*sans serif*)**: não possui serifas. Helvetica é uma família sans serif.
-- **Script**: imita ou se aproxima de escrita manual, caligráfica ou cursiva. Foi exatamente a categoria cobrada na prova Dataprev 2024.
+- **Script**: imita ou se aproxima de escrita manual, caligráfica ou cursiva.
 - **Slab serif**: serifas espessas e geralmente pouco contrastadas; é uma categoria de serifada.
 - **Didone/modern serif**: alto contraste entre hastes e serifas finas; Bodoni é exemplo clássico dessa tradição, não o nome da categoria “script”.
 - **Display/decorativa**: projetada sobretudo para títulos e usos de destaque; não descreve uma única anatomia formal.
 
 **Família tipográfica** reúne faces relacionadas. **Peso** e **estilo** incluem variações como regular, bold e italic. “Fonte” é frequentemente usado no cotidiano como sinônimo de família, mas tecnicamente pode designar uma instância específica de família + peso + estilo.
 
+<!-- concurso:dataprev-2026 -->
 > [!NOTE]
 > Na questão Dataprev 2024, `Helvetica`, `Bodoni` e `Script` não estavam no mesmo nível taxonômico: Helvetica e Bodoni são nomes de famílias/tradições tipográficas específicas; Script é categoria geral. Esse é um mecanismo clássico de distrator.
+<!-- /concurso -->
 
 ### 2.7 Legibilidade × leiturabilidade
 
@@ -262,6 +272,7 @@ A exposição é influenciada por **abertura, tempo do obturador e ISO**.
 
 **Direção de arte** coordena escolhas visuais de uma peça, campanha ou sistema para manter coerência entre conceito, conteúdo, imagem, tipografia, cor e suporte.
 
+<!-- concurso:dataprev-2026 -->
 ## Como a FGV cobra
 
 A FGV tende a usar conceitos técnicos muito concretos e distratores construídos com termos verdadeiros da mesma área. Na prova Dataprev 2024, uma imagem de lettering manuscrito levou à identificação da categoria **Script**; em seguida, a banca descreveu a área que ultrapassa a linha de corte e exigiu **sangria**. Em provas recentes de comunicação visual, cobrou também RGB/CMYK, acabamento e proximidade.
@@ -279,17 +290,22 @@ O padrão recorrente é de **fronteira**:
 - plano × enquadramento;
 - legenda × crédito;
 - marca × identidade visual.
+<!-- /concurso -->
 
+<!-- concurso:camara-2026 -->
 ## Adaptação Câmara 2026: treino Cebraspe (itens inéditos)
 
 O programa da Câmara abrange produção gráfica, digital, audiovisual e editorial. Os itens originais abaixo verificam diferenças entre conceitos próximos; **não se atribui sua autoria à Cebraspe**.
+
+**Caso: cartaz impresso e página digital de uma audiência.** Mantenha a mensagem e a hierarquia da informação, mas prepare duas saídas. No cartaz, prolongue o fundo além da linha de corte e mantenha data, horário e local a uma distância segura da borda. Exporte no padrão pedido pela gráfica e verifique a [sangria na saída](https://helpx.adobe.com/indesign/desktop/print/page-set-up-and-printer-marks/print-bleed-and-slug-areas.html). Na página, ofereça os mesmos dados também como texto, preserve a ordem de leitura e teste se o link de inscrição é operável por teclado. Passar na checagem de impressão não comprova conformidade com as [Diretrizes de Acessibilidade para Conteúdo Web (WCAG)](https://www.w3.org/TR/WCAG22/).
 
 - **Item 1.** A existência de sangria em um arquivo gráfico garante que todos os textos próximos às bordas estarão preservados após o corte. **Errado.** Sangria e margem de segurança tratam riscos diferentes.
 - **Item 2.** Um PDF tecnicamente válido para um fluxo de impressão pode, ainda assim, apresentar problemas de ordem de leitura e acessibilidade digital. **Certo.** Conformidade de pré-impressão não equivale a acessibilidade do documento.
 - **Item 3.** O valor de PPI de uma imagem, isoladamente, determina a quantidade de pixels efetivamente exibidos em uma página web responsiva. **Errado.** Dimensões em pixels e regras de apresentação também importam.
 - **Item 4.** O roteiro técnico de um vídeo pode especificar enquadramentos, som e instruções de produção que não são necessariamente descritos no roteiro literário. **Certo.** São documentos com funções complementares e diferentes níveis de detalhamento.
 
-**Remissões:** [[3 - Materias/Comunicacao/112 - design grafico hierarquia composicao e legibilidade|Design gráfico]], [[3 - Materias/Comunicacao/113 - producao grafica pre impressao formatos e materiais|Pré-impressão]], [[3 - Materias/Comunicacao/116 - projeto grafico conceito sistema e execucao|Projeto gráfico]] e [[3 - Materias/Comunicacao/117 - projeto audiovisual planejamento execucao e publicacao|Projeto audiovisual]]. **Verificação pendente:** conferir critérios WCAG e ISO, especificações gráficas dependentes de fornecedor, fontes de tipografia e itens legados.
+**Remissões:** [[3 - Materias/Comunicacao/112 - design grafico hierarquia composicao e legibilidade|Design gráfico]], [[3 - Materias/Comunicacao/113 - producao grafica pre impressao formatos e materiais|Pré-impressão]], [[3 - Materias/Comunicacao/116 - projeto grafico conceito sistema e execucao|Projeto gráfico]] e [[3 - Materias/Comunicacao/117 - projeto audiovisual planejamento execucao e publicacao|Projeto audiovisual]]. **Limite:** confirme as especificações de saída com a gráfica. Os critérios de impressão e de acessibilidade têm verificações distintas.
+<!-- /concurso -->
 
 ## Tensões e pegadinhas
 
@@ -301,7 +317,7 @@ O programa da Câmara abrange produção gráfica, digital, audiovisual e editor
 
 **PDF/X não significa que qualquer gráfica exija exatamente a mesma variante.** O fornecedor e o fluxo de impressão definem o padrão de entrega.
 
-**Script é categoria tipográfica; Helvetica e Bodoni são famílias/tradições específicas.** A FGV já explorou esse deslocamento.
+**Script é categoria tipográfica; Helvetica e Bodoni são famílias/tradições específicas.**
 
 **RGB e CMYK não são definidos pelo “tipo de campanha”, mas pelo sistema de reprodução.** Uma campanha institucional pode ter peças RGB para tela e CMYK para impressão.
 
@@ -326,7 +342,9 @@ Se o problema é **ampliar sem pixelar**, pense em vetor. Se é **fotografia**, 
 - Adobe. Materiais sobre ISO e ruído em fotografia digital.
 - TUFTE, Edward R. Obras sobre visualização de dados e integridade gráfica.
 - WILLIAMS, Robin. *The Non-Designer’s Design Book*: contraste, repetição, alinhamento e proximidade.
+<!-- concurso:dataprev-2026 -->
 - FGV Conhecimento. Dataprev 2024, ATI Comunicação Social, questões 59 e 60.
+<!-- /concurso -->
 
 **Fontes Brutas:**
 - [[00 inbox/00 ingestão]]

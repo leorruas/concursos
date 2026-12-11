@@ -9,6 +9,8 @@ updated: 2026-11-11
 ---
 # Gestão de crises
 
+**Pergunta central:** o que comunicar quando é preciso agir, mas a causa ainda não foi confirmada?
+
 Gestão de crises é o conjunto de processos de preparação, coordenação, resposta e aprendizagem diante de situações capazes de ameaçar operações, pessoas, confiança, reputação ou legitimidade institucional. A comunicação é uma dimensão da resposta, mas não substitui a solução operacional, jurídica ou técnica do problema.
 
 ## Incidente, emergência e crise
@@ -59,7 +61,9 @@ Mário Rosa chama atenção para um erro recorrente em crises: concentrar toda a
 
 Para a prova, o ponto decisivo não é autorizar todos os empregados a falar com jornalistas. É **informar e orientar o público interno sobre a situação e sobre o comportamento esperado**, reduzindo boatos, contradições e interpretações improvisadas.
 
+<!-- concurso:dataprev-2026 -->
 A FGV cobrou esse ponto diretamente em 2026: a alternativa correta destacava a necessidade de orientar o público interno sobre o que se espera dele e sobre os aspectos relevantes da situação.
+<!-- /concurso -->
 
 ## Porta-voz e coordenação
 
@@ -79,7 +83,7 @@ Monitoramento não se reduz à contagem de menções. Pode observar velocidade d
 
 ### Dark site
 
-É uma página preparada previamente para ser ativada em situações de crise e concentrar atualizações, orientações, FAQs e contatos. É uma ferramenta possível, não uma obrigação universal de gestão de crises.
+É uma página preparada previamente para ser ativada em situações de crise e concentrar atualizações, orientações, perguntas frequentes e contatos. É uma ferramenta possível, não uma obrigação universal de gestão de crises.
 
 ### Moderação
 
@@ -99,7 +103,7 @@ Formulações como “até o momento, não identificamos evidências de...” po
 
 A gestão de crises combina princípios de comunicação, procedimentos organizacionais e obrigações legais específicas. Eles não devem ser confundidos.
 
-Por exemplo, em incidente envolvendo dados pessoais, os deveres formais de comunicação previstos na LGPD e na regulamentação da ANPD independem da estratégia de comunicação de crise. Um bom posicionamento público não substitui o protocolo jurídico. Ver [[3 - Materias/Comunicacao/03 - lai lgpd e transparencia|LAI, LGPD e transparência]].
+Por exemplo, em incidente envolvendo dados pessoais, os deveres formais de comunicação previstos na Lei Geral de Proteção de Dados Pessoais (LGPD) e na regulamentação da Autoridade Nacional de Proteção de Dados (ANPD) independem da estratégia de comunicação de crise. Um bom posicionamento público não substitui o protocolo jurídico. Ver [[3 - Materias/Comunicacao/03 - lai lgpd e transparencia|LAI, LGPD e transparência]].
 
 Da mesma forma, registrar decisões, manter cronologia dos fatos, preparar cenários e centralizar a coordenação são boas práticas de governança, mas não devem ser apresentadas como obrigações jurídicas universais sem norma específica.
 
@@ -113,6 +117,7 @@ A avaliação pode observar dimensões diferentes:
 
 Essas categorias ajudam a analisar a resposta, mas não transformam métricas como alcance ou volume de comentários em prova automática de sucesso.
 
+<!-- concurso:dataprev-2026 -->
 ## Como a FGV cobra
 
 A banca tende a construir alternativas plausíveis deslocando boas práticas para categorias erradas ou transformando recomendações em regras absolutas.
@@ -124,16 +129,23 @@ A banca tende a construir alternativas plausíveis deslocando boas práticas par
 - **Crise encerrada**: normalização técnica não elimina automaticamente efeitos reputacionais ou obrigações posteriores.
 - **Boa prática × obrigação**: dark site, linha do tempo documental e holding statement são instrumentos possíveis; sua adoção depende do plano e do contexto.
 - **Issues management × resposta à crise**: acompanhar atores, argumentos e riscos de uma controvérsia ainda em formação é atuação preventiva; responder a uma ameaça já aguda pertence à gestão de crise.
+<!-- /concurso -->
 
+<!-- concurso:camara-2026 -->
 ## Aplicação à Câmara 2026: itens inéditos C/E
 
-**Recorte:** testar decisões em crise institucional, distinguindo o papel da comunicação, a resposta operacional e os limites de afirmações absolutas. A seção sobre FGV continua identificada como evidência específica daquela banca.
+**Recorte:** testar decisões em crise institucional, distinguindo o papel da comunicação, a resposta operacional e os limites de afirmações absolutas.
+
+**Caso: falha na transmissão de uma audiência.** A equipe técnica investiga a causa; a comunicação confirma a interrupção, orienta o público sobre como acompanhar a sessão e distingue os fatos do que ainda está em apuração. O atendimento recebe a mesma orientação. Publicar a nota não prova que o sinal foi restabelecido.
+
+**Base da Câmara:** o [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html) prevê procedimentos para riscos à imagem e crises comunicacionais (art. 7º, IX). O art. 9º prevê canais próprios abertos, plataformas privadas como complemento, linguagem simples e procedimentos de checagem, revisão e aprovação (§§ 1º–3º). A sequência do exemplo é didática, não um rito fixado pelo Ato.
 
 - **Item 1.** A publicação tempestiva de nota de esclarecimento, por si, comprova a solução operacional do fato que originou uma crise institucional. **Errado.** A medida comunicacional não atesta a correção da causa operacional.
 - **Item 2.** Identificar riscos e acompanhar controvérsias antes de elas ameaçarem agudamente a instituição pode integrar a prevenção de crises. **Certo.** Esse é o papel atribuído no texto ao acompanhamento de questões emergentes (*issues management*).
 - **Item 3.** Na resposta à crise, a existência de porta-voz institucional dispensa o fluxo de informação e orientação ao público interno. **Errado.** Coordenação de fala externa e comunicação interna são tarefas complementares.
 
 **Conexões de revisão:** [[3 - Materias/Comunicacao/54 - riscos prevencao e diagnostico de crises de comunicacao|Diagnóstico e prevenção]]; [[3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao|Estratégias de resposta]]. **Classificação:** itens inéditos de treinamento, sujeitos a conferência autoral e calibração com provas reais.
+<!-- /concurso -->
 
 ## Relações com outros temas
 
@@ -160,8 +172,10 @@ O [item 60 do caderno oficial CNMP 2023, Comunicação Social](https://cdn.cebra
 
 - ROSA, Mário. *A síndrome de Aquiles: como lidar com as crises de imagem*. São Paulo: Gente, 2001.
 - ROSA, Mário. *A era do escândalo: lições, relatos e bastidores de quem viveu as grandes crises de imagem*. São Paulo: Geração Editorial, 2003.
+<!-- concurso:dataprev-2026 -->
 - FGV, AL-RO, Analista Legislativo, Comunicação Social/Jornalismo, 2026: cobrança do papel do público interno em crises.
+<!-- /concurso -->
+
 
 ---
 **Fontes Brutas:**
-

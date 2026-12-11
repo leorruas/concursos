@@ -9,6 +9,8 @@ updated: 2026-11-11
 ---
 # Comunicação interna
 
+**Pergunta central:** como saber se uma mudança foi compreendida pelas equipes, e não só anunciada pela chefia?
+
 Comunicação interna é o conjunto de processos de informação, escuta, relacionamento e coordenação voltados aos públicos internos da organização. Ela pode apoiar alinhamento estratégico, circulação de decisões, integração entre áreas, cultura, clima e processos de mudança, mas não se reduz a campanhas motivacionais nem substitui gestão, liderança, treinamento ou condições concretas de trabalho.
 
 ## 1. Comunicação interna × endomarketing × gestão da mudança
@@ -24,7 +26,9 @@ Endomarketing ou marketing interno utiliza princípios e ações de marketing vo
 > [!WARNING]
 > **Comunicação interna ≠ endomarketing.** Uma norma operacional, uma instrução de trabalho ou a comunicação de um procedimento interno pertencem à comunicação interna, mas não se tornam endomarketing apenas porque o destinatário é empregado.
 
+<!-- concurso:dataprev-2026 -->
 A FGV tem cobrado endomarketing como instrumento de gestão que fortalece consciência sobre missão e valores em clima organizacional positivo. Em 2025 também explorou a distinção entre **saber**, **saber fazer** e **querer fazer**, associando campanhas de motivação ao desenvolvimento de **atitudes**.
+<!-- /concurso -->
 
 > [!TIP]
 > Conhecimento = saber; habilidade = saber fazer; atitude = querer fazer. Em questão de endomarketing focada em motivação, a banca pode deslocar essas três dimensões.
@@ -37,7 +41,7 @@ Resistência pode envolver interesses, perdas percebidas, identidade profissiona
 
 ## 2. Kotter: oito passos para liderar a mudança
 
-John Kotter propôs um modelo de oito passos em *Leading Change*. Em formulações posteriores, o próprio autor evoluiu o modelo linear para os chamados **8 Accelerators**, tornando a abordagem mais iterativa.
+John Kotter propôs um modelo de oito passos em *Leading Change*. Em [formulação posterior](https://www.kotterinc.com/methodology/8-steps/), o autor descreve uma evolução para os **oito aceleradores**, com abordagem mais iterativa.
 
 A versão contemporânea apresentada por Kotter organiza os passos em:
 
@@ -74,9 +78,11 @@ São valores, princípios, estratégias e justificativas declaradas pela organiz
 São crenças profundamente incorporadas, tomadas como evidentes e pouco questionadas, que moldam percepção e comportamento. Constituem o nível mais profundo e menos visível.
 
 > [!TIP]
-> Schein: **artefatos → valores/crenças expostos → pressupostos básicos**. A FGV cobra especialmente a fronteira visível × profundo.
+> Schein: **artefatos → valores/crenças expostos → pressupostos básicos**.
 
-A FGV repetiu essa estrutura em 2025 e 2026, usando instalações, vestuário, cerimônias e rituais como exemplos de artefatos e pressupostos básicos como nível mais profundo. 
+<!-- concurso:dataprev-2026 -->
+A FGV repetiu essa estrutura em 2025 e 2026, usando instalações, vestuário, cerimônias e rituais como exemplos de artefatos e pressupostos básicos como nível mais profundo.
+<!-- /concurso -->
 
 ## 4. Cultura × clima organizacional
 
@@ -95,14 +101,16 @@ A FGV repetiu essa estrutura em 2025 e 2026, usando instalações, vestuário, c
 
 O **fluxo** descreve a direção de circulação da comunicação; o **canal** é o meio utilizado.
 
-No modelo apresentado por João José Curvello, a comunicação interna opera por quatro fluxos principais:
+João José Azevedo Curvello descreve quatro fluxos em [*Comunicação interna e cultura organizacional*, 2ª ed., pp. 23–24](https://livrozilla.com/doc/573039/comunica%C3%A7%C3%A3o-interna-e-cultura-organizacional):
 
 - **descendente**: níveis superiores → níveis inferiores;
 - **ascendente**: níveis inferiores → níveis superiores;
 - **horizontal/lateral**: entre pessoas ou unidades de nível semelhante;
 - **transversal**: atravessa áreas e níveis, rompendo a lógica estritamente vertical da estrutura formal.
 
+<!-- concurso:dataprev-2026 -->
 A FGV já cobrou que comunicação entre seções do mesmo nível segue **direção horizontal / fluxo lateral** e já usou como erro a ideia de que comunicação interna seria exclusivamente descendente.
+<!-- /concurso -->
 
 > [!TIP]
 > Chefia → equipe = descendente. Equipe → chefia = ascendente. Pares/setores equivalentes = horizontal/lateral. Cruzamento de áreas e níveis = transversal.
@@ -129,7 +137,9 @@ Em empresas de serviços, uma distinção frequente é:
 - **linha de frente**: contato direto com usuário/cliente;
 - **retaguarda**: funções de suporte, processamento e administração, geralmente menos visíveis ao usuário final.
 
+<!-- concurso:dataprev-2026 -->
 A FGV NAV Brasil 2026 cobrou essa segmentação e considerou relevante porque grupos com rotinas e necessidades diferentes podem exigir mensagens e canais distintos.
+<!-- /concurso -->
 
 > [!IMPORTANT]
 > Segmentar a comunicação não significa restringir informação estratégica necessária. O núcleo factual precisa continuar coerente entre públicos.
@@ -191,13 +201,14 @@ A pergunta central é **como os processos de informação, diálogo, escuta e co
 
 ### Relações, fontes e heurísticas
 
-A escolha dos veículos é desenvolvida em [[3 - Materias/Comunicacao/48 - canais de comunicacao interna intranet mural newsletter e eventos|Canais internos]]; as relações com motivação são discutidas em [[3 - Materias/Comunicacao/49 - endomarketing fundamentos objetivos e fronteiras|Endomarketing]]. Noções sobre cultura e clima aparecem nesta nota e em [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional]]. Preexistem neste artigo os esquemas de Kotter, Schein, fluxos, segmentação e a leitura de FGV; todos permanecem válidos dentro do escopo original.
+A escolha dos veículos é desenvolvida em [[3 - Materias/Comunicacao/48 - canais de comunicacao interna intranet mural newsletter e eventos|Canais internos]]; as relações com motivação são discutidas em [[3 - Materias/Comunicacao/49 - endomarketing fundamentos objetivos e fronteiras|Endomarketing]]. Noções sobre cultura e clima aparecem nesta nota e em [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional]]. Use cultura, mudança e fluxos para responder perguntas diferentes: por que um grupo resiste, por onde a orientação circula e se o público a compreendeu.
 
 **Fontes:** Margarida M. Krohling Kunsch, verbete *Comunicação Integrada* em *Dicionário de Comunicação Organizacional* (UFSM, 2018) e *Planejamento de relações públicas na comunicação integrada* (2003); Mary Welch e Paul R. Jackson, [*Rethinking internal communication: a stakeholder approach* (2007)](https://doi.org/10.1108/13563280710744847); João José Azevedo Curvello, [*A comunicação organizacional como fenômeno, como processo e como sistema* (2009)](https://doi.org/10.11606/issn.2238-2593.organicom.2009.139012).
 
 **Heurística:** finalidade ≠ público ≠ resultado; comunicar ≠ apenas disparar mensagens; canal disponível ≠ diálogo efetivo; destinatário interno ≠ marketing interno automático. Os casos são hipotéticos e os itens são inéditos.
 
 
+<!-- concurso:dataprev-2026 -->
 ## Como a FGV cobra
 
 Os mecanismos recorrentes são muito claros:
@@ -212,17 +223,22 @@ Os mecanismos recorrentes são muito claros:
 - trocar fluxo horizontal/lateral por ascendente ou vertical;
 - afirmar que comunicação elimina automaticamente resistência à mudança;
 - aplicar os oito passos de Kotter como se fossem categorias de canais internos.
+<!-- /concurso -->
 
+<!-- concurso:camara-2026 -->
 ## Adaptação Câmara 2026: treino Cebraspe (itens inéditos)
 
 Este bloco complementa a expansão CAM-CO-001 acima. **Não é uma transcrição de questões anteriores da Cebraspe.** A aplicação institucional deve ser cruzada com o Anexo Único do Ato da Mesa nº 218/2025 e com o programa que diferencia os fluxos descendente, ascendente, horizontal e transversal.
+
+**Aplicação da política da Câmara.** A comunicação interna deve contribuir para valorizar e motivar as equipes e transmitir a informação pertinente ao trabalho (art. 7º, XVI, do [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html)). O Anexo Único inclui públicos além dos servidores efetivos. Se uma regra mudar para equipes terceirizadas em mais de um turno, inclua os dois grupos na distribuição e deixe um canal para dúvidas. Contar e-mails mede envio; verificar quando e como as equipes aplicariam o novo procedimento mede compreensão.
 
 - **Item 1.** Em uma organização, toda comunicação interna voltada à circulação de informações e à escuta dos trabalhadores pode ser classificada, necessariamente, como endomarketing. **Errado.** Comunicação interna abrange processos mais amplos, enquanto endomarketing é uma abordagem específica.
 - **Item 2.** Uma mudança no clima percebido pelos integrantes de uma organização não comprova, por si só, alteração dos pressupostos básicos de sua cultura. **Certo.** Clima e cultura são conceitos relacionados, mas distintos.
 - **Item 3.** A comunicação entre unidades de níveis hierárquicos diferentes, quando cruza linhas formais entre áreas, pode caracterizar fluxo transversal. **Certo.** A identificação depende da direção e da estrutura de relacionamento, não apenas do canal empregado.
 - **Item 4.** A definição de público interno da política de comunicação da Câmara limita-se aos servidores efetivos do quadro permanente. **Errado.** O Anexo Único inclui outros integrantes, como parlamentares, terceirizados e estagiários.
 
-**Remissões:** [[3 - Materias/Comunicacao/48 - canais de comunicacao interna intranet mural newsletter e eventos|Canais internos]], [[3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras|Cultura e clima]] e [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Ato da Mesa nº 218/2025]]. **Verificação pendente:** conferir a atribuição autoral das classificações e os dispositivos normativos em fonte primária antes de aprovar a revisão substantiva integral.
+**Remissões:** [[3 - Materias/Comunicacao/48 - canais de comunicacao interna intranet mural newsletter e eventos|Canais internos]], [[3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras|Cultura e clima]] e [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Ato da Mesa nº 218/2025]]. **Limite:** os modelos de cultura e mudança apoiam as distinções conceituais; isso não equivale a cobrança nominal pelo edital.
+<!-- /concurso -->
 
 ## Relações com outros temas
 
@@ -268,8 +284,10 @@ Este bloco complementa a expansão CAM-CO-001 acima. **Não é uma transcrição
 - Kotter, John P.: oito passos para liderar a mudança e evolução para os 8 Accelerators.
 - Curvello, João José Azevedo: fluxos de comunicação interna.
 
+<!-- concurso:dataprev-2026 -->
 **Evidência de banca usada na revisão:**
 - FGV, MPU, Analista — Comunicação Social, 2025: endomarketing, missão, valores e clima.
 - FGV, PGM-RJ, Analista — Comunicação, 2025: endomarketing e atitudes.
 - FGV, NAV Brasil, Analista de Comunicação e Marketing, 2026: endomarketing, fluxo de informação e segmentação do público interno.
 - FGV, MPE-ES, Agente Técnico — Inovação, 2026: níveis de cultura organizacional.
+<!-- /concurso -->

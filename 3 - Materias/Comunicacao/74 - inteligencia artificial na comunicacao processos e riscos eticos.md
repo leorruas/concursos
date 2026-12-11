@@ -12,7 +12,7 @@ updated: 2026-11-11
 
 ## Núcleo do conceito
 
-**Situação concreta:** a equipe de comunicação da Câmara recebe a gravação de uma audiência pública e usa uma ferramenta de inteligência artificial para transcrevê-la, identificar temas e sugerir uma notícia. O sistema atribui uma frase ao parlamentar errado e omite uma ressalva relevante. A texto parece fluente, mas a atribuição está incorreta. Como aproveitar a ferramenta e manter o dever de precisão?
+**Situação concreta:** a equipe de comunicação da Câmara recebe a gravação de uma audiência pública e usa uma ferramenta de inteligência artificial para transcrevê-la, identificar temas e sugerir uma notícia. O sistema atribui uma frase ao parlamentar errado e omite uma ressalva relevante. O texto parece fluente, mas a atribuição está incorreta. Como aproveitar a ferramenta e manter o dever de precisão?
 
 **Inteligência artificial (IA)** designa sistemas capazes de produzir saídas, como classificações, previsões, recomendações ou conteúdo, a partir de dados e métodos computacionais. **IA generativa** é a classe que pode produzir texto, áudio, imagem, código e outras saídas; **IA preditiva/classificatória** pode atribuir categorias, probabilidades ou estimativas. A divisão é funcional e não significa que um sistema de IA possua sempre um único tipo de operação.
 
@@ -101,13 +101,39 @@ As [diretrizes de IA em parlamentos da União Interparlamentar](https://www.ipu.
 
 ## Transparência sobre o uso e a Ordem de Serviço nº 1/2026
 
-Há uma **norma interna posterior ao Manual**: a **Ordem de Serviço nº 1, de 11/09/2026, da Diretoria Executiva de Comunicação e Mídias Digitais (Direx)**, cuja ementa estabelece critérios para **identificação do uso de IA na produção de conteúdos de comunicação institucional da Câmara**. A ficha oficial informa que não consta revogação expressa e indica a existência de anexo.
+O Manual orienta transparência e supervisão; a [Ordem de Serviço nº 1/2026](https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html) da Diretoria Executiva de Comunicação e Mídias Digitais (Direx) especifica **como identificar** o uso de IA nos conteúdos institucionais. O art. 2º exige supervisão, monitoramento, transparência e gestão dos riscos. O art. 3º reserva **informação geral** no Manual e nos Termos de Uso do Portal quando a ferramenta desempenha tarefa meramente acessória. O art. 4º define quando a **própria peça** precisa de indicação. Não exigir a mesma marca para todos os usos nem confundir ausência de marca específica com dispensa de revisão.
 
-**Estado de verificação:** foi possível conferir a ementa, a origem, a situação na ficha normativa e a referência ao anexo. O texto integral da publicação original não esteve acessível nesta consulta. Assim, **não afirmar aqui** que todo conteúdo assistido por IA precisa de selo, nem inventar percentuais, categorias de identificação, formatos de aviso ou exceções. Essas condições devem ser extraídas da **publicação original e do anexo** antes de elaborar itens que dependam de sua literalidade.
+## Aplicação normativa: identificação de IA na Ordem de Serviço Direx nº 1/2026
 
-**Fronteira de prova:** (a) o Manual recomenda transparência e supervisão; (b) a Ordem de Serviço estabelece critérios específicos de identificação. Não se pode deduzir o conteúdo exato do segundo instrumento apenas da primeira orientação.
+O **Anexo I da Ordem de Serviço Direx nº 1/2026** apresenta um fluxo específico de sinalização para conteúdos **textuais e imagens**. É preciso separar o uso auxiliar de IA da geração da primeira versão do conteúdo:
 
-Fontes: [ficha normativa da Ordem de Serviço nº 1/2026](https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-norma-direx.html) e [Manual da Câmara, uso de IA](https://infograficos.camara.leg.br/manual-de-comunicacao/uso-da-inteligencia-artificial/).
+1. **IA não participou:** não há sinalização de uso de IA.
+2. **IA apenas revisou, corrigiu, transcreveu, traduziu ou organizou material de apoio:** o fluxograma dispensa a sinalização.
+3. **IA gerou a primeira versão, seguida apenas de aprovação ou pequenas correções humanas:** identificar como **“Gerado por IA”**.
+4. **IA gerou a primeira versão e houve intervenção humana efetiva no conteúdo, com decisão editorial, apuração, mudança de enfoque ou hierarquia ou contextualização:** identificar como **“Feito com suporte de IA”**.
+
+**Casos de fronteira:** transcrever uma audiência para apoiar a apuração se enquadra como tarefa auxiliar; usar a transcrição para gerar uma notícia inicial exige examinar a intervenção editorial posterior. A mera correção ortográfica de notícia gerada não equivale à apuração e reestruturação da matéria. Traduzir material de apoio é distinto de produzir com IA a primeira versão de um texto principal.
+
+A decisão de sinalização compete ao **gestor do veículo**, com base no fluxo informado pelo produtor, conforme o art. 4º, § 2º, da ordem. O **art. 4º, III** estabelece tratamento específico para conteúdo audiovisual, com créditos, descrição ou marca d'água conforme a hipótese; não se deve transportar automaticamente o fluxograma do Anexo I para todas as situações de áudio e vídeo. Sinalizar a utilização de IA não certifica precisão factual, direitos de uso, impessoalidade ou aprovação editorial.
+
+**Audiovisual parcial exige identificação específica:** se uma **imagem de capa de vídeo no YouTube** foi gerada por IA, o art. 4º, III, prevê a indicação **“Imagem de capa gerada por IA”** na **descrição do vídeo**. Se apenas um trecho do vídeo foi gerado, o artigo prevê a marca d'água **“IA” no trecho específico**, conforme a hipótese. Para obras com suporte de IA, a ordem também oferece formas de crédito em áudio e vídeo, por exemplo **“Este episódio foi feito com suporte de Inteligência Artificial”** em áudio e **“Animação feita com suporte de IA”** em crédito de vídeo. É incorreto generalizar a marca “Gerado por IA” para toda a produção quando o componente sintético se restringe a uma parte.
+
+**Treino C/E inédito, elaborado a partir do fluxo normativo:**
+
+- **Item A:** Se a IA foi utilizada exclusivamente para transcrever uma gravação que serviu de material de apoio, o fluxograma do Anexo I exige a marca “Gerado por IA”. **Errado.** O uso auxiliar de transcrição está dispensado da sinalização nesse fluxo.
+- **Item B:** Se a IA gerou o primeiro texto e a equipe apenas aprovou sua publicação com correções pontuais, a marca prevista é “Gerado por IA”. **Certo.** Pequenas correções não representam intervenção editorial efetiva.
+- **Item C:** Se o primeiro texto foi gerado por IA, mas a equipe apurou fatos, reorganizou a hierarquia e alterou efetivamente o enfoque, o fluxo prevê “Feito com suporte de IA”. **Certo.** O critério é a intervenção humana substantiva.
+- **Item D:** O produtor decide sozinho e de maneira definitiva se a peça terá aviso de uso de IA. **Errado.** A norma atribui a decisão ao gestor do veículo conforme informação do produtor.
+
+**Item 4, inédito.** Segundo a Ordem de Serviço Direx nº 1/2026, a geração por IA apenas de uma imagem de capa para vídeo do YouTube deve receber, conforme o caso previsto no art. 4º, III, indicação específica na descrição, sem exigir automaticamente que o vídeo inteiro seja identificado como integralmente gerado por IA.
+
+**Gabarito: Certo.** A norma distingue **imagem de capa gerada** de **conteúdo integralmente gerado** e determina identificação apropriada ao componente.
+
+**Item 5, inédito.** O emprego meramente acessório de IA em transcrição está dispensado de qualquer supervisão humana e da observância das diretrizes de privacidade, uma vez que o art. 3º prevê informação geral sobre esse uso.
+
+**Gabarito: Errado.** O art. 3º trata do **modo de informar**, enquanto os arts. 1º e 2º e o Manual preservam supervisão, precisão e gerenciamento de riscos.
+
+**Fontes oficiais:** [Ordem de Serviço Direx nº 1/2026, texto publicado](https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html) e [Anexo I, fluxograma oficial em PDF](https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-anexo-direx.pdf).
 
 ## Casos progressivos
 
@@ -135,61 +161,19 @@ Fontes: [ficha normativa da Ordem de Serviço nº 1/2026](https://www2.camara.le
 
 **Gabarito: Errado.** Identificação do uso e validação factual ou jurídica são requisitos de natureza diferente. Uma sinalização não corrige erro, violação de privacidade ou ausência de supervisão.
 
-## Oficina normativa: IA acessória, texto gerado e audiovisual parcial (11/11/2026)
-
-**Situação hipotética:** uma equipe usa IA para (A) transcrever uma audiência, (B) gerar uma notícia a partir da transcrição e (C) criar a imagem de capa de um vídeo de divulgação. O [art. 3º da Ordem de Serviço Direx nº 1/2026](https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html) trata **transcrição, revisão e ajustes de áudio ou imagem meramente acessórios** mediante informação geral no Manual e nos Termos de Uso do Portal. Isso **não dispensa apuração, supervisão e proteção de dados**, exigidas também pelo art. 2º.
-
-**Primeira versão e intervenção humana:** se IA gera a notícia principal e há **apenas supervisão e pequenas correções**, o fluxo do Anexo I indica **“Gerado por IA”**; se a equipe apura, reestrutura e edita substantivamente, **“Feito com suporte de IA”**. A redação do art. 4º diferencia geração integral ou geração com intervenção humana, e o **gestor do veículo** decide a identificação com base no fluxo descrito pelo produtor (§ 2º). Editar pontuação ou aprovar sem revisão substancial não deve ser presumido como intervenção editorial efetiva.
-
-**Audiovisual parcial exige identificação específica:** se uma **imagem de capa de vídeo no YouTube** foi gerada por IA, o art. 4º, III, prevê a indicação **“Imagem de capa gerada por IA”** na **descrição do vídeo**. Se apenas um trecho do vídeo foi gerado, o artigo prevê a marca d'água **“IA” no trecho específico**, conforme a hipótese. Para obras com suporte de IA, a ordem também oferece formas de crédito em áudio e vídeo, por exemplo **“Este episódio foi feito com suporte de Inteligência Artificial”** em áudio e **“Animação feita com suporte de IA”** em crédito de vídeo. É incorreto generalizar a marca “Gerado por IA” para toda a produção quando o componente sintético se restringe a uma parte.
-
-**Mecanismo de controle antes da publicação:** verificar se os dados usados na ferramenta podem ser processados de acordo com as regras institucionais; conferir atribuição de falas e trechos com gravação oficial; separar material produzido pela IA de conteúdo apurado; avaliar edição humana efetiva; registrar informação ao gestor do veículo para decidir a sinalização; aplicar o formato de crédito adequado a texto, imagem, áudio ou vídeo; revisar exatidão e contexto independentemente do aviso.
-
-**Item 4, inédito.** Segundo a Ordem de Serviço Direx nº 1/2026, a geração por IA apenas de uma imagem de capa para vídeo do YouTube deve receber, conforme o caso previsto no art. 4º, III, indicação específica na descrição, sem exigir automaticamente que o vídeo inteiro seja identificado como integralmente gerado por IA.
-
-**Gabarito: Certo.** A norma distingue **imagem de capa gerada** de **conteúdo integralmente gerado** e determina identificação apropriada ao componente.
-
-**Item 5, inédito.** O emprego meramente acessório de IA em transcrição está dispensado de qualquer supervisão humana e da observância das diretrizes de privacidade, uma vez que o art. 3º prevê informação geral sobre esse uso.
-
-**Gabarito: Errado.** O art. 3º trata do **modo de informar**, enquanto os arts. 1º e 2º e o Manual preservam supervisão, precisão e gerenciamento de riscos.
-
-**Fontes oficiais:** [Ordem de Serviço Direx nº 1/2026, arts. 2º–4º](https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html), [Manual, Uso da Inteligência Artificial](https://infograficos.camara.leg.br/manual-de-comunicacao/uso-da-inteligencia-artificial/). Exercícios 4–5 são **inéditos autorais**, não questões históricas Cebraspe; a aplicação a vídeo concreto exige analisar sua composição e o ato vigente.
-
 ## Relações e heurísticas
 
 A nota [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos e linguagem|Manual de Comunicação da Câmara: critérios editoriais, linguagem e procedimentos]] contextualiza o Manual como documento editorial; [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Ato da Mesa nº 218/2025: política de comunicação social da Câmara]] trata de política institucional; [[3 - Materias/Comunicacao/66 - producao colaborativa governanca e aprovacao de postagens|Produção colaborativa e governança de postagens oficiais]] aborda workflow e aprovação. [[3 - Materias/Evidencias Dados e IA/05 - ia responsavel e validacao de decisoes publicas|IA responsável]] aprofunda governança geral, enquanto esta nota se concentra em **processos e produtos de comunicação**.
 
 **Heurísticas:** transcrição precisa de verificação de **palavras e locutores**; resumo precisa de verificação de **seleção e contexto**; classificação de comentários precisa de análise de **base e representatividade**; geração visual precisa de avaliação de **autenticidade e identificação**; uso de dados precisa de **proteção e finalidade**. **Assistência não é aprovação, transparência não é precisão, e recomendação internacional não equivale a obrigação local.**
 
-## Aplicação normativa: identificação de IA na Ordem de Serviço Direx nº 1/2026
-
-O **Anexo I da Ordem de Serviço Direx nº 1/2026** apresenta um fluxo específico de sinalização para conteúdos **textuais e imagens**. É preciso separar o uso auxiliar de IA da geração da primeira versão do conteúdo:
-
-1. **IA não participou:** não há sinalização de uso de IA.
-2. **IA apenas revisou, corrigiu, transcreveu, traduziu ou organizou material de apoio:** o fluxograma dispensa a sinalização.
-3. **IA gerou a primeira versão, seguida apenas de aprovação ou pequenas correções humanas:** identificar como **“Gerado por IA”**.
-4. **IA gerou a primeira versão e houve intervenção humana efetiva no conteúdo, com decisão editorial, apuração, mudança de enfoque ou hierarquia ou contextualização:** identificar como **“Feito com suporte de IA”**.
-
-**Casos de fronteira:** transcrever uma audiência para apoiar a apuração se enquadra como tarefa auxiliar; usar a transcrição para gerar uma notícia inicial exige examinar a intervenção editorial posterior. A mera correção ortográfica de notícia gerada não equivale à apuração e reestruturação da matéria. Traduzir material de apoio é distinto de produzir com IA a primeira versão de um texto principal.
-
-A decisão de sinalização compete ao **gestor do veículo**, com base no fluxo informado pelo produtor, conforme o art. 4º, § 2º, da ordem. O **art. 4º, III** estabelece tratamento específico para conteúdo audiovisual, com créditos, descrição ou marca d'água conforme a hipótese; não se deve transportar automaticamente o fluxograma do Anexo I para todas as situações de áudio e vídeo. Sinalizar a utilização de IA não certifica precisão factual, direitos de uso, impessoalidade ou aprovação editorial.
-
-**Treino C/E inédito, elaborado a partir do fluxo normativo:**
-
-- **Item A:** Se a IA foi utilizada exclusivamente para transcrever uma gravação que serviu de material de apoio, o fluxograma do Anexo I exige a marca “Gerado por IA”. **Errado.** O uso auxiliar de transcrição está dispensado da sinalização nesse fluxo.
-- **Item B:** Se a IA gerou o primeiro texto e a equipe apenas aprovou sua publicação com correções pontuais, a marca prevista é “Gerado por IA”. **Certo.** Pequenas correções não representam intervenção editorial efetiva.
-- **Item C:** Se o primeiro texto foi gerado por IA, mas a equipe apurou fatos, reorganizou a hierarquia e alterou efetivamente o enfoque, o fluxo prevê “Feito com suporte de IA”. **Certo.** O critério é a intervenção humana substantiva.
-- **Item D:** O produtor decide sozinho e de maneira definitiva se a peça terá aviso de uso de IA. **Errado.** A norma atribui a decisão ao gestor do veículo conforme informação do produtor.
-
-**Fontes oficiais:** [Ordem de Serviço Direx nº 1/2026, texto publicado](https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html) e [Anexo I, fluxograma oficial em PDF](https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-anexo-direx.pdf). Esta seção responde à lacuna identificada na auditoria da Câmara 2026, Fase 1; a verificação integral dos demais dispositivos e normas complementares continua aberta.
-
 ## Fontes e lacunas
 
 - CÂMARA DOS DEPUTADOS. [Manual de Comunicação, “Uso da inteligência artificial”](https://infograficos.camara.leg.br/manual-de-comunicacao/uso-da-inteligencia-artificial/).
-- CÂMARA DOS DEPUTADOS. [Ordem de Serviço nº 1/2026, ficha normativa](https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-norma-direx.html). **Anexo I conferido para o fluxo de sinalização textual e de imagens; demais dispositivos ainda sujeitos a revisão integral.**
+- CÂMARA DOS DEPUTADOS. [Ordem de Serviço nº 1/2026, ficha normativa](https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-norma-direx.html).
 - UNIÃO INTERPARLAMENTAR. [Guidelines for AI in Parliaments](https://www.ipu.org/ai-guidelines), 2024.
 - UNIÃO INTERPARLAMENTAR. [Human autonomy and oversight](https://www.ipu.org/ai-guidelines/ethical-principles-human-autonomy-and-oversight).
 - UNESCO. [Recomendação sobre a Ética da Inteligência Artificial](https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence), 2021.
 - ASSOCIAÇÃO BRASILEIRA DE COMUNICAÇÃO PÚBLICA. [Recomendação nº 1/2024 sobre IA na comunicação pública](https://abcpublica.org.br/wp-content/uploads/2024/07/Recomendacao-1_24-IA-1.pdf).
 
-**Escopo:** orientações profissionais e internacionais são apresentadas como referenciais, não como leis brasileiras. O fluxo de sinalização do Anexo I foi acrescentado acima, sem presumir que esgota a disciplina de IA na Câmara. Publicação da nota não indica estudo ou retenção.
+**Escopo:** orientações profissionais e internacionais são apresentadas como referenciais, não como leis brasileiras. O Anexo I orienta texto e imagem; formatos audiovisuais exigem o disposto no art. 4º.

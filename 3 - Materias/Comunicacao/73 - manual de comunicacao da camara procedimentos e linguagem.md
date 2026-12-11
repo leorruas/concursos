@@ -90,6 +90,14 @@ A [Assessoria de Imprensa](https://infograficos.camara.leg.br/manual-de-comunica
 
 **Fronteira:** a Agência Câmara pode cobrir pautas legislativas; a Assessoria de Imprensa não precisa divulgar em release a mesma pauta. Não há contradição: o Manual descreve **produtos e responsabilidades diferentes**.
 
+**Se uma notícia da Agência confundir parecer aprovado com aprovação definitiva**, o editor deve verificar o **texto efetivamente deliberado**, a fase legislativa, a comissão competente e os próximos passos antes de produzir uma versão corrigida. O [Manual, seção Agência Câmara](https://infograficos.camara.leg.br/manual-de-comunicacao/agencia-camara/) determina que notícias de aprovação distingam **projeto original, substitutivo e alterações**, quando pertinentes, e expliquem a continuidade da tramitação. Identificar autor e relator é informação contextual, não finalidade promocional.
+
+**Correção conforme o Manual da Agência:** a alteração deve aparecer em **aviso no alto do texto**; erro importante deve ser explicitado **também no pé da notícia**. Se a incorreção estiver no **título ou lide**, a correção também deve aparecer no título. A notícia corrigida **substitui a versão anterior, preservando a URL**, com avaliação editorial da necessidade de atualizar o horário. As regras são orientações próprias da Agência no Manual, **não prescrições universais para qualquer documento de outro veículo**.
+
+**Fonte, edição e descobrimento:** a seção oficial estabelece **dupla leitura por dois editores**, enquanto o autor continua responsável pela correção da informação. Recomenda identificar a **Câmara dos Deputados** em notícias acessadas por buscadores, evitar siglas ou nomes reduzidos de comissões nos títulos e usar termos do **Tesauro da Câmara (Tecad)** para indexação de notícias, com apoio do Cedi. Os critérios são diferentes: a dupla edição observa texto e informação; a indexação melhora organização e localização; nenhum deles substitui documento oficial ou apuração.
+
+**Pluralismo:** se todos os convidados de uma audiência defenderam a mesma posição, a matéria informa essa circunstância. Não inventa manifestações ausentes para simular equilíbrio.
+
 O **Portal** é relevante para consulta persistente e acesso a fontes; redes sociais podem ampliar circulação. Instrumentos de **participação popular** possuem regras próprias e não devem ser confundidos com a possibilidade de comentar uma postagem. A identificação de competência, canal e efeito de uma manifestação depende das normas específicas, não apenas da existência de ferramenta interativa.
 
 ## Inteligência artificial: uso assistivo e supervisão humana
@@ -98,7 +106,7 @@ A seção [“Uso da inteligência artificial”](https://infograficos.camara.le
 
 **Fronteiras:** IA pode auxiliar transcrição sem comprovar que o texto é exato; a geração de resumo não elimina verificação humana; transparência sobre uso não significa que qualquer informação protegida possa ser compartilhada com sistemas externos. A linguagem do Manual não equivale automaticamente ao teor de norma posterior sobre identificação de conteúdos produzidos com IA.
 
-**Atualização normativa posterior:** a **Ordem de Serviço nº 1, de 11/09/2026**, da Direx, estabelece critérios específicos para identificação do uso de IA em conteúdos institucionais. Esse ato deve ser lido em conjunto com o Manual quando a questão cobrar obrigações de identificação. Fonte: https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html. Suas regras detalhadas não são reproduzidas aqui sem análise integral.
+Para a **identificação do uso em cada peça**, consulte a [Ordem de Serviço Direx nº 1/2026](https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html). Transcrição meramente auxiliar recebe informação geral; conteúdo gerado exige avaliar o tipo de peça e a intervenção humana. A decisão sobre a identificação é do **gestor do veículo**, com base no fluxo informado pelo produtor. Para aplicar o fluxo a texto, imagem e audiovisual, leia [[3 - Materias/Comunicacao/74 - inteligencia artificial na comunicacao processos e riscos eticos|Inteligência artificial na comunicação: processos, validação e riscos éticos]].
 
 ## Período eleitoral: regra contextual, não censura permanente
 
@@ -118,7 +126,7 @@ O Manual possui seção específica de [“Proibições dos períodos eleitorais
 
 **Caso de fronteira:** ferramenta de IA produz resumo do debate com atribuição errada a um parlamentar. O Manual exige supervisão humana e precisão; tratar a saída automática como notícia pronta contraria essas diretrizes, mesmo que o texto seja fluente.
 
-## Como o Cebraspe pode cobrar: três itens inéditos Certo/Errado
+## Como o Cebraspe pode cobrar: itens inéditos Certo/Errado
 
 **Item 1.** A orientação do Manual de Comunicação para usar frases curtas e termos comuns quando possível autoriza a substituição de expressões técnicas do processo legislativo, desde que a redação preserve o estágio real da tramitação e as condições relevantes.
 
@@ -132,16 +140,6 @@ O Manual possui seção específica de [“Proibições dos períodos eleitorais
 
 **Gabarito: Errado.** A diretriz de complementaridade exige supervisão humana; precisão e transparência também continuam necessárias. O fato de o insumo ser institucional não comprova a correção da saída.
 
-## Oficina editorial: correção de notícia e delimitação de competências (11/11/2026)
-
-**Situação:** a Agência Câmara publica que uma comissão aprovou definitivamente um projeto, quando o documento oficial registra apenas aprovação de parecer e ainda existem outras etapas de tramitação. O editor deve verificar o **texto efetivamente deliberado**, a fase legislativa, a comissão competente e os próximos passos antes de produzir uma versão corrigida. O [Manual, seção Agência Câmara](https://infograficos.camara.leg.br/manual-de-comunicacao/agencia-camara/), determina que notícias de aprovação distingam **projeto original, substitutivo e alterações**, quando pertinentes, e expliquem a continuidade da tramitação. Identificar autor e relator é informação contextual, não finalidade promocional.
-
-**Correção conforme o Manual da Agência:** a alteração deve aparecer em **aviso no alto do texto**; erro importante deve ser explicitado **também no pé da notícia**. Se a incorreção estiver no **título ou lide**, a correção também deve aparecer no título. A notícia corrigida **substitui a versão anterior, preservando a URL**, com avaliação editorial da necessidade de atualizar o horário. As regras são orientações próprias da Agência no Manual, **não prescrições universais para qualquer documento de outro veículo**.
-
-**Fonte, edição e descobrimento:** a seção oficial estabelece **dupla leitura por dois editores**, enquanto o autor continua responsável pela correção da informação. Recomenda identificar a **Câmara dos Deputados** em notícias acessadas por buscadores, evitar siglas ou nomes reduzidos de comissões nos títulos e usar termos do **Tesauro da Câmara (Tecad)** para indexação de notícias, com apoio do Cedi. Os critérios são diferentes: a dupla edição observa texto e informação; a indexação melhora organização e localização; nenhum deles substitui documento oficial ou apuração.
-
-**Caso progressivo:** (1) a notícia ainda será publicada: conferir proposição, substitutivo e fase; (2) foi publicada com erro secundário: registrar atualização; (3) contém erro relevante no lide: explicitar correção no título e no pé, além da nota superior; (4) o veículo recebe solicitação para suprimir divergência política registrada em audiência: observar o **pluralismo e o relato fiel**. O Manual da Agência orienta que, se todos os convidados tiverem defendido uma única posição, a notícia informe essa circunstância; **não manda buscar falas fictícias de participantes ausentes** para produzir simetria artificial.
-
 **Item 4, inédito.** Segundo o Manual da Agência Câmara, quando uma notícia publicada é corrigida por erro importante no título, o editor deve substituir a versão anterior mantendo a URL, registrar atualização no alto do texto e fazer constar a correção também no título e no pé da notícia.
 
 **Gabarito: Certo.** A seção *Regras gerais da edição* estabelece essas providências e diferencia correção de mera circulação de uma nova peça.
@@ -150,35 +148,11 @@ O Manual possui seção específica de [“Proibições dos períodos eleitorais
 
 **Gabarito: Errado.** A Agência deve indicar que não houve participantes de posição divergente, preservando fidelidade ao evento e ao caráter da cobertura.
 
-**Fonte normativa-editorial:** [Manual de Comunicação, Agência Câmara, notícias típicas e regras gerais da edição](https://infograficos.camara.leg.br/manual-de-comunicacao/agencia-camara/). Os casos são simulados; os itens 4 e 5 são **autorais inéditos**, separados de questões reais da banca.
-
 ## Relações, tensões e heurísticas
 
 O [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Ato da Mesa nº 218/2025: política de comunicação social da Câmara]] detalha **princípios, objetivos, requisitos, competências e vedações** da política normativa. Esta unidade registra **como áreas e profissionais orientam a produção**. [[3 - Materias/Comunicacao/71 - comunicacao publica governamental e politico partidaria|Comunicação pública, governamental e político-partidária: finalidades e fronteiras]] explica a distinção entre institucional, pública e político-partidária. [[3 - Materias/Comunicacao/70 - transparencia publica aplicada a comunicacao institucional|Transparência pública aplicada à comunicação institucional]] relaciona publicação de informação e dever legal de transparência.
 
 **Heurísticas de prova:** “o que deve reger a instituição” sugere o **Ato nº 218/2025**; “como redigir, contextualizar e distribuir” sugere o **Manual**; “como se administram perfis” remete ao **Ato nº 244/2018**; “como orientar jornalistas e releases” remete à **Assessoria**; “como noticiar processos legislativos” remete à **Agência**; “como usar IA” exige distinguir diretrizes do Manual e normas posteriores. Trocar uma atribuição de área por outra pode tornar o item falso mesmo quando a atividade descrita é legítima na Câmara.
-
-## Aplicação normativa: identificação de IA na Ordem de Serviço Direx nº 1/2026
-
-O **Anexo I da Ordem de Serviço Direx nº 1/2026** apresenta um fluxo específico de sinalização para conteúdos **textuais e imagens**. É preciso separar o uso auxiliar de IA da geração da primeira versão do conteúdo:
-
-1. **IA não participou:** não há sinalização de uso de IA.
-2. **IA apenas revisou, corrigiu, transcreveu, traduziu ou organizou material de apoio:** o fluxograma dispensa a sinalização.
-3. **IA gerou a primeira versão, seguida apenas de aprovação ou pequenas correções humanas:** identificar como **“Gerado por IA”**.
-4. **IA gerou a primeira versão e houve intervenção humana efetiva no conteúdo, com decisão editorial, apuração, mudança de enfoque ou hierarquia ou contextualização:** identificar como **“Feito com suporte de IA”**.
-
-**Casos de fronteira:** transcrever uma audiência para apoiar a apuração se enquadra como tarefa auxiliar; usar a transcrição para gerar uma notícia inicial exige examinar a intervenção editorial posterior. A mera correção ortográfica de notícia gerada não equivale à apuração e reestruturação da matéria. Traduzir material de apoio é distinto de produzir com IA a primeira versão de um texto principal.
-
-A decisão de sinalização compete ao **gestor do veículo**, com base no fluxo informado pelo produtor, conforme o art. 4º, § 2º, da ordem. O **art. 4º, III** estabelece tratamento específico para conteúdo audiovisual, com créditos, descrição ou marca d'água conforme a hipótese; não se deve transportar automaticamente o fluxograma do Anexo I para todas as situações de áudio e vídeo. Sinalizar a utilização de IA não certifica precisão factual, direitos de uso, impessoalidade ou aprovação editorial.
-
-**Treino C/E inédito, elaborado a partir do fluxo normativo:**
-
-- **Item A:** Se a IA foi utilizada exclusivamente para transcrever uma gravação que serviu de material de apoio, o fluxograma do Anexo I exige a marca “Gerado por IA”. **Errado.** O uso auxiliar de transcrição está dispensado da sinalização nesse fluxo.
-- **Item B:** Se a IA gerou o primeiro texto e a equipe apenas aprovou sua publicação com correções pontuais, a marca prevista é “Gerado por IA”. **Certo.** Pequenas correções não representam intervenção editorial efetiva.
-- **Item C:** Se o primeiro texto foi gerado por IA, mas a equipe apurou fatos, reorganizou a hierarquia e alterou efetivamente o enfoque, o fluxo prevê “Feito com suporte de IA”. **Certo.** O critério é a intervenção humana substantiva.
-- **Item D:** O produtor decide sozinho e de maneira definitiva se a peça terá aviso de uso de IA. **Errado.** A norma atribui a decisão ao gestor do veículo conforme informação do produtor.
-
-**Fontes oficiais:** [Ordem de Serviço Direx nº 1/2026, texto publicado](https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html) e [Anexo I, fluxograma oficial em PDF](https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-anexo-direx.pdf). Esta seção responde à lacuna identificada na auditoria da Câmara 2026, Fase 1; a verificação integral dos demais dispositivos e normas complementares continua aberta.
 
 ## Fontes e delimitação editorial
 
@@ -188,4 +162,4 @@ A decisão de sinalização compete ao **gestor do veículo**, com base no fluxo
 - CÂMARA DOS DEPUTADOS. [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html).
 - CÂMARA DOS DEPUTADOS. [Ordem de Serviço nº 1/2026, Direx](https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html).
 
-**Limite de cobertura:** este artigo usa as seções oficiais navegáveis indicadas e não afirma ter auditado integralmente o PDF ou cada norma setorial. O conteúdo das seções de Agência, TV, Rádio, Portal e Participação Popular foi usado para delimitar áreas, sem supor regras técnicas não verificadas de cada uma. A criação e publicação editorial deste texto não significam estudo, treino ou retenção pessoal.
+**Limite de cobertura:** este artigo usa as seções oficiais navegáveis indicadas e não afirma ter auditado integralmente o PDF ou cada norma setorial. O conteúdo das seções de Agência, TV, Rádio, Portal e Participação Popular foi usado para delimitar áreas, sem supor regras técnicas não verificadas de cada uma.

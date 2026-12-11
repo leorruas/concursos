@@ -12,6 +12,7 @@ const checks = [
   // O preflight público replica as verificações públicas do CI. Os testes
   // que leem sessões, prioridades e ledgers reais são executados no cofre.
   ['Catálogo de flashcards', 'scripts/validate-flashcards.js'],
+  ['Retomada e compatibilidade de sessões de flashcards', 'scripts/test-flashcards.js'],
   ['Sincronização autenticada de prioridades', 'scripts/test-priority-sync.js'],
   ['Sincronização autenticada de progresso', 'scripts/test-progress-sync.js'],
   ['Wikilinks em tabelas Markdown', 'scripts/test-wikilinks-tables.js'],

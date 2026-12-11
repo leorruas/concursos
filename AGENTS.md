@@ -48,6 +48,7 @@ Detalhes em [05: Arquitetura de questões e regras editoriais de lote](1%20-%20P
 - Resultados pessoais vêm só do endpoint autenticado `/v1/study/unified`; nunca de JSON público, Pages ou deste repositório.
 - Itens oficiais com texto integral só na área autenticada; reservados à avaliação ficam fora do treino público.
 - Separar aprendizagem, nota líquida Cebraspe e retenção; resposta assistida não é acerto independente.
+- **Flashcards e progresso salvo:** nunca invalidar uma sessão por realocação editorial de cartão. Preserve avaliações já feitas, reconcilie apenas os pendentes elegíveis no recorte original e não apague ou sobrescreva o estado ilegível. O teste público `node scripts/test-flashcards.js` é obrigatório via preflight; veja o contrato detalhado no guia 05.
 - Pedido de questões: lote em `data/lotes-questoes/`, `reviewStatus: "revisada-ia"`, teste lexical (estrito e `--grupos`), `check-lote-similarity.js`, preflight e publicação na mesma tarefa.
 
 Tarefas podem exigir **vários guias**. Sempre abrir o guia 04 antes de uma alteração que afete o site, sua publicação ou os validadores. Para alterações em Orçamento Público, ler também `1 - Planejamento/Orcamento Publico - Arquitetura CGU e Camara.md` e os percursos editoriais específicos. Para privacidade, consultar `1 - Planejamento/Privacidade e sincronizacao de estudo.md`.

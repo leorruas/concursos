@@ -52,6 +52,7 @@ Edgar Schein é a principal referência teórica em concursos para o estudo da *
 
 ---
 
+<!-- concurso:dataprev-2026 -->
 ## O modelo clássico e suas modalidades
 
 As quatro modalidades clássicas da comunicação organizacional diferenciam-se principalmente pelo objetivo e pelo público-alvo:
@@ -76,6 +77,19 @@ Comunicação Organizacional
 ├── Comunicação Interna
 └── Comunicação Administrativa
 ```
+<!-- /concurso -->
+
+<!-- concurso:camara-2026 -->
+## O modelo clássico e suas modalidades
+
+O composto integrado de **Margarida M. Krohling Kunsch** distingue quatro finalidades: **institucional** (legitimidade e relacionamento), **mercadológica** (oferta e objetivos de mercado), **interna** (relações com públicos internos) e **administrativa** (funcionamento dos processos de trabalho). Um encontro com servidores pode cumprir duas finalidades ao mesmo tempo: explicar a nova rotina de atendimento é administrativo; ouvir a equipe e dar retorno sobre as dificuldades é comunicação interna.
+
+## O modelo de Kunsch e a comunicação integrada
+
+Se o portal anuncia atendimento remoto e o balcão exige presença, falta alinhar a decisão e a execução, mesmo que ambos os canais funcionem. Integrar é fazer as áreas compartilharem a regra válida, atualizar a orientação e preparar o atendimento. **Quantidade de canais não demonstra integração.**
+
+Siga para [[3 - Materias/Comunicacao/56 - dimensoes e escopo da comunicacao organizacional kunsch|Dimensões em Kunsch]] para distinguir **como** o processo comunicativo acontece; depois, em [[3 - Materias/Comunicacao/57 - comunicacao integrada modalidades articulacao e governanca|Modalidades e articulação]], veja **para que** cada frente atua e como elas se coordenam.
+<!-- /concurso -->
 
 ## Os ativos intangíveis da comunicação
 
@@ -92,6 +106,7 @@ A comunicação institucional atua na administração de ativos intangíveis est
 > [!TIP]
 > **Heurística temporal de prova**: Logotipos, slogans e imagens podem ser alterados ou afetados instantaneamente (ex: campanhas ou crises agudas). A reputação e a legitimidade, contudo, demandam consistência e conformidade acumulada ao longo do tempo.
 
+<!-- concurso:dataprev-2026 -->
 ## Como a banca cobra
 
 A FGV tende a apresentar casos práticos em que diferentes setores ou departamentos emitem mensagens desalinhadas ou contraditórias. A banca exige que o candidato identifique o problema como uma falha de **integração e articulação estratégica** da comunicação organizacional.
@@ -103,6 +118,17 @@ Também são recorrentes questões que tentam induzir o candidato a marcar comun
 - **Comunicação integrada não significa comunicação multicanal**: Uma organização pode estar presente em dezenas de redes sociais, rádio e e-mail corporativo, e ainda assim possuir uma comunicação totalmente desintegrada por falta de alinhamento nas mensagens e decisões.
 - **Fronteira Institucional vs. Mercadológica vs. Pública (Finalidade Predominante)**: A distinção crucial reside no **objetivo** e na **finalidade** da mensagem, e não na natureza jurídica do emissor. Por exemplo, a divulgação da abertura de vagas/vestibular por uma universidade pública possui valor de utilidade pública; contudo, se a finalidade predominante descrita for atrair candidatos para preenchimento de vagas, ela deve ser enquadrada como **comunicação mercadológica** (persuasão/adesão à oferta), e não comunicação pública ou institucional pura.
 - **Crises e Comunicação Institucional**: Divulgar voluntariamente relatórios de falhas ou gerir crises de forma transparente (ainda que prejudique a imagem imediata) é um ato de **comunicação institucional**, pois busca preservar a legitimidade e a confiança de longo prazo.
+<!-- /concurso -->
+
+<!-- concurso:camara-2026 -->
+## Como a banca cobra
+
+Para julgar um item de certo ou errado, identifique primeiro qual classificação o enunciado pede. Dizer que um canal é interno informa **quem recebe**, mas não resolve sozinho **qual é a finalidade** da comunicação nem se ela está integrada às demais áreas. Trocar o logotipo, por sua vez, altera uma expressão da marca; nenhum dado dessa ação, isoladamente, comprova mudança na reputação.
+
+## Tensões e pegadinhas
+
+A natureza do emissor não encerra a classificação. Um aviso de universidade pública explicando requisitos e prazos de ingresso pode servir sobretudo ao acesso à informação; uma campanha voltada à captação pode ter também finalidade mercadológica. O que decide é o objetivo descrito. Do mesmo modo, divulgar falhas com transparência pode piorar a imagem imediata e, a depender das respostas e correções, contribuir para a confiança ao longo do tempo.
+<!-- /concurso -->
 
 ## Heurísticas de prova
 
@@ -111,6 +137,15 @@ Também são recorrentes questões que tentam induzir o candidato a marcar comun
 - Quando a questão envolver coordenação de mensagens, alinhamento estratégico ou incoerências interdepartamentais, procure por **comunicação integrada**.
 
 ---
+<!-- concurso:dataprev-2026 -->
 **Fontes Brutas:**
+<!-- /concurso -->
+
+<!-- concurso:camara-2026 -->
+## Fontes para aprofundar
+
+- KUNSCH, Margarida M. Krohling. [Comunicação Organizacional: contextos, paradigmas e abrangência conceitual (2014)](https://doi.org/10.11606/issn.1982-8160.v8i2p35-61).
+- Para a leitura de Schein e a distinção entre padrões culturais e percepções do ambiente de trabalho, veja [[3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras|Cultura e clima organizacional]].
+<!-- /concurso -->
 
 

@@ -24,7 +24,7 @@ Pré-requisitos: [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comu
 
 ## Kunsch: o composto integrado e a pergunta de classificação
 
-A obra *Planejamento de relações públicas na comunicação integrada*, revisada e ampliada em **2003**, sistematiza as relações entre os campos da comunicação institucional, mercadológica, interna e administrativa. A autora também sintetiza o composto no verbete **Comunicação Integrada** do *Dicionário de Comunicação Organizacional* (UFSM, 2018).
+A obra *Planejamento de relações públicas na comunicação integrada*, revisada e ampliada em **2003**, sistematiza as relações entre os campos da comunicação institucional, mercadológica, interna e administrativa. A autora também sintetiza o composto no verbete **Comunicação Integrada** do [*Dicionário de Comunicação Organizacional* (Universidade Federal de Santa Maria, 2018, p. 38)](https://www.ufsm.br/app/uploads/sites/330/2019/10/DICION%C3%81RIO-EstratO-vers%C3%A3o-online.pdf). Nesse verbete, os quatro nomes aparecem expressamente. A autora também relaciona o composto a uma política de comunicação guiada pelos objetivos da organização e pelas expectativas dos públicos, distinção desenvolvida em [seu artigo de 2018 sobre comunicação estratégica](https://scielo.pt/scielo.php?pid=S2183-54622018000200002&script=sci_arttext).
 
 O composto relaciona modalidades segundo **objetos e finalidades**, não segundo critérios mutuamente exclusivos de meio, público ou tipo de texto.
 
@@ -109,13 +109,7 @@ Essa sequência é uma **proposta didática de execução**, não uma lista lite
 
 ## Dois classificadores verdadeiros que não se substituem
 
-Em texto de **2014**, Kunsch discute **quatro dimensões**: **instrumental, humana, cultural e estratégica**. No composto integrado, discute **quatro modalidades**: **institucional, mercadológica, interna e administrativa**.
-
-**Pergunta das dimensões:** como o processo comunicativo é concebido e vivido? **Pergunta das modalidades:** para que função ou finalidade organizacional está sendo mobilizado? Não há equivalência obrigatória categoria por categoria.
-
-Exemplo: uma **campanha institucional** pode mobilizar a dimensão instrumental ao divulgar dados, humana ao dialogar, cultural ao adaptar sentidos a públicos diversos, e estratégica ao participar de decisões. Uma mensagem administrativa também pode atravessar as quatro dimensões.
-
-Além dessas, a direção do fluxo (**ascendente, descendente, horizontal, transversal**) e a rede (**formal, informal**) são classificações diferentes, previstas em CAM-CO-012/013.
+Uma campanha **institucional** tem finalidade de relacionamento e legitimidade. Nela, divulgar dados é uma prática **instrumental**, ouvir o público mobiliza a dimensão **humana**, adaptar a mensagem aos repertórios mobiliza a **cultural** e articular decisões mobiliza a **estratégica**. A modalidade não determina uma dimensão única. Para a distinção entre os textos de 2012 e 2014, veja [[3 - Materias/Comunicacao/56 - dimensoes e escopo da comunicacao organizacional kunsch|Dimensões em Kunsch]].
 
 ## Comunicar a mesma peça em muitos meios é suficiente?
 
@@ -133,7 +127,7 @@ Além dessas, a direção do fluxo (**ascendente, descendente, horizontal, trans
 
 Na obra de Kunsch, **Relações Públicas** são particularmente relevantes para o **relacionamento institucional**, mas o composto integrado não transforma qualquer atividade da organização em “assessoria de imprensa”. Jornalismo institucional, publicidade, comunicação interna, normas administrativas e marketing possuem finalidades e técnicas específicas.
 
-O mapa [[3 - Materias/Comunicacao/22 - autores e taxonomias de comunicacao organizacional e relacoes publicas|Autores e taxonomias de RP]] e o artigo de [[3 - Materias/Comunicacao/22.3 - paulo nassar comunicacao integrada virtual|Paulo Nassar]] mostram classificações **mais específicas**: funções de RP, veículos dirigidos e aplicações virtuais. Uma questão que pergunta por **área de atuação digital** não deve ser resolvida automaticamente apenas com as quatro modalidades de Kunsch.
+O mapa [[3 - Materias/Comunicacao/22 - autores e taxonomias de comunicacao organizacional e relacoes publicas|Autores e taxonomias de relações públicas]] e o artigo de [[3 - Materias/Comunicacao/22.3 - paulo nassar comunicacao integrada virtual|Paulo Nassar]] mostram classificações **mais específicas**: funções de RP, veículos dirigidos e aplicações virtuais. Uma questão que pergunta por **área de atuação digital** não deve ser resolvida automaticamente apenas com as quatro modalidades de Kunsch.
 
 ## Exemplos progressivos: um mesmo serviço em quatro situações
 
@@ -165,16 +159,6 @@ O mapa [[3 - Materias/Comunicacao/22 - autores e taxonomias de comunicacao organ
 
 **Gabarito: Certo.** Modalidades podem coexistir, e a integração exige coerência entre práticas e públicos. **Mecanismo:** aplicação ao mesmo caso com critérios distintos.
 
-## Conferência da definição autoral e das quatro modalidades (11/11/2026)
-
-O verbete **“Comunicação integrada”**, assinado por **Margarida M. Krohling Kunsch** no [*Dicionário de Comunicação Organizacional*, UFSM (2018), p. 38](https://www.ufsm.br/app/uploads/sites/330/2019/10/DICION%C3%81RIO-EstratO-vers%C3%A3o-online.pdf), nomeia expressamente **quatro modalidades** da comunicação organizacional integrada: **institucional, mercadológica, interna e administrativa**. A autora relaciona a integração a uma **filosofia e política de comunicação** orientadas pelos objetivos da organização e pelas expectativas dos públicos. Essa enumeração também aparece em [artigo posterior da própria Kunsch, de 2018](https://scielo.pt/scielo.php?pid=S2183-54622018000200002&script=sci_arttext). A [quarta edição do livro de 2003](https://books.google.com.br/books?hl=pt-BR&id=Q1ZFmcZFE7UC&lr=), citada no verbete, contém a discussão do composto na seção iniciada à página 149.
-
-**Atenção ao desenho:** reproduções acadêmicas da figura de Kunsch (2003, p. 151) colocam as modalidades **interna e administrativa em um mesmo setor gráfico**, mas mantêm **os quatro nomes**. Contar apenas os setores visuais da figura e reduzir a classificação a três modalidades seria erro de interpretação. Da mesma forma, tratar modalidades como as **dimensões humana, instrumental, cultural e estratégica** discutidas por Kunsch em 2014 troca o critério classificatório. Modalidades respondem às funções de comunicação; dimensões tratam dos modos de compreender e praticar o processo.
-
-**Reexame dos três C/E inéditos do artigo:** **1 Certo**, as quatro modalidades estão documentadas pela própria autora e multicanalidade isolada não basta para uma filosofia integrada; **2 Errado**, administrativa e instrumental pertencem a classificações diferentes; **3 Certo**, práticas administrativa e interna podem coexistir num mesmo caso e precisam se articular à informação para públicos externos. O item 3 é **aplicação didática**, não episódio relatado por Kunsch. Gabaritos mantidos, sem questão real nova.
-
-**Limites:** o verbete de 2018 foi confrontado diretamente; a obra integral de 2003 foi verificada por dados editoriais e citações em fontes secundárias, não por leitura crítica integral dos capítulos. Não se testaram as relações de link e a exibição do artigo no GitHub Pages. **Estado: Corrigido no recorte autoral e de exercícios; sem certificação integral.**
-
 ## Aplicação discursiva e heurísticas
 
 Em proposta para a Câmara, definir **qual serviço e norma estão em vigor**, que grupos precisam de informação e de resposta, como funcionários serão preparados, quais meios serão usados e qual autoridade validará mudanças. Relacionar **comunicação administrativa** à operação, **interna** às equipes, **institucional** aos vínculos e à legitimidade e **mercadológica** aos objetivos de oferta quando existirem, evitando transpor automaticamente lógicas de venda ao serviço público.
@@ -186,6 +170,6 @@ Em proposta para a Câmara, definir **qual serviço e norma estão em vigor**, q
 - KUNSCH, Margarida M. Krohling. *Planejamento de relações públicas na comunicação integrada*, 4ª ed. (2003). Obra de referência ao composto da comunicação integrada.
 - KUNSCH, Margarida M. Krohling. [*Comunicação Organizacional: contextos, paradigmas e abrangência conceitual* (2014)](https://doi.org/10.11606/issn.1982-8160.v8i2p35-61). Escopo amplo, dimensões e modalidades.
 - KUNSCH, Margarida M. Krohling. *Comunicação Integrada*, no *Dicionário de Comunicação Organizacional*, UFSM (2018). Síntese da filosofia e das quatro modalidades.
-- [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional: nota compartilhada FGV]], [[3 - Materias/Comunicacao/52 - comunicacao institucional finalidade funcoes e publicos|Comunicação institucional]], [[3 - Materias/Comunicacao/56 - dimensoes e escopo da comunicacao organizacional kunsch|Dimensões e escopo]], [[3 - Materias/Comunicacao/22.3 - paulo nassar comunicacao integrada virtual|Nassar e categorias virtuais]].
+- [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional: panorama]], [[3 - Materias/Comunicacao/52 - comunicacao institucional finalidade funcoes e publicos|Comunicação institucional]], [[3 - Materias/Comunicacao/56 - dimensoes e escopo da comunicacao organizacional kunsch|Dimensões e escopo]], [[3 - Materias/Comunicacao/22.3 - paulo nassar comunicacao integrada virtual|Nassar e categorias virtuais]].
 
-**Proveniência editorial:** os quadros de governança, os casos e os três itens C/E são construções de estudo, não procedimentos atribuídos literalmente à autora. A representação gráfica do composto pode agrupar comunicação administrativa em redes e fluxos internos sem negar seu papel na descrição analítica das modalidades. Publicar o artigo não comprova que tenha sido lido, aplicado ou retido.
+**Proveniência editorial:** os quadros de governança, os casos e os três itens C/E são construções de estudo, não procedimentos atribuídos literalmente à autora. A representação gráfica do composto pode agrupar comunicação administrativa em redes e fluxos internos sem negar seu papel na descrição analítica das modalidades.

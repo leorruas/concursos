@@ -20,7 +20,7 @@ updated: 2026-11-11
 
 **Questão para a prova:** o enunciado classifica **a maneira como a comunicação é concebida e praticada** (dimensões de Kunsch), **a finalidade das atividades** (modalidades do composto integrado), **a direção do fluxo** (ascendente, descendente etc.) ou **a rede de circulação** (formal/informal)? A resposta depende de qual pergunta classificatória é feita.
 
-Pré-requisitos: [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional: nota-base compartilhada]], [[3 - Materias/Comunicacao/52 - comunicacao institucional finalidade funcoes e publicos|Comunicação institucional]], [[3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras|Cultura e clima]] e [[3 - Materias/Comunicacao/57 - comunicacao integrada modalidades articulacao e governanca|Comunicação integrada: modalidades]].
+Pré-requisitos: [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional: nota-base compartilhada]], [[3 - Materias/Comunicacao/52 - comunicacao institucional finalidade funcoes e publicos|Comunicação institucional]], [[3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras|Cultura e clima]].
 
 ## Primeiro conjunto: o campo não se limita a um departamento
 
@@ -36,7 +36,7 @@ Na abordagem ampliada de **Margarida M. Krohling Kunsch (2014)**, compreender o 
 
 ## Segundo conjunto: três dimensões em 2012, quatro em 2014
 
-Em **As dimensões humana, instrumental e estratégica da Comunicação Organizacional: recorte de um estudo aplicado no segmento corporativo** (publicado em *Intercom*, v. 35, n. 2, **2012**), **Kunsch** trabalhou com **três dimensões**, explicitamente designadas como **humana, instrumental e estratégica**. O estudo empírico utilizou respostas de **36 empresas de 258 contatadas**, o que demanda cautela ao generalizar seus resultados.
+Em **As dimensões humana, instrumental e estratégica da Comunicação Organizacional: recorte de um estudo aplicado no segmento corporativo** (fascículo da *Intercom* de **2012**, disponibilizado on-line em janeiro de 2013), **Kunsch** examinou **três dimensões: humana, instrumental e estratégica**. Das 258 empresas selecionadas, 36 responderam (cerca de 14%). Isso informa sobre as respondentes; sem investigar a não resposta, não se pode assegurar que o resultado descreva todas as empresas brasileiras.
 
 Em **Comunicação Organizacional: contextos, paradigmas e abrangência conceitual** (*MATRIZes*, **2014**), a autora examina **quatro dimensões: instrumental, humana, cultural e estratégica**. A diferença entre os textos e seus respectivos recortes deve ser preservada. A dimensão cultural não deve ser apagada da formulação de 2014, nem atribuída como quarta categoria efetivamente pesquisada no levantamento de três dimensões de 2012.
 
@@ -109,16 +109,9 @@ Um item que afirma “Kunsch estudou três dimensões humanas, instrumentais e e
 
 ## Terceiro conjunto: outras classificações não são dimensões
 
-| Classificador | Critério | Categorias ou exemplos | Próxima nota |
-| :--- | :--- | :--- | :--- |
-| **Dimensões de Kunsch** | Como a comunicação é compreendida/praticada | Instrumental, humana, cultural, estratégica (2014) | Esta nota |
-| **Modalidades integradas** | Finalidade organizacional predominante | Institucional, mercadológica, interna, administrativa | [[3 - Materias/Comunicacao/57 - comunicacao integrada modalidades articulacao e governanca|Comunicação integrada]] |
-| **Fluxos** | Direção hierárquica ou organizacional da circulação | Ascendente, descendente, horizontal, transversal | CAM-CO-012 |
-| **Redes** | Formalização e origem dos vínculos | Formal e informal | CAM-CO-013 |
-| **Escopo relacional** | Que sujeitos e contextos participam? | Relações internas, externas, interinstitucionais | [[3 - Materias/Comunicacao/15 - publicos e stakeholders|Públicos e stakeholders]] |
-| **Atuação planejada e emergente** | Como a interação surge e é conduzida? | Políticas e ações planejadas; interações cotidianas | Esta nota |
+Em um aviso oficial da chefia à equipe, **instrumental** descreve a ênfase em transmitir instruções (dimensão); **administrativa**, a finalidade de organizar o trabalho (modalidade); **descendente**, o caminho da chefia para a equipe (fluxo); **formal**, o vínculo com o procedimento oficial (rede). As quatro classificações podem ser verdadeiras ao mesmo tempo.
 
-As classificações podem se cruzar. Uma mensagem **descendente** pode ser **administrativa** e fortemente **instrumental**, mas também envolver **sentidos culturais** e **condições humanas**. Trocar o eixo classificatório produz distratores plausíveis.
+Aprofunde na sequência: [[3 - Materias/Comunicacao/57 - comunicacao integrada modalidades articulacao e governanca|modalidades]], [[3 - Materias/Comunicacao/58 - fluxos da comunicacao organizacional direcao hierarquia e transversalidade|fluxos]] e [[3 - Materias/Comunicacao/59 - redes formais informais grapevine e circulacao da informacao|redes]].
 
 ## Quarto conjunto: transmissão e constituição da organização
 
@@ -160,16 +153,6 @@ Perspectivas **constitutivas da comunicação**, conhecidas na literatura como *
 
 **Gabarito: Certo.** O critério é atenção aos **sujeitos e relações**, não o vínculo empregatício dos destinatários. **Mecanismo:** distinguir dimensão do processo e modalidade por finalidade/público.
 
-## Cotejo das publicações originais e da amostra: Kunsch 2012/2014 (11/11/2026)
-
-**Fonte primária 2012:** o [artigo original em *Intercom*, v. 35, n. 2](https://www.scielo.br/j/interc/a/y8NpS46DTtrQfZZvbB3mzqG/) analisa **três dimensões**, humana, instrumental e estratégica. A descrição do método registra **258 empresas selecionadas/contatadas e somente 36 respostas**, aproximadamente **14% do total inicial**. Segundo a seção de retorno, 26 recusaram ou avisaram que não responderiam, 176 não deram resposta e 20 não foram localizadas. Embora a autora caracterize a amostra como representativa no resumo, a **baixa taxa de resposta** impede garantir representatividade de todas as empresas brasileiras sem investigar os efeitos da não resposta. O fascículo é de **2012**; a versão eletrônica na SciELO foi publicada em janeiro de **2013**.
-
-**Fonte primária 2014:** no [artigo em *MATRIZes*, v. 8, n. 2](https://revistas.usp.br/matrizes/pt_BR/article/view/90446), publicado em dezembro de **2014**, Kunsch desenvolve **quatro dimensões: instrumental, humana, cultural e estratégica**. O registro de quatro dimensões em reflexão posterior não significa que a dimensão cultural tenha sido quarta categoria pesquisada na amostra do estudo de 2012.
-
-**Três exercícios inéditos revisados:** **item 1 Certo**, identifica três dimensões em 2012 e quatro em 2014; **item 2 Errado**, confunde essas dimensões com modalidades do composto integrado; **item 3 Certo**, a dimensão humana não está restrita à modalidade interna. Para o item 2, cotejou-se o [verbete assinado pela própria Kunsch, *Comunicação integrada*, UFSM (2018)](https://www.ufsm.br/app/uploads/sites/330/2019/10/DICION%C3%81RIO-EstratO-vers%C3%A3o-online.pdf), que enumera **institucional, mercadológica, interna e administrativa**. Nenhum gabarito foi alterado e nenhuma questão histórica Cebraspe foi adicionada.
-
-**Limites:** conferidos o texto acadêmico publicado em 2012, resumo de 2014 e verbete autoral de 2018, sem reanálise estatística dos dados ou leitura completa de todas as ilustrações e fontes. As generalizações da pesquisa de 2012 merecem a ressalva amostral acima. Não houve teste de build, GitHub Pages ou acessibilidade. **Estado: Corrigido no recorte autoral, amostral e dos itens, sem certificação integral.**
-
 ## Aplicação discursiva
 
 Para a Câmara, um diagnóstico deve distinguir **qual informação precisa circular**, **como os sujeitos podem compreender e responder**, **quais diferenças socioculturais interferem no processo** e **como a comunicação participa das decisões institucionais**. Cada pergunta exige evidências próprias. A produção de uma peça, por si só, não permite afirmar que a política organizacional se tornou dialogal, inclusiva ou estratégica.
@@ -184,6 +167,6 @@ Para a Câmara, um diagnóstico deve distinguir **qual informação precisa circ
 - KUNSCH, Margarida M. Krohling. [*Comunicação Organizacional: contextos, paradigmas e abrangência conceitual* (2014), *MATRIZes*, 8(2), 35–61](https://doi.org/10.11606/issn.1982-8160.v8i2p35-61). Formulação com quatro dimensões, contextos e crítica à visão linear.
 - KUNSCH, Margarida M. Krohling. *Planejamento de relações públicas na comunicação integrada* (4ª edição, 2003). Composto de modalidades: recorte diferente.
 - [*Communication-as-Constitutive Perspectives on Organization* (*Academy of Management Collections*, 2024/2025)](https://doi.org/10.5465/amc.2023.0007). Síntese de perspectivas CCO e seus antecedentes, não taxonomia da autora brasileira.
-- [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Nota canônica: Comunicação organizacional e FGV]], [[3 - Materias/Comunicacao/57 - comunicacao integrada modalidades articulacao e governanca|Comunicação integrada: modalidades]], [[3 - Materias/Comunicacao/22 - autores e taxonomias de comunicacao organizacional e relacoes publicas|Taxonomias de RP e FGV]].
+- [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional: panorama]], [[3 - Materias/Comunicacao/57 - comunicacao integrada modalidades articulacao e governanca|Comunicação integrada: modalidades]], [[3 - Materias/Comunicacao/22 - autores e taxonomias de comunicacao organizacional e relacoes publicas|Taxonomias de relações públicas]].
 
-**Proveniência editorial:** as tabelas de fronteiras e os casos são recursos didáticos, não etapas literais de Kunsch. O ano de 2012 corresponde ao volume e à edição da *Intercom*; portais eletrônicos podem registrar data posterior de disponibilização on-line. Os itens C/E são inéditos, sem alegação de serem questões reais. Publicação e vínculo ao concurso não comprovam aprendizagem pessoal.
+**Proveniência editorial:** as tabelas de fronteiras e os casos são recursos didáticos, não etapas literais de Kunsch. O ano de 2012 corresponde ao volume e à edição da *Intercom*; portais eletrônicos podem registrar data posterior de disponibilização on-line. Os itens C/E são inéditos, sem alegação de serem questões reais.

@@ -129,6 +129,23 @@ assert.equal(diagnosticResult.complete,true,'respostas, inclusive brancos, fecha
 assert.equal(diagnosticResult.meetsMinima,true,'mínimos por bloco e total são verificados');
 assert.equal(diagnosticScore(diagnostic.ids,diagnostic.partById,diagnosticAnswers.slice(0,-1)).complete,false,
  'bateria sem um registro não é completa');
+// Simulado fixo da Câmara (Divulgação Institucional): 90 itens P1 + 90 P2, P1 antes de P2; mínimos 18, 27 e 54.
+const divulgacaoPlan=getFunction(quizSource,'camaraDivulgacaoPlan','camaraDivulgacaoScore');
+const divulgacaoScore=getFunction(quizSource,'camaraDivulgacaoScore','offerCamaraDivulgacao');
+const divulgacaoPool=[];
+for(const [part,prefix] of [['P2','cam26-simp2-'],['P1','cam26-simp1-']])for(let i=1;i<=90;i++)divulgacaoPool.push({id:prefix+String(i).padStart(3,'0'),examPart:part});
+divulgacaoPool.push({id:'cam26-outro-001',examPart:'P1'});
+const divulgacaoFull=divulgacaoPlan(divulgacaoPool);
+assert.equal(divulgacaoFull.ids.length,180,'simulado Câmara tem 180 itens');
+assert.equal(divulgacaoFull.ids[0],'cam26-simp1-001','P1 vem antes de P2');
+assert.equal(divulgacaoFull.partById['cam26-simp2-090'],'P2','parte registrada por item');
+assert.equal(divulgacaoPlan(divulgacaoPool.slice(1)),null,'simulado incompleto não é oferecido');
+const divulgacaoAnswers=divulgacaoFull.ids.map((questionId,index)=>({questionId,result:index<60?'correct':index<70?'incorrect':index<90?'blank':index<150?'correct':'incorrect'}));
+const divulgacaoResult=divulgacaoScore(divulgacaoFull.ids,divulgacaoFull.partById,divulgacaoAnswers);
+assert.equal(divulgacaoResult.totals.P1.net,50,'P1: +1 por acerto e -1 por erro');
+assert.equal(divulgacaoResult.totals.P2.net,30,'P2: saldo calculado à parte');
+assert.equal(divulgacaoResult.meetsMinima,true,'mínimos da Câmara verificados');
+assert.equal(divulgacaoScore(divulgacaoFull.ids,divulgacaoFull.partById,divulgacaoAnswers.slice(0,-1)).complete,false,'simulado Câmara incompleto');
 assert.ok(!quizHtml.includes('Arquivo da Dataprev')&&!quizHtml.includes('qs-archive'),'arquivo Dataprev removido da interface de questões');
 assert.ok(quizHtml.indexOf('id="qs-login"')<quizHtml.indexOf('<footer class="qs-footer">')&&quizHtml.includes('class="study-topbar__links"'),'login fica no topo, fora dos paineis que somem durante a bateria');
 assert.ok(quizHtml.includes('Entrar / renovar sessão GitHub')&&quizSource.includes("privateOrigin?'Entrar ou renovar sessão GitHub'"),'rótulo estático e dinâmico permite iniciar ou renovar a sessão');

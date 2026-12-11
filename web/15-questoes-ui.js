@@ -340,6 +340,7 @@ function renderSuggestions(review,repeat,weekly){
   list.append(button);
  }
  offerCguDiagnostic(list,offer,exam);
+ offerCamaraDivulgacao(list,offer,exam);
  if(review)offer('Reteste de conceitos vencidos',review.title,review.questionIds,'reteste');
  else if(repeat)offer('Refazer questão anterior',repeat.title,[repeat.repeatQuestionId]);
  if(weekly)offer('Simulado cumulativo da semana',
@@ -485,6 +486,36 @@ function offerCguDiagnostic(list,offer,exam){
  }
  offer('Simulado geral CGU · diagnóstico','170 itens: P1 40, P2 40, P3 90. Todas as 15 matérias, correção ao final e referência de 5 horas. Itens agrupados por matéria, dentro de cada parte; dificuldade não calibrada integralmente.',plan.ids,'simulado',{cguGeneralDiagnostic:true,cguPartById:plan.partById});
 }
+// Simulado fixo da Câmara 2026 (Analista Legislativo, Divulgação Institucional), montado em 11/12/2026:
+// lotes cam26-simp1 (P1, 90 itens) e cam26-simp2 (P2, 90 itens). Edital: 180 itens C/E, 5 horas, +1/-1;
+// eliminação com P1 abaixo de 18, P2 abaixo de 27 ou soma abaixo de 54.
+function camaraDivulgacaoPlan(questions){
+ const items=questions.filter(q=>/^cam26-simp[12]-\d{3}$/.test(q.id)&&(q.examPart==='P1'||q.examPart==='P2')).sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);
+ const p1=items.filter(q=>q.examPart==='P1'),p2=items.filter(q=>q.examPart==='P2');
+ if(p1.length!==90||p2.length!==90)return null;
+ const ids=[],partById={};
+ for(const q of p1.concat(p2)){ids.push(q.id);partById[q.id]=q.examPart;}
+ return {ids,partById};
+}
+function camaraDivulgacaoScore(ids,partById,answers){
+ const totals={P1:{max:90,min:18,net:0,answered:0},P2:{max:90,min:27,net:0,answered:0}};
+ const byId=new Map(answers.map(a=>[a.questionId,a]));
+ for(const id of ids){
+  const t=totals[partById[id]],a=byId.get(id);
+  if(!t||!a)continue;
+  t.answered++;
+  t.net+=a.result==='correct'?1:a.result==='incorrect'?-1:0;
+ }
+ const net=totals.P1.net+totals.P2.net;
+ const complete=ids.length===180&&totals.P1.answered+totals.P2.answered===180;
+ return {totals,net,complete,meetsMinima:complete&&net>=54&&totals.P1.net>=18&&totals.P2.net>=27};
+}
+function offerCamaraDivulgacao(list,offer,exam){
+ if(exam.id!=='camara-2026')return;
+ const plan=camaraDivulgacaoPlan(data.questions.filter(q=>q.concursoId===exam.id&&q.format==='CE'&&!q.annulled));
+ if(!plan)return;
+ offer('Simulado Câmara · Divulgação Institucional','180 itens inéditos no padrão Cebraspe: P1 90 (conhecimentos básicos) e P2 90 (conhecimentos específicos), agrupados por matéria dentro de cada prova. Correção ao final e referência de 5 horas.',plan.ids,'simulado',{camaraDivulgacaoSimulado:true,partById:plan.partById});
+}
 async function updateSuggestions(){
  const request=++suggestionRequest, exam=contest()?.id;
  renderSuggestions();
@@ -615,7 +646,7 @@ async function startAssessment(){
 function start(recommended, directedMode='aprendizagem',sessionMeta={}){
  const directed=Array.isArray(recommended);
  if(!directed&&selected('qs-mode')==='avaliacao'){void startAssessment();return;}
- const n=directed?recommended.length:Number($('qs-count').value);if(!Number.isInteger(n)||n<1||(n>100&&!(directed&&sessionMeta.cguGeneralDiagnostic===true&&n===170&&contest()?.id==='cgu-2026'))){status('Escolha entre 1 e 100 questões.');return;}
+ const n=directed?recommended.length:Number($('qs-count').value);if(!Number.isInteger(n)||n<1||(n>100&&!(directed&&sessionMeta.cguGeneralDiagnostic===true&&n===170&&contest()?.id==='cgu-2026')&&!(directed&&sessionMeta.camaraDivulgacaoSimulado===true&&n===180&&contest()?.id==='camara-2026'))){status('Escolha entre 1 e 100 questões.');return;}
  const scope=selected('qs-scope'), custom=!directed&&scope==='custom';
  const pool=directed?null:eligible();
  const availableCount=directed?n:pool.length;
@@ -626,8 +657,8 @@ function start(recommended, directedMode='aprendizagem',sessionMeta={}){
  const unitId=scope==='single'&&!directed?(singleSubjectRanges.get(selection)?.unitId??null):null;
  const c=contest(),sessionId=sessionMeta.weeklyCumulative
   ?'simulado-cumulativo-'+sessionMeta.weekStart+'-'+recommended.length+'-'+id():id();
- session={version:1,id:sessionId,concursoId:c.id,concursoName:c.nome,directed,mode:directed?directedMode:selected('qs-mode'),scope:directed||custom?'mixed':scope,subjectId:!directed&&selected('qs-scope')==='single'?$('qs-materia').value:null,unitId,questionSelection:!directed&&scope==='single'?(selected('qs-content-filter')||'algorithm'):'algorithm',...sessionMeta,startedAt:new Date().toISOString(),finishedAt:null,ids:keepCasesTogether(groupSimuladoBySubject(directed?recommended:choose(Math.min(n,availableCount),pool),(directed?directedMode:selected('qs-mode'))==='simulado',sessionMeta.cguPartById)),answers:[]};
- storeWrite();toggle('qs-config',false);toggle('qs-play',true);toggle('qs-summary',false);playing(true);render();readingStart();status(session.cguGeneralDiagnostic?'Simulado iniciado. Correção ao final; tempo de referência: 5 horas.':'Bateria iniciada. Respostas registradas após cada envio.');
+ session={version:1,id:sessionId,concursoId:c.id,concursoName:c.nome,directed,mode:directed?directedMode:selected('qs-mode'),scope:directed||custom?'mixed':scope,subjectId:!directed&&selected('qs-scope')==='single'?$('qs-materia').value:null,unitId,questionSelection:!directed&&scope==='single'?(selected('qs-content-filter')||'algorithm'):'algorithm',...sessionMeta,startedAt:new Date().toISOString(),finishedAt:null,ids:keepCasesTogether(groupSimuladoBySubject(directed?recommended:choose(Math.min(n,availableCount),pool),(directed?directedMode:selected('qs-mode'))==='simulado',sessionMeta.cguPartById||sessionMeta.partById)),answers:[]};
+ storeWrite();toggle('qs-config',false);toggle('qs-play',true);toggle('qs-summary',false);playing(true);render();readingStart();status(session.cguGeneralDiagnostic||session.camaraDivulgacaoSimulado?'Simulado iniciado. Correção ao final; tempo de referência: 5 horas.':'Bateria iniciada. Respostas registradas após cada envio.');
 }
 // Simulado: agrupa os itens por matéria (e por parte, no simulado geral da CGU), na ordem em que cada grupo aparece,
 // para evitar trocar de registro a cada item. Fora do simulado, mantém a ordem recebida.
@@ -677,7 +708,7 @@ function render(){
  if(!session)return;if(session.answers.length>=session.ids.length){void finish();return;}
  const q=question();if(!q){status('Questão indisponível. Encerre esta bateria.');return;}
  $('qs-number').textContent='Questão '+(session.answers.length+1)+' / '+session.ids.length;
- $('qs-context').textContent=(session.cguPartById?.[q.id]||q.examPart||'')+' · '+(q.unitName||q.subjectName||q.subjectId)+(session.cguGeneralDiagnostic?' · '+Math.floor((Date.now()-Date.parse(session.startedAt))/60000)+' / 300 min':'')+caseProgress(q);
+ $('qs-context').textContent=(session.cguPartById?.[q.id]||q.examPart||'')+' · '+(q.unitName||q.subjectName||q.subjectId)+(session.cguGeneralDiagnostic||session.camaraDivulgacaoSimulado?' · '+Math.floor((Date.now()-Date.parse(session.startedAt))/60000)+' / 300 min':'')+caseProgress(q);
  const levels={'muito-facil':'muito fácil',facil:'fácil',media:'média',dificil:'difícil','muito-dificil':'muito difícil'};
  $('qs-question-difficulty').textContent=q.estimatedDifficulty?'Dificuldade estimada: '+(levels[q.estimatedDifficulty]||q.estimatedDifficulty):'Dificuldade não classificada';
  $('qs-progress-bar').style.width=(100*session.answers.length/session.ids.length)+'%';questionStatement($('qs-statement'),q);
@@ -807,7 +838,7 @@ async function finish(){
  if(!session.finishedAt){session.finishedAt=new Date().toISOString();storeWrite();}
  localStorage.removeItem(ACTIVE);toggle('qs-play',false);toggle('qs-config',false);toggle('qs-summary',true);playing(false);
  window.scrollTo({top:0,behavior:'instant'});
- $('qs-result-context').textContent=session.concursoName+' / '+(session.cguGeneralDiagnostic?'simulado geral CGU (diagnóstico)':session.weeklyCumulative?'simulado cumulativo semanal':({aprendizagem:'aprendizagem',reteste:'reteste espaçado',avaliacao:'avaliação independente',simulado:'bateria histórica'}[session.mode]||session.mode));
+ $('qs-result-context').textContent=session.concursoName+' / '+(session.cguGeneralDiagnostic?'simulado geral CGU (diagnóstico)':session.camaraDivulgacaoSimulado?'simulado Câmara, Divulgação Institucional':session.weeklyCumulative?'simulado cumulativo semanal':({aprendizagem:'aprendizagem',reteste:'reteste espaçado',avaliacao:'avaliação independente',simulado:'bateria histórica'}[session.mode]||session.mode));
  const correct=session.answers.filter(a=>a.result==='correct').length;
  const wrong=session.answers.filter(a=>a.result==='incorrect').length;
  const blank=session.answers.filter(a=>a.result==='blank').length;
@@ -843,6 +874,26 @@ async function finish(){
    line.style.display='block';details.append(line);
   }
   root.append(details);
+ }
+ if(session.camaraDivulgacaoSimulado&&session.partById){
+  const result=camaraDivulgacaoScore(session.ids,session.partById,session.answers);
+  $('qs-result-percent').textContent=Math.round(100*result.net/180)+'% líquidos';
+  $('qs-score').textContent='Nota líquida: '+result.net+'/180. '+Object.entries(result.totals).map(([part,t])=>part+': '+t.net+'/'+t.max+' (mínimo '+t.min+')').join(' · ')+' · soma mínima 54. '+(result.complete?(result.meetsMinima?'Atingiu os mínimos do edital.':'Abaixo de pelo menos um mínimo do edital.'):'Simulado incompleto: mínimos não avaliados.')+' Itens autorais; não equivale à nota oficial.';
+  const bySubject=new Map();
+  for(const id of session.ids){
+   const q=data.map.get(id);if(!q)continue;
+   const key=session.partById[id]+'|'+q.subjectId,stat=bySubject.get(key)||{name:session.partById[id]+' · '+(q.subjectName||q.subjectId),total:0,correct:0,wrong:0,blank:0};
+   stat.total++;const a=session.answers.find(a=>a.questionId===id);
+   if(a?.result==='correct')stat.correct++;else if(a?.result==='incorrect')stat.wrong++;else if(a?.result==='blank')stat.blank++;
+   bySubject.set(key,stat);
+  }
+  const details=elem('span');details.style.display='block';
+  details.append(elem('strong','Resultado por matéria'));
+  for(const stat of bySubject.values()){
+   const line=elem('span',stat.name+': '+stat.correct+' acertos, '+stat.wrong+' erros, '+stat.blank+' brancos; saldo '+(stat.correct-stat.wrong)+'.');
+   line.style.display='block';details.append(line);
+  }
+  $('qs-score').append(details);
  }
  const difficultyGroups=new Map();
  for(const a of session.answers){

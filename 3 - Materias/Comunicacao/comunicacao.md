@@ -162,7 +162,7 @@ A trilha TC-001 a TC-024 possui notas editoriais vinculadas à Câmara, incluind
 - [[3 - Materias/Comunicacao/12 - producao editorial e design|12 • Produção editorial e design]]
 - [[3 - Materias/Comunicacao/21 - teorias do jornalismo e historia da imprensa|21 • Teorias do jornalismo e história da imprensa]]
 - [[3 - Materias/Comunicacao/23 - historia da midia e comunicacao empresarial no brasil|🆕 23 • História da mídia, do jornalismo e da comunicação empresarial no Brasil]]
-- [[3 - Materias/Comunicacao/24 - radiojornalismo telejornalismo e linguagem audiovisual|🆕 24 • Radiojornalismo, telejornalismo e linguagem audiovisual]]
+- [[3 - Materias/Comunicacao/24 - radiojornalismo telejornalismo e linguagem audiovisual|24 • Radiojornalismo, telejornalismo e linguagem audiovisual]]
 
 ## Planejamento e Pesquisa
 - [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|16 • Planejamento de comunicação]]

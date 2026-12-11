@@ -1,16 +1,16 @@
 ---
 articleId: art-8e408175a4194a99
 articleAliases: ["3 - Materias/Comunicacao/24 - radiojornalismo telejornalismo e linguagem audiovisual.md"]
-title: "🆕 Radiojornalismo, telejornalismo e linguagem audiovisual"
+title: "Radiojornalismo, telejornalismo e linguagem audiovisual"
 type: "conceito"
 status: "ativo"
 created: 2026-10-03
 updated: 2026-11-11
 ---
 
-# 🆕 Radiojornalismo, telejornalismo e linguagem audiovisual
+# Radiojornalismo, telejornalismo e linguagem audiovisual
 
-Esta nota fecha o vocabulário de rádio e TV cobrado diretamente pela FGV. Para roteiro, storyboard, A-roll/B-roll, fotografia, tipografia e fundamentos audiovisuais, ver [[3 - Materias/Comunicacao/12 - producao editorial e design|Produção editorial e design]].
+**Pergunta central:** que função cada trecho de áudio ou vídeo cumpre para quem acompanha uma reportagem? Esta nota distingue escrita para rádio, falas de fontes, locução e presença do repórter. Para roteiro, storyboard, A-roll/B-roll, fotografia, tipografia e fundamentos audiovisuais, ver [[3 - Materias/Comunicacao/12 - producao editorial e design|Produção editorial e design]].
 
 ## Núcleo do conceito
 
@@ -20,9 +20,9 @@ O texto de rádio é recebido de forma **linear e efêmera**. Isso aumenta o val
 
 ### Texto manchetado
 
-Na Dataprev 2024, a FGV definiu texto **manchetado** como aquele em que as informações são distribuídas em períodos cuja redação lembra manchetes do jornalismo impresso.
+No texto **manchetado**, as informações são distribuídas em períodos breves, parecidos com manchetes do jornalismo impresso.
 
-No padrão usado pela banca, retenha:
+Na escrita desse tipo, observe:
 
 - **frases curtas**;
 - **informação completa a cada frase**;
@@ -32,7 +32,7 @@ No padrão usado pela banca, retenha:
 - rejeição de **palavras complexas e expressões longas** como característica desejável.
 
 > [!WARNING]
-> “Supressão de artigos e pronomes” foi associada pela FGV ao **texto manchetado**. Não transforme isso em regra universal de toda redação radiojornalística.
+> A supressão eventual de artigos e pronomes é um recurso do **texto manchetado**, não regra universal. Preserve a informação necessária para ser entendida na primeira audição.
 
 ### Telejornalismo: cinco elementos estruturais
 
@@ -44,7 +44,7 @@ No padrão usado pela banca, retenha:
 | **Sonora** | entrevistado/fonte | insere fala gravada da fonte |
 | **Passagem** | repórter em vídeo | o repórter aparece e apresenta parte da matéria |
 
-A correspondência cobrada pela FGV foi:
+Para revisar as funções, relacione quem fala ou aparece ao papel do trecho:
 
 > narração sem repórter na imagem → **off**  
 > repórter visível → **passagem**  
@@ -93,8 +93,9 @@ A ordem é apenas ilustrativa; não existe fórmula universal. O que deve estar 
 
 Texto, imagem, som ambiente, sonora, grafismo e edição trabalham simultaneamente. A locução deve **complementar** o necessário para compreensão, e não simplesmente descrever tudo o que a imagem já mostra.
 
-Para roteiro técnico, storyboard, planos, A-roll/B-roll e fotografia, ver [[3 - Materias/Comunicacao/12 - producao editorial e design#4. Audiovisual e fotografia|Audiovisual e fotografia]].
+Para roteiro técnico, storyboard, planos, A-roll/B-roll e fotografia, ver [[3 - Materias/Comunicacao/12 - producao editorial e design#4. Audiovisual, roteiro e fotografia|Audiovisual e fotografia]].
 
+<!-- concurso:dataprev-2026 -->
 ## Como a FGV cobra
 
 A Dataprev 2024 usou dois mecanismos seguidos:
@@ -111,13 +112,20 @@ O [caderno oficial FGV Dataprev, ATI Comunicação Social, **tipo 1**, página 1
 **Três C/E inéditos para transferência à Câmara:** **1.** “A supressão eventual de artigos e pronomes no texto manchetado, mencionada pela FGV, constitui obrigação universal de qualquer roteiro radiojornalístico.” **Errado.** O escopo é o texto manchetado descrito. **2.** “Na linguagem de telejornalismo cobrada na Dataprev, a passagem é a fala do entrevistado e a sonora é a locução do repórter sem imagem.” **Errado.** A alternativa trocou as funções; passagem é presença do repórter e sonora é fala da fonte. **3.** “Uma reportagem organizada pela pirâmide invertida pode começar pelo principal fato e só depois trazer detalhes e antecedentes, sem seguir cronologia estrita.” **Certo.** A regra é a hierarquia informativa, conforme Q47 E.
 
 **Proveniência e limites:** os itens 45–47 são **múltipla escolha FGV 2024**, não questões Cebraspe e não entram no indicador das 143 questões históricas C/E. A análise confirma o caderno e o gabarito, não afirma que essa modalidade de texto será necessariamente cobrada no mesmo formato pela Câmara.
+<!-- /concurso -->
+
+<!-- concurso:camara-2026 -->
+**Aplicação na Câmara: cobertura de audiência.** A apresentadora anuncia o tema e chama a matéria (**cabeça**). Quando ouvimos a repórter explicar a pauta sobre imagens do plenário sem vê-la, é **off**. O depoimento gravado de uma participante é **sonora**; a repórter em quadro explicando a próxima etapa é **passagem**. Se a apresentadora informa como acompanhar a próxima sessão depois da reportagem, é **pé**. A ordem é ilustrativa: identifique as funções, não uma sequência decorada.
+
+**Item inédito, Certo/Errado:** o trecho de fala de uma convidada, gravado e incluído na matéria, é a passagem da repórter. **Errado.** É uma sonora de fonte; na passagem, quem aparece e fala é a repórter.
+<!-- /concurso -->
 
 ## Relações com outros temas
 
-- [[3 - Materias/Comunicacao/12 - producao editorial e design#4. Audiovisual e fotografia|Produção audiovisual]].
+- [[3 - Materias/Comunicacao/12 - producao editorial e design#4. Audiovisual, roteiro e fotografia|Produção audiovisual]].
 - [[3 - Materias/Comunicacao/05 - lead piramide invertida e storytelling|Lead e pirâmide invertida]].
 - [[3 - Materias/Comunicacao/14 - entrevista jornalistica|Entrevista jornalística]].
-- [[3 - Materias/Comunicacao/08 - assessoria de imprensa#Media training, bridging e sound bite|Media training e sound bite]].
+- [[3 - Materias/Comunicacao/08 - assessoria de imprensa#4. Media training e porta-vozes|Media training e porta-vozes]].
 - [[3 - Materias/Comunicacao/13 - generos jornalisticos|Gêneros jornalísticos]].
 
 ## Tensões e pegadinhas
@@ -156,6 +164,9 @@ Unidades curtas e informativamente completas; não combina com léxico rebuscado
 
 ## Referências de verificação
 
+<!-- concurso:dataprev-2026 -->
 - FGV. *Dataprev 2024 — ATI Comunicação Social, Tipo 1*, questões 45 e 46: https://conhecimento.fgv.br/sites/default/files/concursos/ati-comunicacao-socialcns009-tipo-1.pdf
 - FGV. *Gabarito definitivo Dataprev 2024*: https://conhecimento.fgv.br/sites/default/files/concursos/dataprev_gabarito_definitivo-1.pdf
+<!-- /concurso -->
+
 - [[3 - Materias/Comunicacao/12 - producao editorial e design|Produção editorial e design]] — fundamentos audiovisuais e de produção já existentes no vault.

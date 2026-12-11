@@ -47,7 +47,7 @@ Resumo de navegação exclusivo para **Dataprev 2026** — Analista de Tecnologi
 - [[3 - Materias/Comunicacao/22.2 - cesca comunicacao dirigida e veiculos|Comunicação dirigida e classificação dos veículos — Cesca]]
 - [[3 - Materias/Comunicacao/22.3 - paulo nassar comunicacao integrada virtual|Comunicação integrada virtual — Paulo Nassar]]
 - [[3 - Materias/Comunicacao/23 - historia da midia e comunicacao empresarial no brasil|🆕 História da mídia, do jornalismo e da comunicação empresarial no Brasil]]
-- [[3 - Materias/Comunicacao/24 - radiojornalismo telejornalismo e linguagem audiovisual|🆕 Radiojornalismo, telejornalismo e linguagem audiovisual]]
+- [[3 - Materias/Comunicacao/24 - radiojornalismo telejornalismo e linguagem audiovisual|Radiojornalismo, telejornalismo e linguagem audiovisual]]
 
 ## Como usar
 

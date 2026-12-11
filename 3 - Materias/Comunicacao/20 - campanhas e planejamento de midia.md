@@ -9,6 +9,8 @@ updated: 2026-11-11
 ---
 # Campanhas e planejamento de mídia
 
+**Pergunta central:** a campanha chegou a muita gente. O que você precisa medir para saber se resolveu o problema de comunicação?
+
 Campanha de comunicação articula objetivo, público, mensagem, canais, recursos, cronograma e avaliação durante um período definido. **Planejamento de mídia** é a parte do planejamento que decide como distribuir a comunicação entre meios, veículos, formatos, períodos e investimentos para alcançar públicos e objetivos.
 
 > [!NOTE]
@@ -28,7 +30,7 @@ Briefing é o conjunto organizado de informações que orienta um trabalho de co
 - prazo;
 - resultados esperados.
 
-A FGV já cobrou briefing como instrumento de compreensão inicial e também reconheceu usos mais sintéticos para atualizações ou pedidos internos quando os profissionais já dominam o contexto. Logo, **briefing não é sinônimo de pedido de peça**, embora um pedido interno possa assumir esse formato em determinadas rotinas. 
+Um briefing pode ser sintético quando as equipes já dominam o contexto. O **pedido da peça** descreve uma entrega; o briefing organiza problema, público, objetivo e restrições, ainda que tudo caiba num documento curto.
 
 ### Objetivo × entrega × mandatório
 
@@ -45,13 +47,11 @@ A escolha dos meios depende de objetivo, público, cobertura geográfica, hábit
 
 Não existe meio universalmente superior. Rádio, outdoor, televisão, mídia impressa, buscadores, redes sociais, e-mail e mídia exterior possuem combinações distintas de alcance, segmentação, repetição, permanência, riqueza audiovisual e possibilidade de resposta.
 
-A FGV já cobrou, por exemplo, a escolha entre rádio e outdoor considerando verba, público e características específicas de cada meio. Isso favorece questões de **adequação**, não simples memorização de “vantagens absolutas”. citeturn447331search3
+Compare rádio e mídia exterior pelo público, situação de uso, alcance, orçamento e tipo de mensagem. Um meio pode ser mais adequado ao problema sem ser melhor em todos os cenários.
 
 ### Calendário editorial × plano de mídia
 
 **Calendário editorial** organiza cronologicamente temas, formatos, canais e datas de conteúdo. **Plano de mídia** organiza a estratégia de distribuição e veiculação entre meios, incluindo cobertura, frequência, período e investimento quando houver compra de mídia.
-
-A FGV NAV Brasil 2026 cobrou diretamente calendário editorial como ferramenta de gestão de conteúdo. citeturn447331search2
 
 ## 3. Paid, Owned e Earned Media
 
@@ -137,8 +137,8 @@ Detalhes de métricas digitais e KPIs estão em [[3 - Materias/Comunicacao/06 - 
 
 Quando existe retorno monetizável, podem aparecer medidas financeiras:
 
-- **ROI**: retorno em relação ao investimento total considerado no cálculo.
-- **ROAS**: retorno atribuído à publicidade em relação ao gasto com mídia/anúncios.
+- **ROI** (*return on investment*, retorno sobre o investimento): retorno em relação ao investimento total considerado no cálculo.
+- **ROAS** (*return on ad spend*, retorno sobre o gasto em anúncios): retorno atribuído à publicidade em relação ao gasto com mídia/anúncios.
 
 Fórmulas comuns:
 
@@ -150,6 +150,7 @@ ROAS = receita ou retorno atribuído à publicidade / gasto publicitário
 > [!IMPORTANT]
 > Em comunicação pública, muitos objetivos **não possuem retorno financeiro direto**. Não force ROI ou ROAS quando o resultado relevante é compreensão, acesso a direito, adesão, confiança ou comportamento público.
 
+<!-- concurso:dataprev-2026 -->
 ## Como a FGV cobra
 
 A banca tende a combinar conceitos de planejamento com situações práticas:
@@ -165,17 +166,22 @@ A banca tende a combinar conceitos de planejamento com situações práticas:
 - trocar pré-teste por pós-teste;
 - impor ROI financeiro a campanhas cujo objetivo é público/não monetário.
 
-Em 2025, a FGV cobrou briefing em situação de assessoria pública e também suas diferentes acepções em publicidade. Em 2026, voltou a calendário editorial e planejamento de campanhas. citeturn447331search1turn447331search11turn447331search2
+As referências históricas listadas ao final são pistas de revisão. Este texto não certifica ocorrência em prova sem caderno, item e gabarito identificados.
+<!-- /concurso -->
 
+<!-- concurso:camara-2026 -->
 ## Aplicação à Câmara 2026: itens inéditos C/E
 
-**Recorte:** analisar a escolha de meios, etapas de campanha e avaliação de publicidade institucional. O histórico FGV acima não permite inferir a frequência de cobrança desses tópicos pela Cebraspe.
+**Recorte:** analisar a escolha de meios, etapas de campanha e avaliação de publicidade institucional.
+
+**Caso: informar como participar de uma audiência.** No briefing, o problema é que o público não sabe como enviar contribuições; o objetivo é aumentar a proporção de pessoas que entende o procedimento. Publique as instruções completas no portal próprio e use redes sociais para levar o público a elas. Planeje a divulgação em etapas, teste as instruções antes de publicar e depois peça a um grupo que indique o prazo e o canal corretos. **Impressões** medem exposição; **respostas corretas** medem compreensão; **contribuições enviadas** sinalizam comportamento. Nenhum número isolado comprova que a campanha causou a mudança. A escolha de canais complementares aplica o [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html), art. 9º, § 1º.
 
 - **Item 1.** Um planejamento de mídia adequado pode combinar canais próprios e mídia contratada, desde que considere público, objetivos, recursos e restrições de cada meio. **Certo.** A escolha de canal é consequência do problema de comunicação, não fim em si.
 - **Item 2.** Em campanhas de utilidade pública, a ausência de receita financeira mensurável impede qualquer avaliação de resultados. **Errado.** Indicadores de acesso, compreensão ou comportamento podem ser apropriados ao objetivo, sem serem convertidos artificialmente em ROI.
 - **Item 3.** O pré-teste de uma peça ocorre antes de sua veiculação, enquanto o pós-teste pode verificar percepção ou compreensão após sua exposição. **Certo.** Os dois instrumentos respondem a etapas distintas do trabalho.
 
 **Conexões de revisão:** [[3 - Materias/Comunicacao/79 - publicidade e propaganda conceitos funcoes e limites|Fundamentos da publicidade]]; [[3 - Materias/Comunicacao/88 - atendimento em publicidade responsabilidades e etapas|Atendimento e briefing]]. **Classificação:** itens inéditos de treino, sem validação de incidência histórica Cebraspe.
+<!-- /concurso -->
 
 ## Cotejo autoral e avaliação: PESO e AMEC (11/11/2026)
 
@@ -187,7 +193,7 @@ O [Integrated Evaluation Framework da AMEC](https://amecorg.com/amecframework/) 
 
 **Novo C/E inédito:** “No modelo PESO de Gini Dietrich, mídia compartilhada é sinônimo de espaço publicitário necessariamente comprado, pois toda interação em rede social representa veiculação paga.” **Errado.** *Shared* e *paid* são dimensões distintas, embora possam coexistir na campanha.
 
-**Ponto de qualidade editorial:** o texto antigo deste artigo contém marcadores de citação no formato `cite...` provenientes de outra resposta, **que não constituem links verificáveis dentro da wiki**. Para sustentar afirmações de incidência FGV (incluindo NAV Brasil 2026 e TJ-MS 2024), é preciso identificar URLs de prova, número de questão e gabarito; **não considerar esses marcadores como prova documental**. Esta rodada verificou PESO e AMEC por suas fontes, não os concursos FGV mencionados.
+**Limite da evidência:** as referências aos modelos PESO e AMEC sustentam as categorias e a avaliação descritas nesta seção; não demonstram incidência em um concurso.
 
 ## Relações com outros temas
 
@@ -234,7 +240,10 @@ O [Integrated Evaluation Framework da AMEC](https://amecorg.com/amecframework/) 
 
 **Referências de modelos e evidência de banca:**
 - Dietrich, Gini, *Spin Sucks* (2014): PESO Model.
+<!-- concurso:dataprev-2026 -->
+**Referências históricas a verificar em caderno e gabarito:**
 - FGV, CNU 2025: briefing e planejamento de comunicação pública.
 - FGV, AgSUS 2025: diferentes acepções de briefing.
 - FGV, NAV Brasil 2026: calendário editorial.
 - FGV, TJ-MS 2024: adequação de meios no planejamento de mídia.
+<!-- /concurso -->

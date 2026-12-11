@@ -9,7 +9,9 @@ updated: 2026-11-11
 ---
 # Fact-checking e desinformação
 
-O estudo da desinformação exige separar **verdade/falsidade**, **intenção de causar dano** e **forma de manipulação do conteúdo**. Para prova, a principal referência é o quadro de **Claire Wardle e Hossein Derakhshan (2017)** sobre *information disorder*, também utilizado pela FGV em questões de Jornalismo.
+**Pergunta central:** você encontrou uma imagem verdadeira com data errada. O que é possível afirmar sobre a peça e o que ainda precisa de evidência sobre quem a divulgou?
+
+O estudo da desinformação exige separar **verdade/falsidade**, **intenção de causar dano** e **forma de manipulação do conteúdo**. Para prova, a principal referência é o quadro de **Claire Wardle e Hossein Derakhshan (2017)** sobre *information disorder* publicado pelo Conselho da Europa.
 
 ## Wardle e Derakhshan: três tipos de desordem informacional
 
@@ -17,7 +19,7 @@ Os autores organizam o fenômeno a partir de duas dimensões: falsidade e inten�
 
 | Tipo | Falsidade | Intenção de dano | Núcleo |
 |---|---|---|---|
-| **Misinformation** | informação falsa | não necessariamente | erro ou falsidade compartilhada sem intenção deliberada de causar dano |
+| **Misinformation** | informação falsa | não | erro ou falsidade compartilhada sem intenção deliberada de causar dano |
 | **Disinformation** | informação falsa | sim | falsidade criada ou compartilhada conscientemente para causar dano |
 | **Malinformation** | informação genuína | sim | informação verdadeira utilizada para causar dano, por exemplo ao deslocar material privado para a esfera pública |
 
@@ -38,6 +40,7 @@ Wardle apresenta também uma tipologia de **sete formas de mis- e disinformation
 6. **Conteúdo manipulado (*manipulated content*)**: informação ou imagem genuína é alterada de modo a enganar.
 7. **Conteúdo fabricado (*fabricated content*)**: conteúdo inteiramente falso, criado para enganar e potencialmente causar dano.
 
+<!-- concurso:dataprev-2026 -->
 ### Fronteiras cobradas pela FGV
 
 A FGV já apresentou em prova oficial a figura da tipologia de Wardle e Derakhshan e construiu alternativas deslocando as definições entre categorias. O mecanismo do distrator é claro:
@@ -49,10 +52,11 @@ A FGV já apresentou em prova oficial a figura da tipologia de Wardle e Derakhsh
 - **manipulado** altera material genuíno; **fabricado** cria material falso.
 
 Esse conjunto é mais importante para prova do que memorizar apenas a palavra genérica “fake news”.
+<!-- /concurso -->
 
 ## “Fake news” × desordem informacional
 
-Wardle e Derakhshan evitam o termo **fake news** porque ele é insuficiente para representar a diversidade de fenômenos e passou também a ser usado retoricamente para desacreditar coberturas jornalísticas indesejadas. A FGV já cobrou explicitamente essa insuficiência conceitual em prova de Jornalismo.
+Wardle e Derakhshan evitam o termo **fake news** porque ele é insuficiente para representar a diversidade de fenômenos e passou também a ser usado retoricamente para desacreditar coberturas jornalísticas indesejadas.
 
 Portanto:
 
@@ -99,7 +103,7 @@ Rótulos como verdadeiro, falso, enganoso, impreciso ou fora de contexto variam 
 
 ## Desinformação e inteligência artificial
 
-IA generativa reduz o custo de criação e modificação de textos, imagens, áudio e vídeo, ampliando possibilidades de conteúdo sintético e manipulado. **Deepfake** descreve mídia sintética ou manipulada por técnicas de IA capaz de simular aparência, voz ou comportamento de pessoas reais. A tecnologia em si não torna todo conteúdo enganoso: o problema depende do contexto, apresentação e finalidade.
+A inteligência artificial (IA) generativa reduz o custo de criação e modificação de textos, imagens, áudio e vídeo, ampliando possibilidades de conteúdo sintético e manipulado. **Deepfake** descreve mídia sintética ou manipulada por técnicas de IA capaz de simular aparência, voz ou comportamento de pessoas reais. A tecnologia em si não torna todo conteúdo enganoso: o problema depende do contexto, apresentação e finalidade.
 
 Também é perigoso inverter a relação e tratar ferramentas de IA como verificadores automáticos de verdade. Modelos podem apoiar busca, triagem e análise, mas alegações factuais continuam exigindo confronto com evidências e fontes apropriadas.
 
@@ -109,6 +113,7 @@ Nem todo conteúdo problemático exige a mesma resposta. A decisão pode conside
 
 Isso não significa ignorar desinformação como regra. Significa que resposta, correção pública, página de esclarecimento, contato direto com usuários ou outras medidas devem ser proporcionais ao risco e à circulação observada.
 
+<!-- concurso:dataprev-2026 -->
 ## Como a FGV cobra
 
 A FGV já explorou pelo menos três mecanismos relevantes neste tema:
@@ -118,6 +123,7 @@ A FGV já explorou pelo menos três mecanismos relevantes neste tema:
 3. **insuficiência de “fake news”**, cobrando que o termo não explica toda a desordem informacional.
 
 Em prova, procure primeiro a palavra que define o eixo: **falso ou genuíno? houve intenção de dano? o conteúdo foi fabricado, manipulado, deslocado de contexto ou apenas conectado a uma chamada enganosa?**
+<!-- /concurso -->
 
 ## Relações com outros temas
 
@@ -130,9 +136,10 @@ Em prova, procure primeiro a palavra que define o eixo: **falso ou genuíno? hou
 Nas sete formas, use a operação realizada sobre o conteúdo: **conexão** erra a relação entre chamada e conteúdo; **contexto** desloca material genuíno; **impostor** imita fonte; **manipulado** altera; **fabricado** inventa.
 
 
+<!-- concurso:camara-2026 -->
 ## Expansão para Cebraspe: fronteiras e casos de desordem informacional
 
-Esta expansão preserva as definições e a análise de prova FGV já consolidadas na nota. Para a Câmara dos Deputados, o estudo dos mesmos conceitos é aplicado a **itens de julgamento Certo/Errado**, com atenção a mudanças de intenção, contexto e evidência. A matriz de Wardle e Derakhshan (2017) continua sendo **uma classificação de desordem informacional**, e não a taxonomia de políticas de **integridade da informação** da OCDE (2024) ou dos princípios da ONU (2024).
+Os casos a seguir treinam o julgamento **Certo/Errado**, com atenção a mudanças de intenção, contexto e evidência. A matriz de Wardle e Derakhshan (2017) continua sendo **uma classificação de desordem informacional**, e não a taxonomia de políticas de **integridade da informação** da OCDE (2024) ou dos princípios da ONU (2024).
 
 ### Um caso que muda uma variável por vez
 
@@ -147,6 +154,8 @@ Esta expansão preserva as definições e a análise de prova FGV já consolidad
 **Caso 4, muda-se a relação com o contexto:** uma pessoa apresenta um aviso genuíno de 2024 como se fosse a orientação vigente para 2026. O mecanismo de construção do conteúdo é o **falso contexto**, mesmo que a imagem original não tenha sido adulterada. **Tipo de desordem** (intenção/falsidade) e **forma de construção** (falso contexto) são perguntas de eixos diferentes.
 
 **Caso de fronteira:** um vídeo claramente identificado como sátira é compreendido como humor pelo público. Não basta o formato humorístico para afirmar que houve engano. Se o vídeo for recortado e compartilhado sem identificação, pessoas podem interpretá-lo como verdadeiro. A análise exige reconstruir **agente, mensagem, intérprete e etapas da circulação**, sem inventar intenções.
+
+**Aplicação na Câmara:** se circular um aviso antigo de audiência, confira data, horário e situação no portal oficial. Corrija a informação nos canais pertinentes e vincule a pauta atual. Isso responde ao **falso contexto**; não basta para afirmar intenção dolosa de quem compartilhou. O [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html), art. 9º, § 3º, exige procedimentos de checagem, revisão e aprovação na produção de conteúdo institucional, inclusive para canais privados usados pela Casa. Essa obrigação não é uma regra de moderação sobre todos os usuários.
 
 ### Cebraspe: itens inéditos comentados
 
@@ -164,9 +173,10 @@ Esta expansão preserva as definições e a análise de prova FGV já consolidad
 
 ### Relação com integridade da informação
 
-A checagem e a classificação de episódios problemáticos servem ao diagnóstico, mas fortalecer a **integridade da informação** envolve também **pluralidade de fontes, transparência sobre distribuição, resiliência social, governança e proteção à liberdade de expressão**. [[3 - Materias/Comunicacao/46 - integridade da informacao ecossistema governanca e direitos|Integridade da informação: ecossistema, direitos e governança]]. Essa relação amplia o uso da nota sem substituir o conteúdo FGV anterior nem suas categorias.
+A checagem e a classificação de episódios problemáticos servem ao diagnóstico, mas fortalecer a **integridade da informação** envolve também **pluralidade de fontes, transparência sobre distribuição, resiliência social, governança e proteção à liberdade de expressão**. [[3 - Materias/Comunicacao/46 - integridade da informacao ecossistema governanca e direitos|Integridade da informação: ecossistema, direitos e governança]].
 
 **Fontes complementares desta expansão:** [Conselho da Europa, Wardle e Derakhshan (2017)](https://edoc.coe.int/en/media/7495-information-disorder-toward-an-interdisciplinary-framework-for-research-and-policy-making.html); [OCDE, *Facts not Fakes* (2024)](https://www.oecd.org/en/publications/facts-not-fakes-tackling-disinformation-strengthening-information-integrity_d909ff7a-en.html). Os exemplos são hipotéticos e os itens são inéditos.
+<!-- /concurso -->
 
 ## Auditoria do modelo original: eixos, agentes e contexto (11/11/2026)
 
@@ -184,8 +194,8 @@ A publicação do [Conselho da Europa, *Information Disorder* (Wardle e Derakhsh
 
 - WARDLE, Claire; DERAKHSHAN, Hossein. *Information Disorder: Toward an interdisciplinary framework for research and policy making*. Council of Europe, 2017.
 - FIRST DRAFT. Materiais de alfabetização e verificação sobre desordem informacional.
+<!-- concurso:dataprev-2026 -->
 - FGV. Prova FUNSAÚDE-CE, Jornalista, 2021: questões sobre a tipologia de Wardle/Derakhshan e sobre a insuficiência do termo `fake news`.
+<!-- /concurso -->
 
 **Fontes Brutas:**
-
-

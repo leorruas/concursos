@@ -574,7 +574,7 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
   - [[3 - Materias/Comunicacao/12 - producao editorial e design|12 • Produção editorial e design]]
   - [[3 - Materias/Comunicacao/21 - teorias do jornalismo e historia da imprensa|21 • Teorias do jornalismo e história da imprensa]]
   - [[3 - Materias/Comunicacao/23 - historia da midia e comunicacao empresarial no brasil|🆕 23 • História da mídia, do jornalismo e da comunicação empresarial no Brasil]]
-  - [[3 - Materias/Comunicacao/24 - radiojornalismo telejornalismo e linguagem audiovisual|🆕 24 • Radiojornalismo, telejornalismo e linguagem audiovisual]]
+  - [[3 - Materias/Comunicacao/24 - radiojornalismo telejornalismo e linguagem audiovisual|24 • Radiojornalismo, telejornalismo e linguagem audiovisual]]
   - [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|16 • Planejamento de comunicação]]
   - [[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|20 • Campanhas e planejamento de mídia]]
   - [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|17 • Pesquisa em comunicação]]

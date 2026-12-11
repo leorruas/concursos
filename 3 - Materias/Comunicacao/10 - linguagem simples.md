@@ -9,6 +9,8 @@ updated: 2026-11-11
 ---
 # Linguagem simples e acessibilidade digital
 
+**Pergunta central:** o público consegue entender o que precisa fazer e consegue executar essa tarefa no canal escolhido?
+
 Linguagem simples e acessibilidade digital são conceitos complementares, mas não equivalentes. **Linguagem simples** procura fazer com que a pessoa encontre, compreenda e use a informação. **Acessibilidade digital** busca remover barreiras para que conteúdos, interfaces e serviços possam ser percebidos, operados e compreendidos por pessoas com diferentes necessidades de acesso, inclusive com tecnologias assistivas.
 
 > [!IMPORTANT]
@@ -65,7 +67,9 @@ Para textos dirigidos ao cidadão, a lei prevê, entre outras técnicas:
 
 O art. 5º, XI, determina que a Administração não use novas formas de flexão de gênero e número em desacordo com as regras gramaticais consolidadas, o Vocabulário Ortográfico da Língua Portuguesa e o Acordo Ortográfico.
 
+<!-- concurso:dataprev-2026 -->
 Esse dispositivo é especialmente relevante porque a **FGV já o cobrou em 2026**, em prova de Comunicação Social/Relações Públicas da Assembleia Legislativa de Rondônia, construindo distratores que exageravam ou deslocavam outras técnicas previstas na lei.
+<!-- /concurso -->
 
 ### Comunidades indígenas
 
@@ -103,7 +107,7 @@ O art. 63 da Lei nº 13.146/2015 torna obrigatória a acessibilidade nos sítios
 
 ## 4. WCAG 2.2
 
-A **Web Content Accessibility Guidelines 2.2** é uma Recomendação do W3C publicada em 5 de outubro de 2023. O W3C recomenda o uso da versão mais recente, mas WCAG 2.2 não “revogou” automaticamente 2.0 e 2.1; as versões anteriores continuam sendo Recomendações W3C.
+As [Diretrizes de Acessibilidade para Conteúdo Web (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) foram publicadas como Recomendação do World Wide Web Consortium (W3C) em 5 de outubro de 2023. O W3C recomenda o uso da versão mais recente, mas WCAG 2.2 não “revogou” automaticamente 2.0 e 2.1; as versões anteriores continuam sendo Recomendações W3C.
 
 ### Os quatro princípios POUR
 
@@ -155,6 +159,7 @@ Essa classificação funcional é uma **síntese de boas práticas compatível c
 > [!TIP]
 > Pergunte: **se eu retirar a imagem, que informação ou função precisa continuar disponível?** Essa resposta orienta a alternativa textual.
 
+<!-- concurso:dataprev-2026 -->
 ## Como a FGV cobra
 
 A FGV pode combinar literalidade legal com conceitos de comunicação e acessibilidade. Distratores plausíveis incluem:
@@ -170,17 +175,24 @@ A FGV pode combinar literalidade legal com conceitos de comunicação e acessibi
 - descrever fisicamente um ícone funcional sem informar sua ação.
 
 A prova FGV da ALE-RO de 2026 já cobrou diretamente a Lei nº 15.263/2025 e usou como resposta correta o conteúdo do art. 5º, XI, enquanto os distratores alteravam escopo, intensidade ou finalidade de outros dispositivos.
+<!-- /concurso -->
 
+<!-- concurso:camara-2026 -->
 ## Adaptação Câmara 2026: treino Cebraspe (itens inéditos)
 
 O edital exige linguagem simples e o Manual da Câmara. Os itens seguintes são exercícios originais, **não questões históricas da banca**, e devem ser cotejados com a redação normativa e os critérios técnicos aplicáveis.
+
+**Da norma à prática.** A [Lei nº 15.263/2025](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm) institui a política nacional. Na Câmara, o [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html) prioriza linguagem simples para tornar o processo legislativo acessível (art. 9º, § 2º). O [Manual de Patrícia Roedel](https://www2.camara.leg.br/comunicacao/assessoria-de-imprensa/releases/18-11-24-edicoes-camara-lanca-manual-de-linguagem-simples) orienta como planejar, desenvolver e testar o texto; não substitui a lei.
+
+**Caso: convite para audiência pública.** Antes de escrever, defina a tarefa do público: encontrar data e horário, saber como participar e localizar o canal de inscrição. Ponha essas informações primeiro, preserve as condições de participação e teste com usuários: peça que encontrem a inscrição sem ajuda, em vez de perguntar apenas se o texto está claro. Depois revise o que causou dúvida. Se o botão de inscrição não puder ser acionado por teclado, há uma barreira de acessibilidade mesmo que o convite seja claro.
 
 - **Item 1.** Um texto pode usar termos técnicos e ainda observar princípios de linguagem simples, desde que os termos necessários sejam contextualizados e o público consiga localizar, entender e usar a informação. **Certo.** Linguagem simples não impõe eliminação indiscriminada do vocabulário técnico.
 - **Item 2.** A adoção de frases curtas é condição suficiente para certificar a acessibilidade digital de uma página. **Errado.** Acessibilidade também envolve estrutura, navegação, operação e alternativas perceptíveis, conforme os critérios aplicáveis.
 - **Item 3.** Em um botão com ícone cuja função é realizar busca, um nome acessível que descreva a ação pode ser mais útil do que a descrição meramente visual do desenho. **Certo.** Para elemento funcional, a finalidade deve ser comunicada ao usuário.
 - **Item 4.** Uma imagem puramente decorativa deve sempre receber texto alternativo extenso para satisfazer a acessibilidade. **Errado.** Conteúdo decorativo pode ser marcado de modo a não gerar descrição desnecessária para tecnologias assistivas, conforme o contexto técnico.
 
-**Remissões:** [[3 - Materias/Comunicacao/75 - linguagem simples tecnicas compreensao e limites|Princípios e verificação]], [[3 - Materias/Comunicacao/76 - manual de linguagem simples patricia roedel planejamento desenvolvimento e avaliacao|Manual de Linguagem Simples da Câmara]] e [[3 - Materias/Comunicacao/114 - producao digital responsividade acessibilidade e formatos|Produção digital acessível]]. **Verificação pendente:** cotejo integral de Lei nº 15.263/2025, WCAG, norma ABNT e exigências do Manual da Câmara.
+**Remissões:** [[3 - Materias/Comunicacao/75 - linguagem simples tecnicas compreensao e limites|Princípios e verificação]], [[3 - Materias/Comunicacao/76 - manual de linguagem simples patricia roedel planejamento desenvolvimento e avaliacao|Manual de Linguagem Simples da Câmara]] e [[3 - Materias/Comunicacao/114 - producao digital responsividade acessibilidade e formatos|Produção digital acessível]]. **Limite:** este mapa não substitui a leitura do Manual nem a consulta à edição aplicável da norma técnica para certificar conformidade.
+<!-- /concurso -->
 
 ## Relações com outros temas
 
@@ -204,7 +216,10 @@ O edital exige linguagem simples e o Manual da Câmara. Os itens seguintes são 
 
 - Lei 15.263: **encontrar, compreender, usar**.
 - Art. 5º: ordem direta, frases curtas, uma ideia por parágrafo, termos comuns, informação importante primeiro e teste com público.
+<!-- concurso:dataprev-2026 -->
 - FGV 2026: atenção especial ao art. 5º, XI.
+<!-- /concurso -->
+
 - POUR: Perceptível, Operável, Compreensível, Robusto.
 - WCAG 2.2 é padrão internacional; NBR 17225:2025 é norma brasileira; eMAG 3.1 é modelo governamental de 2014.
 - Texto alternativo descreve a função/informação relevante no contexto.
@@ -221,5 +236,7 @@ O edital exige linguagem simples e o Manual da Câmara. Os itens seguintes são 
 - Governo Digital, eMAG versão 3.1.
 - Governo Digital/ENAP, orientações sobre texto alternativo e imagens acessíveis.
 
+<!-- concurso:dataprev-2026 -->
 **Evidência de banca:**
 - FGV, ALE-RO, Analista Legislativo — Comunicação Social/Relações Públicas, 2026: Lei nº 15.263/2025 e art. 5º, XI.
+<!-- /concurso -->

@@ -62,6 +62,10 @@ Na prova Dataprev 2024, a FGV apresentou seis possibilidades de classificação 
 Essa classificação não significa que os pares sejam sinônimos entre si. Uma pesquisa pode, por exemplo, ser quantitativa, descritiva, conclusiva, por comunicação, amostral e ocasional ao mesmo tempo, porque cada eixo responde a uma dimensão diferente do desenho.
 <!-- /concurso -->
 
+<!-- concurso:dataprev-2026 -->
+**Fonte da classificação:** a atribuição a Mattar (2013) é a do material de prova da Dataprev. A edição integral do autor não foi cotejada; não trate a lista como uma classificação universal.
+<!-- /concurso -->
+
 ## 3. Amostragem
 
 ### Probabilística
@@ -109,10 +113,16 @@ Na prova do MPU 2025, a FGV cobrou **amostragem por cotas** como integrante do g
 > [!WARNING]
 > **Amostra grande ≠ amostra probabilística.** Aumentar o número de respostas não corrige automaticamente viés de seleção.
 
+<a id="cotejo-metodologico-desenho-amostral-e-inferencia-11112026"></a>
+
+**Coleta online não define a amostragem.** Uma equipe pode sortear pessoas de uma lista e entrevistá-las online; o sorteio faz parte do desenho. Um formulário aberto, respondido por adesão, não vira probabilístico só por receber muitas respostas. Informe como as pessoas foram selecionadas, quem ficou de fora e quais conclusões os dados sustentam, como orienta a [Associação Americana de Pesquisa de Opinião Pública (AAPOR)](https://aapor.org/standards-and-ethics/disclosure-standards/).
+
 ### Erro amostral × não amostral
 
 - **Erro amostral** decorre do fato de observar uma amostra em vez de toda a população e pode ser estimado sob desenhos probabilísticos adequados.
 - **Erro não amostral** pode surgir de questionário mal formulado, não resposta, cobertura inadequada, erro de registro, coleta ou processamento.
+
+**Margem de erro depende do desenho.** Não apresente a margem amostral clássica de um desenho probabilístico para uma enquete aberta como se ela dependesse apenas do número de respostas. Há inferências possíveis para amostras não probabilísticas que dependem de modelos e de pressupostos explícitos. A [AAPOR distingue os intervalos de credibilidade calculados por modelos das margens de erro clássicas](https://aapor.org/statements/understanding-a-credibility-interval-and-how-it-differs-from-the-margin-of-sampling-error-in-a-public-opinion-poll/).
 
 <!-- concurso:dataprev-2026 -->
 A FGV já cobrou que erros de elaboração do questionário/coleta são **não amostrais**, não sendo eliminados simplesmente pelo aumento do tamanho da amostra.
@@ -222,20 +232,6 @@ O mecanismo de distração predominante é **transposição conceitual**: uma ca
 - **Item 3.** Entrevistas em profundidade podem revelar interpretações e experiências relevantes mesmo quando seus participantes não constituem amostra estatisticamente representativa da população. **Certo.** Profundidade analítica e representatividade estatística são atributos distintos.
 
 **Conexões de revisão:** [[3 - Materias/Comunicacao/102 - perguntas de pesquisa abordagens e metodos mistos|Métodos de pesquisa]]; [[3 - Materias/Comunicacao/104 - pesquisa de opiniao publica objeto perguntas e limites|Opinião e públicos]]. **Classificação:** itens inéditos, não um levantamento de questões Cebraspe.
-<!-- /concurso -->
-
-## Cotejo metodológico: desenho amostral e inferência (11/11/2026)
-
-A [Associação Americana de Pesquisa de Opinião Pública (AAPOR), *Best Practices for Survey Research*](https://aapor.org/standards-and-ethics/best-practices/) distingue amostras **probabilísticas** (quadro e seleção por mecanismos conhecidos) das **não probabilísticas** (por adesão, conveniência, contatos ou outros métodos). O fato de uma coleta ocorrer **online** não determina seu tipo: há amostras online recrutadas probabilisticamente, assim como painéis por adesão. A [AAPOR, *Disclosure Standards*](https://aapor.org/standards-and-ethics/disclosure-standards/) solicita divulgar seleção, recrutamento, cobertura e limitações do desenho; uma amostra extensa obtida por convite aberto não passa automaticamente a representar estatisticamente todos os cidadãos.
-
-**Ressalva inferencial:** em levantamentos não probabilísticos, não se deve apresentar a margem de erro amostral **clássica do desenho probabilístico** como se derivasse apenas do tamanho da amostra. A [AAPOR diferencia explicitamente intervalos de credibilidade modelados e margens clássicas](https://aapor.org/statements/understanding-a-credibility-interval-and-how-it-differs-from-the-margin-of-sampling-error-in-a-public-opinion-poll/). Existem procedimentos de inferência **baseados em modelos** para dados não probabilísticos, com pressupostos próprios que precisam ser descritos. Portanto, “não probabilístico” não é sinônimo de “todo cálculo quantitativo é impossível”.
-
-**Três C/E inéditos preexistentes conferidos:** **1 Certo**, amostragem por cotas pode controlar características observadas sem definir seleção probabilística; **2 Errado**, variação de visitas após campanha não isola causalidade; **3 Certo**, entrevistas em profundidade têm valor interpretativo sem exigência de representatividade estatística. O item 2 é juízo metodológico de causalidade, **não decorrência exclusiva dos padrões de divulgação da AAPOR**.
-
-**Novo C/E inédito:** “O recrutamento online torna uma amostra necessariamente não probabilística, independentemente da forma pela qual seus participantes foram sorteados.” **Errado.** A modalidade digital não define o mecanismo de seleção.
-
-<!-- concurso:dataprev-2026 -->
-**Pendência preservada:** a atribuição dos **seis eixos de classificação a Mattar (2013)** deriva do material previamente registrado sobre Dataprev/FGV, mas nesta etapa **não foi confrontada a edição integral do autor e a questão oficial**, portanto não recebe novo status de verificação autoral. Menções a outras incidências FGV permanecem exigindo identificação de caderno, item e gabarito.
 <!-- /concurso -->
 
 ## Relações com outros temas

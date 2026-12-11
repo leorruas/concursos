@@ -5,7 +5,7 @@ title: "Cultura e clima organizacional: Schein, Schneider, métodos e limites"
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-11
 ---
 
 # Cultura e clima organizacional: Schein, Schneider, métodos e limites
@@ -24,7 +24,7 @@ Pré-requisitos: [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comu
 
 ## Schein: o que cada um dos três níveis classifica?
 
-**Edgar H. Schein**, em *Organizational Culture and Leadership* (1985 e edições posteriores), distingue três níveis de análise segundo sua **visibilidade e profundidade**. São níveis simultâneos de uma cultura, **não estágios históricos sucessivos**.
+**Edgar H. Schein**, em *Organizational Culture and Leadership* (1985; veja a [5ª edição, capítulo 2, com Peter A. Schein](https://www.oreilly.com/library/view/organizational-culture-and/9781119212041/c02.xhtml)), distingue três níveis de análise segundo sua **visibilidade e profundidade**. São níveis simultâneos de uma cultura, **não estágios históricos sucessivos**.
 
 ### Nível 1: artefatos
 
@@ -56,7 +56,7 @@ Subgrupos podem ter experiências, valores e práticas distintos. Uma mesma orga
 
 ## Schneider, Ehrhart e Macey: conceito e unidade de clima
 
-Na revisão *Organizational Climate and Culture* (**2013**), **Benjamin Schneider, Mark G. Ehrhart e William H. Macey** tratam o clima como significados que trabalhadores atribuem a experiências relacionadas ao trabalho. Essa perspectiva destaca as **práticas percebidas**, inclusive o que se espera, valoriza, apoia ou recompensa na organização.
+Na revisão [*Organizational Climate and Culture* (2013)](https://doi.org/10.1146/annurev-psych-113011-143809), **Benjamin Schneider, Mark G. Ehrhart e William H. Macey** tratam o clima como significados que trabalhadores atribuem a experiências relacionadas ao trabalho. Essa perspectiva destaca as **práticas percebidas**, inclusive o que se espera, valoriza, apoia ou recompensa na organização.
 
 **Exemplo:** uma equipe afirma que suas dúvidas sobre segurança são ouvidas e recebem resposta. Esse relato pode integrar uma investigação de **clima de segurança ou de abertura à participação**. Ele não prova, sozinho, quais são os pressupostos culturais profundos da instituição.
 
@@ -65,6 +65,8 @@ Na revisão *Organizational Climate and Culture* (**2013**), **Benjamin Schneide
 **Clima psicológico:** percepção de uma **pessoa** sobre o ambiente e suas experiências. **Clima organizacional ou de unidade:** percepções cuja **convergência entre integrantes** pode ser investigada, utilizando dados de um conjunto definido de pessoas.
 
 Uma resposta individual pode ser legítima e relevante, mas não basta para afirmar que “o clima da instituição é X”. Uma **média aritmética** de respostas pode esconder divergências entre unidades; é necessário considerar dispersão, condições de coleta e representatividade quando se pretende uma conclusão coletiva.
+
+**Exemplo de agregação:** em dois setores do mesmo tamanho, a média geral foi 3 numa escala de 1 a 5. Isso pode acontecer se ambos tiverem média 3 ou se um tiver média 1 e o outro 5. Antes de dizer que “o órgão tem clima mediano”, verifique as respostas dentro de cada unidade e as diferenças entre elas. Mesmo médias iguais nos setores não garantem que seus integrantes concordem.
 
 **Fronteira:** clima organizacional não é equivalente à **satisfação individual no trabalho**. Satisfação é uma avaliação da pessoa sobre o próprio trabalho. Clima pergunta pelos significados atribuídos às condições, práticas e prioridades do ambiente, que podem ser investigados como compartilhados.
 
@@ -129,16 +131,6 @@ A comunicação pode explicar decisões, criar espaços de escuta, dar retorno e
 
 **Gabarito: Errado.** Uma pesquisa de percepção não demonstra sozinha alteração de pressupostos profundos nem atribuição causal exclusiva. Mecanismo: inferência indevida entre fenômenos próximos.
 
-## Verificação autoral: níveis de cultura e unidade de clima (11/11/2026)
-
-A apresentação de **Schein e Schein**, em *Organizational Culture and Leadership* (5ª ed., capítulo 2), organiza a cultura em **artefatos**, **crenças e valores declarados** e **pressupostos básicos subjacentes**, por graus de visibilidade. O texto observa que artefatos são percebidos mais facilmente do que interpretados e que valores declarados **podem divergir** das práticas. Um cartaz com missão institucional, portanto, não demonstra que o valor proclamado esteja incorporado como pressuposto profundo de todo o grupo.
-
-Na revisão de **Schneider, Ehrhart e Macey (2013)**, clima diz respeito aos significados atribuídos pelos trabalhadores a conjuntos de experiências no trabalho; a pesquisa explicita problemas de **nível de análise e agregação**. É necessário distinguir relato individual, convergência entre integrantes de uma equipe e inferência sobre uma organização inteira. Cultura e clima podem ser estudados em conjunto, mas um indicador de satisfação ou uma média isolada não prova a estrutura cultural nem identifica a causa de mudança.
-
-**Reexame dos três C/E inéditos:** item 1 **Certo**: artefatos são observáveis, mas sua interpretação demanda cuidado; item 2 **Errado**: confunde satisfação individual e inferência sobre clima compartilhado de toda a organização; item 3 **Errado**: atribui indevidamente causalidade cultural a uma campanha após alteração em avaliações de clima. Nenhum gabarito foi invertido. A distinção entre mudança de indicador e causalidade constitui o mecanismo decisivo dos itens 2 e 3.
-
-**Fontes verificadas:** [Schein e Schein, 5ª edição, capítulo 2, editora Wiley/O'Reilly](https://www.oreilly.com/library/view/organizational-culture-and/9781119212041/c02.xhtml); [Schneider, Ehrhart e Macey (2013), *Annual Review of Psychology*](https://www.annualreviews.org/content/journals/10.1146/annurev-psych-113011-143809); [Schneider, Ehrhart e Macey (2026), revisão atualizada](https://www.annualreviews.org/content/journals/10.1146/annurev-orgpsych-020924-070545). **Ressalva:** o capítulo de Schein e os resumos acadêmicos dão base ao recorte, mas não autorizam certificar todos os métodos ou casos do artigo. Links internos e renderização ainda não foram testados. **Estado: Corrigido no recorte de conceitos e itens; certificação integral pendente.**
-
 ## Aplicação discursiva
 
 Em plano institucional, separar **diagnóstico de cultura** (pressupostos, história e práticas) de **pesquisa de clima** (percepções sobre políticas e condições). Explicar unidades de análise, cuidados com sigilo e grupos internos, decisões administrativas para enfrentar problemas reais, mecanismos de escuta e avaliação temporal. Uma proposta responsável identifica limites da comunicação e não promete transformação cultural instantânea.
@@ -149,9 +141,11 @@ Em plano institucional, separar **diagnóstico de cultura** (pressupostos, hist�
 
 ## Fontes e limites
 
+Para sair do diagnóstico e desenhar uma resposta, siga para [[3 - Materias/Comunicacao/51 - gestao do clima pela comunicacao alcance limites e avaliacao|Gestão do clima: escuta, justiça e avaliação]].
+
 - Edgar H. Schein e Peter A. Schein, [*Organizational Culture and Leadership*, 5ª edição (2016)](https://www.oreilly.com/library/view/organizational-culture-and/9781119212041/c02.xhtml). Três níveis de cultura.
 - Benjamin Schneider, Mark G. Ehrhart e William H. Macey, [*Organizational Climate and Culture* (2013), *Annual Review of Psychology*](https://doi.org/10.1146/annurev-psych-113011-143809). Conceitos, níveis e relações entre cultura e clima.
 - Benjamin Schneider, Mark G. Ehrhart e William H. Macey, [*Organizational Climate and Culture: History, Current Status, Integration, and Change* (2026)](https://doi.org/10.1146/annurev-orgpsych-020924-070545). Discussão atualizada de métodos e integração.
-- [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional: explicação de Schein preservada]]; [[3 - Materias/Comunicacao/09 - comunicacao interna|Comunicação interna e recorte FGV preservados]]; [[3 - Materias/Comunicacao/49 - endomarketing fundamentos objetivos e fronteiras|Endomarketing]].
+- [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional: estrutura de Schein]]; [[3 - Materias/Comunicacao/09 - comunicacao interna|Comunicação interna: práticas e fluxos]]; [[3 - Materias/Comunicacao/49 - endomarketing fundamentos objetivos e fronteiras|Endomarketing]].
 
 **Limites:** os quadros comparativos e exemplos são didáticos; não constituem uma taxonomia de categorias atribuída integralmente a um autor. Os itens de prova são inéditos.

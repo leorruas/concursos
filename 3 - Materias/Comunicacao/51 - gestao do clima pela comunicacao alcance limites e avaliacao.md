@@ -5,7 +5,7 @@ title: "Gestão do clima pela comunicação: escuta, justiça, segurança psicol
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-11
 ---
 
 # Gestão do clima pela comunicação: escuta, justiça, segurança psicológica e limites
@@ -24,7 +24,7 @@ Pré-requisitos: [[3 - Materias/Comunicacao/09 - comunicacao interna|Comunicaç�
 
 ## Schneider, Ehrhart e Macey: o que significa intervir no clima?
 
-A revisão **Organizational Climate and Culture (2013)**, de **Benjamin Schneider, Mark G. Ehrhart e William H. Macey**, explica clima como significados e percepções relacionados às experiências de trabalho, às políticas e às práticas organizacionais. O uso de uma **unidade coletiva** exige examinar se as percepções são compartilhadas por integrantes de um grupo.
+Na [revisão de Schneider, Ehrhart e Macey (2013)](https://doi.org/10.1146/annurev-psych-113011-143809), o clima se forma na experiência de trabalho. A consequência prática é que uma intervenção precisa modificar o que a equipe vivencia, não apenas o enunciado de uma política. [[3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras|Cultura e clima: conceitos, níveis e métodos]] explica como distinguir relato individual de dado coletivo.
 
 Não é possível afirmar que se “gerencia o clima” somente por escolher um tom positivo de comunicação. A comunicação pode influenciar **o que as pessoas conhecem e como interpretam processos**, mas essas interpretações também dependem de decisões, do tratamento recebido e das condições em que o trabalho acontece.
 
@@ -50,7 +50,7 @@ Quando decisões chegam sem contexto ou critérios, trabalhadores podem interpre
 
 ### Relação com Colquitt (2001): quatro dimensões de justiça
 
-**Jason A. Colquitt**, em *On the Dimensionality of Organizational Justice* (2001), examinou empiricamente **quatro dimensões distintas** de justiça organizacional. Elas ajudam a separar os problemas que um programa de comunicação pode enfrentar, sem tomar justiça e clima como sinônimos.
+**Jason A. Colquitt**, no [estudo original de 2001](https://pubmed.ncbi.nlm.nih.gov/11419799/), examinou empiricamente **quatro dimensões distintas** de justiça organizacional. Elas ajudam a separar os problemas que um programa de comunicação pode enfrentar, sem tomar justiça e clima como sinônimos.
 
 | Dimensão | Que aspecto da experiência é julgado? | Exemplo | Limite da comunicação |
 | :--- | :--- | :--- | :--- |
@@ -67,7 +67,7 @@ Quando decisões chegam sem contexto ou critérios, trabalhadores podem interpre
 
 **Escuta organizacional** é a capacidade de receber, interpretar, considerar e responder a informações e manifestações dos públicos. Exige **procedimentos de retorno** e responsabilidade pelo tratamento das contribuições. Um campo de formulário ou caixa de sugestões é apenas a infraestrutura de entrada.
 
-**Elizabeth W. Morrison**, em *Employee Voice and Silence* (2014), discute **voz ascendente**, isto é, a comunicação voluntária de preocupações, propostas e informações relevantes a posições de maior autoridade, e **silêncio**, quando trabalhadores retêm contribuições que poderiam ser úteis. Os fatores que levam alguém a falar ou calar envolvem expectativas de resultado e possíveis custos da manifestação.
+**Elizabeth W. Morrison**, na [revisão de 2014](https://doi.org/10.1146/annurev-orgpsych-031413-091328), discute **voz ascendente**, isto é, a comunicação voluntária de preocupações, propostas e informações relevantes a posições de maior autoridade, e **silêncio**, quando trabalhadores retêm contribuições que poderiam ser úteis. Os fatores que levam alguém a falar ou calar envolvem expectativas de resultado e possíveis custos da manifestação.
 
 Essa estrutura é um recorte específico de **comportamento organizacional**, diferente da teoria de **espiral do silêncio** de Noelle-Neumann, que se concentra em clima percebido de opinião pública, medo de isolamento e expressão em assuntos controversos. Pode haver analogias, mas não se deve atribuir à autora de opinião pública a classificação de voz organizacional de Morrison.
 
@@ -83,7 +83,7 @@ Uma prática precisa prever **recebimento**, **classificação da demanda**, **a
 
 ## Terceiro mecanismo: segurança psicológica e aprendizagem
 
-**Amy Edmondson**, no estudo *Psychological Safety and Learning Behavior in Work Teams* (1999), define **segurança psicológica da equipe** como crença compartilhada de que o grupo oferece condições para assumir **riscos interpessoais**, como fazer perguntas, admitir erros e discordar sem esperar humilhação ou punição social por isso. A pesquisa investiga relações entre segurança psicológica, aprendizagem e desempenho em equipes.
+**Amy Edmondson**, no [estudo de 1999](https://dash.harvard.edu/entities/publication/13a7b031-0fdd-45ec-a7e0-2b80e2bc679f), define **segurança psicológica da equipe** como crença compartilhada de que o grupo oferece condições para assumir **riscos interpessoais**, como fazer perguntas, admitir erros e discordar sem esperar humilhação ou punição social por isso. No estudo, realizado com 51 equipes de uma indústria, segurança psicológica apareceu associada ao comportamento de aprendizagem. Essa associação não permite prever que abrir um canal anônimo produza por si só o mesmo resultado em um órgão público.
 
 A **unidade** é a experiência compartilhada em uma equipe, não a ausência de todo risco no trabalho, a felicidade individual ou imunidade a responsabilidades. **Segurança psicológica não significa que qualquer comportamento seja permitido** e não substitui regras, segurança física ou obrigações funcionais.
 
@@ -173,16 +173,6 @@ Cada caso acrescenta uma condição ao mesmo cenário para ilustrar **novos obje
 
 **Gabarito: Certo.** O item distingue **evidência de percepção** e **inferência causal**, sem negar a possibilidade de contribuição da comunicação. **Mecanismo:** limites da interpretação dos resultados.
 
-## Conferência autoral dirigida: justiça, voz e segurança psicológica (11/11/2026)
-
-A pesquisa de **Jason Colquitt (2001)** validou um modelo com **quatro dimensões de justiça organizacional**: distributiva, procedimental, interpessoal e informacional. Na classificação, **explicações adequadas e sinceras** dizem respeito à dimensão informacional; **consistência, imparcialidade e possibilidade de revisão do procedimento** integram a procedimental. Isso não permite inferir que uma explicação clara corrija uma distribuição percebida como injusta. [Fonte: Colquitt, artigo original, *Journal of Applied Psychology*, resumo PubMed](https://pubmed.ncbi.nlm.nih.gov/11419799/).
-
-O artigo original de **Amy Edmondson (1999)** define segurança psicológica como **crença compartilhada da equipe de que é possível assumir riscos interpessoais**. O estudo com 51 equipes industriais encontrou associação entre segurança psicológica e comportamento de aprendizagem, no desenho então examinado; o resultado **não demonstra que criar um canal anônimo produza segurança psicológica, participação decisória ou efeito idêntico em qualquer órgão público**. [Fonte: Edmondson, resumo do periódico](https://journals.sagepub.com/doi/10.2307/2666999). A revisão de **Elizabeth Morrison (2014)** distingue **voz ascendente**, com manifestação voluntária de preocupações e sugestões, de **silêncio**, com retenção de contribuições úteis. Ambas são comportamentos, cuja investigação requer observar condições e expectativas dos trabalhadores; não são sinônimos de qualquer fluxo formal de comunicação. [Fonte: Morrison, revisão de 2014](https://www.annualreviews.org/content/journals/10.1146/annurev-orgpsych-031413-091328).
-
-**Cotejo dos três itens C/E inéditos preexistentes:** **1 Certo**, conforme as duas dimensões distintas em Colquitt; **2 Errado**, pois canal anônimo é recurso de comunicação, e segurança psicológica compartilhada é um atributo a investigar empiricamente, não uma consequência necessária; **3 Certo**, pois percepção de clima medida em momento posterior não prova, por si, causalidade exclusiva de uma campanha. O terceiro julgamento é **inferência metodológica justificada** pelo problema de atribuição causal, não transcrição de conclusão experimental específica de Colquitt, Morrison ou Edmondson. **Três gabaritos preservados, nenhuma questão histórica nova.**
-
-**Limites de auditoria:** comparação efetuada com textos e resumos editoriais das obras; outros autores citados e a íntegra de todas as investigações não foram rechecados sistematicamente. Os casos são hipotéticos e não representam diagnóstico real do clima da Câmara. Não foram realizados testes de links em Pages, retenção de aprendizagem ou instrumentos de pesquisa. **Estado: Corrigido no recorte autoral e de gabaritos, sem certificação integral.**
-
 ## Aplicação discursiva: comunicação institucional e gestão do clima
 
 Ao redigir uma proposta para a Câmara dos Deputados, separar **diagnóstico** das percepções, **avaliação das práticas existentes**, **atribuições das áreas gestoras**, **intervenções comunicacionais** e **métricas de resultado**. Exemplificar com transparência sobre critérios de trabalho, canais acessíveis de consulta, devolutiva efetiva e proteção de manifestações, sem confundir comunicação institucional com poder gerencial de mudar regras de pessoal.
@@ -191,7 +181,7 @@ Uma resposta sólida pode propor um **sistema de escuta com responsabilização 
 
 ## Relações com outros temas
 
-- [[3 - Materias/Comunicacao/09 - comunicacao interna|Comunicação interna]]: finalidade relacional, fluxos, interlocutores e conteúdo anterior da FGV.
+- [[3 - Materias/Comunicacao/09 - comunicacao interna|Comunicação interna]]: finalidade relacional, fluxos e interlocutores.
 - [[3 - Materias/Comunicacao/48 - canais de comunicacao interna intranet mural newsletter e eventos|Canais internos]]: diferenças entre informar, consultar, dialogar, registrar e acompanhar.
 - [[3 - Materias/Comunicacao/49 - endomarketing fundamentos objetivos e fronteiras|Endomarketing]]: engajamento e valorização, com limites de campanha.
 - [[3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras|Cultura e clima]]: Schein, Schneider, níveis de análise e métodos de pesquisa.
@@ -199,7 +189,7 @@ Uma resposta sólida pode propor um **sistema de escuta com responsabilização 
 
 ## Heurísticas
 
-**Schneider:** clima = significados compartilhados de experiências e práticas. **Colquitt:** distributiva = resultados; procedimental = regras e processos; interpessoal = tratamento; informacional = explicação. **Morrison:** voz e silêncio tratam da manifestação/retensão de informações relevantes por trabalhadores. **Edmondson:** segurança psicológica = crença compartilhada sobre risco interpessoal na equipe. **Kunsch e comunicação interna:** informar e escutar podem apoiar processos; não substituem gestão. **Schein:** artefatos e valores declarados não revelam automaticamente pressupostos básicos.
+**Schneider:** clima = significados compartilhados de experiências e práticas. **Colquitt:** distributiva = resultados; procedimental = regras e processos; interpessoal = tratamento; informacional = explicação. **Morrison:** voz e silêncio tratam da manifestação ou retenção de informações relevantes por trabalhadores. **Edmondson:** segurança psicológica = crença compartilhada sobre risco interpessoal na equipe. **Kunsch e comunicação interna:** informar e escutar podem apoiar processos; não substituem gestão. **Schein:** artefatos e valores declarados não revelam automaticamente pressupostos básicos.
 
 **Três checagens de prova:** (1) qual é o **objeto ou nível** medido? (2) a frase está convertendo uma **possibilidade em efeito necessário**? (3) o enunciado troca **canal, prática, percepção e resultado** como se fossem sinônimos?
 

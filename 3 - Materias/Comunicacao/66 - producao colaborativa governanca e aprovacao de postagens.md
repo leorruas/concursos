@@ -5,7 +5,7 @@ title: "Produção colaborativa e governança de postagens oficiais"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-11
 ---
 
 # Produção colaborativa e governança de postagens oficiais
@@ -18,7 +18,7 @@ updated: 2026-11-11
 
 A distinção fundamental: **workflow** responde *como e em que ordem o trabalho passa por pessoas e estados*; **governança** responde *quem tem autoridade para definir regras, decidir, aprovar, corrigir e prestar contas*. Um processo com várias assinaturas pode continuar mal governado quando não há decisão clara sobre a fonte ou sobre a correção de erros. A governança também pode prever fluxos diferentes conforme risco e urgência: não existe modelo universal com quantidade fixa de aprovações.
 
-**Contexto da Câmara:** os exemplos a seguir são situações hipotéticas de comunicação institucional legislativa. Atribuições e aprovações concretas dependem das normas e dos atos internos da Câmara, que devem ser conferidos nas unidades CAM-CO-026 e CAM-CO-027. Boas práticas gerais não criam competência administrativa.
+**Contexto da Câmara:** os exemplos deste artigo são hipotéticos. A [Política de Comunicação Social da Câmara (Ato da Mesa nº 218/2025)](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html) rege a comunicação institucional abrangida pelo ato. O art. 1º, parágrafo único, não inclui os produtos criados ou contratados diretamente por deputados, gabinetes parlamentares e lideranças partidárias. A exclusão não dispensa outras normas aplicáveis.
 
 Pré-requisitos: [[3 - Materias/Comunicacao/65 - planejamento editorial para redes sociais oficiais pautas linhas e calendario|Planejamento editorial]], [[3 - Materias/Comunicacao/64 - gestao de projetos de comunicacao papeis riscos mudancas e controle|Papéis e controle de projetos]], [[3 - Materias/Comunicacao/12 - producao editorial e design|Produção editorial e design]] e [[3 - Materias/Comunicacao/18 - fact checking e desinformacao|Checagem de fatos]].
 
@@ -37,7 +37,7 @@ Essas camadas se influenciam. A política estabelece parâmetros; os papéis atr
 
 ## Halvorson: workflow e governance como componentes diferentes
 
-No modelo de estratégia de conteúdo associado a **Kristina Halvorson**, o propósito central se conecta a **substance** (substância do conteúdo), **structure** (estrutura e organização), **workflow** (produção e manutenção) e **governance** (políticas, autoridade e responsabilidade). A nota [[3 - Materias/Comunicacao/65 - planejamento editorial para redes sociais oficiais pautas linhas e calendario|65]] desenvolve o conjunto.
+No modelo de estratégia de conteúdo apresentado por **Kristina Halvorson e Melissa Rach** na segunda edição de *Content Strategy for the Web*, o propósito central se conecta a **substance** (substância do conteúdo), **structure** (estrutura e organização), **workflow** (produção e manutenção) e **governance** (políticas, autoridade e responsabilidade). A nota [[3 - Materias/Comunicacao/65 - planejamento editorial para redes sociais oficiais pautas linhas e calendario|Planejamento editorial]] desenvolve o conjunto.
 
 **Workflow:** descreve como uma pauta se transforma em conteúdo verificado, disponibilizado e atualizado. Inclui dependências, entradas, entregas, estados e pontos de decisão. **Governance:** determina quem define padrões, quem pode alterar regras, quem decide diante de conflito e quem responde pela manutenção. Portanto, *aprovação* é uma atividade do fluxo, enquanto *competência para aprovar* é uma regra de governança.
 
@@ -56,11 +56,15 @@ Na colaboração editorial, é útil distinguir:
 - **Aprovação autorizada:** decide sobre a liberação conforme regras institucionais; não se presume que seja a mesma pessoa que produziu.
 - **Publicação e monitoramento:** disponibiliza a versão autorizada, verifica a publicação efetiva e acompanha a necessidade de correções.
 
-A matriz **RACI** (Responsible, Accountable, Consulted, Informed), aprofundada em [[3 - Materias/Comunicacao/64 - gestao de projetos de comunicacao papeis riscos mudancas e controle|64]], pode auxiliar no desenho de responsabilidades: **Responsible** executa; **Accountable** responde pelo resultado ou decisão conforme a matriz; **Consulted** oferece contribuição; **Informed** recebe informação. Esses rótulos são ferramenta de gestão, não atribuição legal automática de competência. Também não dispensam segregação de funções quando necessária.
+A matriz **RACI** (Responsible, Accountable, Consulted, Informed), aprofundada em [[3 - Materias/Comunicacao/64 - gestao de projetos de comunicacao papeis riscos mudancas e controle|Gestão de projetos de comunicação]], pode auxiliar no desenho de responsabilidades: **Responsible** executa; **Accountable** responde pelo resultado ou decisão conforme a matriz; **Consulted** oferece contribuição; **Informed** recebe informação. Esses rótulos são ferramenta de gestão, não atribuição legal automática de competência. Também não dispensam segregação de funções quando necessária.
+
+Na Câmara, o art. 14, II, atribui à Secretaria de Comunicação Social (Secom) e à Secretaria de Participação, Interação e Mídias Digitais (Semid), por meio da Diretoria Executiva de Comunicação e Mídias Digitais (Direx), a definição dos padrões de comunicação institucional nas unidades abrangidas. O Conselho Consultivo de Comunicação Social zela pela implantação e pela execução da política (art. 15). **Definir padrões e zelar pela política são atribuições distintas.** Nenhuma delas significa, por si só, assinar cada postagem.
 
 **Fronteira de prova:** consultar uma unidade técnica não equivale a obter aprovação institucional; aprovar uma peça não prova que seus dados foram conferidos; publicar tecnicamente não significa assumir autoridade editorial.
 
 ## Estados do conteúdo e critérios de passagem
+
+O art. 9º, § 3º, exige **procedimentos de checagem, revisão e aprovação** para conteúdos em canais próprios ou plataformas privadas. O § 1º exige disponibilidade em canal próprio e aberto, mesmo quando se usa plataforma privada complementar; o § 2º prioriza a linguagem simples. Para aplicar isso ao aviso da audiência, primeiro confira o novo horário com a unidade responsável, depois revise a informação e libere a **versão corrigida**, tanto na fonte oficial quanto nos avisos que apontam para ela. O ato não define uma quantidade universal de aprovações nem o sistema a usar.
 
 Um fluxo possível, adaptável conforme a situação, é:
 
@@ -92,7 +96,7 @@ Uma versão editorial deve permitir identificar **qual conteúdo** foi conferido
 
 **Caso C, mudança depois da publicação:** o procedimento anunciado é alterado. Surge obrigação operacional de avaliar atualização ou correção conforme o fluxo previsto. O histórico de versões ajuda a explicar o que estava vigente em cada momento; métricas de alcance não substituem essa conferência.
 
-**Caso de fronteira:** a assessoria recebe orientação informal de uma autoridade para divulgar elogio pessoal em perfil oficial. A solicitação é um insumo para triagem, não aprovação automática nem prova de interesse público. O enquadramento deve ser avaliado pelos critérios institucionais e pelo art. 37, § 1º, da Constituição, desenvolvido em CAM-CO-032. A conclusão jurídica concreta depende dos fatos e das normas vigentes.
+**Caso de fronteira:** a assessoria recebe orientação informal de uma autoridade para divulgar elogio pessoal em perfil oficial. A solicitação é um insumo para triagem, não aprovação automática nem prova de interesse público. O enquadramento deve ser avaliado pelos critérios institucionais e pela [[3 - Materias/Comunicacao/78 - publicidade institucional promocao pessoal e artigo 37 paragrafo 1|regra de impessoalidade na publicidade (Constituição Federal, art. 37, § 1º)]]. O art. 11, I e IV, da Política veda expressar opinião própria sobre tema em debate e descontextualizar falas, textos ou imagens de modo a distorcer o sentido. Perguntar para esclarecer posições distintas não viola a primeira vedação (parágrafo único). A conclusão jurídica concreta depende dos fatos e das normas vigentes.
 
 ## Como o Cebraspe cobra: itens inéditos de Certo/Errado
 
@@ -108,21 +112,9 @@ Uma versão editorial deve permitir identificar **qual conteúdo** foi conferido
 
 **Gabarito: Errado.** RACI é ferramenta de organização; autoridade administrativa depende das competências efetivamente estabelecidas. O distrator transpõe um conceito gerencial para o campo jurídico.
 
-## Confronto normativo da Câmara: obrigações, competências e limites do fluxo (11/11/2026)
-
-O **Ato da Mesa nº 218/2025** já estabelece obrigações institucionais que podem ser aplicadas ao caso do artigo. O **art. 9º, § 3º**, exige procedimentos de **checagem, revisão e aprovação** para assegurar a conformidade com a Política de Comunicação Social e a precisão de conteúdos veiculados **tanto nos canais próprios quanto em plataformas privadas**. O **art. 9º, § 1º**, determina disponibilidade de conteúdo nos canais próprios e abertos ao público e admite plataformas privadas como **complementares**; o **§ 2º** prioriza linguagem simples. Um processo que confere apenas a publicação feita em rede privada não satisfaz, por esse motivo, todas as exigências aplicáveis ao conteúdo institucional.
-
-**Quem estabelece padrões:** o **art. 14, II**, atribui à Secom e à Semid, **por meio da Direx**, a definição dos padrões de processos institucionais de comunicação nas unidades abrangidas. O **art. 15** confere ao Conselho Consultivo o papel de **zelar pela implantação e execução** da política. **Essas competências são diferentes.** O ato **não define**, nesses dispositivos, uma lista universal de assinantes, um software específico ou uma quantidade fixa de rodadas para aprovação de cada postagem. Os fluxos de sete estados e a matriz RACI apresentados acima continuam sendo **modelos didáticos**, sujeitos aos procedimentos concretos da instituição.
-
-**Alcance:** o **art. 1º, parágrafo único**, exclui da aplicação desta política os produtos criados ou contratados diretamente por deputados, gabinetes e lideranças partidárias. Essa exceção não deve ser transformada em dispensa de outras normas aplicáveis. O **art. 11** também veda, no conteúdo institucional abrangido, opinião própria sobre temas em debate e descontextualização que distorça o sentido; perguntas de esclarecimento sobre diferentes posições são ressalvadas pelo seu parágrafo único.
-
-**Conferência dos três itens C/E inéditos:** **1 Certo**: competência para aprovar é matéria de governança, e o fluxo organiza os atos de revisão e liberação; **2 Errado**: incluir uma pauta no calendário não equivale a concluir a checagem, revisão e aprovação do conteúdo final exigidas pelo art. 9º, § 3º; **3 Errado**: a matriz RACI não substitui competências institucionais do art. 14 ou outros atos aplicáveis. Gabaritos mantidos nesta revisão dirigida. **Não são questões reais Cebraspe.**
-
-**Fontes oficiais cotejadas:** [Ato da Mesa nº 218/2025, texto publicado, arts. 1º, 9º, 11, 14 e 15](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html); [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Artigo 72: Ato da Mesa 218/2025 e glossário]]. **Pendências:** validar as rotinas de aprovação detalhadas no Manual e eventuais atos internos, verificar todas as referências externas e testar os links e a exibição no Pages. **Status: Corrigido no recorte normativo, não certificado integralmente.**
-
 ## Relações com outros temas
 
-O [[3 - Materias/Comunicacao/65 - planejamento editorial para redes sociais oficiais pautas linhas e calendario|planejamento editorial]] determina prioridade de pautas e programação; esta unidade define produção, critérios de passagem e responsabilidade ao longo da vida do material. O [[3 - Materias/Comunicacao/64 - gestao de projetos de comunicacao papeis riscos mudancas e controle|gerenciamento de projetos]] trabalha riscos, mudanças e decisões sobre entregas; governança editorial aplica tais preocupações ao conteúdo publicado e mantido. [[3 - Materias/Comunicacao/06 - comunicacao digital|Comunicação digital]] trata de canais; CAM-CO-021 a CAM-CO-023 desenvolverão plataformas, formatos e componentes das peças. CAM-CO-026 e CAM-CO-027 deverão verificar as regras próprias da Câmara.
+O [[3 - Materias/Comunicacao/65 - planejamento editorial para redes sociais oficiais pautas linhas e calendario|planejamento editorial]] determina prioridade de pautas e programação; esta unidade define produção, critérios de passagem e responsabilidade ao longo da vida do material. O [[3 - Materias/Comunicacao/64 - gestao de projetos de comunicacao papeis riscos mudancas e controle|gerenciamento de projetos]] trabalha riscos, mudanças e decisões sobre entregas; governança editorial aplica tais preocupações ao conteúdo publicado e mantido. Confira também a [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Política de Comunicação da Câmara]], o [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos e linguagem|Manual de Comunicação]] e as leituras sobre [[3 - Materias/Comunicacao/67 - plataformas digitais publicos linguagens e proporcoes|plataformas]] e [[3 - Materias/Comunicacao/68 - formatos editoriais cards carrosseis videos stories e lives|formatos]].
 
 Em eventual questão discursiva sobre organização de uma equipe de redes oficiais, uma resposta consistente deve relacionar finalidade pública, fonte verificável, competências, fluxo de validação, acessibilidade, autorização, rastreabilidade, monitoramento e correção, sem inventar organograma ou prazos oficiais.
 
@@ -133,7 +125,7 @@ Se o enunciado pergunta **quem decide e com base em qual regra**, pense em gover
 ## Referências e limites de aplicação
 
 - HALVORSON, Kristina; RACH, Melissa. *Content Strategy for the Web*. 2. ed. New Riders, 2012. Referência conceitual de estratégia de conteúdo, fluxo de trabalho e governança.
-- GOVERNMENT DIGITAL SERVICE. *Social Media Playbook*. Referência de práticas de operação de canais governamentais britânicos: https://gds.blog.gov.uk/social-media-playbook/
+- GOVERNMENT DIGITAL SERVICE. *Social Media Playbook*. Referência de práticas de operação de canais governamentais britânicos: https://www.gov.uk/guidance/social-media-playbook
 - SECRETARIA DE COMUNICAÇÃO SOCIAL DA PRESIDÊNCIA DA REPÚBLICA. *Guia de Boas Práticas para Redes Sociais*. Referência do Poder Executivo federal: https://www.gov.br/secom/pt-br/central-de-conteudo/redes/guia
 - BRASIL. Constituição da República de 1988, art. 37, § 1º: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
 

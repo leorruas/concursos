@@ -5,7 +5,7 @@ title: "Planejamento editorial para redes sociais oficiais: pautas, linhas e cal
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-11
 ---
 
 # Planejamento editorial para redes sociais oficiais: pautas, linhas e calendário
@@ -47,7 +47,7 @@ Pré-requisitos: [[3 - Materias/Comunicacao/06 - comunicacao digital|Comunicaç�
 
 **Kristina Halvorson**, em *Content Strategy for the Web* (2009; segunda edição com **Melissa Rach**, 2012), é referência para a ideia de que estratégia de conteúdo orienta **criação, publicação/entrega e governança de conteúdo útil e utilizável**. Não basta decidir o que escrever: é necessário explicar **para que o conteúdo existe, como ele será organizado e como permanecerá correto e útil depois da publicação**.
 
-Um modelo apresentado por Halvorson, associado às discussões de estratégia de conteúdo, distingue a **estratégia central ou propósito** e quatro componentes analíticos:
+Na [segunda edição da obra, Halvorson e Melissa Rach](https://www.pearson.com/en-us/subject-catalog/p/Halvorson-Content-Strategy-for-the-Web-2nd-Edition/P200000000302) organizam o modelo em torno da **estratégia central ou propósito**. Dois componentes descrevem o **conteúdo** (substância e estrutura); os outros dois organizam o **trabalho das pessoas** (fluxo de trabalho e governança).
 
 | Componente | Pergunta característica | Exemplo de aplicação editorial |
 | :--- | :--- | :--- |
@@ -110,6 +110,8 @@ O [**Guia de Boas Práticas para Redes Sociais da Secom da Presidência da Repú
 
 **Agenda não é pauta pronta.** Saber que haverá uma sessão legislativa não demonstra **o que o cidadão precisa saber**: talvez a orientação relevante seja como assistir, como consultar a pauta ou como encontrar o resultado após a sessão.
 
+O art. 7º, XIII, da [Política de Comunicação Social da Câmara (Ato da Mesa nº 218/2025)](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html), prevê pesquisa regular sobre a percepção do trabalho legislativo e o acesso aos produtos de comunicação. O art. 8º, parágrafo único, atribui à Diretoria Executiva de Comunicação e Mídias Digitais o mapeamento dos públicos internos e externos e a gestão da relação com eles. A escuta de um perfil ajuda a levantar hipóteses; não substitui medir o acesso de públicos que não aparecem ali.
+
 **Escuta não é pesquisa representativa por si só.** Comentários e palavras frequentes em redes revelam manifestações de grupos observáveis; não autorizam conclusão sobre toda a população. O interesse de um grupo sem acesso digital pode permanecer invisível.
 
 **Efeméride não é critério automático de prioridade.** Uma data pode ser relevante se houver serviço, direito, conteúdo histórico verificável ou orientação útil. O calendário comemorativo não substitui o diagnóstico.
@@ -117,6 +119,8 @@ O [**Guia de Boas Práticas para Redes Sociais da Secom da Presidência da Repú
 ## Seleção e priorização: cinco perguntas que mudam a escolha
 
 O conjunto abaixo constitui **matriz editorial didática**, não classificação autoral única nem norma do Legislativo. Pode orientar a equipe quando há excesso de demandas.
+
+A Política de Comunicação da Câmara determina, no art. 7º, XI, que a divulgação priorize as atividades do **Plenário e das Comissões**. Prioridade não significa exclusividade nem percentual fixo no calendário.
 
 **Relevância pública:** a informação muda ou amplia a capacidade das pessoas de **entender, agir, exercer direitos ou acompanhar a instituição**? O conteúdo trata de interesse verificável ou prioritariamente de promoção pessoal?
 
@@ -151,7 +155,7 @@ O conjunto abaixo constitui **matriz editorial didática**, não classificação
 | **Operação próxima** | Fontes, produção, aprovação, versões, data e horário | Pauta semanal e programação de publicações |
 | **Resposta a contingências** | Reavaliar programação por urgência ou informação nova | Suspender peça agendada porque a regra mudou |
 
-**Calendário editorial deve admitir mudança.** Quanto maior o tempo entre preparação e publicação, maior pode ser o risco de informação ficar desatualizada. Uma pauta pode estar **proposta, em apuração, pronta, em validação, aprovada, programada, publicada ou suspensa**, conforme os controles adotados. Essa lista é um **exemplo de estados de trabalho**, não fluxo obrigatório da Câmara; a governança detalhada pertence à CAM-CO-020.
+**Calendário editorial deve admitir mudança.** Quanto maior o tempo entre preparação e publicação, maior pode ser o risco de informação ficar desatualizada. Uma pauta pode estar **proposta, em apuração, pronta, em validação, aprovada, programada, publicada ou suspensa**, conforme os controles adotados. Essa lista é um **exemplo de estados de trabalho**, não fluxo obrigatório da Câmara; a [[3 - Materias/Comunicacao/66 - producao colaborativa governanca e aprovacao de postagens|governança das postagens]] detalha responsabilidades e aprovações.
 
 ### Campos de um calendário editorial que favorecem decisões
 
@@ -201,19 +205,21 @@ Esses elementos são relacionados, mas diferentes. Uma equipe pode publicar **di
 
 O planejamento editorial não deve presumir que toda informação precise aparecer **da mesma forma em todos os perfis**. Uma pauta pode exigir uma explicação completa em página oficial, um aviso breve em redes e uma orientação específica para atendimento. A mensagem precisa ser coerente, mas formato, extensão e exemplo podem variar.
 
+O art. 9º, § 1º, da Política exige que os conteúdos estejam disponíveis em **canais próprios e abertos ao público**. Plataformas privadas podem complementar a distribuição. O § 2º prioriza a linguagem simples. A necessidade de checar, revisar e aprovar a versão que vai ao ar, prevista no § 3º, é detalhada em [[3 - Materias/Comunicacao/66 - producao colaborativa governanca e aprovacao de postagens|Governança de postagens]].
+
 **Fonte institucional de referência:** documento, página ou procedimento validado que sustenta a peça. **Reaproveitamento:** adaptação do mesmo conteúdo a públicos e meios sem perder precisão. **Replicação idêntica:** reprodução sem adaptação, útil às vezes para mensagem exata, mas insuficiente para diferenças de contexto. **Distribuição:** processo de fazer o conteúdo chegar ao público. **Descoberta e navegação:** condições de encontrar a fonte completa.
 
 **Exemplo:** uma rede social avisa que houve atualização de orientação. Para exercer o direito, a pessoa precisa encontrar **o documento vigente**, de preferência em fonte oficial acessível. Um card pode apoiar o acesso, sem ter de substituir o documento.
 
 **Oportunidade de republicação:** um conteúdo útil pode voltar a circular quando o assunto é relevante, desde que se verifique se permanece correto. A existência de publicação anterior não demonstra cobertura do público afetado nem impossibilidade de atualização.
 
-**Limite de plataformas:** dimensões de peças, formatos 4:5, 3:4 e 9:16, diferenças entre plataformas e critérios específicos de publicação serão aprofundados em **CAM-CO-021 e CAM-CO-022**. A presente unidade estuda **decisão editorial anterior à escolha técnica do formato**.
+**Limite de plataformas:** dimensões de peças, formatos 4:5, 3:4 e 9:16, diferenças entre plataformas e critérios específicos de publicação serão aprofundados nas leituras sobre [[3 - Materias/Comunicacao/67 - plataformas digitais publicos linguagens e proporcoes|plataformas e proporções]] e [[3 - Materias/Comunicacao/68 - formatos editoriais cards carrosseis videos stories e lives|formatos editoriais]]. A presente unidade estuda **decisão editorial anterior à escolha técnica do formato**.
 
 ## Redes oficiais: interesse público, impessoalidade e correção
 
 No contexto de comunicação institucional, a seleção de pautas precisa respeitar a natureza pública das contas, as atribuições do órgão, a precisão dos dados e a distinção entre **informar sobre atividade institucional e promover pessoa ou preferência político-partidária**.
 
-O [Guia de Boas Práticas para Redes Sociais da Secom](https://www.gov.br/secom/pt-br/central-de-conteudo/redes/guia) recomenda cuidado com personalização em redes oficiais, consulta a fontes, acessibilidade, escuta e interação. **A Secom integra o Poder Executivo federal**; os critérios jurídicos e os atos próprios da Câmara devem ser verificados nas unidades específicas **CAM-CO-025, CAM-CO-026, CAM-CO-027 e CAM-CO-032**. Não atribuir automaticamente ao Legislativo regras operacionais editadas para órgãos do Executivo.
+O [Guia de Boas Práticas para Redes Sociais da Secom](https://www.gov.br/secom/pt-br/central-de-conteudo/redes/guia) recomenda cuidado com personalização em redes oficiais, consulta a fontes, acessibilidade, escuta e interação. **A Secom integra o Poder Executivo federal**; os critérios jurídicos e os atos próprios da Câmara devem ser verificados na [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Política de Comunicação da Câmara]], no [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos e linguagem|Manual]] e nos artigos sobre [[3 - Materias/Comunicacao/71 - comunicacao publica governamental e politico partidaria|comunicação político-partidária]] e [[3 - Materias/Comunicacao/78 - publicidade institucional promocao pessoal e artigo 37 paragrafo 1|promoção pessoal]]. Não atribuir automaticamente ao Legislativo regras operacionais editadas para órgãos do Executivo.
 
 **Caso-limite:** um evento institucional envolve parlamentar ou dirigente. Pode existir interesse público em explicar **o que aconteceu, que decisão foi tomada e qual informação é necessária ao cidadão**. O destaque visual desproporcional da autoridade, sem utilidade informativa, exige exame distinto sobre finalidade e impessoalidade.
 
@@ -231,7 +237,7 @@ O [Guia de Boas Práticas para Redes Sociais da Secom](https://www.gov.br/secom/
 
 **Revisão de uma pauta:** pode ocorrer por dado novo, correção de procedimento, falta de validação, emergência ou mudança de prioridade. **Suspender peça agendada não significa abandonar planejamento**: pode ser resposta editorial coerente quando a premissa da publicação mudou.
 
-**Governança de postagens, trabalho colaborativo, trilhas de aprovação, respostas e publicação** serão desenvolvidos em CAM-CO-020. Por ora, a unidade enfatiza a **decisão sobre a pauta e sua programação**.
+As [[3 - Materias/Comunicacao/66 - producao colaborativa governanca e aprovacao de postagens|etapas de aprovação e publicação]] detalham como organizar o trabalho da equipe. Por ora, a unidade enfatiza a **decisão sobre a pauta e sua programação**.
 
 ## Avaliação editorial: equilíbrio, pertinência, cobertura e resultados
 
@@ -241,7 +247,9 @@ O [Guia de Boas Práticas para Redes Sociais da Secom](https://www.gov.br/secom/
 
 **Efeitos nos públicos:** as pessoas certas encontraram o conteúdo? Entenderam informação necessária? Conseguiram realizar uma tarefa ou participar de decisão? Que barreiras permanecem?
 
-A primeira dimensão descreve **planejamento e operação**. A segunda investiga **resultados comunicacionais**, segundo a [[3 - Materias/Comunicacao/62 - objetivos indicadores e avaliacao de comunicacao amec|AMEC]]. Equilíbrio perfeito de quantidade entre pilares **não comprova** resultado sobre públicos; publicar mais conteúdo pode até dificultar a localização da informação se não houver estrutura.
+Na Câmara, o art. 9º, caput, prevê avaliação permanente dos processos e canais com estudos de recepção e audiência. Por exemplo, registrar quantas pessoas viram um aviso não responde se elas conseguiram localizar a página oficial e cumprir o prazo.
+
+A primeira dimensão descreve **planejamento e operação**. A segunda investiga **resultados comunicacionais**, conforme o modelo da [[3 - Materias/Comunicacao/62 - objetivos indicadores e avaliacao de comunicacao amec|Associação Internacional para Medição e Avaliação da Comunicação (AMEC, na sigla em inglês)]]. Equilíbrio perfeito de quantidade entre pilares **não comprova** resultado sobre públicos; publicar mais conteúdo pode até dificultar a localização da informação se não houver estrutura.
 
 | Indicador ou evidência | O que pode demonstrar | O que não demonstra sozinho |
 | :--- | :--- | :--- |
@@ -295,21 +303,11 @@ A primeira dimensão descreve **planejamento e operação**. A segunda investiga
 
 Os três itens são inéditos e foram redigidos para exercitar fronteiras conceituais; não equivalem a questões já aplicadas pela Cebraspe.
 
-## Cotejo da política da Câmara: programação, canais e prioridades (11/11/2026)
-
-O **Ato da Mesa nº 218/2025** fornece critérios **institucionais** para selecionar e distribuir pautas. **Art. 7º, XI:** priorizar a divulgação das atividades do **Plenário e das Comissões**. Essa prioridade literal não equivale a publicar exclusivamente esses assuntos, nem define uma proporção obrigatória de peças no calendário. **Art. 7º, XIII:** instituir procedimentos regulares de pesquisa e tratamento de dados sobre percepção social e acesso aos produtos de comunicação. Isso dá base normativa à escuta e à revisão editorial, mas não torna comentários de redes sociais uma amostra representativa de cidadãos.
-
-O **art. 8º, parágrafo único**, prevê mapeamento e relacionamento com públicos específicos, internos e externos, pela Direx. O **art. 9º, caput**, determina avaliar continuamente processos e canais com estudos de recepção e audiência. O **art. 9º, § 1º**, exige disponibilidade dos conteúdos em **canais próprios e abertos**, admitindo plataformas digitais privadas como **canais complementares**. O **§ 2º** prioriza linguagem simples, e o **§ 3º** exige procedimentos de checagem, revisão e aprovação para canais próprios e privados. Assim, um calendário de redes privadas é apenas parte da operação institucional: escolha da pauta, fonte aberta, validação e adequação ao público são critérios distintos.
-
-**Reexame dirigido dos três exercícios C/E inéditos:** item 1 **Errado**, porque calendário e frequência não substituem os critérios de público, fonte e avaliação previstos nos arts. 8º e 9º; item 2 **Certo**, conforme o esquema didático de estratégia de conteúdo atribuído a Halvorson, mas **não é classificação literal do Ato nº 218/2025**; item 3 **Certo**, pois finalidade de serviço e prazo são eixos independentes na organização editorial. Mantidos os três gabaritos, sem contá-los como questões reais da banca.
-
-**Fonte normativa primária:** [Ato da Mesa nº 218/2025, arts. 7º a 9º](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html). **Ressalva:** a distinção entre estratégia, pilar, pauta e formato permanece síntese editorial do artigo, e sua correspondência integral com a obra de Halvorson ainda requer revisão bibliográfica específica. O Manual de Comunicação e as regras operacionais das áreas não foram certificados neste exame. **Status: Corrigido no recorte normativo, sem certificação integral.**
-
 ## Aplicação discursiva e conexões
 
 Para elaborar um plano editorial de redes oficiais, **delimitar finalidade institucional, públicos e necessidades**, propor **linhas e eixos de conteúdo**, identificar fontes de pauta, escolher critérios de relevância e urgência, organizar recortes e séries, programar entregas em calendário com **fonte, validade e responsáveis**, prever adaptação entre canais e definir evidências de qualidade editorial e de resultados. Uma mudança normativa deve provocar revisão de conteúdo e calendário antes de uma divulgação possivelmente incorreta.
 
-Relações: [[3 - Materias/Comunicacao/06 - comunicacao digital|Comunicação digital e FGV preservados]], [[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|PESО, briefing e plano de mídia]], [[3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao|Plano operacional]], [[3 - Materias/Comunicacao/64 - gestao de projetos de comunicacao papeis riscos mudancas e controle|Papéis e governança]], [[3 - Materias/Comunicacao/60 - mapeamento segmentacao e priorizacao de publicos institucionais|Segmentação de públicos]], [[3 - Materias/Comunicacao/62 - objetivos indicadores e avaliacao de comunicacao amec|Indicadores e resultados]].
+Relações: [[3 - Materias/Comunicacao/06 - comunicacao digital|Comunicação digital: fundamentos]], [[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|Campanhas e plano de mídia]], [[3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao|Plano operacional]], [[3 - Materias/Comunicacao/64 - gestao de projetos de comunicacao papeis riscos mudancas e controle|Papéis e governança]], [[3 - Materias/Comunicacao/60 - mapeamento segmentacao e priorizacao de publicos institucionais|Segmentação de públicos]], [[3 - Materias/Comunicacao/62 - objetivos indicadores e avaliacao de comunicacao amec|Indicadores e resultados]].
 
 ## Heurísticas
 
@@ -323,6 +321,6 @@ Relações: [[3 - Materias/Comunicacao/06 - comunicacao digital|Comunicação di
 - HALVORSON, Kristina; RACH, Melissa. *Content Strategy for the Web*, 2ª ed. (2012). Ver [apresentação de Halvorson sobre propósito, substância, estrutura, workflow e governança (UX London, 2012)](https://speakerdeck.com/uxlondon/kristina-halvorson-a-content-strategy-roadmap) e [edição original, sumário](https://www.oreilly.com/library/view/content-strategy-for/9780321648747/).
 - SECOM/PR. [*Guia de Boas Práticas para Redes Sociais do Governo Federal*](https://www.gov.br/secom/pt-br/central-de-conteudo/redes/guia), orientações sobre estratégias, pautas quentes e de serviço, escuta, acessibilidade e natureza institucional. **Guia do Executivo federal**.
 - Government Digital Service, Reino Unido. [*Social Media Playbook*](https://www.gov.uk/guidance/social-media-playbook), publicado em 2018, atualização registrada em 2023. Estratégia de conteúdo, pilares, calendário editorial, agendamento, acompanhamento e relação entre necessidade e publicação. **Prática britânica comparativa**.
-- [[3 - Materias/Comunicacao/06 - comunicacao digital|Comunicação digital: calendário, métricas e plataformas]], [[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|Campanhas e planejamento de mídia: nota FGV]], [[3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao|Plano de comunicação: operações]], [[3 - Materias/Comunicacao/64 - gestao de projetos de comunicacao papeis riscos mudancas e controle|Gestão de projetos: governança]].
+- [[3 - Materias/Comunicacao/06 - comunicacao digital|Comunicação digital: calendário, métricas e plataformas]], [[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|Campanhas e planejamento de mídia]], [[3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao|Plano de comunicação: operações]], [[3 - Materias/Comunicacao/64 - gestao de projetos de comunicacao papeis riscos mudancas e controle|Gestão de projetos: governança]].
 
-**Proveniência:** os quadros, critérios de priorização, séries, calendários e casos são **exemplos didáticos hipotéticos**, não editorias oficiais da Câmara. Os termos de Halvorson foram preservados segundo seu modelo, sem atribuir a ela as classificações práticas de pautas desta nota. As diretrizes da Secom/PR e do GDS têm escopos institucionais próprios. A análise normativa específica da Câmara, a governança colaborativa de publicação e as especificações de formatos pertencem a unidades futuras. Publicação editorial não indica estudo, aplicação ou retenção do conteúdo.
+**Proveniência:** os quadros, critérios de priorização, séries, calendários e casos são **exemplos didáticos hipotéticos**, não editorias oficiais da Câmara. Os termos de Halvorson foram preservados segundo seu modelo, sem atribuir a ela as classificações práticas de pautas desta nota. As diretrizes da Secom/PR e do GDS têm escopos institucionais próprios. A governança colaborativa e as especificações dos formatos são aprofundadas nas leituras vinculadas acima. Publicação editorial não indica estudo, aplicação ou retenção do conteúdo.

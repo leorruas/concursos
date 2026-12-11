@@ -183,13 +183,22 @@ Planejar comunicação pública requer considerar **competências institucionais
 
 **OASIS** é o ciclo do **Government Communication Service** britânico para campanhas: **Objectives (objetivos), Audience Insight (compreensão dos públicos), Strategy (estratégia), Implementation (implementação), Scoring/Evaluation (avaliação)**. É útil como **referência comparativa**, não obrigação normativa para a Câmara dos Deputados. Possui **cinco componentes**; RACE possui **quatro**; o plano de Kunsch possui **três macroetapas**.
 
-**AMEC**, entidade profissional de mensuração e avaliação em comunicação, oferece a **Integrated Evaluation Framework (estrutura integrada de avaliação)**, que relaciona objetivos, insumos, atividades, produtos comunicacionais, respostas dos públicos, resultados e impactos. Sua utilidade é explicitar **desde o planejamento** que evidências seriam relevantes. A separação detalhada desses níveis pertence à unidade CAM-CO-016.
+A **Associação Internacional para Medição e Avaliação da Comunicação (AMEC)** oferece a **Integrated Evaluation Framework (estrutura integrada de avaliação)**, que relaciona objetivos, insumos, atividades, produtos comunicacionais, respostas dos públicos, resultados e impactos. Sua utilidade é explicitar **desde o planejamento** que evidências seriam relevantes. A separação detalhada desses níveis pertence à unidade CAM-CO-016.
 
 **Fronteira:** comparar modelos para perceber a importância de investigar e avaliar não autoriza fundi-los numa única taxonomia ou transplantar padrões administrativos britânicos como legislação brasileira.
 
 ## Exemplos progressivos: alteração de informações de um serviço
 
-**Situação-base:** o portal recebe muitas ligações de cidadãos, e a direção pede mais vídeos.
+**Situação-base:** em cenário hipotético, a Câmara observa poucas inscrições numa audiência e muitas dúvidas no atendimento. Antes de aprovar mais vídeos, a equipe precisa distinguir quem não soube do evento de quem soube, mas não conseguiu participar.
+
+| Hipótese | Evidência que ajuda a distingui-la | Decisão se confirmada |
+| --- | --- | --- |
+| O público não sabe que a audiência ocorrerá | Pesquisa de conhecimento com o público, além dos dados de divulgação | Ajustar os meios de descoberta |
+| O público encontra a audiência e abandona o formulário | Taxa de abandono por etapa e observação da tarefa | Corrigir a instrução, a interface ou a validação |
+| Os canais mostram prazos diferentes | Comparar ato oficial, portal e atendimento | Confirmar o prazo e corrigir as versões antes de ampliar a divulgação |
+| O horário ou o formato impede a participação | Escuta de pessoas afetadas e exame das condições do evento | Levar o problema à área que pode alterar o formato ou a agenda |
+
+As hipóteses podem coexistir. Corrigir um formulário para quem já conhece o evento não resolve falta de divulgação para quem não o encontrou. Em cada etapa, separe o que os dados demonstram do que ainda precisa de teste.
 
 **Caso 1, só se conhece um sintoma:** aumentou o volume de ligações. Ainda não há prova de que a dificuldade decorra de baixa divulgação.
 
@@ -197,7 +206,7 @@ Planejar comunicação pública requer considerar **competências institucionais
 
 **Caso 3, entram os dados:** analytics indicam abandono em determinada etapa. O achado dimensiona um comportamento observado, sem explicar sozinho sua razão.
 
-**Caso 4, altera-se a qualidade da evidência:** observação e entrevistas mostram incompreensão da instrução. Torna-se plausível revisar a comunicação, sem generalizar automaticamente a todos.
+**Caso 4, altera-se a qualidade da evidência:** observação e entrevistas mostram incompreensão da instrução. Revisar a instrução passa a ser uma intervenção plausível. Compare se pessoas do público compreendem melhor a regra com o texto revisto, sem confundir a melhora no teste com aumento comprovado de inscrições.
 
 **Caso 5, revela-se problema operacional:** a validação do sistema impede documentos corretos. É preciso ação da equipe competente; vídeos não reparam o sistema.
 
@@ -225,19 +234,6 @@ Planejar comunicação pública requer considerar **competências institucionais
 
 Os itens são inéditos e didáticos. Sua inclusão não equivale a comprovar incidência específica dessa estrutura nas provas Cebraspe.
 
-## Oficina integrada: formular e testar um diagnóstico antes de decidir a campanha
-
-**Situação:** a Câmara identifica poucas inscrições de cidadãos numa audiência. A hipótese inicial é que falta divulgação. Isso é **hipótese**, não diagnóstico concluído. Outras explicações possíveis são: dificuldade de inscrição, prazo pouco acessível, horários inadequados, linguagem técnica, desconhecimento da pauta ou ausência de interesse no tema. Antes de aprovar uma campanha, separar **sintoma observado**, **problema explicativo**, **públicos afetados**, **evidência disponível** e **alternativas de intervenção**.
-
-| Hipótese | Evidência pertinente | Decisão apenas após conferência |
-| --- | --- | --- |
-| Pessoas não sabem que a audiência ocorrerá | Pesquisa de conhecimento com público-alvo e dados de circulação | Ajustar comunicação e meios de descoberta |
-| Pessoas sabem, mas não concluem inscrição | Observação de tarefa, abandono de formulário, pesquisa com usuários | Corrigir interface, instruções e apoio |
-| Informações oficiais apresentam divergências | Revisão de fonte normativa e de versões em canais | Corrigir conteúdo e governança, antes de ampliar alcance |
-| Há barreira de horário ou de acesso | Escuta de públicos, análise dos requisitos do evento | Encaminhar revisão operacional à área competente |
-
-**Planejamento e avaliação:** o diagnóstico escolhe qual mecanismo se deseja modificar. Um objetivo de produção, como “publicar dez posts”, é diferente do objetivo de comunicação “aumentar a proporção de pessoas do público definido que encontram e compreendem a forma de inscrição”. O segundo exige linha de base, instrumento, prazo e análise de possíveis fatores concorrentes. As três macroetapas de **Kunsch** (pesquisa e diagnóstico; planejamento estratégico; gestão estratégica) organizam essa sequência, mas **não eliminam ciclos de retorno** quando surgem novos dados. O RACE de **Marston** pertence a outra classificação de processo e não deve ser confundido com componentes do quadro SWOT.
-
 **Item 4, inédito.** Se o número de inscrições é baixo, a realização de campanha de divulgação é medida suficiente para demonstrar que a causa do problema foi corretamente diagnosticada.
 
 **Gabarito: Errado.** O dado de inscrições é sintoma; barreiras operacionais e de compreensão podem persistir mesmo após maior exposição.
@@ -245,8 +241,6 @@ Os itens são inéditos e didáticos. Sua inclusão não equivale a comprovar in
 **Item 5, inédito.** Uma matriz SWOT pode registrar a falta de equipe capaz de atualizar o portal como fraqueza interna, enquanto uma alteração legislativa externa que torne mais complexa a divulgação pode constituir ameaça, conforme o efeito e o contexto.
 
 **Gabarito: Certo.** O eixo interno/externo determina essas classes; a valência desfavorável, sozinha, não transforma um fator externo em fraqueza.
-
-**Fontes e delimitação:** [Kunsch (2003), registro USP](https://repositorio.usp.br/item/001538253); [AMEC, planejamento de avaliação](https://amecorg.com/amecframework/home/supporting-material/planning/); [[3 - Materias/Comunicacao/60 - mapeamento segmentacao e priorizacao de publicos institucionais|Públicos e segmentação]], [[3 - Materias/Comunicacao/62 - objetivos indicadores e avaliacao de comunicacao amec|Objetivos e indicadores]], [[3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao|Plano operacional]]. A oficina é caso inventado e **não atribui falhas reais à Câmara**. Os dois itens são C/E inéditos e comentados.
 
 ## Aplicação discursiva, relações e heurísticas
 
@@ -263,4 +257,4 @@ Para um diagnóstico de comunicação na Câmara, começar por **problema delimi
 - Government Communication Service, Reino Unido. [*GovS 011: Communications*](https://www.gov.uk/government/publications/government-functional-standard-govs-011-communication/government-functional-standard-govs-011-communications). Referência comparativa do ciclo OASIS, sem status normativo brasileiro.
 - [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|Planejamento de comunicação: nota compartilhada preservada]], [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|Pesquisa em comunicação: métodos e taxonomias preservados]], [[3 - Materias/Comunicacao/60 - mapeamento segmentacao e priorizacao de publicos institucionais|Públicos e segmentação]].
 
-**Proveniência:** os exemplos, os quadros e o roteiro integrado de diagnóstico são construções editoriais, não nova taxonomia literalmente atribuída a Kunsch, Marston ou Gregory. As estruturas são comparadas sem fundir seus critérios. O material preserva o recorte de pesquisa de Mattar e os exercícios FGV nas notas originais. Publicação editorial não equivale a estudo ou retenção pessoal.
+**Limite dos exemplos:** a matriz, os casos e os exercícios são aplicações didáticas; não descrevem falhas reais da Câmara nem uma taxonomia adicional de Kunsch, Marston ou Gregory.

@@ -23,6 +23,10 @@ Diagnóstico → Objetivos → Estratégias → Ações/Táticas → Indicadores
 
 A fronteira entre as etapas é um dos pontos de maior valor para prova:
 
+<!-- concurso:camara-2026 -->
+Na tabela, **KPI** significa *key performance indicator*, ou **indicador-chave de desempenho**.
+<!-- /concurso -->
+
 | Etapa | Pergunta central | Erro de classificação típico |
 |---|---|---|
 | Diagnóstico | O que está acontecendo e por quê? | Tratar sintoma ou opinião como causa comprovada |
@@ -39,6 +43,7 @@ O diagnóstico compreende a situação atual, identifica sintomas e busca isolar
 > [!CAUTION]
 > **Sintoma ≠ causa.** Um aumento de ligações de reclamação na central é um sintoma. A causa pode estar em falha técnica, informação ausente, linguagem complexa, processo organizacional ou combinação desses fatores. O diagnóstico não deve presumir que todo problema observado é necessariamente um problema de comunicação.
 
+<!-- concurso:dataprev-2026 -->
 ### 2. Objetivos
 
 Objetivos definem o **resultado desejado**, como mudança de compreensão, percepção, comportamento ou relacionamento. Devem ser claros o suficiente para permitir avaliação posterior.
@@ -46,6 +51,15 @@ Objetivos definem o **resultado desejado**, como mudança de compreensão, perce
 `Produzir 10 vídeos explicativos` descreve uma ação. `Aumentar de 60% para 80% a proporção de usuários que compreendem a etapa X` descreve um objetivo mensurável.
 
 A comunicação pode contribuir para objetivos organizacionais, mas não controla todas as variáveis que os determinam. Reduzir reclamações, por exemplo, pode depender simultaneamente de comunicação, desenho do serviço, tecnologia e operação. Atribuir à comunicação causalidade sobre fatores que ela não controla é uma simplificação perigosa.
+<!-- /concurso -->
+
+<!-- concurso:camara-2026 -->
+### 2. Objetivos
+
+Primeiro, diga **o que deve mudar e em qual nível**. A equipe pode ter o objetivo operacional de produzir dez vídeos, mas o objetivo de comunicação voltado ao público pode ser aumentar de 60% para 80%, até o fim do trimestre, a proporção de usuários que conseguem identificar o documento certo para a inscrição. São dois objetivos válidos em níveis diferentes: dez vídeos prontos demonstram entrega, não compreensão.
+
+Um objetivo voltado às pessoas precisa indicar o público, a mudança e como ela será verificada. Combine prazo, linha de base e meta quando esses dados existirem. O [quadro de avaliação da Associação Internacional para Medição e Avaliação da Comunicação (AMEC)](https://amecorg.com/wp-content/uploads/2025/06/Barcelona-Principles-V4.0-%E2%80%93-FINAL30.6-compressed.pdf) separa aquilo que foi produzido e distribuído das respostas e mudanças no público. A classificação de cada medida é aprofundada em [[3 - Materias/Comunicacao/62 - objetivos indicadores e avaliacao de comunicacao amec|Objetivos e indicadores]].
+<!-- /concurso -->
 
 ### 3. Estratégias
 
@@ -59,6 +73,7 @@ As táticas são entregas e intervenções concretas que materializam a estraté
 
 A seleção de canais deve decorrer de objetivo e público. A nota [[3 - Materias/Comunicacao/15 - publicos e stakeholders|Públicos e stakeholders]] mostra por que a mesma mensagem não precisa assumir o mesmo formato para todos os grupos. Já [[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|Campanhas e planejamento de mídia]] aprofunda briefing, canais, mídia própria/paga/ganha e distinções entre objetivo, entrega e mandatório.
 
+<!-- concurso:dataprev-2026 -->
 ### 5. Indicadores e KPIs
 
 Indicador é uma medida usada para acompanhar fenômenos relevantes; KPI é um indicador selecionado como crítico para avaliar desempenho em relação a determinado objetivo. Portanto, **nem toda métrica disponível é automaticamente um KPI**.
@@ -70,6 +85,17 @@ Visualizações, cliques, impressões e curtidas podem indicar exposição e dis
 A avaliação compara evidências com objetivos e permite concluir o que funcionou, o que não funcionou e o que precisa ser revisto. Ela não deve ser imaginada apenas como etapa terminal: o **monitoramento durante a execução** permite correções de rota, enquanto a avaliação posterior examina resultados e aprendizados acumulados.
 
 A mesma pesquisa que ajudou a formar o diagnóstico pode voltar em outros momentos do ciclo, com desenho adequado, para acompanhar mudança e verificar resultados.
+<!-- /concurso -->
+
+<!-- concurso:camara-2026 -->
+### 5. Indicadores e KPIs
+
+**Indicador-chave de desempenho (KPI, do inglês *key performance indicator*)** é uma medida escolhida por sua ligação com o objetivo. Se o objetivo é melhorar a compreensão das instruções, contar visualizações informa sobre exposição. Um teste em que usuários escolhem o documento exigido mede mais diretamente a compreensão. Defina essa medida junto do objetivo, antes de executar, para poder comparar com a situação inicial.
+
+### 6. Avaliação e monitoramento
+
+**Monitorar** é olhar os dados durante a execução para corrigir a rota. **Avaliar** é interpretar as evidências diante do objetivo: o que mudou, quanto mudou e o que pode explicar a mudança. Um aumento de inscrições após a campanha pode coincidir com abertura de mais vagas, divulgação por terceiros ou melhoria do formulário. A comparação antes/depois mostra que houve variação; sozinha, não mostra quanto foi causado pela campanha.
+<!-- /concurso -->
 
 ## Eficiência, eficácia e efetividade
 
@@ -81,6 +107,7 @@ A mesma pesquisa que ajudou a formar o diagnóstico pode voltar em outros moment
 
 A pegadinha está em deslocar uma afirmação verdadeira para a categoria errada. Uma campanha pode ser eficiente e ineficaz: pode cumprir cronograma e orçamento e, ainda assim, não alcançar o objetivo de comunicação.
 
+<!-- concurso:dataprev-2026 -->
 ## Auditoria de objetivos, avaliação e causalidade: AMEC (11/11/2026)
 
 O [Integrated Evaluation Framework da AMEC](https://amecorg.com/amecframework/) propõe planejar a partir de **objetivos, públicos, situação de partida, indicadores e metas**, distinguindo **outputs, out-takes, outcomes e impactos**. A [orientação de planejamento da AMEC](https://amecorg.com/amecframework/home/supporting-material/planning/) esclarece uma nuance importante para não criar um gabarito falso: **objetivos de comunicação podem ser formulados em diferentes níveis, inclusive de *output***, desde que se deixe explícito o objeto da medição. Assim, “produzir dez vídeos” pode funcionar como **meta de entrega/objetivo operacional de produção**, embora **não seja evidência de que o cidadão compreendeu o assunto**. A expressão “objetivo” precisa ser acompanhada do **nível de análise**: institucional, comunicacional, de campanha, de entrega ou de distribuição.
@@ -92,6 +119,15 @@ O [Integrated Evaluation Framework da AMEC](https://amecorg.com/amecframework/) 
 **Três C/E inéditos:** **(1)** “A produção de dez vídeos demonstra que a campanha aumentou a compreensão do procedimento pelo cidadão.” **Errado.** Entrega não é prova de entendimento. **(2)** “Um plano pode estabelecer metas de entrega e também objetivos de efeitos no público, desde que os indicadores não confundam esses níveis.” **Certo.** A AMEC admite objetivos e indicadores em diferentes níveis. **(3)** “Se a participação aumentar depois de uma campanha, fica demonstrado que a campanha causou toda a variação, ainda que o serviço tenha sido alterado no mesmo período.” **Errado.** Há causas concorrentes.
 
 **Conexão histórica sem incremento do corpus:** [Correios 2011, item 81 C](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md), já verificado, reconhece a avaliação da campanha também do ponto de vista da recepção. O item não autoriza inferir efetividade só pela existência de uma peça ou métrica de alcance.
+<!-- /concurso -->
+
+<!-- concurso:camara-2026 -->
+## Como julgar objetivos e resultados
+
+- Dez vídeos produzidos demonstram a entrega; não sustentam, por si sós, a conclusão de que o cidadão entendeu o procedimento.
+- Metas de entrega e de efeito podem coexistir. Cada uma precisa de uma evidência que responda à pergunta certa.
+- Mais inscrições após a campanha não provam que ela causou toda a variação. Se o formulário mudou no mesmo período, é preciso considerar essa explicação também.
+<!-- /concurso -->
 
 ## Relações com outros temas
 
@@ -109,7 +145,13 @@ Também são plausíveis casos em que o problema observado não é exclusivament
 
 ## Tensões e pegadinhas
 
+<!-- concurso:dataprev-2026 -->
 **Objetivo ≠ entrega.** `Criar uma cartilha` é ação; a mudança que se espera produzir com ela é o objetivo.
+<!-- /concurso -->
+
+<!-- concurso:camara-2026 -->
+**Meta de entrega ≠ mudança no público.** A cartilha é a entrega; compreender os requisitos é o efeito que se quer verificar.
+<!-- /concurso -->
 
 **Estratégia ≠ canal.** `TikTok`, `intranet`, `newsletter` ou `portal` são canais. O caminho que justifica seu uso é estratégico.
 
@@ -134,7 +176,13 @@ Também são plausíveis casos em que o problema observado não é exclusivament
 ## Heurísticas
 
 1. Pergunte primeiro: **a frase descreve situação atual, resultado desejado, caminho, entrega ou evidência?** Isso normalmente identifica a etapa.
+<!-- concurso:dataprev-2026 -->
 2. Se a alternativa mencionar uma peça concreta, canal ou quantidade de publicações, suspeite de **ação/tática**, não de objetivo.
+<!-- /concurso -->
+
+<!-- concurso:camara-2026 -->
+2. Se aparecer uma peça, um canal ou um número de publicações, pergunte se o item descreve uma tática ou uma meta de entrega. Nenhuma das duas comprova efeito no público.
+<!-- /concurso -->
 3. Se mencionar mudança mensurável de comportamento, compreensão ou percepção, suspeite de **objetivo**.
 4. Se apresentar dados sem explicar causa, lembre-se: **medir um sintoma não equivale a diagnosticar sua origem**.
 5. Para eficiência, eficácia e efetividade, teste respectivamente: **recursos/execução → objetivo → impacto mais amplo ou duradouro**.

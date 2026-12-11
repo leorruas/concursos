@@ -5,7 +5,7 @@ title: "Gestão de projetos de comunicação: papéis, riscos, mudanças e contr
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-11
 ---
 
 # Gestão de projetos de comunicação: papéis, riscos, mudanças e controle
@@ -18,7 +18,7 @@ updated: 2026-11-11
 
 **Governança do projeto:** regras, papéis e instâncias pelas quais decisões são propostas, examinadas, autorizadas, comunicadas e monitoradas. **Gestão do projeto:** coordenação cotidiana para produzir resultados e manter o trabalho coerente com as decisões. **Controle:** comparação entre situação planejada e realizada, acompanhada de providências para corrigir desvios ou tratar mudanças. Os três conceitos se relacionam, mas **uma coordenação que acompanha tarefas não adquire, por isso, competência para aprovar atos institucionais**.
 
-**Diferença em relação ao CAM-CO-017:** o plano operacional organiza **quais entregas, atividades, recursos e prazos** serão necessários. Esta unidade pergunta **quem decide, como os fatos são registrados, quais mudanças precisam de autorização e o que autoriza aceitar e encerrar o trabalho**.
+**Diferença em relação ao plano operacional:** o plano operacional organiza **quais entregas, atividades, recursos e prazos** serão necessários. Esta unidade pergunta **quem decide, como os fatos são registrados, quais mudanças precisam de autorização e o que autoriza aceitar e encerrar o trabalho**.
 
 Pré-requisitos: [[3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao|Plano operacional, EAP, cronograma e orçamento]], [[3 - Materias/Comunicacao/61 - planejamento estrategico de comunicacao e diagnostico organizacional|Diagnóstico estratégico]], [[3 - Materias/Comunicacao/62 - objetivos indicadores e avaliacao de comunicacao amec|Resultados e indicadores]], [[3 - Materias/Comunicacao/60 - mapeamento segmentacao e priorizacao de publicos institucionais|Públicos, stakeholders e legitimidade]].
 
@@ -101,7 +101,7 @@ Projetos de comunicação frequentemente reúnem **múltiplas fontes e responsá
 
 ## Gerenciar riscos: evento incerto não é problema ocorrido
 
-Na gestão de projetos do **PMI**, **risco** é um evento ou condição **incerto** que, caso ocorra, pode afetar objetivos do projeto. Pode ser **ameaça** (efeito negativo) ou **oportunidade** (efeito positivo). Essa classificação de riscos de projeto **não é equivalente** a ameaça e oportunidade da SWOT, que organizam o ambiente externo da estratégia; embora uma condição possa aparecer nas duas análises, os critérios são diferentes.
+Na gestão de projetos do **Project Management Institute (PMI)**, **risco** é um evento ou condição **incerto** que, caso ocorra, pode afetar objetivos do projeto. Pode ser **ameaça** (efeito negativo) ou **oportunidade** (efeito positivo). Essa classificação de riscos de projeto **não é equivalente** a ameaça e oportunidade da SWOT, que organizam o ambiente externo da estratégia; embora uma condição possa aparecer nas duas análises, os critérios são diferentes.
 
 **Problema ocorrido (*issue*):** fato que já se materializou e precisa de tratamento. **Causa do risco:** condição que torna o evento incerto possível ou mais provável. **Consequência:** efeito esperado sobre escopo, prazo, custo, qualidade, públicos ou legitimidade. **Resposta:** providência prevista ou tomada para tratar o risco ou problema.
 
@@ -151,7 +151,7 @@ Na gestão de projetos do **PMI**, **risco** é um evento ou condição **incert
 
 **Relatório de status (*status report*):** comunicação periódica sobre entregas concluídas, pendências, marcos, riscos, problemas, previsões e decisões necessárias. Sua função é apoiar **coordenação e tomada de decisão**, não mascarar situações com uma etiqueta visual de “verde”.
 
-**Indicador de andamento do projeto:** percentual de pacotes aceitos, marcos cumpridos, desvio de prazo, orçamento utilizado, quantidade de pendências críticas. **Indicador de resultado da comunicação:** compreensão do serviço, uso correto da informação, confiança, acesso e outras mudanças nos públicos. **A unidade CAM-CO-016 detalha a avaliação de outcomes e impactos.**
+**Indicador de andamento do projeto:** percentual de pacotes aceitos, marcos cumpridos, desvio de prazo, orçamento utilizado, quantidade de pendências críticas. **Indicador de resultado da comunicação:** compreensão do serviço, uso correto da informação, confiança, acesso e outras mudanças nos públicos. **O artigo sobre objetivos e indicadores detalha a avaliação de resultados e impactos.**
 
 **Pegadinha:** cumprir 100% das tarefas de produção indica **andamento ou conclusão de entregas**, conforme critério escolhido. Não prova eficácia da comunicação nem impacto social.
 
@@ -178,7 +178,23 @@ Algumas equipes adotam semáforos para resumir situação. **Verde:** conforme o
 | **5. Comunicar** | Quem precisa executar, ser consultado ou informado? | Distribuição da decisão segundo papéis |
 | **6. Verificar** | A mudança autorizada foi implementada e testada? | Evidência de conclusão e eventual correção |
 
-A sequência é **síntese didática**, não uma lista literal de seis etapas de um único autor. Em metodologias públicas como as da **CGU**, alterações simples podem receber registro e comunicação, enquanto mudanças substanciais são encaminhadas a instâncias de governança específicas. **Essas instâncias pertencem a cada órgão** e não devem ser atribuídas automaticamente à Câmara.
+A sequência é uma **síntese didática**. O nível de autorização depende das regras do órgão e do impacto da mudança. Corrigir uma frase e incluir um serviço que coleta dados envolvem decisões diferentes.
+
+#### Aplicação: um formulário solicitado antes da publicação
+
+Uma cartilha de audiências públicas já foi aprovada. Dois dias antes de publicá-la, surge um pedido: incluir um formulário que coletará dados pessoais. Antes de mudar a cartilha, a equipe precisa esclarecer **para que serve o formulário**, se ele é necessário à audiência e se o prazo comporta avaliação das áreas competentes, desenvolvimento e testes. Essa decisão não cabe à equipe só porque ela consegue editar a página.
+
+| Decisão/entrega | Responsável pela execução na hipótese | Quem precisa participar | Evidência de conclusão |
+| --- | --- | --- | --- |
+| Analisar necessidade e finalidade do formulário | Área demandante com apoio técnico | Equipes competentes por dados pessoais, jurídico e comunicação | Requisitos e decisão sobre viabilidade registrados |
+| Estimar impacto na entrega | Coordenação de projeto | Redação, produção, tecnologia, responsáveis por aprovação | Impactos em prazo, escopo, recursos e acessibilidade explicitados |
+| Decidir alteração do escopo | Autoridade **formalmente competente** | Interessados consultados conforme regras aplicáveis | Decisão registrada, com justificativa e versão de referência |
+| Ajustar material, validar e publicar | Equipes responsáveis pela execução | Revisores e aprovadores das áreas pertinentes | Versão aprovada, acessível e vinculada à fonte oficial |
+| Medir uso e corrigir dificuldades | Operação e avaliação | Atendimento e públicos relevantes | Dados de tarefa e registro de melhorias |
+
+**Se a mudança for aprovada**, atualize as referências afetadas (escopo, prazos, custos e versão), atribua responsabilidades e verifique a nova entrega. **Se não houver aprovação a tempo**, preserve a versão anterior se ela ainda for válida e suficiente para a finalidade, e avalie a solução separadamente. Registrar o pedido não muda o prazo; registrar uma indisponibilidade que já ocorreu também não é registrar um risco futuro.
+
+O caso é hipotético. Para a dimensão gerencial, veja o [controle de mudanças de escopo do PMI](https://www.pmi.org/learning/library/scope-control-projects-you-6972); para o contexto institucional, consulte a [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Política de Comunicação da Câmara]].
 
 **Mudança menor:** uma correção ortográfica dentro da versão autorizada pode seguir o procedimento editorial competente sem demandar reformulação de todo projeto, se não afetar conteúdo, escopo ou requisito. **Mudança relevante:** inserir nova etapa de consulta, aumentar entregas ou alterar regra comunicada pode exigir replanejamento e decisão de quem tem competência.
 
@@ -231,7 +247,7 @@ Há pelo menos **dois objetos de comunicação** em um projeto institucional:
 
 Esses objetos podem compartilhar canais, mas **não têm o mesmo destinatário, conteúdo nem regra de publicidade**. Um relatório interno de pendência técnica não substitui aviso claro ao cidadão, e uma postagem institucional não substitui o registro do parecer que autorizou a informação.
 
-**Plano de comunicação do projeto:** define quem precisa saber **o quê, quando, por qual meio, com qual nível de detalhe e quem transmite**. Pode ser apoiado pela RACI, pelo mapa de stakeholders e pelas regras de governança. Isso difere do **plano institucional de comunicação** examinado na CAM-CO-017, que estabelece objetivos de relacionamento e informação perante os públicos.
+**Plano de comunicação do projeto:** define quem precisa saber **o quê, quando, por qual meio, com qual nível de detalhe e quem transmite**. Pode ser apoiado pela RACI, pelo mapa de stakeholders e pelas regras de governança. Isso difere do **plano institucional de comunicação** examinado na artigo sobre plano de comunicação, que estabelece objetivos de relacionamento e informação perante os públicos.
 
 **Escalonamento:** encaminhar decisão ou problema para instância com autoridade ou capacidade necessária quando a equipe não pode resolvê-lo legitimamente dentro de seus limites. **Escalonar não é simplesmente “avisar o chefe”**: precisa identificar a decisão pendente, opções, impacto e prazo crítico.
 
@@ -281,7 +297,7 @@ Esses objetos podem compartilhar canais, mas **não têm o mesmo destinatário, 
 
 **Contraexemplo:** a coordenação conclui que a aprovação da peça pelo gestor do projeto lhe permite alterar requisitos legais, contratar serviço adicional e publicar sem validação da área competente. A frase mistura **coordenação gerencial**, **responsabilidade RACI**, **competência institucional** e **autorização de despesa**.
 
-## Como a Cebraspe pode cobrar: três itens inéditos Certo/Errado
+## Como a Cebraspe pode cobrar: itens inéditos Certo/Errado
 
 **Item 1, inédito:** “Em uma matriz RACI, o participante classificado como Consulted contribui com informações para a atividade, enquanto o Informed recebe informação sobre seu andamento ou resultado; a atribuição do papel Accountable não dispensa a observância das competências formais de aprovação.”
 
@@ -295,24 +311,6 @@ Esses objetos podem compartilhar canais, mas **não têm o mesmo destinatário, 
 
 **Gabarito: Certo.** Aceite técnico/gerencial e efeito nos públicos pertencem a níveis diferentes de observação. **Mecanismo:** distinção entre execução, qualidade e resultados.
 
-## Caso de implantação: matriz de decisão, riscos e mudança de escopo
-
-**Problema:** a equipe já aprovou a publicação de uma cartilha de audiências públicas. Dois dias antes de publicá-la, alguém solicita incluir um formulário que coletará dados pessoais. A solicitação **não é mera alteração de arte**: envolve requisitos, finalidade e proteção de dados, validação técnica, eventual impacto no prazo e comunicação ao público. Uma matriz RACI descreve **quem prepara, consulta, informa e responde pelo aceite dentro de suas competências**, mas não cria poder administrativo de autorizar um tratamento de dados ou uma contratação.
-
-| Decisão/entrega | Responsável pela execução na hipótese | Quem precisa participar | Evidência de conclusão |
-| --- | --- | --- | --- |
-| Analisar necessidade e finalidade do formulário | Área demandante com apoio técnico | Equipes competentes por dados pessoais, jurídico e comunicação | Requisitos e decisão sobre viabilidade registrados |
-| Estimar impacto na entrega | Coordenação de projeto | Redação, produção, tecnologia, responsáveis por aprovação | Impactos em prazo, escopo, recursos e acessibilidade explicitados |
-| Decidir alteração do escopo | Autoridade **formalmente competente** | Interessados consultados conforme regras aplicáveis | Decisão registrada, com justificativa e versão de referência |
-| Ajustar material, validar e publicar | Equipes responsáveis pela execução | Revisores e aprovadores das áreas pertinentes | Versão aprovada, acessível e vinculada à fonte oficial |
-| Medir uso e corrigir dificuldades | Operação e avaliação | Atendimento e públicos relevantes | Dados de tarefa e registro de melhorias |
-
-**Distinção de estado:** um **risco** é evento incerto, por exemplo, “o serviço poderá ficar indisponível na abertura da audiência”. Um **problema ocorrido** é a indisponibilidade já observada. A equipe pode registrar ameaça e oportunidade, avaliar probabilidade/impacto e definir resposta proporcional. Um pedido de formulário é uma **solicitação de mudança**; o desvio de prazo após um impedimento ocorrido é **resultado a controlar**. Não são registros equivalentes.
-
-**Decisão em etapas:** registrar solicitação; avaliar necessidade, impacto e alternativas; consultar as áreas competentes; obter decisão válida; **somente então** atualizar escopo, cronograma, orçamento e versões afetadas. Se o pedido não puder ser aprovado a tempo, preservar a entrega anterior válida e planejar solução independente quando cabível, sem apresentar uma recusa técnica como decisão final de autoridade que a equipe não possui. A sequência é didática e precisa ser adaptada à governança da Câmara, inclusive aos deveres de proteção de dados e aos limites do Ato da Mesa nº 218/2025.
-
-**Dois novos itens C/E:**
-
 **Item 4, inédito.** O responsável identificado como *Accountable* na matriz RACI de um projeto tem automaticamente competência legal para autorizar gastos ou tratamento de dados pessoais, ainda que essa atribuição não conste dos atos internos da instituição.
 
 **Gabarito: Errado.** RACI é uma ferramenta de coordenação de responsabilidades. A competência formal decorre do ordenamento e das atribuições institucionais, não da escolha de uma letra na matriz.
@@ -320,8 +318,6 @@ Esses objetos podem compartilhar canais, mas **não têm o mesmo destinatário, 
 **Item 5, inédito.** A identificação de uma ameaça potencial de indisponibilidade do serviço antes de sua ocorrência deve ser gerenciada como risco; constatada a indisponibilidade, passa a existir um problema concreto que requer resposta, sem eliminar a necessidade de reavaliar riscos futuros.
 
 **Gabarito: Certo.** O critério é a **incerteza do evento versus sua ocorrência**. A resposta pode combinar tratamento de problema já ocorrido e prevenção de novas falhas, com registros e responsáveis distintos.
-
-**Fontes e limites:** [PMI, riscos e problemas](https://www.pmi.org/learning/library/risks-vs-issues-project-failure-2328); [PMI, controle de mudanças de escopo](https://www.pmi.org/learning/library/scope-control-projects-you-6972); [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Política da Câmara]]. A matriz é **hipotética**, não uma atribuição real de competências, e os itens são **inéditos autorais**, sem equivalência com caderno Cebraspe.
 
 ## Como responder discursivamente e relações com outros temas
 
@@ -349,4 +345,4 @@ As unidades se complementam: [[3 - Materias/Comunicacao/61 - planejamento estrat
 - **CGU.** [*Metodologia de Gestão de Projetos Estratégicos*](https://repositorio.cgu.gov.br/bitstream/1/77811/1/Metodologia_de_Gesta%CC%83o_de_Projetos_Estrate%CC%81gicos_2023.pdf), item 3.7 (gerenciamento de mudanças). Exemplo de procedimento institucional específico, sem transposição automática de suas autoridades ao Legislativo.
 - [[3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao|Plano operacional: entregas, EAP, cronograma e orçamento]], [[3 - Materias/Comunicacao/62 - objetivos indicadores e avaliacao de comunicacao amec|AMEC e resultados]], [[3 - Materias/Comunicacao/60 - mapeamento segmentacao e priorizacao de publicos institucionais|Públicos e stakeholders]].
 
-**Proveniência editorial:** quadros RACI, fluxos de decisão, casos e itens C/E são **didáticos**, não organogramas, normativos ou práticas comprovadas da Câmara. As referências PMI e os exemplos de outros órgãos explicam **técnicas gerais**, não atribuições jurídicas para a Câmara dos Deputados. Os termos *risk, issue, accountable, verification, validation* e seus limites foram mantidos separados. Os três itens Certo/Errado são inéditos, sem afirmação de incidência observada na prova. A publicação editorial não demonstra estudo ou retenção individual.
+**Proveniência editorial:** quadros RACI, fluxos de decisão, casos e itens C/E são **didáticos**, não organogramas, normativos ou práticas comprovadas da Câmara. As referências PMI e os exemplos de outros órgãos explicam **técnicas gerais**, não atribuições jurídicas para a Câmara dos Deputados. Os termos *risk, issue, accountable, verification, validation* e seus limites foram mantidos separados. Os itens Certo/Errado são inéditos, sem afirmação de incidência observada na prova. A publicação editorial não demonstra estudo ou retenção individual.

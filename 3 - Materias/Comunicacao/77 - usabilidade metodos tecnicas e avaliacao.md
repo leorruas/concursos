@@ -5,7 +5,7 @@ title: "Usabilidade: métodos, técnicas e avaliação"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-11
 ---
 
 # Usabilidade: métodos, técnicas e avaliação
@@ -14,13 +14,13 @@ updated: 2026-11-11
 
 **Situação concreta:** uma pessoa chega ao portal da Câmara para consultar o resultado de uma votação. O portal contém os dados, o texto está correto e a página tem boa apresentação visual. Entretanto, a pessoa não encontra o resultado, demora a distinguir a votação em comissão da votação em Plenário e abandona a tarefa. **Qual aspecto da qualidade deve ser investigado e como produzir evidência?**
 
-**Usabilidade**, na **ISO 9241-11:2018**, é a medida em que um sistema, produto ou serviço pode ser utilizado por **usuários especificados** para alcançar **objetivos especificados** com **eficácia, eficiência e satisfação** em um **contexto de uso especificado**. A definição não equivale a “ser intuitivo”, “ter poucos cliques” ou “ser visualmente agradável”. Os objetivos e o contexto precisam ser declarados para que se interpretem os resultados.
+**Usabilidade**, na [**ISO 9241-11:2018**, seção 3.1.1](https://www.iso.org/standard/63500.html), é a medida em que um sistema, produto ou serviço pode ser utilizado por **usuários especificados** para alcançar **objetivos especificados** com **eficácia, eficiência e satisfação** em um **contexto de uso especificado**. A definição não equivale a “ser intuitivo”, “ter poucos cliques” ou “ser visualmente agradável”. Os objetivos e o contexto precisam ser declarados para que se interpretem os resultados.
 
 **Eficácia (effectiveness)**: exatidão e completude com que as pessoas alcançam objetivos. **Eficiência (efficiency)**: recursos utilizados em relação aos resultados obtidos, como tempo, esforço e custos. **Satisfação (satisfaction)**: em que medida respostas físicas, cognitivas e emocionais decorrentes do uso atendem às necessidades e expectativas. **Contexto de uso**: combinação de pessoas, objetivos, tarefas, recursos e ambiente técnico, físico, social, cultural e organizacional. A ordem conceitual é relevante: um tempo pequeno de conclusão é pouco informativo se a tarefa não foi concluída corretamente.
 
 **Limite de escopo:** a ISO fornece definição e quadro de avaliação, mas não obriga que todo produto tenha um único valor de sucesso, um número fixo de participantes ou uma metodologia universal de coleta. O método deve ser definido conforme objetivo da avaliação.
 
-Esta nota é um aprofundamento de métodos de usabilidade para o edital da Câmara. [[3 - Materias/Comunicacao/76 - manual de linguagem simples patricia roedel planejamento desenvolvimento e avaliacao|Patricia Roedel]] aborda especificamente a avaliação de textos de linguagem simples; [[3 - Materias/Comunicacao/10 - linguagem simples|Linguagem simples e acessibilidade]] trata de fundamentos gerais e normas de acessibilidade.
+Esta nota é um aprofundamento de métodos de usabilidade para o edital da Câmara. [[3 - Materias/Comunicacao/76 - manual de linguagem simples patricia roedel planejamento desenvolvimento e avaliacao|Patricia Roedel]] aborda especificamente a avaliação de textos de linguagem simples; [[3 - Materias/Comunicacao/10 - linguagem simples|Linguagem simples e acessibilidade]] detalha acessibilidade digital no percurso da Câmara.
 
 ## Estrutura interna da definição ISO: distinguir as dimensões
 
@@ -84,7 +84,9 @@ As dimensões se relacionam, mas não se substituem. Uma página de linguagem si
 
 ## Indicadores: o que cada número permite afirmar
 
-**Taxa de conclusão correta:** número de tarefas concluídas corretamente dividido pelo número de tentativas observadas, para a unidade de análise definida. Se dez participantes tentaram concluir uma tarefa e sete chegaram ao resultado correto, a taxa observada é **70% naquele teste**; sem amostragem adequada, não deve ser apresentada como proporção de todos os usuários do portal.
+**Taxa de conclusão correta:** tarefas concluídas corretamente divididas pelas tentativas observadas, para a unidade de análise definida.
+
+**Exemplo com uma tarefa hipotética:** dez pessoas tentam localizar a pauta de uma audiência. Sete chegam à pauta correta, duas abrem uma pauta desatualizada e uma desiste: **7 de 10 (70%)** concluíram corretamente. Se cinco declaram satisfação, são **5 de 10 (50%)** na pergunta aplicada. Ambas descrevem aquele teste, não toda a população. Sem medir tempo ou outro recurso e relacioná-lo ao resultado, não dá para concluir quanto a tarefa foi eficiente. Quem encontrou uma pauta errada em poucos segundos não teve sucesso.
 
 **Tempo de tarefa:** duração entre início e conclusão ou abandono, com critério de medição definido. Comparações de tempo exigem considerar tarefas efetivamente concluídas e desistências, para não transformar falhas rápidas em “eficiência”.
 
@@ -101,6 +103,8 @@ As dimensões se relacionam, mas não se substituem. Uma página de linguagem si
 ## Inspeção heurística e avaliação cognitiva
 
 A **avaliação heurística**, associada a Jakob Nielsen e Rolf Molich, inspeciona a interface segundo princípios de usabilidade, como visibilidade do estado do sistema, correspondência com linguagem do mundo real, consistência, prevenção e recuperação de erros, reconhecimento em vez de memorização e apoio ao usuário. É **método de inspeção por avaliadores**, não teste com usuários nem norma jurídica.
+
+A [orientação do Nielsen Norman Group](https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/) recomenda usar a inspeção para encontrar problemas potenciais e complementá-la com testes com participantes. A inspeção ajuda a decidir o que investigar, mas não mede quantas pessoas conseguem concluir a tarefa.
 
 No portal legislativo, um aviso “nenhum resultado encontrado” sem orientação para alterar filtros pode ser identificado por heurística de recuperação de erros. O avaliador formula a hipótese de que o usuário ficará sem caminho; testes com participantes podem verificar sua ocorrência, gravidade e contexto.
 
@@ -128,7 +132,7 @@ Outro caso: pessoa entende integralmente um aviso que recebeu por e-mail, mas n�
 
 **Caso de fronteira:** a equipe realiza inspeção heurística e conclui que o portal tem “usabilidade comprovada” por cumprir uma lista de boas práticas. A inferência é indevida: inspeção identifica conformidade e hipóteses de problemas, mas não substitui medição de eficácia, eficiência e satisfação no contexto real.
 
-## Como o Cebraspe cobra: três itens inéditos Certo/Errado
+## Como a Cebraspe cobra: itens inéditos Certo/Errado
 
 **Item 1.** Na ISO 9241-11, a eficiência pode ser analisada pelos recursos usados em relação aos resultados atingidos, enquanto a eficácia se relaciona à exatidão e completude com que o usuário alcança seus objetivos.
 
@@ -142,30 +146,6 @@ Outro caso: pessoa entende integralmente um aviso que recebeu por e-mail, mas n�
 
 **Gabarito: Certo.** A declaração de satisfação não substitui dados de desempenho. A norma contempla as três dimensões em contexto de uso especificado.
 
-## Cebraspe real: CNMP 2023, item 78, sala de imprensa online (11/11/2026)
-
-No [caderno oficial CNMP 2023, Cargo 3](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/814_CNMP_003_01.PDF), o **item 78** recomenda considerar conjuntamente **usabilidade, acessibilidade e arquitetura da informação** ao conceber uma sala de imprensa online. O [gabarito definitivo Cebraspe](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/GAB_DEFINITIVO_814_CNMP_003_01.PDF) é **Certo**.
-
-**Fronteira conceitual:** as três dimensões não são sinônimas. Arquitetura da informação organiza e rotula conteúdo e navegação; usabilidade examina eficácia, eficiência e satisfação **em contexto de uso definido**; acessibilidade contempla condições de acesso e operação para pessoas com diferentes necessidades. Um portal pode ter navegação organizada e ainda apresentar barreiras de teclado, alternativas textuais, contraste ou compreensão. O item histórico fornece **padrão de cobrança da banca**, sem provar conformidade do site real de um órgão.
-
-## Cotejo técnico: ISO 9241-11:2018 e avaliação heurística (11/11/2026)
-
-A **ISO 9241-11:2018**, conforme [texto de visualização da norma](https://gso-sims-preview-doc-aws.s3-eu-west-1.amazonaws.com/iso-9241-11-2018-en.html) e [glossário do NIST](https://csrc.nist.gov/glossary/term/usability), define usabilidade pelo uso de um **sistema, produto ou serviço por usuários específicos, com objetivos específicos, em um contexto de uso especificado**, considerando **eficácia, eficiência e satisfação**. Eficácia trata da **exatidão e completude** dos objetivos alcançados (3.1.12); eficiência, dos **recursos empregados em relação aos resultados** (3.1.13); e satisfação, das **respostas físicas, cognitivas e emocionais que atendem às necessidades e expectativas** (3.1.14). Portanto, um relato positivo de satisfação não basta para comprovar a conclusão correta de uma tarefa, e o desempenho em um ambiente não se generaliza automaticamente para todos os contextos.
-
-A [Nielsen Norman Group, orientação sobre avaliação heurística](https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/), identifica a inspeção por avaliadores como técnica útil **sem exigir participantes usuários** na própria inspeção. A instituição afirma que essa avaliação **complementa**, mas não substitui, pesquisas e testes com pessoas reais. O termo “heurística” designa critérios usados na inspeção e não uma modalidade específica de teste moderado com usuários.
-
-**Conferência individual dos C/E inéditos:** item 1 **Certo**, reproduz a distinção entre recursos e realização de objetivos da ISO; item 2 **Errado**, atribui incorretamente à inspeção heurística a participação necessária em testes moderados; item 3 **Certo**, separa avaliação subjetiva de realização de objetivos, sem tratar satisfação como irrelevante. **Gabaritos mantidos**; nenhuma nova questão histórica Cebraspe foi examinada neste bloco.
-
-**Ressalvas:** a definição normativa e a diferenciação de métodos estão sustentadas pelas fontes indicadas; o cotejo **não constitui auditoria integral de toda a norma ISO**, nem teste real de portal, validação de amostras, acessibilidade WCAG, links da nota ou publicação no GitHub Pages. **Estado: Corrigido no recorte técnico e dos exercícios, não certificado integralmente.**
-
-## Oficina com dados: eficácia, eficiência, satisfação e inspeção (11/11/2026)
-
-**Situação hipotética:** dez participantes tentam localizar uma pauta no portal. Sete encontram a pauta correta, dois consultam página desatualizada e um desiste. A **eficácia de conclusão correta** nessa tarefa, nessa amostra, é **7/10 = 70%**. Se cinco participantes declaram satisfação com a experiência, o valor de satisfação observada, na pergunta aplicada, é **5/10 = 50%**. São medidas diferentes: alguém pode estar satisfeito com a aparência e falhar na tarefa, ou concluí-la apesar de dificuldade e insatisfação.
-
-Para estimar **eficiência**, é preciso especificar o recurso medido, por exemplo tempo para realizar a tarefa, e sua relação com o resultado atingido. Um usuário que localiza rapidamente a página errada não se torna eficaz por ter usado menos tempo. Sem as durações e o critério operacional escolhido, **não é possível calcular uma eficiência numérica** apenas a partir dos sete acertos. A [ISO 9241-11:2018](https://csrc.nist.gov/glossary/term/usability), em contexto de uso definido, considera **eficácia, eficiência e satisfação** em conjunto.
-
-**Escolha de método:** uma **inspeção heurística** feita por especialistas pode apontar problemas de rótulos e consistência antes de testar; um **teste com participantes** observa o uso real na tarefa definida e permite identificar erros e estratégias. O achado de um especialista não substitui a taxa observada de êxito no público-alvo, e o teste com dez pessoas **não demonstra representatividade estatística da população brasileira**. Para examinar acessibilidade, deve-se associar verificações de conformidade e experiências de pessoas com diferentes necessidades, sem presumir que satisfação geral baste.
-
 **Item 4, inédito.** Em um teste no qual sete de dez participantes localizam corretamente uma pauta, a taxa de êxito da tarefa é de 70%, mas esse dado, isoladamente, não informa a eficiência temporal nem a satisfação dos usuários.
 
 **Gabarito: Certo.** A proporção de sucesso mede eficácia operacionalizada; tempo e satisfação exigem medidas adicionais.
@@ -174,7 +154,11 @@ Para estimar **eficiência**, é preciso especificar o recurso medido, por exemp
 
 **Gabarito: Errado.** Avaliação heurística é inspeção baseada em princípios; teste com participantes observa comportamento em tarefas. Os métodos podem se complementar, sem equivalência obrigatória.
 
-**Fontes e delimitação:** [NIST, definição ISO de usabilidade](https://csrc.nist.gov/glossary/term/usability), [Nielsen Norman Group, heurísticas de usabilidade](https://www.nngroup.com/articles/ten-usability-heuristics/) e [teste de usabilidade](https://www.nngroup.com/articles/usability-testing-101/). Valores, participantes e situações são fictícios e não representam medição real do portal da Câmara. Os dois exercícios são autorais inéditos.
+## Cebraspe em prova: CNMP 2023, item 78, sala de imprensa online
+
+No [caderno oficial CNMP 2023, Cargo 3](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/814_CNMP_003_01.PDF), o **item 78** recomenda considerar conjuntamente **usabilidade, acessibilidade e arquitetura da informação** ao conceber uma sala de imprensa online. O [gabarito definitivo Cebraspe](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/GAB_DEFINITIVO_814_CNMP_003_01.PDF) é **Certo**.
+
+**Fronteira conceitual:** as três dimensões não são sinônimas. Arquitetura da informação organiza e rotula conteúdo e navegação; usabilidade examina eficácia, eficiência e satisfação **em contexto de uso definido**; acessibilidade contempla condições de acesso e operação para pessoas com diferentes necessidades. Um portal pode ter navegação organizada e ainda apresentar barreiras de teclado, alternativas textuais, contraste ou compreensão. O item histórico fornece **padrão de cobrança da banca**, sem provar conformidade do site real de um órgão.
 
 ## Relações com outros temas e heurísticas
 

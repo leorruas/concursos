@@ -99,7 +99,7 @@ O **Project Management Institute (PMI)** distingue **projetos**, que possuem car
 
 **Exemplo:** o briefing informa que a comunicação deve divulgar novo procedimento a partir de uma norma; o plano define como equipes e cidadãos receberão orientação e como ocorrerá a validação; o plano de mídia escolhe a distribuição; o calendário estabelece as datas das peças.
 
-Conexão: [[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|Briefing, plano de mídia e campanhas]], em que o conteúdo FGV anterior é mantido.
+Conexão: [[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|Briefing, plano de mídia e campanhas]].
 
 ## EAP ou WBS: organizar o escopo por entregas
 
@@ -141,7 +141,21 @@ Esse desenho organiza **partes do escopo e entregas esperadas**. Em cada pacote 
 
 **Dependência:** relação em que uma atividade ou entrega exige condição de outra. Exemplo: não publicar o prazo do serviço antes de a área competente confirmar a regra; não traduzir a orientação final antes de aprovar sua versão de referência.
 
-**Caminho crítico:** numa rede de atividades e suas dependências, o caminho cuja duração condiciona a menor data de término do projeto no modelo estabelecido, sem margem de atraso livre para certos componentes. Uma atividade crítica **não significa necessariamente a mais cara, visível ou importante politicamente**.
+**Caminho crítico:** na rede de atividades, é o percurso de maior duração que determina a menor duração possível do projeto, dadas as dependências e hipóteses do cronograma. Pode haver mais de um percurso crítico. Uma atividade crítica **não é necessariamente a mais cara ou visível**. **Folga total** é quanto uma atividade pode atrasar sem adiar o fim do projeto ou violar uma restrição aplicável; **folga livre** olha apenas para o início mais cedo das atividades sucessoras imediatas. Veja o [léxico do Project Management Institute](https://www.pmi.org/-/media/pmi/documents/registered/pdf/pmbok-standards/pmi-lexicon-pm-terms.pdf).
+
+### Exemplo de caminho crítico: publicar uma orientação sobre a pauta
+
+Cada letra identifica uma **atividade**. As durações abaixo são em **dias de trabalho**. A equipe tem recursos para executar tarefas paralelas e não há outras restrições de calendário ou aprovação.
+
+| Atividade | O que fazer | Duração | Precisa esperar |
+| :--- | :--- | ---: | :--- |
+| A | Verificar e corrigir a fonte oficial | 2 dias | Início do projeto |
+| B | Redigir e testar a orientação | 3 dias | A |
+| C | Adaptar as peças e verificar acessibilidade | 2 dias | B |
+| D | Preparar o roteiro de atendimento | 2 dias | A |
+| E | Validar e publicar | 1 dia | C e D |
+
+**A → B → C → E:** 2 + 3 + 2 + 1 = **8 dias**. **A → D → E:** 2 + 2 + 1 = **5 dias**. Como E espera C **e** D, o término mais cedo é no oitavo dia. O ramo de D tem **3 dias de folga total** neste exemplo: se D durar 5 dias em vez de 2, os ramos empatam em 8 dias; se D durar 6, o prazo mínimo sobe para 9 dias. Somar todas as atividades como sucessivas ignoraria o paralelismo.
 
 **Exemplo:** a área de comunicação finaliza o texto em dois dias, mas a publicação depende de validação jurídica que dura uma semana. O esforço de redação foi pequeno; o prazo total é governado também por dependências externas. Publicar por urgência sem a validação exigida pode criar risco.
 
@@ -225,7 +239,7 @@ Um percurso possível, **não um modelo autoral de fases obrigatórias**, inclui
 
 **Atraso de aprovação:** a data de publicação chega antes de o conteúdo estar autorizado. **Alternativa:** planejar marcos de revisão e não presumir que publicação pode ignorar competência institucional.
 
-**Mudança de escopo:** surge nova exigência que altera entregas, custo e cronograma. **Alternativa:** registrar o efeito e deliberar sobre prioridades e replanejamento. A governança formal dessas mudanças será aprofundada em CAM-CO-018.
+**Mudança de escopo:** se pedirem uma transmissão ao vivo além da orientação prevista, verifique se ela ajuda o público a localizar a pauta e calcule o efeito no prazo, nos recursos, na acessibilidade e nas aprovações. O pedido não altera automaticamente o escopo; a decisão e o ajuste devem ser registrados. Veja [[3 - Materias/Comunicacao/64 - gestao de projetos de comunicacao papeis riscos mudancas e controle|Gestão de projetos de comunicação]].
 
 ## Caso progressivo: transformar a estratégia em plano de atendimento
 
@@ -251,7 +265,7 @@ Um percurso possível, **não um modelo autoral de fases obrigatórias**, inclui
 
 **Contraexemplo:** um órgão possui tabela de publicação detalhada, com horários, formatos e responsáveis, e a chama de “planejamento estratégico completo”. Ela pode ser excelente calendário editorial, mas, se não registra problema, públicos, objetivo e dependências, não comprova a existência de plano adequado.
 
-## Como a Cebraspe pode cobrar: três itens inéditos Certo/Errado
+## Como a Cebraspe pode cobrar: itens Certo/Errado
 
 **Item 1, inédito:** “A Estrutura Analítica do Projeto (EAP), ou WBS, organiza o escopo do projeto em componentes orientados a entregas e pacotes de trabalho; as durações e as precedências necessárias à elaboração do cronograma demandam análise adicional.”
 
@@ -265,25 +279,13 @@ Um percurso possível, **não um modelo autoral de fases obrigatórias**, inclui
 
 **Gabarito: Certo.** A assertiva separa **planejamento de recursos** de **execução jurídica e financeira**. **Mecanismo:** aplicação de conceito gerencial com limite institucional.
 
-## Oficina aplicada: do diagnóstico a entregas, dependências e medição
-
-**Demanda hipotética:** cidadãos não conseguem localizar a pauta de uma comissão no portal. O pedido inicial da gestão é “publicar dez cards”. **Diagnóstico:** antes de fixar a solução, distinguir falta de conhecimento da existência da pauta, problemas de busca, linguagem inadequada e possíveis falhas de atualização da fonte. Uma campanha de cards pode ampliar divulgação, mas não corrigirá sozinha uma página desatualizada. O objetivo precisa especificar **público, mudança pretendida, medida e prazo**, enquanto o número de cards é um produto planejado.
-
-**Plano de execução didático:** (A) verificar e corrigir a fonte oficial, **2 dias**; (B) redigir e testar instruções, **3 dias**, depois de A; (C) adaptar artes e formatos acessíveis, **2 dias**, depois de B; (D) preparar roteiro de atendimento da equipe, **2 dias**, depois de A, em paralelo a B e C; (E) validar, publicar e conferir canais, **1 dia**, depois de C e D. Admitindo início imediato, recursos suficientes, dias de trabalho sequenciais e durações fixas, o caminho **A → B → C → E** totaliza **8 dias**; o percurso **A → D → E** totaliza **5 dias**. O segundo percurso apresenta **3 dias de folga**, sob essas hipóteses. Duração é medida diferente de **esforço** e da contagem de peças.
-
-**Mudança e riscos:** se o responsável solicitar uma live adicional antes da publicação, verificar impacto sobre objetivo, custo, dependências, acessibilidade e aprovação; a solicitação não altera automaticamente o escopo aprovado. Se a atualização do portal depender de outra área, registrar responsável e prazo sem atribuir à equipe editorial competência para alterar o sistema. **Avaliação:** entregas verificam se a pauta oficial e os materiais foram publicados; teste com cidadãos examina se localizaram e compreenderam a informação; o efeito real da comunicação não se deduz apenas de cronograma cumprido ou impressões.
-
-**Dois itens novos C/E com mecanismo:**
-
 **Item 4, inédito.** Se duas atividades de um projeto podem ocorrer em paralelo, somar suas durações como se fossem obrigatoriamente sucessivas pode superestimar o prazo mínimo do caminho crítico.
 
 **Gabarito: Certo.** A soma das durações é feita ao longo de cada caminho de dependências; o tempo mínimo do projeto, sob os pressupostos do modelo, é determinado pelo percurso mais longo. No exemplo, B e D não precisam ser executados em sequência.
 
-**Item 5, inédito.** No exemplo de planejamento acima, a entrega de dez peças, dentro do prazo e orçamento, é suficiente para demonstrar que os cidadãos aprenderam a localizar a pauta e que a estratégia atingiu seu objetivo de comunicação.
+**Item 5, inédito.** No caso da orientação sobre a pauta, a entrega de dez peças, dentro do prazo e orçamento, é suficiente para demonstrar que os cidadãos aprenderam a localizar a pauta e que a estratégia atingiu seu objetivo de comunicação.
 
 **Gabarito: Errado.** Quantidade de entregas e cumprimento de prazo são evidências de execução; compreensão e realização da tarefa exigem medidas nos públicos. A distinção segue os níveis de [outputs, out-takes e outcomes no modelo AMEC](https://amecorg.com/amecframework/home/supporting-material/taxonomy/).
-
-**Fontes e limites:** [PMI, desenvolvimento de EAP orientada a entregas](https://www.pmi.org/learning/library/developing-elaborating-work-breakdown-structures-7241); [PMI, definição e controle de mudanças de escopo](https://www.pmi.org/learning/library/scope-control-projects-you-6972); [AMEC, taxonomia de avaliação](https://amecorg.com/amecframework/home/supporting-material/taxonomy/). O caso, as durações e a folga são **construídos para ensino**, não representam projeto real da Câmara. A duração calculada não inclui incerteza, fins de semana, gargalos ou calendários de aprovação.
 
 ## Aplicação discursiva e relação com o edital
 
@@ -308,4 +310,4 @@ Em uma proposta de plano de comunicação para a Câmara, começar por problema 
 - KUNSCH, Margarida M. Krohling. *Planejamento de relações públicas na comunicação integrada* (2003): relação entre diagnóstico, planejamento estratégico e gestão, aprofundada em [[3 - Materias/Comunicacao/61 - planejamento estrategico de comunicacao e diagnostico organizacional|Planejamento estratégico de comunicação e diagnóstico organizacional]].
 - [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|Planejamento: nota-base]], [[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|Briefing e plano de mídia]], [[3 - Materias/Comunicacao/62 - objetivos indicadores e avaliacao de comunicacao amec|Indicadores e AMEC]].
 
-**Proveniência editorial:** as matrizes de plano, o exemplo de EAP e os casos progressivos são construções de estudo e não um modelo aprovado da Câmara. Os referenciais MGI oferecem **exemplos aplicados a órgãos federais**; não são regras obrigatórias específicas do Poder Legislativo. As definições do PMI foram utilizadas como **classificações gerenciais**; sua terminologia pode variar entre edições, e **não equivalem a regras de aquisição pública**. O exemplo de orçamento é ilustrativo, não uma cotação. Os três itens C/E são inéditos e não são apresentados como questões reais. Publicação editorial não comprova estudo ou retenção individual.
+**Proveniência editorial:** as matrizes de plano, o exemplo de EAP e os casos progressivos são construções de estudo e não um modelo aprovado da Câmara. Os referenciais MGI oferecem **exemplos aplicados a órgãos federais**; não são regras obrigatórias específicas do Poder Legislativo. As definições do PMI foram utilizadas como **classificações gerenciais**; sua terminologia pode variar entre edições, e **não equivalem a regras de aquisição pública**. O exemplo de orçamento é ilustrativo, não uma cotação. Os itens C/E são inéditos e não são apresentados como questões reais.

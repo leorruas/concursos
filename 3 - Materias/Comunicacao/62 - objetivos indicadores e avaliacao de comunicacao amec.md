@@ -14,19 +14,19 @@ updated: 2026-11-11
 
 **Situação concreta:** a Câmara publica uma orientação sobre como consultar documentos legislativos. O relatório mensal registra 60 peças produzidas, 200 mil impressões e 8 mil cliques. A direção conclui que a campanha melhorou a compreensão dos cidadãos e a confiança na instituição. **Que conclusão cada dado realmente permite tirar? O que ainda precisa ser medido?**
 
-**Objetivo de comunicação** descreve a **mudança pretendida** em informação, compreensão, percepção, relacionamento ou comportamento de públicos específicos, em conexão com uma finalidade institucional. **Indicador** é uma variável ou medida observável escolhida para representar um aspecto do desempenho ou do resultado. **Avaliação** é o processo de interpretar evidências em relação a objetivos e critérios, examinando resultados, limitações, possíveis causas e decisões futuras. **Mensuração** produz valores e registros; **avaliação** pergunta o que esses dados significam.
+Um **objetivo de comunicação voltado ao público** descreve a mudança pretendida em informação, compreensão, percepção, relacionamento ou comportamento de pessoas específicas. Um **objetivo operacional** pode fixar quantas orientações serão publicadas. Cada nível precisa de medida própria. **Indicador** é uma variável ou medida observável escolhida para representar um aspecto do desempenho ou do resultado. **Avaliação** é o processo de interpretar evidências em relação a objetivos e critérios, examinando resultados, limitações, possíveis causas e decisões futuras. **Mensuração** produz valores e registros; **avaliação** pergunta o que esses dados significam.
 
 O problema central da unidade é a **distância entre executar comunicação, obter contato com uma mensagem, produzir resposta nos públicos e contribuir para resultados organizacionais ou sociais**. Uma campanha pode ser distribuída em grande escala e ainda falhar em produzir o efeito desejado.
 
 **Perguntas indispensáveis:** qual público? Qual mudança? Em relação a que situação inicial? Até quando? Medida por qual indicador e método? Que outra causa pode explicar o resultado? Qual é o limite da afirmação sobre contribuição da comunicação?
 
-Pré-requisitos: [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|Planejamento de comunicação: nota FGV compartilhada]], [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|Pesquisa em comunicação e desenho de pesquisa]], [[3 - Materias/Comunicacao/61 - planejamento estrategico de comunicacao e diagnostico organizacional|Planejamento estratégico e diagnóstico]], [[3 - Materias/Comunicacao/06 - comunicacao digital|Métricas digitais e KPIs]].
+Pré-requisitos: [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|Planejamento de comunicação]], [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|Pesquisa em comunicação e desenho de pesquisa]], [[3 - Materias/Comunicacao/61 - planejamento estrategico de comunicacao e diagnostico organizacional|Planejamento estratégico e diagnóstico]], [[3 - Materias/Comunicacao/06 - comunicacao digital|Métricas digitais]].
 
 ## Primeira fronteira: objetivo, meta, indicador, métrica e evidência
 
 **Finalidade institucional:** resultado amplo que a organização busca, por exemplo facilitar o acesso à informação legislativa. É referência para o planejamento, mas não equivale a uma entrega da equipe de comunicação.
 
-**Objetivo de comunicação:** mudança desejada que a atuação comunicacional pode apoiar, como melhorar a capacidade de usuários de identificar onde encontrar determinado documento.
+**Objetivo voltado ao público:** mudança que a comunicação pode apoiar, como melhorar a capacidade de usuários de localizar um documento. Se a meta de produção é publicar 12 orientações, contar as peças é adequado para verificar essa meta, não o efeito sobre os usuários.
 
 **Meta:** valor esperado para o resultado, com horizonte de tempo, por exemplo elevar uma taxa de compreensão de um patamar inicial para outro. É um compromisso ou alvo mensurável, condicionado ao diagnóstico e à viabilidade.
 
@@ -217,23 +217,23 @@ As três categorias de gestão e avaliação discutidas na nota-base [[3 - Mater
 
 ### Casos progressivos: alterar uma variável por vez
 
-**Caso 1, mede-se atividade:** a equipe publicou a orientação no prazo. Há execução, mas nenhuma prova ainda da resposta do público.
+**Caso 1, mede-se atividade:** a equipe redigiu e testou a orientação. Essas são atividades; a orientação depois publicada é produto comunicacional. Nenhum dos dois registros, isoladamente, demonstra a resposta do público.
 
-**Caso 2, acrescenta-se exposição:** o material recebeu milhares de impressões. Há evidência de circulação; não sabemos o que foi compreendido.
+**Caso 2, acrescenta-se exposição:** a ferramenta registrou 10.000 impressões. São exibições registradas, não 10.000 pessoas distintas. Esse é um indicador de distribuição.
 
-**Caso 3, acrescenta-se interação:** parte dos usuários abriu a orientação. Há reação ou navegação, ainda insuficiente para comprovar compreensão.
+**Caso 3, acrescenta-se interação:** houve 800 cliques. Se ocorreram no mesmo recorte das 10.000 impressões e essa é a base adequada, são 8 cliques a cada 100 impressões (8%). O dado não conta pessoas únicas nem comprova compreensão.
 
 **Caso 4, acrescenta-se teste:** pessoas conseguem explicar corretamente a orientação imediatamente depois de lê-la. Há evidência de compreensão inicial, que pode ser classificada como out-take ou resultado de curto prazo conforme o esquema.
 
-**Caso 5, observa-se comportamento:** no atendimento real, cresce a proporção de usuários que encontram o documento sem ajuda. Há evidência de resultado de interesse ao público, respeitados método e universo observado.
+**Caso 5, mede-se a realização da tarefa:** 120 dos 200 participantes de um teste localizaram o documento sem ajuda. O sucesso foi de 60% no grupo testado. Para falar em melhora, compare com uma linha de base obtida com tarefa equivalente e participantes comparáveis; não estenda o percentual a todos os cidadãos sem desenho que permita isso.
 
 **Caso 6, observa-se resultado institucional:** ao longo do tempo, públicos de diferentes condições conseguem acessar documentos com menos barreiras, com serviço disponível. Pode haver evidência de impacto, que deve ser atribuída ou relacionada às intervenções com cautela.
 
-**Caso 7, entra uma mudança concorrente:** o sistema de busca também foi corrigido no mesmo período. A melhoria é real, mas a contribuição **específica e exclusiva** das peças não pode ser inferida automaticamente.
+**Caso 7, entra uma mudança concorrente:** em uma mesma escala, a confiança declarada subiu de 30 para 45 pontos, enquanto a busca foi corrigida. A diferença de **15 pontos** descreve a comparação, se a coleta e os grupos forem comparáveis. O indicador, sozinho, não separa o efeito da campanha do efeito da correção na busca.
 
 **Contraexemplo:** a direção apresenta o número de visualizações de um vídeo como medida conclusiva de aumento da confiança do público. Visualizações representam exposição ou consumo registrado, enquanto confiança exige desenho de mensuração pertinente.
 
-## Como a Cebraspe pode cobrar: três itens inéditos Certo/Errado
+## Como a Cebraspe pode cobrar: itens Certo/Errado
 
 **Item 1, inédito:** “No Integrated Evaluation Framework da AMEC, os produtos de comunicação e sua circulação integram o nível de outputs, ao passo que outcomes procuram identificar efeitos sobre os públicos; por isso, grande volume de impressões não demonstra, isoladamente, mudança de confiança.”
 
@@ -247,21 +247,6 @@ As três categorias de gestão e avaliação discutidas na nota-base [[3 - Mater
 
 **Gabarito: Certo.** Os critérios de recurso, entrega e objetivo são diferentes, e o plano deve estabelecer evidência para cada decisão. **Mecanismo:** contraste entre indicadores válidos aplicados ao nível errado.
 
-## Oficina aplicada: classificar evidências sem trocar exposição por efeito (11/11/2026)
-
-**Problema:** uma comunicação sobre como consultar documentos legislativos registra **10.000 impressões, 800 cliques, 120 pessoas que acertam uma tarefa de localização entre 200 testadas e aumento de 30 para 45 pontos num índice de confiança declarado**. Os números são **hipotéticos** e expressam unidades diferentes. As **impressões** registram exposição segundo a ferramenta, não 10.000 pessoas; os **cliques** registram interações, sem demonstrar, isoladamente, compreensão. A **taxa de cliques**, se as 10.000 impressões forem o denominador apropriado, é **8%**. A proporção de sucesso observada no teste é **60% dos 200 participantes**, condicionada ao desenho e à seleção da amostra, sem representar necessariamente toda a população. A diferença no índice de confiança é de **15 pontos**, mas a escala, grupos, coleta e mudanças simultâneas determinam sua interpretação. Não se pode afirmar que a campanha causou sozinha essa diferença.
-
-| Evidência | Unidade e nível sugerido | Pergunta adicional |
-| --- | --- | --- |
-| 10.000 impressões | Contagem de exposições, **outputs** | Como a plataforma registra repetição e visibilidade? |
-| 800 cliques | Interação, podendo aparecer em recortes de **outputs/out-takes** | Quantos usuários únicos, para qual destino e com que propósito? |
-| 120 sucessos em 200 tarefas | Desempenho observado, potencial **outcome** de uso ou aprendizagem no público estudado | Houve linha de base, participantes comparáveis e tarefa equivalente? |
-| Índice de confiança de 30 para 45 | Mudança declarada de percepção, potencial **outcome intermediário** | Instrumento estável e comparação justificável? Outras causas? |
-
-**Fonte e ressalva classificatória:** na [taxonomia oficial de Jim Macnamara para a AMEC](https://amecorg.com/amecframework/home/supporting-material/taxonomy/), cliques aparecem entre exemplos de métricas de **outputs**, enquanto visitas, respostas e interações podem figurar entre **out-takes**; a posição depende da operacionalização do dado e da etapa medida. A própria fonte informa que **out-takes avançados podem coincidir com outcomes de curto prazo** e que **impacto social** exige atenção a outras causas. Por isso, **tarefa concluída** não é automaticamente prova de impacto sustentado na sociedade e uma métrica não recebe nível imutável apenas pelo seu nome.
-
-**Questão discursiva aplicada:** para sustentar que uma campanha melhorou o acesso a um direito, apresentar objetivo e público definidos, linha de base de conclusão de tarefa, observação de antes/depois com limites causais, amostra e modo de coleta, relatos das barreiras removidas e evidências do próprio serviço. Uma hipótese de efeito pode incluir campanha, correção de navegação e atendimento; isolar contribuições exige comparação adequada. **Princípios de Barcelona 4.0** são recomendações profissionais de qualidade da avaliação, **não lei nem obrigação normativa autônoma da Câmara**.
-
 **Item 4, inédito.** Uma campanha que registra dez mil impressões e oitocentos cliques produziu necessariamente oitocentas pessoas diferentes que compreenderam a mensagem e mudaram de comportamento.
 
 **Gabarito: Errado.** Cliques são eventos, não pessoas únicas nem demonstração de compreensão e mudança. O item confunde unidade técnica e resultado nos públicos.
@@ -270,11 +255,9 @@ As três categorias de gestão e avaliação discutidas na nota-base [[3 - Mater
 
 **Gabarito: Certo.** A nota de uso da taxonomia reconhece explicitamente a sobreposição; a estrutura não é um processo linear universal e não dispensa desenho de avaliação.
 
-**Fonte de aferição:** [AMEC, *A Taxonomy of Evaluation: Towards Standards*](https://amecorg.com/amecframework/home/supporting-material/taxonomy/) e [Integrated Evaluation Framework](https://amecorg.com/amecframework/). O exemplo serve apenas ao ensino de categorias, denominadores e inferência; os itens são exercícios autorais inéditos, separados do acervo histórico de provas.
-
 ## Aplicação discursiva
 
-Em proposta para a Câmara, partir de **objetivo institucional**, **públicos** e **problema mensurável**; selecionar indicadores com linha de base, meta e método; explicitar cadeia entre recursos, atividades, distribuição, respostas e resultados. Associar mensagens e serviços reais, avaliar quem **não foi alcançado** e adotar desenho que permita interpretar a contribuição da comunicação sem exagerar a atribuição causal. Organizar devolutiva de resultados à equipe e aos públicos envolvidos, corrigindo estratégia e processos quando necessário.
+Em proposta para a Câmara, partir de **objetivo institucional**, **públicos** e **problema mensurável**; selecionar indicadores com linha de base, meta e método; explicitar cadeia entre recursos, atividades, distribuição, respostas e resultados. Associar mensagens e serviços reais, avaliar quem **não foi alcançado** e adotar desenho que permita interpretar a contribuição da comunicação sem exagerar a atribuição causal. Combine dados de distribuição, tarefa observada e relatos de barreiras: cada fonte responde a uma pergunta diferente. Organizar devolutiva de resultados à equipe e aos públicos envolvidos, corrigindo estratégia e processos quando necessário.
 
 ## Heurísticas
 
@@ -291,4 +274,4 @@ Em proposta para a Câmara, partir de **objetivo institucional**, **públicos** 
 - CPRA/PRIA. [*Measurement and Evaluation: Implementation Guidelines*](https://www.cpra.org.au/education/measurement-evaluation/implementation-guidelines/). Modelos lógicos com tratamentos distintos dos out-takes.
 - [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|Planejamento de comunicação e critérios de eficiência, eficácia e efetividade]], [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|Pesquisa, métodos e amostragem]], [[3 - Materias/Comunicacao/06 - comunicacao digital|Métricas digitais]], [[3 - Materias/Comunicacao/61 - planejamento estrategico de comunicacao e diagnostico organizacional|Diagnóstico estratégico e Kunsch]].
 
-**Proveniência e cautelas:** os quadros, metas, situações de serviço público e itens C/E são formulações didáticas, não casos documentados da Câmara nem questões reais. As categorias da AMEC são apresentadas como taxonomia profissional, não como obrigação jurídica. Algumas medidas podem mudar de categoria de acordo com a definição operacional e o modelo utilizado; em caso de conflito, identificar a fonte. Publicar o artigo não significa que o estudante tenha lido ou retido seu conteúdo.
+**Proveniência e cautelas:** os quadros, metas, situações de serviço público e itens C/E são formulações didáticas, não casos documentados da Câmara nem questões reais. As categorias da AMEC são apresentadas como taxonomia profissional, não como obrigação jurídica. Algumas medidas podem mudar de categoria de acordo com a definição operacional e o modelo utilizado; em caso de conflito, identificar a fonte.

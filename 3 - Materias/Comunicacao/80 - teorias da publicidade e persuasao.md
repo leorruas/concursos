@@ -129,6 +129,8 @@ Na Câmara, a política do **Ato da Mesa nº 218/2025** prevê imparcialidade, p
 
 ## Casos progressivos
 
+Duas pessoas veem o mesmo anúncio de uma consulta. Uma examina a justificativa da proposta e a outra se apoia no prestígio da fonte. O modelo da probabilidade de elaboração (ELM), de Petty e Cacioppo, permite investigar como cada uma processou a mensagem. Para estudar a intenção de participar segundo Ajzen, investigam-se a avaliação dessa participação, a expectativa social percebida e a percepção de capacidade para participar. Contar as duas visualizações mede exposição. Para saber se houve intenção, é preciso perguntar sobre ela e distinguir a resposta da participação efetivamente registrada.
+
 **Caso A, resposta incompleta:** mil pessoas viram um anúncio; não há dado sobre compreensão nem participação. Existe evidência de **exposição**, e não de aceitação ou mudança comportamental.
 
 **Caso B, conhecimento sem preferência:** participantes reconhecem o serviço e descrevem sua finalidade, mas não indicam vontade de usá-lo. Pela hierarquia de efeitos, conhecimento cognitivo não garante preferência afetiva ou ação.

@@ -135,6 +135,8 @@ Também não se deve presumir que a mera existência de anúncio significa, em t
 
 ## Casos progressivos: critério que muda a classificação
 
+Uma equipe da Câmara cria internamente um aviso sobre uma audiência. A finalidade pública e os limites constitucionais importam desde a concepção da peça. Se a Administração licita serviços prestados por intermédio de agência, o art. 2º da Lei nº 12.232/2010 delimita o conjunto integrado de atividades do contrato. Seu § 2º exclui desse objeto, entre outras atividades, assessoria de imprensa, comunicação e relações públicas e eventos festivos. Essa delimitação contratual preserva a distinção entre o trabalho cotidiano da equipe e os serviços que podem integrar a licitação de publicidade.
+
 **Caso A, orientação pública:** a Câmara publica um vídeo explicando como acompanhar uma audiência, incluindo data, local e link oficial. O caráter informativo e de orientação social é identificável. O vídeo pode ser um produto publicitário institucional ou informativo, conforme finalidade, linguagem e organização do trabalho.
 
 **Caso B, mudança de finalidade:** o mesmo vídeo passa a destacar o dirigente como autor pessoal do serviço e pede reconhecimento ao seu nome. O conteúdo útil não elimina o risco de promoção pessoal, porque o enquadramento mudou.

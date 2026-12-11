@@ -141,10 +141,10 @@ A trilha TC-001 a TC-024 possui notas editoriais vinculadas à Câmara, incluind
 - [[3 - Materias/Comunicacao/124 - lei 12232 2010 procedimento julgamento execucao e fiscalizacao|124. Lei nº 12.232/2010: procedimento, julgamento, execução e fiscalização]]: CAM-DI-046, quatro invólucros, subcomissão, orçamento, incentivos, transparência e C/E.
 
 ## Comunicação Organizacional e Pública
-- [[3 - Materias/Comunicacao/22 - autores e taxonomias de comunicacao organizacional e relacoes publicas|🆕 22 • Autores e taxonomias de comunicação organizacional e relações públicas]]
-  - [[3 - Materias/Comunicacao/22.1 - ehling white e grunig quatro teorias do gerenciamento de rp|🆕 22.1 • Quatro teorias do gerenciamento de RP — Ehling, White e Grunig]]
-  - [[3 - Materias/Comunicacao/22.2 - cesca comunicacao dirigida e veiculos|🆕 22.2 • Comunicação dirigida e classificação dos veículos — Cesca]]
-  - [[3 - Materias/Comunicacao/22.3 - paulo nassar comunicacao integrada virtual|🆕 22.3 • Comunicação integrada virtual — Paulo Nassar]]
+- [[3 - Materias/Comunicacao/22 - autores e taxonomias de comunicacao organizacional e relacoes publicas|22 • Autores e taxonomias de comunicação organizacional e relações públicas]]
+  - [[3 - Materias/Comunicacao/22.1 - ehling white e grunig quatro teorias do gerenciamento de rp|22.1 • Quatro teorias do gerenciamento de RP — Ehling, White e Grunig]]
+  - [[3 - Materias/Comunicacao/22.2 - cesca comunicacao dirigida e veiculos|22.2 • Comunicação dirigida e classificação dos veículos — Cesca]]
+  - [[3 - Materias/Comunicacao/22.3 - paulo nassar comunicacao integrada virtual|22.3 • Comunicação integrada virtual — Paulo Nassar]]
 - [[3 - Materias/Comunicacao/01 - comunicacao organizacional|01 • Comunicação organizacional]]
 - [[3 - Materias/Comunicacao/02 - comunicacao publica|🔄 02 • Comunicação pública]]
 - [[3 - Materias/Comunicacao/03 - lai lgpd e transparencia|03 • LAI, LGPD e transparência]]: base introdutória de transparência e dados pessoais; relacionar ao artigo mais recente de Administração Pública.

@@ -136,10 +136,10 @@ Este é o roteiro de **Comunicação Social para Divulgação Institucional (Car
 - [[3 - Materias/Comunicacao/18 - fact checking e desinformacao|Fact-checking e desinformação]]
 - [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing institucional e branding]]
 - [[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|Campanhas e planejamento de mídia]]
-- [[3 - Materias/Comunicacao/22 - autores e taxonomias de comunicacao organizacional e relacoes publicas|🆕 Autores e taxonomias de comunicação organizacional e relações públicas]]
-- [[3 - Materias/Comunicacao/22.1 - ehling white e grunig quatro teorias do gerenciamento de rp|🆕 Quatro teorias do gerenciamento de Relações Públicas — Ehling, White e Grunig]]
-- [[3 - Materias/Comunicacao/22.2 - cesca comunicacao dirigida e veiculos|🆕 Comunicação dirigida e classificação dos veículos — Cesca]]
-- [[3 - Materias/Comunicacao/22.3 - paulo nassar comunicacao integrada virtual|🆕 Comunicação integrada virtual — Paulo Nassar]]
+- [[3 - Materias/Comunicacao/22 - autores e taxonomias de comunicacao organizacional e relacoes publicas|Autores e taxonomias de comunicação organizacional e relações públicas]]
+- [[3 - Materias/Comunicacao/22.1 - ehling white e grunig quatro teorias do gerenciamento de rp|Quatro teorias do gerenciamento de Relações Públicas — Ehling, White e Grunig]]
+- [[3 - Materias/Comunicacao/22.2 - cesca comunicacao dirigida e veiculos|Comunicação dirigida e classificação dos veículos — Cesca]]
+- [[3 - Materias/Comunicacao/22.3 - paulo nassar comunicacao integrada virtual|Comunicação integrada virtual — Paulo Nassar]]
 - [[3 - Materias/Comunicacao/24 - radiojornalismo telejornalismo e linguagem audiovisual|🆕 Radiojornalismo, telejornalismo e linguagem audiovisual]]
 
 ## Como usar

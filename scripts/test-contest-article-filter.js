@@ -163,11 +163,13 @@ console.log('SUCESSO: faixa identifica concurso ativo, vínculo de matéria e ar
 const recorte=(markdown,id)=>vm.runInContext('filtrarMarkdownPorConcurso',ctx)(markdown,id);
 const artigosCGU = new Set(catalogo.contests.find(c => c.concursoId === 'cgu-2026').subjects.flatMap(s => [s.hubSourcePath, ...s.articleSourcePaths]));
 const artigosCamara = new Set(catalogo.contests.find(c => c.concursoId === 'camara-2026').subjects.flatMap(s => [s.hubSourcePath, ...s.articleSourcePaths]));
-for (const artigo of new Set([...artigosCGU, ...artigosCamara])) {
+const escopos = new Set(catalogo.contests.map(c => c.concursoId));
+for (const artigo of new Set(catalogo.contests.flatMap(c => c.subjects.flatMap(s => [s.hubSourcePath, ...s.articleSourcePaths])).filter(Boolean))) {
   const markdown=fs.readFileSync(new URL('../'+artigo,import.meta.url),'utf8');
   let aberto=null;
   for (const linha of markdown.split(/\r?\n/)) {
-    const abre=/^<!-- concurso:(cgu-2026|camara-2026) -->$/.exec(linha);
+    const abre=/^<!-- concurso:([a-z0-9-]+) -->$/.exec(linha);
+    if(abre) assert.ok(escopos.has(abre[1]),"Concurso inválido no recorte: "+artigo);
     if(abre){assert.equal(aberto,null,'Recorte aninhado: '+artigo);aberto=abre[1];}
     if(linha==='<!-- /concurso -->'){assert.ok(aberto,'Fechamento sem abertura: '+artigo);aberto=null;}
   }
@@ -198,3 +200,14 @@ assert.match(recorte(textoConduta,'cgu-2026'),/Portaria nº 2\.425/);
 assert.doesNotMatch(recorte(textoConduta,'camara-2026'),/Código da CGU|Portaria nº 2\.425/);
 assert.match(recorte(textoConduta,'camara-2026'),/art\. 116/);
 console.log('SUCESSO: procedimentos internos por concurso e normas gerais preservadas.');
+
+const familiaAutores=[...artigosCamara].filter(a=>a.includes('/Comunicacao/') && ['22 - ','22.1 - ','22.2 - ','22.3 - '].some(p=>a.split('/').at(-1).startsWith(p)));
+assert.equal(familiaAutores.length,4);
+for (const caminho of familiaAutores) {
+  const fonte=fs.readFileSync(new URL('../'+caminho,import.meta.url),'utf8');
+  assert.doesNotMatch(recorte(fonte,'camara-2026'),/FGV|Dataprev|🆕/);
+  assert.match(recorte(fonte,'dataprev-2026'),/^## Como a FGV cobra$/m);
+  assert.match(recorte(fonte,null),/^## Como a FGV cobra$/m);
+  assert.doesNotMatch(recorte(fonte,'dataprev-2026'),/^## Aplicação na Câmara:/m);
+}
+console.log('SUCESSO: a família de taxonomias conserva teoria comum e prova histórica só na Dataprev e na biblioteca.');

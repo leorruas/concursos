@@ -5,7 +5,7 @@ title: "Marketing institucional e branding"
 type: "conceito"
 status: "ativo"
 created: 2026-07-27
-updated: 2026-11-11
+updated: 2026-12-11
 ---
 # Marketing institucional e branding
 
@@ -19,6 +19,10 @@ Marketing é o processo de criação, comunicação, entrega e gestão de valor 
 ### Marketing não é sinônimo de publicidade
 
 Publicidade e promoção são instrumentos do marketing, não o marketing inteiro. Marketing envolve compreender necessidades, definir oferta, público, posicionamento, canais, comunicação e critérios de resultado.
+
+<!-- concurso:camara-2026 -->
+**Pergunta central:** como informar, atrair e atender o público sem confundir promoção com a entrega do serviço? A [American Marketing Association (AMA)](https://www.ama.org/the-definition-of-marketing-what-is-marketing/) inclui criação, comunicação, entrega e troca de ofertas que geram valor também para a sociedade. Exemplo: numa audiência pública, avisar que as inscrições abriram é promoção; remover barreiras da inscrição melhora a entrega. Uma campanha vista por muita gente não compensa um formulário que impede a participação.
+<!-- /concurso -->
 
 ### Os 4 Ps de McCarthy
 
@@ -50,6 +54,10 @@ Para serviços, Booms e Bitner acrescentam três dimensões aos 4 Ps:
 | **Physical Evidence** | **Por quais sinais tangíveis** o usuário percebe/avalia o serviço? | ambiente, sinalização, interface, material, comprovante |
 
 Uma interface pode participar das duas dimensões em análises diferentes. Se o enunciado enfatiza o **fluxo de execução** que ela operacionaliza, há componente de Process; se enfatiza sua aparência ou função como evidência tangível da experiência, a categoria pedida tende a ser Physical Evidence. O critério é a **função descrita no enunciado**.
+
+<!-- concurso:camara-2026 -->
+**Aplicação em uma inscrição para audiência:** retirar uma etapa desnecessária muda o **processo**; dar ao cidadão um protocolo legível muda a **evidência física ou materializada** do serviço; treinar a equipe que responde dúvidas muda **pessoas**. Se o ponto do enunciado for o canal que torna a inscrição acessível, pense em **praça**; se for o aviso de que abriu, em **promoção**. Na [apresentação dos quatro Ps pela AMA](https://www.ama.org/marketing-news/the-four-ps-of-marketing/), preço é a contrapartida monetária; tempo e esforço são custos não monetários úteis na aplicação a serviços, sem mudar a definição estrita.
+<!-- /concurso -->
 
 > [!IMPORTANT]
 > **Evidência física não é sinônimo de touchpoint.** Um touchpoint é qualquer ponto de contato entre público e marca. Atendimento humano, aplicativo, e-mail, publicidade, interface e ambiente físico podem todos ser touchpoints. A evidência física é uma categoria específica do mix de serviços.
@@ -98,6 +106,10 @@ Posicionamento é a posição que a organização pretende construir na mente de
 **Marca** é um sistema de identificação e significados associado a uma organização, produto ou serviço. **Identidade visual** é apenas sua expressão visual: símbolo, logotipo, tipografia, cores, grafismos e regras de aplicação.
 
 Logo, marca ≠ logotipo.
+
+<!-- concurso:camara-2026 -->
+Na [definição da American Marketing Association](https://www.ama.org/the-definition-of-marketing-what-is-marketing/), a marca identifica e distingue uma oferta. O logotipo é um desses sinais e não prova que o público confia no serviço. Se o órgão padroniza a aparência do portal, alterou sua identidade visual; para verificar mudança na confiança, precisa de evidência dos públicos.
+<!-- /concurso -->
 
 ### Identidade × imagem × reputação
 
@@ -180,6 +192,7 @@ No setor público, conversão pode ser emissão de documento, inscrição, vacin
 
 **Funil** observa a progressão em direção a um objetivo definido pela organização. **Jornada** observa a experiência da pessoa ao longo dos pontos de contato. São perspectivas complementares, não equivalentes.
 
+<!-- concurso:dataprev-2026 -->
 ## Como costuma ser cobrado
 
 A FGV explora principalmente fronteiras entre categorias e aplicação a casos:
@@ -204,8 +217,24 @@ No artigo da [AMA sobre os quatro Ps](https://www.ama.org/marketing-news/the-fou
 **Revisão editorial:** o artigo de base fazia referência genérica a ocorrências FGV (NAV Brasil, NITTRANS e DPE-RO) sem apresentar número de questão, prova e gabarito oficial no próprio texto. Tratar tais afirmações como **pistas de estudo**, não evidência quantificada de frequência da banca. A fonte AMA sustenta as definições acima, mas não atesta que os 7 Ps, os níveis de brand equity de Aaker ou as classificações de Kotler tenham sido integralmente validados nesta rodada.
 
 **Três exercícios inéditos C/E:** **(1)** “No composto clássico de marketing, promoção é sinônimo necessário de redução de preço do produto.” **Errado:** promoção e preço são dimensões distintas. **(2)** “A definição de marketing da AMA inclui processos de criação, comunicação e entrega de ofertas e faz referência ao valor para a sociedade.” **Certo:** formulação da associação. **(3)** “A padronização da identidade visual de um serviço público comprova, por si só, melhoria da confiança do cidadão.” **Errado:** aplicação consistente é um processo; confiança requer evidência de percepção.
+<!-- /concurso -->
+
+<!-- concurso:camara-2026 -->
+## Como aplicar os conceitos em itens Certo/Errado
+
+Leia a ação que o item descreve antes de classificar. Pergunte **o que mudou** (processo, canal ou divulgação?), **quem está sendo priorizado** (segmento identificado ou público selecionado?) e **o que foi medido** (visibilidade, uso, confiança ou qualidade percebida?). A mesma atividade pode ser analisada por mais de uma lente, mas o item precisa ser julgado pelo critério que enuncia.
+
+**Três exercícios inéditos C/E:** **(1)** “No composto clássico de marketing, promoção é sinônimo necessário de redução de preço do produto.” **Errado:** promoção e preço são dimensões distintas. **(2)** “A definição de marketing da AMA inclui processos de criação, comunicação e entrega de ofertas e faz referência ao valor para a sociedade.” **Certo:** formulação da associação. **(3)** “A padronização da identidade visual de um serviço público comprova, por si só, melhoria da confiança do cidadão.” **Errado:** aplicação consistente é um processo; confiança requer evidência de percepção.
+<!-- /concurso -->
 
 ## Relações com outros temas
+
+<!-- concurso:camara-2026 -->
+Para seguir o estudo da Câmara:
+
+1. Comece por [[3 - Materias/Comunicacao/95 - marketing troca valor necessidades e publicos|Marketing: troca, valor, necessidades e públicos]] e aplique as distinções ao [[3 - Materias/Comunicacao/97 - marketing institucional no setor publico valor legitimidade e limites|marketing institucional no setor público]].
+2. Se a dúvida for marca, siga de [[3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual|elementos e identidade visual]] para [[3 - Materias/Comunicacao/110 - branding significados experiencia e valor de marca|significados, experiência e valor de marca]] e, por último, [[3 - Materias/Comunicacao/111 - gerenciamento de marca arquitetura consistencia e avaliacao|arquitetura, consistência e avaliação]].
+<!-- /concurso -->
 
 - [[3 - Materias/Comunicacao/15 - publicos e stakeholders|Públicos e stakeholders]]: stakeholder, público, público-alvo e mapeamento.
 - [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional]]: identidade, imagem, reputação e comunicação integrada.
@@ -258,7 +287,9 @@ No artigo da [AMA sobre os quatro Ps](https://www.ama.org/marketing-news/the-fou
 - Kotler e coautores: Marketing 3.0, 4.0 e 5.0.
 - Aaker, David: brand equity.
 
+<!-- concurso:dataprev-2026 -->
 **Evidência de banca usada na revisão:**
 - FGV, NITTRANS, Administrador, 2025: identificação dos 4 Ps.
 - FGV, DPE-RO, Analista em Administração, 2025: segmentação psicográfica.
 - FGV, NAV Brasil, Analista de Comunicação e Marketing, 2026: segmentação de público interno, touchpoints e brand equity.
+<!-- /concurso -->

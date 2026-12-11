@@ -33,7 +33,9 @@ A **dotação orçamentária** é a autorização para realizar certa despesa. *
 
 A Lei nº 4.320/1964, art. 58, define o **empenho** como ato da autoridade competente que cria para o Estado obrigação de pagamento sujeita às condições pertinentes. O art. 59 estabelece que o empenho não pode exceder os limites dos créditos concedidos.
 
-O art. 60 veda realizar despesa sem **prévio empenho**. O § 1º permite, em casos especiais previstos na legislação, dispensa da **emissão da nota de empenho**: isso não deve ser confundido com autorização geral para realizar despesa sem empenho.
+O art. 60 veda realizar despesa sem **prévio empenho**. Seu § 1º permite dispensar a **emissão da nota de empenho** quando a legislação específica prevê o caso. O dispositivo não enumera hipóteses nacionais. Em Terenos (MS), por exemplo, a prefeitura pode empenhar a folha de pessoal e seus encargos sem emitir a nota. Os próprios documentos que originam o empenho fundamentam o registro da despesa e os procedimentos contábeis. Essa autorização é municipal. [Lei Orgânica de Terenos, art. 111, § 1º, I, e § 2º](https://server2.camaraterenos.ms.gov.br/wp-content/uploads/2017/04/LeiOrganica.pdf#page=37).
+
+Na União, a regra geral é extrair uma nota para cada empenho, conforme o [art. 29 do Decreto nº 93.872/1986](https://www.planalto.gov.br/ccivil_03/decreto/d93872.htm#art29). A nota emitida eletronicamente pode ficar sem impressão. Nesse caso, o documento existe em meio digital. [Manual de Contabilidade Aplicada ao Setor Público, 11ª edição, p. 105](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf?v=5162%3Ainline#page=105).
 
 A **nota de empenho** contém dados da obrigação, do credor e da despesa, conforme art. 61. Na auditoria, é necessário conferir valor, classificação, unidade, credor, objeto, data, autoridade e vínculo ao contrato ou documento correspondente.
 

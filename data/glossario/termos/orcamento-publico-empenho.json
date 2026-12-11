@@ -56,10 +56,10 @@
       "id": "glo-dispensa-de-emissao-da-nota-de-empenho",
       "term": "Dispensa de emissão da nota de empenho",
       "aliases": [],
-      "definition": "É a possibilidade de deixar de emitir a nota de empenho, documento usado para registrar uma despesa comprometida no orçamento, somente em casos especiais previstos na legislação. O empenho, que é o compromisso formal da despesa, continua obrigatório. Essa diferença aparece nos arts. 60 e 61 da Lei nº 4.320/1964.",
+      "definition": "O art. 60, § 1º, da Lei nº 4.320/1964 permite dispensar a emissão da nota de empenho somente quando a legislação específica prevê o caso. O artigo não enumera hipóteses nacionais. A despesa continua a exigir empenho prévio.",
       "contrast": "Empenho é o ato de comprometer parte da verba autorizada; nota de empenho é o documento que informa, entre outros dados, o valor e quem receberá. Dispensar a emissão do documento não significa autorizar despesa sem empenho. A dispensa também não equivale à liquidação, que confere se o credor tem direito ao pagamento, nem ao pagamento, que transfere o dinheiro.",
       "cebraspeTrap": "A expressão 'dispensa da nota de empenho' não permite concluir 'dispensa de empenho'. A banca pode trocar o documento pelo ato e tornar falsa uma frase quase correta.",
-      "example": "Um órgão tem uma despesa enquadrada em hipótese legal de dispensa da nota. Ele ainda precisa registrar o empenho de R$ 2 mil. A ausência da nota, quando permitida, não demonstra que o serviço foi prestado, conferido ou pago.",
+      "example": "Em Terenos (MS), a prefeitura pode empenhar a folha de pessoal e seus encargos sem emitir a nota. Os documentos que dão origem à despesa fundamentam o empenho e os registros contábeis, conforme o art. 111, § 1º, I, e § 2º, da Lei Orgânica municipal.",
       "subjectIds": [
         "orcamento-publico"
       ],
@@ -73,6 +73,18 @@
         {
           "label": "Lei nº 4.320/1964, arts. 35 e 58 a 65",
           "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-4320-17-marco-1964-376590-normaatualizada-pl.html"
+        },
+        {
+          "label": "Lei Orgânica de Terenos (MS), art. 111, § 1º, I, e § 2º",
+          "url": "https://server2.camaraterenos.ms.gov.br/wp-content/uploads/2017/04/LeiOrganica.pdf#page=37"
+        },
+        {
+          "label": "Decreto nº 93.872/1986, art. 29",
+          "url": "https://www.planalto.gov.br/ccivil_03/decreto/d93872.htm#art29"
+        },
+        {
+          "label": "MCASP, 11ª edição, p. 105",
+          "url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf?v=5162%3Ainline#page=105"
         }
       ],
       "status": "reviewed"

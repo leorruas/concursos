@@ -25,6 +25,8 @@ A Constituição Federal, no Capítulo IV do Título IV (arts. 127 a 135), trata
 
 A pergunta a levar para as questões da Cebraspe é: **quem essa instituição representa ou protege, com qual finalidade e dentro de quais limites?** Só depois entram as diferenças de autonomia, chefias, garantias e órgãos de controle.
 
+**Prioridade na trilha da Câmara:** para Divulgação Institucional e Registro e Redação, este é um artigo complementar. O [Edital nº 1, item 14.2.3](https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/arquivos-2025/edital-1-analista-legislativo-especialidades) não lista funções essenciais à Justiça como tópico autônomo do bloco básico. Use-o como apoio, por exemplo, para entender por que a indicação de um integrante de conselho pela Câmara não é a nomeação desse integrante.
+
 ## Ministério Público — arts. 127 a 130-A
 
 O Ministério Público (MP) é uma instituição **permanente**, essencial à função jurisdicional do Estado. Sua missão constitucional é defender a **ordem jurídica** (o respeito às normas e aos direitos), o **regime democrático** (as regras e garantias da democracia) e os **interesses sociais e individuais indisponíveis**. Esses últimos incluem interesses cuja proteção não fica apenas à livre escolha de quem é titular, como ocorre em certas situações envolvendo direitos fundamentais e pessoas especialmente protegidas.
@@ -60,7 +62,7 @@ O art. 128 organiza o MP em dois grandes conjuntos:
 
 **Atenção ao Distrito Federal:** embora exerça atribuições locais, o **MPDFT integra o MPU**, e não os Ministérios Públicos estaduais.
 
-**Quem chefia?** O MPU é chefiado pelo **Procurador-Geral da República (PGR)**. O Presidente da República o nomeia entre integrantes da carreira **maiores de 35 anos**, depois de aprovação pela **maioria absoluta do Senado**, para mandato de **dois anos**, admitida recondução (art. 128, § 1º). Para os Ministérios Públicos estaduais e o MPDFT, a Constituição prevê **lista tríplice** (três nomes apresentados segundo o procedimento legal), nomeação pelo chefe do Executivo, mandato de **dois anos** e **uma recondução** (art. 128, § 3º). São regras diferentes: o PGR **não é escolhido por lista tríplice constitucional obrigatória**.
+**Quem chefia?** O MPU é chefiado pelo **Procurador-Geral da República (PGR)**. O Presidente da República o nomeia entre integrantes da carreira **maiores de 35 anos**, depois de aprovação pela **maioria absoluta do Senado**, para mandato de **dois anos**, admitida recondução (art. 128, § 1º). Para os Ministérios Públicos estaduais e o MPDFT, a Constituição prevê **lista tríplice** (três nomes apresentados segundo o procedimento legal), nomeação pelo chefe do Executivo, mandato de **dois anos** e **uma recondução** (art. 128, § 3º). Nos Estados, quem nomeia é o governador. No Distrito Federal e Territórios, embora o cargo seja de Procurador-Geral de Justiça, quem nomeia pela lista é o **Presidente da República**, e não o governador do DF ([Lei Complementar nº 75/1993, art. 156](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp75.htm)). Já o PGR, chefe do MPU, **não é escolhido por lista tríplice constitucional obrigatória**.
 
 **Outra distinção:** o MP que atua junto aos Tribunais de Contas tem tratamento específico no art. 130. Isso não o transforma num quinto ramo do MPU.
 
@@ -165,7 +167,7 @@ A Constituição fala também em orientação jurídica e atuação extrajudicia
 
 ## Exercícios inéditos C/E: instituições e limites funcionais
 
-**Caso progressivo.** Um órgão federal precisa de representação judicial; uma pessoa sem recursos necessita de orientação jurídica; e há indícios de lesão coletiva que justificam atuação institucional. A resposta depende da **função constitucional**: representação judicial e consultoria da União são atribuídas à **AGU**; a assistência jurídica integral e gratuita aos necessitados cabe à **Defensoria**; a tutela da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis integra a finalidade do **Ministério Público**, nas suas competências.
+**Caso progressivo.** Um órgão federal precisa de representação judicial; uma pessoa sem recursos necessita de orientação jurídica; e há indícios de lesão coletiva que justificam atuação institucional. A resposta depende da **função constitucional**: a representação judicial da União e a consultoria jurídica do Poder Executivo federal são atribuídas à **Advocacia-Geral da União (AGU)**, na forma do art. 131; a assistência jurídica integral e gratuita aos necessitados cabe à **Defensoria**; a tutela da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis integra a finalidade do **Ministério Público**, nas suas competências.
 
 **Item 1 (inédito, Câmara/Cebraspe).** A Advocacia-Geral da União é instituição essencial à Justiça responsável, diretamente ou por órgão vinculado, pela representação judicial e extrajudicial da União e por atividades de consultoria e assessoramento jurídico do Poder Executivo, na forma constitucional e legal.
 

@@ -29,7 +29,7 @@ No Executivo Federal:
 - Presidência, ministérios e órgãos como a **Polícia Federal** integram a estrutura administrativa federal sem adquirir personalidade jurídica própria;
 - autarquias, fundações públicas, empresas públicas e sociedades de economia mista pertencem à **Administração Indireta**.
 
-A versão anterior desta nota colocava a Polícia Federal entre exemplos da Administração Indireta. Isso era incorreto: a PF é **órgão**, não entidade com personalidade jurídica própria.
+**Para a prova:** a Polícia Federal é um **órgão da União**, sem personalidade jurídica própria. Uma autarquia federal, ao contrário, tem personalidade jurídica própria e integra a Administração Indireta.
 
 > [!TIP]
 > A pergunta discriminadora continua sendo a de [[3 - Materias/Direito Administrativo/02 - organizacao administrativa|Organização administrativa]]: **há personalidade jurídica própria?** Se não há, estamos diante de órgão, não de entidade da Administração Indireta.
@@ -75,9 +75,11 @@ O **decreto autônomo** do art. 84, VI, depende de autorização diretamente con
 
 O **decreto de execução** do art. 84, IV, serve à fiel execução da lei. O **decreto do art. 84, VI**, alcança somente **(a)** a organização e o funcionamento da administração federal **sem aumento de despesa nem criação ou extinção de órgãos públicos** e **(b)** a **extinção de funções ou cargos públicos quando vagos**. Criar ministério ou órgão público depende de **lei** (art. 88), não de mera invocação do poder regulamentar.
 
-O parágrafo único do art. 84 admite delegação das atribuições dos **incisos VI, XII e XXV, primeira parte** aos **Ministros de Estado, Procurador-Geral da República ou Advogado-Geral da União**, observados os limites da delegação. **A delegabilidade é expressa e restrita**: não significa que toda competência privativa do Presidente possa ser transferida.
+O parágrafo único do art. 84 admite delegar a **Ministros de Estado, Procurador-Geral da República ou Advogado-Geral da União**, nos limites definidos no ato: as competências do **inciso VI** (organização administrativa e extinção de funções ou cargos vagos nas hipóteses autorizadas), do **inciso XII** (indulto e comutação de penas) e da **primeira parte do inciso XXV** (prover cargos públicos federais). Não leia essa última autorização como delegação de todo o inciso XXV; eventual extinção de função ou cargo vago enquadra-se no inciso VI, b.
 
-Entre as competências que conectam Executivo e Congresso estão enviar **PPA, LDO e propostas orçamentárias** (art. 84, XXIII), prestar anualmente as contas do exercício anterior **em sessenta dias após a abertura da sessão legislativa** (XXIV), solicitar e exercer competências constitucionais de defesa do Estado, incluindo decretar estado de defesa, estado de sítio e intervenção nos procedimentos e controles cabíveis (IX e X). Atribuição presidencial não dispensa as autorizações ou apreciações congressuais previstas na Constituição.
+Entre as competências que conectam Executivo e Congresso estão enviar **PPA, LDO e propostas orçamentárias** (art. 84, XXIII) e prestar anualmente as contas do exercício anterior **em sessenta dias após a abertura da sessão legislativa** (XXIV).
+
+**Defesa do Estado:** o Presidente decreta o estado de defesa, o estado de sítio e a intervenção federal (art. 84, IX e X), mas os controles são diferentes. No **estado de defesa**, ouve os conselhos, decreta a medida e a submete ao Congresso em **24 horas** (art. 136, caput e § 4º). No **estado de sítio**, ouve os conselhos e pede **autorização prévia ao Congresso**, que decide por maioria absoluta (art. 137). Na **intervenção federal**, o art. 36 prevê hipóteses e controles próprios, inclusive casos em que se dispensa a apreciação do decreto pelo Congresso.
 
 ## Responsabilidade presidencial: arts. 85 e 86
 
@@ -97,7 +99,7 @@ O **Conselho de Defesa Nacional** (art. 91) é órgão de consulta ao Presidente
 
 **Como distinguir:** se o problema for **estabilidade das instituições democráticas**, pense no Conselho da República; se tratar de **defesa nacional, guerra, paz ou áreas estratégicas do território**, pense no Conselho de Defesa Nacional. Os temas de estado de defesa, estado de sítio e intervenção federal aparecem em **ambos**, por razões distintas. A consulta não transfere a decisão aos conselhos: o Presidente continua sujeito aos requisitos constitucionais e aos controles do Congresso.
 
-**Exemplo hipotético:** diante de uma crise institucional que leve o Presidente a considerar estado de defesa, podem existir consultas aos dois conselhos. Suas opiniões não autorizam, por si, o decreto e não substituem o controle parlamentar previsto no art. 136.
+**Exemplo hipotético:** diante de uma crise institucional que leve o Presidente a considerar estado de defesa, o Presidente ouve os dois conselhos (art. 136, caput). Suas opiniões não autorizam, por si, o decreto e não substituem o controle parlamentar previsto no art. 136.
 
 **Item C/E autoral:** “Como a intervenção federal é tratada pelo Conselho da República, o Conselho de Defesa Nacional não deve ser ouvido sobre o tema.” **Errado.** Os arts. 90, I, e 91, § 1º, II, incluem a intervenção entre as matérias de consulta dos dois órgãos.
 
@@ -152,5 +154,5 @@ O art. 2º estabelece Poderes **independentes e harmônicos entre si**. Independ
 
 ## Fontes
 
-- Constituição Federal, arts. 2º, 76 e 84.
+- Constituição Federal, arts. 2º, 36, 76–91, 136 e 137.
 - Estrutura institucional vigente da Polícia Federal no Ministério da Justiça e Segurança Pública.

@@ -96,7 +96,7 @@ As diferenças entre nato e naturalizado não se resumem à lista de cargos.
 
 - **Extradição**: brasileiro nato não será extraditado. O naturalizado pode ser extraditado nas hipóteses constitucionais.
 - **Conselho da República**: a Constituição reserva determinadas vagas a cidadãos brasileiros natos.
-- **Empresa jornalística e radiodifusão**: a Constituição estabelece requisitos próprios de nacionalidade e tempo de naturalização.
+- **Empresa jornalística e radiodifusão**: o [art. 222 da Constituição](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html) admite propriedade por brasileiros natos, naturalizados há mais de dez anos ou pessoa jurídica constituída sob as leis brasileiras e sediada no País. Em qualquer caso, pelo menos 70% do capital total e do capital votante devem pertencer, direta ou indiretamente, a pessoas dos dois primeiros grupos. A elas também são reservadas a responsabilidade editorial e a seleção e direção da programação. Não confunda poder constituir a empresa com poder exercer a responsabilidade editorial.
 
 Para prova, a regra mental é: **a lei comum não cria novas distinções; a própria Constituição pode criá-las**.
 

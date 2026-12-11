@@ -16,6 +16,8 @@ O **Poder Judiciário** resolve conflitos por meio de decisões judiciais, ativi
 
 O artigo explica o papel do **Supremo Tribunal Federal (STF)**, dos demais juízes e tribunais e do **Conselho Nacional de Justiça (CNJ)**. Depois relaciona os tipos de controle, os procedimentos e as garantias dos magistrados. Os itens de fixação seguem o formato **Certo ou Errado (C/E)** da banca Cebraspe.
 
+**Prioridade na trilha da Câmara:** para Divulgação Institucional e Registro e Redação, este artigo é material complementar para entender limites constitucionais da atuação parlamentar. O [Edital nº 1, item 14.2.3](https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/arquivos-2025/edital-1-analista-legislativo-especialidades) não lista organização do Judiciário, garantias da magistratura ou controle de constitucionalidade como tópicos autônomos do bloco básico. Antes de aprofundar o rito das ações, priorize os direitos fundamentais, competências do Congresso e de suas Casas, regime dos parlamentares e regimentos.
+
 ### Quatro perguntas antes de decorar as siglas
 
 | Pergunta | Distinção que responde | Exemplo |
@@ -92,7 +94,7 @@ Os dois vícios podem coexistir. A popularidade, conveniência política ou perc
 
 ## Controle difuso × controle concentrado
 
-Imagine uma lei que **proíba manifestações pacíficas em praças públicas**. A Constituição protege a liberdade de reunião (art. 5º, XVI). A mesma dúvida constitucional sobre essa lei pode chegar ao Judiciário por dois caminhos.
+Imagine uma lei estadual que **proíba manifestações pacíficas em praças públicas**. A Constituição protege a liberdade de reunião (art. 5º, XVI). A mesma dúvida constitucional sobre essa lei pode chegar ao Judiciário por dois caminhos.
 
 ### Controle difuso: a lei é questionada dentro de um caso concreto
 
@@ -159,7 +161,7 @@ O art. 97 estabelece que os tribunais somente podem declarar a inconstitucionali
 
 Essa é a cláusula de **reserva de plenário**. O **plenário** é a reunião dos integrantes do tribunal; o **órgão especial** exerce atribuições próprias do plenário quando constituído nos termos constitucionais. Uma **turma ou câmara**, chamada *órgão fracionário*, reúne apenas parte dos integrantes do tribunal.
 
-**Caso em três decisões:** (1) um **juiz singular** julga um processo e, se necessário, deixa de aplicar uma lei que considera inconstitucional: o art. 97 não exige que ele reúna outros juízes. (2) Uma **turma de tribunal** quer afastar a mesma lei por fundamento constitucional: em regra, precisa respeitar a reserva de plenário. (3) Se o plenário, o órgão especial competente ou o Plenário do STF já decidiu a questão nos termos da legislação processual, pode haver **dispensa de nova submissão**. O ponto decisivo é distinguir **quem decide** e **se a matéria já foi resolvida pela instância competente**.
+**Caso em três decisões:** (1) um **juiz singular** julga um processo e, se necessário, deixa de aplicar uma lei que considera inconstitucional: o art. 97 não exige que ele reúna outros juízes. (2) Uma **turma de tribunal** quer afastar a mesma lei por fundamento constitucional: em regra, precisa respeitar a reserva de plenário. (3) Se o plenário, o órgão especial competente ou o Plenário do STF já decidiu a questão nos termos da legislação processual, a turma **não precisa remeter novamente a questão** (Código de Processo Civil, art. 949, parágrafo único). O ponto decisivo é distinguir **quem decide** e **se a matéria já foi resolvida pela instância competente**.
 
 A Súmula Vinculante nº 10 (SV 10) fecha uma tentativa comum de contornar a regra: um órgão fracionário também viola o art. 97 quando, sem declarar expressamente a inconstitucionalidade, **afasta a incidência da norma, no todo ou em parte, com fundamento constitucional**.
 
@@ -214,7 +216,7 @@ Pegadinha: não usar automaticamente o prazo de **três anos da estabilidade do 
 
 ### Inamovibilidade
 
-Protege contra remoção arbitrária, mas não é absoluta. A Constituição admite remoção por motivo de interesse público segundo o procedimento constitucional.
+Protege contra remoção arbitrária, mas não é absoluta. A remoção por interesse público exige decisão da **maioria absoluta** do respectivo tribunal ou do **Conselho Nacional de Justiça**, assegurada a ampla defesa (Constituição, arts. 93, VIII, e 95, II).
 
 ### Irredutibilidade de subsídio
 

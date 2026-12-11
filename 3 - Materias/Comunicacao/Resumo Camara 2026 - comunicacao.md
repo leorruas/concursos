@@ -11,12 +11,12 @@ updated: 2026-11-27
 
 # Câmara 2026: Comunicação Social e Divulgação Institucional — resumo
 
-Resumo de navegação exclusivo para **Câmara 2026** — Analista Legislativo: Comunicação Social — Divulgação Institucional. A identidade deste percurso é definida por `concursoId`; não transfira para cá o escopo nem o progresso de outro concurso.
+Este é o roteiro de **Comunicação Social para Divulgação Institucional (Cargo 1 da Câmara 2026)**. Ele reúne os conhecimentos específicos do cargo e indica quando uma leitura de outra matéria básica serve de apoio. Não é uma trilha de Registro e Redação.
 
 ## Escopo no catálogo
 
 - **Matéria:** Comunicação Social e Divulgação Institucional (`comunicacao`).
-- **Item/descrição do edital:** Conhecimentos específicos: Comunicação e Divulgação Institucional.
+- **Programa:** [Edital nº 1, item 14.2.4, Cargo 1](https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/arquivos-2025/edital-1-analista-legislativo-especialidades). Para Lei de Acesso à Informação (LAI) e Lei Geral de Proteção de Dados Pessoais (LGPD), confira também o bloco básico do item 14.2.3. Aqui, priorize a aplicação das regras à divulgação institucional.
 - **Referência do concurso:** [[2 - Editais/Camara dos Deputados 2026 - Divulgacao Institucional|edital catalogado]].
 
 ## Artigos desta trilha

@@ -11,7 +11,7 @@ updated: 2026-11-27
 
 # Câmara 2026: Direito Constitucional e Regimento Interno
 
-Este resumo organiza o conteúdo associado no catálogo ao concurso **Câmara 2026**, Cargo 1 — Analista Legislativo, especialidade Divulgação Institucional. O percurso reúne Direito Constitucional e normas do Congresso e da Câmara previstas para a matéria. **É um mapa de conteúdo; não registra progresso nem pendências pessoais de estudo.**
+Este mapa reúne o conteúdo de **Direito Constitucional e Regimento da Câmara 2026**. Use os recortes abaixo para distinguir o bloco básico, comum a ambos os cargos, do conteúdo específico de Registro e Redação. Nem todo artigo da biblioteca tem o mesmo peso no estudo de cada cargo. O [edital oficial](https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/arquivos-2025/edital-1-analista-legislativo-especialidades) é a referência do programa; este mapa não registra desempenho pessoal.
 
 ## Percurso em quatro blocos
 
@@ -20,7 +20,11 @@ Este resumo organiza o conteúdo associado no catálogo ao concurso **Câmara 20
 3. Regimento da Câmara e controle parlamentar.
 4. Regimento Comum do Congresso Nacional.
 
-Comece pelo artigo conceitual do bloco e use os mapas visuais como orientação. Os arquivos abaixo são os destinos canônicos; as identificações CAM-PL permanecem nos próprios materiais e no catálogo.
+**Básico dos dois cargos (item 14.2.3):** priorize fundamentos, direitos fundamentais, organização do Estado, Administração Pública, competências do Congresso e das Casas e regime dos parlamentares. No Regimento Interno da Câmara, o básico recorta os arts. **1º–24, 65–94, 226–251 e 262–273**. No Regimento Comum, recorta o **Título I** e, no **Título IV**, o **Capítulo II** e o **Capítulo III até o art. 103**.
+
+**Específico de Registro e Redação, Cargo 11 (item 14.2.4):** use o bloco 2 para os procedimentos legislativos, a iniciativa, as espécies normativas e os instrumentos parlamentares. Nos blocos 3 e 4, some ao básico os recortes específicos do **Regimento Interno da Câmara (arts. 25–64 e 95–200)** e do **Regimento Comum (arts. 1º–71)**. Para Divulgação Institucional, use o processo legislativo detalhado como apoio ao básico quando o tema fizer a ponte com uma competência, sessão ou comissão do programa.
+
+**Leitura complementar:** os artigos sobre Executivo, Judiciário e funções essenciais à Justiça ajudam a entender relações entre instituições, mas esses três recortes não são tópicos autônomos do bloco básico de Constitucional. Os mapas visuais servem de apoio à leitura dos dispositivos do seu cargo.
 
 ## 1. Fundamentos, direitos e organização constitucional
 

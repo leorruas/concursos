@@ -5,7 +5,7 @@ title: "Riscos, prevenção e diagnóstico de crises de comunicação"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-11
 ---
 
 # Riscos, prevenção e diagnóstico de crises de comunicação
@@ -18,7 +18,7 @@ updated: 2026-11-11
 
 A comunicação participa do monitoramento de públicos e fontes, do diálogo, do esclarecimento e do encaminhamento de demandas. Sua eficácia depende também da **correção das causas operacionais**, das decisões da gestão e da proteção dos afetados. O número de postagens negativas nunca deve substituir a investigação da ocorrência.
 
-Pré-requisitos: [[3 - Materias/Comunicacao/07 - gestao de crises|Gestão de crises: nota canônica e recorte FGV]], [[3 - Materias/Comunicacao/52 - comunicacao institucional finalidade funcoes e publicos|Comunicação institucional]], [[3 - Materias/Comunicacao/53 - identidade imagem e reputacao organizacional conceitos autores e fronteiras|Reputação]] e [[3 - Materias/Comunicacao/15 - publicos e stakeholders|Stakeholders]].
+Pré-requisitos: [[3 - Materias/Comunicacao/07 - gestao de crises|Gestão de crises: fundamentos]], [[3 - Materias/Comunicacao/52 - comunicacao institucional finalidade funcoes e publicos|Comunicação institucional]], [[3 - Materias/Comunicacao/53 - identidade imagem e reputacao organizacional conceitos autores e fronteiras|Reputação]] e [[3 - Materias/Comunicacao/15 - publicos e stakeholders|Stakeholders]].
 
 ## Classificação inicial: risco, issue, incidente, emergência e crise
 
@@ -80,11 +80,11 @@ As cinco perguntas seguintes são **roteiro didático**, não uma taxonomia auto
 
 Uma **matriz de probabilidade e impacto** pode auxiliar a priorizar riscos futuros, desde que os critérios de gravidade e a incerteza sejam claros. Ela não decide automaticamente o que pode ser ignorado. Danos graves a poucas pessoas podem exigir ação imediata ainda que a probabilidade estimada seja baixa.
 
-A **SCCT de Coombs** tem outra finalidade: classificar situações conforme a **responsabilidade atribuída à organização** e relacioná-las à ameaça reputacional e à estratégia comunicacional. Não substitui análise técnica ou jurídica.
+A **Teoria Situacional da Comunicação de Crise (SCCT, na sigla em inglês) de Coombs** tem outra finalidade: classificar situações conforme a **responsabilidade atribuída à organização** e relacioná-las à ameaça reputacional e à estratégia comunicacional. Não substitui análise técnica ou jurídica.
 
 ## Coombs: três grupos de crises e dois intensificadores
 
-**W. Timothy Coombs**, em [*Protecting Organization Reputations During a Crisis* (2007)](https://doi.org/10.1057/palgrave.crr.1550049), desenvolve a **Teoria Situacional da Comunicação de Crise (SCCT)** para analisar como públicos atribuem responsabilidade e avaliam uma organização em crise.
+**W. Timothy Coombs**, em [*Protecting Organization Reputations During a Crisis* (2007)](https://doi.org/10.1057/palgrave.crr.1550049), desenvolve a SCCT para analisar como públicos atribuem responsabilidade e avaliam uma organização em crise.
 
 | Grupo | Critério situacional | Responsabilidade atribuída inicialmente | Exemplo ilustrativo |
 | :--- | :--- | :--- | :--- |
@@ -94,15 +94,17 @@ A **SCCT de Coombs** tem outra finalidade: classificar situações conforme a **
 
 Os grupos são **tipos de atribuição de responsabilidade**, não fases da crise nem gradações de número de vítimas. Uma organização pode ser vítima de uma ação externa e precisar proteger seriamente as pessoas afetadas. Uma falha técnica pequena pode envolver responsabilidade elevada se houver negligência.
 
-**Histórico de crises semelhantes** e **relacionamento ou reputação anterior desfavorável** são fatores que intensificam ameaça reputacional. A mesma falha pode provocar avaliações diferentes quando um órgão já demonstrou reiteradamente pouca atenção aos usuários.
+**Histórico de crises semelhantes** e **relacionamento ou reputação anterior desfavorável** são fatores que intensificam ameaça reputacional. A mesma falha pode provocar avaliações diferentes quando um órgão já demonstrou reiteradamente pouca atenção aos usuários. Histórico e reputação prévia não criam um quarto grupo: modificam a avaliação inicial da ameaça e podem agravar a atribuição percebida.
 
 **Procedimento resumido da SCCT:** identificar o tipo e a responsabilidade inicialmente atribuída; considerar histórico e relacionamento anterior; avaliar a ameaça reputacional. **Não equivale a decidir culpa legal**, nem autoriza começar a crise pela defesa da imagem quando há pessoas sob risco.
+
+**Aplicação:** em uma pane do portal, restaure o acesso e informe alternativas enquanto apura o evento. Uma falha técnica imprevista pode ser percebida como acidental; avisos de risco documentados e ignorados podem deslocar a percepção para uma crise prevenível. A fase temporal pode ser aguda nos dois casos.
 
 A relação entre grupos e respostas é aprofundada em [[3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao|Resposta à crise e estratégias da SCCT]].
 
 ## Steven Fink: sinais prodrômicos e uma classificação temporal diferente
 
-**Steven Fink**, em *Crisis Management: Planning for the Inevitable* (1986), utiliza quatro fases da evolução da crise: **prodrômica**, **aguda**, **crônica** e **resolução**.
+**Steven Fink**, no livro [*Crisis Management: Planning for the Inevitable* (1986)](https://books.google.com/books/about/Crisis_Management.html?id=yEp9QgAACAAJ), propõe quatro fases da evolução da crise, conforme a [exposição de Coombs publicada pela SAGE](https://cmn-cdn-001.sagepub.com/books/titles/270207/att_sb1_120143.pdf#page=10): **prodrômica**, **aguda**, **crônica** e **resolução**.
 
 A fase **prodrômica** destaca sinais antecipados que podem orientar preparação e prevenção; a **aguda** corresponde à manifestação intensa do episódio; a **crônica** envolve consequências persistentes; a **resolução** abrange seu encaminhamento final. **É outro critério**: tempo e evolução, não grau de responsabilidade atribuída como em Coombs.
 
@@ -154,16 +156,6 @@ Os casos são variações didáticas, não etapas obrigatórias de um ciclo auto
 
 **Gabarito: Errado.** Menções indicam circulação e percepção, não causalidade ou responsabilidade jurídica. **Mecanismo:** extrapolação de indicador para objeto não medido.
 
-## Auditoria dirigida dos modelos e dos três itens C/E (11/11/2026)
-
-A [publicação de Coombs de 2007, *Corporate Reputation Review*](https://doi.org/10.1057/palgrave.crr.1550049) diferencia **responsabilidade inicialmente atribuída**, **histórico de crises** e **reputação relacional anterior** como componentes da ameaça reputacional. Os grupos **vítima, acidental e prevenível** ordenam situações segundo responsabilidade percebida, não segundo duração, intensidade absoluta ou autoria jurídica do incidente. O conceito de **intensificadores** corresponde a histórico e relacionamento prévio, não a um quarto grupo de crises.
-
-Na explicação publicada em [*Ongoing Crisis Communication*, capítulo 1, SAGE (2023)](https://au.sagepub.com/sites/default/files/upm-assets/120143_book_item_120143.pdf), Coombs apresenta o modelo de **Fink (1986)** com **quatro fases temporais**: sinais prodrômicos, episódio agudo, efeitos crônicos e resolução. Trata-se de **fonte posterior que descreve o modelo**, não de acesso direto à obra original de Fink. O conteúdo foi examinado na camada textual recuperada do PDF; a captura visual solicitada não retornou a página por falha técnica. Não atribuir a Fink os três grupos da SCCT.
-
-**Cotejo dos exercícios inéditos preexistentes deste artigo:** **item 1 Certo**, uma controvérsia monitorada por *issues management* pode permanecer sem crise aguda; **item 2 Errado**, porque equipara grupos de atribuição de responsabilidade a fases temporais de outro autor; **item 3 Errado**, porque volume de menções negativas não demonstra causa técnica nem responsabilidade jurídica. **Gabaritos mantidos, C/E/E.** A questão 2 deste artigo permanece como treino específico da troca de autores. No [[3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao|artigo 55]], o enunciado que repetia essa mesma confusão foi substituído por outro sobre os intensificadores da SCCT, com histórico editorial explícito.
-
-**Limites:** a taxonomia de risco, *issue*, incidente, emergência e crise descrita acima é uma síntese didática de planejamento, sem pretensão de ser definição legal universal ou lista formal idêntica nos autores; não houve verificação de fontes completas sobre *issues management*, nem validação dos instrumentos operacionais, nem teste de GitHub Pages. **Status: Corrigido no recorte de modelos, redundância de questões e três gabaritos; certificação integral pendente.**
-
 ## Aplicação discursiva e heurísticas
 
 Em uma peça técnica para a Câmara, separar **fatos verificados, hipóteses, públicos afetados, gravidade, contexto, histórico e capacidade de resposta**. A proposta pode prever responsáveis, revisão de operação, canais acessíveis, critérios de escalada, fontes e exercícios de preparação.
@@ -178,4 +170,4 @@ Em uma peça técnica para a Câmara, separar **fatos verificados, hipóteses, p
 - CENTERS FOR DISEASE CONTROL AND PREVENTION. [*Crisis & Emergency Risk Communication Manual*](https://www.cdc.gov/cerc/php/cerc-manual/index.html).
 - [[3 - Materias/Comunicacao/07 - gestao de crises|Gestão de crises: nota compartilhada preservada]], [[3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao|Resposta à crise: etapas, estratégias, canais e avaliação]].
 
-**Proveniência:** as perguntas de diagnóstico e matrizes de observação são ferramentas **didáticas**, não taxonomias literais de Coombs ou Fink. Recomendações de comunicação não são automaticamente normas brasileiras. Os itens C/E são inéditos e a publicação não equivale a estudo ou retenção.
+**Proveniência:** as perguntas de diagnóstico e matrizes de observação são ferramentas **didáticas**, não taxonomias literais de Coombs ou Fink nem definições jurídicas universais. Recomendações de comunicação não são automaticamente normas brasileiras. Os itens C/E são inéditos e a publicação não equivale a estudo ou retenção.

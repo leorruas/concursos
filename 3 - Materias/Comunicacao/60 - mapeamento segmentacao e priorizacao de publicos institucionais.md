@@ -5,7 +5,7 @@ title: "Mapeamento, segmentação e priorização de públicos institucionais"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-11
 ---
 
 # Mapeamento, segmentação e priorização de públicos institucionais
@@ -90,7 +90,7 @@ A matriz usualmente atribuída a **Aubrey Mendelow** separa stakeholders pela co
 
 ## Mitchell, Agle e Wood (1997): poder, legitimidade e urgência
 
-Em *Toward a Theory of Stakeholder Identification and Salience* (1997), **Ronald K. Mitchell, Bradley R. Agle e Donna J. Wood** analisam a **saliência dos stakeholders para os gestores**: em que medida os gestores dão prioridade a demandas concorrentes. O modelo combina três **atributos percebidos**:
+Em [*Toward a Theory of Stakeholder Identification and Salience* (1997)](https://journals.aom.org/doi/10.5465/AMR.1997.9711022105), **Ronald K. Mitchell, Bradley R. Agle e Donna J. Wood** analisam a **saliência dos stakeholders para os gestores**: em que medida os gestores dão prioridade a demandas concorrentes. O modelo combina três **atributos percebidos**:
 
 **Poder:** capacidade de um ator influenciar a relação ou fazer prevalecer sua vontade. **Legitimidade:** percepção de que a ação, a reivindicação ou o relacionamento é apropriado segundo normas e valores relevantes. **Urgência:** medida em que a reivindicação demanda atenção imediata, combinando **sensibilidade temporal e criticidade**.
 
@@ -156,6 +156,10 @@ As [*OECD Guidelines for Citizen Participation Processes* (2022)](https://doi.or
 
 **Inclusão e acessibilidade:** identificar barreiras de internet, leitura, deficiência, idioma, tempo e deslocamento; fornecer alternativas e testar a compreensão. Uma ação destinada a “todos os cidadãos” pode excluir pessoas se utilizar apenas rede social inacessível a parte do público.
 
+O [art. 8º do Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html) estabelece que a Câmara se comunique com **todos os cidadãos brasileiros**, ampliando o acesso ao Legislativo. Seu parágrafo único atribui à Diretoria Executiva de Comunicação e Mídias Digitais o **mapeamento de públicos internos e externos** e o gerenciamento do relacionamento segundo características e temas de interesse, utilizando canais adequados. Essa obrigação institucional de inclusão **não é substituída** por uma matriz gerencial de priorização.
+
+**Aplicação:** se a mudança na consulta à tramitação afeta cidadãos com conexão precária, compare registros do atendimento, testes de acesso e entrevistas com quem não conseguiu usar o portal. A situação é hipotética. Satisfação entre usuários habituais não mede exclusão; mantenha aviso no canal oficial e prepare uma alternativa acessível. Priorizar a escuta dos mais afetados não exige concentrar toda a comunicação nos mais influentes.
+
 **Devolutiva:** informar como contribuições foram analisadas, quais decisões foram tomadas, o que não foi incorporado e por quê. Disponibilizar formulário não prova participação com influência sobre decisões.
 
 **Limite:** a OCDE apresenta diretrizes de boas práticas, não uma regra jurídica brasileira que permita ignorar normas de transparência, proteção de dados ou participação aplicáveis ao órgão.
@@ -201,7 +205,7 @@ O quadro é **hipotético**, não lista fechada dos públicos da Câmara. As est
 
 **Caso 4, muda a influência:** o grupo tem demanda legítima e urgente, mas pouco poder. Na tipologia de Mitchell, a combinação é **dependente**, e não definitiva; o baixo poder não afasta a obrigação de avaliar sua demanda.
 
-**Caso 5, muda a urgência:** a mesma demanda passa a ter também poder de influência sobre a decisão. Se os três atributos estão presentes, torna-se **definitiva** no modelo de saliência, sem que isso prove melhor direito do que os demais.
+**Caso 5, acrescenta-se poder:** o grupo se articula e ganha influência sobre a decisão. Se a demanda segue legítima e urgente, o grupo passa de **dependente** a **definitivo** no modelo de saliência. A mudança de classificação não cria nem retira direitos.
 
 **Caso 6, muda a forma de participação:** o órgão oferece alternativa presencial e retorna às pessoas sobre contribuições acolhidas e rejeitadas. Melhoram as condições de **acesso e devolutiva**; ainda é necessário investigar quem ficou excluído e que influência efetiva ocorreu.
 
@@ -221,13 +225,7 @@ O quadro é **hipotético**, não lista fechada dos públicos da Câmara. As est
 
 **Gabarito: Certo.** A matriz é ferramenta gerencial e não mede, sozinha, impacto ou direitos de acesso. **Mecanismo:** limite de inferência e aplicação ao setor público.
 
-## Oficina de decisão: públicos com baixo poder e alta exposição ao serviço
-
-**Situação:** uma mudança na consulta à tramitação legislativa afeta jornalistas, servidores, pesquisadores e cidadãos com conexão precária. A equipe propõe comunicar apenas aos grupos com maior influência política. A **matriz de poder e interesse** ajuda a ordenar esforços de relacionamento, mas não prova que cidadãos com pouco poder possam ser excluídos do acesso à informação. A **saliência de Mitchell, Agle e Wood** examina outra pergunta: **poder, legitimidade e urgência**, cuja combinação muda a classe do stakeholder. A abordagem situacional de **Grunig** investiga reconhecimento de problemas e comportamentos comunicacionais, também distinta de poder institucional.
-
-O [art. 8º do Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html) estabelece que a Câmara se comunique com **todos os cidadãos**, ampliando o acesso ao Legislativo. Seu parágrafo único atribui à Diretoria Executiva de Comunicação e Mídias Digitais o **mapeamento de públicos internos e externos** e o gerenciamento do relacionamento segundo características e temas de interesse, utilizando canais adequados. Essa obrigação institucional de inclusão **não é substituída** por uma matriz gerencial de priorização.
-
-**Caso progressivo:** (A) usuários habituais relatam satisfação: dado de experiência desse segmento, não de todos os cidadãos; (B) uma pesquisa encontra cidadãos que não acessam o portal por barreiras técnicas: grupo pouco visível na análise de audiência que exige inclusão; (C) um grupo afetado por prazo iminente apresenta demanda legítima e urgente, mas sem influência: em Mitchell, pode ser **dependente**; (D) adquire poder para influenciar a decisão: os três atributos juntos correspondem à categoria **definitiva**. O diagnóstico deve indicar método de identificação de públicos, evidências de necessidades e retorno institucional, sem confundir uma alteração no modelo teórico com atribuição de direitos.
+### Treino complementar: inclusão e saliência
 
 **Item 4, inédito.** Na política de comunicação da Câmara, o mapeamento de públicos por canais adequados autoriza excluir da comunicação os cidadãos que ocupem o quadrante de baixo poder e baixo interesse em uma matriz gerencial de stakeholders.
 
@@ -237,7 +235,7 @@ O [art. 8º do Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/at
 
 **Gabarito: Certo.** A assertiva diferencia duas combinações de atributos. São **exercícios autorais**, não itens históricos do Cebraspe.
 
-**Fontes:** [Ato 218/2025, art. 8º](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html); [Mitchell, Agle e Wood (1997)](https://doi.org/10.5465/AMR.1997.9711022105); [OCDE, diretrizes para participação cidadã (2022)](https://www.oecd.org/en/publications/oecd-guidelines-for-citizen-participation-processes_f765caf6-en.html). O caso é hipotético, sem atribuição de condições reais aos públicos da Câmara.
+Para aprofundar o planejamento de escuta e devolutiva, veja as [diretrizes de participação cidadã da OCDE (2022)](https://www.oecd.org/en/publications/oecd-guidelines-for-citizen-participation-processes_f765caf6-en.html).
 
 ## Aplicação discursiva e heurísticas
 
@@ -254,6 +252,6 @@ Para a Câmara, começar pela **decisão ou serviço** e pelas consequências. I
 - FRANÇA, Fábio. *Públicos: como identificá-los em uma nova visão estratégica* (2004; outras edições e desenvolvimentos). Conceituação lógica de públicos. Ver [aplicação e quadro baseado em França (2009), repositório UNESP](https://repositorio.unesp.br/server/api/core/bitstreams/4e22ac47-7f90-487f-a1a0-b3d37254f70d/content).
 - MENDELOW, Aubrey. Modelo poder e interesse, atribuição convencional na literatura de gestão estratégica; consultar a [[3 - Materias/Comunicacao/15 - publicos e stakeholders|nota-base]] para seus quatro quadrantes.
 - OECD. [*OECD Guidelines for Citizen Participation Processes* (2022)](https://doi.org/10.1787/f765caf6-en). Dez passos, inclusão, acessibilidade, método e devolutiva.
-- [[3 - Materias/Comunicacao/15 - publicos e stakeholders|Públicos e stakeholders: nota FGV preservada]], [[3 - Materias/Comunicacao/52 - comunicacao institucional finalidade funcoes e publicos|Comunicação institucional]], [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|Planejamento de comunicação]].
+- [[3 - Materias/Comunicacao/15 - publicos e stakeholders|Públicos e stakeholders: fundamentos]], [[3 - Materias/Comunicacao/52 - comunicacao institucional finalidade funcoes e publicos|Comunicação institucional]], [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|Planejamento de comunicação]].
 
 **Precisão editorial:** as categorias de França, Mitchell e Grunig têm **objetos distintos**; seus nomes não devem ser misturados. As etapas do roteiro e as tabelas de aplicação são didáticas, não novas estruturas autorais. A classificação de públicos não substitui critérios jurídicos de acesso, transparência, privacidade ou participação. Os itens C/E são inéditos, sem alegação de cobrança efetiva por Cebraspe. Publicação editorial não equivale a estudo, revisão pessoal ou retenção.

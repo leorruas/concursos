@@ -11,6 +11,11 @@ updated: 2026-11-11
 
 **Pergunta central:** o público consegue entender o que precisa fazer e consegue executar essa tarefa no canal escolhido?
 
+<!-- concurso:camara-2026 -->
+**Nesta trilha, o foco é acessibilidade digital:** remover barreiras para perceber, compreender e operar conteúdos e interfaces, inclusive com tecnologias assistivas. Para a lei, as técnicas de reescrita e o Manual de Roedel, comece por [[3 - Materias/Comunicacao/76 - manual de linguagem simples patricia roedel planejamento desenvolvimento e avaliacao|Linguagem simples na Câmara: Lei nº 15.263/2025 e Manual de Patrícia Roedel]]. Uma orientação pode ser clara e, mesmo assim, inacessível se o formulário não funcionar por teclado.
+<!-- /concurso -->
+
+<!-- concurso:dataprev-2026 -->
 Linguagem simples e acessibilidade digital são conceitos complementares, mas não equivalentes. **Linguagem simples** procura fazer com que a pessoa encontre, compreenda e use a informação. **Acessibilidade digital** busca remover barreiras para que conteúdos, interfaces e serviços possam ser percebidos, operados e compreendidos por pessoas com diferentes necessidades de acesso, inclusive com tecnologias assistivas.
 
 > [!IMPORTANT]
@@ -67,9 +72,8 @@ Para textos dirigidos ao cidadão, a lei prevê, entre outras técnicas:
 
 O art. 5º, XI, determina que a Administração não use novas formas de flexão de gênero e número em desacordo com as regras gramaticais consolidadas, o Vocabulário Ortográfico da Língua Portuguesa e o Acordo Ortográfico.
 
-<!-- concurso:dataprev-2026 -->
 Esse dispositivo é especialmente relevante porque a **FGV já o cobrou em 2026**, em prova de Comunicação Social/Relações Públicas da Assembleia Legislativa de Rondônia, construindo distratores que exageravam ou deslocavam outras técnicas previstas na lei.
-<!-- /concurso -->
+
 
 ### Comunidades indígenas
 
@@ -86,6 +90,7 @@ Simplificar não significa necessariamente informalizar. Uma comunicação pode 
 - **Linguagem coloquial**: caracteriza-se por maior informalidade e proximidade com usos cotidianos da língua.
 
 Essas categorias podem se aproximar em determinados contextos, mas não são sinônimas. A escolha do tom depende da instituição, do público, do canal e da situação.
+<!-- /concurso -->
 
 ## 3. Acessibilidade digital: obrigação, padrões e modelos
 

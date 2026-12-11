@@ -62,7 +62,6 @@ Este é o roteiro de **Comunicação Social para Divulgação Institucional (Car
 - [[3 - Materias/Comunicacao/51 - gestao do clima pela comunicacao alcance limites e avaliacao|Gestão do clima pela comunicação: escuta, justiça, segurança psicológica e limites]]
 - [[3 - Materias/Comunicacao/52 - comunicacao institucional finalidade funcoes e publicos|Comunicação institucional: finalidade, funções, públicos e limites]]
 - [[3 - Materias/Comunicacao/53 - identidade imagem e reputacao organizacional conceitos autores e fronteiras|Identidade, imagem e reputação organizacional: conceitos, autores e fronteiras]]
-- [[3 - Materias/Comunicacao/10 - linguagem simples|Linguagem simples e acessibilidade digital]]
 - [[3 - Materias/Comunicacao/11 - etica em comunicacao|Ética em comunicação]]
 - [[3 - Materias/Comunicacao/12 - producao editorial e design|Produção editorial e design]]
 - [[3 - Materias/Comunicacao/15 - publicos e stakeholders|Públicos e stakeholders]]
@@ -82,9 +81,15 @@ Este é o roteiro de **Comunicação Social para Divulgação Institucional (Car
 - [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Ato da Mesa nº 218/2025: política de comunicação social da Câmara]]
 - [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos e linguagem|Manual de Comunicação da Câmara: critérios editoriais, linguagem e procedimentos]]
 - [[3 - Materias/Comunicacao/74 - inteligencia artificial na comunicacao processos e riscos eticos|Inteligência artificial na comunicação: processos, validação e riscos éticos]]
-- [[3 - Materias/Comunicacao/75 - linguagem simples tecnicas compreensao e limites|Linguagem simples: técnicas, compreensão, testes e limites]]
-- [[3 - Materias/Comunicacao/76 - manual de linguagem simples patricia roedel planejamento desenvolvimento e avaliacao|Patricia Roedel: Manual de Linguagem Simples, planejamento, desenvolvimento e avaliação]]
+
+### Linguagem simples, acessibilidade e usabilidade
+
+- [[3 - Materias/Comunicacao/76 - manual de linguagem simples patricia roedel planejamento desenvolvimento e avaliacao|Linguagem simples na Câmara: Lei nº 15.263/2025 e Manual de Patrícia Roedel]]
+- [[3 - Materias/Comunicacao/10 - linguagem simples|Linguagem simples e acessibilidade digital]]
 - [[3 - Materias/Comunicacao/77 - usabilidade metodos tecnicas e avaliacao|Usabilidade: métodos, técnicas e avaliação]]
+
+### Continuação da trilha
+
 - [[3 - Materias/Comunicacao/78 - publicidade institucional promocao pessoal e artigo 37 paragrafo 1|Publicidade institucional, promoção pessoal e art. 37, § 1º, da Constituição]]
 - [[3 - Materias/Comunicacao/79 - publicidade e propaganda conceitos funcoes e limites|Publicidade e propaganda: conceitos, funções e limites]]
 - [[3 - Materias/Comunicacao/80 - teorias da publicidade e persuasao|Teorias da publicidade e persuasão: AIDA, hierarquia de efeitos, ELM e mudança de atitudes]]
@@ -141,6 +146,10 @@ Este é o roteiro de **Comunicação Social para Divulgação Institucional (Car
 - [[3 - Materias/Comunicacao/22.2 - cesca comunicacao dirigida e veiculos|Comunicação dirigida e classificação dos veículos — Cesca]]
 - [[3 - Materias/Comunicacao/22.3 - paulo nassar comunicacao integrada virtual|Comunicação integrada virtual — Paulo Nassar]]
 - [[3 - Materias/Comunicacao/24 - radiojornalismo telejornalismo e linguagem audiovisual|Radiojornalismo, telejornalismo e linguagem audiovisual]]
+
+### Consulta complementar
+
+- [[3 - Materias/Comunicacao/75 - linguagem simples tecnicas compreensao e limites|Linguagem simples: técnicas, compreensão, testes e limites]] (casos e referências das questões; não é uma segunda leitura obrigatória).
 
 ## Como usar
 

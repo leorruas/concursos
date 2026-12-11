@@ -1,14 +1,14 @@
 ---
 articleId: art-7d3e89a0b4cf1265
 articleAliases: ["3 - Materias/Comunicacao/76 - manual de linguagem simples patricia roedel planejamento desenvolvimento e avaliacao.md"]
-title: "Patricia Roedel: Manual de Linguagem Simples, planejamento, desenvolvimento e avaliação"
+title: "Linguagem simples na Câmara: Lei nº 15.263/2025 e Manual de Patrícia Roedel"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
 updated: 2026-11-11
 ---
 
-# Patricia Roedel: Manual de Linguagem Simples, planejamento, desenvolvimento e avaliação
+# Linguagem simples na Câmara: Lei nº 15.263/2025 e Manual de Patrícia Roedel
 
 ## Núcleo do conceito
 
@@ -19,6 +19,14 @@ No **Manual de Linguagem Simples: como planejar, desenvolver e testar textos que
 **Nota de autoria e escopo:** na apresentação, a autora esclarece que o livro **não constitui um manual exclusivo de Linguagem Simples do Poder Legislativo**. Foi produzido por demanda do Conselho Consultivo de Comunicação Social da Câmara, com foco em situações legislativas, mas os conceitos também podem ser usados por outras instituições. É obra didática e profissional de 2024, e **não se confunde com a Lei nº 15.263/2025**, posterior, nem com o [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos e linguagem|Manual de Comunicação da Câmara]], de escopo editorial mais amplo.
 
 **Fonte primária analisada:** [Manual de Linguagem Simples, registro e acesso pela Livraria da Câmara](https://livraria.camara.leg.br/produto/manual-de-linguagem-simples/) e [cópia pública do PDF integral da edição de 2024](https://abcpublica.org.br/wp-content/uploads/2024/12/linguagem_simples_roedel-1.pdf), edição Edições Câmara, 2024, e [registro na Biblioteca Digital da Câmara](https://bd.camara.leg.br/bd/items/706f93f7-3180-463c-a67a-47c57c2de847). Páginas referidas adiante são as **páginas impressas no livro**, não índices de arquivo.
+
+## A lei de 2025: objetivos, princípios e procedimentos
+
+A [Lei nº 15.263/2025](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm) institui a Política Nacional de Linguagem Simples para a comunicação com a população por órgãos e entidades da administração direta e indireta de todos os Poderes e entes federativos (art. 1º). O art. 4º define a abordagem por **palavras, estrutura e leiaute** que permitam **encontrar, compreender e usar** a informação. O art. 2º trata de **objetivos**, como reduzir a necessidade de intermediários, ampliar transparência e facilitar o controle social. O art. 3º trata de **princípios**, como foco no cidadão e facilitação do exercício de direitos. Não confunda essas duas listas com as técnicas de redação.
+
+O art. 5º traz um rol **exemplificativo** de técnicas: ordem direta, frases curtas, uma ideia por parágrafo, explicação de termos técnicos, siglas por extenso na primeira ocorrência, voz preferencialmente ativa, informação importante primeiro e uso de listas, tabelas ou gráficos quando couber. Incluir acessibilidade e **testar a compreensão com o público-alvo** são técnicas expressas (XVII e XVIII). O inciso XI limita novas flexões de gênero e número incompatíveis com as referências gramaticais indicadas na lei, sem proibição geral de escolhas inclusivas compatíveis com a gramática.
+
+**Limites e aplicação.** Para comunidades indígenas, publique em português e, **sempre que possível**, também na língua dos destinatários (art. 6º). O art. 7º foi vetado; o art. 8º atribui a cada Poder, em cada ente, definir diretrizes complementares. Na Câmara, o [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html), art. 9º, § 2º, prioriza linguagem simples para tornar o processo legislativo acessível. A lei e o ato são normas; o **Manual de Roedel** é um método para executar e aferir o trabalho, e não cria sozinho novas obrigações legais.
 
 ## Estrutura de Roedel: a ordem e o propósito de cada etapa
 
@@ -44,7 +52,7 @@ A definição de conteúdo examina **suporte** (celular, computador, cartaz, fol
 
 ## Etapa 2: desenvolver, quatro conjuntos de diretrizes
 
-O Manual organiza o desenvolvimento em **arquitetura da informação** (p. 44), **estrutura das frases** (p. 54), **escolha das palavras** (p. 61) e **design** (p. 72). A ilustração na p. 42 mostra essas dimensões em relação, com design abrangendo a composição. Essa é a classificação da autora, diferente da taxonomia didática usada em [[3 - Materias/Comunicacao/75 - linguagem simples tecnicas compreensao e limites|75]].
+O Manual organiza o desenvolvimento em **arquitetura da informação** (p. 44), **estrutura das frases** (p. 54), **escolha das palavras** (p. 61) e **design** (p. 72). A ilustração na p. 42 mostra essas dimensões em relação, com design abrangendo a composição. A tabela de técnicas na [[3 - Materias/Comunicacao/75 - linguagem simples tecnicas compreensao e limites|consulta complementar]] é um resumo por tipo de intervenção, não uma taxonomia da autora.
 
 **Arquitetura da informação:** organização, ordem, agrupamento e destaque de conteúdos conforme a busca do leitor. Cabeçalhos informativos, sequência coerente, informações importantes no início e recursos que permitem varrer o texto podem facilitar a identificação do trecho relevante. Uma lista de nomes de órgãos pode ser correta e, ainda assim, pouco útil quando a pessoa procura uma ação.
 
@@ -60,6 +68,8 @@ O Manual organiza o desenvolvimento em **arquitetura da informação** (p. 44), 
 
 Roedel apresenta **objetividade** e **concisão** como princípios norteadores do desenvolvimento (p. 42). Objetividade mantém foco na pergunta e nas informações necessárias; concisão reduz excesso que não ajuda o destinatário. Uma explicação mais longa pode ser necessária para comunicar requisito jurídico com precisão.
 
+**Como reescrever sem mudar a informação:** passe de “Foi aprovado o parecer na comissão” para “A comissão aprovou o parecer sobre o projeto; isso não significa que o projeto virou lei”. Indique a etapa seguinte apenas se estiver confirmada na tramitação oficial. Clareza ajuda a entender; precisão impede alterar o efeito; objetividade mantém o foco; concisão corta só o que é dispensável.
+
 **Contraexemplo:** “Você está aprovado” é conciso e direto, mas incorreto se houve somente publicação de resultado preliminar. A versão correta talvez precise explicar o estágio do procedimento, o prazo de recurso e o caráter provisório do resultado.
 
 ## Etapa 3: avaliar, quatro famílias de instrumentos
@@ -74,6 +84,8 @@ A etapa de avaliação verifica se a mensagem funciona **para o público pretend
 | **Inspeção** | Conformidade do documento às diretrizes | Especialista utiliza checklist e indica problemas e gravidade | Resultado empírico com o público-alvo |
 
 **Não atribuir a Roedel uma obrigação universal de testar toda postagem.** Nas pp. 94 e 95, a autora pondera que a necessidade de avaliação externa varia com a **maturidade da equipe**, a familiaridade com o público, a **vida útil da informação** e sua **importância para que o cidadão cumpra um objetivo**. Ela recomenda atenção especial a informações críticas, páginas duradouras, públicos novos e equipes sem experiência no método. Produções cotidianas de notícias e posts podem não comportar teste individual externo de cada peça.
+
+**Como conduzir a avaliação:** registre o público, a tarefa e as condições; observe tentativas sem mostrar a solução; anote êxitos, dúvidas e pedidos de ajuda. Revise e repita quando necessário. Para saber se alguém entendeu o texto, peça que explique uma consequência ou aplique uma exceção; para saber se consegue usá-lo, observe a execução da tarefa.
 
 ### Testes de usabilidade: tarefa sem pista
 
@@ -121,7 +133,7 @@ Um texto de frases curtas com termos jurídicos ambíguos pode alcançar bom res
 
 **Caso de fronteira:** especialista aplica fórmula de leiturabilidade e conclui que o texto é “simples”. Sem verificar a interpretação do público e a precisão das informações, só existe evidência sobre características superficiais do texto.
 
-## Como o Cebraspe cobra: três itens inéditos Certo/Errado
+## Como o Cebraspe pode cobrar: três itens inéditos Certo/Errado
 
 **Item 1.** No método apresentado por Patricia Roedel, a escolha da arquitetura da informação, da estrutura das frases, das palavras e do design integra a etapa de desenvolvimento, ao passo que a identificação das necessidades do público-alvo faz parte do planejamento.
 
@@ -135,37 +147,9 @@ Um texto de frases curtas com termos jurídicos ambíguos pode alcançar bom res
 
 **Gabarito: Errado.** A autora propõe avaliação proporcional, destacando maturidade da equipe, tipo de peça, novo público, vida útil e criticidade da informação. O distrator transforma recomendação contextual em regra universal.
 
-## Verificação dirigida da obra e correção de fonte (11/11/2026)
-
-**Correção de acesso:** o endereço antigo do PDF no portal `gov.br/servicoscompartilhados` redirecionou, nesta retomada, para **autenticação obrigatória**. Foi substituído na introdução e nas referências por [registro oficial da obra na Livraria da Câmara](https://livraria.camara.leg.br/produto/manual-de-linguagem-simples/) e [cópia pública integral](https://abcpublica.org.br/wp-content/uploads/2024/12/linguagem_simples_roedel-1.pdf). O registro oficial confirma título, autora, edição de 2024, 109 páginas e ISBN do e-book; a cópia pública contém a edição identificada como Edições Câmara. **O texto da cópia foi cotejado por trechos, mas a inspeção visual das páginas por captura não foi concluída por falha de acesso ao arquivo no serviço de visualização.**
-
-**Trechos conferidos diretamente no texto extraído da publicação:** o sumário (pp. 7–8) distingue **planejar** (34), **desenvolver** (42) e **avaliar** (94), com arquitetura da informação, frases, palavras e design no segundo conjunto. Nas pp. 94–96, a autora explica que avaliação externa **não precisa ocorrer para cada notícia ou postagem diária**, dadas maturidade da equipe, público, vida útil e relevância do documento. Nas pp. 100–101, o procedimento de Cloze descrito omite uma palavra a cada cinco, admite desconsiderar artigos na contagem, exige **correspondência exata** e apresenta parâmetros de **45% e 60%**, que não constituem valores legais universais.
-
-**Julgamento dos três itens C/E inéditos do próprio artigo:** item 1 **Certo**, porque separa planejamento de desenvolvimento nos termos da obra; item 2 **Errado**, porque as fórmulas de leiturabilidade não substituem comprovação empírica de compreensão; item 3 **Errado**, porque a autora não exige avaliação externa universal de cada postagem. **Nenhum gabarito foi invertido e nenhuma questão real da banca foi adicionada.**
-
-**Limites:** verificação dirigida de sumário e trechos sobre avaliação, não auditoria visual integral das 109 páginas nem de todos os exemplos gráficos, cálculos, tabelas e referências. A distinção entre recomendação profissional de Roedel (2024) e exigências posteriores da **Lei nº 15.263/2025** permanece preservada. **Estado: Corrigido quanto à fonte acessível e verificado no recorte das três questões, sem certificação integral.**
-
-## Oficina: planejar, desenvolver e avaliar uma orientação legislativa (11/11/2026)
-
-**Demanda hipotética:** a área de comunicação precisa explicar ao cidadão como consultar o andamento de uma proposição. Seguindo **Patricia Roedel (2024)**, o **planejamento** identifica público, necessidade, finalidade da consulta, fonte correta e informação indispensável. No **desenvolvimento**, o texto passa a iniciar pela tarefa principal, esclarecer termos do processo legislativo sem mudar seu sentido, agrupar etapas na ordem útil e usar hierarquia visual compreensível. Na **avaliação**, é preciso verificar se pessoas do público-alvo conseguem **localizar a informação, entender a fase do processo e identificar um próximo passo**.
-
-**Teste comparativo:** a versão A é curta, mas omite uma etapa obrigatória; a B é mais longa, porém explica o requisito necessário; a C usa palavras simples, mas deixa o link de consulta inacessível. A solução não é escolher automaticamente o texto mais curto. O critério combina **precisão do conteúdo, compreensão e capacidade de executar a tarefa**. Uma fórmula de leiturabilidade pode indicar dificuldades relacionadas ao tamanho de palavras e frases; não comprova o entendimento da fase legislativa nem a navegação.
-
-**Desenho mínimo de avaliação didática:** registrar tarefa, público e condições de teste; observar tentativas sem antecipar a solução; anotar êxito, pontos de dúvida e solicitações de ajuda; revisar a peça; repetir a avaliação quando necessário. Uma pequena amostra exploratória pode identificar problemas, mas não autoriza percentuais populacionais. Avaliar todas as postagens da mesma forma, independentemente de risco, novidade e vida útil, não é exigência universal do manual de Roedel.
-
-**Item 4, inédito.** No método de Roedel, a definição do público e do objetivo da informação antecede a escolha de estrutura, palavras e leiaute, enquanto a avaliação deve investigar a compreensão e o uso pelo destinatário.
-
-**Gabarito: Certo.** O planejamento informa as decisões do desenvolvimento, e o resultado é observado na etapa de avaliação.
-
-**Item 5, inédito.** Um texto que obtém boa pontuação em fórmula de leiturabilidade pode ser considerado plenamente validado para orientar o cidadão, mesmo que participantes não consigam completar a tarefa descrita.
-
-**Gabarito: Errado.** Leiturabilidade é indício baseado em características formais e não substitui evidência de compreensão ou desempenho na tarefa.
-
-**Fontes e alcance:** [Roedel, *Manual de Linguagem Simples*, Edições Câmara (2024)](https://livraria.camara.leg.br/produto/manual-de-linguagem-simples/), planejamento, desenvolvimento e avaliação; [[3 - Materias/Comunicacao/75 - linguagem simples tecnicas compreensao e limites|Lei de linguagem simples e técnicas]]. Casos e itens são autorais, sem alegação de prova real Cebraspe ou teste de cidadãos realizado nesta implementação.
-
 ## Relações com outros temas e heurísticas
 
-[[3 - Materias/Comunicacao/10 - linguagem simples|Linguagem simples e acessibilidade digital]] conserva a **base jurídica e técnica geral**. [[3 - Materias/Comunicacao/75 - linguagem simples tecnicas compreensao e limites|Linguagem simples: técnicas, compreensão, testes e limites]] desenvolve as técnicas e limites sob a Lei nº 15.263/2025; esta nota trata da **estrutura própria de Roedel em 2024**, anterior à lei. [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos e linguagem|Manual de Comunicação da Câmara: critérios editoriais, linguagem e procedimentos]] trata do outro manual da Câmara. [[3 - Materias/Comunicacao/70 - transparencia publica aplicada a comunicacao institucional|Transparência]] conecta linguagem e acesso à informação.
+Para barreiras de acesso, siga para [[3 - Materias/Comunicacao/10 - linguagem simples|Linguagem simples e acessibilidade digital]]; para método, tarefas e indicadores, leia [[3 - Materias/Comunicacao/77 - usabilidade metodos tecnicas e avaliacao|Usabilidade: métodos, técnicas e avaliação]]. A [[3 - Materias/Comunicacao/75 - linguagem simples tecnicas compreensao e limites|consulta complementar de linguagem simples]] preserva casos e referências usados nas questões. O [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos e linguagem|Manual de Comunicação da Câmara: critérios editoriais, linguagem e procedimentos]] é o outro manual, de escopo editorial mais amplo.
 
 **Heurísticas:** quem e o quê → **planejar**; arquitetura, frase, palavra, design → **desenvolver**; tarefa, compreensão, fórmula, inspeção → **avaliar**. Problema ao **encontrar caminho**: usabilidade; erro de **interpretação do texto**: compreensão; média de sílabas e frases: leiturabilidade; conferência por checklist profissional: inspeção. **3 a 5 participantes** é orientação prática da obra, não regra universal de representatividade. **Clareza é meta; concisão é meio condicionado à precisão.**
 
@@ -175,4 +159,4 @@ Um texto de frases curtas com termos jurídicos ambíguos pode alcançar bom res
 - CÂMARA DOS DEPUTADOS. [Registro bibliográfico do Manual](https://bd.camara.leg.br/bd/items/706f93f7-3180-463c-a67a-47c57c2de847), edição 2024.
 - [[3 - Materias/Comunicacao/75 - linguagem simples tecnicas compreensao e limites|Linguagem simples: técnicas e limites]]: aplicação da legislação posterior; preservada.
 
-**Limite:** classificações, prazos de teste e índices apresentados como orientações da autora não constituem, por si, exigências legais da Câmara. O estudo e a retenção devem ser aferidos em atividade própria, não pela publicação.
+**Limite:** os instrumentos e índices de Roedel são orientações do método, não limiares jurídicos universais.

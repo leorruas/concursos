@@ -113,7 +113,7 @@ Na prova do MPU 2025, a FGV cobrou **amostragem por cotas** como integrante do g
 > [!WARNING]
 > **Amostra grande ≠ amostra probabilística.** Aumentar o número de respostas não corrige automaticamente viés de seleção.
 
-<a id="cotejo-metodologico-desenho-amostral-e-inferencia-11112026"></a>
+<a id="cotejo-metodologico-desenho-amostral-e-inferencia-11-11-2026"></a>
 
 **Coleta online não define a amostragem.** Uma equipe pode sortear pessoas de uma lista e entrevistá-las online; o sorteio faz parte do desenho. Um formulário aberto, respondido por adesão, não vira probabilístico só por receber muitas respostas. Informe como as pessoas foram selecionadas, quem ficou de fora e quais conclusões os dados sustentam, como orienta a [Associação Americana de Pesquisa de Opinião Pública (AAPOR)](https://aapor.org/standards-and-ethics/disclosure-standards/).
 

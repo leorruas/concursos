@@ -11,7 +11,7 @@ concursoId: "camara-2026"
 
 # Relatório de estudos: Câmara dos Deputados
 
-Esta é a **página própria de resultados e recomendações de estudo** da Câmara dos Deputados, Cargo 1, Divulgação Institucional. Ela aparece como uma entrada de navegação, separada das matérias e da página inicial. **O conteúdo individual é privado** e só poderá ser apresentado dinamicamente após integração autenticada com `leorruas/concurso-dados`.
+Esta é uma **referência histórica** da Câmara dos Deputados, Cargo 1, Divulgação Institucional. Não faz parte da grade de matérias. Para resultados individuais, use **Meus resultados** na área autenticada. Esta página pública não exibe dados pessoais.
 
 ## Placar
 

@@ -20,6 +20,7 @@ const nodes=Object.fromEntries(['orientacoes-container','pastas-container','pain
 const todasAsPastas={};
 for (const c of catalogo.contests) for (const s of c.subjects) todasAsPastas[s.categoria] ||= [{categoria:s.categoria}];
 todasAsPastas['Calculo Mental']=[{categoria:'Calculo Mental'}];
+todasAsPastas['Relatorio de Estudos']=[{articleId:'art-e1d0a2026ca8f010',categoria:'Relatorio de Estudos'}];
 const saved=[];
 const ctx={
   console, document:{getElementById:id=>nodes[id]||null,createElement:()=>new Element()},
@@ -37,13 +38,9 @@ vm.runInContext(fs.readFileSync(new URL('../web/02-data-home.js',import.meta.url
 const cards=()=>nodes['pastas-container'].children;
 const numeros=()=>cards().map(c=>c.innerHTML.match(/indice-numero">([^<]+)</)?.[1]);
 function conferir(id,total){
-  const comRelatorio=id==='camara-2026';
-  assert.equal(cards().length,total+(comRelatorio?1:0),id);
-  assert.deepEqual(numeros().slice(0,total),Array.from({length:total},(_,i)=>String(i+1).padStart(2,'0')));
-  if(comRelatorio){
-    assert.equal(numeros().at(-1),'•','Relatório tem entrada visual própria, fora das matérias do edital');
-    assert(cards().at(-1).innerHTML.includes('relatório de estudos'),'Faltou cartão de relatório');
-  }
+  assert.equal(cards().length,total,id);
+  assert.deepEqual(numeros(),Array.from({length:total},(_,i)=>String(i+1).padStart(2,'0')));
+  assert.ok(!cards().some(card=>card.href.includes('Relatorio de Estudos')||card.href.includes('art-e1d0a2026ca8f010')),id);
 }
 ctx.renderizarPainelConcursoHome();ctx.renderizarPastas();
 conferir('cgu-2026',15);
@@ -54,4 +51,9 @@ ctx.selecionarConcurso('camara-2026');conferir('camara-2026',11);
 const botao=nodes['concurso-home-conteudo'].buttons.find(x=>x.dataset.concursoId==='cgu-2026');
 assert.ok(botao);botao.click();conferir('cgu-2026',15);
 assert.equal(saved.at(-1)[1],'cgu-2026');
-console.log('SUCESSO: grade filtra CGU (15), Dataprev (6), Câmara (11 matérias + relatório) e mantém numeração e seletor.');
+vm.runInContext('modoBibliotecaCompleta = true',ctx);
+ctx.renderizarPastas();
+assert.ok(cards().some(card=>card.href.includes('Calculo Mental')));
+assert.ok(!cards().some(card=>card.href.includes('Relatorio de Estudos')||card.href.includes('art-e1d0a2026ca8f010')));
+assert.ok(fs.existsSync(new URL('../3 - Materias/Relatorio de Estudos/relatorio-de-estudos.md',import.meta.url)));
+console.log('SUCESSO: grade de CGU, Dataprev, Câmara e biblioteca sem cartões de relatório; arquivo histórico preservado.');

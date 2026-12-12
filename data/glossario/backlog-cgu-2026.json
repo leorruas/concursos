@@ -69,7 +69,7 @@
     {
       "subjectId": "evidencias-dados-ia",
       "label": "Evidências, Dados e IA",
-      "count": 10,
+      "count": 11,
       "examBlock": "P2",
       "editorialPriority": "C"
     },
@@ -3409,6 +3409,15 @@
       "examBlock": "P3",
       "editorialPriority": "B",
       "articleCandidate": "3 - Materias/Direito Administrativo/08 - licitacoes e contratos.md",
+      "status": "planned"
+    },
+    {
+      "id": "glo-privacidade-diferencial",
+      "term": "Privacidade diferencial",
+      "subjectId": "evidencias-dados-ia",
+      "examBlock": "P2",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Evidencias Dados e IA/04 - escuta rastreabilidade e protecao de fontes.md",
       "status": "planned"
     }
   ],

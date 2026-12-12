@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "evidencias-dados-ia",
+  "entries": [
+    {
+      "id": "glo-privacidade-diferencial",
+      "term": "Privacidade diferencial",
+      "aliases": [
+        "Differential privacy",
+        "Privacidade diferencial em dados"
+      ],
+      "definition": "Garantia matemática que limita o quanto a chance de cada resultado divulgado muda se os dados de uma pessoa forem incluídos ou retirados. Serve para divulgar estatísticas reduzindo o que elas revelam sobre a participação de cada pessoa.",
+      "example": "Um órgão divulga a contagem de respostas a uma pesquisa com um pequeno ajuste aleatório, calibrado para a proteção escolhida. Assim, a presença ou ausência de uma pessoa muda pouco as probabilidades dos números publicados.",
+      "contrast": "Retirar o nome ou substituí-lo por um código não limita o que os resultados revelam. A privacidade diferencial limita matematicamente essa mudança nas saídas de um mecanismo; não torna o arquivo original anônimo.",
+      "cebraspeTrap": "Adicionar qualquer ruído não garante privacidade diferencial. A proteção depende de como o ruído é calibrado, do que conta como uma contribuição e das divulgações acumuladas; não promete risco zero.",
+      "sources": [
+        {
+          "label": "NIST, SP 800-226 (2025): diretrizes para avaliar garantias de privacidade diferencial",
+          "url": "https://csrc.nist.gov/pubs/sp/800/226/final"
+        }
+      ],
+      "status": "reviewed",
+      "subjectIds": [
+        "evidencias-dados-ia"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-b7e4092af5c348d1"
+      ]
+    }
+  ]
+}

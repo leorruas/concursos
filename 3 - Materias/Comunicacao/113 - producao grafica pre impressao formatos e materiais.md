@@ -5,12 +5,14 @@ title: "Produção gráfica: pré-impressão, formatos e materiais"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Produção gráfica: pré-impressão, formatos e materiais
 
 ## Núcleo do conceito
+
+**Pergunta central:** como conferir se o folheto terá o tamanho, a cor e o acabamento previstos e se a versão digital poderá ser lida com tecnologia assistiva?
 
 **Situação concreta:** uma equipe da Câmara diagramou um folheto de orientação sobre audiências públicas. Na tela, tudo parece correto. Na impressão, surge filete branco na borda, uma fotografia perde definição, o preto apresenta diferenças de tonalidade e um QR code fica próximo demais do corte. São problemas distintos: **sangria, resolução efetiva, separação de cor e margem de segurança**. Corrigi-los exige compreender o caminho do arquivo ao objeto físico.
 
@@ -49,7 +51,7 @@ A [[3 - Materias/Comunicacao/12 - producao editorial e design|Produção editori
 
 **Linha de corte (trim)** delimita a dimensão final. **Sangria (bleed)** prolonga elementos destinados a chegar à borda **para fora** dessa linha. **Margem de segurança** mantém informações essenciais **para dentro** da linha de corte. Essas áreas resolvem riscos diferentes.
 
-**Exemplo numérico:** um impresso final de 210 × 297 mm com sangria de 3 mm em todos os lados exige área total de arte de **216 × 303 mm**, sem confundir esse tamanho externo com o formato final. Textos e códigos precisam de margem interna adequada, cuja dimensão depende do produto e da gráfica. **3 mm é referência comum de sangria comercial, não obrigação universal**.
+**Exemplo de fechamento:** a gráfica solicita um folheto final de 210 × 297 mm, com sangria de 3 mm em cada lado. No arquivo, a **TrimBox** delimita a página depois do refile: 210 × 297 mm. A **BleedBox** delimita a área de sangria, que neste caso mede **216 × 303 mm** (somam-se 6 mm a cada dimensão). Estenda o fundo até esse limite e mantenha textos e códigos dentro da linha de corte, respeitando a margem de segurança combinada. Definir a BleedBox sem prolongar a arte deixa a faixa sem o fundo que deveria cobrir a tolerância de corte. Confira as duas caixas nas [configurações de página do Adobe Acrobat](https://helpx.adobe.com/acrobat/desktop/edit-documents/organize-pages/crop-pages.html). Os 3 mm são a especificação deste trabalho.
 
 **Marca de corte** indica onde aparar. **Marca de registro** apoia alinhamento das separações de impressão. **Barras de controle** podem auxiliar controle de cor e densidade. Marcas de impressão são recursos do fluxo de produção e não devem entrar na área final do conteúdo por engano.
 
@@ -87,7 +89,7 @@ Se a mesma fotografia for ampliada para **40 cm**, a densidade aproximada cai pa
 
 ## Arquivos: PDF, PDF/X, fontes e transparências
 
-**PDF** é formato de documento que pode conter texto, fontes, vetores, fotografias, camadas e metadados. **PDF/X** é uma família de padrões ISO para intercâmbio de arquivos gráficos, com exigências relativas a condições de impressão e características técnicas que variam por parte/versão.
+**PDF (*Portable Document Format*, formato de documento portátil)** é formato de documento que pode conter texto, fontes, vetores, fotografias, camadas e metadados. **PDF/X** (PDF para intercâmbio gráfico) é uma família de padrões da Organização Internacional de Normalização (ISO) para intercâmbio de arquivos gráficos, com exigências relativas a condições de impressão e características técnicas que variam por parte/versão.
 
 | Decisão | Finalidade | Pegadinha |
 | :--- | :--- | :--- |
@@ -98,7 +100,9 @@ Se a mesma fotografia for ampliada para **40 cm**, a densidade aproximada cai pa
 | **Achatar transparência** | Resolver transparência em objetos adequados a determinado fluxo | Tratar achatamento como requisito universal atual |
 | **Preflight** | Testar arquivo contra perfil de requisitos | Concluir que sucesso técnico prova correção editorial |
 
-**PDF/X-1a versus PDF/X-4:** diferença central para prova inclui **transparência viva e fluxos de cor**. PDF/X-4 costuma permitir transparência ao longo do arquivo e gerenciamento de cor mais flexível, enquanto o PDF/X-1a utiliza condições mais restritivas. A escolha final depende da gráfica e de seu fluxo de saída, não de uma hierarquia abstrata “versão maior sempre melhor”.
+**Para a gráfica**, confirme qual variante da família ISO 15930 o fornecedor aceita. No PDF/X-1a, as transparências precisam ser achatadas; o PDF/X-4 admite transparências vivas e gerenciamento de cor compatível com o fluxo de saída. Confira também fontes, caixas de página e condição de impressão. [Adobe: criação de arquivos PDF](https://helpx.adobe.com/br/illustrator/using/creating-pdf-files.html) · [PDF Association: requisitos de PDF/X](https://pdfa.org/technical-side-and-requirements-of-pdfx/).
+
+**Para a versão digital**, verifique se a estrutura marcada identifica títulos, listas, cabeçalhos e células de tabelas; confira o idioma, os textos alternativos das imagens informativas e a ordem de leitura. Em uma tabela de horários, teste se o leitor de tela associa cada horário à audiência certa. Um arquivo pode reproduzir a tabela perfeitamente no papel e perder essa relação na leitura assistida. Exporte versões específicas quando necessário e confira cada uma pelo uso a que se destina. [Adobe: criar e verificar PDFs acessíveis](https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html).
 
 **Fontes incorporadas** preservam informações tipográficas necessárias; **texto em curvas** torna os caracteres formas geométricas, afetando busca, extração e acessibilidade. **Arquivos abertos** de editoração podem depender de vínculos, imagens e fontes; um **pacote de produção** reúne os recursos necessários sob regras de licença e envio.
 
@@ -189,23 +193,9 @@ Se a mesma fotografia for ampliada para **40 cm**, a densidade aproximada cai pa
 
 **Errado.** Preflight verifica requisitos técnicos configurados, sem substituir revisão factual ou inspeção de saída. **Mecanismo do erro:** escopo de controle ampliado indevidamente.
 
-## Cotejo técnico: PDF/X, transparência e aceite de impressão (11/11/2026)
-
-Os padrões **PDF/X-1a e PDF/X-4** são variantes distintas da família ISO 15930. Conforme a [PDF Association](https://pdfa.org/technical-side-and-requirements-of-pdfx/), PDF/X-1a trabalha com restrições de cor adequadas à saída previamente especificada e **não admite transparência viva**; PDF/X-4 admite transparência viva, perfis de cor e recursos de fluxos mais recentes. As configurações práticas também dependem da **versão do padrão, do RIP e do fluxo da gráfica**; não inferir que qualquer arquivo exportado como PDF/X será aceito sem outras verificações. A [documentação oficial da Adobe](https://helpx.adobe.com/br/illustrator/using/creating-pdf-files.html) descreve a transparência achatada em PDF/X-1a e preservada em PDF/X-4.
-
-| Item preexistente | Resposta | Evidência e limite |
-| --- | --- | --- |
-| 1 | **Certo** | Sangria e margem de segurança atuam em direções opostas; valores concretos são especificados para produto/fornecedor. |
-| 2 | **Errado** | Alterar somente PPI sem reamostragem não cria pixels. |
-| 4 | **Errado** | **Conferência documental direta:** PDF/X-1a e PDF/X-4 diferem quanto à transparência viva e às condições de cor. |
-| 5 | **Certo** | Imposição diz respeito à ordem física na folha para impressão e montagem, não necessariamente à sequência de leitura. |
-| 8 | **Errado** | Preflight verifica propriedades técnicas configuradas, não conteúdo factual ou aprovação editorial. |
-
 **Caso integrado inédito:** uma cartilha é entregue em PDF/X-4, passa no preflight de impressão e contém uma tabela com leitura inacessível em tecnologia assistiva. A conformidade gráfica **não demonstra acessibilidade digital**, que demanda outro conjunto de critérios e testes. **C/E:** “A aprovação de um PDF/X em preflight basta para certificar que o documento pode ser lido adequadamente por tecnologia assistiva.” **Errado.** O arquivo de impressão e o documento acessível podem exigir derivados, inspeções e critérios de aceite distintos.
 
-**Escopo da auditoria:** o item 4 foi fundamentado diretamente na documentação técnica; os demais foram comparados às definições já descritas na nota e ainda exigem revisão integral de todas as fontes. Não foi invertido gabarito nesta intervenção. Os exemplos são de treinamento inédito, não provas históricas da Cebraspe.
-
-## Calibração por prova real: Correios 2011, tinta e OCR (11/11/2026)
+## Aplicação em prova: Correios 2011, tinta e reconhecimento óptico de caracteres
 
 No [caderno oficial CESPE/UnB, Correios 2011, Cargo 28](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf) e no [gabarito definitivo](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/Gab_Definitivo_ECT11_028_83.PDF), foram conferidos **65 C** (combinação de tintas primárias subtrativas e reprodução de cores aditivas, conforme o enunciado da banca) e **67 C** (reconhecimento óptico de caracteres convertendo imagem de texto impresso em caracteres digitais editáveis).
 

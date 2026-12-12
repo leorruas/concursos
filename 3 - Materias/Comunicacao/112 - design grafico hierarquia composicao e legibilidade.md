@@ -5,12 +5,14 @@ title: "Design gráfico: hierarquia, composição e legibilidade"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Design gráfico: hierarquia, composição e legibilidade
 
 ## Núcleo do conceito
+
+**Pergunta central:** como organizar uma página para que o cidadão encontre a informação principal e compreenda a sequência de ações, inclusive ao usar um leitor de tela?
 
 **Situação concreta:** a Câmara publica uma peça sobre audiência pública. O título é grande, o brasão está em destaque e o fundo tem alto contraste; no entanto, o **assunto**, a **data**, a **forma de participar** e o **link oficial** disputam atenção em regiões diferentes. A peça é reconhecível e visualmente intensa, mas a tarefa principal é difícil: descobrir rapidamente **o que acontecerá, quando e como participar**.
 
@@ -113,21 +115,15 @@ O método de Patricia Roedel no artigo [[3 - Materias/Comunicacao/76 - manual de
 
 **Contraste visual** é diferença perceptiva entre elementos, podendo ocorrer por luminosidade, cor, tamanho, forma, peso e espaço. **Contraste de texto** em acessibilidade digital possui critérios mensuráveis específicos, diferentes de dizer que uma peça é visualmente “forte”.
 
-Na **WCAG 2.2**, o critério **1.4.3 Contraste (Mínimo), nível AA**, utiliza relação de contraste de **4,5:1** para texto comum e **3:1** para texto grande, com exceções definidas pelo padrão. O critério **1.4.11 Contraste Não Textual, nível AA**, trata, entre outros casos, de componentes de interface e objetos gráficos necessários para compreender o conteúdo, com exigência de **3:1** nas condições aplicáveis. A definição de “texto grande” deve seguir o padrão e sua unidade específica; **não interpretar a razão isoladamente sem as exceções e o tipo de elemento**.
+Nas Diretrizes de Acessibilidade para Conteúdo Web (*Web Content Accessibility Guidelines*, WCAG 2.2), identifique primeiro **que informação a pessoa precisa perceber**. Em um botão de inscrição, a legenda e o indicador de seleção podem exigir verificações diferentes.
+
+- **Texto e imagens de texto.** O [critério 1.4.3, nível AA](https://www.w3.org/TR/WCAG22/#contrast-minimum), exige contraste mínimo de **4,5:1** entre texto e fundo, ou **3:1** para texto grande (ao menos 18 pontos, ou 14 pontos em negrito, ou equivalentes previstos pelo padrão). A exceção para o nome de marca em um logotipo não se estende às instruções ao lado dele. Também ficam dispensados textos incidentais: integrantes de controles inativos, puramente decorativos, invisíveis ou inseridos em imagem com outro conteúdo visual significativo.
+- **Informação visual não textual.** O [critério 1.4.11, nível AA](https://www.w3.org/TR/WCAG22/#non-text-contrast), exige **3:1 em relação às cores adjacentes** para os sinais visuais necessários à identificação de controles e de seus estados, como a marca que indica uma opção selecionada. Exclui controles inativos e aqueles cuja aparência é determinada pelo agente de usuário, como o navegador, sem modificação pelo autor. A regra alcança também partes de gráficos necessárias para compreender o conteúdo, salvo quando uma apresentação específica for essencial à informação. Uma moldura meramente ornamental não tem essa função.
+- **Sequência que afeta o sentido.** Pelo [critério 1.3.2, nível A](https://www.w3.org/TR/WCAG22/#meaningful-sequence), quando a ordem altera o significado, uma sequência correta de leitura precisa poder ser determinada por software. Se duas colunas trazem datas e locais de audiências, percorra o conteúdo com um leitor de tela: ouvir todas as datas antes de todos os locais pode desfazer as correspondências. Estruture cada audiência com sua data e seu local. Blocos independentes podem admitir mais de uma ordem correta.
 
 **Cor como único meio de distinção:** marcar prazos apenas por verde/vermelho pode excluir pessoas que não distinguem essas cores. Incluir rótulos, formas ou texto permite redundância de informação. **Cores de identidade** não anulam requisitos de acessibilidade em interfaces.
 
 **Aplicação impressa:** WCAG é referencial normativo voltado a conteúdo web; suas razões numéricas não são regra legal universal para todo cartaz impresso. No impresso, distância de observação, papel, luz, processo de impressão e contexto devem orientar teste de legibilidade.
-
-## Auditoria normativa de contraste: condições e exceções WCAG 2.2 (11/11/2026)
-
-O [critério 1.4.3 da WCAG 2.2, nível AA](https://www.w3.org/TR/WCAG22/#contrast-minimum) estabelece **4,5:1 para texto comum** e **3:1 para texto grande**, com exceções expressas: texto incidental, texto puramente decorativo, texto não visível e **logotipos**. Texto grande corresponde, na definição do padrão, a pelo menos **18 pt** ou **14 pt em negrito**, ou equivalentes aplicáveis. Portanto, não é correto aplicar 4,5:1 indistintamente a todo símbolo, logotipo ou elemento de interface.
-
-O [critério 1.4.11, nível AA](https://www.w3.org/TR/WCAG22/#non-text-contrast) usa **3:1** para informações visuais necessárias à identificação de componentes de interface e estados, e para elementos de gráficos necessários à compreensão, observadas suas exceções. Sua aplicação não equivale a exigir 3:1 de **todas** as formas decorativas de uma peça. A especificação se refere à **apresentação digital** e não define automaticamente o contraste obrigatório de peças impressas.
-
-**Cotejo do item 5, já existente:** **Certo**, pois distingue o texto comum do texto grande e expressamente ressalva as definições e exceções. **Exercício adicional, C/E inédito:** “Por exigir contraste mínimo na apresentação de texto, a WCAG 2.2 obriga que a própria logomarca institucional alcance 4,5:1 em todas as aplicações digitais”. **Errado:** o critério 1.4.3 prevê exceção para textos integrantes de logotipo ou nome de marca. Isso não dispensa verificar os demais conteúdos textuais e controles do produto digital.
-
-**Limite:** esse cotejo cobre os dois critérios citados e a questão 5; os demais itens sobre Gestalt e tipografia não foram certificados pelas fontes técnicas nesta intervenção.
 
 ## Como avaliar uma composição
 
@@ -177,7 +173,9 @@ O [critério 1.4.11, nível AA](https://www.w3.org/TR/WCAG22/#non-text-contrast)
 
 **Errado.** Fixação é evidência do comportamento ocular, não confirmação de interpretação. **Mecanismo do erro:** transposição de medida perceptiva para resultado cognitivo.
 
-## Calibração por prova real: Correios 2011, design e tipografia (11/11/2026)
+**Exercício adicional, C/E inédito:** “Por exigir contraste mínimo na apresentação de texto, a WCAG 2.2 obriga que a própria logomarca institucional alcance 4,5:1 em todas as aplicações digitais”. **Errado:** o critério 1.4.3 prevê exceção para textos integrantes de logotipo ou nome de marca. Isso não dispensa verificar os demais conteúdos textuais e controles do produto digital.
+
+## Aplicação em prova: Correios 2011, design e tipografia
 
 Foram conferidos na primeira página do [caderno oficial CESPE/UnB, Correios 2011, Cargo 28](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf) e no [gabarito definitivo](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/Gab_Definitivo_ECT11_028_83.PDF) os itens **66 E, 68 C, 69 E, 70 E, 74 E, 75 C, 76 C, 77 E, 78 C, 79 C e 80 E**. Esses são itens **reais**, distintos dos C/E inéditos deste artigo.
 

@@ -5,7 +5,7 @@ title: "Contexto e interpretação na situação comunicativa"
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Contexto e interpretação na situação comunicativa
@@ -23,6 +23,8 @@ Este artigo desenvolve a distinção introduzida em [[3 - Materias/Comunicacao/2
 ## Estrutura: três planos analíticos do contexto
 
 A separação abaixo é uma ferramenta didática para localizar o motivo de um entendimento. Os planos coexistem e não são categorias universais de uma só escola.
+
+Em [*Linguistics and Poetics* (1960), de Roman Jakobson, texto integral consultável em Princeton](https://commons.princeton.edu/eng266-s25/wp-content/uploads/sites/433/2025/04/Jakobson-Linguistics-and-Poetics.pdf), os seis fatores da comunicação verbal incluem explicitamente **contexto, código e contato**, e o próprio autor esclarece que as funções não precisam aparecer isoladamente. O uso de **contexto**, nesta nota, abrange a relação do que é dito com o referente e com as condições necessárias para a mensagem operar. **Cotexto linguístico, contexto situacional e sociocultural** são classificações **didáticas interdisciplinares**, não três subdivisões formalmente enunciadas por Jakobson nesse texto.
 
 ### Contexto linguístico ou cotexto
 
@@ -46,7 +48,7 @@ Inclui repertórios compartilhados, valores, papéis sociais, relações de auto
 
 **Conteúdo explícito** é aquilo que o enunciado afirma diretamente. “A audiência será na sala 8” traz uma informação identificável. **Inferência** é uma conclusão construída a partir do conteúdo e de outras premissas. Se a sala 8 fica no outro prédio e a pessoa sabe disso, ela pode inferir que terá de se deslocar. Essa conclusão não está integralmente formulada na mensagem original.
 
-**Pressuposto** é uma informação tomada como dada na formulação. “A audiência voltou à sala 8” tende a pressupor que ela já esteve ali antes. O que é pressuposto pode ser questionado; não deve ser confundido com uma verdade obrigatoriamente demonstrada. **Implicação pragmática** é uma interpretação contextual que vai além do conteúdo literal e pode ser revista diante de novas condições. “Alguns deputados participaram” não prova, por si só, que os demais não participaram, embora isso possa ser sugerido em determinado contexto.
+**Pressuposto** é uma informação tomada como dada na formulação. “A audiência voltou à sala 8” tende a pressupor que ela já esteve ali antes. O que é pressuposto pode ser questionado; não deve ser confundido com uma verdade obrigatoriamente demonstrada. **Implicatura conversacional** é uma interpretação contextual que vai além do conteúdo literal e pode ser revista diante de novas condições. “Alguns deputados participaram” não prova, por si só, que os demais não participaram, embora isso possa ser sugerido em determinado contexto. É possível acrescentar “na verdade, todos participaram” sem contradizer a afirmação inicial. Nesse exemplo, o acréscimo cancela a leitura de “alguns, mas não todos”. O cancelamento explícito ou pelo contexto serve como teste para investigar essa inferência. [Stanford Encyclopedia of Philosophy, *Implicature*](https://plato.stanford.edu/entries/implicature/).
 
 Esses conceitos ajudam a entender por que uma reescrita aparentemente simples pode mudar o alcance do texto. Em provas de Língua Portuguesa, a mesma distinção aparece na preservação de sentido; em Comunicação, aparece na adequação de linguagem e no diagnóstico de ruídos de compreensão.
 
@@ -72,6 +74,8 @@ Relações: [[3 - Materias/Comunicacao/26 - teoria modelo escola e paradigma na 
 
 ## Como o Cebraspe pode cobrar
 
+**C/E inéditos:** **1.** “Ao redistribuir um aviso com a palavra amanhã sem data da emissão, sua interpretação temporal pode mudar mesmo que nenhum caractere do texto tenha sido alterado.” **Certo**. **2.** “A divisão em cotexto, contexto situacional e contexto sociocultural reproduz literalmente as três subcategorias de Jakobson no artigo de 1960.” **Errado**. **3.** “Uma mensagem sobre audiência pública, por estar tecnicamente correta, garante que todo destinatário construa o mesmo sentido independentemente de sua situação e repertório.” **Errado**.
+
 A banca pode deslocar um resultado de uma dimensão para outra: publicar mensagem intacta seria suficiente para garantir entendimento; atribuir a “código” uma dificuldade produzida pela ausência de data; tomar uma inferência como conteúdo explicitamente afirmado; tratar uma redação clara como evidência de que todos foram alcançados.
 
 **Item C/E 1, inédito:** “A expressão ‘amanhã’ preserva necessariamente a mesma referência temporal quando a mensagem é republicada sem a data e sem o contexto em que foi produzida.”
@@ -89,16 +93,6 @@ Em um diagnóstico de comunicação institucional, apontar o fato que gerou ambi
 ## Heurísticas
 
 Quando um enunciado parecer claro “fora de contexto”, procurar referências relativas, termos institucionais, pressupostos e trechos que foram separados do original. A pergunta prática é: **o que o destinatário precisa saber, além das palavras, para interpretar esta mensagem?**
-
-## Auditoria de contexto e inferência: Jakobson e enunciados institucionais (11/11/2026)
-
-Em [*Linguistics and Poetics* (1960), de Roman Jakobson, texto integral consultável em Princeton](https://commons.princeton.edu/eng266-s25/wp-content/uploads/sites/433/2025/04/Jakobson-Linguistics-and-Poetics.pdf), os seis fatores da comunicação verbal incluem explicitamente **contexto, código e contato**, e o próprio autor esclarece que as funções não precisam aparecer isoladamente. O uso de **contexto**, nesta nota, abrange a relação do que é dito com o referente e com as condições necessárias para a mensagem operar. **Cotexto linguístico, contexto situacional e sociocultural** são classificações **didáticas interdisciplinares**, não três subdivisões formalmente enunciadas por Jakobson nesse texto.
-
-**Aplicação institucional examinada como hipótese:** em aviso que informa “a reunião foi transferida para amanhã”, o termo “amanhã” depende da **data da emissão**, que pode se perder em captura de tela ou compartilhamento posterior. A mensagem pode ser idêntica e os resultados de interpretação divergirem. A solução editorial possível é publicar **data completa, local e referência temporal explícita** quando houver risco de redistribuição; isso deriva da análise do exemplo, **não de comando literal de Jakobson**. Mensagens precisas continuam exigindo avaliação da compreensão no público real; não basta a intenção da organização.
-
-**C/E inéditos:** **1.** “Ao redistribuir um aviso com a palavra amanhã sem data da emissão, sua interpretação temporal pode mudar mesmo que nenhum caractere do texto tenha sido alterado.” **Certo**. **2.** “A divisão em cotexto, contexto situacional e contexto sociocultural reproduz literalmente as três subcategorias de Jakobson no artigo de 1960.” **Errado**. **3.** “Uma mensagem sobre audiência pública, por estar tecnicamente correta, garante que todo destinatário construa o mesmo sentido independentemente de sua situação e repertório.” **Errado**.
-
-**Limites:** conexão com Jakobson diretamente confirmada no texto de 1960; a divisão em três planos permanece ferramenta editorial. Não foram inferidos dados reais de compreensão de usuários do site da Câmara nem desempenho concreto de campanhas.
 
 ## Fontes e recorte
 

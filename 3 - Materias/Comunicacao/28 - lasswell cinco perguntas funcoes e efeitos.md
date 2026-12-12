@@ -5,7 +5,7 @@ title: "Harold Lasswell: cinco perguntas, áreas de análise e funções sociais
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Harold Lasswell: cinco perguntas, áreas de análise e funções sociais
@@ -82,7 +82,7 @@ Conexões com [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|planej
 
 **Item 1:** “No esquema de Lasswell, a análise de audiência e a análise de efeitos são intercambiáveis, pois identificar os destinatários é suficiente para demonstrar o resultado da comunicação.”
 
-**Gabarito: Errado.** Identificação do público e exame das consequências são dimensões diferentes, mesmo que possam ser estudadas em conjunto. O distrator explora a proximidade entre destinatário e efeito.
+**Gabarito: Errado.** Identificação do público e exame das consequências são dimensões diferentes, mesmo que possam ser estudadas em conjunto. O distrator explora a proximidade entre destinatário e efeito. A fonte distingue as duas análises, ainda que admita combiná-las conforme o objetivo da pesquisa.
 
 **Item 2:** “O esquema de Lasswell permite organizar perguntas sobre fonte, conteúdo, meio, audiência e efeitos, sem que a enumeração dessas dimensões constitua, por si só, uma prova de causalidade.”
 
@@ -92,23 +92,11 @@ Conexões com [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|planej
 
 **Gabarito: Certo.** O item preserva a diferença entre duas estruturas do autor, frequentemente misturadas em resumos introdutórios.
 
-## Conferência dirigida dos três itens com Lasswell (1948)
-
-O texto original, **“The Structure and Function of Communication in Society”**, publicado em 1948, apresenta as cinco perguntas do ato de comunicação, liga-as a cinco campos de estudo (controle, conteúdo, meios, audiência e efeitos) e, em outra parte do ensaio, enumera **três funções sociais**: vigilância do ambiente, correlação das partes da sociedade e transmissão da herança social. São classificações diferentes. O autor admite, inclusive, combinar análise de audiência e de efeitos conforme o objetivo da investigação; isso não as torna conceitualmente idênticas nem faz o público atingido provar um efeito.
-
-| Item inédito | Gabarito mantido | Evidência e limite |
-| --- | --- | --- |
-| 1 | **Errado** | A fonte distingue *audience analysis* de *effect analysis* e admite conjugá-las por conveniência metodológica, sem equivalência de resultados. |
-| 2 | **Certo** | As cinco perguntas identificam dimensões do ato e campos de estudo; a lista não prova causalidade. |
-| 3 | **Certo** | As três funções sociais aparecem no mesmo ensaio como outra estrutura analítica. |
-
-**Fonte primária:** [Lasswell, ensaio de 1948 reproduzido em periódico acadêmico, pp. 216–217](https://pracownik.kul.pl/files/37108/public/Lasswell.pdf), conferido em 11/11/2026. **Escopo:** correspondência desses três itens; exemplos de campanhas e interpretações posteriores seguem fora da validação integral. Itens originais de treino, não itens reais da Cebraspe.
-
-## Prova histórica: Lasswell e teorias vizinhas, Correios 2011 (11/11/2026)
+## Prova histórica: Lasswell e teorias vizinhas, Correios 2011
 
 O [caderno de Publicidade e Propaganda dos Correios 2011](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf), em seu **item 61**, cobra a formulação das **cinco perguntas** de Harold Lasswell, com julgamento **Certo** no [espelho do gabarito definitivo identificado ECT11_028_83](https://www.estudegratis.com.br/images/provas/20767-cespe-2011-correios-analista-de-correios-comunicacao-social-publicidade-e-propaganda-gabarito.pdf). A associação autor → esquema de perguntas foi, portanto, efetivamente cobrada na banca. Isso não permite tratar a formulação de Lasswell como explicação completa de feedback, interpretação, efeitos ou recepção ativa.
 
-**Itens próximos de teoria:** o **62, Errado**, confunde a perspectiva pragmática/positivista norte-americana com teoria crítica; o **63, Certo**, admite complementaridade de agenda-setting com espiral do silêncio; o **64, Errado**, é uma generalização de história dos termos “cultura de massa” e “meios de comunicação de massa”. Não deslocar esses três julgamentos para a estrutura interna das cinco perguntas. A [tabela de conferência dos itens 51–64](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md) preserva os números e seus recortes. O PDF de gabarito diretamente hospedado pela banca não pôde ser reaberto neste turno; o julgamento foi lido em cópia identificada pelo código exato do cargo.
+**Itens próximos de teoria:** o **62, Errado**, confunde a perspectiva pragmática/positivista norte-americana com teoria crítica; o **63, Certo**, admite complementaridade de agenda-setting com espiral do silêncio; o **64, Errado**, é uma generalização de história dos termos “cultura de massa” e “meios de comunicação de massa”. Não deslocar esses três julgamentos para a estrutura interna das cinco perguntas. A [tabela de conferência dos itens 51–64](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md) preserva os números e seus recortes. O gabarito citado é uma cópia identificada pelo código exato do cargo.
 
 ## Aplicação discursiva
 
@@ -121,6 +109,7 @@ Quando o item citar Lasswell, localizar primeiro se se refere às **cinco pergun
 ## Fontes
 
 - Lasswell, Harold D. **The Structure and Function of Communication in Society** (1948), republicado em *Mass Communications: A Book of Readings*, org. Wilbur Schramm, 2ª ed., 1960, p. 117 e seguintes. [Cópia do ensaio em coletânea acadêmica](https://www.worldradiohistory.com/BOOKSHELF-ARH/Education/Mass-Communications-Schramm-1960.pdf). Conferidos cinco quesitos, cinco áreas de análise e três funções sociais.
+- [Lasswell, ensaio de 1948, pp. 216–217](https://pracownik.kul.pl/files/37108/public/Lasswell.pdf): formulação das cinco perguntas, áreas de análise e três funções sociais.
 - [[2 - Editais/Camara dos Deputados 2026 - Divulgacao Institucional|Edital: Teorias da Comunicação e Comunicação Social]].
 
 A campanha apresentada é hipotética. A expressão “modelo linear” é uma classificação didática do esquema de perguntas e não deve ser usada para atribuir ao autor toda tese sobre passividade do público.

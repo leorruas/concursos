@@ -170,7 +170,7 @@ Em uma campanha pública, avaliação também deve observar riscos: a mensagem n
 ## Fontes e limites
 
 - RIES, Al; TROUT, Jack. *Positioning: The Battle for Your Mind*. McGraw-Hill, 1981. [Registro e apresentação histórica](https://www.alries.com/positioning).
-- KELLER, Kevin Lane; STERNTHAL, Brian; TYBOUT, Alice M. [Three Questions You Need to Ask About Your Brand](https://hbr.org/2002/09/three-questions-you-need-to-ask-about-your-brand). *Harvard Business Review*, 2002. Referência, paridade e diferenciação.
+- KELLER, Kevin Lane; STERNTHAL, Brian; TYBOUT, Alice M. [Three Questions You Need to Ask About Your Brand](https://hbr.org/2002/09/three-questions-you-need-to-ask-about-your-brand). *Harvard Business Review*, 2002. Referência, paridade e diferenciação. [Resumo editorial do artigo](https://store.hbr.org/product/three-questions-you-need-to-ask-about-your-brand/R0209F).
 - KELLER, Kevin Lane. *Strategic Brand Management*. Pearson, edições posteriores, capítulos de posicionamento.
 - REEVES, Rosser. *Reality in Advertising*. Knopf, 1961. Conceito de USP; [síntese biográfica do enfoque](https://www.scientificadvertising.com/authors/rr/).
 - BRASIL. [Constituição Federal, art. 37, § 1º](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm).

@@ -108,6 +108,6 @@ O art. 37, § 1º, da Constituição exige caráter educativo, informativo ou de
 - [Constituição Federal, art. 37](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm).
 - [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm).
 - [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html).
-- DIETRICH, Gini. *Spin Sucks*, 2014, PESO.
+- DIETRICH, Gini. *Spin Sucks*, 2014, PESO. [Explicação do modelo PESO pela autora](https://medium.com/@ginidietrich/what-is-the-peso-model-ea891b8a153f).
 
 **Limites:** comparações dos meios são tendências condicionais; exemplos não são dados de campanhas reais. Não registrar conteúdo editorial como estudo pessoal.

@@ -5,7 +5,7 @@ title: "Estratégia, conceito criativo e posicionamento: decisões e fronteiras"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Estratégia, conceito criativo e posicionamento: decisões e fronteiras
@@ -62,7 +62,7 @@ Uma estratégia exige **prioridades**. Identificar todos os canais possíveis e 
 
 ## Kevin Lane Keller: referência, semelhanças e diferenças
 
-**Kevin Lane Keller**, em estudos sobre gestão estratégica de marcas, trata de uma estrutura para formular posicionamento que considera **quadro de referência competitivo**, **pontos de paridade** e **pontos de diferença**. Em texto com Brian Sternthal e Alice Tybout, destaca que uma marca precisa tanto de distinções relevantes quanto de atributos básicos que lhe permitam ser reconhecida como integrante de determinada categoria.
+**Kevin Lane Keller**, em estudos sobre gestão estratégica de marcas, trata de uma estrutura para formular posicionamento que considera **quadro de referência competitivo**, **pontos de paridade** e **pontos de diferença**. Em [artigo com Brian Sternthal e Alice Tybout](https://hbr.org/2002/09/three-questions-you-need-to-ask-about-your-brand), destaca que uma marca precisa tanto de distinções relevantes e críveis quanto de atributos básicos que lhe permitam ser reconhecida como integrante de determinada categoria.
 
 **Quadro de referência:** em qual categoria ou conjunto de alternativas o público interpreta a oferta? Sem essa definição, uma “diferença” pode perder sentido.
 
@@ -101,7 +101,7 @@ O conceito criativo é a **ideia que organiza a expressão da campanha**. Precis
 
 **Rosser Reeves**, em sua tradição de publicidade, é associado à **Unique Selling Proposition (USP, proposta única de venda)**: uma proposta ou benefício específico que a publicidade apresenta como razão relevante para escolher uma oferta. O objetivo do método é concentrar comunicação em uma promessa clara e diferenciadora, em vez de destacar apenas originalidade estética.
 
-**Componentes analíticos:** proposição ao destinatário, benefício específico e razão de diferenciação ou força persuasiva. A singularidade deve ser relevante e sustentada, não somente uma expressão inventada.
+Em [*Reality in Advertising*](https://ychoc.com/seo-marketing/wp-content/uploads/2022/12/ychoc-com-reality-in-advertising-Rosser-Reeves.pdf#page=44), Reeves apresenta três condições. A mensagem promete um benefício específico, apresenta algo que os concorrentes não oferecem ou não reivindicam e tem força para atrair novos clientes. Uma pasta de dentes pode sair do tubo em forma de fita. Para sustentar uma proposta de venda, essa diferença precisa importar para quem compra.
 
 **USP não é slogan:** um slogan pode condensar a proposta, mas também pode ser frase memorável sem benefício distintivo. **USP não é posicionamento inteiro:** a proposta de venda pode integrar a maneira como a oferta deseja ser percebida, mas posicionamento também envolve referência, associações e percepção do público.
 
@@ -157,15 +157,9 @@ Em uma campanha pública, avaliação também deve observar riscos: a mensagem n
 
 **Gabarito: Certo.** O posicionamento diz respeito à posição na mente do destinatário. A organização comunica e tenta influenciar a percepção, mas precisa observá-la e não pode presumir seu controle integral.
 
-## Auditoria autoral: quadro de referência, paridade e diferença (11/11/2026)
+**Item 4.** Segundo Keller, Sternthal e Tybout (2002), definir atributos distintivos dispensa verificar se a marca atende às expectativas básicas da categoria.
 
-Em [Keller, Sternthal e Tybout, *Three Questions You Need to Ask About Your Brand* (Harvard Business Review, 2002)](https://hbr.org/2002/09/three-questions-you-need-to-ask-about-your-brand), o posicionamento de marca exige considerar **quadro de referência** (*frame of reference*), **pontos de paridade** (*points of parity*) e **pontos de diferença** (*points of difference*). O resumo editorial da [Harvard Business Review](https://store.hbr.org/product/three-questions-you-need-to-ask-about-your-brand/R0209F) esclarece que uma diferença relevante precisa ser **crível**, além de distintiva e relevante para o público. O enquadramento de referência indica a categoria ou tarefa frente à qual o público compara a oferta.
-
-**Cotejo dos três itens inéditos preexistentes:** **item 1: Certo**, porque paridade e diferença têm funções distintas; **item 2: Errado**, pois tratar conceito criativo como sinônimo necessário de slogan é confusão entre **ideia estratégica** e **execução verbal**; **item 3: Certo**, compatível com o enfoque de posicionamento na mente do público atribuído a Ries e Trout. **Precisão de evidência:** o item 1 é sustentado diretamente por Keller/Sternthal/Tybout; os itens 2 e 3 são consistentes com a organização da nota, mas **não foram validados diretamente por leitura integral das obras originais de Rosser Reeves e Ries/Trout nesta passagem**.
-
-**Novo item C/E inédito:** “Segundo Keller, Sternthal e Tybout (2002), definir atributos distintivos dispensa verificar se a marca atende às expectativas básicas da categoria.” **Errado.** O posicionamento demanda tanto enquadramento da categoria e paridade quanto diferenças relevantes.
-
-**Fronteira com publicidade institucional:** o objetivo público de um serviço legislativo é distinto de obter preferência comercial; a teoria de posicionamento pode ajudar a organizar compreensão e expectativa, mas **não legitima promessas que extrapolem funções reais da Câmara**.
+**Gabarito: Errado.** O posicionamento demanda tanto enquadramento da categoria e paridade quanto diferenças relevantes.
 
 ## Relações e heurísticas
 

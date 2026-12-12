@@ -5,7 +5,7 @@ title: "Público-alvo e segmentação publicitária: bases, seleção e limites"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Público-alvo e segmentação publicitária: bases, seleção e limites
@@ -20,7 +20,7 @@ updated: 2026-11-11
 
 ## Quatro bases clássicas: geográfica, demográfica, psicográfica e comportamental
 
-A classificação é apresentada no capítulo de segmentação do livro *Principles of Marketing* da OpenStax. Ela tem uso consolidado no marketing, com adaptações ao objeto de estudo.
+A classificação é apresentada no [capítulo sobre segmentação de mercados consumidores da OpenStax](https://openstax.org/books/principles-marketing/pages/5-1-market-segmentation-and-consumer-markets). Ela tem uso consolidado no marketing, com adaptações ao objeto de estudo.
 
 | Base | Pergunta | Variáveis típicas | Exemplo e limite |
 | :--- | :--- | :--- | :--- |
@@ -47,7 +47,7 @@ No setor público, uma variável ser tecnicamente possível de medir não signif
 
 ## Cinco critérios de qualidade: ADAMS
 
-O capítulo 5.4 de *Principles of Marketing* (OpenStax) apresenta os critérios **Accessible, Differentiable, Actionable, Measurable, Substantial**, lembrados pela sigla **ADAMS**. Em português:
+O [capítulo 5.4 de *Principles of Marketing* (OpenStax)](https://openstax.org/books/principles-marketing/pages/5-4-essential-factors-in-effective-market-segmentation) apresenta os critérios **Accessible, Differentiable, Actionable, Measurable, Substantial**, lembrados pela sigla **ADAMS**. Em português:
 
 | Critério | Pergunta de avaliação | Distrator provável |
 | :--- | :--- | :--- |
@@ -109,7 +109,7 @@ Um segmento deve ser formulado a partir de dados compatíveis com seu objetivo: 
 
 A **Lei nº 13.709/2018 (LGPD)** exige finalidade, adequação, necessidade, transparência, segurança e não discriminação no tratamento de dados pessoais, entre outros princípios do art. 6º. Dados referentes a **opinião política, origem racial ou étnica, convicção religiosa, saúde, vida sexual, filiação sindical, dados genéticos ou biométricos vinculados a pessoa natural** integram a definição legal de dados pessoais sensíveis, nas condições do art. 5º, II.
 
-**Segmentação estatística agregada** e **perfilamento individual identificável** envolvem riscos e requisitos diferentes. Não se deve pressupor que todo tratamento para direcionamento é autorizado por consentimento implícito ou que bastaria publicar aviso genérico. Nas pessoas jurídicas de direito público, a LGPD também estabelece condições de tratamento para finalidades públicas e exercício de competências legais.
+**Segmentação estatística agregada** e **perfilamento individual identificável** envolvem riscos e requisitos diferentes. Não se deve pressupor que todo tratamento para direcionamento é autorizado por consentimento implícito ou que bastaria publicar aviso genérico. Para pessoas jurídicas de direito público, o [art. 23 da LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm#art23) vincula o tratamento à finalidade pública, ao interesse público e à execução de competências ou atribuições legais. Exige também a divulgação de informações sobre esse tratamento. Para dados sensíveis, é preciso identificar uma hipótese do [art. 11](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm#art11). A equipe pode orientar a participação em uma audiência sem coletar opiniões políticas individuais.
 
 **Exemplo de fronteira:** utilizar frequência agregada de dúvidas sobre inscrição para melhorar instruções pode exigir menor tratamento individual que criar perfis nominativos baseados em convicção política para impulsionar mensagens oficiais. A legalidade concreta depende de dados, finalidade, base jurídica e controles.
 
@@ -141,17 +141,9 @@ A **Lei nº 13.709/2018 (LGPD)** exige finalidade, adequação, necessidade, tra
 
 **Gabarito: Errado.** Segmentar a distribuição e adaptar mensagem não afasta deveres de acesso nem limites institucionais. A escolha estratégica do alvo não equivale à exclusão jurídica de outros destinatários.
 
-## Auditoria dirigida: bases e critérios ADAMS (11/11/2026)
+**Item 4.** No modelo ADAMS, um segmento mensurável é necessariamente alcançável com o orçamento existente, pois as expressões measurable e accessible designam o mesmo critério.
 
-A [OpenStax, *Principles of Marketing*, seção 5.1](https://openstax.org/books/principles-marketing/pages/5-1-market-segmentation-and-consumer-markets) apresenta quatro bases de segmentação de mercados consumidores: **geográfica** (onde), **demográfica** (quem), **psicográfica** (estilo de vida, valores, interesses) e **comportamental** (comportamentos, uso e respostas). Essas são **bases de variáveis**, que podem ser combinadas; não são quatro etapas obrigatórias nem grupos necessariamente disjuntos.
-
-A [OpenStax, seção 5.4](https://openstax.org/books/principles-marketing/pages/5-4-essential-factors-in-effective-market-segmentation) explicita o mnemônico **ADAMS**: *Accessible* (capacidade/custo de alcançar o segmento), *Differentiable* (diferença relevante em relação a outros segmentos), *Actionable* (possibilidade de executar ações para o segmento), *Measurable* (possibilidade de estimar ou dimensionar o segmento) e *Substantial* (dimensão suficiente para justificar o esforço conforme o mercado). **Substantial** foi originalmente articulado para viabilidade de mercado: na Câmara, **não autoriza excluir públicos pequenos, vulneráveis ou menos rentáveis do acesso à informação pública**.
-
-**Confronto dos três C/E inéditos preexistentes:** **item 1: Certo**, frequência de uso é comportamento; **item 2: Errado**, o enunciado inverte *measurable* e *accessible*; **item 3: Errado**, seleção de público prioritário não cria autorização jurídica para negar informação pública a outro cidadão. Os dois primeiros julgamentos se apoiam diretamente nas classificações OpenStax; o terceiro é **aplicação institucional por analogia**, sujeita à Constituição e à legislação de transparência, não uma conclusão normativa formulada no livro de marketing.
-
-**Novo item C/E inédito:** “No modelo ADAMS, um segmento mensurável é necessariamente alcançável com o orçamento existente, pois as expressões measurable e accessible designam o mesmo critério.” **Errado.** Tamanho estimável e possibilidade de acesso são critérios distintos.
-
-**Ponto pendente:** cotejo futuro entre categorias mercadológicas e critérios legais específicos de publicidade e tratamento de dados pessoais da Câmara; esta conferência não prova que toda segmentação institucional seja legítima.
+**Gabarito: Errado.** Tamanho estimável e possibilidade de acesso são critérios distintos.
 
 ## Relações e heurísticas
 

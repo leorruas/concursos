@@ -39,6 +39,12 @@ Use dados sintéticos: crie sessão em catálogo anterior, avalie ao menos um ca
 
 **Simulação Cebraspe:** manter na tela todos os fatos, os comandos e as afirmações necessários ao julgamento, inclusive contextos compartilhados. Calibrar extensão e densidade pelos cadernos reais da banca. Exibir itens oficiais apenas na área autenticada e com a redação original integral. Um localizador ou um contexto resumido fica como referência editorial.
 
+### Revisão e justificativas de simulados
+
+- Depois de concluir e sincronizar integralmente um simulado do site, mostrar **Meus resultados → Simulados → Revisar este simulado**, no concurso da aplicação. A justificativa é opcional e privada; erros, brancos e acertos com dúvida podem ser revistos sem alterar a nota ou o registro original. Manter o caso inteiro acima do item e gabarito recolhido.
+- Para lotes novos, registrar a lista exata dos IDs selecionados na conclusão. O Worker exige tentativas distintas sincronizadas de todos os IDs, do mesmo titular, sessão e concurso. Não usar o número de tentativas como prova de conclusão, nem apresentar um simulado cumulativo como prova integral. As duas matrizes históricas conhecidas (CGU e Câmara/Divulgação Institucional) podem ser recuperadas sem importar ou regravar as respostas.
+- Usar os placares específicos apenas nas matrizes de prova conhecidas; para os demais simulados, mostrar as contagens de acertos, erros e brancos, sem inferir fórmula ou classificação. Não misturar com Erros por dia, nem abrir gabaritos de avaliação independente antes do envio.
+
 ### Portão de independência: o exemplo da teoria não vale como teste
 
 - **Na criação e na montagem da bateria**, conferir manualmente o enunciado completo (incluindo `caseText` compartilhado), as alternativas e os exemplos resolvidos das seções de teoria referenciadas. Isso vale também ao selecionar um item autoral já existente para simulado, avaliação ou reteste de aplicação. A checagem automática de similaridade entre questões não substitui esse cotejo.

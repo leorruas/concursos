@@ -859,7 +859,13 @@ async function finish(){
   row.append(elem('strong',difficultyLabels[k]),elem('span',d.total+' tentativa(s) · acerto: '+rate));return row;
  }));
 
- $('qs-results-link').href='resultados.html?concurso='+encodeURIComponent(session.concursoId);
+ const resultsLink=$('qs-results-link');
+ resultsLink.href='resultados.html?concurso='+encodeURIComponent(session.concursoId);
+ resultsLink.textContent='Ver meus resultados';
+ if(privateOrigin&&loggedIn&&session.mode==='simulado'&&session.ids.length===session.answers.length){
+  if(session.completionSynced)setCompleteReviewLink(session);
+  else void syncPending();
+ }
  const priorities=quizPriorityGroups(session.answers,data.map,session.concursoId).slice(0,5);
  const container=$('qs-priorities');container.replaceChildren();
  $('qs-priorities-note').textContent=priorities.length?
@@ -876,7 +882,7 @@ async function finish(){
  }
  $('qs-review-count').textContent='('+session.answers.length+')';
  const review=$('qs-reviews');review.replaceChildren();
- session.answers.forEach((a,i)=>{const q=data.map.get(a.questionId);if(!q)return;const d=elem('details');d.className='qs-review';const statement=elem('p');questionStatement(statement,q);d.append(elem('summary',(i+1)+'. '+(q.subjectName||q.subjectId)+' · '+(a.result==='correct'?'acerto':a.result==='blank'?'em branco':'erro')),statement,elem('p','Sua resposta: '+(a.answer==='C'?'Certo':a.answer==='E'?'Errado':'Em branco')+' · Gabarito: '+(q.correctAnswer==='C'?'Certo':'Errado')),explanationContent(q.explanation),questionProvenance(q));const link=theory(q);if(link)d.append(link);review.append(d);});
+ session.answers.forEach((a,i)=>{const q=data.map.get(a.questionId);if(!q)return;const d=elem('details');d.className='qs-review';const statement=elem('div');questionStatement(statement,q);d.append(elem('summary',(i+1)+'. '+(q.subjectName||q.subjectId)+' · '+(a.result==='correct'?'acerto':a.result==='blank'?'em branco':'erro')),statement,elem('p','Sua resposta: '+(a.answer==='C'?'Certo':a.answer==='E'?'Errado':'Em branco')+' · Gabarito: '+(q.correctAnswer==='C'?'Certo':'Errado')),explanationContent(q.explanation),questionProvenance(q));const link=theory(q);if(link)d.append(link);review.append(d);});
  status('Bateria concluída. Prioridades de leitura calculadas a partir desta sessão.');
 }
 function resume(){
@@ -953,17 +959,51 @@ async function loadAuthenticatedCatalog(path,concursoId){
   }
  }
 }
-let syncPendingRunning=false;
+function pendingSimulationCompletions(){
+ return storeRead().filter(s=>s.mode==='simulado'&&s.finishedAt&&!s.completionSynced&&
+  Array.isArray(s.ids)&&s.ids.length>0&&s.ids.length<=250&&
+  s.answers?.length===s.ids.length&&new Set(s.ids).size===s.ids.length&&
+  s.answers.every(a=>s.ids.includes(a.questionId))&&new Set(s.answers.map(a=>a.questionId)).size===s.ids.length);
+}
+function setCompleteReviewLink(s){
+ const link=$('qs-results-link');
+ link.href='resultados-materias.html?concurso='+encodeURIComponent(s.concursoId)+
+  '&visao=simulados&simulado='+encodeURIComponent(s.id);
+ link.textContent='Revisar e justificar neste simulado';
+}
+async function syncSimulationCompletion(s){
+ const response=await fetch('/v1/study/simulation-complete',{method:'POST',credentials:'same-origin',
+  headers:{'Content-Type':'application/json','X-Quiz-Sync':'1'},
+  body:JSON.stringify({sessionId:s.id,concursoId:s.concursoId,questionIds:s.ids})});
+ if(response.status===401){loggedIn=false;throw Error('Sessão GitHub expirada.');}
+ if(!response.ok||!(await response.json()).ok)throw Error('Não foi possível confirmar a conclusão.');
+ const all=storeRead(),saved=all.find(x=>x.id===s.id);
+ if(saved){saved.completionSynced=true;localStorage.setItem(STORE,JSON.stringify(all));}
+ if(session?.id===s.id){session.completionSynced=true;if(session.finishedAt)setCompleteReviewLink(session);}
+}
+let syncPendingRunning=false,syncPendingAgain=false;
 async function syncPending(){
- if(!privateOrigin||!loggedIn||syncPendingRunning)return;
- const pending=pendingQuizAnswers();if(!pending.length){toggle('qs-sync-retry',false);return;}
+ if(!privateOrigin||!loggedIn)return;
+ if(syncPendingRunning){syncPendingAgain=true;return;}
+ const pending=pendingQuizAnswers(),completions=pendingSimulationCompletions();
+ if(!pending.length&&!completions.length){toggle('qs-sync-retry',false);return;}
  syncPendingRunning=true;const retry=$('qs-sync-retry');retry.disabled=true;retry.textContent='Sincronizando…';
  try{
   for(let i=0;i<pending.length;i+=50)await postQuizAttempts(pending.slice(i,i+50));
-  $('qs-sync').textContent=pending.length+' resposta(s) pendentes sincronizadas no histórico privado.';
-  toggle('qs-sync-retry',false);
- }catch(error){showSyncFailure(error,pendingQuizAnswers().length||pending.length);}
- finally{syncPendingRunning=false;retry.disabled=false;retry.textContent='Tentar sincronizar novamente';}
+  let incomplete=false;
+  for(const s of completions){
+   try{await syncSimulationCompletion(s);}catch(e){if(!loggedIn)throw e;incomplete=true;}
+  }
+  $('qs-sync').textContent=incomplete?'As respostas continuam guardadas. Tente sincronizar de novo para abrir a revisão privada.':
+   completions.length?'Simulado sincronizado. A revisão privada está disponível em Meus resultados.':
+   pending.length+' resposta(s) pendentes sincronizadas no histórico privado.';
+  toggle('qs-sync-retry',incomplete);
+ }catch(error){
+  if(!loggedIn&&pendingQuizAnswers().length===0)showSyncLogin(
+   'Entre com o GitHub para sincronizar a conclusão e abrir a revisão privada.');
+  else showSyncFailure(error,pendingQuizAnswers().length||pending.length);
+ }finally{syncPendingRunning=false;retry.disabled=false;retry.textContent='Tentar sincronizar novamente';
+  if(syncPendingAgain){syncPendingAgain=false;void syncPending();}}
 }
 $('qs-sync-retry').addEventListener('click',()=>void syncPending());
 window.addEventListener('online',()=>{if(loggedIn)void syncPending();});

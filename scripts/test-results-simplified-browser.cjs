@@ -127,6 +127,60 @@ async function test(){
   await page.getByText('Contexto fictício no filtro diário.',{exact:true}).waitFor();
   assert.deepEqual(errors,[]);
   await page.close();
+  const other=await browser.newPage({viewport:{width,height:820}});
+  const camaraReview={questionId:'synthetic-camara',part:'P2',subjectId:'comunicacao',subjectName:'Comunicação Social',
+   statement:'Afirmação de demonstração.',caseText:'Caso completo de demonstração.',result:'correct',
+   confidence:'insecure',userAnswer:'C',correctAnswer:'C',explanation:'Comentário fictício da Câmara.'};
+  const sample={sessionId:'synthetic-camara-session',date:day,kind:'camara-divulgacao',items:180,
+   P1:55,P2:41,total:96,correct:138,incorrect:42,blank:0,objectiveMinimumMet:true};
+  let note='',requests=0;
+  await other.route('**/*',async route=>{
+   const u=new URL(route.request().url());
+   if(u.origin!==origin)return route.abort();
+   if(u.pathname==='/v1/study/unified'){
+    assert.equal(u.searchParams.get('concurso'),'camara-2026');
+    return route.fulfill({json:{...practice,concursoId:'camara-2026',cguSimulations:[],siteSimulations:[sample]}});
+   }
+   if(u.pathname==='/v1/session')return route.fulfill({json:{authenticated:true}});
+   if(u.pathname==='/v1/study/simulation-review'){
+    requests++;
+    assert.deepEqual(route.request().postDataJSON(),{sessionId:sample.sessionId,concursoId:'camara-2026'});
+    return route.fulfill({json:{notesAvailable:true,review:[{...camaraReview,note}]}});
+   }
+   if(u.pathname==='/v1/study/simulation-notes'){
+    const input=route.request().postDataJSON();
+    assert.equal(input.concursoId,'camara-2026');assert.equal(input.sessionId,sample.sessionId);
+    note=input.notes[0].note;
+    return route.fulfill({json:{notes:input.notes}});
+   }
+   if(u.pathname==='/v1/study/quiz')return route.fulfill({json:{version:1,attempts:[]}});
+   if(u.pathname==='/manifest.json')return route.fulfill({json:[]});
+   if(u.pathname.startsWith('/data/'))return route.fulfill({json:{}});
+   const file=u.pathname.startsWith('/resultados')?'resultados.html':u.pathname.slice(1);
+   const local=path.resolve(root,file);
+   if(!local.startsWith(root+path.sep)||!fs.existsSync(local)||!fs.statSync(local).isFile())return route.fulfill({status:404});
+   return route.fulfill({path:local});
+  });
+  const reviewUrl=origin+'/resultados-materias.html?concurso=camara-2026&visao=simulados&simulado='+sample.sessionId;
+  await other.goto(reviewUrl);
+  const uncertain=other.getByText('Questão 1 · Acerto com dúvida',{exact:true});
+  await uncertain.waitFor();
+  assert.equal(await other.getByText('96/180 pontos líquidos',{exact:true}).isVisible(),true);
+  assert.equal(requests,1,'o link de resumo abre apenas a revisão pedida');
+  await uncertain.click();
+  assert.equal(await other.getByText('Caso completo de demonstração.',{exact:true}).isVisible(),true);
+  assert.equal(await other.getByText('Comentário fictício da Câmara.',{exact:true}).isVisible(),false);
+  await other.getByText('Por que marquei isso?',{exact:true}).click();
+  await other.getByRole('textbox').fill('Dúvida sintética sobre o raciocínio.');
+  await other.getByRole('button',{name:'Salvar anotação'}).click();
+  await other.getByText('Salva na sua conta.',{exact:true}).waitFor();
+  assert.equal(note,'Dúvida sintética sobre o raciocínio.');
+  await other.reload();
+  await uncertain.click();
+  await other.getByText('Por que marquei isso?',{exact:true}).click();
+  assert.equal(await other.getByRole('textbox').inputValue(),note);
+  assert.equal(await other.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false);
+  await other.close();
  }
  }finally{await browser.close();}
  console.log('OK: desktop e celular; simulado por matéria, gabarito sob demanda, migração da justificativa, nota sincronizada, gráfico e filtro de treino.');

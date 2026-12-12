@@ -8,7 +8,7 @@
       "aliases": [
         "Regra de ouro orçamentária"
       ],
-      "definition": "Limite para o endividamento novo do governo. No exercício financeiro, o total de operações de crédito, como empréstimos, não pode ser maior que o total de despesas de capital, como investimentos e amortização da dívida, salvo a exceção do art. 167, III, da Constituição.",
+      "definition": "Limite para o endividamento novo do governo. No exercício financeiro, o total das despesas de capital, como investimentos e amortização da dívida, é o teto para o total de operações de crédito, como empréstimos. A Constituição prevê uma exceção no art. 167, III.",
       "contrast": "Compare os totais do exercício, não o destino de cada empréstimo. Para ultrapassar o limite, a operação precisa de crédito suplementar ou especial com finalidade precisa, aprovado pelo Legislativo por maioria absoluta (mais da metade de todos os membros, não só dos presentes).",
       "cebraspeTrap": "Maioria simples, crédito extraordinário ou autorização genérica na lei orçamentária não atendem à exceção. E a regra não obriga cada empréstimo, individualmente, a financiar um investimento.",
       "example": "Com R$ 100 milhões em despesas de capital, R$ 80 milhões em operações de crédito ficam dentro do limite. Se o governo pretende chegar a R$ 120 milhões, os R$ 20 milhões excedentes só podem ser autorizados nas condições da exceção constitucional.",

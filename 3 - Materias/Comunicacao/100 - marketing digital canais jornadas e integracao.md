@@ -5,7 +5,7 @@ title: "Marketing digital: canais, jornadas e integração"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Marketing digital: canais, jornadas e integração
@@ -61,7 +61,7 @@ A estrutura conhecida como **funil** frequentemente organiza fases de conhecimen
 
 ## Integração multicanal, cross-channel e omnichannel
 
-**Multicanal (multichannel)** significa usar mais de um canal para oferecer informação, contato ou serviço. Eles podem funcionar com relativa independência. **Integração entre canais (cross-channel)** introduz passagens coordenadas: uma comunicação recebida em um canal permite continuar a tarefa em outro. **Omnicanal (omnichannel)** é uma orientação de experiência integrada e consistente entre pontos de contato, com continuidade de contexto quando adequada e possível. Os termos variam entre autores e setores; o critério relevante é a **qualidade da conexão**, não a quantidade de plataformas.
+**Multicanal (multichannel)** significa usar mais de um canal para oferecer informação, contato ou serviço. Eles podem funcionar com relativa independência. **Integração entre canais (cross-channel)** introduz passagens coordenadas: uma comunicação recebida em um canal permite continuar a tarefa em outro. **Omnicanal (omnichannel)** é uma orientação de experiência integrada e consistente entre pontos de contato, com continuidade de contexto quando adequada e possível. Os termos variam entre autores e setores; o critério relevante é a **qualidade da conexão**, não a quantidade de plataformas. [Verhoef, Kannan e Inman](https://doi.org/10.1016/j.jretai.2015.02.005) estudam a gestão conjunta de canais e pontos de contato no varejo. Em um serviço público, a continuidade da tarefa é um critério de análise da experiência.
 
 | Situação | Leitura |
 | :--- | :--- |
@@ -96,7 +96,7 @@ Em comunicação institucional, a função principal da integração digital pod
 
 O **art. 37, § 1º, da Constituição Federal** exige caráter educativo, informativo ou de orientação social da publicidade de atos, programas, obras, serviços e campanhas dos órgãos públicos e veda a promoção pessoal de autoridades ou servidores por nomes, símbolos e imagens. O **Ato da Mesa da Câmara nº 218/2025**, especialmente seus dispositivos sobre públicos, canais e publicações, deve ser interpretado segundo o objeto e as exceções do próprio ato, sem estender automaticamente suas regras a todo conteúdo digital.
 
-A **Lei Geral de Proteção de Dados Pessoais (LGPD, Lei nº 13.709/2018)** exige finalidade, adequação, necessidade, transparência, segurança e bases legais pertinentes ao tratamento de dados. Não confundir **possibilidade técnica de coletar identificadores, dados de navegação ou localização** com autorização jurídica para usá-los. É possível acompanhar indicadores agregados e testar melhorias sem construir perfis individuais de cada usuário.
+A **Lei Geral de Proteção de Dados Pessoais (LGPD, Lei nº 13.709/2018)** exige finalidade, adequação, necessidade, transparência, segurança e bases legais pertinentes ao tratamento de dados. Não confundir **possibilidade técnica de coletar identificadores, dados de navegação ou localização** com autorização jurídica para usá-los. É possível acompanhar indicadores agregados e testar melhorias sem construir perfis individuais de cada usuário. O [art. 23 da LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm) vincula o tratamento às atribuições do órgão e à finalidade pública e exige informar a previsão legal, a finalidade e as práticas adotadas. Para permitir a retomada de um formulário em outro canal, verifique quais campos precisam ser recuperados, quem pode acessá-los e por quanto tempo serão guardados.
 
 **Acessibilidade:** a experiência digital precisa considerar navegação por teclado, leitura por tecnologia assistiva, contraste, alternativas textuais e audiovisuais e compreensão em linguagem simples. As **Diretrizes de Acessibilidade para Conteúdo Web (WCAG, Web Content Accessibility Guidelines)** da W3C estabelecem princípios e critérios técnicos; sua aplicação exige avaliação do serviço real e não só declaração de conformidade.
 
@@ -126,25 +126,17 @@ A **Lei Geral de Proteção de Dados Pessoais (LGPD, Lei nº 13.709/2018)** exig
 
 **Errado.** A finalidade pública e o caráter educativo não afastam, por si, obrigações da LGPD. **Mecanismo do erro:** transformar condição favorável em exceção jurídica geral.
 
-## Auditoria normativa: canais integrados e tratamento de dados no setor público (11/11/2026)
+**Item adicional de aplicação.** A existência de finalidade educativa na comunicação de um órgão público dispensa identificação de base legal e informação sobre o tratamento de dados pessoais usados para personalização de mensagens.
 
-A distinção entre **multicanal**, **cross-channel** e **omnichannel** nesta nota é uma **taxonomia editorial de práticas**, variável entre autores. A presença de portal, aplicativo e redes sociais demonstra múltiplos pontos de contato, mas a **continuidade do contexto**, como identificação da etapa em que o usuário parou, depende de integração de processos e sistemas. A publicação em canais diferentes, mesmo simultânea, não prova jornada contínua nem conclusão bem-sucedida da tarefa pública. **Item 1 preexistente: Errado**, por equivalência indevida entre multiplicidade e integração; o julgamento é conceitual e não pretende ser transcrição de norma técnica única.
+**Gabarito: Errado.** Finalidade pública não é dispensa genérica de obrigações de proteção de dados.
 
-**Item 2: Certo**, pois clique em chamada pode ser evento de microconversão definido pelo estudo e é distinto de inscrição validada ou tarefa finalizada. **Item 3: Errado, com apoio normativo direto:** o [guia da ANPD sobre tratamento pelo Poder Público](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_tratamento_de_dados_pessoais_pelo_poder_publico) e a [explicação oficial sobre finalidade no tratamento de dados públicos](https://www.gov.br/mdr/pt-br/acesso-a-informacao/perguntas-frequentes/perguntas-e-respostas-frequentes-sobre-lgpd/quais-sao-as-regras-para) estabelecem que a finalidade de interesse público deve ser legítima, específica, explícita e informada, vinculada às competências e bases legais pertinentes. Conteúdo educativo não dispensa automaticamente LGPD, necessidade ou prestação de informações ao titular.
-
-**Exemplo aplicado:** divulgar o prazo de uma audiência em redes sociais e direcionar o cidadão ao portal é distribuição multicanal. Se o usuário inicia um formulário no portal e pode retomá-lo por outro canal com estado, regras e informação consistentes, existe evidência de integração da jornada. Para registrar o progresso individual, examinar previamente **necessidade do dado, finalidade, base legal, segurança e retenção**: uma solução de continuidade também pode criar riscos de privacidade.
-
-**C/E inédito:** “A existência de finalidade educativa na comunicação de um órgão público dispensa identificação de base legal e informação sobre o tratamento de dados pessoais usados para personalização de mensagens.” **Errado.** Finalidade pública não é dispensa genérica de obrigações de proteção de dados.
-
-**Limite:** esta conferência é direta quanto à exigência geral de finalidade e base legal; a caracterização de omnicanal foi confrontada em consistência com os exemplos da nota, não com uma taxonomia única oficial. O artigo permanece sem auditoria completa de integrações tecnológicas concretas.
-
-## Calibração real CNMP 2023: redes, wiki e vídeos institucionais (11/11/2026)
+## Prova histórica: redes, wiki e vídeos institucionais (CNMP 2023)
 
 O [caderno oficial CNMP 2023, Comunicação Social](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/814_CNMP_003_01.PDF), confrontado com o [gabarito definitivo oficial](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/GAB_DEFINITIVO_814_CNMP_003_01.PDF), registra **item 73, Certo**, para proposição sobre maior velocidade de circulação de informações em **laços fracos** que em **laços fortes**, e **item 74, Errado**, por descrever *wiki* como publicações individuais em blogs privados. O **item 77, Certo**, recomenda uso de site e redes sociais existentes para divulgar vídeos institucionais.
 
 **Limites de interpretação:** o item 73 é julgamento de uma afirmação geral dentro do concurso, **não prova causal universal** sobre difusão em todas as redes e para toda informação. *Wiki* é modo de produção/edição colaborativa conforme permissões e práticas, e não sinônimo de blog individual. O item 77, cobrado em assessoria de imprensa, **não estabelece dever irrestrito** de publicar todo vídeo em toda plataforma, nem dispensa governança, acessibilidade e definição de público. Esses três itens foram conferidos em fontes primárias da banca e não equivalem a três exercícios inéditos.
 
-## Prova real DPDF: wiki, hashtags e mídias próprias (11/11/2026)
+## Prova histórica: wiki, hashtags e mídias próprias (DPDF)
 
 No [caderno oficial DPDF 548_DPDF_005_01](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/548_DPDF_005_01.PDF), com [gabarito definitivo original](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/GAB_DEFINITIVO_548_DPDF_005_01.PDF), foram conferidos **65 E** (*wiki* descrita como diário de publicações cronológicas, confundindo-a com blog), **66 E** (hashtag tratada como ferramenta principal ou indispensável de propagação de comunicação viral), **67 E** (presença **paga** descrita com canais construídos e mantidos pela própria organização, isto é, mídia própria) e **68 E** (inversão dos papéis de **nós/atores** e **laços** em teoria de redes).
 
@@ -163,6 +155,10 @@ Atenção a quatro inversões: **canal não é ponto de contato**; **repetir con
 Se a questão enumera plataformas, identifique **quais canais existem**. Se descreve transferência de contexto, identifique **como se relacionam**. Se pede uma etapa de funil, observe **qual ação foi definida**; se pede experiência, observe **o percurso e as barreiras da pessoa**. Antes de aceitar uma métrica como resultado, formule a tarefa pública que deveria ter sido concluída.
 
 ## Referências
+
+- [explicação oficial sobre finalidade no tratamento de dados públicos](https://www.gov.br/mdr/pt-br/acesso-a-informacao/perguntas-frequentes/perguntas-e-respostas-frequentes-sobre-lgpd/quais-sao-as-regras-para).
+
+- [guia da ANPD sobre tratamento pelo Poder Público](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_tratamento_de_dados_pessoais_pelo_poder_publico).
 
 - American Marketing Association (AMA). [Definições de marketing](https://www.ama.org/the-definition-of-marketing-what-is-marketing/): base conceitual de criação, comunicação, entrega e troca de valor.
 - OpenStax. [Principles of Marketing](https://openstax.org/details/books/principles-marketing): fundamentos de comunicação integrada, canais e marketing digital. A terminologia de modelos varia por autor.

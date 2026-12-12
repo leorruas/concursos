@@ -5,7 +5,7 @@ title: "Comportamento do consumidor: decisão e influências"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Comportamento do consumidor: decisão e influências
@@ -22,7 +22,7 @@ A unidade de análise inclui **processo, fatores e situação**, e não somente 
 
 ## Processo de decisão de compra: cinco etapas clássicas
 
-Uma representação didática difundida, também adotada pela OpenStax, reúne cinco etapas:
+Uma [representação didática difundida em marketing](https://openstax.org/books/principles-marketing/pages/3-3-the-consumer-purchasing-decision-process) reúne cinco etapas:
 
 | Etapa | Pergunta | Critério distintivo | Erro provável |
 | :--- | :--- | :--- | :--- |
@@ -46,7 +46,7 @@ Uma representação didática difundida, também adotada pela OpenStax, reúne c
 
 ## Quatro tipos de comportamento de compra: duas dimensões
 
-Na classificação de comportamento de compra difundida em marketing e apresentada na OpenStax, dois eixos precisam ser lidos **separadamente**: **envolvimento do comprador** e **diferenças percebidas entre marcas ou alternativas**.
+Na [classificação de comportamento de compra apresentada pela OpenStax](https://openstax.org/books/principles-marketing/pages/3-1-understanding-consumer-markets-and-buying-behavior), dois eixos precisam ser lidos **separadamente**: **envolvimento do comprador** e **diferenças percebidas entre marcas ou alternativas**.
 
 | | Diferenças percebidas altas | Diferenças percebidas baixas |
 | :--- | :--- | :--- |
@@ -89,13 +89,13 @@ A OpenStax organiza os fatores em **culturais, sociais, pessoais, psicológicos 
 
 ## Percepção seletiva e limites da inferência
 
-**Atenção seletiva** significa que apenas parte dos estímulos disponíveis recebe atenção. **Distorção seletiva** descreve a interpretação de informações de modo mais compatível com crenças ou expectativas já existentes. **Retenção seletiva** diz respeito à maior probabilidade de lembrar certos conteúdos em vez de outros. São processos distintos:
+**Atenção seletiva** significa que apenas parte dos estímulos disponíveis recebe atenção. **Distorção seletiva** descreve a interpretação de informações de modo mais compatível com crenças ou expectativas já existentes. **Retenção seletiva** diz respeito à maior probabilidade de lembrar certos conteúdos em vez de outros. A [OpenStax distingue três processos](https://openstax.org/books/principles-marketing/pages/3-2-factors-that-influence-consumer-buying-behavior):
 
 - A pessoa **não percebe** o aviso entre muitos estímulos: problema de atenção.
 - Ela **percebe, mas interpreta** o aviso segundo crença anterior: possível distorção.
 - Ela **interpreta e depois recorda** apenas um trecho: possível retenção seletiva.
 
-Não se pode diagnosticar qual mecanismo ocorreu apenas com a métrica de cliques. Seria necessário observar ou investigar atenção, interpretação e lembrança, com instrumentos e limitações adequados.
+Não se pode diagnosticar qual mecanismo ocorreu apenas com a métrica de cliques. Em um teste com participantes, investigue três momentos. A pessoa notou o aviso? Logo após a leitura, como explicou a mensagem? Mais tarde, o que lembrou sem consultar o texto? Cada resposta ajuda a examinar uma hipótese diferente sobre atenção, interpretação ou lembrança.
 
 A **hierarquia das necessidades de Abraham Maslow** é modelo motivacional conhecido que organiza necessidades fisiológicas, de segurança, sociais, de estima e de autorrealização. A representação pode apoiar a discussão sobre motivos, mas **não prova ordem rígida e universal das decisões de consumo**. Confundir categoria motivacional com etapa da compra é erro de transposição.
 
@@ -143,15 +143,9 @@ A [[3 - Materias/Comunicacao/100 - marketing digital canais jornadas e integraca
 
 **Errado.** O enunciado inverte **distorção**, ligada à interpretação, e **retenção**, ligada à lembrança. **Mecanismo do erro:** inversão entre categorias psicológicas próximas.
 
-## Conferência bibliográfica: quatro tipos e percepção seletiva (11/11/2026)
+**Item adicional de aplicação.** Em compra habitual, os dois eixos do modelo clássico indicam baixo envolvimento e baixa diferença percebida entre marcas; a repetição de compra, sozinha, não prova lealdade atitudinal.
 
-A [OpenStax, *Understanding Consumer Markets and Buying Behavior*](https://openstax.org/books/principles-marketing/pages/3-1-understanding-consumer-markets-and-buying-behavior) estabelece uma matriz com dois eixos: **envolvimento alto/baixo** e **diferenças percebidas entre marcas altas/baixas**. Os quadrantes são compra complexa (alto/alta), redutora de dissonância (alto/baixa), habitual (baixo/baixa) e em busca de variedade (baixo/alta). **Item 1 existente: Certo, confirmado na fonte.** A mesma publicação distingue comportamento habitual de verdadeira fidelidade, o que dá suporte ao **item 2: Errado**.
-
-A [OpenStax, *Factors That Influence Consumer Buying Behavior*](https://openstax.org/books/principles-marketing/pages/3-2-factors-that-influence-consumer-buying-behavior) separa **distorção seletiva**, interpretação de uma informação de acordo com crenças anteriores, de **retenção seletiva**, tendência a lembrar informações congruentes e esquecer outras. **Item 4: Errado, confirmado**, pois o enunciado inverte a interpretação e a lembrança. O [processo de cinco etapas da OpenStax](https://openstax.org/books/principles-marketing/pages/3-3-the-consumer-purchasing-decision-process) fundamenta o **item 3: Certo**, com limite: as cinco etapas são um mapa analítico, não um percurso obrigatório em toda compra.
-
-**Item C/E inédito:** “Em compra habitual, os dois eixos do modelo clássico indicam baixo envolvimento e baixa diferença percebida entre marcas; a repetição de compra, sozinha, não prova lealdade atitudinal.” **Certo.**
-
-**Limite:** as fontes descrevem decisões de compra em mercados consumidores. A aplicação para acesso a direitos e serviços parlamentares permanece analógica e não transforma cidadãos em consumidores de livre escolha.
+**Gabarito: Certo.** O público pode repetir uma escolha por hábito ou conveniência. Para inferir preferência, é preciso investigar o motivo.
 
 ## Relações com outros temas
 

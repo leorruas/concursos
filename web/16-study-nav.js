@@ -36,7 +36,7 @@
   }
   if(sticky){
    const route=typeof window.parsearHashVault==='function' ? window.parsearHashVault(location.hash).tipo : 'home';
-   const hideStudyLinks=route==='home'||route==='artigo';
+   const hideStudyLinks=route==='home'||route==='artigo'||route==='glossario';
    const refs={'nav-link-glossario':'glossary','nav-link-flashcards':'flashcards',
       'nav-link-questoes':'questions','nav-link-resultados':'results'};
    for(const [id,key] of Object.entries(refs)){

@@ -166,5 +166,5 @@ assert.ok(pages.includes("label:'O que estudar'")&&pages.includes("moveDetail('r
 assert.ok(pages.includes("location.hash==='#results-competitive-simulations'"));
 assert.ok(pages.includes("panels.get('historico').append(diagnostics)"));
 assert.ok(source.includes("results-subject-segment is-")&&source.includes("results-subject-legend"));
-assert.ok(source.includes("renderCguSimulationReview(output,data.review,sample)"));
+assert.ok(source.includes("renderSimulationReview(output,data.review,sample,contestId)"));
 console.log('OK: navegação principal enxuta, link antigo de simulados e barras por matéria.');

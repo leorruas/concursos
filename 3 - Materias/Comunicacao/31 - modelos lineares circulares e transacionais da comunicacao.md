@@ -5,7 +5,7 @@ title: "Modelos lineares, circulares e transacionais da comunicação"
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Modelos lineares, circulares e transacionais da comunicação
@@ -30,9 +30,9 @@ A utilidade do modelo linear é tornar visíveis componentes e problemas da entr
 
 A pergunta muda para **como os participantes se alternam, respondem e reajustam a comunicação**. **Feedback** é o retorno ligado ao ato anterior que pode orientar os atos seguintes. A pessoa pergunta; o atendimento responde; a pessoa esclarece uma informação; o atendimento reformula.
 
-Em modelos associados a **Wilbur Schramm (1954)**, a análise destaca codificação, interpretação, decodificação e **campos de experiência**. Campo de experiência não é canal de comunicação: representa o repertório e as experiências que ajudam a interpretar a mensagem. Pessoas com experiências diferentes podem atribuir sentidos distintos ao mesmo aviso.
+Em [*How Communication Works* (1954), cap. 1](https://www.worldradiohistory.com/BOOKSHELF-ARH/Education/The-Process-and-Effects-of-Mass-Communication-Schramm-1960.pdf), **Wilbur Schramm** representa o repertório acumulado por círculos que podem ter uma área em comum. A ideia, chamada de **campo de experiência** na apresentação didática do modelo, é que as experiências de cada participante orientam o que ele consegue codificar ou interpretar. Repertório não é canal: uma intranet entrega a mensagem, mas não ensina ao destinatário o que significa uma sigla interna.
 
-A representação conhecida como **Osgood-Schramm** enfatiza a circularidade do intercâmbio: o participante que recebe e interpreta também pode codificar e enviar resposta. A reciprocidade faz parte do esquema; a emissão **não precisa ser simultânea** para que exista circularidade.
+Na representação conhecida como **Osgood–Schramm**, cada participante pode receber, interpretar, codificar e responder. [Schramm credita o esquema de intercâmbio a Charles E. Osgood](https://www.worldradiohistory.com/BOOKSHELF-ARH/Education/The-Process-and-Effects-of-Mass-Communication-Schramm-1960.pdf). O turno seguinte pode mudar por causa da resposta anterior; a emissão não precisa ser simultânea para que haja circularidade.
 
 **Limites:** feedback não assegura compreensão; reciprocidade na troca de mensagens não equivale à igualdade de influência ou poder. Um órgão que recebe respostas de cidadãos pode manter assimetrias de autoridade e de acesso à decisão pública.
 
@@ -84,21 +84,11 @@ Um item pode trocar **retorno** por **simultaneidade**, atribuir a **Schramm** u
 
 **Gabarito: Certo.** A afirmação distingue mecanismo comunicativo e consequência social.
 
-## Auditoria cruzada: alcance dos três modelos e uso em prova (11/11/2026)
-
-Confrontados os três itens C/E desta nota com as distinções adotadas em [[3 - Materias/Comunicacao/28 - lasswell cinco perguntas funcoes e efeitos|Lasswell]], [[3 - Materias/Comunicacao/29 - shannon e weaver transmissao informacao e ruido|Shannon e Weaver]], [[3 - Materias/Comunicacao/30 - jakobson fatores e funcoes da linguagem|Jakobson]] e na [[3 - Materias/Comunicacao/47 - comparacao de teorias da comunicacao perguntas unidades e efeitos|síntese comparativa do artigo 47]].
-
-| Item | Gabarito | Distinção efetivamente testada |
-| --- | --- | --- |
-| 1 | **Certo** | Feedback e alternância de papéis podem ocorrer em turnos; simultaneidade não define necessariamente um modelo interacional. |
-| 2 | **Errado** | A ausência de feedback no **desenho de um modelo** não comprova passividade real dos destinatários. |
-| 3 | **Certo** | A simultaneidade e a influência recíproca de um processo transacional não garantem entendimento compartilhado ou igualdade social. |
-
-**Resultado editorial:** nenhum gabarito foi invertido na conferência de coerência interna. A classificação **linear, interacional, transacional** é uma síntese didática de modelos de origens diferentes; não é uma teoria única elaborada em conjunto por Schramm, Osgood e Barnlund. A análise de reciprocidade não substitui uma investigação empírica de compreensão ou resultados. **Pendente:** confrontar os exemplos e a atribuição específica de circularidade com o texto original de Schramm (1954) e o esquema de Barnlund (1970); o cotejo realizado aqui não certifica as fontes originais nem deve ser somado à contagem de verificações primárias.
-
 ## Relações com outros temas
 
 [[3 - Materias/Comunicacao/28 - lasswell cinco perguntas funcoes e efeitos|Lasswell]] organiza cinco perguntas sobre atos comunicativos e efeitos. [[3 - Materias/Comunicacao/29 - shannon e weaver transmissao informacao e ruido|Shannon]] estrutura um sistema técnico de transmissão. [[3 - Materias/Comunicacao/30 - jakobson fatores e funcoes da linguagem|Jakobson]] relaciona fatores do ato verbal a funções da linguagem. Esses modelos **não formam uma única taxonomia de etapas**, mesmo quando se referem a fonte, destinatário ou mensagem.
+
+Depois dos modelos, use a [[3 - Materias/Comunicacao/47 - comparacao de teorias da comunicacao perguntas unidades e efeitos|síntese comparativa das teorias]] para retomar pergunta, unidade de análise e limite de cada autor.
 
 Em [[3 - Materias/Comunicacao/09 - comunicacao interna|comunicação interna]], a diferença entre distribuição de mensagens e negociação cotidiana de sentidos é importante; em [[3 - Materias/Comunicacao/10 - linguagem simples|linguagem simples]], feedback pode apontar onde a redação não foi compreendida.
 

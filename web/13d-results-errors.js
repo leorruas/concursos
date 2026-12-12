@@ -28,7 +28,7 @@
     // A API unificada já inclui respostas do D1, com IDs iniciados por site:.
     const fromSite=id.startsWith('site:');
     rows.push({result,origin:fromSite?'Site':'ChatGPT',simulation:fromSite?null:false,attemptId:fromSite?id.slice(5):'',day:validDate(q.date),subject:q.subjectId||a.subjectId||a.materiaId||'',
-     statement:q.statement||'',mine:q.userAnswer,correct:q.correctAnswer,explanation:q.explanation||'',
+     statement:q.statement||'',caseText:q.caseText||'',mine:q.userAnswer,correct:q.correctAnswer,explanation:q.explanation||'',
      articleId:a.articleId,section:q.section||'',questionId:id,topic:q.topic||q.subtopic||''});
    }
   }
@@ -54,7 +54,7 @@
    const q=questions.get(a.questionId)||{};
    const timestamp=Number(a.answeredAt);
    out.push({result:a.result==='incorrect'?'incorrect':'uncertain',origin:'Site',mode:a.mode,simulation:a.mode==='simulado'||simulationIds.has(a.sessionId),attemptId:a.id||'',day:Number.isFinite(timestamp)&&timestamp>0?dayFormat.format(new Date(timestamp)):'',
-    subject:a.subjectId||q.subjectId||'',statement:q.statement||'',
+    subject:a.subjectId||q.subjectId||'',statement:q.statement||'',caseText:q.caseText||'',
     mine:a.answer,correct:a.correctAnswer??q.correctAnswer,explanation:q.explanation||'',
     articleId:q.articleId||'',section:q.section||'',questionId:a.questionId||'',topic:q.topic||q.subjectName||''});
   }
@@ -71,6 +71,7 @@
     const previous=rows[index];
     rows[index]={...previous,...row,
      statement:previous.statement||row.statement,
+     caseText:previous.caseText||(!previous.statement||previous.statement===row.statement?row.caseText:''),
      explanation:previous.explanation||row.explanation,
      articleId:previous.articleId||row.articleId,
      section:previous.section||row.section,
@@ -142,7 +143,15 @@
   const item=text('article','results-daily-card');
   const head=text('div','results-daily-card-head');
   head.append(text('strong','',r.topic||r.subject||'Questão registrada'),text('span','',(r.result==='uncertain'?'Acerto inseguro':'Erro')+' · '+(r.simulation?'Simulado':r.origin)));
-  item.append(head,text('p','results-daily-statement',r.statement||'Enunciado não disponível neste registro.'));
+  item.append(head);
+  const caseText=typeof r.caseText==='string'?r.caseText.trim():'';
+  const statement=r.statement||'Enunciado não disponível neste registro.';
+  if(caseText&&!statement.includes(caseText)){
+   const context=text('div','results-simulation-case');
+   context.append(text('p','results-simulation-kicker','Contexto da questão'),text('p','results-simulation-case-text',caseText));
+   item.append(context);
+  }
+  item.append(text('p','results-daily-statement',statement));
   if(exam==='camara-2026'&&r.origin==='Site'&&r.attemptId&&!r.simulation&&reviewModes.has(r.mode))
    item.append(noteField(r.attemptId));
   const answers=text('div','results-daily-answers');

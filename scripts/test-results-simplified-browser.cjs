@@ -54,7 +54,7 @@ async function test(){
    if(u.pathname==='/v1/study/quiz')return json({version:1,attempts});
    if(u.pathname==='/manifest.json')return json([{articleId:'art-test',articleSlug:'teste'}]);
    if(u.pathname==='/data/questoes-publicas.json')return json({questions:[
-    {id:'qsim',statement:'Erro de simulado fictício.'},{id:'qtrain',statement:'Erro de treino fictício.'}
+    {id:'qsim',statement:'Erro de simulado fictício.',caseText:'Contexto fictício no filtro diário.'},{id:'qtrain',statement:'Erro de treino fictício.'}
    ]});
    if(u.pathname.startsWith('/data/'))return json({});
    const file=u.pathname.startsWith('/resultados')?'resultados.html':u.pathname.slice(1);
@@ -124,6 +124,7 @@ async function test(){
   assert.equal(await page.getByText('Erro de simulado fictício.',{exact:true}).count(),0);
   await page.getByRole('button',{name:'Incluir simulados',exact:true}).click();
   await page.getByText('Erro de simulado fictício.',{exact:true}).waitFor();
+  await page.getByText('Contexto fictício no filtro diário.',{exact:true}).waitFor();
   assert.deepEqual(errors,[]);
   await page.close();
  }

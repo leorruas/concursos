@@ -5,7 +5,7 @@ title: "Produção para rádio, televisão e redes sociais: roteiro, captação,
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Produção para rádio, televisão e redes sociais: roteiro, captação, edição e entrega
@@ -123,6 +123,20 @@ Um vídeo produzido para televisão pode servir de base para distribuição soci
 
 **Legendagem** representa diálogo e sons relevantes quando aplicável; **transcrição** fornece conteúdo em texto; **audiodescrição** comunica informação visual importante que o áudio original não contempla; **Libras** é língua brasileira de sinais e não sinônimo de legenda textual. Os recursos podem se complementar e exigências específicas dependem do conteúdo, da plataforma e das normas aplicáveis.
 
+Para escolher os recursos de uma audiência, pergunte primeiro o que o público recebe e se a emissão é ao vivo ou gravada. As [Diretrizes de Acessibilidade para Conteúdo Web (WCAG) 2.2, seção 1.2](https://www.w3.org/TR/WCAG22/#time-based-media), distinguem as seguintes situações.
+
+| Publicação | Recurso e nível |
+|---|---|
+| Podcast gravado, só áudio | No 1.2.1 (A), forneça alternativa textual com informação equivalente, inclusive sons relevantes. |
+| Animação gravada, só vídeo | O mesmo 1.2.1 (A) admite alternativa textual equivalente ou faixa de áudio que comunique a informação visual. |
+| Reportagem gravada, com imagem e som sincronizados | No nível A, forneça legendas para o áudio (1.2.2) e audiodescrição ou alternativa completa em texto (1.2.3). No AA, o 1.2.5 exige que o conteúdo visual relevante seja comunicado em áudio. Se a locução original já o descreve integralmente, outra faixa seria redundante. |
+| Audiência ao vivo, com imagem e som sincronizados | O 1.2.4 (AA) exige legendas para o áudio ao vivo. Ao editar a gravação para o acervo, avalie a versão pré-gravada pelos critérios correspondentes. |
+| Transmissão ao vivo, só áudio | O 1.2.9 (AAA) exige alternativa textual que apresente informação equivalente. |
+
+Os critérios 1.2.1, 1.2.2 e 1.2.3 ressalvam a mídia que já é alternativa a um texto e está claramente identificada como tal.
+
+**Trecho de roteiro.** Aos 12 segundos, soa uma campainha e a presidente diz “Está encerrada a votação”. A legenda sincronizada registra “[Campainha] Presidente: Está encerrada a votação”. Aos 16 segundos, em silêncio, o painel mostra o resultado. Na pausa, a audiodescrição informa “O painel registra oito votos favoráveis e dois contrários”. Cada recurso recupera uma parte diferente da cena. [Orientação do W3C sobre legendas](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded).
+
 **Texto em movimento:** informações essenciais não devem aparecer tempo insuficiente para leitura no contexto. **Flashes e movimento:** efeitos podem gerar barreiras e riscos em certas condições; revisar critérios pertinentes da WCAG e necessidades do público. **Contraste:** sobreposição de legenda a imagem variável exige fundo, contorno ou outra solução que preserve legibilidade.
 
 **Direitos de imagem, voz, música e material de terceiros** podem exigir autorizações, licenças ou bases legais apropriadas. O fato de uma música estar disponível em uma plataforma não significa que exista licença universal para seu uso em qualquer peça institucional. **Licença de uso de gravação** e **direitos sobre composição musical** são planos potencialmente distintos. **Banco de imagens** e **material de arquivo** exigem verificação de escopo contratual e créditos quando cabíveis.
@@ -191,23 +205,15 @@ Na comunicação institucional, o **art. 37, § 1º, da Constituição Federal**
 
 **Certo.** As funções se relacionam sem serem sinônimas. **Mecanismo avaliado:** distinção entre ajuste técnico e intenção estética.
 
-## Cotejo normativo: acessibilidade de áudio e vídeo (11/11/2026)
-
-Os requisitos de acessibilidade dependem do **tipo de mídia e do nível de conformidade**. A [WCAG 2.2, seção 1.2](https://www.w3.org/TR/WCAG22/#time-based-media), distingue: **1.2.1 (nível A)**, alternativas para mídia apenas de áudio ou apenas de vídeo pré-gravada; **1.2.2 (nível A)**, legendas para áudio pré-gravado em mídia sincronizada, com a exceção prevista; **1.2.3 (nível A)**, audiodescrição **ou** alternativa de mídia para vídeo pré-gravado sincronizado; **1.2.4 (nível AA)**, legendas para conteúdo de áudio ao vivo em mídia sincronizada; e **1.2.5 (nível AA)**, audiodescrição de vídeo pré-gravado sincronizado. A [orientação do W3C sobre legendas](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded) explica que legendas acessíveis incluem também informação sonora relevante, além das falas.
-
-**Distinção:** legenda reproduz informação **sonora** em meio visual; audiodescrição ou outra alternativa adequada comunica informação **visual essencial** ausente da faixa sonora. Se a trilha sonora já transmite todo o conteúdo visual relevante, pode não ser necessário acrescentar narração descritiva; avaliar o caso e o critério de conformidade. Portanto, o **item 7 preexistente permanece Errado**: legendar todas as falas não resolve, em todos os casos, informação comunicada apenas pela imagem.
-
 **Caso C/E inédito:** “Pelas WCAG 2.2, as legendas de um vídeo pré-gravado sincronizado podem omitir efeitos sonoros relevantes para o entendimento desde que todas as falas tenham sido transcritas.” **Errado.** O critério 1.2.2 e sua interpretação incluem informações sonoras relevantes. **Caso de produção:** em vídeo de audiência pública, identificar falantes, nomear alterações importantes de ambiente, avaliar informação transmitida apenas por gráficos na tela e conferir o arquivo após publicação. A sequência técnica não substitui autorização de uso, validação editorial e verificação dos derivados.
 
-**Escopo:** o cotejo direto cobre o **item 7** e a organização dos critérios WCAG de mídia temporal, sem validar integralmente os outros sete itens de rádio, captação e pós-produção. Exemplos são inéditos e não decorrem de prova histórica da Cebraspe.
-
-## Prova histórica de criação e audiovisual: Correios 2011, itens 57–59 (11/11/2026)
+## Prova histórica de criação e audiovisual: Correios 2011, itens 57–59
 
 No [caderno oficial CESPE/UnB dos Correios 2011, Cargo 28](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf), o **item 57, Certo**, apresenta storyboard como descrição visual/ilustrada de cenas do roteiro; o **item 58, Certo**, admite direção de arte como cargo ou função no audiovisual, não só na publicidade; e o **item 59, Certo**, reconhece leiaute como antecipação visual de uma peça antes da impressão. Julgamentos conferidos na [cópia do gabarito definitivo, identificação ECT11_028_83](https://www.estudegratis.com.br/images/provas/20767-cespe-2011-correios-analista-de-correios-comunicacao-social-publicidade-e-propaganda-gabarito.pdf).
 
 **Limite técnico:** storyboard, roteiro e plano de gravação têm relações e graus de detalhamento diferentes conforme o projeto. O layout/“leiaute” do item 59 refere-se ao suporte histórico do anúncio impresso, não impõe uma etapa física de impressão para todo layout digital. Esses itens foram cobrados e identificados como **reais**, não como exercícios inéditos. A confirmação do gabarito ocorreu por espelho, porque o URL original de gabarito da banca não abriu nesta rodada.
 
-## Prova real CNMP 2023: telejornalismo, infográfico e TV (11/11/2026)
+## Prova real CNMP 2023: telejornalismo, infográfico e TV
 
 No [caderno oficial CNMP 2023, Comunicação Social](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/814_CNMP_003_01.PDF), com [gabarito definitivo oficial](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/GAB_DEFINITIVO_814_CNMP_003_01.PDF), foram verificados **83 C** (tipos de VT em espelho televisivo), **96 C** (infográfico como narrativa visual), **97 C** (texto de TV com clareza e sentido de ação), **98 E** (suíte não elimina referência à notícia principal), **99 E** (nota coberta não equivale à reunião de notícias de editoria) e **100 C** (texto televisivo apoia a força comunicativa da imagem).
 

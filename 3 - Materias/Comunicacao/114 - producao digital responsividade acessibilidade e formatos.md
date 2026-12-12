@@ -5,7 +5,7 @@ title: "Produção digital: responsividade, acessibilidade e formatos"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Produção digital: responsividade, acessibilidade e formatos
@@ -41,7 +41,7 @@ A [[3 - Materias/Comunicacao/12 - producao editorial e design|Produção editori
 
 ## Responsividade, reflow e ordem de leitura
 
-**Reflow** é a reorganização do conteúdo para permitir leitura e operação em condições de ampliação ou espaço restrito. Na **WCAG 2.2, critério 1.4.10 Reflow, nível AA**, a apresentação deve permitir conteúdo sem perda de informação ou função e sem rolagem em duas direções para a maior parte dos conteúdos, sob condições especificadas equivalentes a largura de **320 pixels CSS** para rolagem vertical ou altura de **256 pixels CSS** para rolagem horizontal, com exceções para componentes que exigem apresentação bidimensional (como determinadas tabelas e mapas).
+**Reflow** é a reorganização do conteúdo para permitir leitura e operação em condições de ampliação ou espaço restrito. Na **WCAG 2.2, [critério 1.4.10 Reflow](https://www.w3.org/TR/WCAG22/#reflow), nível AA**, a apresentação deve permitir conteúdo sem perda de informação ou função e sem rolagem em duas direções para a maior parte dos conteúdos, sob condições especificadas equivalentes a largura de **320 pixels CSS** para rolagem vertical ou altura de **256 pixels CSS** para rolagem horizontal, com exceções para componentes que exigem apresentação bidimensional (como determinadas tabelas e mapas). Na pauta de uma audiência, os cartões podem passar a uma coluna. Se o mapa do local exigir duas dimensões para ser entendido, restrinja a rolagem horizontal ao mapa.
 
 **Distinção:** uma tabela larga pode legitimamente exigir rolagem em duas direções quando a representação bidimensional é essencial. Isso **não autoriza** fazer todo o texto corrido exigir rolagem horizontal num celular.
 
@@ -70,11 +70,11 @@ A estrutura **POUR**, do World Wide Web Consortium (W3C), reúne quatro princíp
 
 ## Operação por teclado, foco, alvo e interações
 
-**Operação por teclado:** o critério WCAG **2.1.1 (Keyboard)** estabelece que as funcionalidades sejam operáveis por interface de teclado, observadas exceções previstas para movimentos que dependam do percurso da ação. **Armadilha de teclado (2.1.2):** ao receber foco, um componente não deve aprisionar o usuário sem forma apropriada de sair. **Foco visível (2.4.7):** a pessoa precisa identificar qual componente está selecionado durante navegação.
+**Operação por teclado:** o critério WCAG [2.1.1, operação por teclado (nível A)](https://www.w3.org/TR/WCAG22/#keyboard) estabelece que as funcionalidades sejam operáveis por interface de teclado, observadas exceções previstas para movimentos que dependam do percurso da ação. **Armadilha de teclado (2.1.2):** ao receber foco, um componente não deve aprisionar o usuário sem forma apropriada de sair. **Foco visível (2.4.7):** a pessoa precisa identificar qual componente está selecionado durante navegação.
 
-**Alvo de ponteiro (2.5.8, Target Size Minimum, nível AA, WCAG 2.2):** requer área de alvo de pelo menos **24 × 24 pixels CSS** ou espaçamento suficiente, com exceções definidas no critério. **Não confundir com um requisito universal de 44 × 44 pixels**, associado a outras recomendações e critérios de nível diferente. O tamanho do ícone visível e a área efetiva de acionamento também podem diferir.
+**Tamanho do alvo.** O [critério 2.5.8 (nível AA)](https://www.w3.org/TR/WCAG22/#target-size-minimum) considera a área acionável. Um ícone de 16 × 16 pixels CSS dentro de um botão clicável de 24 × 24 atende ao mínimo. Para a exceção por espaçamento, imagine um círculo de 24 pixels CSS de diâmetro no centro da caixa de cada alvo pequeno. Ele não pode interceptar outro alvo nem o círculo de outro alvo pequeno. Há exceções para controle equivalente na mesma página, alvos em linha, tamanho determinado pelo navegador sem alteração do autor e apresentação essencial. O mínimo de 44 × 44 pertence ao critério 2.5.5 (AAA).
 
-**Arrastar para mover (2.5.7, Dragging Movements, nível AA):** quando uma funcionalidade usa arraste, deve haver alternativa sem arraste, ressalvadas condições do critério. Um carrossel acionável apenas por arraste pode criar barreira para pessoas que usam outras formas de entrada.
+**Alternativa ao arraste.** Em um carrossel da agenda, ofereça botões “Anterior” e “Próximo” que permitam chegar ao mesmo cartão com um clique ou toque. O [critério 2.5.7 (nível AA)](https://www.w3.org/TR/WCAG22/#dragging-movements) exige que a função possa ser realizada com um único ponteiro, sem arrastar, salvo quando o arraste é essencial ou a função é determinada pelo navegador e o autor não a modificou. Teste também o teclado. As setas podem operar o carrossel e ainda deixar sem alternativa quem só consegue tocar na tela.
 
 **Foco não obscurecido (2.4.11, Focus Not Obscured Minimum, nível AA):** o componente focado não deve ficar inteiramente oculto por conteúdo criado pelo autor. Cabeçalhos fixos e janelas sobrepostas precisam de atenção. **Sticky header** não é problema por definição; o problema ocorre quando impede perceber o item focado.
 
@@ -154,16 +154,6 @@ A produção digital precisa equilibrar **qualidade visual, tempo de carregament
 
 **Caso de fronteira:** uma página obtém boa nota de desempenho e passa em verificações automáticas, mas o botão de inscrição só aparece ao passar o mouse. Os indicadores técnicos **não eliminam a barreira de operação**.
 
-## Auditoria WCAG 2.2: reflow, alvos e comportamento acessível (11/11/2026)
-
-Na WCAG 2.2, o [critério 1.4.10, Reflow, nível AA](https://www.w3.org/TR/WCAG22/#reflow) estabelece condições para reorganização do conteúdo sem perda de informação ou funcionalidade em largura equivalente a **320 pixels CSS** para conteúdo de rolagem vertical, com ressalvas para partes que exigem disposição bidimensional. Isso **não** autoriza afirmar que todas as tabelas, mapas e imagens devem ser convertidos obrigatoriamente a uma única coluna sem exceções.
-
-O [critério 2.5.8, Target Size (Minimum), nível AA](https://www.w3.org/TR/WCAG22/#target-size-minimum) adota área mínima de **24 por 24 pixels CSS**, **com exceções** como espaçamento suficiente entre alvos menores, controle equivalente, alvos em linha, controle do agente de usuário e apresentação essencial. O requisito de nível AAA **2.5.5** e recomendações de design podem estabelecer dimensões maiores, sem que isso permita atribuir o mesmo valor ao mínimo AA.
-
-**Cotejo dirigido:** item 3, **Certo**: conformidade AA inclui critérios A pertinentes; item 4, **Errado**: atribuir papel ARIA a elemento genérico não implementa teclado nem foco; item 5, **Certo**: reflow a 320 pixels com ressalvas de escopo. Não foi encontrada inversão nesses três gabaritos. **Item novo, C/E inédito:** “O requisito 2.5.8 da WCAG 2.2 estabelece que absolutamente todos os alvos de ponteiro tenham 44 por 44 pixels CSS, sem exceções.” **Errado:** o mínimo AA é de 24 por 24 pixels CSS com exceções determinadas.
-
-**Fontes:** [WCAG 2.2, recomendação oficial](https://www.w3.org/TR/WCAG22/); [2.5.8, entendimento e exceções](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html). Esta revisão limitada não valida os itens de formatos de arquivo, codecs ou desempenho, nem demonstra acessibilidade de um produto concreto.
-
 ## Como o Cebraspe pode cobrar: itens inéditos C/E
 
 **Item 1.** O desenvolvimento responsivo pode alterar a disposição espacial de componentes conforme o espaço disponível, mas essa reorganização visual não garante, por si só, sequência semântica e ordem de foco adequadas para tecnologias assistivas.
@@ -198,7 +188,9 @@ O [critério 2.5.8, Target Size (Minimum), nível AA](https://www.w3.org/TR/WCAG
 
 **Errado.** A verificação automática cobre apenas parte das exigências e não avalia adequadamente todo o sentido e uso dos componentes. **Mecanismo do erro:** verdade parcial com conclusão excessiva.
 
-## Questões reais DPDF 2022: planejamento visual e infografia (11/11/2026)
+**Item novo, C/E inédito:** “O requisito 2.5.8 da WCAG 2.2 estabelece que absolutamente todos os alvos de ponteiro tenham 44 por 44 pixels CSS, sem exceções.” **Errado:** o mínimo AA é de 24 por 24 pixels CSS com exceções determinadas.
+
+## Questões reais DPDF 2022: planejamento visual e infografia
 
 Os itens **118 C** (arquitetura da informação, design de interfaces, interação e CMS) e **120 C** (interatividade, toque, clique e arraste em infográficos web) foram cotejados no [caderno DPDF 2022](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/548_DPDF_005_01.PDF) e [gabarito definitivo](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/GAB_DEFINITIVO_548_DPDF_005_01.PDF). São evidências de cobrança sobre produtos digitais, **sem demonstrar conformidade com WCAG**. Uma interação por arraste pode exigir alternativa de operação por teclado e suporte a outras formas de interação. **C/E inédito:** “Um infográfico já é acessível quando dispõe de operação por arraste, dispensando outras formas de interação.” **Errado**. As regras técnicas permanecem nas seções próprias de acessibilidade, distintas do gabarito histórico.
 

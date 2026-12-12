@@ -5,7 +5,7 @@ title: "Pesquisa de imagem e reputação: indicadores, desenho e vieses"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-11
 ---
 
 # Pesquisa de imagem e reputação: indicadores, desenho e vieses
@@ -56,9 +56,11 @@ Um **índice composto** agrega indicadores, frequentemente por normalização e 
 
 ## Escalas, dimensões e modelos
 
-**Escala de Likert**: formato de itens com graus ordenados de concordância ou resposta. Um item isolado não equivale necessariamente a uma escala validada de constructo. **Diferencial semântico**: avaliação por pares de adjetivos opostos, como confiável/não confiável, com atenção à linguagem e às dimensões realmente medidas. **Pergunta aberta**: permite identificar associações não antecipadas pelo pesquisador, mas exige processo de codificação explícito.
+**Escala de Likert**: combina respostas a vários itens para medir uma atitude. Uma única frase avaliada de “discordo totalmente” a “concordo totalmente” é um **item do tipo Likert**, não uma escala validada por si só. **Diferencial semântico**: avaliação por pares de adjetivos opostos, como confiável/não confiável, com atenção à linguagem e às dimensões realmente medidas. **Pergunta aberta**: permite identificar associações não antecipadas pelo pesquisador, mas exige processo de codificação explícito.
 
 A **Reputation Quotient (RQ)** de Fombrun, Gardberg e Sever possui seis dimensões, apresentadas no artigo [[3 - Materias/Comunicacao/53 - identidade imagem e reputacao organizacional conceitos autores e fronteiras|Identidade, imagem e reputação organizacional: conceitos, autores e fronteiras]]: apelo emocional, produtos e serviços, visão e liderança, ambiente de trabalho, desempenho financeiro e responsabilidade social. O esquema foi elaborado em contexto corporativo; transpor a dimensão **desempenho financeiro empresarial** diretamente à Câmara seria erro de escopo. Para a instituição legislativa podem ser relevantes dimensões como acessibilidade, confiabilidade, transparência, impessoalidade e compreensão de funções, mas essas escolhas **não constituem automaticamente uma versão oficial validada da RQ**.
+
+O [instrumento original de 2000](https://doi.org/10.1057/bm.2000.10) organiza 20 atributos em seis dimensões. O [RepTrak de 2026](https://www.reptrak.com/globalreptrak/) distingue o que os públicos pensam, sentem e se dispõem a fazer. Para o primeiro eixo usa sete fatores: produtos e serviços, desempenho, inovação, liderança, conduta, cidadania e ambiente de trabalho. Antes de contar dimensões, identifique o modelo e a versão. Trocar desempenho financeiro por eficiência administrativa, por si só, não valida uma escala para a Câmara.
 
 É útil diferenciar **dimensão teórica** de **indicador operacional**. “Confiança” é dimensão que demanda definição; “percentual que marca 4 ou 5 numa escala de cinco pontos sob determinada pergunta” é indicador condicionado ao desenho. Mudar a escala ou o enunciado pode afetar a comparação histórica.
 
@@ -82,7 +84,7 @@ A divisão por **públicos** permite identificar avaliações divergentes: servi
 
 Ferramentas automatizadas podem errar com ironia, negação, ambiguidade, citações e diferenças contextuais. **Precisão da classificação** exige validação com exemplos e critérios conhecidos. A ausência de comentário em uma plataforma não demonstra aprovação, e usuários mais ativos podem concentrar as manifestações.
 
-**Valor equivalente de publicidade (AVE, advertising value equivalency)** tenta aproximar valor da cobertura espontânea pelo custo hipotético de espaço publicitário. Os **Princípios de Barcelona da AMEC** rejeitam o uso de equivalência publicitária como valor de relações públicas: preço hipotético de inserção não mede compreensão, mudança de opinião ou resultado institucional. A discussão de avaliação de campanhas está em [[3 - Materias/Comunicacao/94 - monitoramento dados e avaliacao de campanhas|Monitoramento, dados e avaliação de campanhas]].
+**Valor equivalente de publicidade (AVE, advertising value equivalency)** tenta aproximar valor da cobertura espontânea pelo custo hipotético de espaço publicitário. Os **[Princípios de Barcelona 4.0 da AMEC](https://amecorg.com/wp-content/uploads/2025/06/AMEC-Barcelona-Principles-4.0-Launch-Presentation-FinalV.pdf)** rejeitam o uso de equivalência publicitária como valor de relações públicas: preço hipotético de inserção não mede compreensão, mudança de opinião ou resultado institucional. A discussão de avaliação de campanhas está em [[3 - Materias/Comunicacao/94 - monitoramento dados e avaliacao de campanhas|Monitoramento, dados e avaliação de campanhas]].
 
 ## Vieses: onde a conclusão pode falhar
 
@@ -137,20 +139,6 @@ O **efeito halo** não torna toda avaliação positiva falsa; recomenda investig
 
 **Errado.** A RQ foi proposta em contexto corporativo; transporte literal de dimensões pode prejudicar validade de conteúdo e interpretação. **Mecanismo do erro:** extrapolação indevida do modelo original.
 
-## Cotejo dirigido: Reputation Quotient, RepTrak e validade de indicadores (11/11/2026)
-
-**Distinguir instrumentos e versões.** O **Reputation Quotient (RQ)** apresentado por **Fombrun, Gardberg e Sever (2000)** é um instrumento de reputação corporativa com **seis dimensões**: apelo emocional; produtos e serviços; desempenho financeiro; visão e liderança; ambiente de trabalho; responsabilidade social. Sua construção envolve múltiplos públicos e **20 atributos** na formulação clássica. O [artigo original, identificado pelo DOI](https://doi.org/10.1057/bm.2000.10) e a [síntese acadêmica de sua composição](https://doi.org/10.1080/00014788.2022.2149458) sustentam esse recorte. As seis dimensões da RQ não devem ser chamadas de sete dimensões da versão posterior do **RepTrak**.
-
-A [apresentação da **RepTrak em 2026**](https://www.reptrak.com/globalreptrak/) informa **sete drivers**: *Products & Services, Performance, Innovation, Leadership, Conduct, Citizenship* e *Workplace*. Também distingue **Think** (avaliações e atributos), **Feel** (vínculo afetivo) e **Do** (resultados comportamentais, como disposição de recomendar). Esse instrumento e suas classificações de 2026 possuem objetos, condições amostrais e modelos próprios: **não são reprodução nominal da RQ de 2000**, embora pertençam ao mesmo campo de mensuração de reputação. A enumeração de dimensões muda conforme o modelo e a versão expressamente referidos.
-
-**Aplicação à Câmara:** substituir automaticamente o desempenho financeiro de empresas por um indicador de eficiência administrativa não preserva, por si só, a **validade de conteúdo** do questionário. É preciso justificar **quais públicos**, **quais dimensões**, **quais perguntas** e **quais propriedades de comparação** são adequados à instituição legislativa, sem anunciar um “RQ da Câmara” validado pela autora ou pelo instituto original. Reconhecimento, favorabilidade, confiança e disposição a agir requerem medidas distintas. A categoria “familiaridade” usada como critério amostral de um ranking corporativo não é equivalente a confiança da população.
-
-A [AMEC, Integrated Evaluation Framework](https://amecorg.com/amecframework/home/supporting-material/planning/), distingue **outputs** (conteúdo e exposição), **out-takes** (atenção, aprendizado, compreensão ou resposta inicial), **outcomes** (efeitos sobre atitudes, confiança e intenções) e **impacts** (contribuição a objetivos). Os [Princípios de Barcelona 4.0, apresentados pela Open University](https://business-school.open.ac.uk/alumni/professional-knowledge-bank/barcelona-principles-4) rejeitam **AVE** como medida válida de valor da comunicação. Isso reforça o cuidado já presente no artigo: clippings, impressões, menções e valor publicitário equivalente não demonstram, isoladamente, reputação ou confiança institucional.
-
-**Reexame dos cinco C/E inéditos preexistentes:** item **1 Errado**, membros relatam a percepção atribuída ao público, não a avaliação externa efetiva (Brown et al., 2006); item **2 Certo**, conhecimento estimulado e confiança são constructos distintos; item **3 Errado**, alto volume de menções digitais não torna autores/menções amostra probabilística da população; item **4 Certo**, comparações em ondas exigem cuidado com população, pergunta, escala e modo; item **5 Errado**, a RQ é corporativa e sua adaptação à Câmara demanda justificação e revalidação. **Gabaritos mantidos; nenhum item histórico da Cebraspe foi incluído.**
-
-**Limites da prova:** consultados registro/resumo da publicação original da RQ, revisões de reputação, página atual da RepTrak e orientações da AMEC; a leitura integral e a validação estatística original das escalas não foram repetidas. Não se testaram questionários reais, dados de cidadãos, links no GitHub Pages, nem a aplicação de todos os itens do edital. **Estado: Corrigido no recorte de mensuração e cinco questões, sem certificação integral.**
-
 ## Relações com outros temas
 
 **Identidade × reputação:** a identidade pode ser reivindicada por membros, enquanto avaliações externas exigem ouvir os públicos pertinentes. **Imagem pretendida × percebida:** intenção de posicionamento não é efeito demonstrado. **Imagem × marca:** reconhecimento da identidade visual pode crescer sem mudança de julgamentos. **Imagem × opinião pública:** uma pesquisa pode mensurar associações e avaliações, mas não substitui análise dos processos sociais de formação de opinião. **Monitoramento de mídia × pesquisa de recepção:** observar publicações não equivale a observar interpretação de destinatários. **Satisfação × confiança:** experiência concreta e expectativa sobre comportamento institucional não são a mesma dimensão.
@@ -164,6 +152,12 @@ Em itens sobre indicadores, identifique sempre o **constructo** e a **fonte da i
 Antes de aceitar a frase “a reputação melhorou”, localize: **quem avaliou, o que avaliou, como foi medido, em qual período, com que comparação e qual população foi coberta**. Na classificação de Brown e coautores, pergunte **quem está pensando sobre quem**. Em indicadores, diferencie **lembrança, associação, confiança, experiência e comportamento**. Em monitoramento digital, separe **conteúdo publicado, recepção e efeito social**. Ao atribuir mudanças a campanhas, examine intervenções e acontecimentos concorrentes.
 
 ## Referências
+
+- [Princípios de Barcelona 4.0, apresentados pela Open University](https://business-school.open.ac.uk/alumni/professional-knowledge-bank/barcelona-principles-4).
+
+- [AMEC, Integrated Evaluation Framework](https://amecorg.com/amecframework/home/supporting-material/planning/).
+
+- [síntese acadêmica de sua composição](https://doi.org/10.1080/00014788.2022.2149458).
 
 - [[3 - Materias/Comunicacao/53 - identidade imagem e reputacao organizacional conceitos autores e fronteiras|Identidade, imagem e reputação organizacional]]: autores, definições, RQ e fronteiras.
 - [[3 - Materias/Comunicacao/103 - pesquisa de mercado desenho amostragem e interpretacao|Pesquisa de mercado]]: desenho, seleção e incerteza.

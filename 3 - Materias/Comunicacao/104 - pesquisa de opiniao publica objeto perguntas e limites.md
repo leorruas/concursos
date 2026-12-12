@@ -5,7 +5,7 @@ title: "Pesquisa de opinião pública: objeto, perguntas e limites da inferênci
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-11
 ---
 
 # Pesquisa de opinião pública: objeto, perguntas e limites da inferência
@@ -90,7 +90,7 @@ Em teoria da opinião pública, **silêncio social** pode envolver expectativas 
 
 **Apoio declarado de 60%** numa sondagem não significa que 60% participarão de uma consulta, votarão de certo modo ou agirão de acordo com a posição. As condições de comportamento real incluem recursos, circunstâncias, regras e mudanças de preferências.
 
-**Evolução de apoio:** para comparar levantamentos é necessário considerar população, frase exata, categorias de resposta, modo de coleta, período, desenho, pesos e incerteza. Alterar a pergunta entre duas ondas pode produzir diferença que decorre parcialmente do instrumento, não da opinião real. Uma diferença numérica **não prova mudança estatisticamente distinguível** sem a análise da incerteza e do desenho.
+**Evolução de apoio:** para comparar levantamentos é necessário considerar população, frase exata, categorias de resposta, modo de coleta, período, desenho, pesos e incerteza. Alterar a pergunta entre duas ondas pode produzir diferença que decorre parcialmente do instrumento, não da opinião real. Uma diferença numérica **não prova mudança estatisticamente distinguível** sem a análise da incerteza e do desenho. Se a redação precisar mudar, aplique a versão antiga e a nova a dois grupos sorteados na mesma rodada. A diferença ajuda a detectar efeito de redação, não resolve diferenças de cobertura ([AAPOR](https://aapor.org/standards-and-ethics/best-practices/)).
 
 **Pesquisa de intenção de voto:** registra preferência declarada, no período da pesquisa, sob condições de amostragem e questionário; **não é previsão infalível do resultado futuro**. O comparecimento, mudanças de opinião, não resposta e regras eleitorais podem produzir resultados distintos. Esta nota trata das condições metodológicas gerais e não de procedimentos específicos de divulgação eleitoral, que exigem consulta à norma vigente.
 
@@ -116,7 +116,7 @@ Um relatório responsável informa, na medida compatível com o método: objetiv
 
 **Situação D:** a equipe substitui a pergunta “Você conhece comissões parlamentares?” por tarefa que exige identificar uma atribuição. A proporção de acertos é menor que o conhecimento declarado. **A pergunta passou a medir desempenho factual, não autopercepção**, portanto os percentuais não são estimativas intercambiáveis.
 
-**Caso de fronteira:** dois levantamentos divulgam 55% de aprovação e 45% de reprovação, mas um excluiu “não sabe” do denominador e outro incluiu todos os entrevistados. As manchetes parecem comparáveis; **os denominadores não são os mesmos**. É preciso recuperar os dados e o método antes de falar em mudança.
+**Caso de fronteira:** de 100 entrevistados, 55 aprovam, 35 reprovam e 10 dizem “não sabe”. A aprovação é 55% entre todos os entrevistados, mas cerca de 61% entre quem aprovou ou reprovou (55 de 90). Trocar o denominador muda a manchete sem alterar uma única resposta.
 
 ## Como o Cebraspe pode cobrar: itens inéditos C/E
 
@@ -140,15 +140,9 @@ Um relatório responsável informa, na medida compatível com o método: objetiv
 
 **Errado.** São situações diferentes com causas possíveis variadas; ausência de resposta não demonstra motivação específica. **Mecanismo do erro:** uso indevido de teoria explicativa para interpretar dado insuficiente.
 
-## Conferência de metodologia: questionário, modo e erro de inferência (11/11/2026)
+**Item adicional, inédito:** “Em séries comparáveis de pesquisas de opinião, alterar a redação das perguntas sem avaliar o efeito da mudança pode produzir uma diferença aparente de respostas que não corresponda a uma mudança real na população.” **Certo.**
 
-Segundo a [AAPOR, *Best Practices for Survey Research*](https://aapor.org/standards-and-ethics/best-practices/), pesquisas precisam esclarecer população, desenho, forma de recrutamento, redação e ordem de perguntas, alternativas de resposta e não resposta. A associação recomenda perguntas **específicas**, que não induzam respostas e tratem **um conceito por vez**; alerta que a formulação e a ordem do questionário podem alterar o resultado. Também informa que alterações de modo ou de instrumento entre ondas podem simular mudanças na opinião.
-
-**Item 4 existente, Certo: cotejado diretamente com a AAPOR**, pois mudanças de redação, ordem e opções podem reduzir comparabilidade. **Item 3, Errado:** comentários voluntários não formam amostra aleatória da população mesmo que sejam numerosos, conforme os limites da seleção e cobertura. **Item 2, Errado:** declarar conhecimento e demonstrá-lo são variáveis diferentes; a fonte geral de desenho respalda a necessidade de medida apropriada, sem certificar um teste específico de conhecimento legislativo. **Item 5, Errado:** silêncio público e não resposta a item não demonstram, por si, medo de isolamento; falta cotejo direto da fonte primária de Noelle-Neumann. **Item 1, Certo:** sondagem pode estimar distribuição sem esgotar o fenômeno social da opinião pública; a fonte AAPOR valida o método de levantamento, não toda a teoria da esfera pública.
-
-**Novo item C/E inédito:** “Em séries comparáveis de pesquisas de opinião, alterar a redação das perguntas sem avaliar o efeito da mudança pode produzir uma diferença aparente de respostas que não corresponda a uma mudança real na população.” **Certo.**
-
-## Prova real conferida: Correios 2011, item 89 (11/11/2026)
+## Aplicação em prova: Correios 2011, item 89
 
 Na prova oficial CESPE/UnB de Correios 2011 para Publicidade e Propaganda, o **item 89 recebeu gabarito definitivo Certo**. O enunciado trata da mudança histórica da ideia de opinião pública, relacionando visões antes centradas em líderes políticos e grupos de pressão à ampliação para a sociedade. O [caderno de questões](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf) e o [gabarito definitivo](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/Gab_Definitivo_ECT11_028_83.PDF) foram consultados diretamente.
 

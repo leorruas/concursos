@@ -5,7 +5,7 @@ title: "Produção de campanha: fluxo, aprovação e controle"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Produção de campanha: fluxo, aprovação e controle
@@ -95,7 +95,7 @@ O art. 2º da **Lei nº 12.232/2010** define serviços publicitários como ativi
 
 O § 2º da Lei nº 12.232/2010 delimita o objeto dos contratos de publicidade e veda a inclusão de atividades alheias ao escopo, entre elas assessoria de imprensa e relações públicas, que exigem tratamento contratual próprio. **Produzir evento festivo não se torna serviço de publicidade** apenas porque contém peças gráficas de divulgação.
 
-O regime concreto depende do objeto, contrato e normas aplicáveis. O fato de a Administração possuir equipe interna não afasta automaticamente deveres de controle ao contratar produção complementar.
+Os [arts. 20-A e 20-B da Lei nº 12.232/2010](https://legis.senado.gov.br/norma/575874/publicacao/35916945), incluídos pela Lei nº 14.356/2022, disciplinam a contratação de comunicação institucional. O art. 20-A remete ao art. 5º. Seu § 1º abrange atividades digitais, entre elas produção de conteúdo institucional e gestão de redes. Pelo § 2º, compra de espaço ou de amplificação da mensagem segue o art. 2º. Manter páginas institucionais e comprar inserções para divulgar uma campanha são objetos distintos. O § 3º admite a prestação dos serviços por servidores. Havendo contratação, aplicam-se os controles correspondentes.
 
 ## Evidências de execução versus efeitos da campanha
 
@@ -103,7 +103,7 @@ O regime concreto depende do objeto, contrato e normas aplicáveis. O fato de a 
 
 Esses níveis não são intercambiáveis. Um arquivo entregue pode não ter sido publicado. Uma publicação pode gerar muitas impressões sem mudar a compreensão. Um público pode passar a utilizar o serviço por outros motivos, de modo que a avaliação causal exige cautela.
 
-A [[3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e investimento|Plano de mídia: alcance, frequência, cobertura e investimento]] aprofunda indicadores de mídia. O CAM-DI-016 examinará monitoramento e avaliação de campanha.
+A [[3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e investimento|Plano de mídia: alcance, frequência, cobertura e investimento]] aprofunda indicadores de mídia. [[3 - Materias/Comunicacao/94 - monitoramento dados e avaliacao de campanhas|Monitoramento e avaliação de campanhas]] mostra como distinguir entrega e efeito.
 
 ## Caso progressivo
 
@@ -133,23 +133,11 @@ A [[3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e 
 
 **Gabarito: Errado.** Mudanças substantivas exigem controle proporcional e as validações pertinentes. Aprovação de versão não legitima qualquer conteúdo derivado.
 
-## Auditoria jurídica dirigida: supervisão da agência, fiscalização e comunicação institucional (11/11/2026)
+**Item adicional de aplicação.** A previsão de supervisão da execução externa no art. 2º da Lei 12.232/2010 transforma a agência em fiscal administrativa do contrato e elimina a competência do contratante para conferir a veiculação.
 
-**Fontes oficiais cotejadas:** [Ato da Mesa nº 218/2025, arts. 1º, 9º e 12](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html) e [Lei nº 12.232/2010, texto atualizado disponibilizado pelo Senado](https://legis.senado.gov.br/norma/575874/publicacao/35916945), especialmente arts. 2º, 14, 15, 17 e 20-A. A lei distingue **supervisão da execução externa de publicidade**, atividade prevista no art. 2º, de **fiscalização do contrato pela Administração**. O art. 14, § 2º, por exemplo, menciona fiscalização do contratante na abertura de orçamentos de terceiros quando aplicável. O art. 15 exige documentação para pagamento da veiculação; o art. 17 determina à agência manter acervo comprobatório por, no mínimo, cinco anos após a extinção do contrato.
+**Gabarito: Errado.** A agência supervisiona a execução externa. A fiscalização do contrato cabe à Administração.
 
-**Ponto novo e relevante:** os arts. **20-A e 20-B**, acrescidos pela **Lei nº 14.356/2022**, disciplinam também a **contratação de serviços de comunicação institucional** (relações com a imprensa e relações públicas, com o alcance previsto na lei), incluindo certas atividades digitais. Isso não autoriza inserir indiscriminadamente tais serviços no objeto de um contrato de publicidade do art. 2º: são **regimes e objetos que precisam ser identificados**. O § 3º do art. 20-A ressalva a possibilidade de prestação dos serviços por servidores públicos. Para prova, identificar o dispositivo e o objeto **antes** de classificar a atribuição.
-
-| Item existente | Gabarito | Evidência |
-| --- | --- | --- |
-| 1 | **Certo** | O art. 9º, § 3º, do Ato 218/2025 exige procedimentos de checagem, revisão e aprovação para conteúdo de canais próprios ou plataformas privadas. |
-| 2 | **Errado** | O art. 2º da Lei 12.232 prevê supervisão técnica da execução externa da publicidade, sem transferir automaticamente à agência competências administrativas de fiscalização do contratante. |
-| 3 | **Errado** | A aprovação não se estende automaticamente a alterações posteriores de datas, condições ou informação; a norma exige precisão e procedimentos de controle, embora não descreva um fluxo universal idêntico de reapreciação de toda edição. |
-
-**Correção de fonte e de escopo:** a referência usada anteriormente apenas aos arts. 2º e seguintes não dava visibilidade aos arts. 20-A e 20-B, acrescentados em 2022. Acrescentá-los é importante para impedir que a distinção entre publicidade e comunicação institucional seja ensinada como exclusão absoluta de qualquer contratação sob a Lei 12.232. **Item C/E adicional, inédito:** “A previsão de supervisão da execução externa no art. 2º da Lei 12.232/2010 transforma a agência em fiscal administrativa do contrato e elimina a competência do contratante para conferir a veiculação.” **Errado.**
-
-**Nota de leitura da própria fonte:** o art. 7º, XVII, do Ato 218/2025 contém, na publicação consultada, a referência escrita “Lei n. 13.079” para a LGPD. Trata-se de discrepância textual da publicação, pois a **LGPD é a Lei nº 13.709/2018**; em resposta sobre legislação, distinguir a grafia constante do ato da identificação correta da lei. Não foi afirmada retificação formal dessa publicação.
-
-## Controle de versão: autorização e prova de produção (11/11/2026)
+## Caso de aplicação: autorização e prova de produção
 
 **Caso hipotético:** uma equipe aprova uma peça com endereço e data corretos. A produção adapta o arquivo para vídeo vertical, mas muda o horário exibido na tela. O layout anterior estava aprovado; a nova versão contém **alteração informacional relevante**, que requer conferência de fonte, revisão, controle de versão e aprovação pertinente antes de veicular. A adaptação técnica não transfere a autorização original a qualquer conteúdo derivado.
 

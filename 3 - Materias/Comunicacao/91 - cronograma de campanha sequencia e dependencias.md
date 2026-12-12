@@ -5,7 +5,7 @@ title: "Cronograma de campanha: sequência, dependências e caminho crítico"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Cronograma de campanha: sequência, dependências e caminho crítico
@@ -69,7 +69,7 @@ Considere seis atividades, com durações hipotéticas em **dias úteis**, sem f
 
 **Percurso A-C-D-E-F:** 2 + 4 + 2 + 3 + 1 = **12 dias úteis**.
 
-O **caminho crítico é A-C-D-E-F**, com duração total de **12 dias úteis**. B possui, sob estas hipóteses, **um dia de folga total**: atrasá-la em um dia não modifica a data final enquanto C continuar determinando o início de D.
+O **caminho crítico é A-C-D-E-F**, com duração de **12 dias úteis**. D precisa aguardar B e C. B termina ao fim do quinto dia e C, ao fim do sexto. B pode atrasar um dia sem adiar D nem a conclusão. Esse dia é a **folga total de B** nas condições do exemplo. [Cálculo do caminho crítico e das folgas, Project Management Institute](https://www.pmi.org/learning/library/critical-path-method-calculations-scheduling-8040).
 
 **Pegadinha:** o caminho crítico não é necessariamente a tarefa mais cara, mais difícil ou mais longa isoladamente. Ele é a sequência que condiciona a conclusão total segundo o modelo de dependências e durações. Também podem existir **múltiplos caminhos críticos** quando diferentes sequências têm a mesma duração máxima.
 
@@ -83,7 +83,7 @@ No planejamento real, restrições de recursos, calendários, prazos fixos e alt
 
 **Diagrama de rede:** destaca vínculos lógicos entre atividades e permite analisar sequências, paralelismo e caminhos. É útil para compreender qual atraso ameaça a conclusão.
 
-**CPM (Critical Path Method, método do caminho crítico):** usa a lógica das atividades e suas durações para identificar o caminho crítico e calcular folgas. O nome da técnica não deve ser confundido com **CPM publicitário, custo por mil impressões**, estudado no CAM-DI-012. **A sigla igual é uma armadilha interdisciplinar excelente para a prova.**
+**CPM (Critical Path Method, método do caminho crítico):** usa a lógica das atividades e suas durações para identificar o caminho crítico e calcular folgas. O nome da técnica não deve ser confundido com **CPM publicitário, custo por mil impressões**, explicado em [[3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e investimento|Plano de mídia]]. A pergunta trata de prazos das tarefas ou de custo de veiculação?
 
 **PERT (Program Evaluation and Review Technique):** trabalha com estimativas de duração sob incerteza. Na fórmula clássica de três pontos, a estimativa esperada é:
 
@@ -91,7 +91,7 @@ No planejamento real, restrições de recursos, calendários, prazos fixos e alt
 t_e = \frac{o + 4m + p}{6}
 \]
 
-Em que **o** é a duração otimista, **m** a mais provável e **p** a pessimista. Se uma etapa tem estimativas de 2, 5 e 8 dias, respectivamente, a duração esperada é **(2 + 4×5 + 8) ÷ 6 = 5 dias**.
+A duração esperada é **tₑ**. As estimativas otimista (**o**), mais provável (**m**) e pessimista (**p**) usam a mesma unidade, aqui em dias úteis. Se uma etapa tem estimativas de 2, 5 e 8 dias, respectivamente, a duração esperada é **(2 + 4×5 + 8) ÷ 6 = 5 dias**.
 
 **PERT não garante a duração efetiva** nem elimina a necessidade de considerar disponibilidade de recursos, aprovações e variação das tarefas. Uma estimativa de duração é diferente de prazo imposto por autoridade.
 
@@ -153,13 +153,9 @@ A **Lei nº 12.232/2010** pode incidir em serviços publicitários contratados, 
 
 **Gabarito: Errado.** **Ondas** organizam períodos de intensidade e pausa de veiculação; **FS** é dependência lógica entre tarefas. A semelhança temporal não torna os conceitos equivalentes.
 
-## Verificação aritmética e limites do caminho crítico (11/11/2026)
+**Item adicional de aplicação.** Na rede A–C–D–E–F de 12 dias, a atividade B pode atrasar até um dia sem alterar a conclusão, desde que nenhuma outra condição mude.
 
-A rede didática do artigo foi **recalculada**: **A–B–D–E–F = 2+3+2+3+1 = 11 dias úteis**; **A–C–D–E–F = 2+4+2+3+1 = 12 dias úteis**. Logo, sob as precedências e calendários assumidos, o caminho crítico é **A–C–D–E–F** e a atividade B possui **1 dia de folga total**. A [orientação do Project Management Institute sobre caminho crítico e folga](https://www.pmi.org/learning/library/critical-path-method-calculations-scheduling-8040) confirma que folga representa atraso admissível sem prejudicar o marco ou a conclusão, dependendo das restrições.
-
-**Item 1: Certo**, atividades independentes podem ocorrer em paralelo. **Item 2: Errado**, caminho crítico é construído por rede e durações, não por custo. **Item 3: Errado**, *flight/hiatus* de veiculação e dependência término-início (FS) são objetos distintos. Não foram encontradas inversões nos três gabaritos. **C/E novo, inédito:** “Na rede A–C–D–E–F de 12 dias, a atividade B pode atrasar até um dia sem alterar a conclusão, desde que nenhuma outra condição mude.” **Certo**.
-
-**Ponto técnico:** caminho crítico e folga não são propriedades fixas de um tipo de tarefa, mas resultados da rede e das hipóteses de capacidade, calendário, marcos e restrições. Em projetos com múltiplos caminhos, um atraso pode deslocar a criticidade. O exemplo não estima efeitos de restrição de pessoal, feriados ou revisão jurídica extraordinária.
+**Gabarito: Certo.** B termina um dia antes de C. Ambas precedem D.
 
 ## Relações e heurísticas
 

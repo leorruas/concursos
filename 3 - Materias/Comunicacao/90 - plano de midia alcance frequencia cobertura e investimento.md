@@ -5,7 +5,7 @@ title: "Plano de mídia: alcance, frequência, cobertura e investimento"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Plano de mídia: alcance, frequência, cobertura e investimento
@@ -24,15 +24,15 @@ O **plano de mídia** decide como distribuir uma comunicação: objetivos de dis
 | **Alcance absoluto** | Número de pessoas/unidades diferentes atingidas uma ou mais vezes | Somar públicos duplicados |
 | **Alcance percentual** | Pessoas distintas alcançadas ÷ universo × 100 | Usar denominador de outro público |
 | **Frequência média** | Impressões pertinentes ÷ alcance distinto | Achar que todos viram exatamente a média |
-| **GRP** | Alcance percentual × frequência média | Interpretar 120 GRPs como 120% de pessoas |
-| **TRP** | Alcance percentual no público-alvo × frequência desse alvo | Confundir universo total com universo-alvo |
-| **CPM** | Custo ÷ impressões × 1.000 | Custo por mil pessoas únicas |
-| **CPC** | Custo ÷ cliques | Custo por pessoa atendida |
-| **CTR (%)** | Cliques ÷ impressões × 100 | Compreensão ou aprovação |
+| **Pontos brutos de audiência (GRP, *gross rating points*)** | Alcance percentual × frequência média | Interpretar 120 GRPs como 120% de pessoas |
+| **Pontos de audiência no público-alvo (TRP, *target rating points*)** | Alcance percentual no público-alvo × frequência desse alvo | Confundir universo total com universo-alvo |
+| **Custo por mil impressões (CPM)** | Custo ÷ impressões × 1.000 | Custo por mil pessoas únicas |
+| **Custo por clique (CPC)** | Custo ÷ cliques | Custo por pessoa atendida |
+| **Taxa de cliques (CTR, *click-through rate*, em %)** | Cliques ÷ impressões × 100 | Compreensão ou aprovação |
 | **CPP (custo por ponto)** | Custo da campanha ÷ GRPs, em pontos de audiência | Confundir custo por ponto de audiência com custo por pessoa distinta |
-| **CPA** | Custo ÷ ações atribuídas | Prova de causalidade sem método adequado |
+| **Custo por ação ou aquisição (CPA)** | Custo ÷ ações atribuídas | Prova de causalidade sem método adequado |
 
-As fórmulas convencionais aparecem no guia de matemática de mídia do IAB e nos padrões do MRC; sua aplicação exige medidas comparáveis no mesmo universo e período.
+O guia do Interactive Advertising Bureau (IAB) e os padrões do Media Rating Council (MRC) tratam dessas medições. Compare o mesmo universo e período. Para calcular GRP, use 40 para representar 40% de alcance. No [custo por ponto (CPP), conforme o IAB Brasil](https://glossarios.iabbrasil.com.br/glossario/cpp-custo-por-ponto/), divide-se o custo pelos pontos de audiência, expressos em GRP ou em TRP para o público-alvo definido.
 
 **Alcance** pode se referir a pessoa, domicílio ou outra unidade estatística. O padrão digital pode registrar impressões servidas, visíveis ou modeladas. Não misturar indicadores de metodologias diferentes sem observar as regras de medição.
 
@@ -44,7 +44,7 @@ As fórmulas convencionais aparecem no guia de matemática de mídia do IAB e no
 
 **Exemplo 3:** campanha custa R$ 12.000 e gera 600 mil impressões e 9 mil cliques. **CPM = R$ 20**; **CTR = 1,5%**; **CPC ≈ R$ 1,33**. CPM favorável não demonstra compreensão ou uso do serviço.
 
-**Exemplo 4:** 160 GRPs custam R$ 24.000. **CPP = R$ 150 por ponto**. Só comparar CPP de públicos, períodos e bases compatíveis.
+**Exemplo 4:** com investimento de R$ 24.000 e 160 pontos de audiência, o custo é R$ 150 por ponto. Com 120 pontos, os mesmos R$ 24.000 correspondem a R$ 200 por ponto. Compare os valores apenas se público, período e método forem compatíveis.
 
 **Exemplo 5:** veículo A alcança 50 mil pessoas, B alcança 40 mil, e 20 mil estão em ambos. O alcance líquido é **50 + 40 − 20 = 70 mil**, não 90 mil. Sem conhecer a sobreposição, não é possível inferir exatamente o alcance combinado.
 
@@ -80,21 +80,17 @@ A distribuição deve considerar o público que precisa da mensagem, e não apen
 
 **Item 3.** Somar diretamente o alcance distinto de dois veículos sempre produz o alcance líquido da campanha, mesmo com sobreposição de público. **Errado.** É preciso deduplicar as pessoas em comum.
 
-## Correção de gabarito implícito: CPP e unidade do denominador (11/11/2026)
+**Item adicional de aplicação.** Uma campanha de R$ 24 mil e 120 GRPs tem CPP de R$ 200, valor que expressa custo por ponto de audiência e não por cidadão único.
 
-**Erro identificado na tabela original:** a linha **CPP** trazia a fórmula correta (**custo ÷ GRPs**), mas apresentava como confusão apenas “custo por pessoa distinta” sem explicitar que CPP significa **custo por ponto de audiência**, criando risco de leitura da coluna como definição. A tabela foi reescrita com rótulo e unidade explícitos. Conforme o [glossário oficial do IAB Brasil](https://glossarios.iabbrasil.com.br/glossario/cpp-custo-por-ponto/), **CPP = investimento dividido por pontos de audiência**. Trata-se de indicador diferente de **CPM**, que usa mil impressões, e de um custo por pessoa única alcançada.
+**Gabarito: Certo.** Divide-se o investimento pelos pontos de audiência: 24.000 ÷ 120 = 200 reais por ponto.
 
-**Exemplo verificável:** campanha com custo de R$ 24.000 e **120 GRPs** apresenta CPP de **R$ 200 por ponto**. Se o alcance é 40% e a frequência média é 3, o GRP é **120**; isso não significa 120% de pessoas distintas nem R$ 200 por pessoa. Os três itens C/E preexistentes permanecem, respectivamente, **Certo, Errado, Errado**, por fórmulas e distinção entre média e alcance líquido. **C/E novo, inédito:** “Uma campanha de R$ 24 mil e 120 GRPs tem CPP de R$ 200, valor que expressa custo por ponto de audiência e não por cidadão único.” **Certo**.
-
-**Limite:** o cotejo foi direto com a definição do IAB para CPP; as outras fórmulas do artigo foram revistas apenas por coerência aritmética e não representam inspeção integral das fontes MRC.
-
-## Calibração por prova real: Correios 2011, frequência e seleção de mídia (11/11/2026)
+## Prova histórica: frequência e seleção de mídia (Correios 2011)
 
 O [caderno CESPE/UnB de Correios 2011, Cargo 28](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf) e seu [gabarito definitivo](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/Gab_Definitivo_ECT11_028_83.PDF) confirmam os itens **71 E** e **73 C**. No **71**, os conceitos de frequência e intensidade/espaço foram associados a dimensões trocadas: contar inserções não corresponde a medir automaticamente o espaço ocupado pela peça, e nenhum rótulo deve substituir a unidade efetivamente observada. No **73**, a seleção de meios e veículos é reconhecida como atividade do profissional de mídia.
 
 **Cuidado de transferência:** o vocabulário utilizado no item 71 se refere ao cenário do exame histórico, de 2011. Na mídia digital atual, **frequência média** é usualmente contatos/impressões pertinentes divididos por unidades distintas alcançadas, sob regras de medição; “intensidade” não é denominador universal de GRP, CPM ou frequência. A unidade, o recorte e o método devem ser identificados antes de resolver cálculos. **Nenhum dos três itens didáticos preexistentes foi alterado** nesta passagem; esta nota registra cobrança real, não prova de validade de todos os métodos da wiki.
 
-## Oficina quantitativa de mídia: deduplicação, GRP e eficiência (11/11/2026)
+## Caso de cálculo: deduplicação, GRP e eficiência
 
 **Caso hipotético:** duas plataformas divulgarão orientações de uma audiência para um público-alvo de **200.000 pessoas**. A plataforma A alcança **80.000**, a B **60.000**, e **20.000** receberam mensagens em ambas. O alcance distinto combinado é **80.000 + 60.000 − 20.000 = 120.000 pessoas**, ou **60% do universo**. Somar 140.000 como alcance líquido sem deduplicar incluiria as 20.000 pessoas em duplicidade. Se as duas plataformas reportarem, sob definições compatíveis, **360.000 impressões válidas para esse universo e período**, a frequência média será **360.000 ÷ 120.000 = 3**. Os **GRPs = 60 × 3 = 180 pontos**, não 180% das pessoas.
 

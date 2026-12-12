@@ -35,10 +35,15 @@
    }
   }
   if(sticky){
+   const route=typeof window.parsearHashVault==='function' ? window.parsearHashVault(location.hash).tipo : 'home';
+   const hideStudyLinks=route==='home'||route==='artigo';
    const refs={'nav-link-glossario':'glossary','nav-link-flashcards':'flashcards',
       'nav-link-questoes':'questions','nav-link-resultados':'results'};
    for(const [id,key] of Object.entries(refs)){
-    const a=document.getElementById(id);if(a)a.href=href[key];
+    const a=document.getElementById(id);
+    if(!a)continue;
+    a.href=href[key];
+    if(key!=='glossary')a.classList.toggle('escondido',hideStudyLinks);
    }
   }
  }

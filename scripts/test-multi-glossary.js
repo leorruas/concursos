@@ -67,8 +67,38 @@ assert(index.includes('id="home-glossario-titulo">glossário</strong>'));
 assert(index.includes('<h2 id="glossario-titulo">glossário</h2>'));
 assert(!/glossário\s*(?:CGU|Câmara|:\s*CGU|:\s*Câmara)/i.test(index), 'Rótulo do glossário deve ser neutro, sem nome de concurso');
 assert(index.includes('id="home-flashcards-entry" href="https://concurso-estudo.leoruas.workers.dev/flashcards.html?concurso=camara-2026"'));
-assert(index.includes('id="nav-link-flashcards"'), 'Flashcards devem aparecer na navegação comum com as demais ferramentas');
-assert(index.includes('id="nav-link-questoes"') && index.includes('id="nav-link-resultados"'), 'Questões e resultados acessíveis pela mesma navegação');
+assert(index.includes('id="home-questoes-entry"'));
+assert(index.includes('href="https://concurso-estudo.leoruas.workers.dev/resultados.html"'));
+const studyNavIds = ['nav-link-flashcards', 'nav-link-questoes', 'nav-link-resultados'];
+const links = Object.fromEntries(studyNavIds.map(id => {
+  assert(index.includes('class="nav-link-pastas escondido" id="' + id + '"'),
+    'Atalho deve começar oculto para evitar aparecer antes do carregamento da rota');
+  return [id, {classList: {toggle: (name, hidden) => {
+    assert.equal(name, 'escondido');
+    links[id].hidden = hidden;
+  }}}];
+}));
+const navEvents = new Map();
+const navCtx = vm.createContext({
+  URL, URLSearchParams, localStorage: { getItem: () => null },
+  location: { origin: 'https://leorruas.github.io', search: '', hash: '' },
+  document: {
+    querySelector: () => null,
+    getElementById: id => id === 'sticky-nav' ? {} : links[id] || null
+  },
+  window: { addEventListener: (name, fn) => navEvents.set(name, fn) }
+});
+vm.runInContext(read('web/00-route-utils.js'),navCtx);
+vm.runInContext(read('web/16-study-nav.js'),navCtx);
+for(const [hash,hidden] of [
+  ['',true], ['#/?concurso=cgu-2026',true],
+  ['#/artigo/universalidade?secao=conceito',true], ['#/Orcamento/Universalidade',true],
+  ['#/disciplina/Orcamento',false], ['#/glossario',false], ['#/',true]
+]){
+  navCtx.location.hash = hash;
+  navEvents.get('hashchange')();
+  assert(studyNavIds.every(id => links[id].hidden === hidden), 'Visibilidade na rota: ' + hash);
+}
 assert(index.includes('id="nav-link-glossario"'));
 assert(css.includes('.sticky-nav .nav-logo { display: none; }'));
 assert(css.includes('grid-template-columns: minmax(0, 1fr);'), 'Busca precisa ocupar linha própria no mobile');

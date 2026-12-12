@@ -5,7 +5,7 @@ title: "Externalidades, monopólios naturais e regulação"
 type: "artigo"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-12-05
+updated: 2026-12-12
 ---
 
 # Externalidades, monopólios naturais e regulação
@@ -33,6 +33,8 @@ A origem da externalidade é a atividade que causa o efeito (produção ou consu
 - **Positiva de consumo:** uma vacina custa 100, beneficia quem a recebe em 80 e terceiros em 60 pela menor transmissão. O saldo privado é −20; o social, +40. Sem incentivo, pode haver vacinação insuficiente.
 
 Com dano externo, o **custo marginal social (CMS)** é o custo de uma unidade adicional para a sociedade. Some ao **custo marginal privado (CMP)**, que recai sobre quem produz ou consome, o dano adicional causado aos terceiros: `CMS = CMP + dano marginal externo`. Com benefício externo, some o ganho adicional dos terceiros ao benefício de quem toma a decisão: `BMS = benefício marginal privado + benefício marginal externo`. `BMS` é o benefício marginal social. Saber que há dano ou benefício não basta para calcular a quantidade eficiente: ela depende de como esses valores variam com a quantidade.
+
+**Por que “excessiva” significa produzir mais, não lucrar mais?** Compare a mesma unidade para a fábrica e para a sociedade. No exemplo do rio, a fábrica produz a unidade porque vender por 120 cobre seu custo de 100. Para a sociedade, a mesma unidade custa 130 (100 da fábrica + 30 de dano) e vale 120. Essa unidade entra na produção de mercado, mas ficaria de fora da quantidade eficiente. “Excessiva” é uma comparação de **quantidades**, não um juízo sobre o lucro ou sobre o tamanho da fábrica.
 
 **Pigou:** tributo corretivo para dano ou subsídio para benefício externo, idealmente calibrado à **externalidade marginal na quantidade eficiente**. **Padrões** controlam quantidade/comportamento; **licenças negociáveis** podem dar preço à emissão sob teto e fiscalização.
 

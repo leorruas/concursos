@@ -5,7 +5,7 @@ title: "Transparência, acesso à informação e proteção de dados pessoais"
 type: "conceito"
 status: "ativo"
 created: 2026-11-03
-updated: 2026-12-07
+updated: 2026-12-12
 ## Transparência ativa como governança: aplicação institucional da Câmara (CAM-AP-009)
 aliases:
   - "LAI e LGPD"
@@ -331,9 +331,14 @@ Entre as bases estão consentimento, obrigação legal ou regulatória, execuç�
 
 ### Dados pessoais sensíveis, art. 11
 
-O **art. 11** permite tratar dados sensíveis mediante **consentimento específico e destacado, para finalidades específicas**, ou, sem consentimento, nas hipóteses legais: obrigação legal ou regulatória; execução, **pela administração pública**, de políticas previstas em leis ou regulamentos, quando necessário o tratamento compartilhado; estudos por órgão de pesquisa, com anonimização sempre que possível; exercício regular de direitos; proteção da vida; tutela da saúde nas condições legais; e **prevenção à fraude e segurança do titular em identificação e autenticação**, observadas as salvaguardas legais.
+O [art. 11 da Lei Geral de Proteção de Dados Pessoais (LGPD)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm#art11) regula **o tratamento de dados sensíveis**, como dados de saúde e biometria vinculada a uma pessoa. Primeiro pergunte: **qual é a finalidade e qual inciso autoriza o tratamento?** Se a base for consentimento, ele precisa ser específico e destacado, para finalidades determinadas. Sem consentimento, o tratamento precisa ser indispensável a uma das hipóteses do inciso II:
 
-**Exemplo:** um órgão precisa tratar informação de saúde para executar política pública autorizada. A existência de base legal não autoriza divulgar prontuários nem coletar dados excessivos. **Legítimo interesse**, presente no art. 7º, não integra o rol do art. 11 para dados sensíveis.
+- **Dever ou política pública:** cumprir obrigação legal ou regulatória; ou compartilhar os dados necessários para a administração pública executar política prevista em lei ou regulamento.
+- **Pesquisa ou exercício de direitos:** estudo por órgão de pesquisa, com anonimização sempre que possível; ou exercício regular de direitos, inclusive em contrato ou processo.
+- **Vida ou saúde:** proteger a vida ou a integridade física do titular ou de terceiros; ou tutelar a saúde em procedimento realizado exclusivamente por profissional de saúde, serviço de saúde ou autoridade sanitária.
+- **Identificação e autenticação:** prevenir fraude e proteger o titular em cadastro eletrônico, observados os direitos e as salvaguardas do dispositivo.
+
+**Exemplo:** um serviço de saúde pode tratar os dados necessários para prestar atendimento com fundamento na tutela da saúde. Isso não autoriza divulgar o prontuário. Já a [Lei de Acesso à Informação (LAI), art. 31, § 3º, I](https://planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm#art31) responde a outra pergunta: quando se dispensa o consentimento para **acessar informação pessoal protegida**? Nesse inciso, a hipótese é prevenção ou diagnóstico médico de pessoa física ou legalmente incapaz, para uso exclusivamente no tratamento médico. A regra da LGPD não substitui as condições da LAI.
 
 > [!IMPORTANT]
 > **Legítimo interesse não é base legal do art. 11 para dados sensíveis.** A banca pode deslocar a base do art. 7º para o regime do art. 11 como verdade parcial.

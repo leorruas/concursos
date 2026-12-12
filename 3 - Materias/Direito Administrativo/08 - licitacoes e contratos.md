@@ -5,7 +5,7 @@ title: "Licitações e contratos"
 type: "conceito"
 status: "ativo"
 created: 2026-06-12
-updated: 2026-11-16
+updated: 2026-12-12
 ---
 
 # Licitações e contratos
@@ -323,7 +323,12 @@ O **art. 124** separa hipóteses de mudança **unilateralmente pela Administraç
 
 ### Apostila, aditivo e matriz de riscos
 
-A apostila registra fatos que não alteram materialmente o contrato. Exemplos são aplicação de reajuste ou repactuação já previstos e empenho de dotações. A substituição consensual da garantia altera a cláusula contratual. A alteração unilateral lícita que muda os encargos exige recomposição do equilíbrio no mesmo termo aditivo. O contrato pode usar índices específicos ou setoriais conforme os insumos, com data-base vinculada ao orçamento estimado. Arts. 92, V e § 3º, 124, II, a, 130 e 136.
+A **apostila** é um registro formal vinculado ao contrato: documenta um fato ou aplica uma regra que já existe sem mudar o que as partes pactuaram. O **termo aditivo** formaliza a alteração do contrato. O teste é: **estou apenas registrando o efeito de uma cláusula ou estou mudando a própria cláusula?**
+
+- **Apostila:** o contrato já prevê reajuste anual pelo índice acordado. Anotar o novo valor resultante daquele índice não é renegociar o preço. Também podem ser registrados, por exemplo, repactuação prevista e empenho de dotações.
+- **Aditivo:** as partes concordam em substituir a garantia de execução. A garantia antes pactuada muda, mesmo com consenso e sem mudança do objeto. Se uma alteração unilateral lícita mudar os encargos, o equilíbrio inicial deve ser restabelecido no mesmo aditivo.
+
+O contrato pode usar índices específicos ou setoriais conforme os insumos, com data-base vinculada ao orçamento estimado. [Lei nº 14.133/2021, arts. 92, V e § 3º, 124, II, a, 130 e 136](https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm).
 
 A revisão extraordinária respeita a matriz que atribui riscos a cada parte. Atendidas as condições do contrato, o risco assumido não justifica recomposição por sua ocorrência. A lei ressalva, entre outras hipóteses expressas, alterações unilaterais da Administração e mudança legislativa em tributo diretamente pago pelo contratado em decorrência do contrato. Arts. 103, §§ 4º e 5º, e 124, II, d.
 

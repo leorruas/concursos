@@ -5,7 +5,7 @@ title: "Escuta, rastreabilidade e proteção de fontes"
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-12-12
 ---
 
 # Escuta, rastreabilidade e proteção de fontes
@@ -37,6 +37,8 @@ Uma pergunta como "**Qual foi a fraude que seu gestor cometeu?**" pressupõe fat
 ### Reidentificação indireta
 
 Remover nomes não elimina todos os identificadores. Uma frase como "sou a única técnica da unidade que foi transferida após denunciar" pode expor a pessoa. Metadados de arquivos, fotografias, cargos raros e datas permitem associação. **Pseudonimização** mantém uma possível chave de associação; **anonimização efetiva** exige avaliar técnicas razoáveis e risco de reidentificação no contexto.
+
+A **privacidade diferencial** é uma garantia matemática sobre o que se divulga. Compare duas bases que diferem apenas pelos dados de uma pessoa: um mecanismo com essa garantia limita quanto a **probabilidade dos resultados divulgados** pode mudar entre as duas bases. Uma forma de obter a garantia é adicionar ruído calibrado a uma contagem. Exemplo: um relatório publica o número aproximado de respostas a uma pesquisa, e o resultado divulgado não permite inferir com segurança a participação de uma pessoa só por causa da mudança na contagem. A proteção depende da unidade escolhida, dos parâmetros e do conjunto de divulgações; não significa que o banco original virou anônimo ou imune a vazamentos. Fonte: [NIST SP 800-226](https://csrc.nist.gov/pubs/sp/800/226/final).
 
 **Preservação de evidência × publicidade:** manter documentos e trilha de revisão sob controles adequados não implica disponibilizá-los integralmente ao público. Um relatório pode explicar método e evidências agregadas, preservando informações legalmente protegidas. A trilha interna precisa permitir que pessoas autorizadas reconstruam o que foi coletado, quais documentos corroboram o relato e o que ficou sem confirmação; a versão pública não precisa reproduzir os dados brutos para demonstrar esse método.
 

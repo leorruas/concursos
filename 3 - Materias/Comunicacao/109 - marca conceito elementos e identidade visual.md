@@ -5,7 +5,7 @@ title: "Marca: conceito, elementos e identidade visual"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Marca: conceito, elementos e identidade visual
@@ -49,7 +49,7 @@ Uma estrutura didática inspirada na literatura de **Kevin Lane Keller** disting
 
 **Memorabilidade:** ser lembrado ou reconhecido com facilidade. **Significado:** comunicar informação sobre natureza, função ou associação pertinente. **Atratividade:** despertar avaliação sensorial ou estética favorável. **Transferibilidade:** funcionar em outras categorias, áreas ou contextos previstos, respeitando limites do objeto. **Adaptabilidade:** permitir atualização e evolução sem perder o reconhecimento essencial. **Proteção:** possuir condições de defesa e uso legítimo dos sinais, conforme regime jurídico aplicável.
 
-**Fronteiras:** memorável não significa necessariamente claro; atraente não significa acessível; adaptável não significa que qualquer transformação preserve reconhecimento; transferível não significa que toda marca deva ser aplicada a qualquer produto. O critério de proteção não é sinônimo de diferenciação visual nem de posse automática de direitos.
+**Fronteiras:** memorável não significa necessariamente claro; atraente não significa acessível; adaptável não significa que qualquer transformação preserve reconhecimento; transferível não significa que toda marca deva ser aplicada a qualquer produto. O critério de proteção não é sinônimo de diferenciação visual nem de posse automática de direitos. Os critérios de escolha de elementos não são os blocos da [pirâmide de valor da marca baseada no consumidor (CBBE, em inglês)](https://www.gbkcollective.com/thoughtleadership/qandakevinlanekeller): transferibilidade e adaptabilidade orientam a escolha de elementos; saliência e ressonância descrevem etapas do modelo de Keller de construção do valor da marca.
 
 ## Identidade visual como sistema, não peça isolada
 
@@ -65,13 +65,13 @@ Uma identidade visual contém decisões sobre **componentes e regras de combina�
 
 Aplicação visual acessível considera **contraste**, legibilidade, hierarquia, escalabilidade, distinção não baseada exclusivamente em cor, navegação compatível com tecnologias assistivas e alternativas textuais apropriadas quando conteúdos visuais carregam informação. A **Web Content Accessibility Guidelines (WCAG)**, do World Wide Web Consortium (W3C), oferece critérios específicos de acessibilidade digital, mas **não constitui por si uma teoria de branding**.
 
-Uma paleta pode expressar a identidade e, ao mesmo tempo, exigir variações funcionais para leitura em diferentes fundos. O símbolo pode atuar como sinal de identificação, mas a navegação de um portal não deve depender exclusivamente de reconhecimento desse símbolo. **Um sistema graficamente consistente pode falhar em acessibilidade e usabilidade**.
+Uma paleta pode expressar a identidade e, ao mesmo tempo, exigir variações funcionais para leitura em diferentes fundos. O símbolo pode atuar como sinal de identificação, mas a navegação de um portal não deve depender exclusivamente de reconhecimento desse símbolo. **Um sistema graficamente consistente pode falhar em acessibilidade e usabilidade**. A exceção para texto que integra o logotipo, no [critério 1.4.3 das WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), não dispensa rótulos de formulário, instruções ou outros textos. Se o símbolo também for um link para a página inicial, o link ainda precisa de nome acessível, foco visível e operação por teclado.
 
 **Caso de fronteira:** trocar uma cor oficial por tom de maior contraste em componente de interface, quando previsto ou necessário para acessibilidade, não equivale automaticamente a descaracterizar a marca. A análise deve preservar a função dos sinais e as condições concretas de uso.
 
 ## Arquitetura de marca: organização dos sinais e relações
 
-**Arquitetura de marca** descreve como marcas e nomes se relacionam dentro de portfólio de ofertas, unidades ou serviços. O **Brand Relationship Spectrum**, de **David A. Aaker e Erich Joachimsthaler (2000)**, distingue **quatro estratégias básicas** ao longo de um contínuo: **marcas independentes (*house of brands*)**, **marcas endossadas (*endorsed brands*)**, **submarcas (*subbrands*)** e **marca principal dominante (*branded house*)**. A categoria **híbrida** é útil para descrever um portfólio que combina estratégias, mas **não substitui “submarcas” como a quarta estratégia no modelo original**. O espectro também inclui nove subestratégias. Esses nomes pertencem a uma classificação gerencial, não legal.
+**Arquitetura de marca** descreve como marcas e nomes se relacionam dentro de portfólio de ofertas, unidades ou serviços. O [*Brand Relationship Spectrum*, de David A. Aaker e Erich Joachimsthaler (2000)](https://cmr.berkeley.edu/2000/08/42-4-the-brand-relationship-spectrum-the-key-to-the-brand-architecture-challenge/), distingue **quatro estratégias básicas** ao longo de um contínuo: **marcas independentes (*house of brands*)**, **marcas endossadas (*endorsed brands*)**, **submarcas (*subbrands*)** e **marca principal dominante (*branded house*)**. A categoria **híbrida** é útil para descrever um portfólio que combina estratégias, mas **não substitui “submarcas” como a quarta estratégia no modelo original**. O espectro também inclui nove subestratégias. Esses nomes pertencem a uma classificação gerencial, não legal. O critério central não é só o tamanho da assinatura: é o papel de cada marca na escolha. Numa marca endossada, a oferta tem marca própria e a marca institucional reforça credibilidade; numa submarca, a marca principal participa mais diretamente da identificação e da escolha.
 
 | Configuração | Organização predominante | Exemplo hipotético e limite |
 | :--- | :--- | :--- |
@@ -86,13 +86,13 @@ Uma paleta pode expressar a identidade e, ao mesmo tempo, exigir variações fun
 **Aplicação pública:** a Câmara tem nome, funções e responsabilidade institucional que não são livremente substituíveis como marcas comerciais concorrentes. Identificar programas, serviços e canais deve favorecer **clareza sobre a autoria, acesso a informações oficiais e impessoalidade**. Criar inúmeras marcas de projetos pode fragmentar a experiência e dificultar ao cidadão reconhecer a origem de uma informação.
 
 
-**Cotejo autoral, 11/11/2026.** Em [Aaker e Joachimsthaler, *The Brand Relationship Spectrum* (2000), *California Management Review*](https://cmr.berkeley.edu/2000/08/42-4-the-brand-relationship-spectrum-the-key-to-the-brand-architecture-challenge/), a categoria **submarcas** é uma das quatro estratégias do contínuo. A [reprodução do artigo com a enumeração das quatro estratégias e nove subestratégias](https://uploads.teachablecdn.com/attachments/qeevWuidTtG3H2EQtFkU_aaker-brandarchitecture-120610195020-phpapp02.pdf) explicita também o critério do *driver role*: participação relativa da marca principal e das marcas subordinadas na decisão de escolha. **Correção efetiva:** a versão anterior omitia a estratégia de submarcas do quadro e inseria “híbrida” no lugar dela. A categoria híbrida foi preservada como descrição derivada de um portfólio misto, sem atribuição literal aos quatro polos de Aaker e Joachimsthaler.
+
 
 ## Marca e direito: sinal, registro e uso institucional
 
 No direito marcário brasileiro, **marca** possui definição jurídica específica distinta do uso amplo em marketing. A **Lei nº 9.279/1996 (Lei da Propriedade Industrial)** trata, entre outros temas, de sinais distintivos visualmente perceptíveis e do registro perante o **Instituto Nacional da Propriedade Industrial (INPI)**, observadas as hipóteses legais de proteção e impedimento. **Ter uma identidade visual ou adotar um símbolo não equivale automaticamente a possuir registro marcário válido para todo uso.**
 
-No setor público, ainda há restrições de finalidade da publicidade institucional. O **art. 37, § 1º, da Constituição Federal** exige caráter educativo, informativo ou de orientação social e veda nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores. Um símbolo institucional adequado não autoriza substituir informação de interesse público por propaganda pessoal.
+No setor público, ainda há restrições de finalidade da publicidade institucional. O **art. 37, § 1º, da Constituição Federal** exige caráter educativo, informativo ou de orientação social e veda nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores. Um símbolo institucional adequado não autoriza substituir informação de interesse público por propaganda pessoal. O [Ato da Mesa nº 218/2025, art. 1º, parágrafo único](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html) delimita a política da Câmara e ressalva produtos criados ou contratados diretamente por deputados, gabinetes e lideranças partidárias. A ressalva ao Ato não é, por si só, dispensa de outras normas aplicáveis.
 
 **Marca versus direito autoral:** obras gráficas podem envolver direitos autorais conforme sua natureza e condições legais; a proteção de uma criação gráfica e o registro de marca são regimes distintos. Não inferir titularidade, registro ou liberdade irrestrita de uso apenas porque um arquivo está publicado em um portal oficial.
 
@@ -136,29 +136,9 @@ No setor público, ainda há restrições de finalidade da publicidade instituci
 
 **Certo.** O art. 37, § 1º, exige finalidade e impessoalidade, independentemente de coerência gráfica. **Mecanismo avaliado:** fronteira entre conformidade visual e conformidade jurídica.
 
-## Verificação normativa: identidade visual não substitui impessoalidade nem acessibilidade (11/11/2026)
+**Prática guiada:** “Como o logotipo tem exceção de contraste na WCAG 2.2, todo botão composto apenas por logotipo está automaticamente dispensado de requisitos de identificação, foco e operação acessível.” **Errado.** Uma exceção localizada não revoga demais critérios de acessibilidade.
 
-A [Constituição, art. 37, § 1º](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm), exige caráter educativo, informativo ou de orientação social à publicidade oficial e veda nomes, símbolos e imagens que caracterizem promoção pessoal de autoridades ou servidores. O [Ato da Mesa nº 218/2025 da Câmara](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html) especifica a política de comunicação institucional e seu âmbito de aplicação, **sem abarcar produtos criados ou contratados diretamente por deputados, gabinetes e lideranças partidárias** (art. 1º, parágrafo único). Isso impede tratar o ato como regulamento indiferenciado de toda peça produzida por qualquer parlamentar.
-
-A [WCAG 2.2, critério 1.4.3](https://www.w3.org/TR/WCAG22/#contrast-minimum) excetua texto integrante de logotipos dos mínimos de contraste de texto. Isso **não isenta** outros textos, componentes ou instruções da interface. O [esclarecimento sobre contraste não textual do W3C](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast) recomenda atenção especial a logos usados como controles interativos, dado que o propósito de interação continua exigindo identificação e operação acessíveis.
-
-**Itens existentes examinados:** item 5, **Errado**, pois manual de marca não garante acesso e usabilidade; item 6, **Certo**, pois aplicar símbolo e cores institucionais não afasta a vedação à promoção pessoal. **Exercício inédito:** “Como o logotipo tem exceção de contraste na WCAG 2.2, todo botão composto apenas por logotipo está automaticamente dispensado de requisitos de identificação, foco e operação acessível.” **Errado.** Uma exceção localizada não revoga demais critérios de acessibilidade.
-
-**Limites:** este exame é normativo, não valida nesta rodada as atribuições sobre critérios de elementos de marca de Keller nem a taxonomia de arquitetura de marcas.
-
-## Cotejo autoral: seis critérios de Keller e a diferença para a CBBE (11/11/2026)
-
-A classificação apresentada acima como **seis critérios de escolha de elementos de marca** coincide com o capítulo “Choosing Brand Elements to Build Brand Equity” de Kevin Lane Keller, em *Strategic Brand Management*, no qual o autor explicita: **memorável, significativo, agradável, transferível, adaptável e protegível**. Os três primeiros orientam a construção do valor da marca pelos elementos; os três seguintes ajudam a preservar ou aproveitar esse valor sob mudanças de mercado e de uso. A distinção entre transferibilidade (categorias e geografias) e adaptabilidade (atualização ao longo do tempo) aparece expressamente na fonte.
-
-| Item existente | Gabarito | Situação |
-| --- | --- | --- |
-| 2 | **Certo** | **Conferido** no capítulo de Keller: transferibilidade e adaptabilidade são critérios distintos e corretamente descritos. |
-
-**Erro de atribuição a evitar:** esses **seis critérios para escolher elementos** não são os **seis blocos da pirâmide CBBE** (saliência, desempenho, imagem, julgamentos, sentimentos e ressonância). A pirâmide trata de construção de relacionamento e valor a partir da resposta do consumidor; os critérios tratam da seleção e da gestão dos elementos identificadores. Essa distinção é confirmada pela [explicação do próprio Keller sobre a pirâmide](https://www.gbkcollective.com/thoughtleadership/qandakevinlanekeller).
-
-**Exercício C/E inédito:** “Na estrutura de Keller, transferibilidade e adaptabilidade são níveis sucessivos da pirâmide CBBE, ao passo que saliência é um dos critérios de escolha de logotipos.” **Errado.** O enunciado troca dois conjuntos conceituais de um mesmo autor.
-
-**Fontes para cotejo:** Kevin Lane Keller, [*Strategic Brand Management*, capítulo 4, “Criteria for Choosing Brand Elements”, com quadro dos seis critérios](https://www.sweetstudy.com/sites/default/files/q5/22/10/keller_strategic_brand_management.pdf); [Keller, apresentação autoral da pirâmide de ressonância](https://www.gbkcollective.com/thoughtleadership/qandakevinlanekeller). **Limite:** a reprodução da obra, embora contenha o quadro atribuído ao autor, não é hospedada pela editora; convém confirmar edição e paginação no exemplar bibliográfico adotado. Os demais itens do artigo não foram certificados por esta consulta.
+**Prática guiada:** “Na estrutura de Keller, transferibilidade e adaptabilidade são níveis sucessivos da pirâmide CBBE, ao passo que saliência é um dos critérios de escolha de logotipos.” **Errado.** O enunciado troca dois conjuntos conceituais de um mesmo autor.
 
 ## Relações com outros temas
 

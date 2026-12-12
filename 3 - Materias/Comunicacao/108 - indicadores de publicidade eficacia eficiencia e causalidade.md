@@ -5,7 +5,7 @@ title: "Indicadores de publicidade: eficácia, eficiência, efetividade e causal
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Indicadores de publicidade: eficácia, eficiência, efetividade e causalidade
@@ -77,7 +77,7 @@ Indicadores de custo só são comparáveis quando a unidade, janela temporal e q
 - Campanha A: R$ 20.000 e 2.000 inscrições, **R$ 10 por inscrição observada**.
 - Campanha B: R$ 12.000 e 1.500 inscrições, **R$ 8 por inscrição observada**.
 - Comparação: B tem menor custo médio por inscrição registrada; A registra mais inscrições.
-- Para comparar **custo por inscrição incremental**, é preciso estimar quanto cada campanha acrescentou em relação ao cenário sem ela. A posição pode se inverter.
+- Para comparar **custo por inscrição incremental**, é preciso estimar quanto cada campanha acrescentou em relação ao cenário sem ela. A posição pode se inverter. Exemplo hipotético: se a campanha A gerou 500 inscrições adicionais e B gerou 200, então A custou R$ 40 por inscrição adicional (R$ 20.000 ÷ 500), e B custou R$ 60 (R$ 12.000 ÷ 200). A ordem se inverte porque o denominador mudou.
 
 **Retorno sobre investimento (ROI, return on investment)**, em contexto financeiro, relaciona retorno líquido e investimento segundo convenção definida: em uma forma simples, \(ROI=(benefício\ financeiro - custo)/custo\). **Retorno sobre investimento publicitário (ROAS, return on ad spend)** compara receita atribuída à publicidade com gasto publicitário: \(ROAS=receita\ atribuída/gasto\ publicitário\), segundo critérios de atribuição. São conceitos distintos: ROAS não desconta automaticamente todas as despesas nem prova lucro ou causalidade. Em campanha pública, **participação democrática e compreensão não possuem necessariamente receita monetária comparável**. Não inventar um ROI monetário para atribuir preço a direitos.
 
@@ -108,9 +108,9 @@ O segundo resultado é **contrafactual**: não se observa simultaneamente a mesm
 | **Séries temporais interrompidas** | Examinar nível/tendência em vários períodos antes e depois | Tendências, sazonalidade e choques concomitantes | Chamar duas medições de série temporal suficiente |
 | **Pareamento (matching)** | Comparar unidades semelhantes em variáveis observadas | Confundimento não observado continua possível | Presumir que pareamento resolve qualquer diferença |
 
-**Experimento aleatorizado:** se o método sorteia quem recebe uma comunicação, pode estimar efeito da oferta/exposição sob desenho e adesão definidos. **Efeito da atribuição ao tratamento** (*intention-to-treat*) não é necessariamente igual ao efeito de exposição efetiva, caso haja não adesão. Em comunicação pública, restrições de equidade e direitos podem exigir não privar grupos de informação essencial; intervenções alternativas podem ser testadas sem bloquear acesso legalmente devido.
+**Experimento aleatorizado:** se o método sorteia quem recebe uma comunicação, pode estimar o efeito da oferta da comunicação, comparando os grupos conforme o sorteio, mesmo se algumas pessoas não acessarem a mensagem. **Efeito da atribuição ao tratamento** (*intention-to-treat*) não é necessariamente igual ao efeito de exposição efetiva, caso haja não adesão. Em comunicação pública, restrições de equidade e direitos podem exigir não privar grupos de informação essencial; intervenções alternativas podem ser testadas sem bloquear acesso legalmente devido.
 
-**Diferenças em diferenças:** suponha sucesso em tarefa de 30% para 40% no grupo com campanha e 25% para 31% no grupo de comparação. O grupo tratado sobe **10 pontos percentuais**, o comparador **6 pontos**; a estimativa DiD simples é **4 pontos percentuais**. A interpretação causal depende da hipótese de tendências paralelas **na ausência da intervenção**, além de demais pressupostos e riscos de choques diferentes.
+**Diferenças em diferenças:** suponha sucesso em tarefa de 30% para 40% no grupo com campanha e 25% para 31% no grupo de comparação. O grupo tratado sobe **10 pontos percentuais**, o comparador **6 pontos**; a estimativa DiD simples é **4 pontos percentuais**. A interpretação causal depende da hipótese de tendências paralelas **na ausência da intervenção**, além de demais pressupostos e riscos de choques diferentes. Em outras palavras: sem a campanha, supõe-se que o grupo com campanha também teria avançado 6 pontos, de 30% para 36%. O efeito estimado é a diferença entre os 40% observados e esses 36% contrafactuais. Ver tendências prévias semelhantes é útil, mas não prova como os grupos evoluiriam depois sem a intervenção ([Banco Mundial, *Impact Evaluation in Practice*, cap. 7](https://openknowledge.worldbank.org/bitstream/handle/10986/25030/9781464807794.pdf#page=160)).
 
 **Séries temporais:** usar dados de muitos momentos pode ajudar a distinguir mudança de nível e tendência, mas se outra medida institucional começou ao mesmo tempo, o efeito pode permanecer indeterminado. **Regressão descontínua:** um resultado perto de corte pode oferecer efeito local, não conclusão universal sobre grupos distantes da fronteira.
 
@@ -166,15 +166,7 @@ O segundo resultado é **contrafactual**: não se observa simultaneamente a mesm
 
 **Errado.** Identificadores ajudam a contar e deduplicar eventos, não constroem contrafactual. **Mecanismo do erro:** confusão entre atribuição por regra e causalidade.
 
-## Conferência metodológica: diferenças em diferenças e limite do contrafactual (11/11/2026)
-
-Em **diferenças em diferenças (DiD)**, a comparação básica entre grupos é **(pós tratado − pré tratado) − (pós comparação − pré comparação)**. No exemplo deste artigo, 30%→40% para tratados e 25%→31% para comparação resultam em **(40−30)−(31−25)=4 pontos percentuais**. O contraste entre níveis iniciais (30% e 25%) **não precisa ser zero**. O requisito de identificação é a plausibilidade de **tendências paralelas na ausência de tratamento**, acompanhada de outras condições do desenho; um gráfico prévio parecido não prova definitivamente a hipótese contrafactual.
-
-**Item 4 preexistente: Errado, confirmado pela lógica do método.** O item exige identidade de níveis iniciais, em lugar de tendências paralelas contrafactuais. **Itens 3 e 6: Certo e Errado, respectivamente, compatíveis** com a diferença entre mudança bruta antes/depois, atribuição operacional por último clique e efeito incremental. Esses dois não receberam validação documental independente nesta passagem.
-
-**C/E inédito:** “Em um desenho de diferenças em diferenças, uma distância constante de cinco pontos percentuais entre os grupos antes da campanha torna o método inválido, mesmo que seja plausível que ambos evoluiriam com tendências paralelas sem tratamento.” **Errado.** A diferença prévia de nível não constitui, isoladamente, violação da hipótese de identificação.
-
-**Fontes para investigação e conferência:** [Banco Mundial, *Impact Evaluation in Practice*, segunda edição](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/862821468147591502/impact-evaluation-in-practice-second-edition); [AMEC, framework de avaliação](https://amecorg.com/amecframework/). **Limite:** o cálculo e a distinção de pressupostos foram revisados nesta rodada; a leitura integral do manual do Banco Mundial e de resultados empíricos permanece pendente, logo não registrar revisão completa da obra.
+**Prática guiada:** “Em um desenho de diferenças em diferenças, uma distância constante de cinco pontos percentuais entre os grupos antes da campanha torna o método inválido, mesmo que seja plausível que ambos evoluiriam com tendências paralelas sem tratamento.” **Errado.** A diferença prévia de nível não constitui, isoladamente, violação da hipótese de identificação.
 
 ## Relações com outros temas
 

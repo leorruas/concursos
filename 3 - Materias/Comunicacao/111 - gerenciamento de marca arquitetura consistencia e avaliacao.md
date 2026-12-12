@@ -5,7 +5,7 @@ title: "Gerenciamento de marca: arquitetura, consistência e avaliação"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Gerenciamento de marca: arquitetura, consistência e avaliação
@@ -37,9 +37,11 @@ Uma política de marca pode prever **princípios**, **padrões**, **pontos de de
 
 ## Arquitetura: quem assina cada serviço?
 
-O espectro de relações de marca de **Aaker e Joachimsthaler (2000)** apresenta quatro estratégias básicas: **marcas independentes (*house of brands*)**, **marcas endossadas (*endorsed brands*)**, **submarcas (*subbrands*)** e **marca dominante (*branded house*)**. “Híbrida” descreve a combinação prática de estratégias em um mesmo portfólio e **não é o nome de um dos quatro polos do espectro original**. A distinção foi corrigida também no artigo [[3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual|Marca: conceito, elementos e identidade visual]]. O desafio gerencial é escolher **quanto da identidade principal aparece, como as relações são explicitadas e que consequências isso traz à descoberta e à confiança nos serviços**.
+O espectro de relações de marca de **Aaker e Joachimsthaler (2000)** apresenta quatro estratégias básicas: **marcas independentes (*house of brands*)**, **marcas endossadas (*endorsed brands*)**, **submarcas (*subbrands*)** e **marca dominante (*branded house*)**. “Híbrida” descreve a combinação prática de estratégias em um mesmo portfólio e **não é o nome de um dos quatro polos do espectro original**. Para exemplos dos tipos de arquitetura, consulte o artigo [[3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual|Marca: conceito, elementos e identidade visual]]. O desafio gerencial é escolher **quanto da identidade principal aparece, como as relações são explicitadas e que consequências isso traz à descoberta e à confiança nos serviços**.
 
 **Marca institucional:** identifica a organização responsável. **Marca de serviço:** identifica uma oferta ou interface. **Submarca:** identificação vinculada à marca-mãe, com certo grau de diferenciação. **Marca endossada:** identificação própria com chancela explícita da marca principal. **Portfólio:** conjunto das marcas e identificações administradas. Esses objetos são distintos: uma marca de serviço pode estar subordinada a uma arquitetura monolítica, endossada ou híbrida.
+
+No espectro de Aaker e Joachimsthaler, o papel de cada marca na escolha (*driver role*) ajuda a interpretar quatro estratégias básicas e nove subestratégias. No endosso, o nome do serviço tende a orientar a escolha, enquanto a marca institucional lhe dá respaldo. Na submarca, ambas participam mais diretamente dessa identificação. Para um serviço legislativo, uma pergunta prática é se o cidadão reconhece o serviço e sabe a qual instituição recorrer.
 
 **Regras para avaliar criação de nova marca:**
 1. **Necessidade de distinção:** há públicos, funções ou contexto que justificam nome próprio?
@@ -119,7 +121,7 @@ A governança precisa também considerar acessibilidade e informação correta. 
 
 **Etapa B:** estabelece-se regra de assinatura endossada para programas com nome próprio e padrões compartilhados de navegação. A organização melhora **consistência de uso**, não necessariamente reputação.
 
-**Etapa C:** equipes locais recebem componentes e orientações, mas pedidos de exceção são respondidos com demora. Surge questão de **governança e processo**, não de cor ou logotipo.
+**Etapa C:** na versão para celular, a assinatura endossada ficou ilegível. A relação escolhida entre o nome do programa e a Câmara define a **arquitetura**. A **governança** determina quem recebe o pedido de adaptação, quem verifica legibilidade e identificação da autoria e quem aprova a variante. Neste caso hipotético, a equipe do serviço testa a aplicação, a responsável pela marca registra a decisão e a biblioteca passa a oferecer a versão aprovada. A assinatura pode continuar endossada mesmo que a aprovação de adaptações passe da equipe central para equipes locais. Se a instituição decidir apresentar todos os programas apenas sob a marca principal, aí muda a arquitetura.
 
 **Etapa D:** pesquisa de usabilidade mostra que pessoas reconhecem a Câmara nos programas, mas não conseguem retornar ao portal principal. Identificação foi parcialmente resolvida; **continuidade de jornada** ainda exige revisão.
 
@@ -153,28 +155,13 @@ A governança precisa também considerar acessibilidade e informação correta. 
 
 **Errado.** Finalidade e conteúdo continuam sujeitos ao art. 37, § 1º. **Mecanismo do erro:** confusão entre conformidade gráfica e legalidade.
 
-## Auditoria de inferência: aplicação visual, confiança e conformidade jurídica (11/11/2026)
-
-Uma **auditoria de identidade visual** pode estimar a frequência de uso correto de elementos de marca nas peças examinadas. Já uma **pesquisa de reputação** precisa de medida e amostra próprias, com perguntas, universo e possibilidade de viés identificados. A porcentagem de peças conformes não é o denominador de uma taxa de confiança na população. O [art. 37, § 1º, da Constituição](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm) também não permite trocar exame do conteúdo publicitário por inspeção de logomarca.
-
-**Itens 3 e 6 preexistentes:** ambos **Errado**, por troca de unidades e critérios, respectivamente. O item 3 extrapola a conformidade gráfica para opiniões dos cidadãos; o item 6 confunde aplicação correta de marca com impessoalidade. **Itens 1, 2, 4 e 5 ainda não receberam cotejo autoral ou técnico completo nesta passagem**. A arquitetura monolítica, as submarcas e as extensões devem ser verificadas nas obras de Keller e Aaker, sem impor automaticamente esses modelos comerciais à instituição legislativa.
-
 **Treino C/E inédito:** “Um índice de 95% de peças em conformidade visual mede diretamente a proporção de cidadãos que confiam na Câmara, desde que o levantamento de peças tenha sido censitário.” **Errado.** Mesmo a inspeção de todas as peças não constitui pesquisa das opiniões de pessoas.
 
-
-## Auditoria autoral do espectro e das extensões (11/11/2026)
-
-O texto de [David A. Aaker e Erich Joachimsthaler, *The Brand Relationship Spectrum* (2000)](https://cmr.berkeley.edu/2000/08/42-4-the-brand-relationship-spectrum-the-key-to-the-brand-architecture-challenge/) organiza as relações entre marcas em **quatro estratégias básicas e nove subestratégias**, usando a **participação relativa de cada marca na decisão de compra/uso** (*driver role*) como distinção importante. Em marcas endossadas, a marca endossada tende a ser principal e a endossante funciona como suporte; em submarcas, a marca principal e a subordinada compartilham mais diretamente esse papel. São descrições de um **contínuo**, não testes mecânicos que possam classificar qualquer serviço sem pesquisa.
-
-A tabela de operações desta nota também foi cotejada com [Kotler e Keller, *A Framework for Marketing Management* (2016), tabela “Branding New Products”](https://ebook.app.hcu.edu.gh/wp-content/uploads/2024/09/Philip-T-Kotler-Kevin-Lane-Keller-A-Framework-for-Marketing-Management-2016-Pearson-libgen.li_.pdf): **extensão de linha** é lançamento sob a marca principal **dentro de categoria já atendida**; **extensão de categoria** usa a marca existente **em categoria nova**. Ambas podem ser tratadas como espécies de **extensão de marca** em sentido amplo. A redação anterior sobre “extensão de marca” era ampla demais para separar as duas sem explicitar esse vínculo taxonômico.
-
-**Item 2 preexistente: Errado, confirmado** pela distinção entre marcas independentes, submarcas e endosso: um programa com nome próprio e assinatura da instituição não prova arquitetura de marcas independentes. **Item 4: Certo, confirmado com ressalva terminológica:** a distinção entre extensão de linha e extensão para nova categoria depende da categoria de produto/serviço, e **extensão de marca** pode ser um termo guarda-chuva na literatura de Keller. **Treino C/E inédito:** “No espectro de Aaker e Joachimsthaler, as quatro estratégias básicas são marca monolítica, marcas independentes, marcas endossadas e arquitetura híbrida, sem categoria específica de submarcas.” **Errado.** A quarta estratégia que faltava na enumeração é a de **submarcas**; híbrida não ocupa esse lugar na taxonomia autoral.
-
-**Limite:** os modelos são comerciais e seu uso em órgão público exige adaptação de unidades, finalidades e relações institucionais. A leitura feita cobre o artigo de arquitetura e a tabela de extensões, sem certificar os demais gabaritos e exemplos desta nota.
+**Treino C/E inédito:** “No espectro de Aaker e Joachimsthaler, as quatro estratégias básicas são marca monolítica, marcas independentes, marcas endossadas e arquitetura híbrida, sem categoria específica de submarcas.” **Errado.** A quarta estratégia que faltava na enumeração é a de **submarcas**; híbrida não ocupa esse lugar na taxonomia autoral.
 
 ## Relações com outros temas
 
-**Arquitetura × governança:** estrutura de relações entre marcas versus regras para decidir e manter essas relações. **Submarca × marca independente:** vinculação explícita à principal versus maior autonomia. **Consistência × uniformidade:** coerência pode admitir variações funcionais. **Manual × design system:** documento de identidade e conjunto mais amplo de padrões e componentes digitais. **Auditoria visual × pesquisa de imagem:** exame das aplicações versus percepções de públicos. **Reconhecimento × reputação:** identificação da autoria e julgamento da instituição. **Extensão de marca × extensão de linha:** expansão de categoria e ampliação dentro de categoria.
+**Arquitetura × governança:** estrutura de relações entre marcas versus regras para decidir e manter essas relações. **Submarca × marca independente:** vinculação explícita à principal versus maior autonomia. **Consistência × uniformidade:** coerência pode admitir variações funcionais. **Manual × design system:** documento de identidade e conjunto mais amplo de padrões e componentes digitais. **Auditoria visual × pesquisa de imagem:** exame das aplicações versus percepções de públicos. **Reconhecimento × reputação:** identificação da autoria e julgamento da instituição. **Extensão de marca:** pode ocorrer na categoria existente (extensão de linha) ou em uma nova categoria (extensão de categoria).
 
 ## Tensões e pegadinhas
 
@@ -185,6 +172,10 @@ Uma questão pode apresentar dados verdadeiros de conformidade e concluir indevi
 Quando o enunciado mencionar **arquitetura**, procure relação entre marca principal e ofertas. Quando mencionar **governança**, procure responsáveis, regras e decisões. Quando mencionar **consistência**, investigue coerência entre canais, conteúdo e experiência. Quando apresentar indicador, pergunte **o que foi observado e quem foi observado**. Quando anunciar que uma reformulação “melhorou a reputação”, procure estudo com públicos e limite de inferência. Em publicidade institucional, verifique sempre **autoria, finalidade e impessoalidade**.
 
 ## Referências
+
+- [Kotler e Keller, *A Framework for Marketing Management* (2016), tabela “Branding New Products”](https://ebook.app.hcu.edu.gh/wp-content/uploads/2024/09/Philip-T-Kotler-Kevin-Lane-Keller-A-Framework-for-Marketing-Management-2016-Pearson-libgen.li_.pdf).
+
+- [David A. Aaker e Erich Joachimsthaler, *The Brand Relationship Spectrum* (2000)](https://cmr.berkeley.edu/2000/08/42-4-the-brand-relationship-spectrum-the-key-to-the-brand-architecture-challenge/).
 
 - [[3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual|Marca, elementos e identidade visual]]: arquitetura básica e elementos de marca.
 - [[3 - Materias/Comunicacao/110 - branding significados experiencia e valor de marca|Branding, experiência e valor de marca]]: Aaker, Keller e experiência.

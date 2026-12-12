@@ -5,7 +5,7 @@ title: "Branding: gestão de significados, experiência e valor de marca"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Branding: gestão de significados, experiência e valor de marca
@@ -18,7 +18,7 @@ updated: 2026-11-11
 
 **Marca** é objeto de identificação e associação; **branding** é o processo gerencial voltado a esse objeto. **Posicionamento** descreve a associação ou lugar estratégico desejado em relação a alternativas e critérios relevantes; **imagem percebida** é aquilo que os públicos efetivamente interpretam; **experiência de marca** envolve respostas às interações e situações de contato; **valor de marca (*brand equity*)** designa o valor diferencial relacionado ao conhecimento e às associações de marca, segundo o modelo teórico utilizado.
 
-As notas [[3 - Materias/Comunicacao/19 - marketing institucional e branding|19: marketing e branding]], [[3 - Materias/Comunicacao/53 - identidade imagem e reputacao organizacional conceitos autores e fronteiras|53: identidade, imagem e reputação]] e [[3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual|109: elementos e identidade visual]] já definem os fundamentos. Esta unidade avança na **estrutura interna dos modelos de Aaker e Keller**, no alinhamento de promessa e experiência, nos mecanismos de produção de significado e nos limites de aplicação no Legislativo. A arquitetura e governança do portfólio serão desenvolvidas especificamente em CAM-DI-033.
+As notas [[3 - Materias/Comunicacao/19 - marketing institucional e branding|19: marketing e branding]], [[3 - Materias/Comunicacao/53 - identidade imagem e reputacao organizacional conceitos autores e fronteiras|53: identidade, imagem e reputação]] e [[3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual|109: elementos e identidade visual]] já definem os fundamentos. Esta unidade avança na **estrutura interna dos modelos de Aaker e Keller**, no alinhamento de promessa e experiência, nos mecanismos de produção de significado e nos limites de aplicação no Legislativo. A relação entre serviços e marca institucional é desenvolvida em [[3 - Materias/Comunicacao/111 - gerenciamento de marca arquitetura consistencia e avaliacao|Gerenciamento de marca: arquitetura, consistência e avaliação]].
 
 ## Aaker: dimensões do valor de marca e suas fronteiras
 
@@ -38,7 +38,7 @@ Aaker oferece uma estrutura gerencial de valor de marca em contexto comercial. P
 
 ## Keller: modelo de valor de marca baseado no consumidor
 
-O modelo **Customer-Based Brand Equity (CBBE)**, associado a **Kevin Lane Keller**, pergunta como o conhecimento da marca altera a resposta do público às ações relacionadas a ela. Uma representação conhecida é a **pirâmide de ressonância**, organizada em quatro níveis de construção e seis blocos.
+O modelo **Customer-Based Brand Equity (CBBE)**, associado a **Kevin Lane Keller**, pergunta como o conhecimento da marca altera a resposta do público às ações relacionadas a ela. O [artigo de Keller de 1993](https://journals.sagepub.com/doi/10.1177/002224299305700101) define o valor de marca a partir dessa diferença de resposta. A **pirâmide de ressonância** é uma representação posterior do modelo, organizada em quatro níveis e seis blocos.
 
 | Nível | Bloco | Pergunta típica | Limite |
 | :--- | :--- | :--- | :--- |
@@ -114,9 +114,11 @@ A promessa de “instituição acessível” deve ser testada também com pessoa
 
 **Etapa D:** a instituição amplia canais de atendimento e acompanha pessoas com diferentes níveis de acesso digital. A experiência deixa de depender apenas do público já familiarizado com o portal.
 
-**Etapa E:** estudos longitudinais avaliam como percepções, uso e confiança evoluem. É possível examinar associações e consistência de experiência; **atribuir causalmente toda mudança à marca visual seria indevido**.
+**Etapa E:** para avaliar a divulgação do portal, a equipe separa três medidas. A publicação dos tutoriais registra a **entrega**. O número estimado de pessoas alcançadas registra a **distribuição**. Para verificar o **resultado**, pede a participantes que identifiquem a fonte oficial da pauta. Se o objetivo for avaliar confiança, pergunta sobre confiança no serviço em questão: acertar a autoria mede outra coisa.
 
-**Caso de fronteira:** um programa ganha identidade gráfica própria e conquista reconhecimento, mas parte do público não percebe que o serviço pertence à Câmara. O problema envolve relação entre marcas, clareza de autoria e governança, tema que será desenvolvido em CAM-DI-033.
+Em um exemplo hipotético, a identificação correta passa de 50% para 65% em duas pesquisas com o mesmo público-alvo, método e pergunta. A diferença observada é de 15 pontos percentuais. Antes de atribuí-la à nova assinatura, a equipe examina a incerteza das estimativas, a composição das amostras e o que mudou no intervalo, como uma reforma da navegação. Para testar a contribuição específica da assinatura, pode sortear participantes entre duas versões da mesma página, variando apenas a assinatura, e comparar a identificação correta na mesma tarefa. Essa comparação estima o efeito da assinatura nas condições do teste. Para avaliar confiança duradoura na instituição, seriam necessárias outra medida e observações ao longo do tempo.
+
+**Caso de fronteira:** um programa ganha identidade gráfica própria e conquista reconhecimento, mas parte do público não percebe que o serviço pertence à Câmara. O problema envolve relação entre marcas, clareza de autoria e governança, tema do artigo sobre gerenciamento de marca.
 
 ## Como o Cebraspe pode cobrar: itens inéditos C/E
 
@@ -144,30 +146,9 @@ A promessa de “instituição acessível” deve ser testada também com pessoa
 
 **Errado.** Padronização visual não afasta o limite constitucional à promoção pessoal. **Mecanismo do erro:** confusão entre conformidade gráfica e finalidade jurídica.
 
-## Coerência de marca no setor público: comparação de métricas e regime jurídico (11/11/2026)
-
-Nesta nota, **lembrança, reconhecimento, qualidade percebida, confiança e experiência de serviço** descrevem variáveis diferentes. O fato de uma marca aparecer consistentemente nas peças ou ser lembrada em pesquisa não demonstra, sem dados próprios, qualidade do atendimento ou reputação positiva. A [Política de Comunicação Social da Câmara, Ato nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html) vincula a comunicação institucional a objetivos públicos; em publicidade oficial, permanece a regra constitucional do [art. 37, § 1º](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm).
-
-**Itens 5 e 6 preexistentes:** ambos **Errado**, por motivos distintos: o item 5 confunde padronização da expressão gráfica com a entrega do serviço; o item 6 confunde conformidade visual com possibilidade jurídica de promoção pessoal. **Não são gabaritos alterados nesta passagem.** Os itens 1 a 4, relativos às taxonomias de Keller, Aaker e Brakus, **ainda exigem conferência autoral independente**, que não se obtém do texto normativo citado.
-
 **Caso C/E inédito:** “A alta lembrança de uma assinatura institucional, mesmo acompanhada por avaliação negativa do atendimento, comprova que a experiência de serviço confirmou a promessa comunicada pela instituição.” **Errado.** Reconhecimento e avaliação são evidências de naturezas distintas. O caso é um exemplo editorial, não resultado real de pesquisa de imagem.
 
-## Auditoria autoral: Aaker, Keller e Brakus, Schmitt e Zarantonello (11/11/2026)
-
-Foram confrontadas três taxonomias **que não podem ser misturadas em prova**. O [trecho original de *Managing Brand Equity* (Aaker, 1991), reproduzido pela editora Simon & Schuster](https://www.simonandschuster.com/books/Managing-Brand-Equity/David-A-Aaker/9780029001011), explicita cinco grupos de ativos de marca: **lealdade, conhecimento/notoriedade, qualidade percebida, associações e outros ativos proprietários**. O [próprio Keller, ao explicar a pirâmide CBBE](https://www.gbkcollective.com/thoughtleadership/qandakevinlanekeller), identifica quatro níveis: identidade, significado, respostas e relacionamentos, distribuídos em seis blocos (saliência; desempenho e imagem; julgamentos e sentimentos; ressonância). O [resumo editorial do artigo original de Brakus, Schmitt e Zarantonello (2009)](https://journals.sagepub.com/doi/10.1509/jmkg.73.3.052) identifica quatro dimensões da escala de experiência: **sensorial, afetiva, intelectual e comportamental**.
-
-| Item C/E existente | Gabarito | Evidência |
-| --- | --- | --- |
-| 1 | **Certo** | Pirâmide CBBE: saliência é identidade; julgamentos e sentimentos são respostas. **Confirmado** na exposição do autor. |
-| 2 | **Errado** | Memorabilidade, transferibilidade e adaptabilidade são critérios de elementos, não blocos da pirâmide CBBE. **Confirmado** no capítulo de Keller e na exposição da pirâmide. |
-| 3 | **Certo** | Aaker separa notoriedade e qualidade percebida em dois grupos distintos. **Confirmado** em trecho da obra disponibilizado pela editora. |
-| 4 | **Certo** | O resumo do artigo publicado de Brakus e coautores registra exatamente as quatro dimensões. **Confirmado** no resumo oficial do periódico, não na íntegra da pesquisa. |
-
-**Correção de possível generalização:** a escala de Brakus descreve **respostas a estímulos de marca**, e não os mesmos blocos da pirâmide de Keller. E o grupo “outros ativos proprietários” de Aaker inclui direitos e relações comerciais: não deve ser confundido com “reputação” nem transposto literalmente para obrigações de órgão público. O modelo de Keller de 1993 sobre *consumer-based brand equity* e a representação posterior da pirâmide de ressonância pertencem à mesma trajetória teórica, mas **não devem ser apresentados como se a pirâmide completa tivesse sido enumerada no artigo de 1993**. Ver [Keller, artigo original de 1993](https://journals.sagepub.com/doi/10.1177/002224299305700101).
-
 **Treino C/E inédito:** “As dimensões sensorial, afetiva, intelectual e comportamental foram formuladas como os quatro níveis da pirâmide de ressonância de Keller.” **Errado.** São dimensões da escala de experiência de Brakus e coautores, e os quatro níveis CBBE possuem outros nomes.
-
-**Limite da conferência:** os itens 1 a 3 foram cotejados com formulações autorais publicadas; o item 4, com resumo do artigo original. Esses quatro gabaritos são compatíveis com as evidências, sem que o estudo integral, suas escalas e todos os exemplos da nota tenham sido certificados.
 
 ## Relações com outros temas
 
@@ -182,6 +163,14 @@ Evite confundir **desempenho com imagem simbólica** na CBBE, **julgamento com s
 Para Keller CBBE, lembre **saliência → desempenho/imagem → julgamentos/sentimentos → ressonância**. Para Aaker, lembre **lealdade, conhecimento, qualidade percebida, associações e outros ativos**. Para experiência de marca em Brakus e colaboradores, classifique **sensorial, afetiva, intelectual e comportamental**. Em qualquer caso institucional, separe **promessa declarada, serviço prestado e percepção efetiva**.
 
 ## Referências
+
+- [resumo editorial do artigo original de Brakus, Schmitt e Zarantonello (2009)](https://journals.sagepub.com/doi/10.1509/jmkg.73.3.052).
+
+- [próprio Keller, ao explicar a pirâmide CBBE](https://www.gbkcollective.com/thoughtleadership/qandakevinlanekeller).
+
+- [trecho original de *Managing Brand Equity* (Aaker, 1991), reproduzido pela editora Simon & Schuster](https://www.simonandschuster.com/books/Managing-Brand-Equity/David-A-Aaker/9780029001011).
+
+- [Política de Comunicação Social da Câmara, Ato nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html).
 
 - [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing institucional e branding]]: fundamentos e estrutura clássica de Aaker.
 - [[3 - Materias/Comunicacao/53 - identidade imagem e reputacao organizacional conceitos autores e fronteiras|Identidade, imagem e reputação]]: autores e conceitos organizacionais.

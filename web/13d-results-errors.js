@@ -53,7 +53,7 @@
    if(seen.has(key))continue;seen.add(key);
    const q=questions.get(a.questionId)||{};
    const timestamp=Number(a.answeredAt);
-   out.push({result:a.result==='incorrect'?'incorrect':'uncertain',origin:'Site',simulation:simulationIds.has(a.sessionId),attemptId:a.id||'',day:Number.isFinite(timestamp)&&timestamp>0?dayFormat.format(new Date(timestamp)):'',
+   out.push({result:a.result==='incorrect'?'incorrect':'uncertain',origin:'Site',mode:a.mode,simulation:a.mode==='simulado'||simulationIds.has(a.sessionId),attemptId:a.id||'',day:Number.isFinite(timestamp)&&timestamp>0?dayFormat.format(new Date(timestamp)):'',
     subject:a.subjectId||q.subjectId||'',statement:q.statement||'',
     mine:a.answer,correct:a.correctAnswer??q.correctAnswer,explanation:q.explanation||'',
     articleId:q.articleId||'',section:q.section||'',questionId:a.questionId||'',topic:q.topic||q.subjectName||''});
@@ -83,11 +83,68 @@
   }
   return rows;
  }
+ const reviewModes=new Set(['aprendizagem','avaliacao','reteste']);
+ async function requestNote(body){
+  const response=await fetch('/v1/study/quiz-review-note',{
+   method:'POST',credentials:'same-origin',cache:'no-store',
+   headers:{'Content-Type':'application/json','X-Quiz-Review':'1'},body:JSON.stringify(body)
+  });
+  if(response.status===409){
+   const conflict=Error('A nota mudou em outra aba ou dispositivo. Copie o seu texto antes de fechar e reabrir o campo.');
+   conflict.code='conflict';throw conflict;
+  }
+  if(response.status===401)throw Error('Sua sessão expirou. Entre novamente antes de salvar.');
+  if(!response.ok)throw Error('Não foi possível acessar a justificativa. Tente novamente.');
+  const result=await response.json();
+  if(typeof result.note!=='string'||!Number.isSafeInteger(result.revision)||result.revision<0)
+   throw Error('Não foi possível confirmar o salvamento.');
+  return result;
+ }
+ function noteField(attemptId){
+  const box=text('details','results-daily-explanation');
+  box.append(text('summary','','Justificar resposta (opcional)'));
+  const form=text('form','');
+  const label=text('label','','Qual detalhe do enunciado decidiu sua resposta?');
+  const field=text('textarea','');field.maxLength=2500;field.rows=3;
+  field.style.cssText='display:block;width:100%;margin:.45rem 0;box-sizing:border-box;font:inherit';
+  label.append(field);
+  const save=text('button','results-button','Salvar justificativa');save.type='submit';
+  const status=text('p','results-caption','');status.setAttribute('role','status');
+  form.append(label,save,status);box.append(form);
+  let revision=null,busy=false;
+  const disable=value=>{field.disabled=value;save.disabled=value;};
+  disable(true);
+  box.addEventListener('toggle',async()=>{
+   if(!box.open||busy||revision!==null)return;
+   busy=true;status.textContent='Carregando…';
+   try{
+    const data=await requestNote({action:'read',attemptId});
+    revision=data.revision;field.value=data.note;disable(false);status.textContent='';
+   }catch(e){status.textContent=e.message+' Feche e reabra o campo para tentar novamente.';}
+   finally{busy=false;}
+  });
+  form.addEventListener('submit',async e=>{
+   e.preventDefault();if(busy||revision===null)return;
+   busy=true;disable(true);status.textContent='Salvando…';
+   try{
+    const data=await requestNote({action:'save',attemptId,note:field.value,revision});
+    revision=data.revision;field.value=data.note;
+    status.textContent=data.note?'Justificativa salva.':'Justificativa removida.';
+   }catch(e){
+    if(e.code==='conflict')revision=null;
+    status.textContent=e.message;
+   }
+   finally{busy=false;disable(false);save.disabled=revision===null;}
+  });
+  return box;
+ }
  function card(r,exam,manifest){
   const item=text('article','results-daily-card');
   const head=text('div','results-daily-card-head');
   head.append(text('strong','',r.topic||r.subject||'Questão registrada'),text('span','',(r.result==='uncertain'?'Acerto inseguro':'Erro')+' · '+(r.simulation?'Simulado':r.origin)));
   item.append(head,text('p','results-daily-statement',r.statement||'Enunciado não disponível neste registro.'));
+  if(exam==='camara-2026'&&r.origin==='Site'&&r.attemptId&&!r.simulation&&reviewModes.has(r.mode))
+   item.append(noteField(r.attemptId));
   const answers=text('div','results-daily-answers');
   const mine=text('p','');mine.append(text('strong','','Sua resposta: '),document.createTextNode(answer(r.mine)));
   const correct=text('p','');correct.append(text('strong','','Resposta correta: '),document.createTextNode(answer(r.correct)));
@@ -149,7 +206,14 @@
    heading.append(text('span','results-daily-count',reviewCount(items)));
    section.append(heading);
    if(!items.length)section.append(text('p','results-caption',day===today?'Nenhum erro ou acerto inseguro registrado hoje para esta matéria.':'Nenhum erro ou acerto inseguro registrado nesta data.'));
-   for(const item of items)section.append(card(item,exam,manifest));
+   if(exam==='camara-2026'){
+    for(const [type,title] of [['incorrect','Erros'],['uncertain','Acertos com dúvida']]){
+     const group=items.filter(item=>item.result===type);
+     if(!group.length)continue;
+     section.append(text('h4','',title));
+     for(const item of group)section.append(card(item,exam,manifest));
+    }
+   }else for(const item of items)section.append(card(item,exam,manifest));
    target.append(section);
   }
   if(count<days.length){

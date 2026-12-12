@@ -1,0 +1,263 @@
+/* Consulta privada de erros por dia. Nenhuma resposta e gravada no repositorio publico. */
+(function(root){
+ 'use strict';
+ const target=document.getElementById('results-errors');
+ if(!target)return;
+ const $=id=>document.getElementById(id);
+ const worker='https://concurso-estudo.leoruas.workers.dev';
+ let unified=null,records=[],loadedExam='',pending=0,errorMessage='',visibleDays=1,includeSimulations=false,classifying=false;
+ const dayFormat=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'});
+ const date=s=>/^\d{4}-\d{2}-\d{2}$/.test(s)?s.split('-').reverse().join('/'):'Data não registrada';
+ const text=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=String(value);return n;};
+ const validDate=s=>{if(typeof s!=='string')return '';const x=s.slice(0,10);return /^\d{4}-\d{2}-\d{2}$/.test(x)?x:'';};
+ const answer=a=>a===null||a===undefined||a===''?'Não registrada':a==='C'?'Certo':a==='E'?'Errado':String(a);
+ function articleUrl(id,section,exam,manifest){
+  if(!id)return '';
+  const item=manifest.get(id);
+  return worker+'/estudo/#/artigo/'+encodeURIComponent(item?.articleSlug||id)+'?concurso='+encodeURIComponent(exam)+(section?'&secao='+encodeURIComponent(section):'');
+ }
+ function normalizeChat(data){
+  const rows=[],seen=new Set();
+  for(const a of data?.articles||[]){
+   const entries=[...(a.mistakes||[]).map(q=>[q,'incorrect']),
+    ...(a.uncertainCorrect||[]).map(q=>[q,'uncertain'])];
+   for(const [q,result] of entries){
+    const id=q.id||q.questionId||'';
+    const key=id?'id:'+id:['legacy',q.date,q.statement,q.userAnswer].join('|');
+    if(seen.has(key))continue;seen.add(key);
+    // A API unificada já inclui respostas do D1, com IDs iniciados por site:.
+    const fromSite=id.startsWith('site:');
+    rows.push({result,origin:fromSite?'Site':'ChatGPT',simulation:fromSite?null:false,attemptId:fromSite?id.slice(5):'',day:validDate(q.date),subject:q.subjectId||a.subjectId||a.materiaId||'',
+     statement:q.statement||'',caseText:q.caseText||'',mine:q.userAnswer,correct:q.correctAnswer,explanation:q.explanation||'',
+     articleId:a.articleId,section:q.section||'',questionId:id,topic:q.topic||q.subtopic||''});
+   }
+  }
+  return rows;
+ }
+ async function siteReviewRows(exam,simulationIds){
+  const response=await fetch('/v1/study/quiz?concurso='+encodeURIComponent(exam),{credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}});
+  if(!response.ok)throw Error('Não foi possível consultar as respostas do site.');
+  const data=await response.json();
+  if(data?.version!==1||!Array.isArray(data.attempts))throw Error('Formato de respostas do site incompatível.');
+  const reviewRows=data.attempts.filter(a=>a?.concursoId===exam&&(a.result==='incorrect'||
+   (a.result==='correct'&&['insecure','guess'].includes(a.confidence))));
+  if(!reviewRows.length)return [];
+  let questions=new Map();
+  try{
+   const bank=await fetch('/data/questoes-publicas.json',{cache:'no-store'});
+   if(bank.ok){const b=await bank.json();if(Array.isArray(b.questions))questions=new Map(b.questions.map(q=>[q.id,q]));}
+  }catch{}
+  const seen=new Set(),out=[];
+  for(const a of reviewRows){
+   const key=a.id||[a.questionId,a.answeredAt,a.answer].join('|');
+   if(seen.has(key))continue;seen.add(key);
+   const q=questions.get(a.questionId)||{};
+   const timestamp=Number(a.answeredAt);
+   out.push({result:a.result==='incorrect'?'incorrect':'uncertain',origin:'Site',mode:a.mode,simulation:a.mode==='simulado'||simulationIds.has(a.sessionId),attemptId:a.id||'',day:Number.isFinite(timestamp)&&timestamp>0?dayFormat.format(new Date(timestamp)):'',
+    subject:a.subjectId||q.subjectId||'',statement:q.statement||'',caseText:q.caseText||'',
+    mine:a.answer,correct:a.correctAnswer??q.correctAnswer,explanation:q.explanation||'',
+    articleId:q.articleId||'',section:q.section||'',questionId:a.questionId||'',topic:q.topic||q.subjectName||''});
+  }
+  return out;
+ }
+ // O histórico unificado já contém os registros do site: conciliar pelo ID da
+ // tentativa, sem eliminar retestes distintos nem atribuir a origem errada.
+ function reconcileRows(unifiedRows,siteRows){
+  const rows=[...unifiedRows],byAttempt=new Map();
+  rows.forEach((r,i)=>{if(r.origin==='Site'&&r.attemptId)byAttempt.set(r.attemptId,i);});
+  for(const row of siteRows){
+   const index=row.attemptId?byAttempt.get(row.attemptId):undefined;
+   if(index!==undefined){
+    const previous=rows[index];
+    rows[index]={...previous,...row,
+     statement:previous.statement||row.statement,
+     caseText:previous.caseText||(!previous.statement||previous.statement===row.statement?row.caseText:''),
+     explanation:previous.explanation||row.explanation,
+     articleId:previous.articleId||row.articleId,
+     section:previous.section||row.section,
+     subject:row.subject||previous.subject,
+     topic:row.topic||previous.topic,
+     correct:row.correct??previous.correct,
+     mine:row.mine??previous.mine,
+     day:row.day||previous.day};
+   }else rows.push(row);
+  }
+  return rows;
+ }
+ const reviewModes=new Set(['aprendizagem','avaliacao','reteste']);
+ async function requestNote(body){
+  const response=await fetch('/v1/study/quiz-review-note',{
+   method:'POST',credentials:'same-origin',cache:'no-store',
+   headers:{'Content-Type':'application/json','X-Quiz-Review':'1'},body:JSON.stringify(body)
+  });
+  if(response.status===409){
+   const conflict=Error('A nota mudou em outra aba ou dispositivo. Copie o seu texto antes de fechar e reabrir o campo.');
+   conflict.code='conflict';throw conflict;
+  }
+  if(response.status===401)throw Error('Sua sessão expirou. Entre novamente antes de salvar.');
+  if(!response.ok)throw Error('Não foi possível acessar a justificativa. Tente novamente.');
+  const result=await response.json();
+  if(typeof result.note!=='string'||!Number.isSafeInteger(result.revision)||result.revision<0)
+   throw Error('Não foi possível confirmar o salvamento.');
+  return result;
+ }
+ function noteField(attemptId){
+  const box=text('details','results-daily-explanation');
+  box.append(text('summary','','Justificar resposta (opcional)'));
+  const form=text('form','');
+  const label=text('label','','Qual detalhe do enunciado decidiu sua resposta?');
+  const field=text('textarea','');field.maxLength=2500;field.rows=3;
+  field.style.cssText='display:block;width:100%;margin:.45rem 0;box-sizing:border-box;font:inherit';
+  label.append(field);
+  const save=text('button','results-button','Salvar justificativa');save.type='submit';
+  const status=text('p','results-caption','');status.setAttribute('role','status');
+  form.append(label,save,status);box.append(form);
+  let revision=null,busy=false;
+  const disable=value=>{field.disabled=value;save.disabled=value;};
+  disable(true);
+  box.addEventListener('toggle',async()=>{
+   if(!box.open||busy||revision!==null)return;
+   busy=true;status.textContent='Carregando…';
+   try{
+    const data=await requestNote({action:'read',attemptId});
+    revision=data.revision;field.value=data.note;disable(false);status.textContent='';
+   }catch(e){status.textContent=e.message+' Feche e reabra o campo para tentar novamente.';}
+   finally{busy=false;}
+  });
+  form.addEventListener('submit',async e=>{
+   e.preventDefault();if(busy||revision===null)return;
+   busy=true;disable(true);status.textContent='Salvando…';
+   try{
+    const data=await requestNote({action:'save',attemptId,note:field.value,revision});
+    revision=data.revision;field.value=data.note;
+    status.textContent=data.note?'Justificativa salva.':'Justificativa removida.';
+   }catch(e){
+    if(e.code==='conflict')revision=null;
+    status.textContent=e.message;
+   }
+   finally{busy=false;disable(false);save.disabled=revision===null;}
+  });
+  return box;
+ }
+ function card(r,exam,manifest){
+  const item=text('article','results-daily-card');
+  const head=text('div','results-daily-card-head');
+  head.append(text('strong','',r.topic||r.subject||'Questão registrada'),text('span','',(r.result==='uncertain'?'Acerto inseguro':'Erro')+' · '+(r.simulation?'Simulado':r.origin)));
+  item.append(head);
+  const caseText=typeof r.caseText==='string'?r.caseText.trim():'';
+  const statement=r.statement||'Enunciado não disponível neste registro.';
+  if(caseText&&!statement.includes(caseText)){
+   const context=text('div','results-simulation-case');
+   context.append(text('p','results-simulation-kicker','Contexto da questão'),text('p','results-simulation-case-text',caseText));
+   item.append(context);
+  }
+  item.append(text('p','results-daily-statement',statement));
+  if(exam==='camara-2026'&&r.origin==='Site'&&r.attemptId&&!r.simulation&&reviewModes.has(r.mode))
+   item.append(noteField(r.attemptId));
+  const answers=text('div','results-daily-answers');
+  const mine=text('p','');mine.append(text('strong','','Sua resposta: '),document.createTextNode(answer(r.mine)));
+  const correct=text('p','');correct.append(text('strong','','Resposta correta: '),document.createTextNode(answer(r.correct)));
+  answers.append(mine,correct);item.append(answers);
+  const why=text('div','results-daily-explanation');
+  why.append(text('strong','','Por que essa resposta está correta'),text('p','',r.explanation||'A explicação não foi armazenada com este registro.'));
+  item.append(why);
+  const link=articleUrl(r.articleId,r.section,exam,manifest);
+  if(link){const a=text('a','results-link','Ler a matéria'+(r.section?': '+r.section:''));a.href=link;a.rel='noreferrer';item.append(a);}
+  else item.append(text('p','results-caption','Matéria ainda sem vínculo direto confirmado.'));
+  return item;
+ }
+ let manifest=new Map();
+ async function getManifest(){
+  try{
+   const response=await fetch('/manifest.json',{cache:'no-store'});
+   if(response.ok){const items=await response.json();if(Array.isArray(items))manifest=new Map(items.filter(x=>x.articleId).map(x=>[x.articleId,x]));}
+  }catch{}
+ }
+ function reviewCount(rows){
+  const errors=rows.filter(r=>r.result==='incorrect').length;
+  const uncertain=rows.length-errors;
+  return errors+' '+(errors===1?'erro':'erros')+' · '+uncertain+' '+(uncertain===1?'acerto inseguro':'acertos inseguros');
+ }
+ function draw(){
+  if(!unified)return;
+  const exam=unified.concursoId,subject=$('results-subject-filter')?.value||'';
+  const rows=records.filter(r=>(!subject||r.subject===subject)&&
+   (includeSimulations||r.simulation===false||(!classifying&&r.simulation===null&&!Array.isArray(unified.cguSimulations))));
+  const today=dayFormat.format(new Date());
+  const days=[today,...new Set(rows.map(r=>r.day||'sem-data').filter(d=>d!==today))]
+   .sort((a,b)=>a===today?-1:b===today?1:a==='sem-data'?1:b==='sem-data'?-1:b.localeCompare(a));
+  const count=Math.min(visibleDays,days.length);
+  target.replaceChildren();
+  if(Array.isArray(unified.cguSimulations)){
+   const controls=text('div','results-daily-scope');
+   controls.setAttribute('role','group');controls.setAttribute('aria-label','Origem dos erros');
+   for(const [label,value] of [['Só treino',false],['Incluir simulados',true]]){
+    const button=text('button','results-button'+(includeSimulations===value?' primary':''),label);
+    button.type='button';button.setAttribute('aria-pressed',String(includeSimulations===value));
+    button.addEventListener('click',()=>{
+     includeSimulations=value;visibleDays=1;draw();
+     target.querySelectorAll('.results-daily-scope button')[value?1:0]?.focus();
+    });
+    controls.append(button);
+   }
+   target.append(controls);
+   if(classifying&&!includeSimulations)target.append(text('p','results-caption','Separando as respostas do site entre treino e simulado…'));
+  }
+  const caption=text('p','results-caption',reviewCount(rows)+
+   ' na matéria selecionada. Dias em ordem do mais recente para o mais antigo.');
+  target.append(caption);
+  if(errorMessage)target.append(text('p','results-caption',errorMessage));
+  for(const day of days.slice(0,count)){
+   const items=rows.filter(r=>(r.day||'sem-data')===day);
+   const section=text('section','results-daily-group');
+   const title=day===today?'Hoje · '+date(day):day==='sem-data'?'Data não registrada':date(day);
+   const heading=text('h3','results-daily-day',title);
+   heading.append(text('span','results-daily-count',reviewCount(items)));
+   section.append(heading);
+   if(!items.length)section.append(text('p','results-caption',day===today?'Nenhum erro ou acerto inseguro registrado hoje para esta matéria.':'Nenhum erro ou acerto inseguro registrado nesta data.'));
+   if(exam==='camara-2026'){
+    for(const [type,title] of [['incorrect','Erros'],['uncertain','Acertos com dúvida']]){
+     const group=items.filter(item=>item.result===type);
+     if(!group.length)continue;
+     section.append(text('h4','',title));
+     for(const item of group)section.append(card(item,exam,manifest));
+    }
+   }else for(const item of items)section.append(card(item,exam,manifest));
+   target.append(section);
+  }
+  if(count<days.length){
+   const more=text('button','results-concept-more','Ver mais: '+(days.length-count)+' '+(days.length-count===1?'dia':'dias')+' anteriores');
+   more.type='button';
+   more.addEventListener('click',()=>{visibleDays+=1;draw();const sections=target.querySelectorAll('.results-daily-group');sections[sections.length-1]?.scrollIntoView({behavior:'smooth',block:'start'});});
+   target.append(more);
+  }
+ }
+ async function load(data){
+  unified=data;
+  const exam=data.concursoId,seq=++pending;
+  errorMessage='';visibleDays=1;classifying=true;
+  if(loadedExam!==exam)includeSimulations=false;
+  target.replaceChildren(text('p','results-caption','Consultando erros e acertos inseguros…'));
+  // Mostra os erros do chat imediatamente, sem aguardar catálogo e D1.
+  records=normalizeChat(data);
+  loadedExam=exam;
+  draw();
+  const simulationIds=new Set((data.cguSimulations||[]).map(sample=>sample.sessionId));
+  const [,siteResult]=await Promise.allSettled([getManifest(),siteReviewRows(exam,simulationIds)]);
+  if(seq!==pending)return;
+  classifying=false;
+  if(siteResult.status==='fulfilled')records=reconcileRows(records,siteResult.value);
+  else errorMessage='Não foi possível separar as respostas do site. O filtro Só treino mostra apenas registros com origem confirmada.';
+  draw();
+ }
+ let pendingData=null,drawnData=null;
+ function loadWhenVisible(){
+  const panel=$('results-view-erros');
+  if(panel?.hidden||!pendingData||pendingData===drawnData)return;
+  drawnData=pendingData;
+  void load(pendingData);
+ }
+ window.addEventListener('results:data',e=>{if(e.detail?.data){pendingData=e.detail.data;loadWhenVisible();}});
+ window.addEventListener('results:view',e=>{if(e.detail?.id==='erros')loadWhenVisible();});
+ window.addEventListener('results:filter',()=>{visibleDays=1;if(unified&&!$('results-view-erros')?.hidden)draw();});
+})();

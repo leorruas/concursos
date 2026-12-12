@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="concursos-priority-endpoint" content=""><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flashcards · concursos</title>
+<script>(function(){try{const saved=localStorage.getItem('tema-concursos');document.documentElement.dataset.theme=(saved==='light'||saved==='dark')?saved:(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');}catch{document.documentElement.dataset.theme='dark';}})();</script>
+<link rel="stylesheet" href="style.css?v=cb620f850b58">
+</head>
+<body class="flashcards-page">
+<nav class="study-topbar" data-active="flashcards" aria-label="Ferramentas de estudo"><a class="study-topbar__brand" data-study-nav="library" href="index.html">concursos <span>• leorruas</span></a><div class="study-topbar__links"><a data-study-nav="library" href="index.html">biblioteca</a><a data-study-nav="glossary" href="index.html#/glossario?concurso=camara-2026">glossário</a><a data-study-nav="flashcards" href="flashcards.html">flashcards</a><a data-study-nav="questions" href="questoes.html">questões</a><a data-study-nav="results" href="resultados.html">meus resultados</a><button type="button" id="fc-theme">modo claro</button></div></nav>
+<main class="fc-main">
+<div class="fc-page-heading"><p class="fc-eyebrow">REVISÃO ATIVA / CONCURSOS</p><h1>flashcards.</h1><p class="fc-intro">Entenda os termos. Recupere de memória. Volte ao que ainda precisa de atenção.</p></div>
+<p id="fc-status" role="status" aria-live="polite">Carregando coleção…</p>
+<section id="fc-dashboard" hidden>
+<div class="fc-section-label"><h2>Seu repertório</h2><span>lembrar é diferente de reconhecer</span></div>
+<div id="fc-stats" class="fc-stats"></div>
+<p id="fc-errors-status" class="fc-priorities-status" role="status" aria-live="polite">Histórico das questões privado.</p>
+<a id="fc-priority-login" href="/v1/login/github" hidden>Entrar com GitHub para sincronizar prioridades</a>
+<div class="fc-setup"><div class="fc-setup-heading"><p class="fc-eyebrow">PRÓXIMA SESSÃO</p><h2>Estude no seu ritmo.</h2><p>Continue enquanto houver cartões elegíveis. Encerre quando quiser, preservando as revisões.</p><div class="fc-session-note"><strong>Como estudar</strong><p>Pense na resposta antes de revelar. Depois, avalie o que conseguiu recuperar.</p></div></div>
+<form id="fc-form" class="fc-controls">
+<label for="fc-exam">Concurso</label><select id="fc-exam" name="exam"></select>
+<label for="fc-subject">Matéria</label><select id="fc-subject" name="subject"></select>
+<div id="fc-chapter-filter" class="fc-chapter-filter" hidden><div class="fc-chapter-filter__heading"><label for="fc-chapter-through">Estudar até o capítulo</label><output id="fc-chapter-through-value" for="fc-chapter-through"></output></div><input id="fc-chapter-through" type="range" min="1" max="1" step="1" value="1" aria-describedby="fc-chapter-summary"><div class="fc-chapter-range-labels"><span>Capítulo 1</span><span id="fc-chapter-last-label">Capítulo 1</span></div><p id="fc-chapter-summary" class="fc-chapter-summary" aria-live="polite"></p></div>
+<div class="fc-control-pair"><div><label for="fc-mode">O que estudar</label><select id="fc-mode" name="mode"><option value="mixed">Revisões + novos</option><option value="new">Novos conceitos</option><option value="due">Revisões pendentes</option><option value="difficult">Conceitos difíceis</option><option value="errors">Erros das questões</option></select></div>
+<div><label for="fc-direction">Como lembrar</label><select id="fc-direction" name="direction"><option value="alternate">Direta e inversa</option><option value="forward">Termo → definição</option><option value="reverse">Definição → termo</option><option value="contrast">Contrastes</option></select></div></div>
+<div class="fc-actions"><button class="fc-primary" type="submit">Começar sessão</button><button id="fc-resume" type="button" hidden>Retomar sessão interrompida</button></div>
+</form></div>
+</section>
+<section id="fc-round" hidden aria-labelledby="fc-prompt">
+<div class="fc-round-top"><div><p class="fc-eyebrow">SESSÃO DE ESTUDO</p><span id="fc-position"></span></div><button id="fc-pause" type="button">Encerrar por agora</button></div>
+<article class="fc-card"><div class="fc-question"><p id="fc-kind" class="fc-eyebrow"></p><h2 id="fc-prompt" tabindex="-1"></h2>
+<p id="fc-priority-hint" class="fc-keyboard-note" hidden></p>
+<p id="fc-instruction">O que você lembra sobre isso?</p>
+<button id="fc-reveal" class="fc-primary" type="button">Revelar resposta <kbd>espaço</kbd></button></div>
+<div id="fc-answer" hidden><div class="fc-answer-core"><p class="fc-eyebrow">RESPOSTA</p><h3 id="fc-answer-title"></h3><p id="fc-definition"></p><p id="fc-extra"></p></div><div class="fc-example-box"><span class="fc-small-label">NA PRÁTICA</span><p id="fc-example"></p></div><p id="fc-confusion"></p><div class="fc-sources"><a id="fc-note" target="_blank" rel="noopener">Aprofundar na wiki</a><a id="fc-glossary" target="_blank" rel="noopener" hidden>Ver no glossário</a><a id="fc-source" target="_blank" rel="noopener"></a></div>
+<div class="fc-assessment"><p>Como foi lembrar?</p><span>Considere o que lembrou antes de ver a resposta.</span><div class="fc-grades"><button type="button" data-grade="again"><span><kbd>1</kbd> Não sei</span><small>Rever em 10 minutos</small></button><button type="button" data-grade="hard"><span><kbd>2</kbd> Quase lembrei</span><small>Rever amanhã</small></button><button type="button" data-grade="good"><span><kbd>3</kbd> Sei</span><small>Ampliar o intervalo</small></button></div></div></div>
+</article>
+<p class="fc-keyboard-note">Espaço para revelar · 1, 2 ou 3 para avaliar · progresso salvo a cada cartão</p>
+</section>
+<section id="fc-summary" hidden tabindex="-1"><p class="fc-eyebrow">REVISÃO E CONTINUIDADE</p><h2 id="fc-summary-heading">Sessão encerrada.</h2><p id="fc-summary-text"></p><div class="fc-actions"><button id="fc-summary-end" type="button" hidden>Encerrar por agora</button><button id="fc-another" class="fc-primary" type="button">Escolher outra sessão</button></div></section>
+<details class="fc-help"><summary>Sobre as revisões e seu progresso</summary>
+<p>“Não sei”: volta em 10 minutos e pode reaparecer nesta sessão após três outros conceitos distintos, quando houver cartões suficientes. “Quase lembrei”: volta em 1 dia. “Sei”: intervalos de 1, 3, 7, 14 e 30 dias. Repetir antes de 20 horas não aumenta a sequência de lembranças espaçadas.</p>
+<p>Direta, inversa e contraste têm históricos separados. “Conhecidos” exige três lembranças espaçadas em cada uma das duas direções; é um indicador de vocabulário, não de domínio do edital. “Precisam de revisão” pode incluir conceitos conhecidos ou em aprendizagem. A autoavaliação não equivale a acerto em questão Cebraspe.</p>
+<p>Erros das questões: após a consolidação das sessões no GitHub, a página consulta automaticamente as prioridades mais recentes. Não há download nem importação manual. As prioridades orientam as próximas janelas de estudo, sem interromper uma sessão em andamento. Conceitos ainda sem cartão passam pela revisão das notas e fontes antes de entrar na coleção publicada.</p>
+<p>O arquivo de prioridades fica no repositório privado de estudo. Na versão da Cloudflare, a página consulta essas prioridades após autenticação pelo GitHub; a versão do GitHub Pages não acessa o perfil privado. As avaliações permanecem locais no GitHub Pages; no domínio autenticado, o progresso pode ser sincronizado em armazenamento privado após login.</p>
+<p>Uma lembrança neste cartão não encerra um erro das questões. A prioridade só muda com nova evidência de recuperação nas sessões e a atualização automática do diagnóstico. Recuperações imediatas continuam aguardando revisão posterior.</p>
+<p>No GitHub Pages, o progresso fica somente neste navegador (localStorage). No domínio privado autenticado, o histórico de avaliações e as próximas revisões são conciliados entre dispositivos, quando o armazenamento remoto estiver configurado e disponível. O estudo continua local quando você estiver sem conexão. Exporte uma cópia de segurança antes de limpar os dados do navegador; a interface não oferece importação.</p>
+<div class="fc-actions"><button id="fc-export" type="button" disabled>Exportar progresso</button></div>
+<p>Conteúdo didático revisado em 04/11/2026. As notas e fontes indicam o recorte de cada cartão. Exemplos são hipotéticos. Os termos revisados do glossário também alimentam os flashcards. Conceitos já cobertos são vinculados ao mesmo cartão; os demais geram cartões adicionais com ID estável. Termos apenas planejados não entram, e as revisões anteriores são preservadas.</p>
+</details>
+<noscript>Ative JavaScript para estudar e salvar o progresso neste dispositivo.</noscript>
+</main>
+<script src="web/00-route-utils.js?v=8a972338a377"></script><script src="web/09-flashcards-engine.js?v=1876954eaabb"></script><script src="web/11-priority-sync.js?v=549102ad3fe5"></script><script src="web/12-progress-sync.js?v=ef9f09c4733e"></script><script src="web/10-flashcards-ui.js?v=bca44a26715f"></script>
+<script src="web/16-study-nav.js?v=3920b6c236ff" defer></script>
+</body></html>

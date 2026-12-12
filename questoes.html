@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resolver questões · concursos</title>
+<script>(function(){try{document.documentElement.dataset.theme=localStorage.getItem('tema-concursos')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch{document.documentElement.dataset.theme='dark'}})();</script>
+<link rel="stylesheet" href="style.css?v=cb620f850b58">
+<style>
+body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;margin:auto;padding:24px 28px 88px}
+.qs-nav{display:flex;justify-content:space-between;gap:18px;align-items:center;border-bottom:1px solid var(--accent-blue-alpha-30);padding:14px 0 24px}
+.qs-nav a,.qs-nav button{font-size:.83rem;text-decoration:none;color:var(--muted);background:transparent;border:0;cursor:pointer;font-family:inherit}
+.qs-nav .qs-brand{font-weight:750;font-size:1.1rem;color:var(--accent-blue)}
+.qs-nav span{color:var(--muted);font-weight:400}.qs-links{display:flex;gap:16px;flex-wrap:wrap}
+.qs-eyebrow,.qs-label,.qs-meta{font:500 .74rem 'IBM Plex Mono',monospace;letter-spacing:.05em;color:var(--accent-blue)}
+.qs-hero{padding:72px 0 43px}.qs-hero h1{font-size:clamp(2.5rem,6vw,4.6rem);letter-spacing:-.065em;line-height:1.05;margin:12px 0;color:var(--text)}
+.qs-hero p{font-size:1rem;color:var(--muted);max-width:640px;line-height:1.6}
+.qs-panel{background:var(--surface);border:1px solid var(--accent-blue-alpha-30);padding:30px;margin-bottom:20px}
+.qs-panel[hidden],.qs-feedback[hidden],.qs-conditional[hidden],button[hidden]{display:none!important}
+.qs-panel h2{font-size:1.38rem;margin:0 0 23px;letter-spacing:-.03em;color:var(--text)}
+.qs-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 24px}
+.qs-field{display:flex;flex-direction:column;gap:10px;color:var(--muted);font-size:.85rem}
+.qs-field input[type=number],.qs-field select{width:100%;background:var(--bg);border:1px solid color-mix(in srgb,var(--text) 25%,transparent);color:var(--text);font:inherit;padding:13px 14px;border-radius:0}
+.qs-field :focus-visible,.qs-button:focus-visible{outline:2px solid var(--accent-blue);outline-offset:2px}
+.qs-options{display:flex;flex-wrap:wrap;gap:9px}
+.qs-options label{border:1px solid color-mix(in srgb,var(--text) 22%,transparent);padding:10px 12px;display:flex;align-items:center;gap:8px;color:var(--text);cursor:pointer}
+.qs-options input,.qs-answers input,.qs-uncertain input{accent-color:var(--accent-blue)}
+.qs-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:26px}
+.qs-button{background:var(--accent-blue);border:1px solid var(--accent-blue);color:#090909;font:700 .93rem 'Archivo',sans-serif;padding:13px 20px;cursor:pointer}
+.qs-button.secondary{background:transparent;color:var(--accent-blue)}.qs-button:disabled{opacity:.45;cursor:not-allowed}
+.qs-note,#qs-status{font-size:.84rem;line-height:1.55;color:var(--muted)}.qs-note a{color:var(--accent-blue)}
+.qs-divider{border-top:1px solid color-mix(in srgb,var(--text) 17%,transparent);margin:25px 0}
+.qs-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.qs-progress{height:4px;background:color-mix(in srgb,var(--text) 14%,transparent);margin:24px 0}.qs-progress div{background:var(--accent-blue);height:100%;transition:width .2s}
+.qs-statement{font-size:clamp(1.15rem,2.8vw,1.65rem);font-weight:550;line-height:1.45;margin:25px 0}
+.qs-answers label{display:flex;gap:13px;align-items:center;border:1px solid color-mix(in srgb,var(--text) 20%,transparent);padding:18px;margin:10px 0;cursor:pointer}
+.qs-answers label:has(input:checked){border-color:var(--accent-blue);background:var(--accent-blue-alpha-05)}
+.qs-answers label[hidden]{display:none!important}
+.qs-answers label[hidden]{display:none}
+.qs-response-context{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+.qs-context-toggle{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 12px;border:1px solid color-mix(in srgb,var(--text) 24%,transparent);border-radius:8px;font-size:.88rem;cursor:pointer}
+.qs-context-toggle input{margin:0;accent-color:var(--accent-blue)}
+.qs-context-toggle:hover,.qs-context-toggle:has(input:checked){border-color:var(--accent-blue);background:var(--accent-blue-alpha-05)}
+.qs-context-toggle:focus-within{outline:2px solid var(--accent-blue);outline-offset:2px}
+.qs-uncertain{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:.88rem;margin-top:22px}
+.qs-feedback{border-left:3px solid var(--accent-blue);background:var(--accent-blue-alpha-05);padding:18px 20px;margin-top:20px;line-height:1.6}
+.qs-feedback p{font-size:.9rem}.qs-feedback a,.qs-review a{color:var(--accent-blue)}
+.qs-feedback-status{display:block;margin-bottom:16px;font-size:1rem;line-height:1.35;font-weight:700}
+.qs-feedback-answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 20px}
+.qs-feedback-answer{display:flex;flex-direction:column;gap:5px;padding:12px 14px;border:1px solid color-mix(in srgb,var(--text) 14%,transparent);border-radius:6px;background:color-mix(in srgb,var(--text) 3%,transparent)}
+.qs-feedback-answer span{font-size:.76rem;line-height:1.3;color:var(--muted)}
+.qs-feedback-answer strong{font-size:.98rem;line-height:1.35;font-weight:650;color:var(--text)}
+.qs-feedback p{margin:8px 0 14px;line-height:1.65}
+.qs-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.qs-stats div{border-top:1px solid var(--accent-blue-alpha-30);padding-top:16px}
+.qs-stats strong{display:block;font-size:1.9rem}.qs-stats span{color:var(--muted);font-size:.78rem}
+.qs-review{border-top:1px solid color-mix(in srgb,var(--text) 18%,transparent);padding:17px 0}
+.qs-review summary{cursor:pointer}.qs-review p{font-size:.88rem;line-height:1.6;color:var(--muted)}
+.qs-footer{color:var(--muted);font-size:.8rem;border-top:1px solid color-mix(in srgb,var(--text) 20%,transparent);margin-top:60px;padding-top:20px}
+.qs-footer #qs-sync{margin:0}
+.qs-footer #qs-sync-retry{margin-top:10px}
+.study-topbar__links .qs-login-link,.study-topbar__links .qs-login-link:visited{color:var(--accent-blue);border-color:var(--accent-blue-alpha-30);background:var(--accent-blue-alpha-05);font-weight:700;text-transform:none}
+.study-topbar__links .qs-login-link:hover{background:var(--accent-blue-alpha-05);border-color:var(--accent-blue)}
+@media(max-width:640px){.qs-shell{padding:18px}.qs-form{grid-template-columns:1fr}.qs-panel{padding:20px}.qs-hero{padding:38px 0}.qs-stats{grid-template-columns:repeat(2,1fr)}}
+
+.qs-question-attributes{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.qs-question-attributes .qs-context{margin:10px 0}
+.qs-difficulty{border:1px solid var(--accent-blue-alpha-30);padding:5px 10px;white-space:nowrap}
+.qs-difficulty-result{border-top:1px solid color-mix(in srgb,var(--text) 23%,transparent);padding-top:28px;margin:24px 0}
+.qs-difficulty-result h3{font-size:1.15rem;color:var(--text);font-weight:600;margin:8px 0 22px}
+.qs-difficulty-item{display:grid;grid-template-columns:minmax(90px,1fr) minmax(60px,1fr);gap:16px;padding:10px 0;border-top:1px solid color-mix(in srgb,var(--text) 12%,transparent)}
+.qs-difficulty-item strong{font-size:.9rem;font-weight:600;color:var(--text)}
+.qs-difficulty-item span{font-size:.87rem;color:var(--muted);text-align:right}
+
+/* Ações com hierarquia clara: saída na barra superior, resposta na área de escolha, correção junto ao enunciado. */
+.qs-stop{background:none;color:var(--muted);border:1px solid color-mix(in srgb,var(--text) 22%,transparent);font:inherit;font-size:.81rem;padding:8px 12px;cursor:pointer}
+.qs-stop:hover{color:var(--text);border-color:color-mix(in srgb,var(--text) 55%,transparent)}
+.qs-stop:focus-visible{outline:2px solid var(--accent-blue);outline-offset:2px}
+.qs-context{margin:10px 0 0;max-width:95%;line-height:1.5}
+.qs-progress{margin:14px 0 20px}
+.qs-statement{margin:23px 0 28px}
+.qs-submit-row{border-top:1px solid color-mix(in srgb,var(--text) 15%,transparent);padding-top:23px;margin-top:24px;display:flex;align-items:center;gap:17px;flex-wrap:wrap}
+.qs-submit-row .qs-note{max-width:340px;margin:0}
+#qs-answer-form[hidden],#qs-after[hidden],#qs-feedback[hidden],#qs-pending[hidden]{display:none!important}
+.qs-answer-result{border-top:1px solid color-mix(in srgb,var(--text) 18%,transparent);padding-top:22px;scroll-margin-top:20px}
+.qs-answer-result:focus{outline:none}
+.qs-answer-result .qs-feedback{margin:0 0 21px;padding:22px 24px}
+.qs-answer-result .qs-feedback-status{font-size:1.04rem;margin-bottom:16px}
+.qs-answer-result .qs-feedback p{line-height:1.65;margin:8px 0 14px;font-size:.95rem}
+.qs-answer-result .qs-feedback a{display:inline-block;margin-top:8px}
+.qs-answer-result #qs-pending{margin:2px 0 22px}
+@media(max-width:640px){.qs-top{align-items:flex-start}.qs-stop{white-space:nowrap}.qs-submit-row{align-items:stretch}.qs-submit-row .qs-button{width:100%}.qs-submit-row .qs-note{font-size:.78rem}.qs-answer-result #qs-next{width:100%}}
+
+/* Revisão da experiência: menos altura inicial e decisões concentradas na tarefa. */
+.qs-hero{padding:34px 0 25px}
+.qs-hero h1{font-size:clamp(2.35rem,5vw,3.65rem);margin:7px 0 10px}
+.qs-hero p{max-width:690px;margin:0}
+.qs-panel{padding:28px 32px}
+.qs-panel h2{margin-bottom:19px}
+.qs-count-row{display:flex;gap:10px}
+.qs-count-row input{max-width:86px;text-align:center}
+.qs-preset{display:flex;flex:1;gap:7px}
+.qs-preset button{flex:1;cursor:pointer;background:var(--bg);color:var(--text);border:1px solid color-mix(in srgb,var(--text) 23%,transparent);padding:12px 8px;font:inherit}
+.qs-preset button[aria-pressed=true]{border-color:var(--accent-blue);color:var(--accent-blue);background:var(--accent-blue-alpha-05)}
+.qs-preset button:focus-visible{outline:2px solid var(--accent-blue);outline-offset:1px}
+.qs-answers label[hidden],.qs-field[hidden]{display:none!important}
+.qs-result-header{display:grid;grid-template-columns:minmax(150px,1fr) minmax(260px,1.4fr);gap:28px;align-items:center;margin-bottom:35px}
+.qs-result-percent{font-size:clamp(3.7rem,9vw,6rem);letter-spacing:-.075em;line-height:1;color:var(--text);font-weight:700}
+.qs-result-header .qs-note{max-width:400px}
+.qs-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.qs-stats strong{font-size:1.5rem}
+.qs-recommendations{margin:30px 0 28px;border-top:1px solid color-mix(in srgb,var(--text) 24%,transparent);padding-top:27px}
+.qs-recommendations h3{font-size:1.45rem;letter-spacing:-.035em;color:var(--text);margin:5px 0 6px}
+.qs-recommendation{display:flex;gap:18px;justify-content:space-between;align-items:flex-start;border-top:1px solid color-mix(in srgb,var(--text) 17%,transparent);padding:18px 0}
+.qs-recommendation h4{font-size:1.05rem;color:var(--text);font-weight:620;margin:2px 0 7px}
+.qs-recommendation p{color:var(--muted);font-size:.87rem;margin:0;line-height:1.6}
+.qs-recommendation a{font-size:.85rem;color:var(--accent-blue);text-decoration:none;white-space:nowrap;text-underline-offset:4px}
+.qs-recommendation a:hover{text-decoration:underline}
+.qs-review-all{border-top:1px solid color-mix(in srgb,var(--text) 25%,transparent);padding-top:21px}
+.qs-review-all>summary{cursor:pointer;font-size:.94rem;color:var(--text)}
+.qs-review-all>summary span{color:var(--muted)}
+.qs-action-link{display:inline-flex;text-decoration:none;align-items:center}
+@media(max-width:640px){.qs-nav{align-items:flex-start;flex-wrap:wrap}.qs-links{gap:9px;justify-content:flex-start}.qs-panel{padding:20px}.qs-result-header{grid-template-columns:1fr;gap:13px}.qs-recommendation{display:block}.qs-recommendation a{display:inline-block;margin-top:11px;white-space:normal}.qs-hero h1{font-size:2.65rem}}
+
+
+/* Recorte cumulativo: o usuário escolhe um limite de leitura, não um código de unidade. */
+.questoes-page .qs-chapter-field{grid-column:1/-1;gap:9px;align-items:flex-start}
+.questoes-page .qs-chapter-picker{display:grid;grid-template-columns:34px minmax(100px,210px) 34px 47px;align-items:center;gap:8px;width:fit-content;max-width:100%}
+.questoes-page #qs-capitulo{display:block;width:100%;min-width:0;height:22px;margin:0;accent-color:var(--accent-blue);cursor:pointer}
+.questoes-page .qs-chapter-step{width:34px;height:34px;padding:0;border:1px solid color-mix(in srgb,var(--text) 22%,transparent);background:transparent;color:var(--text);font:500 19px 'Archivo',sans-serif;border-radius:4px;cursor:pointer;display:grid;place-items:center;line-height:1}
+.questoes-page .qs-chapter-step:disabled{opacity:.3;cursor:not-allowed}
+.questoes-page .qs-chapter-step:hover:not(:disabled){border-color:var(--accent-blue);color:var(--accent-blue);background:var(--accent-blue-alpha-05)}
+.questoes-page .qs-chapter-step:focus-visible,.questoes-page #qs-capitulo:focus-visible{outline:2px solid var(--accent-blue);outline-offset:3px}
+.questoes-page #qs-capitulo-value{display:grid;place-items:center;box-sizing:border-box;min-width:0;height:34px;padding:0 5px;border:1px solid color-mix(in srgb,var(--text) 19%,transparent);border-radius:4px;background:var(--accent-blue-alpha-05);font:600 18px 'Archivo',sans-serif;color:var(--text);text-align:center;font-variant-numeric:tabular-nums}
+.questoes-page .qs-chapter-caption{max-width:52ch;margin:0;font-size:.78rem;line-height:1.55;color:var(--muted)}
+@media(max-width:640px){.questoes-page .qs-chapter-picker{grid-template-columns:32px minmax(70px,1fr) 32px 43px;gap:7px;width:min(100%,345px)}.questoes-page .qs-chapter-step,.questoes-page #qs-capitulo-value{height:32px}.questoes-page .qs-chapter-step{width:32px}.questoes-page #qs-capitulo-value{font-size:17px}}
+/* Leitor de questões: a estrutura de resposta acompanha a mesma hierarquia da biblioteca. */
+.questoes-page .qs-shell{max-width:1040px;padding-bottom:96px}
+.questoes-page .qs-hero{padding:38px 0 26px}
+.questoes-page .qs-panel{border-color:color-mix(in srgb,var(--text) 12%,transparent);background:var(--surface);padding:32px 38px}
+.questoes-page #qs-play{max-width:800px;margin:0 auto 32px;padding:38px 46px 44px}
+.questoes-page #qs-summary{max-width:900px;margin:0 auto 32px}
+.questoes-page #qs-config{max-width:900px;margin:0 auto 32px}
+.questoes-page.qs-is-playing .qs-hero,.questoes-page.qs-is-playing #qs-status{display:none}
+.questoes-page.qs-is-playing .qs-shell{padding-top:12px}
+.questoes-page .qs-top{align-items:center;scroll-margin-top:20px}
+.questoes-page .qs-top:focus{outline:none}
+.questoes-page .qs-top .qs-meta{color:var(--muted);font-size:.76rem}
+.questoes-page .qs-question-attributes{align-items:center;margin-top:14px}
+.questoes-page .qs-context{margin:0;font-size:.76rem;line-height:1.6;color:var(--muted)}
+.questoes-page .qs-difficulty{font-size:.68rem;color:var(--muted);letter-spacing:0;border-color:color-mix(in srgb,var(--text) 16%,transparent);padding:5px 8px}
+.questoes-page .qs-progress{margin:17px 0 32px;height:3px;border-radius:4px;overflow:hidden}
+.questoes-page .qs-statement{font-family:'Archivo',sans-serif;font-size:clamp(1.35rem,2.4vw,1.8rem);line-height:1.46;letter-spacing:-.025em;font-weight:520;margin:0 0 32px;max-width:690px;overflow-wrap:anywhere}
+.questoes-page .qs-statement{white-space:pre-line}
+.questoes-page .qs-case{margin:0}.questoes-page .qs-case-text{margin:0 0 14px;padding-left:14px;border-left:3px solid color-mix(in srgb,currentColor 35%,transparent);font-size:.82em;font-weight:450;line-height:1.5}.questoes-page .qs-case-lead{margin:0 0 8px;font-size:.62em;opacity:.7;letter-spacing:0}.questoes-page .qs-case-statement{margin:0}
+.questoes-page .qs-statement:focus{outline:none}
+.questoes-page .qs-answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.questoes-page .qs-answers label{margin:0;min-height:72px;padding:18px 20px;gap:12px;font-size:1.03rem;font-weight:600;line-height:1.35;border-radius:8px;transition:border-color .14s ease,background-color .14s ease}
+.questoes-page .qs-answers label:hover{border-color:color-mix(in srgb,var(--text) 55%,transparent)}
+.questoes-page .qs-answers label:has(input:checked){border-color:var(--accent-blue);background:var(--accent-blue-alpha-05)}
+.questoes-page .qs-answers label:focus-within{outline:2px solid var(--accent-blue);outline-offset:2px}
+.questoes-page .qs-answers input{width:18px;height:18px;flex-shrink:0}
+.questoes-page #qs-blank-wrap{grid-column:1/-1;min-height:54px;font-size:.92rem;font-weight:450}
+.questoes-page .qs-answers label:has(input:disabled){cursor:default}
+.questoes-page .qs-answer-metadata{border:0;border-top:1px solid color-mix(in srgb,var(--text) 14%,transparent);margin:28px 0 0;padding:19px 0 0;min-width:0}
+.questoes-page .qs-answer-metadata legend{float:none;width:auto;font-size:.83rem;font-weight:600;color:var(--text);padding:0;margin:0 0 12px}
+.questoes-page .qs-uncertain{display:flex;align-items:center;width:100%;max-width:100%;margin:0;min-height:38px;gap:11px;font-size:.91rem;color:var(--text);font-weight:450;white-space:normal}
+.questoes-page .qs-uncertain input,.questoes-page .qs-context-toggle input{width:17px;height:17px;flex-shrink:0}
+.questoes-page .qs-response-context{display:flex;flex-wrap:wrap;gap:14px;margin:10px 0 0}
+.questoes-page .qs-context-toggle{min-height:38px;border:0;border-radius:0;padding:0;gap:10px;color:var(--muted);font-size:.88rem;background:transparent}
+.questoes-page .qs-context-toggle:hover,.questoes-page .qs-context-toggle:has(input:checked){border:0;background:transparent;color:var(--text)}
+.questoes-page .qs-submit-row{margin:25px 0 0;padding-top:24px;border-color:color-mix(in srgb,var(--text) 14%,transparent)}
+.questoes-page .qs-button{min-height:48px;border-radius:5px;padding:12px 22px}
+.questoes-page .qs-submit-row .qs-button{min-width:220px}
+.questoes-page .qs-answer-result{margin-top:29px;border-color:color-mix(in srgb,var(--text) 17%,transparent);padding-top:25px;scroll-margin-top:24px}
+.questoes-page .qs-answer-result .qs-feedback{background:var(--accent-blue-alpha-05);border:1px solid color-mix(in srgb,var(--accent-blue) 24%,transparent);border-left:3px solid var(--accent-blue);border-radius:8px;padding:22px 24px;margin:0 0 23px;max-width:700px}
+.questoes-page .qs-answer-result .qs-feedback-status{font-size:1.08rem;font-weight:700;margin-bottom:17px}
+.questoes-page .qs-answer-result .qs-feedback-answer{background:color-mix(in srgb,var(--text) 3%,transparent)}
+.questoes-page .qs-answer-result .qs-feedback p{font-size:1rem;line-height:1.7;margin:0 0 14px;color:var(--text)}
+.questoes-page .qs-answer-result .qs-feedback a{margin-top:7px}
+@media(max-width:520px){.questoes-page .qs-answer-result .qs-feedback{padding:18px}.questoes-page .qs-answer-result .qs-feedback-answers{grid-template-columns:1fr;gap:8px;margin-bottom:17px}}
+.questoes-page .qs-answer-result #qs-next{min-width:220px}
+.questoes-page .qs-result-header{padding:12px 0 24px;border-bottom:1px solid color-mix(in srgb,var(--text) 14%,transparent);margin-bottom:0}
+.questoes-page .qs-recommendations{border-top:0;margin:12px 0 30px;padding-top:20px}
+.questoes-page .qs-recommendation{gap:26px;padding:24px 0}
+.questoes-page .qs-recommendation h4{font-size:1.15rem;line-height:1.4}
+.questoes-page .qs-recommendation p{font-size:.92rem}
+.questoes-page .qs-review-all{padding-top:24px}
+.questoes-page .qs-review summary{line-height:1.5}
+.questoes-page .qs-review p{font-size:.94rem;line-height:1.65}
+@media(max-width:700px){
+ .questoes-page .qs-shell{padding:12px 16px 64px}
+ .questoes-page .qs-panel{padding:22px}
+ .questoes-page #qs-play{padding:24px 20px 30px}
+ .questoes-page .qs-statement{font-size:1.32rem;line-height:1.52;margin-bottom:26px}
+ .questoes-page .qs-difficulty{white-space:normal}
+ .questoes-page .qs-answers{gap:9px}
+ .questoes-page .qs-answers label{min-height:68px;padding:14px 12px}
+ .questoes-page .qs-response-context{gap:8px 18px}
+ .questoes-page .qs-context-toggle{min-height:44px}
+ .questoes-page .qs-submit-row .qs-button,.questoes-page #qs-next{width:100%}
+ .questoes-page .qs-result-header{grid-template-columns:1fr;gap:20px}
+ .questoes-page .qs-recommendation{display:block}
+ .questoes-page .qs-recommendation a{display:inline-block;margin-top:12px;white-space:normal}
+}
+/* Configuração: as sugestões usam a mesma superfície discreta da biblioteca. */
+.questoes-page #qs-config{border-radius:12px}
+.questoes-page #qs-status:empty{margin:0}
+.questoes-page #qs-config .qs-form{gap:22px}
+.qs-suggestion-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:10px}
+.qs-suggestion{
+ display:grid;grid-template-columns:1fr auto;gap:7px 10px;width:100%;min-width:0;
+ background:var(--bg);color:var(--text);border:1px solid color-mix(in srgb,var(--text) 15%,transparent);
+ padding:14px 15px;border-radius:8px;text-align:left;font:inherit;cursor:pointer;
+}
+.qs-suggestion:hover{background:var(--accent-blue-alpha-05);border-color:var(--accent-blue)}
+.qs-suggestion:focus-visible{outline:2px solid var(--accent-blue);outline-offset:2px}
+.qs-suggestion strong{font-size:.92rem;line-height:1.3}
+.qs-suggestion .qs-meta{color:var(--muted);font-size:.7rem;white-space:nowrap;letter-spacing:0}
+.qs-suggestion-reason{grid-column:1/-1;color:var(--muted);font-size:.8rem;line-height:1.35}
+.questoes-page #qs-custom-wrap{
+ grid-column:1/-1;min-width:0;margin:0;padding:10px 14px 14px;border:1px solid color-mix(in srgb,var(--text) 16%,transparent);
+ border-radius:8px;
+}
+.questoes-page #qs-custom-wrap legend{padding:0 5px}
+.questoes-page #qs-custom{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:6px}
+.questoes-page #qs-config .qs-options label{border-radius:6px;min-height:44px}
+.questoes-page #qs-config .qs-options label:has(input:checked){border-color:var(--accent-blue);background:var(--accent-blue-alpha-05)}
+.questoes-page #qs-config .qs-options input{flex-shrink:0}
+.questoes-page #qs-config .qs-divider{border-color:color-mix(in srgb,var(--text) 12%,transparent)}
+@media(max-width:700px){
+ .questoes-page #qs-config{padding:18px}
+ .questoes-page #qs-config .qs-form{gap:17px}
+ .qs-suggestion{padding:11px 12px}
+ .questoes-page #qs-config .qs-actions{align-items:flex-start;flex-direction:column}
+ .questoes-page #qs-start{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+ .questoes-page .qs-answers label,.questoes-page .qs-progress div{transition:none}
+}
+
+
+/* Montagem da bateria: conteúdo, formato e ação, nesta ordem. */
+.questoes-page #qs-config{padding:35px 40px}
+.questoes-page .qs-builder-intro{margin:0 0 26px}
+.questoes-page .qs-builder-intro h2{font-size:1.48rem;margin:0 0 6px}
+.questoes-page .qs-builder-intro p{margin:0;font-size:.86rem;line-height:1.5;color:var(--muted)}
+.questoes-page .qs-builder-section{padding:24px 0 28px;border-top:1px solid color-mix(in srgb,var(--text) 17%,transparent)}
+.questoes-page .qs-builder-heading{display:flex;align-items:baseline;gap:17px;margin-bottom:20px}
+.questoes-page .qs-builder-heading>span{color:var(--muted);font:500 .73rem 'IBM Plex Mono',monospace}
+.questoes-page .qs-builder-heading h3{margin:0 0 3px;font-size:1.08rem;letter-spacing:-.02em;font-weight:630;color:var(--text)}
+.questoes-page .qs-builder-heading p{margin:0;color:var(--muted);font-size:.8rem;line-height:1.5}
+.questoes-page .qs-builder-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 25px;align-items:start}
+.questoes-page .qs-builder-section[aria-labelledby="qs-content-title"]>.qs-builder-fields{grid-template-columns:minmax(200px,.8fr) minmax(0,1.4fr)}
+.questoes-page #qs-config .qs-field{min-width:0;gap:9px}
+.questoes-page #qs-config .qs-label{font:500 .72rem 'IBM Plex Mono',monospace;letter-spacing:.02em;line-height:1.5;color:var(--muted)}
+.questoes-page #qs-config fieldset.qs-field{border:0;min-width:0;margin:0;padding:0}
+.questoes-page #qs-config fieldset.qs-field legend{padding:0 0 9px}
+.questoes-page #qs-config .qs-field select,.questoes-page #qs-config .qs-field input[type=number]{min-height:45px;box-sizing:border-box;padding:10px 12px;border:1px solid color-mix(in srgb,var(--text) 25%,transparent);border-radius:5px;background:var(--bg);color:var(--text);font-size:.9rem}
+.questoes-page #qs-config .qs-scope-options{display:grid;grid-template-columns:repeat(3,minmax(150px,max-content));gap:7px}
+.questoes-page #qs-config .qs-scope-options label{justify-content:center;padding:8px 14px;min-width:150px;min-height:45px;font-size:.8rem;line-height:1.3;text-align:center}
+.questoes-page #qs-config .qs-scope-options input{margin:0}
+.questoes-page #qs-config .qs-specific-range{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 25px}
+.questoes-page #qs-config .qs-specific-range:has(> [hidden]:first-child):has(> [hidden]:last-child){display:none}
+.questoes-page #qs-config .qs-content-filter{grid-column:1/-1}
+.questoes-page #qs-config .qs-content-filter-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.questoes-page #qs-config .qs-content-filter-options label{align-items:flex-start;min-width:0;font-size:.74rem;line-height:1.3}
+.questoes-page #qs-config #qs-content-filter-description{margin:2px 0 0}
+.questoes-page #qs-config .qs-chapter-field{grid-column:auto;align-items:stretch}
+.questoes-page #qs-config .qs-chapter-picker{width:100%;max-width:100%;grid-template-columns:34px minmax(50px,1fr) 34px 47px}
+.questoes-page #qs-config .qs-chapter-caption{max-width:none}
+.questoes-page #qs-config #qs-custom-wrap{grid-column:1/-1}
+.questoes-page #qs-config #qs-custom{grid-template-columns:repeat(2,minmax(0,1fr))}
+.questoes-page #qs-config .qs-mode-field{grid-column:1/-1}
+.questoes-page #qs-config .qs-count-row{min-height:45px}
+.questoes-page #qs-config .qs-count-row input{max-width:76px;min-width:60px}
+.questoes-page #qs-config .qs-preset button{min-height:45px;padding:9px;border-radius:5px;font-size:.9rem}
+.questoes-page #qs-config .qs-mode-field .qs-options label{font-size:.8rem;line-height:1.4;min-height:45px;padding:10px 14px;max-width:100%;white-space:normal}
+.questoes-page .qs-builder-footer{display:flex;justify-content:space-between;align-items:center;gap:14px 20px;flex-wrap:wrap;padding-top:22px;border-top:1px solid color-mix(in srgb,var(--text) 22%,transparent)}
+.questoes-page .qs-builder-footer #qs-availability{margin:0;flex:1 1 240px;max-width:50ch;font-size:.86rem;line-height:1.5;color:var(--text)}
+.questoes-page .qs-builder-footer .qs-actions{margin:0;justify-content:flex-end}
+.questoes-page #qs-recommended{
+ max-width:900px;margin:0 auto 18px;padding:19px 26px;border-radius:12px;
+ display:flex;justify-content:space-between;align-items:center;gap:14px 24px;
+}
+.questoes-page.qs-is-playing #qs-recommended{max-width:800px}
+.questoes-page #qs-recommended h2{margin:0 0 4px;font-size:1.12rem}
+.questoes-page #qs-recommended p{margin:0}
+
+@media(max-width:760px){
+ .questoes-page #qs-config{padding:24px 22px}
+ .questoes-page #qs-recommended{align-items:stretch;flex-direction:column;padding:17px 19px}
+ .questoes-page #qs-recommended .qs-button{width:100%}
+
+ .questoes-page .qs-builder-fields,.questoes-page .qs-builder-section[aria-labelledby="qs-content-title"]>.qs-builder-fields,.questoes-page #qs-config .qs-specific-range{grid-template-columns:1fr;gap:19px}
+ .questoes-page #qs-config .qs-scope-options{grid-template-columns:1fr}
+ .questoes-page #qs-config .qs-scope-options label{justify-content:flex-start;text-align:left}
+ .questoes-page #qs-config .qs-content-filter-options{grid-template-columns:1fr}
+ .questoes-page #qs-config #qs-custom{grid-template-columns:1fr}
+ .questoes-page .qs-builder-footer{flex-direction:column;align-items:stretch}
+ .questoes-page .qs-builder-footer .qs-actions{flex-direction:column;align-items:stretch}
+ .questoes-page .qs-builder-footer #qs-start{width:100%}
+}
+</style>
+</head>
+<body class="questoes-page">
+<div class="qs-shell">
+<nav class="study-topbar" data-active="questions" aria-label="Ferramentas de estudo"><a class="study-topbar__brand" data-study-nav="library" href="index.html">concursos <span>• leorruas</span></a><div class="study-topbar__links"><a data-study-nav="library" href="index.html">biblioteca</a><a data-study-nav="glossary" href="index.html#/glossario?concurso=camara-2026">glossário</a><a data-study-nav="flashcards" href="flashcards.html">flashcards</a><a data-study-nav="questions" href="questoes.html">questões</a><a data-study-nav="results" href="resultados.html">meus resultados</a><a id="qs-login" class="qs-login-link" aria-label="Entrar ou renovar sessão com GitHub" title="Abre o login GitHub para iniciar ou renovar a sessão" href="https://concurso-estudo.leoruas.workers.dev/v1/login/github?return=%2Fquestoes.html">Entrar / renovar sessão GitHub</a><button type="button" id="qs-theme">modo claro</button></div></nav>
+<header class="qs-hero"><span class="qs-eyebrow">ESTUDO ATIVO / CONCURSOS</span><h1>questões.</h1><p>Escolha uma bateria ou combine matérias do seu concurso.</p></header>
+<p id="qs-status" role="status" aria-live="polite">Carregando questões…</p>
+<section class="qs-panel" id="qs-recommended" aria-labelledby="qs-recommended-title" hidden>
+<div><h2 id="qs-recommended-title">Bateria recomendada</h2><p id="qs-recommended-details" class="qs-note"></p></div>
+<button type="button" class="qs-button" id="qs-recommended-start"></button>
+</section>
+<section class="qs-panel" id="qs-config" hidden>
+<section id="qs-suggestions" aria-labelledby="qs-suggestions-heading" hidden><h2 id="qs-suggestions-heading">Baterias sugeridas</h2><div class="qs-suggestion-list" id="qs-suggestion-list"></div><div class="qs-divider"></div></section>
+<div class="qs-builder-intro"><h2>Montar bateria</h2><p>Escolha a coleção, o conteúdo e depois como quer praticar.</p></div>
+<section class="qs-builder-section" aria-labelledby="qs-content-title">
+<div class="qs-builder-heading"><span aria-hidden="true">01</span><div><h3 id="qs-content-title">Conteúdo</h3><p>Defina o concurso e as matérias da bateria.</p></div></div>
+<div class="qs-builder-fields">
+<label class="qs-field" for="qs-pool"><span class="qs-label">Coleção de questões</span><select id="qs-pool"><option value="geral">Banco geral</option><option value="aprendizagem">Aprendizagem: Orçamento, capítulos 1–8</option></select></label>
+<label class="qs-field" for="qs-concurso"><span class="qs-label">Concurso</span><select id="qs-concurso"></select></label>
+<fieldset class="qs-field qs-scope-field" id="qs-scope-field"><legend class="qs-label">Matérias</legend><div class="qs-options qs-scope-options">
+<label><input type="radio" name="qs-scope" value="mixed" checked> Todas as matérias</label>
+<label><input type="radio" name="qs-scope" value="custom"> Combinar matérias</label>
+<label><input type="radio" name="qs-scope" value="single"> Uma matéria</label>
+</div></fieldset>
+<fieldset class="qs-field qs-conditional" id="qs-custom-wrap" hidden><legend class="qs-label">Matérias da bateria</legend><div class="qs-options" id="qs-custom"></div></fieldset>
+<div class="qs-specific-range" id="qs-specific-range">
+<label class="qs-field qs-conditional" id="qs-materia-wrap" for="qs-materia" hidden><span class="qs-label">Escolher matéria</span><select id="qs-materia"></select></label>
+<div class="qs-field qs-conditional qs-chapter-field" id="qs-unidade-wrap" hidden>
+<label class="qs-label" id="qs-capitulo-label" for="qs-capitulo">Estudar até o capítulo</label>
+<div class="qs-chapter-picker">
+<button type="button" class="qs-chapter-step" id="qs-capitulo-prev" aria-label="Diminuir capítulo">−</button>
+<input id="qs-capitulo" type="range" min="1" max="1" step="1" value="1" aria-describedby="qs-capitulo-description">
+<button type="button" class="qs-chapter-step" id="qs-capitulo-next" aria-label="Aumentar capítulo">+</button>
+<output for="qs-capitulo" id="qs-capitulo-value">1</output>
+</div><p class="qs-chapter-caption" id="qs-capitulo-description" aria-live="polite">Capítulos do início até o limite escolhido, inclusive.</p>
+<select id="qs-unidade" hidden aria-hidden="true" tabindex="-1"></select>
+</div>
+</div>
+<fieldset class="qs-field qs-conditional qs-content-filter" id="qs-content-filter-wrap" hidden><legend class="qs-label" id="qs-content-filter-title">Questões desta matéria</legend><div class="qs-options qs-content-filter-options">
+<label><input type="radio" name="qs-content-filter" value="unanswered" checked> Só questões novas para mim (padrão)</label>
+<label><input type="radio" name="qs-content-filter" value="algorithm"> Pelo algoritmo</label>
+<label><input type="radio" name="qs-content-filter" value="retests"> Só retestes (conceitos já estudados)</label>
+</div><p class="qs-chapter-caption" id="qs-content-filter-description" aria-live="polite">O algoritmo continua escolhendo a bateria como de costume.</p></fieldset></div></section>
+<section class="qs-builder-section" aria-labelledby="qs-practice-title">
+<div class="qs-builder-heading"><span aria-hidden="true">02</span><div><h3 id="qs-practice-title">Formato da bateria</h3><p>Escolha a quantidade, dificuldade e momento da correção.</p></div></div>
+<div class="qs-builder-fields">
+<div class="qs-field" id="qs-count-field"><label class="qs-label" for="qs-count">Quantidade de questões</label><div class="qs-count-row"><div class="qs-preset" id="qs-presets" role="group" aria-label="Quantidade de questões"><button type="button" data-count="10" aria-pressed="true">10</button><button type="button" data-count="20" aria-pressed="false">20</button><button type="button" data-count="30" aria-pressed="false">30</button></div><input type="number" min="1" max="100" step="1" value="10" id="qs-count" aria-label="Quantidade personalizada"></div></div>
+<label class="qs-field" id="qs-difficulty-field" for="qs-difficulty-filter"><span class="qs-label">Dificuldade</span><select id="qs-difficulty-filter"><option value="">Todas as dificuldades</option><option value="muito-facil">Muito fácil</option><option value="facil">Fácil</option><option value="media">Média</option><option value="dificil">Difícil</option><option value="muito-dificil">Muito difícil</option></select></label>
+<fieldset class="qs-field qs-mode-field"><legend class="qs-label">Modalidade</legend><div class="qs-options">
+<label><input type="radio" name="qs-mode" value="aprendizagem" checked> Aprendizagem · correção imediata</label>
+<label><input type="radio" name="qs-mode" value="reteste"> Reteste · conceito estudado em questão diferente</label>
+<label><input type="radio" name="qs-mode" value="avaliacao" disabled> Avaliação independente · sem consulta e correção ao final</label>
+</div><p class="qs-chapter-caption" id="qs-mode-description">Resolva e veja a explicação após cada resposta.</p>
+<div class="qs-field" id="qs-assessment-options" hidden><label class="qs-label" for="qs-assessment-pool">Bateria inédita</label><select id="qs-assessment-pool"><option value="cpl-distribuida">Constitucional e Processo Legislativo · 100 itens</option><option value="etica-decoro">Ética e Decoro Parlamentar · 100 itens</option></select><p class="qs-chapter-caption">A disponibilidade é confirmada na versão autenticada conforme a calibração e a exposição anterior. A bateria só é corrigida depois do envio final.</p></div>
+</fieldset>
+</div></section>
+<div class="qs-builder-footer"><p class="qs-note" id="qs-availability" role="status" aria-live="polite"></p><div class="qs-actions"><button class="qs-button" id="qs-start" type="button">Iniciar bateria</button></div></div>
+</section>
+<section class="qs-panel" id="qs-play" hidden aria-label="Resolver questão">
+<div class="qs-top" id="qs-reading-start" tabindex="-1"><span class="qs-meta" id="qs-number"></span><button class="qs-stop" id="qs-finish" type="button">Encerrar bateria</button></div>
+<div class="qs-question-attributes"><p class="qs-meta qs-context" id="qs-context"></p><span class="qs-meta qs-difficulty" id="qs-question-difficulty"></span></div>
+<div class="qs-progress" aria-hidden="true"><div id="qs-progress-bar"></div></div>
+<h2 class="sr-only">Questão</h2><p class="qs-statement" id="qs-statement" tabindex="-1"></p>
+<form id="qs-answer-form"><fieldset class="qs-answers" style="border:0;padding:0;margin:0"><legend class="sr-only">Julgue o item</legend>
+<label><input type="radio" name="qs-answer" value="C"> Certo</label><label><input type="radio" name="qs-answer" value="E"> Errado</label><label id="qs-blank-wrap" hidden><input type="radio" name="qs-answer" value="blank"> Em branco</label>
+</fieldset>
+<fieldset class="qs-answer-metadata" id="qs-answer-metadata"><legend>Sobre sua resposta</legend>
+<label class="qs-uncertain"><input type="checkbox" id="qs-insecure"> Não estou seguro</label>
+<div class="qs-response-context" id="qs-response-context" role="group" aria-label="Condições da resposta">
+<label class="qs-context-toggle"><input type="checkbox" id="qs-consulted"> Consultei material</label>
+<label class="qs-context-toggle"><input type="checkbox" id="qs-feedback-before"> Já vi a correção</label>
+</div>
+</fieldset>
+<div class="qs-submit-row" id="qs-submit-row"><button class="qs-button" id="qs-submit" type="submit">Registrar resposta</button><button class="qs-button secondary" id="qs-skip" type="button" hidden>Pular para o final</button></div></form>
+<section class="qs-answer-result" id="qs-after" hidden tabindex="-1" aria-label="Resultado da resposta" aria-live="polite">
+  <div class="qs-feedback" id="qs-feedback" hidden></div>
+  <p class="qs-note" id="qs-pending" hidden>Resposta registrada. A correção será mostrada ao concluir a avaliação.</p>
+  <button class="qs-button" id="qs-next" type="button">Próxima questão</button>
+</section>
+</section>
+<section class="qs-panel" id="qs-summary" hidden aria-labelledby="qs-summary-heading">
+<span class="qs-meta" id="qs-result-context"></span>
+<h2 id="qs-summary-heading">Sua bateria</h2>
+<div class="qs-result-header"><div><strong class="qs-result-percent" id="qs-result-percent">0%</strong><p class="qs-note" id="qs-score"></p></div><div class="qs-stats" id="qs-stats"></div></div>
+<section class="qs-difficulty-result" aria-labelledby="qs-difficulty-title"><p class="qs-label">DESEMPENHO POR DIFICULDADE ESTIMADA</p><h3 id="qs-difficulty-title">Como foram as questões desta bateria</h3><div id="qs-battery-difficulty"></div><p class="qs-note">A classificação é editorial, e a taxa mostra apenas seu desempenho nesta bateria. Não é uma medida estável de domínio.</p></section>
+<section class="qs-recommendations" aria-labelledby="qs-priorities-title"><p class="qs-label">PRÓXIMO PASSO</p><h3 id="qs-priorities-title">Artigos para revisar</h3>
+<p class="qs-note" id="qs-priorities-note"></p><div id="qs-priorities"></div></section>
+<details class="qs-review-all"><summary>Conferir respostas e explicações <span id="qs-review-count"></span></summary><div id="qs-reviews"></div></details>
+<div class="qs-actions"><button class="qs-button" id="qs-restart" type="button">Montar outra bateria</button><a class="qs-button secondary qs-action-link" id="qs-results-link" href="resultados.html">Ver meus resultados</a><button class="qs-button secondary" id="qs-export" type="button">Exportar respostas</button></div>
+</section>
+<footer class="qs-footer">
+<p id="qs-sync" role="status" aria-live="polite">Seu histórico não é publicado no repositório de questões.</p>
+<button class="qs-button secondary" id="qs-sync-retry" type="button" hidden>Tentar sincronizar novamente</button>
+</footer>
+</div>
+<script src="web/16-study-nav.js?v=3920b6c236ff" defer></script>
+<script src="web/15a-question-variety.js?v=f5350b8dd935" defer></script>
+<script src="web/15-questoes-ui.js?v=20f31885f9fd" defer></script>
+</body></html>

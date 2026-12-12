@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="app-loading">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>concursos • leorruas</title>
+    <script>
+        (function () {
+            var raiz = document.documentElement;
+
+            try {
+                var temaSalvo = localStorage.getItem("tema-concursos");
+                var temaDoSistema = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches
+                    ? "light"
+                    : "dark";
+                raiz.setAttribute("data-theme", temaSalvo || temaDoSistema);
+            } catch (erro) {}
+
+            window.CONCURSOS_FINALIZAR_CARREGAMENTO = function () {
+                if (!raiz.classList.contains("app-loading")) return;
+
+                if (window.CONCURSOS_LOADER_FALLBACK) {
+                    clearTimeout(window.CONCURSOS_LOADER_FALLBACK);
+                    window.CONCURSOS_LOADER_FALLBACK = null;
+                }
+
+                var loader = document.getElementById("initial-loader");
+                if (!loader) {
+                    raiz.classList.remove("app-loading");
+                    return;
+                }
+
+                loader.classList.add("is-complete");
+
+                window.setTimeout(function () {
+                    raiz.classList.remove("app-loading");
+                    loader.classList.add("is-leaving");
+
+                    window.setTimeout(function () {
+                        if (loader.parentNode) loader.parentNode.removeChild(loader);
+                    }, 220);
+                }, 180);
+            };
+
+            window.CONCURSOS_MOSTRAR_TRANSICAO = function () {
+                if (raiz.classList.contains("app-loading")) return;
+
+                var existente = document.getElementById("route-loader");
+                if (existente && existente.parentNode) existente.parentNode.removeChild(existente);
+
+                var loader = document.createElement("div");
+                loader.id = "route-loader";
+                loader.className = "app-loader";
+                loader.setAttribute("role", "status");
+                loader.setAttribute("aria-label", "Abrindo artigo");
+                loader.innerHTML = '<div class="app-loader__line" aria-hidden="true"></div>';
+                loader.dataset.startedAt = String(Date.now());
+                document.body.appendChild(loader);
+
+                window.CONCURSOS_ROUTE_LOADER_FALLBACK = window.setTimeout(function () {
+                    window.CONCURSOS_FINALIZAR_TRANSICAO();
+                }, 10000);
+            };
+
+            window.CONCURSOS_FINALIZAR_TRANSICAO = function () {
+                var loader = document.getElementById("route-loader");
+                if (!loader) return;
+
+                if (window.CONCURSOS_ROUTE_LOADER_FALLBACK) {
+                    clearTimeout(window.CONCURSOS_ROUTE_LOADER_FALLBACK);
+                    window.CONCURSOS_ROUTE_LOADER_FALLBACK = null;
+                }
+
+                var inicio = Number(loader.dataset.startedAt || Date.now());
+                var restante = Math.max(0, 260 - (Date.now() - inicio));
+
+                window.setTimeout(function () {
+                    loader.classList.add("is-complete");
+
+                    window.setTimeout(function () {
+                        loader.classList.add("is-leaving");
+
+                        window.setTimeout(function () {
+                            if (loader.parentNode) loader.parentNode.removeChild(loader);
+                        }, 220);
+                    }, 140);
+                }, restante);
+            };
+
+            window.CONCURSOS_LOADER_FALLBACK = window.setTimeout(function () {
+                window.CONCURSOS_FINALIZAR_CARREGAMENTO();
+            }, 10000);
+        }());
+    </script>
+    <style>
+        html.app-loading,
+        html.app-loading body {
+            overflow: hidden;
+        }
+
+        html.app-loading body > :not(.app-loader):not(script) {
+            visibility: hidden;
+        }
+
+        .app-loader {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #050505;
+            opacity: 1;
+        }
+
+        :root[data-theme="light"] .app-loader {
+            background: #f8fafc;
+        }
+
+        .app-loader__line {
+            width: min(200px, 44vw);
+            height: 2px;
+            background: #f59e0b;
+            transform: scaleX(0);
+            transform-origin: left center;
+            animation: concursos-loader-progress 1.8s cubic-bezier(.2, .8, .2, 1) forwards;
+            transition: transform 180ms ease-out;
+        }
+
+        :root[data-theme="light"] .app-loader__line {
+            background: #d97706;
+        }
+
+        .app-loader.is-complete .app-loader__line {
+            animation: none;
+            transform: scaleX(1);
+        }
+
+        .app-loader.is-leaving {
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 200ms ease;
+        }
+
+        @keyframes concursos-loader-progress {
+            0% { transform: scaleX(0); }
+            38% { transform: scaleX(.42); }
+            72% { transform: scaleX(.72); }
+            100% { transform: scaleX(.9); }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .app-loader__line {
+                animation: none;
+                transform: scaleX(.75);
+                transition: none;
+            }
+
+            .app-loader.is-leaving {
+                transition: none;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    <link rel="stylesheet" href="style.css?v=cb620f850b58">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11.15.0/dist/mermaid.min.js"></script>
+</head>
+
+<body>
+    <div id="initial-loader" class="app-loader" role="status" aria-label="Carregando conteúdo">
+        <div class="app-loader__line" aria-hidden="true"></div>
+    </div>
+    <nav class="sticky-nav" id="sticky-nav">
+        <span class="nav-logo" id="nav-logo">concursos • leorruas</span>
+        <label class="nav-search-container" for="nav-search-input">
+            <span class="sr-only">Pesquisar nas matérias</span>
+            <input type="search" id="nav-search-input" placeholder="pesquisar..." autocomplete="off">
+        </label>
+        <div class="nav-acoes">
+            <a href="#/glossario?concurso=camara-2026" class="nav-link-pastas" id="nav-link-glossario">glossário</a>
+            <a href="https://concurso-estudo.leoruas.workers.dev/flashcards.html?concurso=camara-2026" class="nav-link-pastas escondido" id="nav-link-flashcards">flashcards</a>
+            <a href="questoes.html" class="nav-link-pastas escondido" id="nav-link-questoes">questões</a>
+            <a href="https://concurso-estudo.leoruas.workers.dev/resultados.html" class="nav-link-pastas escondido" id="nav-link-resultados">meus resultados</a>
+            <a href="#explorar-disciplinas" class="nav-link-pastas" id="nav-link-pastas">índice</a>
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema">modo claro</button>
+        </div>
+    </nav>
+
+    <header class="page-masthead" id="page-masthead">
+        <section class="busca-principal" aria-label="Pesquisar nas matérias">
+            <div class="busca-campo">
+                <label class="sr-only" for="main-search-input">Pesquisar por assunto ou disciplina</label>
+                <input type="search" id="main-search-input" placeholder="pesquisar nas matérias..." autocomplete="off">
+            </div>
+        </section>
+        <div class="masthead-copy">
+            <h1 id="home-title"><span>concursos</span><small>dataprev · cgu · câmara · anpd</small></h1>
+            <p>caderno digital, simulados e repositório de estudos</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="concurso-home-bloco escondido" id="painel-concurso-home" aria-labelledby="concurso-home-titulo">
+            <h2 id="concurso-home-titulo" class="sr-only">Painel do Concurso</h2>
+            <div id="concurso-home-conteudo"></div>
+        </section>
+
+        <section class="orientacoes-iniciais" id="orientacoes-iniciais" aria-labelledby="orientacoes-iniciais-titulo">
+            <h2 id="orientacoes-iniciais-titulo" class="sr-only">Ferramentas de estudo</h2>
+            <a class="home-flashcards-entry home-glossario-entry" id="home-glossario-entry" href="#/glossario?concurso=camara-2026">
+                <span class="home-flashcards-copy"><span class="home-flashcards-label">consulta rápida</span><strong id="home-glossario-titulo">glossário</strong><span>Definições, siglas e diferenças entre conceitos próximos</span></span>
+                <span class="home-flashcards-action">consultar termos</span>
+            </a>
+            <a class="home-flashcards-entry" id="home-questoes-entry" href="questoes.html">
+                <span class="home-flashcards-copy"><span class="home-flashcards-label">treino por concurso</span><strong>resolver questões</strong><span>Escolha o concurso, a quantidade e uma ou várias matérias</span></span>
+                <span class="home-flashcards-action">montar bateria</span>
+            </a>
+            <a class="home-flashcards-entry" id="home-flashcards-entry" href="https://concurso-estudo.leoruas.workers.dev/flashcards.html?concurso=camara-2026">
+                <span class="home-flashcards-copy"><span class="home-flashcards-label">revisão ativa</span><strong>flashcards</strong><span>Pratique conceitos, diferenças e revisões dos concursos</span></span>
+                <span class="home-flashcards-action">estudar cartões</span>
+            </a>
+            <a class="home-flashcards-entry" href="https://concurso-estudo.leoruas.workers.dev/resultados.html">
+                <span class="home-flashcards-copy"><span class="home-flashcards-label">acompanhamento privado</span><strong>meus resultados</strong><span>Erros recorrentes, desempenho e artigos para revisão com login GitHub</span></span>
+                <span class="home-flashcards-action">abrir resultados</span>
+            </a>
+            <div class="pastas-container pastas-orientacao" id="orientacoes-container"></div>
+        </section>
+
+        <section class="explorar-disciplinas" id="explorar-disciplinas" aria-labelledby="disciplinas-titulo">
+            <h2 id="disciplinas-titulo">matérias...</h2>
+            <div class="pastas-container" id="pastas-container"></div>
+        </section>
+
+        <div class="resultados escondido" id="resultados">
+            <div class="cards-container"></div>
+        </div>
+
+        <section class="glossario-pagina escondido" id="glossario-pagina" aria-labelledby="glossario-titulo">
+            <nav class="glossario-breadcrumb"><a id="glossario-inicio-link" href="#/?concurso=camara-2026">início</a><span>/</span> <span id="glossario-concurso-breadcrumb">Câmara dos Deputados 2026</span> <span>/</span> glossário</nav>
+            <div class="glossario-cabecalho">
+                <p class="glossario-rotulo">referência de estudo · Cebraspe · C/E</p>
+                <h2 id="glossario-titulo">glossário</h2>
+                <p>Conceitos, siglas e distinções essenciais. Filtre por matéria ou artigo, ou organize os conceitos por artigo. Só aparecem definições revisadas.</p>
+            </div>
+            <div class="glossario-escopo">
+                <label for="glossario-concurso">concurso</label>
+                <select id="glossario-concurso" aria-label="Escolher glossário por concurso">
+                    <option value="cgu-2026">CGU 2026</option>
+                    <option value="todos">Todos</option>
+                    <option value="camara-2026">Câmara dos Deputados 2026</option>
+                </select>
+            </div>
+            <div class="glossario-ferramentas">
+                <label for="glossario-busca" class="sr-only">Pesquisar termos do glossário</label>
+                <input id="glossario-busca" type="search" placeholder="buscar termo, sigla ou conceito..." autocomplete="off">
+                <div class="glossario-filtros">
+                    <label for="glossario-bloco" id="glossario-bloco-filtro">bloco
+                        <select id="glossario-bloco"><option value="">todos os blocos</option><option value="P1">P1</option><option value="P2">P2</option><option value="P3">P3</option></select>
+                    </label>
+                    <label for="glossario-materia">matéria
+                        <select id="glossario-materia"><option value="">todas as matérias</option></select>
+                    </label>
+                    <label for="glossario-artigo">artigo
+                        <select id="glossario-artigo"><option value="">todos os artigos</option></select>
+                    </label>
+                    <label for="glossario-organizacao">organizar
+                        <select id="glossario-organizacao"><option value="termo">por termo (A–Z)</option><option value="artigo">por artigo</option></select>
+                    </label>
+                </div>
+            </div>
+            <p id="glossario-contador" class="glossario-contador" role="status" aria-live="polite"></p>
+            <div id="glossario-letras" class="glossario-letras" role="group" aria-label="Filtrar pelo início da palavra"></div>
+            <div id="glossario-resultados" class="glossario-lista"></div>
+            <button type="button" id="glossario-voltar-topo" class="glossario-voltar-topo" aria-label="Voltar ao topo do glossário" title="Voltar ao topo"><span aria-hidden="true">↑</span></button>
+        </section>
+
+        <section class="disciplina-leitor escondido" id="disciplina-leitor" aria-live="polite">
+            <nav class="artigo-breadcrumbs" id="disciplina-breadcrumbs" aria-label="Caminho de navegação"></nav>
+            <div class="disciplina-cabecalho" id="disciplina-cabecalho"></div>
+            <div class="disciplina-acoes" id="disciplina-acoes"></div>
+            <button id="btn-voltar-disciplina" class="btn-voltar">&larr; voltar para as matérias</button>
+        </section>
+
+        <div class="leitor-artigo escondido" id="leitor-artigo">
+            <div class="artigo-layout-container">
+                <aside class="artigo-toc-sidebar" id="artigo-toc-sidebar">
+                    <div class="toc-header">
+                        <span class="toc-title">Neste artigo</span>
+                        <button id="toc-sidebar-hide" class="toc-sidebar-toggle" type="button"
+                            aria-controls="artigo-toc-sidebar" aria-expanded="true" aria-label="Ocultar navegação deste artigo">ocultar</button>
+                    </div>
+                    <div class="toc-filter-container" id="toc-filter-container">
+                        <input type="search" id="toc-filter-input" placeholder="filtrar seções..." autocomplete="off">
+                    </div>
+                    <nav class="toc-nav" id="toc-nav"></nav>
+                </aside>
+
+                <div class="artigo-conteudo-wrapper">
+                    <button id="toc-sidebar-show" class="toc-sidebar-show" type="button" hidden
+                        aria-controls="artigo-toc-sidebar" aria-expanded="false">Mostrar neste artigo</button>
+                    <nav class="artigo-breadcrumbs" id="artigo-breadcrumbs"></nav>
+                    <h2 id="artigo-titulo"></h2>
+                    <div class="artigo-contexto" id="artigo-contexto" hidden></div>
+                    <div id="artigo-corpo" class="artigo-corpo"></div>
+                    <nav class="artigo-nav-cards" id="artigo-nav-rodape" aria-label="Navegação entre artigos"></nav>
+                    <div class="retorno-artigo">
+                        <p id="retorno-artigo-texto">quer continuar estudando?</p>
+                        <button id="btn-voltar" class="btn-voltar">&larr; voltar para a matéria</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="web/00-route-utils.js?v=8a972338a377"></script>
+    <script src="web/01-core.js?v=9a70e6e6304d"></script>
+    <script src="web/02-data-home.js?v=606232dd6ce6"></script>
+    <script src="web/02a-lazy-data.js?v=b13843c2abd1"></script>
+    <script src="web/03-article-navigation.js?v=9dfb2f10a66f"></script>
+    <script src="web/04-markdown.js?v=87d77fe1e1e2"></script>
+    <script src="web/05-mermaid.js?v=e7fc863a2856"></script>
+    <script src="web/07-service-blueprint.js?v=ec7bf2b644e3"></script>
+    <script src="web/05a-search-config.js?v=82656df863c0"></script>
+    <script src="web/06-search.js?v=b0d860419d19"></script>
+    <script src="web/06a-search-index.js?v=4b2b3af543e1"></script>
+    <script src="web/06b-section-ranking.js?v=4114a1dd705c"></script>
+    <script src="web/08-provas.js?v=14f02b908f4d"></script>
+    <script src="web/09-glossary.js?v=83dd0bea2121"></script>
+    <script src="web/14-article-errors.js?v=1081f110f43d"></script>
+    <script src="web/16-study-nav.js?v=3920b6c236ff"></script>
+    <script src="web/07-router-init.js?v=c0f5e69f1a5f"></script>
+<script src="web/16-study-nav.js?v=3920b6c236ff" defer></script>
+</body>
+
+</html>

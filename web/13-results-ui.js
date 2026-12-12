@@ -1233,9 +1233,9 @@ function render(){
    competitive.append(el('p','results-caption','A pontuação líquida usa +1 por acerto, −1 por erro e 0 em branco. Pool de 100 itens: amostra parcial, não substitui a prova integral de 180 itens; a meta competitiva de referência é 171/180 (95%), separada das metas de percentual de acerto.'));
   }
   if(Array.isArray(current.competitiveSimulations)){
-   competitive.append(el('h3', '', 'Pontuação líquida em simulados integrais'));
+   competitive.append(el('h3', '', 'Simulados integrais do histórico importado'));
    if (!current.competitiveSimulations.length) {
-    competitive.append(el('p', 'results-caption', 'Nenhum simulado objetivo completo registrado.'));
+    competitive.append(el('p', 'results-caption', 'Nenhum simulado integral no histórico importado.'));
    } else {
     const list = el('ul');
     for (const sample of current.competitiveSimulations) {

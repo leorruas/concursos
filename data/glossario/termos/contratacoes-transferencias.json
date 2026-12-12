@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "contratacoes-transferencias",
+  "entries": [
+    {
+      "id": "glo-apostila-contratual",
+      "term": "Apostila contratual",
+      "aliases": [
+        "Apostila",
+        "Apostilamento",
+        "Simples apostila"
+      ],
+      "definition": "Registro formal ligado a um contrato administrativo. Serve para anotar um fato ou aplicar uma regra já prevista, sem alterar o que as partes pactuaram. A Lei nº 14.133/2021 dispensa termo aditivo para esse tipo de registro (art. 136).",
+      "example": "O contrato de limpeza já prevê um índice de reajuste. Quando chega a data, o órgão calcula o novo valor conforme a regra que já existia e o registra por apostila.",
+      "contrast": "A apostila aplica ou registra o que já está previsto. O termo aditivo formaliza uma mudança no contrato: se as partes substituem a garantia de execução, por exemplo, alteram uma condição pactuada.",
+      "cebraspeTrap": "O valor a pagar pode mudar por um reajuste já previsto sem que a cláusula mude. Já o acordo entre as partes para trocar a garantia não transforma a alteração em simples registro.",
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, arts. 124, II, a, e 136",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art136"
+        }
+      ],
+      "status": "reviewed",
+      "subjectIds": [
+        "contratacoes-transferencias",
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "cgu-2026",
+        "camara-2026"
+      ],
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ]
+    }
+  ]
+}

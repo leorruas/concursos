@@ -48,7 +48,7 @@
     {
       "subjectId": "contratacoes-transferencias",
       "label": "Contratações e Transferências",
-      "count": 18,
+      "count": 19,
       "examBlock": "P3",
       "editorialPriority": "B"
     },
@@ -3400,6 +3400,15 @@
       "examBlock": "P3",
       "editorialPriority": "B",
       "articleCandidate": "3 - Materias/Financas Publicas/02 - tributacao incidencia economica e equidade.md",
+      "status": "planned"
+    },
+    {
+      "id": "glo-apostila-contratual",
+      "term": "Apostila contratual",
+      "subjectId": "contratacoes-transferencias",
+      "examBlock": "P3",
+      "editorialPriority": "B",
+      "articleCandidate": "3 - Materias/Direito Administrativo/08 - licitacoes e contratos.md",
       "status": "planned"
     }
   ],

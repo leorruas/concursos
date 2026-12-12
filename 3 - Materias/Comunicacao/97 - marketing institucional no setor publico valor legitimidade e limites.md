@@ -5,7 +5,7 @@ title: "Marketing institucional no setor público: valor, legitimidade e limites
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Marketing institucional no setor público: valor, legitimidade e limites
@@ -40,12 +40,12 @@ A [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing i
 
 ## Direito à informação, transparência e valor público
 
-**Valor público** designa benefícios e resultados considerados relevantes para a coletividade à luz da finalidade da instituição, não apenas a soma das preferências individuais ou a popularidade de dirigentes. Em abordagens de gestão pública associadas a **Mark H. Moore**, a atuação pública precisa articular **valor público, legitimidade e apoio do ambiente autorizador, e capacidade operacional**. É o **triângulo estratégico** de Moore.
+**Valor público** designa benefícios e resultados considerados relevantes para a coletividade à luz da finalidade da instituição, não apenas a soma das preferências individuais ou a popularidade de dirigentes. Na [abordagem de gestão pública de Mark H. Moore](https://www.hks.harvard.edu/publications/creating-public-value-core-idea-strategic-management-government), a atuação pública precisa articular **valor público, legitimidade e apoio do ambiente autorizador, e capacidade operacional**. É o **triângulo estratégico** de Moore.
 
 | Vértice do triângulo de Moore | Pergunta decisiva | Risco de interpretação |
 | :--- | :--- | :--- |
 | **Valor público** | Que benefício ou resultado socialmente relevante está sendo produzido? | Confundir utilidade pública com satisfação imediata de um público mais influente |
-| **Legitimidade e apoio** | A atuação tem autorização, respaldo institucional e sustentação necessária para operar? | Tomar apoio popular instantâneo como dispensa de fundamento legal |
+| **Legitimidade e apoio** | A proposta tem autorização e apoio de quem pode sustentá-la, inclusive com recursos? | Confundir popularidade com legitimidade ou supor que a competência formal garanta apoio e recursos |
 | **Capacidade operacional** | Há pessoas, processos, recursos e infraestrutura para executar a proposta? | Achar que campanha pode suprir serviço que não funciona |
 
 **Limite da transposição:** o triângulo de Moore é referencial de **gestão estratégica pública**, não classificação jurídica de publicidade nem trecho literal do Ato nº 218/2025. Pode ajudar a diagnosticar se uma proposta de marketing público entrega benefício, respeita a legitimidade e tem capacidade de execução.
@@ -56,7 +56,7 @@ A [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing i
 
 ## Câmara dos Deputados: estrutura normativa própria
 
-O **Ato da Mesa nº 218, de 30 de setembro de 2025**, instituiu a Política de Comunicação Social da Câmara dos Deputados. Sua redação oferece um núcleo especialmente produtivo para itens Cebraspe, pois estabelece **princípios, objetivos, públicos, requisitos e vedações** com limites distintos.
+O [Ato da Mesa nº 218, de 30 de setembro de 2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html) instituiu a Política de Comunicação Social da Câmara dos Deputados. Sua redação oferece um núcleo especialmente produtivo para itens Cebraspe, pois estabelece **princípios, objetivos, públicos, requisitos e vedações** com limites distintos.
 
 ### Princípios: art. 5º
 
@@ -188,15 +188,9 @@ A [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing i
 
 **Gabarito: Certo.** A exclusão do âmbito do Ato é específica e não equivale a imunidade normativa geral.
 
-## Conferência dirigida: alcance do Ato 218/2025 e limites da publicidade (11/11/2026)
+**Item adicional de aplicação.** A ressalva do art. 1º do Ato da Mesa 218/2025 torna toda publicidade produzida diretamente por gabinete parlamentar imune aos limites constitucionais de promoção pessoal.
 
-A [publicação oficial do Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html) fundamenta diretamente os quatro julgamentos do artigo: **item 1, Certo** (art. 8º e parágrafo único: todos os cidadãos brasileiros, com gestão de relacionamento e mapeamento de públicos); **item 2, Errado** (art. 9º, § 1º: canais próprios e abertos, com plataformas privadas complementares); **item 3, Errado** (a política não afasta o [art. 37, § 1º, da Constituição](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm), que veda promoção pessoal); **item 4, Certo** (art. 1º, parágrafo único: exclusão dos produtos criados ou contratados diretamente por parlamentares, gabinetes e lideranças do âmbito específico da política, sem afastar outras normas incidentes).
-
-**Atenção ao escopo:** a ressalva do art. 1º não retira automaticamente da política toda comunicação de órgãos e serviços da Câmara; a distinção depende de quem criou ou contratou diretamente o produto e do enquadramento da atividade. A linguagem de marketing institucional é usada aqui como referencial gerencial, enquanto os dispositivos constitucionais e regimentais da Casa possuem naturezas jurídicas próprias.
-
-**Calibração com o corpus interno:** o [Índice de questões reais Cebraspe](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md) já classifica itens da banca por mecanismo de erro, e recomenda separar requisitos vigentes de exemplos históricos. Nesta passagem, o índice foi consultado como **mapa de questões**, não houve leitura direta do caderno de prova nem confronto de seu gabarito original; portanto, a conferência dos quatro itens acima é **normativa**, não calibração empírica independente com prova real.
-
-**Exercício C/E inédito:** “A ressalva do art. 1º do Ato da Mesa 218/2025 torna toda publicidade produzida diretamente por gabinete parlamentar imune aos limites constitucionais de promoção pessoal.” **Errado.** A ressalva é específica quanto ao âmbito do ato, não imunidade jurídica geral.
+**Gabarito: Errado.** A ressalva é específica quanto ao âmbito do ato, não imunidade jurídica geral.
 
 ## Relações e heurísticas
 
@@ -205,6 +199,8 @@ A [publicação oficial do Ato da Mesa nº 218/2025](https://www2.camara.leg.br/
 **Heurísticas:** marketing institucional = identidade e relação da instituição; marketing social = comportamento social; societal = orientação gerencial ao bem-estar coletivo. Câmara: **art. 5º = cinco princípios**; **art. 6º = oito objetivos**; **art. 8º = todos os cidadãos + públicos específicos**; **art. 9º = canais próprios, linguagem simples e checagem**; **art. 11 = vedações de atuação**; **art. 12 = não favorecimento político e proporcionalidade**. **Imagem institucional ≠ promoção pessoal; interesse público ≠ popularidade da autoridade.**
 
 ## Fontes e delimitação
+
+- [Índice de questões reais Cebraspe](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md).
 
 - CÂMARA DOS DEPUTADOS. [Ato da Mesa nº 218/2025, texto oficial](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html), arts. 1º, 5º a 15.
 - CÂMARA DOS DEPUTADOS. [Anexo único: Glossário da Política de Comunicação](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-anexo-cd-mesa.pdf), definições de comunicação pública, institucional, imagem e interesse público.

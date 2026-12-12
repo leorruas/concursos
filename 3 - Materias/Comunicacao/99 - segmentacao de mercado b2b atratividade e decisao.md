@@ -5,7 +5,7 @@ title: "Segmentação de mercado: B2B, atratividade e decisões de escolha"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Segmentação de mercado: B2B, atratividade e decisões de escolha
@@ -39,12 +39,12 @@ No **mercado consumidor (B2C, business-to-consumer)**, pessoas e famílias adqui
 
 ## Bases de segmentação organizacional
 
-Uma classificação operacional utiliza **variáveis firmográficas**, isto é, características de organizações, tais como **setor, localização, porte, estrutura jurídica e desempenho**. A OpenStax apresenta essas bases como *firmographics*. Elas são úteis para reconhecer potenciais condições de demanda, mas não bastam para explicar necessidades.
+Uma classificação operacional utiliza **variáveis firmográficas**, isto é, características de organizações, tais como **setor, localização, porte, estrutura jurídica e desempenho**. A [OpenStax](https://openstax.org/books/principles-marketing/pages/5-2-segmentation-of-b2b-markets) chama essas características da organização de *firmographics*. Elas são úteis para reconhecer potenciais condições de demanda, mas não bastam para explicar necessidades.
 
 | Base | Pergunta | Exemplo |
 | :--- | :--- | :--- |
 | **Firmográfica** | Qual é o perfil da organização? | Instituições de educação superior de determinado porte |
-| **Operacional/tecnológica** | Como a organização produz ou utiliza o serviço? | Equipe que necessita integrar dados por API |
+| **Operacional/tecnológica** | Como a organização produz ou utiliza o serviço? | Equipe que já usa uma interface de programação de aplicações (API) para receber dados |
 | **Abordagem de compra** | Como decide e contrata? | Compra centralizada, necessidade de homologação |
 | **Situação de compra** | Em qual contexto surge a demanda? | Substituição de sistema, urgência ou renovação |
 | **Necessidades e benefícios** | Que problema ou resultado procura? | Rastreabilidade, confiabilidade ou menor retrabalho |
@@ -98,7 +98,7 @@ Algumas fontes agrupam papéis de modo diferente, especialmente **decisor, aprov
 
 ### RFM e o limite da transposição
 
-**RFM (Recency, Frequency, Monetary)** é uma abordagem comum de classificação de clientes baseada em **recência da última transação, frequência das transações e valor monetário**. Pode ajudar a estudar relações comerciais e grupos com padrões distintos de aquisição.
+**RFM (Recency, Frequency, Monetary)** classifica clientes pelo tempo desde a última compra, pelo número de compras no período observado e por seu valor monetário. O indicador monetário depende da implementação. Neste exemplo, usa-se o total do período. [Fader, Hardie e Lee (2005)](https://faculty.wharton.upenn.edu/wp-content/uploads/2013/08/RFM_CLV-JMR-2005.pdf#page=1) usam o valor médio por transação. Pode ajudar a estudar relações comerciais e grupos com padrões distintos de aquisição.
 
 | Componente | Pergunta | Confusão |
 | :--- | :--- | :--- |
@@ -146,7 +146,7 @@ A Câmara dos Deputados tem deveres institucionais de informação, transparênc
 
 **Exemplo de transposição indevida:** classificar grupos por “valor monetário” e reduzir informação oficial para cidadãos com menor potencial de retorno. Isso desloca um critério mercadológico para um direito público, sem justificar sua pertinência.
 
-A **LGPD** exige finalidade, adequação, necessidade, transparência, segurança e não discriminação em tratamento de dados pessoais. Firmografia de uma pessoa jurídica e dados pessoais de seus representantes não devem ser tratados como automaticamente equivalentes. O uso de dados inferidos sobre convicção política para comunicação institucional impõe riscos e limites adicionais.
+A **Lei Geral de Proteção de Dados Pessoais (LGPD)** exige finalidade, adequação, necessidade, transparência, segurança e não discriminação em tratamento de dados pessoais. Firmografia de uma pessoa jurídica e dados pessoais de seus representantes não devem ser tratados como automaticamente equivalentes. O uso de dados inferidos sobre convicção política para comunicação institucional impõe riscos e limites adicionais.
 
 **Segmentação não legitima discriminação nem propaganda partidária.** A capacidade de reconhecer diferentes necessidades deve favorecer acesso e precisão, respeitando as normas da Câmara.
 
@@ -186,13 +186,9 @@ A **LGPD** exige finalidade, adequação, necessidade, transparência, seguranç
 
 **Gabarito: Certo.** Mensurabilidade e capacidade de ação são critérios diferentes. É possível medir um grupo sem conseguir atendê-lo adequadamente.
 
-## Conferência externa: firmografia, centro de compras e ADAMS (11/11/2026)
+**Item adicional de aplicação.** Em mercados B2B, porte e estrutura jurídica são bases tecnográficas, enquanto a presença de um software corporativo é uma variável firmográfica.
 
-A [OpenStax, *Segmentation of B2B Markets*](https://openstax.org/books/principles-marketing/pages/5-2-segmentation-of-b2b-markets), distingue bases **firmográficas** (setor de atividade, localização, porte, estrutura jurídica e desempenho), **tecnográficas** (tecnologias usadas), por **necessidade**, por **valor** e por **comportamento**. A mesma seção descreve o **centro de compras organizacional**, no qual usuários, iniciadores, influenciadores e decisores podem exercer papéis distintos. O **item 1 permanece Certo**, por separar unidade organizacional de característica individual; o **item 3 permanece Errado**, pois o usuário não assume necessariamente todas as decisões e autorizações.
-
-A [OpenStax, *Essential Factors in Effective Market Segmentation*](https://openstax.org/books/principles-marketing/pages/5-4-essential-factors-in-effective-market-segmentation), identifica os cinco critérios **ADAMS**: acessível, diferenciável, acionável, mensurável e substancial. O **item 4 permanece Certo**: um grupo pode ter tamanho mensurável sem capacidade real de ser alcançado ou de receber uma proposta adequada. Esses critérios representam dimensões distintas, não cinco palavras intercambiáveis.
-
-**Questão C/E inédita:** “Em mercados B2B, porte e estrutura jurídica são bases tecnográficas, enquanto a presença de um software corporativo é uma variável firmográfica.” **Errado.** As classificações foram trocadas. **Pendência:** o item 2 sobre RFM foi mantido, mas não recebeu comprovação direta por fonte específica de RFM nesta rodada. **Limite:** práticas de segmentação de mercado organizacional não se convertem, por analogia, em requisitos ou autorização para segmentar direitos legais de cidadãos.
+**Gabarito: Errado.** As classificações foram trocadas.
 
 ## Relações e heurísticas
 

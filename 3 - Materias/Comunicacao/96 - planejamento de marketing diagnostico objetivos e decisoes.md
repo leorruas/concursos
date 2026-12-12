@@ -5,7 +5,7 @@ title: "Planejamento de marketing: diagnóstico, objetivos e decisões"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Planejamento de marketing: diagnóstico, objetivos e decisões
@@ -94,11 +94,11 @@ O modelo **STP (segmentation, targeting, positioning)** separa **identificação
 
 **Posicionamento pretendido** é decisão da organização; **imagem percebida** resulta da interpretação do público e pode divergir. **Diferenciação** procura atributos relevantes que distinguem uma oferta; nem toda diferença é valiosa e nem toda diferença é verificável.
 
-Na comunicação pública, atender prioritariamente barreiras específicas de um grupo pode ser legítimo, mas a estratégia não autoriza excluir arbitrariamente cidadãos das informações de acesso público. A capacidade de segmentar dados também está sujeita à LGPD.
+Na comunicação pública, atender prioritariamente barreiras específicas de um grupo pode ser legítimo, mas a estratégia não autoriza excluir arbitrariamente cidadãos das informações de acesso público. O tratamento de dados pessoais para segmentação também está sujeito à Lei Geral de Proteção de Dados Pessoais (LGPD).
 
 ## Matriz de Ansoff: produto e mercado, existentes e novos
 
-A **matriz produto-mercado de Igor Ansoff** descreve quatro caminhos de crescimento comercial, conforme **oferta existente/nova** e **mercado existente/novo**.
+A **matriz produto-mercado de Igor Ansoff**, na [apresentação da OpenStax](https://openstax.org/books/principles-marketing/pages/2-1-strategic-planning), descreve quatro caminhos de crescimento comercial, conforme **oferta existente/nova** e **mercado existente/novo**.
 
 | | Mercado existente | Mercado novo |
 | :--- | :--- | :--- |
@@ -113,7 +113,7 @@ A **matriz produto-mercado de Igor Ansoff** descreve quatro caminhos de crescime
 
 ## BCG: participação relativa e crescimento
 
-A matriz clássica do **Boston Consulting Group (BCG)** compara unidades de negócio segundo **crescimento do mercado** e **participação relativa de mercado**, produzindo quatro quadrantes:
+A [matriz clássica do Boston Consulting Group (BCG)](https://www.bcg.com/about/overview/our-history/growth-share-matrix) compara unidades de negócio segundo **crescimento do mercado** e **participação relativa de mercado**, produzindo quatro quadrantes:
 
 | | Participação relativa alta | Participação relativa baixa |
 | :--- | :--- | :--- |
@@ -122,7 +122,7 @@ A matriz clássica do **Boston Consulting Group (BCG)** compara unidades de neg�
 
 **Estrelas** apresentam alta participação em mercado de alto crescimento; **vacas leiteiras** têm alta participação em mercado de baixo crescimento. **Pontos de interrogação** estão em mercado de alto crescimento com baixa participação; **abacaxis/cães**, em mercado de baixo crescimento com baixa participação. Esses são rótulos de **portfólio empresarial**, não indicadores automáticos de qualidade do serviço.
 
-**Alerta de prova:** o quadrante não é definido por lucratividade diretamente; depende dos dois eixos. Uma unidade de baixa participação pode ser estratégica por razões não representadas na matriz. No setor público, reduzir serviços a “abacaxi” por baixa participação mercadológica pode desprezar deveres legais e interesse público.
+**Alerta de prova:** o quadrante não é definido por lucratividade diretamente; depende dos dois eixos. Uma unidade com 20% do mercado diante de um líder com 40% tem participação relativa de 0,5 em relação ao líder. Para medir crescimento do mercado, é preciso comparar períodos. Uma unidade de baixa participação pode ser estratégica por razões não representadas na matriz. No setor público, reduzir serviços a “abacaxi” por baixa participação mercadológica pode desprezar deveres legais e interesse público.
 
 ## Implementação, orçamento e controle
 
@@ -170,15 +170,9 @@ Na Câmara, planejamento de marketing pode ser usado como **referência de anál
 
 **Gabarito: Errado.** Estrelas = alto crescimento e alta participação; pontos de interrogação = alto crescimento e baixa participação. O item troca critérios e quadrantes.
 
-## Conferência externa: Ansoff, BCG e diagnóstico (11/11/2026)
+**Item adicional de aplicação.** Na matriz BCG, o quadrante das estrelas combina alta participação relativa e alto crescimento de mercado, mas isso não demonstra, isoladamente, a adequação da estratégia a uma política de comunicação pública.
 
-A [BCG, apresentação oficial da matriz crescimento-participação](https://www.bcg.com/about/overview/our-history/growth-share-matrix), define *stars* por **alta participação relativa e alto crescimento**; *question marks*, por **baixa participação relativa e alto crescimento**; *cash cows*, por **alta participação e baixo crescimento**; e *pets/dogs*, por **baixa participação e baixo crescimento**. O **item 3 permanece Errado**, pois atribui quadrantes incorretos a estrelas e pontos de interrogação.
-
-A [OpenStax, seção de planejamento estratégico](https://openstax.org/books/principles-marketing/pages/2-1-strategic-planning), apresenta o uso da matriz produto-mercado de **Ansoff**: produto atual/mercado atual = penetração; produto atual/mercado novo = desenvolvimento de mercado; produto novo/mercado atual = desenvolvimento de produto; ambos novos = diversificação. O **item 2 permanece Errado** pelas trocas descritas. O **item 1 permanece Certo** sob a regra de diagnóstico: equipe interna qualificada pode ser força; alteração regulatória externa pode representar ameaça, dependendo do efeito concreto.
-
-**Exercício inédito (C/E):** “Na matriz BCG, o quadrante das estrelas combina alta participação relativa e alto crescimento de mercado, mas isso não demonstra, isoladamente, a adequação da estratégia a uma política de comunicação pública.” **Certo.**
-
-**Limite:** essas matrizes são referências gerenciais comerciais; o rótulo BCG não prova valor público, legalidade, participação ou resultado de comunicação. As fontes abertas sustentam as categorias descritas, não a obrigatoriedade de seu uso pela Câmara.
+**Gabarito: Certo.** A posição comercial resulta dos dois eixos da matriz. Para a Câmara, adequação depende da finalidade pública e das necessidades de informação.
 
 ## Relações e heurísticas
 

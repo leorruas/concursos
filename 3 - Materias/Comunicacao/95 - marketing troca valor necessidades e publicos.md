@@ -5,7 +5,7 @@ title: "Marketing: troca, valor, necessidades e públicos"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Marketing: troca, valor, necessidades e públicos
@@ -14,7 +14,7 @@ updated: 2026-11-11
 
 **Situação:** a Câmara quer ampliar o uso de informações sobre audiências públicas. Uma equipe sugere simplesmente anunciar mais. Outra pergunta se os cidadãos conseguem encontrar o serviço, se entendem sua utilidade, quanto tempo precisam investir, se os canais funcionam e quais barreiras impedem a participação. O segundo diagnóstico expressa uma visão mais ampla de **marketing como criação e entrega de valor**, que envolve a oferta, as condições de acesso, o relacionamento e a comunicação.
 
-A **American Marketing Association (AMA)** define marketing como atividade, conjunto de instituições e processos voltados à **criação, comunicação, entrega e troca de ofertas de valor** para clientes, parceiros e a sociedade. Nessa formulação, marketing é mais amplo que publicidade ou vendas: contempla decisões sobre necessidades, ofertas, públicos, canais e relações.
+A [American Marketing Association (AMA)](https://www.ama.org/the-definition-of-marketing-what-is-marketing/) define marketing como atividade, conjunto de instituições e processos voltados à **criação, comunicação, entrega e troca de ofertas de valor** para clientes, parceiros e a sociedade. Nessa formulação, marketing é mais amplo que publicidade ou vendas: contempla decisões sobre necessidades, ofertas, públicos, canais e relações.
 
 **Troca (exchange)** é processo em que partes fornecem algo de valor uma à outra para satisfazer necessidades ou desejos. **Transação** é um episódio ou realização específica de troca, em determinadas condições; **relacionamento** supõe continuidade de interações e compromissos ao longo do tempo. **Valor percebido** é avaliação, pelo destinatário, da relação entre benefícios e sacrifícios, inclusive não monetários. A entrega de valor não se reduz a mensagens que prometem benefícios: depende da experiência real da oferta.
 
@@ -32,7 +32,7 @@ A [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing i
 
 Na formulação usual de **Kotler e Armstrong**, o marketing identifica necessidades, desejos e demandas, em vez de tratá-los como equivalentes. Necessidades humanas podem persistir sem que exista procura efetiva por certa oferta; desejos podem ser influenciados por cultura e comunicação; demanda mercadológica costuma exigir **capacidade e disposição de compra**.
 
-**Fronteira pública:** a ausência de demanda expressa por canal legislativo não significa ausência de direito à informação. Barreira digital, desconhecimento e falta de confiança podem impedir uso, mesmo quando a necessidade informacional existe. **Demanda observada é indicador incompleto de necessidade social**.
+**Fronteira pública:** a ausência de demanda expressa por canal legislativo não significa ausência de direito à informação. Barreira digital, desconhecimento e falta de confiança podem impedir uso, mesmo quando a necessidade informacional existe. **Demanda observada é indicador incompleto de necessidade social.** Se as instruções só ficaram disponíveis depois do prazo, poucas inscrições dizem pouco sobre o interesse em participar. Verifique quando e como as pessoas receberam a informação antes de interpretar o total.
 
 **O marketing cria necessidades?** Formulações acadêmicas distinguem necessidades básicas, cuja existência não depende do anúncio, de **desejos, preferências, expectativas e níveis de demanda**, que podem ser influenciados pelo mercado e pela publicidade. Afirmações extremas de que marketing “cria todas as necessidades” ou de que “não influencia qualquer desejo” são conceitualmente frágeis. A banca pode deslocar a influência do desejo para a própria necessidade.
 
@@ -93,7 +93,7 @@ A terminologia de *possession utility* nasceu em contexto mercadológico. No ser
 
 ## Cinco orientações: produção, produto, vendas, marketing e marketing societal
 
-A taxonomia tratada em **OpenStax, Principles of Marketing, seção 1.4**, distingue orientações empresariais para decidir como atuar no mercado. As categorias são **modelos conceituais**, não estágios cronológicos que toda organização necessariamente percorre.
+A taxonomia tratada na [seção 1.4 de *Principles of Marketing* (OpenStax)](https://openstax.org/books/principles-marketing/pages/1-4-evolution-of-the-marketing-concept), distingue orientações empresariais para decidir como atuar no mercado. As categorias são **modelos conceituais**, não estágios cronológicos que toda organização necessariamente percorre.
 
 | Orientação | Ênfase | Confusão explorável |
 | :--- | :--- | :--- |
@@ -161,15 +161,9 @@ A comunicação da Câmara pode informar serviços, tornar procedimentos acessí
 
 **Gabarito: Errado.** *Societal marketing* é orientação gerencial que incorpora interesses sociais de longo prazo; *social marketing* se volta à mudança comportamental de benefício social. O termo “exclusivamente” também reduziria indevidamente a orientação societal a campanhas.
 
-## Conferência externa: marketing, orientação de produto e societal (11/11/2026)
+**Item adicional de aplicação.** A definição da AMA restringe marketing à publicidade de ofertas de empresas com fins lucrativos, excluindo processos de criação e entrega de valor.
 
-A [definição publicada pela American Marketing Association](https://www.ama.org/the-definition-of-marketing-what-is-marketing/) contempla atividades, instituições e processos para criar, comunicar, entregar e trocar ofertas de valor para consumidores, parceiros e sociedade. Assim, o **item 1 permanece Certo**, por distinguir marketing de publicidade e vendas isoladas.
-
-A [OpenStax, *Evolution of the Marketing Concept*](https://openstax.org/books/principles-marketing/pages/1-4-evolution-of-the-marketing-concept), distingue orientação à **produção** (escala, disponibilidade e eficiência) da orientação ao **produto** (qualidade, desempenho e atributos). O **item 2 permanece Errado** porque as duas definições foram invertidas. A orientação **societal** incorpora, ao planejamento gerencial, os interesses de longo prazo do público e da sociedade; não deve ser confundida com **marketing social**, abordagem dirigida a objetivos de mudança comportamental de benefício social. O **item 3 permanece Errado** por reduzir ambos a campanhas e tratá-los como expressões idênticas.
-
-**Exercício inédito (C/E):** “A definição da AMA restringe marketing à publicidade de ofertas de empresas com fins lucrativos, excluindo processos de criação e entrega de valor.” **Errado.**
-
-**Escopo:** conferência das definições publicadas pela AMA e pelo livro didático de acesso aberto. A adaptação a instituições legislativas continua uma comparação editorial, sem equiparar cidadão a consumidor obrigado a escolher fornecedores nem converter marketing em norma jurídica.
+**Gabarito: Errado.** Marketing inclui criar, comunicar, entregar e trocar ofertas de valor para clientes, parceiros e sociedade.
 
 ## Relações e heurísticas
 

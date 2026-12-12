@@ -5,7 +5,7 @@ title: "Monitoramento, dados e avaliação de campanhas"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Monitoramento, dados e avaliação de campanhas
@@ -31,7 +31,7 @@ A **International Association for Measurement and Evaluation of Communication (A
 | **Outcomes (resultados no público)** | Que mudanças ocorreram em conhecimento, atitude, intenção ou comportamento? | Aumento de conhecimento ou uso correto do canal | Presumir causalidade exclusiva da campanha |
 | **Impact (impacto)** | Como os resultados contribuem para objetivos organizacionais e sociais? | Participação mais informada e melhoria de acesso | Tratar todo aumento institucional como resultado da comunicação |
 
-A AMEC distingue **outputs, out-takes, outcomes e impact**. O limite exato entre *out-takes* e *outcomes* pode variar entre modelos: na taxonomia da AMEC, atenção e compreensão inicial aparecem frequentemente em *out-takes*, enquanto aprendizado consolidado, mudança de atitude e comportamento aparecem em *outcomes*. **Não afirmar que toda compreensão pertence necessariamente a uma única categoria em todas as escolas.** A associação deve seguir o referencial explicitado no enunciado.
+A AMEC distingue **outputs, out-takes, outcomes e impact**. O [material de planejamento da AMEC](https://amecorg.com/amecframework/home/supporting-material/planning/) distingue respostas iniciais de mudanças observadas no público. Pedir que uma pessoa explique a mensagem logo após lê-la testa a compreensão imediata. Para investigar aumento de conhecimento, compare medidas equivalentes antes e depois, sem atribuir automaticamente a diferença à campanha. O limite exato entre *out-takes* e *outcomes* pode variar entre modelos: na taxonomia da AMEC, atenção e compreensão inicial aparecem frequentemente em *out-takes*, enquanto aprendizado consolidado, mudança de atitude e comportamento aparecem em *outcomes*. **Não afirmar que toda compreensão pertence necessariamente a uma única categoria em todas as escolas.** A associação deve seguir o referencial explicitado no enunciado.
 
 **Ponto de prova:** o número de peças e a exposição descrevem principalmente produtos e distribuição; já a mudança observada na compreensão exige investigação do público. Um mesmo indicador pode ser discutido em diferentes níveis conforme sua operacionalização, mas a passagem de *output* a *impact* precisa ser justificada, não apenas afirmada.
 
@@ -149,15 +149,11 @@ A **LGPD** exige finalidade, necessidade, adequação, transparência, seguranç
 
 **Gabarito: Errado.** A atribuição operacional da plataforma não isola necessariamente confundimento, seleção nem intervenções simultâneas. A causalidade exige desenho apropriado.
 
-## Conferência documental AMEC: out-takes não são outcomes (11/11/2026)
+**Item adicional de aplicação.** Atingir uma meta de alcance da campanha é, na AMEC, evidência suficiente de impacto social, mesmo sem dados sobre mudanças no público e objetivos institucionais.
 
-A página oficial do [Integrated Evaluation Framework da AMEC](https://amecorg.com/amecframework/) diferencia **outputs** (material e exposição), **out-takes** (atenção, lembrança, entendimento inicial, engajamento com comunicação), **outcomes** (efeitos sobre atitudes, confiança, preferências, intenções e comportamentos) e **impact** (contribuição para objetivos organizacionais e sociais). O [material oficial de planejamento](https://amecorg.com/amecframework/home/supporting-material/planning/) registra “understanding” tanto como resposta inicial em out-takes quanto como possível **aumento de entendimento** associado a outcomes. A classificação deve explicitar **quando e como o entendimento foi medido**.
+**Gabarito: Errado.** Alcance descreve distribuição; impacto requer evidências de contribuição para resultados de nível mais amplo. A AMEC é referencial profissional, sem força normativa automática sobre a Câmara.
 
-**Item 1 preexistente: Certo, confirmado** na separação entre produtos/exposição e efeitos no público. **Item 2: Errado, confirmado por operação:** 40% para 55% é **+15 pontos percentuais** ou **+37,5% relativamente**, pois (55−40)/40 = 0,375. **Item 3: Errado, coerente com a diferença entre atribuição de eventos e identificação causal; não foi certificado por estudo específico de causalidade nesta verificação.**
-
-**C/E inédito:** “Atingir uma meta de alcance da campanha é, na AMEC, evidência suficiente de impacto social, mesmo sem dados sobre mudanças no público e objetivos institucionais.” **Errado.** Alcance descreve distribuição; impacto requer evidências de contribuição para resultados de nível mais amplo. A AMEC é referencial profissional, sem força normativa automática sobre a Câmara.
-
-## Prova real conferida: Correios 2011, itens 81 e 84 (11/11/2026)
+## Prova histórica: recepção e pré-teste (Correios 2011)
 
 O [caderno original CESPE/UnB de Correios 2011, cargo 28, Publicidade e Propaganda](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf), foi confrontado com o [gabarito definitivo oficial](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/Gab_Definitivo_ECT11_028_83.PDF). **Item 81: Certo**, reconhece que a avaliação de campanha precisa examinar **recepção** e não somente produção/veiculação. **Item 84: Errado**, transforma a utilidade de pré-testar ideias e conceitos em exigência de avaliação necessariamente padronizada, com pré-teste obrigatório. A palavra que determina a resposta não é “pré-teste”, mas a **universalidade da prescrição**.
 
@@ -165,7 +161,7 @@ O [caderno original CESPE/UnB de Correios 2011, cargo 28, Publicidade e Propagan
 
 A ligação para a prova consta no [[4 - Projetos/camara-2026/Indice de questoes reais Cebraspe|índice de questões reais]], junto com os dez itens 81–90 agora verificados individualmente. **Limite:** a prova é de 2011; não se deve inferir, apenas a partir desses dois itens, a distribuição atual de temas ou regras jurídicas da Câmara.
 
-## Oficina de interpretação: taxa, pontos percentuais e causalidade (11/11/2026)
+## Caso de aplicação: taxa, pontos percentuais e causalidade
 
 **Caso de avaliação hipotético:** uma campanha sobre audiências públicas alcançou 120.000 unidades distintas, registrou 360.000 impressões e 18.000 visitas à página oficial. Em uma pesquisa de compreensão com a mesma pergunta e populações comparáveis, a proporção de acertos passou de **40% para 55%**. A diferença absoluta é de **15 pontos percentuais**. O aumento relativo é **(55 − 40)/40 = 37,5%** sobre o valor inicial. Descrever o avanço como “15%” confunde unidades. A razão entre visitas e impressões, se for utilizada com essas definições, é **5%**, mas **não é automaticamente taxa de pessoas únicas que compreenderam ou concluíram a tarefa**.
 

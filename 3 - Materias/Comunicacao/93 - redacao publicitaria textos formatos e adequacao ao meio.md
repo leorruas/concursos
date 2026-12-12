@@ -5,7 +5,7 @@ title: "Redação publicitária: textos, formatos e adequação ao meio"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Redação publicitária: textos, formatos e adequação ao meio
@@ -45,7 +45,7 @@ A [[3 - Materias/Comunicacao/87 - mensagem publicitaria apelos e argumentacao|Me
 
 **Linguagem simples** procura tornar a comunicação compreensível e utilizável pelo público pretendido. Pode envolver vocabulário corrente, períodos mais curtos, ordem direta, explicação de siglas, títulos informativos, estrutura de leitura e testes com usuários. **Não é sinônimo de informalidade irrestrita, perda de rigor jurídico ou infantilização**.
 
-O **Ato da Mesa nº 218/2025, art. 9º, § 2º**, estabelece que a comunicação da Câmara **deve priorizar o uso de linguagem simples** para tornar o processo legislativo acessível aos diversos públicos. O § 3º prevê procedimentos de checagem, revisão e aprovação. Assim, clareza e precisão têm fundamento na política institucional, ainda que nenhuma fórmula única de redação substitua a avaliação de cada mensagem.
+O **Ato da Mesa nº 218/2025, art. 9º, § 2º**, estabelece que a comunicação da Câmara **deve priorizar o uso de linguagem simples** para tornar o processo legislativo acessível aos diversos públicos. O § 3º prevê procedimentos de checagem, revisão e aprovação. O [art. 7º, IV, do mesmo ato](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html) orienta a adaptação aos públicos e canais. O art. 11, IV, veda descontextualizar falas, textos e imagens a ponto de distorcer seu sentido. Uma chamada de rádio pode resumir o procedimento e indicar onde consultar as condições completas. Se omitir que a inscrição é obrigatória, pode levar o ouvinte a comparecer sem conseguir participar.
 
 **Exemplo de melhoria:** “O requerente deverá proceder à efetivação da inscrição mediante preenchimento do formulário disponibilizado” pode tornar-se “Preencha o formulário para se inscrever”. A segunda frase é mais direta, mas as informações sobre prazo, requisitos e confirmação de inscrição devem permanecer acessíveis quando relevantes.
 
@@ -100,7 +100,7 @@ Na mídia exterior, a redação tende a concentrar assunto, indicação principa
 
 ### Portal institucional: encontrabilidade e escaneabilidade
 
-Títulos descritivos, palavras familiares, subtítulos coerentes, instruções em etapas e **links que identificam o destino** ajudam o leitor a localizar informações. A W3C/WAI recomenda cabeçalhos que representem a estrutura do conteúdo e textos de links significativos. “Consultar o calendário de audiências” descreve melhor o destino do que “clique aqui”, quando os dois apontam ao mesmo recurso.
+Títulos descritivos, palavras familiares, subtítulos coerentes, instruções em etapas e **links que identificam o destino** ajudam o leitor a localizar informações. A [Iniciativa de Acessibilidade na Web do Consórcio World Wide Web (W3C/WAI)](https://www.w3.org/WAI/tips/writing/) recomenda cabeçalhos que indiquem a estrutura do conteúdo e links cujo texto identifique o destino. “Consultar o calendário de audiências” descreve melhor o destino do que “clique aqui”, quando os dois apontam ao mesmo recurso.
 
 **Escaneabilidade** é a possibilidade de identificar rapidamente os trechos relevantes pela organização visual e verbal. Não equivale a leitura superficial obrigatória nem é sinônimo de compreensão. Estrutura adequada favorece navegação, mas a informação ainda precisa ser correta.
 
@@ -160,27 +160,17 @@ Não existe número universal de palavras que garanta boa redação. Títulos cu
 
 **Gabarito: Errado.** Linguagem simples exige explicar e organizar informações com clareza, preservando precisão. A redação não pode alterar o sentido de etapas legais.
 
-## Auditoria de redação e norma institucional: clareza com fidelidade ao procedimento (11/11/2026)
+**Item adicional de aplicação.** Por priorizar linguagem simples, o Ato 218/2025 autoriza a Câmara a eliminar das orientações ao cidadão etapas do processo legislativo cuja omissão mude o sentido do procedimento, desde que a frase final seja curta.
 
-O [art. 7º, IV, do Ato da Mesa 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html) orienta conteúdos explicativos e didáticos adequados a públicos e canais. O **art. 9º, § 2º**, determina prioridade à linguagem simples para tornar o processo legislativo acessível, e o **§ 3º** exige procedimentos de checagem, revisão e aprovação. O **art. 11, IV**, veda descontextualizar falas, textos e imagens levando à distorção de sentido. Assim, versões de rádio, vídeo e portal podem ter textos diferentes, mas a adaptação deve preservar os elementos necessários ao entendimento real da informação.
+**Gabarito: Errado.** A concisão é subordinada à fidelidade informacional.
 
-O [W3C, *Writing for Web Accessibility*](https://www.w3.org/WAI/tips/writing/) distingue tarefas concretas de escrita digital: título informativo, cabeçalhos com estrutura, links descritivos, texto alternativo pertinente, legendas, instruções claras e concisão. Isso é diferente de supor que **texto curto seja automaticamente acessível** ou que o slogan substitua um CTA com instruções operacionais.
-
-| Item preexistente | Gabarito | Situação |
-| --- | --- | --- |
-| 1 | **Certo** | Formatos podem exigir estrutura e extensão diferentes; a diretriz da Câmara apoia a adaptação com preservação da finalidade e precisão. |
-| 2 | **Errado** | Slogan e CTA exercem funções diferentes. A afirmação de obrigatoriedade conjunta não decorre das normas citadas; permanece uma distinção profissional editorial, sem fonte legal específica. |
-| 3 | **Errado** | A prioridade dada à linguagem simples convive com precisão e vedação à descontextualização; omitir uma etapa que altere o procedimento apresentado contraria essas condições. |
-
-**Item C/E adicional, inédito:** “Por priorizar linguagem simples, o Ato 218/2025 autoriza a Câmara a eliminar das orientações ao cidadão etapas do processo legislativo cuja omissão mude o sentido do procedimento, desde que a frase final seja curta.” **Errado.** A concisão é subordinada à fidelidade informacional. **Limite:** a fonte institucional foi cotejada diretamente; as classificações profissionais de slogan, headline, CTA e transcriação exigem bibliografia própria para certificação integral.
-
-## Prova real CNMP 2023: lide, pirâmide invertida e suporte (11/11/2026)
+## Prova histórica: lide, pirâmide invertida e suporte (CNMP 2023)
 
 Os [itens 91 a 95 do caderno oficial CNMP 2023](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/814_CNMP_003_01.PDF) foram confrontados com o [gabarito definitivo Cebraspe](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/GAB_DEFINITIVO_814_CNMP_003_01.PDF): **91 C** (pirâmide invertida em impresso e digital), **92 E** (descrição indevida de nariz de cera), **93 C** (lide de síntese ou analítico, a depender do suporte), **94 E** (afirmação de identidade de forma entre lides de impresso e digital) e **95 X** (item sobre aspas **anulado**).
 
 **Fronteira necessária:** estas são técnicas de **redação jornalística**, que podem orientar hierarquia e adaptação textual, mas não tornam publicidade, reportagem e comunicação institucional gêneros equivalentes. O gabarito do item 95 deve permanecer **X**, sem interpretação normativa sobre o uso de aspas. A adaptação textual da Câmara continua condicionada à fidelidade da informação, à linguagem simples e à governança editorial. Não alterar gabaritos inéditos existentes por analogia não examinada.
 
-## Questões reais DPDF 2022: precisão e escrita (11/11/2026)
+## Prova histórica: precisão e escrita (DPDF 2022)
 
 Conferidos diretamente [caderno DPDF 2022](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/548_DPDF_005_01.PDF) (itens 91–96) e [gabarito definitivo](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/GAB_DEFINITIVO_548_DPDF_005_01.PDF): **91 E** (mistura texto factual com abstração/adjetivação), **92 E** (confusão de verossimilhança e apuração), **93 C** (parágrafos curtos, palavras correntes e síntese), **94 E** (prescrição sobre siglas), **95 C** (checagem, diferentes perspectivas e clareza), **96 C** (convenção de apresentação de nomes e cargos). São itens de **Jornalismo**, cuja aplicação à publicidade institucional exige adequação de gênero; especialmente o item 96 não é regra jurídica universal de tratamento. **C/E inédito:** “Para garantir concisão, um comunicado deve suprimir esclarecimentos necessários à compreensão de uma sigla pouco conhecida.” **Errado**. O gabarito histórico não deve ser confundido com o exercício criado.
 

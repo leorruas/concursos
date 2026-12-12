@@ -5,7 +5,7 @@ title: "Projeto gráfico: conceito, sistema e execução"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Projeto gráfico: conceito, sistema e execução
@@ -25,10 +25,12 @@ O projeto ocupa uma posição própria no fluxo: **planejamento editorial → pr
 | **Editorial** | Finalidade, público, conteúdos, gêneros, extensão, atualização | Estrutura de seções e requisitos de conteúdo | Tomar sumário como grid |
 | **Informacional** | Prioridades, relações, navegação, sequência de leitura | Hierarquia de títulos e padrões de consulta | Confundir importância semântica com tamanho |
 | **Visual** | Formato, grid, tipografia, cores, imagens, ritmo e variações | Sistema de estilos e layouts-modelo | Tratar peça isolada como sistema completo |
-| **Técnica** | Impressão/digital, dimensões, resolução, acessibilidade, saída | Especificações por suporte | Confundir características de PDF com objetivo editorial |
+| **Técnica** | Impressão/digital, dimensões, resolução, acessibilidade, saída | Especificações por suporte | Confundir características do formato portátil de documento (PDF, *Portable Document Format*) com objetivo editorial |
 | **Operacional** | Responsáveis, templates, revisão, versionamento e exceções | Biblioteca, checklist e fluxo de atualização | Presumir que manual se aplica sozinho |
 
 **Planejamento editorial** responde principalmente “o que será publicado, para quem, com qual finalidade e organização de produção?”. **Projeto gráfico** responde “sob quais regras de apresentação?”. **Diagramação** responde “como este texto, esta fotografia e esta tabela entram nesta página?”. **Fechamento** responde “o arquivo está adequado às condições de saída?”. Uma questão pode descrever a ação correta e atribuí-la à etapa errada.
+
+No relatório, o projeto pode prever uma coluna para texto corrido e duas para notas breves, com os mesmos estilos de título e legenda em ambas. Na edição de dezembro, cabe à diagramação escolher a variante para cada página e decidir onde quebrar uma tabela longa. Se tabelas longas reaparecem a cada edição, vale incorporar ao projeto uma regra de continuação com repetição do cabeçalho.
 
 **Exemplo:** decidir que o relatório terá uma seção de prestação de contas é decisão editorial; determinar que aberturas de seção usarão determinado estilo de título e composição é decisão do projeto gráfico; ajustar uma tabela concreta que excede a largura disponível é diagramação; verificar fontes, perfis e sangria no arquivo final é pré-impressão.
 
@@ -116,11 +118,22 @@ Um **protótipo representativo** deve testar conteúdos comuns e difíceis, não
 
 **Projeto para impresso:** prevê suporte, formato físico, área de corte, sangria, encadernação, condições de cor, resolução efetiva e processo de saída. **Projeto para digital:** prevê diferentes tamanhos de viewport, reflow, ordem de leitura, navegação, semântica, interação, multimídia e manutenção dinâmica.
 
-**PDF de leitura** pode preservar paginação, mas não se adapta automaticamente ao celular como uma página HTML bem estruturada. **PDF etiquetado** pode oferecer estrutura para tecnologias assistivas, quando bem produzido e testado; a etiqueta não decorre automaticamente do aspecto visual. A [[3 - Materias/Comunicacao/114 - producao digital responsividade acessibilidade e formatos|Produção digital: responsividade, acessibilidade e formatos]] trata dos formatos e critérios da WCAG.
+**PDF de leitura** pode preservar paginação, mas não se adapta automaticamente ao celular como uma página bem estruturada em linguagem de marcação de hipertexto (HTML). **PDF etiquetado** pode oferecer estrutura para tecnologias assistivas, quando bem produzido e testado; a etiqueta não decorre automaticamente do aspecto visual. A [[3 - Materias/Comunicacao/114 - producao digital responsividade acessibilidade e formatos|Produção digital: responsividade, acessibilidade e formatos]] trata dos formatos e critérios das [Diretrizes de Acessibilidade para Conteúdo Web (WCAG)](https://www.w3.org/TR/WCAG22/).
 
-**Arquivo mestre × arquivo de saída:** o primeiro conserva estrutura editável e recursos do projeto; o segundo atende a uma condição de reprodução ou publicação. Um PDF/X apropriado para gráfica não é, por isso, versão ideal para leitura acessível na web. **O mesmo conteúdo pode exigir saídas diferentes, com critérios de qualidade diferentes**.
+**Arquivo mestre × arquivo de saída:** o primeiro conserva estrutura editável e recursos do projeto; o segundo atende a uma condição de reprodução ou publicação. Um PDF/X (PDF para intercâmbio de arquivos de impressão) apropriado para gráfica não é, por isso, versão ideal para leitura acessível na web. **O mesmo conteúdo pode exigir saídas diferentes, com critérios de qualidade diferentes**.
 
 **Paridade de conteúdo:** versões resumida, impressa e digital devem indicar escopo, datas, fontes e limites. Um resumo pode selecionar dados sem apresentar todas as tabelas, mas deve evitar alterar conclusão por omissão de condições essenciais. **Adaptação editorial** não significa necessariamente reprodução idêntica.
+
+**Situação hipotética:** uma equipe conclui o projeto gráfico de um relatório da Câmara, aplica estilos, gera um PDF/X-4 para impressão e aprova o arquivo em preflight. Na versão divulgada na web, as tabelas são reconhecidas como blocos de texto sem estrutura, o sumário não oferece navegação útil e a sequência da leitura não acompanha a ordem lógica do documento. Há conformidade parcial para **produção gráfica**, mas falta verificar a **experiência de acesso ao conteúdo digital**.
+
+| Etapa | Evidência necessária | Erro a evitar |
+| --- | --- | --- |
+| Projeto gráfico | Regras de grid, hierarquia, estilos e elementos editoriais | Supor que consistência visual prova compreensão |
+| Pré-impressão | Padrão PDF/X especificado, fontes, cor, sangria e preflight adequado | Confundir PDF/X com certificado universal de impressão e acessibilidade |
+| Publicação digital | Estrutura semântica e ordem de leitura, navegação, texto alternativo pertinente e testes | Presumir que a ordem gráfica gera automaticamente ordem de leitura por tecnologia assistiva |
+| Avaliação com leitores | Tarefas específicas de localização e entendimento | Tomar o arquivo aprovado como evidência de sucesso do público |
+
+Em uma página com duas colunas de texto contínuo, a leitura começa no alto da esquerda, desce até o fim e recomeça no alto da direita. Se o leitor de tela alternar uma linha de cada coluna, misturará duas frases. Estruture as colunas no arquivo de origem, exporte o documento com etiquetas e ouça a sequência no PDF final. Se houver links ou campos, percorra-os também com a tecla Tab para conferir a ordem do foco. A [técnica PDF3 do World Wide Web Consortium (W3C)](https://www.w3.org/WAI/WCAG22/Techniques/pdf/PDF3) exemplifica essas duas verificações. Para o arquivo da gráfica, confira os [requisitos de PDF/X](https://pdfa.org/technical-side-and-requirements-of-pdfx/).
 
 ## Avaliação: conformidade do sistema e sucesso do leitor
 
@@ -188,24 +201,11 @@ Um **protótipo representativo** deve testar conteúdos comuns e difíceis, não
 
 **Errado.** Conformidade gráfica não equivale à compreensão e ao sucesso de tarefa dos leitores. **Mecanismo do erro:** confundir evidência de produção com efeito no público.
 
-## Caso de prova: PDF de impressão versus documento acessível (11/11/2026)
+**Treino C/E inédito:** “Um projeto gráfico pode ser adequado para impressão e, mesmo assim, exigir correções em sua versão digital para permitir leitura e navegação acessíveis.” **Certo.** São critérios complementares que exigem evidências próprias.
 
-**Situação hipotética:** uma equipe conclui o projeto gráfico de um relatório da Câmara, aplica estilos, gera um PDF/X-4 para impressão e aprova o arquivo em preflight. Na versão divulgada na web, as tabelas são reconhecidas como blocos de texto sem estrutura, o sumário não oferece navegação útil e a sequência da leitura não acompanha a ordem lógica do documento. Há conformidade parcial para **produção gráfica**, mas falta verificar a **experiência de acesso ao conteúdo digital**.
+## Questões reais DPDF 2022: projeto gráfico e interface
 
-| Etapa | Evidência necessária | Erro a evitar |
-| --- | --- | --- |
-| Projeto gráfico | Regras de grid, hierarquia, estilos e elementos editoriais | Supor que consistência visual prova compreensão |
-| Pré-impressão | Padrão PDF/X especificado, fontes, cor, sangria e preflight adequado | Confundir PDF/X com certificado universal de impressão e acessibilidade |
-| Publicação digital | Estrutura semântica e ordem de leitura, navegação, texto alternativo pertinente e testes | Presumir que a ordem gráfica gera automaticamente ordem de leitura por tecnologia assistiva |
-| Avaliação com leitores | Tarefas específicas de localização e entendimento | Tomar o arquivo aprovado como evidência de sucesso do público |
-
-**Item 6 preexistente: Errado, mantido.** Preflight de impressão não examina todos os requisitos de acesso assistivo. **Item 8: Errado, mantido.** Estilos aplicados corretamente não demonstram compreensão de todos os leitores. **Treino C/E inédito:** “Um projeto gráfico pode ser adequado para impressão e, mesmo assim, exigir correções em sua versão digital para permitir leitura e navegação acessíveis.” **Certo.** São critérios complementares que exigem evidências próprias.
-
-**Fontes de referência:** [PDF Association, requisitos de PDF/X](https://pdfa.org/technical-side-and-requirements-of-pdfx/); [W3C, WCAG 2.2](https://www.w3.org/TR/WCAG22/). **Limite:** a WCAG é referencial para conteúdo web; seu uso em documentos PDF digitais depende das técnicas e condições aplicáveis e não substitui uma auditoria de conformidade de arquivos específicos. Os demais itens e técnicas editoriais continuam pendentes de verificação especializada.
-
-## Questões reais DPDF 2022: projeto gráfico e interface (11/11/2026)
-
-No [caderno DPDF 2022](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/548_DPDF_005_01.PDF), com [gabarito definitivo](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/GAB_DEFINITIVO_548_DPDF_005_01.PDF), o item **117 E** reduz projeto gráfico e diagramação a uma mesma atividade diária de posicionamento de conteúdos; **118 C** relaciona planejamento visual online à arquitetura da informação, design de interfaces e interação e CMS; **119 C** reconhece formatos digitais, como podcasts, *newsgames* e reportagens multimídia; **120 C** caracteriza possibilidades de multimídia e interação em infográficos na web. **Nota:** o gabarito **120 C** descreve capacidade de infografia interativa, não obrigação de todo infográfico incorporar arraste. **C/E inédito:** “Projeto gráfico e diagramação são termos idênticos, pois ambos se restringem à organização diária de peças em uma página.” **Errado**.
+No [caderno da Defensoria Pública do Distrito Federal (DPDF), de 2022](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/548_DPDF_005_01.PDF), com [gabarito definitivo](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/GAB_DEFINITIVO_548_DPDF_005_01.PDF), o item **117 E** reduz projeto gráfico e diagramação a uma mesma atividade diária de posicionamento de conteúdos; **118 C** relaciona planejamento visual online à arquitetura da informação, design de interfaces e interação e sistema de gestão de conteúdo (CMS); **119 C** reconhece formatos digitais, como podcasts, *newsgames* e reportagens multimídia; **120 C** caracteriza possibilidades de multimídia e interação em infográficos na web. **Nota:** o gabarito **120 C** descreve capacidade de infografia interativa, não obrigação de todo infográfico incorporar arraste. **C/E inédito:** “Projeto gráfico e diagramação são termos idênticos, pois ambos se restringem à organização diária de peças em uma página.” **Errado**.
 
 ## Relações com outros temas
 

@@ -5,7 +5,7 @@ title: "Projeto audiovisual: planejamento, execução e publicação"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Projeto audiovisual: planejamento, execução e publicação
@@ -97,7 +97,7 @@ A pós-produção envolve etapas diferentes, ainda que possam se sobrepor em equ
 | **Picture lock** | Estabilizar a montagem de imagens para outras finalizações | Não significa necessariamente finalização de áudio, cor e legendas |
 | **Tratamento e mixagem** | Ajustar som, cores, grafismos e outras camadas | Não resolve erro editorial apenas com efeito técnico |
 | **Legendagem e alternativas** | Sincronizar textos e oferecer recursos de acesso pertinentes | Legenda de fala não substitui toda informação visual |
-| **Controle de qualidade (QC)** | Verificar integridade audiovisual e requisitos de entrega | Não equivale automaticamente à aprovação jurídica/editorial |
+| **Controle de qualidade (QC, *quality control*)** | Verificar integridade audiovisual e requisitos de entrega | Não equivale automaticamente à aprovação jurídica/editorial |
 | **Master e versões** | Gerar arquivo mestre e derivações específicas | Arquivo exportado não é publicação validada |
 
 **Montagem × mixagem:** organização de trechos audiovisuais versus combinação de elementos sonoros em níveis e relações adequados. **Correção de cor × gradação:** uniformização técnica e tratamento expressivo; não se confundem necessariamente, conforme [[3 - Materias/Comunicacao/115 - producao para radio televisao e redes sociais|Produção para rádio, televisão e redes sociais: roteiro, captação, edição e entrega]]. **Picture lock × publicação:** estabilizar a edição principal não dispensa revisão, controle de qualidade, legendagem, exportação, metadados e autorização.
@@ -114,7 +114,7 @@ A pós-produção envolve etapas diferentes, ainda que possam se sobrepor em equ
 
 **Backup × arquivo de preservação:** backup protege contra perda operacional; preservação busca manter acesso, integridade, contexto e capacidade de reutilização ao longo do tempo. Mídia em disco externo sem metadados e sem estratégia de migração pode ser backup de curto prazo, mas não constitui automaticamente preservação confiável.
 
-**Checksum:** valor calculado para ajudar a verificar integridade de arquivo, comparando cópias ou transferências. Integridade binária não confirma **correção factual** ou **licença jurídica** do conteúdo. Os três planos exigem verificações próprias.
+**Verificação de integridade (fixidez).** Ao receber o original de câmera, calcule uma soma de verificação (*checksum*) e registre o valor, o algoritmo, o identificador da versão e a data. Depois de transferir o arquivo, recalcule o valor na cópia e compare com a referência. Repita a conferência durante a guarda. Uma divergência indica que os arquivos diferem e exige investigação. A comparação detecta a alteração; para recuperar o original, é preciso dispor de uma cópia íntegra. Uma nova montagem aprovada terá sua própria referência. A coincidência dos valores tampouco comprova correção factual ou licença de uso. [Library of Congress, gestão da integridade de arquivos digitais](https://www.loc.gov/programs/digital-collections-management/inventory-and-custody/data-integrity-management/).
 
 ## Governança editorial e direitos durante a produção
 
@@ -130,7 +130,7 @@ Um fluxo de aprovação pode envolver **responsável pelo conteúdo**, **revisã
 
 Planejar acessibilidade apenas na exportação pode gerar retrabalho. O roteiro pode especificar **informações visuais indispensáveis, equivalentes sonoros, legendagem e necessidades de interpretação**. Se um procedimento aparece somente em vídeo sem locução, pode ser necessário produzir alternativa apropriada. Se nomes e prazos são exibidos brevemente em cartelas, a duração de leitura e as possibilidades de acesso devem ser examinadas.
 
-**Legendas para surdos e ensurdecidos**, **legendas de tradução**, **transcrição**, **audiodescrição** e **Libras** possuem funções distintas; requisitos aplicáveis dependem da mídia, do público, do contexto e dos critérios pertinentes. Uma transcrição com nomes e falas pode não registrar uma mudança de tela indispensável para a tarefa. Legenda embutida na imagem pode ser mais previsível em determinado canal, enquanto arquivo separado permite operação por leitor e controle do usuário em canais que ofereçam suporte. **Não presumir equivalência universal de acessibilidade entre legendas abertas e fechadas**.
+**Legendas para surdos e ensurdecidos**, **legendas de tradução**, **transcrição**, **audiodescrição** e **Língua Brasileira de Sinais (Libras)** possuem funções distintas; requisitos aplicáveis dependem da mídia, do público, do contexto e dos critérios pertinentes. Uma transcrição com nomes e falas pode não registrar uma mudança de tela indispensável para a tarefa. Legenda embutida na imagem pode ser mais previsível em determinado canal, enquanto arquivo separado permite operação por leitor e controle do usuário em canais que ofereçam suporte. **Não presumir equivalência universal de acessibilidade entre legendas abertas e fechadas**.
 
 **Área segura** em vídeo vertical e horizontal deve proteger textos de sobreposições da plataforma; o que é seguro depende do ambiente de exibição. **Contraste e duração de cartelas** importam em telas pequenas. **Som como único suporte da informação** pode excluir quem assiste sem áudio ou possui barreiras auditivas; **imagem como único suporte** pode excluir quem não consegue percebê-la.
 
@@ -146,6 +146,10 @@ Planejar acessibilidade apenas na exportação pode gerar retrabalho. O roteiro 
 | **Master validado** | QC, revisão e aceite do arquivo final | Publicação visível e funcional no canal |
 | **Publicação validada** | Conferência de página, legenda, metadados e links no destino | Compreensão efetiva pelo público |
 | **Resultado avaliado** | Pesquisa, teste de tarefa ou outra evidência adequada | Causalidade sem desenho apropriado |
+
+No tutorial de participação em audiência, o roteiro aprovado e as autorizações orientam a lista de planos. Ao fim da diária, o boletim de gravação associa cada plano aos arquivos captados e aponta tomadas que faltaram. Com esse registro, a montagem localiza o material certo e a produção decide se precisa voltar a campo. O aceite da montagem identifica a versão sobre a qual serão sincronizados som, legendas e descrição das telas. Se o corte mudar, confira novamente a sincronização antes da entrega.
+
+**Teste de cada versão.** No vídeo horizontal do portal, ative as legendas e confira se identificam a fala e os sons relevantes. No corte vertical, verifique se a janela de inscrição continua visível e se a locução ou audiodescrição comunica o prazo exibido na tela. Repita os testes no canal de destino e registre versão, canal e responsável pelo aceite. Os recursos exigidos dependem da mídia e do nível de conformidade. [Diretrizes de Acessibilidade para Conteúdo Web (WCAG) 2.2, critérios 1.2.2, 1.2.3 e 1.2.5](https://www.w3.org/TR/WCAG22/#time-based-media).
 
 **Exemplo:** a plataforma transcodifica o vídeo enviado. O arquivo mestre pode ter legenda correta e a versão publicada pode apresentar corte de cartela ou falha na legenda. **Verificar o master não dispensa conferir o objeto publicado**.
 
@@ -209,23 +213,7 @@ Uma taxa alta de conclusão de vídeo não confirma que a pessoa entendeu os req
 
 **Certo.** Conclusão de reprodução e aprendizagem não compartilham unidade de evidência. **Mecanismo avaliado:** limite de inferência da métrica.
 
-## Caso integrado: acessibilidade, direitos, versões e preservação (11/11/2026)
-
-**Situação hipotética:** a Câmara grava um tutorial sobre participação em audiência pública. A equipe aprova o roteiro, capta entrevistas, edita com proxies e declara *picture lock*. O arquivo mestre será distribuído em vídeo horizontal, uma versão vertical e uma página acessível. Cada etapa gera evidências distintas; nem aprovação de roteiro, nem *picture lock*, nem aceite do arquivo mestre encerram a validação do material efetivamente publicado.
-
-**Conferência por fase:** roteiro e autorização de uso de imagem, voz e materiais; identificação das fontes e versões; armazenamento dos originais; reconformação e revisão de imagem e áudio; legendas e alternativas para conteúdo visual essencial, conforme a [WCAG 2.2, critérios 1.2.2, 1.2.3 e 1.2.5](https://www.w3.org/TR/WCAG22/#time-based-media); teste dos derivados no canal final, inclusive cortes de texto em versão vertical; registro do responsável pelo aceite e do histórico de alterações.
-
-**Preservação:** o [guia de integridade de dados da Library of Congress](https://www.loc.gov/programs/digital-collections-management/inventory-and-custody/data-integrity-management/) recomenda produzir informação de **fixidez** para detectar alterações ao longo do tempo e monitorar sua integridade. Copiar arquivos para um segundo disco, sem metadados, organização de versões, verificação de integridade e rotina de preservação, **não garante continuidade de uso**.
-
-| Item preexistente | Resposta | Alcance do exame |
-| --- | --- | --- |
-| 2 | **Errado** | Aprovação de roteiro não comprova execução da pós-produção. |
-| 3 | **Certo** | *Picture lock* não corresponde ao aceite final da entrega audiovisual. |
-| 5 | **Errado** | Mestre aprovado não garante integridade de todos os derivados e da visualização na plataforma. |
-| 7 | **Errado** | **Cotejo documental direto da distinção backup/preservação** por requisitos de integridade e monitoramento. |
-| 8 | **Certo** | Conclusão de reprodução não é medida direta de aprendizagem. |
-
-**Treino C/E inédito:** “Uma cópia de segurança verificada constitui parte útil da preservação audiovisual, mas não substitui registro de contexto, identificação de versões e controles periódicos de integridade.” **Certo.** **Limite:** os itens 2, 3, 5 e 8 receberam revisão de coerência do caso, mas não comprovação direta nas obras de produção de Zettl, Musburger ou Kindem; o item 7 recebeu apoio específico em orientação de preservação. Os demais itens permanecem para revisão técnica.
+**Treino C/E inédito:** “Uma cópia de segurança verificada constitui parte útil da preservação audiovisual, mas não substitui registro de contexto, identificação de versões e controles periódicos de integridade.” **Certo.**
 
 ## Relações com outros temas
 

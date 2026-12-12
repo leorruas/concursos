@@ -5,26 +5,28 @@ title: "Ética da comunicação e da publicidade: princípios, regimes e frontei
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Ética da comunicação e da publicidade: princípios, regimes e fronteiras
 
 ## Núcleo do conceito
 
+**Pergunta central:** quem assina a mensagem, a quem ela se dirige e que dever se aplica à decisão em exame?
+
 **Situação:** a Câmara publica um vídeo educativo sobre um serviço. Uma equipe propõe destacar o rosto de uma autoridade, outra recomenda depoimento pago de influenciador sem identificar a contratação e uma terceira produz anúncio com informação tecnicamente verdadeira, mas omite condição decisiva. As três decisões podem gerar questões éticas, porém **as fontes e os critérios de controle são diferentes**. A análise depende da finalidade, do responsável, da natureza do conteúdo e do regime jurídico ou deontológico aplicável.
 
 **Ética da comunicação** investiga responsabilidades relacionadas à produção, seleção, apresentação, circulação e correção de mensagens: veracidade, contextualização, transparência, respeito aos públicos e possíveis danos. **Ética da publicidade** examina esses problemas nas atividades de promoção e persuasão, com atenção à **identificação publicitária, honestidade, responsabilidade, não discriminação e proteção dos destinatários**. **Ética jornalística** possui compromissos próprios com apuração, interesse público, independência e fontes. **Comunicação institucional pública** submete-se ainda à finalidade pública, à impessoalidade, às regras da administração e às diretrizes internas pertinentes.
 
-A [[3 - Materias/Comunicacao/11 - etica em comunicacao|Ética em comunicação]] estuda o Código de Ética dos Jornalistas Brasileiros da FENAJ e suas exceções. A [[3 - Materias/Comunicacao/78 - publicidade institucional promocao pessoal e artigo 37 paragrafo 1|Publicidade institucional, promoção pessoal e art. 37, § 1º, da Constituição]] examina o art. 37, § 1º, da Constituição. A [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos e linguagem|Manual de Comunicação da Câmara: critérios editoriais, linguagem e procedimentos]] trata das práticas editoriais da Câmara, e a [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Ato da Mesa nº 218/2025: política de comunicação social da Câmara]] da política instituída pelo Ato da Mesa nº 218/2025. Esta unidade **compara os regimes**, sem reproduzir integralmente suas regras.
+A [[3 - Materias/Comunicacao/11 - etica em comunicacao|Ética em comunicação]] estuda o Código de Ética dos Jornalistas Brasileiros da Federação Nacional dos Jornalistas (FENAJ) e suas exceções. A [[3 - Materias/Comunicacao/78 - publicidade institucional promocao pessoal e artigo 37 paragrafo 1|Publicidade institucional, promoção pessoal e art. 37, § 1º, da Constituição]] examina o art. 37, § 1º, da Constituição. A [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos e linguagem|Manual de Comunicação da Câmara: critérios editoriais, linguagem e procedimentos]] trata das práticas editoriais da Câmara, e a [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Ato da Mesa nº 218/2025: política de comunicação social da Câmara]] da política instituída pelo Ato da Mesa nº 218/2025. Esta unidade **compara os regimes**, sem reproduzir integralmente suas regras.
 
 ## Quatro fontes que a banca pode misturar
 
 | Fonte ou regime | Objeto principal | Natureza | Confusão típica |
 | :--- | :--- | :--- | :--- |
 | **Código de Ética dos Jornalistas Brasileiros, FENAJ** | Condutas e responsabilidades do jornalista | Código profissional/deontológico | Aplicar regra de sigilo de fonte a qualquer anúncio |
-| **Código Brasileiro de Autorregulamentação Publicitária, CONAR** | Padrões éticos de anúncios submetidos ao sistema | Autorregulamentação setorial | Tratar recomendação do CONAR como sentença judicial ou lei |
-| **Código de Defesa do Consumidor, CDC, arts. 36 e 37** | Identificação da publicidade e proibição de publicidade enganosa ou abusiva em relações alcançadas pelo CDC | Lei federal | Confundir publicidade enganosa com qualquer mensagem impopular |
+| **Código Brasileiro de Autorregulamentação Publicitária, do Conselho Nacional de Autorregulamentação Publicitária (CONAR)** | Padrões éticos de anúncios submetidos ao sistema | Autorregulamentação setorial | Tratar recomendação do CONAR como sentença judicial ou lei |
+| **Código de Defesa do Consumidor, CDC, arts. 36 a 38** | Identificação da publicidade e proibição de publicidade enganosa ou abusiva em relações alcançadas pelo CDC | Lei federal | Confundir publicidade enganosa com qualquer mensagem impopular |
 | **Constituição, art. 37, § 1º, e normas da Câmara** | Finalidade, impessoalidade, pluralismo e regras de comunicação institucional | Constituição e atos normativos próprios | Supor que ausência de propaganda comercial afasta promoção pessoal |
 
 **Lei × código deontológico × autorregulamentação:** a origem e o mecanismo de exigibilidade variam. A recomendação ética pode influenciar conduta e avaliação setorial, mas **não equivale à lei**. Por outro lado, algo que não constitui infração legal identificada pode ainda suscitar crítica ética. A inexistência de sanção penal **não prova conduta ética**.
@@ -63,7 +65,7 @@ O [Código Brasileiro de Autorregulamentação Publicitária](https://www.conar.
 
 ## CDC: identificação, enganosidade e abusividade
 
-O [Código de Defesa do Consumidor, arts. 36 e 37](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm) apresenta distinções jurídicas decisivas.
+O [Código de Defesa do Consumidor, arts. 36 a 38](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm) apresenta distinções jurídicas decisivas.
 
 **Art. 36:** exige publicidade veiculada de modo que o consumidor possa **identificá-la fácil e imediatamente** como publicidade. Seu parágrafo único também se refere à manutenção, pelo fornecedor, de dados fáticos, técnicos e científicos que sustentem a mensagem, para informação dos legítimos interessados.
 
@@ -73,11 +75,13 @@ O [Código de Defesa do Consumidor, arts. 36 e 37](https://www.planalto.gov.br/c
 | :--- | :--- | :--- |
 | **Não identificada** | O público consegue reconhecer de imediato que é anúncio? | Post pago se apresenta como opinião independente sem indicação da natureza publicitária |
 | **Enganosa por afirmação** | Há informação falsa ou capaz de induzir em erro? | Serviço anunciado com benefício inexistente |
-| **Enganosa por omissão** | Uma condição relevante foi omitida e pode induzir em erro? | Preço anunciado sem restrição essencial |
+| **Enganosa por omissão** | Um dado essencial do produto ou serviço foi omitido e pode induzir em erro? | Preço anunciado sem restrição essencial |
 | **Abusiva** | A mensagem incorre em práticas como discriminação ou exploração de vulnerabilidade? | Peça explora inexperiência da criança para induzir comportamento |
 | **Correta mas inadequada ao serviço público** | Mesmo com identificação e dados corretos, há promoção pessoal ou favorecimento indevido? | Campanha de órgão atribui realização institucional a autoridade |
 
-**Publicidade enganosa × abusiva:** a primeira se concentra em capacidade de induzir erro; a segunda contempla práticas incompatíveis com valores protegidos, como exploração de vulnerabilidade. Uma mesma publicidade **pode suscitar mais de uma categoria**, mas uma não é definição da outra. **Publicidade enganosa por omissão** não exige frase literalmente falsa: esconder condição relevante pode alterar o sentido.
+**Publicidade enganosa × abusiva:** a primeira se concentra em capacidade de induzir erro; a segunda contempla práticas incompatíveis com valores protegidos, como exploração de vulnerabilidade. Uma mesma publicidade **pode suscitar mais de uma categoria**, mas uma não é definição da outra. **Publicidade enganosa por omissão** não exige frase literalmente falsa: o § 3º do art. 37 trata da falta de dado essencial do produto ou serviço.
+
+**Caso de consumo.** Uma escola paga a uma criadora para divulgar um curso de “R$ 50”. Pelo art. 36, quem vê a postagem precisa reconhecer de imediato que se trata de anúncio. Mesmo com a indicação de patrocínio, se os R$ 50 cobrem apenas a matrícula e há mensalidades obrigatórias, apresentar o valor como preço do curso pode induzir o consumidor a erro por omissão de dado essencial (art. 37, §§ 1º e 3º). Questionada a alegação de preço, cabe à escola que patrocinou a mensagem provar a veracidade e a correção da informação publicitária (art. 38). A tabela de preços e as condições da oferta ajudam a examinar o que foi prometido. [Código de Defesa do Consumidor, texto atualizado na Câmara](https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html).
 
 **Publicidade legalmente identificada × eticamente adequada:** a simples etiqueta “publicidade” satisfaz parte da pergunta sobre identificação, não a respeito da exatidão, do tratamento de vulneráveis ou de finalidade pública.
 
@@ -109,7 +113,7 @@ O **art. 37, § 1º, da Constituição** exige caráter educativo, informativo *
 
 O **Ato da Mesa nº 218/2025**, art. 5º, estabelece os princípios de **imparcialidade, pluralismo, equilíbrio, transparência e precisão** na Política de Comunicação Social da Câmara. O art. 12 impõe cuidado para não favorecer posições ou opiniões políticas e observar proporcionalidade da representação partidária, conforme a [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Ato da Mesa nº 218/2025: política de comunicação social da Câmara]].
 
-**Fronteira do art. 1º, parágrafo único, do Ato:** a política específica não se aplica aos produtos criados ou contratados diretamente por deputados, gabinetes e lideranças partidárias. Isso **não elimina automaticamente obrigações constitucionais ou legais** incidentes, nem transforma produto partidário em comunicação institucional da Casa.
+**Quem está sujeito à política?** Pelo art. 3º, as unidades e órgãos abrangidos devem adequar seus planos e processos de comunicação, e a política alcança quem atua neles. Há uma ressalva no [art. 1º, parágrafo único, do Ato](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html): a política específica não se aplica aos produtos criados ou contratados diretamente por deputados, gabinetes e lideranças partidárias. Isso **não elimina automaticamente obrigações constitucionais ou legais** incidentes, nem transforma produto partidário em comunicação institucional da Casa.
 
 | Situação | Critério principal | Inferência incorreta |
 | :--- | :--- | :--- |
@@ -125,7 +129,7 @@ O **Ato da Mesa nº 218/2025**, art. 5º, estabelece os princípios de **imparci
 
 ## Dados pessoais, vulnerabilidade e decisões de design
 
-**Segmentação legítima:** pode ajudar a orientar serviço a públicos com necessidades distintas. **Exploração de vulnerabilidade:** procura influenciar pessoas aproveitando-se indevidamente de limitações, assimetrias de informação ou fragilidades. **Transparência de dados:** exige analisar fundamento, finalidade e informação adequada aos titulares, conforme LGPD quando aplicável. A [[3 - Materias/Comunicacao/03 - lai lgpd e transparencia|LAI, LGPD e transparência (nota transferida)]] aprofunda os regimes de transparência e proteção de dados.
+**Segmentação legítima:** pode ajudar a orientar serviço a públicos com necessidades distintas. **Exploração de vulnerabilidade:** procura influenciar pessoas aproveitando-se indevidamente de limitações, assimetrias de informação ou fragilidades. **Transparência de dados:** exige analisar fundamento, finalidade e informação adequada aos titulares, conforme a Lei Geral de Proteção de Dados Pessoais (LGPD), quando aplicável. A Lei de Acesso à Informação (LAI) tem objeto próprio. A nota [[3 - Materias/Comunicacao/03 - lai lgpd e transparencia|LAI, LGPD e transparência (nota transferida)]] aprofunda os regimes de transparência e proteção de dados.
 
 **Design de escolha (*choice architecture*)** organiza opções; **padrões enganosos de interface (*dark patterns*)** podem induzir ação que não corresponde à escolha informada, por exemplo ocultar a opção de recusa ou tornar uma condição decisiva difícil de perceber. O enquadramento jurídico depende do caso, mas a pergunta ética é se o projeto **favorece compreensão e autonomia ou explora o comportamento do usuário**.
 
@@ -191,15 +195,7 @@ O **Ato da Mesa nº 218/2025**, art. 5º, estabelece os princípios de **imparci
 
 **Certo.** A análise global antecede a leitura isolada de elementos. **Mecanismo avaliado:** regra de interpretação do Código.
 
-## Auditoria normativa dirigida: CONAR, CDC e comunicação institucional (11/11/2026)
-
-Nesta rodada foram consultados o [Código Brasileiro de Autorregulamentação Publicitária do CONAR](https://www.conar.org.br/codigos), em sua página oficial, e o [Código de Defesa do Consumidor, arts. 36 a 38](https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html). **CONAR, art. 11:** propaganda política e político-partidária fica fora do Código; **art. 12:** publicidade governamental é abrangida, salvo proibição legal; **art. 17:** o exame de conformidade começa com o impacto provável da mensagem **como um todo**; **art. 28:** o anúncio deve ser identificável como tal. **CDC, art. 36:** o público deve identificar a publicidade fácil e imediatamente; **art. 37, §§ 1º e 3º:** publicidade enganosa pode ser falsidade ou **omissão** de dado essencial; **art. 37, § 2º:** abusividade tem hipóteses próprias; **art. 38:** ônus da prova da veracidade e correção da informação publicitária cabe a quem a patrocina.
-
-**Resultado do cotejo dirigido dos oito itens C/E inéditos existentes:** **1 Certo**: apoiado em CONAR 11–12; **2 Certo**: apoiado em CONAR 28 e CDC 36; **3 Errado**: CDC 37 expressamente contempla omissão; **4 Errado**: autorregulação ética não equivale a sentença judicial, consequência de diferença entre regimes; **5 Errado**: promoção pessoal institucional exige análise contextual à luz da Constituição, sem concluir automaticamente a partir de menção a autoridade; **6 Certo**: escopo de ato interno e obrigações legais são níveis distintos, mas **a exceção específica do Ato 218/2025 não foi recotejada nesta etapa**; **7 Errado**: identificação e veracidade não encerram análise de vulnerabilidade e dados, exigindo outras fontes normativas conforme o caso; **8 Certo**: CONAR 17 exige avaliação da impressão global do anúncio. Os julgamentos 4–7 foram mantidos como **análise jurídica/conceitual de coerência**, com limites explícitos, e não como transcrições de uma fonte única.
-
-**Ressalva:** a publicidade institucional da Câmara não deve ser automaticamente reduzida a anúncio mercadológico regido pelo CDC, assim como o CONAR não substitui Constituição, leis ou regimentos internos. O modelo ético da nota deve perguntar **qual regime e qual tipo de comunicação** estão em exame antes de aplicar artigo ou sanção.
-
-**Novo C/E inédito:** “Toda publicidade enganosa prevista no CDC pressupõe que uma afirmação literal tenha sido falsa, sendo insuficiente a omissão de informação essencial.” **Errado.** O art. 37, § 3º, prevê omissão. Este exercício é novo, distinto dos oito existentes e das questões reais históricas.
+**Novo C/E inédito:** “Toda publicidade enganosa prevista no CDC pressupõe que uma afirmação literal tenha sido falsa, sendo insuficiente a omissão de informação essencial.” **Errado.** O art. 37, § 3º, prevê omissão.
 
 ## Relações com outros temas
 
@@ -211,7 +207,7 @@ O Cebraspe pode aproveitar expressões próximas como **“Código de Ética”*
 
 ## Heurísticas
 
-Comece por **identificar a fonte normativa**. Se a questão falar em **publicidade identificável**, procure CDC art. 36 e CONAR art. 28. Se falar em **indução a erro por omissão**, procure CDC art. 37, § 1º. Se mencionar **discriminação e exploração de criança**, examine abusividade no art. 37, § 2º. Se falar em **promoção pessoal de autoridade**, procure Constituição art. 37, § 1º. Se falar em **pluralismo e imparcialidade da Câmara**, procure Ato da Mesa nº 218/2025. Se falar em **sigilo da fonte e método oculto de apuração**, consulte o Código de Ética dos Jornalistas em [[3 - Materias/Comunicacao/11 - etica em comunicacao|Ética em comunicação]].
+Comece por **identificar a fonte normativa**. Se a questão falar em **publicidade identificável**, procure CDC art. 36 e CONAR art. 28. Se falar em **indução a erro por omissão**, procure CDC art. 37, §§ 1º e 3º. Se mencionar **discriminação e exploração de criança**, examine abusividade no art. 37, § 2º. Se falar em **promoção pessoal de autoridade**, procure Constituição art. 37, § 1º. Se falar em **pluralismo e imparcialidade da Câmara**, procure Ato da Mesa nº 218/2025. Se falar em **sigilo da fonte e método oculto de apuração**, consulte o Código de Ética dos Jornalistas em [[3 - Materias/Comunicacao/11 - etica em comunicacao|Ética em comunicação]].
 
 ## Referências
 
@@ -221,7 +217,7 @@ Comece por **identificar a fonte normativa**. Se a questão falar em **publicida
 - [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos e linguagem|Manual de Comunicação da Câmara]]: linguagem, imparcialidade e procedimentos.
 - [[3 - Materias/Comunicacao/03 - lai lgpd e transparencia|LAI e LGPD]]: informação e dados.
 - CONAR. [Código Brasileiro de Autorregulamentação Publicitária, versão navegável](https://www.conar.org.br/codigos): arts. 1º, 9º a 12, 17, 19 a 30, entre outros.
-- Brasil. [Código de Defesa do Consumidor, arts. 36 e 37](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm): identificação, publicidade enganosa e abusiva.
+- Brasil. [Código de Defesa do Consumidor, arts. 36 a 38](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm): identificação, publicidade enganosa e abusiva.
 - Brasil. [Constituição da República Federativa do Brasil, art. 37, § 1º](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm): publicidade institucional e impessoalidade.
 - Câmara dos Deputados. [Ato da Mesa nº 218, de 30 de setembro de 2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html): política de comunicação.
 - Secretaria de Comunicação Social. [Identificação de conteúdo publicitário](https://www.gov.br/secom/pt-br/assuntos/publicidade/meios/internet/identificacao-de-conteudo-publicitario): conteúdo contratado com criadores.

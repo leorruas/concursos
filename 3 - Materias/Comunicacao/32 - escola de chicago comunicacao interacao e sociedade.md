@@ -5,7 +5,7 @@ title: "Escola de Chicago: comunicação, interação, cidade e públicos"
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Escola de Chicago: comunicação, interação, cidade e públicos
@@ -32,7 +32,7 @@ A tradição de Chicago atravessa áreas e períodos diferentes. Em Comunicaçã
 
 **Problema:** como as pessoas percebem consequências coletivas e passam a participar de decisões que dizem respeito a essas consequências?
 
-Em *The Public and Its Problems* (1927), Dewey examina a constituição do **público** em relação a consequências indiretas das ações sociais, que se estendem além dos agentes envolvidos imediatamente. Quando efeitos compartilhados exigem atenção, as pessoas podem reconhecer um problema público e organizar respostas.
+Em [*The Public and Its Problems* (1927), cap. I](https://www.gutenberg.org/files/71000/71000-h/71000-h.htm), Dewey define o **público** a partir das consequências indiretas de ações que atingem pessoas além das partes diretamente envolvidas e exigem cuidado coletivo sistemático. Uma mudança de itinerário de ônibus afeta a empresa e os passageiros da linha. Se ela dificulta o acesso a uma escola, os efeitos alcançam também a comunidade escolar. Compartilhar uma preferência não basta para constituir um público nesse sentido.
 
 A comunicação importa porque a investigação de problemas, a troca de experiências e o debate ajudam a tornar consequências reconhecíveis e discutíveis. Ela tem relação com democracia e vida comunitária, sem se confundir automaticamente com publicidade oficial de decisões já tomadas.
 
@@ -46,7 +46,7 @@ A comunicação importa porque a investigação de problemas, a troca de experi�
 
 Mead estuda **gestos**, **símbolos significativos**, linguagem e formação do **self**. Um gesto pode produzir uma resposta de outro indivíduo. Um símbolo significativo possibilita ao participante orientar sua própria ação considerando sentidos partilhados na interação.
 
-**Self** é a capacidade de tomar a si mesmo como objeto de reflexão, formada socialmente. **Assumir o papel do outro** envolve considerar a perspectiva de outros participantes, e o **outro generalizado** representa atitudes e expectativas de grupos e comunidades que entram na orientação das próprias ações.
+**Self** é a capacidade de tomar a si mesmo como objeto de reflexão, formada socialmente. **Assumir o papel do outro** envolve considerar a perspectiva de outros participantes. **Outro generalizado** é a perspectiva organizada do grupo que o indivíduo assume para orientar a própria ação, não a soma das opiniões de pessoas isoladas. Ver [Mead, *Mind, Self and Society* (1934), seção 34](https://brocku.ca/MeadProject/Mead/pubs2/mindself/Mead_1934_34.html).
 
 Isso ajuda a entender por que um cidadão e um servidor podem ler a mesma mensagem institucional a partir de papéis, experiências e expectativas diferentes. A interpretação não depende apenas das palavras e do dispositivo usado para transmiti-las.
 
@@ -100,16 +100,6 @@ Sua investigação da **imprensa imigrante** permite examinar o papel de veícul
 
 **Gabarito: Certo.** Trata-se de formação do público em torno de problemas, não apenas de seleção de receptores.
 
-## Conferência autoral delimitada: público e self (11/11/2026)
-
-Em **Dewey**, a formação de um público depende de consequências **indiretas** de transações que atingem terceiros e cuja atenção ou regulação coletiva é considerada necessária. Por isso, o simples compartilhamento de uma preferência ou o alcance de um comunicado não bastam para caracterizar, no sentido preciso de *The Public and Its Problems*, a constituição de um público político. Essa precisão reforça o contraste entre **público** e **audiência** usado neste artigo.
-
-Em **Mead**, o *outro generalizado* designa a perspectiva organizada de uma comunidade ou grupo social, internalizada na coordenação das ações; não é apenas a soma de pessoas externas nem sinônimo de receptor de campanha. **Interacionismo simbólico** é nomenclatura posterior, associada a Blumer; o uso da expressão como nome de escola deve ser separado dos conceitos de Mead.
-
-**Verificação dos C/E inéditos:** item 1 **Certo**, porque não reduz Chicago a transmissão técnica; item 2 **Errado**, porque self e notícia não são codificação e decodificação de Shannon; item 3 **Certo**, desde que “público em Dewey” seja entendido à luz das consequências indiretas relevantes que demandam atenção coletiva, não de qualquer interesse compartilhado. Os três gabaritos foram mantidos nesta conferência dirigida. O exemplo do transporte é hipotético e não valida automaticamente as atribuições históricas a Park, Thomas e Burgess.
-
-**Fontes de cotejo:** [Stanford Encyclopedia of Philosophy, *Dewey's Political Philosophy*, seção sobre público e privado](https://plato.stanford.edu/entries/dewey-political/); [Stanford Encyclopedia of Philosophy, *George Herbert Mead*, seção 3, papéis, self e outro generalizado](https://plato.stanford.edu/entries/mead/). **Pendências:** confrontar diretamente as passagens de Park e Thomas com obras originais, examinar todas as remissões internas e avaliar os exemplos contra o programa literal. Estado: **Corrigido em recorte autoral, não certificado integralmente**.
-
 ## Relações com outros temas
 
 [[3 - Materias/Comunicacao/02 - comunicacao publica|Comunicação pública]]: transparência, participação e interesse público. [[3 - Materias/Comunicacao/15 - publicos e stakeholders|Públicos e stakeholders]]: público constituído em torno de um problema versus públicos definidos para planejamento. [[3 - Materias/Estado e Democracia/02 - democracia representacao e accountability|Democracia e representação]]: discussão pública e organização coletiva.
@@ -135,3 +125,5 @@ Para uma resposta sobre comunicação pública, identificar o problema coletivo,
 - [Wahl-Jorgensen: Chicago School of Sociology and Mass Communication Research](https://onlinelibrary.wiley.com/doi/abs/10.1002/9781444361506.wbiems027).
 
 O exemplo do transporte é hipotético. Os agrupamentos didáticos não constituem um modelo comum formalizado por todos os autores.
+
+Leituras complementares na *Stanford Encyclopedia of Philosophy*: [filosofia política de Dewey](https://plato.stanford.edu/entries/dewey-political/) e [George Herbert Mead](https://plato.stanford.edu/entries/mead/).

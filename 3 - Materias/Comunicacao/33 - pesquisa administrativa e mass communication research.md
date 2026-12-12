@@ -5,7 +5,7 @@ title: "Mass communication research: pesquisa administrativa e efeitos"
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Mass communication research: pesquisa administrativa e efeitos
@@ -46,7 +46,7 @@ Essas categorias são uma **síntese de métodos de pesquisa**, não uma taxonom
 
 ## Lazarsfeld: pesquisa administrativa e pesquisa crítica
 
-Em **Remarks on Administrative and Critical Communications Research (1941)**, **Paul F. Lazarsfeld** distingue orientações de investigação.
+Em [*Remarks on Administrative and Critical Communications Research* (1941), pp. 2–7](https://aphelis.net/wp-content/uploads/2012/06/Lazarsfeld_1941_admin_critical_communication.pdf), **Paul F. Lazarsfeld** distingue duas orientações de investigação.
 
 **Pesquisa administrativa:** parte de um problema prático de organização, planejamento ou avaliação de meios e conteúdos. Pode perguntar quais programas alcançam determinado público, como aperfeiçoar uma mensagem, que formato aumenta a atenção ou como planejar uma campanha.
 
@@ -55,6 +55,8 @@ O nome **administrativa** não se refere à matéria jurídica Direito Administr
 **Pesquisa crítica:** amplia o enquadramento para investigar as condições sociais, econômicas, políticas e históricas que moldam os meios. Pode perguntar quais temas não encontram espaço nos canais, como interesses comerciais influenciam as escolhas e quais valores devem orientar a avaliação social dos resultados.
 
 A diferença recai principalmente sobre **objeto, finalidade e enquadramento**. Seria um erro dizer que pesquisa crítica dispensa dados ou que pesquisa administrativa exige exclusivamente experimentos numéricos. Lazarsfeld também discutiu a possibilidade de aproximação entre as duas orientações; a fronteira histórica não é uma proibição de combinar métodos e perguntas.
+
+No caso hipotético de rádio descrito no ensaio, uma emissão pode ter consequências imprevistas por causa das predisposições do público, da repercussão na imprensa e da mudança de quem passa a ouvir. Uma avaliação operacional pode testar como corrigir o efeito; uma pergunta crítica pode examinar por que aquele efeito é socialmente relevante.
 
 ## Caso progressivo: a mesma campanha vista de ângulos diferentes
 
@@ -100,21 +102,11 @@ Estudos associados a Lazarsfeld e colegas destacaram **predisposições, grupos 
 
 **Gabarito: Certo.** O item rejeita a generalização de efeitos uniformes, sem negar a possibilidade de influência dos meios.
 
-## Conferência do texto de Lazarsfeld (1941): escopo e efeitos imprevistos
-
-No ensaio **Remarks on Administrative and Critical Communications Research**, Lazarsfeld descreve a pesquisa orientada a problemas práticos dos meios e discute também as consequências sociais e políticas que ultrapassam a finalidade imediata de quem usa os canais. Um exemplo hipotético de transmissão radiofônica no texto explora **efeitos indesejados**, predisposições dos ouvintes, amplificação pela imprensa, mudanças na composição da audiência e a necessidade de testar medidas corretivas. Assim, reduzir a pesquisa administrativa a “contar alcance”, ou a pesquisa crítica à recusa de dados, perde o problema metodológico central.
-
-**Distinção editorial:** operacionalizar uma campanha e investigar as condições sociais de sua operação são perguntas que podem se relacionar. A oposição **administrativa × crítica** não equivale a **quantitativa × qualitativa** nem a “com efeitos × sem efeitos”. O exemplo original também recomenda cautela causal: a reação social depende de condições adicionais e de outros meios, não apenas da mensagem inicial.
-
-**Cotejo dirigido dos itens C/E inéditos:** item 1 **Certo**, porque a designação administrativa se refere ao propósito prático da pesquisa; item 2 **Errado**, porque atribui métodos exclusivos à distinção de finalidade; item 3 **Certo**, porque considera predisposições e mediações e recusa efeitos uniformes automáticos. Não houve inversão dos três gabaritos. Os métodos transversais, longitudinais, de painel e experimentais apresentados anteriormente são uma **organização pedagógica contemporânea**, não classificação literal do artigo de 1941.
-
-**Fonte primária:** [Lazarsfeld, 1941, *Studies in Philosophy and Social Science*, vol. 9, pp. 2–16, reprodução do ensaio](https://aphelis.net/wp-content/uploads/2012/06/Lazarsfeld_1941_admin_critical_communication.pdf), especialmente pp. 2–7 para a finalidade prática e o caso hipotético. **Limite:** a leitura dirigida não verifica integralmente as atribuições historiográficas a Schramm, Hovland, Lewin e Merton; remissões e integração com o catálogo ainda pendem de teste. Estado: **Corrigido no recorte conferido, sem certificação integral**.
-
 ## Relações com outros temas
 
 [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|Pesquisa em comunicação]]: métodos, amostras e interpretação. [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|Planejamento]]: objetivos e indicadores. [[3 - Materias/Comunicacao/28 - lasswell cinco perguntas funcoes e efeitos|Lasswell]]: estrutura de perguntas analíticas. [[3 - Materias/Comunicacao/26 - teoria modelo escola e paradigma na comunicacao|Teorias e modelos]]: distinguir corrente, teoria e campo de pesquisa.
 
-O próximo artigo previsto, **CAM-TC-010**, tratará de **Lazarsfeld, pesquisa eleitoral e fluxo em duas etapas**: origem, líderes de opinião, mediações, limites e críticas. Esse conceito merece nota própria, em lugar de ser comprimido numa síntese geral.
+Na sequência, [[3 - Materias/Comunicacao/34 - lazarsfeld fluxo em duas etapas e lideres de opiniao|Lazarsfeld, pesquisa eleitoral e fluxo em duas etapas]] detalha como a influência pessoal foi formulada e estudada. Aqui, mantenha o foco na distinção entre perguntas de pesquisa.
 
 ## Aplicação discursiva
 

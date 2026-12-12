@@ -5,7 +5,7 @@ title: "Mensagem publicitária: apelos, argumentos e provas"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Mensagem publicitária: apelos, argumentos e provas
@@ -22,7 +22,7 @@ A [[3 - Materias/Comunicacao/86 - estrategia conceito criativo e posicionamento|
 
 ## Aristóteles: ethos, pathos e logos
 
-Na *Retórica*, **Aristóteles** distingue três meios de persuasão ligados ao discurso: **ethos** (caráter ou credibilidade construída pelo orador), **pathos** (emoções e disposições do público) e **logos** (argumentação desenvolvida na mensagem). São componentes que podem coexistir; não representam uma sequência obrigatória de etapas.
+Na [*Retórica*, livro I, capítulo 2](https://classics.mit.edu/Aristotle/rhetoric.1.i.html), **Aristóteles** distingue três meios de persuasão ligados ao discurso: **ethos** (caráter ou credibilidade construída pelo orador), **pathos** (emoções e disposições do público) e **logos** (argumentação desenvolvida na mensagem). São componentes que podem coexistir; não representam uma sequência obrigatória de etapas.
 
 | Meio | Em palavras simples | Exemplo publicitário | Confusão provável |
 | :--- | :--- | :--- | :--- |
@@ -31,6 +31,8 @@ Na *Retórica*, **Aristóteles** distingue três meios de persuasão ligados ao 
 | **Logos** | Que razões e argumentos sustentam a mensagem? | Explicar condições, etapas e documentos necessários | Reduzir logos a números, gráficos ou tom frio |
 
 **Ethos** envolve a imagem de caráter transmitida pelo discurso, e não simplesmente a fama prévia de uma pessoa. Uma autoridade pode ser reconhecida e, ainda assim, apresentar informação incorreta. **Pathos** trata do efeito do discurso sobre o estado emocional do público; emoções também podem levar alguém a examinar melhor uma situação. **Logos** inclui estrutura e justificativa do argumento, não apenas estatísticas.
+
+Testemunhos e documentos que já existem são provas externas ao que o orador constrói no discurso. A pauta oficial de uma audiência fornece evidência documental. Explicar como ela permite conferir o horário é parte da argumentação.
 
 A divisão clássica **não inclui kairos como quarto meio persuasivo equivalente** aos três da *Retórica*. Em abordagens contemporâneas de escrita, **kairos** designa oportunidade, momento e adequação às circunstâncias. Portanto, a inclusão de kairos em listas didáticas atuais não autoriza atribuir a Aristóteles uma classificação originária de quatro meios no mesmo nível.
 
@@ -119,7 +121,7 @@ O **art. 37, § 1º, da Constituição** exige caráter educativo, informativo o
 
 O **Ato da Mesa nº 218/2025**, que estabelece a Política de Comunicação Social da Câmara dos Deputados, exige imparcialidade, pluralismo, equilíbrio, transparência e precisão. O uso de apelos emocionais, dados ou autoridade institucional não permite transformar a comunicação da Casa em defesa de posições políticas ou promoção pessoal.
 
-O **Código de Defesa do Consumidor** distingue publicidade enganosa e abusiva em seu campo de aplicação. A classificação jurídica não deve ser aplicada mecanicamente a qualquer notícia institucional, mas ajuda a estudar omissão relevante, veracidade e limites éticos. Da mesma forma, orientações do **Conar** pertencem à autorregulação profissional e não substituem a Constituição ou normas específicas da Câmara.
+O **Código de Defesa do Consumidor** distingue publicidade enganosa e abusiva em seu campo de aplicação. A classificação jurídica não deve ser aplicada mecanicamente a qualquer notícia institucional, mas ajuda a estudar omissão relevante, veracidade e limites éticos. Da mesma forma, orientações do **Conselho Nacional de Autorregulamentação Publicitária (Conar)** pertencem à autorregulação profissional e não substituem a Constituição ou normas específicas da Câmara.
 
 **Risco de autoridade:** usar brasão ou marca oficial para dar aparência de certeza a informação não verificada. **Risco emocional:** mobilizar medo desproporcional para obter adesão. **Risco lógico:** exibir número sem contexto ou confundir causa e correlação. A função institucional da mensagem exige examinar esses riscos em conjunto.
 
@@ -151,15 +153,11 @@ O **Código de Defesa do Consumidor** distingue publicidade enganosa e abusiva e
 
 **Gabarito: Certo.** CTA é componente da peça; objetivo e avaliação pertencem ao planejamento da campanha.
 
-## Auditoria da fonte clássica: meios de persuasão e evidência (11/11/2026)
+**Item adicional de aplicação.** Como Aristóteles distingue êthos, páthos e lógos, uma campanha que mobilize emoção deixa necessariamente de empregar argumentos racionais.
 
-A [Stanford Encyclopedia of Philosophy, *Aristotle's Rhetoric*, seções 2 e 5](https://plato.stanford.edu/entries/aristotle-rhetoric/) identifica três **meios técnicos de persuasão** (*pisteis*) no discurso: **êthos** (caráter/credibilidade transmitidos pelo orador), **páthos** (estado emocional suscitado no ouvinte) e **lógos** (argumento). Não são etapas sucessivas de uma campanha, nem classes que proíbam coexistência na mesma peça. A SEP distingue esses meios construídos pelo discurso de **provas não técnicas**, como testemunhas e documentos já disponíveis, embora estes possam ser usados na argumentação.
+**Gabarito: Errado.** Os meios podem coexistir no mesmo discurso.
 
-**Confronto dos três itens inéditos preexistentes:** **item 1: Certo**, diretamente compatível com a tripartição aristotélica; **item 2: Errado**, porque uma estatística não dispensa fonte, contexto e qualidade da inferência e não se torna prova suficiente apenas pela forma quantitativa. **Ressalva:** a SEP não formula regras atuais de auditoria estatística nem da publicidade institucional; o juízo envolve princípios de validade de evidências. **Item 3: Certo** pela distinção didática entre CTA, objetivo e avaliação; **CTA não integra a taxonomia original de Aristóteles**, e o item não deve ser apresentado como questão de exegese da *Retórica*.
-
-**Novo item C/E inédito:** “Como Aristóteles distingue êthos, páthos e lógos, uma campanha que mobilize emoção deixa necessariamente de empregar argumentos racionais.” **Errado.** Os meios podem coexistir no mesmo discurso.
-
-**Conexão com prova real, sem nova contagem:** o [CNMP 2023, item 72, Errado](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md) cobrou generalização sobre retórica, lógica e opiniões preexistentes. Essa questão histórica já está no corpus e **não é** o exercício novo acima.
+**Leitura de prova histórica:** o [CNMP 2023, item 72, Errado](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md) cobrou generalização sobre retórica, lógica e opiniões preexistentes.
 
 ## Relações com outros temas e heurísticas
 

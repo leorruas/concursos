@@ -5,7 +5,7 @@ title: "Atendimento em publicidade: responsabilidades, etapas e decisões"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Atendimento em publicidade: responsabilidades, etapas e decisões
@@ -52,7 +52,7 @@ A sequência é modelo de trabalho, podendo ter retornos e versões. **Não é u
 
 **6. Produção, revisão e autorização.** São conferidos conteúdo, dados, condições técnicas, conformidade institucional e autorizações. A equipe deve distinguir validação técnica da arte, validação de informação e aprovação por autoridade competente. A ausência de uma etapa necessária não é compensada pela boa relação com o cliente.
 
-**7. Veiculação e acompanhamento.** O atendimento acompanha o cumprimento do combinado e articula correções. Para publicidade em canais externos, a equipe de mídia ou os responsáveis contratualmente definidos cuidam de programação e comprovação de veiculação.
+**7. Veiculação e acompanhamento.** O atendimento acompanha o cumprimento do combinado e articula correções. Para publicidade em canais externos, a equipe de mídia ou os responsáveis contratualmente definidos cuidam de programação e comprovação de veiculação. Nas contratações regidas pela [Lei nº 12.232/2010, art. 15](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12232.htm#art15), a documentação demonstra o valor devido ao veículo e inclui tabela de preços, descontos e pedidos de inserção. O relatório de checagem por empresa independente é exigido sempre que possível. Esses documentos comprovam a veiculação. Para avaliar compreensão, a equipe precisa de evidência sobre o público.
 
 **8. Avaliação e relacionamento.** Compara-se execução e resultados com critérios acordados, documentando problemas, acertos e recomendações. Relatório de execução não comprova, por si, mudança de compreensão nem efetividade da campanha.
 
@@ -80,7 +80,7 @@ A **Lei nº 12.232/2010** trata da licitação e contratação pela Administraç
 
 **Relação agência-anunciante:** o atendimento funciona como interlocutor e acompanha a conta, dentro das obrigações contratadas. **Gestão pública do contrato:** agentes designados e autoridades exercem competências de execução, fiscalização, autorização e pagamento nos termos da legislação e do instrumento contratual. **Aprovação institucional de conteúdo:** instâncias técnicas e competentes verificam se a mensagem atende ao interesse público, à política de comunicação, à precisão das informações e aos limites jurídicos.
 
-No regime da **Lei nº 14.133/2021**, a execução contratual é acompanhada e fiscalizada por representantes da Administração especialmente designados nos termos do art. 117, observadas regras específicas e o regime aplicável. **A fiscalização não se transfere ao atendimento da agência apenas porque este acompanha diariamente as demandas.**
+No regime da **Lei nº 14.133/2021**, a execução contratual é acompanhada e fiscalizada por representantes da Administração especialmente designados nos termos do art. 117, observadas regras específicas e o regime aplicável. **A fiscalização não se transfere ao atendimento da agência apenas porque este acompanha diariamente as demandas.** O [art. 117, caput e § 4º, da Lei nº 14.133/2021](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art117) permite contratar terceiros para subsidiar o fiscal com informações e veda a delegação de suas atribuições próprias e exclusivas.
 
 **Limite de incidência:** contratos de publicidade regidos pela Lei nº 12.232/2010 possuem disposições próprias e interfaces com a legislação de contratações. A modalidade e o procedimento concretos não são definidos somente pelo nome do setor de atendimento nem pela existência de publicação em redes sociais.
 
@@ -128,13 +128,13 @@ Indicadores operacionais podem incluir cumprimento de marcos, revisões por falh
 
 **Gabarito: Errado.** A relação contratual e as atribuições da Administração são distintas. A fiscalização pública exige agente competente e observância do regime aplicável; o atendimento não assume automaticamente esse papel.
 
-## Calibração por prova real: Correios 2011, elaboração do briefing (11/11/2026)
+## Prova histórica: responsabilidades pelo briefing (Correios 2011)
 
 O **item 72**, no [caderno oficial CESPE/UnB, Correios 2011, Cargo 28](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf), afirma responsabilidade **exclusiva** do atendimento pela construção do briefing e recebeu **Errado**, conforme o [gabarito definitivo oficial](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/Gab_Definitivo_ECT11_028_83.PDF). A questão testa **exclusividade indevida**: atendimento tem função central na coleta e articulação da demanda, mas o briefing pode exigir contribuições do planejamento, pesquisa, criação, mídia e da área técnica do demandante.
 
 **Consequência didática:** distinguir **quem coordena a coleta e validação da demanda** de **quem fornece informações, revisa o diagnóstico e assume decisões**. O julgamento histórico não cria organograma obrigatório para a Câmara, nem define por si as competências legais de fiscalização e autorização de contratos. [Índice do bloco real 65–80](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md).
 
-## Oficina de aprovação: agência, órgão, veículo e prova de entrega (11/11/2026)
+## Caso de aplicação: agência, órgão, veículo e prova de entrega
 
 **Problema hipotético:** uma agência contratada apresenta três propostas para divulgar informação sobre audiências. O atendimento organiza o briefing, o planejamento e a revisão entre demandante, criação, mídia e produção. A equipe contratante considera orçamento, impessoalidade, acessibilidade, validação de dados e autorização de publicação. **Aprovar proposta criativa não significa autorizar automaticamente despesa, nem a agência pode tornar-se fiscal administrativa do seu próprio contrato pela simples atribuição do atendimento.**
 

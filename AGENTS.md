@@ -38,6 +38,8 @@ Este arquivo é a entrada obrigatória para **qualquer tarefa no repositório**.
 
 **Portão de validade da questão:** antes de aprovar um item, confira se o candidato consegue julgar apenas com o que aparece na tela e com a matéria do edital. Caso ausente, dado decisivo omitido, duas leituras plausíveis com gabaritos diferentes ou requisito apresentado como suficiente sem sê-lo bloqueiam o uso em simulado. Para casos compartilhados, a revisão inclui a tela real antes e depois de pular/retomar. Veja o checklist e a política para itens já respondidos no [guia 05](1%20-%20Planejamento/Guias%20de%20agentes/05-arquitetura-questoes-e-resultados.md).
 
+**Portão de independência da teoria:** em simulados, avaliações e retestes que medem aplicação, comparar cada questão autoral com os exemplos resolvidos das seções vinculadas. O caso deve exigir uma decisão nova; mudar só nomes, números ou redação não basta. Se for possível acertar reconhecendo o exemplo, reescrever ou usar apenas na aprendizagem guiada, sem contar como evidência independente. Aplicar o checklist do guia 05.
+
 **Correções de questões:** ao criar ou revisar questões, aplicar a seção **Correções didáticas no site e no chat** do guia 02. Explicar a regra, aplicá-la ao fato decisivo e localizar o fundamento na própria correção exibida.
 
 ## Arquitetura de questões, Meus Resultados e regras de lote

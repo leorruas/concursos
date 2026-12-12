@@ -105,7 +105,14 @@ function renderCguSimulationReview(target,items,sample){
    const detail=el('details','results-question results-simulation-question');
    const state=q.result==='blank'?'Em branco':q.confidence==='secure'?'Erro com segurança':'Erro';
    detail.append(el('summary','','Questão '+(i+1)+' · '+state));
-   detail.append(el('p','results-simulation-statement',q.statement||'Enunciado não disponível no registro histórico.'));
+   const caseText=typeof q.caseText==='string'?q.caseText.trim():'';
+   const statement=q.statement||'Enunciado não disponível no registro histórico.';
+   if(caseText&&!statement.includes(caseText)){
+    const context=el('div','results-simulation-case');
+    context.append(el('p','results-simulation-kicker','Contexto da questão'),el('p','results-simulation-case-text',caseText));
+    detail.append(context,el('p','results-simulation-kicker','Item a julgar'));
+   }
+   detail.append(el('p','results-simulation-statement',statement));
    const chosen=el('div','results-simulation-choice');
    chosen.append(el('span','','O que marquei'),el('strong','',q.result==='blank'?'Em branco':simulationAnswer(q.userAnswer)));
    detail.append(chosen);

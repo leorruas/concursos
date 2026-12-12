@@ -17,7 +17,7 @@ const practice={version:2,concursoId:'cgu-2026',summary:{valid:10,correct:6,inco
  ]};
 const review={review:[
  {questionId:'qsim',part:'P2',subjectId:admin,subjectName:'Direito Administrativo',result:'incorrect',confidence:'secure',
-  statement:'Questão fictícia de Direito Administrativo.',userAnswer:'C',correctAnswer:'E',
+  caseText:'Caso sintético.\n\nO segundo parágrafo traz o fato decisivo.',statement:'Questão fictícia de Direito Administrativo.',userAnswer:'C',correctAnswer:'E',
   explanation:'Explicação de Administrativo.',articleId:'art-test',section:'Convalidação'},
  {questionId:'qfinance',part:'P3',subjectId:finance,subjectName:'Finanças Públicas',result:'blank',
   statement:'Questão fictícia de Finanças.',userAnswer:null,correctAnswer:'C',explanation:'Explicação de Finanças.'}
@@ -83,6 +83,10 @@ async function test(){
   await first.getByText('Questão 1 · Erro com segurança',{exact:true}).click();
   await first.getByText('Por que marquei isso?',{exact:true}).click();
   assert.equal(await first.getByRole('textbox').inputValue(),'Uma justificativa da versão anterior.');
+  const context=first.locator('.results-simulation-case-text'),statement=first.locator('.results-simulation-statement');
+  assert.equal(await context.innerText(),review.review[0].caseText);
+  assert.equal(await statement.innerText(),review.review[0].statement);
+  assert.ok((await context.boundingBox()).y<(await statement.boundingBox()).y);
   await first.getByRole('textbox').fill('Eu confundi a hipótese.');
   await first.getByRole('button',{name:'Salvar anotação'}).click();
   await first.getByText('Salva na sua conta.',{exact:true}).waitFor();
@@ -98,6 +102,9 @@ async function test(){
    await page.screenshot({path:path.join(process.env.RESULTS_TEST_SCREENSHOTS,'simulado-'+width+'.png')});
   await page.getByRole('button',{name:/Finanças Públicas/}).click();
   assert.equal(await page.getByText('Questão 1 · Em branco',{exact:true}).isVisible(),true);
+  await page.getByText('Questão 1 · Em branco',{exact:true}).click();
+  assert.equal(await page.locator('.results-simulation-case-text').count(),0);
+  assert.equal(await page.locator('.results-simulation-statement').innerText(),review.review[1].statement);
   assert.equal(await page.getByText('Questão 1 · Erro com segurança',{exact:true}).count(),0);
   await matter.click();
   await first.getByText('Questão 1 · Erro com segurança',{exact:true}).click();

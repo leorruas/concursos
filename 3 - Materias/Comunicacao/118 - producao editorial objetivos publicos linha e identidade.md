@@ -5,7 +5,7 @@ title: "Produção editorial: objetivos, públicos, linha e identidade"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Produção editorial: objetivos, públicos, linha e identidade
@@ -16,7 +16,7 @@ updated: 2026-11-11
 
 **Produção editorial** é o processo de conceber, organizar, desenvolver, revisar, materializar e manter um produto ou conjunto de conteúdos destinados a públicos definidos. Integra decisões sobre **objetivo, linha editorial, escopo temático, tratamento de fontes, gêneros, formatos, linguagem, identidade, periodicidade, responsabilidades e critérios de qualidade**. Seu resultado pode ser publicação impressa, digital, periódica, institucional ou multimídia.
 
-A [[3 - Materias/Comunicacao/12 - producao editorial e design|Produção editorial e design]] introduz a distinção entre planejamento editorial, projeto gráfico, diagramação e pré-impressão. A [[3 - Materias/Comunicacao/65 - planejamento editorial para redes sociais oficiais pautas linhas e calendario|Planejamento editorial para redes sociais oficiais: pautas, linhas e calendário]] estuda estratégia, linha, pilares, pauta e calendário em redes sociais. A [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos e linguagem|Manual de Comunicação da Câmara: critérios editoriais, linguagem e procedimentos]] analisa o Manual de Comunicação da Câmara, inclusive normas editoriais e linguagem. Esta unidade desenvolve **o produto editorial como sistema de decisões, papéis e identidade**, com foco em publicações institucionais de maior duração e múltiplos públicos; o tema seguinte, CAM-DI-041, tratará especificamente de **distribuição e avaliação de publicações**.
+A [[3 - Materias/Comunicacao/12 - producao editorial e design|Produção editorial e design]] introduz a distinção entre planejamento editorial, projeto gráfico, diagramação e pré-impressão. A [[3 - Materias/Comunicacao/65 - planejamento editorial para redes sociais oficiais pautas linhas e calendario|Planejamento editorial para redes sociais oficiais: pautas, linhas e calendário]] estuda estratégia, linha, pilares, pauta e calendário em redes sociais. A [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos e linguagem|Manual de Comunicação da Câmara: critérios editoriais, linguagem e procedimentos]] analisa o Manual de Comunicação da Câmara, inclusive normas editoriais e linguagem. Esta unidade desenvolve **o produto editorial como sistema de decisões, papéis e identidade**, com foco em publicações institucionais de maior duração e múltiplos públicos; a passagem do boletim aos leitores é estudada em [[3 - Materias/Comunicacao/119 - distribuicao e avaliacao de publicacoes|Distribuição e avaliação de publicações]].
 
 ## Objetivo editorial, objetivo institucional e entregas
 
@@ -81,7 +81,7 @@ O [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos 
 
 **Clareza** reduz obstáculos ao entendimento; **precisão** preserva correspondência com o fato; **direção** leva cedo ao essencial; **objetividade** limita juízo editorial inadequado; **concisão** elimina redundância sem omitir condições; **imparcialidade** exige tratamento responsável das posições e dos dados. São dimensões relacionadas, não sinônimas.
 
-**Exemplo:** “Câmara aprovou a lei” pode ser editorialmente incorreto se houve apenas aprovação em comissão e ainda restam etapas. Reescrever em frase curta não repara o erro de estágio. **Precisão factual é condição independente da concisão.**
+**Precisão na manchete.** A comissão aprovou um projeto de lei que muda um prazo de inscrição. No boletim de serviço, “Comissão aprova projeto que altera prazo de inscrição” informa o fato. “Inscrições já têm novo prazo” orientaria o leitor a agir como se a mudança estivesse em vigor. Antes do fechamento, a redação consulta a ficha da proposição e o editor confere quem decidiu, qual texto foi votado e qual é a próxima etapa. Em tramitação conclusiva, a aprovação pelas comissões competentes pode dispensar a votação no Plenário da Câmara, ressalvada a possibilidade de recurso. Conforme o percurso do projeto, pode faltar a apreciação da outra Casa ou o envio à sanção. Para anunciar quando vale o novo prazo, confira a lei publicada e sua regra de vigência. [Processo legislativo da Câmara](https://www.camara.leg.br/entenda-o-processo-legislativo/) e [guia de tramitação para jornalistas](https://www2.camara.leg.br/comunicacao/assessoria-de-imprensa/guia-para-jornalistas/tramitacao-das-proposicoes).
 
 **Fonte normativa × orientação editorial:** o Manual organiza práticas e remete a atos próprios, como a política de comunicação instituída pelo Ato da Mesa nº 218/2025, conforme [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos e linguagem|Manual de Comunicação da Câmara: critérios editoriais, linguagem e procedimentos]]. A orientação de estilo do Manual não deve ser apresentada automaticamente com a mesma natureza jurídica da norma original.
 
@@ -106,6 +106,8 @@ O [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos 
 **Pluralismo × falsa equivalência:** apresentar posições relevantes com fidelidade e contexto não obriga dar peso factual idêntico a afirmações verificadas e desmentidas. A integridade editorial requer **atribuição, verificação e proporcionalidade ao objeto**, não simples contagem de declarações favoráveis e contrárias.
 
 ## Ciclo editorial: edição, revisão e controle de qualidade
+
+No boletim para cidadãos, a linha editorial pode priorizar decisões que alterem o que o leitor precisa acompanhar ou fazer. Uma seção fixa, “O que foi decidido e o que vem agora”, dá identidade às edições. Para assessorias técnicas, a mesma decisão pode exigir identificação da versão votada e referência ao parecer. O editor escolhe o recorte conforme o público; a apuração sustenta a resposta com documentos.
 
 **Editor responsável:** coordena escolhas e critérios da publicação. **Redação/apuração:** desenvolve conteúdo e verifica fontes. **Preparação de texto (*copyediting*)** examina estrutura, clareza, coerência, referências e convenções, com escopo que varia entre equipes. **Revisão de provas (*proofreading*)** procura erros remanescentes na versão diagramada, como grafia, quebras, legendas e correspondência entre conteúdo e layout. **Checagem factual (*fact-checking*)** confirma dados, afirmações, nomes, datas e fontes. **Design/diagramação** organiza visualmente o conteúdo segundo projeto.
 
@@ -197,23 +199,15 @@ Um produto com fontes corretas pode apresentar barreiras de acesso por linguagem
 
 **Certo.** Adaptação editorial legítima exige fidelidade factual e preservação do sentido. **Mecanismo avaliado:** fronteira entre síntese e distorção.
 
-## Verificação institucional: notícia de comissão não equivale a lei (11/11/2026)
+**Treino C/E inédito:** “A aprovação conclusiva de uma proposição por comissões da Câmara permite afirmar, sem consultar as demais etapas legislativas, que a proposição já é uma lei em vigor.” **Errado.** É necessário verificar o estágio e os atos subsequentes.
 
-A [explicação oficial do processo legislativo da Câmara](https://www.camara.leg.br/entenda-o-processo-legislativo/) confirma que a aprovação em comissão tem **efeitos procedimentais diferentes** conforme o caráter conclusivo, as comissões ainda competentes, eventual recurso, a apreciação pela outra Casa e a fase de sanção ou veto. Em proposições com tramitação conclusiva, a aprovação pelas comissões competentes pode dispensar votação no Plenário da Câmara, mas isso **não equivale automaticamente à conversão do projeto em lei**.
-
-**Correção de precisão editorial:** ao escrever uma notícia, identificar **o órgão que decidiu, a etapa efetivamente concluída, o objeto aprovado e o passo seguinte**, sem afirmar que uma aprovação em comissão tenha criado lei nova. A frase “a comissão aprovou projeto que altera a lei” difere de “a lei foi alterada”; essa distinção exige checar a tramitação concreta. A [orientação para jornalistas da Câmara](https://www2.camara.leg.br/comunicacao/assessoria-de-imprensa/guia-para-jornalistas/tramitacao-das-proposicoes) diferencia análise conclusiva, encaminhamento a outras comissões, Plenário, Senado e sanção.
-
-**Item 5 preexistente: Certo, confirmado** pelas etapas descritas nas fontes institucionais: apresentar aprovação em comissão como transformação definitiva em lei pode ser informação inexata. **Treino C/E inédito:** “A aprovação conclusiva de uma proposição por comissões da Câmara permite afirmar, sem consultar as demais etapas legislativas, que a proposição já é uma lei em vigor.” **Errado.** É necessário verificar o estágio e os atos subsequentes.
-
-**Limite:** este cotejo confirma o item 5 e detalha o cuidado de redação. Os demais sete itens sobre gestão editorial exigem verificação separada; a fonte consultada não certifica todo o artigo.
-
-## Prova real CNMP 2023: pauta, checagem e continuidade editorial (11/11/2026)
+## Prova real CNMP 2023: pauta, checagem e continuidade editorial
 
 No [caderno oficial do CNMP 2023, itens 81 a 100](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/814_CNMP_003_01.PDF), a banca cobrou **pauta editorial (81 C)**, linguagem de redação sobre **pautas de baixo interesse (82 C)**, **não repetição desnecessária de informação na nota-pé (84 E)**, diferença entre notícia recente e matéria fria (**85 E**) e necessidade de **checagem de informação recebida de entrevistado (86 E)**. Os julgamentos foram confrontados com o [gabarito definitivo oficial](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/GAB_DEFINITIVO_814_CNMP_003_01.PDF).
 
 **Aplicação responsável:** o item 86 é útil para comunicação institucional porque informação de fonte oficial ou entrevistado não dispensa validação. O 81 favorece distinguir pauta, calendário e edição. As expressões profissionais dos itens 82 e 84 descrevem convenções de jornalismo, **não exigências jurídicas da comunicação da Câmara**. O **item 95, sobre aspas, foi anulado**: não deve ser empregado para ensinar julgamento definitivo. A [indexação do bloco](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md) preserva os temas sem transcrever as questões.
 
-## Questões reais DPDF 2022: assessoria, pauta e gêneros (11/11/2026)
+## Questões reais DPDF 2022: assessoria, pauta e gêneros
 
 Os itens **101–113** de [caderno DPDF 2022](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/548_DPDF_005_01.PDF), comparados ao [gabarito definitivo](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/GAB_DEFINITIVO_548_DPDF_005_01.PDF), trazem **101 E** (ética e atuação profissional), **102 C** (divulgação por iniciativa própria ou pedido da imprensa), **103 E** (confusão de assessoria com publicidade), **104 E** (gêneros não são imutáveis), **105 E** (diferença notícia/reportagem), **106 C** (editorial opinativo), **107 E** (classificação errada de gêneros), **108 C** (pauta orientada por abordagem, fontes e suporte), e **109 E, 110 C, 111 E, 112 E, 113 E**, estes cinco dependentes dos textos jornalísticos da prova. **Cuidado central:** o **113 E** não permite equiparar notícia institucional a briefing pronto para circular na imprensa. Reutilização exige consideração de destinatário e formato. **C/E inédito:** “Uma notícia publicada no portal é, por esse motivo, sempre um briefing de imprensa pronto para envio, sem adaptação.” **Errado**.
 

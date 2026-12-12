@@ -5,7 +5,7 @@ title: "Métricas digitais: impressões, alcance, cliques, conversões e interpr
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 # Métricas digitais: impressões, alcance, cliques, conversões e interpretação
@@ -39,11 +39,11 @@ A [[3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e 
 
 **Clique** é interação registrada em objeto clicável, segundo regra de medição. **Click-through rate (CTR, taxa de cliques)** costuma relacionar cliques a impressões qualificadas: cliques ÷ impressões × 100, desde que as medidas pertençam ao mesmo recorte. A taxa é um indicador de resposta à peça e ao contexto de distribuição, **não uma medida direta de conhecimento ou aprovação**.
 
-**Sessão** é conjunto de interações atribuído a uma visita conforme a ferramenta. **Usuário ativo**, **usuário total** e **novo usuário** são medidas próprias de sistemas analíticos e dependem de identificadores e regras: usuários não equivalem automaticamente a pessoas físicas únicas. **Visualização de página** conta eventos de exibição; um usuário pode visualizar a mesma página diversas vezes. **Evento** é ocorrência instrumentada, como iniciar reprodução, enviar formulário ou concluir tarefa.
+**Sessão** é um conjunto de interações agrupadas segundo as regras da ferramenta. No GA4, a sessão expira após [30 minutos de inatividade por padrão](https://support.google.com/analytics/answer/12798876?hl=pt-BR); mudar essa configuração pode afetar a comparação entre períodos. **Usuário ativo**, **usuário total** e **novo usuário** são medidas próprias de sistemas analíticos e dependem de identificadores e regras: usuários não equivalem automaticamente a pessoas físicas únicas. **Visualização de página** conta eventos de exibição; um usuário pode visualizar a mesma página diversas vezes. **Evento** é ocorrência instrumentada, como iniciar reprodução, enviar formulário ou concluir tarefa.
 
 **Por que 4 mil cliques podem produzir 3 mil sessões?** Redirecionamentos, bloqueios, consentimento, carregamento interrompido, filtros de tráfego, repetição e regras de atribuição podem gerar diferenças. **Cliques de plataforma e sessões de ferramenta analítica têm instrumentos e definições próprios.** A diferença não comprova, por si só, fraude ou defeito de uma ferramenta.
 
-**Taxa de rejeição (bounce rate)** não possui definição universal imutável. No **Google Analytics 4 (GA4)**, ela é a proporção de sessões **não engajadas**; a **taxa de engajamento** é a proporção de sessões engajadas. Uma sessão engajada pode ser definida por duração superior a dez segundos, ocorrência de evento-chave ou duas ou mais visualizações de página/tela, conforme regras do GA4. **Não transportar automaticamente para GA4 a definição antiga de rejeição como sessão de uma única página.**
+**Taxa de rejeição (bounce rate):** no **Google Analytics 4 (GA4)**, é a parcela de sessões não engajadas. Para ser engajada, basta superar o tempo definido (10 segundos no padrão), registrar um evento principal elegível ou ter duas visualizações de página ou tela. Eventos iniciais, como `session_start`, são excluídos desse cálculo. Em 1.000 sessões, 800 engajadas correspondem a 80% de engajamento e 20% de rejeição ([Ajuda do Google Analytics](https://support.google.com/analytics/answer/12195621?hl=pt-br)). Para a mesma base de sessões, rejeição é o complemento da taxa de engajamento. Não use apenas o número de telas visitadas nem interprete um evento configurado como comprovação de entendimento.
 
 **Tempo médio de engajamento** no GA4 relaciona-se a períodos em que página está em foco ou aplicativo em primeiro plano, conforme registro da ferramenta. Não é medida direta de atenção visual ou compreensão. **Rolagem até 90%** pode ser um evento instrumentado e não comprova leitura de todos os parágrafos.
 
@@ -59,7 +59,7 @@ A [[3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e 
 
 Essas medidas **não são intercambiáveis**. Uma sessão pode conter mais de uma conversão; um usuário pode iniciar muitas sessões; um clique pode não gerar visita instrumentada. Contar eventos e contar unidades únicas exige cuidado.
 
-**Exemplo completo:** 100 mil impressões, 4 mil cliques, 3 mil sessões e 600 inscrições. A **CTR é 4%** (4 mil ÷ 100 mil). A relação de **inscrições por sessão é 20%** (600 ÷ 3 mil), admitindo que os 600 eventos correspondam às sessões observadas e que essa seja a taxa definida. A relação **inscrições por clique é 15%** (600 ÷ 4 mil), mas não equivale à taxa por sessão. Comparar 4% com 20% como se medíssemos o mesmo estágio confunde denominadores.
+**Exemplo completo:** 100 mil impressões, 4 mil cliques, 3 mil sessões e 600 inscrições. A **CTR é 4%** (4 mil ÷ 100 mil). A relação de **inscrições por sessão é 20%** (600 ÷ 3 mil), admitindo que os 600 eventos correspondam às sessões observadas e que essa seja a taxa definida. A relação **inscrições por clique é 15%** (600 ÷ 4 mil), mas não equivale à taxa por sessão. Comparar 4% com 20% como se medíssemos o mesmo estágio confunde denominadores. Se as 600 inscrições ocorreram em 500 sessões distintas, foram 500 ÷ 3.000 ≈ 16,7% de sessões com inscrição. Eventos por sessão e sessões com evento não são a mesma medida.
 
 **Evento-chave (key event)** é a terminologia operacional usada no GA4 para eventos especialmente importantes. Não se deve pressupor que todo evento-chave representa resultado público relevante: sua marcação depende de configuração. **Conversão publicitária** pode ser registrada por regras de atribuição específicas da ferramenta de anúncios.
 
@@ -133,14 +133,6 @@ Essas medidas **não são intercambiáveis**. Uma sessão pode conter mais de um
 **Item 5.** Modelos de atribuição digital distribuem crédito entre contatos segundo regras, mas essa atribuição não basta, isoladamente, para demonstrar que a campanha produziu resultado incremental em comparação à ausência de exposição.
 
 **Certo.** Atribuição contábil e identificação causal são distintas. **Mecanismo avaliado:** fronteira entre mensuração e causalidade.
-
-## Conferência oficial: sessões engajadas e rejeição no GA4 (11/11/2026)
-
-A [ajuda oficial do Google Analytics](https://support.google.com/analytics/answer/12195621?hl=pt-br) define como **engajada** a sessão que atende a **pelo menos um** destes critérios: duração **superior a 10 segundos**, presença de **evento principal** (*key event*), ou **duas ou mais visualizações de página ou tela**. A **taxa de rejeição** do GA4 é a proporção de sessões **não engajadas**; portanto, **rejeição = 1 − engajamento**, quando calculados no mesmo universo de sessões. O número de páginas visto isoladamente não basta para definir rejeição no GA4.
-
-**Item 2 preexistente: Errado, confirmado diretamente.** O enunciado trata rejeição como sessão obrigatoriamente de uma página. **C/E inédito de retenção:** “Uma sessão com apenas uma visualização de página pode ser engajada no GA4 se registrar um evento principal, mesmo sem nova visualização.” **Certo.** Essa regra decorre da disjunção entre os três critérios, não de uma suposta prova de compreensão da página.
-
-**Caso numérico:** 800 sessões engajadas em 1.000 sessões representam **80% de engajamento e 20% de rejeição**, sob a mesma janela e instrumentação. Se o GA4 identifica uma inscrição como evento principal, isso afeta o critério de engajamento; a confiabilidade da inscrição deve ser verificada no sistema que a confirma. A [definição oficial de sessão](https://support.google.com/analytics/answer/12798876?hl=pt-BR) prevê timeout padrão de 30 minutos de inatividade, configurável. **Limite:** uma alteração de configuração ou instrumentação pode prejudicar comparabilidade histórica dos indicadores, e os outros quatro itens C/E desta nota não foram validados diretamente nesta rodada.
 
 ## Relações com outros temas
 

@@ -5,7 +5,7 @@ title: "Perguntas de pesquisa: abordagens qualitativas, quantitativas e métodos
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-11
 ---
 
 # Perguntas de pesquisa: abordagens qualitativas, quantitativas e métodos mistos
@@ -81,6 +81,8 @@ Esses desenhos são tipologias didáticas frequentes na literatura de **Creswell
 
 **Integração** pode ocorrer na definição da amostra, construção dos instrumentos, seleção de casos de seguimento, análise conjunta ou interpretação final. **Triangulação** não é sinônimo de métodos mistos: é possível triangular diferentes fontes qualitativas; e métodos mistos podem buscar desenvolvimento de instrumentos, complemento ou explicação, além de confronto.
 
+Um jeito de identificar o ponto de integração é perguntar **o que uma etapa mudou na outra**. Se entrevistas revelam que cidadãos procuram pelo nome do tema e não da comissão, esse achado pode orientar as alternativas do questionário. Se a pesquisa quantitativa mostra que um perfil erra mais uma tarefa, o resultado pode orientar quem chamar e o que investigar na próxima rodada de entrevistas. [Fetters, Curry e Creswell (2013)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4097839/) distinguem esses usos de uma análise que reúne os dois tipos de dados para interpretar um mesmo resultado.
+
 **Caso progressivo:**
 1. A equipe observa que 55% dos participantes de um estudo não encontram uma audiência no portal. Esse percentual descreve a amostra estudada, não toda a população.
 2. Entrevistas mostram que certas pessoas interpretam “atividade legislativa” como agenda de eventos administrativos. O achado ajuda a **formular hipótese de mecanismo**, sem provar que explica todos os casos.
@@ -93,7 +95,7 @@ Esses desenhos são tipologias didáticas frequentes na literatura de **Creswell
 
 **Reformulação:** “Nos últimos 30 dias, quantas vezes você acessou páginas de audiências públicas?” ajuda a medir frequência autorrelatada, mas está sujeita à lembrança. “Conte como procurou uma audiência na última vez” ajuda a compreender percurso narrado, mas pode não corresponder ao comportamento observado. **Observação de tarefa** pode documentar ações reais, porém a presença do pesquisador e o contexto do teste também alteram o comportamento. Escolher instrumento depende do erro que se está disposto a enfrentar.
 
-**Piloto** é aplicação preliminar para verificar clareza, ordem, tempo, dificuldades e condições de execução. Um piloto pode revelar problema de instrumento; aprovação no piloto não comprova automaticamente validade externa ou representatividade.
+**Piloto** é aplicação preliminar para verificar clareza, ordem, tempo, dificuldades e condições de execução. Um piloto pode revelar problema de instrumento; aprovação no piloto não comprova automaticamente validade externa ou representatividade. Um pré-teste com entrevista cognitiva investiga *como* a pessoa entendeu a pergunta e chegou à resposta; um piloto do levantamento permite ensaiar também recrutamento, aplicação e tratamento dos dados. São controles diferentes e complementares, conforme as [boas práticas da AAPOR](https://aapor.org/standards-and-ethics/best-practices/).
 
 ## Ética, privacidade e assimetrias
 
@@ -121,15 +123,7 @@ Em serviços públicos, públicos pouco presentes na coleta podem ser justamente
 
 **Certo.** Associação não basta para identificar causalidade. **Mecanismo avaliado:** limite inferencial.
 
-## Conferência metodológica: desenho sequencial exploratório e triangulação (11/11/2026)
-
-A [síntese metodológica publicada em revista científica](https://pmc.ncbi.nlm.nih.gov/articles/PMC5602001/) identifica o **desenho sequencial exploratório** de métodos mistos como investigação qualitativa inicial seguida de etapa quantitativa para testar, medir ou expandir os achados; o **sequencial explicativo** segue ordem quantitativa → qualitativa para aprofundar os resultados iniciais; o **convergente** compara e integra componentes. Essa é uma síntese de literatura, não leitura integral do livro de Creswell e Plano Clark.
-
-**Item 1 preexistente, Certo:** entrevista aberta pode gerar categorias para questionário posterior, como em desenho sequencial exploratório. **Item 2, Errado:** triangulação de métodos/fontes não exige obrigatoriamente combinação de inferência estatística com entrevistas; a distinção conceitual é coerente, mas não foi cotejada nesta rodada com uma obra específica de triangulação. **Item 3, Errado:** estabilidade (confiabilidade) não garante validade do constructo; a distinção é coerente, sem auditoria psicométrica direta. **Item 4, Certo:** associação observacional de acesso e compreensão não prova causalidade; segue limite geral do desenho.
-
 **Item C/E inédito:** “A sequência de entrevistas qualitativas exploratórias seguida de questionário quantitativo caracteriza desenho sequencial explicativo, pois a etapa qualitativa tem necessariamente a função de explicar dados quantitativos coletados antes.” **Errado.** A sequência descrita é exploratória, não explicativa.
-
-**Pendência:** aprofundar as definições de triangulação, confiabilidade e validade diretamente em bibliografia especializada; nenhum dos quatro itens foi tratado como questão histórica da banca.
 
 ## Relações com outros temas
 
@@ -145,7 +139,9 @@ Comece pela forma da conclusão desejada: **compreender significado**, **estimar
 
 ## Referências
 
-- [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|Pesquisa em comunicação]]: classificação de Mattar, tipos de amostragem e aplicação à FGV.
+- [síntese metodológica publicada em revista científica](https://pmc.ncbi.nlm.nih.gov/articles/PMC5602001/).
+
+- [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|Pesquisa em comunicação]]: classificação de Mattar, tipos de amostragem.
 - Creswell, John W.; Plano Clark, Vicki L. *Designing and Conducting Mixed Methods Research*. SAGE: referência aos desenhos sequenciais, convergentes e incorporados. Verificar terminologia da edição utilizada.
 - Braun, Virginia; Clarke, Victoria. *Using thematic analysis in psychology* (2006): referência à análise temática; a literatura posterior distingue abordagens e critérios próprios de qualidade.
 - Lincoln, Yvonna S.; Guba, Egon G. *Naturalistic Inquiry* (1985): credibilidade, transferibilidade, dependabilidade e confirmabilidade.

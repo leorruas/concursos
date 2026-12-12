@@ -5,7 +5,7 @@ title: "Pesquisa de mercado: desenho, amostragem e interpretação"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-11
 ---
 
 # Pesquisa de mercado: desenho, amostragem e interpretação
@@ -62,7 +62,7 @@ Para uma **proporção** em amostragem aleatória simples, sob pressupostos usua
 ME \approx z\sqrt{\frac{\hat p(1-\hat p)}{n}}
 \]
 
-Aqui, **\(\hat p\)** é a proporção estimada, **\(n\)** o tamanho amostral efetivo no cálculo e **\(z\)** o valor associado ao nível de confiança, aproximadamente 1,96 para 95% na aproximação normal. O intervalo aproximado é **\(\hat p \pm ME\)**, desde que as condições do método sejam atendidas. Em populações finitas com fração amostral relevante, pesos e desenhos complexos, são necessários ajustes.
+Aqui, **\(\hat p\)** é a proporção estimada, **\(n\)** o número de unidades observadas na amostra aleatória simples e **\(z\)** o valor associado ao nível de confiança, aproximadamente 1,96 para 95% na aproximação normal. O intervalo aproximado é **\(\hat p \pm ME\)**, desde que as condições do método sejam atendidas. Em populações finitas com fração amostral relevante, pesos e desenhos complexos, são necessários ajustes.
 
 **Exemplo didático:** em amostra aleatória simples de 400 respostas, \(\hat p=0{,}50\), o erro-padrão aproximado é \(\sqrt{0{,}25/400}=0{,}025\). A margem aproximada a 95% é \(1{,}96\times0{,}025=0{,}049\), ou **4,9 pontos percentuais**, antes de ajustes e sem contar erros não amostrais. Esse valor **não se aplica automaticamente** a uma enquete aberta com 400 ou 40 mil voluntários.
 
@@ -78,7 +78,7 @@ Aqui, **\(\hat p\)** é a proporção estimada, **\(n\)** o tamanho amostral efe
 
 **Exemplo:** se determinado grupo foi sorteado com probabilidade maior para permitir análise específica, combinar resultados sem considerar o desenho pode super-representá-lo. Ponderar pode reduzir a distorção para estimativas gerais. Contudo, **ponderação não cria observações inexistentes**, não recupera todos os fatores de seleção desconhecidos e não transforma automaticamente uma amostra de conveniência em probabilística.
 
-**Risco de prova:** “a amostra foi ponderada por idade e sexo” informa um ajuste, mas ainda não comprova representatividade em relação a acesso digital, escolaridade, interesse político ou outros atributos relevantes. É preciso examinar **o mecanismo de seleção, a cobertura e o resultado medido**.
+**Risco de prova:** “a amostra foi ponderada por idade e sexo” informa um ajuste, mas ainda não comprova representatividade em relação a acesso digital, escolaridade, interesse político ou outros atributos relevantes. É preciso examinar **o mecanismo de seleção, a cobertura e o resultado medido**. Uma enquete aberta ponderada ainda pode ser útil para descrever seus respondentes ou levantar hipóteses. Qualquer extrapolação requer pressupostos adicionais e transparência sobre como a participação foi definida. O que faz uma amostra ser probabilística é o mecanismo de seleção, não o modo de coleta: um questionário on-line pode integrar tanto um levantamento aleatório quanto uma enquete por adesão ([AAPOR](https://aapor.org/standards-and-ethics/best-practices/)).
 
 ## Tipos de erro: separar o que a fórmula alcança
 
@@ -105,7 +105,7 @@ A lógica de **erro total da pesquisa** considera que a qualidade de uma estimat
 
 ## Interpretar números: denominador, período e diferença
 
-**Taxa** requer numerador, denominador e período coerentes. Se 90 de 120 participantes selecionados concluem uma tarefa, a proporção observada entre esses participantes é **75%**. Se 30 pessoas selecionadas não compareceram e se relata “75% dos convidados concluíram”, o denominador mudou e a conclusão precisa ser recalculada.
+**Proporção** é a parte dividida pelo total do grupo a que a frase se refere. Se 120 pessoas fizeram o teste e 90 concluíram a tarefa, a proporção entre participantes foi 75%. Se, além disso, 30 pessoas convidadas não compareceram, então 90 de 150 convidadas (60%) compareceram **e** completaram a tarefa. Isso não diz quantas das 30 conseguiriam concluí-la se tivessem participado.
 
 **Ponto percentual:** diferença aritmética entre duas porcentagens. Passar de 40% para 50% corresponde a **10 pontos percentuais**. **Variação relativa:** \((50-40)/40=0{,}25\), ou **25% de aumento relativo**. São afirmações distintas.
 
@@ -149,21 +149,17 @@ A lógica de **erro total da pesquisa** considera que a qualidade de uma estimat
 
 ## Verificação de inferência: ponderação não transforma opt-in em amostra probabilística (11/11/2026)
 
-A [AAPOR, boas práticas de pesquisa](https://aapor.org/standards-and-ethics/best-practices/), distingue **seleção probabilística** (com procedimento aleatório e probabilidades de inclusão identificáveis ou inferíveis no desenho) de recrutamento voluntário **não probabilístico**. A [Pew Research Center, fundamentos de pesquisa de opinião](https://www.pewresearch.org/course/public-opinion-polling-basics/) esclarece que ponderação em pesquisas *opt-in* pode melhorar o ajuste a variáveis observadas, mas não recria o sorteio que não ocorreu nem assegura que pessoas sem chance de participação sejam adequadamente representadas.
+A ponderação altera a contribuição de cada resposta ao cálculo. Em um formulário aberto, ela pode aproximar as distribuições de idade e região das observadas na população. Permanece a incerteza sobre quem decidiu participar e sobre quem ficou fora da pesquisa.
 
-**Item 2 existente: Errado, confirmado pelas duas fontes.** Se 20 mil visitantes voluntários respondem à enquete e pesos reconstituem idades e regiões, a base continua **não probabilística**. Isso não significa que toda análise da amostra seja inútil: a inferência populacional depende de hipóteses adicionais, avaliação de viés e transparência.
+**Item adicional, inédito:** “Aplicar pesos para igualar a distribuição de idade e região transforma, por si só, respostas espontâneas de um formulário aberto em seleção aleatória de indivíduos da população.” **Errado**.
 
-**Item 3: Certo, conferido matematicamente:** para erro-padrão proporcional a \(1/\sqrt{n}\), multiplicar n por 4 reduz o componente amostral à metade, **sob hipóteses comparáveis**. O item não autoriza dizer que erro de cobertura, não resposta ou mensuração também cai pela metade. **Item 4: Errado**, pela mesma distinção entre variabilidade amostral e erro total.
+## Aplicação em prova: Correios 2011
 
-**C/E novo, inédito:** “Aplicar pesos para igualar a distribuição de idade e região transforma, por si só, respostas espontâneas de um formulário aberto em seleção aleatória de indivíduos da população.” **Errado**. **Limite:** itens 1 e 5 e a discussão inteira sobre desenho amostral permanecem pendentes de cotejo integral com literatura metodológica.
-
-## Prova real conferida: Correios 2011, itens 86, 87 e 90 (11/11/2026)
-
-Foi realizado confronto do [caderno oficial CESPE/UnB dos Correios 2011, Cargo 28, Publicidade e Propaganda](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf) com o [gabarito definitivo da mesma prova](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/Gab_Definitivo_ECT11_028_83.PDF): **item 86, Errado**, por atribuir à entrevista em profundidade vantagem de rapidez para grandes contingentes frente a questionário padronizado; **item 87, Certo**, por reconhecer a checagem de parte das entrevistas como medida de controle de qualidade; **item 90, Certo**, por incluir idioma, hábitos, valores culturais e contexto político-econômico no planejamento de pesquisa internacional.
+No [caderno oficial CESPE/UnB dos Correios 2011, Cargo 28, Publicidade e Propaganda](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf), conforme o [gabarito definitivo da mesma prova](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/Gab_Definitivo_ECT11_028_83.PDF): **item 86, Errado**, por atribuir à entrevista em profundidade vantagem de rapidez para grandes contingentes frente a questionário padronizado; **item 87, Certo**, por reconhecer a checagem de parte das entrevistas como medida de controle de qualidade; **item 90, Certo**, por incluir idioma, hábitos, valores culturais e contexto político-econômico no planejamento de pesquisa internacional.
 
 **Aprendizado específico para itens C/E:** o termo correto no enunciado não basta: a banca pode atribuir a ele **escala inadequada** (86), pedir reconhecimento de um procedimento de **controle de campo** (87), ou cobrar a integração entre fatores culturais e de mercado (90). **Pesquisa em profundidade não equivale a coleta necessariamente lenta em todas as circunstâncias**, mas a proposição do item 86 faz uma generalização metodológica incorreta. Da mesma forma, checagem de campo não elimina os demais riscos de não resposta, cobertura ou erro de mensuração.
 
-As três questões são **reais e com julgamento oficial conferido**, e não exercícios inéditos criados para o vault. Registrar como evidência de padrão de cobrança sem transformar uma prova de 2011 em certificação dos exemplos contemporâneos.
+São itens da prova citada, não exercícios inéditos do vault.
 
 ## Relações com outros temas
 
@@ -178,6 +174,8 @@ Amostra grande pode ser enviesada; censo pode ter cobertura limitada; estrato n�
 Antes de aceitar um percentual, pergunte: **percentual de quem, sobre qual pergunta, em qual período, segundo que seleção e com qual denominador?** Para classificar amostragem, identifique **onde está a aleatoriedade**. Para generalizar, examine **população, cobertura, probabilidade de inclusão e não resposta**. Para interpretar incerteza, distinga **erro amostral de erro total**. Para causalidade, procure **comparação válida e controle de explicações alternativas**, não apenas um gráfico com duas curvas semelhantes.
 
 ## Referências
+
+- [Pew Research Center, fundamentos de pesquisa de opinião](https://www.pewresearch.org/course/public-opinion-polling-basics/).
 
 - [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|Pesquisa em comunicação]]: classificação de Mattar e inventário de amostragem.
 - [[3 - Materias/Comunicacao/102 - perguntas de pesquisa abordagens e metodos mistos|Perguntas de pesquisa e métodos mistos]]: desenho lógico e qualidade de evidência.

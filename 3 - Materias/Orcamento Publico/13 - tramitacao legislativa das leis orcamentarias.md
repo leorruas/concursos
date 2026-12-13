@@ -32,7 +32,7 @@ A Constituição, art. 165, estabelece a **iniciativa do Poder Executivo** para 
 | **Contas presidenciais** | Parecer e atribuições de fiscalização, com regime próprio | Prestação de contas ≠ projeto de lei da LOA |
 | **Planos e programas nacionais, regionais e setoriais** | Exame de compatibilidade e acompanhamento pela CMO, nos termos constitucionais | Parecer de compatibilidade ≠ autorização de orçamento anual |
 
-**Rito especial ≠ inexistência de bicameralismo.** A Constituição exige a participação das duas Casas. Em sessão conjunta, deputados e senadores se reúnem, mas suas manifestações seguem as regras do Regimento Comum; a unidade espacial do encontro não transforma as duas Casas em uma assembleia permanente única.
+**Sessão conjunta ≠ contagem conjunta.** Câmara e Senado deliberam na mesma sessão, mas os votos são contados separadamente por Casa. Se uma Casa rejeitar a matéria, os votos favoráveis da outra não compensam a rejeição. Exemplo: o Plenário da Câmara aprova o texto e o do Senado o rejeita na sessão conjunta; o projeto não foi aprovado. [Regimento Comum do Congresso Nacional, art. 43, caput e § 1º](https://www.congressonacional.leg.br/documents/12427/45875/RCCN.pdf/747c5b18-8997-4d16-b4df-a30a68837028#page=33).
 
 ## Quem faz o quê: competências e limites
 
@@ -199,4 +199,4 @@ Para descrever a participação do Congresso no orçamento federal, estruturar a
 - [Câmara dos Deputados: Leis orçamentárias e processo de aprovação](https://www2.camara.leg.br/orcamento-da-uniao/leis-orcamentarias).
 - [Câmara dos Deputados, estudo técnico de 2026: diferença entre processo legislativo ordinário e orçamentário](https://www2.camara.leg.br/atividade-legislativa/estudos-e-notas-tecnicas/estudos-por-assunto/economia/conflitos-temporais-entre-os-processos-legislativos-ordinario-e-orcamentario).
 
-**Nota editorial:** normas regimentais podem receber alterações. Este texto usa o recorte de 07/11/2026 e diferencia a tramitação geral das regras detalhadas sobre emendas, que merecem artigo próprio. A existência da nota não registra estudo nem retenção do candidato.
+**Para a prova da Câmara:** confira o recorte normativo e as exceções do edital. Um caso recente pode ajudar a entender a tramitação, mas não muda, por si só, quais regras são cobradas.

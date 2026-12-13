@@ -22,7 +22,9 @@ Este mapa reúne o conteúdo de **Direito Constitucional e Regimento da Câmara 
 
 **Básico dos dois cargos (item 14.2.3):** priorize fundamentos, direitos fundamentais, organização do Estado, Administração Pública, competências do Congresso e das Casas e regime dos parlamentares. No Regimento Interno da Câmara, o básico recorta os arts. **1º–24, 65–94, 226–251 e 262–273**. No Regimento Comum, recorta o **Título I** e, no **Título IV**, o **Capítulo II** e o **Capítulo III até o art. 103**.
 
-**Específico de Registro e Redação, Cargo 11 (item 14.2.4):** use o bloco 2 para os procedimentos legislativos, a iniciativa, as espécies normativas e os instrumentos parlamentares. Nos blocos 3 e 4, some ao básico os recortes específicos do **Regimento Interno da Câmara (arts. 25–64 e 95–200)** e do **Regimento Comum (arts. 1º–71)**. Para Divulgação Institucional, use o processo legislativo detalhado como apoio ao básico quando o tema fizer a ponte com uma competência, sessão ou comissão do programa.
+**Específico de Divulgação Institucional, Cargo 1 (item 14.2.4):** Processo Legislativo e Regimento Interno é uma matéria da prova, não só apoio ao básico. Nos blocos 2 a 4, estude procedimentos, proposições, iniciativa, comissões, votação, sanção e veto. Some a fiscalização contábil, financeira e orçamentária, o [[3 - Materias/Orcamento Publico/Resumo Camara 2026 - orcamento-publico|processo legislativo orçamentário]] e o Código de Ética e Decoro Parlamentar (bloco 3). Para os regimentos, siga os itens 5 e 6 desse programa: eles citam o Regimento Interno da Câmara e o Regimento Comum do Congresso, além das Resoluções nº 3/1990 e nº 1/2002 do Congresso Nacional, sem repetir os recortes de artigos do bloco básico.
+
+**Específico de Registro e Redação, Cargo 11 (item 14.2.4):** use o bloco 2 para procedimentos, espécies normativas e instrumentos parlamentares. Nos blocos 3 e 4, some ao básico os recortes explícitos do **Regimento Interno da Câmara (arts. 25–64 e 95–200)** e do **Regimento Comum do Congresso (arts. 1º–71)**. Os intervalos deste cargo não limitam o programa específico de Divulgação Institucional.
 
 **Leitura complementar:** os artigos sobre Executivo, Judiciário e funções essenciais à Justiça ajudam a entender relações entre instituições, mas esses três recortes não são tópicos autônomos do bloco básico de Constitucional. Os mapas visuais servem de apoio à leitura dos dispositivos do seu cargo.
 
@@ -42,7 +44,7 @@ Este mapa reúne o conteúdo de **Direito Constitucional e Regimento da Câmara 
 
 ## 2. Processo legislativo e espécies normativas
 
-- [[3 - Materias/Direito Constitucional/11 - organizacao do estado|Organização do Estado]]
+Comece pelo [[3 - Materias/Direito Constitucional/10 - processo legislativo e poder constituinte|mapa das espécies normativas]] do bloco 1. Use a comparação ao fim deste bloco para revisar quando cada instrumento se aplica.
 - [[3 - Materias/Direito Constitucional/11 - proposicoes legislativas conceito e classificacao|Proposições legislativas: conceito, tipos e efeitos regimentais]]
 - [[3 - Materias/Direito Constitucional/12 - iniciativa legislativa sujeitos e limites|Iniciativa legislativa: legitimados, reservas e limites]]
 - [[3 - Materias/Direito Constitucional/13 - tramitacao e fases do processo legislativo|Tramitação legislativa: fases, comissões, Plenário e revisão bicameral]]
@@ -55,6 +57,7 @@ Este mapa reúne o conteúdo de **Direito Constitucional e Regimento da Câmara 
 - [[3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa|Lei delegada e delegação legislativa: autorização, limites e procedimento]]
 - [[3 - Materias/Direito Constitucional/21 - medida provisoria pressupostos prazos e efeitos|Medida provisória: pressupostos, prazos, tramitação e efeitos]]
 - [[3 - Materias/Direito Constitucional/22 - projetos de decreto legislativo e resolucao|Projetos de decreto legislativo e de resolução: competência, tramitação e efeitos]]
+- [[3 - Materias/Direito Constitucional/36 - especies legislativas comparacao por iniciativa quorum e efeito|Espécies legislativas: comparação sistemática por iniciativa, quórum, deliberação, sanção e efeitos (Constituição Federal, art. 59)]]
 
 ## 3. Regimento da Câmara, fiscalização e controle parlamentar
 
@@ -66,7 +69,6 @@ Este mapa reúne o conteúdo de **Direito Constitucional e Regimento da Câmara 
 - [[3 - Materias/Direito Constitucional/28 - mapa regimental da camara estrutura e fronteiras do edital|Regimento da Câmara: mapa dos órgãos, competências e recortes do edital]]
 - [[3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara|Código de Ética e Decoro Parlamentar da Câmara dos Deputados: deveres, vedações, Conselho de Ética e processo disciplinar]]
 - [[3 - Materias/Direito Constitucional/35 - comissoes parlamentares de inquerito poderes e limites|Comissões Parlamentares de Inquérito (CPI e CPMI): criação, poderes instrutórios, limites constitucionais e jurisprudência do STF]]
-- [[3 - Materias/Direito Constitucional/36 - especies legislativas comparacao por iniciativa quorum e efeito|Espécies legislativas: comparação sistemática por iniciativa, quórum, deliberação, sanção e efeitos (Constituição Federal, art. 59)]]
 - [[3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas|Controle parlamentar: fiscalização contábil, financeira, requerimentos e prestação de contas]]
 
 ## 4. Regimento Comum do Congresso Nacional

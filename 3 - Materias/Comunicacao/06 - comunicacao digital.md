@@ -5,7 +5,7 @@ title: "Comunicação digital"
 type: "conceito"
 status: "ativo"
 created: 2026-07-06
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 # Comunicação digital
 
@@ -58,7 +58,7 @@ Em serviços públicos, organizar por tarefa do cidadão pode ser mais adequado 
 
 ### SEO
 
-SEO busca melhorar a descoberta do conteúdo por mecanismos de busca. Entre práticas úteis estão títulos informativos, hierarquia semântica de headings, URLs compreensíveis e linguagem alinhada ao vocabulário de busca do público.
+A otimização para mecanismos de busca (SEO, de *search engine optimization*) busca melhorar a descoberta do conteúdo por mecanismos de busca. Entre práticas úteis estão títulos informativos, hierarquia semântica de headings, URLs compreensíveis e linguagem alinhada ao vocabulário de busca do público.
 
 - **Sitemap** ajuda mecanismos de busca a descobrir URLs, mas não garante indexação nem posição.
 - **Metadescrição** é um resumo proposto pela página; o buscador pode exibir outro trecho como snippet.
@@ -102,13 +102,13 @@ As heurísticas de Nielsen são princípios gerais de usabilidade, não uma taxo
 | Ajuda e documentação | Disponibilizar suporte orientado à tarefa quando necessário. |
 
 > [!WARNING]
-> **Fronteira clássica:** instrução antes da falha tende a ser prevenção de erro; mensagem depois da falha pertence à recuperação de erro.
+> Antes do envio, informe os formatos aceitos para prevenir a falha. Se o sistema já recusou o documento, identifique o campo, explique o motivo e indique como corrigir e tentar de novo.
 
 ## 3. Distribuição, redes sociais e comunidades
 
 ### Publicação × distribuição × alcance
 
-Publicar conteúdo não significa que ele será distribuído nem efetivamente visto pelo público.
+Na distribuição pela busca, um [sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview) ajuda o buscador a descobrir o endereço de uma audiência. Descobrir o endereço não garante que o buscador rastreie a página ou a inclua no índice. Ao exibir um resultado, o Google pode aproveitar a [metadescrição](https://developers.google.com/search/docs/appearance/snippet?hl=pt-br) ou selecionar do texto um trecho mais adequado à consulta. Duas buscas podem, portanto, apresentar a mesma página com descrições diferentes.
 
 - **Alcance orgânico**: exposição obtida sem pagamento direto por impulsionamento, por seguidores, busca, recomendação algorítmica, compartilhamento etc.
 - **Alcance pago**: exposição obtida por investimento em mídia.
@@ -157,6 +157,8 @@ Portanto, não basta perguntar “qual número aumentou?”. É preciso pergunta
 
 > [!IMPORTANT]
 > Curtidas, seguidores, visualizações ou tráfego podem ser úteis, mas não demonstram eficácia isoladamente. O valor da métrica depende do objetivo e da etapa da jornada analisada.
+
+Em uma semana, o aviso de uma audiência registrou 800 impressões na rede social. No mesmo período, houve 100 sessões na página de inscrição, das quais 25 tiveram inscrição concluída. A taxa de conclusão por sessão foi 25/100 = 25%. As impressões contam exibições, inclusive repetidas. Uma pessoa pode iniciar várias sessões, e uma sessão pode vir de outro canal. A inscrição evidencia uso do serviço; para saber se a pessoa entendeu as instruções, é preciso observar a compreensão. Veja [[3 - Materias/Comunicacao/119 - distribuicao e avaliacao de publicacoes|Distribuição e avaliação de publicações]].
 
 ### Precisão e revocação em busca
 
@@ -219,19 +221,13 @@ A banca pode deslocar conceitos entre categorias próximas. Os mecanismos mais p
 - apresentar o CMS como linguagem de programação ou como sinônimo do site publicado;
 - atribuir a uma ferramenta Adobe a vocação principal de outra.
 
-## Verificação técnica de indexação e limites de indicadores digitais (11/11/2026)
-
-A documentação **Google Search Central** distingue **descoberta, rastreamento e indexação**. Um [sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview) informa URLs a mecanismos de busca e pode auxiliar descoberta, mas **não garante rastreamento ou indexação** de todas as páginas. A [orientação sobre metadescrição e snippets](https://developers.google.com/search/docs/appearance/snippet?hl=pt-br) esclarece que o Google costuma construir os trechos apresentados a partir do **conteúdo da página**, podendo utilizar a metadescrição quando mais adequada. Portanto, metadescrição não funciona como ordem vinculante para o mecanismo de busca; alterar o texto da tag não garante o snippet exibido. Esses pontos já estavam conceitualmente corretos no artigo e agora têm **fonte primária identificada**.
-
-**Fronteira da medição:** impressão, alcance, clique, sessão, conversão e compreensão do cidadão medem objetos distintos. A identidade de uma conta alcançada não demonstra a identidade de uma pessoa nem entendimento do conteúdo. Para comparar métricas, explicitar **universo, instrumento, janela e denominador**; uma taxa de engajamento sem denominador declarado não é categoria quantitativa inequívoca. As distinções de multicanal e omnicanal usadas na nota são **heurísticas editoriais**, não nomenclatura imposta pelo Google. Sobre UX, distinguir **prevenção de erro** (instrução/restrição antecipada) e **recuperação** (explicar o que ocorreu e como corrigir) exige observar o momento real da interação.
+## Aplicação em prova e exercícios
 
 **Provas reais já verificadas:** [DPDF, aplicada em 2022, itens 65–68](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/548_DPDF_005_01.PDF), gabaritos **E, E, E, E**: diferenciam wiki/blog, hashtag e circulação, mídia paga/própria, nós/laços em redes. [CNMP 2023, item 74, Errado](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/814_CNMP_003_01.PDF), também confunde wiki com blog. Os itens **já foram contados no corpus histórico**; são apenas relacionados ao conteúdo da nota.
 
 **C/E inédito 1.** “A presença de um URL no sitemap enviado ao Google assegura que o documento será indexado e exibido em resultados de pesquisa.” **Errado.** Sitemap é sinal de descoberta e indexação possível, não garantia.
 
 **C/E inédito 2.** “Um perfil institucional em rede social pode ter conteúdo produzido pelo próprio órgão, mas ainda depende das regras de distribuição da plataforma, o que limita o controle do alcance.” **Certo.** Autoria editorial e controle da infraestrutura são dimensões distintas.
-
-**Fontes e limites:** [Google, sitemaps](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview) e [Google, snippets](https://developers.google.com/search/docs/appearance/snippet?hl=pt-br). As proposições sobre plataformas e análise de públicos são inferências conceituais complementares, não enunciados dessas documentações técnicas. A aplicação ao portal da Câmara depende de contexto de uso e indicadores reais. Sem alegar estudo pessoal concluído nem auditoria técnica do portal.
 
 ## Relações com outros temas
 

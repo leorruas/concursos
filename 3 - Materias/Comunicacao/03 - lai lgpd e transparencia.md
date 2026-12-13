@@ -5,12 +5,12 @@ title: "LAI, LGPD e transparência (nota transferida)"
 type: "conceito"
 status: "ativo"
 created: 2026-07-06
-updated: 2026-11-03
+updated: 2026-12-13
 ---
 
 # LAI, LGPD e transparência
 
-Conteúdo consolidado em [[3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados|Transparência, acesso à informação e proteção de dados pessoais]], na matéria Administração Pública. Esta entrada permanece para manter links antigos do vault.
+O conteúdo sobre a Lei de Acesso à Informação (LAI) e a Lei Geral de Proteção de Dados Pessoais (LGPD) está consolidado em [[3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados|Transparência, acesso à informação e proteção de dados pessoais]], na matéria Administração Pública. Esta entrada permanece para manter links antigos do vault.
 
 ## 1. Transparência pública, participação e prestação de contas
 
@@ -18,7 +18,7 @@ Ver [[3 - Materias/Administracao Publica/03 - transparencia acesso a informacao 
 
 ## 2. LGPD: categorias fundamentais
 
-Ver [[3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados#LGPD: categorias fundamentais|seção consolidada na nota canônica]].
+Ver [[3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados#LGPD: aplicação e categorias fundamentais|seção consolidada na nota canônica]].
 
 ## 3. Princípios do art. 6º
 

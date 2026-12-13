@@ -5,15 +5,15 @@ title: "Públicos e stakeholders"
 type: "conceito"
 status: "ativo"
 created: 2026-07-22
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 # Públicos e stakeholders
 
-**Stakeholder, público, audiência e público-alvo não são sinônimos perfeitos.** As fronteiras variam conforme a tradição teórica, por isso a forma mais segura de estudar é associar cada termo ao autor e à pergunta que ele procura responder.
+**Pergunta central:** quando a Câmara muda o horário de uma audiência, quem sofre as consequências, quem reconhece o problema e age, quem a equipe planeja avisar e quem de fato recebe a mensagem?
 
 ## Stakeholders em Freeman
 
-R. Edward Freeman consolidou na administração estratégica uma definição ampla de stakeholder: grupo ou indivíduo que **pode afetar ou ser afetado pela realização dos objetivos da organização**. O ponto central é a relação de consequência em duas direções: a organização pode afetar o grupo, e o grupo pode afetar a organização.
+[R. Edward Freeman](https://www.cambridge.org/core/books/abs/strategic-management/stakeholder-management-framework-and-philosophy/A5FC17FDDAADAE1777CF66EA217C8567) consolidou na administração estratégica uma definição ampla de stakeholder: grupo ou indivíduo que **pode afetar ou ser afetado pela realização dos objetivos da organização**. O ponto central é a relação de consequência em duas direções: a organização pode afetar o grupo, e o grupo pode afetar a organização.
 
 Exemplos de stakeholders de uma organização pública incluem servidores, cidadãos usuários de serviços, fornecedores, órgãos reguladores, órgãos de controle, comunidades, parceiros e outros grupos que tenham interesses ou consequências vinculados às decisões institucionais.
 
@@ -33,7 +33,9 @@ Grunig trabalha com quatro estados básicos:
 3. **Público consciente (aware)**: o grupo reconhece que o problema existe.
 4. **Público ativo**: reconhece o problema e se organiza ou age em relação a ele.
 
-A teoria também utiliza variáveis como **reconhecimento do problema, reconhecimento de restrições e nível de envolvimento** para explicar diferenças no comportamento comunicacional.
+Os quatro estados descrevem relações possíveis com um problema. Uma pessoa pode permanecer em qualquer deles enquanto as circunstâncias se mantêm. Na [extensão proposta por Kim e Grunig (2011)](https://academic.oup.com/joc/article-abstract/61/1/120/4098453), a pergunta passa a abranger como as pessoas buscam, selecionam e compartilham informações para resolver problemas. [DOI do artigo](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1460-2466.2010.01529.x).
+
+A teoria clássica também utiliza variáveis como **reconhecimento do problema, reconhecimento de restrições e nível de envolvimento** para explicar diferenças no comportamento comunicacional.
 
 > [!WARNING]
 > Não transforme esses estados numa tipologia universal de todos os “stakeholders”. Trata-se da **Teoria Situacional dos Públicos de Grunig**, usada para explicar comportamento comunicacional diante de problemas.
@@ -57,7 +59,7 @@ Uma ferramenta de priorização frequentemente associada a Mendelow organiza sta
 | baixo | alto | manter informado |
 | baixo | baixo | monitorar com menor esforço |
 
-A matriz é uma ferramenta de gestão, não uma classificação ontológica dos públicos. Um stakeholder com baixo poder continua sendo stakeholder; apenas recebe estratégia de relacionamento diferente.
+A matriz é uma ferramenta de gestão, não uma classificação ontológica dos públicos. Um stakeholder com baixo poder continua sendo stakeholder; a equipe pode ajustar a frequência de contato. A posição no quadro tampouco determina o direito de acesso à informação.
 
 ## Públicos internos e externos
 
@@ -83,17 +85,13 @@ Também são plausíveis questões sobre a matriz poder × interesse. O erro com
 
 **Interno/externo × ativo/passivo:** são eixos diferentes. “Interno” não significa ativo, e “externo” não significa passivo.
 
-## Auditoria autoral: Freeman, Grunig e critérios de público (11/11/2026)
+## Caso de aplicação e fixação
 
-A [formulação de Freeman publicada pela Cambridge University Press](https://www.cambridge.org/core/books/abs/strategic-management/stakeholder-management-framework-and-philosophy/A5FC17FDDAADAE1777CF66EA217C8567) define **stakeholder** de maneira inclusiva: pessoa ou grupo que pode **afetar ou ser afetado** pelos objetivos da organização. Ela não exige que exista contrato comercial, compra, voto ou uma influência politicamente igual entre todos os grupos. Na gestão pública, essa classificação identifica relações e consequências, **não uma ordem automática de prioridade ou autorização para restringir informação**.
-
-A [teoria situacional dos públicos de Grunig e sua expansão por Kim e Grunig (2011)](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1460-2466.2010.01529.x) trabalha com **reconhecimento do problema, reconhecimento de restrições e envolvimento** para explicar atividade comunicacional. Os rótulos **não-público, público latente, consciente e ativo**, apresentados na nota, devem ser entendidos como uma tipologia teórica de situação e problema, não como fases que toda pessoa precise percorrer linearmente. O artigo de 2011 expande a teoria anterior e adiciona refinamentos; **não atribuir automaticamente todas as variáveis dessa extensão ao modelo original de 1984**.
-
-**Público-alvo** é uma decisão de planejamento e **audiência** é um conceito de recepção ou exposição, dependente da métrica. Pode haver sobreposição de categorias, mas sua unidade de análise é distinta. Uma pessoa pode ser *stakeholder* de um serviço afetado mesmo sem estar incluída na campanha segmentada para informar sobre ele.
+A Câmara antecipa uma audiência para o início da tarde. Uma trabalhadora que planejava comparecer após o expediente é **parte afetada**, mesmo que ainda desconheça a mudança. Moradores que identificam o conflito de horário formam um **público consciente**; os que se organizam para pedir transmissão à noite atuam como **público ativo**. A equipe escolhe os inscritos para receber o aviso por e-mail: esse é o **público-alvo**. A **audiência observada** na transmissão inclui quem assistiu, segundo o instrumento de medição, inclusive pessoas que souberam dela por outros canais.
 
 **Três itens C/E inéditos:** **(1)** “Para Freeman, uma comunidade afetada por uma obra pública só é stakeholder quando possui vínculo contratual com o órgão executor.” **Errado.** Consequência basta para integrar a categoria. **(2)** “Na teoria situacional de Grunig, reconhecer um problema e perceber restrições de ação são dimensões pertinentes para explicar a atividade comunicacional.” **Certo.** **(3)** “Todo público-alvo de uma campanha deve obrigatoriamente corresponder ao segmento de maior poder da matriz poder-interesse.” **Errado.** Prioridade comunicacional também depende de direito, finalidade, vulnerabilidade e tarefa.
 
-**Prova relacionada já conferida:** [DPDF 2022, item 64 C](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md), sobre engajamento de stakeholders. É relação temática, não prova de cobrança explícita do modelo situacional de Grunig. Não acrescentar o item histórico novamente à contagem.
+**Prova relacionada já conferida:** [DPDF 2022, item 64 C](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md), sobre engajamento de stakeholders. É relação temática, não prova de cobrança explícita do modelo situacional de Grunig.
 
 ## Relações com outros temas
 

@@ -53,8 +53,8 @@ O **art. 50, § 2º**, refere-se às pessoas indicadas no caput. A forma de enca
 
 ```mermaid
 flowchart TD
-    Req["Deputado ou Comissão apresenta Requerimento de Informação"] --> Mesa["Mesa da Câmara despacha e examina requisitos formais (RICD art. 115)"]
-    Mesa --> Env["Envio à autoridade do art. 50: ministro, titular diretamente subordinado ou Presidente do Comitê Gestor do IBS"]
+    Req["Deputado ou Comissão apresenta Requerimento de Informação"] --> Mesa["Na Câmara, o Presidente despacha, ouvida a Mesa (RICD, art. 115)"]
+    Mesa --> Env["A Mesa encaminha à autoridade do art. 50 (ao ministro, por meio do Primeiro-Secretário, RICD, art. 116)"]
     Env --> Prazo{"Prazo de 30 dias para resposta"}
     Prazo -->|Resposta tempestiva e satisfatória| Arquiva["Conhecimento e arquivamento"]
     Prazo -->|Recusa / Não atendimento / Falsa informação| Crime["Crime de responsabilidade (CF, art. 50, § 2º)"]
@@ -64,6 +64,7 @@ flowchart TD
 - **Prazo constitucional:** **30 dias corridos** para envio das informações requeridas;
 - **Tipificação penal-constitucional:** A **recusa**, o **não atendimento no prazo de 30 dias**, ou a **prestação de informações falsas** configura expressamente **crime de responsabilidade**;
 - **Intermediação obrigatória:** Deputado individual ou Comissão não envia ofício direto ao Ministério com força coercitiva do art. 50, § 2º; a expedição formal decorre de ato da **Mesa Diretora** da Casa Legislativa.
+- **Dois prazos, dois atos:** na Câmara, o Presidente despacha o requerimento em até **cinco sessões**, ouvida a Mesa; se houver indeferimento, o prazo para recurso ao Plenário é de **cinco sessões** desde a publicação do despacho. Os **30 dias** dizem respeito à resposta da autoridade, não ao despacho interno. No requerimento ao ministro, peça informação sobre ato ou fato de sua competência, não instruções, conselhos ou intenções futuras (RICD, arts. 115 e 116).
 
 ---
 
@@ -79,10 +80,10 @@ A **Proposta de Fiscalização e Controle (PFC)** é uma **espécie de proposiç
 
 1. **Iniciativa:** qualquer membro ou deputado pode apresentar PFC à comissão competente, identificando **o ato** e justificando **a providência**. Não é necessário que o deputado pertença à comissão.
 2. **Relatório prévio:** o relator avalia oportunidade, conveniência e alcance jurídico, administrativo, político, econômico, social ou orçamentário, além do plano de execução e da metodologia.
-3. **Execução:** aprovada a proposta na forma regimental, a fiscalização é implementada e podem ser solicitadas ao Tribunal de Contas da União (TCU) as providências e informações previstas na Constituição. Nos atos de **convocação, prestação de informações, requisição de documentos públicos, diligências e perícias**, a comissão deve assinar **prazos não inferiores a dez dias** (RICD, art. 61, § 2º). Esse mínimo regimental não se confunde com os **30 dias** do requerimento escrito das Mesas a ministros e outras autoridades previsto na CF, art. 50, § 2º.
+3. **Execução:** aprovado pela comissão o relatório prévio, o mesmo relator fica encarregado de implementar a fiscalização e podem ser solicitadas ao Tribunal de Contas da União (TCU) as providências e informações previstas na Constituição. Nos atos de **convocação, prestação de informações, requisição de documentos públicos, diligências e perícias**, a comissão deve assinar **prazos não inferiores a dez dias** (RICD, art. 61, § 2º). Esse mínimo regimental não se confunde com os **30 dias** do requerimento escrito das Mesas a ministros e outras autoridades previsto na CF, art. 50, § 2º.
 4. **Resultado:** a fiscalização se encerra com relatório sobre o ato examinado, o desempenho e os efeitos pertinentes; sua apresentação não constitui automaticamente uma CPI nem aprovação de lei.
 
-A **Comissão de Fiscalização Financeira e Controle (CFFC)** é comissão **permanente da Câmara**. Ela implementa, em cada sessão legislativa, o **Plano Anual de Fiscalização e Controle (PAFC)**, aprovado em **até cinco sessões contadas da reinstalação da comissão** (RICD, art. 61-A). Até o fim da sessão legislativa, apresenta o **Relatório Anual de Fiscalização e Controle (RAFC)**, encaminhado ao TCU e ao órgão de controle interno do Executivo.
+A **Comissão de Fiscalização Financeira e Controle (CFFC)** é comissão **permanente da Câmara**. Ela implementa, em cada sessão legislativa, o **Plano Anual de Fiscalização Financeira e Controle (PAFC)**, aprovado em **até cinco sessões contadas da reinstalação da comissão** (RICD, art. 61-A). O **Relatório Anual de Fiscalização e Controle (RAFC)** deve ser aprovado até o fim da sessão legislativa e é encaminhado ao TCU e ao órgão de controle interno do Executivo.
 
 | Expressão | Natureza e finalidade | Atenção na prova |
 | :--- | :--- | :--- |

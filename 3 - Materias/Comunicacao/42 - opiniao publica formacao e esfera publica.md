@@ -5,7 +5,7 @@ title: "Opinião pública: formação social, públicos, esfera pública e sonda
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 # Opinião pública: formação social, públicos, esfera pública e sondagens
@@ -85,7 +85,7 @@ Em *Mudança estrutural da esfera pública* (**1962**), **Jürgen Habermas** rec
 
 ### Pierre Bourdieu: o que uma sondagem pressupõe
 
-No ensaio *A opinião pública não existe* (conferência em **1972**, publicação em **1973**), **Pierre Bourdieu** critica a passagem mecânica de respostas de questionários para a ideia de uma vontade coletiva única. Ele questiona três pressupostos frequentemente implícitos na prática de sondagens: que todos consigam ou precisem ter opinião sobre toda questão; que opiniões diferentes tenham força social equivalente; e que exista consenso sobre quais perguntas merecem ser feitas.
+No ensaio [*A opinião pública não existe*](https://classiques.uqam.ca/collection_methodologie/bourdieu_pierre/complicite_repr_sondages/complicite_repr_sondages_texte.html), apresentado em 1972 e publicado em 1973, **Pierre Bourdieu** questiona três pressupostos das sondagens. O primeiro é que qualquer pessoa pode formar uma opinião sobre um assunto quando lhe perguntam. O segundo é que todas as opiniões têm o mesmo peso social. O terceiro aparece antes mesmo da coleta: fazer as mesmas perguntas a todos pressupõe acordo sobre quais problemas merecem ser colocados. Contar cada resposta uma vez não resolve essa questão sobre quem definiu a pauta. [Tradução do ensaio](https://is.muni.cz/el/fss/podzim2019/POLn4102/um/blok1/Bourdieu_PO_Does_Not_Exist.pdf).
 
 O título é uma **provocação metodológica e sociológica**, não a alegação literal de que ninguém possua opiniões. Uma pesquisa pode produzir dados úteis se o método e as condições sociais da produção das respostas forem examinados criticamente.
 
@@ -96,6 +96,8 @@ O título é uma **provocação metodológica e sociológica**, não a alegaçã
 Uma **sondagem** aplica perguntas a pessoas segundo um procedimento. Para interpretar seu resultado, definir **universo** (a população sobre a qual se deseja falar), **amostra** (quem participou), **seleção** (como os participantes foram escolhidos), **instrumento** (redação, ordem, opções e contexto das perguntas), **momento da coleta** e **não resposta**. A inferência para a população depende do desenho e de seus limites.
 
 **Pesquisa amostral probabilística** usa seleção com probabilidades conhecidas, permitindo certas estimativas de erro amostral sob hipóteses do desenho. Uma **enquete de participação espontânea** pode revelar opiniões dos participantes, mas não oferece, apenas pelo número de respostas, a mesma base para inferência estatística. Uma **entrevista qualitativa** investiga motivos, sentidos e condições sem pretender estimar frequências populacionais.
+
+Imagine que um formulário aberto receba mil votos voluntários sobre o horário de uma audiência. A proporção favorável descreve quem respondeu. Para estendê-la aos moradores, seria preciso justificar como os participantes representam essa população. O volume de votos, por si só, não autoriza aplicar a margem de erro convencional de uma amostra probabilística. Essa é uma questão de **seleção**. Mesmo com seleção rigorosa, permanece a pergunta de Bourdieu: por que se consultou a população sobre o horário, se o principal problema para alguns moradores poderia ser o transporte? Veja o [guia de amostragem da Associação Americana de Pesquisa de Opinião Pública (AAPOR)](https://aapor.org/wp-content/uploads/2022/12/Sampling-Methods-for-Political-Polling-508.pdf) e [[3 - Materias/Comunicacao/104 - pesquisa de opiniao publica objeto perguntas e limites|Pesquisa de opinião pública: objeto, perguntas e limites]].
 
 **Três distinções essenciais:**
 
@@ -138,18 +140,6 @@ Uma **sondagem** aplica perguntas a pessoas segundo um procedimento. Para interp
 **Item 3, inédito:** “Uma grande enquete aberta na página de uma campanha constitui, pelo número elevado de respostas, prova de que a distribuição das preferências da população foi estimada sem viés de seleção.”
 
 **Gabarito: Errado.** Número de respostas não elimina autosseleção. Sem desenho adequado, não é legítima a inferência pretendida. Mecanismo: transposição indevida da quantidade de participantes para a validade da amostragem.
-
-## Conferência dirigida: os três pressupostos criticados por Bourdieu (11/11/2026)
-
-O ensaio de Pierre Bourdieu, **“L'opinion publique n'existe pas”** (conferência em 1972, publicação em 1973), distingue **três pressupostos** dos levantamentos de opinião: (1) todas as pessoas poderiam produzir opinião sobre qualquer assunto; (2) todas as opiniões teriam igual peso ou valor analítico; e (3) haveria consenso sobre quais problemas merecem ser formulados como perguntas. O terceiro pressuposto envolve **imposição da problemática** pelo próprio questionário. A crítica não é prova de que toda sondagem seja inútil; o texto admite pesquisa rigorosa sob condições e ressalvas. Fonte: [reprodução acadêmica do ensaio, Masaryk University](https://is.muni.cz/el/fss/podzim2019/POLn4102/um/blok1/Bourdieu_PO_Does_Not_Exist.pdf).
-
-| Item | Gabarito | Situação da revisão |
-| --- | --- | --- |
-| 1 | Errado | Argumento sobre esfera pública e igualdade é coerente, mas o exame direto de *Mudança estrutural da esfera pública*, de Habermas, segue pendente. |
-| 2 | Certo | Sustentado diretamente pela enumeração de Bourdieu: disponibilidade de opiniões e definição das perguntas são pressupostos contestados. |
-| 3 | Errado | Coerente com a crítica à inferência a partir de uma enquete autosselecionada; demanda também fontes metodológicas de amostragem para auditoria integral. |
-
-**Ajuste de precisão:** diferenciar a crítica de Bourdieu à construção social do problema e ao peso desigual das opiniões de um erro técnico isolado de tamanho de amostra. A nota conserva os três itens; somente o item 2 foi cotejado diretamente com a fonte original nesta passagem.
 
 ## Aplicação discursiva
 

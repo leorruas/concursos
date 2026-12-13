@@ -5,7 +5,7 @@ title: "Estudos culturais e Stuart Hall: codificação, decodificação e recep�
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 # Estudos culturais e Stuart Hall: codificação, decodificação e recepção
@@ -103,13 +103,9 @@ O destinatário **compreende a leitura preferencial e recusa seu enquadramento g
 
 ## Nota bibliográfica importante: 1973 e 1980 não têm enumeração idêntica
 
-A formulação de **1980** é normalmente ensinada por meio de **três posições de decodificação**: dominante-hegemônica, negociada e oposicional.
+No [texto de trabalho de 1973](https://epapers.bham.ac.uk/id/eprint/2962/), Hall anuncia quatro posições-tipo. Depois da dominante, discute o **código profissional** e apresenta a **negociada** como terceira. O código profissional descreve como os produtores selecionam e apresentam o material segundo critérios técnicos próprios. Essas escolhas podem reproduzir a interpretação dominante mesmo quando a equipe as considera decisões de ofício.
 
-O texto de trabalho de **1973** apresenta um arranjo de **quatro posições-tipo**, com o **código profissional** discutido de modo distinto. Uma análise acadêmica de 2016 destaca que, na versão de **1980**, o código profissional passa a aparecer como **subcategoria do código dominante**, enquanto no texto mimeografado de 1973 constitui posição própria.
-
-**Código profissional** relaciona-se aos procedimentos e critérios profissionais de produção e apresentação midiática, como escolhas sobre valor-notícia, qualidade visual e padrões de apresentação, que podem operar sem exibir abertamente sua ligação com significados dominantes.
-
-**Regra de prova:** se a pergunta mencionar **Hall (1980) e posições de leitura**, a classificação central é de **três**. Se mencionar a estrutura específica do texto **de 1973**, não se deve negar a discussão separada do código profissional. No estudo introdutório, não confundir o código profissional com um quarto tipo universal e obrigatório de **posição do público na versão de 1980**.
+Na [versão de 1980, pp. 171–173 desta reprodução](https://spkb.blot.im/_readings/EncodingDecoding_HALL_1980.pdf), Hall propõe três posições hipotéticas de **decodificação**: dominante-hegemônica, negociada e oposicional. Discute o código profissional dentro da posição dominante-hegemônica. Para distinguir as duas operações, pense em uma reportagem que apresenta um protesto como problema de trânsito. A escolha dos planos e das fontes pela equipe ilustra o código profissional. Um espectador que entende esse enquadramento e reinterpreta o episódio como reivindicação de um direito faz uma leitura oposicional. Atribuir essa leitura a espectadores reais exige investigar a recepção: Hall apresenta as posições para teste e refinamento empírico.
 
 A diferença entre versões reforça a importância de **identificar o texto citado e o critério da enumeração**, em vez de tratar resumos disponíveis na internet como equivalentes.
 
@@ -164,18 +160,6 @@ A sequência altera um elemento de cada vez para mostrar que a classificação d
 **Item C/E 3, inédito:** “O fato de Hall distinguir momentos de codificação e decodificação significa que, para ele, a transmissão técnica bem-sucedida determina a interpretação do público, tornando irrelevantes os códigos sociais mobilizados pelo destinatário.”
 
 **Gabarito: Errado.** O item inverte a tese central: os momentos estão articulados, mas não são necessariamente simétricos, e os códigos da recepção importam.
-
-## Auditoria dirigida da versão de 1980: três posições e código profissional (11/11/2026)
-
-O ensaio [*Encoding/Decoding*, edição de 1980, reprodução acadêmica](https://spkb.blot.im/_readings/EncodingDecoding_HALL_1980.pdf), páginas impressas **171–173**, identifica **três posições hipotéticas de decodificação**: dominante-hegemônica, negociada e oposicional. Hall afirma que essas posições **necessitam ser testadas e refinadas empiricamente**. O **código profissional** é discutido **dentro da apresentação da posição dominante-hegemônica**, com relativa autonomia técnico-profissional e inserção na hegemonia, não apresentado ali como quarta posição hipotética de decodificação. A nota mantém separada a genealogia de 1973, cujo cotejo textual integral continua pendente.
-
-| Item | Gabarito | Evidência da versão 1980 |
-| --- | --- | --- |
-| 1 | **Certo** | A posição negociada combina aceitação de definições gerais dominantes com exceções ou aplicações locais. |
-| 2 | **Errado** | A posição oposicional pressupõe compreender o sentido literal e conotativo preferencial e reinterpretá-lo a partir de outro quadro de referência; não é erro de vocabulário. |
-| 3 | **Errado** | Hall rejeita a equivalência necessária entre codificação e decodificação e ressalta assimetrias dos códigos de recepção. |
-
-**Resultado:** três gabaritos confirmados com a fonte de 1980, nenhuma inversão. **Ressalva importante:** as três posições são hipóteses analíticas propostas pelo autor, não uma classificação automática de pessoas; atribuí-las a um público real exige pesquisa. A versão de 1973 permanece objeto bibliográfico distinto, e a relação exata do código profissional entre as versões não deve ser achatada em uma lista única.
 
 ## Aplicação discursiva e relações
 

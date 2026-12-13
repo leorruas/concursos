@@ -12,18 +12,13 @@ updated: 2026-11-11
 
 ## Câmara dos Deputados 2026/2027: produção discursiva
 
-**Produções complementares publicadas:** [[08 - resposta comparativa e fronteiras conceituais|Resposta comparativa e fronteiras conceituais]] e [[09 - resposta normativa aplicada em 20 linhas|Resposta normativa aplicada em até 20 linhas]].
-
-**Oficinas técnicas dentro do artigo 06:** [[06 - planejamento e escrita de peca tecnica#Oficina CAM-DIS-006: diagnóstico de comunicação escrito como peça|Oficina: diagnóstico de comunicação em peça técnica]], [[06 - planejamento e escrita de peca tecnica#Oficina CAM-DIS-007: plano de comunicação como resposta técnica|Oficina: plano de comunicação em peça técnica]] e [[06 - planejamento e escrita de peca tecnica#Oficina CAM-DIS-008: justificativa técnica, indicadores e avaliação|Oficina: justificativa técnica, indicadores e avaliação]]. São aprofundamentos do artigo já existente e **não** artigos independentes; seu status editorial não prova domínio.
-
-
 Para **Divulgação Institucional (Cargo 1)** e **Registro e Redação (Cargo 11)**, a estrutura é a mesma: **duas questões de até 20 linhas**, valendo **15 pontos cada**, e **uma peça técnica de até 50 linhas**, valendo **30 pontos**. O mínimo na discursiva é **30 de 60 pontos**. Os temas vêm dos **conhecimentos específicos de cada cargo**. O edital não obriga que as questões curtas sejam conceituais: podem pedir, por exemplo, comparação ou aplicação a um caso. [Edital consolidado, itens 9.1 e 9.8.5](https://cdn.cebraspe.org.br/concursos/cd_26_analista/arquivos/560D92CE673D575FC9D1F95DF564F68524BC7CA9146A6E113C2F0C04313D67EB.pdf#page=40).
 
 As grades e respostas-modelo dessas unidades são didáticas, não espelhos oficiais. O gênero da peça deve ser identificado pelo comando da prova. Se já consegue explicar o assunto em voz alta, use essa explicação como rascunho: separe os quesitos, escreva uma resposta direta para cada um e só então confira se o texto cabe nas linhas.
 
 ## Roteiro de estudo e produção para o Cargo 1
 
-As técnicas abaixo servem aos dois cargos, mas os **exemplos de comunicação institucional** foram feitos para o Cargo 1. Para Registro e Redação, use a mesma sequência com temas do programa específico do Cargo 11. Leia os [[01 - leitura do tema e projeto de texto|fundamentos de leitura e projeto de texto]] se tiver dificuldade antes mesmo de planejar a resposta.
+Comece pelo [[04 - decomposicao de comandos e quesitos cebraspe|artigo 04]] se a dificuldade é responder a todos os pontos do enunciado. Se a dificuldade é entender o recorte ou planejar o texto, leia antes os [[01 - leitura do tema e projeto de texto|fundamentos de leitura e projeto de texto]]. Os [[02 - tese e linha argumentativa|artigos de tese]] e de [[03 - estrategias de argumentacao|argumentação]] são apoio: use-os quando o comando pedir uma posição sustentada, não como fórmula para toda resposta técnica. O roteiro abaixo usa exemplos de Divulgação Institucional (Cargo 1); para Registro e Redação (Cargo 11), aplique-o aos temas do seu programa.
 
 | Etapa | Artigo existente | Evidência que produzir no treino |
 | --- | --- | --- |
@@ -33,6 +28,8 @@ As técnicas abaixo servem aos dois cargos, mas os **exemplos de comunicação i
 | Fundamentar norma aplicada | [[09 - resposta normativa aplicada em 20 linhas|09: resposta normativa]] | Fatos, dispositivo seguro, hipótese, condição e conclusão limitada |
 | Produzir peça técnica | [[06 - planejamento e escrita de peca tecnica|06: modelos de 44 e 45 linhas, diagnóstico, plano e avaliação]] | Ajustar gênero à finalidade e estabelecer nexo entre medidas e verificação |
 | Corrigir e retestar | [[07 - revisao e autocorrecao de discursivas e pecas|07: grades e folhas completas 20/50]] | Identificar evidência literal de cada quesito e distinguir erro conceitual de erro de língua |
+
+**Para praticar a peça técnica**, as três oficinas do [[06 - planejamento e escrita de peca tecnica|artigo 06]] treinam [[06 - planejamento e escrita de peca tecnica#Oficina CAM-DIS-006: diagnóstico de comunicação escrito como peça|diagnóstico]], [[06 - planejamento e escrita de peca tecnica#Oficina CAM-DIS-007: plano de comunicação como resposta técnica|plano]] e [[06 - planejamento e escrita de peca tecnica#Oficina CAM-DIS-008: justificativa técnica, indicadores e avaliação|justificativa e avaliação]]. Escolha a oficina pela dificuldade que apareceu no treino.
 
 **Prática semanal dentro do orçamento de três horas:** escrever uma resposta de até 20 linhas e uma peça de até 50 linhas, incluindo correção e reescrita dirigidas. Por exemplo, reservar 80 minutos à resposta curta e 100 à peça. Distribuições são **sugestões didáticas**, não tempos fixados pelo edital. Alternar contextos e verbos; não repetir mecanicamente os modelos depois de lê-los.
 

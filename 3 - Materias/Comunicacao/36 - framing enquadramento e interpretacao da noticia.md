@@ -5,7 +5,7 @@ title: "Framing: enquadramento, seleção de aspectos e interpretação"
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 # Framing: enquadramento, seleção de aspectos e interpretação
@@ -39,7 +39,7 @@ Pré-requisitos: [[3 - Materias/Comunicacao/25 - comunicacao informacao e produc
 
 ## Quatro lugares em que o enquadramento pode atuar
 
-No artigo de Entman, frames podem ser observados em **comunicador, texto, receptor e cultura**.
+No [artigo de Entman (1993), pp. 52–53](https://fbaum.unc.edu/teaching/articles/J-Communication-1993-Entman.pdf), o autor distingue pelo menos quatro lugares em que o enquadramento pode atuar: **comunicador, texto, receptor e cultura**. Esses lugares não se confundem com as quatro funções da seção anterior.
 
 **Comunicador:** quem produz uma mensagem mobiliza esquemas interpretativos e escolhas, conscientes ou não. Uma equipe pode enfatizar prazo ou acesso em função do que entende como principal problema.
 
@@ -87,7 +87,7 @@ A classificação desses quatro lugares **não equivale às quatro funções**. 
 
 **Priming:** **quais critérios passam a ser usados para julgar outro objeto?** Após intensa atenção a transporte, uma pessoa pode passar a avaliar uma administração principalmente por sua política de mobilidade.
 
-A proximidade entre **framing e agenda-setting de atributos** é discutida na literatura. Há interpretações que os aproximam e outras que destacam diferenças nos mecanismos cognitivos e nas relações causais entre aspectos. A prova pode cobrar a estrutura de um autor específico; por isso, evitar uma regra absoluta de equivalência ou separação total.
+O mesmo conjunto de matérias pode servir a perguntas diferentes. Se o estudo conta quantas matérias destacam o custo do transporte e verifica se o público também dá peso a esse atributo, testa uma hipótese de **agendamento de atributos**. Se investiga como essas matérias usam o custo para retratar a política como desperdício ou investimento e sugerir respostas diferentes, examina o **enquadramento**. As abordagens podem se sobrepor, mas a questão de prova deve ser julgada pelo critério de análise adotado. Ver [Weaver (2007)](https://onlinelibrary.wiley.com/doi/10.1111/j.1460-2466.2006.00333.x).
 
 ## Framing versus outras classificações
 
@@ -112,18 +112,6 @@ A banca pode inverter **diagnóstico causal e solução**, confundir **quatro fu
 **Item C/E 3, inédito:** “A comparação entre enquadramentos exige verificar quais aspectos foram selecionados e quais relações interpretativas receberam destaque, sendo possível analisar mensagens factual e formalmente corretas.”
 
 **Gabarito: Certo.** O conceito não exige mentira nem opinião explícita. A escolha de fatos verdadeiros pode promover diferentes leituras.
-
-## Auditoria dirigida: Entman e funções versus lugares do enquadramento (11/11/2026)
-
-Em [*Framing: Toward Clarification of a Fractured Paradigm* (1993)](https://fbaum.unc.edu/teaching/articles/J-Communication-1993-Entman.pdf), **Entman diferencia quatro funções possíveis** do enquadramento (definir problemas, diagnosticar causas, fazer julgamentos morais e sugerir soluções) de **quatro lugares** em que o enquadramento atua (comunicador, texto, receptor e cultura). O texto ressalva que **um enquadramento não precisa conter todas as quatro funções**, e que a interpretação do receptor pode diferir daquela expressa no texto.
-
-| Item | Gabarito | Cotejo delimitado |
-| --- | --- | --- |
-| 1 | Certo | Confirmado: funções possíveis, sem obrigatoriedade de presença simultânea. |
-| 2 | Errado | Confirmado: comunicador, texto, receptor e cultura são lugares de operação, não quatro causas obrigatórias do acontecimento. |
-| 3 | Certo | Compatível com a seleção e saliência descritas pelo autor: o enquadramento pode operar sem falsidade factual explícita. |
-
-**Resultado:** três respostas mantidas após confronto dos conceitos com a fonte de Entman. **Correção de leitura:** não converter as quatro funções em checklist obrigatório nem equiparar automaticamente o enquadramento produzido à interpretação efetiva do público. Fonte primária: Entman (1993), p. 52–53; a comparação com agenda-setting e priming depende também da literatura posterior, não certificada integralmente aqui.
 
 ## Aplicação discursiva
 

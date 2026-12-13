@@ -5,7 +5,7 @@ title: "Agenda-setting: saliência dos temas, agendas e limites da influência"
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 # Agenda-setting: saliência dos temas, agendas e limites da influência
@@ -32,7 +32,7 @@ Pré-requisitos: [[3 - Materias/Comunicacao/25 - comunicacao informacao e produc
 
 ### Agenda do público
 
-É a hierarquia de problemas e assuntos que pessoas consideram importantes. Pode ser investigada por surveys, entrevistas e indicadores de preocupação pública, com atenção à formulação das perguntas e à composição da amostra.
+É a hierarquia de problemas e assuntos que pessoas consideram importantes. Pode ser investigada por levantamentos por questionário, entrevistas e indicadores de preocupação pública, com atenção à formulação das perguntas e à composição da amostra.
 
 **Pergunta:** quais assuntos o público considera prioritários? **Limite:** um tema pode ser avaliado como importante sem que haja aprovação de determinada política sobre ele.
 
@@ -54,6 +54,8 @@ A investigação inicial de agenda-setting enfatiza a relação entre a **saliê
 
 Desenvolvimentos posteriores propõem um segundo nível, chamado **attribute agenda-setting** ou agendamento de atributos. O tema permanece em pauta, mas diferentes **características atribuídas ao objeto** recebem destaque: por exemplo, aspectos econômicos, ambientais, técnicos ou morais de uma obra.
 
+No [estudo de McCombs, López-Escobar e Llamas (2000)](https://academic.oup.com/joc/article-abstract/50/2/77/4109998), o objeto são os candidatos na eleição espanhola de 1996. A pesquisa comparou o destaque de descrições substantivas e afetivas na mídia e entre eleitores. A pergunta era quais características de cada candidato se destacavam. Os autores recomendam desenhos longitudinais para investigar a influência em nível agregado e individual.
+
 Se vários veículos destacam principalmente **custos** de um projeto e o público passa a mencionar **custos** como sua característica principal, a pesquisa pode investigar uma relação de saliência de atributos.
 
 **Critério:** quais propriedades de um objeto se tornam proeminentes nas mensagens e entre as pessoas? **Limite:** a proximidade entre agendamento de atributos e **framing** é objeto de debate teórico. Não existe obrigação de tratar todo framing como segundo nível de agenda-setting, nem todo destaque de atributo como quadro completo de definição causal e moral.
@@ -72,7 +74,7 @@ A combinação **não foi uma lista formalizada no estudo de Chapel Hill de 1968
 
 McCombs e Shaw compararam indicadores de agenda pública entre eleitores indecisos e cobertura de meios em Chapel Hill. Os resultados mostraram **correspondências compatíveis** com a função de agenda-setting.
 
-Os próprios autores reconheceram que a correspondência encontrada em dados agregados **não demonstrava por si só causalidade**. Pesquisas longitudinais, temporais e outras estratégias podem examinar com maior cuidado a direção da influência e fatores de confusão.
+Na [pesquisa original de McCombs e Shaw (1972), pp. 180–182](https://www.thetawelle.de/wp-upload/McCombsShaw1972.pdf), a correspondência entre as duas agendas é **agregada**: compara prioridades da cobertura com prioridades do grupo de eleitores. Essa comparação não demonstra que cada eleitor mudou de opinião por causa de determinado veículo. Séries temporais e medidas de exposição podem ajudar a investigar a direção da influência e hipóteses concorrentes.
 
 **Três situações diferentes:**
 
@@ -122,23 +124,15 @@ Uma questão pode definir agendamento corretamente e afirmar que ele **determina
 
 **Gabarito: Errado.** O distrator confunde associação estatística com identificação causal.
 
-## Cotejo dirigido: McCombs e Shaw (1972)
-
-O estudo **“The Agenda-Setting Function of Mass Media”** examinou a relação entre o **destaque concedido a temas na cobertura** e a **importância atribuída a esses assuntos pelos eleitores**. Os autores reportam correlações entre saliências, inclusive valores de **+0,967** e **+0,979** para comparações agregadas, e reconhecem limites do desenho observacional. Esses coeficientes não provam, por si, que a cobertura tenha causado a preocupação dos entrevistados.
-
-**Itens conferidos na fonte de 1972:** item 1, **Certo**, é compatível com a hipótese de saliência temática; item 3, **Errado**, pois associação entre duas agendas não demonstra causalidade isoladamente. **Item 2 fica pendente de cotejo em obra posterior**, já que o segundo nível, relativo à saliência de atributos, corresponde a desenvolvimento posterior da tradição, não ao estudo original de 1972. Não se alteraram os gabaritos dos itens 1 e 3 neste exame.
-
-**Fonte primária verificada:** [McCombs e Shaw, *Public Opinion Quarterly*, 36(2), 1972, pp. 176–187, especialmente pp. 176 e 180–182](https://www.thetawelle.de/wp-upload/McCombsShaw1972.pdf), consultado em 11/11/2026. A fonte não basta para certificar integralmente a explicação do segundo nível nem sua distinção de framing.
-
-## Prova real: complementaridade com espiral do silêncio, Correios 2011 (11/11/2026)
+## Prova real: complementaridade com espiral do silêncio, Correios 2011
 
 O **item 63** do [caderno oficial CESPE/UnB Correios 2011, Cargo 28](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf) considera que agenda-setting e espiral do silêncio **podem** ser perspectivas complementares. O [gabarito definitivo, em cópia identificada pelo código do cargo](https://www.estudegratis.com.br/images/provas/20767-cespe-2011-correios-analista-de-correios-comunicacao-social-publicidade-e-propaganda-gabarito.pdf), registra **Certo**. A complementaridade é uma **possibilidade de articular perguntas distintas**: saliência pública de um tema, de um lado; percepção do clima de opinião e disposição de expressar posições, de outro. **Não há identidade automática de variável, mecanismo ou resultado causal**.
 
 Para um enunciado semelhante, verificar se a banca diz “podem ser complementares” (compatível com o item histórico) ou se afirma que **ambas explicam exatamente o mesmo efeito** (conclusão diferente que requer justificativa própria). O julgamento de 2011 não valida sem exame empírico a relação causal entre as duas teorias em qualquer contexto.
 
-## Prova real DPDF 2022: agenda-setting, item 90 (11/11/2026)
+## Prova real DPDF 2022: agenda-setting, item 90
 
-O [item 90 do caderno oficial DPDF, prova aplicada em 2022](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/548_DPDF_005_01.PDF), apresenta a imprensa como capaz de influenciar a organização, pelos destinatários, dos temas considerados relevantes. O [gabarito definitivo da Cebraspe](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/GAB_DEFINITIVO_548_DPDF_005_01.PDF) indica **Certo**. Foi inspecionado o enunciado na página 3 e o julgamento no documento original.
+O [item 90 do caderno oficial da Defensoria Pública do Distrito Federal (DPDF), prova aplicada em 2022](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/548_DPDF_005_01.PDF), apresenta a imprensa como capaz de influenciar a organização, pelos destinatários, dos temas considerados relevantes. O [gabarito definitivo da Cebraspe](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/GAB_DEFINITIVO_548_DPDF_005_01.PDF) indica **Certo**.
 
 **Distinção útil para o edital:** a formulação é compatível com o **primeiro nível de agenda-setting**, relacionado à saliência dos assuntos. Não demonstra, por si, que os receptores adotem a opinião editorial sugerida sobre o assunto, nem dispensa distinguir seleção jornalística, enquadramento e persuasão. **C/E inédito calibrado pela prova:** “Da capacidade da imprensa para destacar quais assuntos merecem atenção, segue-se necessariamente que o público concordará com a posição de cada veículo a respeito desses assuntos.” **Errado.** A questão real reconhece influência sobre relevância percebida, não concordância obrigatória.
 

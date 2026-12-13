@@ -5,7 +5,7 @@ title: "Marshall McLuhan: o meio é a mensagem, extensões e ecologia dos meios"
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 # Marshall McLuhan: meio, mensagem e consequências dos meios
@@ -28,7 +28,7 @@ Pré-requisitos: [[3 - Materias/Comunicacao/25 - comunicacao informacao e produc
 
 **Conteúdo:** aquilo que aparece dentro de um meio: mensagem verbal, notícia, imagem, programa, texto. **Pergunta:** o que está sendo comunicado naquela situação? McLuhan propõe que o conteúdo de um meio pode ser **outro meio**, como a fala em relação à escrita.
 
-**Mensagem estrutural:** mudanças de escala, ritmo ou padrão que a própria presença do meio introduz na organização social. **Pergunta:** que formas de ação, percepção e associação passam a ser possíveis ou predominantes?
+**Mensagem estrutural:** mudanças de escala, ritmo ou padrão que a própria presença do meio introduz na organização social. **Pergunta:** que formas de ação, percepção e associação passam a ser possíveis ou predominantes? Essa é a pergunta do primeiro capítulo de [*Understanding Media* (1964)](https://cdndigital.march.es/fedora/objects/zobel%3A256/datastreams/PDF/content).
 
 Na análise clássica da ferrovia, o meio altera condições de circulação independentemente de transportar uma mercadoria específica. Para a prova, uma mudança na **temática de um noticiário** não equivale automaticamente à **mensagem do meio** na acepção de McLuhan.
 
@@ -60,7 +60,7 @@ A distinção do capítulo *Media Hot and Cold*, de *Understanding Media*, relac
 
 **Participação**, nesse classificador, não é participação democrática, número de comentários, quantidade de cliques ou liberdade de editar um sistema. Uma audiência pode participar politicamente por meio de rádio mesmo quando McLuhan classifica o rádio como quente.
 
-**Limite histórico:** a televisão considerada “fria” por McLuhan era a tecnologia de sua época. Não basta transferir a etiqueta, sem análise, a qualquer tela digital atual. A distinção é conceitual e histórica; **resolução em pixels não equivale mecanicamente** à definição sensorial na abordagem original.
+**Limite histórico:** a televisão considerada “fria” por McLuhan era a tecnologia de sua época. Não basta transferir a etiqueta, sem análise, a qualquer tela digital atual. A distinção é conceitual e histórica; **resolução em pixels não equivale mecanicamente** à definição sensorial na abordagem original. Contar cliques informa quantas ações a interface registrou. Para aplicar a distinção quente/frio, examine quais detalhes a apresentação fornece aos sentidos e quais o público precisa completar.
 
 ## Aldeia global, tipografia e formas de conexão
 
@@ -72,7 +72,7 @@ A diferença entre **novas possibilidades técnicas** e **resultados sociais dem
 
 ## Tétrade: quatro perguntas de outro momento da obra
 
-Em *Laws of Media: The New Science* (**1988**), publicado por **Marshall e Eric McLuhan**, a **tétrade** organiza uma análise em quatro perguntas interligadas.
+Em [*Laws of Media: The New Science*](https://mcluhan.org/laws-of-media/) (**1988**), publicado por **Marshall e Eric McLuhan**, a **tétrade** organiza uma análise em quatro perguntas interligadas.
 
 **Ampliação (*enhance*):** o que a tecnologia intensifica? Exemplo didático: um sistema de agendamento amplia a possibilidade de solicitar horário a distância.
 
@@ -94,7 +94,7 @@ As perguntas **não são etapas cronológicas**. Reversão não é necessariamen
 
 **Etapa 3, acrescenta-se transmissão digital ao vivo:** parte do público acompanha a audiência a distância. Simultaneidade e participação institucional efetiva são variáveis diferentes.
 
-**Etapa 4, acrescenta-se gravação:** cidadãos podem acessar posteriormente. A tecnologia modifica a relação temporal com o evento, mas assistir à gravação não equivale a intervir em uma deliberação.
+**Etapa 4, acrescenta-se uma gravação pesquisável:** o mesmo anúncio que só podia ser ouvido no horário da transmissão pode agora ser localizado e repetido no momento escolhido pelo cidadão. A mudança na janela de acesso e no ritmo de consulta ilustra a mensagem do meio. Para concluir que mais pessoas participaram da deliberação, seria preciso observar a participação efetiva.
 
 **Etapa 5, toda inscrição passa a ser digital:** amplia-se a conveniência para alguns públicos, mas surgem riscos para pessoas sem conectividade. Uma avaliação com a tétrade examina capacidades ampliadas, práticas deslocadas, recuperações e possíveis reversões.
 
@@ -125,18 +125,6 @@ Conexões: [[3 - Materias/Comunicacao/39 - estudos culturais stuart hall codific
 **Item C/E 3, inédito:** “A tétrade de McLuhan envolve ampliação, obsolescência, recuperação e reversão, que funcionam como perguntas analíticas e não como quatro fases cronológicas obrigatórias.”
 
 **Gabarito: Certo.** A estrutura foi preservada, inclusive a ausência de sequência obrigatória.
-
-## Conferência dirigida: meio, participação e tétrade (11/11/2026)
-
-Os três itens C/E foram reexaminados por eixo, distinguindo a teoria de 1964 do desenvolvimento de 1988. A [apresentação da tétrade em McLuhan.org](https://mcluhan.org/laws-of-media/) confirma **ampliação, obsolescência, recuperação e reversão** como quatro perguntas simultâneas de análise, não fases obrigatórias. A [explicação de meios quentes e frios vinculada ao material de McLuhan](https://themmm.marshallmcluhan.com/book/there-is-a-basic-principle-that-distinguishes-a-hot-medium-like-radio-from-a-cool-one-like-the-telephone-or-a-hot-medium-like-the-movie-from-a-cool-one-like-tv-a-hot-medium-is-one-that-extends-one-s/) associa a diferença à definição sensorial e à participação requerida, sem classificar meios pela qualidade democrática.
-
-| Item | Gabarito mantido | Alcance da conferência |
-| --- | --- | --- |
-| 1 | Certo | Compatível com a leitura de *Understanding Media* (1964): a mensagem do meio envolve mudanças de escala, ritmo e padrão, não apenas conteúdo verbal. Conferência por apresentação conceitual e referências da nota, sem leitura integral da edição de 1964. |
-| 2 | Errado | A tipologia quente/frio não é uma escala de democracia ou envolvimento político; comparação compatível com a apresentação do conceito. |
-| 3 | Certo | Quatro perguntas identificadas na apresentação de *Laws of Media* (1988), de Marshall **e Eric** McLuhan. |
-
-**Ressalva:** as classificações quente/frio são históricas e podem exigir interpretação cuidadosa quando transpostas a plataformas contemporâneas. A tétrade de 1988 não deve ser atribuída como formulação completa ao livro de 1964. Nenhum gabarito foi invertido; os três itens são inéditos e não indicam frequência real de cobrança pela Cebraspe.
 
 ## Aplicação discursiva
 

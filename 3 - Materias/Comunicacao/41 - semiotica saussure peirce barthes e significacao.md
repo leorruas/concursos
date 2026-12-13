@@ -5,7 +5,7 @@ title: "Semiótica: Saussure, Peirce, Barthes e produção de significação"
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 # Semiótica: Saussure, Peirce, Barthes e produção de significação
@@ -28,7 +28,7 @@ Pré-requisitos: [[3 - Materias/Comunicacao/25 - comunicacao informacao e produc
 
 ### Significante e significado
 
-**Significante:** a **imagem acústica** que integra o signo. Na formulação clássica, não é simplesmente o som físico emitido pela boca, nem as marcas de tinta ou pixels que representam a palavra escrita. É a forma sonora reconhecida no sistema linguístico.
+**Significante:** no [*Curso de Linguística Geral*, parte I, capítulo I](https://theory.theasintheas.org/wp-content/uploads/2013/02/Pt1-2Saussure-Ferdinand-Course-General-Linguistics.pdf), é a **imagem acústica**, a impressão mental da forma sonora. Podemos dizer “casa” em silêncio para nós mesmos e reconhecer a palavra sem produzir uma onda sonora. O conceito associado é o significado; a casa específica que alguém aponta é o referente.
 
 **Significado:** o **conceito** associado ao significante. Não se confunde diretamente com um objeto material. O significado de “casa” na língua não é a mesma coisa que o imóvel específico onde alguém mora.
 
@@ -86,7 +86,7 @@ A divisão mais conhecida de Peirce pergunta: **qual é o fundamento da relaçã
 
 Um **desenho de ônibus** pode funcionar iconicamente por semelhança. A **posição de uma seta em um corredor real** pode apontar indicialmente para uma direção. A palavra **“ônibus”** depende de convenção linguística e pode funcionar simbolicamente.
 
-**Não são classes absolutas de objetos materiais.** Uma fotografia pode mobilizar semelhança icônica e, conforme seu processo físico de registro e o uso, também uma dimensão indicial. Um logotipo pode funcionar simbolicamente e conter formas icônicas.
+Em [*What Is a Sign?*](https://www.marxists.org/reference/subject/philosophy/works/us/peirce1.htm), Peirce observa que a fotografia se parece com o objeto e que essa semelhança decorre das condições físicas de registro. Se reconhecemos um balcão pelo formato, exploramos a relação **icônica**. Se usamos a foto como vestígio de que aquele balcão esteve diante da lente, exploramos a relação **indicial**. O critério é a relação em exame. Um logotipo também pode funcionar simbolicamente e conter formas icônicas.
 
 **Índice não é índice de livro** nesse contexto. **Símbolo em Peirce** não deve ser confundido automaticamente com o uso distinto do termo na discussão de arbitrariedade de Saussure.
 
@@ -116,9 +116,9 @@ Essas tricotomias **não produzem 27 combinações livremente admissíveis**. Na
 
 **Conotação:** sentidos e associações culturais mobilizados por formas e escolhas. A fotografia pode sugerir autoridade, acolhimento ou distância institucional. A análise precisa mostrar **quais elementos e convenções** sustentam essas leituras; não basta declarar qualquer associação subjetiva.
 
-**Mito:** operação na qual um signo do primeiro sistema pode tornar-se forma ou significante de um **segundo sistema de significação**, que apresenta valores socialmente produzidos como se fossem naturais. **Mito não é sinônimo técnico de mentira ou lenda falsa.**
+Em [**O mito, hoje**](https://www.uv.es/~fores/programa/barthes_myth.html), o signo completo do primeiro sistema passa a funcionar como significante do segundo. A fotografia de um balcão sem fila pode conotar tranquilidade. A leitura mítica surge se a campanha usa a cena para apresentar como natural e permanente uma condição histórica: “aqui, o atendimento é sempre descomplicado”. A imagem de um instante não demonstra como funciona o serviço nos demais horários.
 
-**Exemplo:** uma campanha mostra uma pessoa sorrindo com um celular diante de um serviço público. No primeiro nível, identificam-se o dispositivo e a situação. A composição pode conotar autonomia e facilidade. Num segundo sistema, pode favorecer o mito de que **toda digitalização equivale necessariamente a inclusão**, apagando desigualdades concretas de acesso.
+**Outro exemplo:** uma campanha mostra uma pessoa sorrindo com um celular diante de um serviço público. No primeiro nível, identificam-se o dispositivo e a situação. A composição pode conotar autonomia e facilidade. Num segundo sistema, pode favorecer o mito de que **toda digitalização equivale necessariamente a inclusão**, apagando desigualdades concretas de acesso.
 
 A análise do mito demonstra uma **possibilidade de significação**; para afirmar que o público realmente interpretou a peça dessa forma, é necessário pesquisar a recepção.
 
@@ -166,18 +166,6 @@ A análise do mito demonstra uma **possibilidade de significação**; para afirm
 
 **Gabarito: Certo.** O enunciado reproduz a estrutura do segundo sistema sem confundir mito com falsidade.
 
-## Conferência dirigida: signo, interpretante e mito (11/11/2026)
-
-A [Stanford Encyclopedia of Philosophy, verbete sobre a semiótica de Peirce](https://plato.stanford.edu/entries/peirce-semiotics/) confirma que **signo, objeto e interpretante** formam uma relação triádica e que **ícone, índice e símbolo** se distinguem conforme o vínculo com o objeto (qualidade, conexão factual ou convenção), não conforme o suporte físico da mensagem. O interpretante não se reduz à pessoa intérprete. A [introdução acadêmica da Princeton à semiótica de Saussure](https://www.cs.princeton.edu/~chazelle/courses/BIB/semio2.htm) distingue significante e significado como faces do signo, sem identificá-los automaticamente com a coisa física. A [síntese acadêmica da SIUE](https://aura-lab.siue.edu/theories/semiotic-theories/) situa a contribuição de Barthes sobre conotação e mito.
-
-| Item | Gabarito | Limite da verificação |
-| --- | --- | --- |
-| 1 | Certo | Compatível com Saussure; confirmação por exposição acadêmica, não leitura exaustiva da edição de 1916. |
-| 2 | Errado | Confirmado em fonte acadêmica de referência sobre Peirce; interpretante e classes de signos são categorias distintas das descritas no enunciado. |
-| 3 | Certo | Compatível com o sistema de segunda ordem apresentado em estudos de Barthes; a formulação literal do capítulo “O mito, hoje”, de 1957, continua a exigir cotejo direto nesta auditoria. |
-
-**Estado:** nenhuma inversão demonstrada. Somente o item 2 foi apoiado diretamente por uma fonte especializada de referência examinada nesta rodada; para os itens 1 e 3, o exame permanece **indireto**, com fonte original pendente. O exemplo “fotografia” não é, por si só, uma classificação imutável de ícone: identificar a relação sígnica que está sendo analisada.
-
 ## Aplicação discursiva
 
 Em projetos de informação e sinalização, descrever os elementos e convenções que permitem reconhecimento, analisar os modos pelos quais remetem a objetos e expectativas, avaliar possíveis conotações e testar **com públicos reais** a compreensão e o comportamento desejado. Separar a interpretação proposta pelo analista, a intenção institucional e os efeitos comprovados na recepção.
@@ -188,9 +176,9 @@ Em projetos de informação e sinalização, descrever os elementos e convençõ
 
 ## Fontes e limites
 
-- Ferdinand de Saussure, *Curso de Linguística Geral* (**1916**, edição póstuma de Charles Bally e Albert Sechehaye). [Leitura acadêmica do capítulo sobre o signo](https://theory.theasintheas.org/wp-content/uploads/2013/02/Pt1-2Saussure-Ferdinand-Course-General-Linguistics.pdf).
+- Ferdinand de Saussure, *Curso de Linguística Geral* (**1916**, edição póstuma de Charles Bally e Albert Sechehaye). [Leitura acadêmica do capítulo sobre o signo](https://theory.theasintheas.org/wp-content/uploads/2013/02/Pt1-2Saussure-Ferdinand-Course-General-Linguistics.pdf). [Introdução acadêmica ao signo](https://www.cs.princeton.edu/~chazelle/courses/BIB/semio2.htm).
 - [Stanford Encyclopedia of Philosophy: Charles Sanders Peirce](https://plato.stanford.edu/entries/peirce/) e [Peirce’s Theory of Signs](https://plato.stanford.edu/entries/peirce-semiotics/).
-- Roland Barthes, *Mitologias* (**1957**), ensaio “O mito, hoje”. [Leitura do ensaio](https://courses.interactionivrea.org/controlmania/readings/Barthes/myth_today.pdf).
+- Roland Barthes, *Mitologias* (**1957**), ensaio “O mito, hoje”. [Leitura do ensaio](https://courses.interactionivrea.org/controlmania/readings/Barthes/myth_today.pdf). [Síntese acadêmica de semiótica](https://aura-lab.siue.edu/theories/semiotic-theories/).
 - [[3 - Materias/Comunicacao/30 - jakobson fatores e funcoes da linguagem|Jakobson]]; [[3 - Materias/Comunicacao/36 - framing enquadramento e interpretacao da noticia|framing]].
 
 Os exemplos são didáticos e hipotéticos. A exposição das categorias de Peirce é um recorte introdutório, que não pretende substituir sua teoria integral.

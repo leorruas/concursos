@@ -411,7 +411,7 @@ As questões da banca Cebraspe sobre ética parlamentar na Câmara costumam expl
 
 ## 10. Questões inéditas comentadas no padrão Cebraspe (Certo ou Errado)
 
-**Controle da revisão:** seis gabaritos mantidos após cotejo de seus núcleos com o Código consolidado, especialmente arts. 4º, 5º, 7º, 12–14 e 16. As questões são autorais, não itens oficiais da banca. A validação independente do Regulamento, precedentes e de todos os exemplos da nota segue pendente.
+Os seis itens abaixo são autorais e seguem o formato Certo ou Errado. Use os comentários para distinguir conduta, sanção, autoridade competente e prazo.
 
 ### Questão 1
 *(Inédita — Cebraspe / Câmara dos Deputados / Analista Legislativo)*
@@ -427,7 +427,7 @@ As questões da banca Cebraspe sobre ética parlamentar na Câmara costumam expl
 > A aplicação da penalidade de censura escrita a deputado que desacate, por palavras, outro parlamentar nas dependências da Câmara dos Deputados compete à Mesa Diretora, mediante provocação do ofendido, assegurado o direito de defesa.
 
 - **Gabarito: CERTO**
-- **Comentário:** O art. 5º, III, inclui expressamente o **desacato por palavras** a outro parlamentar, e o art. 12 prevê censura escrita pela Mesa, por provocação do ofendido. A redação anterior, “desrespeite verbalmente”, era mais ampla que o tipo regimental. A Mesa assegura previamente **5 dias úteis de defesa** e cabe recurso ao Plenário em **2 dias úteis** (art. 12, §§ 1º e 2º). Há também a hipótese de reincidência nas condutas do art. 11, mediante solicitação do Presidente da Câmara ou da comissão.
+- **Comentário:** O art. 5º, III, inclui expressamente o **desacato por palavras** a outro parlamentar, e o art. 12 prevê censura escrita pela Mesa, por provocação do ofendido. A Mesa assegura previamente **5 dias úteis de defesa** e cabe recurso ao Plenário em **2 dias úteis** (art. 12, §§ 1º e 2º). Há também a hipótese de reincidência nas condutas do art. 11, mediante solicitação do Presidente da Câmara ou da comissão.
 
 ---
 

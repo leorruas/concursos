@@ -9,7 +9,7 @@ updated: 2026-11-11
 ---
 # Resposta comparativa e fronteiras conceituais
 
-**Unidade CAM-DIS-003.** Método de resposta discursiva para a Câmara dos Deputados, Cargo 1, Divulgação Institucional. As perguntas e produções abaixo são **autorais**, não enunciados nem espelhos oficiais.
+Comparar não é só definir dois termos. É mostrar o que muda quando você olha para os dois pelo **mesmo critério**. Os exemplos são exercícios autorais para Divulgação Institucional (Cargo 1), não questões ou padrões oficiais. A técnica também serve para comparar conceitos de Registro e Redação (Cargo 11).
 
 ## Situação de prova e o que precisa ser aprendido
 

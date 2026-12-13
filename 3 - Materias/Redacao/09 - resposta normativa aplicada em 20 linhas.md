@@ -9,7 +9,7 @@ updated: 2026-11-11
 ---
 # Resposta normativa aplicada em até 20 linhas
 
-**Unidade CAM-DIS-004.** Redação técnica de problema com base normativa no Cargo 1, Divulgação Institucional. O exemplo e a rubrica são **autorais**; o edital da Câmara não antecipou os temas da discursiva.
+Numa resposta normativa, citar a regra não basta: explique **qual fato do caso faz a regra se aplicar** e o que decorre disso. Os casos abaixo são exercícios autorais para Divulgação Institucional (Cargo 1), não previsão de prova. Para Registro e Redação (Cargo 11), aplique o método às normas e aos temas do seu programa.
 
 ## Situação concreta: uma regra precisa orientar a solução
 

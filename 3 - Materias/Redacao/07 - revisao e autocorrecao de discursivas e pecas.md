@@ -9,7 +9,7 @@ updated: 2026-11-11
 ---
 # Revisão e autocorreção de discursivas e peças técnicas
 
-**Unidade editorial CAM-DIS-009.** Aplica-se às duas questões de **até 20 linhas** e à peça de **até 50 linhas** do Cargo 1 da Câmara. A revisão tem dois objetos independentes: **cobertura de conteúdo** e **expressão escrita**. Publicar uma resposta-modelo não prova que um estudante consegue executá-la à mão.
+Para revisar uma discursiva, faça duas perguntas: **respondi a tudo que o comando pediu?** e **o texto está claro e correto?** Essas passagens servem às duas questões de **até 20 linhas** e à peça de **até 50 linhas** de Divulgação Institucional (Cargo 1) e Registro e Redação (Cargo 11). Os exemplos são de Comunicação; no Cargo 11, aplique o mesmo método aos temas do seu programa.
 
 ## Situação e pré-requisitos
 
@@ -19,7 +19,7 @@ Pré-requisitos: [[04 - decomposicao de comandos e quesitos cebraspe|decomposiç
 
 ## Duas passagens de revisão
 
-**Passagem A: conteúdo e finalidade.** Ler comando e grade antes do texto. Para cada operação e objeto, sublinhar uma frase realmente escrita; marcar **atendido**, **parcial**, **ausente** ou **incorreto**. Conferir os limites de inferência, a precisão de leis/autores citados, a vinculação entre conceito e exemplo e a adequação ao gênero exigido. Falta de evidência escrita = item ausente, mesmo que o candidato soubesse responder oralmente. Um texto longo não corrige omissão.
+**Passagem A: conteúdo e finalidade.** Ler comando e grade antes do texto. Para cada operação e objeto, sublinhar uma frase realmente escrita; marcar **atendido**, **parcial**, **ausente** ou **incorreto**. Conferir os limites de inferência, a precisão de leis/autores citados, a vinculação entre conceito e exemplo e a adequação ao gênero exigido. Para a autocorreção, conte como ausente o que não chegou à folha, mesmo que você saiba explicar de cabeça. Se isso acontecer, transforme sua explicação oral na frase mais curta que responde ao quesito e encaixe-a no texto. Um texto longo não corrige omissão.
 
 **Passagem B: língua, coerência e espaço.** Ler o texto inteiro em busca de contradição, saltos de raciocínio, referentes ambíguos, termos vagos e frases truncadas. Corrigir grafia, concordância, regência, pontuação e propriedade lexical conforme a norma. Por fim, verificar legibilidade, anonimato e linhas efetivamente utilizadas na folha. Cortar redundâncias **sem remover o único trecho que atende a um quesito**.
 

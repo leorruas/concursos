@@ -13,7 +13,7 @@ updated: 2026-11-11
 
 ## Situação de prova: o risco de responder apenas o tema
 
-O edital nº 1/2026 da Câmara prevê duas questões de conhecimentos específicos de **até 20 linhas** e uma peça técnica de **até 50 linhas**. A resposta deve atender à tarefa efetivamente formulada, e não apenas apresentar conhecimentos sobre o assunto. O espelho é o padrão de avaliação divulgado pela banca; **quesito** é uma dimensão que a banca considera na avaliação. Uma **grade de cobertura didática** é a lista provisória construída pelo candidato para planejar a resposta. Ela não equivale ao espelho oficial.
+Para Divulgação Institucional (Cargo 1) e Registro e Redação (Cargo 11), o edital nº 1/2026 da Câmara prevê duas questões de conhecimentos específicos de **até 20 linhas** e uma peça técnica de **até 50 linhas**. A resposta deve atender à tarefa efetivamente formulada, e não apenas apresentar conhecimentos sobre o assunto. O espelho é o padrão de avaliação divulgado pela banca; **quesito** é uma dimensão que a banca considera na avaliação. Uma **grade de cobertura didática** é a lista provisória construída pelo candidato para planejar a resposta. Ela não equivale ao espelho oficial.
 
 **Pré-requisito:** [[01 - leitura do tema e projeto de texto|Leitura do tema e projeto de texto]] distingue assunto, recorte, comando e projeto. Aqui o passo adicional é dividir a tarefa em unidades observáveis, preparando [[05 - resposta conceitual curta de 20 linhas|Resposta conceitual curta de até 20 linhas]].
 

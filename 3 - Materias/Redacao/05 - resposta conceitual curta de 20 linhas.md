@@ -13,7 +13,7 @@ updated: 2026-11-11
 
 ## Situação de prova e pré-requisitos
 
-O Edital nº 1/2026 determina **duas questões de conhecimentos específicos**, de **até 20 linhas cada**, com **15 pontos por questão**. Em espaço curto, o desafio é explicar mecanismos e cumprir todos os objetos do comando. **Resposta nuclear** é a primeira afirmação tecnicamente suficiente que atende à operação solicitada. Ela pode ser conceitual, normativa ou comparativa e **não precisa ser uma tese opinativa**.
+Para Divulgação Institucional (Cargo 1) e Registro e Redação (Cargo 11), o Edital nº 1/2026 prevê **duas questões de conhecimentos específicos**, de **até 20 linhas cada**, com **15 pontos por questão**. O título deste artigo descreve o tipo de resposta que vamos treinar, não uma exigência de que ambas as questões sejam conceituais. Em espaço curto, o desafio é explicar mecanismos e cumprir todos os objetos do comando. **Resposta nuclear** é a primeira afirmação tecnicamente suficiente que atende à operação solicitada. Ela pode ser conceitual, normativa ou comparativa e **não precisa ser uma tese opinativa**.
 
 Antes de usar este método, estudar [[01 - leitura do tema e projeto de texto|leitura do comando]], [[04 - decomposicao de comandos e quesitos cebraspe|decomposição em quesitos]] e [[02 - tese e linha argumentativa|resposta central e tese]]. O conteúdo disciplinar deve vir do artigo canônico pertinente, por exemplo [[3 - Materias/Comunicacao/52 - comunicacao institucional finalidade funcoes e publicos|comunicação institucional]]; este artigo ensina **execução**, não substitui teoria de Comunicação.
 

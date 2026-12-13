@@ -108,7 +108,7 @@ Distribuição da Iniciativa por Espécie
 
 ## 3. O critério do Quórum de Aprovação: o confronto Maioria Simples × Maioria Absoluta × Três Quintos
 
-No cálculo parlamentar, distinguem-se **quórum de abertura** (presença mínima para iniciar a sessão), **quórum de presença para deliberar** (presença mínima para votar a matéria) e **quórum de aprovação** (votos favoráveis necessários para aprová-la). Esses três números podem ser diferentes:
+No cálculo parlamentar, distinguem-se **quórum de abertura** (presença mínima para iniciar a sessão), **quórum de presença para deliberar** (presença mínima para votar a matéria) e **quórum de aprovação** (votos favoráveis necessários para aprová-la). Na Câmara, o **art. 79, § 2º, do Regimento Interno** prevê abertura com pelo menos um décimo dos deputados, desprezada a fração: no quadro de 513, são 51. Abrir a sessão não significa estar autorizado a deliberar. Para deliberações, a regra geral do **art. 47 da Constituição Federal** exige maioria absoluta presente; para aprovar, confira qual critério se aplica à espécie:
 
 ```mermaid
 flowchart TD
@@ -249,7 +249,7 @@ O Cebraspe costuma testar a atenção do candidato com as seguintes armadilhas c
 > Para a aprovação de projeto de lei complementar, a Constituição da República exige o voto favorável da maioria simples dos parlamentares presentes à sessão deliberativa, desde que verificado o quórum de abertura com mais da metade da totalidade dos membros da Casa.
 
 - **Gabarito: ERRADO**
-- **Comentário:** A aprovação de lei complementar exige, obrigatoriamente, o voto favorável da **maioria absoluta dos membros de cada Casa legislativa** (CF, art. 69), o que corresponde a pelo menos 257 deputados na Câmara e 41 senadores no Senado. O quórum de maioria simples dos presentes é a regra geral para a aprovação de **leis ordinárias** (CF, art. 47).
+- **Comentário:** O item troca duas regras. Para aprovar **lei complementar**, são necessários votos favoráveis da **maioria absoluta dos membros de cada Casa** (CF, art. 69): 257 deputados na Câmara e 41 senadores no Senado, e não maioria simples dos presentes. A maioria absoluta **presente para deliberar**, na regra geral do art. 47 da Constituição, tampouco é o quórum de **abertura** da sessão da Câmara, para o qual o art. 79, § 2º, do Regimento exige um décimo, desprezada a fração.
 
 ---
 

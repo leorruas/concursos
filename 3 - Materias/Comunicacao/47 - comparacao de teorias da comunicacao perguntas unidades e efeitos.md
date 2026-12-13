@@ -5,7 +5,7 @@ title: "Comparação das teorias da comunicação: perguntas, unidades de análi
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 # Comparação das teorias da comunicação: perguntas, unidades de análise e efeitos
@@ -14,7 +14,7 @@ updated: 2026-11-11
 
 **Problema concreto:** uma instituição prepara, publica e divulga informação sobre uma audiência pública. A mensagem pode chegar tecnicamente intacta, ser selecionada por uma equipe editorial, ganhar destaque em certos canais, receber interpretações diferentes, ser discutida por líderes de opinião e provocar silêncio em pessoas que receiam isolamento. Tudo ocorre na mesma situação, mas cada acontecimento exige uma **pergunta, uma unidade de análise e evidências diferentes**.
 
-O objetivo desta nota é escolher o **recorte teórico adequado ao problema observado**, sem confundir teorias de efeitos com modelos de processo, tradições históricas, classificações do signo ou princípios de política pública. Uma teoria não substitui as outras porque compartilha palavras como “meio”, “mensagem”, “efeito”, “público” ou “saliência”.
+Use a matriz como ferramenta didática: formule a pergunta, identifique a unidade de análise e escolha a teoria que explica o mecanismo em exame. As categorias reúnem tradições distintas; nenhum dos autores propôs essa matriz como taxonomia geral da comunicação.
 
 **Unidade de análise** é aquilo que se examina: um sinal técnico, enunciado verbal, texto jornalístico, seleção editorial, opinião, interpretação, interação, instituição ou ecossistema. **Mecanismo** é a relação proposta entre condições e fenômenos. **Resultado ou efeito** é aquilo que se observa ou procura explicar. Um mecanismo plausível **não constitui prova** de que um efeito ocorreu. Alguns quadros aqui tratados possuem finalidade **descritiva ou normativa**, e não reivindicam explicar um efeito causal de mensagem sobre pessoa.
 
@@ -108,7 +108,7 @@ Uma transmissão por plataforma não prova, isoladamente, participação democr�
 | [[3 - Materias/Comunicacao/18 - fact checking e desinformacao#Método do fact-checking|**Fact-checking**]] | Uma alegação factual determinada resiste à verificação por evidências? | Origem, documento primário, contexto e rastreabilidade | Verificar uma frase não demonstra integridade de todo o ambiente |
 | [[3 - Materias/Comunicacao/46 - integridade da informacao ecossistema governanca e direitos|**Integridade da informação**]] | Que condições de confiança, pluralismo, acesso e governança deveriam existir? | Quadro de políticas da OCDE e princípios da ONU e da UNESCO | Quadro normativo não é lei causal de efeitos; integridade não autoriza eliminar discordância |
 
-**Critérios diferentes, números diferentes:** três **dimensões de política** na OCDE (2024); cinco **princípios globais** na ONU (2024); e, nas diretrizes da UNESCO (2023), **dois conjuntos distintos de cinco princípios**: os de conformidade das plataformas e os abrangentes de governança. Não transpor nomes, finalidades ou datas entre essas estruturas. A contagem da UNESCO precisa distinguir os conjuntos, conforme a revisão do artigo 46.
+A OCDE organiza três dimensões de política pública; a ONU apresenta cinco princípios globais. Nas [diretrizes da UNESCO](https://www.unesco.org/en/internet-trust/guidelines), identifique se a questão trata da conduta da empresa ou da governança do sistema. Os dois conjuntos estão em [[3 - Materias/Comunicacao/46 - integridade da informacao ecossistema governanca e direitos|Integridade da informação]].
 
 ## O que significa “efeito” em cada pergunta?
 
@@ -126,7 +126,7 @@ Uma investigação de **correlação entre agendas** não comprova, isoladamente
 
 **Caso 3, muda-se a importância observada:** o tema recebe grande destaque e é citado como prioritário em uma pesquisa de opinião desenhada para esse propósito. A relação entre agendas é questão de **agenda-setting**; concomitância sem controle de outras causas não basta para provar determinação.
 
-**Caso 4, muda-se a interpretação proposta:** duas versões verdadeiras sobre a mesma audiência enfatizam, uma, custos; outra, acessibilidade. A diferença é de **framing**; não se deve concluir automaticamente manipulação ou falsidade.
+**Caso 4, muda-se a interpretação proposta:** uma notícia apresenta o custo da audiência como desperdício; outra o apresenta como investimento em acessibilidade. Ambas destacam o custo. O que muda é a interpretação do problema, objeto do **framing**. Para investigar o agendamento, seria preciso observar a importância que o tema ganha na cobertura e entre os públicos.
 
 **Caso 5, muda-se o dado de recepção:** entrevistas mostram leitura dominante, negociada e oposicional da mensagem preferencial. A pergunta é sobre **decodificação**, em Hall. Nenhuma das três leituras exige sinal corrompido.
 
@@ -154,23 +154,13 @@ Uma notícia recebe poucas visualizações. Isso poderia decorrer de filtro edit
 
 Os três itens são **inéditos didáticos** e não uma amostra representativa de questões anteriores da Cebraspe.
 
-## Auditoria de consistência transversal: ONU, OCDE e UNESCO (11/11/2026)
-
-Este quadro comparativo foi cotejado com as delimitações dos artigos [[3 - Materias/Comunicacao/35 - agenda setting saliencia midiatica e agenda publica|35]], [[3 - Materias/Comunicacao/36 - framing enquadramento e interpretacao da noticia|36]], [[3 - Materias/Comunicacao/39 - estudos culturais stuart hall codificacao decodificacao recepcao|39]], [[3 - Materias/Comunicacao/45 - plataformizacao infraestrutura governanca dados e economia|45]] e [[3 - Materias/Comunicacao/46 - integridade da informacao ecossistema governanca e direitos|46]].
-
-**Correção efetiva:** a formulação anterior resumia a UNESCO a um único conjunto de cinco princípios. As [diretrizes oficiais de 2023](https://www.unesco.org/en/internet-trust/guidelines) apresentam também cinco princípios de conformidade das plataformas: diligência em direitos humanos, observância de padrões internacionais em curadoria e moderação, transparência, informações acessíveis e prestação de contas. Os **cinco princípios abrangentes de governança** tratam de transparência, freios e contrapesos, abertura dos processos, pluralidade de conhecimentos e diversidade cultural. São eixos diferentes, mesmo havendo termos próximos.
-
-**Três itens existentes da seção C/E:** item 1, **Errado**, pois sobreposição entre saliência de atributos e enquadramento não implica identidade universal; item 2, **Certo**, pois fidelidade de sinais em Shannon e recepção negociada/oposicional em Hall dizem respeito a mecanismos distintos; item 3, **Certo**, pois filtragem editorial, saliência de agenda e silêncio por isolamento podem coexistir, sem que sua causalidade tenha sido demonstrada por mera descrição. **A conferência aqui é de coerência cruzada com as notas de origem** e não substitui cotejo independente integral das obras nem autoriza contar estes três itens como novas verificações diretas de fonte primária.
-
-**Fonte normativa de referência:** [UNESCO, *Guidelines for the Governance of Digital Platforms* (2023)](https://www.unesco.org/en/internet-trust/guidelines). Os documentos de orientação internacionais são referências de políticas públicas, não automaticamente normas brasileiras de aplicação direta.
-
 ## Calibração histórica: questões 61–64 dos Correios 2011 (11/11/2026)
 
 O [caderno oficial CESPE/UnB de 2011, Cargo 28](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf), com [cópia do gabarito definitivo do mesmo código ECT11_028_83](https://www.estudegratis.com.br/images/provas/20767-cespe-2011-correios-analista-de-correios-comunicacao-social-publicidade-e-propaganda-gabarito.pdf), contém a seguinte sequência real: **61 C (Lasswell)**, **62 E (pragmatismo/positivismo × teoria crítica)**, **63 C (agenda-setting e espiral do silêncio podem ser complementares)** e **64 E (generalização histórica da origem de termos da cultura e mídia de massa)**.
 
 **Precisão de interpretação:** no **item 63**, “podem ser complementares” é proposição modal e limitada; não implica que agenda-setting e espiral do silêncio meçam a mesma variável ou produzam o mesmo efeito. O primeiro aborda saliência e o segundo, clima percebido de opinião e disposição à expressão. O **item 62** exige distinguir correntes de pesquisa e seus pressupostos, sem concluir que não exista diálogo acadêmico possível entre elas. No **64**, conservar o julgamento histórico sem inventar autor, data ou definição única que o gabarito não fornece.
 
-**Consequência pedagógica:** a própria prova usa simultaneamente **reconhecimento de autor, contraste de escolas, relação entre teorias e história de conceitos**. Essa calibragem provém de quatro **itens históricos**, sem alterar os três exercícios inéditos deste artigo. O julgamento foi verificado em cópia identificada como gabarito definitivo; a hospedagem original desse PDF não abriu nesta consulta. [Registro individual na indexação](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md).
+**Consequência pedagógica:** a própria prova usa simultaneamente **reconhecimento de autor, contraste de escolas, relação entre teorias e história de conceitos**. Essa calibragem provém de quatro **itens históricos**, sem alterar os três exercícios inéditos deste artigo. O julgamento foi verificado em cópia identificada como gabarito definitivo; a cópia identifica o cargo pelo código ECT11_028_83. [Registro individual na indexação](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md).
 
 ## Contraste entre cinco itens reais DPDF 2022 (11/11/2026)
 
@@ -200,4 +190,4 @@ Esta nota é uma **síntese comparativa editorial dos artigos TC-001 a TC-023** 
 - Claire Wardle e Hossein Derakhshan, [*Information Disorder* (2017)](https://edoc.coe.int/en/media/7495-information-disorder-toward-an-interdisciplinary-framework-for-research-and-policy-making.html); Organização para a Cooperação e Desenvolvimento Econômico (OCDE), [*Facts not Fakes* (2024)](https://www.oecd.org/en/publications/facts-not-fakes-tackling-disinformation-strengthening-information-integrity_d909ff7a-en.html).
 - [[1 - Planejamento/Camara 2026 - Arquitetura conceitual e plano de artigos|Plano de cobertura da Câmara]] e [[4 - Projetos/camara-2026/Corpus de provas e padrao Cebraspe|Corpus da Cebraspe para calibração futura]].
 
-**Limite:** as matrizes são uma classificação **didática da wiki**, e não uma taxonomia única formulada pelos autores. Os exemplos são hipotéticos. **Fechamento editorial e publicação não demonstram** que o conteúdo já foi estudado, recuperado ou retido pelo candidato, nem que a cobertura foi validada em provas reais.
+Os casos de audiência são hipotéticos. Para afirmar que um mecanismo produziu um efeito no público, é preciso identificá-lo com evidências do caso.

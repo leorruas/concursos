@@ -5,7 +5,7 @@ title: "Integridade da informação: ecossistema, direitos, governança e respos
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 # Integridade da informação: ecossistema, direitos, governança e resposta pública
@@ -87,7 +87,11 @@ A **ONU** publicou seus **Princípios Globais para a Integridade da Informação
 
 ## UNESCO (2023): governança de plataformas e direitos
 
-Em *Guidelines for the Governance of Digital Platforms* (**2023**), a UNESCO enfatiza abordagem **multissetorial** (*multistakeholder*), proteção da liberdade de expressão e direito de acesso à informação. Propõe cinco princípios gerais para a governança das plataformas:
+As [diretrizes da UNESCO para a governança de plataformas digitais (2023)](https://www.unesco.org/en/internet-trust/guidelines) distinguem dois conjuntos de princípios.
+
+**Para as empresas de plataforma**, há cinco compromissos: realizar diligência devida em direitos humanos; observar padrões internacionais de direitos humanos no desenho dos serviços, na moderação e na curadoria; agir com transparência; oferecer informações acessíveis aos usuários; e prestar contas às partes interessadas.
+
+**Para quem organiza e supervisiona o sistema de governança**, incluindo autoridades e demais partes interessadas, os cinco princípios abrangentes são:
 
 1. **Transparência:** moderação e curadoria precisam de políticas e processos compreensíveis e passíveis de exame.
 2. **Freios e contrapesos:** decisões de governança devem ser submetidas a controles e mecanismos institucionais de responsabilização.
@@ -97,7 +101,7 @@ Em *Guidelines for the Governance of Digital Platforms* (**2023**), a UNESCO enf
 
 **Curadoria** é a organização e priorização de conteúdos; **moderação** é aplicação de regras sobre conteúdos ou comportamentos. Essas operações podem compartilhar tecnologia, mas não são sinônimos. **Recomendação** é a escolha e ordenação de conteúdos que aparecem para determinada pessoa ou grupo; não se reduz a retirar conteúdos ilegais.
 
-O documento recomenda fiscalização independente e processos abertos, transparentes e baseados em evidência. Não equivale a exigir que o Estado decida a veracidade de cada publicação. O ponto de tensão é construir prestação de contas **sem diminuir direitos fundamentais**.
+Se uma postagem é removida, a empresa deve explicar a decisão e informar, de modo acessível, como recorrer. Outra questão é quem pode examinar a atuação da empresa com independência: a resposta depende dos freios e contrapesos do sistema de governança. O documento recomenda fiscalização independente e processos abertos, transparentes e baseados em evidência. Não equivale a exigir que o Estado decida a veracidade de cada publicação. O ponto de tensão é construir prestação de contas **sem diminuir direitos fundamentais**.
 
 ## Prevenção, checagem, correção e avaliação: finalidades diferentes
 
@@ -157,18 +161,6 @@ Uma narrativa falsa circula em grupo muito pequeno. Publicar um desmentido ampla
 
 **Gabarito: Errado.** Confiabilidade de uma fonte e proteção do debate plural são dimensões complementares. Não existe autorização geral para silenciar críticas; a liberdade de expressão integra o objetivo do quadro de integridade. **Mecanismo:** verdade parcial convertida em competência indevida.
 
-## Correção de precisão: dois conjuntos distintos de cinco princípios da UNESCO (11/11/2026)
-
-A [página oficial das *Guidelines for the Governance of Digital Platforms* da UNESCO](https://www.unesco.org/en/internet-trust/guidelines) organiza **dois conjuntos distintos** de cinco princípios, o que torna incompleta uma simples menção a “os cinco princípios da UNESCO”.
-
-**Cinco princípios de conformidade das plataformas (na página oficial):** (1) diligência devida em direitos humanos; (2) adesão às normas internacionais de direitos humanos no design, moderação e curadoria; (3) transparência; (4) disponibilização acessível de informações; (5) prestação de contas aos interessados.
-
-**Cinco princípios abrangentes de governança:** (1) transparência na curadoria e moderação; (2) institucionalização de freios e contrapesos; (3) abertura e acesso aos processos de governança, inclusive para grupos vulneráveis; (4) diversidade de conhecimentos nos arranjos regulatórios; (5) proteção e promoção da diversidade cultural. O quadro de cinco itens anteriormente resumido na heurística do artigo correspondia ao **segundo conjunto**, e agora essa identificação fica explícita.
-
-A [OCDE, *Facts not Fakes* (2024)](https://www.oecd.org/en/publications/2024/03/facts-not-fakes-tackling-disinformation-strengthening-information-integrity_ff96d19f.html) confirma **três dimensões complementares**: transparência, responsabilização e pluralidade de fontes; resiliência social à desinformação; e governança e instituições. O item 1 recebe **Certo** por correspondência direta. O item 2 permanece **Errado** porque mistura órgãos, anos e conjuntos diferentes. O item 3 permanece **Errado**, apoiado pela defesa expressa da liberdade de expressão e pelo repúdio a medidas arbitrárias ou desproporcionais no texto da UNESCO. A página da ONU sobre os princípios globais de 2024 retornou bloqueio nesta verificação; **o rol literal dos cinco princípios da ONU não foi novamente cotejado** nesta rodada.
-
-**Limite:** documentos internacionais de orientação não equivalem automaticamente a norma brasileira vinculante, sem ato de incorporação ou regime jurídico aplicável. São três itens didáticos inéditos, não questões históricas do Cebraspe.
-
 ## Cebraspe real: CNMP 2023, item 75 e terminologia fake news (11/11/2026)
 
 O [item 75 do caderno oficial Cebraspe, CNMP 2023, Comunicação Social](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/814_CNMP_003_01.PDF) caracteriza como *fake news* um conteúdo **fabricado premeditadamente** para difundir informações **inteiramente falsas**. O [gabarito definitivo oficial](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/GAB_DEFINITIVO_814_CNMP_003_01.PDF) é **Certo**.
@@ -184,6 +176,8 @@ Em peça técnica da Câmara, propor um sistema de informação institucional co
 **OCDE 2024:** três dimensões de política, fontes e plataformas transparentes; resiliência social; governança institucional. **ONU 2024:** cinco princípios, confiança e resiliência; incentivos; empoderamento; mídia plural; transparência e pesquisa. **UNESCO 2023:** distinguir os cinco princípios de conformidade das plataformas (diligência em direitos humanos, padrões de direitos, transparência, acesso à informação e responsabilização) dos cinco princípios abrangentes de governança (transparência, freios e contrapesos, participação, diversidade de conhecimentos e diversidade cultural). **Checagem = alegação**, **desordem = tipos de conteúdo e circulação**, **integridade = condições do ambiente**. Preservar **pluralismo e direitos** faz parte da solução.
 
 ## Fontes e limites
+
+- [OCDE, Facts not Fakes](https://www.oecd.org/en/publications/2024/03/facts-not-fakes-tackling-disinformation-strengthening-information-integrity_ff96d19f.html).
 
 - **OCDE**, [*Facts not Fakes: Tackling Disinformation, Strengthening Information Integrity* (2024)](https://www.oecd.org/en/publications/facts-not-fakes-tackling-disinformation-strengthening-information-integrity_d909ff7a-en.html). Quadro de três dimensões e limites democráticos da ação estatal.
 - **ONU**, [*United Nations Global Principles for Information Integrity* (2024)](https://www.un.org/en/information-integrity/global-principles). Cinco princípios para condições de informação confiável e direitos. [Divulgação em português pela ONU Brasil](https://brasil.un.org/pt-br/274644-princ%C3%ADpios-globais-para-integridade-da-informa%C3%A7%C3%A3o).

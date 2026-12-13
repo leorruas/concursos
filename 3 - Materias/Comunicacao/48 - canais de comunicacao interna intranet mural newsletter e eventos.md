@@ -5,7 +5,7 @@ title: "Canais de comunicação interna: intranet, mural, newsletter e eventos"
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 # Canais de comunicação interna: intranet, mural, newsletter e eventos
@@ -16,7 +16,7 @@ updated: 2026-11-11
 
 **Canal de comunicação interna** é o meio ou ambiente pelo qual uma organização e seus integrantes produzem, distribuem, consultam e respondem a informações. **Veículo** pode designar uma forma concreta organizada de publicação ou contato. **Formato** é a configuração de apresentação, como texto curto, vídeo, infográfico, sessão de perguntas ou documento. **Fluxo** é a direção da circulação entre pessoas e posições organizacionais. Os três eixos não são equivalentes: a newsletter é um veículo, a mensagem pode ter formato textual ou audiovisual e o fluxo pode incluir resposta ascendente.
 
-A escolha de canais considera **finalidade**, **públicos**, **risco e urgência**, **necessidade de diálogo**, **persistência e registro**, **acessibilidade** e **possibilidade de retorno**. Essa lista é uma ferramenta de decisão elaborada para o estudo, não uma classificação fechada assinada por um único autor. [[3 - Materias/Comunicacao/09 - comunicacao interna|Comunicação interna: finalidade e públicos]].
+A escolha de canais considera **finalidade**, **públicos**, **risco e urgência**, **necessidade de diálogo**, **persistência e registro**, **acessibilidade** e **possibilidade de retorno**. Essa lista é uma ferramenta de decisão elaborada para o estudo, não uma classificação fechada assinada por um único autor. [[3 - Materias/Comunicacao/09 - comunicacao interna|Comunicação interna: finalidade e públicos]]. Para definir quem precisa receber e responder, consulte [[3 - Materias/Comunicacao/15 - publicos e stakeholders|Públicos e stakeholders]]; para relacionar a escolha ao objetivo, veja [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|Planejamento de comunicação]].
 
 ## Primeiro conjunto: o que precisa acontecer depois da comunicação?
 
@@ -84,11 +84,11 @@ Uma mesma ação pode cumprir mais de uma tarefa. A classificação serve para d
 
 ## Terceiro conjunto: critérios para escolher e combinar canais
 
-Um método útil distingue **incerteza** de **equivocidade**, no debate de **Richard Daft e Robert Lengel (1986)** sobre processamento de informações e riqueza dos meios.
+[Richard Daft e Robert Lengel (1986)](https://pubsonline.informs.org/doi/10.1287/mnsc.32.5.554) distinguem dois problemas ao escolher como uma organização processa informações.
 
-**Incerteza** refere-se à falta de informação necessária. Exemplo: a pessoa não sabe a data em que determinada norma passa a valer. Uma mensagem clara com data e link oficial pode resolver a lacuna.
+**Incerteza:** falta um dado necessário. Se a equipe desconhece o horário do plantão, publique a escala vigente em local acessível, informe onde consultá-la e mantenha um registro com data e versão.
 
-**Equivocidade** diz respeito a interpretações possíveis ou conflitantes do que está acontecendo. Exemplo: duas áreas entendem de modo diferente quem responde por uma etapa do novo procedimento. Repetir o mesmo e-mail pode não resolver; comunicação que possibilita **perguntas, ajustes e negociação de sentido** torna-se relevante.
+**Equivocidade:** as pessoas dispõem da mesma informação, mas a interpretam de modos diferentes. Se duas equipes leem a nova escala e ambas entendem que a outra cobre o primeiro turno, reenviar o arquivo pode preservar a dúvida. Abra espaço para perguntas, esclareça a atribuição e registre o entendimento na escala. Um fórum ou uma conversa breve pode bastar.
 
 **Riqueza do meio**, nessa abordagem, é a capacidade relativa de um recurso comunicacional de lidar com sinais, feedback e ambiguidades. A reunião com interação costuma oferecer possibilidades de esclarecimento diferentes de um boletim escrito. Mas a teoria histórica não autoriza uma hierarquia **universal e permanente** de tecnologias: hábitos de uso, acessibilidade, normas, tipo de informação e configuração concreta alteram a adequação.
 
@@ -104,6 +104,8 @@ Um método útil distingue **incerteza** de **equivocidade**, no debate de **Ric
 A tabela organiza decisões profissionais. Ela não transforma “mural = descendente”, “evento = horizontal”, “intranet = formal” em equivalências necessárias: o **fluxo** depende de quem fala e a quem se dirige, não do nome do canal.
 
 ## Quarto conjunto: fluxos, acesso e segmentação
+
+[Welch e Jackson](https://www.emerald.com/ccij/article-abstract/12/2/177/68701/Rethinking-internal-communication-a-stakeholder) distinguem públicos internos com necessidades de comunicação diferentes. Verifique, por exemplo, se quem trabalha por turnos consegue consultar o registro e fazer perguntas.
 
 **Fluxo descendente:** direção superior para nível subordinado; **ascendente:** equipe para chefia; **horizontal/lateral:** pessoas em posições organizacionais equivalentes; **transversal:** atravessa áreas e níveis. Uma intranet pode receber conteúdos produzidos por qualquer dessas relações. Uma reunião pode reunir vários fluxos no mesmo encontro.
 
@@ -147,16 +149,6 @@ A taxa de abertura de newsletter pode indicar algum nível de entrega ou exposi�
 
 **Gabarito: Certo.** **Falta de informação** e **multiplicidade de interpretações** não são problemas idênticos. **Mecanismo:** aplicação do critério de riqueza de meios, sem tornar reunião obrigatória em todo caso.
 
-## Cotejo dirigido: canais, públicos internos e riqueza do meio (11/11/2026)
-
-**Base verificável:** Daft e Lengel (1986) distinguem **incerteza** (necessidade de informação) de **equivocidade** (ambiguidade ou interpretações múltiplas). Aumentar o volume de dados pode ajudar no primeiro problema, mas ser insuficiente no segundo, que pode requerer meios capazes de produzir esclarecimento e interpretação compartilhada. Trata-se de um argumento de **adequação entre tarefa e mecanismo informacional**, não da regra de que toda reunião presencial seja superior a todo documento escrito.
-
-Welch e Jackson (2007) criticam a ideia de tratar os trabalhadores como **um público interno único e indiferenciado**. Assim, intranet, mural, newsletter e eventos devem ser escolhidos também conforme os grupos atingidos, suas condições de acesso e as necessidades de resposta. **Métrica de envio, abertura, presença ou publicação não comprova compreensão nem mudança de conduta.**
-
-**Itens inéditos conferidos com escopo delimitado:** (1) **Certo**: a comparação newsletter/intranet é coerente como distinção de função predominante, elaborada didaticamente, e não uma tipologia autoral fechada; (2) **Errado**: evento é modalidade de interação, ao passo que fluxo descreve relações entre posições, sem que presença física implique horizontalidade; (3) **Certo**: Daft e Lengel distinguem incerteza de equivocidade, sem prescrever reunião como solução universal. Os três comentários foram mantidos; nenhum item real Cebraspe foi acrescentado.
-
-**Fontes efetivamente cotejadas:** [Daft e Lengel (1986), *Management Science*, resumo do editor](https://pubsonline.informs.org/doi/abs/10.1287/mnsc.32.5.554); [Welch e Jackson (2007), *Corporate Communications*, resumo editorial](https://www.emerald.com/ccij/article-abstract/12/2/177/68701/Rethinking-internal-communication-a-stakeholder). **Limite:** os resumos sustentam as distinções centrais, mas a leitura integral das duas obras, a verificação de todos os exemplos e testes de links internos e Pages continuam pendentes. **Estado: Corrigido em recorte didático e de gabaritos, sem certificação integral.**
-
 ## Aplicação discursiva
 
 Em um plano interno para mudança de procedimento da Câmara, descrever públicos e turnos, finalidade de cada mensagem, fonte oficial, canais de aviso, ambiente de consulta, fluxo de dúvidas, acessibilidade e avaliação de entendimento. Um sistema coerente pode combinar **intranet** para versão permanente, **newsletter** para curadoria, **mural** para exposição local e **evento/reunião** para temas que exigem diálogo. A escolha deve ser justificada por objetivo, público e evidência, não por preferência do gestor.
@@ -166,6 +158,8 @@ Em um plano interno para mudança de procedimento da Câmara, descrever público
 **Intranet:** consulta e versões. **Mural:** visibilidade no local. **Newsletter:** curadoria e periodicidade. **Evento:** encontro e diálogo, conforme sua configuração. **Fluxo é direção; canal é meio; formato é apresentação.** **Incerteza pede informação adequada; equivocidade pode exigir negociação de sentido.** Um canal pode cumprir várias funções, mas nenhuma ferramenta garante alcance, participação ou compreensão universal.
 
 ## Fontes e limites
+
+- [Daft e Lengel, resumo do editor](https://pubsonline.informs.org/doi/abs/10.1287/mnsc.32.5.554).
 
 - Margarida M. Krohling Kunsch, *Planejamento de relações públicas na comunicação integrada* (2003), e verbete **Comunicação Integrada** no *Dicionário de Comunicação Organizacional*, UFSM (2018). Usado para situar canais e modalidades na estratégia integrada, sem atribuir à autora uma taxonomia fechada de quatro veículos.
 - Mary Welch e Paul R. Jackson, [*Rethinking internal communication: a stakeholder approach* (2007), *Corporate Communications*, 12(2)](https://doi.org/10.1108/13563280710744847). Diferencia públicos internos e problemas de relacionamento/engajamento.

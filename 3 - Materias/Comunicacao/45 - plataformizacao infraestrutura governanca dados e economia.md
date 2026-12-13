@@ -5,7 +5,7 @@ title: "Plataformização: infraestrutura, mercados, governança, dados e práti
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 # Plataformização: infraestrutura, mercados, governança, dados e práticas sociais
@@ -24,7 +24,7 @@ Pré-requisitos: [[3 - Materias/Comunicacao/44 - midiatizacao hjarvard krotz hep
 
 ## Estrutura de análise segundo Poell, Nieborg e Van Dijck (2019)
 
-A definição é **multidimensional**: examinar infraestrutura isoladamente não esgota o fenômeno. Os autores articulam quatro perspectivas de pesquisa, entre elas estudos de software, negócios, economia política crítica e estudos culturais, para observar dimensões relacionadas.
+Em [*Platformisation* (2019)](https://policyreview.info/concepts/platformisation), Poell, Nieborg e Van Dijck investigam como infraestruturas de dados, mercados e regras de governança das plataformas se integram a outros setores e se articulam com mudanças nas práticas e nos imaginários culturais.
 
 ### 1. Infraestruturas de dados
 
@@ -66,7 +66,7 @@ A organização passa a produzir formatos específicos, monitorar métricas, tes
 
 ## Van Dijck e Poell (2013): quatro princípios da lógica das mídias sociais
 
-Esta classificação pertence ao artigo **"Understanding Social Media Logic"** de **José van Dijck e Thomas Poell (2013)**. Ela ajuda a identificar mecanismos de mídias sociais, mas não deve ser confundida com as dimensões institucionais de *Platformisation* (2019).
+Em [*Understanding Social Media Logic* (2013)](https://doi.org/10.17645/mac.v1i1.70), José van Dijck e Thomas Poell descrevem quatro princípios que organizam a circulação e as interações nas mídias sociais. A pergunta de 2019 tem outro alcance: como a dependência de plataformas reorganiza atividades de um setor?
 
 | Princípio de 2013 | Pergunta e operação | Confusão de prova |
 | :--- | :--- | :--- |
@@ -125,7 +125,7 @@ A análise introduz a discussão de **valores públicos**: privacidade, seguran�
 
 **Caso 4, muda-se a infraestrutura:** a interação com usuários depende de autenticação e recursos técnicos de uma empresa que altera seus procedimentos e regras. A camada de **infraestrutura e governança** também passa a organizar a prestação do serviço.
 
-**Caso 5, muda-se o mercado:** parte do alcance exige compra de distribuição. A relação entre visibilidade e incentivos econômicos torna-se relevante para explicar a estratégia institucional.
+**Caso 5, muda-se o mercado:** parte do alcance exige compra de distribuição. A relação entre visibilidade e incentivos econômicos torna-se relevante para explicar a estratégia institucional. Imagine uma produtora cujos vídeos têm pouca audiência. Esse número, sozinho, não demonstra plataformização. Se a remuneração favorece séries, a produtora pode trocar peças avulsas por episódios. Se o ranqueamento privilegia lançamentos frequentes, ela pode mudar o calendário. Se a plataforma restringe o acesso a dados, a equipe pode perder a capacidade de avaliar por conta própria quem alcançou. Investigar qual vídeo passou pelo filtro é uma pergunta de *gatekeeping*; investigar como essas dependências alteram o trabalho da produtora é uma pergunta de plataformização. São hipóteses a verificar.
 
 **Caso de fronteira:** um órgão cria portal próprio acessível, com arquivo permanente e padrões abertos, além de divulgar chamadas em serviços privados. Pode utilizar plataformas de modo complementar, sem que **todo o serviço** se torne dependente delas. A análise exige localizar exatamente a dependência e seu alcance.
 
@@ -143,18 +143,6 @@ A análise introduz a discussão de **valores públicos**: privacidade, seguran�
 
 **Gabarito: Errado.** Uma métrica de interação não demonstra compreensão nem condições equitativas de acesso. Seria preciso investigar objetivos, públicos, indicadores adequados e eventuais exclusões. Mecanismo: inferência indevida de efeito a partir de indicador parcial.
 
-## Auditoria dirigida: definições de 2013 e 2019 (11/11/2026)
-
-A definição de **Poell, Nieborg e Van Dijck (2019)** foi confrontada com o [artigo integral em *Internet Policy Review*](https://policyreview.info/concepts/platformisation), que articula **infraestruturas, processos econômicos e estruturas de governança** com a reorganização de **práticas e imaginários culturais**. A formulação dos quatro princípios de **Van Dijck e Poell (2013)** consta do [resumo do texto acadêmico original](https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2309065_code1904422.pdf?abstractid=2309065&mirid=1&type=2): **programabilidade, popularidade, conectividade e dataficação**.
-
-| Item | Gabarito | Cotejo |
-| --- | --- | --- |
-| 1 | **Certo** | **Confirmado** pelo artigo de 2019, sem reduzir plataformização à existência de redes sociais. |
-| 2 | **Errado** | **Confirmado** pelo artigo de 2013: os quatro princípios não são a lista de dimensões da definição de 2019. |
-| 3 | **Errado** | É inferência sobre avaliação: curtidas são métrica de interação e não comprovam automaticamente compreensão ou acesso democrático. Compatível com o princípio metodológico, mas não é uma proposição textual específica atribuída aos artigos originais. |
-
-**Resultado:** gabaritos mantidos. Dois itens possuem conferência autoral direta; o terceiro é um exercício de inferência de métricas e deve ser avaliado por fontes de avaliação de comunicação. Os conjuntos de 2013 e 2019 têm **funções analíticas diferentes**, não uma cronologia de substituição obrigatória.
-
 ## Aplicação discursiva
 
 Para um plano de divulgação institucional, mapear **quais dependências a instituição aceita**: armazenamento, autenticação, distribuição, mídia paga, dados de monitoramento e moderação. Identificar os responsáveis pelas regras e as possibilidades de contestação; manter alternativas próprias de acesso, documentação e participação, especialmente para públicos menos presentes nas plataformas. Avaliar separadamente alcance, compreensão do conteúdo, uso efetivo do serviço e efeitos sobre direitos e participação.
@@ -164,6 +152,8 @@ Para um plano de divulgação institucional, mapear **quais dependências a inst
 **Poell, Nieborg e Van Dijck (2019):** infraestrutura de dados + mercados + governança **em relação com** práticas culturais. **Van Dijck e Poell (2013):** programabilidade, popularidade, conectividade e dataficação. **Nieborg e Poell (2018):** produção cultural modular, variável e dependente de dados e regras. **Van Dijck, Poell e De Waal (2018):** sociedade e ecossistema de plataformas, valores públicos, níveis micro, intermediário e macro. **Métrica de atenção não equivale a interesse público nem a aprendizagem.** Pergunta-chave: quem controla a infraestrutura, as condições de circulação e os dados?
 
 ## Fontes e limites
+
+- [Van Dijck e Poell, registro do artigo de 2013](https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2309065_code1904422.pdf?abstractid=2309065&mirid=1&type=2).
 
 - Thomas Poell, David Nieborg e José van Dijck, [*Platformisation* (2019), *Internet Policy Review*, 8(4)](https://doi.org/10.14763/2019.4.1425). Definição integrada de infraestrutura, mercados, governança e práticas.
 - José van Dijck e Thomas Poell, [*Understanding Social Media Logic* (2013), *Media and Communication*, 1(1), 2–14](https://doi.org/10.17645/mac.v1i1.70). Quatro princípios da lógica das mídias sociais.

@@ -5,7 +5,7 @@ title: "Midiatização: Hjarvard, Krotz, Hepp e transformação das práticas so
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 # Midiatização: Hjarvard, Krotz, Hepp e transformação das práticas sociais
@@ -38,7 +38,7 @@ Pré-requisitos: [[3 - Materias/Comunicacao/25 - comunicacao informacao e produc
 
 ### Problema e tese de 2008
 
-No artigo **"The Mediatization of Society: A Theory of the Media as Agents of Social and Cultural Change"** (**2008**), Stig Hjarvard pergunta como os meios se tornam relevantes para instituições sociais que possuem suas próprias regras. Sua formulação descreve um **processo de duas faces**: os meios adquirem relativa autonomia institucional, com uma lógica própria; simultaneamente, tornam-se integrados às atividades de outras instituições, como política, trabalho, religião e família.
+No artigo [*The Mediatization of Society*](https://doi.org/10.1515/nor-2017-0181) (**2008**), Stig Hjarvard pergunta como os meios se tornam relevantes para instituições sociais que possuem suas próprias regras. Sua formulação descreve um **processo de duas faces**: os meios adquirem relativa autonomia institucional, com uma lógica própria; simultaneamente, tornam-se integrados às atividades de outras instituições, como política, trabalho, religião e família.
 
 **Face 1, relativa autonomia:** organizações midiáticas e seus modos de funcionamento contam com normas, linguagens, ritmos e critérios de visibilidade que não se reduzem a uma simples ordem de outras instituições. **Face 2, integração:** instituições antes menos dependentes de meios passam a executar parte de suas atividades por meio deles, incorporando exigências comunicacionais às rotinas.
 
@@ -80,7 +80,7 @@ A midiatização profunda não implica que todas as pessoas sejam igualmente con
 
 ### Cinco tendências do ambiente midiático
 
-Os trabalhos de Hepp e colaboradores identificam tendências conectadas, que não são fases obrigatórias:
+[Andreas Hepp e Uwe Hasebrink](https://link.springer.com/chapter/10.1007/978-3-319-65584-0_2) identificam cinco tendências conectadas que ajudam a descrever mudanças no ambiente midiático:
 
 | Tendência | O que muda | Exemplo e limite |
 | :--- | :--- | :--- |
@@ -90,7 +90,7 @@ Os trabalhos de Hepp e colaboradores identificam tendências conectadas, que nã
 | **Ritmo de inovação** | Mudanças e substituições mais rápidas de serviços, formatos e técnicas | Equipes revisam rotinas; novidade não prova melhora |
 | **Dataficação** | Aspectos da prática social tornam-se registros digitais processáveis | Interações geram métricas; o registro não representa toda a experiência social |
 
-**Cuidado com a categoria:** as cinco tendências são características para analisar **ambientes de midiatização profunda** em Hepp e colaboradores, não a definição geral de midiatização de Hjarvard nem as quatro dimensões da lógica das mídias sociais de Van Dijck e Poell.
+**Cuidado com a categoria:** as cinco tendências são características para analisar **ambientes de midiatização profunda** em Hepp e Hasebrink, não a definição geral de midiatização de Hjarvard nem as quatro dimensões da lógica das mídias sociais de Van Dijck e Poell.
 
 ### Ambiente, conjunto de meios e repertório
 
@@ -120,7 +120,7 @@ Um meio pode ampliar oportunidades de contato e também criar dependências. Uma
 
 **Caso 1, circulação sem transformação demonstrada:** uma sessão da Câmara é gravada e publicada posteriormente. Há mediação e registro, mas a observação isolada não prova reorganização persistente de rotinas ou instituições.
 
-**Caso 2, muda-se a rotina de produção:** os documentos são preparados antes, em linguagem adaptada a múltiplos canais, e o calendário das audiências passa a prever transmissão contínua. Agora há indícios de transformação das práticas institucionais.
+**Caso 2, muda-se a rotina de produção:** imagine que a comissão passe a escolher o horário de cada audiência pela janela de transmissão, a distribuir os turnos de fala em blocos e a exigir documentos com antecedência para disponibilizá-los junto ao vídeo. Compare as pautas, as regras de fala e os prazos antes e depois. Se essas mudanças persistem, há evidência de que a transmissão passou a organizar parte do trabalho da comissão.
 
 **Caso 3, muda-se o nível observado:** associações civis acompanham as sessões por serviços de mensagem e passam a organizar suas intervenções conforme o calendário de circulação digital. O foco sai da instituição e alcança as práticas de participação.
 
@@ -142,18 +142,6 @@ Um meio pode ampliar oportunidades de contato e também criar dependências. Uma
 
 **Gabarito: Certo.** Dataficação é tendência do ambiente midiático; participação e equidade dependem de outros mecanismos. Mecanismo: fronteira entre infraestrutura e consequência social.
 
-## Auditoria dirigida de midiatização: atribuições e limites (11/11/2026)
-
-A formulação institucional de **Stig Hjarvard** foi confrontada com o [artigo publicado na *Nordicom Review* em 2008](https://www.diva-portal.org/smash/get/diva2%3A1534824/FULLTEXT01.pdf) e com a [versão em português na revista *MATRIZes*, de 2012](https://revistas.usp.br/matrizes/en/article/view/38327). O resumo de ambos explicita as **duas faces**: os meios tornam-se instituição relativamente autônoma, com lógica própria, e integram-se às rotinas de outras instituições.
-
-| Item | Gabarito existente | Evidência da revisão |
-| --- | --- | --- |
-| 1 | **Certo** | **Conferido diretamente** no resumo do autor: autonomia relativa e integração institucional ocorrem simultaneamente. |
-| 2 | **Errado** | A leitura de Krotz como metaprocesso não oferece evidência de sequência tecnológica universal; a verificação integral contra o texto de 2007 continua pendente. |
-| 3 | **Certo** | Dataficação aparece entre tendências estudadas pela midiatização profunda; a afirmação de que dados não demonstram participação é inferência metodológica coerente, sem cotejo integral da obra de Hepp. |
-
-**Resultado:** nenhum gabarito invertido. **Somente o item 1 fica marcado como conferência diretamente fundamentada nesta rodada.** Não usar as classificações de Krotz e Hepp como sinônimos da abordagem institucional de Hjarvard. A revisão limita-se a este conjunto, sem certificar cada seção do artigo.
-
 ## Aplicação discursiva
 
 Em uma peça técnica sobre divulgação institucional, descrever **qual prática se transformou**, em qual instituição ou público, por quais condições comunicacionais e com que evidência. Separar disponibilidade do canal, alteração de rotinas, acesso real e efeitos sobre participação. Propor procedimentos de avaliação: comparar antes e depois, entrevistar públicos, analisar processos e métricas, registrar exclusões e alternativas não digitais.
@@ -164,10 +152,14 @@ Em uma peça técnica sobre divulgação institucional, descrever **qual prátic
 
 ## Fontes e limites
 
+- [Hjarvard, versão da Nordicom Review](https://www.diva-portal.org/smash/get/diva2%3A1534824/FULLTEXT01.pdf).
+
+- [Hjarvard, versão em português na MATRIZes](https://revistas.usp.br/matrizes/en/article/view/38327).
+
 - Stig Hjarvard, [*The Mediatization of Society: A Theory of the Media as Agents of Social and Cultural Change* (2008), *Nordicom Review*, 29(2)](https://researchprofiles.ku.dk/en/publications/the-mediatization-of-society-a-theory-of-the-media-as-agents-of-s/). Formulação institucional, lógica dos meios e dupla relação com outras instituições. [Publicação de acesso aberto](https://doi.org/10.1515/nor-2017-0181).
 - Friedrich Krotz, [*The meta-process of mediatization as a conceptual frame* (2007), *Global Media and Communication*, 3(3)](https://doi.org/10.1177/17427665070030030103); [*Explaining the Mediatisation Approach* (2017), *Javnost - The Public*, 24(2)](https://doi.org/10.1080/13183222.2017.1298556).
 - Nick Couldry e Andreas Hepp, [*The Mediated Construction of Reality* (Polity, 2016/2017)](https://www.wiley.com/en-us/the-mediated-construction-of-reality-p-9780745686530).
-- Andreas Hepp e colaboradores, [*Researching Transforming Communications in Times of Deep Mediatization: A Figurational Approach*](https://link.springer.com/chapter/10.1007/978-3-319-65584-0_2). Identificação das cinco tendências de mudança nos ambientes midiáticos.
+- Andreas Hepp e Uwe Hasebrink, [*Researching Transforming Communications in Times of Deep Mediatization: A Figurational Approach*](https://link.springer.com/chapter/10.1007/978-3-319-65584-0_2). Identificação das cinco tendências de mudança nos ambientes midiáticos.
 - [[3 - Materias/Comunicacao/43 - espiral do silencio noelle neumann clima de opiniao|Espiral do silêncio]] e [[3 - Materias/Comunicacao/45 - plataformizacao infraestrutura governanca dados e economia|Plataformização: dados, governança e mediação]].
 
 **Escopo:** este artigo compara enfoques teóricos, não apresenta uma sequência cronológica necessária entre autores. Os exemplos da audiência são hipotéticos e não descrevem práticas verificadas da Câmara. As três questões são inéditas didáticas, não itens reais extraídos de provas.

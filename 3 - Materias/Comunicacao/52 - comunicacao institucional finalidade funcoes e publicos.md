@@ -5,7 +5,7 @@ title: "Comunicação institucional: finalidade, funções, públicos e limites"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-13
 ---
 
 # Comunicação institucional: finalidade, funções, públicos e limites
@@ -18,13 +18,11 @@ updated: 2026-11-06
 
 **Instituição**, aqui, significa a organização examinada em suas funções, história, compromissos e relações sociais. O termo **institucional** não é exclusivo do setor estatal: empresas, universidades, entidades do terceiro setor e órgãos públicos realizam práticas dessa natureza.
 
-**Identidade** diz respeito às características, valores e atributos assumidos como constitutivos da organização. **Imagem** corresponde a percepções formadas por públicos em situações específicas. **Reputação** é avaliação mais acumulada a partir de experiências e informação sobre a atuação. **Legitimidade** relaciona-se ao reconhecimento de adequação a normas, valores e expectativas socialmente relevantes. **Nenhum desses efeitos pode ser demonstrado apenas pela distribuição de uma peça.**
-
 Pré-requisitos: [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional e Kunsch]], [[3 - Materias/Comunicacao/15 - publicos e stakeholders|Públicos e stakeholders]], [[3 - Materias/Comunicacao/02 - comunicacao publica|Comunicação pública]].
 
 ## Estrutura de Kunsch: quatro modalidades em articulação
 
-No **composto da comunicação organizacional integrada** apresentado por Kunsch, diferentes modalidades têm finalidades predominantes, mas precisam atuar de forma articulada.
+No **composto da comunicação organizacional integrada** discutido por [Margarida Kunsch](https://revistas.usp.br/organicom/pt_BR/article/view/139003), diferentes modalidades têm finalidades predominantes, mas precisam atuar de forma articulada.
 
 | Modalidade | Objeto/finalidade predominante | Exemplo | Pegadinha |
 | :--- | :--- | :--- | :--- |
@@ -33,7 +31,7 @@ No **composto da comunicação organizacional integrada** apresentado por Kunsch
 | **Interna** | Informação, escuta, integração e relações com públicos internos | Diálogo entre equipes sobre políticas institucionais | Reduzir toda comunicação interna a endomarketing |
 | **Administrativa** | Fluxos e procedimentos que viabilizam a operação | Instruções sobre processo, norma e prazo internos | Tomar uma mensagem formal como necessariamente institucional |
 
-**A classificação considera a pergunta do enunciado.** Um programa pode informar cidadãos, organizar serviços, envolver trabalhadores e reforçar a identidade. A presença simultânea de efeitos **não obriga** a escolher uma única modalidade em todos os contextos.
+**Classifique a peça pela função que ela cumpre.** Quando a mesma universidade publica um prazo para a equipe fechar as notas e explica à comunidade por que criou um programa de permanência, a primeira peça organiza um procedimento e a segunda apresenta um compromisso institucional. Para o mapa completo, consulte [[3 - Materias/Comunicacao/57 - comunicacao integrada modalidades articulacao e governanca|Comunicação integrada e suas modalidades]]. Um programa pode informar cidadãos, organizar serviços, envolver trabalhadores e reforçar a identidade. A presença simultânea de efeitos **não obriga** a escolher uma única modalidade em todos os contextos.
 
 **Comunicação integrada** é a coordenação e articulação estratégica de ações e decisões comunicativas, e não a simples repetição de um anúncio em meios diferentes. Uma organização pode operar muitos canais e ter procedimentos e mensagens contraditórios. **Multicanalidade não prova integração.**
 
@@ -114,7 +112,7 @@ Esses conceitos usam **critérios distintos** e podem ter áreas de contato.
 | Empresa promove venda e preço de serviço | Adesão à oferta | Mercadológica |
 | Peça convida a votar em uma candidatura | Disputa político-eleitoral | Político-partidária |
 
-**Critério importante:** dizer “comunicação institucional” não constitui autorização para promover pessoalmente dirigentes com recursos públicos. A publicidade de atos, programas, obras, serviços e campanhas dos órgãos públicos deve observar os limites constitucionais aplicáveis, especialmente o **art. 37, §1º**, objeto específico de CAM-CO-032. Também não se deve presumir que toda divulgação da ação estatal seja irregular por mencionar seu responsável: conteúdo, finalidade e norma importam.
+**Critério importante:** dizer “comunicação institucional” não constitui autorização para promover pessoalmente dirigentes com recursos públicos. A publicidade de atos, programas, obras, serviços e campanhas dos órgãos públicos deve observar os limites constitucionais aplicáveis, especialmente o **art. 37, §1º**, discutido em [[3 - Materias/Comunicacao/78 - publicidade institucional promocao pessoal e artigo 37 paragrafo 1|Publicidade institucional e promoção pessoal]]. Também não se deve presumir que toda divulgação da ação estatal seja irregular por mencionar seu responsável: conteúdo, finalidade e norma importam.
 
 ## Identidade, imagem, reputação e legitimidade
 
@@ -128,7 +126,7 @@ As quatro expressões são relacionadas, mas não intercambiáveis.
 
 **Legitimidade:** percepção e reconhecimento de conformidade da atuação a valores, regras e expectativas relevantes. Uma instituição pode ser conhecida sem ser reconhecida como legítima.
 
-**Fronteira:** notoriedade mensurável por lembrança de marca, audiência de campanhas ou número de seguidores **não constitui medida suficiente** de confiança e legitimidade. A unidade CAM-CO-007 aprofundará a estrutura de cada conceito.
+**Fronteira:** notoriedade mensurável por lembrança de marca, audiência de campanhas ou número de seguidores **não constitui medida suficiente** de confiança e legitimidade. As distinções entre autores estão em [[3 - Materias/Comunicacao/53 - identidade imagem e reputacao organizacional conceitos autores e fronteiras|Identidade, imagem e reputação organizacional]].
 
 ## Planejamento institucional: da finalidade à evidência
 
@@ -205,4 +203,4 @@ Em um plano de divulgação institucional da Câmara, identificar o objetivo pú
 - GRUNIG, James E.; HUNT, Todd. *Managing Public Relations* (1984). Estudo de públicos em Relações Públicas.
 - [[3 - Materias/Comunicacao/02 - comunicacao publica|Comunicação pública: Jorge Duarte]]; [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional]]; [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing institucional e branding]].
 
-**Proveniência:** os quadros e o roteiro de planejamento são **organização editorial de estudo**, não taxonomia única literalmente formulada pelos autores. Os exemplos são hipotéticos e as questões inéditas didáticas. A descrição de finalidade não substitui a análise normativa de publicidade institucional prevista em CAM-CO-032. Publicação editorial não equivale a estudo ou retenção.
+**Proveniência:** os quadros e o roteiro de planejamento são **organização editorial de estudo**, não taxonomia única literalmente formulada pelos autores. Os exemplos são hipotéticos e as questões inéditas didáticas.

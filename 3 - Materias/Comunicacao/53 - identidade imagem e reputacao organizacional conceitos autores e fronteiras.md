@@ -5,7 +5,7 @@ title: "Identidade, imagem e reputação organizacional: conceitos, autores e fr
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-13
 ---
 
 # Identidade, imagem e reputação organizacional: conceitos, autores e fronteiras
@@ -55,6 +55,8 @@ A estrutura é particularmente útil para a Cebraspe porque a palavra “imagem�
 
 ### Distinção que torna um distrator difícil
 
+Em entrevistas com servidores, pergunte “Como vocês acham que os usuários veem a organização?”. A resposta informa a imagem externa construída pelos membros. Em entrevistas com usuários, pergunte “Como vocês veem a organização?”. A resposta informa a avaliação desses usuários. Mesmo que os dois grupos usem a palavra “confiável”, registre separadamente quem respondeu e de quem é a percepção investigada.
+
 **Imagem pretendida:** a direção quer que a instituição seja vista como confiável. **Imagem externa construída:** a direção acredita que os usuários já a veem assim. **Reputação, na proposta de Brown:** os usuários, quando efetivamente pesquisados, avaliam a instituição como confiável ou não.
 
 O segundo enunciado contém o **palpite dos integrantes** sobre o público, não o resultado da pesquisa com esse público. Essa fronteira é mais exigente do que decorar “identidade interna, imagem externa”.
@@ -92,7 +94,7 @@ Uma reputação pode envolver histórico de resultados, confiabilidade, capacida
 
 ### Reputation Quotient (RQ): seis dimensões de medida, outro objeto
 
-O **Reputation Quotient** desenvolvido no contexto de pesquisa de reputação corporativa por **Fombrun, Gardberg e Sever (2000)** trabalha seis dimensões principais de avaliação:
+O **Reputation Quotient** desenvolvido no contexto de pesquisa de reputação corporativa por [Fombrun, Gardberg e Sever (2000)](https://doi.org/10.1057/bm.2000.10) trabalha seis dimensões principais de avaliação:
 
 | Dimensão do RQ | O que a dimensão procura captar? | Exemplo de limite |
 | :--- | :--- | :--- |
@@ -103,7 +105,7 @@ O **Reputation Quotient** desenvolvido no contexto de pesquisa de reputação co
 | **Desempenho financeiro** | Avaliações relacionadas a saúde e perspectivas econômicas | Não se transfere diretamente a órgãos públicos não mercantis |
 | **Responsabilidade social** | Percepções sobre compromissos com comunidade e sociedade | Publicar uma campanha não demonstra impacto social |
 
-Essas são **dimensões de um instrumento específico de reputação corporativa**, e não seis elementos que necessariamente compõem toda identidade, imagem ou reputação de qualquer instituição. Não há fundamento para atribuí-las a Albert e Whetten ou a Hatch e Schultz. Em estudo de órgão público, adaptar e justificar os critérios é indispensável.
+Essas são **dimensões de um instrumento específico de reputação corporativa**, e não seis elementos que necessariamente compõem toda identidade, imagem ou reputação de qualquer instituição. Não há fundamento para atribuí-las a Albert e Whetten ou a Hatch e Schultz. Em estudo de órgão público, adaptar e justificar os critérios é indispensável. Para escolher itens de escala e interpretar seus resultados, consulte [[3 - Materias/Comunicacao/105 - pesquisa de imagem e reputacao indicadores e vieses|Pesquisa de imagem e reputação]].
 
 ## Mapa integrado: conceitos próximos, critérios diferentes
 

@@ -46,4 +46,6 @@ Resumo de navegação exclusivo para **Câmara 2026** — Analista Legislativo: 
 
 ## Como usar
 
-Use esta lista para localizar a explicação correspondente ao tópico da questão. Ela não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.
+Se você está começando, leia primeiro [[3 - Materias/Orcamento Publico/01 - orcamento publico e ciclo orcamentario|Orçamento público e ciclo orçamentário]] e [[3 - Materias/Orcamento Publico/02 - ppa ldo e loa|PPA, LDO e LOA]]. Depois, siga a ordem do trabalho: [[3 - Materias/Orcamento Publico/12 - elaboracao da proposta orcamentaria orgaos e etapas|elaboração da proposta pelo Executivo]] → [[3 - Materias/Orcamento Publico/13 - tramitacao legislativa das leis orcamentarias|tramitação no Congresso]] → [[3 - Materias/Orcamento Publico/14 - comissao mista de orcamento composicao comites e competencias|Comissão Mista de Orçamento]] e [[3 - Materias/Orcamento Publico/15 - emendas parlamentares deliberacao e rastreabilidade|emendas parlamentares]]. Volte ao blueprint para acompanhar a passagem da proposta à execução e à fiscalização em um só mapa.
+
+Use a lista acima para consultar os demais temas. O conteúdo está nos artigos; as respostas e os dados de desempenho ficam fora deste repositório público.

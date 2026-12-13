@@ -150,7 +150,7 @@ A banca pode trocar **30 deputados e 10 senadores** por uma composição inverti
 - [[3 - Materias/Orcamento Publico/05a - emendas parlamentares e orcamento impositivo|Emendas parlamentares]]: autoria, limites e execução.
 - [[3 - Materias/Orcamento Publico/11 - responsabilidade fiscal e controle orcamentario|Responsabilidade fiscal e controle]]: fiscalização e obrigações de informação.
 - [[3 - Materias/Estado e Democracia/21 - separacao de poderes freios e contrapesos|Separação de Poderes]]: Congresso, TCU e controle externo.
-- **Próxima unidade CAM-ORC-011:** emendas parlamentares e deliberação da matéria orçamentária, com aprofundamento de limites, votação e mudanças recentes.
+- [[3 - Materias/Orcamento Publico/15 - emendas parlamentares deliberacao e rastreabilidade|Emendas parlamentares: deliberação, modalidades e rastreabilidade]]: o que ocorre depois da admissibilidade e como distinguir apresentação, indicação e execução.
 
 ## Tensões e pegadinhas
 
@@ -176,4 +176,4 @@ Descreva a CMO como instituição do **controle e da deliberação orçamentári
 - [Congresso Nacional: conheça as comissões mistas](https://www.congressonacional.leg.br/entenda-as-comissoes-mistas).
 - [Constituição Federal, arts. 70, 71, 165 e 166](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm).
 
-**Nota editorial:** regras sobre composição e admissibilidade foram cotejadas com a resolução consolidada e alterações de 2025 em 07/11/2026. A composição-base não dispensa verificação de vagas de minorias do Regimento Comum. O artigo não registra estudo efetivo nem retenção.
+**Ao resolver um item**, confira se ele pergunta pela composição-base da resolução ou pela composição efetiva, que pode incluir vagas adicionais de minorias. Para admissibilidade, use a redação aplicável no recorte do edital.

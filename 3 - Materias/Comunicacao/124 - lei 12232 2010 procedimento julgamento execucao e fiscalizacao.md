@@ -12,6 +12,8 @@ updated: 2026-11-11
 
 ## Núcleo do conceito
 
+**Pergunta central:** em que etapa se verifica cada regra da licitação publicitária e o que muda quando o contrato já está em execução?
+
 **Situação concreta:** a Câmara licita uma campanha publicitária. Uma agência entrega proposta técnica com marca que permite identificar seu autor antes do julgamento; outra obtém notas divergentes entre avaliadores; depois da contratação, a vencedora apresenta apenas um orçamento para serviço terceirizado, usa uma bonificação de veículo como receita própria e encaminha fatura sem prova de veiculação. **Cada fato exige verificar dispositivo, etapa, sujeito responsável e consequência próprios.** A lei regula tanto a seleção da agência quanto as condições de execução, transparência e controle do contrato.
 
 A **Lei nº 12.232, de 29 de abril de 2010**, disciplina licitações e contratações públicas de **serviços de publicidade prestados por intermédio de agências de propaganda**. O **art. 2º** delimita o objeto, estudado em [[3 - Materias/Comunicacao/123 - lei 12232 2010 objeto agencias e contratacao de publicidade|Lei nº 12.232/2010: objeto, agências e contratação de publicidade]]. Esta unidade examina **arts. 5º a 12 (procedimento e julgamento), 13 a 17 (execução, fiscalização e transparência) e 18 a 19 (incentivos e receitas)**. Os artigos têm objetos diferentes, e a Cebraspe pode criar distratores transferindo a regra de um artigo para outro.
@@ -42,7 +44,7 @@ A **Lei nº 12.232, de 29 de abril de 2010**, disciplina licitações e contrata
 
 O art. 5º prevê como **obrigatórios os tipos “melhor técnica” ou “técnica e preço”**. Sua redação ainda remete às modalidades do art. 22 da antiga Lei nº 8.666/1993. A terminologia do dispositivo deve ser reconhecida, mas a remissão histórica **não permite concluir que as modalidades e procedimentos revogados continuem válidos para contratações novas**. A aplicação atual deve considerar o regime especial e a Lei nº 14.133/2021.
 
-**Melhor técnica × técnica e preço:** ambos valorizam avaliação técnica, mas seus critérios e a participação do preço na classificação diferem conforme estrutura legal e edital. **Menor preço** não figura entre os tipos indicados no art. 5º.
+**Melhor técnica × técnica e preço:** na regra geral vigente, a melhor técnica considera a qualidade das propostas técnicas e o edital fixa a remuneração ou o prêmio. Técnica e preço combina as notas técnicas e de preço conforme os pesos do edital. Esses conceitos vêm dos [arts. 35 e 36 da Lei nº 14.133/2021](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm); para um certame de publicidade, leia também as etapas do art. 11 da lei especial e as condições do edital. **Menor preço** não é critério autônomo admitido pelo art. 5º da Lei nº 12.232.
 
 **Caso de fronteira:** a questão afirma “por haver componente de criatividade, a comissão pode adotar menor preço como único tipo de julgamento, se o edital assim escolher”. **Errado:** a liberdade do edital não se sobrepõe aos tipos indicados na lei especial.
 
@@ -228,7 +230,7 @@ A execução contratual exige conferir diferentes planos:
 
 **Etapa A:** a Câmara prepara briefing, tipos de julgamento e critérios objetivos. Um avaliador tenta acrescentar critério pessoal após receber peças: **art. 6º, VI**, impede julgamento fora do edital.
 
-**Etapa B:** licitante identifica o próprio plano que deveria ser anônimo. Há vedação e desclassificação conforme arts. 6º e 11; se quem quebra deliberadamente a garantia é agente público, verificar a hipótese de **anulação** do art. 12.
+**Etapa B:** licitante identifica o próprio plano que deveria ser anônimo. Há vedação e desclassificação conforme arts. 6º e 11; se o agente público descumpre a garantia legal de anonimato, verificar a hipótese de **anulação** do art. 12.
 
 **Etapa C:** subcomissão sorteada de três profissionais não contém integrante sem vínculo com a Câmara. A composição viola **art. 10, § 1º**; lista de sorteio e subcomissão precisam observar suas respectivas proporções.
 
@@ -285,31 +287,6 @@ A execução contratual exige conferir diferentes planos:
 **Item 10.** A divulgação de nomes de fornecedores e veículos em sítio próprio da internet e a divulgação de valores pagos pelos totais de cada tipo de serviço e meio de divulgação são determinações do art. 16, distintas da obrigação de guarda documental do art. 17.
 
 **Certo.** Transparência pública e acervo comprobatório não são o mesmo controle. **Mecanismo avaliado:** fronteira entre obrigações.
-
-## Conferência dirigida do gabarito C/E com fonte primária (11/11/2026)
-
-Os dez itens inéditos acima foram confrontados, por remissão de dispositivo, com a [Lei nº 12.232/2010 consolidada pela Câmara](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.html). O registro abaixo aponta a base legal identificada e não substitui exame jurídico da aplicação atual das remissões à Lei nº 8.666/1993.
-
-| Item | Resposta mantida | Base legal para revisão |
-| --- | --- | --- |
-| 1 | Certo | Art. 6º, III, IV, XII e XIII: anonimato do plano e informações do proponente |
-| 2 | Certo | Arts. 7º e 8º: quesitos do plano e dados do proponente |
-| 3 | Errado | Art. 6º, VII: diferença **superior** a 20%; igualdade não basta |
-| 4 | Certo | Art. 10, §§ 1º e 2º: composição e sorteio |
-| 5 | Errado | Art. 12: violação do anonimato por agente público e anulação |
-| 6 | Certo | Art. 11, § 4º: habilitação após julgamento das propostas |
-| 7 | Errado | Art. 14, §§ 1º a 3º: três orçamentos separados das hipóteses de rito de abertura |
-| 8 | Certo | Arts. 15 e 18: descontos negociados e planos de incentivo têm destinação distinta |
-| 9 | Errado | Art. 17: cinco anos **após a extinção** do contrato |
-| 10 | Certo | Arts. 16 e 17: transparência de pagamentos e guarda de documentos |
-
-**Resultado delimitado:** não foi identificada necessidade de inverter esses dez gabaritos no cotejo dos dispositivos citados. Isso **não certifica todo o artigo**. Permanecem pendentes a interpretação jurídica da transição entre regimes gerais, a verificação de todos os exemplos e a revisão detalhada das fontes auxiliares. Os dez itens são inéditos, e não questões reais da Cebraspe.
-
-## Verificação normativa: anonimato, habilitação e vantagens na mídia (11/11/2026)
-
-A conferência com o [texto oficial atualizado da Lei nº 12.232/2010 na Câmara](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.html) confirma os pontos de literalidade que mais permitem trocas de enunciado: **art. 6º, VII:** reavaliação se a diferença for **superior a 20%** do máximo, não igual; **arts. 9º e 11:** três invólucros técnicos e um de preço, com identificação da autoria do plano apenas no momento previsto; **art. 10, §§ 1º e 2º:** pelo menos três integrantes na subcomissão, um terço sem vínculo funcional ou contratual e escolha por sorteio de lista com no mínimo o triplo dos membros, sob ressalva legal do § 3º. **Art. 11, § 4º, XI:** habilitação dos classificados **após** julgamento das propostas. **Art. 12:** descumprimento por agente do órgão das garantias legais do anonimato implica **anulação do certame**. **Art. 14, § 1º:** sempre três orçamentos de serviços especializados; a hipótese excepcional do **§ 3º** dispensa procedimento do § 2º, **sem suprimir § 1º**. **Art. 15, parágrafo único:** bonificações negociadas na compra de mídia pertencem ao contratante. **Art. 18:** frutos de plano de incentivo constituem receita da agência, com vedação a priorizar veículos em prejuízo do contratante. **Art. 17:** acervo comprobatório por pelo menos **cinco anos após a extinção** do contrato.
-
-**Alerta de aplicação atual:** a lei contém remissões explícitas às modalidades, sanções e limites da revogada **Lei nº 8.666/1993**. A [página da Secom atualizada em março de 2026](https://www.gov.br/secom/pt-br/assuntos/publicidade/agencias-de-publicidade/licitacao-e-contratacao-de-servicos-de-publicidade) demonstra que a aplicação contemporânea no **Executivo federal/Sicom** envolve a Lei nº 14.133/2021. Essa página não determina, sozinha, o procedimento específico da Câmara e não autoriza ensinar a modalidade *convite* como opção atual geral. O quadro anterior deste artigo é uma **exposição da literalidade da Lei nº 12.232**, com ressalvas sobre a compatibilização com o regime contemporâneo, não parecer jurídico sobre certame concreto.
 
 **Novo C/E inédito:** “O art. 14, § 3º, ao dispensar o procedimento especial de sessão pública de determinados orçamentos, afasta também o dever de apresentar os três orçamentos previsto no § 1º.” **Errado.** O § 3º alcança a rotina do § 2º, não a exigência autônoma do § 1º. Item criado para treino, **não questão histórica da banca**.
 

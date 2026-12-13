@@ -12,11 +12,13 @@ updated: 2026-11-11
 
 ## Núcleo do conceito
 
+**Pergunta central:** o que pode entrar num contrato de publicidade e quando a Administração precisa tratar a demanda como outro objeto?
+
 **Situação concreta:** a Câmara planeja contratar uma agência para produzir campanhas de utilidade pública. A unidade demandante pretende incluir no mesmo contrato planejamento de campanha, compra de mídia, manutenção do portal, assessoria de imprensa e organização de eventos festivos. Embora todas sejam atividades de comunicação, **o enquadramento legal da contratação depende da definição do objeto**. O art. 2º da Lei nº 12.232/2010 delimita o que integra um contrato de serviços de publicidade e exclui expressamente determinados serviços; os arts. 20-A e 20-B, introduzidos pela Lei nº 14.356/2022, disciplinam de modo específico **comunicação institucional**.
 
-A **Lei nº 12.232, de 29 de abril de 2010**, estabelece normas gerais sobre licitações e contratações de **serviços de publicidade prestados necessariamente por intermédio de agências de propaganda**, para a Administração Pública nos âmbitos federal, estadual, distrital e municipal (art. 1º). A lei possui disposições gerais (arts. 1º a 4º), procedimento licitatório (arts. 5º a 12), execução contratual (arts. 13 a 17) e disposições finais (arts. 18 a 22, incluindo os arts. 20-A e 20-B). **Objeto e regime de comunicação são o foco desta unidade; o procedimento, julgamento, execução e fiscalização serão aprofundados na CAM-DI-046.**
+A **Lei nº 12.232, de 29 de abril de 2010**, estabelece normas gerais sobre licitações e contratações de **serviços de publicidade prestados necessariamente por intermédio de agências de propaganda**, para a Administração Pública nos âmbitos federal, estadual, distrital e municipal (art. 1º). A lei possui disposições gerais (arts. 1º a 4º), procedimento licitatório (arts. 5º a 12), execução contratual (arts. 13 a 17) e disposições finais (arts. 18 a 22, incluindo os arts. 20-A e 20-B). **Objeto e regime de comunicação são o foco desta unidade.** Para as etapas seguintes, veja [[3 - Materias/Comunicacao/124 - lei 12232 2010 procedimento julgamento execucao e fiscalizacao|procedimento e execução de contratos de publicidade]].
 
-**Fonte normativa primária conferida:** [texto atualizado da Lei nº 12.232/2010 na Câmara dos Deputados](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.html). A compilação registra a inclusão dos arts. 20-A e 20-B pela **Lei nº 14.356/2022**. A página original do Planalto consta nas referências, mas o acesso direto apresentou bloqueio na consulta deste estudo; para conferir a literalidade, foi utilizada a compilação da própria Câmara.
+**Fonte normativa:** [texto atualizado da Lei nº 12.232/2010 na Câmara dos Deputados](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.html). A compilação registra a inclusão dos arts. 20-A e 20-B pela **Lei nº 14.356/2022**.
 
 ## Art. 1º: quais entes e Poderes são abrangidos
 
@@ -135,11 +137,11 @@ O texto atualizado da Lei nº 12.232 ainda contém **remissões expressas** a di
 
 1. **Literalidade dos dispositivos da Lei nº 12.232**, inclusive as referências textuais remanescentes.
 2. **Situação de vigência da Lei nº 8.666/1993**, que não se restaura por existir uma referência formal a ela.
-3. **Compatibilização e aplicação da Lei nº 14.133/2021** ao regime especial de publicidade, conforme interpretação jurídica e orientação aplicável.
+3. **Compatibilização com a [Lei nº 14.133/2021](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm):** o art. 186 prevê sua aplicação subsidiária à Lei nº 12.232. O art. 189 também determina a aplicação da lei nova às hipóteses com referência expressa à Lei nº 8.666, entre outras. Isso não significa apagar as regras especiais da publicidade nem trocar, sem justificação, uma modalidade ou um valor antigo por um número novo.
 
-O texto consultado da Câmara exibe ainda as remissões históricas; a página da **Secom/PR atualizada em março de 2026** faz referência à Lei nº 14.133 para dimensionamento administrativo de contratações de agências no **Sicom**, o sistema do **Poder Executivo Federal**. **Não transformar automaticamente orientações específicas do Sicom em regra idêntica obrigatória da Câmara**.
+O texto consultado da Câmara exibe ainda as remissões históricas; a [orientação da Secretaria de Comunicação Social da Presidência da República (Secom/PR)](https://www.gov.br/secom/pt-br/assuntos/publicidade/agencias-de-publicidade/licitacao-e-contratacao-de-servicos-de-publicidade) aplica referências da Lei nº 14.133 às contratações de agências no **Sistema de Comunicação de Governo (Sicom)**, do **Poder Executivo Federal**. **Não transformar automaticamente orientações específicas do Sicom em regra idêntica obrigatória da Câmara**.
 
-**Limite desta nota:** a solução exata de conflitos de procedimento, modalidades e regras de julgamento entre os diplomas será tratada na **CAM-DI-046**. Aqui, o ganho é reconhecer que **especialidade do objeto, acréscimos de 2022 e revogação do regime geral antigo são problemas diferentes**. A expressão “conforme o art. 5º” no 20-A não significa que todos os serviços ali listados se tornam publicidade integrada prestada por agência nos moldes do art. 2º.
+**Limite desta nota:** a solução exata de conflitos de procedimento, modalidades e regras de julgamento entre os diplomas é tratada em [[3 - Materias/Comunicacao/124 - lei 12232 2010 procedimento julgamento execucao e fiscalizacao|procedimento e execução de contratos de publicidade]]. Aqui, o ganho é reconhecer que **especialidade do objeto, acréscimos de 2022 e revogação do regime geral antigo são problemas diferentes**. A expressão “conforme o art. 5º” no 20-A não significa que todos os serviços ali listados se tornam publicidade integrada prestada por agência nos moldes do art. 2º.
 
 ## Caso progressivo: contratação de comunicação da Câmara
 
@@ -201,24 +203,7 @@ O texto consultado da Câmara exibe ainda as remissões históricas; a página d
 
 **Errado.** Remissão histórica remanescente não restabelece vigência da legislação geral revogada. **Mecanismo:** confundir texto remissivo e vigência da norma citada.
 
-## Auditoria de gabarito: dez itens cotejados com a lei atualizada (11/11/2026)
-
-Os itens inéditos C/E acima foram confrontados diretamente com a [redação oficial atualizada da Lei nº 12.232/2010](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.html). A verificação se restringe às proposições e aos dispositivos citados, sem certificar toda a explicação do artigo.
-
-| Item | Resposta | Base específica e resultado |
-| --- | --- | --- |
-| 1 | Certo | Art. 1º, caput e § 1º: inclui o Legislativo; compatível. |
-| 2 | Errado | Art. 2º, § 1º: atividades complementares **podem** ser incluídas, não são cumulativamente obrigatórias. |
-| 3 | Errado | Art. 2º, § 2º: veda assessoria de imprensa, RP e eventos festivos dentro do objeto de publicidade. |
-| 4 | Certo | Art. 2º, §§ 3º e 4º: adjudicação múltipla facultativa e seleção interna obrigatória quando aplicável. |
-| 5 | Errado | Art. 3º, parágrafo único: pesquisa sem pertinência temática é vedada. |
-| 6 | Errado | Art. 4º, § 1º: certificado pelo CENP ou entidade equivalente reconhecida, e não pelo CONAR. |
-| 7 | Certo | Art. 20-A, § 1º: manutenção de páginas e gestão de redes sociais integram o objeto descrito. |
-| 8 | Errado | Art. 20-A, § 3º: preserva a possibilidade de execução por servidores. |
-| 9 | Certo | Art. 20-A, § 2º: distingue contratação de espaços de mídia das atividades institucionais do caput e § 1º. |
-| 10 | Errado | Arts. 1º, § 2º e 5º, com remissões à antiga Lei nº 8.666/1993: a remissão remanescente não demonstra vigência geral da lei revogada. |
-
-**Resultado delimitado:** os dez gabaritos são compatíveis com os dispositivos conferidos; não houve necessidade de inverter respostas nesta revisão. A análise da aplicação jurídica das remissões antigas e o exame das demais afirmações e fontes do artigo permanecem abertos. Não se trata de questões reais da Cebraspe.
+**Item C/E inédito:** “Por autorizar contratação de gestão de redes sociais, o art. 20-A da Lei nº 12.232/2010 também permite que se incluam indistintamente nesse contrato serviços de compra de mídia paga, sem observância do art. 2º.” **Errado.** O art. 20-A, § 2º, excepciona a compra de espaços publicitários. Esse item é didático e não integra o corpus histórico de questões reais.
 
 ## Relações com outros temas
 
@@ -251,16 +236,6 @@ A **Lei nº 12.232/2010** contém remissões expressas à **Lei nº 8.666/1993**
 
 **Fontes:** [Lei nº 12.232/2010, redação atualizada no portal da Câmara](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.html); [Lei nº 14.133/2021, texto oficial](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm), consulta em 11/11/2026. **Limite:** este quadro é uma cautela de interpretação, não parecer jurídico definitivo sobre modalidades ou transição de um edital específico.
 
-## Verificação complementar: limites da comunicação institucional e remissões legais (11/11/2026)
-
-A [versão atualizada da Lei nº 12.232/2010, publicada pela Câmara](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.html) confirma a distinção exposta nesta nota: **art. 2º, § 2º**, proíbe inserir assessoria de imprensa, relações públicas e eventos festivos no objeto do contrato integrado de publicidade, enquanto **art. 20-A** prevê tratamento próprio para contratar comunicação institucional, gestão de redes sociais, páginas públicas, otimização para buscas e conteúdo institucional. A regra **não transforma comunicação institucional em uma categoria de serviço a ser livremente incorporada à contratação do art. 2º**. O **§ 2º do art. 20-A** também ressalva que compra de espaço publicitário e expansão de efeitos de mensagens seguem o art. 2º. O **§ 3º** admite prestação por servidores do órgão: contratação externa não é necessária em todos os casos.
-
-A [Secom federal, orientação atualizada em 09/03/2026](https://www.gov.br/secom/pt-br/assuntos/publicidade/agencias-de-publicidade/licitacao-e-contratacao-de-servicos-de-publicidade) articula a Lei nº 12.232/2010 com valores da **Lei nº 14.133/2021**, mas tem como escopo indicado o **Sistema de Comunicação de Governo do Poder Executivo Federal (Sicom)**. Para estudar a Câmara, não transportar automaticamente limites e atos internos do Executivo. A referência persistente à **Lei nº 8.666/1993** na literalidade do art. 1º, § 2º, não restaura a vigência geral da lei revogada.
-
-**Item C/E inédito:** “Por autorizar contratação de gestão de redes sociais, o art. 20-A da Lei nº 12.232/2010 também permite que se incluam indistintamente nesse contrato serviços de compra de mídia paga, sem observância do art. 2º.” **Errado.** O art. 20-A, § 2º, excepciona a compra de espaços publicitários. Esse item é didático e não integra o corpus histórico de questões reais.
-
-**Limite desta rodada:** foi realizado cotejo direto dos dispositivos indicados, com remissões específicas, sem reivindicar revalidação integral de todos os exercícios do artigo, que já haviam sido objeto de auditoria anterior.
-
 ## Referências
 
 - Câmara dos Deputados. [Lei nº 12.232/2010: texto atualizado](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.html), consultado em novembro de 2026.
@@ -271,5 +246,3 @@ A [Secom federal, orientação atualizada em 09/03/2026](https://www.gov.br/seco
 - [[3 - Materias/Comunicacao/88 - atendimento em publicidade responsabilidades e etapas|Atendimento publicitário]]: papéis profissionais e competências públicas.
 - [[3 - Materias/Comunicacao/121 - gestao de equipes publicitarias papeis trabalho e avaliacao|Gestão de equipes publicitárias]]: distinção entre execução, aprovação e fiscalização.
 - [[3 - Materias/Comunicacao/122 - codigo brasileiro de autorregulamentacao publicitaria principios e aplicacao|Código CONAR]]: autorregulamentação ética, distinta da certificação CENP.
-
-**Nota editorial:** o núcleo legal está baseado no texto atualizado disponibilizado pela Câmara, incluindo as alterações de 2022. As remissões à Lei nº 8.666/1993 exigem interpretação coordenada com a Lei nº 14.133/2021; esta nota não as apresenta como restabelecimento de vigência. A tramitação e o julgamento do certame, assim como os regimes de execução e fiscalização, serão aprofundados em CAM-DI-046.

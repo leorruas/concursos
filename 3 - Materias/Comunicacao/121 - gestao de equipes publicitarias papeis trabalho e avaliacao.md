@@ -5,12 +5,14 @@ title: "Gestão de equipes publicitárias: papéis, trabalho e avaliação"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 # Gestão de equipes publicitárias: papéis, trabalho e avaliação
 
 ## Núcleo do conceito
+
+**Quem executa cada entrega, quem valida as informações e quem tem competência para decidir se uma campanha pública pode ir ao ar?**
 
 **Situação concreta:** a Câmara solicita uma campanha de orientação sobre participação em audiências públicas. O atendimento registra a demanda, o planejamento propõe a estratégia, a criação produz uma peça, a mídia negocia distribuição e a produção finaliza o material. No dia da publicação, a equipe descobre que o procedimento informado mudou e que ninguém assumiu a responsabilidade de revalidá-lo. A campanha tinha profissionais especializados, mas não havia clareza suficiente sobre **responsabilidade decisória, dependências, revisão e aceitação do trabalho**.
 
@@ -107,11 +109,11 @@ A matriz **RACI** distingue quatro papéis em relação a atividades ou entregas
 
 **Feedback de desempenho:** descreve comportamento ou entrega observável, impacto e possibilidade de ajuste. **Avaliação de pessoa** não deve se reduzir a juízo sobre gosto criativo. Critérios podem incluir precisão, confiabilidade, comunicação de bloqueios, colaboração e aplicação de padrões, com evidências e responsabilidades proporcionais.
 
-**Segurança psicológica**, em estudos associados a Amy Edmondson, diz respeito à percepção compartilhada de que o ambiente permite assumir riscos interpessoais ligados a aprender, fazer perguntas, admitir erros e expor preocupações sem punição interpessoal indevida. **Não equivale a ausência de cobrança, de consequências ou de conflito de ideias**. Em equipes editoriais, pode favorecer a comunicação antecipada de erro factual, desde que exista processo para corrigir.
+No estudo de [Amy Edmondson (1999)](https://dash.harvard.edu/entities/publication/13a7b031-0fdd-45ec-a7e0-2b80e2bc679f), integrantes de **51 equipes de uma empresa** relataram em que medida podiam correr riscos interpessoais, como expor uma dúvida ou admitir um erro. A segurança psicológica esteve associada a comportamentos de aprendizagem nessas equipes. O estudo não garante o mesmo resultado em qualquer organização. Em uma campanha, a revisora pode apontar um dado incorreto sem receio de humilhação, e a coordenação continua responsável por exigir a correção e verificar a nova versão.
 
-**Tuckman:** modelo de desenvolvimento de grupos geralmente apresentado em **forming → storming → norming → performing**, com **adjourning** acrescentado posteriormente em formulações do modelo. Essas fases são uma referência descritiva; **não garantem que toda equipe percorra sequência fixa, nem servem para dispensar gestão ativa**. *Storming* se refere a tensões e negociação de papéis, não a fracasso inevitável. *Norming* envolve consolidação de normas e relações de trabalho; *performing*, capacidade de trabalho orientada à tarefa.
+Na [revisão de literatura de Tuckman (1965)](https://doi.org/10.1037/h0022100), o modelo descreve quatro estágios: formação (*forming*), conflito (*storming*), estabelecimento de normas (*norming*) e desempenho (*performing*). [Tuckman e Jensen (1977)](https://doi.org/10.1177/105960117700200404) acrescentaram o encerramento (*adjourning*). Essas fases são uma referência descritiva; **não garantem que toda equipe percorra sequência fixa, nem servem para dispensar gestão ativa**. *Storming* se refere a tensões e negociação de papéis, não a fracasso inevitável. *Norming* envolve consolidação de normas e relações de trabalho; *performing*, capacidade de trabalho orientada à tarefa.
 
-**Belbin**, em seus papéis de equipe, propõe papéis comportamentais complementares, diferentes de cargos formais como redator ou diretor de arte. **Papel de equipe não é descrição obrigatória de cargo publicitário**. Modelos de gestão de pessoas devem ser aplicados segundo contexto, evitando convertê-los em tipologias rígidas de personalidade.
+**Belbin**, em seus papéis de equipe, propõe papéis comportamentais complementares, diferentes de cargos formais como redator ou diretor de arte. **Papel de equipe não é descrição obrigatória de cargo publicitário**. Modelos de gestão de pessoas devem ser aplicados segundo contexto, evitando convertê-los em tipologias rígidas de personalidade. RACI, Scrum, Kanban e os papéis de Belbin são ferramentas de gestão. A autoridade para aprovar uma peça ou fiscalizar um contrato decorre das competências aplicáveis à campanha.
 
 ## Avaliação de equipe: atividade, entrega, processo e resultado
 
@@ -201,20 +203,6 @@ A gestão de um trabalho pode envolver **servidores e equipes internas**, **agê
 **Item 8.** A redução do prazo de entrega e o aumento do número de peças produzidas bastam para demonstrar que a campanha melhorou a compreensão do cidadão, dispensando indicadores de recepção e resultado.
 
 **Errado.** Desempenho operacional não é prova de resultado comunicacional. **Mecanismo do erro:** troca de nível de avaliação.
-
-## Auditoria autoral: segurança psicológica e desenvolvimento de equipes (11/11/2026)
-
-O [artigo original de **Amy Edmondson (1999)**, registrado no repositório de Harvard](https://dash.harvard.edu/entities/publication/13a7b031-0fdd-45ec-a7e0-2b80e2bc679f), define **segurança psicológica na equipe** como uma crença compartilhada de que é possível assumir riscos interpessoais no grupo. A investigação analisou **51 equipes** de uma empresa e associou segurança psicológica ao comportamento de aprendizagem. Essa evidência **não** estabelece que segurança psicológica dispense acompanhamento, prestação de contas, avaliação ou padrões de desempenho. **Item 6 preexistente: Errado, confirmado.**
-
-O [artigo original de **Bruce Tuckman (1965)**, registrado pela APA](https://doi.org/10.1037/h0022100) descreve quatro estágios analíticos de desenvolvimento: *forming*, *storming*, *norming* e *performing*. *Norming* concentra coesão, regras e papéis; *performing*, a relação funcional entre estrutura e realização da tarefa. O artigo é uma **revisão de literatura**, não experimento que prove a passagem obrigatória de todas as equipes por cada etapa na mesma duração. **Item 7 preexistente: Certo, confirmado**, com esse limite. A categoria posterior *adjourning* está associada à revisão com Mary Ann Jensen em 1977 e **não** à lista original de quatro etapas de 1965.
-
-| Item existente | Gabarito | Situação |
-| --- | --- | --- |
-| 1 | **Certo** | Distinção R/A da RACI coerente, mas fonte autoral de metodologia específica não foi cotejada nesta rodada. |
-| 4 | **Errado** | Equipe de agência não adquire competência formal de fiscalização apenas por encaminhamento de peça; o regime contratual concreto merece exame específico. |
-| 6 | **Errado** | Confirmado com o resumo acadêmico de Edmondson (1999). |
-| 7 | **Certo** | Confirmado com o resumo do texto de Tuckman (1965), sem transformar estágios em leis rígidas. |
-| 8 | **Errado** | Produtividade da equipe não prova compreensão do cidadão; distinção conceitual, não evidência empírica. |
 
 **C/E adicional, inédito:** “O modelo de Tuckman de 1965 já possuía cinco etapas, com *adjourning* como fase obrigatória de toda equipe, e a segurança psicológica de Edmondson eliminava a necessidade de avaliação de desempenho.” **Errado.** Reúne erro cronológico e extrapolação de um conceito de aprendizagem. Os conceitos foram estudados em organizações e não geram, automaticamente, regras de gestão obrigatórias para a Câmara.
 

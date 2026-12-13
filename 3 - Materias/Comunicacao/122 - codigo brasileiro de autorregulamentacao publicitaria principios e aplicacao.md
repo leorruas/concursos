@@ -5,7 +5,7 @@ title: "Código Brasileiro de Autorregulamentação Publicitária: princípios e
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 # Código Brasileiro de Autorregulamentação Publicitária: princípios e aplicação
@@ -14,11 +14,11 @@ updated: 2026-11-11
 
 **Caso:** uma agência contratada para comunicação institucional divulga peça que contém informação verdadeira, mas omite uma condição relevante do serviço. Outra peça é apresentada como reportagem independente, embora tenha sido paga. Uma terceira informa atuação do Parlamento de forma verificável, mas dá destaque pessoal excessivo a uma autoridade. A avaliação exige identificar **qual peça, qual conduta, qual norma e qual instância de controle** se relacionam com o problema.
 
-O **Código Brasileiro de Autorregulamentação Publicitária (CBAP)**, instituído em **1980**, organiza normas éticas de conduta para publicidade sob o sistema de autorregulamentação do **Conselho Nacional de Autorregulamentação Publicitária (CONAR)**. Seus eixos incluem **legalidade, honestidade, verdade, responsabilidade social, identificação, apresentação verdadeira, respeito às pessoas, proteção de crianças, comparação de produtos, responsabilidades dos participantes e medidas éticas**. As seções gerais convivem com **anexos para categorias especiais de anúncios**.
+O **Código Brasileiro de Autorregulamentação Publicitária (CBAP)**, [aprovado pela comunidade publicitária em 1978](https://www.conar.org.br/faq) e [formalizado pelas entidades do setor em 1980](https://www.conar.org.br/codigos), organiza normas éticas de conduta para publicidade sob o sistema de autorregulamentação do **Conselho Nacional de Autorregulamentação Publicitária (CONAR)**. Seus eixos incluem **legalidade, honestidade, verdade, responsabilidade social, identificação, apresentação verdadeira, respeito às pessoas, proteção de crianças, comparação de produtos, responsabilidades dos participantes e medidas éticas**. As seções gerais convivem com **anexos para categorias especiais de anúncios**.
 
 **Natureza jurídica:** código de **autorregulamentação setorial**, que não se confunde com lei federal, julgamento judicial ou poder estatal de polícia. O próprio art. 16 permite seu uso como **referência subsidiária** por autoridades e tribunais. Seu alcance deve ser diferenciado do **Código de Defesa do Consumidor (CDC)**, da Constituição e das normas da Câmara.
 
-A [[3 - Materias/Comunicacao/120 - etica da comunicacao e da publicidade fronteiras|Ética da comunicação e da publicidade: princípios, regimes e fronteiras]] comparou CONAR, FENAJ, CDC e publicidade institucional. Esta unidade aprofunda a **estrutura interna, a interpretação dos dispositivos, seus limites e o mecanismo de autorregulamentação**, sem repetir aquela comparação geral. O texto-base consultado foi o [Código disponibilizado no portal oficial do CONAR](https://www.conar.org.br/codigos), que inclui anexos e informações de atualização em 2026; as disposições setoriais exigem consulta à versão e ao anexo correspondentes.
+A [[3 - Materias/Comunicacao/120 - etica da comunicacao e da publicidade fronteiras|Ética da comunicação e da publicidade: princípios, regimes e fronteiras]] comparou CONAR, Federação Nacional dos Jornalistas (FENAJ), Código de Defesa do Consumidor (CDC) e publicidade institucional. Esta unidade aprofunda a **estrutura interna, a interpretação dos dispositivos, seus limites e o mecanismo de autorregulamentação**, sem repetir aquela comparação geral. O texto-base consultado foi o [Código disponibilizado no portal oficial do CONAR](https://www.conar.org.br/codigos), que inclui anexos e informações de atualização em 2026; as disposições setoriais exigem consulta à versão e ao anexo correspondentes.
 
 ## Arquitetura do Código: cinco capítulos
 
@@ -31,8 +31,6 @@ A [[3 - Materias/Comunicacao/120 - etica da comunicacao e da publicidade frontei
 | **V: Infrações e penalidades (art. 50)** | Medidas do sistema e órgãos competentes | O CONAR aplica multa judicial ou recomenda correção/sustação? |
 
 **Artigos gerais × anexos:** o art. 44 determina que categorias relevantes recebam cuidados especiais além das regras gerais. Os anexos **não substituem** o corpo do Código. O texto oficial apresenta, entre outros, anexos sobre **educação e cursos, empregos, testemunhais, sustentabilidade e publicidade de apostas**. A existência de anexo específico não torna todo outro anúncio dispensado dos princípios básicos.
-
-**Atualização:** o portal oficial inclui referência a resolução de 2026 que complementa o **Anexo X, relativo a apostas**, e indica publicação em 28 de agosto de 2026 com vigência após trinta dias. Para prova, observar se o enunciado se refere ao Código geral, à edição consolidada ou a texto de anexo/resolução. **Não transpor obrigações específicas de apostas para toda a publicidade.**
 
 ## Artigos 1º a 8º: fundamento e âmbito
 
@@ -60,7 +58,7 @@ A [[3 - Materias/Comunicacao/120 - etica da comunicacao e da publicidade frontei
 
 **Art. 14:** aplicação no **espírito e na letra**. **Art. 15:** padrões éticos alcançam participantes da atividade publicitária, inclusive profissionais de comunicação envolvidos. **Art. 16:** instrumento de autodisciplina que pode servir como referência subsidiária na aplicação de normas. **Art. 17:** o teste primordial é o **impacto provável do anúncio como um todo sobre os destinatários**; depois examinam-se partes visuais, verbais ou orais e características do meio.
 
-**Art. 18:** possui definições próprias para anúncio, produto e consumidor. Produto é conceito amplo, incluindo **bens, serviços, facilidades, instituições, conceitos e ideias**; consumidor também é categoria ampla, incluindo destinatários e intermediários. A definição de anúncio no artigo ressalva, para o efeito do Código, **publicidade realizada em espaço ou tempo pagos pelo anunciante**. Isso deve ser lido conjuntamente com as regras expressas de incidência e publicidade indireta, sem concluir automaticamente que qualquer peça editorial não remunerada seja anúncio.
+**Art. 18:** possui definições próprias para anúncio, produto e consumidor. Produto é conceito amplo, incluindo **bens, serviços, facilidades, instituições, conceitos e ideias**; consumidor também é categoria ampla, incluindo destinatários e intermediários. Para os efeitos do art. 18, “anúncio” abrange diversas formas e meios de publicidade, com um limite: **o espaço ou o tempo de veiculação é pago pelo anunciante**. Isso deve ser lido conjuntamente com as regras expressas de incidência e publicidade indireta, sem concluir automaticamente que qualquer peça editorial não remunerada seja anúncio.
 
 **Art. 17 × art. 27:** a interpretação **global** do anúncio não dispensa comprovar alegações **objetivas**. Uma frase isolada verdadeira pode induzir a erro por combinação com imagem, omissão ou enquadramento; uma imagem chamativa não converte uma alegação falsa em verdadeira.
 
@@ -115,7 +113,7 @@ O art. 27 também aborda **uso de pesquisas e estatísticas**, **informação ci
 
 **Art. 44:** anúncios de categorias especiais devem observar cuidados específicos adicionais, por razões sociais, econômicas ou de repercussão. Os anexos são parte do sistema e podem ser alterados segundo competência do Código.
 
-**Art. 45:** a observância das regras envolve **anunciante, agência e veículo**, com especificações próprias. O anunciante assume responsabilidade por sua publicidade; a agência deve assegurar cuidado na elaboração e pode responder solidariamente segundo o Código; o veículo dispõe de possibilidades de recusa e prevenção conforme hipóteses previstas. **Art. 46:** participantes respondem na medida de seus poderes decisórios. **Art. 47:** conteúdo proveniente de terceiro, inclusive depoimento, **não afasta responsabilidade** pelo anúncio. **Art. 48:** informação correta fornecida **depois** não serve para defender anúncio originalmente enganador, ressalvado o crédito inicial de boa-fé previsto no dispositivo. **Art. 49:** não promover publicação de anúncio reprovado pelo CONAR.
+**Art. 45:** a observância das regras envolve **anunciante, agência e veículo**, com especificações próprias. O anunciante assume responsabilidade por sua publicidade; a agência deve assegurar cuidado na elaboração e pode responder solidariamente segundo o Código; o veículo dispõe de possibilidades de recusa e prevenção conforme hipóteses previstas. **Art. 46:** participantes respondem na medida de seus poderes decisórios. **Art. 47:** conteúdo proveniente de terceiro, inclusive depoimento, **não afasta responsabilidade** pelo anúncio. **Art. 48:** o anunciante recebe inicialmente crédito de boa-fé. Se a peça induz a erro, explicar as condições ao consumidor **depois** da veiculação não constitui defesa válida. **Art. 49:** não promover publicação de anúncio reprovado pelo CONAR.
 
 **Art. 50: quatro respostas previstas no Código**:
 
@@ -132,9 +130,11 @@ O art. 27 também aborda **uso de pesquisas e estatísticas**, **informação ci
 
 **Anexo B (Educação, Cursos, Ensino):** relevante para a área de comunicação e para concursos. Em sua disciplina própria, a publicidade de cursos preparatórios para concursos e vestibulares **não deve prometer aprovação do candidato**. Exige atenção a afirmações sobre títulos, condições, duração, preços e testemunhos. **Prometer preparo e informar resultados verificáveis** não equivale a **garantir aprovação individual**.
 
-**Anexo Q (Testemunhais, Atestados e Endossos):** diferencia depoimentos de **especialista/perito**, **pessoa famosa**, **pessoa comum/consumidor** e **atestado ou endosso de pessoa jurídica**. Especialista não pode ser apresentado como representante do consenso da categoria por seu testemunho isolado; pessoa famosa não deve sugerir que o produto causou seu sucesso sem comprovação; pessoa comum deve referir-se à própria experiência, sem fingimento de modelo profissional como consumidor real.
+**Anexo Q (Testemunhais, Atestados e Endossos):** diferencia depoimentos de **especialista/perito**, **pessoa famosa**, **pessoa comum/consumidor** e **atestado ou endosso de pessoa jurídica**. O anúncio deve identificar fielmente o especialista e sua qualificação. O depoimento deve respeitar as normas legais e éticas da profissão. O especialista não pode ser apresentado como representante do consenso da categoria por seu testemunho isolado; pessoa famosa não deve sugerir que o produto causou seu sucesso sem comprovação; pessoa comum deve referir-se à própria experiência, sem fingimento de modelo profissional como consumidor real.
 
-**Anexo U (Apelos de Sustentabilidade):** submete alegações ambientais a critérios de veracidade, pertinência e comprovação, além do art. 36. **Anexo X (Apostas):** possui regras específicas e resolução complementar em 2026, que devem ser avaliadas na versão vigente. Não confundir o exemplo de setor com regra transversal a toda publicidade.
+**Anexo U (Apelos de Sustentabilidade):** submete alegações ambientais a critérios de veracidade, pertinência e comprovação, além do art. 36.
+
+**Anexo X (Apostas):** a resolução complementar publicada em 28 de agosto de 2026 prevê vigência após trinta dias. Para avaliar uma peça do setor, confira na versão aplicável as advertências exigidas e como devem aparecer. Uma advertência não autoriza divulgar aposta cuja publicidade a lei proíbe. Os demais setores seguem as regras gerais e os anexos que lhes correspondem.
 
 **Critério de prioridade:** para a Câmara, os mecanismos mais gerais e aplicáveis à publicidade institucional, identificação, comprovação, responsabilidade e penalidades têm prioridade. Anexos são importantes como **exceções e aprofundamentos** e exigem delimitação do setor.
 
@@ -204,24 +204,20 @@ Um vídeo da Câmara pode informar corretamente um serviço, atender aos parâme
 
 **Certo.** Formato editorial e origem do patrocínio são dimensões diferentes. **Mecanismo:** aparência versus regime do anúncio.
 
-## Auditoria de gabarito: cotejo direto com o Código CONAR (11/11/2026)
+### Fundamento de cada gabarito
 
-A conferência deste bloco foi realizada **item a item** contra o [texto oficial do Código](https://www.conar.org.br/codigos), incluindo o Anexo Q. Os itens são **inéditos**, não questões históricas da Cebraspe.
-
-| Item | Gabarito registrado | Referência primária específica | Parecer do cotejo |
+| Item | Gabarito registrado | Referência primária específica | Regra aplicada |
 | --- | --- | --- | --- |
-| 1 | Certo | Arts. 11 e 12 | Confirmado: política partidária e publicidade governamental têm enquadramentos diferentes. |
-| 2 | Errado | Art. 9º, § 2º, e arts. 10, 27 e 28 | Confirmado: a faculdade de omitir identificação inicial do teaser não elimina as regras gerais. |
-| 3 | Certo | Art. 17 | Confirmado: impacto global precede análise das partes. |
-| 4 | Errado | Art. 32 | Confirmado: comparação é admitida sob condições. |
-| 5 | Certo | Art. 27 | Confirmado: comprovação e indução a erro incluem omissões ou ambiguidades. |
-| 6 | Errado | Art. 50 | Confirmado: o Código não prevê as sanções estatais citadas no enunciado. |
-| 7 | Certo | Anexo Q, item 1, alíneas b e c | Confirmado: correlação com especialidade e vedação da falsa aparência de consenso. |
-| 8 | Errado | Art. 48 | Confirmado: esclarecimento posterior não justifica anúncio enganador anterior. |
-| 9 | Certo | Art. 37 | Confirmado quanto à distinção entre apelo direto de consumo à criança e presença de criança na publicidade. A incidência de outras regras segue exigindo leitura do contexto. |
-| 10 | Certo | Art. 30 | Confirmado: informe publicitário pago exige identificação adequada. |
-
-**Resultado do cotejo delimitado:** dez gabaritos compatíveis com os dispositivos indicados, **zero alteração de resposta nesta passagem**. Essa constatação não certifica todas as afirmações do artigo, anexos, referências cruzadas ou aplicações do CDC e da Constituição. O Anexo Q também exige, entre outras condições, identificação e qualificação fiel do especialista, além de limitar o testemunho a normas éticas da profissão. A exceção de teaser não deve ser ensinada como dispensa geral de identificação em publicidade.
+| 1 | Certo | Arts. 11 e 12 | política partidária e publicidade governamental têm enquadramentos diferentes. |
+| 2 | Errado | Art. 9º, § 2º, e arts. 10, 27 e 28 | a faculdade de omitir identificação inicial do teaser não elimina as regras gerais. |
+| 3 | Certo | Art. 17 | impacto global precede análise das partes. |
+| 4 | Errado | Art. 32 | comparação é admitida sob condições. |
+| 5 | Certo | Art. 27 | comprovação e indução a erro incluem omissões ou ambiguidades. |
+| 6 | Errado | Art. 50 | o Código não prevê as sanções estatais citadas no enunciado. |
+| 7 | Certo | Anexo Q, item 1, alíneas b e c | correlação com especialidade e vedação da falsa aparência de consenso. |
+| 8 | Errado | Art. 48 | esclarecimento posterior não justifica anúncio enganador anterior. |
+| 9 | Certo | Art. 37 | Distinção entre apelo direto de consumo à criança e presença de criança na publicidade. A incidência de outras regras segue exigindo leitura do contexto. |
+| 10 | Certo | Art. 30 | informe publicitário pago exige identificação adequada. |
 
 ## Relações com outros temas
 

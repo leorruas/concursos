@@ -5,7 +5,7 @@ title: "Procedimentos sumaríssimo, especial e concentrado: urgência e ritos pr
 type: "conceito"
 status: "ativo"
 created: 2026-11-07
-updated: 2026-11-15
+updated: 2026-12-14
 aliases:
   - "Rito sumaríssimo"
   - "Urgência urgentíssima na Câmara"
@@ -118,6 +118,28 @@ O **art. 62, § 9º**, atribui a **comissão mista de deputados e senadores** o 
 
 Na **lei delegada** (CF, art. 68), o presidente solicita delegação ao **Congresso**, que especifica **conteúdo e condições** em **resolução**. O Congresso pode reservar apreciação do projeto, **em votação única e vedada emenda** na hipótese do § 3º. Não é idêntica à **medida provisória**, editada inicialmente pelo Executivo com força de lei sem delegação prévia. Tampouco é o **rito sumário** de projeto presidencial com urgência.
 
+
+### Outras matérias com rito próprio no Regimento da Câmara (arts. 204 a 225)
+
+O Título VI do Regimento Interno da Câmara dos Deputados (RICD) chama-se “Das matérias sujeitas a disposições especiais”. Além da PEC (arts. 201 a 203), ele reúne matérias que trocam uma peça do rito comum: **quem propõe**, **qual comissão examina**, **que prazo corre** ou **que quórum decide**. Diante de qualquer uma delas, a pergunta útil é: o que muda em relação ao projeto comum?
+
+| Matéria | O que muda no rito | Onde aprofundar |
+| :--- | :--- | :--- |
+| **Projeto de lei do Presidente com urgência (art. 204)** | Aplica os prazos do art. 64 da Constituição | [[3 - Materias/Direito Constitucional/18 - procedimentos abreviado e sumario#Procedimento sumário: urgência constitucional presidencial|Procedimento sumário]] |
+| **Projeto de código (arts. 205 a 211)** | Comissão especial própria, que também redige o vencido e a redação final (art. 197) | Esta seção |
+| **Projeto de consolidação (arts. 212 e 213)** | Junta leis num texto só, sem mudar o mérito | Esta seção |
+| **Remuneração de congressistas, Presidente, Vice-Presidente e Ministros (art. 214)** | A Comissão de Finanças e Tributação (CFT) elabora o projeto de decreto legislativo; cinco sessões para emendas e cinco para o parecer | [[3 - Materias/Direito Constitucional/22 - projetos de decreto legislativo e resolucao#Decreto legislativo: competências e casos concretos|Decreto legislativo]] |
+| **Tomada de contas do Presidente (art. 215)** | Se as contas não chegam ao Congresso em 60 dias após a abertura da sessão legislativa, a CFT faz a tomada de contas | [[3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas#4. Julgamento das contas do Presidente da República (CF, art. 49, IX e art. 71, I)|Contas do Presidente]] |
+| **Reforma do Regimento (art. 216)** | Projeto de resolução de deputado, da Mesa, de comissão permanente ou de comissão especial; cinco sessões para emendas; a Mesa consolida as alterações antes do fim de cada biênio | [[3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara#Alteração do próprio Código de Ética (art. 19)|prazos do art. 216]] |
+| **Autorização para processo contra o Presidente, o Vice-Presidente e Ministros (arts. 217 e 218)** | Crime comum: o pedido do Supremo Tribunal Federal (STF) vai à Comissão de Constituição e Justiça e de Cidadania (CCJC). Crime de responsabilidade: qualquer cidadão denuncia e uma comissão especial examina. Nos dois casos, só dois terços dos deputados autorizam | [[3 - Materias/Direito Constitucional/07 - poder executivo#Responsabilidade presidencial: arts. 85 e 86|Responsabilidade presidencial]] |
+| **Comparecimento de Ministro (arts. 219 a 223)** | No Plenário, a Câmara se reúne em Comissão Geral (art. 220); o Ministro convocado envia sumário até a véspera (art. 221); a convocação desatendida leva o Presidente da Câmara a promover o procedimento legal cabível (art. 223) | [[3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas#1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)|Convocação]] e [[3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas#1.2 Comparecimento espontâneo de autoridades (CF, art. 50, § 1º)|comparecimento espontâneo]] |
+| **Eleições especiais (arts. 224 e 225)** | A Mesa conduz, na última sessão ordinária do ano, a eleição dos deputados da Comissão Representativa; os dois cidadãos do Conselho da República são eleitos pela forma do art. 7º, sem proporcionalidade partidária | [[3 - Materias/Direito Constitucional/32 - comissao representativa do congresso resolucao 3 1990#1. Natureza, composição e eleição: arts. 1º a 6º|Comissão Representativa]] |
+
+**Projeto de consolidação: organizar sem mudar.** Consolidar é reunir, num só texto, as leis sobre um mesmo assunto, corrigindo apenas aspectos formais. Pode propor a Mesa, qualquer deputado ou comissão (art. 212). O projeto vai ao Grupo de Trabalho de Consolidação das Leis e à CCJC e fica publicado por **30 dias** para receber sugestões (art. 212, §§ 1º e 2º). Depois segue ao Plenário (art. 213). Se o texto consolidado acabou mudando o mérito de alguma regra, cabe emenda para **manter o texto original**, examinada pela CCJC (art. 213, §§ 1º e 2º). O que fica fora da consolidação é justamente a mudança de mérito: quem quer mudar uma regra apresenta um projeto comum.
+
+**Exemplo aplicado.** A Mesa apresenta projeto que junta cinco leis sobre publicidade de atos oficiais. Na consolidação, um prazo de dez dias aparece como quinze. Um deputado apresenta emenda para restaurar os dez dias: a emenda é cabível, porque protege o mérito da lei consolidada, e vai à CCJC. Se o mesmo deputado propusesse reduzir o prazo para cinco dias, estaria mudando a regra, o que não cabe em projeto de consolidação.
+
+**Item C/E.** “O projeto de consolidação pode aperfeiçoar o mérito das leis consolidadas, desde que a CCJC aprove a mudança.” **Errado.** A consolidação trata de aspectos formais e preserva o mérito (RICD, arts. 212 e 213).
 
 ## Procedimento concentrado: Câmara e Senado reunidos
 
@@ -242,6 +264,7 @@ Apresentar primeiro a separação entre **categoria doutrinária** e **regime re
 
 ## Fontes oficiais e doutrinárias verificadas em 07/11/2026
 
+- [RICD, arts. 204 a 225, texto atualizado até a Resolução nº 33/2026](https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html), conferido em 14/12/2026.
 - [RICD, arts. 151 a 157, 201 a 203, texto normativo atualizado da Câmara](https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/regimentointerno.html).
 - [Câmara dos Deputados, Requerimentos de Urgência, ensino legislativo](https://educacaoadistancia.camara.leg.br/clique_regimento/card/19).
 - [Constituição Federal, arts. 57, 60, 62, 64, 66, 68 e 166](https://www2.camara.leg.br/a-camara/atividade-legislativa/legislacao/constituicao1988).

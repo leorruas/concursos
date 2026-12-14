@@ -5,7 +5,7 @@ title: "Comissões parlamentares: tipos, competências e poderes"
 type: "conceito"
 status: "ativo"
 created: 2026-11-07
-updated: 2026-11-11
+updated: 2026-12-14
 aliases:
   - "Comissões permanentes e temporárias da Câmara"
   - "Comissões especiais, de inquérito e externas"
@@ -96,6 +96,8 @@ O **art. 38** permite que comissão externa seja instituída pelo **Presidente d
 A Constituição distingue **audiência pública com entidades da sociedade civil** (art. 58, § 2º, II), **convocação de ministros de Estado pelas comissões** (art. 58, § 2º, III) e a competência prevista no **art. 50**, que alcança também **titulares de órgãos diretamente subordinados à Presidência da República** e o **Presidente do Comitê Gestor do Imposto sobre Bens e Serviços**. Esta última redação foi alterada pela **Emenda Constitucional nº 132/2023**. O art. 50 exige assunto previamente determinado e prevê consequências para o não comparecimento sem justificativa adequada. A audiência pública, por sua vez, serve à participação e à obtenção de contribuições e não deve ser tratada como convocação compulsória nos mesmos termos.
 
 **Exemplo hipotético.** Uma comissão quer ouvir pesquisadores sobre os efeitos de determinada política: pode organizar audiência pública. Se precisa exigir explicações de uma autoridade abrangida pelo art. 50 sobre atribuições institucionais, examina a competência de **convocação** e seus requisitos. Trocar “convidar participantes” por “convocar ministro” muda a natureza jurídica do ato e as consequências do não comparecimento. A leitura conjunta dos arts. 50 e 58 evita reduzir a lista dos convocáveis à redação resumida do art. 58, § 2º, III.
+
+**Como o Regimento organiza a audiência pública (RICD, arts. 255 a 258).** Cada comissão pode realizar audiência pública com entidade da sociedade civil para instruir matéria em tramitação ou tratar de assunto de interesse público relevante da sua área (art. 255). A comissão escolhe quem será ouvido (art. 256). Membro de representação diplomática estrangeira não pode ser convocado como depoente (art. 257). Da reunião se lavra ata, e os textos escritos e documentos entregues ficam arquivados na comissão (art. 258). **Exemplo:** a comissão de cultura quer ouvir uma associação de rádios comunitárias e um professor sobre um projeto de fomento. É audiência pública; ninguém ali é convocado nos termos do art. 50, e o que for entregue por escrito vai para o arquivo da comissão, não para o parecer automaticamente.
 
 ### Comissões permanentes e temporárias: arts. 32 a 38
 
@@ -343,6 +345,7 @@ Uma resposta sobre comissões deve partir do **art. 58 da Constituição**, apre
 
 - [Constituição Federal, art. 58, texto atualizado da Câmara](https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988).
 - [Regimento Interno da Câmara dos Deputados, arts. 22 a 24 e 32 a 41, texto normativo atualizado](https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/regimentointerno.html).
+- [RICD, arts. 255 a 258, texto atualizado da Câmara](https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html), conferido em 14/12/2026.
 - [Portal oficial do RICD, consolidado até a Resolução nº 34/2026](https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados).
 - [Biblioteca da Câmara, 31ª edição do RICD, 2026](https://bd.camara.leg.br/bd/items/4bcfab5c-3cdf-4693-aec5-5680f5f0142d).
 

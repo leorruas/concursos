@@ -6,7 +6,7 @@ title: "Câmara 2026: Direito Constitucional e Regimento Interno"
 type: "hub"
 status: "ativo"
 created: 2026-05-31
-updated: 2026-11-27
+updated: 2026-12-14
 ---
 
 # Câmara 2026: Direito Constitucional e Regimento Interno
@@ -21,6 +21,8 @@ Este mapa reúne o conteúdo de **Direito Constitucional e Regimento da Câmara 
 4. Regimento Comum do Congresso Nacional.
 
 **Básico dos dois cargos (item 14.2.3):** priorize fundamentos, direitos fundamentais, organização do Estado, Administração Pública, competências do Congresso e das Casas e regime dos parlamentares. No Regimento Interno da Câmara, o básico recorta os arts. **1º–24, 65–94, 226–251 e 262–273**. No Regimento Comum, recorta o **Título I** e, no **Título IV**, o **Capítulo II** e o **Capítulo III até o art. 103**.
+
+**Onde começar dois tópicos do básico:** conceito, contexto histórico, características e estrutura da Constituição estão em [[3 - Materias/Direito Constitucional/01 - principios fundamentais#A Constituição de 1988: conceito, origem, características e estrutura|A Constituição de 1988: conceito, origem, características e estrutura]]. Administração pública e servidores civis e militares seguem o percurso de [[3 - Materias/Direito Administrativo/05 - agentes publicos#Percurso: onde se estuda administração pública, servidores civis e militares|Agentes públicos]].
 
 **Específico de Divulgação Institucional, Cargo 1 (item 14.2.4):** Processo Legislativo e Regimento Interno é uma matéria da prova, não só apoio ao básico. Nos blocos 2 a 4, estude procedimentos, proposições, iniciativa, comissões, votação, sanção e veto. Some a fiscalização contábil, financeira e orçamentária, o [[3 - Materias/Orcamento Publico/Resumo Camara 2026 - orcamento-publico|processo legislativo orçamentário]] e o Código de Ética e Decoro Parlamentar (bloco 3). Para os regimentos, siga os itens 5 e 6 desse programa: eles citam o Regimento Interno da Câmara e o Regimento Comum do Congresso, além das Resoluções nº 3/1990 e nº 1/2002 do Congresso Nacional, sem repetir os recortes de artigos do bloco básico.
 
@@ -61,6 +63,7 @@ Comece pelo [[3 - Materias/Direito Constitucional/10 - processo legislativo e po
 
 ## 3. Regimento da Câmara, fiscalização e controle parlamentar
 
+Para a prova específica, que cobra o Regimento inteiro, siga o [[3 - Materias/Direito Constitucional/28 - mapa regimental da camara estrutura e fronteiras do edital#Regimento inteiro na P2: percurso por título|percurso por título do Regimento da Câmara]]; os artigos abaixo cobrem os intervalos do básico e o restante indicado no percurso.
 - [[3 - Materias/Direito Constitucional/23 - regimento da camara organizacao e orgaos artigos 1 a 24|Regimento da Câmara: organização, Mesa, lideranças e órgãos (arts. 1º a 24)]]
 - [[3 - Materias/Direito Constitucional/24 - regimento camara deliberacao fiscalizacao e sessoes artigos 55 a 80|Regimento da Câmara: decisões das comissões, fiscalização e sessões (arts. 55 a 80)]]
 - [[3 - Materias/Direito Constitucional/25 - regimento camara expedientes ordem do dia e proposicoes artigos 81 a 105|Regimento da Câmara: expedientes, Ordem do Dia, publicidade e proposições (arts. 81 a 105)]]
@@ -73,6 +76,7 @@ Comece pelo [[3 - Materias/Direito Constitucional/10 - processo legislativo e po
 
 ## 4. Regimento Comum do Congresso Nacional
 
+Para a prova específica, que cobra o Regimento Comum inteiro, siga o [[3 - Materias/Direito Constitucional/29 - regimento comum titulo i sessoes conjuntas artigos 1 a 3#Regimento Comum inteiro na P2: percurso por título|percurso por título do Regimento Comum]], que marca também os artigos revogados.
 - [[3 - Materias/Direito Constitucional/29 - regimento comum titulo i sessoes conjuntas artigos 1 a 3|Regimento Comum do Congresso: direção, objeto e convocação das sessões conjuntas]]
 - [[3 - Materias/Direito Constitucional/30 - regimento comum titulo iv sessoes solenes e materias ate artigo 103|Regimento Comum, Título IV: sessões solenes e matérias legislativas até o art. 103]]
 - [[3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52|Regimento Comum: lideranças, comissões mistas e votação no Congresso]]

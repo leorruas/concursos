@@ -5,7 +5,7 @@ title: "Regimento Comum: lideranças, comissões mistas e votação no Congresso
 type: "conceito"
 status: "ativo"
 created: 2026-11-09
-updated: 2026-11-15
+updated: 2026-12-14
 aliases:
   - "CAM-PL-027"
   - "Resolução 1/1970-CN: organização e procedimento comum"
@@ -137,6 +137,27 @@ Embora fora dos arts. 4º–52, estes dispositivos explicam **como resolver dúv
 
 **Publicação e arquivo (arts. 144–147):** publicações de sessões conjuntas e de comissões mistas vão para o **Diário do Congresso Nacional**; os arquivos das sessões conjuntas ficam sob guarda da **Secretaria do Senado**, que também é responsável pela publicação dos anais por meio da Mesa do Senado. A relevância para Divulgação Institucional está em **não confundir o Diário da Câmara com o Diário do Congresso**.
 
+## Disposições comuns ao processo legislativo das duas Casas (arts. 134 a 143)
+
+O Título VI do Regimento Comum do Congresso Nacional (RCCN) não trata de sessão conjunta. Ele fixa regras que **a Câmara e o Senado seguem quando um projeto passa de uma Casa para a outra**. É matéria da prova específica, fora do recorte do bloco básico. O fio é o mesmo do [[3 - Materias/Direito Constitucional/13 - tramitacao e fases do processo legislativo#Bicameralismo: Casa iniciadora e Casa revisora|bicameralismo]]: Casa iniciadora, Casa revisora e retorno.
+
+| Regra | O que diz |
+| :--- | :--- |
+| **Envio (art. 134)** | O projeto segue à outra Casa em autógrafos, com a ementa e os documentos que o instruem. |
+| **Correção de linguagem (art. 135)** | A correção de erro de linguagem feita pela Casa revisora **não é emenda**. |
+| **Retorno (art. 136)** | Emendado na revisão, o projeto volta à Casa iniciadora. |
+| **Votação das emendas (art. 137)** | A Casa iniciadora pode votar a emenda em partes, mas só por artigo, parágrafo ou alínea, e sem mudar o sentido do texto. |
+| **Participação sem voto (art. 138)** | Um congressista pode participar, sem voto, do exame da matéria na comissão da Casa revisora. |
+| **Envio à sanção (art. 139)** | Concluída a votação, o projeto segue à sanção em até dez dias, prazo improrrogável. |
+| **Projeto de código antigo (art. 139-A)** | Projeto de código pendente há mais de três legislaturas passa por revisão com prazos curtos, cinco dias na comissão de constituição e justiça e cinco no Plenário, sem emendas. |
+| **Projetos semelhantes (art. 140)** | Tramitando nas duas Casas projetos sobre a mesma matéria, tem prioridade o que chegar primeiro à revisão. |
+| **Art. 141** | Revogado: não se aplica depois da Constituição de 1988. |
+| **Projeto de comissão mista (arts. 142 e 143)** | A Casa onde o projeto começa alterna entre Câmara e Senado; o rito tem primeiro turno de pelo menos duas sessões, volta à comissão mista se houver emendas, segundo turno e intervalos de 48 horas. |
+
+**Exemplo aplicado.** A Câmara aprova um projeto sobre acessibilidade em sites públicos e o envia ao Senado. O Senado troca “à” por “a” num artigo e acrescenta um parágrafo novo. A troca de crase é correção de linguagem e, sozinha, não faria o projeto voltar (art. 135). O parágrafo novo é emenda: o projeto volta à Câmara (art. 136), que pode aprovar ou rejeitar o parágrafo, mas não pode aproveitar só metade da frase acrescentada (art. 137).
+
+**Item C/E.** “A correção de erro de linguagem feita pela Casa revisora equivale a emenda e obriga o retorno do projeto à Casa iniciadora.” **Errado.** RCCN, art. 135.
+
 ## 7. Nove casos para distinguir o sujeito, o número e a etapa
 
 **A.** Liderança da Minoria é escolhida todos os anos segundo redação histórica do art. 4º, § 4º: **errado para 2026**, pois a Resolução nº 1/2024-CN tornou a alternância **bienal**.
@@ -191,7 +212,7 @@ Embora fora dos arts. 4º–52, estes dispositivos explicam **como resolver dúv
 
 ## Fontes e controle de validade
 
-- [Senado Federal, Resolução nº 1/1970-CN, texto compilado](https://legis.senado.leg.br/norma/561098/publicacao/16433839), arts. 4º–52, 131–133, 144–151, acessado em 09/11/2026.
+- [Senado Federal, Resolução nº 1/1970-CN, texto compilado](https://legis.senado.leg.br/norma/561098/publicacao/16433839), arts. 4º–52, 131–133, 144–151, acessado em 09/11/2026; arts. 134 a 143 conferidos em 14/12/2026.
 - [Congresso Nacional, Regimento Comum e normas conexas](https://www.congressonacional.leg.br/legislacao-e-publicacoes/regimento-do-congresso-nacional), atualização informada até julho de 2025.
 - [Constituição Federal, arts. 57, 58, 60, 65 e 66](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html).
 - [Resolução nº 1/2024-CN (liderança da Minoria)](https://www.congressonacional.leg.br/legislacao-e-publicacoes/regimento-do-congresso-nacional) e [Resolução nº 3/2025-CN (liderança da Oposição)](https://www.congressonacional.leg.br/legislacao-e-publicacoes/regimento-do-congresso-nacional), incorporadas à consolidação consultada.

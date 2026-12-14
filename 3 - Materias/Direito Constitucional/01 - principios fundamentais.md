@@ -5,7 +5,7 @@ title: "Princípios fundamentais"
 type: "conceito"
 status: "ativo"
 created: 2026-05-31
-updated: 2026-11-27
+updated: 2026-12-14
 ---
 
 # Princípios fundamentais
@@ -13,6 +13,57 @@ updated: 2026-11-27
 Imagine duas decisões: o Congresso aprova uma lei para reduzir desigualdades regionais; o Brasil participa de uma negociação internacional para resolver um conflito sem violência. **Por que a Constituição orienta essas escolhas de modos diferentes?** Porque seus arts. 1º a 4º distinguem quatro funções: os **fundamentos** dizem em que valores o Estado se apoia; a **separação dos Poderes** distribui funções e limita abusos; os **objetivos fundamentais** indicam resultados que a República deve buscar; e os **princípios das relações internacionais** orientam a atuação do Brasil diante de outros Estados e povos. Na prova, uma expressão pode estar correta, mas ser atribuída à categoria errada.
 
 **Como identificar a categoria:** pergunte se a expressão descreve a base do Estado (art. 1º), a organização dos Poderes (art. 2º), uma finalidade interna a alcançar (art. 3º) ou uma diretriz para relações internacionais (art. 4º). Essa classificação ajuda a interpretar a norma, mas não substitui conhecer o texto constitucional.
+
+## A Constituição de 1988: conceito, origem, características e estrutura
+
+Antes de estudar os arts. 1º a 4º, vale saber que documento é esse. Uma **Constituição** é a lei fundamental e suprema do Estado: organiza o poder (quem governa, com que funções e entre quais entes), limita esse poder e declara direitos. **Supremacia** significa que nenhuma lei ou ato do poder público pode contrariá-la; quando contraria, é inválido. Ficam fora do conceito as regras que apenas detalham a Constituição, como leis e regimentos: elas valem por causa dela e abaixo dela.
+
+**Sentido material × sentido formal.** Em sentido **material**, é constitucional toda norma que trata da organização do Estado e dos direitos fundamentais, esteja onde estiver. Em sentido **formal**, é constitucional tudo o que está no texto aprovado pelo procedimento especial do poder constituinte, qualquer que seja o assunto. O exemplo clássico é o art. 242, § 2º: a regra de que o Colégio Pedro II, no Rio de Janeiro, será mantido na órbita federal não trata de organização do poder nem de direito fundamental, mas tem força de norma constitucional porque está no texto. A Constituição de 1988 é **formal**: tudo o que nela está escrito tem a mesma hierarquia.
+
+### Contexto histórico: da transição democrática à "Constituição Cidadã"
+
+A Constituição de 1988 encerra juridicamente a transição do regime militar para a democracia. A **Emenda Constitucional nº 26, de 1985**, convocou a **Assembleia Nacional Constituinte**, instalada em **1º de fevereiro de 1987** e formada pelos deputados e senadores eleitos, que acumularam a tarefa de legislar e a de elaborar a nova Constituição. Por isso se diz que a Constituinte foi **congressual**, e não exclusiva. Presidida por Ulysses Guimarães, recebeu emendas populares e promulgou o texto em **5 de outubro de 1988**. Ulysses a chamou de **"Constituição Cidadã"**, pela ênfase em direitos e participação. Na contagem usual, é a **sétima** Constituição do Brasil (1824, 1891, 1934, 1937, 1946, 1967 e 1988).
+
+### Características: como a banca classifica a Constituição de 1988
+
+| Critério | Classificação da CF/1988 | O que significa | O contrário |
+| --- | --- | --- | --- |
+| Forma | **Escrita** | Reunida em documento solene | Não escrita (costumeira) |
+| Origem | **Promulgada** (democrática, popular) | Elaborada por assembleia eleita pelo povo | Outorgada, imposta pelo governante (ex.: 1824 e 1937) |
+| Modo de elaboração | **Dogmática** | Sistematiza, num momento, as ideias então dominantes | Histórica, formada lentamente pelos costumes |
+| Estabilidade | **Rígida** | Muda só por processo mais difícil que o das leis: art. 60, com 3/5 em dois turnos em cada Casa | Flexível (muda como lei comum) ou semirrígida |
+| Extensão | **Analítica** (prolixa) | Detalha muitos assuntos, inclusive administração, tributos e previdência | Sintética, só com princípios gerais |
+| Conteúdo | **Formal** | Tudo no texto tem hierarquia constitucional | Material |
+| Finalidade | **Dirigente** | Fixa programas e metas para o Estado, como os objetivos do art. 3º | Garantia, que só limita o poder |
+
+Parte da doutrina chama a CF/1988 de **super-rígida**, porque, além do procedimento difícil, tem núcleos que nem emenda pode abolir: as cláusulas pétreas do art. 60, § 4º. Rígida não é imutável: a Constituição já recebeu mais de uma centena de emendas, e a página oficial consolidada da Câmara registra a EC nº 142, de 2026. Os limites para mudá-la estão em [[3 - Materias/Direito Constitucional/10 - processo legislativo e poder constituinte#Três limites para mudar a Constituição|Processo legislativo e poder constituinte]], e a diferença entre criar uma Constituição e reformá-la, na seção [[3 - Materias/Direito Constitucional/10 - processo legislativo e poder constituinte#Poder constituinte: criar uma Constituição × alterá-la|Poder constituinte: criar × alterar]].
+
+### Estrutura: preâmbulo, parte permanente, ADCT e emendas
+
+A Constituição tem três partes e recebe acréscimos ao longo do tempo:
+
+1. **Preâmbulo:** a abertura que anuncia quem fala ("representantes do povo brasileiro, reunidos em Assembleia Nacional Constituinte") e com que propósito. Serve de diretriz de interpretação, mas **não tem força normativa**: não cria direito, não serve de parâmetro para declarar uma lei inconstitucional e não precisa ser copiado pelas Constituições estaduais. Foi o que o Supremo Tribunal Federal (STF) decidiu na ADI 2.076, ao manter a Constituição do Acre, que não repete a expressão "sob a proteção de Deus".
+2. **Parte permanente (ou dogmática):** arts. 1º a 250, distribuídos em nove títulos.
+3. **Ato das Disposições Constitucionais Transitórias (ADCT):** regras de transição, com numeração própria. São normas constitucionais, com a mesma hierarquia do texto principal, e muitas já cumpriram sua função (eficácia exaurida). Também podem ser alteradas por emenda.
+4. **Emendas constitucionais:** resultam do poder de reforma (art. 60) e incorporam-se ao texto. Somam-se a elas as seis Emendas Constitucionais de Revisão de 1994, feitas uma única vez com base no art. 3º do ADCT.
+
+| Título | Assunto | Artigos |
+| --- | --- | --- |
+| I | Princípios fundamentais | 1º a 4º |
+| II | Direitos e garantias fundamentais | 5º a 17 |
+| III | Organização do Estado | 18 a 43 |
+| IV | Organização dos Poderes | 44 a 135 |
+| V | Defesa do Estado e das instituições democráticas | 136 a 144 |
+| VI | Tributação e orçamento | 145 a 169 |
+| VII | Ordem econômica e financeira | 170 a 192 |
+| VIII | Ordem social | 193 a 232 |
+| IX | Disposições constitucionais gerais | 233 a 250 |
+
+**Como usar a estrutura na prova:** antes de julgar uma afirmação, localize o título. Uma regra sobre servidores públicos está na organização do Estado (Título III, arts. 37 a 41); o processo legislativo, na organização dos Poderes (Título IV, arts. 59 a 69); os militares das Forças Armadas, na defesa do Estado (Título V, art. 142). Saber onde a regra mora evita confundir categorias.
+
+**Exemplo aplicado.** Uma Assembleia Legislativa aprova a Constituição do Estado com preâmbulo que não menciona Deus. Um partido alega que isso viola a Constituição Federal, porque o preâmbulo federal invoca "a proteção de Deus". A alegação não procede: como o preâmbulo não tem força normativa, não há norma federal violada nem dever de reprodução. Agora compare com uma regra do ADCT: se uma lei contraria um dispositivo transitório ainda em vigor, há inconstitucionalidade, porque o ADCT é norma constitucional.
+
+**Item C/E autoral:** "Por ser rígida, a Constituição de 1988 só pode ser alterada por nova Assembleia Nacional Constituinte." **Errado.** Rigidez exige procedimento mais difícil (art. 60), não uma nova Constituinte; emendas aprovadas pelo Congresso alteram o texto com frequência.
 
 ## Art. 1º — Estado Democrático de Direito e fundamentos
 
@@ -119,6 +170,8 @@ O art. 2º conecta-se a [[3 - Materias/Direito Constitucional/06 - poder legisla
 ## Fontes
 
 - [Constituição Federal, arts. 1º a 4º, texto oficial atualizado da Câmara](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html).
+- [Constituição Federal, preâmbulo, títulos I a IX, art. 60 e ADCT, texto oficial atualizado da Câmara](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html).
+- [STF: Pleno mantém supressão da frase "sob a proteção de Deus" na Constituição do Acre (ADI 2.076)](https://noticias.stf.jus.br/?p=2120).
 - [Constituição Federal, arts. 14, 49, XV, e 66: participação popular e veto no processo legislativo](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html).
 
 As explicações e os casos são **paráfrases didáticas**, não transcrições literais da Constituição.

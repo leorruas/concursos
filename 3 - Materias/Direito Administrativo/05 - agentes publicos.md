@@ -5,7 +5,7 @@ title: "Agentes públicos: espécies, cargos, empregos, funções e regimes de v
 type: "conceito"
 status: "ativo"
 created: 2026-06-04
-updated: 2026-11-09
+updated: 2026-12-14
 ---
 
 # Agentes públicos: espécies, cargos, empregos, funções e regimes de vinculação estatal
@@ -14,7 +14,7 @@ Imagine uma campanha institucional da Câmara: o deputado que define a prioridad
 
 A **Lei nº 8.429/1992**, chamada Lei de Improbidade Administrativa, define quem pode responder por atos dolosos de improbidade contra a Administração. Seu art. 2º considera agente público, para os fins dessa lei, quem exerce mandato, cargo, emprego ou função, mesmo temporariamente ou sem remuneração. Já o **Código Penal (Decreto-Lei nº 2.848/1940)**, que define crimes e penas, usa no art. 327 um conceito próprio de funcionário público para identificar quem pode cometer determinados crimes funcionais. Portanto, a mesma pessoa pode ser enquadrada segundo conceitos com finalidades diferentes. Em questões Cebraspe, verifique se a pergunta trata da Constituição, da Lei de Improbidade, do Código Penal ou de uma classificação doutrinária.
 
-Neste artigo, a sequência é: classificação das pessoas que exercem função estatal; diferença entre **cargo**, **emprego** e **função**; regras de comissão e confiança; contratação temporária; concurso e estabilidade. A classificação de Hely Lopes Meirelles em cinco grupos e a de Maria Sylvia Zanella Di Pietro são **doutrinárias**, não listas fechadas impostas pela Constituição.
+Neste artigo, a sequência é: classificação das pessoas que exercem função estatal; diferença entre **cargo**, **emprego** e **função**; regras de comissão e confiança; contratação temporária; concurso e estabilidade; direitos coletivos, mandato eletivo, subsídio e previdência do servidor civil; e o regime constitucional dos militares. Ao final da seção 7, um percurso indica onde cada parte dos arts. 37 a 42 e 142 da Constituição é ensinada no vault. A classificação de Hely Lopes Meirelles em cinco grupos e a de Maria Sylvia Zanella Di Pietro são **doutrinárias**, não listas fechadas impostas pela Constituição.
 
 ```mermaid
 flowchart TD
@@ -162,6 +162,89 @@ Uma servidora aprovada em concurso e nomeada para cargo efetivo da Câmara pode 
 
 Os conceitos legais de agente público também podem ser consultados na [Lei nº 8.429/1992, art. 2º](https://www2.camara.leg.br/legin/fed/lei/1992/lei-8429-2-junho-1992-357452-normaatualizada-pl.html) e no [Código Penal, art. 327](https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm). As classificações de autores são doutrinárias; concurso, nomeação e estabilidade dependem da Constituição e das leis específicas.
 
+## 6. Direitos coletivos, mandato eletivo, remuneração e previdência do servidor civil (arts. 37, VI e VII, 38, 39 e 40 da CF/1988)
+
+As seções anteriores mostram como alguém entra no serviço público e permanece nele. Esta trata do que acontece durante o vínculo: o servidor pode se sindicalizar, fazer greve, disputar eleição, receber por subsídio e contribuir para um regime próprio de previdência. São regras do **servidor público civil**; os militares têm regime diferente, visto na seção 7.
+
+### 6.1. Sindicalização e greve (art. 37, VI e VII)
+
+O inciso VI garante ao servidor civil a **livre associação sindical**. O inciso VII diz que o **direito de greve** será exercido nos termos e limites de **lei específica**. Essa lei ainda não foi editada. Para que o direito não ficasse sem efeito, o Supremo Tribunal Federal (STF), nos Mandados de Injunção 670, 708 e 712 (2007), determinou a aplicação, no que couber, da lei de greve do setor privado (Lei nº 7.783/1989) até a edição da lei própria.
+
+Dois limites da jurisprudência completam o quadro:
+
+- **Dias parados:** a Administração deve descontar a remuneração dos dias de paralisação, salvo acordo de compensação ou greve provocada por conduta ilícita do próprio Poder Público (STF, Tema 531).
+- **Segurança pública:** policiais civis e demais servidores que atuam diretamente na área de segurança pública não podem fazer greve (STF, Tema 541).
+
+Greve não se confunde com abandono de cargo nem gera, por si só, falta disciplinar; o que a lei controla são a forma e os limites do movimento.
+
+### 6.2. Servidor eleito para mandato (art. 38)
+
+O art. 38 resolve o que acontece com o servidor da administração direta, autárquica e fundacional que vence uma eleição:
+
+| Mandato | Situação no cargo | Remuneração |
+| --- | --- | --- |
+| Federal, estadual ou distrital (deputado, senador, governador) | Afastado | Só a do mandato |
+| Prefeito | Afastado | Pode **optar** entre a do cargo e a do mandato |
+| Vereador **com** compatibilidade de horários | Continua no cargo | Recebe as duas |
+| Vereador **sem** compatibilidade | Afastado, como o prefeito | Pode optar |
+
+Enquanto afastado, o tempo de serviço conta para todos os efeitos legais, **exceto promoção por merecimento** (art. 38, IV). A lógica é simples: o servidor não perde o vínculo por exercer mandato, mas não pode ser avaliado por mérito num trabalho que não está fazendo.
+
+### 6.3. Direitos trabalhistas estendidos e subsídio (art. 39, §§ 3º e 4º)
+
+O servidor público não é empregado celetista, mas o § 3º do art. 39 estende ao ocupante de cargo público uma lista fechada de direitos do art. 7º, entre eles salário mínimo, 13º salário, adicional noturno, salário-família, limite de jornada, repouso semanal, hora extra, férias com um terço a mais, licenças gestante e paternidade e proibição de diferença de salários por sexo, idade, cor ou estado civil. A lei pode, porém, fixar requisitos de admissão diferenciados quando a natureza do cargo exigir. Direitos que ficaram fora da lista, como o Fundo de Garantia do Tempo de Serviço (FGTS), não se aplicam ao servidor estatutário.
+
+O § 4º impõe o **subsídio**, pago em **parcela única**, ao membro de Poder, ao detentor de mandato eletivo, aos Ministros de Estado e aos Secretários estaduais e municipais. Parcela única significa que não se somam gratificações, adicionais, abonos ou prêmios. O teto que limita subsídio e remuneração está em [[3 - Materias/Direito Administrativo/21 - lei 8112 direitos vantagens deveres e proibicoes#1.2 Limites, descontos e teto constitucional|Limites, descontos e teto constitucional]].
+
+### 6.4. Previdência do servidor (art. 40)
+
+O **regime próprio de previdência social** vale para os **titulares de cargo efetivo** e tem caráter **contributivo e solidário**: contribuem o ente, os servidores ativos, os aposentados e os pensionistas, com equilíbrio financeiro e atuarial. Quem ocupa só cargo em comissão, emprego público ou contrato temporário fica no Regime Geral (art. 40, § 13).
+
+As três formas de aposentadoria do art. 40, § 1º, são: por **incapacidade permanente** para o trabalho; **compulsória**, aos 70 anos, ou aos 75 na forma de lei complementar; e **voluntária**, que na União exige **62 anos (mulher) e 65 anos (homem)**, além do tempo de contribuição e dos demais requisitos de lei complementar. Nos Estados, no Distrito Federal e nos Municípios, a idade mínima é fixada pela Constituição estadual ou Lei Orgânica.
+
+## 7. Militares: o regime constitucional à parte (arts. 42 e 142 da CF/1988)
+
+**Militar** é quem integra uma corporação organizada com base em **hierarquia e disciplina** e sujeita a estatuto próprio. A Constituição tem dois grupos:
+
+- **Militares dos Estados, do Distrito Federal e dos Territórios (art. 42):** membros das **Polícias Militares** e dos **Corpos de Bombeiros Militares**. A patente dos oficiais é conferida pelo Governador.
+- **Militares das Forças Armadas (art. 142):** membros da Marinha, do Exército e da Aeronáutica, instituições nacionais permanentes e regulares, sob a autoridade suprema do Presidente da República. O regime jurídico desses militares é de iniciativa privativa do Presidente (art. 61, § 1º, II, f).
+
+Não é militar, para esse fim, o servidor civil que trabalha num quartel ou num órgão de segurança, como o policial civil ou o policial federal: eles são servidores civis com regras próprias de segurança pública (art. 144).
+
+O art. 42, § 1º, manda aplicar aos militares estaduais boa parte das regras do art. 142, § 3º. Por isso as restrições abaixo valem, em linha geral, para os dois grupos.
+
+| Ponto | Servidor civil | Militar |
+| --- | --- | --- |
+| Sindicato e greve | Permitidos (art. 37, VI e VII), com os limites da seção 6.1 | **Proibidos** (art. 142, § 3º, IV) |
+| Filiação partidária | Permitida | **Vedada** enquanto em serviço ativo (art. 142, § 3º, V) |
+| Habeas corpus contra punição disciplinar | Não há prisão disciplinar de servidor civil | **Não cabe** contra punição disciplinar militar (art. 142, § 2º); o Judiciário examina só a legalidade, como competência e pena prevista, e não o mérito |
+| Posse em cargo civil permanente | Depende das regras de acumulação | Passa para a **reserva**, salvo a acumulação permitida (art. 142, § 3º, II) |
+| Cargo civil temporário não eletivo | — | Fica **agregado**; após dois anos de afastamento, contínuos ou não, vai para a reserva (art. 142, § 3º, III) |
+| Acumulação de cargos | Art. 37, XVI (professor, técnico ou científico, saúde) | Forças Armadas: só a hipótese da saúde (art. 37, XVI, c, pelo art. 142, § 3º, VIII). Militares estaduais: todo o art. 37, XVI, com **prevalência da atividade militar** (art. 42, § 3º, EC nº 101/2019) |
+| Perda do cargo | Art. 41, § 1º (sentença, processo disciplinar, avaliação) | O oficial só perde o posto e a patente se julgado indigno ou incompatível por **tribunal militar** permanente, em paz, ou especial, em guerra (art. 142, § 3º, VI) |
+| Direitos do art. 7º | Lista do art. 39, § 3º | Lista menor do art. 142, § 3º, VIII: 13º, salário-família, férias com um terço, licenças gestante e paternidade e assistência em creche, além do teto e da irredutibilidade do art. 37 |
+
+**Elegibilidade:** a vedação de filiação não torna o militar inelegível. O militar alistável pode concorrer, afastando-se da atividade ou sendo agregado conforme o tempo de serviço, nas condições do art. 14, § 8º, estudadas em [[3 - Materias/Direito Constitucional/05 - direitos politicos#Militar alistável|Direitos políticos]].
+
+**Função institucional:** o STF, na ADI 6.457 (2024), afirmou que o art. 142 não dá às Forças Armadas papel de "poder moderador" entre os Poderes; elas se submetem ao controle civil e atuam na garantia da lei e da ordem por iniciativa de um dos Poderes constitucionais.
+
+**Exemplo aplicado.** Dois sargentos são aprovados em concurso para professor da rede pública estadual. Um é bombeiro militar do Estado; o outro, do Exército. O bombeiro pode acumular, se houver compatibilidade de horários e a atividade militar prevalecer, porque o art. 42, § 3º, manda aplicar a ele todo o art. 37, XVI. O sargento do Exército não pode acumular com o cargo de professor: a única acumulação que o art. 142, § 3º, VIII, admite para as Forças Armadas é a de profissional de saúde. Se tomar posse no cargo civil permanente, será transferido para a reserva. Se, depois, qualquer dos dois quiser organizar uma greve por reajuste, a resposta é a mesma: militar não faz greve nem se sindicaliza.
+
+**Item C/E autoral:** "Policial militar pode filiar-se a partido político, desde que não exerça cargo de comando." **Errado.** A vedação de filiação vale para todo militar em serviço ativo, sem distinção de função (art. 142, § 3º, V, aplicado pelo art. 42, § 1º).
+
+### Percurso: onde se estuda administração pública, servidores civis e militares
+
+| Parte da Constituição | Onde estudar |
+| --- | --- |
+| Princípios do art. 37, caput, e publicidade institucional (§ 1º) | [[3 - Materias/Direito Administrativo/01 - principios e lei de acesso a informacao#Princípios expressos: o que cada um exige|Princípios da Administração Pública]] e [[3 - Materias/Direito Administrativo/01 - principios e lei de acesso a informacao#Impessoalidade: finalidade, igualdade e comunicação pública|Impessoalidade e comunicação pública]] |
+| Acesso, concurso, cargos em comissão, funções de confiança e temporários (art. 37, I a V e IX) | Seções 2 a 5 deste artigo |
+| Teto, irredutibilidade e acumulação (art. 37, XI a XVII) | [[3 - Materias/Direito Administrativo/21 - lei 8112 direitos vantagens deveres e proibicoes#1.2 Limites, descontos e teto constitucional|Teto constitucional]] e [[3 - Materias/Direito Administrativo/21 - lei 8112 direitos vantagens deveres e proibicoes#5.1 As exceções constitucionais taxativas (art. 37, XVI, CF/1988)|Exceções de acumulação]] |
+| Improbidade (art. 37, § 4º) | [[3 - Materias/Direito Administrativo/07 - improbidade administrativa|Improbidade administrativa]] |
+| Responsabilidade do Estado (art. 37, § 6º) | [[3 - Materias/Direito Administrativo/06 - responsabilidade civil do estado|Responsabilidade civil do Estado]] |
+| Greve, sindicato, mandato eletivo, subsídio e previdência (arts. 37, VI e VII, 38 a 40) | Seção 6 deste artigo |
+| Estabilidade e estágio probatório (art. 41) | Seção 5.2 deste artigo e [[3 - Materias/Direito Administrativo/20 - lei 8112 provimento posse exercicio e vacancia#3. Estágio probatório e aquisição da estabilidade|Estágio probatório e estabilidade]] |
+| Militares (arts. 42 e 142) | Seção 7 deste artigo |
+
 ---
 
 ## Questões Comentadas (Estilo Cebraspe)
@@ -259,12 +342,16 @@ No que tange aos requisitos constitucionais da estabilidade no serviço público
 
 ## Fontes normativas e jurisprudenciais
 
-- **[Constituição Federal de 1988](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm):** art. 37, incisos I, II, III, V e IX; art. 41 (estabilidade e perda de cargo); art. 169, §§ 3º e 4º (limites de despesa com pessoal); art. 173, § 1º, II (regime trabalhista das estatais).
+- **[Constituição Federal de 1988](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm):** art. 37, incisos I, II, III, V, VI, VII e IX; arts. 38, 39, §§ 3º e 4º, e 40; art. 41; art. 42; art. 142, §§ 2º e 3º (estabilidade e perda de cargo); art. 169, §§ 3º e 4º (limites de despesa com pessoal); art. 173, § 1º, II (regime trabalhista das estatais).
 - **[Lei nº 8.112/1990](https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm):** regime estatutário dos servidores civis da União, autarquias e fundações públicas federais, especialmente arts. 1º a 3º (conceito legal de servidor e cargo).
 - **[Lei nº 8.745/1993](https://www.planalto.gov.br/ccivil_03/leis/l8745cons.htm):** contratação temporária federal, especialmente arts. 2º e 3º.
 - **Supremo Tribunal Federal:**
   - **[Tema 1010, RE 1.041.210](https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=5171382&numeroTema=1010):** requisitos para cargos em comissão, incluindo atribuições em lei, proporcionalidade e vínculo de confiança.
   - **[Tema 1022, RE 688.267](https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1022):** ato formal de motivação razoável da dispensa de empregado concursado de estatal, sem exigência de PAD.
   - **[Tema 612, RE 658.026](https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=4144344&numeroTema=612):** requisitos cumulativos da contratação temporária.
+  - **Mandados de Injunção 670, 708 e 712:** aplicação da Lei nº 7.783/1989 à greve no serviço público até a edição da lei específica.
+  - **Tema 531 (RE 693.456):** desconto dos dias de greve, salvo compensação acordada ou conduta ilícita do Poder Público.
+  - **Tema 541 (ARE 654.432):** vedação de greve a policiais civis e servidores que atuam diretamente na segurança pública.
+  - **ADI 6.457:** o art. 142 não atribui às Forças Armadas papel de poder moderador.
   - **ADI 3.395/DF:** competência da Justiça Comum (Federal/Estadual) para causas decorrentes do vínculo estatutário e de contratação temporária.
 - **Doutrina:** Hely Lopes Meirelles (*cinco espécies de agentes*); Maria Sylvia Zanella Di Pietro (*particulares em colaboração e servidores públicos*).

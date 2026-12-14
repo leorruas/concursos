@@ -5,7 +5,7 @@ title: "Administração, economia interna e polícia da Câmara: RICD arts. 262 
 type: "conceito"
 status: "ativo"
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-14
 ---
 
 # Administração, economia interna e polícia da Câmara: RICD arts. 262 a 273
@@ -103,6 +103,8 @@ Imagine um ato de violência nas instalações da Câmara: a **Mesa** é respons
 
 **Acesso de imprensa:** o **credenciamento de jornalistas e profissionais de rádio/TV** está previsto em **art. 260**, fora deste recorte. A regra geral de acesso do art. 272 não substitui os critérios do **credenciamento para dependências privativas** do art. 260. A diferença é relevante para Divulgação Institucional: **visitante**, **jornalista credenciado** e **membro de órgão da Casa** possuem condições de acesso distintas.
 
+**Outros credenciamentos (arts. 259 e 261):** o Título VIII do Regimento, cobrado só na prova específica, também permite que Ministérios e entidades credenciem representantes junto à Câmara (art. 259). Nenhum credenciamento cria despesa para a Câmara nem vínculo de emprego com ela (art. 261). **Exemplo:** a assessoria parlamentar de um Ministério credenciada pode acompanhar os trabalhos; isso não faz do assessor servidor da Câmara nem o autoriza a circular como deputado.
+
 ## 5. Casos progressivos: oito mudanças de autoridade ou condição
 
 **A. Regulamento administrativo.** A Mesa elabora orientação complementar, mas a regulamentação especial que integra o Regimento deve passar pelo **Plenário** (art. 262). A Mesa dirige; o Plenário aprova o regulamento.
@@ -158,6 +160,7 @@ Relações: [[3 - Materias/Direito Constitucional/23 - regimento da camara organ
 ## Fontes oficiais
 
 - [Regimento Interno da Câmara dos Deputados, arts. 262 a 273, texto atualizado da Câmara](https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/regimentointerno.html), consultado em **08/11/2026**.
+- [RICD, arts. 259 a 261, texto atualizado até a Resolução nº 33/2026](https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html), conferido em 14/12/2026.
 - [Constituição Federal, arts. 37, 51, 53, 70 a 74](https://www2.camara.leg.br/a-camara/atividade-legislativa/legislacao/constituicao1988).
 - [Portal oficial do RICD e edições consolidadas](https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados).
 

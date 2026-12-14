@@ -5,7 +5,7 @@ title: "Regimento Comum do Congresso: direção, objeto e convocação das sess�
 type: "conceito"
 status: "ativo"
 created: 2026-11-09
-updated: 2026-11-11
+updated: 2026-12-14
 aliases:
   - "CAM-PL-025"
   - "Regimento Comum Título I"
@@ -146,6 +146,25 @@ O **Regimento Comum** disciplina a atuação conjunta e mista do Congresso, mas 
 
 **10.** A convocação de sessão conjunta sem data legalmente fixada depende de deliberação unilateral da Mesa da Câmara dos Deputados, que dispensa a participação da Presidência do Senado. **Errado.** RCCN art. 2º atribui a **convocação** ao Presidente do Senado ou substituto e a **audiência prévia** à Mesa da Câmara.
 
+## Regimento Comum inteiro na P2: percurso por título
+
+A **prova de conhecimentos básicos (P1)** recorta do RCCN o **Título I** e, no **Título IV**, o **Capítulo II** e o **Capítulo III até o art. 103** (item 14.2.3). A **prova específica (P2)** do Cargo 1 cobra a **Resolução nº 1/1970-CN inteira** (item 14.2.4, tópico 6.1). Muitos artigos foram revogados pela Constituição de 1988 ou por resoluções posteriores; saber que um artigo não vale mais também é matéria de prova.
+
+| Título do RCCN | O que regula | Onde estudar | Prova |
+| :--- | :--- | :--- | :--- |
+| **I. Sessões conjuntas (arts. 1º a 3º)** | Direção, objeto, convocação e local | Esta nota, seções 1 a 3 | P1 e P2 |
+| **II. Líderes (arts. 4º a 8º)** | Lideranças no Congresso | [[3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52#1. Organização: lideranças do Congresso (arts. 4º a 8º)|lideranças]] | Só P2 |
+| **III. Comissões mistas (arts. 9º a 21)** | Designação, composição, emendas, quórum e parecer | [[3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52#2. Comissões mistas: designação, composição e exceções (arts. 9º a 10-B)|composição]]; [[3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52#3. Funcionamento da comissão mista: emendas, quórum e parecer (arts. 11 a 20)|funcionamento]] | Só P2 |
+| **IV, Capítulo I. Sessões conjuntas em geral (arts. 22 a 52)** | Abertura, pauta, debates, votação e redação final | [[3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52#4. Sessões conjuntas em geral: rito, abertura e pauta (arts. 22 a 35)|rito e pauta]]; [[3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52#5. Debates, votação e publicação (arts. 36 a 52)|debates e votação]] | Só P2 |
+| **IV, Capítulo II. Sessões solenes (arts. 53 a 71)** | Inauguração dos trabalhos, posse presidencial e chefe de Estado estrangeiro | [[3 - Materias/Direito Constitucional/30 - regimento comum titulo iv sessoes solenes e materias ate artigo 103#1. Sessões solenes: quem pode falar, o que se delibera? (arts. 53–56)|sessões solenes]] e seções 2 a 4 da mesma nota | P1 e P2 |
+| **IV, Capítulo III, até o art. 103** | PEC (revogados), projetos presidenciais (revogados) e orçamento | [[3 - Materias/Direito Constitucional/30 - regimento comum titulo iv sessoes solenes e materias ate artigo 103#5. PEC: artigos revogados e promulgação (arts. 72–85)|PEC]]; [[3 - Materias/Direito Constitucional/30 - regimento comum titulo iv sessoes solenes e materias ate artigo 103#6. Projetos de iniciativa presidencial: arts. 86–88 revogados|projetos presidenciais]]; [[3 - Materias/Direito Constitucional/30 - regimento comum titulo iv sessoes solenes e materias ate artigo 103#7. Projetos orçamentários: arts. 89–103 e legislação especial|orçamento]] | P1 e P2 |
+| **IV, Capítulo III, arts. 104 a 130** | Veto (arts. 104-A e 106 a 106-D), decretos-leis e contas do TCU (revogados), delegação legislativa (arts. 116 a 127) e reforma do Regimento Comum (arts. 128 a 130) | [[3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao#Controle do veto pelo Congresso: sessão conjunta, duas maiorias|veto]]; [[3 - Materias/Direito Constitucional/20 - lei delegada e delegacao legislativa#Procedimento no Regimento Comum do Congresso Nacional (RCCN)|delegação]]; reforma do Regimento Comum no parágrafo abaixo | Só P2 |
+| **V. Questões de ordem (arts. 131 a 133)** | Quem decide e quando cabe recurso | [[3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52#6. Questão de ordem e norma subsidiária (arts. 131–133 e 151)|questão de ordem]] | Só P2 |
+| **VI. Disposições comuns ao processo legislativo (arts. 134 a 143)** | Passagem do projeto entre as Casas | [[3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52#Disposições comuns ao processo legislativo das duas Casas (arts. 134 a 143)|disposições comuns]] | Só P2 |
+| **VII. Disposições gerais (arts. 144 a 152)** | Publicação no Diário do Congresso, arquivo, despesas e norma subsidiária | [[3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52#6. Questão de ordem e norma subsidiária (arts. 131–133 e 151)|publicação e norma subsidiária]]; as despesas de sessões conjuntas e comissões mistas correm à conta do Senado, e as de pessoal, de cada Casa (art. 150) | Só P2 |
+
+**Reforma do próprio Regimento Comum (arts. 128 a 130).** O RCCN muda por **projeto de resolução**, proposto pelas **Mesas das duas Casas** ou por pelo menos **100 congressistas, sendo 20 senadores e 80 deputados** (art. 128). O projeto é apresentado em sessão conjunta. Se veio das Mesas, a sessão de discussão é convocada em até cinco dias; se veio dos congressistas, as Mesas têm 15 dias para opinar antes dessa convocação. Encerrada a discussão, eventuais emendas voltam às Mesas, que têm dez dias para se manifestar, e então se convoca a sessão de votação (art. 129). As duas Mesas podem dar parecer único sobre o projeto e as emendas (art. 130). **Exemplo:** 90 deputados e 15 senadores assinam um projeto de reforma. Somam 105 assinaturas, mas faltam cinco senadores: o requisito é de 20 senadores e 80 deputados, não apenas de 100 nomes.
+
 ## Relações e heurísticas
 
 **Art. 1º: motivo e solenidade. Art. 2º: convocação e consulta. Art. 3º: local e anúncio prévio.** A estrutura cabe em três perguntas: **por quê**, **por quem** e **onde**.
@@ -156,7 +175,7 @@ A sequência de estudo é: [[3 - Materias/Direito Constitucional/28 - mapa regim
 
 ## Fontes oficiais e limites
 
-- [Senado Federal: Regimento Comum, texto consolidado dos arts. 1º a 3º](https://legis.senado.leg.br/norma/561098/publicacao/16433839).
+- [Senado Federal: Regimento Comum, texto consolidado dos arts. 1º a 3º](https://legis.senado.leg.br/norma/561098/publicacao/16433839); arts. 128 a 130, 134 a 143 e 144 a 152 conferidos em 14/12/2026.
 - [Congresso Nacional: página oficial de Regimento Comum e normas conexas](https://www.congressonacional.leg.br/legislacao-e-publicacoes/regimento-do-congresso-nacional).
 - [Senado Federal: volume atualizado até julho de 2025](https://www2.senado.leg.br/jspui/handle/id/816688?mode=simple).
 - [Constituição de 1988 atualizada, arts. 57, 60, 65, 66, 68 e 166](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html).

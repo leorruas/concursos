@@ -5,7 +5,7 @@ title: "Tramitação legislativa: fases, comissões, Plenário e revisão bicame
 type: "conceito"
 status: "ativo"
 created: 2026-11-07
-updated: 2026-11-27
+updated: 2026-12-14
 aliases:
   - "Tramitação e fases do processo legislativo"
   - "Casa iniciadora e Casa revisora"
@@ -160,6 +160,12 @@ As expressões **urgência**, **prazo constitucional**, **prazo regimental**, **
 **C/E inédito de controle:** “Os quarenta e cinco dias do pedido de urgência presidencial previsto no art. 64 e o requerimento de urgência urgentíssima do art. 155 do RICD constituem o mesmo procedimento, devendo ambos aguardar quarenta e cinco sessões para produzir sobrestamento.” **Errado.** O primeiro estabelece prazo **constitucional em dias** e disciplina o sobrestamento por ausência de deliberação; o segundo é **regimental**, depende do requerimento e da aprovação por maioria absoluta e admite inclusão imediata em pauta.
 
 **Fontes:** [Constituição Federal, arts. 62, 64 e 68](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm); [RICD consolidado, arts. 154 e 155](https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/regimentointerno.html); [Congresso Nacional, lei delegada](https://www.congressonacional.leg.br/legislacao-e-publicacoes/glossario-legislativo/-/legislativo/termo/lei_delegada). Ver aprofundamentos específicos sobre urgência, MPs e delegação nas notas DC18–21.
+
+### Como contar prazo regimental: dias, sessões e meses (art. 280)
+
+O Regimento usa três unidades de prazo, e o art. 280 diz como contar cada uma. Prazo fixado em **dias** corre em dias corridos. Prazo fixado em **sessões** conta apenas as **sessões deliberativas ou de debates efetivamente realizadas**; sessão solene, sessão não realizada e dia sem sessão não entram. Prazo fixado por **mês** conta de data a data. A unidade é parte da regra: “cinco sessões” e “cinco dias” podem terminar em semanas diferentes.
+
+**Exemplo.** Um projeto de reforma do Regimento é publicado na segunda-feira e abre prazo de cinco sessões para emendas (art. 216, § 1º). Na terça há sessão deliberativa; na quarta, só sessão solene; na quinta, sessão de debates; na sexta, nenhuma sessão. Até sexta, contam-se duas sessões, não cinco dias. Se a semana seguinte tiver sessões deliberativas na terça, na quarta e na quinta, o prazo termina na quinta, ainda que já tenham passado dez dias corridos.
 
 ## Duas rotas na Câmara: comissões e Plenário
 
@@ -377,6 +383,8 @@ Concluída a deliberação legislativa do projeto de **lei**, o **art. 66** disc
 
 **Veto: motivo, destinatário, alcance e revisão.** O Presidente da República pode vetar o projeto, no todo ou em parte, por inconstitucionalidade ou contrariedade ao interesse público. Se vetar, comunica as razões ao **Presidente do Senado Federal em até 48 horas**, independentemente de qual Casa iniciou ou concluiu a tramitação (CF, art. 66, § 1º). O veto parcial só pode abranger **texto integral de artigo, parágrafo, inciso ou alínea**; não pode recortar palavra ou expressão isolada, ainda que a frase restante continue gramatical (§ 2º). O Congresso aprecia o veto em sessão conjunta dentro de 30 dias, e para rejeitá-lo exige maioria absoluta **em cada Casa**, com apuração separada; somar votos de deputados e senadores não supre a falta de maioria em uma delas (§§ 4º e 5º). Rejeitado o veto, o texto segue para promulgação: se o Presidente da República não a fizer em 48 horas, cabe ao Presidente do Senado e, na omissão deste, ao Vice-Presidente do Senado (§ 7º). A nota [[3 - Materias/Direito Constitucional/17 - sancao veto promulgacao e publicacao|Sanção, veto, promulgação e publicação]] detalha os prazos e efeitos, inclusive a sanção tácita.
 
+**Redação final: o texto aprovado ganha forma definitiva (RICD, arts. 194 a 199).** Votado o projeto, ele ainda não segue em autógrafos. Nos projetos de dois turnos, a CCJC primeiro **redige o vencido** do primeiro turno (art. 194). Terminada a votação em turno único ou em segundo turno, a matéria vai à comissão competente para a **redação final**, que ajusta o texto ao que foi aprovado e pode receber **emendas de redação**, isto é, emendas que corrigem linguagem ou técnica legislativa, sem mudar o conteúdo (art. 195). O prazo depende do regime: **dez sessões** na tramitação ordinária, **cinco** na prioridade e **uma**, prorrogável por outra, na urgência, que inclui a PEC (art. 196). Em PEC, projeto de código e projeto de Regimento Interno, só a comissão específica da matéria redige (art. 197). A redação final é votada depois de publicada (art. 198). Se, já aprovada, aparecer uma inexatidão, a **Mesa** corrige e comunica o Plenário e, conforme a etapa, o Senado ou o Presidente da República (art. 199). **Exemplo:** aprovado em regime de prioridade um projeto que cria um selo de acessibilidade para sites públicos, a comissão tem cinco sessões para a redação final; trocar “deverá” por “poderá” nessa fase mudaria a obrigação e não cabe como emenda de redação.
+
 **Autógrafos: texto e destino (RICD, art. 200).** Autógrafo é o exemplar formal do texto aprovado definitivamente pela Câmara ou por suas comissões, preparado para encaminhamento. Até a segunda sessão seguinte, a proposição segue em autógrafos **à sanção, à promulgação ou ao Senado, conforme a etapa e a espécie**. O documento reproduz a redação final aprovada pelo Plenário; se a apreciação for conclusiva, a aprovada pela Comissão de Constituição e Justiça e de Cidadania (CCJC); ou o texto do Senado que a Câmara aprovou sem emendas. Portanto, autógrafo não se limita às emendas e não é remetido invariavelmente à Presidência da República. Exemplo: se a Câmara, como Casa iniciadora, ainda envia o projeto ao Senado para revisão, o destino é o Senado; se a deliberação legislativa terminou e o projeto de lei aguarda sanção, o destino é a Presidência da República.
 
 A **tramitação de projeto na Câmara**, a **revisão no Senado**, a **sanção ou veto**, a **promulgação** e a **publicação** são marcos distinguíveis; não se pode deduzir **lei vigente** apenas do anúncio de aprovação por uma comissão ou uma Casa.
@@ -529,6 +537,7 @@ A resposta pode descrever o percurso do projeto por **iniciativa → recebimento
 
 ## Fontes oficiais conferidas em 07/11/2026
 
+- [RICD, arts. 194 a 200 e 280, texto atualizado até a Resolução nº 33/2026](https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html), conferido em 14/12/2026.
 - [Constituição Federal, arts. 58, 59, 64 a 66, texto atualizado da Câmara](https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988).
 - [Regimento Interno da Câmara dos Deputados, texto normativo atualizado, arts. 24, 53 a 59, 131 a 143, 151](https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/regimentointerno.html).
 - [Câmara: Tramitação das Proposições](https://www2.camara.leg.br/comunicacao/assessoria-de-imprensa/guia-para-jornalistas/tramitacao-das-proposicoes).

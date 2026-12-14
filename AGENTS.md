@@ -40,6 +40,8 @@ Este arquivo é a entrada obrigatória para **qualquer tarefa no repositório**.
 
 **Portão de independência da teoria:** em simulados, avaliações e retestes que medem aplicação, comparar cada questão autoral com os exemplos resolvidos das seções vinculadas. O caso deve exigir uma decisão nova; mudar só nomes, números ou redação não basta. Se for possível acertar reconhecendo o exemplo, reescrever ou usar apenas na aprendizagem guiada, sem contar como evidência independente. Aplicar o checklist do guia 05.
 
+**Questões abertas (discursivas e peças) da Câmara 2026:** ficam em `data/propostas-discursivas-camara.json` (2 questões de 20 linhas/15 pontos e 1 peça técnica de 50 linhas/30 pontos no edital; hoje 14 propostas autorais: `cam-dis-q01` a `q10`, `cam-dis-pt01` a `pt04`). Formato: quesitos numerados (2.1, 2.2…) com aspectos enumerados, no padrão dos espelhos oficiais da Cebraspe lidos em `2 - Provas/Camara-Cebraspe/` (`camara-2026-processo-legislativo-discursiva-padrao.pdf`, `pf-2025-comunicacao-discursiva-padrao.pdf`, `tce-mg-2026-comunicador-discursiva-padrao.pdf`); cada questão junta vários institutos do edital no mesmo texto. Validar com `node scripts/test-camara-discursivas.js`. Respostas e notas do usuário nunca entram aqui (cofre privado). Para as discursivas de auditoria da CGU, ver `1 - Planejamento/Como a Cebraspe monta as discursivas de auditoria - analise e treinos.md`.
+
 **Correções de questões:** ao criar ou revisar questões, aplicar a seção **Correções didáticas no site e no chat** do guia 02. Explicar a regra, aplicá-la ao fato decisivo e localizar o fundamento na própria correção exibida.
 
 ## Arquitetura de questões, Meus Resultados e regras de lote

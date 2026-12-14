@@ -227,6 +227,8 @@ O **controle**, no art. 5º, III, reúne processos para reduzir riscos e garanti
 
 **Alcance jurídico:** os princípios e mecanismos do **Decreto nº 9.203/2017** descrevem política de governança da administração pública federal direta, autárquica e fundacional **do Poder Executivo federal**. A redação do art. 1º não faz do decreto, por si só, regulamento interno da Câmara dos Deputados. Para a Câmara, citar o decreto como **fonte conceitual e conteúdo cobrado no edital** deve ser distinguido de comprovar a aplicação de uma norma própria do Legislativo. O [Referencial Básico de Governança do TCU, 3ª edição](https://pesquisa.apps.tcu.gov.br/documento/norma/1273%252F2015/%2520/score%2520desc/1), orienta boas práticas para organizações públicas e outros entes jurisdicionados; suas práticas não são automaticamente idênticas a comandos literais do decreto.
 
+Se o resultado depende de decisões conjuntas de organizações autônomas, compare a direção e a prestação de contas de cada órgão com a coordenação da rede em [[3 - Materias/Administracao Publica/04 - nova governanca publica|Nova Governança Pública]]. Na seção “Como as redes podem ser governadas”, veja quem decide quando a governança é compartilhada, quando há organização líder ou quando existe uma estrutura própria.
+
 ### Questões inéditas C/E: governança aplicada
 
 **1.** No modelo do Decreto nº 9.203/2017, liderança, estratégia e controle são mecanismos que podem operar sobre uma mesma decisão institucional, sem que correspondam necessariamente a etapas estanques. **Gabarito: Certo.** A separação analítica dos mecanismos não impõe cronologia excludente.

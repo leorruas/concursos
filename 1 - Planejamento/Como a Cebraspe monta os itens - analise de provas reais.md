@@ -3,7 +3,7 @@ title: "Como a Cebraspe monta os itens: análise de provas reais"
 type: "governanca-operacional"
 status: "ativo"
 created: 2026-11-29
-updated: 2026-12-02
+updated: 2026-12-14
 ---
 
 # Como a Cebraspe monta os itens: análise de provas reais
@@ -292,6 +292,19 @@ Lidos: TCDF 2024, Auditor, dois cadernos com **justificativas oficiais** de cada
 | Métodos de avaliação de políticas | Alta (estimada) | Muito baixa | Desenho causal; sem amostra lida |
 | Sociedade brasileira e desigualdades | Média (leitura de figura) | Baixa | Ler cartograma e gráfico sem extrapolar a tendência |
 | Contratações e transferências | Média (estimada) | Baixa | Regra literal da Lei nº 14.133/2021 com exigência acrescentada |
+
+## 12. Decoro parlamentar na Câmara: o que a amostra mostra (14/12/2026)
+
+**Fonte e limite.** Os onze itens de Decoro do caderno da Câmara de 2014 (CB2-03, itens 86 a 88, 94 a 96 e 106 a 110) vêm da [amostra oficial de calibração](Camara%202026%20-%20Amostra%20oficial%20de%20calibracao.md), que guarda **metadados** (operação, objeto, número de caracteres), e não o texto dos itens. A leitura abaixo infere o formato dessas medidas. O caderno de 2026 lido (itens 47 a 64, Direito Administrativo) não traz Decoro, de modo que a evidência é de um edital antigo e de uma só prova.
+
+- **Tamanho:** de 116 a 179 caracteres por item, mediana de 159 (cerca de 25 palavras), sem cenário compartilhado. É mais curto que os lotes de caso do repositório.
+- **Operações dos dez itens válidos:** 3 distinções, 2 relacionais, 2 literais, 1 aplicação, 1 exceção e 1 jurisprudência. O item 107 (alcance temporal da avaliação ética) foi anulado, sinal de ambiguidade em tema de alcance. Gabaritos válidos: 6 C e 4 E.
+- **Objetos cobrados:** acordo de posse de suplente com vantagem financeira; ofensa a servidor ou parlamentar; dever de respeitar decisões legítimas; voto do acusado na deliberação disciplinar; alcance do controle judicial sobre a cassação; espécie normativa do Código (resolução); desfiliação partidária e decoro; acesso de senador a sessão sobre perda de mandato; voz e voto do Corregedor; condição para afastar membro do Conselho.
+- **Padrão:** a banca pergunta **quem decide, quem participa e com que voz**, **qual ato se enquadra em qual tipo** e **qual regra do Código convive com a Constituição**. Prazos em dias úteis e quóruns numéricos não aparecem entre os objetos medidos.
+
+**Lacunas do banco de decoro antes do lote de 14/12/2026:** jurisprudência sobre controle judicial da cassação, desfiliação partidária, voto do acusado (RICD, art. 180, § 8º) e acesso de senador à sessão. O artigo canônico do Código de Ética não desenvolve esses pontos; exigem teoria própria antes de virar item.
+
+**Lote `lote-decoro-parlamentar-2026-12-14.json` (200 itens, `cam-dez14-dec-001` a `200`).** 100 C e 100 E. Mediana de 34 palavras na afirmação (o guia pede 28 a 40; a prova de 2014 tem cerca de 25). 60 itens com situação hipotética, contra nenhum na amostra: é uma escolha de treino de aplicação, não imitação da amostra. 50 itens curtos ganharam um prefixo neutro de contexto, porque o validador do banco exige 180 caracteres e a banca usa menos. Negação em 22% (%E = 51) e absolutas em 15% (%E = 60), dentro da meta. Dificuldade pela matriz de nove eixos, com pontuação por eixo em `difficultyRationale`: 35 fáceis, 120 médios e 45 difíceis, abaixo do alvo de 35% difíceis. A dificuldade é estimativa editorial, sem dados de candidatos. Os 57 itens de precisão normativa (prazos e quóruns) superam o que a amostra sugere para Decoro; servem ao estudo do rito, mas podem superestimar a incidência numérica na prova.
 
 ## Relações
 

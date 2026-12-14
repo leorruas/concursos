@@ -1162,91 +1162,23 @@ function render(){
  if(!simulationSignature||competitive.dataset.simulationSignature!==simulationSignature){
  competitive.replaceChildren();
  competitive.dataset.simulationSignature=simulationSignature;
- competitive.hidden = !siteSimulations&&!Array.isArray(current.competitiveSimulations)&&!current.independentAssessments;
+ competitive.hidden = !siteSimulations&&!Array.isArray(current.competitiveSimulations);
  if(siteSimulations)renderSiteSimulations(competitive,siteSimulations,current.concursoId);
  if(competitive.hidden){competitive.hidden=false;competitive.append(el('p','results-caption','O histórico de simulados ainda não está disponível para este concurso.'));}
- if (Array.isArray(current.competitiveSimulations)||current.independentAssessments) {
-  if(current.independentAssessments){
-   competitive.append(el('h3','','Avaliações independentes'));
-   const sessions=current.independentAssessments.sessions||[];
-   if(!sessions.length)competitive.append(el('p','results-caption','Nenhuma avaliação independente registrada.'));
-   else{
-    const list=el('ul');
-    for(const sample of sessions){
-     const subjects=(sample.bySubject||[]).map(row=>title(row.subjectId)+': '+row.net+'/'+row.total).join(' · ');
-     list.append(el('li','',fmtDate(sample.date)+' · '+sample.accuracy+'% de acertos · '+sample.net+' pontos líquidos em '+sample.total+
-      ' itens ('+sample.netPercent+'% do total) · '+sample.correct+' acertos, '+sample.incorrect+' erros, '+sample.blank+' em branco'+
-      (sample.sampleStatus==='amostra insuficiente'?' · amostra insuficiente para comparação com meta':'' )+
-      (sample.secureErrors?' · '+sample.secureErrors+' erros com segurança':'' )+
-      (sample.insecureCorrect?' · '+sample.insecureCorrect+' acertos inseguros':'' )+
-      (subjects?' · '+subjects:'')));
-    }
-    competitive.append(list);
+ // Avaliações independentes e metas intermediárias saíram da página a pedido (14/12/2026);
+ // a API continua devolvendo os dados, que permanecem intactos.
+ if(Array.isArray(current.competitiveSimulations)){
+  competitive.append(el('h3', '', 'Simulados integrais do histórico importado'));
+  if (!current.competitiveSimulations.length) {
+   competitive.append(el('p', 'results-caption', 'Nenhum simulado integral no histórico importado.'));
+  } else {
+   const list = el('ul');
+   for (const sample of current.competitiveSimulations) {
+    list.append(el('li', '', fmtDate(sample.date) + ' · ' + sample.total + ' pontos líquidos · P1 ' +
+     sample.P1 + ' · P2 ' + sample.P2 + ' · ' +
+     (sample.objectiveMinimumMet ? 'Atingiu os mínimos objetivos' : 'Abaixo de pelo menos um mínimo objetivo')));
    }
-   const weekly=current.independentAssessments.weeklyBySubject||[];
-   competitive.append(el('h4','','Avaliações independentes por semana e matéria'));
-   if(!weekly.length)competitive.append(el('p','results-caption','Sem respostas de avaliação independente por semana e matéria; a amostra competitiva é insuficiente.'));
-   else{
-    const rows=el('div','results-modes-list');
-    for(const item of weekly){
-     const judged=(Number(item.correct)||0)+(Number(item.incorrect)||0);
-     const row=el('div','results-mode-row');
-     row.append(el('strong','results-mode-name',fmtDate(item.week)+' · '+title(item.subjectId)));
-     const accuracy=item.accuracy==null?'Sem respostas julgáveis':item.accuracy+'% de acertos';
-     const net=item.net==null?'pontuação líquida indisponível':item.net+' líquidos ('+item.netPercent+'% do total)';
-     row.append(el('span','results-mode-breakdown',accuracy+' · '+net+' · '+judged+' respostas julgáveis'+
-      (judged<50?' · amostra insuficiente (mínimo 50)':'')));
-     rows.append(row);
-    }
-    competitive.append(rows);
-   }
-   const milestones=current.independentAssessments.milestones;
-   if(Array.isArray(milestones)&&milestones.length){
-    const section=el('section','results-assessment-milestones');
-    section.append(el('h4','','Metas intermediárias de acerto'));
-    const rows=el('div','results-modes-list');
-    for(const milestone of milestones){
-     if(!/^\d{4}-\d{2}-\d{2}$/.test(milestone?.date)||!Number.isFinite(milestone.targetAccuracy))continue;
-     const latest=sessions.filter(sample=>/^\d{4}-\d{2}-\d{2}$/.test(sample?.date)&&sample.date<=milestone.date)
-      .sort((a,b)=>a.date.localeCompare(b.date)).at(-1);
-     const row=el('div','results-mode-row');
-     row.append(el('strong','results-mode-name',fmtDate(milestone.date)+' · '+milestone.targetAccuracy+'%'));
-     let status='';
-     if(!latest)status=today<=milestone.date?'Nenhuma avaliação independente registrada até o momento.':'Sem avaliação independente até o prazo.';
-     else{
-      const judged=(Number(latest.correct)||0)+(Number(latest.incorrect)||0);
-      if(judged<50)status='Amostra insuficiente: '+judged+' respostas julgáveis (mínimo 50).';
-      else if(latest.accuracy==null)status='Sem respostas julgáveis para calcular a taxa de acerto.';
-      else{
-       const result=latest.accuracy>=milestone.targetAccuracy
-        ?(latest.date<milestone.date?'Meta atingida antes do prazo.':'Meta atingida.')
-        :today<=milestone.date?'Em andamento.':'Meta não atingida até o prazo.';
-       status=latest.accuracy+'% na avaliação de '+fmtDate(latest.date)+' · '+judged+' respostas julgáveis · '+result;
-      }
-     }
-     row.append(el('span','results-mode-breakdown',status));rows.append(row);
-    }
-    if(rows.childElementCount)section.append(rows,
-     el('p','results-caption','Estas metas acompanham percentual de acerto em avaliação independente. Não são pontuação líquida nem previsão de nota; amostras abaixo de 50 respostas julgáveis são insuficientes.'));
-    competitive.append(section);
-   }
-   competitive.append(el('p','results-caption','A pontuação líquida usa +1 por acerto, −1 por erro e 0 em branco. Pool de 100 itens: amostra parcial, não substitui a prova integral de 180 itens; a meta competitiva de referência é 171/180 (95%), separada das metas de percentual de acerto.'));
-  }
-  if(Array.isArray(current.competitiveSimulations)){
-   competitive.append(el('h3', '', 'Simulados integrais do histórico importado'));
-   if (!current.competitiveSimulations.length) {
-    competitive.append(el('p', 'results-caption', 'Nenhum simulado integral no histórico importado.'));
-   } else {
-    const list = el('ul');
-    for (const sample of current.competitiveSimulations) {
-     list.append(el('li', '', fmtDate(sample.date) + ' · ' + sample.total + ' pontos líquidos · P1 ' +
-      sample.P1 + ' · P2 ' + sample.P2 + ' · ' +
-      (sample.objectiveMinimumMet ? 'Atingiu os mínimos objetivos' : 'Abaixo de pelo menos um mínimo objetivo')));
-    }
-    competitive.append(list, el('p', 'results-caption', 'O saldo mede o desempenho nesta aplicação. A classificação e a correção da discursiva dependem das regras do concurso.'));
-   }
-  } else if(!siteSimulations) {
-   competitive.append(el('p','results-caption','Simulados integrais não estão disponíveis para este concurso.'));
+   competitive.append(list, el('p', 'results-caption', 'O saldo mede o desempenho nesta aplicação. A classificação e a correção da discursiva dependem das regras do concurso.'));
   }
  }
  }

@@ -430,6 +430,8 @@ fs.mkdirSync(evidence,{recursive:true});
 
    await page.getByRole('link',{name:'Simulados',exact:true}).click();
    assert.match(await page.locator('#results-competitive-simulations').innerText(), /54 pontos líquidos/);
+   assert.doesNotMatch(await page.locator('#results-competitive-simulations').innerText(), /Avaliações independentes|Metas intermediárias|Pool de 100 itens/,
+    'avaliações independentes e metas intermediárias não aparecem mais na página');
    assert.equal(await page.locator('.results-assessment-milestones .results-mode-row').count(),2);
    assert.match(await page.locator('.results-assessment-milestones').innerText(),/83.3% na avaliação de 17\/11\/2026/);
    assert.match(await page.locator('.results-assessment-milestones').innerText(),/Meta atingida antes do prazo/);

@@ -8,10 +8,10 @@
       "aliases": [
         "Regra de ouro orçamentária"
       ],
-      "definition": "Limite para o endividamento novo do governo. No exercício financeiro, o total das despesas de capital, como investimentos e amortização da dívida, é o teto para o total de operações de crédito, como empréstimos. A Constituição prevê uma exceção no art. 167, III.",
-      "contrast": "Compare os totais do exercício, não o destino de cada empréstimo. Para ultrapassar o limite, a operação precisa de crédito suplementar ou especial com finalidade precisa, aprovado pelo Legislativo por maioria absoluta (mais da metade de todos os membros, não só dos presentes).",
-      "cebraspeTrap": "Maioria simples, crédito extraordinário ou autorização genérica na lei orçamentária não atendem à exceção. E a regra não obriga cada empréstimo, individualmente, a financiar um investimento.",
-      "example": "Com R$ 100 milhões em despesas de capital, R$ 80 milhões em operações de crédito ficam dentro do limite. Se o governo pretende chegar a R$ 120 milhões, os R$ 20 milhões excedentes só podem ser autorizados nas condições da exceção constitucional.",
+      "definition": "Regra fiscal que limita quanto o governo pode tomar emprestado em um ano. Busca evitar que despesas do funcionamento atual sejam pagas por gerações futuras. Construir um hospital com dívida distribui o custo e o benefício ao longo do tempo; financiar o custeio cotidiano com dívida pode acumular obrigações. A regra jurídica compara o total de recursos de operações de crédito ingressados com as despesas de capital executadas (investimentos, inversões financeiras e amortização do principal), observados os ajustes legais.",
+      "contrast": "A comparação é global: a origem do dinheiro que financia cada despesa de capital, em regra, não altera o limite. A amortização do principal entra na conta; juros são despesas correntes. Cumprir a regra pode coexistir com déficit, aumento da dívida e ausência de novos investimentos. A Lei de Responsabilidade Fiscal, art. 32, § 3º, exclui certos financiamentos usados como incentivo fiscal; o art. 167, § 6º, da Constituição prevê ajuste temporal na gestão da dívida mobiliária federal.",
+      "cebraspeTrap": "A regra não exige que cada empréstimo financie uma despesa de capital específica. Para exceder o limite, o art. 167, III, exige autorização mediante créditos suplementares ou especiais, com finalidade precisa e aprovação legislativa por maioria absoluta (mais da metade de todos os membros). Crédito extraordinário e autorização genérica no orçamento não satisfazem essa ressalva. Há dispensa distinta no regime federal de calamidade nacional, durante todo o exercício financeiro em que vigorar (arts. 167-B e 167-E).",
+      "example": "Um município recebe R$ 100 milhões vinculados à construção de escolas e executa essa despesa: ela integra o limite, embora já esteja financiada pela transferência. A vinculação permanece e os empréstimos continuam sujeitos às demais restrições legais. Em outro caso, o governo toma R$ 500 milhões emprestados para pagar R$ 500 milhões de principal de dívida antiga: a regra é cumprida, sem novo investimento nem redução do estoque da dívida nesse exemplo simplificado.",
       "subjectIds": [
         "orcamento-publico"
       ],
@@ -25,6 +25,18 @@
         {
           "label": "Constituição Federal, art. 167, III",
           "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art167"
+        },
+        {
+          "label": "Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal), art. 32, §§ 1º e 3º",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art32"
+        },
+        {
+          "label": "Constituição Federal, arts. 167, § 6º, 167-B e 167-E",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "label": "Secretaria do Tesouro Nacional, Manual de Demonstrativos Fiscais, 9ª edição, Anexo 9, seção 03.09.04.01",
+          "url": "https://conteudo.tesouro.gov.br/manuais/index.php?Itemid=675&catid=647&id=1285:03-09-04-01-limites&option=com_content&view=article"
         }
       ],
       "status": "reviewed"

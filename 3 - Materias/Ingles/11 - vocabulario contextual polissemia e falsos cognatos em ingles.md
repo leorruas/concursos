@@ -14,9 +14,9 @@ tags:
 
 # Vocabulário Contextual, Polissemia e Falsos Cognatos em Textos Institucionais em Inglês
 
-Nas provas de Língua Inglesa do Cebraspe para carreiras legislativas e de controle (como o cargo de Analista Legislativo da Câmara dos Deputados), as questões lexicais não demandam conhecimento enciclopédico descontextualizado ou memorização de listas arcaicas de vocábulos. A banca avalia a capacidade do candidato de **determinar a acepção precisa de uma palavra ou expressão com base na sua função discursiva e no domínio temático do texto** (direito público, governança, auditoria, relações internacionais e comunicação social).
+Como saber se uma palavra pode ser trocada por outra sem mudar o que o texto diz? No edital da Câmara, vocabulário faz parte da compreensão de textos variados. Em um item de substituição, confira três coisas: o sentido naquele trecho, a construção da frase e a força da afirmação. Um sinônimo de dicionário pode falhar em qualquer uma delas.
 
-Dois fenômenos centrais dominam as questões do Cebraspe:
+Dois mecanismos ajudam a entender por que uma tradução intuitiva pode falhar:
 1. **A polissemia de termos do vocabulário geral aplicados ao ambiente técnico-institucional**, nos quais palavras cotidianas assumem acepções especializadas indispensáveis para a compreensão do processo legislativo e da gestão pública.
 2. **Os falsos cognatos (*false friends*) de alta densidade semântica**, em que a semelhança gráfica com termos da Língua Portuguesa induz o leitor a inferências falsas sobre decisões, competências ou condutas administrativas.
 
@@ -56,7 +56,7 @@ graph TD
 
 ## 2. Falsos Cognatos Críticos no Setor Público (*False Friends*)
 
-Os falsos cognatos constituem um dos instrumentos prediletos do Cebraspe para induzir o candidato ao erro. A tradução intuitiva baseada no português corrompe a interpretação da frase:
+Uma palavra parecida com outra em português pode ter um sentido diferente, ou coincidir só em alguns usos. Confira o papel da palavra na frase antes de escolher a tradução.
 
 ### 2.1. Termos com Tradução Incorreta Frequente
 
@@ -81,11 +81,11 @@ Os falsos cognatos constituem um dos instrumentos prediletos do Cebraspe para in
    - *Exemplo:* *All committee members attended the extraordinary public hearing.*
 
 5. **Demand (subst. e verbo):**
-   - *Significado real:* Exigir categoricamente, reivindicar com autoridade; exigência.
-   - *Falso sentido induzido:* Simples demanda ou pedido voluntário suave (frequentemente traduzido como *request* ou *ask*).
+   - *Sentidos possíveis:* Como verbo, exigir (*The committee demanded an explanation*). Como substantivo, exigência ou demanda, conforme o contexto: *demand for public services* é demanda por serviços públicos.
+   - *Armadilha em contexto:* Trocar *demanded* por *requested* pode atenuar a força da fala. Isso não torna “demanda” uma tradução errada em todos os usos.
 
 6. **Eventually:**
-   - *Significado real:* Com o tempo, ao final de tudo, a longo prazo, inevitavelmente.
+   - *Sentido:* Por fim, depois de algum tempo. [*Eventually*](https://dictionary.cambridge.org/grammar/british-grammar/eventually) não significa que algo era inevitável. Em *The files may eventually become public*, a divulgação continua sendo uma possibilidade por causa de *may*.
    - *Falso sentido induzido:* Eventualmente, às vezes, de modo esporádico (que em inglês é *occasionally*, *at times* ou *sporadically*).
    - *Exemplo:* *The controversial bill was debated for months and was eventually approved by the plenary.*
 
@@ -123,7 +123,7 @@ Ao enfrentar itens de vocabulário e equivalência lexical elaborados pelo Cebra
    - Se a nuance de certeza ou imposição foi alterada (*demand* $\neq$ *request*; *mandate* $\neq$ *allow*).
    - Se o campo semântico é estritamente compatível (*policy* $\neq$ *politics*).
 2. **Armadilha do Significado Mais Raro ou Mais Básico:** Um item pode explorar a acepção cotidiana de um termo polissêmico e verificar se ela cabe em um contexto técnico. Não há estatística de frequência da banca para esse mecanismo. Exemplo: afirmar que *tabled* significa que o projeto foi "discutido em uma mesa de trabalho", quando o texto descreve a apresentação da proposição em uma jurisdição onde *table* significa submetê-la para discussão. Em inglês norte-americano, o mesmo verbo pode designar adiamento: a jurisdição e o contexto precisam ser identificados.
-3. **Preservação de Escopo e Tom Institucional:** A substituição de um verbo formal por um sinônimo coloquial ou vulgarizante costuma ser classificada como incorreta se descaracterizar a natureza do gênero institucional em apreço.
+3. **Preservação de Escopo e Tom Institucional:** Leia o que o item pede. Se pede preservar o sentido, teste o que mudou na afirmação; se também pede adequação ao gênero, verifique o registro. Em *The office shall publish the findings*, trocar *publish* por *circulate to staff* muda o público alcançado, não apenas o estilo.
 
 ---
 
@@ -229,7 +229,7 @@ A inferência lexical depende de função e contexto. *Features* significa apres
 
 **Item adicional A (inédito, C/E).** The expression *on loan* establishes that the museum permanently owns all the objects mentioned.
 
-**Gabarito: Errado.** O empréstimo pressupõe posse ou titularidade fora do museu, conforme o caso, e não prova propriedade permanente.
+**Gabarito: Errado.** Se as peças estão emprestadas ao museu, estar com elas não equivale a ser dono delas. O trecho não informa quem é o proprietário.
 
 **Item adicional B (inédito, C/E).** The word *notice* refers to a public announcement concerning access to part of the building.
 

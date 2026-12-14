@@ -14,9 +14,9 @@ tags:
 
 # Estrutura de Frases, Negação, Interrogação e Inversão Sintática em Inglês
 
-Nas provas de Língua Inglesa do Cebraspe para carreiras legislativas de nível superior, a sintaxe da oração constitui um terreno fértil para a elaboração de itens de alto nível discriminatório. Em vez de cobrar meras regras mecânicas de tempo verbal ou conjugação, a banca avalia o reconhecimento de **estruturas oracionais complexas**, o impacto de **operadores negativos de escopo restritivo** e o emprego de **inversões sintáticas formais** e condicionais elípticas comuns em relatórios legislativos, tratados e discursos parlamentares.
+Como descobrir quem fez a ação e o que a frase afirma, mesmo quando a ordem das palavras muda? Para a Câmara, a gramática serve à compreensão do texto. Localize o verbo e o sujeito, delimite a negação e teste se a reescrita preservou a condição e a força da afirmação.
 
-Em textos institucionais e formais, a ordem canônica sujeito-verbo-objeto (*S-V-O*) é frequentemente alterada para fins de ênfase enfática, coesão discursiva ou formalidade estilística. Compreender como a inversão do sujeito com o verbo auxiliar é ativada por advérbios de polaridade negativa (*seldom, rarely, hardly, scarcely, under no circumstances*) e como as orações condicionais sem *if* (*Had the committee known...*, *Should there be...*) operam é indispensável para evitar erros de interpretação e julgamento de equivalência oracional.
+Em textos institucionais e formais, a ordem habitual sujeito-verbo-objeto pode mudar para dar ênfase ou marcar uma condição formal. Compreender como a inversão do sujeito com o verbo auxiliar é ativada por advérbios de polaridade negativa (*seldom, rarely, hardly, scarcely, under no circumstances*) e como as orações condicionais sem *if* (*Had the committee known...*, *Should there be...*) operam é indispensável para evitar erros de interpretação e julgamento de equivalência oracional.
 
 ---
 
@@ -51,6 +51,12 @@ graph TD
 
 ---
 
+### Como reconhecer uma pergunta
+
+Em uma pergunta direta de sim ou não, o auxiliar normalmente vem antes do sujeito: *Did the panel amend the report?* Quando a palavra interrogativa é o objeto, a ordem se mantém: *What did the panel amend?* Quando ela é o próprio sujeito, a pergunta afirmativa usual não precisa acrescentar *do*: *Who amended the report?*
+
+Compare com uma pergunta indireta: *The chair asked what the panel had amended.* A oração depois de *what* mantém a ordem sujeito–verbo. E auxiliar antes do sujeito não basta para identificar uma pergunta: *Rarely did the panel amend its reports* é uma afirmação sobre frequência. Ver [Cambridge Grammar, *wh*-questions](https://dictionary.cambridge.org/grammar/british-grammar/questions-wh-questions).
+
 ## 2. Negação Sintática, Escopo e Semi-Negativos
 
 A negação em inglês não se restringe à partícula adverbial *not*. Expressões negativas ou restritivas alteram o escopo da oração e, em posição inicial enfática, podem exigir inversão; sua frequência específica na banca não foi medida:
@@ -71,7 +77,7 @@ A negação em inglês não se restringe à partícula adverbial *not*. Express�
 
 ## 3. Inversão Sintática Enfática (Ordem Auxiliar-Sujeito)
 
-Quando uma expressão negativa ou restritiva é deslocada para o início absoluto do período para criar ênfase retórica formal, a oração principal **obrigatoriamente adota a ordem interrogativa** (Verbo Auxiliar + Sujeito + Verbo Principal):
+Quando um adjunto negativo ou restritivo como *rarely* ou *under no circumstances* é posto na frente para dar ênfase, a oração afetada usa a ordem auxiliar–sujeito, sem virar pergunta. Isso não vale para uma expressão negativa que seja o próprio sujeito: *No member objected* mantém sujeito antes do verbo.
 
 ### 3.1. Fórmula Geral da Inversão Negativa
 
@@ -102,7 +108,7 @@ Quando *Not only* inicia o período, a primeira oração sofre inversão, manten
 
 ## 4. Inversão em Orações Condicionais (Elisão do *IF*)
 
-Em textos institucionais e jurídicos formais, a conjunção condicional *if* pode ser omitida. Quando isso ocorre, o verbo auxiliar desloca-se para o início da oração, assumindo o papel de operador condicional. Essa estrutura é comum no Cebraspe:
+Em textos institucionais e jurídicos formais, a conjunção condicional *if* pode ser omitida. Quando isso ocorre, o verbo auxiliar desloca-se para o início da oração, assumindo o papel de operador condicional. Em um item de equivalência, recoloque *if* para identificar a condição sem confundi-la com uma pergunta ou com conselho:
 
 1. **Primeira Condicional Formal (com *Should*):**
    - *Com if:* *If the presiding officer decides to suspend the session, leaders will be notified.*
@@ -164,7 +170,7 @@ Em textos institucionais e jurídicos formais, a conjunção condicional *if* po
 - ( ) Errado
 
 **Gabarito: Errado**  
-**Comentário:** A locução prepositiva negativa "Under no circumstances" expressa uma proibição absoluta e categórica (*sob hipótese alguma*). Afirmar que os servidores estão "ocasionalmente autorizados" (*occasionally permitted*) contraria frontalmente o teor normativo da oração, transformando um impedimento incondicional em permissão facultativa.
+**Comentário:** A frase diz que os servidores não devem divulgar os dados sob hipótese alguma. O item inventa uma exceção de interesse público e transforma uma orientação negativa sem exceções em autorização. A locução torna absoluto o alcance da orientação; o modal *should* não prova, por si só, que existe uma proibição legal.
 
 ---
 

@@ -17,7 +17,7 @@ tags:
 A leitura de **estruturas comparativas**, **graus de adjetivos e advérbios** e **quantificadores nominais** permite identificar alterações de significado que regras isoladas de morfologia (*-er/-est* e *more/most*) não resolvem. É útil testar a abrangência de cada quantificador, a direção dos comparativos e a manutenção das relações em paráfrases. Não há amostra neste artigo que permita ranquear a frequência ou dificuldade desses itens na banca.
 
 Três alterações semânticas que podem produzir distratores nesse domínio são:
-1. **Transposição indevida de quantificadores existenciais ou parciais para quantificadores universais absolutos** (converter *some / many / most* em *all / every / any*);
+1. **Transposição indevida de quantificadores existenciais ou parciais para quantificadores universais absolutos** (converter *some / many / most* em *all / every*);
 2. **Subversão da polaridade em quantificadores contáveis e incontáveis de escopo negativo ou positivo** (o contraste crítico entre *few* e *a few*, e entre *little* e *a little*);
 3. **Inversão da proporção em estruturas correlativas comparativas** (*the more..., the more...* vs. *the more..., the less...*).
 
@@ -78,9 +78,9 @@ A presença ou ausência do artigo indefinido *a* altera radicalmente a polarida
 | Quantificador | Substantivo Compatível | Valor Semântico / Polaridade | Significado Prático |
 | :--- | :--- | :--- | :--- |
 | **Few** | Contável no Plural (*deputies, bills*) | **Negativo / Escassez Crítica** | Quase nenhum, raríssimos, insuficientes. |
-| **A few** | Contável no Plural (*deputies, bills*) | **Positivo / Existência Suficiente** | Alguns, um pequeno número, vários. |
+| **A few** | Contável no Plural (*deputies, bills*) | **Positivo / Existência em pequena quantidade** | Alguns, um pequeno número; não significa necessariamente que sejam suficientes. |
 | **Little** | Incontável (*evidence, progress, time*) | **Negativo / Escassez Crítica** | Quase nada, insuficiente, escasso. |
-| **A little** | Incontável (*evidence, progress, time*) | **Positivo / Existência Suficiente** | Algum, uma certa quantia, algo. |
+| **A little** | Incontável (*evidence, progress, time*) | **Positivo / Existência em pequena quantidade** | Algum, uma certa quantia, algo. |
 
 - **Exemplo 1:**  
   *The committee had **few reasons** to suspect administrative fraud.*  
@@ -92,14 +92,16 @@ A presença ou ausência do artigo indefinido *a* altera radicalmente a polarida
 
 ### 2.2. A Escala de Quantificadores e Delimitadores de Escopo
 
-**Quantificadores não são uma régua de porcentagens fixas.** *All/every* têm alcance universal no domínio relevante; *none/no* negam ocorrências nesse domínio; *most* indica mais da metade dos elementos contáveis pertinentes. *Many*, *several*, *some*, *few* e *little* dependem do contexto, do conjunto de referência e da natureza contável ou incontável do substantivo. *Few* indica quantidade pequena com orientação negativa; *a few* apresenta uma quantidade pequena como existente ou suficiente no contexto. Não atribua faixas percentuais a essas expressões.
+**Quantificadores não são uma régua de porcentagens fixas.** *All/every* têm alcance universal no domínio relevante; *none/no* negam ocorrências nesse domínio; *most* indica mais da metade dos elementos contáveis pertinentes. *Many*, *several*, *some*, *few* e *little* dependem do contexto, do conjunto de referência e da natureza contável ou incontável do substantivo. *Few* indica quantidade pequena com orientação negativa; *a few* apresenta uma quantidade pequena como existente, sem assegurar que seja suficiente para a tarefa. Não atribua faixas percentuais a essas expressões.
 
 - **Generalização Abusiva (*Overgeneralization*):**  
   Se o texto afirma: *Most parliamentarians agreed with the budgetary cut*, um item que assevera: *All parliamentarians agreed...* ou *Every parliamentarian approved...* está **ERRADO**.
 - **Restrição Abusiva (*Underspecification*):**  
-  Se o texto afirma *All government agencies must disclose procurement data*, dizer apenas *Some government agencies are required...* pode ser logicamente compatível (o universal inclui casos particulares), embora **não reproduza a abrangência** da regra. Um item só será necessariamente errado se afirmar que *only some* órgãos estão sujeitos à obrigação, ou negar a obrigação de outros.
+  Se o texto afirma *All government agencies must disclose procurement data*, dizer apenas *Some government agencies are required...* pode ser logicamente compatível (o universal inclui casos particulares), embora **não reproduza a abrangência** da regra. Se o item pede uma reescrita equivalente, *some* não preserva o alcance de *all*. Se pede apenas uma inferência e há órgãos no domínio, a leitura de existência pode ser válida. *Only some*, ao contrário, exclui parte do conjunto.
 
 ---
+
+**Atenção a *any*.** Em *Did any units respond?*, a pergunta é se alguma respondeu; em *Choose any unit*, não importa qual unidade você escolha. Este último uso permite escolher qualquer uma, não manda escolher todas. Ver [Cambridge Grammar: *any*](https://dictionary.cambridge.org/grammar/british-grammar/any) e [*little, a little, few, a few*](https://dictionary.cambridge.org/grammar/british-grammar/little-a-little-few-a-few).
 
 ## 3. Delimitadores de Escopo e Operadores Restritivos
 

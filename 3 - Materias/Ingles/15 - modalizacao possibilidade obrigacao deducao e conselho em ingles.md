@@ -47,9 +47,9 @@ Regula o comportamento social, os deveres funcionais e as proibições regimenta
 - **Obrigação Impositiva Forte / Vinculante:**
   - *Must:* Expressa obrigação interna ou determinação imperativa direta (*The committee must submit its findings*).
   - *Have to:* Expressa obrigação externa decorrente de lei, regulamento ou circunstância fática (*Deputies have to register their attendance electronically*).
-  - *Shall (em textos legais e tratados):* pode veicular obrigação normativa (*The committee shall publish the report*), mas sua interpretação varia conforme a jurisdição, o gênero e a disposição específica. Em redação normativa contemporânea de linguagem clara, **must** costuma ser preferido para imposições, a fim de evitar a ambiguidade de **shall** com futuro ou previsão. No exemplo normativo, a leitura de dever é apropriada; não generalizar *shall = must* a qualquer contexto/is obligated to*.
+  - *Shall (em textos legais e tratados):* pode veicular obrigação normativa (*The committee shall publish the report*), mas sua interpretação varia conforme a jurisdição, o gênero e a disposição específica. Em redação normativa contemporânea de linguagem clara, **must** costuma ser preferido para imposições, a fim de evitar a ambiguidade de **shall** com futuro ou previsão. No exemplo normativo, a leitura de dever é apropriada; não generalize *shall = must* para qualquer contexto.
 - **Proibição Categórica:**
-  - *Must not / May not / Shall not:* Expressam vedação absoluta (*Public servants must not disclose classified records*).
+  - *Must not* e *shall not* podem expressar proibição. *May not* também pode expressar proibição em uma regra, mas em *The file may not be complete* indica a possibilidade de que o arquivo não esteja completo. A construção, sozinha, não diz se há exceções: leia o restante da disposição. Ver [Cambridge Grammar: *may*](https://dictionary.cambridge.org/us/grammar/british-grammar/may).
 - **Conselho, Recomendação e Dever Moral (Não Coercitivo):**
   - *Should / Ought to:* Indicam conduta recomendável, conveniente ou ética, mas desprovida de coerção punitiva imediata (*The rapporteur should seek broader consensus before the vote*).
 - **Permissão Formal:**
@@ -83,14 +83,14 @@ Quando os modais se combinam com a estrutura perfeita (*have + past participle*)
   - *The rapporteur **cannot have signed** the text yesterday; he was abroad.* (É impossível que o relator tenha assinado).
 
 ### 2.2. Avaliação Deôntica de Conduta Não Ocorrida
-- **Should have + particípio:** *Obrigação ou recomendação que NÃO foi cumprida no passado (expressa falha, crítica ou arrependimento)*.
+- **Should have + particípio:** *Em contexto de crítica, indica que uma ação era devida ou recomendável e sugere que não foi feita. Em outro contexto, pode indicar expectativa sobre algo já ocorrido:* *The report should have arrived by now* (espera-se que já tenha chegado; o trecho não confirma).
   - *The administration **should have consulted** the civil society before publishing the decree.* (Deveria ter consultado, mas não consultou).
-- **Could have + particípio:** *Capacidade ou oportunidade que existiu, mas NÃO foi aproveitada*.
+- **Could have + particípio:** *Pode descrever uma oportunidade não aproveitada ou uma hipótese sobre o passado. Em* The missing page could have been filed elsewhere, *não se sabe se a página foi arquivada em outro lugar.*
   - *The committee **could have invited** external experts, but chose not to.* (Poderia ter convidado, mas preferiu não fazê-lo).
 
 > [!WARNING]
 > **Armadilha clássica do Cebraspe:**
-> Confundir *must have finalized* com *should have finalized*. O primeiro afirma que o relatório com certeza foi finalizado; o segundo lamenta que o relatório não foi finalizado no momento oportuno. O polo de veracidade factual é exatamente oposto.
+> Confundir *must have finalized* com *should have finalized*. O primeiro apresenta a conclusão como dedução forte, não como prova. O segundo pode indicar crítica ou expectativa, conforme o contexto. Não conclua automaticamente que o relatório foi ou não finalizado só pelo modal.
 
 ---
 

@@ -51,3 +51,10 @@ Resumo de navegação exclusivo para **Câmara 2026** — Analista Legislativo: 
 ## Como usar
 
 Use esta lista para localizar a explicação correspondente ao tópico da questão. Ela não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.
+
+Para conhecer a matéria, comece por [[3 - Materias/Estado e Democracia/10 - ciencia politica objeto metodo e limites|Ciência Política: objeto, método e limites]]. A leitura apresenta o campo e suas abordagens em um caso sobre a agenda de uma comissão. Se a dúvida for a diferença entre unidade de análise e unidade de observação, ou se quiser praticar com o caso das audiências, consulte [[3 - Materias/Estado e Democracia/10 - ciencia politica objeto metodos e limites|Ciência Política: objeto, métodos e limites]]. Não é necessário reler as duas introduções em sequência.
+
+Para distinguir as categorias, siga esta ordem:
+- **Regime:** como se disputa e se exerce o poder? Leia [[3 - Materias/Estado e Democracia/16 - regimes politicos democracia autoritarismo e hibridismos|Regimes políticos: democracia, autoritarismo e hibridismos]].
+- **Forma:** como se constitui e se transmite a chefia do Estado? Leia [[3 - Materias/Estado e Democracia/17 - formas de governo republica e monarquia|Formas de governo: república e monarquia]].
+- **Sistema:** como se organizam a direção do governo e sua relação com o Legislativo? Leia [[3 - Materias/Estado e Democracia/18 - sistemas de governo presidencialismo e parlamentarismo|Sistemas de governo: presidencialismo e parlamentarismo]].

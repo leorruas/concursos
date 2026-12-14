@@ -22,16 +22,16 @@ Resumo de navegação exclusivo para **Câmara 2026** — Analista Legislativo: 
 ## Artigos desta trilha
 
 - [[3 - Materias/Portugues/01 - interpretacao de texto|Interpretação de texto]]
-- [[3 - Materias/Portugues/02 - sujeito|🔄 Sujeito e termos da oração]]
+- [[3 - Materias/Portugues/02 - sujeito|Sujeito e termos da oração]]
 - [[3 - Materias/Portugues/03 - pontuacao e virgula|Pontuação e vírgula]]
 - [[3 - Materias/Portugues/04 - regencia|Regência verbal e nominal]]
 - [[3 - Materias/Portugues/05 - acordo ortografico|Acordo ortográfico]]
 - [[3 - Materias/Portugues/06 - concordancia verbal e nominal|Concordância verbal e nominal]]
 - [[3 - Materias/Portugues/07 - oracoes coordenadas e subordinadas|Orações coordenadas e subordinadas]]
 - [[3 - Materias/Portugues/08 - coesao textual referenciacao e tempos verbais|Coesão textual: referenciação, conectores e tempos verbais]]
-- [[3 - Materias/Portugues/09 - tipos e generos textuais|🆕 Tipos e gêneros textuais]]
-- [[3 - Materias/Portugues/10 - reescrita semantica e preservacao de sentido|🆕 Reescrita, semântica e preservação de sentido]]
-- [[3 - Materias/Portugues/11 - crase|🆕 Crase]]
+- [[3 - Materias/Portugues/09 - tipos e generos textuais|Tipos e gêneros textuais]]
+- [[3 - Materias/Portugues/10 - reescrita semantica e preservacao de sentido|Reescrita, semântica e preservação de sentido]]
+- [[3 - Materias/Portugues/11 - crase|Crase]]
 - [[3 - Materias/Portugues/12 - texto contexto e producao de sentido|Texto, contexto e produção de sentido: fatores de textualidade e pragmática no padrão Cebraspe]]
 - [[3 - Materias/Portugues/13 - tema tese e progressao tematica|Tema, tese e progressão temática: tópicos discursivos, macroestrutura e dinâmicas de informação no padrão Cebraspe]]
 - [[3 - Materias/Portugues/14 - informacao explicita pressuposto e inferencia|Informação explícita, pressuposto e inferência: marcas linguísticas, subentendidos e limites da dedução no padrão Cebraspe]]
@@ -59,3 +59,7 @@ Resumo de navegação exclusivo para **Câmara 2026** — Analista Legislativo: 
 ## Como usar
 
 Use esta lista para localizar a explicação correspondente ao tópico da questão. Ela não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.
+
+- **Interpretação:** leia primeiro [[3 - Materias/Portugues/13 - tema tese e progressao tematica|Tema, tese e progressão temática: tópicos discursivos, macroestrutura e dinâmicas de informação no padrão Cebraspe]] para identificar o que o texto defende. Depois vá a [[3 - Materias/Portugues/14 - informacao explicita pressuposto e inferencia|Informação explícita, pressuposto e inferência: marcas linguísticas, subentendidos e limites da dedução no padrão Cebraspe]] para separar o que o texto diz do que ele permite concluir.
+- **Reescrita:** antes de julgar, identifique se o comando exige correção gramatical, preservação de sentido ou ambas. Treine primeiro em [[3 - Materias/Portugues/32 - reescrita substituicao lexical e preservacao de sentido|Reescrita: substituição lexical, correção gramatical e preservação de sentido no padrão Cebraspe]], depois em [[3 - Materias/Portugues/33 - reorganizacao sintatica e equivalencia semantica|Reorganização sintática e equivalência semântica: paráfrase, inversões e paralelismo no padrão Cebraspe]] e [[3 - Materias/Portugues/34 - reescrita entre registros formalidade e generos textuais|Reescrita entre registros, níveis de formalidade, discurso direto e indireto e Redação Oficial no padrão Cebraspe]]. As questões identificadas como FGV nos resumos de base são prática complementar; use os itens Certo/Errado para treinar o formato da Câmara.
+- **Sintaxe:** parta de [[3 - Materias/Portugues/23 - termos essenciais integrantes e acessorios da oracao|Termos essenciais, integrantes e acessórios da oração: sintaxe do período simples no padrão Cebraspe]] se precisar reconhecer a função de cada termo antes de estudar [[3 - Materias/Portugues/26 - pontuacao e efeitos na estrutura e no sentido|Pontuação e efeitos na estrutura e no sentido: vírgula, dois-pontos, ponto e vírgula e travessões no padrão Cebraspe]] ou [[3 - Materias/Portugues/27 - concordancia verbal e nominal regras e casos de fronteira|Concordância verbal e nominal: regras e casos de fronteira no padrão Cebraspe]]. Leia [[3 - Materias/Portugues/28 - regencia verbal e nominal transitividade e sentidos|Regência verbal e nominal: transitividade, preposições e mudanças de sentido no padrão Cebraspe]] antes de [[3 - Materias/Portugues/29 - crase condicoes de ocorrencia casos facultativos e impedimentos|Crase: condições de ocorrência, casos facultativos e impedimentos no padrão Cebraspe]]: saber se o termo pede a preposição ajuda a reconhecer quando pode haver contração.

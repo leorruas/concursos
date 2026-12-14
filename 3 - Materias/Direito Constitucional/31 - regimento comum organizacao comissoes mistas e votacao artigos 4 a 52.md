@@ -135,7 +135,17 @@ Embora fora dos arts. 4º–52, estes dispositivos explicam **como resolver dúv
 
 **Art. 151: subsidiariedade estrita.** Nos **casos omissos do RCCN**, aplica-se primeiro o **Regimento do Senado Federal** e, persistindo omissão, o **Regimento da Câmara dos Deputados**. Não é escolha livre entre os três textos nem afirma que o RICD sempre tem prioridade quando o evento acontece fisicamente na Câmara.
 
-**Publicação e arquivo (arts. 144–147):** publicações de sessões conjuntas e de comissões mistas vão para o **Diário do Congresso Nacional**; os arquivos das sessões conjuntas ficam sob guarda da **Secretaria do Senado**, que também é responsável pela publicação dos anais por meio da Mesa do Senado. A relevância para Divulgação Institucional está em **não confundir o Diário da Câmara com o Diário do Congresso**.
+### Disposições gerais e transitórias do Regimento Comum (arts. 144 a 152)
+
+O Título VII do Regimento Comum fecha o texto com regras de apoio. É matéria só da prova específica.
+
+**Publicação e arquivo (arts. 144 a 147):** tudo o que se publica sobre sessões conjuntas e comissões mistas vai para o **Diário do Congresso Nacional** (art. 144). A pedido da Presidência, Senado e Câmara designam **servidores** de suas Secretarias para atender às comissões mistas e à Mesa nas sessões conjuntas (art. 145). As **galerias** ficam abertas ao público, sem manifestação de apoio ou reprovação (art. 146). O **arquivo** das sessões conjuntas fica sob a guarda da **Secretaria do Senado**, e os **anais** são publicados pela **Mesa do Senado** (art. 147). A relevância para Divulgação Institucional está em **não confundir o Diário da Câmara com o Diário do Congresso**.
+
+**Despesas, artigos sem efeito e vigência (arts. 148 a 152):** os arts. 148 e 149 aparecem no texto compilado como de **vigência expirada**: eram regras de transição e não valem mais. As **despesas** com sessões conjuntas e comissões mistas saem da **dotação do Senado**, menos as de **pessoal**, que cada Casa paga para os seus servidores (art. 150). O art. 151, sobre casos omissos, está explicado acima. A resolução entrou em vigor **na data da publicação** (art. 152), sem prazo de espera.
+
+**Exemplo.** Uma comissão mista sobre medida provisória faz audiências com transmissão e convidados. As despesas de funcionamento dessa comissão correm pelo orçamento do Senado; a remuneração do servidor da Câmara designado para atendê-la continua paga pela Câmara (arts. 145 e 150). A notícia sobre a comissão cita o Diário do Congresso Nacional, não o Diário da Câmara (art. 144).
+
+**Item C/E.** “As despesas com o funcionamento das comissões mistas são divididas igualmente entre Câmara e Senado, inclusive as de pessoal.” **Errado.** Correm pela dotação do Senado, exceto as de pessoal, custeadas por cada Casa (RCCN, art. 150).
 
 ## Disposições comuns ao processo legislativo das duas Casas (arts. 134 a 143)
 
@@ -143,20 +153,22 @@ O Título VI do Regimento Comum do Congresso Nacional (RCCN) não trata de sess�
 
 | Regra | O que diz |
 | :--- | :--- |
-| **Envio (art. 134)** | O projeto segue à outra Casa em autógrafos, com a ementa e os documentos que o instruem. |
-| **Correção de linguagem (art. 135)** | A correção de erro de linguagem feita pela Casa revisora **não é emenda**. |
+| **Envio (art. 134)** | O projeto segue à outra Casa em autógrafos assinados pelo Presidente da Casa que o aprovou, com ementa e cópia dos documentos, votos e discursos que o instruíram. |
+| **Correção de linguagem (art. 135)** | A correção de incorreção de linguagem feita pela Casa revisora **não é emenda** e não obriga o retorno, **desde que não altere o sentido** do texto. |
 | **Retorno (art. 136)** | Emendado na revisão, o projeto volta à Casa iniciadora. |
 | **Votação das emendas (art. 137)** | A Casa iniciadora pode votar a emenda em partes, mas só por artigo, parágrafo ou alínea, e sem mudar o sentido do texto. |
-| **Participação sem voto (art. 138)** | Um congressista pode participar, sem voto, do exame da matéria na comissão da Casa revisora. |
+| **Participação sem voto (art. 138)** | Senador ou deputado interessado numa emenda em exame na Casa revisora pode participar das comissões que opinam sobre ela e discutir a matéria, **sem voto**. |
 | **Envio à sanção (art. 139)** | Concluída a votação, o projeto segue à sanção em até dez dias, prazo improrrogável. |
-| **Projeto de código antigo (art. 139-A)** | Projeto de código pendente há mais de três legislaturas passa por revisão com prazos curtos, cinco dias na comissão de constituição e justiça e cinco no Plenário, sem emendas. |
+| **Projeto de código antigo (art. 139-A)** | Projeto de código em tramitação há mais de três legislaturas é atualizado antes da discussão final: o relator aponta as mudanças legais ocorridas, a comissão de constituição e justiça da **outra Casa** verifica em cinco dias se elas só atualizam o texto, e o Plenário dessa Casa vota o parecer em cinco dias, com preferência e **sem emendas**. |
 | **Projetos semelhantes (art. 140)** | Tramitando nas duas Casas projetos sobre a mesma matéria, tem prioridade o que chegar primeiro à revisão. |
 | **Art. 141** | Revogado: não se aplica depois da Constituição de 1988. |
-| **Projeto de comissão mista (arts. 142 e 143)** | A Casa onde o projeto começa alterna entre Câmara e Senado; o rito tem primeiro turno de pelo menos duas sessões, volta à comissão mista se houver emendas, segundo turno e intervalos de 48 horas. |
+| **Projeto de comissão mista (arts. 142 e 143)** | A Casa que recebe primeiro alterna entre Senado e Câmara. Na primeira Casa: leitura e publicação; primeiro turno cinco dias depois, em pelo menos duas sessões consecutivas; emendas voltam à comissão mista; votação 48 horas após o parecer; se aprovado com emendas, a comissão faz a redação do vencido; segundo turno após interstício de 48 horas. Na Casa revisora, aplicam-se só os incisos I a V, sem segundo turno (§ 1º). |
 
 **Exemplo aplicado.** A Câmara aprova um projeto sobre acessibilidade em sites públicos e o envia ao Senado. O Senado troca “à” por “a” num artigo e acrescenta um parágrafo novo. A troca de crase é correção de linguagem e, sozinha, não faria o projeto voltar (art. 135). O parágrafo novo é emenda: o projeto volta à Câmara (art. 136), que pode aprovar ou rejeitar o parágrafo, mas não pode aproveitar só metade da frase acrescentada (art. 137).
 
-**Item C/E.** “A correção de erro de linguagem feita pela Casa revisora equivale a emenda e obriga o retorno do projeto à Casa iniciadora.” **Errado.** RCCN, art. 135.
+**Item C/E.** “A correção de erro de linguagem feita pela Casa revisora equivale a emenda e obriga o retorno do projeto à Casa iniciadora.” **Errado.** RCCN, art. 135. Se a “correção” mudar o sentido do dispositivo, deixa de ser mera retificação e passa a ser emenda.
+
+**Item C/E.** “Projeto elaborado por comissão mista passa por dois turnos de discussão nas duas Casas.” **Errado.** A Casa revisora segue só os incisos I a V do art. 143, que não incluem o segundo turno (RCCN, art. 143, § 1º).
 
 ## 7. Nove casos para distinguir o sujeito, o número e a etapa
 
@@ -212,7 +224,7 @@ O Título VI do Regimento Comum do Congresso Nacional (RCCN) não trata de sess�
 
 ## Fontes e controle de validade
 
-- [Senado Federal, Resolução nº 1/1970-CN, texto compilado](https://legis.senado.leg.br/norma/561098/publicacao/16433839), arts. 4º–52, 131–133, 144–151, acessado em 09/11/2026; arts. 134 a 143 conferidos em 14/12/2026.
+- [Senado Federal, Resolução nº 1/1970-CN, texto compilado](https://legis.senado.leg.br/norma/561098/publicacao/16433839), arts. 4º–52, 131–133, 144–151, acessado em 09/11/2026; arts. 128 a 152 conferidos no mesmo texto em 14/12/2026.
 - [Congresso Nacional, Regimento Comum e normas conexas](https://www.congressonacional.leg.br/legislacao-e-publicacoes/regimento-do-congresso-nacional), atualização informada até julho de 2025.
 - [Constituição Federal, arts. 57, 58, 60, 65 e 66](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html).
 - [Resolução nº 1/2024-CN (liderança da Minoria)](https://www.congressonacional.leg.br/legislacao-e-publicacoes/regimento-do-congresso-nacional) e [Resolução nº 3/2025-CN (liderança da Oposição)](https://www.congressonacional.leg.br/legislacao-e-publicacoes/regimento-do-congresso-nacional), incorporadas à consolidação consultada.

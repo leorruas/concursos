@@ -16,7 +16,7 @@ updated: 2026-12-14
 
 **Situação de entrada.** Uma proposição altera a estrutura administrativa da Câmara; um cidadão apresenta reclamação sobre serviço; a administração ordena uma despesa; um parlamentar comete infração no prédio; jornalistas e visitantes solicitam acesso ao edifício. Os casos exigem identificar o **órgão com competência**, **a fase do procedimento**, **o prazo aplicável** e **a diferença entre administração interna, fiscalização, polícia e participação do público**.
 
-Os arts. **262 a 273 do Regimento Interno da Câmara dos Deputados (RICD)** pertencem ao **Título IX, Administração e Economia Interna**, e distribuem-se por três capítulos: **serviços administrativos (262–264)**, **administração e fiscalização contábil, orçamentária, financeira, operacional e patrimonial (265–266)** e **polícia da Câmara (267–273)**. Os artigos seguintes, **274 a 278**, tratam de delegação e assessoramento; pertencem a outro recorte e não devem ser tratados como parte deste intervalo.
+Os arts. **262 a 273 do Regimento Interno da Câmara dos Deputados (RICD)** pertencem ao **Título IX, Administração e Economia Interna**, e distribuem-se por três capítulos: **serviços administrativos (262–264)**, **administração e fiscalização contábil, orçamentária, financeira, operacional e patrimonial (265–266)** e **polícia da Câmara (267–273)**. Os artigos seguintes, **274 a 278**, ainda pertencem ao Título IX (delegação de competência e sistema de consultoria), mas ficam **fora do recorte da prova de conhecimentos básicos (P1)**. Eles e o Título X, de disposições finais, estão explicados em [[3 - Materias/Direito Constitucional/27 - administracao economia interna e policia da camara artigos 262 a 273#Depois do recorte da P1: delegação, consultoria e disposições finais (arts. 274 a 282)|delegação, consultoria e disposições finais]].
 
 A Câmara possui **autonomia para organizar sua estrutura administrativa**, dentro da Constituição e do Regimento. **Autonomia não significa ausência de controles**, nem torna Mesa, Presidente, Diretor-Geral, Corregedoria e Plenário uma única autoridade.
 
@@ -105,6 +105,34 @@ Imagine um ato de violência nas instalações da Câmara: a **Mesa** é respons
 
 **Outros credenciamentos (arts. 259 e 261):** o Título VIII do Regimento, cobrado só na prova específica, também permite que Ministérios e entidades credenciem representantes junto à Câmara (art. 259). Nenhum credenciamento cria despesa para a Câmara nem vínculo de emprego com ela (art. 261). **Exemplo:** a assessoria parlamentar de um Ministério credenciada pode acompanhar os trabalhos; isso não faz do assessor servidor da Câmara nem o autoriza a circular como deputado.
 
+## Depois do recorte da P1: delegação, consultoria e disposições finais (arts. 274 a 282)
+
+Esta seção é só da **prova específica (P2)**, que cobra o Regimento inteiro. O Título IX não termina no art. 273: tem ainda o **Capítulo IV**, sobre delegação de competência (art. 274), e o **Capítulo V**, sobre o sistema de consultoria e assessoramento (arts. 275 a 278). Depois vem o **Título X**, de disposições finais (arts. 279 a 282).
+
+### Delegação de competência administrativa (art. 274)
+
+A delegação serve para **descentralizar a administração**, dar rapidez às decisões e aproximá-las dos fatos e das pessoas envolvidas. Podem delegar a **Mesa**, qualquer **membro da Mesa**, o **Diretor-Geral**, o **Secretário-Geral da Mesa** e as demais autoridades dos serviços administrativos (§ 1º). O objeto é a prática de **atos administrativos**, não a deliberação legislativa: a Mesa não delega a votação de um projeto. O ato de delegação tem de indicar com precisão **quem delega, quem recebe e quais atribuições** passam (§ 2º).
+
+### Consultoria Legislativa e Centro de Estudos e Debates Estratégicos (arts. 275 a 278)
+
+O sistema unificado de consultoria e assessoramento da Câmara tem duas peças. A **Consultoria Legislativa** presta assessoramento técnico-legislativo à Mesa, às comissões, às lideranças, aos deputados e à administração, com apoio da documentação, da informação e da informática (art. 275). O **Centro de Estudos e Debates Estratégicos (Cedes)** é órgão técnico-consultivo ligado diretamente ao **Presidente da Câmara** e faz três coisas: estudos para formular políticas e diretrizes, estudos de viabilidade e de impactos de planos e ações de governo e produção de documentos de alta especialização (art. 276). Estrutura e funcionamento dos dois são definidos em resolução própria (art. 275, parágrafo único). O art. 277 foi revogado pela Resolução nº 26/2013.
+
+A Consultoria Legislativa se organiza em **núcleos temáticos de pelo menos quatro consultores**, admitidos por **concurso público de provas e títulos** (art. 278). Tem também um **núcleo de assessoramento às comissões** (§ 1º), conta com a colaboração preferencial dos órgãos de pesquisa, documentação e processamento de dados (§ 2º) e mantém **cadastro** de pessoas e empresas para contratar consultoria externa autorizada pela Mesa (§ 3º). Antes de contratar, a própria Consultoria avalia se a complexidade técnica do assunto justifica o contrato ou o convênio (§ 4º). O art. 64 completa o quadro: as comissões contam com esse assessoramento institucional.
+
+### Título X: disposições finais (arts. 279 a 282)
+
+- **Numeração das legislaturas (art. 279):** a Mesa numera as legislaturas a partir da que começou em **1826**, para manter a continuidade histórica do Parlamento brasileiro. Por isso a legislatura iniciada em 2023 é chamada de **57ª**.
+- **Contagem de prazos (art. 280):** prazo em dias corre em **dias corridos**; em sessões, conta só sessões **deliberativas ou de debates efetivamente realizadas**; por mês, de **data a data**. Exclui-se o dia ou a sessão inicial, que é a do dia do fato ou do ato, e inclui-se o do vencimento (§§ 1º e 1º-A). Os prazos ficam **suspensos no recesso** (§ 2º). Num dia com mais de uma sessão, conta-se uma só: a primeira deliberativa ou, se não houver, a de debates, com o quórum apurado até 30 minutos após o horário previsto (§§ 3º e 4º). A data de publicação é a do dia em que a informação aparece no **Diário da Câmara** ou no **sistema de tramitação**, o que vier primeiro (§ 5º). Sábados, domingos e feriados são dias não úteis, salvo se houver expediente ou sessão (§ 6º). O exemplo de contagem está em [[3 - Materias/Direito Constitucional/13 - tramitacao e fases do processo legislativo#Como contar prazo regimental: dias, sessões e meses (art. 280)|como contar prazo regimental]].
+- **Diário digital (art. 280-A):** o Diário da Câmara dos Deputados é publicado em **meio digital**, nos termos do ato da Mesa referido no art. 101.
+- **Horário dos atos (art. 281):** ato com prazo correndo deve ser praticado no **expediente normal** da Câmara ou durante as **sessões ordinárias**, conforme o caso.
+- **Nomes de dependências (art. 282):** é proibido dar **nome de pessoa viva** a dependência ou edifício da Câmara.
+
+**Exemplo aplicado.** A equipe de comunicação prepara a notícia de inauguração de um novo auditório e sugere homenagear uma ex-presidente da Câmara, que está viva. O art. 282 impede o nome. Na mesma semana, um requerimento aparece no sistema de tramitação na quinta-feira à noite e no Diário só na sexta: para contar prazo, a publicação é de quinta (art. 280, § 5º). Se na terça seguinte houver duas sessões deliberativas, o prazo em sessões avança uma vez só naquele dia (art. 280, § 4º).
+
+**Item C/E.** “A Consultoria Legislativa da Câmara é organizada em núcleos temáticos com pelo menos quatro consultores, admitidos por concurso público de provas e títulos.” **Certo.** RICD, art. 278.
+
+**Item C/E.** “Os prazos regimentais fixados em sessões continuam a correr durante o recesso parlamentar, pois a Câmara mantém expediente administrativo.” **Errado.** Salvo disposição em contrário, os prazos ficam suspensos no recesso (RICD, art. 280, § 2º).
+
 ## 5. Casos progressivos: oito mudanças de autoridade ou condição
 
 **A. Regulamento administrativo.** A Mesa elabora orientação complementar, mas a regulamentação especial que integra o Regimento deve passar pelo **Plenário** (art. 262). A Mesa dirige; o Plenário aprova o regulamento.
@@ -161,6 +189,7 @@ Relações: [[3 - Materias/Direito Constitucional/23 - regimento da camara organ
 
 - [Regimento Interno da Câmara dos Deputados, arts. 262 a 273, texto atualizado da Câmara](https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/regimentointerno.html), consultado em **08/11/2026**.
 - [RICD, arts. 259 a 261, texto atualizado até a Resolução nº 33/2026](https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html), conferido em 14/12/2026.
+- [RICD, arts. 274 a 282, texto atualizado até a Resolução nº 33/2026](https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html), conferidos em 14/12/2026.
 - [Constituição Federal, arts. 37, 51, 53, 70 a 74](https://www2.camara.leg.br/a-camara/atividade-legislativa/legislacao/constituicao1988).
 - [Portal oficial do RICD e edições consolidadas](https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados).
 

@@ -5,7 +5,7 @@ title: "Iniciativa legislativa: legitimados, reservas e limites"
 type: "conceito"
 status: "ativo"
 created: 2026-11-07
-updated: 2026-11-11
+updated: 2026-12-14
 aliases:
   - "Iniciativa legislativa comum e reservada"
   - "Artigo 61 da Constituição Federal"
@@ -171,6 +171,21 @@ Os números são cumulativos: atingir **1% nacional** não dispensa distribuiç�
 
 A iniciativa popular nos **municípios** e nos **estados** possui disciplinas constitucionais específicas (arts. 29, XIII, e 27, § 4º) e não deve ser confundida automaticamente com o modelo de projeto federal do art. 61.
 
+### Petições, reclamações e representações à Câmara (RICD, art. 253)
+
+O art. 253 do Regimento Interno da Câmara dos Deputados (RICD) abre um canal diferente do projeto de lei. Qualquer **pessoa física ou jurídica** pode apresentar **petição, reclamação, representação ou queixa** contra **atos ou omissões de autoridades ou entidades públicas**, ou contra atos atribuídos a **membros da própria Câmara**. Quem recebe e examina é a **Ouvidoria Parlamentar**, uma **comissão** ou a **Mesa**, conforme o caso. A Constituição dá a mesma atribuição às comissões no **art. 58, § 2º, IV**, e o RICD a repete entre as competências das comissões e da Ouvidoria ([[3 - Materias/Direito Constitucional/23 - regimento da camara organizacao e orgaos artigos 1 a 24#Órgãos especializados e mudanças recentes: arts. 20-A a 21-X|Ouvidoria Parlamentar, arts. 21-A a 21-D]]).
+
+O pedido só é recebido se cumprir **duas condições**:
+
+1. **Identificação do autor:** chega por escrito ou por meio eletrônico, identificado em formulário próprio, ou por telefone, com a identificação de quem reclama (inciso I).
+2. **Competência da Câmara:** o assunto tem de envolver matéria da competência da Câmara dos Deputados (inciso II).
+
+**Três canais que a prova mistura.** O art. 252 trata do **projeto de iniciativa popular**, com assinaturas e percentuais da Constituição. O art. 253 trata de **reclamação ou denúncia**, que não vira projeto. O art. 254 trata da **sugestão legislativa** enviada à Comissão de Legislação Participativa, que só vira proposição se a comissão aprovar. Os dois últimos se tocam: o art. 254, § 1º, exige que a sugestão também observe a identificação do inciso I do art. 253, e o § 4º manda à Ouvidoria, ou à comissão de mérito, o que a comissão recebe e não é sugestão legislativa.
+
+**Exemplo.** Uma associação de pessoas surdas usa o formulário eletrônico da Ouvidoria para reclamar que os vídeos de um ministério não têm legenda nem janela de Libras. A reclamação está identificada e trata de fiscalização do Poder Executivo, assunto da competência da Câmara: atende aos dois incisos. Se a mesma reclamação chegasse por telefone sem nome do autor, falharia no inciso I. Se tratasse do horário de uma feira municipal, falharia no inciso II. E, em nenhum dos casos, a reclamação se transforma sozinha em projeto de lei.
+
+**Item C/E.** “Representação de cidadão contra ato atribuído a deputado federal, enviada por meio eletrônico com identificação do autor, pode ser recebida e examinada pela Ouvidoria Parlamentar ou pela Mesa, conforme o caso.” **Certo.** RICD, art. 253, caput e inciso I.
+
 ### Cidadãos: quantidade, distribuição, apresentação e resultado
 
 A iniciativa popular do **art. 61, § 2º** exige **três condições cumulativas**: mínimo de **1%** do eleitorado nacional, distribuição em **cinco estados** no mínimo e **0,3%** de seus eleitores em cada estado contado para o requisito. O projeto é **apresentado à Câmara** e tramita como proposição legislativa; o apoio de eleitores não o converte automaticamente em lei, não o dispensa de controle de constitucionalidade e **não garante aprovação**.
@@ -318,6 +333,7 @@ Organizar a resposta em **regra geral de iniciativa (art. 61) → iniciativas re
 - [STF, Tema 917, ARE 878.911: criação de despesa e limites da reserva de iniciativa](https://portal.stf.jus.br/jurisprudenciaRepercussao/verPronunciamento.asp?pronunciamento=6534468).
 - [STF, Tema 682, ARE 743.480: inexistência de reserva geral de iniciativa para leis tributárias](https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=ARE&incidente=4391271&numeroProcesso=743480&numeroTema=682).
 - [STF, art. 63, controle do aumento de despesas por emendas parlamentares](https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=63&abrirBase=CF).
+- [RICD, arts. 253 e 254, texto atualizado da Câmara](https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html), conferidos em 14/12/2026.
 - [Câmara dos Deputados, Regimento Interno consolidado até Resolução nº 34/2026](https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados).
 
 **Limite interpretativo:** uma tese judicial sobre iniciativa trata da matéria e das condições examinadas; não garante a constitucionalidade integral de qualquer projeto semelhante.

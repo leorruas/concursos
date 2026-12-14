@@ -130,6 +130,10 @@ Os critérios de sucesso são classificados em **A, AA e AAA**. Os níveis são 
 
 A WCAG 2.2 acrescentou nove critérios de sucesso em relação à 2.1 e tornou obsoleto o critério 4.1.1 Parsing. Para prova, o mais importante é não tratar versões e níveis como sinônimos.
 
+<!-- concurso:camara-2026 -->
+**Como testar a operação por teclado.** Tente preencher e enviar um formulário sem mouse. Se o botão de envio não puder ser acionado, há uma barreira de [operação por teclado (2.1.1, nível A)](https://www.w3.org/TR/WCAG22/#keyboard). Se você entra num seletor de datas e não consegue sair pelo teclado, o problema é [armadilha de teclado (2.1.2, nível A)](https://www.w3.org/TR/WCAG22/#no-keyboard-trap). Se consegue navegar, mas não vê qual controle está selecionado, verifique [foco visível (2.4.7, nível AA)](https://www.w3.org/TR/WCAG22/#focus-visible). São falhas diferentes. Passar nesse percurso não demonstra conformidade da página com todos os critérios.
+<!-- /concurso -->
+
 ## 5. ABNT NBR 17225:2025
 
 A **ABNT NBR 17225:2025, Acessibilidade em conteúdo e aplicações web — Requisitos**, estabelece requisitos brasileiros para acessibilidade de websites e toma a WCAG 2.2 como referência internacional de conformidade.

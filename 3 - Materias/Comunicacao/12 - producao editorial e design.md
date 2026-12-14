@@ -96,6 +96,10 @@ Um PDF comum pode conter problemas de impressão, como imagem de baixa resoluç�
 
 **Preflight** é a checagem técnica do arquivo antes da saída. Pode verificar fontes, imagens de baixa resolução, texto que ultrapassa a caixa e não aparece, espaços de cor, transparências, sangria e outros requisitos.
 
+<!-- concurso:camara-2026 -->
+**O que o preflight não substitui.** Imagine uma cartilha cujo arquivo atende ao perfil da gráfica, mas traz no rodapé um telefone desatualizado. A checagem técnica pode aprovar o arquivo: ela não confirma se a informação está certa. A revisão editorial compara o conteúdo com a fonte atual; a prova de impressão ajuda a avaliar o resultado físico, como cor e legibilidade no papel. São três verificações distintas. Faça cada uma conforme o produto e as exigências de entrega.
+<!-- /concurso -->
+
 ### 1.7 Papel, impressão e acabamentos
 
 Na produção gráfica, suporte e acabamento mudam aparência e função do impresso. **Papel couché** possui revestimento que produz superfície mais lisa e menor absorção, favorecendo reprodução de imagens e cores. Papéis não revestidos, como offset, absorvem tinta de modo diferente e produzem resultado visual distinto. **Gramatura**, expressa em g/m², mede massa por área e não deve ser confundida automaticamente com espessura.

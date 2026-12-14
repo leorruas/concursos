@@ -18,7 +18,7 @@ A alternância entre **voz ativa (*active voice*)** e **voz passiva (*passive vo
 
 A passiva é um recurso possível em textos legislativos, governamentais e jornalísticos, com distribuição variável conforme o gênero. Não há levantamento neste material que demonstre sua predominância nesses textos ou a frequência dos tipos de questões. Para avaliar transposições em exercícios C/E, verifique:
 1. Se a transposição entre as vozes preserva o tempo gramatical e o aspecto verbal originais (a conjugação do verbo auxiliar *BE*);
-2. Se a conversão passiva é lícita em verbos intransitivos ou preposicionados;
+2. Se há um objeto ou complemento que possa virar sujeito da passiva;
 3. Se o agente da passiva (*by-agent*) foi indevidamente distorcido ou inferido sem suporte textual.
 
 ---
@@ -50,12 +50,12 @@ graph TD
 
 ### 1.1. Motivações Discursivas para o Emprego da Voz Passiva
 
-Em relatórios de auditoria, pareceres constitucionais e imprensa legislativa, a voz passiva é preferida por razões funcionais precisas:
+Em relatórios, pareceres e notícias, a voz passiva pode deslocar a atenção para o que aconteceu ou para quem recebeu a ação. Veja alguns efeitos possíveis:
 
 1. **Impessoalidade e Objetividade:** Destaca a ação institucional e o interesse público (*The annual budget report was published*), evitando a personificação individualizada de decisões burocráticas.
 2. **Desconhecimento ou Irrelevância do Agente:** Quando a identidade do agente não é conhecida com precisão ou não acrescenta informação útil (*The computer servers were targeted by an external cyberattack*).
 3. **Coesão e Continuidade Temática (*Information Packaging*):** Mantém como sujeito gramatical o elemento que já vinha sendo debatido no parágrafo (*theme*), empurrando a informação nova para o final (*rheme*).
-4. **Proteção de Fontes e Diplomacia:** Evita atribuir culpa direta a indivíduos específicos (*Procedural deadlines were not met* em vez de *The clerk missed the deadline*).
+4. **Agente não nomeado:** *Procedural deadlines were not met* informa que os prazos não foram cumpridos. A frase, sozinha, não diz quem foi responsável nem se o autor quis esconder alguém.
 
 ---
 
@@ -84,23 +84,23 @@ Um risco importante em reescritas é alterar o tempo ou o aspecto verbal durante
 
 ### 3.1. Verbos Ditransitivos (Dois Objetos: Direto e Indireto)
 
-Ao contrário do português, em que apenas o objeto direto pode ser alçado a sujeito da passiva, o inglês permite que **o objeto indireto de pessoa (*recipient*) assuma a posição de sujeito**, sendo essa a construção preferida pelo Cebraspe por sua naturalidade formal:
+Com verbos como *give* e *grant*, a passiva pode pôr em primeiro plano o que foi dado ou quem recebeu. Não é necessário presumir preferência da banca: confira qual participante o enunciado coloca como sujeito e se a informação foi preservada.
 
 - **Ativa:** *The Presidency granted **the rapporteur** (Obj. Indireto) **an extension** (Obj. Direto).*
-- **Passiva com Objeto Indireto como Sujeito (Padrão mais frequente):**  
+- **Passiva com quem recebeu como sujeito:**
   *The rapporteur **was granted** an extension by the Presidency.* (O relator recebeu uma prorrogação).
 - **Passiva com Objeto Direto como Sujeito:**  
   *An extension **was granted to** the rapporteur by the Presidency.*
 
 ### 3.2. Passiva Preposicionada (*Prepositional Passive*)
 
-Verbos acompanhados de preposição fixa (*phrasal verbs* e *prepositional verbs*) mantêm a preposição **imediatamente após o particípio** na voz passiva:
+Em construções como *deal with*, o complemento da preposição pode virar sujeito da passiva. Nessa reescrita, a preposição permanece. Já *The chair arrived* não tem objeto que possa virar sujeito. Veja [Cambridge Grammar: formas da passiva](https://dictionary.cambridge.org/grammar/british-grammar/passive-forms).
 
 - **Ativa:** *The committee **dealt with** the ethical allegations.*
 - **Passiva:** *The ethical allegations **were dealt with** by the committee.*
 - **Ativa:** *Observers **called for** immediate administrative scrutiny.*
 - **Passiva:** *Immediate administrative scrutiny **was called for** by observers.*
-- O Cebraspe costuma sugerir a supressão indevida da preposição final (*The allegations were dealt...*), o que torna a sentença agramatical.
+- Se uma proposta apagar *with* em *The allegations were dealt with*, ela não preserva a construção que significa lidar com as alegações.
 
 ---
 

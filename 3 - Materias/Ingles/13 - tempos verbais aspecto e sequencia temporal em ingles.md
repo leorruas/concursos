@@ -14,9 +14,9 @@ tags:
 
 # Tempos Verbais, Aspecto e Sequência Temporal em Textos Institucionais em Inglês
 
-Nas provas de Língua Inglesa do Cebraspe para carreiras de nível superior (como o cargo de Analista Legislativo da Câmara dos Deputados), o domínio das estruturas verbais transcende a mera conjugação mecânica ou a identificação de sufixos regulares e irregulares. A banca fundamenta seus itens na **distinção entre tempo gramatical (*tense*) e aspecto verbal (*aspect*)**, na **conexão entre eventos passados e o momento da enunciação (*present relevance*)** e na **sequência canônica de tempos (*sequence of tenses*)** em relatórios oficiais, auditorias e discursos legislativos.
+O texto diz quando o fato ocorreu, se continua ou apenas que aconteceu antes de outro fato? Para julgar uma reescrita, identifique o marco temporal e veja se a nova frase permite a mesma conclusão.
 
-O contraste mais explorado pelo Cebraspe reside na oposição entre o **Simple Past** (fato pontual, concluído e delimitado em momento pretérito específico) e o **Present Perfect** (ação iniciada no passado com continuidade, impacto direto no presente ou sem marco temporal definido). Tratar uma ação descrita no Present Perfect como um evento isolado sem qualquer repercussão contemporânea, ou tentar inserir marcadores temporais pontuais do passado (*yesterday, in 2021, three days ago*) com o Present Perfect, constitui erro recorrente explorado nos distratores da banca.
+O *simple past* situa o fato em um tempo passado, que pode ser um ponto ou um período. O *present perfect* apresenta um fato anterior em relação ao presente. Essa relação não prova, sozinha, que a ação continua ou que produziu um efeito específico.
 
 ---
 
@@ -45,7 +45,7 @@ graph TD
     C1 --> O1["Ação finalizada em tempo definido no passado<br/>Marcadores: in 2022, last week, ago"]:::opcao
     C2 --> O2["Passado com relevância presente / indeterminado<br/>Marcadores: since, for, already, recently"]:::opcao
     C3 --> O3["O passado do passado (anterior a outro passado)<br/>Marcadores: before, by the time, had + part."]:::opcao
-    C4 --> O4["Discurso Indireto: will -> would<br/>can -> could / is -> was"]:::opcao
+    C4 --> O4["Discurso indireto: recuo possível conforme o contexto<br/>will -> would / can -> could"]:::opcao
 ```
 
 ---
@@ -58,9 +58,11 @@ A tabela a seguir sistematiza as diferenças estruturais e semânticas indispens
 | :--- | :--- | :--- |
 | **Estrutura** | Verbo no passado simples (*approved, conducted, wrote*) | *have / has* + Particípio Passado (*has approved, have conducted*) |
 | **Localização Temporal** | **Tempo Definido e Fechado** no passado. | **Tempo Indefinido** ou **Período Incompleto** que alcança o presente. |
-| **Relação com o Presente** | Fato encerrado; sem vínculo direto com o estado atual. | **Relevância Presente (*Present Relevance*)**: consequências imediatas no presente. |
+| **Relação com o Presente** | O foco está no passado; a forma verbal não descarta efeitos atuais. | O relato toma o presente como referência; não garante continuidade nem um efeito imediato. |
 | **Marcadores Típicos** | *yesterday, in 2019, last month, two years ago, when the session started*. | *since (2020), for (five years), already, yet, so far, recently, lately, ever*. |
-| **Exemplo no Parlamento** | *The Chamber **approved** the original statute in 2015.* (Fato histórico datado). | *The Chamber **has approved** three amendments to strengthen transparency.* (Impacto atual). |
+| **Exemplo no Parlamento** | *The Chamber **approved** the original statute in 2015.* (Fato histórico datado). | *The Chamber **has approved** three amendments to strengthen transparency.* (O relato apresenta o total já aprovado, sem informar o efeito das emendas). |
+
+**Compare:** *The library offered evening classes for ten years* apresenta a oferta num período passado. *The library has offered evening classes for ten years* apresenta um intervalo que alcança o presente, sem sugerir que houve aula todo dia. *In 2021* localiza um evento em um ano passado; *since 2021* marca o início de um intervalo. Veja [Cambridge Grammar: *past simple or present perfect?*](https://dictionary.cambridge.org/us/grammar/british-grammar/past-simple-or-present-perfect-2).
 
 > [!WARNING]
 > **A Incompatibilidade de Marcador Temporal Específico:**

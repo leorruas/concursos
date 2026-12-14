@@ -1193,6 +1193,302 @@
         "Tratar PDF digitalizado como imagem como solução acessível.",
         "Medir o sucesso do serviço apenas por cliques e concluir que o público compreendeu a página."
       ]
+    },
+    {
+      "id": "cam-dis-q11",
+      "tipo": "questao-discursiva",
+      "topic": "Sistemas eleitorais, magnitude distrital e representação",
+      "editalRef": "14.2.4 / Ciência Política / 5, 7 e 8",
+      "temasCruzados": [
+        "Sistemas eleitorais",
+        "Representação política",
+        "Partidos políticos"
+      ],
+      "command": "Em dois países fictícios, os mesmos três partidos disputam eleições legislativas. O menor deles obtém cerca de 12% dos votos em quase todo o território, mas raramente lidera em qualquer localidade. Em Alfa, cada distrito elege um representante, e vence o candidato mais votado. Em Beta, os distritos elegem vários representantes, e as cadeiras são distribuídas proporcionalmente aos votos dos partidos.\n\nRedija texto dissertativo em que você:\n2.1 Diferencie como votos se convertem em cadeiras nos dois sistemas. [4 pontos]\n2.2 Compare as chances de representação do partido menor nos dois países, usando a distribuição territorial dos votos descrita no caso. [5 pontos]\n2.3 Explique como uma redução no número de cadeiras por distrito em Beta pode afetar essa comparação, mesmo sem mudança na proporção de votos. [5 pontos]\n\nA apresentação e a estrutura textual valem 1 ponto na grade didática. A avaliação de erros de português é separada, conforme o edital.",
+      "maxLines": 20,
+      "maxScore": 15,
+      "expectedElements": [
+        "2.1 (4 pontos): Alfa: há uma cadeira por distrito e vence a candidatura mais votada, sem exigência de maioria absoluta no caso narrado. Beta: distribuem-se múltiplas cadeiras de cada distrito aproximadamente segundo a força eleitoral dos partidos, conforme a fórmula aplicável.",
+        "2.2 (5 pontos): A votação territorialmente dispersa raramente produz uma primeira colocação em Alfa, mesmo que a legenda tenha apoio agregado relevante. Em Beta, o partido pode obter cadeiras sem liderar a votação, dependendo da magnitude e das regras de distribuição. O caso permite comparar chances, não calcular cadeiras nem garanti-las.",
+        "2.3 (5 pontos): Magnitude é o número de cadeiras por distrito. Com menos cadeiras, há menos espaço para converter parcelas menores de votos em representação; tende a subir o limiar efetivo e a diminuir a proporcionalidade. A redução pode prejudicar a legenda sem alteração de seus votos; a intensidade depende da fórmula e da distribuição."
+      ],
+      "notOfficial": true,
+      "reviewStatus": "proposta-para-revisao",
+      "formatoCebraspe": "quesitos-numerados-com-aspectos",
+      "inspiracaoReal": "Formato de quesitos da Cebraspe; situação integralmente autoral. Os pesos de conteúdo são didáticos; o edital trata erros de língua portuguesa separadamente.",
+      "quesitos": [
+        {
+          "id": "2.1",
+          "titulo": "Conversão de votos em cadeiras",
+          "pontos": 4,
+          "aspectos": [
+            "Alfa: há uma cadeira por distrito e vence a candidatura mais votada, sem exigência de maioria absoluta no caso narrado.",
+            "Beta: distribuem-se múltiplas cadeiras de cada distrito aproximadamente segundo a força eleitoral dos partidos, conforme a fórmula aplicável."
+          ]
+        },
+        {
+          "id": "2.2",
+          "titulo": "Representação do partido menor",
+          "pontos": 5,
+          "aspectos": [
+            "A votação territorialmente dispersa raramente produz uma primeira colocação em Alfa, mesmo que a legenda tenha apoio agregado relevante.",
+            "Em Beta, o partido pode obter cadeiras sem liderar a votação, dependendo da magnitude e das regras de distribuição.",
+            "O caso permite comparar chances, não calcular cadeiras nem garanti-las."
+          ]
+        },
+        {
+          "id": "2.3",
+          "titulo": "Mudança na magnitude",
+          "pontos": 5,
+          "aspectos": [
+            "Magnitude é o número de cadeiras por distrito.",
+            "Com menos cadeiras, há menos espaço para converter parcelas menores de votos em representação; tende a subir o limiar efetivo e a diminuir a proporcionalidade.",
+            "A redução pode prejudicar a legenda sem alteração de seus votos; a intensidade depende da fórmula e da distribuição."
+          ]
+        }
+      ],
+      "padraoRespostaAutoral": "Em Alfa, a candidatura mais votada fica com a única cadeira de cada distrito. Em Beta, várias cadeiras são distribuídas entre partidos, aproximadamente conforme sua votação. O apoio disperso de 12% pode não produzir vitórias locais em Alfa, mas pode ser suficiente para representação em Beta, dependendo da fórmula e do tamanho dos distritos. Reduzir esse tamanho em número de cadeiras tende a elevar o limiar efetivo e a reduzir a proporcionalidade, podendo retirar cadeiras do partido apesar de uma votação igual. Não há dados para calcular o resultado.",
+      "rubric": {
+        "kind": "pedagogica-nao-oficial",
+        "criteria": [
+          {
+            "name": "Quesito 2.1: Conversão de votos em cadeiras",
+            "maxPoints": 4,
+            "assessmentGuide": "Atribuir pontuação proporcional aos aspectos corretamente desenvolvidos e aplicados ao caso: Alfa: há uma cadeira por distrito e vence a candidatura mais votada, sem exigência de maioria absoluta no caso narrado. Beta: distribuem-se múltiplas cadeiras de cada distrito aproximadamente segundo a força eleitoral dos partidos, conforme a fórmula aplicável."
+          },
+          {
+            "name": "Quesito 2.2: Representação do partido menor",
+            "maxPoints": 5,
+            "assessmentGuide": "Atribuir pontuação proporcional aos aspectos corretamente desenvolvidos e aplicados ao caso: A votação territorialmente dispersa raramente produz uma primeira colocação em Alfa, mesmo que a legenda tenha apoio agregado relevante. Em Beta, o partido pode obter cadeiras sem liderar a votação, dependendo da magnitude e das regras de distribuição. O caso permite comparar chances, não calcular cadeiras nem garanti-las."
+          },
+          {
+            "name": "Quesito 2.3: Mudança na magnitude",
+            "maxPoints": 5,
+            "assessmentGuide": "Atribuir pontuação proporcional aos aspectos corretamente desenvolvidos e aplicados ao caso: Magnitude é o número de cadeiras por distrito. Com menos cadeiras, há menos espaço para converter parcelas menores de votos em representação; tende a subir o limiar efetivo e a diminuir a proporcionalidade. A redução pode prejudicar a legenda sem alteração de seus votos; a intensidade depende da fórmula e da distribuição."
+          },
+          {
+            "name": "Apresentação e estrutura textual",
+            "maxPoints": 1,
+            "assessmentGuide": "Avaliar organização em parágrafos, coerência e progressão conforme os quesitos; erros de português não recebem reserva de pontos e são avaliados separadamente segundo o edital."
+          }
+        ]
+      },
+      "referencePaths": [
+        "3 - Materias/Estado e Democracia/19 - representacao politica mandato delegacao e responsabilizacao.md",
+        "3 - Materias/Estado e Democracia/23 - sistema eleitoral majoritario funcionamento e efeitos.md",
+        "3 - Materias/Estado e Democracia/24 - sistema eleitoral proporcional quocientes listas e efeitos.md"
+      ],
+      "criticalErrors": [
+        "Tratar 12% de votos como garantia de 12% das cadeiras.",
+        "Tomar maioria absoluta como condição no exemplo de Alfa ou tratar magnitude como quantidade de eleitores."
+      ]
+    },
+    {
+      "id": "cam-dis-q12",
+      "tipo": "questao-discursiva",
+      "topic": "Apreciação conclusiva e recurso parcial ao Plenário",
+      "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 1.2, 1.3 e 5.1",
+      "temasCruzados": [
+        "Apreciação conclusiva",
+        "Recurso ao Plenário",
+        "Comunicação da tramitação"
+      ],
+      "command": "Um projeto de lei de iniciativa parlamentar, iniciado na Câmara dos Deputados, foi aprovado conclusivamente pelas comissões. Na quarta sessão após a publicação regimental, 52 deputados apresentaram em sessão recurso dirigido ao presidente da Câmara. O recurso indica expressamente apenas o art. 4º do projeto. Antes de o Plenário examinar o recurso, a equipe do portal anuncia que todo o projeto perdeu a aprovação e terá de ser votado novamente.\n\nRedija texto dissertativo em que você:\n2.1 Explique o que a apreciação conclusiva dispensa e verifique se o recurso atende aos requisitos de prazo e assinaturas. [5 pontos]\n2.2 Distinga a apresentação do recurso de seu provimento e delimite o que irá a deliberação se o recurso for provido. [5 pontos]\n2.3 Indique o encaminhamento do projeto se o recurso não for provido e o que é possível afirmar no portal enquanto ele estiver pendente. [4 pontos]\n\nA apresentação e a estrutura textual valem 1 ponto na grade didática. A avaliação de erros de português é separada, conforme o edital.",
+      "maxLines": 20,
+      "maxScore": 15,
+      "expectedElements": [
+        "2.1 (5 pontos): A deliberação do mérito em Plenário é dispensada quando cabível a apreciação conclusiva e não há recurso provido. O prazo é de cinco sessões após a publicação regimental; a quarta sessão é tempestiva. Exige-se pelo menos um décimo da Casa, portanto 52 dos 513 deputados; o caso atende ao requisito.",
+        "2.2 (5 pontos): Apresentar o recurso não equivale a obter seu provimento pelo Plenário. A indicação expressa delimita a matéria que será objeto da deliberação; se provido, o Plenário delibera sobre o art. 4º, não sobre todo o projeto.",
+        "2.3 (4 pontos): Improvido o recurso, o projeto aprovado segue à redação final e, após aprovação desta, ao Senado como Casa revisora. Enquanto pendente, é possível noticiar a aprovação pelas comissões e a existência de recurso restrito ao art. 4º, sem antecipar decisão ou anunciar aprovação definitiva."
+      ],
+      "notOfficial": true,
+      "reviewStatus": "proposta-para-revisao",
+      "formatoCebraspe": "quesitos-numerados-com-aspectos",
+      "inspiracaoReal": "Formato de quesitos da Cebraspe; situação integralmente autoral. Os pesos de conteúdo são didáticos; o edital trata erros de língua portuguesa separadamente.",
+      "quesitos": [
+        {
+          "id": "2.1",
+          "titulo": "Apreciação conclusiva e requisitos",
+          "pontos": 5,
+          "aspectos": [
+            "A deliberação do mérito em Plenário é dispensada quando cabível a apreciação conclusiva e não há recurso provido.",
+            "O prazo é de cinco sessões após a publicação regimental; a quarta sessão é tempestiva.",
+            "Exige-se pelo menos um décimo da Casa, portanto 52 dos 513 deputados; o caso atende ao requisito."
+          ]
+        },
+        {
+          "id": "2.2",
+          "titulo": "Apresentação, provimento e extensão",
+          "pontos": 5,
+          "aspectos": [
+            "Apresentar o recurso não equivale a obter seu provimento pelo Plenário.",
+            "A indicação expressa delimita a matéria que será objeto da deliberação; se provido, o Plenário delibera sobre o art. 4º, não sobre todo o projeto."
+          ]
+        },
+        {
+          "id": "2.3",
+          "titulo": "Encaminhamento e informação ao público",
+          "pontos": 4,
+          "aspectos": [
+            "Improvido o recurso, o projeto aprovado segue à redação final e, após aprovação desta, ao Senado como Casa revisora.",
+            "Enquanto pendente, é possível noticiar a aprovação pelas comissões e a existência de recurso restrito ao art. 4º, sem antecipar decisão ou anunciar aprovação definitiva."
+          ]
+        }
+      ],
+      "padraoRespostaAutoral": "No rito conclusivo, as comissões podem decidir sobre a proposição sem votação de mérito no Plenário. O recurso em sessão foi apresentado dentro de cinco sessões e tem o mínimo de 52 assinaturas. Sua apresentação não dispensa a decisão de provimento. Se provido, o Plenário apreciará o art. 4º, nos limites indicados. Se improvido, o projeto aprovado segue à redação final e depois ao Senado, como Casa revisora. Enquanto pendente, a informação correta é que houve aprovação nas comissões e há recurso parcial a decidir (Regimento Interno, arts. 58, 59 e 132, § 2º).",
+      "rubric": {
+        "kind": "pedagogica-nao-oficial",
+        "criteria": [
+          {
+            "name": "Quesito 2.1: Apreciação conclusiva e requisitos",
+            "maxPoints": 5,
+            "assessmentGuide": "Atribuir pontuação proporcional aos aspectos corretamente desenvolvidos e aplicados ao caso: A deliberação do mérito em Plenário é dispensada quando cabível a apreciação conclusiva e não há recurso provido. O prazo é de cinco sessões após a publicação regimental; a quarta sessão é tempestiva. Exige-se pelo menos um décimo da Casa, portanto 52 dos 513 deputados; o caso atende ao requisito."
+          },
+          {
+            "name": "Quesito 2.2: Apresentação, provimento e extensão",
+            "maxPoints": 5,
+            "assessmentGuide": "Atribuir pontuação proporcional aos aspectos corretamente desenvolvidos e aplicados ao caso: Apresentar o recurso não equivale a obter seu provimento pelo Plenário. A indicação expressa delimita a matéria que será objeto da deliberação; se provido, o Plenário delibera sobre o art. 4º, não sobre todo o projeto."
+          },
+          {
+            "name": "Quesito 2.3: Encaminhamento e informação ao público",
+            "maxPoints": 4,
+            "assessmentGuide": "Atribuir pontuação proporcional aos aspectos corretamente desenvolvidos e aplicados ao caso: Improvido o recurso, o projeto aprovado segue à redação final e, após aprovação desta, ao Senado como Casa revisora. Enquanto pendente, é possível noticiar a aprovação pelas comissões e a existência de recurso restrito ao art. 4º, sem antecipar decisão ou anunciar aprovação definitiva."
+          },
+          {
+            "name": "Apresentação e estrutura textual",
+            "maxPoints": 1,
+            "assessmentGuide": "Avaliar organização em parágrafos, coerência e progressão conforme os quesitos; erros de português não recebem reserva de pontos e são avaliados separadamente segundo o edital."
+          }
+        ]
+      },
+      "referencePaths": [
+        "3 - Materias/Direito Constitucional/14 - comissoes parlamentares natureza competencias e poderes.md",
+        "3 - Materias/Direito Constitucional/24 - regimento camara deliberacao fiscalizacao e sessoes artigos 55 a 80.md"
+      ],
+      "criticalErrors": [
+        "Afirmar que 52 assinaturas são insuficientes ou confundir o prazo com cinco dias.",
+        "Tratar a apresentação como provimento ou reabrir todo o projeto por recurso expressamente parcial."
+      ]
+    },
+    {
+      "id": "cam-dis-pt05",
+      "tipo": "peca-tecnica",
+      "topic": "Nota técnica: decisão de divulgação de consulta pública com dados de piloto",
+      "editalRef": "14.2.4 / Comunicação Social / 4.3, 4.6, 4.7, 4.8 e 7; Divulgação Institucional / 3",
+      "temasCruzados": [
+        "Comunicação pública",
+        "Segmentação e canais",
+        "Indicadores e avaliação",
+        "Pesquisa aplicada"
+      ],
+      "command": "A Câmara abriu uma consulta pública sobre acessibilidade no transporte. A consulta recebe contribuições de qualquer pessoa, mas, nesta etapa, a prioridade é ampliar a participação de moradores de municípios que ainda enviam poucas contribuições. Faltam sete dias para o encerramento, e a equipe só consegue reforçar um dos canais testados. Os dois remetem à mesma página oficial.\n\n- Canal A: rede de rádios locais. Gerou 500 acessos à página e 75 contribuições válidas. Dessas, 60 eram dos municípios prioritários. O resultado veio de uma semana com entrevistas em duas rádios; só uma confirmou espaço para a última semana.\n- Canal B: redes sociais institucionais. Gerou 1.200 acessos e 96 contribuições válidas. Dessas, 18 eram dos municípios prioritários. A equipe consegue segmentar a divulgação por localidade, mas não testou essa segmentação no piloto.\n\nOs canais rodaram em semanas diferentes. A equipe não sabe quantas pessoas viram as duas divulgações. O atendimento recebeu relatos de desistência na etapa de confirmação por e-mail, mas não registrou de qual canal vieram. Uma minuta de divulgação afirma que o canal com mais contribuições totais foi o que mais ampliou a participação do público prioritário.\n\nNa condição de analista de divulgação institucional, redija nota técnica à coordenação, sem cabeçalho ou fecho, que:\n2.1 Compare os canais pelos resultados totais, pela proporção de acessos que viraram contribuições válidas e pela participação dos municípios prioritários. Examine se a afirmação da minuta é sustentada pelos dados. [7 pontos]\n2.2 Recomende um canal para a última semana. Indique um risco concreto da sua escolha e explique por que, mesmo assim, ela atende melhor à prioridade declarada. [6 pontos]\n2.3 A partir do canal escolhido, proponha uma ação de divulgação que caiba nos sete dias e uma forma de verificar se a confirmação por e-mail está causando desistências, sem tratá-las como fato estabelecido. [6 pontos]\n2.4 Defina dois indicadores para acompanhar a decisão. Para cada um, diga o que será contado, qual será a base de comparação e que resultado faria você mudar a estratégia. [6 pontos]\n2.5 Formule, em até duas frases, a informação que pode ser publicada no portal sobre o piloto, sem atribuir ao canal um efeito que a comparação não permite demonstrar. [3 pontos]\n\nA apresentação e a estrutura textual valem 2 pontos na grade didática. A avaliação de erros de português é separada, conforme o edital.",
+      "maxLines": 50,
+      "maxScore": 30,
+      "expectedElements": [
+        "2.1 (7 pontos): B tem mais acessos e contribuições totais; A converteu 75/500 = 15%, B 96/1.200 = 8%. A teve 60 contribuições prioritárias (80% de 75); B, 18 (18,75% de 96). A minuta confunde resultado total com alcance do público prioritário e reivindica aumento não demonstrado; semanas diferentes e sobreposição desconhecida limitam a comparação.",
+        "2.2 (6 pontos): Escolhe um canal e vincula a recomendação ao público prioritário, distinguindo o que foi observado do que só se espera. Em A, a perda de uma rádio pode reduzir alcance; B é defensável se a segmentação não testada for tratada como aposta controlada e a prioridade orientar a decisão.",
+        "2.3 (6 pontos): Propõe ação exequível, vinculada ao canal escolhido, com caminho à página oficial. Distingue medir abandono na etapa de atribuir causa ao e-mail; pode acompanhar etapas com dados agregados ou aplicar teste com usuários, sem inventar dados, evitando atribuir as queixas ao canal.",
+        "2.4 (6 pontos): Define dois indicadores operacionais, com contagem e denominador ou janela de referência. Vincula cada indicador a um gatilho plausível de revisão, considerando comparabilidade e volume; números propostos não se confundem com resultados existentes.",
+        "2.5 (3 pontos): Em até duas frases, informa o observado em linguagem clara e evita atribuição causal. Não transforma contribuições em número de pessoas únicas nem declara aumento contra uma linha de base inexistente."
+      ],
+      "notOfficial": true,
+      "reviewStatus": "proposta-para-revisao",
+      "formatoCebraspe": "quesitos-numerados-com-aspectos",
+      "inspiracaoReal": "Formato de quesitos da Cebraspe; situação integralmente autoral. Os pesos de conteúdo são didáticos; o edital trata erros de língua portuguesa separadamente.",
+      "quesitos": [
+        {
+          "id": "2.1",
+          "titulo": "Comparação observada e limite da inferência",
+          "pontos": 7,
+          "aspectos": [
+            "B tem mais acessos e contribuições totais; A converteu 75/500 = 15%, B 96/1.200 = 8%.",
+            "A teve 60 contribuições prioritárias (80% de 75); B, 18 (18,75% de 96).",
+            "A minuta confunde resultado total com alcance do público prioritário e reivindica aumento não demonstrado; semanas diferentes e sobreposição desconhecida limitam a comparação."
+          ]
+        },
+        {
+          "id": "2.2",
+          "titulo": "Decisão e risco",
+          "pontos": 6,
+          "aspectos": [
+            "Escolhe um canal e vincula a recomendação ao público prioritário, distinguindo o que foi observado do que só se espera.",
+            "Em A, a perda de uma rádio pode reduzir alcance; B é defensável se a segmentação não testada for tratada como aposta controlada e a prioridade orientar a decisão."
+          ]
+        },
+        {
+          "id": "2.3",
+          "titulo": "Ação e diagnóstico",
+          "pontos": 6,
+          "aspectos": [
+            "Propõe ação exequível, vinculada ao canal escolhido, com caminho à página oficial.",
+            "Distingue medir abandono na etapa de atribuir causa ao e-mail; pode acompanhar etapas com dados agregados ou aplicar teste com usuários, sem inventar dados, evitando atribuir as queixas ao canal."
+          ]
+        },
+        {
+          "id": "2.4",
+          "titulo": "Indicadores e gatilhos",
+          "pontos": 6,
+          "aspectos": [
+            "Define dois indicadores operacionais, com contagem e denominador ou janela de referência.",
+            "Vincula cada indicador a um gatilho plausível de revisão, considerando comparabilidade e volume; números propostos não se confundem com resultados existentes."
+          ]
+        },
+        {
+          "id": "2.5",
+          "titulo": "Texto publicável",
+          "pontos": 3,
+          "aspectos": [
+            "Em até duas frases, informa o observado em linguagem clara e evita atribuição causal.",
+            "Não transforma contribuições em número de pessoas únicas nem declara aumento contra uma linha de base inexistente."
+          ]
+        }
+      ],
+      "padraoRespostaAutoral": "Os canais produziram 75 e 96 contribuições válidas, com conversão de 15% e 8%, respectivamente. A concentrou 60 contribuições prioritárias (80% das válidas), ante 18 em B (18,75%). Os períodos não são equivalentes nem se conhece a sobreposição de públicos; não cabe afirmar aumento ou efeito causal. Recomenda-se A pelo resultado observado no público prioritário, com a ressalva de que há apenas uma rádio confirmada. Usar essa janela com convite claro e destino oficial rastreável. Acompanhar de forma agregada os passos de envio, confirmação e validação e testar a experiência com usuários, sem tratar o relato como confirmação de causa. Comparar o número diário de contribuições prioritárias em janelas equivalentes e a taxa de confirmação entre envios que exigem confirmação; se a primeira ficar aquém da referência comparável ou houver queda persistente na segunda, ajustar mensagem/distribuição ou testar a etapa de confirmação, respectivamente. No portal: “No piloto, as rádios locais registraram 60 contribuições de municípios prioritários, e as redes institucionais, 18. Como os canais foram testados em semanas diferentes, o resultado não permite dizer que um deles causou aumento na participação.” Aceitam-se decisões alternativas bem fundamentadas.",
+      "rubric": {
+        "kind": "pedagogica-nao-oficial",
+        "criteria": [
+          {
+            "name": "Quesito 2.1: Comparação observada e limite da inferência",
+            "maxPoints": 7,
+            "assessmentGuide": "Atribuir pontuação proporcional aos aspectos corretamente desenvolvidos e aplicados ao caso: B tem mais acessos e contribuições totais; A converteu 75/500 = 15%, B 96/1.200 = 8%. A teve 60 contribuições prioritárias (80% de 75); B, 18 (18,75% de 96). A minuta confunde resultado total com alcance do público prioritário e reivindica aumento não demonstrado; semanas diferentes e sobreposição desconhecida limitam a comparação."
+          },
+          {
+            "name": "Quesito 2.2: Decisão e risco",
+            "maxPoints": 6,
+            "assessmentGuide": "Atribuir pontuação proporcional aos aspectos corretamente desenvolvidos e aplicados ao caso: Escolhe um canal e vincula a recomendação ao público prioritário, distinguindo o que foi observado do que só se espera. Em A, a perda de uma rádio pode reduzir alcance; B é defensável se a segmentação não testada for tratada como aposta controlada e a prioridade orientar a decisão."
+          },
+          {
+            "name": "Quesito 2.3: Ação e diagnóstico",
+            "maxPoints": 6,
+            "assessmentGuide": "Atribuir pontuação proporcional aos aspectos corretamente desenvolvidos e aplicados ao caso: Propõe ação exequível, vinculada ao canal escolhido, com caminho à página oficial. Distingue medir abandono na etapa de atribuir causa ao e-mail; pode acompanhar etapas com dados agregados ou aplicar teste com usuários, sem inventar dados, evitando atribuir as queixas ao canal."
+          },
+          {
+            "name": "Quesito 2.4: Indicadores e gatilhos",
+            "maxPoints": 6,
+            "assessmentGuide": "Atribuir pontuação proporcional aos aspectos corretamente desenvolvidos e aplicados ao caso: Define dois indicadores operacionais, com contagem e denominador ou janela de referência. Vincula cada indicador a um gatilho plausível de revisão, considerando comparabilidade e volume; números propostos não se confundem com resultados existentes."
+          },
+          {
+            "name": "Quesito 2.5: Texto publicável",
+            "maxPoints": 3,
+            "assessmentGuide": "Atribuir pontuação proporcional aos aspectos corretamente desenvolvidos e aplicados ao caso: Em até duas frases, informa o observado em linguagem clara e evita atribuição causal. Não transforma contribuições em número de pessoas únicas nem declara aumento contra uma linha de base inexistente."
+          },
+          {
+            "name": "Apresentação e estrutura textual",
+            "maxPoints": 2,
+            "assessmentGuide": "Avaliar organização em parágrafos, coerência e progressão conforme os quesitos; erros de português não recebem reserva de pontos e são avaliados separadamente segundo o edital."
+          }
+        ]
+      },
+      "referencePaths": [
+        "3 - Materias/Comunicacao/62 - objetivos indicadores e avaliacao de comunicacao amec.md",
+        "3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao.md",
+        "3 - Materias/Comunicacao/108 - indicadores de publicidade eficacia eficiencia e causalidade.md"
+      ],
+      "criticalErrors": [
+        "Escolher pelo volume bruto de contribuições sem considerar o público prioritário.",
+        "Confundir proporção dentro das contribuições com conversão por acesso.",
+        "Atribuir causalidade ao canal ou à confirmação com os dados apresentados."
+      ]
     }
   ],
   "quesitoScale": "Em cada quesito, a escala de conceitos segue a prática dos padrões de resposta publicados pela Cebraspe: pontua-se o número de aspectos enumerados que o texto aborda de forma correta e completa; resposta superficial, sem o aspecto específico, ou com equívoco conceitual, pontua menos. A conversão em pontos aqui é autoral e didática."

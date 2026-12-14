@@ -59,7 +59,7 @@ A média é recalculada depois de cada atribuição: se A recebe uma cadeira, o 
 
 **Segunda etapa, se remanescerem cadeiras e não houver mais legendas com candidatos que satisfaçam 80/20:** todas as legendas ou federações participantes podem disputar as demais cadeiras pelas maiores médias **independentemente de alcançarem 80% do QE e da votação pessoal de 20%**. A regra decorre da interpretação do STF e está expressa no art. 11, § 4º, do texto compilado. **A primeira fase 80/20 não desapareceu; sua aplicação deixou de excluir universalmente candidaturas na fase final.**
 
-**Exceção estrutural:** se **nenhuma legenda atingir o QE**, a Resolução 23.677, art. 12-A, prevê distribuição de todas as cadeiras por médias, inicialmente na fase 80/20 e, depois, de modo aberto. Isso difere de simplesmente declarar eleitos os candidatos mais votados do território, sem considerar legendas.
+**Exceção estrutural:** se **nenhuma legenda atingir o QE**, a Resolução 23.677, art. 12-A, prevê distribuição de todas as cadeiras por médias, inicialmente na fase 80/20 e, depois, de modo aberto. Isso difere de simplesmente declarar eleitos os candidatos mais votados do território, sem considerar legendas. Essa era a regra do art. 111 do Código Eleitoral, declarado inconstitucional pelo [Supremo Tribunal Federal no julgamento conjunto das Ações Diretas de Inconstitucionalidade 7.228, 7.263 e 7.325](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6458957). O antigo art. 13 da resolução, que reproduzia essa regra, foi revogado pela Resolução nº 23.734/2024.
 
 ### Caso progressivo, com alteração de uma variável por vez
 
@@ -81,9 +81,9 @@ Como as três legendas superam 8.000 votos e **A tem candidata ou candidato aind
 
 ### Quem ocupa as vagas e quem fica como suplente
 
-**Lista aberta:** as pessoas candidatas são classificadas pela votação nominal dentro do partido ou da federação, observadas as exigências da etapa pertinente. O partido com mais votos pode obter mais cadeiras; o candidato com mais votos nominais de todo o estado **pode não se eleger** se seu grupo não conquistar vaga, conforme as regras de distribuição.
+**Lista aberta:** as pessoas candidatas são classificadas pela votação nominal dentro do partido ou da federação, observadas as exigências da etapa pertinente. O partido com mais votos pode obter mais cadeiras; a pessoa mais votada nominalmente na circunscrição **pode não se eleger** se seu grupo não conquistar vaga, conforme as regras de distribuição.
 
-**Suplentes:** são candidaturas não eleitas da mesma legenda ou federação **que conquistou cadeira**, ordenadas por votação nominal; a exigência de mínimo de 10% do QE **não se aplica à suplência** (Código Eleitoral, arts. 111 e 112; Resolução TSE 23.677, art. 14). Isso difere do Senado, cuja eleição majoritária define suplentes vinculados à candidatura.
+**Suplentes:** são candidaturas não eleitas da mesma legenda ou federação **que conquistou cadeira**, ordenadas por votação nominal; os pisos de votação nominal de 10% e de 20% do QE **não se aplicam à suplência** (Código Eleitoral, art. 112, e Resolução TSE nº 23.677/2021, art. 14, §§ 1º a 3º). Isso difere do Senado, cuja eleição majoritária define suplentes vinculados à candidatura.
 
 **Lista fechada:** em desenhos eleitorais proporcionais de lista fechada, o partido determina previamente a ordem de candidatos, e a votação da lista define as vagas. **Não é o modelo brasileiro de deputado e vereador.** **Lista flexível:** arranjos comparados nos quais o eleitor pode afetar uma ordem predefinida, segundo regras próprias. O fato de um sistema ser proporcional **não determina sozinho** se a lista é aberta, fechada ou flexível.
 
@@ -91,7 +91,7 @@ Como as três legendas superam 8.000 votos e **A tem candidata ou candidato aind
 
 **Magnitude distrital** é o número de cadeiras da circunscrição para aquela eleição. Distritos de maior magnitude podem oferecer mais oportunidades de representar partidos menores, **mantidas outras condições**, mas efeitos também dependem de distribuição territorial dos votos, fórmula de cálculo, limiares e regras de sobras.
 
-**Douglas Rae** compara os efeitos das leis eleitorais e mostra a importância de observar conjuntamente regras e resultados. **Arend Lijphart** contrasta sistemas de representação e arquiteturas institucionais; proporcionalidade eleitoral e **democracia consensual** se relacionam em seus modelos, mas não são sinônimos. **Giovanni Sartori** ressalta que fórmulas eleitorais interagem com sistemas partidários e contextos de competição: a magnitude, a estrutura partidária e os incentivos condicionam efeitos. **Gary Cox** trabalha mecanismos de coordenação estratégica e viabilidade das candidaturas, não uma previsão automática de quantos partidos existirá no país.
+**Douglas Rae** compara os efeitos das leis eleitorais e mostra a importância de observar conjuntamente regras e resultados. **Arend Lijphart** contrasta sistemas de representação e arquiteturas institucionais; proporcionalidade eleitoral e **democracia consensual** se relacionam em seus modelos, mas não são sinônimos. **Giovanni Sartori** ressalta que fórmulas eleitorais interagem com sistemas partidários e contextos de competição: a magnitude, a estrutura partidária e os incentivos condicionam efeitos. **Gary Cox** trabalha mecanismos de coordenação estratégica e viabilidade das candidaturas, não uma previsão automática de quantos partidos existirão no país.
 
 **Representação descritiva × proporcionalidade partidária:** mais proporcionalidade de cadeiras em relação a votos partidários **não garante** por si só representação de grupos sociais em termos de gênero, raça ou trajetória. A conversão de votos pode ser proporcional entre partidos e ainda produzir sub-representação de grupos sociais nas candidaturas eleitas.
 

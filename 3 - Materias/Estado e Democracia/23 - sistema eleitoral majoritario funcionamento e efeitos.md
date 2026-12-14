@@ -40,8 +40,8 @@ Esta unidade **[[3 - Materias/Estado e Democracia/23 - sistema eleitoral majorit
 | Presidente da República | Maioria absoluta dos votos válidos | Sim, se necessária | CF, art. 77, §§ 2º e 3º |
 | Governador e vice-governador | Maioria absoluta dos votos válidos | Sim, se necessária | CF, art. 28 combinado com art. 77 |
 | Prefeito e vice-prefeito de município com **mais de 200 mil eleitores** | Maioria absoluta dos válidos | Sim, se necessária | CF, art. 29, II; Lei 9.504/1997, art. 3º, § 2º |
-| Prefeito e vice-prefeito de município com **até 200 mil eleitores** | Maioria relativa | Não | Regime majoritário municipal, sem aplicação do segundo turno |
-| Senador | Maioria relativa, selecionando-se os mais votados para as vagas em disputa | Não | CF, art. 46, §§ 1º a 3º |
+| Prefeito e vice-prefeito de município com **até 200 mil eleitores** | Maioria relativa | Não | CF, art. 29, II; Lei nº 9.504/1997, art. 3º, caput e § 2º |
+| Senador | Maioria relativa, selecionando-se os mais votados para as vagas em disputa | Não | CF, art. 46, §§ 1º a 3º; Resolução TSE nº 23.677/2021, art. 5º, § 3º |
 
 **A fronteira dos 200 mil:** o texto constitucional fala em municípios **com mais de 200 mil eleitores**. Um município com **exatamente 200.000 eleitores** não satisfaz essa condição. O critério é **eleitorado**, e não habitantes, população estimada nem quantidade de votos válidos no dia.
 

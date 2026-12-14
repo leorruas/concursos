@@ -34,3 +34,9 @@ Resumo de navegação exclusivo para **Câmara 2026** — Analista Legislativo: 
 ## Como usar
 
 Use esta lista para localizar a explicação correspondente ao tópico da questão. Ela não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.
+
+**Decoro parlamentar.** Comece pelo [[3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara|Código de Ética e Decoro Parlamentar da Câmara dos Deputados: deveres, vedações, Conselho de Ética e processo disciplinar]] para distinguir condutas e sanções. Use depois o [[3 - Materias/Direito Constitucional/40 - blueprint da responsabilizacao por decoro parlamentar|Blueprint: apuração e responsabilização por decoro parlamentar]] para localizar quem atua, em que ordem e quando cabe defesa ou recurso.
+
+**Ética de servidores.** Os artigos sobre conduta no serviço público, conflito de interesses e comissões de ética ajudam a comparar regimes. Eles não descrevem as atribuições do Conselho de Ética e Decoro Parlamentar.
+
+**Ética da comunicação.** Em casos de publicidade, promoção pessoal, reportagem ou assessoria, use [[3 - Materias/Comunicacao/120 - etica da comunicacao e da publicidade fronteiras|Ética da comunicação e da publicidade: princípios, regimes e fronteiras]] para identificar qual regra se aplica. Esse é um percurso diferente do processo disciplinar parlamentar.

@@ -154,3 +154,5 @@ Este é o roteiro de **Comunicação Social para Divulgação Institucional (Car
 ## Como usar
 
 Use esta lista para localizar a explicação correspondente ao tópico da questão. Ela não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.
+
+**Ética e publicidade.** Comece por [[3 - Materias/Comunicacao/120 - etica da comunicacao e da publicidade fronteiras|Ética da comunicação e da publicidade: princípios, regimes e fronteiras]] para distinguir o que se aplica a uma peça publicitária, a uma ação institucional ou a uma reportagem. Em seguida, estude a norma expressamente prevista em Divulgação Institucional: [[3 - Materias/Comunicacao/122 - codigo brasileiro de autorregulamentacao publicitaria principios e aplicacao|Código Brasileiro de Autorregulamentação Publicitária: princípios e aplicação]]. Use [[3 - Materias/Comunicacao/11 - etica em comunicacao|Ética em comunicação]] como aprofundamento para questões sobre apuração, sigilo da fonte e assessoria, sem substituir a leitura do código de publicidade.

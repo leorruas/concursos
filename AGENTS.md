@@ -4,6 +4,14 @@ Este arquivo é a entrada obrigatória para **qualquer tarefa no repositório**.
 
 **Regras permanentes do concurso:** consultar [[1 - Planejamento/Regras que nunca mudam]] antes do trabalho. Em cada lote novo de questões, rodar `node scripts/test-lexical-cues.js <arquivo-do-lote>` em modo estrito e `node scripts/test-lexical-cues.js --grupos <arquivo-do-lote>` para conferir as classes de absolutas e de negação (alvos no guia “Como a Cebraspe monta os itens”); a varredura do banco histórico fica em aviso (`--warn`) enquanto os itens legados são revisados.
 
+## Dificuldade assistida no estudo
+
+Ofereça a menor ajuda necessária para avançar. Se o conteúdo for novo, ensine diretamente. Se já foi estudado, peça uma tentativa com as próprias palavras antes de mostrar a resposta. Valide o que está correto, aponte onde falta uma ligação e dê uma pista por vez. Para uma relação equivocada, ofereça um contraexemplo; se a pista não bastar, divida o problema em partes. Se faltar conhecimento ou houver pedido de explicação direta, explique e peça uma reconstrução sem copiar a solução. Respeite “me dá uma pista” e “me explica diretamente”, sem transformar dúvidas rápidas em interrogatório.
+
+Reserve exercícios independentes e só comente depois da entrega. Distinga reconstrução assistida de recuperação sem ajuda em um problema novo. Avalie se a pessoa consegue recordar, explicar, relacionar, aplicar e escrever, sem usar a nota objetiva como único critério.
+
+Em discursivas, entregue o enunciado completo e reserve 20 minutos sem consulta, pistas ou espelho; dê devolutiva depois da entrega. O fluxo vale também para revisões no chat e não requer mudanças no site.
+
 ## Repositórios e privacidade
 
 - `leorruas/concursos`: site e conteúdo **públicos**. Não registrar respostas, tentativas, desempenho, sessões, credenciais ou outros dados pessoais aqui.

@@ -33,6 +33,8 @@ Os contextos são gerados: se a última gravação ainda estiver em processament
 
 **Baterias mistas:** usar `schemaVersion: 3` e `scope: "mixed"` com `subjectId: null` e `unitId: null` no topo. Cada questão deve ter seus próprios `subjectId` e `unitId` canônicos (ou `null` quando não houver correspondência comprovada). Sessões de uma matéria usam `scope: "subject"`. Não classificar assunto pelo nome original da disciplina sem conferir o plano. A bateria mista atualiza o histórico de questões, erros e métricas por matéria, mas preserva `resume` curricular; `lastActivity` guarda a sessão mais recente. Conferir o contrato privado e a validação antes de gravar; não inventar unidades.
 
+Para escolher entre ensino direto, pistas e prática independente, siga [dificuldade assistida no estudo](AGENTS.md#dificuldade-assistida-no-estudo). A regra vale também no fluxo rápido deste arquivo.
+
 ## Ensinar, avaliar e registrar
 **Pré-validação obrigatória para sessões da Câmara:** cada item exige `subjectId`, `unitId`, `examPart` e `editalRef` aderentes a `data/questoes-camara.json > subjects`. Os vínculos `theoryRefs` devem ter `articleId` da matéria no catálogo e subtítulo literal confirmado na nota. Para gravação sem shell, criar **branch e PR no cofre privado** e verificar o check `Pré-validar sessões privadas (PR)`; quando houver shell, rodar `node scripts/sync-private-study.mjs --validate-only` no cofre antes de mesclar. Após merge, verificar `consolidar-privado.yml` separadamente. Não confundir JSON remoto salvo com projeções atualizadas. Auditoria geral do `index.md` público ocorre no CI público, não no processamento do histórico pessoal.
 

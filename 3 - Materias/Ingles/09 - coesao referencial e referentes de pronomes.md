@@ -29,7 +29,7 @@ Este exemplo é **intencionalmente ambíguo**. O pronome ***they*** pode referir
 
 **Caso progressivo para desambiguar**: *The committee members, after examining the contract submitted by executive officials, discovered errors in its baseline indicators. The discovery prompted the members to suspend funding.* Agora *committee members* é sujeito explícito de *discovered*, *its* remete plausivelmente ao contrato, e *the members* elimina a dúvida de quem suspendeu o financiamento. Se substituirmos *the members* por *the officials*, a ação final passa a outro grupo: o referente é decidido pelo contexto e por escolhas de formulação.
 
-Esta unidade sistematiza toda a mecânica da **coesão referencial em língua inglesa** no padrão Cebraspe: a distinção entre referência endofórica (anáfora e catáfora) e exofórica (dêixis); os pronomes pessoais e possessivos (*it, its, they, their*); os pronomes demonstrativos anafóricos (*this, that, these, those*); os pronomes relativos (*who, which, that, whose, whom*); e as armadilhas de orações relativas com *sentential which*.
+Para encontrar o referente, pergunte: a palavra retoma uma pessoa ou coisa, resume uma ação inteira ou não tem referente no texto? Depois confira se a leitura combina com a estrutura e com quem fez o quê no trecho.
 
 ---
 
@@ -65,7 +65,7 @@ flowchart TD
 
 ### 3.1. As três funções sintáticas de *IT*
 
-O pronome **IT** é o mais polissêmico e traiçoeiro da língua inglesa em provas do Cebraspe, pois pode desempenhar três funções radicalmente distintas:
+Antes de procurar um antecedente para *it*, verifique a função na frase. Ele pode retomar um nome, preencher a posição de sujeito sem retomar nada, ou fazer parte de uma construção que destaca outro termo.
 
 1. **Pronome anafórico referencial (tem referente nominal claro no texto):**
    * *"The **legislative bill** was drafted in 2024, but **it** was only debated this month."* $\rightarrow$ *it* = *the legislative bill*.
@@ -104,7 +104,7 @@ O pronome **IT** é o mais polissêmico e traiçoeiro da língua inglesa em prov
 
 ## 5. Pronomes relativos e o *Sentential WHICH*
 
-Os pronomes relativos conectam orações e exercem simultaneamente função de conector e de termo anafórico:
+Os pronomes relativos ligam uma oração ao termo que ela descreve. No diagrama, *who* como sujeito e *whom* como objeto são exemplos, não uma divisão exclusiva: *who* também é usado como objeto em *the analyst who we consulted*. Depois de uma preposição que vem antes do pronome, a forma tradicional é *to whom*, como em *the analyst to whom we spoke*. [Cambridge Grammar, pronomes relativos](https://dictionary.cambridge.org/pt/gramatica/gramatica-britanica/relative-pronouns-whom).
 
 ```mermaid
 flowchart TD
@@ -188,7 +188,7 @@ Analise o excerto **original e ficcional**, criado para fins didáticos, acompan
 
 **Item 2.** *(Inédita: estilo Cebraspe / Câmara dos Deputados – Analista Legislativo)* The pronoun **them** (l. 4) corefers with "confidential draft reports" (l. 3-4).
 * **Gabarito:** **CERTO**.
-* **Fundamentação:** Análise referencial exata. O verbo bitransitivo *leak* (vazar) tem como objeto direto o pronome *them*, que substitui e retoma o sintagma nominal plural anterior *"confidential draft reports"* (*"leak them selectively"* = vazar os relatórios preliminares confidenciais seletivamente).
+* **Fundamentação:** Em *leak them selectively to partisan media outlets*, *them* é o objeto direto de *leak* (vazar) e retoma *"confidential draft reports"*. O grupo *to partisan media outlets* indica o destinatário do vazamento, não o referente de *them*.
 
 **Item 3.** *(Inédita: estilo Cebraspe / Câmara dos Deputados – Analista Legislativo)* The demonstrative noun phrase **"This strategy"** (l. 4-5) encapsulates the preceding clause, referring to the act of exfiltrating draft reports and leaking them selectively to the press.
 * **Gabarito:** **CERTO**.

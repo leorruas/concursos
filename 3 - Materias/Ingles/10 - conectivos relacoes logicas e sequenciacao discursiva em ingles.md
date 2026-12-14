@@ -14,9 +14,9 @@ tags:
 
 # Conectivos: Relações Lógicas, Articulação de Sentido e Sequenciação Discursiva em Inglês
 
-Nas provas de Língua Inglesa elaboradas pelo Cebraspe para carreiras de nível superior (como o cargo de Analista Legislativo da Câmara dos Deputados), o domínio das **linking words** (conjunções, locuções prepositivas e advérbios de transição discursiva) constitui um dos núcleos de maior incidência. A banca não se limita a exigir a mera tradução literal de termos; sua metodologia avalia a **função lógico-semântica** operada pelo articulador no período e no parágrafo, bem como as **restrições sintáticas de regência** que condicionam o emprego de cada estrutura.
+Em itens de compreensão de inglês, conectivos ajudam a perceber se uma ideia contrasta com a anterior, explica sua causa ou estabelece uma condição. Na reescrita, confira duas coisas em separado: se a relação de sentido fica igual e se o conector novo aceita a estrutura que vem depois.
 
-Uma das armadilhas mais refinadas do Cebraspe consiste em propor a substituição mútua de conectores que expressam o mesmo valor nocional geral (por exemplo, valor concessivo), mas que exigem complementos sintáticos distintos: uma conjunção subordinativa subordinante introduz uma oração com verbo conjugado (*clause*), ao passo que uma locução prepositiva exige como complemento um sintagma nominal (*noun phrase*) ou uma forma em *-ing* (gerúndio substantivado). Alterar o conector sem ajustar a oração acarreta erro gramatical crasso, independentemente da equivalência conceitual.
+Por exemplo, *although the team had little time* e *despite the short deadline* expressam concessão. Você pode preservar a ideia com as duas construções, mas não pode simplesmente trocar *although* por *despite* diante da mesma oração.
 
 ---
 
@@ -49,7 +49,7 @@ A **oposição simples** confronta duas realidades sem juízo de frustração ou
   - *whereas*, *while*: contrastam duas situações paralelas sem anulação mútua.
     - *The Chamber of Deputies passed the bill, whereas the Senate rejected its core provisions.* (A Câmara aprovou o projeto, ao passo que o Senado rejeitou suas disposições centrais).
 - **Concessão Subordinada (com Oração / *Clause*):**
-  - *although*, *even though*, *though*: introduzem oração concessiva com sujeito e verbo. **Não incluir *inasmuch as* como concessivo**: normalmente indica causa (*because/since*) ou limite (*to the extent that*). Exemplos: *Inasmuch as the evidence is incomplete, the decision is provisional* (causa); *The proposal is acceptable inasmuch as it preserves transparency* (na medida em que).
+  - *although*, *even though*, *though*: normalmente introduzem oração com sujeito e verbo. Também admitem construção reduzida, como *Although brief, the report answered the question*: entende-se *although it was brief*. [Cambridge Grammar, although/though](https://dictionary.cambridge.org/grammar/british-grammar/although-and-though). **Não incluir *inasmuch as* como concessivo**: normalmente indica causa (*because/since*) ou limite (*to the extent that*). Exemplos: *Inasmuch as the evidence is incomplete, the decision is provisional* (causa); *The proposal is acceptable inasmuch as it preserves transparency* (na medida em que).
     - *Although the committee faced severe political disagreements, the members reached a bipartisan consensus.*
 - **Concessão Prepositiva (com Substantivo, Pronome ou Gerúndio):**
   - *despite*, *in spite of*, *notwithstanding*: exigem sintagma nominal ou gerúndio. Não admitem oração finita introduzida diretamente por verbo conjugado, a menos que acompanhados da locução *the fact that*.
@@ -100,13 +100,13 @@ Acrescentam argumentos que corroboram a tese em desenvolvimento:
 
 O quadro a seguir sintetiza as equivalências conceituais e as divergências de exigência sintática, ponto central das propostas de reescrita da banca:
 
-| Relação Lógica | Conjunção (Exige Oração / Sujeito + Verbo) | Preposição (Exige Substantivo / Gerúndio) | Advérbio Conectivo (Transição Interfrasal) |
+| Relação Lógica | Conjunção (ver a estrutura de cada grupo) | Preposição (Exige Substantivo / Gerúndio) | Advérbio Conectivo (Transição Interfrasal) |
 | :--- | :--- | :--- | :--- |
 | **Concessão** | *although*, *even though*, *though* | *despite*, *in spite of*, *notwithstanding* | *however*, *nevertheless*, *nonetheless* |
 | **Causa** | *because*, *since*, *as* | *because of*, *due to*, *owing to*, *on account of* | *for this reason* |
 | **Oposição / Contraste** | *whereas*, *while* | *in contrast to*, *unlike* | *in contrast*, *on the other hand* |
 | **Condição** | *if*, *provided that*, *unless* | *in case of*, *in the event of*, *without* | *otherwise* |
-| **Adição** | *and* | *in addition to*, *besides*, *as well as* | *furthermore*, *moreover*, *additionally* |
+| **Adição** | *and* (coordenativa: pode ligar palavras, grupos ou orações) | *in addition to*, *besides*, *as well as* | *furthermore*, *moreover*, *additionally* |
 
 > [!WARNING]
 > **Atenção à substituição de *although* por *despite*:**
@@ -119,7 +119,7 @@ O quadro a seguir sintetiza as equivalências conceituais e as divergências de 
 Alguns conectores assumem papéis sintáticos e semânticos distintos a depender da estrutura em que se inserem:
 
 1. **Since:**
-   - *Temporal:* indica ponto de partida no tempo passado com reflexo no presente (*The House has examined this topic since 2018*).
+   - *Temporal:* marca o ponto de partida. No exemplo, o intervalo vai até o presente, mas a frase pode estabelecer um ponto de referência no passado (*The House has examined this topic since 2018*). Compare *By 2021, the House had examined the topic every year since 2018*: a referência para o intervalo é 2021, não o momento da fala.
    - *Causal:* sinônimo de *because* ou *as* (*Since the committee lacked a quorum, the hearing was postponed*).
 2. **While / Whilst:**
    - *Temporal:* simultaneidade de ações (*The speaker addressed the plenary while deputies analyzed the amendments*).
@@ -160,7 +160,7 @@ Alguns conectores assumem papéis sintáticos e semânticos distintos a depender
 - ( ) Errado
 
 **Gabarito: Errado**  
-**Comentário:** "Furthermore" é um advérbio de transição que introduz uma oração coordenada independente. "In addition to", por sua vez, é uma locução prepositiva que exige complemento nominal ou gerúndio. Substituir "furthermore" por "in addition to" sem alterar a estrutura da oração seguinte geraria incorreção gramatical (*...; in addition to, the proposal established...* é agramatical). O item explora a fronteira entre advérbio conectivo e locução prepositiva.
+**Comentário:** "Furthermore" é um advérbio que liga as ideias no discurso; a oração depois do ponto e vírgula é independente. "In addition to", por sua vez, é uma locução prepositiva que exige complemento nominal ou gerúndio. Substituir "furthermore" por "in addition to" sem alterar a estrutura da oração seguinte geraria incorreção gramatical (*...; in addition to, the proposal established...* é agramatical). O item explora a fronteira entre advérbio conectivo e locução prepositiva.
 
 ---
 

@@ -6,12 +6,14 @@ title: "Câmara 2026: Direito Administrativo — resumo"
 type: "hub"
 status: "ativo"
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-14
 ---
 
 # Câmara 2026: Direito Administrativo — resumo
 
 Resumo de navegação exclusivo para **Câmara 2026** — Analista Legislativo: Comunicação Social — Divulgação Institucional. A identidade deste percurso é definida por `concursoId`; não transfira para cá o escopo nem o progresso de outro concurso.
+
+O item 14.2.3 do edital reúne estes temas em uma única área de conhecimentos básicos, **Noções de Direito Administrativo e Administração Pública**; para estudar governança e gestão pública, consulte [[3 - Materias/Administracao Publica/Resumo Camara 2026 - administracao-publica|Câmara 2026: Administração Pública — resumo]].
 
 ## Escopo no catálogo
 
@@ -50,5 +52,10 @@ Resumo de navegação exclusivo para **Câmara 2026** — Analista Legislativo: 
 - [[3 - Materias/Direito Administrativo/08 - licitacoes e contratos|Licitações e contratos]]
 
 ## Como usar
+
+1. Comece por [[3 - Materias/Direito Administrativo/14 - ato administrativo conceito e distincao de fato administrativo|Ato Administrativo: Conceito, Requisitos e Distinção de Fato Administrativo]] para distinguir uma decisão administrativa da atividade material que a executa.
+2. Leia [[3 - Materias/Direito Administrativo/03 - atos administrativos|Elementos e requisitos de validade do ato administrativo: competência, finalidade, forma, motivo e objeto]] para verificar se o ato foi formado validamente. Em seguida, use [[3 - Materias/Direito Administrativo/15 - atributos do ato administrativo presuncao imperatividade autoexecutoriedade e tipicidade|Atributos do ato administrativo: presunção de legitimidade e veracidade, imperatividade, autoexecutoriedade e tipicidade]] para identificar quais características ele apresenta e que efeitos podem decorrer delas.
+3. Consulte [[3 - Materias/Direito Administrativo/16 - classificacoes e especies de atos administrativos|Classificações e espécies de atos administrativos: critérios, atos normativos, ordinatórios, negociais, enunciativos e punitivos]] para classificar o ato pela função que cumpre.
+4. Termine com [[3 - Materias/Direito Administrativo/17 - anulacao revogacao convalidacao e extincao de atos administrativos|Anulação, revogação, convalidação e extinção de atos administrativos: autotutela, limites e formas de desfazimento]]: diante de um vício, examine se cabe anulação ou se é possível convalidar o ato; diante de um ato válido, examine se cabe revogação por conveniência e oportunidade.
 
 Use esta lista para localizar a explicação correspondente ao tópico da questão. Ela não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.

@@ -14,7 +14,7 @@ tags:
 
 # Paráfrase, Equivalência Semântica e Mudança de Sentido em Inglês
 
-Exercícios de **paráfrase e reescrita** integram sintaxe, precisão lexical, regência, tempo/aspecto verbal e relações lógico-semânticas. O critério de resposta depende do comando: a reescrita pode manter o evento e seus participantes sem repetir a mesma estrutura ou foco informacional.
+Duas frases podem estar bem escritas e dizer coisas diferentes. Como descobrir se uma reescrita preservou o que o texto realmente afirma? **Paráfrase** é dizer o mesmo de outra forma. Para julgá-la, compare quem fez o quê, quando, com que grau de certeza e por qual motivo. Depois confira se o comando também exige manter a correção, a estrutura ou o foco do original.
 
 Um **comando hipotético de treino**, como *"The sentence '...' could be rewritten as '...' without alteration of its original meaning or violation of grammatical correctness"*, demanda dois exames distintos:
 1. **O Filtro da Correção Gramatical:** A nova redação atende a todas as regras da norma culta em inglês (concordância sujeito-verbo, regência prepositiva, estrutura oracional e ordem das palavras)?
@@ -24,7 +24,7 @@ Um **comando hipotético de treino**, como *"The sentence '...' could be rewritt
 
 ## 1. Mecanismos Legítimos de Paráfrase no Padrão Cebraspe
 
-Uma paráfrase válida no padrão Cebraspe é aquela que reformula a superfície do texto mantendo inalterado o seu núcleo proposicional e as suas condições de verdade (*truth conditions*):
+Dois trechos mantêm o mesmo conteúdo proposicional se forem verdadeiros nas mesmas situações. Isso não garante que digam a mesma coisa com o mesmo destaque ou intensidade. *Even though* pode reforçar a concessão de *although*; *even if* apresenta uma hipótese e não confirma que o fato ocorreu. A equivalência, portanto, depende tanto do contexto quanto do comando do item:
 
 ```mermaid
 graph TD
@@ -36,7 +36,7 @@ graph TD
     R --> C2["Nominalização e Redução Oracional"]:::criterio
     R --> C3["Espelhamento Causa-Efeito e Voz"]:::criterio
 
-    C1 --> O1["Sinonímia de conectores: although -> even though<br/>Substituição contextual de vocabulário técnico"]:::opcao
+    C1 --> O1["Concessão: although / even though (ênfase)<br/>Substituição contextual de vocabulário técnico"]:::opcao
     C2 --> O2["Oração desenvolvida -> Sintagma nominal<br/>Before the bill was approved -> Prior to the bill's approval"]:::opcao
     C3 --> O3["A caused B -> B resulted from A<br/>Ativa -> Passiva com retenção de aspecto"]:::opcao
 ```
@@ -54,8 +54,10 @@ Consiste em transformar uma oração completa (com verbo conjugado) em um sintag
 - *Although the economic environment **fluctuated unpredictably**, the agency maintained its operations.*  
   $\equiv$ *Despite **unpredictable economic fluctuations**, the agency maintained its operations.*
 
+**Cheque quem pratica a ação na forma reduzida.** Em *Although the server crashed, the team filed the report*, quem falhou foi o servidor. *Despite crashing, the team filed the report* atribui a falha à equipe; *Despite the server crash, the team filed the report* preserva os participantes. *Despite* aceita um sintagma nominal ou uma forma em *-ing*; diante de uma oração completa, use, por exemplo, *despite the fact that*. Para conferir as construções, veja [Cambridge: *In spite of and despite*](https://dictionary.cambridge.org/pt/gramatica/british-grammar/in-spite-of-and-despite) e [*Conjunctions: contrasting*](https://dictionary.cambridge.org/us/grammar/british-grammar/conjunctions-contrasting).
+
 ### 1.3. Espelhamento de Relações Conversas de Causa e Consequência
-A reorganização das orações de causa e efeito mediante o emprego de verbos de sentido inverso (*result in* $\leftrightarrow$ *result from*; *lead to* $\leftrightarrow$ *stem from*; *trigger* $\leftrightarrow$ *arise from*):
+Na troca de *result in* por *result from*, inverta a ordem dos termos, não a relação causal: *A resulted in B* diz que A causou B; *B resulted from A* diz que B decorreu de A. Já *B resulted in A* atribui a causa a B. A mesma lógica vale para *lead to* e *stem from*, desde que se preserve a força da relação no contexto:
 - *Lack of budgetary transparency **leads to** severe institutional mistrust.*  
   $\equiv$ *Severe institutional mistrust **stems from / results from** lack of budgetary transparency.*
 
@@ -69,16 +71,16 @@ Ao analisar assertivas de reescrita, o candidato deve verificar sistematicamente
 | :--- | :--- | :--- | :--- |
 | **Mudança de Modalidade / Certeza** | *The policy **may reduce** spending.* | *The policy **will inevitably reduce** spending.* | **ERRADO** (extrapolação de possibilidade para certeza). |
 | **Inversão de Causa e Efeito** | *Public protests **provoked** the reform.* | *The reform **provoked** public protests.* | **ERRADO** (inversão da relação de causalidade). |
-| **Subversão de Quantificador** | *The committee found **few defects**.* | *The committee found **a few defects**.* | **ERRADO** (mudança de escassez negativa para existência positiva). |
+| **Subversão de Quantificador** | *The committee found **few defects**.* | *The committee found **a few defects**.* | **ERRADO** (*few* destaca que são poucos; *a few* destaca que há alguns). |
 | **Extrapolação de Escopo** | *The measure applies to **most agencies**.* | *The measure applies to **all agencies**.* | **ERRADO** (generalização abusiva). |
-| **Quebra de Regência Prepositiva** | *They succeeded **in passing** the bill.* | *They succeeded **to pass** the bill.* | **ERRADO** (erro gramatical crasso de regência). |
+| **Quebra de Regência Prepositiva** | *They succeeded **in passing** the bill.* | *They succeeded **to pass** the bill.* | **ERRADO** (regência inadequada: *succeed in*). |
 | **Perda do Aspecto Verbal** | *Auditors **are examining** the logs.* | *Auditors **examine** the logs.* | **ERRADO** (perda da ideia de ação em curso). |
 
 ---
 
 ## 3. Protocolo de Resolução de Itens de Reescrita no Cebraspe
 
-Para garantir acerto sistemático, aplique o seguinte algoritmo mental em quatro etapas:
+Comece pelo comando: preservar sentido, correção e estrutura são exigências diferentes. Use os quatro passos para localizar o que mudou:
 
 ```
 Passo 1: Verificação da Correção Gramatical da Proposta
@@ -93,7 +95,7 @@ Passo 3: Verificação da Força Modal e dos Quantificadores
 Passo 4: Verificação da Relação Lógica e Foco Informacional
          A causa continuou sendo causa? A concessão continuou sendo concessão?
                    ↓
-              ITEM CERTO
+         Se todas as propriedades exigidas forem preservadas → ITEM CERTO
 ```
 
 ---

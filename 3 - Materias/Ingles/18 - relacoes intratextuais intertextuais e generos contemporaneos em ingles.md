@@ -14,13 +14,9 @@ tags:
 
 # Relações Intratextuais, Intertextualidade e Gêneros Contemporâneos em Inglês
 
-Nas provas de Língua Inglesa do Cebraspe para carreiras legislativas de alto nível — especificamente para o cargo de Analista Legislativo da Câmara dos Deputados (Divulgação Institucional) —, o domínio da leitura instrumental atinge seu ápice na compreensão das **relações intratextuais (articulação interna entre seções, parágrafos e enunciados)**, da **intertextualidade explícita e implícita (diálogo com fontes externas, normas e autoridades)** e das **convenções pragmáticas dos gêneros discursivos contemporâneos** (comunicados oficiais, relatórios de *oversight*, artigos de opinião, notas de imprensa, posts institucionais em mídias digitais e pareceres técnicos).
+Quando uma notícia diz *the committee claims the measure worked*, quem está afirmando que a medida funcionou: a notícia ou a comissão? **Relações intratextuais** ligam partes do mesmo texto, como um pronome à frase anterior. **Intertextualidade** liga um texto a outro, como quando uma notícia cita um relatório ou alude a ele. O **gênero** ajuda a entender com que finalidade o texto faz isso: informar, avaliar, recomendar ou pedir uma ação, por exemplo.
 
-A banca não concebe o texto como um aglomerado estático de frases isoladas, mas como uma **unidade de interação sociocomunicativa intencional**. O candidato é avaliado quanto à sua capacidade de:
-1. Mapear o diálogo polifônico entre a voz do autor e as vozes citadas (*attribution, citation, stance*);
-2. Reconhecer a função e o suporte pragmático de cada gênero textual institucional;
-3. Avaliar a coerência global e a progressão temática sustentada ao longo de múltiplos parágrafos;
-4. Identificar referências cruzadas e remissões a tratados, convenções e relatórios multilaterais.
+No [edital da Câmara](https://cdn.cebraspe.org.br/concursos/CD_26_ANALISTA/arquivos/560D92CE673D575FC9D1F95DF564F68524BC7CA9146A6E113C2F0C04313D67EB.pdf#page=51), essas relações fazem parte da compreensão de textos variados. Os gêneros institucionais usados aqui são aplicações, não uma lista fechada de formatos da prova.
 
 ---
 
@@ -44,7 +40,7 @@ graph TD
 ```
 
 ### 1.1. Modelos de Progressão Temática no Parágrafo
-- **Progressão Linear Simples:** O rema (*rheme* / informação nova) de uma frase converte-se no tema (*theme* / ponto de partida conhecido) da frase subsequente.
+- **Progressão Linear Simples:** O rema (*rheme*, o que se diz a partir do ponto de partida) de uma frase fornece o tema (*theme*, o ponto de partida) da seguinte. Tema frequentemente retoma informação conhecida, mas não é sinônimo de informação conhecida.
   - *The special commission approved the institutional integrity framework [Rema 1]. This framework [Tema 2] establishes independent verification channels...*
 - **Progressão com Tema Constante:** O mesmo tema é mantido como sujeito de várias orações sucessivas, acrescentando-se diferentes remas informativos.
 - **Progressão por Hipertema (Derivação Temática):** Um tema amplo enunciado no parágrafo introdutório (*e.g., modern parliamentary challenges*) é fragmentado em subtemas abordados nos parágrafos seguintes (*cybersecurity, citizen apathy, budget constraints*).
@@ -59,7 +55,7 @@ Itens de interpretação podem confrontar a conclusão do texto com uma premissa
 Em relatórios legislativos e artigos de imprensa, o autor raramente fala de forma monocórdica. Ele introduz declarações de ministros, peritos, dados de relatórios e jurisprudência de tribunais:
 
 ### 2.1. Verbos de Atribuição (*Reporting Verbs*) e Neutralidade vs. Juízo de Valor
-A escolha do verbo de elocução pelo autor revela sua adesão, ceticismo ou neutralidade em relação à voz citada:
+O verbo de atribuição indica como o texto apresenta uma fala, uma posição ou um resultado. Ele é uma pista, não uma conclusão sobre a opinião do autor: *the group asserted* atribui uma afirmação enfática ao grupo, mas não diz se quem escreve concorda com ela. Procure o que o autor faz na sequência. *The records support that account* endossa a versão com evidência; *the records do not support it* põe a versão em dúvida. Veja [Cambridge: verbos e orações de atribuição](https://dictionary.cambridge.org/us/grammar/british-grammar/reporting-clauses).
 
 | Categoria do Verbo | Exemplos Típicos | Efeito Pragmático e Postura do Autor |
 | :--- | :--- | :--- |
@@ -76,7 +72,7 @@ A escolha do verbo de elocução pelo autor revela sua adesão, ceticismo ou neu
 
 ## 3. Gêneros Textuais Contemporâneos no Setor Público e Legislativo
 
-As provas da Câmara dos Deputados utilizam textos representativos dos gêneros autênticos da comunicação social e institucional contemporânea:
+O gênero é mais fácil de reconhecer pelo que o texto quer que o leitor saiba ou faça. Tom formal e presença de números, por exemplo, não bastam para distinguir um comunicado de um relatório. Compare:
 
 1. **Press Release / Comunicado de Imprensa:**
    - *Finalidade:* Divulgar atos, aprovações de leis ou posicionamentos oficiais da Casa à sociedade e aos veículos de comunicação.
@@ -89,7 +85,7 @@ As provas da Câmara dos Deputados utilizam textos representativos dos gêneros 
    - *Traços Estilísticos:* Estrutura em tópicos, delimitação do problema (*executive summary*), análise de riscos e recomendações acionáveis.
 4. **Institutional Social Media Post / Comunicação Digital Pública:**
    - *Finalidade:* Promover o engajamento cívico e a prestação de contas (*public accountability*) em plataformas digitais.
-   - *Traços Estilísticos:* Linguagem acessível, frases mais curtas, chamadas para ação (*call to action*) e uso funcional de recursos multimodais.
+   - *Traços Estilísticos:* Linguagem acessível, frases mais curtas, chamadas para ação (*call to action*) e uso funcional de recursos multimodais. Em *Have your say by Friday*, o imperativo convida o leitor a participar e dá um prazo. Em *Submissions closed on Friday*, o texto já descreve um fato passado. O mesmo canal pode publicar os dois tipos de mensagem; o verbo e a marca de tempo indicam a função de cada uma.
 
 ---
 
@@ -121,7 +117,7 @@ As provas da Câmara dos Deputados utilizam textos representativos dos gêneros 
 - ( ) Errado
 
 **Gabarito: Certo**  
-**Comentário:** O item descreve com perfeita precisão a função pragmática do verbo de elocução "claim" (*reporting verb* de distanciamento). Ele assinala que a declaração reflete a versão da autoridade, sem que o enunciador ou o texto afiancem sua veracidade factual como fato consumado.
+**Comentário:** O item descreve com perfeita precisão a função pragmática do verbo de elocução "claim" (*reporting verb* de distanciamento). Ele assinala que a declaração reflete a versão da autoridade, sem que o trecho apresentado traga verificação independente. Não se conclui daí que a afirmação seja falsa.
 
 ---
 
@@ -155,6 +151,8 @@ As provas da Câmara dos Deputados utilizam textos representativos dos gêneros 
 
 ---
 
+A sigla inglesa **OECD** significa *Organisation for Economic Co-operation and Development* (Organização para a Cooperação e Desenvolvimento Econômico).
+
 ### Questão 5
 *(Inédita: estilo Cebraspe / Câmara dos Deputados – Analista Legislativo)*
 
@@ -166,7 +164,7 @@ As provas da Câmara dos Deputados utilizam textos representativos dos gêneros 
 - ( ) Errado
 
 **Gabarito: Certo**  
-**Comentário:** A expressão *Echoing the guidelines established in the OECD Convention...* estabelece uma **relação intertextual explícita** entre o projeto e as diretrizes mencionadas. O texto descreve alinhamento temático, mas não demonstra que a convenção seja fundamento jurídico direto da proposição ou que a comissão tenha deliberado formalmente adotá-la. O C/E se sustenta pela retomada textual e pelo paralelo normativo indicado.
+**Comentário:** A expressão *Echoing the guidelines established in the OECD Convention...* estabelece uma **relação intertextual explícita** entre o projeto e as diretrizes mencionadas. O texto descreve alinhamento temático, mas não demonstra que a convenção seja fundamento jurídico direto da proposição ou que a comissão tenha deliberado formalmente adotá-la. O julgamento de certo ou errado se sustenta pela retomada textual e pelo paralelo normativo indicado.
 
 ---
 
@@ -263,7 +261,7 @@ Os três trechos a seguir são **criações originais e ficcionais**, não fonte
 
 ## 5. Relações com Outros Artigos e Síntese de Revisão da Trilha
 
-- **Fechamento e Integração da Trilha de Língua Inglesa (12/12):**
+- **Leituras relacionadas na trilha de Língua Inglesa:**
   - [[3 - Materias/Ingles/07 - como localizar assunto tese e proposito em textos em ingles|Como localizar assunto, tese e propósito comunicativo em textos em língua inglesa no padrão Cebraspe]]: Skimming, scanning e localização de teses em gêneros informativos.
   - [[3 - Materias/Ingles/08 - informacoes explicitas inferencias e limites da deducao|Informações explícitas, inferências e limites da dedução em língua inglesa no padrão Cebraspe]]: Calibração de inferências e limites dedutivos.
   - [[3 - Materias/Ingles/09 - coesao referencial e referentes de pronomes|Coesão referencial e identificação de referentes pronominais em textos em inglês no padrão Cebraspe]]: Tessitura intratextual anafórica e catafórica.
@@ -275,4 +273,4 @@ Os três trechos a seguir são **criações originais e ficcionais**, não fonte
   - [[3 - Materias/Ingles/15 - modalizacao possibilidade obrigacao deducao e conselho em ingles|Modalização em Inglês: Possibilidade, Obrigação, Dedução Lógica e Gradação de Certeza]]: Modais, deôntica/epistêmica e postura do autor (*hedging*).
   - [[3 - Materias/Ingles/16 - comparativos quantificadores e delimitadores de escopo em ingles|Comparativos, Quantificadores e Delimitadores de Escopo em Inglês]]: Restrições de escopo e proporcionalidade.
   - [[3 - Materias/Ingles/17 - parafrase equivalencia semantica e mudanca de sentido em ingles|Paráfrase, Equivalência Semântica e Mudança de Sentido em Inglês]]: Reescrita oracional e preservação de sentido.
-  - **Nesta unidade (CAM-ING-012):** síntese macroestrutural, intertextualidade e gêneros públicos.
+  - **Neste artigo:** síntese macroestrutural, intertextualidade e gêneros públicos.

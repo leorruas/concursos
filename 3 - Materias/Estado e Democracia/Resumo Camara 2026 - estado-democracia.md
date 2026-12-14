@@ -6,7 +6,7 @@ title: "Câmara 2026: Ciência Política — resumo"
 type: "hub"
 status: "ativo"
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-14
 ---
 
 # Câmara 2026: Ciência Política — resumo
@@ -46,7 +46,15 @@ Resumo de navegação exclusivo para **Câmara 2026** — Analista Legislativo: 
 - [[3 - Materias/Direito Constitucional/01 - principios fundamentais|Princípios fundamentais]]
 - [[3 - Materias/Direito Constitucional/05 - direitos politicos|Direitos políticos]]
 - [[3 - Materias/Atualidades/13 - politica instituicoes e democracia nas atualidades|Política, instituições e democracia nas Atualidades]]
-- [[3 - Materias/Estado e Democracia/10 - ciencia politica objeto metodos e limites|Ciência Política: objeto, métodos e limites]]
+
+### Apoio vindo da trilha da CGU
+
+Estes quatro artigos foram escritos para a CGU e não correspondem a um item literal do edital da Câmara. Ficam aqui como apoio porque explicam conceitos cobrados em questões de treino da Câmara sobre federalismo, corrupção, captura e regulação.
+
+- [[3 - Materias/Estado e Democracia/03 - federalismo e capacidades estatais|Federalismo e capacidades estatais]]
+- [[3 - Materias/Estado e Democracia/06 - corrupcao clientelismo patronagem e captura|Corrupção, clientelismo, patronagem e captura]]
+- [[3 - Materias/Estado e Democracia/07 - principal agente acao coletiva e captura|Principal-agente, ação coletiva e captura]]
+- [[3 - Materias/Estado e Democracia/09 - estado regulacao e modelos de desenvolvimento|Estado, regulação e modelos de desenvolvimento]]
 
 ## Como usar
 

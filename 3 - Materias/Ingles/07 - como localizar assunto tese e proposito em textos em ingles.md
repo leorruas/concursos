@@ -27,7 +27,7 @@ Em um treino de compreensão global sobre esse parágrafo, convém separar **tr�
 2. **Ideia Central / Tese Defendida (*Main Idea / Central Claim / Thesis*):** É a resposta à pergunta *"Qual é o posicionamento valorativo e o argumento nuclear que o autor defende?"*. No excerto, a tese é explícita: **a IA não pode substituir a deliberação política humana, devendo ser canalizada para a transparência e a fiscalização cidadã**.
 3. **Propósito Comunicativo / Intenção (*Author's Purpose / Communicative Function*):** É a resposta à pergunta *"Para que o autor escreveu esse texto?"*. O propósito predominante não é meramente descrever uma ferramenta (função informativa pura), mas sim **alertar para os riscos éticos e argumentar a favor de diretrizes normativas para o uso da tecnologia no parlamento**.
 
-Esta unidade instrumentaliza o candidato para dominar as técnicas de **leitura rápida e estratégica (*skimming* e *scanning*)**, dissecar a **arquitetura do parágrafo analítico em inglês (*topic sentence, supporting sentences, concluding sentence*)**, identificar a **tipologia de propósitos comunicativos** cobrada pelo Cebraspe e blindar-se contra os distratores clássicos de extrapolação e detalhe secundário.
+O objetivo é escolher a leitura que cada item pede. Para assunto, tese ou propósito, monte uma hipótese sobre o texto inteiro. Para um dado localizado, encontre a passagem e confira quem disse o quê, em que condições e com que grau de certeza.
 
 ---
 
@@ -73,12 +73,12 @@ $$\text{Topic Sentence} = \underbrace{\text{Topic (Assunto geral do parágrafo)}
 
 ## 3. Skimming versus Scanning: técnicas de leitura instrumental em prova
 
-Em provas de concurso de alta complexidade com tempo escasso, **ler palavra por palavra traduzindo mentalmente para o português é a receita para o fracasso**. O candidato deve alternar deliberadamente entre duas técnicas complementares:
+Use a leitura panorâmica para entender o rumo do texto e a busca localizada para encontrar evidência. A estratégia não é pular trechos por regra: se a tese ainda não estiver clara ou se o item depender de mais de uma passagem, volte a essas partes antes de decidir.
 
 | Técnica de Leitura Instrumental | Definição Operacional | Como Executar em Prova | Quando Utilizar no Cebraspe |
 | :--- | :--- | :--- | :--- |
 | **SKIMMING**<br>*(Leitura Panorâmica / Flutuante)* | Leitura rápida e visualmente seletiva voltada para **captar a ideia global, a macroestrutura e o tom do autor**, sem se prender a minúcias vocabulares. | 1. Leia o **título** e o **subtítulo** (*headline/subhead*);<br>2. Leia integralmente o **primeiro parágrafo** (introdução);<br>3. Leia a **primeira frase (*topic sentence*)** de cada parágrafo intermediário;<br>4. Leia integralmente o **último parágrafo** (conclusão). | **Útil para elaborar uma hipótese global de leitura**, que deve ser testada contra o texto integral antes da resposta. Ajuda nos itens sobre *main idea*, *thesis*, *overall purpose* e tom. |
-| **SCANNING**<br>*(Varredura Seletiva / Busca Localizada)* | Busca visual pontual e direcionada para **localizar uma informação específica** (dados numéricos, nomes de pessoas/instituições, termos entre aspas, datas ou palavras-chave do comando da questão). | 1. Identifique no item a **palavra-âncora** (*anchor word*);<br>2. Percorra o texto em zigue-zague ou verticalmente **sem ler o significado**, procurando apenas a forma gráfica da âncora;<br>3. Ao encontrar, leia atentamente a oração inteira e as orações imediatamente anterior e posterior. | **Útil em itens factuais** que indicam linhas, vocábulos ou detalhes; a ocorrência encontrada exige leitura contextual e verificação com o restante do texto. |
+| **SCANNING**<br>*(Varredura Seletiva / Busca Localizada)* | Busca visual pontual e direcionada para **localizar uma informação específica** (dados numéricos, nomes de pessoas/instituições, termos entre aspas, datas ou palavras-chave do comando da questão). | 1. Identifique no item a **palavra-âncora** (*anchor word*);<br>2. Procure a palavra-âncora ou uma expressão equivalente: se o item diz *delayed*, o texto pode dizer *postponed*.<br>3. Leia a oração encontrada e o contexto imediato. Volte mais se houver pronome, ressalva, condição ou voz citada a esclarecer. | **Útil em itens factuais** que indicam linhas, vocábulos ou detalhes; a ocorrência encontrada exige leitura contextual e verificação com o restante do texto. |
 
 ---
 

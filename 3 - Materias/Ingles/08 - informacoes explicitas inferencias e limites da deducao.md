@@ -45,7 +45,7 @@ flowchart TD
     A --> D["3. Extrapolação / Suposição Indevida (Distrator)"]
     
     B --> B1["Comandos: 'According to the text', 'The text states that'"]
-    B --> B2["O texto diz COM TODAS AS LETRAS (paráfrase lexical fiel)"]
+    B --> B2["O texto afirma diretamente; o item pode dizer a mesma coisa com outras palavras"]
     
     C --> C1["Comandos: 'It can be inferred', 'The text implies', 'We can deduce'"]
     C --> C2["O texto autoriza uma conclusão contextual sustentada; evitar premissas externas e inferência mais forte que a evidência"]
@@ -85,7 +85,7 @@ Assim como em português, o inglês acadêmico e institucional utiliza marcadore
 
 ## 4. O sistema de *Hedging* e a calibração modal: certeza, probabilidade e possibilidade
 
-Em prosa científica e em relatórios internacionais, os autores evitam afirmações categóricas absolutas, recorrendo à técnica do **hedging** (linguagem de reserva epistêmica, cautela ou moderação). Em itens de compreensão, é necessário perceber essa gradação e distinguir previsão, dedução forte e prova factual:
+Em prosa científica e em relatórios internacionais, os autores evitam afirmações categóricas absolutas, recorrendo à técnica do **hedging** (linguagem de reserva epistêmica, cautela ou moderação). Em itens de compreensão, é necessário distinguir previsão, dedução forte e prova factual. A escala abaixo só vale depois de identificar o uso no contexto: *must file* em uma norma indica obrigação de entregar, não certeza de que alguém entregou; em *she must be home*, *must* pode indicar uma dedução. Em *the office should open next week*, *should* pode expressar expectativa; em *the office should disclose the records*, pode expressar recomendação.
 
 ```mermaid
 flowchart LR
@@ -109,7 +109,7 @@ flowchart LR
 | No Texto Original (Cauteloso) | Na Assertiva da Prova (Distorcida) | Veredito e Justificativa no Cebraspe |
 | :--- | :--- | :--- |
 | *"The adoption of AI tools **may improve** document retrieval."* | *"The adoption of AI tools **will necessarily enhance** document retrieval."* | **ERRADO.** Trocou possibilidade fraca (*may*) por certeza inelutável (*will necessarily*). |
-| *"Evidence **suggests** a link between transparency and lower corruption."* | *"The text **proves** that transparency eliminates corruption."* | **ERRADO.** Trocou indício sugestivo (*suggests*) por prova cabal (*proves*), e atenuou a relação causal para erradicação total (*eliminates*). |
+| *"Evidence **suggests** a link between transparency and lower corruption."* | *"The text **proves** that transparency eliminates corruption."* | **ERRADO.** Trocou indício sugestivo (*suggests*) por prova cabal (*proves*), e ampliou uma associação para uma afirmação causal de erradicação total (*eliminates*). |
 | *"Voters **tend to punish** politicians who violate fiscal pledges."* | *"Politicians who violate fiscal pledges **are always rejected** at the polls."* | **ERRADO.** Trocou tendência estatística (*tend to*) por regra universal invariável (*always*). |
 | *"Disinformation **can potentially undermine** electoral legitimacy."* | *"Electoral legitimacy **has already been destroyed** by disinformation."* | **ERRADO.** Trocou risco potencial futuro/abstrato (*can potentially*) por dano consumado (*has already been destroyed*). |
 
@@ -161,7 +161,7 @@ Considere o seguinte texto **integralmente ficcional, criado para estudo**. As q
 
 **Item 4.** *(Inédita: estilo Cebraspe / Câmara dos Deputados – Analista Legislativo)* Based on the survey findings mentioned in the text, it is correct to conclude that the fifteen surveyed democracies experienced a severe decline in political participation following the launch of open parliament initiatives.
 * **Gabarito:** **ERRADO**.
-* **Fundamentação:** Extrapolação factual pura. O texto afirma que as pesquisas mostraram *"no statistically significant shift in citizens' overall perception of political integrity"* (isto é, estabilidade na percepção, sem mudança significativa). Não há nenhuma menção no texto a um *"declínio severo na participação política"*. A assertiva inventa um resultado que não existe nos dados apresentados.
+* **Fundamentação:** Extrapolação factual pura. O texto afirma que as pesquisas mostraram *"no statistically significant shift in citizens' overall perception of political integrity"* (ou seja, a pesquisa não detectou uma mudança estatisticamente significativa; isso, por si só, não demonstra estabilidade). Não há nenhuma menção no texto a um *"declínio severo na participação política"*. A assertiva inventa um resultado que não existe nos dados apresentados.
 
 **Item 5.** *(Inédita: estilo Cebraspe / Câmara dos Deputados – Analista Legislativo)* The phrase "only when coupled with" establishes a necessary condition for transparency mechanisms to achieve democratic legitimacy.
 * **Gabarito:** **CERTO**.

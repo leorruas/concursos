@@ -81,7 +81,7 @@ Assessoria de imprensa pode aumentar a probabilidade de earned media, mas não c
 
 ## 4. Modelo PESO, Gini Dietrich
 
-O **PESO Model**, popularizado por Gini Dietrich em *Spin Sucks* (2014), organiza a comunicação integrada em quatro categorias:
+O [modelo PESO, criado por Gini Dietrich](https://spinsucks.com/peso-model/) e apresentado em 2014, organiza a comunicação integrada em quatro categorias:
 
 - **P**aid: mídia paga;
 - **E**arned: mídia conquistada por cobertura/terceiros;
@@ -95,7 +95,7 @@ A inclusão de **Shared** é justamente o ponto que diferencia o PESO de classif
 
 ### O mesmo ambiente pode combinar categorias
 
-Um post publicado pelo perfil institucional está no ecossistema `owned/shared`; se for impulsionado, ganha componente `paid`; se gerar reportagem independente, produz `earned`.
+Um post reúne conteúdo produzido pela instituição (*owned*) e circulação social (*shared*), sem que o órgão controle a infraestrutura da plataforma. Se o post for impulsionado, o impulso é *paid*, mas isso não torna a circulação orgânica anterior uma compra de mídia. Se a publicação motivar uma reportagem independente, a cobertura é *earned*.
 
 As categorias descrevem relações de distribuição e controle, não necessariamente quatro objetos físicos separados.
 
@@ -119,7 +119,7 @@ Realizado **antes da veiculação**, verifica como a peça ou mensagem é compre
 Realizado **após a veiculação**, procura avaliar resultados da campanha em relação aos objetivos definidos, como lembrança, compreensão, atitude, comportamento, alcance ou conversão.
 
 > [!WARNING]
-> Pré-teste não comprova eficácia final da campanha; pós-teste não substitui a definição prévia de objetivo e linha de base quando a avaliação depende de comparação.
+> Pré-teste não comprova eficácia final da campanha; pós-teste não substitui a definição prévia de objetivo e linha de base quando a avaliação depende de comparação. Uma melhora medida depois da campanha não prova, sozinha, que a campanha causou a mudança.
 
 ## 7. Métricas de mídia e resultado
 
@@ -132,6 +132,10 @@ Cobertura, alcance, frequência, impressões, cliques, lembrança e conversão m
 - **Lembrança**: capacidade de reconhecer ou recordar campanha/mensagem.
 
 Detalhes de métricas digitais e KPIs estão em [[3 - Materias/Comunicacao/06 - comunicacao digital|Comunicação digital]].
+
+### Da entrega ao impacto
+
+A Associação Internacional para a Medição e Avaliação da Comunicação (AMEC, na sigla em inglês) propõe um [modelo de avaliação integrada](https://amecorg.com/amecframework/) que distingue o que a campanha entrega ou distribui (*outputs*), o que o público recebe ou compreende (*out-takes*), mudanças no público (*outcomes*) e os efeitos mais amplos para a instituição ou a sociedade (*impact*). Num serviço público, publicar um guia é entrega; entender como usá-lo é uma resposta do público; usar o serviço por conta própria indica mudança de comportamento. Para atribuir efeitos mais amplos à campanha, examine também outras explicações na [taxonomia da AMEC](https://amecorg.com/amecframework/home/supporting-material/taxonomy/).
 
 ### ROI × ROAS
 
@@ -183,18 +187,6 @@ As referências históricas listadas ao final são pistas de revisão. Este text
 **Conexões de revisão:** [[3 - Materias/Comunicacao/79 - publicidade e propaganda conceitos funcoes e limites|Fundamentos da publicidade]]; [[3 - Materias/Comunicacao/88 - atendimento em publicidade responsabilidades e etapas|Atendimento e briefing]]. **Classificação:** itens inéditos de treino, sem validação de incidência histórica Cebraspe.
 <!-- /concurso -->
 
-## Cotejo autoral e avaliação: PESO e AMEC (11/11/2026)
-
-O [modelo PESO no site da autora Gini Dietrich](https://armentdietrich.com/peso-model/) define quatro dimensões articuladas: **paid** (compra de mídia), **earned** (cobertura e reconhecimento conquistados), **shared** (circulação, interação e comunidade) e **owned** (ativos e conteúdo sob gestão). A fonte confirma introdução do modelo em **2014** e recomenda integração entre as dimensões, sem tratá-las como meios físicos distintos. Um perfil de órgão público em uma plataforma pode envolver autoria do conteúdo e circulação social, mas a **infraestrutura da plataforma permanece sob regras de terceiros**. Impulsionamento acrescenta modalidade *paid*, sem transformar uma publicação orgânica anterior em compra retroativa de mídia.
-
-O [Integrated Evaluation Framework da AMEC](https://amecorg.com/amecframework/) e sua [orientação para planejar objetivos](https://amecorg.com/amecframework/home/supporting-material/planning/) distinguem **outputs, out-takes, outcomes e impactos**. O plano pode definir **objetivos de entrega e exposição**, mas a comprovação de compreensão e comportamento exige evidências específicas; o modelo não estabelece que **todo** objetivo de campanha pública deva ser monetizado em ROI. **Pré-teste** antes da circulação examina reação/interpretação prevista; **pós-teste** após a exposição recolhe informação posterior, sem que uma simples diferença temporal prove efeito causal exclusivo.
-
-**Cotejo dos três C/E preexistentes:** **1 Certo**, combinação de canais próprios e pagos depende do objetivo e restrições; **2 Errado**, resultado público pode ser avaliado sem receita financeira; **3 Certo**, pré e pós-teste têm momentos diferentes. A AMEC ampara o enquadramento de avaliação; o julgamento sobre pré/pós também depende de convenções de pesquisa e do momento de medição, **não é citação literal da AMEC**.
-
-**Novo C/E inédito:** “No modelo PESO de Gini Dietrich, mídia compartilhada é sinônimo de espaço publicitário necessariamente comprado, pois toda interação em rede social representa veiculação paga.” **Errado.** *Shared* e *paid* são dimensões distintas, embora possam coexistir na campanha.
-
-**Limite da evidência:** as referências aos modelos PESO e AMEC sustentam as categorias e a avaliação descritas nesta seção; não demonstram incidência em um concurso.
-
 ## Relações com outros temas
 
 - [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|Planejamento de comunicação]]: diagnóstico, objetivo, estratégia, tática e indicadores.
@@ -217,6 +209,8 @@ O [Integrated Evaluation Framework da AMEC](https://amecorg.com/amecframework/) 
 - **ROI ≠ ROAS**.
 
 ## Exemplos comentados
+
+**Item de treino (Certo/Errado):** “No modelo PESO de Gini Dietrich, mídia compartilhada é sinônimo de espaço publicitário necessariamente comprado, pois toda interação em rede social representa veiculação paga.” **Errado.** *Shared* e *paid* são dimensões distintas, embora possam coexistir na campanha.
 
 **Caso 1:** o perfil oficial publica um vídeo sem impulsionamento. A peça está em canal sob gestão da organização. Se cidadãos passam a compartilhá-la e debatê-la, surge a dimensão `shared`; se um jornal publica matéria independente sobre o vídeo, há `earned`.
 

@@ -5,7 +5,7 @@ title: "Código de Ética e Decoro Parlamentar da Câmara dos Deputados: deveres
 type: "conceito"
 status: "ativo"
 created: 2026-11-09
-updated: 2026-11-27
+updated: 2026-12-14
 ---
 
 # Código de Ética e Decoro Parlamentar da Câmara dos Deputados: deveres, vedações, Conselho de Ética e processo disciplinar
@@ -464,6 +464,30 @@ Os seis itens abaixo são autorais e seguem o formato Certo ou Errado. Use os co
 
 - **Gabarito: ERRADO**
 - **Comentário:** O recurso à CCJC está previsto no **art. 14, § 4º, VII**, com prazo de **5 dias úteis** e efeito suspensivo. A CCJC se pronuncia exclusivamente sobre os vícios **constitucionais, regimentais ou do próprio Código** indicados pelo representado, no prazo de 5 dias úteis. O inciso VIII disciplina a remessa à Mesa após a tramitação, não a hipótese de recurso. A proposta de reexame integral do mérito torna o enunciado errado.
+
+## 11. Voto do representado, renúncia e controle judicial do processo de decoro
+
+Três pontos ficam na fronteira entre o Código de Ética, o Regimento e a Constituição. A prova de 2014 da Cebraspe cobrou itens próximos (voto do acusado na deliberação disciplinar e alcance do controle judicial sobre a cassação), e o texto do Código sozinho não os resolve.
+
+### Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)
+
+**Regra:** na deliberação sobre sanção disciplinar por conduta atentatória ou incompatível com o decoro, **não se acolhe o voto do deputado representado** (RICD, art. 180, § 8º). **Quem:** o deputado contra quem corre a representação. **Quando:** na votação em que se decide a sanção dele. **Efeito:** o voto dele não entra na apuração; os demais deputados decidem.
+
+Não confundir com duas regras vizinhas. O § 6º trata do deputado que delibera sobre **causa própria ou interesse individual**: declara-se impedido à Mesa e seu voto vale **em branco apenas para quórum**. O § 7º diz que divergência entre o voto e a orientação da Liderança **não invalida** o voto. E o impedimento patrimonial do art. 18 do Código (matéria que envolva direta e especificamente os interesses patrimoniais do deputado) é outra hipótese, com declaração à Mesa ou à comissão.
+
+**Exemplo:** o deputado representado por perda do mandato comparece à sessão do Plenário e vota contra a própria cassação. O voto não é acolhido. **Contraexemplo:** um colega do mesmo partido, não representado, vota livremente, ainda que a liderança oriente em sentido contrário.
+
+### Renúncia durante o processo (CF, art. 55, § 4º)
+
+**Regra:** se o parlamentar renunciar enquanto submetido a processo que possa levar à perda do mandato, **os efeitos da renúncia ficam suspensos** até as deliberações finais. **Quem:** deputado ou senador processado nos termos do art. 55. **Efeito:** a renúncia não encerra o processo nem produz vacância imediata. **Limite:** a regra exige processo com possibilidade de **perda do mandato**; não alcança, por exemplo, uma apuração que só poderia terminar em censura.
+
+### Controle judicial da decisão da Casa
+
+**Orientação geral (a conferir em precedente específico antes de citar em prova):** a decisão do Plenário sobre perda do mandato é político-disciplinar e o Judiciário **não reexamina o mérito** da escolha da Casa. Pode, porém, examinar a **legalidade do procedimento**: respeito à Constituição, ao Regimento e ao Código, à ampla defesa e ao contraditório. **Exemplo:** o deputado alega que não foi intimado de ato do Conselho (art. 9º, § 5º); a alegação de vício procedimental é examinável. **Contraexemplo:** o deputado pede ao Judiciário que declare que a conduta não merecia cassação; isso é revisão de mérito.
+
+**Desfiliação partidária:** o texto do Código e da Constituição estudado aqui não trata da desfiliação como causa ou obstáculo do processo por decoro; não tirar conclusão sem a norma específica.
+
+**Testes C/E:** (1) “O voto do deputado representado é acolhido na deliberação do Plenário sobre sua sanção, desde que ele não seja relator.” **Errado.** O art. 180, § 8º, do RICD veda o acolhimento. (2) “A renúncia apresentada durante processo que pode levar à perda do mandato produz vacância imediata e extingue o processo.” **Errado.** Os efeitos ficam suspensos até as deliberações finais (CF, art. 55, § 4º). (3) “O Judiciário pode examinar se houve ampla defesa no processo de decoro, sem substituir o mérito da decisão do Plenário.” **Certo.**
 
 ## Fontes primárias e controle de vigência
 

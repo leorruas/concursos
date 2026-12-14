@@ -1,0 +1,682 @@
+[
+ {
+  "id": "cam-dez14-decb-001",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)"
+  },
+  "conceptId": "voto-do-representado-nao-acolhido",
+  "mechanism": "art-180-par-8",
+  "estimatedDifficulty": "facil",
+  "questionType": "reconhecimento",
+  "cognitiveOperation": "reconhecimento",
+  "statement": "Na deliberação do Plenário sobre sanção disciplinar por conduta atentatória ou incompatível com o decoro, fica excluído da apuração o voto do deputado representado, mesmo que ele esteja presente e vote.",
+  "correctAnswer": "C",
+  "explanation": "O art. 180, § 8º, do RICD manda não acolher o voto do deputado representado na deliberação sobre a sanção que lhe é imposta. A regra vale para sanções por ato atentatório ou incompatível com o decoro. O deputado pode estar presente e defender-se (art. 15 do Código), mas o voto dele não entra na apuração.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 0, 1, 0, 2, 0, 0, 0, 0, 1; soma 4. Eixos dominantes: base normativa e densidade e extensão.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-002",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)"
+  },
+  "conceptId": "voto-do-representado-nao-acolhido",
+  "mechanism": "voto-de-colega-do-partido",
+  "estimatedDifficulty": "media",
+  "questionType": "aplicacao",
+  "cognitiveOperation": "aplicação",
+  "statement": "O Plenário da Câmara vota a perda do mandato da deputada Clara. O deputado Pedro, do mesmo partido de Clara, comparece à votação.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO voto do deputado Pedro, colega de partido do representado, também não é acolhido na votação da sanção, pois o impedimento se estende aos integrantes da mesma agremiação.",
+  "correctAnswer": "E",
+  "explanation": "O § 8º do art. 180 do RICD alcança apenas o **deputado representado**, e não seus colegas de partido. Pedro vota normalmente, ainda que sua liderança oriente em sentido contrário, porque divergência da orientação não invalida o voto (§ 7º). Estender o impedimento ao partido cria regra inexistente.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 1, 2, 0, 2, 1, 1, 0, 0, 2; soma 9. Eixos dominantes: densidade e extensão e base normativa.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-003",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)"
+  },
+  "conceptId": "causa-propria-voto-em-branco",
+  "mechanism": "art-180-par-6",
+  "estimatedDifficulty": "media",
+  "questionType": "distincao",
+  "cognitiveOperation": "distinção",
+  "statement": "No processo ético-disciplinar da Câmara dos Deputados, o deputado que delibera sobre causa própria ou assunto de interesse individual deve declarar-se impedido à Mesa, e seu voto é considerado em branco apenas para efeito de quórum.",
+  "correctAnswer": "C",
+  "explanation": "O art. 180, § 6º, do RICD trata do impedimento por **interesse próprio**: o deputado se declara impedido à Mesa, e o voto conta em branco **só para quórum**. É regra diferente do § 8º, que não acolhe o voto do representado em sanção disciplinar. As duas protegem a imparcialidade, com técnicas distintas.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 1, 1, 0, 2, 1, 0, 0, 1, 1; soma 7. Eixos dominantes: base normativa e operação cognitiva.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-004",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)"
+  },
+  "conceptId": "orientacao-de-lideranca-nao-invalida",
+  "mechanism": "art-180-par-7",
+  "estimatedDifficulty": "media",
+  "questionType": "distincao",
+  "cognitiveOperation": "distinção",
+  "statement": "Segundo o Código de Ética e Decoro Parlamentar da Câmara dos Deputados, o voto do deputado que diverge da orientação de sua Liderança é invalidado e deve ser desconsiderado na apuração do resultado, inclusive nas deliberações sobre sanção disciplinar.",
+  "correctAnswer": "E",
+  "explanation": "Pelo art. 180, § 7º, do RICD, a divergência entre o voto e a orientação da Liderança **não invalida** o voto. O voto só é desconsiderado nas hipóteses específicas, como a do representado (§ 8º) ou o impedimento por causa própria (§ 6º). Orientação partidária e regra disciplinar são situações distintas.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 1, 1, 0, 2, 1, 0, 0, 1, 1; soma 7. Eixos dominantes: base normativa e operação cognitiva.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-005",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)"
+  },
+  "conceptId": "representado-presente-nao-vota",
+  "mechanism": "presenca-sem-voto",
+  "estimatedDifficulty": "media",
+  "questionType": "aplicacao",
+  "cognitiveOperation": "aplicação",
+  "statement": "O deputado Raul é representado por quebra de decoro e comparece à sessão do Plenário em que se delibera sobre a sanção. Ele pretende defender-se e votar.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA presença de Raul no Plenário é possível, e a defesa pode ser feita por ele ou por advogado, mas seu voto na deliberação é desconsiderado.",
+  "correctAnswer": "C",
+  "explanation": "O representado pode defender-se em todas as fases, inclusive no Plenário, pessoalmente, por advogado ou por parlamentar indicado que não integre o Conselho (art. 15 do Código). Ter voz na defesa não dá voto: o art. 180, § 8º, do RICD veda acolher o voto do representado na sanção disciplinar.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 1, 2, 0, 2, 0, 1, 0, 0, 2; soma 8. Eixos dominantes: densidade e extensão e base normativa.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-006",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)"
+  },
+  "conceptId": "impedimento-patrimonial-versus-voto-do-representado",
+  "mechanism": "tres-regras-vizinhas",
+  "estimatedDifficulty": "dificil",
+  "questionType": "integracao",
+  "cognitiveOperation": "integração",
+  "statement": "A regra que veda o voto do deputado representado em sanção disciplinar e a que exige declaração de impedimento por interesses patrimoniais são a mesma, apenas aplicadas em momentos diferentes do processo.",
+  "correctAnswer": "E",
+  "explanation": "São regras distintas. O art. 180, § 8º, do RICD veda o voto do **representado** na deliberação sobre a **sanção**. O art. 18 do Código exige que o deputado declare **impedimento** quando a matéria envolva direta e especificamente seus **interesses patrimoniais**, mediante declaração à Mesa ou à comissão. Mudam o fato, o momento e o mecanismo.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 2, 1, 0, 2, 1, 0, 2, 1, 1; soma 10. Eixos dominantes: operação cognitiva e base normativa.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-007",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)"
+  },
+  "conceptId": "voto-do-representado-nao-acolhido",
+  "mechanism": "quorum-sem-o-voto",
+  "estimatedDifficulty": "media",
+  "questionType": "aplicacao",
+  "cognitiveOperation": "aplicação",
+  "statement": "Excluído o voto do representado, a maioria absoluta exigida para a perda do mandato continua calculada sobre os membros da Casa, e a perda só se aprova com ao menos 257 votos favoráveis dos demais deputados.",
+  "correctAnswer": "C",
+  "explanation": "O quórum da perda do mandato é a **maioria absoluta dos membros da Casa** (257 de 513), em votação ostensiva (CF, art. 55, § 2º). O § 8º do art. 180 apenas retira o voto do representado da apuração; não reduz o número de membros nem o mínimo de votos favoráveis.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 1, 1, 1, 1, 0, 0, 0, 0, 1; soma 5. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-008",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Voto do deputado representado (RICD, art. 180, §§ 6º a 8º)"
+  },
+  "conceptId": "voto-do-representado-nao-acolhido",
+  "mechanism": "suspensao-do-mandato",
+  "estimatedDifficulty": "media",
+  "questionType": "aplicacao",
+  "cognitiveOperation": "aplicação",
+  "statement": "No regime de decoro parlamentar da Câmara dos Deputados, o voto do deputado representado é acolhido na votação da suspensão do exercício do mandato, pois a vedação do art. 180, § 8º, se restringe às deliberações sobre perda do mandato.",
+  "correctAnswer": "E",
+  "explanation": "O § 8º do art. 180 refere-se à deliberação sobre **sanção disciplinar** por conduta atentatória ou incompatível com o decoro, o que inclui a suspensão do exercício do mandato e a de prerrogativas, além da perda. Não se limita à cassação.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 1, 1, 1, 1, 1, 0, 0, 0, 1; soma 6. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-009",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Renúncia durante o processo (CF, art. 55, § 4º)",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Renúncia durante o processo (CF, art. 55, § 4º)"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Renúncia durante o processo (CF, art. 55, § 4º)"
+  },
+  "conceptId": "renuncia-suspende-efeitos",
+  "mechanism": "renuncia-extingue-processo",
+  "estimatedDifficulty": "media",
+  "questionType": "aplicacao",
+  "cognitiveOperation": "aplicação",
+  "statement": "O deputado Hélio responde a processo por perda do mandato por quebra de decoro no Conselho de Ética. Antes da votação, apresenta renúncia por escrito.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA renúncia de Hélio, apresentada durante o processo, produz vacância imediata do cargo e extingue o processo por quebra de decoro por perda de objeto.",
+  "correctAnswer": "E",
+  "explanation": "Pelo art. 55, § 4º, da Constituição, a renúncia apresentada durante processo que possa levar à perda do mandato tem os **efeitos suspensos** até as deliberações finais. Não há vacância imediata nem extinção por perda de objeto. A Casa conclui o processo.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 1, 2, 0, 1, 1, 1, 0, 0, 2; soma 8. Eixos dominantes: densidade e extensão e custo de tempo.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-010",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Renúncia durante o processo (CF, art. 55, § 4º)",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Renúncia durante o processo (CF, art. 55, § 4º)"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Renúncia durante o processo (CF, art. 55, § 4º)"
+  },
+  "conceptId": "renuncia-so-com-possibilidade-de-perda",
+  "mechanism": "limite-da-suspensao",
+  "estimatedDifficulty": "media",
+  "questionType": "aplicacao",
+  "cognitiveOperation": "aplicação",
+  "statement": "A deputada Dora responde a procedimento por perturbação da ordem de sessão (art. 5º, I), punível apenas com censura verbal. Ela renuncia ao mandato.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nA suspensão dos efeitos da renúncia do art. 55, § 4º, alcança apenas processo com possibilidade de perda do mandato, e a apuração que só poderia terminar em censura fica fora da regra.",
+  "correctAnswer": "C",
+  "explanation": "A suspensão da renúncia depende de **processo que possa levar à perda do mandato**. Uma apuração que, pela conduta, só poderia levar à censura verbal ou escrita não preenche o requisito. Por isso, a renúncia de Dora produz seus efeitos normais.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 1, 2, 1, 1, 0, 1, 0, 0, 2; soma 8. Eixos dominantes: densidade e extensão e custo de tempo.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-011",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Renúncia durante o processo (CF, art. 55, § 4º)",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Renúncia durante o processo (CF, art. 55, § 4º)"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Renúncia durante o processo (CF, art. 55, § 4º)"
+  },
+  "conceptId": "renuncia-suspende-efeitos",
+  "mechanism": "renuncia-e-suplente",
+  "estimatedDifficulty": "media",
+  "questionType": "aplicacao",
+  "cognitiveOperation": "aplicação",
+  "statement": "Acerca do procedimento disciplinar por quebra de decoro na Câmara dos Deputados, enquanto os efeitos da renúncia estiverem suspensos, o suplente deve ser convocado de imediato, porque o titular manifestou vontade de deixar o cargo.",
+  "correctAnswer": "E",
+  "explanation": "Com os efeitos da renúncia suspensos (CF, art. 55, § 4º), o titular continua com o mandato até as deliberações finais. Não há vaga a preencher, e a convocação do suplente depende de hipótese própria, como suspensão superior a 120 dias (art. 14, § 2º, do Código). A vontade de renunciar, isolada, não cria vaga.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 1, 1, 0, 1, 1, 0, 0, 0, 1; soma 5. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-012",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Renúncia durante o processo (CF, art. 55, § 4º)",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Renúncia durante o processo (CF, art. 55, § 4º)"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Renúncia durante o processo (CF, art. 55, § 4º)"
+  },
+  "conceptId": "renuncia-nao-impede-ressarcimento",
+  "mechanism": "efeitos-da-renuncia",
+  "estimatedDifficulty": "dificil",
+  "questionType": "integracao",
+  "cognitiveOperation": "integração",
+  "statement": "A renúncia do deputado preserva o dever de ressarcir ao erário vantagens indevidas oriundas de recursos públicos, previsto no art. 10, § 3º, do Código, que é distinto da pena disciplinar.",
+  "correctAnswer": "C",
+  "explanation": "O ressarcimento do art. 10, § 3º, é reparação do dano ao erário, e não pena disciplinar. Por isso, não depende de o deputado manter o mandato. A renúncia pode alterar o destino da sanção política, mas o dever de reparar o dano é independente.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 2, 1, 1, 1, 1, 0, 2, 0, 1; soma 9. Eixos dominantes: operação cognitiva e amplitude conceitual.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-013",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Renúncia durante o processo (CF, art. 55, § 4º)",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Renúncia durante o processo (CF, art. 55, § 4º)"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Renúncia durante o processo (CF, art. 55, § 4º)"
+  },
+  "conceptId": "renuncia-versus-perda-por-faltas",
+  "mechanism": "mesa-declara-ou-plenario-decide",
+  "estimatedDifficulty": "media",
+  "questionType": "distincao",
+  "cognitiveOperation": "distinção",
+  "statement": "No processo ético-disciplinar da Câmara dos Deputados, a renúncia suspensa por processo de decoro difere da perda do mandato por faltas, que é declarada pela Mesa nos termos do art. 55, III e § 3º, da Constituição.",
+  "correctAnswer": "C",
+  "explanation": "A perda por quebra de decoro (art. 55, II) é decidida pelo Plenário por maioria absoluta. A perda por faltas (III) é **declarada pela Mesa**, assegurada defesa (§ 3º). O § 4º cuida da renúncia durante processo de perda, e não da forma de declarar cada hipótese.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 1, 1, 1, 1, 1, 0, 0, 1, 1; soma 7. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-014",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Renúncia durante o processo (CF, art. 55, § 4º)",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Renúncia durante o processo (CF, art. 55, § 4º)"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Renúncia durante o processo (CF, art. 55, § 4º)"
+  },
+  "conceptId": "renuncia-suspende-efeitos",
+  "mechanism": "renuncia-e-vacancia",
+  "estimatedDifficulty": "media",
+  "questionType": "distincao",
+  "cognitiveOperation": "distinção",
+  "statement": "Segundo o Código de Ética e Decoro Parlamentar da Câmara dos Deputados, a suspensão dos efeitos da renúncia vale somente para processos por quebra de decoro, excluídos os demais processos de perda do mandato previstos no art. 55.",
+  "correctAnswer": "E",
+  "explanation": "O art. 55, § 4º, refere-se a processo que possa levar à perda do mandato **nos termos do art. 55**, e não apenas ao de decoro. Limitar a regra ao decoro cria restrição que o texto não traz, e a renúncia fica suspensa também nas demais hipóteses de perda decididas pela Casa.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 1, 1, 1, 1, 1, 0, 0, 1, 1; soma 7. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-015",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Controle judicial da decisão da Casa",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Controle judicial da decisão da Casa"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Controle judicial da decisão da Casa"
+  },
+  "conceptId": "controle-judicial-legalidade",
+  "mechanism": "merito-versus-procedimento",
+  "estimatedDifficulty": "media",
+  "questionType": "distincao",
+  "cognitiveOperation": "distinção",
+  "statement": "O Judiciário pode examinar a regularidade do procedimento do processo de decoro, como a ampla defesa e o contraditório, preservando o juízo de mérito do Plenário sobre a perda do mandato.",
+  "correctAnswer": "C",
+  "explanation": "Pela orientação geral da jurisprudência, o Judiciário controla a **legalidade do procedimento** (Constituição, Regimento, Código, ampla defesa e contraditório), mas não reexamina o **mérito** da decisão político-disciplinar do Plenário. A distinção entre vício de procedimento e discordância de mérito decide o item. Conferir precedente específico antes de citar em prova.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 1, 1, 0, 0, 1, 0, 0, 1, 1; soma 5. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-016",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Controle judicial da decisão da Casa",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Controle judicial da decisão da Casa"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Controle judicial da decisão da Casa"
+  },
+  "conceptId": "controle-judicial-legalidade",
+  "mechanism": "revisao-de-merito",
+  "estimatedDifficulty": "media",
+  "questionType": "aplicacao",
+  "cognitiveOperation": "aplicação",
+  "statement": "O Plenário da Câmara decidiu pela perda do mandato do deputado Álvaro, em votação ostensiva e por maioria absoluta, após processo regular. Álvaro pede ao Judiciário que reavalie a gravidade da conduta.\n\nCom base na situação hipotética apresentada, julgue o item a seguir.\n\nO Judiciário pode declarar que a conduta de Álvaro não merecia a cassação e restabelecer o mandato com base nessa avaliação de mérito.",
+  "correctAnswer": "E",
+  "explanation": "Rever se a conduta merecia a cassação é **juízo de mérito político-disciplinar**, reservado ao Plenário. O Judiciário examina a legalidade do procedimento, e não substitui o julgamento da Casa. Se a alegação fosse falta de intimação ou de defesa, o controle seria possível.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 1, 2, 0, 0, 1, 1, 0, 0, 2; soma 7. Eixos dominantes: densidade e extensão e custo de tempo.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-017",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Controle judicial da decisão da Casa",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Controle judicial da decisão da Casa"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Controle judicial da decisão da Casa"
+  },
+  "conceptId": "controle-judicial-legalidade",
+  "mechanism": "vicio-de-intimacao",
+  "estimatedDifficulty": "facil",
+  "questionType": "aplicacao",
+  "cognitiveOperation": "aplicação",
+  "statement": "No regime de decoro parlamentar da Câmara dos Deputados, a alegação de falta de intimação do representado em ato do Conselho, em violação ao art. 9º, § 5º, do Código, é vício de procedimento passível de exame pelo Judiciário.",
+  "correctAnswer": "C",
+  "explanation": "O art. 9º, § 5º, manda intimar o representado de todos os atos do Conselho. A falta de intimação atinge o contraditório e a ampla defesa, e por isso é **vício procedimental**, examinável pelo Judiciário, ao contrário da discordância sobre o mérito da decisão.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 1, 1, 0, 1, 0, 0, 0, 0, 1; soma 4. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-018",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Controle judicial da decisão da Casa",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Controle judicial da decisão da Casa"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Controle judicial da decisão da Casa"
+  },
+  "conceptId": "controle-judicial-legalidade",
+  "mechanism": "ccjc-versus-judiciario",
+  "estimatedDifficulty": "media",
+  "questionType": "distincao",
+  "cognitiveOperation": "distinção",
+  "statement": "Acerca do procedimento disciplinar por quebra de decoro na Câmara dos Deputados, o controle da CCJC sobre o processo de decoro e o controle judicial têm o mesmo alcance: ambos reexaminam o mérito da acusação e a credibilidade das testemunhas.",
+  "correctAnswer": "E",
+  "explanation": "A CCJC examina apenas **vícios constitucionais, regimentais e do Código** apontados no recurso (arts. 13, IV, e 14, § 4º, VII), sem reexaminar o mérito fático. O controle judicial também se limita à legalidade do procedimento, sem substituir o mérito da decisão. Nenhum dos dois é revisão de mérito.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 1, 1, 0, 0, 1, 0, 0, 1, 1; soma 5. Eixos dominantes: operação cognitiva e densidade e extensão.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-019",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "Controle judicial da decisão da Casa",
+  "theoryRefs": [
+   "article:art-5b41764164052519#Controle judicial da decisão da Casa"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "Controle judicial da decisão da Casa"
+  },
+  "conceptId": "controle-judicial-legalidade",
+  "mechanism": "imunidade-e-controle",
+  "estimatedDifficulty": "dificil",
+  "questionType": "integracao",
+  "cognitiveOperation": "integração",
+  "statement": "O fato de o mérito da cassação ficar com o Plenário não imuniza as violações de procedimento, pois ampla defesa e contraditório são garantias que podem ser examinadas pelo Judiciário.",
+  "correctAnswer": "C",
+  "explanation": "O Judiciário não revê o mérito político-disciplinar, mas garante o cumprimento da Constituição e do devido processo no processo de decoro. Limitar o controle ao mérito não equivale a imunizar o procedimento.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 2, 1, 0, 0, 1, 0, 2, 0, 0; soma 6. Eixos dominantes: operação cognitiva e amplitude conceitual.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ },
+ {
+  "id": "cam-dez14-decb-020",
+  "concursoId": "camara-2026",
+  "subjectId": "etica-publica",
+  "unitId": "decoro-parlamentar",
+  "examPart": "P2",
+  "editalRef": "14.2.4 / Processo Legislativo e Regimento Interno / 7 / Código de Ética e Decoro Parlamentar",
+  "format": "CE",
+  "origin": "inedita",
+  "articleId": "art-5b41764164052519",
+  "section": "11. Voto do representado, renúncia e controle judicial do processo de decoro",
+  "theoryRefs": [
+   "article:art-5b41764164052519#11. Voto do representado, renúncia e controle judicial do processo de decoro"
+  ],
+  "source": {
+   "path": "3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara.md",
+   "section": "11. Voto do representado, renúncia e controle judicial do processo de decoro"
+  },
+  "conceptId": "desfiliacao-fora-do-escopo",
+  "mechanism": "norma-especifica",
+  "estimatedDifficulty": "facil",
+  "questionType": "precisao-normativa",
+  "cognitiveOperation": "precisão normativa",
+  "statement": "No processo ético-disciplinar da Câmara dos Deputados, a desfiliação partidária do deputado representado extingue o processo por quebra de decoro, pois a representação pressupõe vínculo com o partido autor.",
+  "correctAnswer": "E",
+  "explanation": "Nenhuma norma do Código ou do art. 55 da Constituição estudadas aqui liga a desfiliação ao fim do processo por decoro. A representação parte da Mesa ou de partido com representação no Congresso, e o processo, uma vez instaurado, não pode ser retirado pelo autor (art. 14, § 5º). Sem norma específica, não se conclui pela extinção.",
+  "difficultyRationale": "Matriz de nove eixos, pontuação editorial: 0, 1, 0, 1, 1, 0, 0, 0, 0; soma 3. Eixos dominantes: densidade e extensão e base normativa.",
+  "calibration": {
+   "type": "autoral-padrao-cebraspe",
+   "reason": "Item autoral de 14/12/2026 sobre decoro parlamentar; sem pareamento individual com questão oficial identificada nem evidência de calibração competitiva."
+  },
+  "reviewStatus": "revisada-ia",
+  "reviewEvidence": "Redigida e conferida por IA em 14/12/2026 contra a teoria do repositório (artigo canônico do Código de Ética); sem revisão humana especializada (projeto conduzido com IA)."
+ }
+]

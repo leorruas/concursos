@@ -14,7 +14,7 @@ aliases:
 
 # Medidas provisórias: apreciação no Congresso e Resolução nº 1/2002-CN
 
-**Câmara dos Deputados 2026: Divulgação Institucional, Cebraspe.** A **Resolução nº 1/2002-CN** integra o Regimento Comum e disciplina a apreciação de **medidas provisórias (MPs)** editadas pelo Presidente da República com força de lei, nos termos do **art. 62 da Constituição**. Fontes prioritárias: [texto atualizado da Câmara](https://www2.camara.leg.br/legin/fed/rescon/2002/resolucao-1-8-maio-2002-497942-normaatualizada-pl.html), [registro oficial do Senado e decisões judiciais relacionadas](https://legis.senado.leg.br/norma/561120), [Constituição atualizada](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html).
+**Câmara dos Deputados 2026: Divulgação Institucional, Cebraspe (P2, Processo Legislativo, item 6.3).** A **Resolução nº 1/2002-CN** integra o Regimento Comum e disciplina a apreciação de **medidas provisórias (MPs)** editadas pelo Presidente da República com força de lei, nos termos do **art. 62 da Constituição**. Fontes prioritárias: [texto atualizado da Câmara](https://www2.camara.leg.br/legin/fed/rescon/2002/resolucao-1-8-maio-2002-497942-normaatualizada-pl.html), [registro oficial do Senado e decisões judiciais relacionadas](https://legis.senado.leg.br/norma/561120), [Constituição atualizada](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html).
 
 ## Núcleo do conceito
 
@@ -42,7 +42,7 @@ O **Ato do Presidente do Congresso Nacional nº 1/2023**, formalizado em março 
 
 | Etapa | Dispositivo e prazo | Sujeito/efeito |
 | :--- | :--- | :--- |
-| **Publicação da MP no DOU** | Art. 1º; CF art. 62 | Ato normativo presidencial **com força de lei**, pendente de apreciação |
+| **Publicação da MP no Diário Oficial da União (DOU)** | Art. 1º; CF art. 62 | Ato normativo presidencial **com força de lei**, pendente de apreciação |
 | **Envio ao Congresso** | Art. 2º, § 1º, **no dia da publicação** | Texto, mensagem e motivação |
 | **Avulsos e designação** | Art. 2º, **48 horas** depois da publicação | **Presidência da Mesa do Congresso** publica, distribui e designa comissão mista |
 | **Indicação de membros** | Art. 2º, § 4º, **até 12h do dia seguinte** à publicação | **Lideranças** indicam; Presidente designa se não houver indicação |
@@ -53,7 +53,7 @@ O **Ato do Presidente do Congresso Nacional nº 1/2023**, formalizado em março 
 
 **Presidência e relatoria:** a Presidência da comissão mista alterna-se entre as Casas; o **relator deve pertencer à Casa diversa da do Presidente**, e o **relator revisor** pertence à Casa diversa da do relator (art. 3º, §§ 1º–4º). **Presidente e Vice-Presidentes** da comissão devem ser de Casas diferentes. **Relator revisor não é o mesmo que segundo relator simultâneo votando parecer autônomo**: sua função se exerce na Casa diversa.
 
-**Crédito extraordinário:** quando a MP abre crédito extraordinário à LOA, o **art. 2º, § 6º**, remete exame e parecer à **CMO** da CF art. 166, § 1º, com prazos e rito da Resolução. É exceção à comissão mista constituída individualmente para cada MP, mas **não dispensa controle de adequação orçamentária**.
+**Crédito extraordinário:** quando a MP abre crédito extraordinário no orçamento anual, o **art. 2º, § 6º**, remete exame e parecer à **Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO)**, prevista no art. 166, § 1º, da Constituição, com prazos e rito da Resolução. É exceção à comissão mista constituída individualmente para cada MP, mas **não dispensa controle de adequação orçamentária**.
 
 **Emenda:** é vedado conteúdo estranho à MP (art. 4º, § 4º). O Presidente da comissão faz **indeferimento liminar**; o autor pode recorrer com **apoio de três membros**, e o Plenário da comissão decide **por maioria simples**, sem discussão ou encaminhamento de votação (art. 4º, § 5º).
 
@@ -61,7 +61,7 @@ O **Ato do Presidente do Congresso Nacional nº 1/2023**, formalizado em março 
 
 ## 2. Parecer, admissibilidade e PLV: art. 5º
 
-O parecer da comissão mista considera os **pressupostos de relevância e urgência**, a **compatibilidade constitucional**, a **adequação orçamentária e financeira** e o **mérito da matéria**. O **art. 5º, § 1º**, vincula o exame orçamentário a receitas e despesas, **LRF**, PPA, LDO e LOA. Mesmo que identifique problemas de admissibilidade, a comissão **se pronuncia também sobre o mérito** (§ 2º).
+O parecer da comissão mista considera os **pressupostos de relevância e urgência**, a **compatibilidade constitucional**, a **adequação orçamentária e financeira** e o **mérito da matéria**. O **art. 5º, § 1º**, vincula o exame orçamentário a receitas e despesas, à **Lei de Responsabilidade Fiscal (LRF)**, ao **Plano Plurianual (PPA)**, à **Lei de Diretrizes Orçamentárias (LDO)** e à **Lei Orçamentária Anual (LOA)**. Mesmo que identifique problemas de admissibilidade, a comissão **se pronuncia também sobre o mérito** (§ 2º).
 
 Se houver emenda para **sanar inconstitucionalidade ou inadequação financeira**, sua votação ocorre primeiro (§ 3º). A comissão pode recomendar **aprovação, aprovação parcial, alteração ou rejeição**; se modificar o conteúdo, apresenta **projeto de lei de conversão (PLV)** e, conforme o caso, projeto de **decreto legislativo** para disciplinar relações jurídicas decorrentes da vigência de trechos suprimidos ou alterados (§ 4º).
 
@@ -89,7 +89,7 @@ Modificada a MP pelo Senado, o texto volta à **Câmara**, na forma de emenda pa
 | **Recesso do Congresso** | **Suspende os prazos**, sem retirar eficácia da MP (art. 18; CF art. 62, § 4º) | Não suspende automaticamente os efeitos materiais da MP |
 | **Perda de eficácia/rejeição** | CF art. 62, §§ 3º e 11; resolução art. 11 | Não apaga, por si, todas as relações jurídicas constituídas |
 
-**Regime de urgência aos 45 dias:** a expressão “sobresta todas as deliberações legislativas” é lida conforme a Constituição e a jurisprudência do STF, que diferencia **matérias passíveis de disciplina por MP** daquelas constitucionalmente excluídas. A norma literal e os limites interpretativos devem ser estudados em conjunto, evitando dizer que qualquer votação de toda e qualquer espécie fica paralisada em qualquer hipótese.
+**Regime de urgência aos 45 dias:** a expressão “sobresta todas as deliberações legislativas” é lida conforme a Constituição e a jurisprudência do STF, que diferencia **matérias passíveis de disciplina por MP** daquelas constitucionalmente excluídas. No [MS 27.931](https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?classe=MS&numero=27931), o STF confirmou a interpretação da Câmara de que, nas suas sessões deliberativas ordinárias, o bloqueio alcança projetos de lei ordinária sobre matéria que poderia ser tratada por MP. Por exemplo, a urgência de uma MP não impede a votação de uma proposta de emenda à Constituição ou de um projeto de lei complementar.
 
 **Reedição na mesma sessão legislativa:** a **CF art. 62, § 10**, proíbe a reedição, na mesma sessão legislativa, de MP **rejeitada** ou que tenha **perdido eficácia por decurso de prazo**. Não confundir **prorrogação automática da mesma MP** com **reedição por ato presidencial novo**.
 
@@ -215,7 +215,7 @@ Na CPMI, a soma é **198 assinaturas**, mas **não basta atingir a soma**: preci
 
 ## Relações, tensões e heurísticas
 
-**Três pares decisivos:** **MP original × PLV** (promulgação pela Mesa × sanção presidencial); **urgência aos 45 dias × perda de eficácia após prazo de vigência**; **prorrogar a mesma MP × reeditá-la**. **Comissão mista de MP (12+12) ≠ comissão mista comum (11+11) ≠ Comissão Representativa no recesso (7+16).**
+**Três pares decisivos:** **MP original × PLV** (promulgação pela Mesa × sanção presidencial); **urgência aos 45 dias × perda de eficácia após prazo de vigência**; **prorrogar a mesma MP × reeditá-la**. **Comissão mista de MP (12 por Casa mais uma vaga por Casa para minorias) ≠ comissão mista comum (11 por Casa) ≠ Comissão Representativa no recesso (7 senadores e 16 deputados).**
 
 **Linha de tempo:** publicação → 48 horas para designação → instalação em 24 horas → emendas nos seis primeiros dias → comissão mista instrui → Câmara → Senado → eventual retorno à Câmara → promulgação **ou** sanção conforme resultado; vigência inicial 60 dias + uma prorrogação de 60, com suspensão dos prazos durante o recesso.
 
@@ -225,7 +225,7 @@ Na CPMI, a soma é **198 assinaturas**, mas **não basta atingir a soma**: preci
 
 ## Fontes primárias
 
-- [Câmara dos Deputados, Resolução nº 1/2002-CN, texto atualizado, arts. 1º–23](https://www2.camara.leg.br/legin/fed/rescon/2002/resolucao-1-8-maio-2002-497942-normaatualizada-pl.html), consultada em 09/11/2026.
+- [Câmara dos Deputados, Resolução nº 1/2002-CN, texto atualizado, arts. 1º–23](https://www2.camara.leg.br/legin/fed/rescon/2002/resolucao-1-8-maio-2002-497942-normaatualizada-pl.html).
 - [Senado Federal, registro normativo e observação sobre ADI 5.127](https://legis.senado.leg.br/norma/561120).
 - [Constituição Federal de 1988, art. 62 e art. 167, § 3º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html).
 - [Congresso Nacional: Regimento Comum e resoluções conexas](https://www.congressonacional.leg.br/legislacao-e-publicacoes/regimento-do-congresso-nacional).

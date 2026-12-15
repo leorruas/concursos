@@ -469,7 +469,8 @@ async function updateSuggestions(){
  renderSuggestions();
  if(!loggedIn||!exam||exam==='dataprev-2026')return;
  try{
-  const response=await fetch('/v1/study/unified?concurso='+encodeURIComponent(exam),{
+  // view=adaptive pede só as recomendações; o histórico completo fica para Meus resultados.
+  const response=await fetch('/v1/study/unified?concurso='+encodeURIComponent(exam)+'&view=adaptive',{
    cache:'no-store',credentials:'same-origin'
   });
   if(!response.ok)return;
@@ -730,7 +731,9 @@ async function sync(a){
  try{
   await postQuizAttempts([a]);
   $('qs-sync').textContent='Resposta sincronizada no histórico privado.';
-  toggle('qs-sync-retry',pendingQuizAnswers().length>0);
+  // Se uma resposta anterior ficou para trás, o servidor voltou a responder: envia as pendentes sem esperar um clique.
+  if(pendingQuizAnswers().length>0)void syncPending();
+  else toggle('qs-sync-retry',false);
  }catch(error){showSyncFailure(error,Math.max(1,pendingQuizAnswers().length));}
 }
 function answer(ev){
@@ -914,8 +917,22 @@ function showSyncFailure(error,count){
  toggle('qs-login',true);
  toggle('qs-sync-retry',true);
 }
+// Falhas passageiras do servidor (5xx) ou da rede são repetidas antes de aparecerem como erro.
+// O envio é idempotente: o D1 usa a chave usuário + tentativa, então repetir não duplica respostas.
+const QUIZ_SYNC_RETRY_MS=[1500,4000];
 async function postQuizAttempts(attempts){
- const r=await fetch('/v1/study/quiz',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-Quiz-Sync':'1'},body:JSON.stringify({version:1,attempts:attempts.map(quizSyncAttempt)})});
+ const body=JSON.stringify({version:1,attempts:attempts.map(quizSyncAttempt)});
+ let r;
+ for(let attempt=0;;attempt++){
+  let failure;
+  try{
+   r=await fetch('/v1/study/quiz',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-Quiz-Sync':'1'},body});
+   if(r.status<500)break;
+   failure=Error('HTTP '+r.status);
+  }catch(error){failure=error instanceof TypeError?Error('sem conexão com o servidor'):error;}
+  if(attempt>=QUIZ_SYNC_RETRY_MS.length)throw failure;
+  await new Promise(resolve=>setTimeout(resolve,QUIZ_SYNC_RETRY_MS[attempt]));
+ }
  if(r.status===401){loggedIn=false;throw Error('Sessão GitHub expirada.');}
  if(!r.ok)throw Error('HTTP '+r.status);
  markSynced(attempts.map(a=>a.id));
@@ -1152,8 +1169,12 @@ async function init(){
   $('qs-concurso').replaceChildren(...options);
   const saved=localStorage.getItem('concurso_ativo_id');
   $('qs-concurso').value=options.some(o=>o.value===saved)?saved:options.find(o=>o.value==='camara-2026')?.value||options[0]?.value||'';
-  updateSubjects();updateSuggestions();toggle('qs-config',true);status('');
-  restoreBatchAfterLogin();resume();offerRecommendedBatch();offerChapterBatch();if(loggedIn)void syncPending();
+  updateSubjects();toggle('qs-config',true);status('');
+  restoreBatchAfterLogin();resume();offerRecommendedBatch();offerChapterBatch();
+  // Envia as respostas pendentes antes de pedir as recomendações: os dois pedidos ao mesmo tempo
+  // disputavam memória no servidor, e as recomendações já consideram o que acabou de ser enviado.
+  if(loggedIn){renderSuggestions();void syncPending().finally(updateSuggestions);}
+  else updateSuggestions();
  }catch(e){status('Não foi possível abrir o banco: '+e.message);}
 }
 init();

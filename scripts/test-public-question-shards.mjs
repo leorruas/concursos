@@ -9,7 +9,7 @@ const bank={version:1,contests:[{id:'camara-2026',dataProva:'2026-01-01'}],
  editalUnits:[{subjectId:'constitucional',unitId:'processo',examPart:'P1'}],questions:[
   {id:'cam-02',concursoId:'camara-2026',subjectId:'constitucional',unitId:'processo',format:'CE',estimatedDifficulty:'media',statement:'Caso dois',correctAnswer:'E',practiceStatus:'supplemental-post-edital'},
   {id:'cam-01',concursoId:'camara-2026',subjectId:'constitucional',unitId:'processo',format:'CE',estimatedDifficulty:'facil',statement:'Caso um',correctAnswer:'C',officialEditalCode:'1',cognitiveOperation:'aplicação',annulled:true},
-  {id:'cgu-01',concursoId:'cgu-2026',subjectId:'auditoria',unitId:'evidencias',format:'CE',statement:'Caso CGU',correctAnswer:'C'}]};
+  {id:'cgu-01',concursoId:'cgu-2026',subjectId:'auditoria',unitId:'evidencias',format:'CE',statement:'Caso CGU',correctAnswer:'C',origin:'inedita',calibration:{type:'autoral-calibrada'}}]};
 const built=buildPublicQuestionShards(bank),index=JSON.parse(built.indexText),analysis=JSON.parse(built.analysisText);
 assert.equal(index.version,1);
 assert.equal(index.questions.length,bank.questions.length);
@@ -28,13 +28,15 @@ assert.equal(analysis.questions[0].i,'cam-02');
 assert.equal(analysis.shardIds[analysis.questions[0].h],index.questions[0].shardId);
 assert.equal(index.questions[0].practiceStatus,'supplemental-post-edital');
 assert.equal(analysis.questions[0].q,'supplemental-post-edital','analysis metadata keeps supplemental practice status');
-assert.deepEqual(analysis.questionDefaults,{o:null,g:null,q:null,x:false});
+assert.deepEqual(analysis.questionDefaults,{o:null,g:null,q:null,x:false,k:null});
 assert.ok(['o','g','x'].every(k=>!Object.hasOwn(analysis.questions[0],k)),'omit only default-valued optional fields');
 assert.ok(!Object.hasOwn(analysis.questions[1],'q'));
 assert.equal(analysis.questions[1].o,'1');
 assert.equal(analysis.questions[1].g,'aplicação');
 assert.equal(analysis.questions[1].x,true);
 assert.deepEqual({...analysis.questionDefaults,...analysis.questions[2]}, {...analysis.questions[2],o:null,g:null,q:null,x:false});
+assert.equal(analysis.calibrationTypes[analysis.questions[2].k],'autoral-calibrada','calibration type travels in the analysis index');
+assert.ok(!Object.hasOwn(analysis.questions[0],'k'),'k omitted when the item has no calibration');
 assert.ok(Buffer.byteLength(built.analysisText)<2500000,'analysis index fits Worker response limit');
 assert.ok(index.questions.every(q=>q.id&&q.shardId&&q.concursoId&&q.subjectId&&q.unitId));
 assert.equal(new Set(index.questions.map(q=>q.id)).size,bank.questions.length);

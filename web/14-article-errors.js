@@ -43,7 +43,13 @@
    const data=await r.json();
    if(!Array.isArray(data.articles))throw Error('histórico incompleto');
    return data;
-  }).catch(()=>({offline:true})).finally(()=>historyRequests.delete(concursoId));
+  }).catch(()=>({offline:true})).then(result=>{
+   // Um histórico carregado serve aos próximos artigos por 2 minutos; abrir cada artigo
+   // pedia de novo o histórico completo ao servidor.
+   if(result.offline||result.unauthorized)historyRequests.delete(concursoId);
+   else setTimeout(()=>{if(historyRequests.get(concursoId)===request)historyRequests.delete(concursoId);},120000);
+   return result;
+  });
   historyRequests.set(concursoId,request);
   return request;
  }

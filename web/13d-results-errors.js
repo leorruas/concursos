@@ -35,9 +35,12 @@
   return rows;
  }
  async function siteReviewRows(exam,simulationIds){
-  const response=await fetch('/v1/study/quiz?concurso='+encodeURIComponent(exam),{credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}});
+  // Reaproveita o pedido que Meus resultados já fez neste carregamento, quando disponível.
+  const response=window.ResultsQuizAttempts?await window.ResultsQuizAttempts(exam):
+   await fetch('/v1/study/quiz?concurso='+encodeURIComponent(exam),{credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}})
+    .then(async r=>({ok:r.ok,data:r.ok?await r.json():null}));
   if(!response.ok)throw Error('Não foi possível consultar as respostas do site.');
-  const data=await response.json();
+  const data=response.data;
   if(data?.version!==1||!Array.isArray(data.attempts))throw Error('Formato de respostas do site incompatível.');
   const reviewRows=data.attempts.filter(a=>a?.concursoId===exam&&(a.result==='incorrect'||
    (a.result==='correct'&&['insecure','guess'].includes(a.confidence))));

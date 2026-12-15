@@ -621,12 +621,10 @@ async function loadRetests(examId,version){
  quizLearningAttempts=null;
  $('results-quiz-learning')?.replaceChildren(el('p','results-caption','Carregando contexto das respostas…'));
  try{
-  const response=await fetch('/v1/study/quiz?concurso='+encodeURIComponent(examId),{
-   credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}
-  });
+  const response=await fetchQuizAttempts(examId,version);
   if(version!==loadVersion)return;
   if(!response.ok)throw Error('histórico indisponível');
-  const data=await response.json();
+  const data=response.data;
   if(data?.version!==1||!Array.isArray(data.attempts))throw Error('histórico incompatível');
   const map=await quizQuestions(examId);
   if(version!==loadVersion)return;
@@ -1596,9 +1594,18 @@ async function load({keepCurrent = false} = {}){
   status.textContent='Consultando histórico do chat e do site…';
  }
  try{
-  const res=await fetch('/v1/study/unified?concurso='+encodeURIComponent(examId),{
-   credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}
-  });
+  // Uma falha passageira do servidor (5xx) ou da rede ganha uma nova tentativa antes de virar erro na tela.
+  let res;
+  for(let attempt=0;;attempt++){
+   try{
+    res=await fetch('/v1/study/unified?concurso='+encodeURIComponent(examId),{
+     credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}
+    });
+    if(res.status<500||attempt>=1)break;
+   }catch(error){if(attempt>=1)throw error;}
+   if(version!==loadVersion)return;
+   await new Promise(resolve=>setTimeout(resolve,2000));
+  }
   if(version!==loadVersion)return;
   if(res.status===401){
    
@@ -1667,6 +1674,19 @@ async function load({keepCurrent = false} = {}){
   }
  }
 }
+// As respostas do site são pedidas uma vez por carregamento e compartilhadas com a aba de erros,
+// que antes repetia o mesmo pedido ao servidor ao mesmo tempo.
+let quizAttemptsRequest=null;
+function fetchQuizAttempts(examId,version){
+ if(quizAttemptsRequest?.examId===examId&&quizAttemptsRequest.version===version)return quizAttemptsRequest.promise;
+ const promise=fetch('/v1/study/quiz?concurso='+encodeURIComponent(examId),{
+  credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}
+ }).then(async response=>({ok:response.ok,status:response.status,data:response.ok?await response.json():null}));
+ quizAttemptsRequest={examId,version,promise};
+ promise.catch(()=>{if(quizAttemptsRequest?.promise===promise)quizAttemptsRequest=null;});
+ return promise;
+}
+window.ResultsQuizAttempts=examId=>fetchQuizAttempts(examId,loadVersion);
 $('results-retry').addEventListener('click',()=>void load({keepCurrent:Boolean(current)}));
 const themeButton=$('results-theme');
 function setResultsTheme(theme){

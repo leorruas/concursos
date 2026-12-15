@@ -5,7 +5,7 @@ title: "Opinião pública: formação social, públicos, esfera pública e sonda
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 # Opinião pública: formação social, públicos, esfera pública e sondagens
@@ -67,7 +67,7 @@ Em *Public Opinion* (**1922**), **Walter Lippmann** investiga como pessoas orien
 
 ### John Dewey: consequências indiretas e constituição de públicos
 
-Em *The Public and Its Problems* (**1927**), **John Dewey** liga a formação de um **público** ao reconhecimento de consequências indiretas de ações que afetam pessoas além das envolvidas inicialmente. Quando essas consequências precisam de atenção e regulação coletiva, emerge um problema público.
+Em [*The Public and Its Problems* (1927), cap. I](https://www.gutenberg.org/files/71000/71000-h/71000-h.htm), **John Dewey** chama de **público** o conjunto de pessoas afetadas por consequências indiretas de ações, quando esses efeitos são relevantes a ponto de exigir atenção coletiva sistemática. Reconhecer os efeitos ajuda essas pessoas a se organizar, mas não é condição para fazer parte do público.
 
 **Problema do autor:** como pessoas afetadas por consequências de ações coletivas podem identificá-las, discuti-las e organizar respostas?
 

@@ -22,7 +22,7 @@ Este mapa mostra as **proposições do art. 100 do Regimento Interno da Câmara*
 **Destino e competência:** PL e PLP seguem, quando cabível, à outra Casa; projetos de resolução da Câmara ficam na própria Casa. PEC e outros projetos têm ritos especiais.
 
 
-**Siglas do mapa:** Projeto de Lei (PL), Projeto de Lei Complementar (PLP), Proposta de Emenda à Constituição (PEC) e Proposta de Fiscalização e Controle (PFC).
+**Siglas do mapa:** Projeto de Lei (PL), Projeto de Lei Complementar (PLP), Proposta de Emenda à Constituição (PEC), Proposta de Fiscalização e Controle (PFC), Comissão de Constituição e Justiça e de Cidadania (CCJC) e Comissão de Finanças e Tributação (CFT).
 
 
 | Camadas / fases | 1. Origem | 2. Recebimento | 3. Instrução | 4. Decisão | 5. Retorno ou encaminhamento | 6. Resultado |
@@ -30,7 +30,7 @@ Este mapa mostra as **proposições do art. 100 do Regimento Interno da Câmara*
 | **Evidências e documentos** | Projeto e justificação | Protocolo, despacho e distribuição | Emendas, voto do relator e parecer | Texto aprovado ou rejeitado | Autógrafo ou texto encaminhado | Norma promulgada/publicada ou arquivamento |
 | **Ações do proponente** | Autor legitimado apresenta texto | Autor acompanha distribuição | Parlamentares apresentam emendas | Deputados deliberam no órgão competente | Casa revisora decide, quando cabível | Autor acompanha resultado |
 | ***Linha de interação*** | ↕ | ↕ | ↕ | ↕ | ↕ | ↕ |
-| **Frontstage: atos e contatos públicos** | Presidente da Câmara dos Deputados recebe proposição | Presidência da Câmara distribui às comissões | Comissões de mérito, CCJC e CFT examinam conforme competência | Comissão conclusiva ou Plenário da Câmara vota | Senado Federal revisa PL/PLP iniciados na Câmara | Presidente da República sanciona/veta leis; Mesa promulga atos de sua competência |
+| **Frontstage: atos e contatos públicos** | Presidente da Câmara dos Deputados recebe proposição | Presidência da Câmara distribui às comissões | Comissões de mérito, CCJC e CFT examinam conforme competência | Comissão conclusiva ou Plenário da Câmara vota | Senado Federal revisa PL/PLP iniciados na Câmara | Presidente da República sanciona ou veta o projeto de lei; o Presidente da Câmara promulga resolução própria, sem sanção (art. 200, § 2º) |
 | ***Linha de visibilidade*** | ··· | ··· | ··· | ··· | ··· | ··· |
 | **Backstage: preparação e análise** | Assessoria verifica a espécie normativa | Secretaria registra e prepara despacho | Relatoria consolida emendas e fundamentos | Serviços legislativos organizam pauta e votação | Secretarias conferem alterações e redação | Serviços elaboram autógrafo e publicações |
 | ***Linha de interação interna*** | ··· | ··· | ··· | ··· | ··· | ··· |
@@ -54,7 +54,7 @@ Este mapa mostra as **proposições do art. 100 do Regimento Interno da Câmara*
 | **Backstage: preparação e análise** | Apoio verifica pertinência e autoria | Serviços vinculam emenda ao processo | Assessoria prepara comparação de redações | Secretaria organiza destaques e votação | Redação final incorpora alterações acolhidas | Registro do texto resultante |
 | ***Linha de interação interna*** | ··· | ··· | ··· | ··· | ··· | ··· |
 | **Processos de suporte** | Sistema de emendas | Numeração e vínculo com proposição principal | Quadro de emendas e parecer | Ata e resultado da votação | Controle de versões | Publicação do texto |
-| **Prazos, marcos e efeitos** | Prazo depende da proposição principal | Emendas em comissões: prazo regimental aplicável ao regime | Em regra, 5 sessões para apresentação em comissão quando aberto o prazo; regras especiais prevalecem | Discussão e votação ocorrem com a proposição principal | Nova análise quando cabível; sem prazo uniforme | Sem prazo próprio de sanção: depende do projeto principal |
+| **Prazos, marcos e efeitos** | Prazo depende da proposição principal | Emendas em comissões: prazo regimental aplicável ao regime | Em projeto conclusivo, 5 sessões da publicação do anúncio na Ordem do Dia das Comissões (art. 119, § 1º) | Discussão e votação ocorrem com a proposição principal | Nova análise quando cabível; sem prazo uniforme | Sem prazo próprio de sanção: depende do projeto principal |
 
 
 ## Indicação (INC): sugestão a outro Poder ou a comissão
@@ -92,7 +92,7 @@ Este mapa mostra as **proposições do art. 100 do Regimento Interno da Câmara*
 | **Backstage: preparação e análise** | Apoio identifica base regimental | Serviços preparam registro | Não se aplica | Serviços de sessão anotam despacho | Serviços organizam consulta | Registro na ata |
 | ***Linha de interação interna*** | ··· | ··· | ··· | ··· | ··· | ··· |
 | **Processos de suporte** | Regimento Interno, art. 114 | Expediente da sessão | Não se aplica | Ata e despacho | Registro do Plenário | Publicação pertinente |
-| **Prazos, marcos e efeitos** | Pedido durante sessão ou expediente cabível | Despacho imediato pelo Presidente da Câmara | Não há instrução por comissão como regra | Decisão imediata, conforme art. 114 | Consulta ao Plenário se indeferimento, nas condições regimentais | Produz providência ou indeferimento, sem prazo de sanção |
+| **Prazos, marcos e efeitos** | Pedido durante sessão ou expediente cabível | Despacho imediato pelo Presidente da Câmara | Não há instrução por comissão como regra | Decisão imediata, conforme art. 114 | Se indeferido, a pedido do autor: consulta ao Plenário por votação simbólica, sem discussão nem encaminhamento (art. 114, parágrafo único) | Produz providência ou indeferimento, sem prazo de sanção |
 
 
 ## Requerimento (REQ): Presidência ouvida a Mesa
@@ -106,12 +106,12 @@ Este mapa mostra as **proposições do art. 100 do Regimento Interno da Câmara*
 | **Evidências e documentos** | Requerimento e objeto do pedido | Despacho da Presidência com oitiva da Mesa | Informação pedida e fundamentos | Deferimento ou indeferimento publicado | Eventual recurso | Resposta, expediente ou decisão final |
 | **Ações do proponente** | Deputado apresenta requerimento escrito | Autor aguarda despacho | Autor delimita informação solicitada | Autor conhece resultado | Autor pode recorrer, se indeferido | Autor recebe informação quando cabível |
 | ***Linha de interação*** | ↕ | ↕ | ↕ | ↕ | ↕ | ↕ |
-| **Frontstage: atos e contatos públicos** | Deputado protocola | Presidente da Câmara ouve a Mesa Diretora | Órgãos técnicos conferem competência | Presidente da Câmara decide | Plenário aprecia recurso, se interposto | Ministro de Estado responde pedido de informação |
+| **Frontstage: atos e contatos públicos** | Deputado protocola | Presidente da Câmara ouve a Mesa Diretora | Órgãos técnicos conferem competência | Presidente da Câmara decide | Plenário decide recurso por votação simbólica, sem discussão, com encaminhamento pelo autor e pelos líderes | Primeiro-Secretário da Câmara encaminha o pedido; Ministro de Estado responde |
 | ***Linha de visibilidade*** | ··· | ··· | ··· | ··· | ··· | ··· |
 | **Backstage: preparação e análise** | Assessoria verifica proibição de consulta sobre propósitos | Secretaria instrui o expediente | Serviços verificam objeto e destinatário | Secretaria prepara publicação | Serviços preparam votação simbólica | Secretaria registra resposta e prazo |
 | ***Linha de interação interna*** | ··· | ··· | ··· | ··· | ··· | ··· |
 | **Processos de suporte** | Regimento Interno, arts. 115 e 116 | Oitiva da Mesa e expediente | Arquivo de solicitações | Diário da Câmara | Atas do Plenário | Correspondência ministerial |
-| **Prazos, marcos e efeitos** | Apresentação escrita | Presidente da Câmara: despacho em até 5 sessões, ouvida a Mesa | Pedido de informação deve referir-se a ato ou fato da competência ministerial | Indeferimento é publicado | Recurso ao Plenário: 5 sessões da publicação do indeferimento | Autoridade destinatária de informação: 30 dias para resposta, nos termos constitucionais |
+| **Prazos, marcos e efeitos** | Apresentação escrita | Presidente da Câmara: despacho em até 5 sessões, ouvida a Mesa | Pedido de informação deve referir-se a ato ou fato da competência ministerial | Indeferimento é publicado | Recurso ao Plenário: 5 sessões da publicação do indeferimento | Ministro: 30 dias para responder. Recusa, não atendimento no prazo ou informação falsa importam crime de responsabilidade (Constituição, art. 50, § 2º; Regimento, art. 116) |
 
 
 ## Requerimento (REQ): deliberação do Plenário
@@ -149,7 +149,7 @@ Este mapa mostra as **proposições do art. 100 do Regimento Interno da Câmara*
 | **Backstage: preparação e análise** | Apoio reúne processo e pareceres anteriores | Consultoria legislativa subsidia relator | Equipe técnica verifica redação e fontes | Serviços registram votos e alterações | Apoio consolida parecer | Publicação e disponibilização |
 | ***Linha de interação interna*** | ··· | ··· | ··· | ··· | ··· | ··· |
 | **Processos de suporte** | Registros de proposições | Agenda de relatoria | Notas técnicas | Ata da comissão | Controle de textos | Banco de pareceres |
-| **Prazos, marcos e efeitos** | Surge após distribuição de outra proposição | Designação do relator conforme regimento | Prazo do relator em regra equivale à metade do prazo da comissão, de forma simultânea | Comissão: 40, 10 ou 5 sessões conforme regime comum, ressalvados ritos especiais | Vista e retorno seguem condições próprias; não há prazo universal para todo parecer | Parecer aprovado integra processo; não é sanção nem lei |
+| **Prazos, marcos e efeitos** | Surge após distribuição de outra proposição | Designação do relator conforme regimento | Prazo do relator em regra equivale à metade do prazo da comissão, de forma simultânea | Comissão: 40, 10 ou 5 sessões conforme regime comum, ressalvados ritos especiais | Vista: 2 sessões, salvo urgência; pedidos simultâneos são atendidos em conjunto, sem vistas sucessivas (art. 57, XVI) | Parecer aprovado integra processo; não é sanção nem lei |
 
 
 ## Recurso (REC): questionamento de decisão regimental
@@ -168,26 +168,26 @@ Este mapa mostra as **proposições do art. 100 do Regimento Interno da Câmara*
 | **Backstage: preparação e análise** | Assessoria identifica fundamento e prazo | Apoio valida assinaturas | Análise de tempestividade e objeto | Secretaria organiza deliberação | Apoio atualiza regime de tramitação | Registro e publicação |
 | ***Linha de interação interna*** | ··· | ··· | ··· | ··· | ··· | ··· |
 | **Processos de suporte** | Decisão e publicação | Sistema de assinaturas | Trilha de documentos | Atas da deliberação | Despacho posterior | Histórico da proposição |
-| **Prazos, marcos e efeitos** | O recurso nasce de decisão anterior | Prazo varia por hipótese; conclusão em comissões: 5 sessões | Publicação ou ciência da decisão marca prazo, conforme hipótese | Plenário decide admissibilidade ou mérito recursal segundo rito | Se acolhido, devolve a matéria à etapa competente | Sem prazo geral único para todos os recursos |
+| **Prazos, marcos e efeitos** | O recurso nasce de decisão anterior | Apreciação conclusiva: recurso em 5 sessões da publicação da proposição e dos pareceres (art. 58, § 1º) | Pelo menos 52 deputados subscrevem; sem recurso provido, o Plenário não reaprecia a matéria | Plenário decide admissibilidade ou mérito recursal segundo rito | Se acolhido, devolve a matéria à etapa competente | Sem prazo geral único para todos os recursos |
 
 
 ## Proposta de fiscalização e controle (PFC)
 
-**Quem pode apresentar:** Deputados e comissões, nos termos regimentais da fiscalização parlamentar; o proponente identifica ato ou tema de fiscalização.
+**Quem pode apresentar:** Qualquer deputado, mesmo que não integre a comissão, pode apresentar a proposta à comissão competente. Deve identificar o ato do Poder Executivo, inclusive da administração indireta, e justificar a providência desejada (art. 61, I).
 
 **Destino e competência:** A comissão competente avalia oportunidade, conveniência e método de fiscalização. A PFC não cria comissão parlamentar de inquérito nem produz lei.
 
 | Camadas / fases | 1. Origem | 2. Recebimento | 3. Instrução | 4. Decisão | 5. Retorno ou encaminhamento | 6. Resultado |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Evidências e documentos** | PFC e objeto fiscalizado | Encaminhamento à comissão | Relatório prévio e plano de fiscalização | Decisão de executar ou encerrar | Evidências, diligências e respostas | Relatório final e recomendações |
-| **Ações do proponente** | Deputado ou comissão formula proposta | Autor encaminha fundamentos | Autor acompanha juízo prévio | Membros deliberam sobre realização | Proponente acompanha diligências | Autor acompanha conclusões |
+| **Ações do proponente** | Deputado formula proposta | Autor encaminha fundamentos | Autor acompanha juízo prévio | Membros deliberam sobre realização | Proponente acompanha diligências | Autor acompanha conclusões |
 | ***Linha de interação*** | ↕ | ↕ | ↕ | ↕ | ↕ | ↕ |
-| **Frontstage: atos e contatos públicos** | Deputado ou comissão apresenta PFC | Presidência encaminha à comissão | Relator analisa oportunidade e método | Comissão decide | Comissão e órgãos de apoio fiscalizam | Comissão aprova relatório e remete a quem compete |
+| **Frontstage: atos e contatos públicos** | Deputado apresenta PFC | Presidência encaminha à comissão | Relator analisa oportunidade e método | Comissão decide sobre o relatório prévio | Se aprovado, o mesmo relator executa o plano; a comissão pode pedir apoio ao Tribunal de Contas da União | Comissão aprova relatório e remete a quem compete |
 | ***Linha de visibilidade*** | ··· | ··· | ··· | ··· | ··· | ··· |
 | **Backstage: preparação e análise** | Assessoria delimita ato e competência | Serviços registram proposição | Apoio técnico prepara plano e escopo | Secretaria providencia atos da comissão | Equipes reúnem informações e evidências | Serviços consolidam achados |
 | ***Linha de interação interna*** | ··· | ··· | ··· | ··· | ··· | ··· |
 | **Processos de suporte** | Regimento Interno, art. 61 | Protocolo e distribuição | Plano de fiscalização | Ata e decisão | Órgãos de controle e documentos | Parecer e relatório final |
-| **Prazos, marcos e efeitos** | Sem prazo geral de apresentação | Recebimento pela comissão competente | Parecer prévio sobre oportunidade, conveniência e método; prazo conforme regimento | Comissão decide se realiza fiscalização | Execução e diligências seguem plano aprovado; sem prazo único | Relatório e encaminhamentos conforme trabalho realizado |
+| **Prazos, marcos e efeitos** | Sem prazo geral de apresentação | Recebimento pela comissão competente | Relatório prévio avalia oportunidade e conveniência e propõe plano e método | Comissão decide se aprova o relatório prévio | Convocações, informações, documentos, diligências e perícias: prazo fixado de pelo menos 10 dias (art. 61, § 2º) | Relatório e encaminhamentos conforme trabalho realizado |
 
 
 ## Aprofundamento

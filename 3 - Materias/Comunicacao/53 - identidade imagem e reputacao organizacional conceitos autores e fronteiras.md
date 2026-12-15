@@ -78,7 +78,7 @@ O modelo articula quatro processos: **refletir (*reflecting*)**, **expressar (*e
 | **Expressing (expressão)** | Como os entendimentos culturais aparecem na identidade? | Cultura alimenta expressão de identidade por símbolos e práticas | Rituais de atendimento tornam visíveis significados compartilhados |
 | **Reflecting (reflexão)** | Como a reflexão sobre identidade participa da cultura? | Reflexão sobre quem a organização é pode contribuir para reproduzir e transformar cultura | Equipes reconsideram pressupostos ao discutir sua missão |
 | **Mirroring (espelhamento)** | Como a percepção de olhares externos afeta a autocompreensão? | Imagens externas, percebidas pelos membros, interferem na identidade | Críticas de usuários levam integrantes a repensar a ideia de eficiência |
-| **Impressing (produção de impressões)** | Como apresentações da identidade procuram afetar imagens externas? | Organização procura projetar características a públicos | Campanha e ações institucionais apresentam compromisso de acesso |
+| **Impressing (produção de impressões)** | Que impressões as expressões da identidade deixam nos públicos? | A identidade expressa em mensagens e práticas repercute nas imagens externas, ainda que de modo diferente do pretendido | A campanha promete acesso, mas um formulário inacessível deixa uma impressão de exclusão |
 
 **Fronteira com uma sequência linear:** os quatro processos **não são etapas cronológicas obrigatórias**. O modelo examina relações recíprocas entre imagem, identidade e cultura. Ele também **não garante** que toda tentativa de impressionar produza a imagem externa desejada.
 

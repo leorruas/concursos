@@ -86,7 +86,7 @@ No composto clássico discutido por Kunsch, a comunicação institucional pode i
 | Categoria | Pergunta | Exemplo | Inferência indevida |
 | :--- | :--- | :--- | :--- |
 | **Stakeholder** | Quem afeta ou é afetado? | Servidores, cidadão usuário, comunidade, órgão de controle | Supor relação de compra obrigatória |
-| **Público em torno de questão** | Quem percebe e age diante de uma consequência? | Moradores que debatem mudança de atendimento | Reduzir à lista de contatos da instituição |
+| **Público em torno de questão** | Quem enfrenta a consequência e em que medida a reconhece ou age? | Moradores afetados pela mudança de atendimento, mesmo antes de se organizarem | Reduzir à lista de contatos da instituição |
 | **Público-alvo** | A quem uma peça foi intencionalmente dirigida? | Pessoas elegíveis a uma consulta pública | Tratar escolha de campanha como conjunto de todos afetados |
 | **Audiência observada** | Quem teve contato com a mensagem? | Acessos e pessoas alcançadas | Interpretar alcance como apoio ou confiança |
 

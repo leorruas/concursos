@@ -129,7 +129,7 @@ O **Ato da Mesa nº 218/2025**, art. 5º, estabelece os princípios de **imparci
 
 ## Dados pessoais, vulnerabilidade e decisões de design
 
-**Segmentação legítima:** pode ajudar a orientar serviço a públicos com necessidades distintas. **Exploração de vulnerabilidade:** procura influenciar pessoas aproveitando-se indevidamente de limitações, assimetrias de informação ou fragilidades. **Transparência de dados:** exige analisar fundamento, finalidade e informação adequada aos titulares, conforme a Lei Geral de Proteção de Dados Pessoais (LGPD), quando aplicável. A Lei de Acesso à Informação (LAI) tem objeto próprio. A nota [[3 - Materias/Comunicacao/03 - lai lgpd e transparencia|LAI, LGPD e transparência (nota transferida)]] aprofunda os regimes de transparência e proteção de dados.
+**Segmentação legítima:** pode ajudar a orientar serviço a públicos com necessidades distintas. **Exploração de vulnerabilidade:** procura influenciar pessoas aproveitando-se indevidamente de limitações, assimetrias de informação ou fragilidades. **Transparência de dados:** exige analisar fundamento, finalidade e informação adequada aos titulares, conforme a Lei Geral de Proteção de Dados Pessoais (LGPD), quando aplicável. A Lei de Acesso à Informação (LAI) tem objeto próprio. A nota [[3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados|Transparência, acesso à informação e proteção de dados pessoais]] aprofunda os regimes de transparência e proteção de dados.
 
 **Design de escolha (*choice architecture*)** organiza opções; **padrões enganosos de interface (*dark patterns*)** podem induzir ação que não corresponde à escolha informada, por exemplo ocultar a opção de recusa ou tornar uma condição decisiva difícil de perceber. O enquadramento jurídico depende do caso, mas a pergunta ética é se o projeto **favorece compreensão e autonomia ou explora o comportamento do usuário**.
 
@@ -215,7 +215,7 @@ Comece por **identificar a fonte normativa**. Se a questão falar em **publicida
 - [[3 - Materias/Comunicacao/78 - publicidade institucional promocao pessoal e artigo 37 paragrafo 1|Publicidade institucional e art. 37, § 1º]]: promoção pessoal.
 - [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Política de Comunicação da Câmara]]: princípios e escopo.
 - [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos e linguagem|Manual de Comunicação da Câmara]]: linguagem, imparcialidade e procedimentos.
-- [[3 - Materias/Comunicacao/03 - lai lgpd e transparencia|LAI e LGPD]]: informação e dados.
+- [[3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados|LAI e LGPD]]: informação e dados.
 - CONAR. [Código Brasileiro de Autorregulamentação Publicitária, versão navegável](https://www.conar.org.br/codigos): arts. 1º, 9º a 12, 17, 19 a 30, entre outros.
 - Brasil. [Código de Defesa do Consumidor, arts. 36 a 38](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm): identificação, publicidade enganosa e abusiva.
 - Brasil. [Constituição da República Federativa do Brasil, art. 37, § 1º](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm): publicidade institucional e impessoalidade.

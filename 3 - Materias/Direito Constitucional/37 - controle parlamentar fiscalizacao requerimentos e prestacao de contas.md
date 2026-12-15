@@ -16,8 +16,8 @@ O Congresso Nacional exerce **controle parlamentar** quando acompanha e fiscaliz
 
 A fiscalização legislativa abrange três grandes dimensões:
 1. **Controle político institucional**: convocação de autoridades, pedidos de informação por escrito, sustação de atos normativos exorbitantes do Executivo e aprovação de atos complexos;
-2. **Controle contábil, financeiro, orçamentário, operacional e patrimonial**: exercido pelo Congresso Nacional mediante controle externo, com o auxílio técnico e operacional do Tribunal de Contas da União (**CF, arts. 70 a 75**);
-3. **Controle sobre a gestão do Chefe do Executivo**: julgamento anual das contas prestadas pelo Presidente da República, precedido de parecer prévio consultivo do TCU (**Constituição Federal, art. 49, IX, combinado com art. 71, I**).
+2. **Controle contábil, financeiro, orçamentário, operacional e patrimonial**: exercido pelo Congresso Nacional mediante controle externo, com o auxílio técnico e operacional do Tribunal de Contas da União (TCU) (**Constituição Federal (CF), arts. 70 a 75**);
+3. **Controle sobre a gestão do Chefe do Executivo**: julgamento anual das contas prestadas pelo Presidente da República, precedido de parecer prévio consultivo do TCU (CF, arts. 49, IX, e 71, I).
 
 ---
 
@@ -25,7 +25,7 @@ A fiscalização legislativa abrange três grandes dimensões:
 
 ### 1.1 Convocação de autoridades do art. 50 da CF (redação da EC nº 132/2023)
 
-A Câmara dos Deputados e o Senado Federal, ou qualquer de suas Comissões, podem convocar:
+A Câmara dos Deputados, o Senado Federal ou qualquer de suas comissões podem convocar, para prestar pessoalmente informações sobre **assunto previamente determinado**:
 - **Ministros de Estado**;
 - **Titulares de órgãos diretamente subordinados à Presidência da República** (exigida a subordinação direta; não basta que o órgão integre genericamente o Executivo federal);
 - **Presidente do Comitê Gestor do Imposto sobre Bens e Serviços (IBS)**, expressamente incluído no art. 50 pela **EC nº 132/2023**.
@@ -44,7 +44,7 @@ Os Ministros de Estado podem comparecer ao Senado Federal, à Câmara dos Deputa
 
 ### 1.3 Requerimentos de informação por escrito (CF, art. 50, § 2º c/c RICD, arts. 115 e 116)
 
-A Mesa da Câmara dos Deputados e do Senado Federal pode encaminhar **pedidos de informação por escrito** a:
+As Mesas da Câmara dos Deputados e do Senado Federal podem encaminhar **pedidos de informação por escrito** a:
 - Ministros de Estado;
 - Titulares de órgãos diretamente subordinados à Presidência da República;
 - **Presidente do Comitê Gestor do IBS** (EC nº 132/2023).
@@ -53,7 +53,7 @@ O **art. 50, § 2º**, refere-se às pessoas indicadas no caput. A forma de enca
 
 ```mermaid
 flowchart TD
-    Req["Deputado ou Comissão apresenta Requerimento de Informação"] --> Mesa["Na Câmara, o Presidente despacha, ouvida a Mesa (RICD, art. 115)"]
+    Req["Deputado ou Comissão apresenta Requerimento de Informação"] --> Mesa["Na Câmara, o Presidente da Câmara despacha em até cinco sessões, ouvida a Mesa"]
     Mesa --> Env["A Mesa encaminha à autoridade do art. 50 (ao ministro, por meio do Primeiro-Secretário, RICD, art. 116)"]
     Env --> Prazo{"Prazo de 30 dias para resposta"}
     Prazo -->|Resposta tempestiva e satisfatória| Arquiva["Conhecimento e arquivamento"]
@@ -64,7 +64,7 @@ flowchart TD
 - **Prazo constitucional:** **30 dias corridos** para envio das informações requeridas;
 - **Tipificação penal-constitucional:** A **recusa**, o **não atendimento no prazo de 30 dias**, ou a **prestação de informações falsas** configura expressamente **crime de responsabilidade**;
 - **Intermediação obrigatória:** Deputado individual ou Comissão não envia ofício direto ao Ministério com força coercitiva do art. 50, § 2º; a expedição formal decorre de ato da **Mesa Diretora** da Casa Legislativa.
-- **Dois prazos, dois atos:** na Câmara, o Presidente despacha o requerimento em até **cinco sessões**, ouvida a Mesa; se houver indeferimento, o prazo para recurso ao Plenário é de **cinco sessões** desde a publicação do despacho. Os **30 dias** dizem respeito à resposta da autoridade, não ao despacho interno. No requerimento ao ministro, peça informação sobre ato ou fato de sua competência, não instruções, conselhos ou intenções futuras (RICD, arts. 115 e 116).
+- **Dois prazos, dois atos:** na Câmara, o Presidente da Câmara dos Deputados despacha o requerimento em até **cinco sessões**, ouvida a Mesa; se houver indeferimento, o prazo para recurso ao Plenário é de **cinco sessões** desde a publicação do despacho. Os **30 dias** dizem respeito à resposta da autoridade, não ao despacho interno. No requerimento ao ministro, peça informação sobre ato ou fato de sua competência, não instruções, conselhos ou intenções futuras (RICD, arts. 115 e 116).
 
 ---
 
@@ -81,14 +81,14 @@ A **Proposta de Fiscalização e Controle (PFC)** é uma **espécie de proposiç
 1. **Iniciativa:** qualquer membro ou deputado pode apresentar PFC à comissão competente, identificando **o ato** e justificando **a providência**. Não é necessário que o deputado pertença à comissão.
 2. **Relatório prévio:** o relator avalia oportunidade, conveniência e alcance jurídico, administrativo, político, econômico, social ou orçamentário, além do plano de execução e da metodologia.
 3. **Execução:** aprovado pela comissão o relatório prévio, o mesmo relator fica encarregado de implementar a fiscalização e podem ser solicitadas ao Tribunal de Contas da União (TCU) as providências e informações previstas na Constituição. Nos atos de **convocação, prestação de informações, requisição de documentos públicos, diligências e perícias**, a comissão deve assinar **prazos não inferiores a dez dias** (RICD, art. 61, § 2º). Esse mínimo regimental não se confunde com os **30 dias** do requerimento escrito das Mesas a ministros e outras autoridades previsto na CF, art. 50, § 2º.
-4. **Resultado:** a fiscalização se encerra com relatório sobre o ato examinado, o desempenho e os efeitos pertinentes; sua apresentação não constitui automaticamente uma CPI nem aprovação de lei.
+4. **Resultado:** o relatório final examina a legalidade do ato, avalia sua edição e os efeitos sobre a gestão orçamentária, financeira e patrimonial. Aplicam-se, quando cabíveis, os encaminhamentos do art. 37 do Regimento Interno da Câmara dos Deputados (RICD). A fiscalização não se converte automaticamente em Comissão Parlamentar de Inquérito (CPI) nem em lei.
 
 A **Comissão de Fiscalização Financeira e Controle (CFFC)** é comissão **permanente da Câmara**. Ela implementa, em cada sessão legislativa, o **Plano Anual de Fiscalização Financeira e Controle (PAFC)**, aprovado em **até cinco sessões contadas da reinstalação da comissão** (RICD, art. 61-A). O **Relatório Anual de Fiscalização e Controle (RAFC)** deve ser aprovado até o fim da sessão legislativa e é encaminhado ao TCU e ao órgão de controle interno do Executivo.
 
 | Expressão | Natureza e finalidade | Atenção na prova |
 | :--- | :--- | :--- |
 | **PFC** | Proposição relativa a fiscalização específica | Pode ser apresentada por deputado que não integra a comissão |
-| **CFFC** | Comissão permanente da Câmara | Não é a CMO, comissão mista do Congresso |
+| **CFFC** | Comissão permanente da Câmara | Não é a Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO) |
 | **PAFC** | Plano anual de fiscalização da CFFC | Aprovação em até cinco sessões após a reinstalação |
 | **RAFC** | Relatório anual das fiscalizações | Aprovação até o fim da sessão legislativa |
 
@@ -117,7 +117,7 @@ A competência do Tribunal de Contas da União (TCU) varia conforme o objeto e a
 
 | Autoridade / Responsável | Competência do TCU | Natureza da Decisão | Órgão que julga em definitivo |
 | :--- | :--- | :--- | :--- |
-| **Presidente da República** (contas de governo) | CF, art. 71, I: apreciar mediante **parecer prévio** em 60 dias | **Opinião técnica consultiva** (não vinculante) | **Congresso Nacional** (CF, art. 49, IX), em sessão conjunta, observadas as regras aplicáveis de deliberação |
+| **Presidente da República** (contas de governo) | CF, art. 71, I: apreciar mediante **parecer prévio** em 60 dias do recebimento das contas | **Opinião técnica consultiva** (não vinculante) | **Congresso Nacional** (CF, art. 49, IX), em sessão conjunta, com votos apurados separadamente por Casa |
 | **Demais administradores públicos e responsáveis por dinheiros públicos** (contas de gestão) | CF, art. 71, II: **julgar as contas** | **Decisão de julgamento de contas**; tem eficácia de título executivo **quando imputar débito ou multa** (art. 71, § 3º) | O próprio **TCU** julga administrativamente em caráter definitivo |
 | **Prefeitos municipais na gestão de verbas federais repassadas** | Exame das contas de recursos federais conforme a competência do TCU | Julgamento de contas; eficácia de título executivo **se houver imputação de débito ou multa** | **TCU**, nos casos de recursos federais sujeitos à sua fiscalização, sem confundir com o julgamento político das contas municipais |
 
@@ -145,13 +145,13 @@ O rito de julgamento das contas do Chefe do Executivo articula harmoniosamente o
 1. **Prestação de Contas pelo Presidente:** O Presidente da República tem o dever constitucional de prestar contas anualmente ao Congresso Nacional, **dentro de 60 dias após a abertura da sessão legislativa** (CF, art. 84, XXIV);
 2. **Omissão:** Se as contas não forem apresentadas no prazo, a Câmara dos Deputados procede à tomada de contas (CF, art. 51, II);
 3. **Parecer Prévio do TCU:** O TCU recebe as contas e emite parecer prévio conclusivo no prazo de **60 dias a contar de seu recebimento** (CF, art. 71, I);
-4. **Instrução na CMO (CF, art. 166, § 1º c/c Resolução nº 1/2006-CN):** O parecer e as contas são encaminhados à Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), que elabora parecer deliberativo sobre as contas;
-5. **Julgamento Definitivo pelo Congresso Nacional:** O Congresso Nacional delibera em **sessão conjunta** das duas Casas (art. 49, IX c/c art. 57, § 3º, II da CF).
+4. **Instrução na CMO (CF, art. 166, § 1º c/c Resolução nº 1/2006-CN):** O parecer e as contas são encaminhados à Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), que examina as contas e vota parecer. O relatório conclui pela apresentação de um projeto de decreto legislativo, que pode receber emendas na comissão ([Resolução nº 1/2006-CN, arts. 113 a 115](https://www.congressonacional.leg.br/web/cmo/atribuicoes-e-legislacao/resolucao-n-01-de-2006-cn));
+5. **Julgamento Definitivo pelo Congresso Nacional:** O Congresso Nacional julga as contas em **sessão conjunta**, sobre o projeto de decreto legislativo, com apuração separada dos votos de deputados e senadores (CF, art. 49, IX; Regimento Comum do Congresso Nacional, art. 43; Resolução nº 1/2006-CN, art. 113).
 
 ```mermaid
 flowchart LR
-    Pres["Presidente envia contas (60 dias após abertura da SL)"] --> TCU["TCU emite parecer prévio em 60 dias (CF art. 71, I)"]
-    TCU --> CMO["Comissão Mista de Orçamento (parecer conclusivo)"]
+    Pres["Presidente da República envia contas até 60 dias da abertura da sessão legislativa"] --> TCU["TCU emite parecer prévio até 60 dias do recebimento"]
+    TCU --> CMO["Comissão Mista de Orçamento examina e vota parecer sobre o projeto de decreto legislativo"]
     CMO --> CN["Congresso Nacional julga em Sessão Conjunta (CF art. 49, IX)"]
 ```
 
@@ -171,6 +171,7 @@ A separação de poderes estabelece gradação específica para a sustação de 
 Há uma diferença essencial entre **sustação constitucional do contrato** e **medida cautelar para preservar o erário**:
 
 - **Determinação de providências à Administração (art. 71, IX):** ao identificar ilegalidade, o TCU pode assinar prazo para o órgão adotar providências de exato cumprimento da lei; a Constituição **não estabelece prazo fixo de 30 dias** para todas essas hipóteses. Segundo o STF (MS 23.550), o TCU pode determinar à autoridade administrativa que promova anulação de contrato e, se cabível, da licitação de origem, sem ele próprio anulá-los.
+- **Sustação de ato administrativo (art. 71, IX e X):** se o órgão não cumprir a determinação de corrigir o ato impugnado no prazo, o TCU pode sustar sua execução e comunicar a decisão à Câmara dos Deputados e ao Senado Federal. Para contrato, não se aplica esse mesmo caminho.
 - **Sustação constitucional de contrato (art. 71, § 1º):** cabe inicialmente ao **Congresso Nacional**, que solicita imediatamente ao Executivo as medidas cabíveis. Se **Congresso ou Executivo** não efetivar as medidas em **90 dias**, o TCU **decidirá a respeito** (art. 71, § 2º). A regra não deve ser reduzida a uma proibição genérica de qualquer providência anterior do TCU.
 - **Cautela do TCU:** em situações justificadas de risco ao erário ou à efetividade de sua decisão, o TCU pode determinar **medidas cautelares à Administração**, como suspensão temporária de repasses ou providências sobre a execução contratual, sem se confundir com anulação direta ou sustação definitiva do contrato. O STF reconhece o poder geral de cautela no **MS 24.510**, com aplicação a repasses contratuais no entendimento reunido em seu **Informativo 922**. A providência concreta exige motivação, proporcionalidade e observância das competências constitucionais.
 

@@ -59,7 +59,7 @@ Uma **resposta insuficiente** diz apenas que os conceitos “são importantes pa
 
 ## Exercício de transferência
 
-**Enunciado autoral:** “Compare transparência ativa e comunicação institucional de divulgação, indicando uma situação em que ambas coexistem e um limite dessa equivalência.” Produza 12 a 20 linhas. Antes, use grade com **critério comum, definição A, definição B, coexistência, limite**. Uma resposta que apenas disser que “as duas informam” é insuficiente. Uma resposta adequada explicita que postagem explicativa pode conduzir a fonte pública, mas a divulgação de resumo não esgota obrigações de transparência ativa.
+**Enunciado autoral:** “Compare transparência ativa e comunicação institucional de divulgação, indicando uma situação em que ambas coexistem e um limite dessa equivalência.” Produza até 20 linhas. Não há mínimo de 12 neste exercício; cubra as exigências sem alongar o texto só para preencher a folha. Antes, use grade com **critério comum, definição A, definição B, coexistência, limite**. Uma resposta que apenas disser que “as duas informam” é insuficiente. Uma resposta adequada explicita que postagem explicativa pode conduzir a fonte pública, mas a divulgação de resumo não esgota obrigações de transparência ativa.
 
 **Critérios de autocorreção:** sublinhe a frase com o critério; identifique a fonte da obrigação e a finalidade da peça; confira se o caso é possível e se a conclusão não afirma identidade total. Marque cada dimensão como atendida/parcial/ausente/incorreta e reescreva o trecho falho. Faça outro comando de comparação em 3–7 dias para verificar transferência.
 
@@ -124,7 +124,7 @@ O caso anterior distinguiu modalidades de publicidade. Uma segunda comparação 
 
 **Itens C/E inéditos e comentados:** (1) “Duas definições corretas bastam para cumprir qualquer comando comparativo, mesmo quando ele pede exemplo de coexistência e limite.” **Errado**, pois exemplo e limite são exigências distintas do enunciado. (2) “É possível que a comunicação institucional facilite o acesso à informação já divulgada por transparência ativa, sem substituir o dever legal.” **Certo**, desde que respeitadas as obrigações de divulgação e as restrições legais. (3) “A existência de link para um documento autoriza divulgar dados que tenham acesso legalmente restrito.” **Errado**, pois a divulgação deve observar as restrições previstas em lei.
 
-**Exercício de transferência:** produza uma resposta manuscrita para o comando original antes de consultar as versões, marque literalmente as frases que atendem a A, B e C e reescreva apenas o primeiro aspecto parcial. Faça novo treino com transparência passiva após três a sete dias. As respostas e resultados individuais ficam no repositório privado.
+**Exercício de transferência:** produza uma resposta manuscrita para o comando original antes de consultar as versões, marque literalmente as frases que atendem a A, B e C e reescreva apenas o primeiro aspecto parcial. Faça novo treino com transparência passiva após três a sete dias. Se a variação acima já foi lida, use outro caso para testar a comparação sem pistas. As respostas e resultados individuais ficam no repositório privado.
 
 **Fontes para esta aplicação:** [Lei nº 12.527/2011, arts. 8º e 10](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm); [[3 - Materias/Comunicacao/70 - transparencia publica aplicada a comunicacao institucional|nota canônica de transparência]]. Todas as respostas deste laboratório são **autorais**.
 

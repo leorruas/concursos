@@ -5,7 +5,7 @@ title: "Sistemas partidários: competição, fragmentação e institucionalizaç
 type: "conceito"
 status: "ativo"
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-14
 ---
 
 # Sistemas partidários: competição, fragmentação e institucionalização
@@ -71,7 +71,7 @@ Aqui, \(p_i\) é a **proporção** de votos ou cadeiras de cada legenda (por exe
 
 **Caso B: quatro legendas com 25% cada.** NEP = 1/(4 × 0,25²) = 1/0,25 = **4**.
 
-**Caso C: quatro legendas com 70%, 10%, 10% e 10%.** NEP = 1/(0,70² + 3 × 0,10²) = 1/0,52 ≈ **1,92**. Existem quatro siglas, mas o peso agregado se aproxima do equivalente a **menos de dois partidos de mesmo tamanho**. O valor 1,92 não significa que existam 1,92 partidos físicos.
+**Caso C: quatro legendas com 70%, 10%, 10% e 10%.** NEP = 1/(0,70² + 3 × 0,10²) = 1/0,52 ≈ **1,92**. Existem quatro siglas, mas a distribuição é um pouco mais concentrada do que a de **dois partidos de mesmo tamanho** (NEP = 2). O valor 1,92 não significa que existam 1,92 partidos físicos.
 
 **Por que elevar ao quadrado?** A operação aumenta o peso relativo das maiores legendas na medida de concentração, e a inversão transforma essa concentração em **número equivalente de partidos igualmente fortes**. Se N siglas têm participações idênticas, o NEP é N; se uma domina quase todos os votos ou cadeiras, o valor se aproxima de 1. O NEP descreve **distribuição**, não ideologia, grau de democracia nem qualidade de representação.
 
@@ -120,7 +120,7 @@ Com proporções entre 0 e 1, o resultado também fica entre **0 e 1**; em ponto
 
 **Etapa 1: só o número nominal.** Um país permite o registro de dez siglas. **Não há informação suficiente** para classificá-lo como pluralismo polarizado.
 
-**Etapa 2: votos e cadeiras.** Quatro legendas concentram 95% das cadeiras e têm distribuição de 40%, 30%, 20% e 5%; as demais juntas têm 5%. Agora é possível calcular fragmentação parlamentar, mas ainda faltam posições e interações para classificar a mecânica em Sartori.
+**Etapa 2: votos e cadeiras.** Quatro legendas concentram 95% das cadeiras e têm distribuição de 40%, 30%, 20% e 5%; as demais juntas têm 5%. Ainda não dá para calcular o número efetivo de partidos com exatidão: é preciso saber como os 5% restantes se dividem. Se pertencem a uma só legenda, o número efetivo é aproximadamente **3,39**. Se duas legendas têm 2,5% cada, sobe para **3,40**. Tratar várias legendas como uma só na categoria “Outros” exagera a concentração. Mesmo com os dados completos, é preciso observar posições e interações para classificar a mecânica em Sartori.
 
 **Etapa 3: distância ideológica.** Há várias legendas relevantes com propostas próximas e acordos entre blocos concorrentes. O número de legendas pode coexistir com uma dinâmica de **pluralismo moderado**, dependendo da competição observada.
 
@@ -161,7 +161,7 @@ O principal mecanismo de erro é deslocar **indicador quantitativo** para **clas
 
 ## Exemplos comentados
 
-Dez legendas registradas podem produzir um NEP de 2 se dois partidos concentram a maior parte das cadeiras. E um partido pequeno pode ser **qualitativamente relevante** em Sartori por alterar estratégias, apesar de contribuir pouco para o NEP. O aparente conflito decorre de instrumentos que respondem a perguntas diferentes.
+Imagine uma Câmara em que os dois maiores partidos têm 48% das cadeiras cada e um terceiro tem 4%. O número efetivo de partidos é cerca de **2,16**. Se os dois maiores não se aliam e uma maioria exige mais da metade das cadeiras, os 4% do menor permitem que qualquer um deles forme maioria. O mesmo partido tem **peso pequeno no índice** e **potencial de coalizão** no sentido de Sartori.
 
 ## Heurísticas
 
@@ -174,10 +174,8 @@ Para avaliar partidos e democracia, diferencie **organização individual → pa
 ## Fontes
 
 - Sartori, Giovanni. *Parties and Party Systems: A Framework for Analysis* (1976); síntese acadêmica: [Giovanni Sartori's party system theory, Italian Political Science Review](https://www.cambridge.org/core/journals/italian-political-science-review-rivista-italiana-di-scienza-politica/article/giovanni-sartoris-party-system-theory/2F50AFA0CA06877A513773D82D368B01).
-- Laakso, Markku; Taagepera, Rein. “Effective Number of Parties: A Measure with Application to West Europe” (1979); [documentação da fórmula e das duas bases do indicador](https://search.r-project.org/CRAN/refmans/Relectoral/html/nep.html).
-- Pedersen, Mogens N. “The Dynamics of European Party Systems: Changing Patterns of Electoral Volatility” (1979); [definição e fórmula de volatilidade](https://search.r-project.org/CRAN/refmans/electoral/html/volatility.html).
+- Laakso, Markku; Taagepera, Rein. “Effective Number of Parties: A Measure with Application to West Europe” (1979); [artigo original](https://doi.org/10.1177/001041407901200101).
+- Pedersen, Mogens N. “The Dynamics of European Party Systems: Changing Patterns of Electoral Volatility” (1979); [artigo original](https://doi.org/10.1111/j.1475-6765.1979.tb01267.x).
 - Mainwaring, Scott; Scully, Timothy R. (orgs.). *Building Democratic Institutions: Party Systems in Latin America* (1995); [Mainwaring: Rethinking Party Systems Theory, Universidade de Notre Dame](https://kellogg.nd.edu/documents/1555).
 - [Mainwaring e Scully: teoria e institucionalização dos sistemas partidários, SciELO](https://www.scielo.br/j/op/a/9MxGbtBskSyCqp37JKBWfbH/?lang=pt).
 - [Crítica e refinamento das dimensões de institucionalização, Revista Brasileira de Ciências Sociais](https://www.scielo.br/j/rbcsoc/a/fhRH3CDZWfC8KgQB4H5p9TN/).
-
-**Limite editorial:** as proporções e países nos exemplos são hipotéticos; os índices descrevem distribuições, não fundamentam sozinhos diagnóstico causal ou julgamento de legitimidade democrática. A existência do artigo não registra estudo individual ou assimilação.

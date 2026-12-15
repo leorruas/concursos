@@ -16,7 +16,7 @@ updated: 2026-11-07
 
 A **história dos partidos brasileiros** trata da formação, organização, extinção, reorganização e transformação das legendas e das condições em que disputam poder. Para compreendê-la, observar **alcance territorial**, **base social**, **regras de registro**, **pluralismo permitido**, **organização da oposição**, **relação com o Estado** e **continuidade institucional das siglas**. Uma legenda atual que possui a mesma sigla de uma organização histórica não é necessariamente a mesma pessoa jurídica, nem apresenta o mesmo programa, dirigentes e base social.
 
-Esta unidade **[[3 - Materias/Estado e Democracia/29 - historia dos partidos politicos no brasil|História dos partidos políticos no Brasil: continuidade e rupturas]]** focaliza períodos e rupturas brasileiros. Reutiliza [[3 - Materias/Estado e Democracia/25 - partidos politicos origem funcoes e organizacao|Partidos políticos: origem, funções e organização]] para teorias de organização, [[3 - Materias/Estado e Democracia/26 - sistemas partidarios competicao e fragmentacao|Sistemas partidários: competição, fragmentação e institucionalização]] para classificação dos sistemas, [[3 - Materias/Estado e Democracia/28 - historia do voto no brasil expansao restricoes e direitos|História do voto no Brasil: expansão, restrições e direitos]] para direitos eleitorais e [[3 - Materias/Estado e Democracia/15 - formacao historica do estado brasileiro|Formação histórica do Estado brasileiro]] para contexto histórico geral.
+Este artigo focaliza períodos e rupturas brasileiros. Reutiliza [[3 - Materias/Estado e Democracia/25 - partidos politicos origem funcoes e organizacao|Partidos políticos: origem, funções e organização]] para teorias de organização, [[3 - Materias/Estado e Democracia/26 - sistemas partidarios competicao e fragmentacao|Sistemas partidários: competição, fragmentação e institucionalização]] para classificação dos sistemas, [[3 - Materias/Estado e Democracia/28 - historia do voto no brasil expansao restricoes e direitos|História do voto no Brasil: expansão, restrições e direitos]] para direitos eleitorais e [[3 - Materias/Estado e Democracia/15 - formacao historica do estado brasileiro|Formação histórica do Estado brasileiro]] para contexto histórico geral.
 
 ## Mapa das transições
 
@@ -89,7 +89,7 @@ A partir dessa reorganização, apareceram ou foram consolidados:
 - **PDT**, articulado por setores trabalhistas associados, entre outros, a Leonel Brizola.
 - **PTB de 1980**, cujo registro não deve ser confundido com a identidade jurídica do PTB de 1945.
 
-**PMDB e MDB histórico:** há continuidade política de parte da oposição organizada, mas a mudança de 1979 envolveu **extinção formal das organizações do bipartidarismo** e novos registros. Da mesma forma, transformação da Arena em redes que formaram o PDS não significa preservação integral das antigas pessoas jurídicas.
+**MDB histórico → PMDB → MDB atual:** em 1979, o art. 2º da Lei nº 6.767 extinguiu Arena e MDB, com cancelamento dos registros pelo Tribunal Superior Eleitoral (TSE). Parte da oposição do MDB se reorganizou no PMDB, registrado em 1981: houve continuidade política, mas não do registro anterior. Em 2018, o TSE aprovou a mudança de nome e sigla de PMDB para MDB, sem criar outro partido. Assim, a sigla atual recupera o nome histórico, mas o registro é o do PMDB. A formação do PDS a partir da antiga base da Arena também foi uma reorganização, não a preservação do registro da Arena.
 
 **1985:** a Emenda Constitucional nº 25 ampliou possibilidades de reorganização e participação eleitoral, inclusive com a retomada do voto dos analfabetos. **1988:** a Constituição consolidou o **pluripartidarismo** como princípio e protegeu a livre criação, fusão, incorporação e extinção dos partidos, sob requisitos constitucionais. Não atribuir a 1988 o início absoluto do multipartidarismo, já restabelecido no processo de 1979.
 
@@ -184,11 +184,11 @@ Uma resposta sobre evolução partidária pode seguir: **redes oligárquicas e p
 - [TSE: partidos registrados, fusões, incorporações e mudanças de nomes](https://www.tse.jus.br/partidos/partidos-registrados-no-tse).
 - [Câmara dos Deputados: apenas dois partidos no regime militar](https://www.camara.leg.br/noticias/90158-apenas-dois-partidos-no-regime-militar-2).
 - [TRE-PI: evolução histórica, AI-2, Ato Complementar nº 4 e Lei nº 6.767/1979](https://www.tre-pi.jus.br/institucional/memoria-e-cultura/evolucao-da-justica-eleitoral-no-brasil).
+- [Câmara: Lei nº 6.767/1979, arts. 2º e 3º](https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6767-20-dezembro-1979-357280-publicacaooriginal-1-pl.html).
+- [TSE: mudança de PMDB para MDB aprovada em 2018](https://www.tse.jus.br/comunicacao/noticias/2018/Maio/aprovada-mudanca-do-nome-do-partido-do-movimento-democratico-brasileiro-pmdb).
 - [FGV CPDOC, verbete PSD (1945–1965)](https://atlas.fgv.br/verbete/6231).
 - [FGV CPDOC, verbete UDN](https://atlas.fgv.br/verbete/7796).
 - [FGV CPDOC, verbete PTB (1945–1965)](https://atlas.fgv.br/verbete/6272).
 - [FGV CPDOC, verbete MDB (1966–1979)](https://atlas.fgv.br/verbete/6020).
 - [Constituição Federal de 1988, art. 17](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html).
 - Leal, Victor Nunes. *Coronelismo, enxada e voto*; Souza, Maria do Carmo Campello de. *Estado e partidos políticos no Brasil (1930 a 1964)*; Kinzo, Maria D'Alva. *Oposição e autoritarismo: gênese e trajetória do MDB*; Abranches, Sérgio. *Presidencialismo de coalizão*.
-
-**Limite editorial:** identidades e períodos partidários devem ser examinados por documentação histórica; a nota distingue transições jurídicas, bases sociais e funcionamento político sem presumir que todos ocorreram simultaneamente. Publicação não registra exposição nem retenção comprovada.

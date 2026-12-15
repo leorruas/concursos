@@ -5,7 +5,7 @@ title: "História do voto no Brasil: expansão, restrições e direitos"
 type: "conceito"
 status: "ativo"
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-14
 ---
 
 # História do voto no Brasil: expansão, restrições e direitos
@@ -40,11 +40,12 @@ Esta unidade **[[3 - Materias/Estado e Democracia/28 - historia do voto no brasi
 | Constituição de **1824** | Modelo imperial com eleições em graus e requisitos de renda | Eleitorado seletivo; exclusão de mulheres e escravizados da votação |
 | **1881: Lei Saraiva** | Eleições diretas para cargos legislativos e maior formalização cadastral | Restrição aos analfabetos; eleição direta sem ampliação universal |
 | República de **1889/1891** | Federação, novo regime e rearranjo da competição | Persistência de exclusões e domínio oligárquico |
-| **1932: primeiro Código Eleitoral** | Justiça Eleitoral, voto secreto e sufrágio feminino em âmbito nacional | A proteção e a inclusão jurídica não eliminam exclusões de renda, escolaridade e prática política de imediato |
+| **1932: primeiro Código Eleitoral** | Justiça Eleitoral, voto secreto e sufrágio feminino em âmbito nacional | O reconhecimento do voto feminino não eliminou outras vedações ao alistamento, como a dos analfabetos |
 | Constituição de **1934** | Assenta constitucionalmente o voto feminino e amplia o acesso por idade | Obrigatoriedade feminina tinha recorte próprio; analfabetos permaneciam excluídos |
 | **1937–1945: Estado Novo** | Fechamento institucional e suspensão da competição eleitoral nacional | Eleições não seguem trajetória contínua de expansão democrática |
 | **1945/1946** | Reorganização da Justiça Eleitoral e redemocratização | Analfabetos continuam excluídos; direito formal e voto efetivo ainda desiguais |
 | **1964–1985: ditadura** | Restrições à competição, eleições presidenciais indiretas e intervenções no sistema partidário | Persistência de determinadas eleições não equivale a democracia plena |
+| **1982: eleições estaduais** | Retorno da eleição direta para governador em plena abertura política | Não significou a retomada do voto direto para presidente, que só ocorreria em 1989 |
 | **1985: Emenda Constitucional nº 25** | Reconhecimento do voto facultativo dos analfabetos | Abertura antecede a Constituição de 1988 |
 | **1988: Constituição** | Universalização ampla do sufrágio, voto direto e secreto, voto facultativo dos 16–17 anos, analfabetos e maiores de 70 | Analfabetos continuam inelegíveis e certos grupos são inalistáveis |
 | **1989** | Primeira eleição presidencial direta depois do regime militar | Não confundir autorização normativa de 1985/88 com realização do pleito |
@@ -74,7 +75,7 @@ A distinção teórica é importante: **coronelismo ≠ mero chefe local autorit
 
 ## 1932 e 1934: Justiça Eleitoral, sigilo e voto feminino
 
-O **Decreto nº 21.076, de 24 de fevereiro de 1932**, primeiro Código Eleitoral nacional, criou a **Justiça Eleitoral**, instituiu o **voto secreto** e reconheceu, nacionalmente, o direito de voto feminino. O Código definia eleitor como cidadão maior de **21 anos**, sem distinção de sexo, alistado na forma legal. Isso não significa que todas as mulheres passaram imediatamente a votar sob o mesmo regime de obrigatoriedade dos homens.
+O **Decreto nº 21.076, de 24 de fevereiro de 1932**, primeiro Código Eleitoral nacional, criou a **Justiça Eleitoral**, instituiu o **voto secreto** e reconheceu, nacionalmente, o direito de voto feminino. O Código definia eleitor como cidadão maior de **21 anos**, sem distinção de sexo, alistado na forma legal. O art. 4º mantinha grupos impedidos de se alistar, como os analfabetos. Já o art. 121 permitia que mulheres de qualquer idade e homens com mais de 60 anos se dispensassem de obrigações eleitorais. A permissão de votar e a obrigação de fazê-lo eram coisas diferentes. [Código Eleitoral de 1932, publicação original](https://www2.camara.leg.br/legin/fed/decret/1930-1939/decreto-21076-24-fevereiro-1932-507583-publicacaooriginal-1-pe.html/).
 
 A **Constituição de 1934** constitucionalizou o sufrágio feminino, com referência a brasileiras e brasileiros **maiores de 18 anos**, observados requisitos de alistamento. Seu art. 109 previa **alistamento e voto obrigatórios para homens e para mulheres que exercessem função pública remunerada**. A generalização de que o sufrágio feminino foi criado pela Constituição de 1934 confunde **reconhecimento em 1932** com **consolidação constitucional em 1934**.
 
@@ -86,9 +87,9 @@ A **Constituição de 1934** constitucionalizou o sufrágio feminino, com refer�
 
 **1937–1945:** o **Estado Novo** interrompeu a continuidade da competição eleitoral nacional, fechou o Congresso e extinguiu a Justiça Eleitoral nesse período. A existência de previsões formais no texto constitucional não substitui a análise do regime político realmente vigente.
 
-**1945–1946:** houve reconstrução da Justiça Eleitoral, eleições e promulgação de nova Constituição. Em **1946**, o alistamento e o voto tornaram-se obrigatórios para **homens e mulheres alfabetizados**, nos termos constitucionais. Os **analfabetos** continuavam excluídos. A expansão do eleitorado feminino e a restauração de eleições não equivaleram a universalização completa.
+**1945–1946:** houve reconstrução da Justiça Eleitoral, eleições e promulgação de nova Constituição. Em **1946**, o art. 133 estendeu a regra constitucional de alistamento e voto obrigatórios aos **brasileiros de ambos os sexos**, com exceções previstas em lei. Pelo art. 132, os **analfabetos** continuavam sem poder se alistar. [Constituição de 1946, arts. 132 e 133](https://planalto.gov.br/ccivil_03/constituicao/constituicao46.htm). A expansão do eleitorado feminino e a restauração de eleições não equivaleram a universalização completa.
 
-**1964–1985:** durante a ditadura militar, eleições para determinados cargos continuaram, mas **a escolha do presidente passou a ocorrer indiretamente**, e a competição partidária sofreu severas restrições. Por isso, “houve eleições” não demonstra automaticamente democracia competitiva. Distinguir eleição para **Legislativo, prefeitura ou governo estadual** de eleição presidencial, e considerar o **ano específico**, evita generalizações sobre todo o período.
+**1964–1985:** durante a ditadura militar, eleições para determinados cargos continuaram, mas **a escolha do presidente passou a ocorrer indiretamente**, e a competição partidária sofreu severas restrições. Por isso, “houve eleições” não demonstra automaticamente democracia competitiva. Veja o contraste: em **1982**, já se voltou a eleger governador pelo voto direto; a eleição para presidente, em **1985**, ainda foi indireta. A retomada do voto direto para um cargo não significou a retomada para todos. [Cronologia das eleições, Tribunal Superior Eleitoral (TSE)](https://www.tse.jus.br/eleicoes/historia/cronologia-das-eleicoes).
 
 ## 1985, 1988 e 1989: direitos reconhecidos e eleições realizadas
 
@@ -155,7 +156,7 @@ A banca pode associar uma inovação verdadeira **ao marco histórico errado**, 
 
 ## Tensões e pegadinhas
 
-**Voto direto ≠ voto secreto. Voto censitário ≠ voto indireto. Reforma eleitoral ≠ universalização. 1881: eleição direta e exclusão dos analfabetos. 1932: Código, Justiça Eleitoral, voto secreto e voto feminino. 1934: base constitucional do sufrágio feminino. 1946: voto obrigatório para mulheres e homens alfabetizados. 1985: retorno do voto facultativo dos analfabetos. 1988: alistamento facultativo a partir de 16 anos e consolidação democrática. 1989: eleição presidencial direta. 1996: introdução da urna eletrônica; 2000: alcance nacional.**
+**Voto direto ≠ voto secreto. Voto censitário ≠ voto indireto. Reforma eleitoral ≠ universalização. 1881: eleição direta e exclusão dos analfabetos. 1932: Código, Justiça Eleitoral, voto secreto e voto feminino. 1934: base constitucional do sufrágio feminino. 1946: regra de obrigatoriedade para ambos os sexos, com exceções legais, e manutenção da exclusão dos analfabetos. 1985: retorno do voto facultativo dos analfabetos. 1988: alistamento facultativo a partir de 16 anos e consolidação democrática. 1989: eleição presidencial direta. 1996: introdução da urna eletrônica; 2000: alcance nacional.**
 
 ## Exemplos comentados
 
@@ -181,4 +182,4 @@ Organize uma resposta sobre democratização do sufrágio em **exclusões censit
 - [Câmara dos Deputados, história do voto no Brasil](https://www.camara.leg.br/noticias/143267-conheca-a-historia-do-voto-no-brasil).
 - Victor Nunes Leal, *Coronelismo, enxada e voto* (1949); José Murilo de Carvalho, *Cidadania no Brasil: o longo caminho* (2001).
 
-**Limite editorial:** a cronologia destaca marcos úteis à prova e não substitui pesquisa sobre exceções locais ou grupos específicos em cada período. A publicação da nota não registra estudo efetivo nem retenção.
+**Limite editorial:** a cronologia destaca marcos úteis à prova e não substitui pesquisa sobre exceções locais ou grupos específicos em cada período.

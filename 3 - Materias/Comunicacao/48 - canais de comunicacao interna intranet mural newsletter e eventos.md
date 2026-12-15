@@ -34,6 +34,8 @@ Uma mesma ação pode cumprir mais de uma tarefa. A classificação serve para d
 
 ## Segundo conjunto: quatro veículos recorrentes no edital
 
+**Impresso e digital são suportes, não finalidades.** Um jornal ou revista interna pode circular em papel ou na tela, com espaço para reportagens mais longas. O mural é pensado para consulta no local; o jornal ou a revista podem ser levados ou abertos separadamente. Uma newsletter pode reunir links para a revista digital: o boletim leva a seleção até a equipe, e a revista organiza e reúne as matérias.
+
 ### 1. Intranet e base interna de conhecimento
 
 **Pergunta:** onde o trabalhador encontra informações e documentos institucionais confiáveis, atualizados e consultáveis?
@@ -158,8 +160,6 @@ Em um plano interno para mudança de procedimento da Câmara, descrever público
 **Intranet:** consulta e versões. **Mural:** visibilidade no local. **Newsletter:** curadoria e periodicidade. **Evento:** encontro e diálogo, conforme sua configuração. **Fluxo é direção; canal é meio; formato é apresentação.** **Incerteza pede informação adequada; equivocidade pode exigir negociação de sentido.** Um canal pode cumprir várias funções, mas nenhuma ferramenta garante alcance, participação ou compreensão universal.
 
 ## Fontes e limites
-
-- [Daft e Lengel, resumo do editor](https://pubsonline.informs.org/doi/abs/10.1287/mnsc.32.5.554).
 
 - Margarida M. Krohling Kunsch, *Planejamento de relações públicas na comunicação integrada* (2003), e verbete **Comunicação Integrada** no *Dicionário de Comunicação Organizacional*, UFSM (2018). Usado para situar canais e modalidades na estratégia integrada, sem atribuir à autora uma taxonomia fechada de quatro veículos.
 - Mary Welch e Paul R. Jackson, [*Rethinking internal communication: a stakeholder approach* (2007), *Corporate Communications*, 12(2)](https://doi.org/10.1108/13563280710744847). Diferencia públicos internos e problemas de relacionamento/engajamento.

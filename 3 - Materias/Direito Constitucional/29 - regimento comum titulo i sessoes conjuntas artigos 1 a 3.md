@@ -22,7 +22,7 @@ aliases:
 
 Uma **sessão conjunta** reúne membros da **Câmara dos Deputados e do Senado Federal** para finalidades constitucionais ou regimentais específicas. O Título I responde **quem dirige**, **para que se reúne**, **quem convoca**, **quando há sessão solene** e **onde ocorre**. A disciplina do processo decisório vem de outros dispositivos do RCCN e da Constituição: uma reunião conjunta **não implica votação conjunta indiferenciada** nem substitui o processo legislativo bicameral ordinário.
 
-A redação consolidada oficial do Senado para o art. 1º começa com a referência histórica à direção pela **Mesa do Senado**. A [edição oficial do Regimento Comum com notas de atualização](https://www2.senado.leg.br/bdsf/bitstream/handle/id/816688/Regimento_comum_normas_conexas_2025.pdf?isAllowed=y&sequence=10) esclarece que a direção dos trabalhos do Congresso Nacional compete à **Mesa do Congresso Nacional**, conforme a **Constituição, art. 57, § 5º**. Essa Mesa é presidida pelo **Presidente do Senado**, mas sua composição observa a participação das duas Casas. Para questões sobre a direção vigente, distinguir a letra histórica do art. 1º da regra constitucional expressa.
+A redação consolidada oficial do Senado para o art. 1º começa com a referência histórica à direção pela **Mesa do Senado**. A [edição oficial do Regimento Comum com notas de atualização](https://www2.senado.leg.br/bdsf/bitstream/handle/id/816688/Regimento_comum_normas_conexas_2025.pdf?isAllowed=y&sequence=10) esclarece que a direção dos trabalhos do Congresso Nacional compete à **Mesa do Congresso Nacional**, conforme a **Constituição, art. 57, § 5º**. Essa Mesa é presidida pelo **Presidente do Senado**. Nos demais cargos, alternam-se ocupantes de cargos equivalentes das duas Casas, conforme o art. 57, § 5º. Por isso, **o presidente é o mesmo**, mas **a Mesa do Congresso não é a Mesa do Senado**. Para questões sobre a direção vigente, distinguir a letra histórica do art. 1º da regra constitucional expressa.
 
 ## Estrutura do Título I: três artigos e cinco perguntas
 
@@ -99,7 +99,7 @@ O Título I do Regimento Comum define **finalidade, convocação e local** da se
 
 | Par | Primeira categoria | Segunda categoria |
 | :--- | :--- | :--- |
-| **Sessão conjunta × sessão da Câmara** | Deputados e senadores, regras do RCCN | Apenas Câmara, regras do RICD |
+| **Sessão conjunta × sessão da Câmara** | Deputados e senadores, regras do RCCN | Apenas Câmara, regras do Regimento Interno da Câmara dos Deputados (RICD) |
 | **Sessão conjunta × reunião de comissão mista** | **Plenário do Congresso** reunido para matéria/ato determinado | **Colegiado misto** para instruir e deliberar nos limites de competência; não equivale ao Plenário do Congresso |
 | **Inauguração da sessão legislativa × instalação da legislatura** | Ato anual relativo aos trabalhos do Congresso | Ciclo de quatro anos dos mandatos, com atos preparatórios e posse dos deputados |
 | **Promulgar PEC × votar PEC** | Mesas da Câmara e Senado promulgam emenda aprovada | Cada Casa vota em dois turnos por três quintos dos próprios membros |
@@ -175,7 +175,7 @@ A sequência de estudo é: [[3 - Materias/Direito Constitucional/28 - mapa regim
 
 ## Fontes oficiais e limites
 
-- [Senado Federal: Regimento Comum, texto consolidado dos arts. 1º a 3º](https://legis.senado.leg.br/norma/561098/publicacao/16433839); arts. 128 a 130, 134 a 143 e 144 a 152 conferidos no texto compilado do Senado em 14/12/2026.
+- [Senado Federal: Regimento Comum, texto consolidado dos arts. 1º a 3º](https://legis.senado.leg.br/norma/561098/publicacao/16433839); ver também os arts. 128 a 130, 134 a 143 e 144 a 152 para o percurso da prova específica.
 - [Congresso Nacional: página oficial de Regimento Comum e normas conexas](https://www.congressonacional.leg.br/legislacao-e-publicacoes/regimento-do-congresso-nacional).
 - [Senado Federal: volume atualizado até julho de 2025](https://www2.senado.leg.br/jspui/handle/id/816688?mode=simple).
 - [Constituição de 1988 atualizada, arts. 57, 60, 65, 66, 68 e 166](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html).

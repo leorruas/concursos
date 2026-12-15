@@ -13,7 +13,7 @@ aliases:
 
 # Comissão Representativa do Congresso no recesso: Resolução nº 3/1990-CN
 
-**Câmara dos Deputados 2026, Divulgação Institucional, Cebraspe.** Base constitucional: **CF, art. 58, § 4º**. Norma específica: **Resolução nº 3, de 21/11/1990-CN, arts. 1º a 13**, integrante do Regimento Comum do Congresso Nacional. Fonte primária: [texto oficial consolidado pelo Senado](https://legis.senado.leg.br/norma/561157/publicacao/36852072).
+**Câmara dos Deputados 2026, Divulgação Institucional, Cebraspe.** A resolução é expressamente indicada em Processo Legislativo e Regimento Interno, item 6.2 dos conhecimentos específicos. Base constitucional: **CF, art. 58, § 4º**. Norma específica: **Resolução nº 3, de 21/11/1990-CN, arts. 1º a 13**, integrante do Regimento Comum do Congresso Nacional. Fonte primária: [texto oficial consolidado pelo Senado](https://legis.senado.leg.br/norma/561157/publicacao/36852072).
 
 ## Núcleo do conceito
 
@@ -37,11 +37,11 @@ A comissão foi criada para concretizar a **CF art. 58, § 4º** e é regulament
 
 ### Datas: a redação histórica do art. 3º
 
-O **art. 3º** mantém no texto da Resolução os intervalos **15 de fevereiro a 30 de junho** e **1º de agosto a 15 de dezembro** como períodos legislativos. Essa é uma **redação histórica anterior** à **EC nº 50/2006**, que modificou o **art. 57 da Constituição**. A regra constitucional vigente para sessão legislativa ordinária é **2 de fevereiro a 17 de julho** e **1º de agosto a 22 de dezembro**, com as condições de prorrogação e de não interrupção antes da aprovação da LDO.
+O **art. 3º** mantém no texto da Resolução os intervalos **15 de fevereiro a 30 de junho** e **1º de agosto a 15 de dezembro** como períodos legislativos. Essa é uma **redação histórica anterior** à **EC nº 50/2006**, que modificou o **art. 57 da Constituição**. A regra constitucional vigente para sessão legislativa ordinária é **2 de fevereiro a 17 de julho** e **1º de agosto a 22 de dezembro**, com transferência das reuniões marcadas para essas datas ao primeiro dia útil seguinte se caírem em sábado, domingo ou feriado. A sessão legislativa não se interrompe sem a aprovação do projeto da Lei de Diretrizes Orçamentárias (LDO), nos termos do art. 57, §§ 1º e 2º.
 
 O recesso ocorre, ordinariamente, **18 a 31 de julho** e **23 de dezembro a 1º de fevereiro**, observada a condição constitucional relativa à LDO. **Para uma questão de direito vigente, prevalece o calendário da Constituição.** A banca pode trocar uma data antiga literal de resolução por outra atual, exigindo distinguir **histórico normativo** de **regra constitucional em vigor**.
 
-**Mandato no recesso × recesso sem reuniões.** O fato de a comissão não se reunir em determinado recesso **não prova inexistência jurídica do colegiado**, cuja formação e duração seguem os arts. 2º–4º. A [página oficial da Comissão Representativa](https://www.congressonacional.leg.br/comissoes-mistas/comissao-representativa) registra recessos sem reuniões.
+**Mandato no recesso × recesso sem reuniões.** O fato de a comissão não se reunir em determinado recesso **não prova inexistência jurídica do colegiado**, cuja formação e duração seguem os arts. 2º–4º. A [página oficial da Comissão Representativa](https://www.congressonacional.leg.br/comissoes-mistas/comissao-representativa) registra recessos sem reuniões. Se houver convocação extraordinária do Congresso, o mandato da Comissão não se suspende (art. 4º). A pauta da sessão extraordinária do próprio Congresso é outra questão: rege-se pelo art. 57, §§ 7º e 8º, da Constituição, que também inclui automaticamente as medidas provisórias em vigor.
 
 ## 2. Competências do art. 7º: o verbo e a condição fazem diferença
 
@@ -167,7 +167,7 @@ Relações: [[3 - Materias/Direito Constitucional/29 - regimento comum titulo i 
 
 ## Fontes oficiais e recorte de atualização
 
-- [Senado Federal: Resolução nº 3/1990-CN, texto consolidado, arts. 1º–13](https://legis.senado.leg.br/norma/561157/publicacao/36852072), consultado em **09/11/2026**.
+- [Senado Federal: Resolução nº 3/1990-CN, texto consolidado, arts. 1º–13](https://legis.senado.leg.br/norma/561157/publicacao/36852072).
 - [Congresso Nacional: Comissão Representativa e funcionamento no recesso](https://www.congressonacional.leg.br/comissoes-mistas/comissao-representativa).
 - [Constituição Federal, arts. 57, 58, § 4º, 49 e 166](https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil).
 - [Congresso Nacional: Regimento Comum e Resolução nº 3/1990-CN](https://www.congressonacional.leg.br/legislacao-e-publicacoes/regimento-do-congresso-nacional).

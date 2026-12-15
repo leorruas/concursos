@@ -129,9 +129,9 @@ Se faltar quórum, o Presidente aguarda **até trinta minutos**; se persistir a 
 
 Embora fora dos arts. 4º–52, estes dispositivos explicam **como resolver dúvidas e lacunas da disciplina comum**.
 
-**Art. 131:** questão de ordem sobre interpretação do RCCN, em caso concreto relacionado à matéria, pode ser suscitada em qualquer fase por até **cinco minutos**, com indicação do dispositivo e sem tese meramente especulativa.
+**Art. 131:** questão de ordem sobre interpretação do RCCN, em caso concreto relacionado à matéria, pode ser suscitada em qualquer fase por até **cinco minutos**, com indicação do dispositivo e sem tese meramente especulativa. **Um congressista** pode contraditá-la pelo mesmo limite de tempo (art. 131, § 2º).
 
-**Art. 132:** decisão da Presidência é **irrecorrível em regra**, **salvo quando relacionada a dispositivo constitucional**. Nesse caso, o recurso **não possui efeito suspensivo**, e o procedimento inclui análise pela **Comissão de Constituição e Justiça da Casa do recorrente**, segundo as condições regimentais. **RCCN × RICD** apresentam sistemas próprios de questão de ordem, e não se deve transportar os recursos do Regimento da Câmara para sessão conjunta.
+**Art. 132:** decisão da Presidência é **irrecorrível em regra**, **salvo quando relacionada a dispositivo constitucional**. O recurso **não suspende** a decisão. A Presidência remete a matéria à **Comissão de Constituição e Justiça da Casa do recorrente**, de ofício ou por proposta do recorrente deferida pelo Plenário. Se o Plenário aprovar o parecer, ele fixa a regra que a Mesa observará em casos idênticos (art. 132, §§ 1º e 2º). Pelo art. 133, não se renova na mesma sessão uma questão de ordem já decidida. **RCCN × RICD** apresentam sistemas próprios de questão de ordem, e não se deve transportar os recursos do Regimento da Câmara para sessão conjunta.
 
 **Art. 151: subsidiariedade estrita.** Nos **casos omissos do RCCN**, aplica-se primeiro o **Regimento do Senado Federal** e, persistindo omissão, o **Regimento da Câmara dos Deputados**. Não é escolha livre entre os três textos nem afirma que o RICD sempre tem prioridade quando o evento acontece fisicamente na Câmara.
 
@@ -224,7 +224,7 @@ O Título VI do Regimento Comum do Congresso Nacional (RCCN) não trata de sess�
 
 ## Fontes e controle de validade
 
-- [Senado Federal, Resolução nº 1/1970-CN, texto compilado](https://legis.senado.leg.br/norma/561098/publicacao/16433839), arts. 4º–52, 131–133, 144–151, acessado em 09/11/2026; arts. 128 a 152 conferidos no mesmo texto em 14/12/2026.
+- [Senado Federal, Resolução nº 1/1970-CN, texto compilado](https://legis.senado.leg.br/norma/561098/publicacao/16433839), arts. 4º–52 e 131–152. Compare as normas posteriores na página oficial do Congresso.
 - [Congresso Nacional, Regimento Comum e normas conexas](https://www.congressonacional.leg.br/legislacao-e-publicacoes/regimento-do-congresso-nacional), atualização informada até julho de 2025.
 - [Constituição Federal, arts. 57, 58, 60, 65 e 66](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html).
 - [Resolução nº 1/2024-CN (liderança da Minoria)](https://www.congressonacional.leg.br/legislacao-e-publicacoes/regimento-do-congresso-nacional) e [Resolução nº 3/2025-CN (liderança da Oposição)](https://www.congressonacional.leg.br/legislacao-e-publicacoes/regimento-do-congresso-nacional), incorporadas à consolidação consultada.

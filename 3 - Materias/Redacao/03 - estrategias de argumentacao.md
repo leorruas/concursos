@@ -78,7 +78,7 @@ O ponto decisivo é o mecanismo.
 
 Confundir correlação com causalidade.
 
-Duas coisas ocorrerem juntas não prova, por si só, que uma causou a outra.
+Observar dois acontecimentos juntos não prova, por si só, que um causou o outro.
 
 ### Pergunta de controle
 
@@ -289,7 +289,7 @@ Isso prepara o tópico de aprofundamento: Construção do parágrafo argumentati
 
 ## Como costuma ser cobrado
 
-Em uma prova discursiva, a força da argumentação aparece na capacidade de:
+Quando a discursiva pede justificar ou defender uma posição, a força da argumentação aparece na capacidade de:
 
 - explicar relações em vez de apenas afirmar;
 - desenvolver exemplos pertinentes;

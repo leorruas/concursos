@@ -29,7 +29,7 @@ Exemplo:
 **tese:** o trabalho remoto pode ampliar flexibilidade e eficiência, mas seus resultados dependem de mecanismos adequados de coordenação e avaliação.
 
 > [!IMPORTANT]
-> **Tese = resposta central.**
+> **Tese = posição central que o texto sustenta.**
 >
 > **Argumentos = razões que sustentam essa resposta.**
 
@@ -117,7 +117,7 @@ Na **tese explícita**, a posição central aparece formulada diretamente.
 
 Na **tese implícita**, a posição emerge da articulação do texto sem uma formulação única.
 
-Ambas podem funcionar. Em provas discursivas curtas, porém, uma tese explícita costuma ser operacionalmente mais segura porque reduz ambiguidade e facilita controlar o desenvolvimento.
+Ambas podem funcionar. Quando o comando pede defender uma posição, explicitar a tese costuma facilitar uma resposta curta. Se pede listar requisitos, explicar um procedimento ou aplicar uma norma, responda diretamente aos quesitos: essa resposta tem um núcleo, mas não precisa de tese opinativa.
 
 > [!NOTE]
 > Isso é uma heurística de execução, não uma regra universal de escrita.

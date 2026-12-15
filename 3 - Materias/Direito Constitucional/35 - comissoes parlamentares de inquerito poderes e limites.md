@@ -45,7 +45,7 @@ O Supremo Tribunal Federal firmou tese de repercussão histórica: preenchidos o
 - **Vedação de submissão ao Plenário:** a Mesa Diretora **não pode submeter o requerimento de criação da CPI a votação no Plenário**. Se a maioria pudesse votar contra a instalação de uma CPI subscrita pela minoria regimental de um terço, o instituto da investigação parlamentar seria esvaziado pelo governo do momento;
 - **Retirada de assinaturas:** a retirada de assinaturas do requerimento de CPI é admitida pela prática parlamentar e pelos regimentos até o encerramento da sessão em que for lido o requerimento no expediente. Após a leitura e formalização regimental, o requerimento adquire estabilidade, não operando efeito a desistência posterior que vise a derrubar o quórum de um terço.
 
-**Controle do requerimento pela Presidência (RICD, art. 35, § 2º):** recebido o pedido, o Presidente manda publicá-lo quando preenchidos os requisitos regimentais. Se os requisitos não forem satisfeitos, devolve o requerimento ao autor. **Da devolução cabe recurso ao Plenário em cinco sessões, ouvida a CCJC.** Esse recurso é diferente de exigir votação plenária para autorizar a instalação de uma CPI cujo requerimento já atende aos requisitos constitucionais.
+**Controle do requerimento pela Presidência (RICD, art. 35, § 2º):** recebido o pedido, o Presidente da Câmara dos Deputados manda publicá-lo quando preenchidos os requisitos regimentais. Se os requisitos não forem satisfeitos, devolve o requerimento ao autor. **Da devolução cabe recurso ao Plenário em cinco sessões, ouvida a Comissão de Constituição e Justiça e de Cidadania (CCJC).** Esse recurso é diferente de exigir votação plenária para autorizar a instalação de uma CPI cujo requerimento já atende aos requisitos constitucionais.
 
 ### B. Fato determinado e o princípio da conexão
 O requerimento deve delimitar os acontecimentos que serão objeto de investigação.
@@ -53,7 +53,7 @@ O requerimento deve delimitar os acontecimentos que serão objeto de investigaç
 - Fatos novos supervenientes: a jurisprudência pacífica do STF admite o aditamento do objeto da CPI no curso dos trabalhos, **desde que os fatos novos guardem estreita pertinência temática e conexão lógica e causal direta** com o fato originariamente investigado. Fatos autônomos ou desvinculados exigem a criação de uma nova CPI com seu próprio requerimento.
 
 ### C. Prazo certo e prorrogação regimental
-- O requerimento deve estipular termo final certo. Na Câmara dos Deputados, a CPI dispõe de **120 dias para concluir seus trabalhos, prorrogáveis por até metade mediante deliberação do Plenário** (RICD, art. 35, § 3º). A iniciativa de criação por um terço dos deputados (CF, art. 58, § 3º) não se confunde com a competência para deliberar sobre a prorrogação;
+- O requerimento deve estipular termo final certo. Na Câmara dos Deputados, a CPI dispõe de **120 dias para concluir seus trabalhos, prorrogáveis por até metade mediante deliberação do Plenário** (RICD, art. 35, § 3º). A CPI pode trabalhar durante o recesso parlamentar. A iniciativa de criação por um terço dos deputados (CF, art. 58, § 3º) não se confunde com a competência para deliberar sobre a prorrogação;
 - **Limite intransponível da legislatura:** nenhuma comissão temporária, inclusive CPI, pode ultrapassar o término da **legislatura** em que foi criada. Com a dissolução da composição parlamentar e a posse dos novos eleitos, encerram-se formalmente os trabalhos, sendo imperativa a apresentação do relatório final ou o arquivamento.
 
 **Jurisprudência de 2026: criação e prorrogação são decisões distintas.** No **MS 40.799/DF**, julgado em março de 2026 em controvérsia sobre a prorrogação da CPMI do INSS, o STF afirmou que o **direito subjetivo da minoria parlamentar garante a criação** da comissão quando cumpridos os requisitos constitucionais, mas **não torna automática nem obrigatória sua prorrogação**. A continuidade depende de deliberação formal nos termos regimentais aplicáveis, respeitado o prazo certo; prorrogações sucessivas ou automáticas não decorrem do direito de um terço à instalação. O julgamento tratou de **CPMI**, razão pela qual o procedimento específico de prorrogação de uma CPI da Câmara deve continuar sendo examinado pelo **RICD, art. 35, § 3º**. Fonte: [STF, Informativo 1210, MS 40.799/DF, julgamento finalizado em 26/3/2026](https://www.stf.jus.br/arquivo/informativo/documento/informativo1210.htm).
@@ -72,7 +72,7 @@ flowchart TD
     A --> C["Reserva Constitucional de Jurisdição (Vedados à CPI)"]
 
     B --> B1["Quebra de Sigilo Bancário, Fiscal e Telefônico (Dados/Registros)"]
-    B --> B2["Convocação de depoentes; condução de testemunha faltosa conforme requisitos legais"]
+    B --> B2["Convocação de depoentes; falta injustificada de testemunha: pedido ao juiz criminal"]
     B --> B3["Requisição de Documentos, Registros e Perícias a Órgãos Públicos"]
     B --> B4["Ouvir Depoimentos sob Compromisso (exceto Investigados)"]
     B --> B5["Prisão em Flagrante Delito (como qualquer autoridade)"]
@@ -85,7 +85,7 @@ flowchart TD
     C --> C6["Condução coercitiva de investigado para interrogatório (ADPFs 395 e 444)"]
 
     classDef raiz fill:#fef3c7,stroke:#b45309,stroke-width:2px,color:#78350f;
-    classDef criterio fill:#e0f2fe,stroke:#0284c7,stroke-width:2px,color:#0369a1;
+    classDef criterio fill:#fff2d9,stroke:#b45309,stroke-width:2px,color:#3d2207;
     classDef opcao fill:#f3f4f6,stroke:#4b5563,stroke-width:1.5px,color:#1f2937;
     class A raiz;
     class B,C criterio;
@@ -96,22 +96,22 @@ flowchart TD
 
 | Categoria da Medida | O que a CPI PODE Determinar Diretamente | O que a CPI NÃO PODE (Reserva de Jurisdição / Vedado) | Fundamento e Precedente STF |
 | :--- | :--- | :--- | :--- |
-| **Sigilos Constitucionais** | Quebra do sigilo de **dados bancários, dados fiscais e registros telefônicos/telemáticos pretéritos** (chamadas pretéritas, duração, números chamados e faturas) | **Interceptação telefônica direta** (escuta em tempo real do conteúdo da conversa) e interceptação de correspondência | STF MS 23.452 e MS 23.639. O conteúdo da comunicação viva depende de ordem judicial fundamentada (CF, art. 5º, XII). |
+| **Sigilos Constitucionais** | Quebra do sigilo de **dados bancários, dados fiscais e registros telefônicos/telemáticos pretéritos** (chamadas pretéritas, duração, números chamados e faturas) | **Interceptação telefônica direta** (escuta em tempo real do conteúdo da conversa) e interceptação de correspondência | STF MS 23.452 e MS 23.639. O conteúdo da conversa não se confunde com seus registros. Para conteúdo de comunicações privadas sob guarda de provedores, mesmo armazenado, veja o [Marco Civil da Internet, arts. 7º e 10, § 2º](https://www2.camara.leg.br/legin/fed/lei/2014/lei-12965-23-abril-2014-778630-publicacaooriginal-143980-pl.html). |
 | **Buscas e espaços privados** | Determinar busca e apreensão de documentos ou objetos **fora de locais constitucionalmente invioláveis**, mediante decisão fundamentada e respeitados os limites da investigação | Determinar por autoridade própria busca em **residências, escritórios ou áreas profissionais privadas não abertas ao público** protegidas pela inviolabilidade domiciliar | CF, art. 5º, XI; STF: o conceito constitucional de casa abrange espaços profissionais privados, e a CPI não substitui a ordem judicial nas hipóteses de reserva de jurisdição. |
-| **Liberdade de Locomoção** | Convocar testemunhas e, em hipóteses legalmente previstas, buscar a condução de testemunha regularmente intimada e injustificadamente ausente, observadas as garantias processuais; diante de crime em flagrante, comunicar e encaminhar a ocorrência à autoridade competente | **Conduzir coercitivamente investigado ou réu para interrogatório**; decretar prisão preventiva ou temporária; reter passaporte ou impor proibição de saída do país por decisão própria | STF, **ADPFs 395 e 444**: condução de investigado ou réu para interrogatório é incompatível com a Constituição. A situação da testemunha faltosa é distinta e exige observância das regras legais. |
+| **Liberdade de Locomoção** | Convocar testemunhas e, se houver falta injustificada, solicitar a intimação ao juiz criminal competente; diante de crime em flagrante, comunicar e encaminhar a ocorrência à autoridade competente | **Conduzir coercitivamente investigado ou réu para interrogatório**; decretar prisão preventiva ou temporária; reter passaporte ou impor proibição de saída do país por decisão própria | STF, **ADPFs 395 e 444**: condução de investigado ou réu para interrogatório é incompatível com a Constituição. A situação da testemunha faltosa é distinta e exige observância das regras legais. |
 | **Patrimônio do Investigado** | Requisitar auditorias ao Tribunal de Contas da União e órgãos de controle financeiro | **Decretar arresto, sequestro ou indisponibilidade cautelar de bens** do investigado | Medidas cautelares patrimoniais reais dependem de pronunciamento jurisdicional motivado. |
 | **Inquirição e Prova Oral** | Intimar testemunhas, investigados e servidores públicos; tomar compromisso de dizer a verdade de testemunhas | Obrigar investigado a autoincriminar-se; desrespeitar o direito ao silêncio; violar sigilo profissional de advogado, médico ou ministro religioso | CF, art. 5º, LXIII (*nemo tenetur se detegere*); Estatuto da OAB (Lei 8.906/94); RHC 80.536. |
 
-**Condução de testemunha não se confunde com interrogatório compulsório de investigado.** Nas [ADPFs 395 e 444](https://portal.stf.jus.br/peticaoInicial/verPeticaoInicial.asp?base=ADPF&numProcesso=395), julgadas em 14/6/2018, o STF declarou incompatível com a Constituição a condução coercitiva de investigados ou réus **para interrogatório**. A decisão não equipara automaticamente a situação de testemunha regularmente intimada, com dever legal de comparecimento, à de pessoa investigada que pode exercer o direito ao silêncio. A possibilidade de condução de testemunha faltosa depende dos requisitos legais, inclusive das garantias contra autoincriminação, e não autoriza a CPI a ordenar prisão cautelar ou interrogatório forçado. Em item C/E, a finalidade da condução e a condição processual do depoente são decisivas.
+**Condução de testemunha não se confunde com interrogatório compulsório de investigado.** Nas [ADPFs 395 e 444](https://portal.stf.jus.br/peticaoInicial/verPeticaoInicial.asp?base=ADPF&numProcesso=395), julgadas em 14/6/2018, o STF declarou incompatível com a Constituição a condução coercitiva de investigados ou réus **para interrogatório**. A decisão não equipara automaticamente a situação de testemunha regularmente intimada, com dever legal de comparecimento, à de pessoa investigada que pode exercer o direito ao silêncio. Se uma testemunha regularmente intimada faltar sem justificativa, a CPI solicita a intimação ao juiz criminal da localidade onde ela reside ou se encontra. É o juiz quem pode determinar sua condução, conforme a [Lei nº 1.579/1952, art. 3º, § 1º](https://www2.camara.leg.br/legin/fed/lei/1950-1959/lei-1579-18-marco-1952-322207-normaatualizada-pl.html) e o [Código de Processo Penal, arts. 218 e 219](https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html). Comparecer não elimina o direito de recusar resposta autoincriminatória. Em item C/E, a finalidade da condução e a condição processual do depoente são decisivas.
 
 ## 3. Requisitos de validade da quebra de sigilo por CPI
 
 A quebra de sigilo bancário, fiscal ou de registros telefônicos praticada por CPI exige decisão motivada e sujeita a controle judicial. Os quatro pontos a seguir organizam cuidados relevantes de validade; **não representam uma lista fechada de requisitos autônomos que o STF tenha fixado nesses exatos termos**:
 
-1. **Deliberação Colegiada:** a medida deve ser votada e aprovada pela **maioria dos membros da comissão**, em sessão formal. É manifestamente nulo o ato de quebra de sigilo determinado monocraticamente pelo Presidente da CPI ou pelo seu Relator;
+1. **Deliberação Colegiada:** a medida deve ser aprovada pelo **Plenário da própria comissão**, não pelo Plenário da Câmara. Na Câmara, a regra geral separa **presença da maioria absoluta dos membros** de **aprovação por maioria dos votos**, salvo regra específica (art. 56, § 2º, do Regimento Interno da Câmara dos Deputados; para dados bancários, [Lei Complementar nº 105/2001, art. 4º, § 2º](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm)). É manifestamente nulo o ato de quebra de sigilo determinado monocraticamente pelo Presidente da CPI ou pelo seu Relator;
 2. **Fundamentação concreta e suficiente:** a CPI deve explicar por que os dados requisitados são úteis à apuração do fato determinado, com base nos elementos disponíveis e na deliberação colegiada. A motivação pode ser compreendida pelo requerimento e pelo que foi exposto durante sua votação; **não precisa reproduzir a estrutura formal de uma decisão judicial**. Justificativas genéricas, sem relação demonstrada com o objeto investigado, são insuficientes;
 3. **Pertinência Temática com o Fato Determinado:** a conta bancária, o período fiscal ou as linhas telefônicas requisitadas devem guardar vínculo direto com os limites da investigação traçados no requerimento de criação;
-4. **Delimitação Temporal e de Objeto:** o período da quebra deve ser estritamente circunscrito à época em que se deram os fatos apurados. É arbitrária a ordem que requisite dados bancários de décadas sem correlação direta com a conduta sob escrutínio.
+4. **Delimitação Temporal e de Objeto:** o período da quebra deve ser delimitado e justificado pela investigação. Dados anteriores ou posteriores aos fatos não estão automaticamente excluídos: por exemplo, registros posteriores podem ajudar a rastrear o destino de valores pagos no período investigado. Não cabe pedir décadas de extratos sem demonstrar essa conexão.
 
 ## 4. Garantias fundamentais da testemunha e do investigado
 
@@ -124,7 +124,7 @@ O Supremo Tribunal Federal consolidou vasta jurisprudência garantista aplicáve
 ### B. Prerrogativas essenciais asseguradas a investigados e depoentes
 - **Assistência de advogado:** direito de fazer-se acompanhar por advogado e de com ele comunicar-se reservada e diretamente durante toda a sessão de depoimento, sendo vedado à CPI impedir a atuação do causídico ou consignar suas intervenções legítimas como desacato;
 - **Acesso aos autos (Súmula Vinculante 14):** é direito do defensor, no interesse do representado, ter amplo acesso aos elementos de prova já documentados e formalmente encartados na investigação parlamentar;
-- **Vedação de condução coercitiva de investigados (ADPFs 395 e 444):** o STF declarou inconstitucional a condução coercitiva de réus ou investigados para interrogatório sob o art. 260 do CPP. Essa garantia estende-se às CPIs: se o investigado for convocado na condição de suspeito, ele pode se valer de *habeas corpus* preventivo para garantir seu direito ao silêncio e a prerrogativa de não ser compelido a depor. Já a **testemunha regularmente intimada que se recusa a comparecer** pode sofrer condução coercitiva formal.
+- **Vedação de condução coercitiva de investigados (ADPFs 395 e 444):** o STF declarou inconstitucional a condução coercitiva de réus ou investigados para interrogatório sob o art. 260 do CPP. Essa garantia estende-se às CPIs: se o investigado for convocado na condição de suspeito, ele pode se valer de *habeas corpus* preventivo para garantir seu direito ao silêncio e a prerrogativa de não ser compelido a depor. Já a **testemunha regularmente intimada que se recusa a comparecer** pode ser conduzida por determinação judicial, como explicado na seção 2.
 
 ## 5. Limites federativos e institucionais das CPIs: a separação dos Poderes
 
@@ -233,7 +233,7 @@ A banca Cebraspe possui padrões consolidados de formulação em Direito Constit
 > Em face do princípio da separação dos Poderes e da garantia da ampla defesa, a pessoa convocada a depor perante CPI na condição de investigada tem o direito público subjetivo de ser assistida por advogado e de manter-se em silêncio para não se autoincriminar, não prestando compromisso de dizer a verdade.
 
 - **Gabarito: CERTO**
-- **Comentário:** Perfeita aplicação das garantias constitucionais do art. 5º, LXIII (privilégio contra a autoincriminação / *nemo tenetur se detegere*) e do Estatuto da Advocacia. O investigado não presta o compromisso legal de dizer a verdade (reservado às testemunhas) e seu silêncio não pode gerar presunção de veracidade contra si nem justificar ameaça de prisão por desacato.
+- **Comentário:** Perfeita aplicação das garantias constitucionais do art. 5º, LXIII (privilégio contra a autoincriminação / *nemo tenetur se detegere*) e do Estatuto da Advocacia. O investigado não presta o compromisso legal de dizer a verdade (reservado às testemunhas) e seu silêncio não pode gerar presunção de culpa nem justificar ameaça de prisão por desacato.
 
 ---
 
@@ -242,7 +242,7 @@ A banca Cebraspe possui padrões consolidados de formulação em Direito Constit
 > Para a quebra de sigilo bancário e fiscal de investigado em comissão parlamentar de inquérito, reputa-se válida a decisão monocrática lavrada exclusivamente pelo deputado relator, desde que apresentada em despacho fundamentado e justificada pela urgência probatória.
 
 - **Gabarito: ERRADO**
-- **Comentário:** A jurisprudência uniforme do STF (ex.: MS 23.452) exige que toda e qualquer quebra de sigilo constitucional praticada por CPI seja deliberada e aprovada pelo **órgão colegiado** (maioria dos membros da comissão). O relator ou o presidente não possuem poderes individuais para ordenar a medida por despacho monocrático.
+- **Comentário:** A jurisprudência uniforme do STF (ex.: MS 23.452) exige que toda e qualquer quebra de sigilo constitucional praticada por CPI seja deliberada e aprovada pelo **órgão colegiado**, com o quórum aplicável; presença mínima e votos favoráveis não são a mesma coisa. O relator ou o presidente não possuem poderes individuais para ordenar a medida por despacho monocrático.
 
 ---
 

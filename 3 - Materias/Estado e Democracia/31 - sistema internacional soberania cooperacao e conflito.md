@@ -16,13 +16,13 @@ updated: 2026-11-07
 
 **Sistema internacional** designa o conjunto de relações regulares de influência, competição, cooperação e conflito entre unidades políticas, sobretudo Estados, sob determinada distribuição de capacidades e expectativas. **Anarquia internacional**, em Ciência Política, significa ausência de autoridade política central superior aos Estados com monopólio geral da coerção: não é sinônimo de caos, ausência de normas ou liberdade jurídica ilimitada.
 
-**Soberania** envolve autoridade e independência externa do Estado, nos marcos do Direito Internacional. **Igualdade soberana** é princípio da Carta da ONU, art. 2º, § 1º; não significa que países tenham recursos econômicos, militares ou capacidade de influência equivalentes. **Interdependência** é influência recíproca entre sociedades, podendo ser profundamente assimétrica. **Cooperação** ocorre quando agentes ajustam comportamentos e compromissos em torno de objetivos ou expectativas comuns; **conflito** é incompatibilidade percebida ou material de interesses, valores, posições ou objetivos, que pode ser gerida sem guerra.
+**Soberania** envolve autoridade e independência externa do Estado, nos marcos do Direito Internacional. **Igualdade soberana** é princípio da Carta da Organização das Nações Unidas (ONU), art. 2º, § 1º; não significa que países tenham recursos econômicos, militares ou capacidade de influência equivalentes. **Interdependência** é influência recíproca entre sociedades, podendo ser profundamente assimétrica. **Cooperação** ocorre quando agentes ajustam comportamentos e compromissos em torno de objetivos ou expectativas comuns; **conflito** é incompatibilidade percebida ou material de interesses, valores, posições ou objetivos, que pode ser gerida sem guerra.
 
-Esta nota **CAM-CP-022** completa a sequência de Ciência Política da Câmara de 2026. A unidade anterior, [[3 - Materias/Estado e Democracia/30 - politica internacional contemporanea atores e instituicoes|Política internacional contemporânea: atores, instituições e governança]], examina **atores, organizações, instituições e governança**; aqui o foco é **a estrutura da ordem internacional e os mecanismos que tornam cooperação, segurança e conflito possíveis**.
+A leitura anterior, [[3 - Materias/Estado e Democracia/30 - politica internacional contemporanea atores e instituicoes|Política internacional contemporânea: atores, instituições e governança]], examina **atores, organizações, instituições e governança**; aqui o foco é **a estrutura da ordem internacional e os mecanismos que tornam cooperação, segurança e conflito possíveis**.
 
 ## Estrutura do sistema: níveis de análise e polaridade
 
-**Kenneth Waltz** separa explicações em diferentes níveis de análise, com antecedentes em *Man, the State and War* e desenvolvimento em *Theory of International Politics*: comportamento de indivíduos e líderes, características domésticas dos Estados e propriedades do sistema internacional. A distinção previne uma inferência errada: **a causa de uma crise não é automaticamente uma característica psicológica do dirigente nem automaticamente a estrutura do sistema**.
+Em *Man, the State and War*, **Kenneth Waltz** distingue três imagens das causas da guerra: comportamento dos indivíduos, organização interna dos Estados e estrutura do sistema internacional. Em *Theory of International Politics*, ele constrói uma teoria sistêmica, centrada na terceira imagem: anarquia e distribuição de capacidades. São dois movimentos distintos: mapear explicações possíveis e construir uma teoria de um desses níveis. A distinção previne uma inferência errada: **a causa de uma crise não é automaticamente uma característica psicológica do dirigente nem automaticamente a estrutura do sistema**.
 
 **Polaridade** descreve como capacidades de grande potência se distribuem. **Unipolaridade** indica concentração predominante em um polo; **bipolaridade**, dois polos principais; **multipolaridade**, vários polos relevantes. Uma contagem de Estados soberanos não determina polaridade: são as **capacidades relativas** que importam. A distribuição militar pode diferir da comercial ou tecnológica; por isso, diagnósticos do presente dependem de indicador, período e escopo.
 
@@ -134,7 +134,7 @@ O **art. 38 do Estatuto da Corte Internacional de Justiça** menciona **convenç
 
 **Dilema do prisioneiro:** estrutura analítica em que escolhas individuais racionais sob expectativas de desconfiança podem produzir resultado coletivo inferior ao que seria possível com cooperação. **Jogo de coordenação:** os atores podem preferir resultados compatíveis, mas enfrentam dificuldade em selecionar uma convenção comum. **Dilema de segurança:** é mecanismo político de insegurança recíproca, não sinônimo matemático obrigatório do dilema do prisioneiro.
 
-**Ganhos absolutos:** quanto cada ator melhora em relação a sua situação anterior. **Ganhos relativos:** como os benefícios se distribuem entre parceiros e alteram sua posição comparativa. A preocupação com ganhos relativos pode dificultar cooperação quando a vantagem do outro se converte em capacidade futura de ameaça. A questão não exige que uma perspectiva rejeite sempre ganhos absolutos.
+**Ganhos absolutos:** quanto cada ator melhora em relação a sua situação anterior. **Ganhos relativos:** como os benefícios se distribuem entre parceiros e alteram sua posição comparativa. A preocupação com ganhos relativos pode dificultar cooperação quando a vantagem do outro se converte em capacidade futura de ameaça. A preocupação com ganhos relativos não elimina os ganhos absolutos. **Exemplo:** num acordo comercial, A amplia suas exportações em 10 unidades e B em 30. Ambos melhoram em relação ao ponto de partida; B obtém um benefício maior nessa medida. A pode aceitar se valorizar o próprio ganho ou hesitar se julgar que a vantagem comercial de B vai se converter em influência futura. O resultado não é automático.
 
 **Reciprocidade:** expectativa de respostas condicionadas a comportamentos anteriores, podendo sustentar acordos em interações repetidas. **Monitoramento e verificação** reduzem incerteza sobre cumprimento. **Custos de saída** e **vulnerabilidades assimétricas** afetam poder de barganha.
 
@@ -178,7 +178,7 @@ Em autores, a confusão principal é atribuir a Waltz o **dilema de segurança**
 
 ## Relações com outros temas
 
-- [[3 - Materias/Estado e Democracia/30 - politica internacional contemporanea atores e instituicoes|Política internacional contemporânea: atores, instituições e governança]]: ONU, OIGs e governança.
+- [[3 - Materias/Estado e Democracia/30 - politica internacional contemporanea atores e instituicoes|Política internacional contemporânea: atores, instituições e governança]]: ONU, organizações intergovernamentais e governança.
 - [[3 - Materias/Estado e Democracia/27 - organizacao politica brasileira instituicoes e federalismo|Organização política brasileira: instituições, federalismo e coordenação]]: soberania da República Federativa do Brasil e autonomia dos entes.
 - [[3 - Materias/Estado e Democracia/12 - teoria politica correntes e perguntas centrais|Teoria política: correntes e perguntas centrais]]: poder, legitimidade e abordagens teóricas.
 - [[3 - Materias/Estado e Democracia/21 - separacao de poderes freios e contrapesos|Separação de Poderes: funções, freios e contrapesos]]: autoridade institucional, limites e controles.
@@ -187,7 +187,7 @@ Em autores, a confusão principal é atribuir a Waltz o **dilema de segurança**
 
 ## Tensões e pegadinhas
 
-**Anarquia ≠ caos. Soberania ≠ impunidade. Igualdade soberana ≠ igualdade militar. Multipolaridade ≠ multilateralismo. Defesa coletiva ≠ segurança coletiva. Dilema de segurança ≠ intenção ofensiva necessária. Dissuasão ≠ compellence. Cooperação ≠ harmonia permanente. Regime internacional ≠ OIG. Legítima defesa ≠ autorização universal para guerra preventiva. Art. 41 ≠ art. 42. Abstenção permanente ≠ veto.**
+**Anarquia ≠ caos. Soberania ≠ impunidade. Igualdade soberana ≠ igualdade militar. Multipolaridade ≠ multilateralismo. Defesa coletiva ≠ segurança coletiva. Dilema de segurança ≠ intenção ofensiva necessária. Dissuasão ≠ compellence. Cooperação ≠ harmonia permanente. Regime internacional ≠ organização intergovernamental. Legítima defesa ≠ autorização universal para guerra preventiva. Art. 41 ≠ art. 42. Abstenção permanente ≠ veto.**
 
 ## Exemplos comentados
 
@@ -208,7 +208,7 @@ Em análise de crise internacional, apresente **contexto e distribuição de pod
 - [ONU: Capítulo VII da Carta, medidas de segurança e legítima defesa](https://www.un.org/en/about-us/un-charter/chapter-7).
 - [ONU: organizações regionais, Capítulo VIII](https://main.un.org/securitycouncil/en/content/regional-arrangements-chapter-viii-un-charter).
 - [Estatuto da Corte Internacional de Justiça, art. 38](https://www.icj-cij.org/statute).
+- [Kenneth Waltz, *Man, the State, and War*](https://cup.columbia.edu/book/man-the-state-and-war/9780231188050/), três imagens das causas da guerra.
+- [Joseph Grieco, *Anarchy and the limits of cooperation*](https://doi.org/10.1017/S0020818300027715), debate sobre ganhos relativos.
 - [Constituição Federal, art. 4º, princípios das relações internacionais do Brasil](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html).
 - Morgenthau, Hans. *Politics Among Nations*; Waltz, Kenneth. *Man, the State and War*; *Theory of International Politics*; Herz, John. *Political Realism and Political Idealism*; Jervis, Robert. *Perception and Misperception in International Politics*; Keohane, Robert. *After Hegemony*; Keohane e Nye. *Power and Interdependence*; Wendt, Alexander. *Social Theory of International Politics*; Bull, Hedley. *The Anarchical Society*; Nye, Joseph. *Soft Power*; Galtung, Johan. “Violence, Peace and Peace Research”.
-
-**Limite editorial:** os casos são hipotéticos. Conceitos de Ciência Política servem à interpretação e não substituem juízo jurídico específico sobre uso da força. A nota conclui a elaboração dos 22 artigos CAM-CP planejados, não atesta publicação no site nem retenção pelo estudante.

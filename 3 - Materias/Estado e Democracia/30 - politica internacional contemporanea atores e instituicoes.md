@@ -12,11 +12,11 @@ updated: 2026-11-07
 
 ## Núcleo do conceito
 
-**Situação:** uma crise humanitária envolve dois Estados, agências da ONU, uma organização não governamental (ONG), empresas que controlam a logística e uma rede de pesquisadores. Todos influenciam o resultado, mas **não possuem a mesma natureza jurídica, autoridade política ou capacidade de impor decisões**. A prova pode afirmar corretamente que todos são atores relevantes e concluir erroneamente que todos são organizações intergovernamentais ou possuem soberania.
+**Situação:** uma crise humanitária envolve dois Estados, agências da Organização das Nações Unidas (ONU), uma organização não governamental (ONG), empresas que controlam a logística e uma rede de pesquisadores. Todos influenciam o resultado, mas **não possuem a mesma natureza jurídica, autoridade política ou capacidade de impor decisões**. A prova pode afirmar corretamente que todos são atores relevantes e concluir erroneamente que todos são organizações intergovernamentais ou possuem soberania.
 
 **Política internacional** designa processos de disputa, negociação, cooperação e formação de normas que atravessam fronteiras. **Relações internacionais** é também o campo de estudo desses processos. **Ator internacional** é quem consegue influenciar relações transfronteiriças; **instituição internacional** compreende regras e práticas duráveis que organizam expectativas; **organização internacional** é uma estrutura de participantes, órgãos e procedimentos. Uma **organização intergovernamental (OIG)** é criada por Estados segundo instrumentos próprios, frequentemente tratados; uma **organização não governamental (ONG)** não se transforma em órgão da ONU por colaborar com suas agências.
 
-A unidade **CAM-CP-021** trata dos **atores, organizações, regimes e temas da agenda internacional contemporânea**. A próxima, **CAM-CP-022**, aprofunda a **estrutura do sistema internacional, soberania, anarquia, segurança, cooperação e conflito**. A fronteira é pedagógica: nesta nota, a pergunta principal é **quem atua, por quais regras e com quais capacidades**; na próxima, **por que os atores cooperam ou entram em conflito sob diferentes distribuições de poder**.
+Aqui, a pergunta é **quem atua, por quais regras e com quais capacidades**. Em [[3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito|Sistema internacional: soberania, cooperação e conflito]], a pergunta é **por que os atores cooperam ou entram em conflito sob diferentes distribuições de poder**.
 
 ## Mapa: atores, instituições, organizações e regimes
 
@@ -74,7 +74,7 @@ A **Organização das Nações Unidas (ONU)** foi criada pela Carta de 1945. Seu
 
 **Assembleia Geral:** espaço universal de deliberação entre Estados-membros, com **193 Estados-membros** segundo a fonte oficial consultada em novembro de 2026. Em regra, cada Estado possui um voto. Suas resoluções não são automaticamente equivalentes às decisões obrigatórias do Conselho de Segurança. A Assembleia pode formular recomendações, aprovar orçamento e exercer outras competências da Carta.
 
-**Conselho de Segurança:** órgão com responsabilidade primária pela manutenção da paz e segurança internacionais. Possui **15 membros**, dos quais **5 permanentes** (China, França, Rússia, Reino Unido e Estados Unidos) e **10 eleitos para mandatos de dois anos**. O **veto** diz respeito à votação de decisões substantivas, segundo art. 27 da Carta: voto contrário de membro permanente pode impedir a aprovação. Uma **abstenção** de permanente não equivale automaticamente a veto. Decisões do Conselho podem ser juridicamente obrigatórias nos termos da Carta, mas sua execução e eficácia concreta dependem de instrumentos e contexto.
+**Conselho de Segurança:** órgão com responsabilidade primária pela manutenção da paz e segurança internacionais. Possui **15 membros**, dos quais **5 permanentes** (China, França, Rússia, Reino Unido e Estados Unidos) e **10 eleitos para mandatos de dois anos**. Pelo **art. 27 da Carta**, matéria de procedimento exige **nove votos favoráveis**, sem veto. Nas demais matérias, além de **nove votos favoráveis**, é preciso que nenhum membro permanente vote contra: esse voto contrário é o **veto**. Na prática do Conselho, a abstenção de um membro permanente não é veto nem conta como voto favorável. Decisões do Conselho podem ser juridicamente obrigatórias nos termos da Carta, mas sua execução e eficácia concreta dependem de instrumentos e contexto.
 
 **Conselho Econômico e Social (ECOSOC):** promove coordenação, estudos e debates em campos econômico e social, atuando com órgãos e entidades relacionados. **Conselho de Tutela:** suspendeu operações regulares em 1994, após encerrar-se o último território sob tutela; **continua previsto como órgão principal** na Carta. Confundir inatividade com supressão formal é um erro de literalidade.
 
@@ -84,7 +84,7 @@ A **Organização das Nações Unidas (ONU)** foi criada pela Carta de 1945. Seu
 
 ### Mecanismo: aprovação e cumprimento de decisões
 
-**Caso 1:** a Assembleia Geral recomenda cooperação humanitária. A recomendação não se transforma automaticamente em sanção obrigatória contra todos os Estados. **Caso 2:** o Conselho de Segurança aprova decisão vinculante dentro de sua competência. O fato de ser decisão do Conselho muda a natureza jurídica. **Caso 3:** um membro permanente apresenta voto contrário em matéria substantiva. O efeito pode ser o veto; se ele **se abstiver**, não se produz automaticamente o mesmo efeito. **Caso 4:** a CIJ examina conflito entre Estados sob jurisdição reconhecida. Esse processo não transforma a CIJ em tribunal penal contra indivíduos.
+**Caso 1:** a Assembleia Geral recomenda cooperação humanitária. A recomendação não se transforma automaticamente em sanção obrigatória contra todos os Estados. **Caso 2:** o Conselho de Segurança aprova decisão vinculante dentro de sua competência. O fato de ser decisão do Conselho muda a natureza jurídica. **Caso 3:** nove conselheiros votam a favor e um membro permanente vota contra. Se a matéria for de procedimento, os nove votos bastam; se for substantiva, o voto contrário bloqueia a proposta. Se o permanente se abstiver em vez de votar contra, a proposta substantiva pode ser aprovada, desde que mantenha os nove votos favoráveis e não haja veto de outro permanente. **Caso 4:** a CIJ examina conflito entre Estados sob jurisdição reconhecida. Esse processo não transforma a CIJ em tribunal penal contra indivíduos.
 
 ## Economia política internacional: organismos e instrumentos
 
@@ -117,9 +117,9 @@ A **Organização das Nações Unidas (ONU)** foi criada pela Carta de 1945. Seu
 
 **Tecnologia e comunicação:** plataformas digitais, infraestrutura de dados, inteligência artificial e desinformação podem ter efeitos transfronteiriços. Empresas de tecnologia podem influenciar decisões e fluxos de informação, mas isso não as transforma em Estados soberanos. A responsabilidade de regular e fiscalizar depende de normas, jurisdições e cooperação.
 
-**Migração e refúgio:** deslocamentos forçados envolvem Estados, **ACNUR**, organizações civis e compromissos internacionais; **refugiado** e **migrante** são categorias distintas, com regimes jurídicos e necessidades que podem se sobrepor em experiências concretas.
+**Migração e refúgio:** deslocamentos forçados envolvem Estados, o **Alto Comissariado das Nações Unidas para Refugiados (ACNUR)**, organizações civis e compromissos internacionais; **refugiado** e **migrante** são categorias distintas, com regimes jurídicos e necessidades que podem se sobrepor em experiências concretas.
 
-**Segurança e conflitos:** alianças militares, sanções, ajuda humanitária, organizações regionais e atores armados podem participar de uma mesma crise. **Securitização** é conceito empregado na análise de processos pelos quais temas são apresentados como ameaças existenciais que justificariam medidas extraordinárias; não equivale à simples existência objetiva de qualquer risco. A unidade CAM-CP-022 aprofunda conceitos de segurança, dissuasão e equilíbrio de poder.
+**Segurança e conflitos:** alianças militares, sanções, ajuda humanitária, organizações regionais e atores armados podem participar de uma mesma crise. **Securitização** é conceito empregado na análise de processos pelos quais temas são apresentados como ameaças existenciais que justificariam medidas extraordinárias; não equivale à simples existência objetiva de qualquer risco. Para aprofundar segurança, dissuasão e equilíbrio de poder, veja [[3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito|Sistema internacional: soberania, cooperação e conflito]].
 
 ## Brasil: princípios constitucionais e atuação internacional
 
@@ -131,7 +131,7 @@ O **art. 4º da Constituição Federal** orienta as relações internacionais br
 
 ## Caso progressivo: crise de abastecimento internacional
 
-**Primeira variável: atores.** Países A e B disputam recurso estratégico; uma empresa controla parte da produção e uma ONG monitora impactos. Estado, empresa e ONG são atores, mas somente os dois primeiros entes estatais possuem soberania.
+**Primeira variável: atores.** Países A e B disputam recurso estratégico; uma empresa controla parte da produção e uma ONG monitora impactos. Estado, empresa e ONG são atores, mas somente os países A e B são Estados soberanos.
 
 **Segunda variável: instituição.** A disputa vai à OMC por barreiras comerciais abrangidas por seus acordos. O objeto é comercial; a escolha da instituição não significa que o FMI tenha competência geral para substituir o sistema de controvérsias comerciais.
 
@@ -167,7 +167,7 @@ A banca pode transformar **influência política em autoridade soberana**, equip
 - [[3 - Materias/Estado e Democracia/21 - separacao de poderes freios e contrapesos|Separação de Poderes]]: autoridade jurídica não se confunde com influência política.
 - [[3 - Materias/Estado e Democracia/27 - organizacao politica brasileira instituicoes e federalismo|Organização política brasileira]]: art. 4º e distribuição interna de competências de política externa.
 - [[3 - Materias/Estado e Democracia/12 - teoria politica correntes e perguntas centrais|Teoria política]]: relações entre poder, instituições, legitimidade e normas.
-- **CAM-CP-022, próxima unidade:** sistema internacional, soberania, cooperação e conflito.
+- [[3 - Materias/Estado e Democracia/31 - sistema internacional soberania cooperacao e conflito|Sistema internacional: soberania, cooperação e conflito]]: estrutura, anarquia e distribuição de poder.
 
 ## Tensões e pegadinhas
 
@@ -190,10 +190,9 @@ Organize uma análise de governança global pela sequência **problema transnaci
 - [Carta das Nações Unidas, texto integral, arts. 7, 23, 24, 25 e 27](https://www.un.org/en/about-us/un-charter/full-text).
 - [ONU: órgãos principais e suas competências](https://www.un.org/about-us/main-bodies).
 - [ONU: composição do Conselho de Segurança](https://www.un.org/en/about-us/membership-of-principal-un-organs).
+- [Conselho de Segurança da ONU: regras e prática de votação](https://main.un.org/securitycouncil/en/content/voting-system).
 - [FMI: objetivos e atividades](https://www.imf.org/en/About).
 - [FMI: distinções entre FMI e Banco Mundial](https://www.imf.org/en/about/factsheets/sheets/2022/imf-world-bank-new).
 - [BRICS Brasil: países membros e parceiros, consulta em 07/11/2026](https://brics.br/pt-br/sobre-o-brics).
 - [Constituição Federal, arts. 4º, 49 e 84](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html).
 - Morgenthau, Hans J. *Politics Among Nations*; Waltz, Kenneth N. *Theory of International Politics*; Keohane, Robert O. *After Hegemony*; Keohane, Robert O. e Nye, Joseph S. *Power and Interdependence*; Wendt, Alexander. *Social Theory of International Politics*; Bull, Hedley. *The Anarchical Society*; Finnemore, Martha. *National Interests in International Society*.
-
-**Limite editorial:** composição de agrupamentos e funcionamento institucional devem ser conferidos em fontes datadas. As categorias teóricas são instrumentos explicativos, não diagnósticos automáticos de cada conflito. Publicação não significa aprendizagem efetiva.

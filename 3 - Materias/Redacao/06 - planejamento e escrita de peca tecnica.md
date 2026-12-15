@@ -90,7 +90,7 @@ O padrão definitivo de peça técnica do concurso da própria Câmara, aplicado
 
 **Contraexemplo insuficiente:** “É importante fazer uma campanha moderna e inclusiva. A equipe deverá publicar vídeos e posts nas redes sociais para alcançar mais pessoas.” O trecho presume que divulgar resolverá o problema, não apresenta diagnóstico, três medidas distintas ou acompanhamento verificável.
 
-**Limite pedagógico:** o modelo não apresenta responsáveis, orçamento ou cronograma porque o comando autoral não os exige. Se o comando oficial trouxer tais quesitos, eles precisarão ocupar linhas específicas, substituindo partes menos essenciais. O texto não recebeu nota oficial. Para testar o limite de 50 linhas, copie-o à mão em folha de simulação, sem presumir equivalência entre quebras digitadas e linhas físicas.
+**Limite pedagógico:** o modelo não apresenta responsáveis, orçamento ou cronograma porque o comando autoral não os exige. Se o comando oficial trouxer tais quesitos, eles precisarão ocupar linhas específicas, substituindo partes menos essenciais. O texto não recebeu nota oficial. Copiar o modelo à mão serve para calibrar quanto da pauta sua letra ocupa, não para testar se você consegue produzir a peça. Para testar a escrita, use outro caso ainda não visto, escreva na pauta de 50 linhas e só depois compare a cobertura com a grade.
 
 ## Contraste entre gêneros
 

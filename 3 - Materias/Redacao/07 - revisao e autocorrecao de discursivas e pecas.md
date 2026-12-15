@@ -48,14 +48,14 @@ A ficha deve guardar a **fonte do enunciado**, o trecho literal, os descritores 
 
 ### Limite e fórmulas oficiais
 
-De acordo com o item 9.8.5 do edital, a questão segue **NQi = NCi − 3 × NEi ÷ TLi**; a peça técnica segue **NPT = NC − 6 × NE ÷ TL**, com regras de piso zero, fuga ao tema, ausência de texto e trechos fora dos limites. **NC** é a nota de conteúdo; **NE**, a quantidade de erros de língua considerados; **TL**, a quantidade de linhas efetivamente escritas. As fórmulas são oficiais, mas o número e a gravidade dos erros e a nota de conteúdo exigem avaliação efetiva; não deduzir uma “nota Cebraspe” por impressão.
+De acordo com o item 9.8.5 do edital, a questão segue **NQi = NCi − 3 × NEi ÷ TLi**; a peça técnica segue **NPT = NC − 6 × NE ÷ TL**, com regras de piso zero, fuga ao tema, ausência de texto e trechos fora dos limites. **NC** é a nota de conteúdo; **NE**, a quantidade de erros de língua considerados; **TL**, a quantidade de linhas efetivamente escritas. As fórmulas são oficiais, mas a contagem dos erros de língua e a nota de conteúdo exigem correção. O desconto usa o número de erros considerados, não pesos de gravidade atribuídos pelo candidato. Não deduza uma “nota Cebraspe” por impressão.
 
 **Exemplo meramente aritmético:** se duas ocorrências fossem computadas como erros de língua numa questão de 20 linhas, o desconto previsto pela fórmula seria 3 × 2 ÷ 20 = **0,30 ponto**, antes das demais regras. Isso **não** define NC nem avalia o exemplo literário. Em uma peça de 40 linhas, o termo 6 × 2 ÷ 40 também seria 0,30 ponto.
 
 ### Método de reescrita dirigida
 
 1. Identificar o primeiro quesito ausente ou tecnicamente errado.
-2. Nomear a causa observável: desconhecimento do conceito, leitura incompleta do verbo, generalização, erro normativo, falta de espaço ou confusão entre gêneros.
+2. Investigar por que o quesito ficou sem resposta antes de abrir a correção. Se você consegue formulá-lo sem consulta agora, volte ao comando: talvez tenha deixado passar um verbo, perdido espaço ou escolhido o gênero errado. Se ainda não consegue explicar a regra ou aplicá-la ao caso, consulte apenas a seção necessária e teste o conceito em outro enunciado. A ausência no texto, sozinha, não identifica a causa.
 3. Escrever a frase mínima que responderia ao quesito e verificar sua precisão na fonte canônica.
 4. Decidir qual trecho redundante remover para acomodar a frase sem exceder linhas.
 5. Relê-la junto ao parágrafo anterior e seguinte, verificando o nexo e as referências.

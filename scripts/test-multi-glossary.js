@@ -93,7 +93,8 @@ vm.runInContext(read('web/16-study-nav.js'),navCtx);
 for(const [hash,hidden] of [
   ['',true], ['#/?concurso=cgu-2026',true],
   ['#/artigo/universalidade?secao=conceito',true], ['#/Orcamento/Universalidade',true],
-  ['#/disciplina/Orcamento',false], ['#/glossario',true],
+  ['#/disciplina/Orcamento',true], ['#/disciplina/Comunicacao?concurso=camara-2026',true],
+  ['#explorar-disciplinas',true], ['#/glossario',true],
   ['#/glossario/glo-camara-lei-complementar?concurso=camara-2026',true], ['#/',true]
 ]){
   navCtx.location.hash = hash;

@@ -5,7 +5,7 @@ title: "Lazarsfeld: fluxo em duas etapas, líderes de opinião e influência pes
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-12-12
+updated: 2026-12-15
 ---
 
 # Lazarsfeld: fluxo em duas etapas, líderes de opinião e influência pessoal
@@ -22,9 +22,9 @@ O problema é histórico e metodológico: como medir os efeitos da imprensa e do
 
 **Paul F. Lazarsfeld, Bernard Berelson e Hazel Gaudet:** autores de *The People's Choice: How the Voter Makes Up His Mind in a Presidential Campaign*, estudo ligado à eleição presidencial norte-americana de **1940** e publicado originalmente em **1944**. O projeto de pesquisa do condado de Erie, em Ohio, acompanhou eleitores em diferentes momentos de uma campanha, em um desenho de **painel**. O emprego de entrevistas repetidas permitia observar trajetórias de decisão em vez de comparar apenas dois grupos sem relação.
 
-**Elihu Katz e Paul F. Lazarsfeld:** autores de *Personal Influence: The Part Played by People in the Flow of Mass Communications* (**1955**). O livro amplia a investigação das relações de influência e envolve pesquisas sobre escolhas cotidianas, incluindo consumo, moda e assuntos públicos. Um estudo mais amplo tornou possível discutir melhor quando a influência pessoal é significativa em diferentes áreas.
+**Elihu Katz e Paul F. Lazarsfeld:** autores de *Personal Influence: The Part Played by People in the Flow of Mass Communications* (**1955**). O livro apresenta a pesquisa feita em Decatur, Illinois, sobre influência pessoal em decisões de consumo, moda, cinema e assuntos públicos. A comparação ajuda a entender por que alguém pode ser referência numa área e procurar conselho em outra. O estudo está descrito na [edição da Routledge](https://www.routledge.com/link/link/p/book/9781412805070).
 
-**Elihu Katz (1957):** em [*The Two-Step Flow of Communication: An Up-To-Date Report on an Hypothesis*](https://academic.oup.com/poq/article-abstract/21/1/61/1886822), revê pesquisas que corroboraram em parte e refinaram a hipótese. A contribuição é mostrar como investigar relações interpessoais em pesquisas de opinião, não estabelecer uma sequência obrigatória para cada mensagem.
+**Elihu Katz (1957):** em [*The Two-Step Flow of Communication: An Up-To-Date Report on an Hypothesis*](https://academic.oup.com/poq/article-abstract/21/1/61/1886822), revê pesquisas que, na avaliação dele, deram amplo apoio à hipótese original e também a refinaram. A contribuição é mostrar como investigar relações interpessoais em pesquisas de opinião, não estabelecer uma sequência obrigatória para cada mensagem.
 
 **Precisão bibliográfica:** a obra *The People's Choice* tem diversas edições e reimpressões. O registro da edição original de 1944 é verificável no catálogo da Indiana University; edições posteriores aparecem com outras datas, inclusive 1948 e 1968. Não confundir **ano da eleição**, **publicação original** e **edição utilizada**.
 
@@ -60,13 +60,13 @@ O [sumário da edição de 1968 de *The People’s Choice*](https://www.degruyte
 | **Reforço** | Uma opinião ou decisão existente foi mantida ou fortalecida? | Cidadão já decidido confirma sua escolha diante de mensagens e conversas |
 | **Conversão** | Houve mudança de uma preferência para outra? | Participante muda sua posição inicial sobre determinada proposta |
 
-**Ativação não é conversão:** passar da indecisão à manifestação de uma predisposição existente não é o mesmo que trocar uma posição previamente formada por sua oposta. **Reforço não é ausência de processo comunicativo:** mensagens podem contribuir para conservar uma posição, mesmo sem mudança observável de direção. **Conversão não é o efeito obrigatório da persuasão:** um estudo pode encontrar baixa frequência de conversões em uma população e período definidos.
+**Ativação não é conversão:** passar da indecisão à manifestação de uma predisposição existente não é o mesmo que trocar uma preferência previamente formada por outra. **Reforço não é ausência de processo comunicativo:** mensagens podem contribuir para conservar uma posição, mesmo sem mudança observável de direção. **Conversão não é o efeito obrigatório da persuasão:** um estudo pode encontrar baixa frequência de conversões em uma população e período definidos.
 
 As três categorias constituem uma classificação de possíveis efeitos, e não o desenho do fluxo em duas etapas. Uma questão pode apresentar corretamente “ativação” e atribuí-la à categoria de “liderança de opinião”, produzindo transposição de classificação.
 
 ## Desenho de pesquisa e alcance da evidência
 
-No estudo eleitoral, o uso de **entrevistas repetidas** permitia acompanhar mudanças ao longo da campanha e investigar fontes de influência mencionadas pelos participantes. A observação de que relações pessoais pareciam relevantes indicou uma **mediação social** que um modelo de efeito direto tenderia a subestimar.
+No estudo eleitoral, o uso de **entrevistas repetidas** permitia acompanhar mudanças ao longo da campanha e investigar fontes de influência mencionadas pelos participantes. Os estudos eleitorais levantaram a hipótese da **mediação social**. Para investigar essa hipótese, é útil distinguir ouvir a notícia de receber uma interpretação ou um conselho sobre ela. Uma mesma pessoa pode conhecer a data de uma audiência pelo rádio e só decidir participar depois de conversar com alguém em quem confia. A consulta direta ao meio e a influência interpessoal podem ocorrer juntas.
 
 Entretanto, relações de influência são difíceis de medir apenas por declaração: pessoas podem não reconhecer todas as fontes que contribuíram para sua decisão. A pesquisa também foi realizada em contextos históricos, políticos e midiáticos específicos. Não se deve transformar a observação dos eleitores de Erie em uma regra universal sobre qualquer campanha, país ou plataforma.
 

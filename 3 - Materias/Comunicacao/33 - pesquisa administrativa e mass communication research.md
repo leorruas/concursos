@@ -5,7 +5,7 @@ title: "Mass communication research: pesquisa administrativa e efeitos"
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-12-12
+updated: 2026-12-15
 ---
 
 # Mass communication research: pesquisa administrativa e efeitos
@@ -50,11 +50,11 @@ Em [*Remarks on Administrative and Critical Communications Research* (1941), pp.
 
 **Pesquisa administrativa:** parte de um problema prático de organização, planejamento ou avaliação de meios e conteúdos. Pode perguntar quais programas alcançam determinado público, como aperfeiçoar uma mensagem, que formato aumenta a atenção ou como planejar uma campanha.
 
-O nome **administrativa** não se refere à matéria jurídica Direito Administrativo. Designa a relação entre **perguntas de pesquisa e necessidades operacionais de quem organiza a comunicação**.
+O nome **administrativa** não se refere à matéria jurídica Direito Administrativo. O ponto é investigar como atingir uma finalidade que a organização já definiu. Por exemplo, se a meta é aumentar inscrições em uma audiência, cabe à pesquisa comparar os canais e descobrir onde as pessoas abandonam o cadastro.
 
-**Pesquisa crítica:** amplia o enquadramento para investigar as condições sociais, econômicas, políticas e históricas que moldam os meios. Pode perguntar quais temas não encontram espaço nos canais, como interesses comerciais influenciam as escolhas e quais valores devem orientar a avaliação social dos resultados.
+**Pesquisa crítica:** amplia o enquadramento para investigar as condições sociais, econômicas, políticas e históricas que moldam os meios. Pode examinar a própria finalidade adotada e perguntar quem ficou de fora da medida de sucesso. Na mesma audiência, aumentar o total de inscrições pode ocultar que certos grupos continuam sem conseguir participar. A investigação crítica pode examinar como a escolha dos canais e do que se considera participação válida produz essa exclusão.
 
-A diferença recai principalmente sobre **objeto, finalidade e enquadramento**. Seria um erro dizer que pesquisa crítica dispensa dados ou que pesquisa administrativa exige exclusivamente experimentos numéricos. Lazarsfeld também discutiu a possibilidade de aproximação entre as duas orientações; a fronteira histórica não é uma proibição de combinar métodos e perguntas.
+A diferença recai principalmente sobre **a pergunta e o que cada pesquisa toma como dado**. Uma pode testar como cumprir a meta; a outra pode investigar como ela foi definida e o que deixa de fora. Ambas podem usar entrevistas, contagens ou outros métodos. Seria um erro dizer que pesquisa crítica dispensa dados ou que pesquisa administrativa exige exclusivamente experimentos numéricos. Lazarsfeld também discutiu a possibilidade de aproximação entre as duas orientações; a fronteira histórica não é uma proibição de combinar métodos e perguntas.
 
 No caso hipotético de rádio descrito no ensaio, uma emissão pode ter consequências imprevistas por causa das predisposições do público, da repercussão na imprensa e da mudança de quem passa a ouvir. Uma avaliação operacional pode testar como corrigir o efeito; uma pergunta crítica pode examinar por que aquele efeito é socialmente relevante.
 
@@ -84,7 +84,7 @@ Estudos associados a Lazarsfeld e colegas destacaram **predisposições, grupos 
 
 **Lewin:** estudos sobre grupos e decisão e antecedentes do conceito de **gatekeeping**. **Robert K. Merton:** funções e efeitos sociais dos meios, também em parceria com Lazarsfeld; há conceitos como disfunção narcotizante. **Herta Herzog:** motivações e experiências de audiências do rádio, com perguntas que não se resumem à exposição. **Theodor Adorno:** perspectivas críticas relacionadas a meios, música e indústria cultural, não devendo ser apresentado como pesquisador que jamais teve qualquer relação com investigação aplicada.
 
-**Escola de Chicago × pesquisa de massa:** ambas podem ter pesquisa empírica; a fronteira relevante é a configuração histórica dos problemas, métodos e instituições, não uma oposição universal “Chicago qualitativa, mass communication quantitativa”.
+**Escola de Chicago × pesquisa de massa:** ambas podem ter pesquisa empírica; compare a pergunta de partida. Um pesquisador ligado à tradição de Chicago pode investigar como uma notícia permite que moradores reconheçam um problema comum na cidade; um estudo de comunicação de massa pode investigar quem recebeu a notícia e se a exposição teve relação com atitudes ou participação. A diferença de ênfase não obriga a escolher entre entrevistas e números.
 
 ## Tensões e questões C/E comentadas
 

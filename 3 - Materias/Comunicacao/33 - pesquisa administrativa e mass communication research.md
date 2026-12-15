@@ -12,7 +12,7 @@ updated: 2026-12-15
 
 ## Núcleo do conceito
 
-**Pergunta central:** como investigar empiricamente públicos, conteúdos e efeitos dos meios de comunicação de massa, e por que uma pesquisa orientada à eficácia de uma campanha pode deixar de examinar condições sociais que moldam a própria comunicação?
+**Pergunta central:** como investigar empiricamente os meios de comunicação de massa, e o que distingue uma investigação orientada por objetivos institucionais de outra que examina o papel dos meios na sociedade?
 
 **Mass communication research** designa um campo histórico de estudos sobre meios de massa, que se expandiu nos Estados Unidos no século XX, especialmente a partir de investigações sobre rádio, imprensa, propaganda, persuasão e opinião pública. É uma tradição ampla, **não uma teoria única** e tampouco um compromisso universal com efeitos diretos, uniformes ou inevitáveis.
 
@@ -30,6 +30,32 @@ A expansão de rádio, cinema e jornais ampliou o interesse de universidades, go
 
 O estudo da comunicação de massa mudou com novas perguntas e evidências. Não é adequado apresentar toda a história como passagem simples de uma teoria correta dos “efeitos fortes” para outra correta dos “efeitos fracos”. Pesquisas investigam **condições nas quais a influência aparece, é mediada ou não é demonstrada**.
 
+## Lazarsfeld: pesquisa administrativa e pesquisa crítica
+
+Em [*Remarks on Administrative and Critical Communications Research* (1941), pp. 2–7](https://aphelis.net/wp-content/uploads/2012/06/Lazarsfeld_1941_admin_critical_communication.pdf), **Paul F. Lazarsfeld** distingue duas orientações de investigação. A expansão do rádio havia aproximado pesquisadores, emissoras, anunciantes e instituições financiadoras: conhecer os públicos ajudava a compreender a comunicação e a tomar decisões sobre sua utilização.
+
+**Pesquisa administrativa:** investiga os processos e efeitos da comunicação em função de objetivos institucionais previamente definidos. Pode estudar como aumentar a audiência, melhorar a compreensão de uma mensagem ou avaliar se uma campanha alcançou sua finalidade. O termo administrativa indica a orientação prática da pesquisa, e não uma relação com o Direito Administrativo.
+
+**Pesquisa crítica:** investiga o papel da comunicação na sociedade, questionando seus pressupostos, interesses, relações de poder e consequências sociais. Seu objetivo é compreender como a organização econômica, política e cultural dos meios condiciona aquilo que circula e como essa comunicação contribui para manter ou transformar a sociedade. Os próprios objetivos institucionais podem tornar-se objeto de investigação e avaliação à luz de valores sociais.
+
+### O mesmo objeto, duas perguntas de pesquisa
+
+Imagine uma situação hipotética: a TV Câmara pretende ampliar a formação cidadã de adolescentes e jovens, mas sua programação tem baixa audiência nesse público.
+
+Uma pesquisa administrativa poderia perguntar: **como melhorar a programação para ampliar a formação cidadã dos jovens, considerando a concepção de cidadania já adotada pela emissora?** Poderia investigar interesses, linguagem, formatos, alcance, compreensão e participação efetiva, para orientar decisões sobre a programação.
+
+Uma pesquisa crítica poderia perguntar: **que concepção de cidadania é construída pela programação da TV Câmara, quais interesses e condições institucionais a moldam e quais formas de participação e experiências políticas dos jovens recebem ou deixam de receber visibilidade?** Aqui, a própria definição institucional de formação cidadã é examinada. A pesquisa pode avaliar se essa concepção favorece a autonomia dos cidadãos e a pluralidade da participação.
+
+Suponha que um novo programa de entretenimento político dobre a audiência entre os jovens. Isso pode ser um sucesso de alcance, mas não demonstra formação cidadã. Uma investigação administrativa também pode medir se os jovens passaram a compreender votações, acompanhar projetos ou utilizar canais de participação, caso esses resultados façam parte da finalidade institucional. Uma investigação crítica pode examinar, por exemplo, se a representação da política como espetáculo privilegia conflitos pessoais em detrimento de outras formas de participação e quais condições institucionais favorecem essa representação. São hipóteses, não afirmações sobre a programação real da emissora.
+
+**O critério de distinção é a finalidade e o enquadramento da investigação**, e não o efeito observado, a técnica utilizada ou a escala do objeto. Ambas podem estudar audiência, autonomia, cidadania ou participação; ambas podem empregar entrevistas, análise de conteúdo e medidas quantitativas. A pesquisa administrativa pode avaliar eficácia social e até informar a revisão de metas. A orientação crítica situa os objetivos e os efeitos no contexto da estrutura social e pode questionar os valores pelos quais são avaliados. Portanto, a distinção não equivale a eficiência versus eficácia, nem a pesquisa quantitativa versus qualitativa. Lazarsfeld também discutiu a possibilidade de aproximação entre essas orientações.
+
+### O encontro entre Lazarsfeld e Adorno
+
+Theodor Adorno participou do projeto de pesquisa sobre rádio associado a Lazarsfeld nos Estados Unidos, mas sua filiação teórica era à Escola de Frankfurt. A colaboração ajuda a compreender a diferença de orientação: uma investigação sobre preferências musicais poderia ajudar a planejar a programação; uma investigação crítica poderia examinar como a produção e distribuição industrial da música condicionam a formação do gosto e a autonomia dos ouvintes. Adorno é relevante para esse debate histórico sem integrar a lista de quatro fundadores destacada por Schramm. Sua teoria é aprofundada em [[3 - Materias/Comunicacao/38 - escola de frankfurt teoria critica e industria cultural|Escola de Frankfurt, teoria crítica e indústria cultural]].
+
+No caso hipotético de rádio descrito no ensaio de 1941, uma emissão pode ter consequências imprevistas por causa das predisposições do público, da repercussão na imprensa e da mudança de quem passa a ouvir. Uma avaliação operacional pode testar como corrigir o efeito; uma pergunta crítica pode examinar por que aquele efeito é socialmente relevante.
+
 ## Estrutura de uma pergunta sobre efeitos
 
 | Dimensão | O que se observa | Por que não equivale às demais |
@@ -43,20 +69,6 @@ O estudo da comunicação de massa mudou com novas perguntas e evidências. Não
 **Pesquisa transversal** coleta informações em um recorte temporal; **longitudinal** observa mudanças ao longo do tempo. **Painel** acompanha as mesmas pessoas em diferentes momentos e permite investigar trajetórias individuais. **Experimento** compara condições segundo um desenho que pode fortalecer inferências de causa, mas ainda depende de controle, validade e limites do estudo.
 
 Essas categorias são uma **síntese de métodos de pesquisa**, não uma taxonomia única escrita por Lazarsfeld. Uma série de métricas de rede social pode orientar hipóteses sem transformar correlação em prova de causalidade.
-
-## Lazarsfeld: pesquisa administrativa e pesquisa crítica
-
-Em [*Remarks on Administrative and Critical Communications Research* (1941), pp. 2–7](https://aphelis.net/wp-content/uploads/2012/06/Lazarsfeld_1941_admin_critical_communication.pdf), **Paul F. Lazarsfeld** distingue duas orientações de investigação.
-
-**Pesquisa administrativa:** parte de um problema prático de organização, planejamento ou avaliação de meios e conteúdos. Pode perguntar quais programas alcançam determinado público, como aperfeiçoar uma mensagem, que formato aumenta a atenção ou como planejar uma campanha.
-
-O nome **administrativa** não se refere à matéria jurídica Direito Administrativo. O ponto é investigar como atingir uma finalidade que a organização já definiu. Por exemplo, se a meta é aumentar inscrições em uma audiência, cabe à pesquisa comparar os canais e descobrir onde as pessoas abandonam o cadastro.
-
-**Pesquisa crítica:** amplia o enquadramento para investigar as condições sociais, econômicas, políticas e históricas que moldam os meios. Pode examinar a própria finalidade adotada e perguntar quem ficou de fora da medida de sucesso. Na mesma audiência, aumentar o total de inscrições pode ocultar que certos grupos continuam sem conseguir participar. A investigação crítica pode examinar como a escolha dos canais e do que se considera participação válida produz essa exclusão.
-
-A diferença recai principalmente sobre **a pergunta e o que cada pesquisa toma como dado**. Uma pode testar como cumprir a meta; a outra pode investigar como ela foi definida e o que deixa de fora. Ambas podem usar entrevistas, contagens ou outros métodos. Seria um erro dizer que pesquisa crítica dispensa dados ou que pesquisa administrativa exige exclusivamente experimentos numéricos. Lazarsfeld também discutiu a possibilidade de aproximação entre as duas orientações; a fronteira histórica não é uma proibição de combinar métodos e perguntas.
-
-No caso hipotético de rádio descrito no ensaio, uma emissão pode ter consequências imprevistas por causa das predisposições do público, da repercussão na imprensa e da mudança de quem passa a ouvir. Uma avaliação operacional pode testar como corrigir o efeito; uma pergunta crítica pode examinar por que aquele efeito é socialmente relevante.
 
 ## Caso progressivo: a mesma campanha vista de ângulos diferentes
 
@@ -114,7 +126,7 @@ Ao avaliar uma campanha pública, definir problema, público, mensagem e indicad
 
 ## Heurísticas
 
-**Administrativa:** como executar ou avaliar uma ação comunicacional. **Crítica:** quais relações de poder e condições sociais tornam a comunicação possível e selecionam o que circula. **Efeitos limitados:** efeitos sujeitos a condições e mediações. Afirmar que “limitado” significa “inexistente” transforma um argumento condicionado em regra absoluta.
+**Administrativa:** como investigar a comunicação em função de objetivos institucionais. **Crítica:** como investigar o papel social da comunicação, incluindo os pressupostos, interesses e relações de poder que moldam seus objetivos e efeitos. **Efeitos limitados:** efeitos sujeitos a condições e mediações. Afirmar que “limitado” significa “inexistente” transforma um argumento condicionado em regra absoluta.
 
 ## Fontes
 

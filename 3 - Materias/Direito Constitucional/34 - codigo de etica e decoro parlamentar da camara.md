@@ -10,7 +10,7 @@ updated: 2026-12-14
 
 # Código de Ética e Decoro Parlamentar da Câmara dos Deputados: deveres, vedações, Conselho de Ética e processo disciplinar
 
-**Concurso Câmara dos Deputados 2026, cargo 1, Divulgação Institucional, Cebraspe.**
+**Câmara dos Deputados 2026: Divulgação Institucional, Cebraspe (P2, Processo Legislativo e Regimento Interno, item 7).**
 
 ## Núcleo do conceito: por que existe um regime disciplinar próprio para deputados?
 
@@ -176,7 +176,7 @@ flowchart TD
  D --> D1["Mesa concede defesa: 5 dias úteis"]
  D1 --> D2["Mesa decide; recurso ao Plenário: 2 dias úteis"]
  B --> E["Suspensão de prerrogativas: art. 13"]
- E --> E1["Relator por sorteio de lista tríplice"]
+ E --> E1["Presidente escolhe relator de lista tríplice formada por sorteio"]
  E1 --> E2["Defesa: 10 dias úteis"]
  E2 --> E3["Diligências: 15 dias úteis; prorrogação única por igual prazo, pelo Plenário do Conselho"]
  E3 --> E4{"Parecer do Conselho"}
@@ -316,7 +316,7 @@ Os enunciados seguintes testam **somente o procedimento cautelar** do [RICD, art
    - A **rejeição do parecer** exige designação de novo relator, preferencialmente entre aqueles que se manifestaram contrariamente ao primeiro (art. 14, § 4º, V). A **substituição por atraso** é outra situação: art. 16, § 4º prevê até **5 dias úteis** para completar a instrução pendente ou apresentar parecer após instrução concluída.
 6. **Recurso à CCJC (art. 14, § 4º, VII; art. 13, IV):**
    - Concluído o processo disciplinar, o representado pode recorrer à **Comissão de Constituição e Justiça e de Cidadania (CCJC)** em **5 dias úteis**, com efeito suspensivo, por violação constitucional, regimental ou do Código (arts. 13, IV, e 14, § 4º, VII). A CCJC decide em **5 dias úteis**.
-   - **Natureza estrita do recurso à CCJC:** a CCJC atua com competência jurisdicionaliforme restrita, pronunciando-se **exclusivamente sobre vícios de constitucionalidade, regimentalidade e formalidades do Código de Ética**. É-lhe vedado reexaminar o mérito fático da acusação ou substituir o juízo político-disciplinar do Conselho.
+   - **Limite do recurso à CCJC:** a Comissão verifica somente os vícios constitucionais, regimentais ou do Código de Ética indicados no recurso. Não reexamina os fatos para substituir a decisão do Conselho sobre a conduta.
    - **Recurso de questão de ordem ou reclamação (Regulamento, art. 19):** decisão conclusiva do Presidente do Conselho comporta recurso **ao Presidente da Câmara, sem efeito suspensivo**, segundo o dispositivo. Essa hipótese é distinta do recurso contra decisão do Conselho **em processo disciplinar** referido no art. 20 do Regulamento e dos recursos dos arts. 13 e 14 do Código.
    - **Conflito de efeito suspensivo entre fontes:** o **art. 20 do Regulamento de 2001** menciona recurso à CCJC **sem efeito suspensivo**. Entretanto, o **Código de Ética consolidado**, após a Resolução nº 2/2011, prevê expressamente **efeito suspensivo** nos **arts. 13, IV, e 14, § 4º, VII**, para os recursos neles disciplinados. Em prova sobre esses ritos, prevalece a redação posterior do Código; não transportar automaticamente o art. 20 do Regulamento antigo como se tivesse afastado tal efeito. [Código de Ética vigente](https://www2.camara.leg.br/legin/fed/rescad/2001/resolucaodacamaradosdeputados-25-10-outubro-2001-320496-normaatualizada-pl.html) e [Regulamento de 2001, art. 20](https://www2.camara.leg.br/a-camara/estruturaadm/eticaedecoro/arquivos/regulamento-1/view).
 7. **Prazos máximos de tramitação (art. 16):**
@@ -328,8 +328,8 @@ Os enunciados seguintes testam **somente o procedimento cautelar** do [RICD, art
 8. **Julgamento Soberano em Plenário:**
    - O Plenário aprecia o parecer e o projeto de resolução do Conselho de Ética;
    - **Direito de defesa (art. 15):** em todas as fases dos processos dos arts. 13 e 14, inclusive no Plenário, o deputado pode defender-se **pessoalmente, por advogado ou por outro parlamentar que indicar**, desde que este **não seja integrante do Conselho de Ética**. Essa condição também integra o regime de defesa, e não apenas os prazos do art. 14;
-   - **Quórum e modalidade de votação:** para a declaração de suspensão ou de perda do mandato, a Constituição e o Regimento exigem **maioria absoluta de votos dos membros da Câmara (pelo menos 257 deputados)**;
-   - **Votação aberta (EC 76/2013):** historicamente, o art. 14 do Código e o art. 55, § 2º, da CF previam voto secreto. Com o advento da **Emenda Constitucional nº 76, de 2013**, **todo e qualquer julgamento de perda de mandato parlamentar é realizado por votação ostensiva/aberta**. Qualquer referência em questão de prova a escrutínio secreto na perda de mandato parlamentar por quebra de decoro é anacrônica e incorreta.
+   - **Quórum e modalidade de votação:** para a suspensão do exercício do mandato e para a perda por decoro, o Plenário decide em votação ostensiva por **maioria absoluta dos membros da Câmara (257 votos favoráveis)**, conforme o art. 14 do Código. A perda por decoro também tem fundamento no art. 55, II e § 2º, da Constituição;
+   - **Votação aberta (EC 76/2013):** a decisão do Plenário sobre perda por decoro se dá por **votação aberta**, como explicita o art. 14 do Código. Não confundir com as hipóteses do art. 55, § 3º, da Constituição: se o caso é de falta a um terço das sessões ordinárias sem licença ou missão, por exemplo, a perda é **declarada pela Mesa**, com ampla defesa, e não decidida em votação do Plenário.
 
 **Leitura conjunta do fluxograma:** os caminhos de **suspensão de prerrogativas (art. 13)** e **suspensão do mandato ou perda (art. 14)** permanecem separados até a eventual apresentação de projeto de resolução. Só então convergem na possibilidade de **recurso à CCJC, em cinco dias úteis e com efeito suspensivo**, conforme o Código posterior, que prevalece sobre a menção a recurso sem efeito suspensivo no art. 20 do Regulamento de 2001. A **CCJC examina os vícios jurídicos alegados** e o **Plenário decide a sanção por maioria absoluta**, em votação ostensiva. Arquivamento, proposta de sanção mais ou menos grave e decisão terminativa por falta de justa causa possuem saídas próprias e não devem ser tratados como propostas automáticas de penalidade. O diagrama é uma síntese: para detalhes e recursos específicos de cada saída, prevalecem os arts. 13 e 14.
 
@@ -344,7 +344,7 @@ O **art. 18 da Resolução nº 25/2001, na redação consolidada**, estabelece:
 3. **Tratamento dos dados (art. 18, §§ 1º a 4º):** as declarações são autuadas com recibo, uma cópia é encaminhada ao Tribunal de Contas da União e o sigilo deve ser preservado. A transferência da responsabilidade pelo sigilo ao Conselho exige **requerimento aprovado em votação nominal** (art. 18, § 3º). A redação vigente **não exige expressamente maioria absoluta dos membros** para essa deliberação: aplica-se a regra geral de votação, respeitado o quórum de presença. É importante distinguir a forma nominal da votação de seu quórum. Os servidores que tenham acesso ficam obrigados à preservação do sigilo (§ 4º). Eventuais obrigações adicionais de outras leis devem ser identificadas separadamente.
 4. **Consequência disciplinar:** o art. 4º, V, alcança tanto a omissão intencional de informação relevante quanto a prestação intencional de informação falsa nas declarações do art. 18. A fórmula “nas mesmas condições” estende o requisito de intenção à segunda conduta. Assim, uma inexatidão involuntária não basta automaticamente; é preciso apurar o que foi declarado, sua relevância e as circunstâncias que demonstram ou afastam a intenção.
 
-**Atenção:** as fórmulas antigas de reapresentação 90 dias antes das eleições gerais e envio anual de cópia do IR em 30 dias **não correspondem ao texto vigente do art. 18** e foram retiradas deste resumo.
+**Atenção:** as fórmulas antigas de reapresentação 90 dias antes das eleições gerais e envio anual de cópia do IR em 30 dias **não correspondem ao texto vigente do art. 18** e não devem ser usadas como prazos vigentes.
 
 ### Sistema de Acompanhamento e Informações do Mandato Parlamentar (art. 17)
 

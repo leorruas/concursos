@@ -5,7 +5,7 @@ title: "Escola de Chicago: comunicação, interação, cidade e públicos"
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-12-12
+updated: 2026-12-15
 ---
 
 # Escola de Chicago: comunicação, interação, cidade e públicos
@@ -16,7 +16,7 @@ updated: 2026-12-12
 
 A **Escola de Chicago** reúne tradições intelectuais relacionadas à Universidade de Chicago, sobretudo sociologia urbana, pragmatismo, interacionismo e pesquisa social. O termo não designa **um modelo único de emissão e recepção**, nem implica que todos os autores compartilhavam idêntico método ou uma teoria fechada. Uma pergunta recorrente é: **que papel a comunicação desempenha na formação de indivíduos, comunidades, públicos e vida democrática?**
 
-Imagine uma transformação de serviço público em um bairro. Os moradores recebem o comunicado, interpretam sua relevância, conversam com vizinhos, discutem em associações e podem formar grupos de contestação. O fenômeno não se esgota no número de visualizações do aviso: o interesse sociológico recai também sobre **interações e organização coletiva**.
+Imagine uma transformação de serviço público em um bairro. Os moradores recebem o comunicado, interpretam sua relevância, conversam com vizinhos, discutem em associações e podem formar grupos de contestação. O mesmo episódio abre três perguntas: **quem é afetado** para além dos envolvidos na decisão (Dewey), **como cada pessoa aprende a olhar para a própria conduta** a partir das expectativas dos outros (Mead) e **como a notícia dá aos moradores uma referência comum** para entender o que está acontecendo na cidade (Park). São recortes diferentes, não etapas de um modelo.
 
 Pré-requisitos: [[3 - Materias/Comunicacao/26 - teoria modelo escola e paradigma na comunicacao|escola versus teoria]], [[3 - Materias/Comunicacao/25 - comunicacao informacao e producao de sentido|construção de sentido]] e [[3 - Materias/Comunicacao/27 - contexto e interpretacao da mensagem|contexto sociocultural]].
 
@@ -32,13 +32,13 @@ A tradição de Chicago atravessa áreas e períodos diferentes. Em Comunicaçã
 
 **Problema:** como as pessoas percebem consequências coletivas e passam a participar de decisões que dizem respeito a essas consequências?
 
-Em [*The Public and Its Problems* (1927), cap. I](https://www.gutenberg.org/files/71000/71000-h/71000-h.htm), Dewey define o **público** a partir das consequências indiretas de ações que atingem pessoas além das partes diretamente envolvidas e exigem cuidado coletivo sistemático. Uma mudança de itinerário de ônibus afeta a empresa e os passageiros da linha. Se ela dificulta o acesso a uma escola, os efeitos alcançam também a comunidade escolar. Compartilhar uma preferência não basta para constituir um público nesse sentido.
+Em [*The Public and Its Problems* (1927), cap. I](https://www.gutenberg.org/files/71000/71000-h/71000-h.htm), Dewey define o **público** a partir das consequências indiretas de ações que atingem pessoas além das partes diretamente envolvidas e exigem cuidado coletivo sistemático. Uma mudança de itinerário de ônibus é decidida pelo órgão responsável e pela operadora. Se ela dificulta de forma persistente o acesso a uma escola, os efeitos alcançam também famílias e trabalhadores que não participaram da decisão. São essas consequências sobre terceiros, quando pedem atenção coletiva, que delimitam o público. Um evento pontual também pode produzi-las. Dividir um interesse ou assistir ao mesmo evento, por si só, não basta.
 
-A comunicação importa porque a investigação de problemas, a troca de experiências e o debate ajudam a tornar consequências reconhecíveis e discutíveis. Ela tem relação com democracia e vida comunitária, sem se confundir automaticamente com publicidade oficial de decisões já tomadas.
+A comunicação importa porque a investigação de problemas, a troca de experiências e o debate ajudam a tornar consequências reconhecíveis e discutíveis. A escola pode reunir relatos, e as famílias podem pedir em conjunto que a rota seja revista. Isso mostra a **organização de um público**, não uma condição para que alguém faça parte dele: pessoas afetadas podem ainda não se reconhecer como grupo.
 
 **Estrutura didática para reconhecer o mecanismo:** uma ação produz efeitos compartilhados; grupos percebem o problema; informações e discussões tornam suas consequências mais visíveis; pessoas e instituições podem organizar decisões. Essa sequência é **reconstrução pedagógica**, não um quadro de quatro etapas que Dewey teria formalizado literalmente.
 
-**Público × audiência:** a audiência de uma campanha pode ser definida por alcance de mídia; um público, nessa discussão, relaciona-se à percepção de consequências e ao potencial de ação coletiva. As duas categorias podem se sobrepor, mas não são sinônimas.
+**Público × audiência:** a audiência de uma campanha pode ser definida por alcance de mídia; um público, nessa discussão, é delimitado pelas consequências indiretas que precisam de atenção coletiva. Alguém pode sofrer os efeitos sem ter visto o aviso. As duas categorias podem se sobrepor, mas não são sinônimas.
 
 ## George Herbert Mead: símbolos significativos e constituição social do self
 
@@ -46,13 +46,13 @@ A comunicação importa porque a investigação de problemas, a troca de experi�
 
 Mead estuda **gestos**, **símbolos significativos**, linguagem e formação do **self**. Um gesto pode produzir uma resposta de outro indivíduo. Um símbolo significativo possibilita ao participante orientar sua própria ação considerando sentidos partilhados na interação.
 
-**Self** é a capacidade de tomar a si mesmo como objeto de reflexão, formada socialmente. **Assumir o papel do outro** envolve considerar a perspectiva de outros participantes. **Outro generalizado** é a perspectiva organizada do grupo que o indivíduo assume para orientar a própria ação, não a soma das opiniões de pessoas isoladas. Ver [Mead, *Mind, Self and Society* (1934), seção 34](https://brocku.ca/MeadProject/Mead/pubs2/mindself/Mead_1934_34.html).
+**Self** é a capacidade de tomar a si mesmo como objeto de reflexão, formada socialmente. **Assumir o papel do outro** envolve considerar a perspectiva de outros participantes. **Outro generalizado** é a perspectiva organizada do grupo que o indivíduo assume para orientar a própria ação, não a soma das opiniões de pessoas isoladas. Ver [Mead, *Mind, Self and Society* (1934), seção 20](https://brocku.ca/MeadProject/Mead/pubs2/mindself/Mead_1934_20.html).
 
-Isso ajuda a entender por que um cidadão e um servidor podem ler a mesma mensagem institucional a partir de papéis, experiências e expectativas diferentes. A interpretação não depende apenas das palavras e do dispositivo usado para transmiti-las.
+Imagine uma reunião sobre a nova rota. Um servidor passa a ouvir a própria apresentação do ponto de vista de uma mãe que precisa chegar à escola: ele assume a perspectiva de outra participante. Quando também avalia sua conduta pelas expectativas compartilhadas do grupo sobre como o serviço deve prestar contas, orienta-se por um **outro generalizado**. Em ambos os casos, a capacidade de olhar para a própria ação a partir de uma perspectiva social ajuda a explicar o **self**.
 
 **Fronteira:** o outro generalizado não é uma pessoa específica ou uma lista de destinatários. O self não se reduz a uma personalidade totalmente dada antes das relações sociais. Mead **não criou as cinco perguntas de Lasswell**.
 
-O termo **interacionismo simbólico** foi empregado e desenvolvido mais tarde por **Herbert Blumer**, que sistematizou aspectos desse legado. É inadequado atribuir a Mead todas as expressões de obras posteriores como se fossem formulações originais.
+**Herbert Blumer** sistematizou mais tarde o [interacionismo simbólico](https://www.ucpress.edu/book/9780520056763/symbolic-interactionism) em três ideias: agimos conforme o significado que as coisas têm para nós; esse significado surge da interação social; e podemos revê-lo ao interpretar a situação. Uma nova conexão de ônibus pode parecer uma melhoria até os moradores trocarem experiências e perceberem que ela tornou alguns trajetos mais difíceis. Essa interpretação pode mudar a conduta deles, por exemplo, levando-os a reivindicar uma parada. Blumer parte de contribuições de Mead, mas a sistematização dessas três premissas é de Blumer.
 
 ## Robert E. Park: cidade, imprensa, notícia e públicos
 
@@ -60,7 +60,7 @@ O termo **interacionismo simbólico** foi empregado e desenvolvido mais tarde po
 
 Robert E. Park trabalhou como jornalista antes de desenvolver sua carreira em sociologia. Na Universidade de Chicago, relacionou estudos urbanos, comportamento coletivo e comunicação. A cidade aparece como conjunto de processos, costumes, relações e interações, além de suas construções materiais.
 
-Em *News as a Form of Knowledge* (1940), analisa a notícia como forma de conhecimento relacionada a acontecimentos e à orientação das pessoas no mundo social. Em *News and the Power of the Press* (1941), relaciona imprensa, opinião pública e processo político. A pergunta ultrapassa o volume de mensagens circuladas: importa também **como elas participam de interpretações e ações coletivas**.
+Em [*News as a Form of Knowledge* (1940)](https://www.journals.uchicago.edu/doi/10.1086/218445), Park trata a notícia como uma forma de conhecimento que ajuda as pessoas a se orientar diante de acontecimentos recentes. Se um jornal reúne relatos de vários bairros sobre a mudança dos ônibus, alguém que só conhecia o próprio trajeto passa a enxergar a escala da mudança. A notícia põe o acontecimento em comum e dá um ponto de partida para a conversa, sem impor uma interpretação única: um leitor pode ver ganho de eficiência onde outro vê perda de acesso. Em [*News and the Power of the Press* (1941)](https://www.journals.uchicago.edu/doi/abs/10.1086/218818), Park liga essa discussão à formação da opinião pública.
 
 Sua investigação da **imprensa imigrante** permite examinar o papel de veículos para grupos que atravessam diferentes repertórios culturais. Esse objeto é relevante para Comunicação Social porque articula mídia, identidade, cidade e experiências de integração social.
 
@@ -80,7 +80,7 @@ Sua investigação da **imprensa imigrante** permite examinar o papel de veícul
 
 **Etapa 2, muda-se a natureza do problema:** cidadãos percebem que a alteração afeta escolas, trabalho e serviços. A ideia de **consequências compartilhadas** ajuda a examinar formação de um problema público em Dewey.
 
-**Etapa 3, muda-se o repertório dos participantes:** a expressão “melhoria do serviço” é entendida de maneira diferente por moradores e gestores. Os conceitos de Mead ajudam a estudar **papéis, expectativas e construção interativa de sentido**.
+**Etapa 3, muda-se o repertório dos participantes:** a expressão “melhoria do serviço” é entendida de maneira diferente por moradores e gestores. O recorte de Mead é observar como, na conversa, cada participante passa a considerar a perspectiva dos outros e a reavaliar a própria conduta.
 
 **Etapa 4, acrescenta-se a imprensa comunitária:** jornais e redes locais organizam relatos sobre a mudança. Um recorte de Park pode analisar como notícias fazem o problema circular, ser discutido e influenciar ações.
 

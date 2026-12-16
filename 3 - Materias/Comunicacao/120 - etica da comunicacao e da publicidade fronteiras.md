@@ -61,6 +61,8 @@ O [Código Brasileiro de Autorregulamentação Publicitária](https://www.conar.
 
 **Responsabilidade social × eficiência persuasiva:** anúncio muito persuasivo pode explorar vulnerabilidade, medo ou discriminação. A avaliação ética considera meios e efeitos prováveis, não apenas conversões ou lembrança.
 
+**Responsabilidades e medidas.** O art. 45 diferencia os papéis: o anunciante responde pela sua publicidade; a agência responde solidariamente com ele pela observância do Código; a responsabilidade ética do veículo tem condições próprias. Se o Conselho de Ética identificar infração, o art. 50 prevê advertência, recomendação de alterar ou corrigir a peça, recomendação aos veículos de que parem de divulgá-la e, se as medidas não forem acatadas, divulgação da posição do CONAR. Num anúncio com condição relevante ocultada, por exemplo, pode-se recomendar que o anúncio seja corrigido para tornar a condição visível; recomendar a interrupção da veiculação é uma medida distinta. **Nenhuma delas é sentença judicial, nem o art. 50 prevê multa ao anunciante.** As consequências legais, quando cabíveis, seguem regime próprio.
+
 **Atualização de anexos:** o Código possui anexos setoriais e alterações ao longo do tempo. Não decorar exigências específicas de setor como se todas integrassem a parte geral: para questão com categoria regulada, conferir o anexo e a redação aplicável.
 
 ## CDC: identificação, enganosidade e abusividade
@@ -123,7 +125,7 @@ O **Ato da Mesa nº 218/2025**, art. 5º, estabelece os princípios de **imparci
 | Conteúdo de gabinete defende posição partidária | Identificar autoria e regime aplicável | Aplicar automaticamente toda a política interna de canais institucionais ao gabinete |
 | Campanha pública contrata influenciador | Finalidade pública, contratação, transparência e outras normas pertinentes | Supor que a etiqueta “publicidade” afasta impessoalidade |
 
-**Imparcialidade × ausência de política:** a Câmara lida com matéria política por sua própria função. Imparcialidade institucional não exige eliminar divergências ou omitir decisões parlamentares; exige reportá-las sem converter os canais da instituição em instrumento de favorecimento indevido.
+**Imparcialidade × ausência de política:** a Câmara lida com matéria política por sua própria função. Imparcialidade institucional não exige eliminar divergências ou omitir decisões parlamentares; exige reportá-las sem converter os canais da instituição em instrumento de favorecimento indevido. Em conteúdo institucional, quem atua nas unidades abrangidas pelo Ato da Mesa nº 218/2025 não pode emitir opinião própria a favor ou contra o tema em debate (art. 11, I). Pode perguntar a parlamentares com posições divergentes o que muda no texto em votação para esclarecer o público: o parágrafo único do art. 11 distingue essa apuração da manifestação de opinião pessoal.
 
 **Pluralismo × falsa equivalência:** dar voz a perspectivas relevantes não obriga tratar alegação comprovadamente falsa como fato correto. **Equilíbrio** envolve critérios de cobertura e contexto, não simetria numérica automática entre falas em qualquer peça.
 

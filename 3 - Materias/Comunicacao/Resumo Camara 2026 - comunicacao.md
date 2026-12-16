@@ -21,6 +21,11 @@ Este é o roteiro de **Comunicação Social para Divulgação Institucional (Car
 
 ## Artigos desta trilha
 
+Escolha o bloco pelo tema do edital ou pela dúvida da questão. A ordem dentro de cada bloco vai dos fundamentos à aplicação; as leituras de consulta ficam separadas.
+
+
+### Teorias, escolas e efeitos da comunicação
+
 - [[3 - Materias/Comunicacao/25 - comunicacao informacao e producao de sentido|Comunicação, informação e produção de sentido]]
 - [[3 - Materias/Comunicacao/26 - teoria modelo escola e paradigma na comunicacao|Teoria, modelo, escola, corrente e paradigma na comunicação]]
 - [[3 - Materias/Comunicacao/27 - contexto e interpretacao da mensagem|Contexto e interpretação na situação comunicativa]]
@@ -44,6 +49,9 @@ Este é o roteiro de **Comunicação Social para Divulgação Institucional (Car
 - [[3 - Materias/Comunicacao/45 - plataformizacao infraestrutura governanca dados e economia|Plataformização: infraestrutura, mercados, governança, dados e práticas sociais]]
 - [[3 - Materias/Comunicacao/46 - integridade da informacao ecossistema governanca e direitos|Integridade da informação: ecossistema, direitos, governança e resposta pública]]
 - [[3 - Materias/Comunicacao/47 - comparacao de teorias da comunicacao perguntas unidades e efeitos|Comparação das teorias da comunicação: perguntas, unidades de análise e efeitos]]
+
+### Comunicação organizacional, pública e interna
+
 - [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional]]
 - [[3 - Materias/Comunicacao/56 - dimensoes e escopo da comunicacao organizacional kunsch|Comunicação organizacional: escopo e dimensões em Kunsch]]
 - [[3 - Materias/Comunicacao/57 - comunicacao integrada modalidades articulacao e governanca|Comunicação integrada: modalidades de Kunsch, articulação e governança]]
@@ -63,6 +71,9 @@ Este é o roteiro de **Comunicação Social para Divulgação Institucional (Car
 - [[3 - Materias/Comunicacao/53 - identidade imagem e reputacao organizacional conceitos autores e fronteiras|Identidade, imagem e reputação organizacional: conceitos, autores e fronteiras]]
 - [[3 - Materias/Comunicacao/11 - etica em comunicacao|Ética em comunicação]]
 - [[3 - Materias/Comunicacao/12 - producao editorial e design|Produção editorial e design]]
+
+### Públicos, planejamento e gestão de projetos
+
 - [[3 - Materias/Comunicacao/15 - publicos e stakeholders|Públicos e stakeholders]]
 - [[3 - Materias/Comunicacao/60 - mapeamento segmentacao e priorizacao de publicos institucionais|Mapeamento, segmentação e priorização de públicos institucionais]]
 - [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|Planejamento de comunicação]]
@@ -70,11 +81,17 @@ Este é o roteiro de **Comunicação Social para Divulgação Institucional (Car
 - [[3 - Materias/Comunicacao/62 - objetivos indicadores e avaliacao de comunicacao amec|Objetivos, indicadores e avaliação de comunicação: AMEC e resultados]]
 - [[3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao|Plano de comunicação: estrutura, ações, cronograma, orçamento e execução]]
 - [[3 - Materias/Comunicacao/64 - gestao de projetos de comunicacao papeis riscos mudancas e controle|Gestão de projetos de comunicação: papéis, riscos, mudanças e controle]]
+
+### Redes sociais e produção de conteúdo
+
 - [[3 - Materias/Comunicacao/65 - planejamento editorial para redes sociais oficiais pautas linhas e calendario|Planejamento editorial para redes sociais oficiais: pautas, linhas e calendário]]
 - [[3 - Materias/Comunicacao/66 - producao colaborativa governanca e aprovacao de postagens|Produção colaborativa e governança de postagens oficiais]]
 - [[3 - Materias/Comunicacao/67 - plataformas digitais publicos linguagens e proporcoes|Plataformas digitais: públicos, linguagens e proporções de imagem]]
 - [[3 - Materias/Comunicacao/68 - formatos editoriais cards carrosseis videos stories e lives|Formatos editoriais: cards, carrosséis, vídeos, stories e lives]]
 - [[3 - Materias/Comunicacao/69 - capa legenda marcacao palavras chave e chamada para acao|Capa, legenda, marcação, palavras-chave e chamada para ação]]
+
+### Comunicação institucional da Câmara
+
 - [[3 - Materias/Comunicacao/70 - transparencia publica aplicada a comunicacao institucional|Transparência pública aplicada à comunicação institucional]]
 - [[3 - Materias/Comunicacao/71 - comunicacao publica governamental e politico partidaria|Comunicação pública, governamental e político-partidária: finalidades e fronteiras]]
 - [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Ato da Mesa nº 218/2025: política de comunicação social da Câmara]]
@@ -88,6 +105,9 @@ Este é o roteiro de **Comunicação Social para Divulgação Institucional (Car
 - [[3 - Materias/Comunicacao/77 - usabilidade metodos tecnicas e avaliacao|Usabilidade: métodos, técnicas e avaliação]]
 
 ### Continuação da trilha
+
+
+#### Publicidade: fundamentos, planejamento e campanhas
 
 - [[3 - Materias/Comunicacao/78 - publicidade institucional promocao pessoal e artigo 37 paragrafo 1|Publicidade institucional, promoção pessoal e art. 37, § 1º, da Constituição]]
 - [[3 - Materias/Comunicacao/79 - publicidade e propaganda conceitos funcoes e limites|Publicidade e propaganda: conceitos, funções e limites]]
@@ -106,6 +126,9 @@ Este é o roteiro de **Comunicação Social para Divulgação Institucional (Car
 - [[3 - Materias/Comunicacao/92 - producao de campanha fluxo aprovacao e controle|Produção de campanha: fluxo, aprovação e controle]]
 - [[3 - Materias/Comunicacao/93 - redacao publicitaria textos formatos e adequacao ao meio|Redação publicitária: textos, formatos e adequação ao meio]]
 - [[3 - Materias/Comunicacao/94 - monitoramento dados e avaliacao de campanhas|Monitoramento, dados e avaliação de campanhas]]
+
+#### Marketing, públicos e comportamento
+
 - [[3 - Materias/Comunicacao/95 - marketing troca valor necessidades e publicos|Marketing: troca, valor, necessidades e públicos]]
 - [[3 - Materias/Comunicacao/96 - planejamento de marketing diagnostico objetivos e decisoes|Planejamento de marketing: diagnóstico, objetivos e decisões]]
 - [[3 - Materias/Comunicacao/97 - marketing institucional no setor publico valor legitimidade e limites|Marketing institucional no setor público: valor, legitimidade e limites]]
@@ -113,6 +136,9 @@ Este é o roteiro de **Comunicação Social para Divulgação Institucional (Car
 - [[3 - Materias/Comunicacao/99 - segmentacao de mercado b2b atratividade e decisao|Segmentação de mercado: B2B, atratividade e decisões de escolha]]
 - [[3 - Materias/Comunicacao/100 - marketing digital canais jornadas e integracao|Marketing digital: canais, jornadas e integração]]
 - [[3 - Materias/Comunicacao/101 - comportamento do consumidor decisao e influencias|Comportamento do consumidor: decisão e influências]]
+
+#### Pesquisa, métricas e avaliação
+
 - [[3 - Materias/Comunicacao/102 - perguntas de pesquisa abordagens e metodos mistos|Perguntas de pesquisa: abordagens qualitativas, quantitativas e métodos mistos]]
 - [[3 - Materias/Comunicacao/103 - pesquisa de mercado desenho amostragem e interpretacao|Pesquisa de mercado: desenho, amostragem e interpretação]]
 - [[3 - Materias/Comunicacao/104 - pesquisa de opiniao publica objeto perguntas e limites|Pesquisa de opinião pública: objeto, perguntas e limites da inferência]]
@@ -120,22 +146,37 @@ Este é o roteiro de **Comunicação Social para Divulgação Institucional (Car
 - [[3 - Materias/Comunicacao/106 - pesquisa de midia audiencia alcance e metodos|Pesquisa de mídia: audiência, alcance e métodos de medição]]
 - [[3 - Materias/Comunicacao/107 - metricas digitais impressao clique conversao e interpretacao|Métricas digitais: impressões, alcance, cliques, conversões e interpretação]]
 - [[3 - Materias/Comunicacao/108 - indicadores de publicidade eficacia eficiencia e causalidade|Indicadores de publicidade: eficácia, eficiência, efetividade e causalidade]]
+
+#### Marca, branding e gestão de marca
+
 - [[3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual|Marca: conceito, elementos e identidade visual]]
 - [[3 - Materias/Comunicacao/110 - branding significados experiencia e valor de marca|Branding: gestão de significados, experiência e valor de marca]]
 - [[3 - Materias/Comunicacao/111 - gerenciamento de marca arquitetura consistencia e avaliacao|Gerenciamento de marca: arquitetura, consistência e avaliação]]
+
+#### Design e produção gráfica, digital e audiovisual
+
 - [[3 - Materias/Comunicacao/112 - design grafico hierarquia composicao e legibilidade|Design gráfico: hierarquia, composição e legibilidade]]
 - [[3 - Materias/Comunicacao/113 - producao grafica pre impressao formatos e materiais|Produção gráfica: pré-impressão, formatos e materiais]]
 - [[3 - Materias/Comunicacao/114 - producao digital responsividade acessibilidade e formatos|Produção digital: responsividade, acessibilidade e formatos]]
 - [[3 - Materias/Comunicacao/115 - producao para radio televisao e redes sociais|Produção para rádio, televisão e redes sociais: roteiro, captação, edição e entrega]]
 - [[3 - Materias/Comunicacao/116 - projeto grafico conceito sistema e execucao|Projeto gráfico: conceito, sistema e execução]]
 - [[3 - Materias/Comunicacao/117 - projeto audiovisual planejamento execucao e publicacao|Projeto audiovisual: planejamento, execução e publicação]]
+
+#### Publicações: projeto editorial, distribuição e avaliação
+
 - [[3 - Materias/Comunicacao/118 - producao editorial objetivos publicos linha e identidade|Produção editorial: objetivos, públicos, linha e identidade]]
 - [[3 - Materias/Comunicacao/119 - distribuicao e avaliacao de publicacoes|Distribuição e avaliação de publicações]]
+
+#### Ética, gestão de equipes e legislação publicitária
+
 - [[3 - Materias/Comunicacao/120 - etica da comunicacao e da publicidade fronteiras|Ética da comunicação e da publicidade: princípios, regimes e fronteiras]]
 - [[3 - Materias/Comunicacao/121 - gestao de equipes publicitarias papeis trabalho e avaliacao|Gestão de equipes publicitárias: papéis, trabalho e avaliação]]
 - [[3 - Materias/Comunicacao/122 - codigo brasileiro de autorregulamentacao publicitaria principios e aplicacao|Código Brasileiro de Autorregulamentação Publicitária: princípios e aplicação]]
 - [[3 - Materias/Comunicacao/123 - lei 12232 2010 objeto agencias e contratacao de publicidade|Lei nº 12.232/2010: objeto, agências e contratação de publicidade]]
 - [[3 - Materias/Comunicacao/124 - lei 12232 2010 procedimento julgamento execucao e fiscalizacao|Lei nº 12.232/2010: procedimento, julgamento, execução e fiscalização]]
+
+#### Leituras transversais
+
 - [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|Pesquisa em comunicação]]
 - [[3 - Materias/Comunicacao/18 - fact checking e desinformacao|Fact-checking e desinformação]]
 - [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing institucional e branding]]

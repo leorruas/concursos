@@ -62,6 +62,12 @@ Na Câmara, o art. 14, II, atribui à Secretaria de Comunicação Social (Secom)
 
 **Fronteira de prova:** consultar uma unidade técnica não equivale a obter aprovação institucional; aprovar uma peça não prova que seus dados foram conferidos; publicar tecnicamente não significa assumir autoridade editorial.
 
+### Colaboração de produção e coautoria na plataforma
+
+Duas equipes podem **produzir juntas** sem lançar a peça em coautoria. **Marcação** identifica outra conta; **republicação** redistribui um conteúdo já existente. Na **coautoria nativa**, uma conta convida outra a integrar a mesma publicação. No exemplo do [Instagram Collabs, documentado pela Meta](https://about.fb.com/news/2023/08/music-and-collabs-on-instagram/), só depois do aceite a peça aparece também no perfil da conta convidada e pode circular entre seus públicos.
+
+**Exemplo:** Câmara e outro órgão preparam um aviso de serviço. Antes de enviar convite de coautoria, é preciso combinar quem confere a informação, quem atualiza a fonte oficial e como os dois perfis corrigirão ou retirarão o aviso se houver mudança. Aceitar o convite no aplicativo não substitui a aprovação institucional nem transfere a responsabilidade pela exatidão do conteúdo.
+
 ## Estados do conteúdo e critérios de passagem
 
 O art. 9º, § 3º, exige **procedimentos de checagem, revisão e aprovação** para conteúdos em canais próprios ou plataformas privadas. O § 1º exige disponibilidade em canal próprio e aberto, mesmo quando se usa plataforma privada complementar; o § 2º prioriza a linguagem simples. Para aplicar isso ao aviso da audiência, primeiro confira o novo horário com a unidade responsável, depois revise a informação e libere a **versão corrigida**, tanto na fonte oficial quanto nos avisos que apontam para ela. O ato não define uma quantidade universal de aprovações nem o sistema a usar.

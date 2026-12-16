@@ -84,9 +84,9 @@ Essas dimensões são **exemplos matemáticos**, não mínimos universais. **4:5
 
 ## Estado das especificações: referência consultada em novembro de 2026
 
-**Instagram:** em maio de 2025 foi anunciada a exibição de imagens **3:4** sem corte automático, incluindo fotografias individuais e carrosséis, além do 4:5 já utilizado. <https://www.socialmediatoday.com/news/instagram-adds-support-phone-camera-aspect-ratio-images/749205/>. Materiais recentes que consultam orientações da plataforma registram **9:16 como recomendação** comum para stories e reels; isso não torna todo vídeo com outra proporção tecnicamente impossível. As regras de publicação **direta pelo aplicativo**, **via ferramenta externa ou interface de programação (API, Application Programming Interface)**, de anúncios e de miniaturas podem diferir. Não usar a compatibilidade de uma superfície para afirmar a de todas as outras.
+**Instagram:** a [Central de Ajuda do Instagram sobre fotos](https://help.instagram.com/1631821640426723) informa que o aplicativo preserva a resolução original de fotos com largura entre 320 e 1080 px se a proporção estiver entre **1,91:1 e 3:4**. Isso inclui **4:5**, mas a regra de fotos não se estende automaticamente a vídeos, anúncios, miniaturas ou ferramentas de terceiros. **9:16** é uma composição comum para uso vertical de tela inteira, não uma condição universal para publicar vídeos.
 
-**YouTube Shorts:** a central oficial do YouTube informa que, para canais comuns, vídeos enviados desde 15/10/2024 com **formato quadrado ou vertical** e duração de até **três minutos** são classificados como Shorts. Portanto, *Shorts = obrigatoriamente 9:16* seria uma afirmação incorreta. Fonte: <https://support.google.com/youtube/answer/15424877>.
+**YouTube Shorts:** a [Ajuda oficial do YouTube](https://support.google.com/youtube/answer/15424877?hl=pt-BR) informa que vídeos **quadrados ou verticais**, com até **três minutos**, podem ser classificados como Shorts. O critério vale para envios a partir de **15/10/2024** em canais padrão e de **08/12/2025** em canais oficiais de artistas. Portanto, Shorts não exige necessariamente 9:16.
 
 **Outras redes e contextos:** não existe proporção única aplicável a todos os formatos de LinkedIn, TikTok, Facebook, YouTube e portais. Especificações de limite de duração, pixels, proporção, reprodução, interface, API e anúncios são propriedades de **produto, modalidade de publicação e data de consulta**. Antes de produzir, verificar documentação e teste na superfície de destino.
 
@@ -126,8 +126,6 @@ Acessibilidade deve entrar **na decisão sobre canal e formato**, não apenas na
 
 ## Oficina operacional: especificação, teste de destino e decisão de formato (11/11/2026)
 
-**Critério de fonte e atualização:** o comunicado divulgado pelo Instagram em **maio de 2025** indicou suporte a fotos **3:4** em publicações individuais e carrosséis, além de **4:5**. Essa informação foi reportada a partir do anúncio do Instagram; **não certifica** todos os formatos de vídeo, APIs, anúncios ou serviços externos em novembro de 2026. A [Ajuda oficial do YouTube, três minutos em Shorts](https://support.google.com/youtube/answer/15424877?hl=pt-BR) distingue **canais comuns**, com critério para envios a partir de **15/10/2024**, e **canais oficiais de artistas**, com critério próprio para envios após **08/12/2025**. Em ambos os recortes documentados, a proporção pode ser **quadrada ou vertical**, observada duração de **até três minutos**. A data e a condição do canal importam na aplicação literal da regra. O [guia de upload do YouTube](https://support.google.com/youtube/answer/12779649?co=GENIE.Platform%3DDesktop&hl=pt-BR) também aceita quadrado ou vertical. **3:4**, **4:5** e **9:16** são todas verticais, mas não são intercambiáveis para enquadramento ou desempenho.
-
 **Decisão editorial e teste:** escolher primeiro objetivo, público e informação; identificar superfície exata de destino (feed, carrossel, Shorts, story, anúncio ou ferramenta de agendamento); verificar requisito **atual** da superfície, distinguindo aceitação e recomendação; adaptar layout e alternativas acessíveis; publicar teste sem informações sensíveis; conferir enquadramento real, legibilidade, descrição e acesso à fonte oficial. A adequação do formato à tarefa permanece hipótese a testar com usuários e indicadores, não conclusão derivada de dimensões em pixels.
 
 **Item 4, inédito.** Uma peça de 1080 × 1350 px e outra de 1080 × 1440 px possuem a mesma proporção, desde que ambas sejam verticais.
@@ -138,7 +136,7 @@ Acessibilidade deve entrar **na decisão sobre canal e formato**, não apenas na
 
 **Gabarito: Certo.** A fonte distingue os critérios temporais e tipos de canal. A inferência sobre 9:16 não deve ser transformada em garantia de desempenho, alcance ou aceitação por serviços terceiros.
 
-**Fontes:** [YouTube Help, *Understand three-minute YouTube Shorts*](https://support.google.com/youtube/answer/15424877?hl=pt-BR), [YouTube Help, envio por computador](https://support.google.com/youtube/answer/12779649?co=GENIE.Platform%3DDesktop&hl=pt-BR), [notícia do anúncio do Instagram de 28/05/2025](https://www.socialmediatoday.com/news/instagram-adds-support-phone-camera-aspect-ratio-images/749205/). **Limite:** verificação documental de critérios específicos; não foram realizados testes de publicação em contas reais nem acesso autenticado às APIs. Exercícios 4 e 5 são inéditos e não pertencem ao corpus histórico Cebraspe.
+**Fontes para os itens:** [YouTube Help, classificação de Shorts](https://support.google.com/youtube/answer/15424877?hl=pt-BR) e [guia de envio pelo computador](https://support.google.com/youtube/answer/12779649?co=GENIE.Platform%3DDesktop&hl=pt-BR). O exercício verifica documentação, não testes de publicação em contas reais. Os itens 4 e 5 são autorais.
 
 ## Relações, tensões e heurísticas
 
@@ -152,7 +150,6 @@ Se o enunciado fala em **quem precisa**, identifique público e contexto. Se fal
 - WORLD WIDE WEB CONSORTIUM. *WAI Images Tutorial*. <https://www.w3.org/WAI/tutorials/images/>.
 - WORLD WIDE WEB CONSORTIUM. *Guidelines to Make Your Social Media Platform Accessible*. <https://www.w3.org/WAI/standards-guidelines/atag/social-media/>.
 - YOUTUBE HELP. *Understand three-minute YouTube Shorts*. <https://support.google.com/youtube/answer/15424877>.
-- HUTCHINSON, Andrew. *Instagram Adds Native Support for 3:4 Images*, 28/05/2025. <https://www.socialmediatoday.com/news/instagram-adds-support-phone-camera-aspect-ratio-images/749205/>.
-- BUFFER HELP CENTER. *Instagram's accepted aspect ratio ranges*. <https://support.buffer.com/en-us/articles/instagrams-accepted-aspect-ratio-ranges-Frc2Xqewbd>. Requisitos da ferramenta não se confundem necessariamente com os da publicação nativa.
+- INSTAGRAM HELP CENTER. *Image resolution of photos you share on Instagram*. <https://help.instagram.com/1631821640426723>. A informação se refere a fotos enviadas pelo aplicativo, não a todos os modos de publicação.
 
-**Data da revisão técnica:** 06/11/2026. Especificações de plataformas podem mudar e devem ser reconferidas antes de uso operacional. Exemplos de canais e fluxos não descrevem configuração oficial da Câmara dos Deputados.
+**Limite técnico:** as especificações dependem da superfície, do modo de envio e da data de consulta. Reconferir na documentação oficial e testar no destino antes de produção. Os exemplos não descrevem a configuração oficial da Câmara dos Deputados.

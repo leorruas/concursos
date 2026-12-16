@@ -71,7 +71,7 @@ O **art. 9º, § 1º**, prevê conteúdos disponíveis em canais próprios e abe
 
 ## Controle de versões e alterações
 
-**Versão de trabalho** registra estágio ainda sujeito a edição. **Versão submetida** é aquela encaminhada a revisão ou decisão. **Versão aprovada** corresponde a determinado conteúdo e conjunto de condições. **Versão final publicada** é o objeto efetivamente distribuído. Uma aprovação vinculada a uma versão não equivale à aprovação automática de qualquer alteração posterior.
+**Versão de trabalho** registra estágio ainda sujeito a edição. **Versão submetida** é aquela encaminhada a revisão ou decisão. **Versão aprovada** corresponde a determinado conteúdo e conjunto de condições. **Versão final publicada** é o objeto efetivamente distribuído. Uma aprovação vinculada a uma versão não equivale à aprovação automática de qualquer alteração posterior. Para evitar publicar o arquivo antigo, registre a identificação da versão tanto no aceite quanto na entrega ao veículo; confira se a peça que foi ao ar corresponde a essa mesma versão.
 
 Um controle eficaz registra **identificador da peça, versão, data, responsável pela alteração, conteúdo modificado, motivo, impacto, decisão e destino**. O registro deve permitir identificar qual arquivo ou mensagem estava aprovada em cada etapa.
 
@@ -93,7 +93,7 @@ O art. 2º da **Lei nº 12.232/2010** define serviços publicitários como ativi
 
 **Execução interna** relaciona-se ao trabalho realizado no âmbito da agência. **Execução externa** envolve produção por terceiros, sob intermediação e supervisão pertinentes. **Fiscalização pela Administração** tem natureza jurídica distinta da supervisão operacional da agência. Não se deve tratar a palavra “supervisão” da Lei nº 12.232/2010 como se atribuísse à agência a competência de fiscal do contrato público.
 
-O § 2º da Lei nº 12.232/2010 delimita o objeto dos contratos de publicidade e veda a inclusão de atividades alheias ao escopo, entre elas assessoria de imprensa e relações públicas, que exigem tratamento contratual próprio. **Produzir evento festivo não se torna serviço de publicidade** apenas porque contém peças gráficas de divulgação.
+O art. 2º, § 2º, da Lei nº 12.232/2010 delimita o objeto dos contratos de publicidade e veda a inclusão de atividades alheias ao escopo, entre elas assessoria de imprensa e relações públicas, que exigem tratamento contratual próprio. **Produzir evento festivo não se torna serviço de publicidade** apenas porque contém peças gráficas de divulgação.
 
 Os [arts. 20-A e 20-B da Lei nº 12.232/2010](https://legis.senado.gov.br/norma/575874/publicacao/35916945), incluídos pela Lei nº 14.356/2022, disciplinam a contratação de comunicação institucional. O art. 20-A remete ao art. 5º. Seu § 1º abrange atividades digitais, entre elas produção de conteúdo institucional e gestão de redes. Pelo § 2º, compra de espaço ou de amplificação da mensagem segue o art. 2º. Manter páginas institucionais e comprar inserções para divulgar uma campanha são objetos distintos. O § 3º admite a prestação dos serviços por servidores. Havendo contratação, aplicam-se os controles correspondentes.
 
@@ -160,6 +160,8 @@ A [[3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e 
 **Heurísticas:** conceito orienta; pré-produção prepara; produção executa; pós-produção finaliza; checagem valida fatos; revisão examina adequação; aprovação depende de competência; veiculação distribui; comprovação demonstra execução; avaliação examina efeitos. **Produzido ≠ revisado ≠ aprovado ≠ veiculado ≠ eficaz.**
 
 ## Fontes e delimitação
+
+- CÂMARA DOS DEPUTADOS. [Edital nº 1/2026 consolidado](https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/arquivos-2025/edital-1-analista-legislativo-especialidades), cargo 1, Divulgação Institucional, itens 1.6 e 1.7.
 
 - CÂMARA DOS DEPUTADOS. [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html), especialmente arts. 1º, 5º, 9º, 12 e 14.
 - BRASIL. [Lei nº 12.232/2010, texto atualizado (Senado)](https://legis.senado.gov.br/norma/575874/publicacao/35916945): arts. 2º, 14, 15, 17 e 20-A/20-B, estes acrescidos pela Lei nº 14.356/2022.

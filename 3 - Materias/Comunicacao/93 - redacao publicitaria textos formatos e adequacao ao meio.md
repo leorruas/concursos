@@ -80,6 +80,8 @@ Esses recursos podem coexistir com ethos, pathos e logos. A [[3 - Materias/Comun
 
 Essas são tendências condicionais e não regras absolutas: rádio pode comportar formatos longos; vídeos podem ser consultados repetidamente; conteúdos de redes sociais podem conter aprofundamento. Uma adaptação adequada respeita **objetivo e condições de recepção**, sem supor que o mesmo texto copiado em todos os meios produz o mesmo efeito.
 
+**Um mesmo aviso, duas peças.** Em um caso hipotético, uma oficina gratuita exige inscrição até sexta. No rádio: “A oficina é gratuita, mas precisa de inscrição até sexta. Procure ‘Oficinas’ no portal oficial.” No portal: título “Inscreva-se na oficina gratuita até sexta”, seguido de data completa, horário de encerramento, requisitos e formulário. A chamada é mais curta, mas mantém a condição que muda o que a pessoa precisa fazer.
+
 ### Rádio: texto para ser ouvido
 
 A comunicação falada precisa considerar ritmo, pronúncia, pausas, identificação do emissor e dados difíceis de memorizar. Endereços extensos e sequências de números podem tornar a mensagem pouco utilizável. **Roteiro** deve permitir leitura em voz alta e conferência da duração efetiva.
@@ -168,7 +170,7 @@ Não existe número universal de palavras que garanta boa redação. Títulos cu
 
 Os [itens 91 a 95 do caderno oficial CNMP 2023](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/814_CNMP_003_01.PDF) foram confrontados com o [gabarito definitivo Cebraspe](https://cdn.cebraspe.org.br/concursos/cnmp_23/arquivos/GAB_DEFINITIVO_814_CNMP_003_01.PDF): **91 C** (pirâmide invertida em impresso e digital), **92 E** (descrição indevida de nariz de cera), **93 C** (lide de síntese ou analítico, a depender do suporte), **94 E** (afirmação de identidade de forma entre lides de impresso e digital) e **95 X** (item sobre aspas **anulado**).
 
-**Fronteira necessária:** estas são técnicas de **redação jornalística**, que podem orientar hierarquia e adaptação textual, mas não tornam publicidade, reportagem e comunicação institucional gêneros equivalentes. O gabarito do item 95 deve permanecer **X**, sem interpretação normativa sobre o uso de aspas. A adaptação textual da Câmara continua condicionada à fidelidade da informação, à linguagem simples e à governança editorial. Não alterar gabaritos inéditos existentes por analogia não examinada.
+**Fronteira necessária:** estas são técnicas de **redação jornalística**, que podem orientar hierarquia e adaptação textual, mas não tornam publicidade, reportagem e comunicação institucional gêneros equivalentes. O gabarito do item 95 deve permanecer **X**, sem interpretação normativa sobre o uso de aspas. A adaptação textual da Câmara continua condicionada à fidelidade da informação, à linguagem simples e à governança editorial.
 
 ## Prova histórica: precisão e escrita (DPDF 2022)
 
@@ -181,6 +183,8 @@ Conferidos diretamente [caderno DPDF 2022](https://cdn.cebraspe.org.br/concursos
 **Heurísticas:** título = entrada e identificação do tema; corpo = explicação e sustentação; CTA = próximo passo; slogan = síntese verbal de identificação; roteiro = organização de conteúdo no tempo; microcopy = orientação localizada na interface. **Texto curto não é necessariamente claro; texto correto não é necessariamente compreendido; adaptar a forma não autoriza alterar os fatos.**
 
 ## Fontes e limites
+
+- CÂMARA DOS DEPUTADOS. [Edital nº 1/2026 consolidado](https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/arquivos-2025/edital-1-analista-legislativo-especialidades), cargo 1, Divulgação Institucional, itens 1.3 e 1.7.
 
 - CÂMARA DOS DEPUTADOS. [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html), art. 9º, §§ 2º e 3º.
 - W3C/WAI. [Writing for Web Accessibility: Tips for Getting Started](https://www.w3.org/WAI/tips/writing/), orientações sobre títulos, organização de texto e links.

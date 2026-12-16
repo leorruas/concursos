@@ -129,7 +129,7 @@ A **Lei nº 14.356, de 31 de maio de 2022**, acrescentou os arts. **20-A e 20-B*
 
 **Fronteira especial do 20-B:** imprensa é categoria **mais específica pelo intermediário profissional**; relações públicas trabalha **padrões de relacionamento e fluxos** em escopo amplo. A proximidade entre ambos não autoriza usá-los como sinônimos nem considerá-los automaticamente atividades complementares dentro do contrato de publicidade do art. 2º.
 
-**Exemplo operacional da Câmara:** contratar manutenção de páginas e redes sociais institucionais pode se enquadrar no art. 20-A; contratar uma campanha com planejamento publicitário e veiculação de mídia exige avaliar art. 2º; o próprio órgão pode produzir conteúdo institucional com servidores, nos limites de sua organização e competências.
+**Exemplo operacional da Câmara:** uma equipe mantém o portal, prepara um vídeo de serviço e o publica no perfil institucional. Se o órgão contratar essa manutenção e produção de conteúdo, o enquadramento pode ser o do art. 20-A, § 1º; o § 3º também admite trabalho interno por servidores. Agora, se a Câmara pagar à plataforma para ampliar a veiculação do mesmo vídeo, a compra desse espaço é publicidade: aplica-se a ressalva do art. 20-A, § 2º, que remete ao art. 2º, caput. A peça e o canal podem ser os mesmos. O que muda é **o serviço contratado**, de produzir e manter conteúdo para comprar mídia.
 
 ## Lei nº 14.133/2021 e remissões à Lei nº 8.666/1993: leitura cautelosa
 
@@ -153,7 +153,7 @@ O texto consultado da Câmara exibe ainda as remissões históricas; a [orienta�
 
 **Etapa D:** parte das publicações institucionais será produzida por servidores. O **art. 20-A, § 3º**, expressamente preserva essa possibilidade.
 
-**Etapa E:** após justificativa, a Administração adjudica contrato de publicidade a mais de uma agência, sem segregação em contas. O **art. 2º, §§ 3º e 4º**, exige metodologia aprovada e publicada para seleção interna de ações entre as contratadas.
+**Etapa E:** após justificativa, a Administração adjudica o objeto da licitação de publicidade a mais de uma agência, sem segregação em contas. O **art. 2º, §§ 3º e 4º**, exige metodologia aprovada e publicada para seleção interna de ações entre as contratadas.
 
 **Etapa F:** a agência pretende comprar espaço publicitário por conta da Câmara. O **art. 4º, § 2º**, exige identificação prévia do cliente e autorização expressa; a qualificação técnica da agência não substitui essa autorização.
 

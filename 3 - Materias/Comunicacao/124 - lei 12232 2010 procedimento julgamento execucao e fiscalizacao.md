@@ -68,7 +68,7 @@ O **instrumento convocatório** estabelece critérios a serem observados pelos l
 
 **Inciso X:** permite fixar limites de páginas e de peças para as informações do art. 8º. **Incisos XII a XIV:** vedam marcas, sinais ou palavras que identifiquem a autoria da via não identificada e elementos que permitam associar o invólucro das informações do proponente ao plano antes do momento legal. **O descumprimento pode levar à desclassificação do licitante.**
 
-**Art. 6º, § 2º:** mesmo proposta técnica desclassificada por determinadas falhas do edital pode receber notas registradas em planilhas mantidas em invólucro fechado até os prazos de recursos; **exceção:** casos em que o descumprimento **identifica antecipadamente o proponente**. A leitura precisa depende dessa ressalva.
+**Art. 6º, § 2º:** mesmo desclassificada por descumprir o edital, a proposta técnica **deve receber pontuação nos quesitos**. A subcomissão registra as notas em planilhas, guarda-as em invólucro fechado e rubrica o fecho. O registro fica assim até expirar o prazo de recurso dessa fase. Pontuar para instruir eventual recurso não reclassifica a proposta. **Exceção:** se a falha revela o proponente antes da abertura da via identificada, essa regra de pontuação não se aplica. Por exemplo, descumprir um requisito de formatação sem revelar autoria não tem o mesmo efeito que inserir o logotipo da agência no plano que deveria ser anônimo.
 
 ## Art. 7º: quatro quesitos do plano de comunicação publicitária
 
@@ -108,7 +108,7 @@ A arquitetura legal tem **três invólucros para a proposta técnica** e **um in
 
 A subcomissão deve ter **pelo menos três integrantes**, formados em **comunicação, publicidade ou marketing, ou atuantes nessas áreas**. Ao menos **um terço dos integrantes não pode manter vínculo funcional ou contratual, direto ou indireto, com o órgão ou entidade responsável pela licitação**.
 
-**Sorteio público:** membros são escolhidos entre nomes previamente cadastrados. Na **regra geral do § 2º**, a lista deve possuir pelo menos **o triplo da quantidade de membros da subcomissão**, incluindo pelo menos **um terço de profissionais sem o vínculo descrito**. Na hipótese especial do **§ 3º**, vinculada a determinado valor estimado por referência histórica à Lei nº 8.666/1993, a lista pode ter pelo menos o **dobro**, mantendo a proporção de um terço sem vínculo. Não aplicar a exceção de valor indiscriminadamente sem examinar o dispositivo e sua situação jurídica atual.
+**Sorteio público:** membros são escolhidos entre nomes previamente cadastrados. Na **regra geral do § 2º**, a lista deve possuir pelo menos **o triplo da quantidade de membros da subcomissão**, incluindo pelo menos **um terço de profissionais sem o vínculo descrito**. Na hipótese especial do **§ 3º**, quando o valor estimado é de até **dez vezes o limite histórico** do art. 23, II, “a”, da Lei nº 8.666/1993, o mínimo legal da lista passa a ser o **dobro** da subcomissão, mantendo a exigência de pelo menos um terço sem vínculo. O dobro é um piso, não um tamanho fixo. Não aplicar a exceção de valor indiscriminadamente sem examinar o dispositivo e sua situação jurídica atual.
 
 **Exemplo de regra geral:** subcomissão de **três pessoas** deve ser sorteada a partir de lista de **pelo menos nove nomes**, dos quais **pelo menos três** precisam atender à condição de ausência de vínculo. A subcomissão sorteada, por sua vez, deve possuir **pelo menos um membro sem vínculo**. A proporção se verifica em **dois níveis diferentes**: composição da lista e composição da subcomissão.
 

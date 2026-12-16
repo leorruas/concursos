@@ -42,7 +42,7 @@ Uma direção como “clareza e transparência” é vaga enquanto não produz c
 
 **Pesquisa de referência** (*benchmark*, levantamento visual) pode informar soluções, mas copiar uma referência de outro contexto não assegura adequação. **Moodboard** reúne referências visuais e hipóteses de estilo; **protótipo** aplica decisões a um produto examinável. **Moodboard não substitui protótipo com conteúdo real**.
 
-**Fronteira:** conceito gráfico não equivale a logotipo, nem ao simples tema do texto. Um relatório pode manter a identidade visual da Câmara e desenvolver um projeto gráfico específico de leitura, gráficos, tabelas e navegação. A nota [[3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual|109]] explica a relação entre identidade visual e marca.
+**Fronteira:** conceito gráfico não equivale a logotipo, nem ao simples tema do texto. Um relatório pode manter a identidade visual da Câmara e desenvolver um projeto gráfico específico de leitura, gráficos, tabelas e navegação. A nota [[3 - Materias/Comunicacao/109 - marca conceito elementos e identidade visual|Marca e identidade visual]] explica a relação entre identidade visual e marca.
 
 ## Estrutura do sistema: formato, mancha, grid e margens
 
@@ -110,7 +110,7 @@ Um **protótipo representativo** deve testar conteúdos comuns e difíceis, não
 
 **Conteúdo fictício** pode ajudar a testar ritmo e composição, mas não demonstra se nomes de órgãos, tabelas reais, notas extensas e instruções difíceis cabem. **Conteúdo real** revela restrições que o template idealizado pode ocultar.
 
-**Execução sistemática:** configurar estilos e páginas-mestre, importar conteúdo, vincular imagens, tratar exceções, verificar excesso de texto (*overset*), manter numeração e referências, revisar acessibilidade e controlar versões. **Exceção documentada** não significa abandono do sistema: certos conteúdos exigem solução específica que preserva o propósito da estrutura.
+**Execução sistemática:** configurar estilos e páginas-mestre, importar conteúdo, vincular imagens, tratar exceções, verificar excesso de texto (*overset*), manter numeração e referências, revisar acessibilidade e controlar versões. **Exceção documentada** não significa abandono do sistema: certos conteúdos exigem solução específica que preserva o propósito da estrutura. No InDesign, alterar a posição de um cabeçalho só na página de abertura pode preservar o vínculo com a página-mestre: a posição passa a ser local, mas atributos não sobrescritos, como a cor do quadro, continuam seguindo a página-mestre. Desvincular o objeto separa-o do modelo, e as mudanças da página-mestre deixam de chegar a ele. Se a mesma exceção aparece em várias aberturas, vale criar uma variante de página-mestre em vez de acumular ajustes manuais. [Adobe, gerenciamento de elementos de páginas-mestre](https://helpx.adobe.com/indesign/desktop/create-and-organize-pages/create-and-manage-parent-pages/manage-parent-items.html).
 
 **Exemplo de progressão:** definir corpo de texto, criar estilo, testar página longa, diagramar 120 páginas e depois modificar a fonte. Com estilos centralizados, a mudança pode ser propagada, mas **a reacomodação pode gerar novas quebras, deslocar figuras e alterar paginação**. Estilo global reduz trabalho repetitivo; não dispensa revisão posterior.
 

@@ -143,13 +143,15 @@ Dahl distingue dois eixos. **Contestação pública** diz respeito à possibilid
 
 **Michel Foucault** desloca o foco de poder como simples propriedade de governantes para **relações de poder que atravessam práticas, saberes, instituições, discursos e mecanismos de normalização**. Poder não atua apenas pela proibição ou repressão: pode **produzir comportamentos, categorias, subjetividades e formas de conhecimento**.
 
+**Microfísica do poder** é um modo de analisar **como o poder é exercido nas práticas concretas que organizam o cotidiano**. Em vez de começar apenas por quem tem autoridade formal, Foucault observa como horários, espaços, registros, exames e formas de vigilância se combinam nas relações entre pessoas e instituições. É nesse sentido que o poder é **capilar**: opera em muitos pontos da rede e incide sobre gestos, hábitos e condutas, sem depender de uma ordem nova a cada momento. “Micro” indica a escala de observação dos mecanismos, não que seus efeitos sejam pequenos.
+
+**Exemplo:** numa escola, o sinal divide o tempo, a chamada registra presenças e faltas, e provas e boletins tornam os desempenhos comparáveis. Combinadas, essas práticas orientam a rotina e produzem categorias, como a de aluno “abaixo da média”. Um estudante pode passar a medir o próprio desempenho por esse padrão, mesmo quando não está sendo observado. Não basta apontar que a direção tem autoridade: a análise mostra **por quais práticas essa e outras relações de poder funcionam no cotidiano**. Isso não torna o Estado nem as instituições irrelevantes; eles podem organizar e sustentar esses mecanismos.
+
 **Poder disciplinar:** técnicas de vigilância, exame, classificação, treinamento e normalização dos corpos e condutas, discutidas especialmente em *Vigiar e punir*. O **panoptismo** é recurso analítico ligado à possibilidade de observação e à interiorização do controle, não afirmação de que toda organização possua prisão panóptica literal.
 
 **Biopoder/biopolítica:** análise de formas de poder voltadas à administração de processos da vida e das populações, como saúde, natalidade, mortalidade e segurança. **Disciplina × biopolítica:** a primeira costuma focalizar corpos individuais e práticas de normalização; a segunda volta-se a processos populacionais. São formas relacionadas, que podem coexistir.
 
 **Poder × violência em Foucault:** exercício de poder pressupõe campo de ações possíveis e relações estratégicas; violência física não esgota poder e pode alterar as condições de ação. Não reduzir Foucault a “poder é só repressão” nem atribuir-lhe os três tipos de dominação de Weber.
-
-**Microfísica do poder:** examina capilaridade e multiplicidade de relações em vez de um fluxo unilateral Estado → indivíduo. Isso **não significa ausência de Estado ou irrelevância de instituições**.
 
 ## Arendt: poder coletivo e distinção da violência
 
@@ -270,7 +272,7 @@ Localize o mecanismo: **capacidade de impor vontade = poder (Weber); comando obe
 - Peter Bachrach; Morton S. Baratz. *Two Faces of Power* (1962).
 - Steven Lukes. [*Power: A Radical View*](https://www.bloomsbury.com/us/power-9781350544758/) (1974; edição ampliada, 2005), seção sobre a concepção tridimensional do poder.
 - Hannah Arendt. *On Violence* (1970): poder coletivo e violência instrumental.
-- Michel Foucault. *Vigiar e punir* (1975); *História da sexualidade I: A vontade de saber* (1976).
+- Michel Foucault. *Vigiar e punir* (1975), primeira parte, capítulo “O corpo dos condenados” (microfísica do poder); *História da sexualidade I: A vontade de saber* (1976).
 - Jürgen Habermas. *Direito e democracia: entre facticidade e validade* (1992).
 - Antonio Gramsci. *Cadernos do cárcere*: hegemonia, consenso e coerção.
 - Vivien A. Schmidt. *Democracy and Legitimacy in the European Union Revisited: Input, Output and Throughput* (2013).

@@ -344,10 +344,10 @@ function renderSuggestions(review,repeat,weekly,morning){
  }
  if(morning?.repeats.length)offer('Antes de estudar · Refazer questões de ontem',
   'Repetição literal, não vale como evidência de retenção. Até 30 min; correção ao final.',
-  morning.repeats,'simulado',{morningReview:'repeat',reviewLimitMs:30*60*1000});
+  morning.repeats,'reteste',{morningReview:'repeat',reviewLimitMs:30*60*1000});
  if(morning?.variants.length)offer('Antes de estudar · Retestes vencidos',
   'Questões diferentes dos conceitos já estudados. Até 30 min; correção ao final.',
-  morning.variants,'simulado',{morningReview:'variant',reviewLimitMs:30*60*1000});
+  morning.variants,'reteste',{morningReview:'variant',reviewLimitMs:30*60*1000});
  offerCguDiagnostic(list,offer,exam);
  offerCamaraDivulgacao(list,offer,exam);
  if(review)offer('Reteste de conceitos vencidos',review.title,review.questionIds,'reteste');
@@ -686,7 +686,7 @@ function render(){
  $('qs-consulted').checked=false;
  $('qs-feedback-before').checked=false;
  $('qs-insecure').checked=false;$('qs-insecure').disabled=false;
- toggle('qs-blank-wrap',session.mode==='simulado'||session.mode==='avaliacao');toggle('qs-after',false);toggle('qs-feedback',false);toggle('qs-pending',false);toggle('qs-answer-form',true);toggle('qs-answer-metadata',true);toggle('qs-submit-row',true);
+ toggle('qs-blank-wrap',Boolean(session.morningReview)||session.mode==='simulado'||session.mode==='avaliacao');toggle('qs-after',false);toggle('qs-feedback',false);toggle('qs-pending',false);toggle('qs-answer-form',true);toggle('qs-answer-metadata',true);toggle('qs-submit-row',true);
  toggle('qs-response-context',session.mode!=='avaliacao');
  // Adiar não cria resposta nem muda o progresso; requer outra questão na fila.
  toggle('qs-skip',canSkipQuestion());
@@ -776,12 +776,12 @@ function answer(ev){
  // Preserva a alternativa escolhida para o leitor comparar com o gabarito.
  toggle('qs-answer-metadata',false);toggle('qs-submit-row',false);
  toggle('qs-after',true);
- if(session.mode==='aprendizagem'||session.mode==='reteste')feedback(q,a);
+ if(!session.morningReview&&(session.mode==='aprendizagem'||session.mode==='reteste'))feedback(q,a);
  else toggle('qs-pending',true);
  $('qs-next').textContent=session.answers.length===session.ids.length?'Ver resultado':'Próxima questão';
  // Não deslocar a leitura automaticamente para longe do enunciado.
  $('qs-next').focus({preventScroll:true});
- status('Resposta registrada. '+((session.mode==='avaliacao'||session.mode==='simulado')?'Correção disponível ao final.':'Confira o comentário junto ao enunciado.'));
+ status('Resposta registrada. '+((session.morningReview||session.mode==='avaliacao'||session.mode==='simulado')?'Correção disponível ao final.':'Confira o comentário junto ao enunciado.'));
 }
 async function finish(){
  if(!session||session.finishedAt||session.finishing)return;

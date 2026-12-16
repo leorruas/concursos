@@ -13,7 +13,8 @@ const variant={...repeat,id:'q-new',statement:'Outro item.'};
 (async()=>{
  const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_TEST_PATH});
  try {
-  const page=await browser.newPage({viewport:{width:390,height:820}});
+  const posted=[]; let completions=0;
+ const page=await browser.newPage({viewport:{width:390,height:820}});
 
   await page.route('**/*',async route=>{
    const u=new URL(route.request().url());
@@ -23,7 +24,8 @@ const variant={...repeat,id:'q-new',statement:'Outro item.'};
    if(u.pathname.endsWith('/study/unified'))return json({adaptive:{asOf:'2026-12-16',yesterdayRepeatIds:[repeat.id],exposedQuestionIds:[repeat.id],recommendations:[{title:'Vencida',state:'review-pending',nextReview:'2026-12-16',questionIds:[variant.id]}]}});
    if(u.pathname.endsWith('/study/camara-official')||u.pathname.endsWith('/study/cgu-catalog'))
     return json({version:1,concursoId:exam,questions:[]});
-   if(u.pathname==='/v1/study/quiz')return json({ok:true,attempts:[],received:1});
+   if(u.pathname==='/v1/study/quiz'){if(route.request().method()==='POST')posted.push(route.request().postDataJSON());return json({ok:true,attempts:[],received:1});}
+   if(u.pathname==='/v1/study/simulation-complete'){completions++;return json({ok:true});}
    if(u.pathname.startsWith('/v1/'))return json({});
    if(u.pathname==='/manifest.json')return json([]);
    if(u.pathname==='/data/questoes-publicas.json')return json({version:1,contests:[config],questions:[repeat,variant]});
@@ -49,6 +51,8 @@ const variant={...repeat,id:'q-new',statement:'Outro item.'};
   await page.clock.fastForward(30*60*1000+500);
   await page.locator('#qs-summary').waitFor();
   assert.match(await page.locator('#qs-result-context').innerText(),/repetição literal/);
+  assert.ok(posted.some(body=>Array.isArray(body.attempts)&&body.attempts.some(a=>a.mode==='reteste')));
+  assert.equal(completions,0);
   console.log('OK: fila antes do estudo em tela estreita, separação de modalidades, correção final e limite de tempo.');
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

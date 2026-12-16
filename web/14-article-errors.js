@@ -4,6 +4,15 @@
  const WORKER='https://concurso-estudo.leoruas.workers.dev';
  const historyRequests=new Map();
  const el=(tag,cls,text)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(text!==undefined)x.textContent=String(text);return x;};
+ // Respostas do treino de Questões guardadas neste navegador e ainda não enviadas ao histórico privado.
+ // Só a página de Questões envia essa fila; um login feito aqui não a leva junto.
+ function pendingQuizAnswers(){
+  try{
+   const saved=JSON.parse(localStorage.getItem('concursos-quiz-sessoes-v1')||'[]');
+   if(!Array.isArray(saved))return 0;
+   return saved.flatMap(s=>s?.mode==='avaliacao'?[]:(s?.answers||[])).filter(a=>a&&a.mode!=='avaliacao'&&!a.synced).length;
+  }catch{return 0;}
+ }
  const date=s=>/^\d{4}-\d{2}-\d{2}$/.test(String(s||''))?s.slice(8,10)+'/'+s.slice(5,7)+'/'+s.slice(0,4):'data não registrada';
  function makeItem(q,article,contest){
   const d=el('details','erros-artigo-item');
@@ -66,7 +75,15 @@
   const practice=el('p','erros-artigo-pratica');
   const go=el('a','erros-artigo-link erros-artigo-treino','Fazer questões só deste capítulo');
   go.href='questoes.html#capitulo='+encodeURIComponent(article.articleId)+'&concurso='+encodeURIComponent(contest);
-  practice.append(go);container.append(practice);
+  practice.append(go);
+  const waiting=location.origin===WORKER?pendingQuizAnswers():0;
+  if(waiting){
+   const note=el('span','erros-artigo-meta',' '+waiting+' resposta(s) do treino estão salvas só neste navegador e ainda não foram enviadas ao histórico privado. ');
+   const send=el('a','erros-artigo-link','Abrir Questões para enviá-las');
+   send.href='questoes.html';
+   practice.append(note,send);
+  }
+  container.append(practice);
   const box=el('details','erros-artigo-caixa');
   box.append(el('summary','','Questões'));
   const body=el('div','erros-artigo-corpo');
@@ -87,9 +104,13 @@
    if(!box.isConnected)return;
    feedback.remove();
    if(data.unauthorized){
-    body.append(el('p','','Entre com GitHub para consultar suas respostas.'));
-    const target='/estudo/'+location.hash;
-    const a=el('a','erros-artigo-link','Entrar com GitHub');
+    const waitingLogin=pendingQuizAnswers();
+    body.append(el('p','',waitingLogin
+     ?'Entre com GitHub para consultar suas respostas. Depois do login, a página de Questões envia as '+waitingLogin+' resposta(s) que estão só neste navegador.'
+     :'Entre com GitHub para consultar suas respostas.'));
+    // Com respostas na fila, a volta do login vai para Questões, a única página que as envia.
+    const target=waitingLogin?'/questoes.html':'/estudo/'+location.hash;
+    const a=el('a','erros-artigo-link',waitingLogin?'Entrar com GitHub e enviar as respostas':'Entrar com GitHub');
     a.href='/v1/login/github?return='+encodeURIComponent(target);body.append(a);
    }else if(data.offline){
     body.append(el('p','','O histórico privado está indisponível neste momento. Feche e reabra “Questões” para tentar de novo.'));

@@ -53,7 +53,7 @@ function storeRead(){try{const x=JSON.parse(localStorage.getItem(STORE)||'[]');r
 function keepRecentSessions(all){
  const recent=new Set(all.slice(-50));
  return all.filter(s=>recent.has(s)||
-  (s.mode!=='avaliacao'&&(s.answers||[]).some(a=>a.mode!=='avaliacao'&&!a.serverConfirmedAt))||
+  (s.mode!=='avaliacao'&&(s.answers||[]).some(a=>a.mode!=='avaliacao'&&!a.synced))||
   (s.mode==='simulado'&&s.finishedAt&&!s.completionSynced));
 }
 function storeWrite(){
@@ -1127,38 +1127,21 @@ async function syncPending(){
 }
 $('qs-sync-retry').addEventListener('click',()=>void syncPending());
 // O que existe neste navegador, separado do que o servidor confirmou.
-// "Sem confirmação": marcadas como enviadas por versões anteriores, que confiavam só no HTTP 2xx.
+// Versões anteriores marcavam "synced" só com HTTP 2xx; o Worker só devolve 2xx depois de gravar
+// todas as tentativas do lote (qualquer tentativa inválida rejeita o lote com 400), então elas contam como confirmadas.
 function localQuizLedger(){
  const answers=storeRead().flatMap(s=>s.mode==='avaliacao'?[]:(s.answers||[])).filter(a=>a.mode!=='avaliacao');
- const confirmed=answers.filter(a=>a.synced&&a.serverConfirmedAt).length;
- const unverified=answers.filter(a=>a.synced&&!a.serverConfirmedAt).length;
- return {saved:answers.length,confirmed,unverified,pending:answers.length-confirmed-unverified};
+ const confirmed=answers.filter(a=>a.synced).length;
+ return {saved:answers.length,confirmed,pending:answers.length-confirmed};
 }
 function renderSyncLedger(){
  const box=$('qs-sync-ledger');if(!box)return;
  const l=localQuizLedger();
  box.hidden=!l.saved;
- box.textContent=l.saved?'Neste navegador ('+location.host+'): '+l.saved+' resposta(s) salvas · '+l.confirmed+' confirmadas pelo servidor · '+l.pending+' pendentes'+
-  (l.unverified?' · '+l.unverified+' marcadas como enviadas sem confirmação do servidor':'')+'.':'';
- const reverify=$('qs-sync-reverify');
- reverify.hidden=!(privateOrigin&&loggedIn&&l.unverified>0);
- reverify.textContent='Reenviar '+l.unverified+' resposta(s) sem confirmação';
+ box.textContent=l.saved?'Neste navegador ('+location.host+'): '+l.saved+' resposta(s) salvas · '+l.confirmed+' confirmadas pelo servidor · '+l.pending+' pendentes.':'';
  toggle('qs-export-pending',!privateOrigin&&l.pending>0);
  toggle('qs-import-pending-wrap',privateOrigin&&loggedIn);
 }
-// Reenvio seguro: o Worker grava por (usuário, tentativa), então o que já estiver no banco não duplica.
-function requeueUnconfirmedAnswers(){
- if(!privateOrigin||!loggedIn)return;
- const all=storeRead();let count=0;
- for(const s of all)if(s.mode!=='avaliacao')for(const a of s.answers||[])
-  if(a.synced&&!a.serverConfirmedAt&&a.mode!=='avaliacao'){a.synced=false;count++;}
- if(!count)return;
- localStorage.setItem(STORE,JSON.stringify(all));
- if(session)for(const a of session.answers||[])if(a.synced&&!a.serverConfirmedAt)a.synced=false;
- $('qs-sync').textContent='Reenviando '+count+' resposta(s) para o servidor confirmar…';
- void syncPending();
-}
-$('qs-sync-reverify').addEventListener('click',requeueUnconfirmedAnswers);
 const PENDING_EXPORT_FORMAT='concursos-quiz-respostas-pendentes';
 function exportPendingAnswers(){
  const attempts=pendingQuizAnswers().map(({synced,serverConfirmedAt,...a})=>a);

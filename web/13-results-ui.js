@@ -1540,7 +1540,7 @@ async function loadQuizResults(examId,version){
   statusQuiz.textContent=(attempts.length
    ?attempts.length+' resposta(s) deste concurso estão no banco privado. As prioridades abaixo usam essas tentativas.'
    :'O banco privado ainda não tem respostas deste concurso.')+
-   (waiting?' Este navegador ainda tem '+waiting+' resposta(s) sem confirmação do servidor; abra Questões neste endereço para enviá-las.':'');
+   (waiting?' Este navegador ainda tem '+waiting+' resposta(s) que ainda não foram enviadas; abra Questões neste endereço para enviá-las.':'');
   return {authenticated:true};
  }catch(e){
   if(version!==loadVersion)return {authenticated:false,stale:true};
@@ -1578,7 +1578,7 @@ function localUnconfirmedQuizAnswers(examId){
   const saved=JSON.parse(localStorage.getItem('concursos-quiz-sessoes-v1')||'[]');
   if(!Array.isArray(saved))return 0;
   return saved.flatMap(s=>s?.mode==='avaliacao'?[]:(s?.answers||[]))
-   .filter(a=>a&&a.concursoId===examId&&a.mode!=='avaliacao'&&!a.serverConfirmedAt).length;
+   .filter(a=>a&&a.concursoId===examId&&a.mode!=='avaliacao'&&!a.synced).length;
  }catch{return 0;}
 }
 const studyDay = new Intl.DateTimeFormat('sv-SE', {timeZone:'America/Sao_Paulo'});

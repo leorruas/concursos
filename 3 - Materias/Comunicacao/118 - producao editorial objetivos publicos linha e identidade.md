@@ -36,7 +36,7 @@ A [[3 - Materias/Comunicacao/12 - producao editorial e design|Produção editori
 
 ## Público, necessidade informacional e recorte editorial
 
-**Público-alvo editorial** é o grupo a quem um conteúdo se dirige prioritariamente; **stakeholders** incluem atores com relações e interesses em torno da instituição, podendo coincidir ou não com leitores efetivos. **Segmentação** distingue necessidades relevantes; **perfil de leitor** reúne características que influenciam conteúdo e forma; **persona** pode representar um perfil baseado em evidências, mas não substitui pesquisa nem define sozinha todos os públicos.
+**Público-alvo editorial** é o grupo a quem um conteúdo se dirige prioritariamente; **partes interessadas** (*stakeholders*) incluem atores com relações e interesses em torno da instituição, podendo coincidir ou não com leitores efetivos. **Segmentação** distingue necessidades relevantes; **perfil de leitor** reúne características que influenciam conteúdo e forma; **persona** pode representar um perfil baseado em evidências, mas não substitui pesquisa nem define sozinha todos os públicos.
 
 **Cidadão sem familiaridade com tramitação:** pode precisar de explicações sobre comissão, Plenário, sanção e situação da proposição. **Servidor especializado:** pode precisar de precisão terminológica, remissões normativas, tabela e rastreabilidade de fontes. **Jornalista:** pode precisar de dados verificáveis, contexto, contato institucional e rapidez na localização. As diferenças não constituem gradação de valor entre públicos, mas **exigências de uso**.
 
@@ -60,6 +60,8 @@ A delimitação entre termos varia conforme organização e autor. Para fins de 
 | **Projeto gráfico** | Sistema de composição, hierarquia, tipografia e demais regras visuais | Referência visual do produto | Reduzir linha editorial a identidade visual |
 
 **Linha editorial × identidade visual:** seleção e tratamento de temas versus sistema de sinais visuais. Um periódico pode preservar as cores e fontes institucionais enquanto muda o enquadramento de suas pautas. **Projeto editorial × projeto gráfico:** o primeiro delimita o produto e suas funções; o segundo organiza a sua apresentação. **Política editorial × manual de estilo:** princípios e responsabilidades não são a mesma coisa que regras de redação e padronização.
+
+Num boletim hipotético, a **política editorial** pode definir quem autoriza uma correção factual e como ela fica registrada. A **linha editorial** manda priorizar decisões que mudem o que o cidadão precisa saber ou fazer. O **projeto editorial** concretiza essa orientação em um boletim semanal com uma seção fixa de serviço. Quando uma audiência muda de data, apurar e informar o novo horário é uma **pauta**; marcar o momento da publicação cabe ao **calendário**. Trocar o horário de saída não altera a linha nem a política editorial.
 
 **Linha editorial não é necessariamente opinião partidária.** Em publicações institucionais, pode privilegiar prestação de contas, contextualização, atribuição de fontes, pluralismo e serviço ao cidadão. A existência de escolha editorial não torna toda seleção propaganda de uma corrente: importa **quais critérios orientam a seleção e como são aplicados**.
 

@@ -57,6 +57,8 @@ O roteiro abaixo é uma **síntese de trabalho**, e não taxonomia legal obrigat
 
 ## Evidências: o que cada fonte permite inferir
 
+**Como usar o histórico:** resultados anteriores ajudam a formular hipóteses. Antes de transferir uma conclusão para a campanha atual, verifique se público, oferta e condições de acesso continuam comparáveis.
+
 | Fonte | Responde bem | Não demonstra isoladamente |
 | :--- | :--- | :--- |
 | **Analytics de canal** | Exposição, tráfego, cliques e eventos registrados | Conhecimento, compreensão ou intenção de toda população |
@@ -91,7 +93,7 @@ Uma campanha pode acompanhar **insumos** (recursos), **atividades** (produção 
 
 **Indicador válido** corresponde a um conceito definido e a dados adequados; **indicador confiável** permite medição consistente sob condições comparáveis. Uma métrica de cliques pode ser confiável para cliques registrados e inadequada para o conceito de compreensão.
 
-O [Integrated Evaluation Framework da AMEC](https://amecorg.com/amecframework/) estabelece uma cadeia de planejamento e avaliação que distingue **inputs, atividades, outputs, out-takes, outcomes e impactos**. Esta terminologia provém da AMEC e não constitui classificação obrigatória da Câmara. A etapa de **inputs** inclui conhecimento prévio dos públicos, situação, recursos e planejamento. **Outputs** referem-se às entregas e exposição da comunicação, **out-takes** à atenção e compreensão iniciais dos públicos, **outcomes** a efeitos sobre conhecimento, atitude e comportamento, e **impactos** à contribuição aos objetivos institucionais. A [taxonomia da AMEC](https://amecorg.com/amecframework/home/supporting-material/taxonomy/) admite sobreposição entre respostas avançadas do público e resultados de curto prazo. O nome da categoria não substitui definir o que foi medido. Por exemplo, reconhecer a mensagem numa pesquisa não mostra que a pessoa conseguiu usar o serviço.
+Para diagnosticar onde o percurso falha, compare **entrega e exposição**, **resposta do público** e **resultado**. Muitas impressões com pouca compreensão sugerem investigar a mensagem; compreensão alta com baixo uso sugere examinar etapas posteriores, como requisitos, acesso ou disponibilidade. Esses sinais orientam a investigação, mas não isolam uma causa. O [[3 - Materias/Comunicacao/84 - objetivos de comunicacao objetivos de campanha e indicadores#Objetivo, indicador, KPI e meta|artigo sobre objetivos de comunicação e campanha]] apresenta a cadeia completa da Associação Internacional para Medição e Avaliação da Comunicação (AMEC).
 
 O [Apêndice I da Portaria Secom/PR nº 35/2025](https://www.gov.br/secom/pt-br/acesso-a-informacao/legislacao/anexos/portaria-n-35-de-22-de-setembro-de-2025-apendice-i-briefing-de-comunicacao) diferencia objetivos de comunicação e indicadores de mensagem. Seu [Apêndice II](https://www.gov.br/secom/pt-br/acesso-a-informacao/legislacao/anexos/portaria-secom-pr-n-35-de-22-setembro-de-2025-apendice-ii-relatorio-de-resultado-de-campanha-publicitaria) orienta cotejar métricas planejadas e executadas e resultados de pós-teste e de mídia. **Esses formulários pertencem aos procedimentos da Secom do Executivo federal e não se impõem automaticamente à Câmara.**
 
@@ -136,8 +138,6 @@ Hipótese testável: usuários abandonam a consulta à pauta porque o botão rec
 **Gabarito: Errado.** Antes/depois pode mostrar associação temporal, mas não isola fatores simultâneos, como mudança de calendário, falha corrigida ou aumento da oferta. A pegadinha converte monitoramento em prova causal.
 
 ## Auditoria de diagnóstico e avaliação: AMEC e questão histórica Cebraspe (11/11/2026)
-
-**Como usar o histórico:** resultados anteriores ajudam a formular hipóteses. Antes de transferir uma conclusão para a campanha atual, verifique se público, oferta e condições de acesso continuam comparáveis.
 
 **Questão real relacionada, sem nova contagem no corpus:** no [caderno oficial Correios 2011, Cargo 28, item 85](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf), a banca considera relevante a **experiência passada do anunciante** no planejamento. O julgamento **Certo** já consta do [índice histórico conferido](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md). A conclusão legítima é que o histórico deve **informar** o diagnóstico, sem determinar sozinho a intervenção.
 

@@ -61,7 +61,7 @@ Uma taxa exige definir **denominador, público, período e critério de acerto**
 
 **Eficiência:** relação entre recursos e execução/resultados. **Eficácia:** alcance dos objetivos definidos. **Efetividade:** consequências amplas e relevantes na realidade institucional ou social. Uma campanha pode cumprir orçamento e cronograma, mas não melhorar o entendimento da população.
 
-No [modelo de avaliação da AMEC](https://amecorg.com/amecframework/), **atividades** são o trabalho feito (pesquisar, testar, produzir); **outputs** são o que foi entregue e distribuído; **outtakes** são respostas iniciais do público, como perceber ou compreender uma mensagem; **outcomes** são mudanças como aprender, confiar ou decidir agir; **impactos** são consequências mais amplas para a organização, seus públicos ou a sociedade. A [taxonomia da AMEC](https://amecorg.com/amecframework/home/supporting-material/taxonomy/) admite fronteiras próximas entre respostas iniciais e resultados de curto prazo. Classifique pelo que foi medido, não só pelo nome da métrica. Isso é uma ferramenta de avaliação, não uma norma da Câmara. Seu [guia de planejamento](https://amecorg.com/amecframework/home/supporting-material/planning/) começa pelos objetivos e públicos para definir linha de base, metas e indicadores.
+No [modelo de avaliação da Associação Internacional para Medição e Avaliação da Comunicação (AMEC)](https://amecorg.com/amecframework/), **insumos (inputs)** são os recursos e conhecimentos prévios sobre a situação e o público; **atividades** são o trabalho feito (pesquisar, testar, produzir); **outputs** são o que foi entregue e distribuído; **outtakes** são respostas iniciais do público, como perceber ou compreender uma mensagem; **outcomes** são mudanças como aprender, confiar ou decidir agir; **impactos** são consequências mais amplas para a organização, seus públicos ou a sociedade. A [taxonomia da AMEC](https://amecorg.com/amecframework/home/supporting-material/taxonomy/) admite fronteiras próximas entre respostas iniciais e resultados de curto prazo. Classifique pelo que foi medido, não só pelo nome da métrica. Isso é uma ferramenta de avaliação, não uma norma da Câmara. Seu [guia de planejamento](https://amecorg.com/amecframework/home/supporting-material/planning/) começa pelos objetivos e públicos para definir linha de base, metas e indicadores.
 
 ## SMART: qualidade da formulação e ressalvas
 
@@ -96,6 +96,8 @@ Esse roteiro é **síntese de trabalho**, não uma ordem procedimental formal da
 **Monitoramento** acompanha execução e resultados parciais. **Avaliação de resultado** compara o que foi obtido com a mudança pretendida. **Avaliação de impacto** procura estimar efeitos atribuíveis à intervenção com desenho de pesquisa apropriado.
 
 Se as inscrições aumentarem após uma campanha, o resultado pode decorrer também de ampliação de oferta, melhoria do formulário, alteração do calendário, cobertura jornalística ou interesse espontâneo. Comparação simples **antes/depois não demonstra causalidade**. Experimentos e comparações adequadamente controladas podem melhorar a inferência, mas dependem de desenho e pressupostos. Evidência qualitativa também ajuda a explicar barreiras e mecanismos.
+
+**Aplicação:** a equipe acompanha por quatro semanas quantas pessoas encontram a pauta correta sem ajuda. Produzir um tutorial é atividade; publicá-lo é entrega; impressões indicam exposição. Encontrar a pauta mede desempenho na tarefa, mas não diz, por si só, o que a pessoa entendeu. Para estimar o efeito do tutorial, compare versões com e sem tutorial em grupos semelhantes e mantenha a interface igual. Se tutorial e interface mudam juntos, a comparação só permite examinar o efeito do conjunto, não o efeito separado de cada mudança.
 
 **Caso de fronteira:** a campanha atinge meta de alcance, a plataforma apresenta mais cliques, mas a conclusão do formulário cai. A distribuição pode ter funcionado, enquanto a experiência do serviço ou a seleção do público precisa ser investigada. Não se pode atribuir sucesso global apenas ao maior número de cliques.
 
@@ -134,10 +136,6 @@ A **Portaria Secom/PR nº 35/2025**, em seu Apêndice I, distingue objetivos e i
 **Gabarito: Errado.** A observação antes/depois não isola outras causas. Efetividade e atribuição causal não decorrem automaticamente de variação temporal.
 
 ## Auditoria dos níveis de objetivo: AMEC e inferência causal (11/11/2026)
-
-**Aplicação:** a equipe acompanha por quatro semanas a proporção de participantes que encontram a pauta correta sem ajuda. Produzir um tutorial é atividade; publicar o tutorial é entrega; suas impressões indicam exposição. Encontrar a pauta sem ajuda é desempenho na tarefa, mas não revela sozinho o que a pessoa compreendeu. Para estimar o efeito do tutorial, compare grupos em condições semelhantes e registre mudanças simultâneas na interface.
-
-**Gabaritos preexistentes cotejados:** **item 1 Certo** (alcance não comprova entendimento); **item 2 Errado** (troca entrega por objetivo de comunicação); **item 3 Errado** (antes/depois não prova contribuição causal integral). A AMEC sustenta a distinção entre tipos de efeito e indicadores; o julgamento do item 3 incorpora também crítica metodológica à atribuição sem grupo de comparação ou controle.
 
 **Questões reais já indexadas:** [Correios 2011, item 81, Certo](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf), indica que a avaliação de campanha alcança a recepção; [item 84, Errado](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md), rejeita a prescrição de padronizar obrigatoriamente toda avaliação mediante pré-teste. Esses são **itens históricos**, não exercícios novos.
 

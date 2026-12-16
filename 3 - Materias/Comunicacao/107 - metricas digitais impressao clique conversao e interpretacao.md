@@ -51,7 +51,7 @@ A [[3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e 
 
 **Conversão** é realização de ação definida previamente como relevante para determinado objetivo, por exemplo inscrição concluída ou acesso a documento. **Microconversão** é etapa intermediária, como iniciar formulário; **macroconversão** representa resultado principal definido para a jornada. Uma conversão de plataforma pode ser atribuída a uma campanha segundo critérios tecnológicos, mas **atribuição registrada não demonstra causalidade**.
 
-**Taxa de conversão** exige denominador explícito. Existem, por exemplo:
+**Taxa de conversão** exige denominador explícito. Comece distinguindo **quantos eventos ocorreram** de **quantas unidades tiveram pelo menos um evento**. Existem, por exemplo:
 - **Conversões por sessão:** inscrições ÷ sessões, quando essa é a unidade definida.
 - **Sessões com conversão:** sessões em que ocorreu ao menos uma conversão ÷ todas as sessões.
 - **Usuários convertidos:** usuários que realizaram a ação ÷ usuários elegíveis.
@@ -61,18 +61,18 @@ Essas medidas **não são intercambiáveis**. Uma sessão pode conter mais de um
 
 **Exemplo completo:** 100 mil impressões, 4 mil cliques, 3 mil sessões e 600 inscrições. A **CTR é 4%** (4 mil ÷ 100 mil). A relação de **inscrições por sessão é 20%** (600 ÷ 3 mil), admitindo que os 600 eventos correspondam às sessões observadas e que essa seja a taxa definida. A relação **inscrições por clique é 15%** (600 ÷ 4 mil), mas não equivale à taxa por sessão. Comparar 4% com 20% como se medíssemos o mesmo estágio confunde denominadores. Se as 600 inscrições ocorreram em 500 sessões distintas, foram 500 ÷ 3.000 ≈ 16,7% de sessões com inscrição. Eventos por sessão e sessões com evento não são a mesma medida.
 
-**Evento-chave (key event)** é a terminologia operacional usada no GA4 para eventos especialmente importantes. Não se deve pressupor que todo evento-chave representa resultado público relevante: sua marcação depende de configuração. **Conversão publicitária** pode ser registrada por regras de atribuição específicas da ferramenta de anúncios.
+**Evento-chave (key event)** é a terminologia operacional usada no GA4 para eventos especialmente importantes. A [taxa de eventos-chave da sessão](https://support.google.com/analytics/answer/12923437?hl=pt-BR) usa as **sessões em que o evento ocorreu**, não o total de ocorrências. Se a mesma sessão registrar duas inscrições, ela entra uma única vez no numerador dessa taxa. A marcação depende da configuração e não comprova relevância pública por si só. **Conversão publicitária** pode ser registrada por regras de atribuição específicas da ferramenta de anúncios.
 
 ## Funil e perdas entre etapas
 
 **Funil digital** organiza etapas definidas para observar passagem entre contatos, visitas e ações. Uma taxa em determinada etapa possui como denominador o conjunto elegível **na própria etapa**, não necessariamente todos os usuários que viram a campanha.
 
-| Etapa do exemplo | Volume | Taxa condicional ilustrativa |
+| Etapa do exemplo | Volume | Como ler |
 | :--- | ---: | :--- |
 | Impressões | 100.000 | Base de exposições, com repetições |
 | Cliques | 4.000 | CTR: 4% das impressões |
-| Sessões instrumentadas | 3.000 | 75% em relação aos cliques, sem inferir correspondência individual perfeita |
-| Inscrições concluídas | 600 | 20% em relação às sessões, se bases e atribuições forem compatíveis |
+| Sessões instrumentadas | 3.000 | Comparar com os cliques ajuda a investigar a medição. Sem vincular os registros, não dá para dizer que 75% de quem clicou iniciou sessão. |
+| Inscrições concluídas | 600 | Se os registros forem compatíveis, são 20 inscrições para cada 100 sessões, não necessariamente 20 sessões com inscrição. |
 | Presenças verificadas | Não medida | Não estimar a partir de inscrições |
 | Compreensão do procedimento | Não medida | Requer instrumento próprio |
 

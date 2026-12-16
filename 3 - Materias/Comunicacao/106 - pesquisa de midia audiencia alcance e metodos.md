@@ -90,7 +90,11 @@ A fórmula representa um caso simples de **inclusão e exclusão de conjuntos**,
 
 **Deduplicação entre dispositivos:** uma pessoa pode usar telefone e computador, enquanto duas pessoas podem compartilhar televisão ou tablet. Sistemas baseados em identificadores, painéis e modelos precisam validar regras de correspondência, compartilhamento e erros de atribuição. **Deduplicação não implica vigilância individual como requisito universal**; métodos agregados, amostrais e de projeção podem ser pertinentes, sujeitos às limitações e à legislação.
 
-**Caso de fronteira:** uma plataforma informa alcance modelado de 100 mil contas e outra, 90 mil “usuários únicos”. Somar para obter 190 mil cidadãos distintos é inválido sem reconciliar as unidades e os métodos.
+**Se a sobreposição não foi medida:** nos 80 mil e 50 mil do exemplo, suponha que sejam pessoas do mesmo universo e período. O alcance combinado pode ir de **80 mil** (se todo o público de 50 mil já estiver entre os 80 mil) a **130 mil** (se não houver ninguém em comum), sem ultrapassar o tamanho do universo. Esses são limites lógicos, não uma estimativa nem um intervalo de confiança.
+
+**Caso de fronteira:** uma plataforma informa alcance modelado de 100 mil contas e outra, 90 mil “usuários únicos”. As unidades ainda não foram reconciliadas. Nesse caso, nem os limites acima podem ser interpretados como quantidade de cidadãos.
+
+Um relatório pode usar um **modelo** para estimar alcance conjunto em vez de identificar cada pessoa. Por exemplo, o [alcance único do Google Ads](https://support.google.com/google-ads/answer/2472714?hl=pt-BR) estima sobreposição entre dispositivos e considera situações com mais de uma pessoa diante da TV conectada. Esse método se aplica ao alcance reportado pelo produto; ele não deduplica automaticamente os dados de outro fornecedor.
 
 ## Qualidade da evidência: cobertura, verificação e incerteza
 

@@ -72,7 +72,7 @@ Uma atividade publicitária pode ser organizada em **problema → diagnóstico �
 
 **Objetivo** especifica mudança desejada e critério de resultado. **Peça** é produto que materializa a estratégia, como anúncio, spot, vídeo, cartaz ou publicação digital. **Meio/canal** é o caminho de distribuição. **Indicador** é medida observável relacionada ao objetivo. A banca pode descrever um produto, como “criar cinco vídeos”, e chamá-lo indevidamente de objetivo.
 
-**Diagnóstico** busca evidência sobre a natureza do problema, sua escala e seus públicos. Não é sinônimo de briefing: **briefing** consolida informações e condições de um trabalho, enquanto diagnóstico examina causas e contexto. Os artigos CAM-DI-004 a 006 aprofundarão as fronteiras.
+**Diagnóstico** busca evidência sobre a natureza do problema, sua escala e seus públicos. Não é sinônimo de briefing: **briefing** consolida informações e condições de um trabalho, enquanto diagnóstico examina causas e contexto. Veja [[3 - Materias/Comunicacao/82 - briefing publicitario problema contexto informacoes e qualidade|Briefing publicitário]] e [[3 - Materias/Comunicacao/83 - diagnostico publicitario evidencias e problema de comunicacao|Diagnóstico publicitário]].
 
 **Conceito criativo** organiza a ideia central que conecta objetivo, mensagem e execução. Não equivale ao slogan final nem ao estilo visual isolado.
 
@@ -101,7 +101,7 @@ No composto de marketing dos **4 Ps de McCarthy**, publicidade integra instrumen
 
 **Publicidade mercadológica:** relaciona-se à apresentação de ofertas e à comunicação de valor no contexto de mercado, sem exigir que toda peça contenha preço ou chamada explícita para compra.
 
-**Fronteira:** uma empresa privada pode divulgar campanha de utilidade pública; um órgão estatal pode produzir publicidade institucional; uma estatal que atua em mercado pode ter comunicação de natureza mercadológica sujeita a regime próprio. **O emissor, sozinho, não define a modalidade.** A distinção por finalidade será aprofundada em CAM-DI-003.
+**Fronteira:** uma empresa privada pode divulgar campanha de utilidade pública; um órgão estatal pode produzir publicidade institucional; uma estatal que atua em mercado pode ter comunicação de natureza mercadológica sujeita a regime próprio. **O emissor, sozinho, não define a modalidade.** Para comparar também a publicidade legal e o recorte do Executivo federal, veja [[3 - Materias/Comunicacao/81 - publicidade institucional mercadologica utilidade publica e legal|Publicidade institucional, mercadológica, de utilidade pública e legal]].
 
 ## Limites constitucionais e éticos da publicidade pública
 
@@ -115,7 +115,7 @@ Esses limites estão desenvolvidos em [[3 - Materias/Comunicacao/78 - publicidad
 
 ### Autorregulação, identificação e veracidade
 
-O **Conselho Nacional de Autorregulamentação Publicitária (Conar)** mantém o **Código Brasileiro de Autorregulamentação Publicitária**, que estabelece parâmetros éticos para publicidade, incluindo identificação da natureza publicitária, honestidade, apresentação verdadeira e respeito ao público. Trata-se de **autorregulação privada**, distinta de lei federal e dos controles estatais.
+O **Conselho Nacional de Autorregulamentação Publicitária (Conar)** mantém o **Código Brasileiro de Autorregulamentação Publicitária**, que estabelece parâmetros éticos para publicidade, incluindo identificação da natureza publicitária, honestidade, apresentação verdadeira e respeito ao público. O art. 27 trata da apresentação verdadeira; o art. 28 exige que o anúncio seja reconhecível como publicidade. Trata-se de **autorregulação privada**, distinta de lei federal e dos controles estatais.
 
 **Informação verdadeira e publicidade identificável** são dimensões diferentes: anúncio pode ser publicamente identificável e conter informação enganosa; conteúdo factual pode ser usado de maneira a esconder interesse de anunciante. Essa tensão aparece em publicidade disfarçada, publieditoriais e publicidade por influenciadores.
 
@@ -127,9 +127,9 @@ O Código do Conar não substitui o CDC, e as regras de publicidade administrati
 
 A **Lei nº 12.232/2010** dispõe sobre normas gerais para licitação e contratação pela administração pública de **serviços de publicidade prestados necessariamente por intermédio de agências de propaganda**, no escopo legal. O objeto legal é mais delimitado que o campo conceitual amplo da publicidade.
 
-O art. 2º associa esses serviços ao **conjunto de atividades realizadas integradamente**, tendo por objetivo o estudo, planejamento, conceituação, concepção, criação, execução interna, intermediação e supervisão da execução externa e distribuição de publicidade aos veículos e demais meios de divulgação. O § 1º admite atividades complementares nas condições legais, como pesquisas, avaliação de campanhas e produção técnica de peças, observadas regras do dispositivo.
+O art. 2º associa esses serviços ao **conjunto de atividades realizadas integradamente**, tendo por objetivo o estudo, planejamento, conceituação, concepção, criação, execução interna, intermediação e supervisão da execução externa e distribuição de publicidade aos veículos e demais meios de divulgação. O conjunto pode servir para promover vendas, difundir ideias ou informar o público. O § 1º admite atividades complementares nas condições legais, como pesquisas, avaliação de campanhas e produção técnica de peças, observadas regras do dispositivo.
 
-**Fronteira essencial:** “serviços de publicidade” como objeto da Lei nº 12.232/2010 **não é sinônimo de qualquer atividade de comunicação institucional, assessoria de imprensa ou relações públicas**. A lei impõe recortes para contratação e delimita atividades que não podem ser incluídas como simples extensão do objeto publicitário. Sua disciplina será estudada especificamente em CAM-DI-045 e CAM-DI-046.
+**Fronteira essencial:** “serviços de publicidade” como objeto da Lei nº 12.232/2010 **não é sinônimo de qualquer atividade de comunicação institucional, assessoria de imprensa ou relações públicas**. A lei impõe recortes para contratação e delimita atividades que não podem ser incluídas como simples extensão do objeto publicitário. O art. 2º, § 2º, impede incluir relações públicas e assessoria de imprensa no objeto de uma licitação de publicidade. Isso não significa que esses serviços fiquem fora de toda a lei: em contratação própria de comunicação institucional, os arts. 20-A e 20-B disciplinam relações com a imprensa e relações públicas, e o art. 20-A remete ao art. 5º. A distinção é entre os objetos contratados.
 
 Também não se deve presumir que a mera existência de anúncio significa, em todos os casos, que houve contratação de agência pública sob essa lei. Uma peça pode ter outros processos de produção e distribuição, e a incidência da norma depende de seu objeto e condições.
 
@@ -165,13 +165,9 @@ Uma equipe da Câmara cria internamente um aviso sobre uma audiência. A finalid
 
 ## Conferência dirigida: publicidade, processo contratado e impessoalidade (11/11/2026)
 
-O **art. 2º da Lei nº 12.232/2010** descreve os serviços de publicidade como atividades **realizadas integradamente**, abrangendo estudo, planejamento, conceituação, concepção, criação, execução interna, intermediação, supervisão da execução externa e distribuição, para **promover venda, difundir ideias ou informar o público**. A definição legal, aplicável a seu objeto contratual, **não exige** que cada publicidade individual seja comercial, remunerada ou persuasiva no mesmo grau. Também não elimina a distinção entre comunicação pública editorial e contratação de serviços de agência.
+Para aplicar estes conceitos, compare o aviso produzido pela própria Câmara com o serviço licitado por intermédio de agência, na seção **Contratação pública: publicidade como serviço**. Para o uso de nomes, imagens e símbolos, consulte **Limites constitucionais e éticos da publicidade pública**.
 
-O **art. 37, § 1º, da Constituição** condiciona a publicidade de atos, programas, obras, serviços e campanhas públicos a caráter **educativo, informativo ou de orientação social**, vedando nomes, símbolos ou imagens que caracterizem **promoção pessoal** de autoridades ou servidores. As finalidades são enunciadas de modo alternativo, e o conteúdo verdadeiro de um aviso **não afasta** uma promoção pessoal eventualmente contida no enquadramento. A aplicação interna da política da Câmara requer ainda o **Ato da Mesa nº 218/2025**, cujo alcance não se confunde com o Sicom do Executivo federal.
-
-**Conferência dos três C/E inéditos preexistentes:** item **1 Certo**, a publicidade não esgota o conjunto de decisões de marketing; item **2 Errado**, vídeo, slogan e apelo não são critérios suficientes para comercialidade; item **3 Certo**, a impessoalidade constitucional pode ser violada mesmo com informação correta. O item 1 é uma distinção de campo, não uma definição literal da Lei nº 12.232/2010. Não houve inversão de gabarito nem inclusão de questões reais.
-
-**Fontes oficiais cotejadas:** [Lei nº 12.232/2010, texto atualizado na Câmara](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.pdf), [Constituição Federal, art. 37](https://www4.planalto.gov.br/legislacao/portal-legis/legislacao-1/constituicao), [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html). **Limites:** a terminologia publicidade/propaganda varia nas tradições acadêmicas; esse cotejo é normativo e conceitual dirigido, sem leitura integral do Código CONAR nem certificação dos exemplos. **Status: Corrigido, certificação integral pendente.**
+**Fontes oficiais:** [Lei nº 12.232/2010, texto atualizado na Câmara](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.pdf), [Constituição Federal, art. 37](https://www4.planalto.gov.br/legislacao/portal-legis/legislacao-1/constituicao), [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html).
 
 ## Relações com outros temas e heurísticas
 
@@ -189,4 +185,4 @@ O **art. 37, § 1º, da Constituição** condiciona a publicidade de atos, progr
 - CONAR. [Código Brasileiro de Autorregulamentação Publicitária](https://www.conar.org.br/codigo/codigo.php), autorregulação profissional.
 - MCCARTHY, E. Jerome. *Basic Marketing: A Managerial Approach*. 1960, referência do composto de marketing dos 4 Ps, desenvolvido em [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing institucional e branding]].
 
-**Limites:** a distinção acadêmica entre publicidade e propaganda varia por autor, tradição e uso normativo; a nota apresenta um recorte analítico para prova, sem convertê-lo em definição legal universal. As classificações de funções e o processo publicitário são sínteses didáticas. Publicar este conteúdo não registra estudo, acertos ou retenção pessoal.
+**Limites:** a distinção acadêmica entre publicidade e propaganda varia por autor, tradição e uso normativo; a nota apresenta um recorte analítico para prova, sem convertê-lo em definição legal universal. As classificações de funções e o processo publicitário são sínteses didáticas. Para a contratação, vale a definição da lei dentro do objeto que ela disciplina.

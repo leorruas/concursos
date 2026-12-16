@@ -75,7 +75,7 @@ O mesmo sintoma pode ter causas diferentes: pouca divulgação, necessidade redu
 | “Queremos que os cidadãos encontrem as instruções” | Objetivo de comunicação | Definir público, tarefa e indicador |
 | “O formulário não funciona no celular” | Problema de serviço/usabilidade | Encaminhar correção técnica; comunicar não basta |
 
-**Fronteira fundamental:** um briefing completo em campos pode continuar **epistemicamente fraco** se dados estiverem errados, se a hipótese for tratada como certeza ou se restrições contradisserem o objetivo. Qualidade depende de informação e decisões, não só de preenchimento.
+**Fronteira fundamental:** um briefing completo em campos pode continuar **fraco como base para decidir** se dados estiverem errados, se a hipótese for tratada como certeza ou se restrições contradisserem o objetivo. Qualidade depende de informação e decisões, não só de preenchimento.
 
 ## Briefing de criação, de mídia e briefing estratégico
 
@@ -95,7 +95,7 @@ Esses recortes são **tipos profissionais de uso**, não três categorias obriga
 
 **Exemplo de excesso:** formulário de dezenas de campos repetidos, sem distinguir obrigatório, opcional e desconhecido. O volume cria custo e pode ocultar o problema real. Um briefing curto e bem delimitado para alteração pontual pode ser suficiente, quando as condições já estão documentadas.
 
-O [modelo de briefing da Secom/PR](https://www.gov.br/secom/pt-br/acesso-a-informacao/legislacao/anexos/portaria-n-35-de-22-de-setembro-de-2025-apendice-i-briefing-de-comunicacao) determina sua utilização obrigatória **em contexto específico de campanhas da própria Secom**, com recorte por seleção de nível 2 e investimento superior a R$ 8 milhões. Essa obrigação **não pode ser generalizada** para todo trabalho de comunicação, todos os órgãos federais ou para a Câmara. O conteúdo do formulário é útil como exemplo de detalhamento proporcional à dimensão de uma campanha.
+O [modelo de briefing da Secom/PR](https://www.gov.br/secom/pt-br/acesso-a-informacao/legislacao/anexos/portaria-n-35-de-22-de-setembro-de-2025-apendice-i-briefing-de-comunicacao) determina sua utilização obrigatória **em contexto específico de campanhas da própria Secom**, a partir da seleção de nível 2, isto é, investimento superior a R$ 8 milhões, segundo o apêndice. Essa obrigação **não pode ser generalizada** para todo trabalho de comunicação, todos os órgãos federais ou para a Câmara. O conteúdo do formulário é útil como exemplo de detalhamento proporcional à dimensão de uma campanha.
 
 ## Governo federal, Câmara e contratação de publicidade
 
@@ -104,6 +104,8 @@ A **Portaria Secom/PR nº 35/2025** aprova manual de procedimentos de ações pu
 A **Câmara dos Deputados** possui política de comunicação própria pelo **Ato da Mesa nº 218/2025**, com princípios, requisitos e procedimentos de checagem, revisão e aprovação de conteúdo. Um briefing institucional da Casa deve observar as normas da Câmara e as normas gerais aplicáveis. O **art. 37, § 1º, da Constituição** determina caráter educativo, informativo ou de orientação social, com vedação a elementos que caracterizem promoção pessoal. Esses limites afetam o projeto, não apenas a peça depois de criada.
 
 A **Lei nº 12.232/2010** disciplina contratação pública de serviços de publicidade prestados por intermédio de agências de propaganda, dentro de seu objeto legal. A existência de um briefing ou a necessidade de um vídeo, isoladamente, não permite deduzir que todo trabalho de comunicação interna, assessoria de imprensa ou relações públicas deve ser contratado por esse regime.
+
+Em uma licitação regida pela Lei nº 12.232/2010, o art. 6º, II, atribui ao instrumento convocatório a apresentação de informações suficientes para preparar propostas. É a Administração que fornece o briefing. Pelo inciso III, a proponente apresenta, na proposta técnica, o plano de comunicação publicitária pertinente ao briefing e informações sobre si. Por exemplo, dificuldades de acesso à pauta podem integrar o problema descrito pela Administração. A estratégia que a agência propõe para resolver esse problema integra o plano. Isso é diferente da seleção de proposta de campanha entre agências já contratadas, contexto do apêndice da Secom. O documento chama-se briefing nos dois momentos, mas o primeiro subsidia a licitação e o segundo orienta uma campanha.
 
 O [Guia de Boas Práticas em Contratações Públicas de Serviços de Publicidade do TCU e Atricon, publicado em 2026](https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/boas-praticas-contratacoes-servico-publicidade), reforça planejamento, governança, transparência e avaliação de campanhas como referências práticas de controle. Isso não transforma cada sugestão do guia em dispositivo legal da Câmara.
 
@@ -141,9 +143,11 @@ O [caderno oficial CESPE/UnB dos Correios 2011, Cargo 28](https://cdn.cebraspe.o
 
 **Uso em prova:** evitar converter atribuições típicas em funções exclusivas, confundir contratante/agência/veículo ou tratar um roteiro de produção como organograma universal. A legislação de contratação pública pode impor outras competências e procedimentos próprios que esses itens de 2011 não examinam. [Índice do bloco 51–64](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md).
 
+**Briefing não é atribuição exclusiva do atendimento.** O item 72 do mesmo caderno afirma essa exclusividade e recebeu **Errado** no gabarito definitivo. O atendimento pode coordenar o alinhamento; demandante, planejamento e outras áreas trazem as informações necessárias para formular e validar o briefing.
+
 ## Peça técnica integrada: campanha de orientação sobre audiências (11/11/2026)
 
-Em uma licitação regida pela Lei nº 12.232/2010, o art. 6º, II, atribui ao instrumento convocatório a apresentação de informações suficientes para preparar propostas. É a Administração que fornece o briefing. Pelo inciso III, a proponente apresenta, na proposta técnica, o plano de comunicação publicitária pertinente ao briefing e informações sobre si. Por exemplo, dificuldades de acesso à pauta podem integrar o problema descrito pela Administração. A estratégia que a agência propõe para resolver esse problema integra o plano.
+**Fronteira para a peça técnica:** o briefing descreve o problema e as condições. O plano explica como a agência propõe resolver o problema. No exercício abaixo, não transforme o pedido de formato em diagnóstico nem confunda aprovação do briefing com contratação.
 
 **Situação hipotética para treino da peça técnica:** a Câmara quer facilitar o acesso à pauta e às formas de acompanhar audiências públicas. A demanda inicial pede “dez vídeos”, mas há dúvidas sobre onde encontrar a pauta e quais ações são formalmente reconhecidas. A resposta deve partir do **problema comprovado** e não do formato solicitado. O caso a seguir integra [[3 - Materias/Comunicacao/83 - diagnostico publicitario evidencias e problema de comunicacao|diagnóstico]], [[3 - Materias/Comunicacao/84 - objetivos de comunicacao objetivos de campanha e indicadores|objetivos]], [[3 - Materias/Comunicacao/85 - publico alvo e segmentacao publicitaria|públicos]], [[3 - Materias/Comunicacao/86 - estrategia conceito criativo e posicionamento|estratégia]], [[3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e investimento|mídia]], [[3 - Materias/Comunicacao/92 - producao de campanha fluxo aprovacao e controle|produção]] e [[3 - Materias/Comunicacao/94 - monitoramento dados e avaliacao de campanhas|avaliação]], sem duplicar suas bases.
 
@@ -169,7 +173,7 @@ Em uma licitação regida pela Lei nº 12.232/2010, o art. 6º, II, atribui ao i
 
 ## Relações e heurísticas
 
-[[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|20]] apresenta a síntese de briefing e planejamento de mídia; [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|16]] examina diagnóstico, objetivos e indicadores; [[3 - Materias/Comunicacao/79 - publicidade e propaganda conceitos funcoes e limites|Publicidade e propaganda: conceitos, funções e limites]] define publicidade; [[3 - Materias/Comunicacao/81 - publicidade institucional mercadologica utilidade publica e legal|Publicidade institucional, mercadológica, de utilidade pública e legal]] diferencia finalidades de publicidade. **CAM-DI-005** aprofundará o diagnóstico e as evidências; **CAM-DI-006**, a fronteira entre objetivos de comunicação e campanha.
+[[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|20]] apresenta a síntese de briefing e planejamento de mídia; [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|16]] examina diagnóstico, objetivos e indicadores; [[3 - Materias/Comunicacao/79 - publicidade e propaganda conceitos funcoes e limites|Publicidade e propaganda: conceitos, funções e limites]] define publicidade; [[3 - Materias/Comunicacao/81 - publicidade institucional mercadologica utilidade publica e legal|Publicidade institucional, mercadológica, de utilidade pública e legal]] diferencia finalidades de publicidade. Leia também [[3 - Materias/Comunicacao/83 - diagnostico publicitario evidencias e problema de comunicacao|Diagnóstico publicitário]] e [[3 - Materias/Comunicacao/84 - objetivos de comunicacao objetivos de campanha e indicadores|Objetivos de comunicação e de campanha]].
 
 **Heurísticas:** pedido de formato → **entrega/solução proposta**; lacuna de compreensão → **problema de comunicação**; informação descritiva → **evidência**; explicação ainda não demonstrada → **hipótese**; mudança desejada → **objetivo**; condição obrigatória → **mandatório**; distribuição entre meios → **plano de mídia**; solução textual/visual → **proposta criativa**. Um briefing bom permite distinguir essas categorias antes de aprovar a execução.
 
@@ -182,4 +186,4 @@ Em uma licitação regida pela Lei nº 12.232/2010, o art. 6º, II, atribui ao i
 - BRASIL. [Constituição Federal, art. 37, § 1º](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm).
 - BRASIL. [Lei nº 12.232/2010](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12232.htm).
 
-**Limite:** estrutura de briefing, tipos profissionais e critérios de qualidade combinam boas práticas e exemplo oficial da Secom/PR. Não são tratados como classificação normativa universal ou exigência administrativa específica da Câmara. O artigo registra conteúdo editorial, não progresso individual de aprendizagem.
+**Limite:** estrutura de briefing, tipos profissionais e critérios de qualidade combinam boas práticas e exemplo oficial da Secom/PR. Não são tratados como classificação normativa universal ou exigência administrativa específica da Câmara. Em prova, identifique primeiro se o enunciado trata de licitação, seleção de campanha ou planejamento interno.

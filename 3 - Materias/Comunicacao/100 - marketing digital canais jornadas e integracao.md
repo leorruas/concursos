@@ -53,6 +53,8 @@ A estrutura conhecida como **funil** frequentemente organiza fases de conhecimen
 | Experiência | Conseguiu concluir, com quais barreiras? | Acessa a transmissão sem obstáculos |
 | Continuidade | O que acontece depois? | Encontra documentos, histórico e atualizações |
 
+A [jornada do cliente de Lemon e Verhoef](https://doi.org/10.1509/jm.15.0420) diferencia pontos de contato geridos pela marca, por parceiros, pelo próprio cliente ou pelo ambiente social externo. Aplicando a distinção por analogia, a página oficial é gerida pela Câmara; a recomendação espontânea de uma associação externa não é. **Quem controla o ponto de contato** é uma pergunta diferente de **quem pagou pela exposição**. Em 101, a questão central é outra: como o público decide diante dessas interações.
+
 **Mapa da jornada** descreve ações e experiências do usuário. **Fluxo de navegação** representa passos e decisões em interfaces. **Funil de conversão** sintetiza passagens observadas em etapas medidas. **Mapa de serviços (service blueprint)** relaciona experiência visível às atividades, pessoas e sistemas de bastidor que a viabilizam. Podem descrever o mesmo serviço, mas respondem a perguntas distintas.
 
 **Conversão** significa realizar uma ação previamente definida como relevante para determinado objetivo, como concluir inscrição, acessar documento ou enviar contribuição. Não significa necessariamente venda. **Microconversão** é uma ação intermediária útil, como clicar em instrução; **macroconversão** representa o resultado principal. Essas denominações dependem da estratégia de mensuração, não são atributos naturais de um botão.

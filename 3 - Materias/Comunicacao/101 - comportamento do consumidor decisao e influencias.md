@@ -103,6 +103,8 @@ A **hierarquia das necessidades de Abraham Maslow** é modelo motivacional conhe
 
 **Satisfação** refere-se à avaliação da experiência diante de expectativas ou critérios relevantes. **Lealdade** pode ter dimensão **comportamental** (repetir compras) e **atitudinal** (preferência ou compromisso). Um comprador pode repetir por conveniência, ausência de alternativa ou custo de troca mesmo com baixa satisfação.
 
+**Inércia e viés do status quo:** em experimentos de escolha, [Samuelson e Zeckhauser](https://doi.org/10.1007/BF00055564) observaram que participantes tendiam mais a selecionar uma alternativa quando ela era apresentada como a opção vigente. Isso não torna toda recompra um viés: manter o fornecedor também pode resultar de preço, qualidade ou custos reais de troca. Comparar escolhas quando a opção vigente muda é mais informativo do que usar a repetição como prova de preferência.
+
 **Dissonância cognitiva** é tensão entre cognições, crenças ou ações que entram em conflito. A **dissonância pós-compra** é uma aplicação particular: depois de uma escolha importante, surgem dúvidas sobre opções rejeitadas ou características desfavoráveis da escolhida. **Não significa necessariamente erro objetivo na compra nem comprova insatisfação total.**
 
 **Exemplo:** alguém compra um computador de alto valor e depois lê elogios a um modelo concorrente. Pode procurar avaliações que confirmem sua escolha para reduzir desconforto. Isso descreve dissonância, não obrigatoriamente arrependimento consolidado.

@@ -34,7 +34,7 @@ Nem toda proposição sujeita ao processo legislativo **passa por sanção ou ve
 | **Emenda à Constituição** | Dois turnos em cada Casa, **três quintos** dos membros | **Não** | Promulgada pelas **Mesas da Câmara e do Senado** (art. 60, § 3º) |
 | **Decreto legislativo** | Competência do Congresso, conforme matéria | **Não** | Promulgação e publicação sem sanção presidencial |
 | **Resolução legislativa** | Competência da Casa ou do Congresso conforme matéria | **Não** | Ato final da autoridade competente, sem sanção presidencial |
-| **Medida provisória** | Ato do presidente com força de lei desde sua edição, sob requisitos do art. 62 | Não se confunde com **projeto de lei comum** | Conversão, emendas e atuação presidencial seguem o rito constitucional próprio |
+| **Medida provisória** | Ato do presidente com força de lei, sujeito aos requisitos do art. 62 | **Depende da conversão**: sem alteração de mérito, não há sanção; projeto de lei de conversão que altera o texto original vai à sanção ou ao veto | No primeiro caso, promulga o Presidente da Mesa do Congresso; no segundo, a MP original permanece em vigor até a sanção ou o veto (CF, art. 62, § 12; Resolução nº 1/2002-CN, arts. 12 e 13) |
 
 **Ponto de prova:** a PEC é **proposta**, mas a emenda constitucional aprovada não vai ao presidente para sanção. A palavra genérica “projeto” não basta; pergunte **de qual espécie** se trata. Ver [[3 - Materias/Direito Constitucional/11 - proposicoes legislativas conceito e classificacao|Proposições regimentais]] e [[3 - Materias/Direito Constitucional/16 - discussao votacao quoruns e modalidades de decisao|Quóruns e votação]].
 
@@ -66,7 +66,7 @@ A **sanção tácita não decorre da publicação da lei**, mas do **decurso do 
 | **Veto não apreciado no prazo** | A partir do esgotamento dos **30 dias** | Entra na **ordem do dia da sessão imediata**, com sobrestamento das demais proposições na deliberação conjunta, até votação final | CF, art. 66, § 6º |
 | **Sanção tácita ou derrubada do veto** | **48 horas** para promulgação presidencial | Se presidente não promulga, **presidente do Senado** tem igual prazo; na omissão deste, **vice-presidente do Senado** | CF, art. 66, § 7º |
 
-**Cuidado com a contagem jurisprudencial:** conforme o **STF, ADPF 1.078 (2024)**, a contagem dos **15 dias úteis** do veto começa no **primeiro dia útil após o recebimento** do projeto, e o marco final para aferir tempestividade do veto é a **comunicação ao Legislativo**, não a data de publicação em diário oficial. A publicação tardia **não é, isoladamente, prova** de veto intempestivo. A Corte também afirmou a impossibilidade de exercer veto **após** transcorrido o prazo constitucional (ADPF 893).
+**Cuidado com a contagem jurisprudencial:** na [ADPF 1.078](https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=66&abrirBase=CF), o Supremo Tribunal Federal (STF) indicou que a contagem dos **15 dias úteis** começa no primeiro dia útil seguinte ao recebimento do projeto. Para aferir a tempestividade do veto, o Tribunal toma por marco a **comunicação ao Legislativo**, não a publicação no Diário Oficial. O prazo de **48 horas para comunicar as razões ao Presidente do Senado** é uma exigência própria do art. 66, § 1º; não trate essas horas como prorrogação para decidir vetar. O STF também afastou o veto tardio na ADPF 893.
 
 **Os 30 dias do Congresso não são “30 dias úteis” por inferência**: a Constituição utiliza **dias**, e o portal oficial do Congresso os descreve como **corridos**, contados do protocolo da mensagem. O marco dos **15 dias úteis** pertence à atuação presidencial e não substitui os marcos seguintes.
 
@@ -145,7 +145,7 @@ O **art. 1º da Lei de Introdução às Normas do Direito Brasileiro (LINDB), De
 
 **Exemplo C:** a lei é publicada e **não contém cláusula específica** sobre início de vigência. Aplica-se, em regra, o prazo **supletivo de 45 dias** do art. 1º da LINDB. **Publicação não significa vigência instantânea em todas as leis.**
 
-A **LC nº 95/1998**, art. 8º, disciplina a indicação expressa da vigência e reserva a cláusula de vigência na data de publicação para leis de pequena repercussão, observados os critérios da norma. A existência de uma data de publicação também **não prova**, por si, que o conteúdo já foi aplicado ou gerou todos os seus efeitos materiais.
+A **Lei Complementar nº 95/1998**, art. 8º, exige indicação expressa da vigência e reserva a entrada em vigor na data da publicação para leis de pequena repercussão. Se a lei estabelecer um período de vacância, o § 1º manda contar o dia da publicação como o primeiro e incluir o último dia do prazo: a lei entra em vigor **no dia seguinte**. Exemplo de contagem: para uma lei publicada dia 1º com dez dias de vacância, contam-se os dias 1 a 10, e a vigência começa no dia 11.
 
 ## Caso progressivo: o projeto muda de estado sete vezes
 
@@ -159,7 +159,7 @@ A **LC nº 95/1998**, art. 8º, disciplina a indicação expressa da vigência e
 
 **5. Congresso recebe veto.** Com a **protocolização na Presidência do Senado**, começa a contagem dos **30 dias** para o Congresso deliberar em **sessão conjunta**, por maioria absoluta **de cada Casa** para a rejeição do veto.
 
-**6. Voto divergente.** **270 deputados** querem derrubar o veto, mas apenas **38 senadores** votam nesse sentido. **Resultado: veto mantido**, porque faltam **41 senadores** para a maioria absoluta. Se forem **270 deputados e 43 senadores**, o veto será **rejeitado**, presentes as condições de votação.
+**6. Voto divergente.** **270 deputados** e **38 senadores** votam pela derrubada. O veto é **mantido**: o Senado não atingiu o mínimo de **41 votos**, ficando três abaixo. Com **270 deputados e 43 senadores** pela derrubada, as duas maiorias absolutas seriam atingidas e o veto seria **rejeitado**.
 
 **7. Promulgação após rejeição.** O trecho restaurado pelo Congresso deve ser enviado ao **presidente da República para promulgação**. Se ele não o fizer em 48 horas, o **presidente do Senado** assume o dever, seguido pelo **vice-presidente do Senado** na omissão subsequente.
 

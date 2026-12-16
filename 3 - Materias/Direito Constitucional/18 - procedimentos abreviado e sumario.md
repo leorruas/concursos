@@ -66,10 +66,10 @@ Um **projeto de lei ordinária** pode ter **tramitação prioritária** por ser 
 
 1. O projeto é recebido e **despachado às comissões competentes** e examinado nas condições da espécie e do regime.
 2. As comissões deliberam e **adotam pareceres e decisões**, conforme as regras regimentais.
-3. Concluída a apreciação, a matéria e seus pareceres são **publicados e anunciados** para eventual recurso.
-4. O **art. 58 do RICD** estabelece **cinco sessões** para recurso, com assinatura de **um décimo dos membros da Câmara** e delimitação do objeto pretendido.
+3. Concluída a apreciação, a proposição e os pareceres seguem para publicação e são remetidos à Mesa até a sessão seguinte, para anúncio na Ordem do Dia (art. 58, caput).
+4. O recurso é dirigido ao Presidente da Câmara e deve ser apresentado em **cinco sessões a contar da publicação**, não da votação em comissão. Exige assinatura de **pelo menos um décimo** dos membros e deve dizer qual parte da matéria será levada ao Plenário (art. 58, §§ 1º a 3º).
 5. O **art. 132, § 2º**, exige que o recurso seja apresentado e **provido por decisão do Plenário** para que a matéria recorrida seja discutida e votada por ele.
-6. Se não houver recurso no prazo ou se ele for **improvido**, a proposição segue à **redação final ou ao arquivamento**, conforme o resultado. O **art. 58, § 5º**, estabelece **72 horas** para o encaminhamento pertinente após a aprovação da redação final.
+6. Sem recurso tempestivo, ou se ele for rejeitado, a matéria segue para **redação final** ou **arquivamento**, conforme o caso. Se a comissão competente aprovar a redação final, o projeto retorna à Mesa para envio em **72 horas**: ao **Senado**, se ainda houver revisão, ou à **Presidência da República**, se for caso de sanção (art. 58, §§ 4º e 5º).
 
 **Existem dois caminhos diferentes para o Plenário participar, e eles acontecem em momentos distintos.**
 
@@ -109,7 +109,7 @@ O **art. 64, § 1º, da CF** permite que o **presidente da República solicite u
 
 **Art. 64, §§ 2º e 3º, da CF:** os 45 dias não são um **prazo conjunto** a dividir entre Câmara e Senado, nem prazo de **45 dias para toda a aprovação, sanção e publicação da lei**. **Cada Casa possui seu marco constitucional de deliberação**, sucessivamente, e a Câmara possui prazo próprio para **emendas do Senado**.
 
-**Art. 64, § 4º:** os prazos de 45 dias **não correm no recesso do Congresso Nacional** e **não se aplicam a projetos de código**. O texto constitucional refere-se literalmente aos prazos do § 2º. A aplicação da regra às emendas do Senado deve considerar a remissão do § 3º, sem transformar o dispositivo numa interrupção irrestrita de todo prazo legislativo.
+**Art. 64, § 4º:** a Constituição refere expressamente aos prazos do § 2º a suspensão no recesso do Congresso e a exclusão dos projetos de código. Para a tramitação na Câmara, o **art. 204, § 2º, do RICD** aplica essas condições aos prazos do artigo, inclusive aos **dez dias para apreciar emendas do Senado**. Não estenda essa regra a todo prazo legislativo.
 
 **Consequência da demora:** se Câmara ou Senado não se manifestarem no prazo aplicável, ficam **sobrestadas as demais deliberações legislativas da respectiva Casa**, **com exceção das que tenham prazo constitucional determinado**, até a votação. **Não ocorre aprovação tácita nem rejeição automática do projeto.** A redação vigente do **§ 2º da CF**, alterada pela **EC nº 32/2001**, é mais específica do que reproduções antigas que afirmam bloqueio absoluto da pauta.
 
@@ -145,7 +145,7 @@ O número **45 dias** também aparece na **delegação legislativa** do [Regimen
 
 O **art. 151, II, do RICD** prevê prioridade, por exemplo, para projetos de iniciativa do **Executivo, Judiciário, Ministério Público, Mesa, comissões, Senado ou cidadãos** e para projetos voltados a regulamentar dispositivo constitucional, leis com prazo determinado, matéria eleitoral e alteração regimental, conforme o texto.
 
-**Art. 158:** prioridade é a dispensa de algumas exigências regimentais para **inclusão na Ordem do Dia da sessão seguinte**, **após as urgentes**, respeitando requisitos de **numeração, publicação e distribuição de avulsos e pareceres pelo menos uma sessão antes**. Pode ser proposta ao Plenário pela Mesa, comissão que examinou a matéria ou pelo autor **apoiado por um décimo dos deputados**, nas hipóteses do § 2º, além das classificações por força do art. 151, II.
+**Art. 158:** na prioridade, a proposição pode entrar na Ordem do Dia da sessão seguinte, logo após as urgentes. Para isso, deve estar **numerada**, **publicada no Diário da Câmara e em avulsos** e **distribuída em avulsos com os pareceres da proposição principal e das acessórias, se houver, pelo menos uma sessão antes**. Além das hipóteses de prioridade do art. 151, II, podem propor a prioridade ao Plenário a Mesa, comissão que examinou a matéria ou o autor apoiado por um décimo dos deputados ou por líderes que representem esse número (art. 158, § 2º).
 
 **Prazo das comissões (RICD, art. 52):** **prioridade = dez sessões por comissão**, ordinária = quarenta sessões e urgência = cinco sessões, **ressalvadas regras próprias**. São **sessões regimentais**, não os 45 **dias** do art. 64 da CF. Ao relator cabe inicialmente metade do prazo da comissão, segundo art. 52, § 1º. **Prioridade não provoca, por si, bloqueio da pauta após 45 dias.**
 

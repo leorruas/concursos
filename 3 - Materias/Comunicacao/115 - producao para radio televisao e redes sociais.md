@@ -57,7 +57,7 @@ Na comunicação radiofônica, a mensagem é organizada principalmente pelo **te
 
 **Ganho** ajusta nível do sinal na cadeia; **clipping** ocorre quando o sinal excede o limite representável ou operacional e é distorcido. **Normalização** ajusta nível segundo critério; **compressão de dinâmica** reduz diferenças entre partes altas e baixas conforme parâmetros; **limiter** controla picos. Nenhuma dessas operações recupera integralmente áudio severamente distorcido na captação.
 
-**Nível de pico × loudness:** pico examina amplitude máxima instantânea ou próxima disso, enquanto medição de **loudness** procura caracterizar intensidade sonora percebida segundo métodos padronizados. Requisitos de entrega variam por emissora e plataforma; não apresentar valor de LUFS como limite universal de todo conteúdo.
+**Nível de pico × loudness:** o pico indica a maior amplitude do sinal; o *loudness* integrado estima, por método padronizado, a intensidade sonora percebida ao longo do programa. Imagine dois boletins com o mesmo pico: um só chega a ele na vinheta e tem locução baixa; o outro mantém a voz em nível alto por quase toda a peça. Eles podem ter *loudness* integrado diferente. Por isso, a [recomendação EBU R 128](https://tech.ebu.ch/publications/r128) separa a medição de *loudness* integrado, em **LUFS** (*Loudness Units relative to Full Scale*, unidades de loudness relativas à escala completa), do pico verdadeiro máximo, em **dBTP** (decibéis de pico verdadeiro). Para entregar, confira o padrão do destino: atender ao teto de pico não comprova que o programa atingiu a meta de loudness, e a meta de uma emissora não é regra universal.
 
 ## Televisão e vídeo: relação entre quadro, movimento, som e montagem
 

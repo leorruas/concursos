@@ -94,6 +94,8 @@ A estrutura **POUR**, do World Wide Web Consortium (W3C), reúne quatro princíp
 
 **Legendas, transcrições e audiodescrição:** conteúdos audiovisuais exigem alternativas conforme o tipo de mídia e o critério. **Legenda** representa fala e sons relevantes de áudio, **transcrição** disponibiliza conteúdo textual e pode incluir informações visuais necessárias, e **audiodescrição** verbaliza informação visual que não se obtém pelo áudio comum. Esses recursos **não são sempre substitutos entre si**; o conjunto necessário depende do conteúdo e da exigência aplicável.
 
+**Vídeo gravado com imagem e som sincronizados.** No nível A, o [critério 1.2.3](https://www.w3.org/WAI/WCAG22/Understanding/audio-description-or-media-alternative-prerecorded.html) admite audiodescrição ou uma alternativa completa para a mídia. Se a meta é o nível AA, o [critério 1.2.5](https://www.w3.org/WAI/WCAG22/Understanding/audio-description-prerecorded.html) exige que a informação visual relevante chegue também pelo áudio: a locução original pode descrever a ação ou o vídeo pode incluir audiodescrição. Uma transcrição separada, sozinha, não cumpre esse requisito AA. Consulte os exemplos de mídia ao vivo e gravada em [[3 - Materias/Comunicacao/115 - producao para radio televisao e redes sociais|Produção para rádio, televisão e redes sociais]].
+
 ## Formatos técnicos: escolher conforme informação, não hábito
 
 | Formato | Características de uso | Vantagem | Limite |
@@ -150,7 +152,7 @@ A produção digital precisa equilibrar **qualidade visual, tempo de carregament
 
 **Etapa D:** a imagem explicativa é publicada em JPEG com texto pequeno embutido. A equipe separa texto em HTML e utiliza imagem adequada ao conteúdo. A leitura passa a depender menos da qualidade do raster e permite maior adaptação.
 
-**Etapa E:** o vídeo explicativo tem legendas, mas contém uma etapa visual essencial não narrada no áudio. A equipe examina necessidade de **audiodescrição ou alternativa equivalente**, segundo critérios aplicáveis.
+**Etapa E:** o vídeo gravado tem legendas, mas mostra onde concluir a inscrição sem dizer isso no áudio. A equipe passa a narrar o caminho na própria locução: a instrução visual essencial não depende mais da imagem.
 
 **Etapa F:** testes com cidadãos verificam se encontram o procedimento e concluem a inscrição. O projeto melhora quando há evidência da tarefa, não apenas aprovação visual em reunião.
 

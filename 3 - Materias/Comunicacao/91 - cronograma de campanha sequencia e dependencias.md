@@ -31,7 +31,7 @@ A [[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|Campanhas e 
 | **Dependência** | Relação lógica ou externa que condiciona outra atividade | Considerar todas as tarefas independentes |
 | **Predecessora/sucessora** | Atividade anterior ou posterior em determinada relação | Supor que toda predecessora é imediatamente anterior no calendário |
 | **Folga total** | Tempo de atraso permitido antes de afetar a data final calculada, dadas as condições do modelo | Confundir com reserva financeira ou tempo de produção |
-| **Caminho crítico** | Sequência de atividades que determina a duração mais longa do projeto no modelo | Confundir com sequência de maior custo ou maior relevância política |
+| **Caminho crítico** | Sequência de maior duração na rede, que determina o prazo mínimo de conclusão no modelo | Confundir com sequência de maior custo ou maior relevância política |
 | **Linha de base do cronograma** | Versão aprovada para comparar o realizado ao planejado | Confundir com previsão atualizada |
 
 **Marco versus atividade:** “aprovação final concluída” pode ser marco; “analisar texto e registrar parecer” consome tempo. Um marco de duração zero não significa que a revisão possa ocorrer instantaneamente.
@@ -44,7 +44,7 @@ A [[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|Campanhas e 
 
 **Início para início (Start-to-Start, SS):** a sucessora pode iniciar depois de iniciada a predecessora, com condições definidas. Exemplo: iniciar adaptação gráfica após começo da redação, desde que haja conteúdo suficiente.
 
-**Término para término (Finish-to-Finish, FF):** o término de uma atividade condiciona o término da outra. Exemplo: revisão final e fechamento de arquivo precisam terminar em ordem compatível.
+**Término para término (Finish-to-Finish, FF):** o término de uma atividade condiciona o término da outra. Exemplo: a montagem pode começar com uma versão preliminar, mas só pode terminar depois que a revisão do texto terminar.
 
 **Início para término (Start-to-Finish, SF):** o término de uma atividade depende do início de outra; é relação menos comum e deve ser interpretada com cuidado. Exemplo didático: uma equipe de plantão encerra sua cobertura depois que a equipe substituta inicia a operação.
 
@@ -69,7 +69,7 @@ Considere seis atividades, com durações hipotéticas em **dias úteis**, sem f
 
 **Percurso A-C-D-E-F:** 2 + 4 + 2 + 3 + 1 = **12 dias úteis**.
 
-O **caminho crítico é A-C-D-E-F**, com duração de **12 dias úteis**. D precisa aguardar B e C. B termina ao fim do quinto dia e C, ao fim do sexto. B pode atrasar um dia sem adiar D nem a conclusão. Esse dia é a **folga total de B** nas condições do exemplo. [Cálculo do caminho crítico e das folgas, Project Management Institute](https://www.pmi.org/learning/library/critical-path-method-calculations-scheduling-8040).
+O **caminho crítico é A-C-D-E-F**, com duração de **12 dias úteis**. D precisa aguardar B e C. B termina ao fim do quinto dia e C, ao fim do sexto. B pode atrasar um dia sem adiar D nem a conclusão. Nesse exemplo, a **folga livre** (sem adiar o início mais cedo de D) e a **folga total** (sem adiar a conclusão) valem um dia para B. Em outras redes podem diferir: uma tarefa pode deslocar a seguinte sem empurrar o prazo final. [Cálculo do caminho crítico e das folgas, Project Management Institute](https://www.pmi.org/learning/library/critical-path-method-calculations-scheduling-8040).
 
 **Pegadinha:** o caminho crítico não é necessariamente a tarefa mais cara, mais difícil ou mais longa isoladamente. Ele é a sequência que condiciona a conclusão total segundo o modelo de dependências e durações. Também podem existir **múltiplos caminhos críticos** quando diferentes sequências têm a mesma duração máxima.
 

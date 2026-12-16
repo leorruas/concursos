@@ -29,7 +29,7 @@ O **plano de mídia** decide como distribuir uma comunicação: objetivos de dis
 | **Custo por mil impressões (CPM)** | Custo ÷ impressões × 1.000 | Custo por mil pessoas únicas |
 | **Custo por clique (CPC)** | Custo ÷ cliques | Custo por pessoa atendida |
 | **Taxa de cliques (CTR, *click-through rate*, em %)** | Cliques ÷ impressões × 100 | Compreensão ou aprovação |
-| **CPP (custo por ponto)** | Custo da campanha ÷ GRPs, em pontos de audiência | Confundir custo por ponto de audiência com custo por pessoa distinta |
+| **CPP (custo por ponto)** | Custo da campanha ÷ pontos de audiência (GRP ou TRP, conforme o público) | Confundir custo por ponto de audiência com custo por pessoa distinta |
 | **Custo por ação ou aquisição (CPA)** | Custo ÷ ações atribuídas | Prova de causalidade sem método adequado |
 
 O guia do Interactive Advertising Bureau (IAB) e os padrões do Media Rating Council (MRC) tratam dessas medições. Compare o mesmo universo e período. Para calcular GRP, use 40 para representar 40% de alcance. No [custo por ponto (CPP), conforme o IAB Brasil](https://glossarios.iabbrasil.com.br/glossario/cpp-custo-por-ponto/), divide-se o custo pelos pontos de audiência, expressos em GRP ou em TRP para o público-alvo definido.
@@ -62,6 +62,8 @@ O guia do Interactive Advertising Bureau (IAB) e os padrões do Media Rating Cou
 
 **Continuidade (continuity):** exposição distribuída de forma relativamente regular. **Ondas (flighting):** períodos de maior veiculação alternados com pausas. **Pulsação (pulsing):** presença de base com picos periódicos.
 
+**Para não confundir ondas e pulsação:** se a campanha de inscrição some completamente entre duas semanas de divulgação, há ondas. Se anúncios leves continuam entre os dois picos, há pulsação. O fato de a página oficial continuar disponível não basta para classificar a programação dos anúncios: olhe o que aconteceu com a veiculação que o plano mede.
+
 A escolha depende de sazonalidade, prazos e necessidades. A informação sobre serviços permanentes pode permanecer acessível de forma contínua; divulgação de inscrição pode ser intensificada perto do prazo. Programação de mídia não é sinônimo de cronograma de produção.
 
 ## Investimento e decisão
@@ -88,7 +90,7 @@ A distribuição deve considerar o público que precisa da mensagem, e não apen
 
 O [caderno CESPE/UnB de Correios 2011, Cargo 28](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf) e seu [gabarito definitivo](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/Gab_Definitivo_ECT11_028_83.PDF) confirmam os itens **71 E** e **73 C**. No **71**, os conceitos de frequência e intensidade/espaço foram associados a dimensões trocadas: contar inserções não corresponde a medir automaticamente o espaço ocupado pela peça, e nenhum rótulo deve substituir a unidade efetivamente observada. No **73**, a seleção de meios e veículos é reconhecida como atividade do profissional de mídia.
 
-**Cuidado de transferência:** o vocabulário utilizado no item 71 se refere ao cenário do exame histórico, de 2011. Na mídia digital atual, **frequência média** é usualmente contatos/impressões pertinentes divididos por unidades distintas alcançadas, sob regras de medição; “intensidade” não é denominador universal de GRP, CPM ou frequência. A unidade, o recorte e o método devem ser identificados antes de resolver cálculos. **Nenhum dos três itens didáticos preexistentes foi alterado** nesta passagem; esta nota registra cobrança real, não prova de validade de todos os métodos da wiki.
+**Cuidado de transferência:** o vocabulário utilizado no item 71 se refere ao cenário do exame histórico, de 2011. Na mídia digital atual, **frequência média** é usualmente contatos/impressões pertinentes divididos por unidades distintas alcançadas, sob regras de medição; “intensidade” não é denominador universal de GRP, CPM ou frequência. A unidade, o recorte e o método devem ser identificados antes de resolver cálculos. Esses itens são exemplos de cobrança histórica, não uma regra universal de medição.
 
 ## Caso de cálculo: deduplicação, GRP e eficiência
 
@@ -96,7 +98,7 @@ O [caderno CESPE/UnB de Correios 2011, Cargo 28](https://cdn.cebraspe.org.br/con
 
 **Mídia e custos:** com investimento hipotético de **R$ 18.000**, **CPM = 18.000 ÷ 360.000 × 1.000 = R$ 50 por mil impressões**, e **CPP = 18.000 ÷ 180 = R$ 100 por ponto de audiência**. Esses cálculos supõem que alcance e impressões se referem a **unidades compatíveis, público idêntico, período alinhado e deduplicação confiável**; se cada plataforma contabilizar contas com métodos diferentes e sem identificação entre sistemas, os valores conjuntos não são diretamente observados. O número de inserções e o custo não demonstram compreensão de orientação legislativa nem participação qualificada.
 
-**Fronteiras para decisão:** um plano pode conseguir 180 GRPs com distribuição concentrada em poucos cidadãos ou mais espalhada, a depender da frequência. O planejamento precisa escolher entre cobertura de pessoas, repetição, prazo, custo e condições de acesso ao serviço. **Alcance efetivo 3+** designa pessoas com pelo menos três contatos sob critério operacional declarado; não é sinônimo de frequência média igual a três. Se o edital pedir preço por exposição, o denominador é impressão; por ponto de audiência, o denominador é GRP. [IAB Brasil: CPP](https://glossarios.iabbrasil.com.br/glossario/cpp-custo-por-ponto/).
+**Fronteiras para decisão:** um plano pode conseguir 180 GRPs com distribuição concentrada em poucos cidadãos ou mais espalhada, a depender da frequência. O planejamento precisa escolher entre cobertura de pessoas, repetição, prazo, custo e condições de acesso ao serviço. **Alcance efetivo 3+** designa pessoas com pelo menos três contatos sob critério operacional declarado; não é sinônimo de frequência média igual a três. O custo por mil exposições usa impressões; o custo por ponto usa os pontos de audiência do universo indicado. [IAB Brasil: CPP](https://glossarios.iabbrasil.com.br/glossario/cpp-custo-por-ponto/).
 
 **Item 4, inédito.** Duas plataformas alcançam, respectivamente, oitenta mil e sessenta mil pessoas, com vinte mil pessoas em comum. O alcance combinado é de cento e vinte mil pessoas distintas, desde que a sobreposição tenha sido medida corretamente.
 

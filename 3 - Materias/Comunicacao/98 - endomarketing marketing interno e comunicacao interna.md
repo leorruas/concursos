@@ -40,6 +40,8 @@ As distinções dependem do referencial. Comunicação administrativa organiza n
 
 Um mesmo canal atende a finalidades diferentes. Para ver como diagnosticar uma barreira, propor ação e escolher a evidência de resultado, use [[3 - Materias/Comunicacao/49 - endomarketing fundamentos objetivos e fronteiras|Endomarketing: diagnóstico, ações e limites]].
 
+**Como identificar a finalidade:** perguntar às equipes por que os chamados voltam é comunicação interna. Padronizar o encaminhamento e informar a nova regra é comunicação administrativa. Se a escuta, a formação e a mudança do fluxo integram um programa para que as equipes atendam melhor, o conjunto pode ser chamado de marketing interno. Isso não transforma toda circular ou capacitação isolada em endomarketing.
+
 ## Comunicação e cultura
 
 Fluxos **descendentes** partem da direção, **ascendentes** partem das equipes, **horizontais** ocorrem entre pares e **diagonais** atravessam funções e níveis. Redes informais também influenciam a interpretação das mensagens.
@@ -85,6 +87,8 @@ Essas disposições reconhecem a relevância de comunicação interna, mas não 
 **Heurísticas:** Berry = cliente interno; Grönroos = orientação ao serviço; Rafiq/Ahmed = integração e mudança; Bekin = endomarketing brasileiro. O canal não define a função.
 
 ## Fontes e limites
+
+- [Edital nº 1/2026 consolidado da Câmara](https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/arquivos-2025/edital-1-analista-legislativo-especialidades), cargo 1, Divulgação Institucional 2.4.
 
 - [Rafiq e Ahmed (1993): fronteira entre marketing interno e gestão de pessoas](https://doi.org/10.1080/0267257X.1993.9964234).
 - [Rafiq e Ahmed (2000): evolução em três fases e síntese do conceito](https://doi.org/10.1108/08876040010347589).

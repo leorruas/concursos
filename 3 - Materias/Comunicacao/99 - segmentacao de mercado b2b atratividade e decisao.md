@@ -86,13 +86,15 @@ Algumas fontes agrupam papéis de modo diferente, especialmente **decisor, aprov
 
 ## Como identificar segmentos: hipótese, dados e validação
 
-**Segmentação a priori:** grupos são definidos antes da pesquisa, com critérios conhecidos, como setor de atividade ou número de funcionários. **Segmentação a posteriori:** padrões emergem da análise dos dados, como grupos de necessidades ou comportamentos, mediante método estatístico ou qualitativo explicitado.
+**Segmentação a priori:** os critérios para definir os grupos são escolhidos antes de analisar os dados da pesquisa, com critérios conhecidos, como setor de atividade ou número de funcionários. **Segmentação a posteriori:** padrões emergem da análise dos dados, como grupos de necessidades ou comportamentos, mediante método estatístico ou qualitativo explicitado.
 
 **Segmentação por necessidades:** parte dos problemas que os grupos desejam resolver. Pode oferecer maior valor explicativo para decisões de produto e serviço do que recortes apenas descritivos. Contudo, necessidades precisam ser investigadas e testadas: criar grupos por intuição não prova sua existência no universo.
 
 **Análise de agrupamentos (cluster analysis)** procura identificar observações semelhantes segundo variáveis e método definidos. Uma solução de clusters não representa automaticamente categorias naturais do mercado. O resultado depende da escolha de variáveis, escalas, tratamento de dados, distância, algoritmo e número de agrupamentos.
 
 **Exemplo hipotético:** pesquisa com organizações identifica três grupos: prioridade em custo, prioridade em integração e prioridade em suporte especializado. Essas categorias somente podem ser apresentadas como segmentos empiricamente sustentados se o método e a amostra justificarem a inferência. Caso contrário, são **hipóteses de segmentação**.
+
+**Exemplo de contraste:** dividir instituições previamente entre pequenas e grandes é um recorte *a priori*, mesmo que os dados de porte sejam coletados depois. Descobrir grupos com diferentes combinações de custo, integração e suporte na análise é *a posteriori*. Essa descoberta ainda não mostra se os grupos vão responder de forma diferente a uma oferta.
 
 **Segmentação descritiva versus preditiva:** descritiva sintetiza padrões observados; preditiva procura estimar respostas futuras. A existência de cluster não garante que ele prediga compra, satisfação ou comportamento. Recomenda-se validar estabilidade e capacidade de distinguir respostas relevantes.
 
@@ -120,7 +122,7 @@ No setor público, usuários podem acessar serviços sem transação monetária,
 
 ## Atratividade versus capacidade de atender
 
-A [[3 - Materias/Comunicacao/85 - publico alvo e segmentacao publicitaria|Público-alvo e segmentação publicitária: bases, seleção e limites]] já apresenta os cinco critérios ADAMS: **accessible, differentiable, actionable, measurable, substantial**. A presente distinção acrescenta dois níveis de decisão de marketing:
+A [[3 - Materias/Comunicacao/85 - publico alvo e segmentacao publicitaria|Público-alvo e segmentação publicitária: bases, seleção e limites]] já apresenta os cinco critérios ADAMS: **accessible, differentiable, actionable, measurable, substantial**. Depois de verificar se os grupos podem ser identificados e atendidos, a escolha do alvo exige comparar duas coisas: a atratividade do grupo e a capacidade da organização para servi-lo.
 
 **Atratividade do segmento:** tamanho e evolução, necessidade existente, viabilidade financeira, concorrência ou alternativas, riscos, estabilidade e compatibilidade com objetivos. **Capacidade organizacional para servi-lo:** competências, acesso, canais, processos, recursos e legitimidade para realizar a proposta.
 

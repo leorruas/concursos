@@ -57,7 +57,7 @@ O **art. 165 do RICD** define discussão como fase dos trabalhos destinada ao **
 
 **Encerramento da discussão, art. 178:** pode ocorrer pela **ausência de oradores**, pelo **decurso dos prazos** ou por **deliberação do Plenário**. Quando o encerramento depende de requerimento submetido a votação, o **§ 2º** exige subscrição por **5% dos membros** ou Líderes que representem esse número **e** discussão por **pelo menos doze oradores**, com alternância quanto possível. São condições cumulativas para **essa via de requerimento**, não uma exigência de doze falas para toda discussão encerrar-se.
 
-**Adiamento da discussão, art. 177:** antes de iniciada a discussão, admite-se requerimento de **Líder, autor ou relator**, nos prazos regimentais de **uma sessão (urgência), três (prioridade), cinco (ordinária ou PEC)**, observadas condições específicas. Para urgência, o requerimento precisa da subscrição prevista no § 1º: **um décimo dos membros** ou Líderes que representem esse número. Um segundo adiamento depende da condição restrita do § 3º. Adiar discussão **não é o mesmo** que suspender votação iniciada nem que rejeitar a proposição.
+**Adiamento da discussão, art. 177:** antes de iniciado o debate, Líder, autor ou relator pode pedir adiamento: **uma sessão em urgência, três em prioridade, cinco em tramitação ordinária ou PEC**. Em urgência, também se exige apoio de **um décimo dos membros** ou de Líderes que representem esse número. Depois do primeiro adiamento, só cabe outro por erro de publicação reconhecido pelo Presidente da Câmara. Adiar discussão não é interromper a votação nem rejeitar o texto.
 
 **Restrição após encerramento, art. 178, § 4º:** aprovado requerimento de encerramento da discussão, **fica impedido ou prejudicado, na mesma sessão, o requerimento de adiamento da votação**, salvo se o **Relator reformular o parecer para promover alterações de mérito**. Essa hipótese não deve ser confundida com toda modalidade de encerramento da discussão.
 
@@ -73,9 +73,9 @@ O **art. 184 do RICD** distingue **votação ostensiva**, que pode adotar proces
 | **Ostensiva nominal** | Registro eletrônico individual, ou chamada nos casos previstos (arts. 186 e 187) | Lista de quem votou sim, não e se absteve | Considerar que votação nominal é sempre secreta |
 | **Secreta** | Registro do votante e resultado, **sem revelar seu voto individual** (art. 188) | Nome dos participantes e resultado final, nas hipóteses legais | Supor que o anonimato elimina contagem ou que toda matéria pode ter votação secreta |
 
-**Simbólica é a regra em geral**, com controle específico quando haja dúvida quanto ao resultado. O art. **186** prevê votação **nominal** nos casos de quórum especial, quando necessária a juízo do Presidente, por deliberação do Plenário sobre requerimento e quando houver verificação de votação válida. O art. **187** determina lista de resultado eletrônico, com identificação individual das escolhas e abstenções, salvo procedimento por chamada quando o sistema não estiver funcionando, observadas hipóteses específicas.
+**Simbólica é a regra em geral.** A nominal é usada quando a matéria exige quórum especial, quando a Presidência a considera necessária de saída, quando o Plenário defere requerimento de qualquer deputado, quando há verificação de votação válida ou nos demais casos regimentais (art. 186). A votação nominal normalmente é eletrônica e tem lista publicada com a ata; a chamada substitui o sistema indisponível e também é prevista nas hipóteses específicas dos arts. 217, IV, e 218, § 8º (art. 187).
 
-**Votação secreta é excepcional.** O **art. 188** prevê hipóteses como **eleições da Mesa Diretora** e outras situações previstas, mas também apresenta **matérias vedadas ao escrutínio secreto** no § 2º. A competência para escolher processo de votação não pode afastar normas constitucionais de publicidade ou proibições expressas. **Secreto ≠ ausência de resultado**, apenas não divulgação da escolha individual nas hipóteses admitidas.
+**Votação secreta é excepcional.** Na eleição da Mesa, por exemplo, o escrutínio é secreto (arts. 7º e 188, III). Não basta ler isoladamente a lista do art. 188 para concluir que toda perda de mandato de deputado é votada em segredo: a Constituição, após a EC 76/2013, prevê voto aberto nas hipóteses do art. 55, § 2º. Nesses casos, prevalece a regra constitucional. No escrutínio secreto, a escolha individual não é revelada, mas o resultado é apurado.
 
 **Voto e interesse próprio, art. 180, §§ 5º a 8º:** se o Presidente se abstiver de desempatar, **o substituto regimental o fará** (§ 5º); deputado que delibera sobre **causa própria ou assunto de interesse individual** deve declarar-se impedido à Mesa, com seu voto considerado **em branco apenas para quórum** (§ 6º). Divergência entre o voto de deputado e a orientação de sua Liderança **não invalida o voto** (§ 7º). Na deliberação sobre sanção disciplinar por conduta atentatória ou incompatível com decoro, **não se acolhe o voto do deputado representado** (§ 8º). Impedimento por interesse próprio, orientação partidária e regra disciplinar são situações distintas.
 
@@ -83,7 +83,7 @@ O **art. 184 do RICD** distingue **votação ostensiva**, que pode adotar proces
 
 **Depois da votação:** uma declaração escrita de voto ostensivo pode ser enviada à Mesa para publicação. O parlamentar não pode lê-la nem comentá-la da tribuna. Reclamar do resultado da votação nominal tem outra função: a reclamação deve ocorrer antes de ser anunciada a discussão ou a votação de nova matéria (arts. 182, parágrafo único, e 187, § 3º).
 
-**Pedidos que não mudam a modalidade:** requerimento verbal não admite votação nominal. Se a Câmara negar pedido de votação nominal, não se pode renová-lo para a proposição principal ou suas acessórias. Pedir escrutínio secreto antes da Ordem do Dia com o apoio exigido também não afasta as exclusões materiais, como a de projetos tributários (arts. 186, §§ 1º e 2º, e 188, II e § 2º).
+**Pedidos que não mudam a modalidade:** se a Câmara já fixou o processo de votação da proposição, não admite requerimento de outro (art. 184, parágrafo único). Requerimento verbal não admite votação nominal; negada a solicitação de processo nominal, não cabe renová-la para a mesma proposição nem para as acessórias (art. 186, §§ 1º e 2º). O pedido de escrutínio secreto do art. 188, II, precisa ser apresentado antes da Ordem do Dia, ter apoio de um décimo da Casa ou de Líderes equivalentes e ser deferido pelo Plenário. Isso não afasta proibições materiais, como a de escrutínio secreto para leis tributárias.
 
 ## Verificação de votação simbólica: 6% ≠ 10% ≠ 5%
 
@@ -108,7 +108,7 @@ O requerimento de quebra do interstício de uma hora é **oral**, após a procla
 
 **Art. 189:** regra geral é votar proposição ou substitutivo **em globo**, ressalvadas **matérias destacadas** ou deliberação diversa do Plenário. Emendas podem ser organizadas em **grupos** conforme os pareceres; emendas destacadas e aquelas com **pareceres divergentes** podem demandar votação individual.
 
-**Art. 191:** há regras de preferência, entre elas o **substitutivo de comissão antes do projeto**. Se o substitutivo for aprovado, podem ficar **prejudicados** o projeto e as emendas oferecidas, **ressalvadas as emendas ao substitutivo e os destaques**. Se rejeitado, examina-se o texto original e emendas cabíveis. **Prejudicialidade não significa necessariamente rejeição expressa por votação nominal do texto principal.**
+**Art. 191:** o substitutivo de comissão é votado antes do projeto. Se houver mais de um, vem primeiro o apresentado por último. A aprovação do substitutivo prejudica o projeto original e suas emendas, mas não as emendas ao próprio substitutivo nem os destaques. Se for rejeitado, passa-se ao projeto original e a suas emendas cabíveis. **Texto prejudicado não é texto rejeitado em votação:** ele deixa de ser submetido a decisão por efeito da deliberação anterior.
 
 **Destaque** é o procedimento que separa uma parte da votação conjunta para que o Plenário decida sobre ela de modo próprio. O RICD admite, entre outras hipóteses, destaque para votar separadamente parte de proposição ou emenda, ou para transformar parte do texto em projeto autônomo (art. 161). O destaque organiza a deliberação; por si só, não aprova, rejeita nem elimina o trecho.
 
@@ -140,7 +140,7 @@ Há também destaque de iniciativa individual, mas ele só pode ser submetido à
 
 **7. Destaques.** No **DVS**, primeiro se vota a matéria principal e depois o trecho separado, que só entra no texto se aprovado. No destaque para **projeto em separado**, delibera-se sobre o destaque antes da matéria principal. Não se admite destacar expressão cuja retirada inverta o sentido ou modifique substancialmente a proposição. A análise do destaque não cria um novo quórum de PEC nem uma nova espécie de lei.
 
-**8. Empate de outra votação.** Em escrutínio **ostensivo** com empate, vale a regra de desempate atribuída ao **Presidente da Câmara** no art. 180, § 3º; em **escrutínio secreto**, realizam-se novas votações até desempate nas condições legais. **Não transplantar o voto do relator do art. 56 para o Plenário.**
+**Empate de outra votação.** Em votação ostensiva, o Presidente da Câmara desempata; se ele se abstiver, o substituto regimental o faz. Em escrutínio secreto, repete-se a votação até o desempate, salvo hipóteses próprias, como eleições (art. 180, §§ 3º a 5º). **Não transplantar o voto do relator do art. 56 para o Plenário.**
 
 ## Como a Cebraspe cobra
 

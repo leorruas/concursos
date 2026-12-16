@@ -51,7 +51,7 @@ Pelo **art. 100, § 1º, do RICD**, parecer integra o conjunto de **proposiçõe
 
 Um parecer favorável pode ajudar um projeto a prosseguir; um parecer contrário pode contribuir para rejeição ou arquivamento segundo o rito; um parecer pela **inconstitucionalidade** ou pela **inadequação financeira/orçamentária**, nas competências do art. 54, pode ter efeito **terminativo**. Portanto, **o sentido do parecer e sua consequência dependem do objeto, da comissão competente e do tipo de apreciação**.
 
-**Competência temática:** o **art. 126, parágrafo único**, restringe o exame aos assuntos da competência de cada comissão. O **art. 55** dispõe que nenhuma comissão deve manifestar-se fora de sua atribuição específica e prevê tratamento regimental para a manifestação excedente, observadas as condições de reclamação. Uma análise opinativa extensa não amplia, por si, a competência do colegiado.
+**Competência temática:** a comissão examina somente o que lhe compete (art. 126, parágrafo único). Se o parecer extrapolar essa atribuição, o texto infrator é tratado como não escrito, no todo ou em parte, **se for provida reclamação apresentada antes da aprovação definitiva** pela comissão ou pelo Plenário, conforme art. 55. O tamanho ou o alcance da análise não ampliam a competência.
 
 ## Parecer independente e parecer único de proposições apensadas
 
@@ -73,7 +73,7 @@ O art. 57 estabelece situações distintas:
 
 | Resultado da deliberação | Consequência regimental | Palavra que muda o gabarito |
 | :--- | :--- | :--- |
-| **Voto do relator aprovado integralmente** | Torna-se **parecer da comissão**, com assinaturas e registro de votos | **Aprovado** |
+| **Voto do relator aprovado integralmente** | Torna-se **parecer da comissão**, assinado na forma do inciso X; a conclusão identifica votantes e respectivos votos | **Aprovado** |
 | **Alterações sugeridas e aceitas pelo relator** | Relator recebe prazo **até a reunião seguinte** para redigir novo texto | **Concorda** |
 | **Voto do relator não adotado** | Redação do **parecer vencedor** cabe ao relator substituto, até a reunião ordinária seguinte, ressalvadas condições do inciso XII | **Não adotado** |
 | **Comissão adota parecer diverso** | O voto original do relator passa a constituir **voto em separado** | **Parecer diverso** |
@@ -100,7 +100,7 @@ O **art. 57, XIV**, classifica votos para efeito de **contagem do parecer**. A e
 
 ## Pedido de vista, discussão e votação
 
-O **art. 57, VI a IX**, organiza a discussão do parecer: leitura ou dispensa de leitura quando distribuído em avulsos, debate, eventual réplica do relator e votação. O inciso **VIII foi revogado** pela Resolução nº 1/2023; a regra atual de réplica e votação está no **inciso IX**, que prevê **vinte minutos** para réplica do relator, quando cabível.
+O **art. 57, VI a IX**, separa leitura (dispensável se houver distribuição em avulsos), debate, eventual réplica e votação. Depois que **dez deputados** falarem na comissão, pode ser apresentado requerimento de encerramento da discussão (inciso VII). Não confundir com os **doze oradores** da hipótese do art. 178, § 2º, no Plenário da Câmara. Encerrado o debate, cabe réplica de **vinte minutos** ao relator, quando for o caso, seguida de votação (inciso IX; VIII revogado).
 
 **Vista de processo:** pelo **art. 57, XVI**, um membro da comissão pode pedir tempo para examinar a matéria antes da deliberação. O prazo é de **duas sessões**, desde que a proposição **não tramite em regime de urgência**. Se três membros pedirem vista ao mesmo tempo, a vista será **conjunta e na própria comissão**: todos consultam o processo no mesmo período de duas sessões, sem somar prazos. O Regimento não admite **pedidos sucessivos** para prolongar essa análise. O pedido de vista interrompe o exame naquele momento; não aprova nem rejeita o parecer.
 
@@ -120,11 +120,11 @@ O mesmo vocábulo **parecer** pode aparecer em procedimentos jurídicos diferent
 
 **Terminativo × conclusivo:** o **parecer terminativo** examina preliminares de admissibilidade constitucional ou financeira; a **apreciação conclusiva** atribui às comissões a decisão do projeto dentro de hipóteses regimentais, com **possibilidade de recurso**. A Cebraspe pode usar a definição verdadeira de um e aplicá-la ao outro.
 
-**Recurso contra parecer terminativo:** o **art. 144** determina **apreciação preliminar pelo Plenário** quando houver recurso **provido** contra parecer terminativo do art. 54. Pelo **art. 145**, o Plenário examina **somente as preliminares** de constitucionalidade/juridicidade ou adequação financeira/orçamentária. Uma **emenda saneadora** pode ser votada primeiro; se for acolhida, a proposição é aprovada **quanto à preliminar**, sem se confundir com aprovação definitiva do mérito ou formação da lei.
+**Recurso contra parecer terminativo:** se provido, abre **apreciação preliminar no Plenário**, no mesmo turno em que está a matéria (arts. 144 e 145). Examina-se a questão constitucional ou financeira, não o mérito. Se houver emenda para corrigir o vício, ela é votada primeiro. Se acolhida, supera a preliminar com a alteração; se rejeitada, vota-se a proposição quanto à preliminar. Se esta for superada, o texto retoma o curso; caso contrário, é arquivado.
 
-**Recurso contra apreciação conclusiva:** nos termos dos arts. 58 e 132, § 2º, é outro mecanismo: um décimo dos membros da Casa pode apresentar recurso, em **cinco sessões**, delimitando a matéria que será submetida ao Plenário, sujeito a provimento. **Não se deve atribuir automaticamente ao recurso contra parecer terminativo o mesmo objeto de exame do recurso sobre deliberação conclusiva.**
+**Recurso contra apreciação conclusiva:** exige apoio de **um décimo dos membros da Casa**, apresentação em sessão em até **cinco sessões contadas da publicação do anúncio** no Diário e no avulso da Ordem do Dia, delimitação da matéria recorrida e provimento do Plenário (arts. 58 e 132, § 2º). Pode levar todo o projeto ou apenas a parte recorrida à discussão e votação no Plenário. Diferentemente da apreciação preliminar, não se limita a examinar constitucionalidade ou adequação financeira.
 
-**Parecer negativo de uma comissão × de todas as comissões:** no **art. 133**, a proposição com eficácia conclusiva que recebe **pareceres contrários quanto ao mérito de todas as comissões a que foi distribuída** pode ser considerada **rejeitada e arquivada definitivamente por despacho do Presidente**, ressalvados recurso e as condições regimentais. **Um único parecer contrário** não basta para aplicar a hipótese como se a expressão “todas” não existisse.
+**Parecer negativo de uma comissão × de todas as comissões:** com deliberações de eficácia conclusiva, parecer contrário ao **mérito** em todas as comissões a que a matéria foi distribuída leva à rejeição e ao arquivamento por despacho do Presidente, ressalvado o recurso (art. 133). Um único parecer contrário não aciona essa regra. E parecer contrário **a uma emenda** não impede o prosseguimento da proposição principal.
 
 ## Caso progressivo: projeto de comunicação institucional
 

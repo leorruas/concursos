@@ -104,15 +104,25 @@
    throw Error('Não foi possível confirmar o salvamento.');
   return result;
  }
+ function appendExplanation(parent,value){
+  const source=String(value||''),pattern=/(\*\*|__)([^\r\n]+?)\1|`([^`\r\n]+)`/g;
+  let cursor=0,match;
+  while((match=pattern.exec(source))){
+   if(match.index>cursor)parent.append(document.createTextNode(source.slice(cursor,match.index)));
+   parent.append(match[2]!==undefined?text('strong','',match[2]):text('code','',match[3]));
+   cursor=pattern.lastIndex;
+  }
+  if(cursor<source.length)parent.append(document.createTextNode(source.slice(cursor)));
+ }
  function noteField(attemptId){
-  const box=text('details','results-daily-explanation');
+  const box=text('details','results-simulation-note results-daily-note');
   box.append(text('summary','','Justificar resposta (opcional)'));
   const form=text('form','');
   const label=text('label','','Qual detalhe do enunciado decidiu sua resposta?');
   const field=text('textarea','');field.maxLength=2500;field.rows=3;
-  field.style.cssText='display:block;width:100%;margin:.45rem 0;box-sizing:border-box;font:inherit';
+  field.placeholder='Qual regra ou detalhe me fez marcar assim?';
   label.append(field);
-  const save=text('button','results-button','Salvar justificativa');save.type='submit';
+  const save=text('button','results-button primary','Salvar justificativa');save.type='submit';
   const status=text('p','results-caption','');status.setAttribute('role','status');
   form.append(label,save,status);box.append(form);
   let revision=null,busy=false;
@@ -162,7 +172,9 @@
   const correct=text('p','');correct.append(text('strong','','Resposta correta: '),document.createTextNode(answer(r.correct)));
   answers.append(mine,correct);item.append(answers);
   const why=text('div','results-daily-explanation');
-  why.append(text('strong','','Por que essa resposta está correta'),text('p','',r.explanation||'A explicação não foi armazenada com este registro.'));
+  const explanation=text('p','');
+  appendExplanation(explanation,r.explanation||'A explicação não foi armazenada com este registro.');
+  why.append(text('strong','','Por que essa resposta está correta'),explanation);
   item.append(why);
   const link=articleUrl(r.articleId,r.section,exam,manifest);
   if(link){const a=text('a','results-link','Ler a matéria'+(r.section?': '+r.section:''));a.href=link;a.rel='noreferrer';item.append(a);}

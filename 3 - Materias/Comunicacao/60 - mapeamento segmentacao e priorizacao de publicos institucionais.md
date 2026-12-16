@@ -61,8 +61,8 @@ As quatro categorias didáticas, já desenvolvidas na nota canônica, são:
 | Estado | O que caracteriza a relação com a questão? | Exemplo hipotético |
 | :--- | :--- | :--- |
 | **Não-público** | Não há consequência ou questão que conecte o grupo ao problema considerado | Pessoas sem relação relevante com aquele serviço específico |
-| **Público latente** | Existe consequência, mas ela ainda não é reconhecida como problema | Usuários prejudicados sem conhecer a origem de sua dificuldade |
-| **Público consciente (*aware*)** | Reconhece o problema, mas ainda não apresenta o comportamento de atuação característico do público ativo | Cidadãos sabem da falha e discutem seu efeito |
+| **Público latente** | Existe consequência, mas ela ainda não é reconhecida como problema | Usuários enfrentam a barreira, mas ainda não a reconhecem como problema do serviço |
+| **Público consciente (*aware*)** | Reconhece o problema, mas ainda não apresenta o comportamento de atuação característico do público ativo | Cidadãos reconhecem a falha, mas ainda não procuram informações nem tomam providências |
 | **Público ativo** | Reconhece e se envolve ativamente na busca de informação ou de solução | Grupo organizado envia propostas e acompanha respostas |
 
 **Três variáveis teóricas centrais:** **reconhecimento do problema**, **reconhecimento de restrições** e **nível de envolvimento**. Reconhecer restrições elevadas pode reduzir a disposição de agir; sentir que a questão importa e perceber possibilidade de atuação pode aumentar busca de informação e participação. A teoria relaciona essas condições a **busca ativa de informação** e **processamento de informação**, que não são atitudes necessariamente idênticas.
@@ -199,7 +199,7 @@ O quadro é **hipotético**, não lista fechada dos públicos da Câmara. As est
 
 **Caso 1, muda o critério de identificação:** pessoas sem acesso digital podem ser afetadas pelo portal mesmo sem receber o convite. São **stakeholders** pela consequência, não audiência observada.
 
-**Caso 2, muda o reconhecimento:** um grupo é prejudicado por uma barreira, mas ainda não identifica sua causa. Pode estar **latente em Grunig**, embora seja stakeholder no sentido de Freeman.
+**Caso 2, muda o reconhecimento:** um grupo sofre as consequências de uma barreira, mas ainda não a reconhece como problema do serviço. Pode estar **latente em Grunig**, embora seja stakeholder no sentido de Freeman.
 
 **Caso 3, muda a atuação:** o grupo passa a reconhecer o problema e apresentar propostas. Pode ser **público ativo**; a mudança não altera necessariamente seu vínculo estrutural com a instituição.
 

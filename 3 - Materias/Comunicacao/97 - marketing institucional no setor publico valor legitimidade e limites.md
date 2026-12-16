@@ -79,6 +79,8 @@ O ato prevê **oito objetivos institucionais de comunicação**:
 7. apoiar educação para a democracia e esclarecimento sobre o processo legislativo;
 8. auxiliar a gestão mediante comunicação com públicos internos.
 
+Se a questão disser que a Casa deve fortalecer sua imagem, procure **por qual meio e para qual fim**: dar informações fiéis sobre o Legislativo orienta o cidadão; fazer a mesma campanha para aumentar a popularidade pessoal de uma autoridade troca o objetivo, ainda que o canal e o formato sejam os mesmos.
+
 **Fronteira:** o primeiro objetivo admite **fortalecimento da imagem institucional**, mas não estabelece objetivo de promover reputação pessoal de parlamentares. O terceiro busca explicar e fortalecer vínculo democrático entre cidadãos e representantes, sem autorizar favorecimento político-partidário pela comunicação da Casa.
 
 ### Públicos e canais: arts. 8º e 9º
@@ -105,7 +107,7 @@ O **art. 12** exige que a comunicação da Câmara **não favoreça posições o
 
 ### Âmbito de aplicação: art. 1º, parágrafo único
 
-O ato **não se aplica** aos produtos comunicacionais **criados ou contratados diretamente** por deputados federais, gabinetes parlamentares e lideranças partidárias. A ressalva é específica: **não significa** que a comunicação institucional da Câmara esteja dispensada da política, nem que produtos excluídos estejam livres de outras normas legais.
+O ato **não se aplica** aos produtos comunicacionais **criados ou contratados diretamente** por deputados federais, gabinetes parlamentares e lideranças partidárias. Exemplo: um vídeo produzido diretamente por um gabinete é diferente de uma reportagem da TV Câmara que entrevista o mesmo parlamentar. A presença dele nas duas peças não transfere à reportagem a ressalva do gabinete. A ressalva é específica: **não significa** que a comunicação institucional da Câmara esteja dispensada da política, nem que produtos excluídos estejam livres de outras normas legais.
 
 Esse limite é importante para distinguir **a voz da instituição** da comunicação de mandatos e lideranças. Uma Casa legislativa plural não possui, em seus canais institucionais, a mesma liberdade de defesa partidária que os agentes políticos podem exercer nas esferas juridicamente adequadas.
 

@@ -24,7 +24,7 @@ A [[3 - Materias/Comunicacao/95 - marketing troca valor necessidades e publicos|
 | :--- | :--- | :--- | :--- |
 | **Análise da situação** | Quais necessidades, problemas e condições existem? | Dados de público, oferta, contexto e capacidades | Diagnosticar causa apenas pelo sintoma |
 | **Definição dos objetivos** | Que resultado se deseja produzir? | Resultado, público, meta e horizonte | Definir produção de peça como objetivo final |
-| **Seleção de segmentos e posicionamento** | Para quem haverá proposta de valor e como deverá ser percebida? | Escolhas STP justificadas | Confundir segmentação com escolha de canal |
+| **Seleção de segmentos e posicionamento** | Para quem haverá proposta de valor e como deverá ser percebida? | Escolhas de segmentação, público-alvo e posicionamento justificadas | Confundir segmentação com escolha de canal |
 | **Estratégia de marketing** | Qual direção geral de criação e entrega de valor? | Decisões sobre oferta, diferenciação, acesso e relacionamento | Reduzir estratégia a promoção |
 | **Composto e plano de ação** | Que instrumentos executarão a direção? | Produto, preço, praça e promoção, com adaptações | Chamar qualquer ação tática de estratégia |
 | **Orçamento e implementação** | Quais recursos, responsáveis e dependências? | Custos, cronograma, governança e entregas | Confundir verba aprovada com resultado |
@@ -42,7 +42,7 @@ A sequência é **lógica e iterativa**. Uma pesquisa durante a execução pode 
 
 ### SWOT: classificação correta das quatro categorias
 
-**SWOT** organiza **Strengths (forças), Weaknesses (fraquezas), Opportunities (oportunidades) e Threats (ameaças)**. Na leitura convencional, forças e fraquezas são **internas**; oportunidades e ameaças são **externas**. Uma possibilidade favorável do ambiente não vira força só porque a organização pode aproveitá-la.
+**SWOT**, também chamada **FOFA** em português, organiza **Strengths (forças), Weaknesses (fraquezas), Opportunities (oportunidades) e Threats (ameaças)**. Na leitura convencional, forças e fraquezas são **internas**; oportunidades e ameaças são **externas**. Uma possibilidade favorável do ambiente não vira força só porque a organização pode aproveitá-la.
 
 | Elemento | Critério | Exemplo hipotético |
 | :--- | :--- | :--- |
@@ -60,6 +60,8 @@ A sequência é **lógica e iterativa**. Uma pesquisa durante a execução pode 
 A análise **PESTEL** organiza fatores **políticos, econômicos, sociais, tecnológicos, ambientais (environmental) e legais** do macroambiente. Ela apoia leitura de tendências e restrições externas. **Não substitui a SWOT**: PESTEL descreve dimensões do contexto externo; SWOT combina fatores internos e externos em um quadro de síntese.
 
 O **ambiente político** inclui decisões, agendas e relações institucionais; **legal** examina normas e requisitos jurídicos. Uma mudança de lei pode ter consequências políticas, mas o critério de classificação é a **dimensão destacada no enunciado**. Em ambiente digital, atualização tecnológica pode alterar acesso, custos e comportamento; a mesma mudança pode repercutir em várias categorias.
+
+**Do fato à decisão:** a PESTEL identifica uma mudança legal que afeta o acesso a um serviço. A SWOT avalia se ela é oportunidade ou ameaça para o objetivo e a cruza com a capacidade interna de adaptação. Nenhuma das duas, sozinha, escolhe o plano de ação.
 
 **Pegadinha:** classificação PESTEL não indica que o órgão tenha poder sobre uma mudança de lei ou conjuntura macroeconômica. A análise serve à preparação, não ao controle do ambiente.
 

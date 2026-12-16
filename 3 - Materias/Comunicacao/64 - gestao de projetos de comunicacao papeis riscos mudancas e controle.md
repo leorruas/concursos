@@ -12,7 +12,7 @@ updated: 2026-12-11
 
 ## Núcleo do conceito
 
-**Situação concreta:** um órgão público planejou revisar orientações de acesso a documentos. A equipe de comunicação escreveu as páginas, a área técnica ainda não confirmou os procedimentos e uma autoridade pede novas peças para outra campanha, sem alterar o prazo. A equipe considera tudo pronto porque os textos foram produzidos. Entretanto, quem tem poder para autorizar sua publicação? Quem executa e quem assume a decisão? O pedido modifica o escopo? A pendência de validação é risco ou problema? A produção realizada pode ser considerada entrega aceita?
+**Situação concreta:** um órgão público planejou revisar orientações de acesso a documentos. A equipe de comunicação escreveu as páginas, a área técnica ainda não confirmou os procedimentos e uma autoridade pede novas peças para outra campanha, sem alterar o prazo. A equipe considera tudo pronto porque os textos foram produzidos. Entretanto, quem tem poder para autorizar sua publicação? Quem executa e quem assume a decisão? O pedido modifica o escopo? A validação ainda está dentro do prazo ou já atrasou? A produção realizada pode ser considerada entrega aceita?
 
 **Gestão de projetos de comunicação** é a coordenação de pessoas, decisões, recursos, informações e controles para realizar um **esforço temporário de comunicação** dentro do escopo aprovado e das condições institucionais, observando **qualidade, mudanças, riscos, responsabilidades e encerramento**. Seu objeto não se esgota na definição de peças e datas. Exige esclarecer **autoridades decisórias**, acompanhar o trabalho real, tratar incertezas e registrar o que foi entregue e validado.
 
@@ -220,7 +220,7 @@ O caso é hipotético. Para a dimensão gerencial, veja o [controle de mudanças
 
 **Controle da qualidade (*quality control*, QC):** inspeção, revisão e teste de **produtos ou resultados concretos** em comparação com critérios estabelecidos. Pode identificar defeitos e provocar correção.
 
-**Verificação:** examinar se a entrega atende aos **requisitos e especificações definidos**. **Validação:** examinar se ela atende às **necessidades reais de uso ou finalidade**, conforme técnica empregada.
+**Verificação:** examinar se a entrega atende aos **requisitos e especificações definidos**. **Validação de uso:** examinar se ela atende às **necessidades reais do público ou à finalidade prevista**. A **validação técnica** da área competente, mencionada antes, confirma fatos, normas ou procedimentos. Uma orientação pode estar tecnicamente correta e ainda não funcionar para quem precisa usá-la.
 
 **Aceite de entrega:** reconhecimento por pessoa ou instância designada de que o produto ou pacote satisfaz os **critérios de aceitação** pertinentes. **Publicação:** disponibilização no canal; requer condições editoriais e institucionais próprias. **Resultado comunicacional:** efeitos observados nos públicos, não equivalente a aceite técnico ou publicação.
 
@@ -287,7 +287,7 @@ Esses objetos podem compartilhar canais, mas **não têm o mesmo destinatário, 
 
 **Caso 5, aparece pedido novo:** a direção solicita também um aplicativo. A equipe registra solicitação de **mudança de escopo**, avalia esforço, prazo, custo e objetivos antes de aceitar. O pedido verbal não atualiza automaticamente a baseline.
 
-**Caso 6, muda uma exigência já prevista:** o projeto tinha obrigação de conteúdo acessível, mas a entrega não inclui alternativa apropriada. Corrigir essa falha cumpre **requisito original**, embora possa demandar retrabalho, prazo e decisão de controle.
+**Caso 6, falta cumprir uma exigência já prevista:** o projeto tinha obrigação de conteúdo acessível, mas a entrega não inclui alternativa apropriada. Corrigir essa falha cumpre **requisito original**, embora possa demandar retrabalho, prazo e decisão de controle.
 
 **Caso 7, o texto está tecnicamente correto:** a verificação do requisito passa, mas testes revelam que cidadãos não entendem as instruções. É necessário diferenciar **conformidade técnica** de **validação de uso**.
 

@@ -21,7 +21,7 @@ aliases:
 
 A **tramitação legislativa** é o percurso procedimental de uma proposição entre apresentação, recebimento, distribuição, instrução, discussão, votação e, conforme a espécie e o resultado, revisão pela outra Casa e atos posteriores de formação da norma. **Fase** identifica o papel de determinada etapa; **tramitação** indica o encadeamento concreto dos atos e decisões competentes. O projeto pode receber **parecer**, ser **emendado**, tramitar de forma **conclusiva nas comissões** ou exigir votação de **Plenário**. A aprovação em uma Casa, isoladamente, **não equivale à lei federal definitivamente formada**.
 
-Este capítulo trata das fases do processo legislativo, com base na a **Constituição, arts. 61 a 66**, e o **Regimento Interno da Câmara dos Deputados (RICD), arts. 24, 53 a 59 e 131 a 143**. A nota [[3 - Materias/Direito Constitucional/11 - proposicoes legislativas conceito e classificacao|Proposições legislativas: conceito, tipos e efeitos regimentais]] responde *o que é uma proposição*; [[3 - Materias/Direito Constitucional/12 - iniciativa legislativa sujeitos e limites|Iniciativa legislativa: legitimados, reservas e limites]] responde *quem pode iniciar*. O foco aqui é **quem decide em cada momento, qual resultado a decisão produz e quando o projeto segue ou retorna**. Ritos especiais, PEC, medida provisória e projetos de orçamento exigem seus próprios procedimentos; as referências ao procedimento comum não devem ser transferidas sem exame.
+Este capítulo trata das fases do processo legislativo, com base na **Constituição, arts. 61 a 67**, e no **Regimento Interno da Câmara dos Deputados (RICD), arts. 24, 53 a 59 e 131 a 143**. A nota [[3 - Materias/Direito Constitucional/11 - proposicoes legislativas conceito e classificacao|Proposições legislativas: conceito, tipos e efeitos regimentais]] responde *o que é uma proposição*; [[3 - Materias/Direito Constitucional/12 - iniciativa legislativa sujeitos e limites|Iniciativa legislativa: legitimados, reservas e limites]] responde *quem pode iniciar*. O foco aqui é **quem decide em cada momento, qual resultado a decisão produz e quando o projeto segue ou retorna**. Ritos especiais, PEC, medida provisória e projetos de orçamento exigem seus próprios procedimentos; as referências ao procedimento comum não devem ser transferidas sem exame.
 
 ### Três finais possíveis depois da votação na Casa revisora
 
@@ -59,7 +59,7 @@ Essa classificação é **doutrinária e organizadora**, não um comando para pr
 
 O **art. 131 do RICD** estabelece **curso próprio** para cada proposição, **salvo emenda, recurso ou parecer**. Esses três instrumentos acompanham, normalmente, matéria principal ou decisão que os relaciona. Isso explica por que uma emenda não precisa percorrer separadamente o itinerário de um projeto de lei inteiro.
 
-Nos termos do **art. 137 do RICD**, uma proposição recebida pela Mesa será **numerada, datada, despachada às comissões competentes e publicada**, seguindo as regras regimentais. A Presidência poderá devolver proposição que não esteja devidamente formalizada, trate de matéria alheia à competência da Câmara, seja evidentemente inconstitucional ou antirregimental. O **art. 137, § 2º**, prevê **recurso ao Plenário em cinco sessões**, com manifestação da **Comissão de Constituição e Justiça e de Cidadania (CCJC)** em igual prazo. Portanto, **devolução inicial por despacho não corresponde a rejeição de mérito pelo Plenário**.
+Nos termos do **art. 137 do RICD**, uma proposição recebida pela Mesa será **numerada, datada, despachada às comissões competentes e publicada**, seguindo as regras regimentais. A Presidência poderá devolver proposição que não esteja devidamente formalizada, trate de matéria alheia à competência da Câmara, seja evidentemente inconstitucional ou antirregimental. O **art. 137, § 2º**, permite ao **autor** recorrer ao Plenário em **cinco sessões contadas da publicação do despacho**. A **Comissão de Constituição e Justiça e de Cidadania (CCJC)** é ouvida em igual prazo. Se provido o recurso, a proposição retorna à Presidência para tramitar. Portanto, **devolução inicial por despacho não corresponde a rejeição de mérito pelo Plenário**.
 
 O **art. 139** prevê despacho de distribuição às comissões em até **duas sessões após o recebimento na Mesa**. A Presidência verifica se existe proposição análoga ou conexa e, havendo fundamento, pode determinar **apensação**. A distribuição observa:
 
@@ -73,7 +73,7 @@ Pelo **art. 139, V**, nenhuma proposição será distribuída a mais de **quatro
 
 ### Apensação: tramitação conjunta sem fusão de textos
 
-Os **arts. 142 e 143** permitem tramitação conjunta de proposições da **mesma espécie** que tratem de matéria idêntica ou correlata, dentro das condições regimentais. A proposição mais antiga, em regra, **tem precedência** sobre a mais recente. Os projetos tramitam **apensados, sem incorporação**, com apreciação coordenada e parecer sobre o conjunto.
+Os **arts. 142 e 143** permitem tramitação conjunta de proposições da **mesma espécie** que tratem de matéria idêntica ou correlata, dentro das condições regimentais. Pelo art. 143, II, tem **precedência a mais antiga entre as proposições em tramitação na Câmara dos Deputados**, independentemente da Casa de origem. A redação atual não conserva a antiga regra de preferência pela origem no Senado. Os projetos tramitam **apensados, sem incorporação**, com apreciação coordenada e parecer sobre o conjunto.
 
 A tramitação conjunta precisa ser solicitada **antes** da entrada na Ordem do Dia ou, em caso de apreciação conclusiva pelas comissões, **antes do pronunciamento da única ou primeira comissão de mérito**. **Apensar não significa converter automaticamente dois projetos em um só texto jurídico**, nem torna idênticos os seus autores.
 
@@ -179,7 +179,7 @@ Concluída a apreciação nas comissões, os pareceres são publicados e a maté
 
 | Elemento | Condição |
 | :--- | :--- |
-| **Prazo** | **Cinco sessões** após a publicação/anúncio pertinente |
+| **Prazo** | **Cinco sessões** contadas da publicação do anúncio no Diário da Câmara dos Deputados e no avulso da Ordem do Dia (art. 132, § 2º) |
 | **Apoio mínimo** | **Um décimo dos membros da Câmara** |
 | **Objeto** | Matéria do projeto cuja deliberação pelo Plenário se pretende, no todo ou em parte |
 | **Efeito** | O recurso deve ser **apresentado e provido por decisão do Plenário** para retirar a conclusão da esfera exclusiva das comissões no objeto recorrido |
@@ -231,7 +231,7 @@ flowchart TD
     O10{"Recurso ao Plenário:<br/>1/10 dos deputados, 5 sessões;<br/>recurso provido?"}
     O11["Plenário: pauta e deliberação<br/>observados pareceres e interstícios"]
     O12{"Texto aprovado<br/>na Câmara?"}
-    O13["Câmara conclui a apreciação<br/>sem votação final no Plenário"]
+    O13{"A apreciação conclusiva<br/>resultou em aprovação?"}
     O14["Casa revisora: Senado, se o<br/>projeto começou na Câmara"]
     O1 --> O2 --> O3 --> O4 --> O5
     O5 -- "sim" --> O6
@@ -245,13 +245,14 @@ flowchart TD
     O11 --> O12
     O12 -- "não" --> O7
     O12 -- "sim" --> O14
-    O13 --> O14
+    O13 -- "sim" --> O14
+    O13 -- "não" --> O7
     classDef raiz fill:#fff2d9,stroke:#b45309,color:#3d2207
     classDef criterio fill:#fffbeb,stroke:#b45309,color:#3d2207
     classDef opcao fill:#ffffff,stroke:#a16207,color:#1c1917
     class O1,O2 raiz
-    class O5,O6,O8,O10,O12 criterio
-    class O3,O4,O7,O9,O11,O13,O14 opcao
+    class O5,O6,O8,O10,O12,O13 criterio
+    class O3,O4,O7,O9,O11,O14 opcao
 ```
 
 **Como interpretar as saídas:** um parecer terminativo desfavorável da Comissão de Constituição e Justiça e de Cidadania (CCJC) ou da Comissão de Finanças e Tributação (CFT), nas matérias respectivas, pode conduzir a arquivamento, mas existe procedimento de recurso e **apreciação preliminar em Plenário**, conforme os arts. 54 e 144 a 146. O desenho reúne essas possibilidades no losango “recurso e preliminar superados”; não presume que qualquer recurso seja provido. Para projeto **conclusivo**, há recurso de um décimo dos deputados em cinco sessões, sujeito a decisão do Plenário (arts. 58 e 132, § 2º). Se a proposição for de Plenário, valem os pareceres, a pauta e, como regra, o **interstício de duas sessões** do art. 150, salvo dispensa aplicável. Pareceres contrários de todas as comissões de mérito em matéria conclusiva podem acionar hipótese específica de arquivamento (art. 133).
@@ -331,7 +332,7 @@ flowchart TD
     class U5,U7,U8,U10,U11 opcao
 ```
 
-**Atenção ao aparente conflito de prazos:** o art. 52 prevê **5 sessões comuns** para as comissões em urgência. Mas o **art. 157** pode colocar a matéria em discussão na **sessão imediata** ao deferimento da urgência, sem esperar que essas cinco sessões transcorram. Se faltar parecer, as comissões podem solicitar até **duas sessões conjuntas** e, depois, o Presidente pode designar relator para emitir parecer inclusive **verbalmente**, nos termos do art. 157, §§ 1º e 2º. Isso preserva a exigência de instrução do art. 152, § 1º: urgência não equivale a votação sem qualquer parecer. Emendas de Plenário em urgência têm regras próprias de apresentação e, quando distribuídas às comissões, **prazo de uma sessão** para parecer (arts. 120, § 4º, e 157, § 4º); parecer às emendas oferecido durante a sessão por relator designado exige **10 minutos após sua disponibilização** antes de iniciar a votação (art. 157, § 6º).
+**Atenção ao aparente conflito de prazos:** o art. 52 prevê **5 sessões comuns** para as comissões em urgência. Mas o **art. 157** pode colocar a matéria em discussão na **sessão imediata** ao deferimento da urgência, sem esperar que essas cinco sessões transcorram. Se faltar parecer e as comissões não puderem emiti-lo na sessão, podem pedir **um prazo conjunto de até duas sessões**. Findo o prazo sem parecer, o Presidente da Câmara dos Deputados designa relator para emiti-lo, inclusive oralmente, nos termos do art. 157, §§ 1º e 2º. Isso preserva a exigência de instrução do art. 152, § 1º: urgência não equivale a votação sem qualquer parecer. Emendas de Plenário em urgência têm regras próprias de apresentação e, quando distribuídas às comissões, **prazo de uma sessão** para parecer (arts. 120, § 4º, e 157, § 4º); parecer às emendas oferecido durante a sessão por relator designado exige **10 minutos após sua disponibilização** antes de iniciar a votação (art. 157, § 6º).
 
 A urgência do **art. 154** exige legitimidade para apresentar o requerimento: **dois terços da Mesa**, quando a matéria for de sua competência; **um terço dos deputados ou líderes que os representem**; ou **dois terços dos membros da comissão de mérito**. O requerimento depende de deliberação do Plenário e há limite regimental para votar novo requerimento enquanto duas matérias estiverem em urgência por requerimento aprovado (art. 154, § 2º). **O art. 155 tem requisitos e efeitos diferentes**: maioria absoluta para requerer e aprovar; pode pautar na mesma sessão e não se sujeita à restrição do art. 154, § 2º. Isso não significa que a urgência especial permita abolir quórum ou pareceres.
 

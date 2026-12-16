@@ -85,7 +85,7 @@ O art. 27 contém o núcleo de **verdade publicitária** e pormenores frequentem
 
 **Exemplo:** anúncio informa “100% gratuito” e exige taxa obrigatória para acessar a vantagem anunciada. A palavra **grátis** cria problema próprio, além de eventual omissão sobre condições. A promessa “melhor do país” demanda exame do conteúdo: quando apresenta **comparação objetiva verificável**, a comprovação é essencial; não considerar toda hipérbole publicitária igual a dado factual.
 
-O art. 27 também aborda **uso de pesquisas e estatísticas**, **informação científica**, **testemunhais** e **não exploração de enganos** nos parágrafos subsequentes, cujos termos devem ser consultados no texto oficial quando apareçam em enunciado. **Pesquisa real pode ser usada de maneira enganosa** por amostra, unidade, período ou comparação indevida.
+**§ 7º, pesquisas e estatísticas:** o anúncio precisa indicar uma fonte identificável e responsável, e a seleção de dados parciais não pode distorcer a conclusão do conjunto. Imagine uma pesquisa em que 90% dos leitores frequentes aprovam um boletim, mas só 55% da amostra completa o aprovam. Usar “90% do público aprova”, mesmo citando o instituto que fez a pesquisa, troca o grupo medido e faz o resultado parecer mais abrangente do que é. É possível citar o dado do subgrupo desde que ele seja identificado e que o recorte não distorça a conclusão. O § 8º trata de **informação científica pertinente, defensável e compreensível**, e o § 9º, de **testemunhos genuínos e comprováveis**. Confira os parágrafos no [texto oficial do CONAR](https://www.conar.org.br/codigos).
 
 ## Arts. 28 a 32: identificação, publieditorial e comparação
 

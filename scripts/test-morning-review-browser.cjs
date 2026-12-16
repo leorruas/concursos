@@ -1,0 +1,54 @@
+/* Sincronização de exemplo: estado artificial no navegador, sem tocar no Worker real. */
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const {chromium}=require('playwright');
+const base='https://concurso-estudo.leoruas.workers.dev';
+const root=path.resolve(__dirname,'..');
+const exam='camara-2026',day='2026-02-08T16:00:00Z';
+const config={id:exam,nome:'Câmara fictícia'},subject='comunicacao';
+const item={id:'q-test',concursoId:exam,subjectId:subject,subjectName:'Comunicação',format:'CE',statement:'Item fictício.'};
+const repeat={...item,correctAnswer:'C',explanation:'Gabarito sintético.'};
+const variant={...repeat,id:'q-new',statement:'Outro item.'};
+(async()=>{
+ const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_TEST_PATH});
+ try {
+  const page=await browser.newPage({viewport:{width:390,height:820}});
+
+  await page.route('**/*',async route=>{
+   const u=new URL(route.request().url());
+   if(u.origin!==base)return route.abort();
+   const json=data=>route.fulfill({json:data});
+   if(u.pathname==='/v1/session')return json({authenticated:true});
+   if(u.pathname.endsWith('/study/unified'))return json({adaptive:{asOf:'2026-12-16',yesterdayRepeatIds:[repeat.id],exposedQuestionIds:[repeat.id],recommendations:[{title:'Vencida',state:'review-pending',nextReview:'2026-12-16',questionIds:[variant.id]}]}});
+   if(u.pathname.endsWith('/study/camara-official')||u.pathname.endsWith('/study/cgu-catalog'))
+    return json({version:1,concursoId:exam,questions:[]});
+   if(u.pathname==='/v1/study/quiz')return json({ok:true,attempts:[],received:1});
+   if(u.pathname.startsWith('/v1/'))return json({});
+   if(u.pathname==='/manifest.json')return json([]);
+   if(u.pathname==='/data/questoes-publicas.json')return json({version:1,contests:[config],questions:[repeat,variant]});
+   if(u.pathname==='/data/avaliacao-reservada-camara-2026.json')
+    return json({schemaVersion:1,contestId:exam,reservedQuestionIds:[]});
+   if(u.pathname==='/data/catalogo-materias-por-concurso.json')
+    return json({contests:[{concursoId:exam,subjects:[]}]});
+   const local=path.resolve(root,u.pathname.slice(1));
+   if(!local.startsWith(root+path.sep)||!fs.existsSync(local)||!fs.statSync(local).isFile())return route.fulfill({status:404});
+   return route.fulfill({path:local});
+  });
+  await page.clock.install({time:new Date('2026-12-16T13:00Z')});
+  await page.goto(base+'/questoes.html');
+  const button=page.getByRole('button',{name:/Antes de estudar · Refazer questões de ontem/});
+  await button.waitFor();
+  assert.match(await page.locator('#qs-suggestion-list button').first().innerText(),/Refazer questões de ontem/);
+  await page.getByRole('button',{name:/Antes de estudar · Retestes vencidos/}).waitFor();
+  await button.click();
+  await page.locator('input[name=qs-answer][value=C]').check();
+  await page.locator('#qs-answer-form button[type=submit]').click();
+  await page.locator('#qs-pending').waitFor();
+  assert.equal(await page.getByText('Gabarito sintético.').isVisible(),false);
+  await page.clock.fastForward(30*60*1000+500);
+  await page.locator('#qs-summary').waitFor();
+  assert.match(await page.locator('#qs-result-context').innerText(),/repetição literal/);
+  console.log('OK: fila antes do estudo em tela estreita, separação de modalidades, correção final e limite de tempo.');
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});

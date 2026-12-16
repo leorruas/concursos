@@ -77,7 +77,7 @@ A tradição da psicologia da **Gestalt** investiga formas de organização perc
 
 **Caso:** relatório institucional tem tabela, chamada, parágrafos e gráfico. O grid pode assegurar alinhamentos; a hierarquia decide se a chamada interrompe corretamente o fluxo; a linguagem simples decide como o leitor interpreta a informação; a revisão de dados verifica se o gráfico sustenta o texto.
 
-**Composição responsiva:** no digital, a passagem de três colunas para uma pode exigir reorganização de prioridade e da ordem de leitura. O grid visual pode mudar sem que a informação perca relação lógica. Em aplicações acessíveis, **ordem visual e ordem de leitura de tecnologias assistivas** devem ser compatíveis; reorganizar apenas com CSS não garante que a sequência semântica permaneça correta.
+**Composição responsiva:** ao passar de três colunas para uma, preserve as relações de sentido na sequência do conteúdo; mudar a posição dos blocos com folhas de estilo (CSS) não muda necessariamente a ordem lida por tecnologia assistiva. Confira também a **ordem de foco**, isto é, a sequência em que Tab percorre links, campos e botões. Imagine um formulário cuja versão mobile mostra o campo de e-mail antes de “Enviar”, mas o teclado chega primeiro ao botão. A leitura dos parágrafos pode estar correta e ainda assim a sequência de controles dificultar a tarefa. O [critério 2.4.3 da WCAG](https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html) exige que a ordem de foco preserve o sentido e a operação quando a sequência é relevante; não exige correspondência visual exata em todos os casos.
 
 ## Tipografia: anatomia, medidas e combinação
 
@@ -94,6 +94,8 @@ A tradição da psicologia da **Gestalt** investiga formas de organização perc
 | **Hierarquia de estilos** | Relação entre título, subtítulo, corpo, legenda e apoio | Permite localizar e distinguir níveis informacionais |
 
 **Tracking × kerning:** tracking atua sobre espaçamento geral de uma sequência; kerning atua na relação específica entre pares de glifos. **Entrelinha × espaçamento entre parágrafos:** a primeira regula linhas dentro do bloco; o segundo separa blocos de texto. **Corpo × altura-x:** duas famílias com mesmo corpo nominal podem parecer tamanhos diferentes devido a proporções distintas.
+
+**Ligatura** não é outra medida de espaçamento: ela substitui uma sequência de glifos por um único glifo. Por exemplo, uma fonte pode desenhar `fi` como uma só forma, sem alterar os dois caracteres do texto de origem. No [OpenType](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko#tag-liga), isso é uma substituição; no kerning, os glifos continuam separados e o ajuste recai sobre a distância entre eles.
 
 **Comprimento de linha:** recomendações editoriais de quantidade de caracteres são referências contextuais, não regras universais. Suporte, idioma, família, tamanho, entrelinha e perfil de leitor importam. **Texto justificado** pode funcionar em colunas adequadas e com boa hifenização; quando mal configurado, pode produzir intervalos irregulares e “rios” de branco.
 

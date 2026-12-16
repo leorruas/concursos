@@ -68,6 +68,8 @@ Pesquisas posteriores de McCombs e colaboradores explicam parte das diferenças 
 
 **Incerteza:** quanto a pessoa considera que ainda precisa compreender ou decidir sobre o assunto? Diante de alta relevância e alta incerteza, pode aumentar a atenção a fontes de informação e a possibilidade de influência da saliência dos meios.
 
+**A relevância vem primeiro.** Na formulação de [McCombs sobre necessidade de orientação](https://sticerd.lse.ac.uk/dps/extra/McCombs.pdf), se o tema parece pouco relevante para a pessoa, a necessidade tende a ser baixa, mesmo que ela saiba pouco a respeito. Se o tema importa e ela já se sente bem informada, tende a ser moderada; se importa e ainda há muita incerteza, tende a ser alta. Pense numa mudança de ônibus: quem nunca usa a linha tem pouco motivo para procurar detalhes; quem depende dela e já sabe o novo itinerário tem menos incerteza do que quem depende dela, mas ainda não sabe onde vai embarcar.
+
 A combinação **não foi uma lista formalizada no estudo de Chapel Hill de 1968**. É um desenvolvimento posterior da tradição. **Atenção:** ter mais necessidade de orientação não transforma alguém em receptor sem autonomia; condições de exposição, repertórios e fontes concorrentes continuam relevantes.
 
 ## Pesquisa original e validade das inferências
@@ -105,6 +107,8 @@ Assim, a força da teoria depende de **condições empíricas e do desenho de pe
 **Agenda-setting × [[3 - Materias/Comunicacao/36 - framing enquadramento e interpretacao da noticia|framing]]:** agenda-setting em seu primeiro nível investiga **quais temas** recebem prioridade; framing investiga **como aspectos selecionados são articulados para orientar interpretações** sobre um problema, suas causas, avaliações ou soluções. O segundo nível do agendamento aproxima os conceitos, mas a fronteira deve ser explicada pelos critérios.
 
 **Agenda-setting × priming:** *priming* investiga como a atenção a certos assuntos pode alterar **os critérios utilizados para avaliar pessoas, políticas ou instituições**. Alguém pode passar a julgar um gestor principalmente pela questão da saúde após intensa cobertura. Isso não é idêntico a apenas considerar saúde importante.
+
+**A mesma cobertura, quatro perguntas.** Imagine que as notícias sobre ônibus saiam da página local e virem manchete. Se a população passa a citar **ônibus como prioridade**, a pergunta é de **primeiro nível**. Se as pessoas já consideravam ônibus importante, mas passam a citar **atrasos** antes de preço e conforto, a pergunta é de **segundo nível**. Se a reportagem **interpreta os atrasos como falha de planejamento e defende mais veículos em circulação**, há um **enquadramento**: o atributo integra uma explicação e uma resposta. Se os atrasos passam a **pesar mais na nota que as pessoas dão à gestão**, a pergunta é de **priming**. O mesmo conteúdo pode ser estudado por mais de uma dessas lentes; o que distingue a análise é **o que mudou**: a importância do tema, o destaque do atributo, a interpretação do problema ou o critério de avaliação. [Weaver (2007): aproximações e limites entre as três tradições](https://academic.oup.com/joc/article-abstract/57/1/142/4102651).
 
 **Agenda midiática × agenda governamental:** a primeira é formada pela atenção dos meios; a segunda por prioridades e oportunidades de ação institucional. Um projeto pode entrar na pauta de uma comissão por obrigação legal, independentemente de sua presença nas manchetes.
 

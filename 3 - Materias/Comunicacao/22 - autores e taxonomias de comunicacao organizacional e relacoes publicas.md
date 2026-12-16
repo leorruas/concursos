@@ -14,6 +14,10 @@ Este mapa compara três classificações: **teorias de gerenciamento de relaçõ
 
 O conteúdo foi desmembrado porque as três estruturas usam **critérios classificatórios diferentes**. Estudá-las juntas favorecia memorização mecânica e aumentava a chance de transpor uma categoria para o autor errado.
 
+<!-- concurso:camara-2026 -->
+Para Divulgação Institucional, este bloco é **leitura complementar** de comunicação institucional (item 3), composto da comunicação integrada (4.2) e públicos e canais de interação (4.6). O edital do Cargo 1 não nomeia as três taxonomias. Use o mapa para saber o que cada uma ajuda a distinguir, sem substituir o estudo desses itens.
+<!-- /concurso -->
+
 ## Trilha
 
 ### [[22.1 - ehling white e grunig quatro teorias do gerenciamento de rp|Quatro teorias do gerenciamento de Relações Públicas — Ehling, White e Grunig]]
@@ -22,7 +26,7 @@ Pergunta central:
 
 > **qual problema do gerenciamento de RP está sendo tratado?**
 
-Estrutura:
+Teorias do gerenciamento → funções na leitura de Kunsch:
 
 **interorganizacional → administrativa**  
 **gerenciamento → estratégica**  

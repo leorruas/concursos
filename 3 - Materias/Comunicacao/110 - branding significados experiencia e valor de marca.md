@@ -38,7 +38,11 @@ Aaker oferece uma estrutura gerencial de valor de marca em contexto comercial. P
 
 ## Keller: modelo de valor de marca baseado no consumidor
 
-O modelo **Customer-Based Brand Equity (CBBE)**, associado a **Kevin Lane Keller**, pergunta como o conhecimento da marca altera a resposta do público às ações relacionadas a ela. O [artigo de Keller de 1993](https://journals.sagepub.com/doi/10.1177/002224299305700101) define o valor de marca a partir dessa diferença de resposta. A **pirâmide de ressonância** é uma representação posterior do modelo, organizada em quatro níveis e seis blocos.
+O modelo **Customer-Based Brand Equity (CBBE)**, associado a **Kevin Lane Keller**, pergunta como o conhecimento da marca altera a resposta do público às ações relacionadas a ela. O [artigo de Keller de 1993](https://journals.sagepub.com/doi/10.1177/002224299305700101) define o valor de marca a partir dessa diferença de resposta.
+
+**Efeito diferencial:** o teste compara a resposta à mesma oferta ou mensagem identificada com a marca e apresentada sem ela (ou sob nome fictício). Lembrar o símbolo mede notoriedade; dar uma avaliação diferente à mesma mensagem por causa da assinatura é o tipo de efeito que o modelo procura explicar. Veja a aplicação institucional hipotética na etapa E do caso deste artigo.
+
+A **pirâmide de ressonância** é uma representação posterior do modelo, organizada em quatro níveis e seis blocos.
 
 | Nível | Bloco | Pergunta típica | Limite |
 | :--- | :--- | :--- | :--- |
@@ -116,7 +120,7 @@ A promessa de “instituição acessível” deve ser testada também com pessoa
 
 **Etapa E:** para avaliar a divulgação do portal, a equipe separa três medidas. A publicação dos tutoriais registra a **entrega**. O número estimado de pessoas alcançadas registra a **distribuição**. Para verificar o **resultado**, pede a participantes que identifiquem a fonte oficial da pauta. Se o objetivo for avaliar confiança, pergunta sobre confiança no serviço em questão: acertar a autoria mede outra coisa.
 
-Em um exemplo hipotético, a identificação correta passa de 50% para 65% em duas pesquisas com o mesmo público-alvo, método e pergunta. A diferença observada é de 15 pontos percentuais. Antes de atribuí-la à nova assinatura, a equipe examina a incerteza das estimativas, a composição das amostras e o que mudou no intervalo, como uma reforma da navegação. Para testar a contribuição específica da assinatura, pode sortear participantes entre duas versões da mesma página, variando apenas a assinatura, e comparar a identificação correta na mesma tarefa. Essa comparação estima o efeito da assinatura nas condições do teste. Para avaliar confiança duradoura na instituição, seriam necessárias outra medida e observações ao longo do tempo.
+Em um exemplo hipotético, a identificação correta passa de 50% para 65% em duas pesquisas com o mesmo público-alvo, método e pergunta. A diferença observada é de 15 pontos percentuais. Antes de atribuí-la à nova assinatura, a equipe examina a incerteza das estimativas, a composição das amostras e o que mudou no intervalo, como uma reforma da navegação. Para aplicar o contraste de Keller, a equipe pode sortear participantes entre duas versões da mesma orientação: assinada pela Câmara ou sem assinatura. As duas trazem o mesmo conteúdo, e todos avaliam sua credibilidade pela mesma escala. A diferença entre os grupos estima o efeito de exibir a assinatura sobre a credibilidade da orientação, nas condições do teste. Não mede confiança duradoura na instituição: isso exige outra medida e observações ao longo do tempo.
 
 **Caso de fronteira:** um programa ganha identidade gráfica própria e conquista reconhecimento, mas parte do público não percebe que o serviço pertence à Câmara. O problema envolve relação entre marcas, clareza de autoria e governança, tema do artigo sobre gerenciamento de marca.
 

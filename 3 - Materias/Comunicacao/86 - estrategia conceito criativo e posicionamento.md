@@ -38,6 +38,8 @@ O encadeamento é **didático e pode ter retornos**. Resultados de teste podem a
 
 ## Estratégia: escolha, renúncia e coerência
 
+**Como justificar uma estratégia numa discursiva:** diga qual barreira você encontrou, qual caminho escolheu e por que ele serve ao público; depois cite uma ação e a evidência que permitiria julgá-la. Exemplo: se moradores rurais não sabem onde consultar o calendário de consultas públicas, priorizar descoberta do canal é diferente de simplificar instruções de um portal que eles já conhecem. A tática pode combinar rádios locais e endereços fáceis de memorizar; o teste é se os moradores conseguem identificar o canal oficial, não apenas se os spots foram ao ar.
+
 Uma estratégia exige **prioridades**. Identificar todos os canais possíveis e produzir muitas peças não é suficiente para demonstrar uma decisão estratégica. É preciso justificar por que determinada abordagem é mais adequada ao problema, aos públicos, às condições e aos objetivos.
 
 **Exemplo:** se pesquisa aponta que pessoas chegam ao portal, mas interpretam mal os requisitos, a estratégia pode priorizar **explicação clara na etapa de decisão**. Investir principalmente em alcance adicional seria hipótese menos alinhada ao diagnóstico. Uma estratégia coerente pode articular revisão de conteúdo, teste de compreensão e divulgação segmentada.
@@ -168,6 +170,8 @@ Em uma campanha pública, avaliação também deve observar riscos: a mensagem n
 **Heurísticas:** caminho de atuação → **estratégia**; associação desejada na mente do público → **posicionamento**; ideia que liga as peças → **conceito criativo**; frase breve destinada à campanha → **slogan**; fato que sustenta promessa → **prova/razão para acreditar**; linguagem visual concreta → **execução**. Em Ries e Trout, a percepção do público é central; em Keller, considere **referência, paridade e diferença**; em Reeves, destaque **benefício único relevante**, sem equiparar USP e slogan.
 
 ## Fontes e limites
+
+- CÂMARA DOS DEPUTADOS. [Edital nº 1/2026 consolidado](https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/arquivos-2025/edital-1-analista-legislativo-especialidades), cargo 1, Divulgação Institucional, itens 1.2 e 1.3 (estratégia de comunicação e criação publicitária).
 
 - RIES, Al; TROUT, Jack. *Positioning: The Battle for Your Mind*. McGraw-Hill, 1981. [Registro e apresentação histórica](https://www.alries.com/positioning).
 - KELLER, Kevin Lane; STERNTHAL, Brian; TYBOUT, Alice M. [Three Questions You Need to Ask About Your Brand](https://hbr.org/2002/09/three-questions-you-need-to-ask-about-your-brand). *Harvard Business Review*, 2002. Referência, paridade e diferenciação. [Resumo editorial do artigo](https://store.hbr.org/product/three-questions-you-need-to-ask-about-your-brand/R0209F).

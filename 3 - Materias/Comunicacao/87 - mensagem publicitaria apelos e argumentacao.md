@@ -121,7 +121,7 @@ O **art. 37, § 1º, da Constituição** exige caráter educativo, informativo o
 
 O **Ato da Mesa nº 218/2025**, que estabelece a Política de Comunicação Social da Câmara dos Deputados, exige imparcialidade, pluralismo, equilíbrio, transparência e precisão. O uso de apelos emocionais, dados ou autoridade institucional não permite transformar a comunicação da Casa em defesa de posições políticas ou promoção pessoal.
 
-O **Código de Defesa do Consumidor** distingue publicidade enganosa e abusiva em seu campo de aplicação. A classificação jurídica não deve ser aplicada mecanicamente a qualquer notícia institucional, mas ajuda a estudar omissão relevante, veracidade e limites éticos. Da mesma forma, orientações do **Conselho Nacional de Autorregulamentação Publicitária (Conar)** pertencem à autorregulação profissional e não substituem a Constituição ou normas específicas da Câmara.
+O **Código de Defesa do Consumidor**, nos arts. 36 e 37, exige que a publicidade seja identificável de imediato e proíbe a publicidade enganosa ou abusiva em seu campo de aplicação. Uma oferta pode enganar por omitir dado essencial; um apelo que explore o medo pode ser abusivo mesmo sem apresentar uma afirmação falsa. A classificação jurídica não deve ser aplicada mecanicamente a qualquer notícia institucional, mas ajuda a estudar omissão relevante, veracidade e limites éticos. Da mesma forma, orientações do **Conselho Nacional de Autorregulamentação Publicitária (Conar)** pertencem à autorregulação profissional e não substituem a Constituição ou normas específicas da Câmara.
 
 **Risco de autoridade:** usar brasão ou marca oficial para dar aparência de certeza a informação não verificada. **Risco emocional:** mobilizar medo desproporcional para obter adesão. **Risco lógico:** exibir número sem contexto ou confundir causa e correlação. A função institucional da mensagem exige examinar esses riscos em conjunto.
 
@@ -166,6 +166,8 @@ O **Código de Defesa do Consumidor** distingue publicidade enganosa e abusiva e
 **Heurísticas:** credibilidade construída no discurso → **ethos**; emoções do destinatário → **pathos**; razões e inferências → **logos**; ideia que articula peças → **conceito criativo**; razão verificável para confiar → **prova**; próximo passo pedido → **CTA**. **Apelo racional não significa argumento válido; apelo emocional não significa manipulação.**
 
 ## Fontes e limites
+
+- CÂMARA DOS DEPUTADOS. [Edital nº 1/2026 consolidado](https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/arquivos-2025/edital-1-analista-legislativo-especialidades), cargo 1, Divulgação Institucional, itens 1.3, 1.7 e 6 (criação, redação de peças e ética).
 
 - ARISTÓTELES. *Retórica*, livros I e II. Explicação acadêmica: [Stanford Encyclopedia of Philosophy, Aristotle’s Rhetoric](https://plato.stanford.edu/entries/aristotle-rhetoric/).
 - PURDUE UNIVERSITY. [Aristotle's Rhetorical Situation](https://owl.purdue.edu/owl/general_writing/academic_writing/rhetorical_situation/aristotles_rhetorical_situation.html).

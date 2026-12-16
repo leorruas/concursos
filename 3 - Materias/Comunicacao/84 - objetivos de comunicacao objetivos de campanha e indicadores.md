@@ -42,7 +42,7 @@ O modelo de **hierarquia dos efeitos de Lavidge e Steiner (1961)** distingue con
 
 **Reconhecimento não é compreensão:** a pessoa pode identificar o nome de um canal sem saber utilizá-lo. **Atitude não é intenção:** pode avaliar positivamente a participação sem querer participar. **Intenção não é comportamento:** barreiras de acesso, horário e serviço podem impedir ação mesmo com intenção favorável. **Exposição não é aceitação:** receber uma mensagem não implica concordância.
 
-O [[3 - Materias/Comunicacao/80 - teorias da publicidade e persuasao|Teorias da publicidade e persuasão: AIDA, hierarquia de efeitos, ELM e mudança de atitudes]] estuda esses mecanismos. Seu uso para planejar objetivos é legítimo como referência, mas não autoriza presumir uma sequência universal de efeitos.
+O artigo [[3 - Materias/Comunicacao/80 - teorias da publicidade e persuasao|Teorias da publicidade e persuasão: AIDA, hierarquia de efeitos, ELM e mudança de atitudes]] estuda esses mecanismos. Seu uso para planejar objetivos é legítimo como referência, mas não autoriza presumir uma sequência universal de efeitos.
 
 ## Objetivo, indicador, KPI e meta
 
@@ -61,9 +61,13 @@ Uma taxa exige definir **denominador, público, período e critério de acerto**
 
 **Eficiência:** relação entre recursos e execução/resultados. **Eficácia:** alcance dos objetivos definidos. **Efetividade:** consequências amplas e relevantes na realidade institucional ou social. Uma campanha pode cumprir orçamento e cronograma, mas não melhorar o entendimento da população.
 
+No [modelo de avaliação da AMEC](https://amecorg.com/amecframework/), **atividades** são o trabalho feito (pesquisar, testar, produzir); **outputs** são o que foi entregue e distribuído; **outtakes** são respostas iniciais do público, como perceber ou compreender uma mensagem; **outcomes** são mudanças como aprender, confiar ou decidir agir; **impactos** são consequências mais amplas para a organização, seus públicos ou a sociedade. A [taxonomia da AMEC](https://amecorg.com/amecframework/home/supporting-material/taxonomy/) admite fronteiras próximas entre respostas iniciais e resultados de curto prazo. Classifique pelo que foi medido, não só pelo nome da métrica. Isso é uma ferramenta de avaliação, não uma norma da Câmara. Seu [guia de planejamento](https://amecorg.com/amecframework/home/supporting-material/planning/) começa pelos objetivos e públicos para definir linha de base, metas e indicadores.
+
 ## SMART: qualidade da formulação e ressalvas
 
 **SMART** é instrumento frequentemente usado para definir objetivos: *specific* (específico), *measurable* (mensurável), *achievable* (alcançável), *relevant* (relevante) e *time-bound* (delimitado no tempo). As expansões da sigla variam historicamente e o artigo de **George T. Doran (1981)** não deve ser confundido automaticamente com toda versão posterior.
+
+Na formulação original de Doran (1981), **A** era *assignable* (há um responsável), **R**, *realistic* (cabe nos recursos disponíveis), e **T**, *time-related* (há um horizonte). As duas primeiras letras pediam delimitar o aspecto a melhorar e quantificar ou indicar como observar o progresso.
 
 **Objetivo vago:** “Melhorar a comunicação das audiências”.
 
@@ -131,11 +135,7 @@ A **Portaria Secom/PR nº 35/2025**, em seu Apêndice I, distingue objetivos e i
 
 ## Auditoria dos níveis de objetivo: AMEC e inferência causal (11/11/2026)
 
-No texto de George T. Doran de 1981, S delimita o aspecto a melhorar, M pede quantificação ou ao menos um indicador de progresso, A significa *assignable* (atribuir responsabilidade), R significa *realistic* (considerar os recursos disponíveis) e T significa *time-related* (situar o resultado no tempo). Exemplo hipotético: a equipe do portal acompanhará durante quatro semanas a proporção de participantes que encontram a pauta correta sem ajuda. Produzir o tutorial é atividade, as impressões registram exposição e o sucesso na tarefa fornece evidência de compreensão aplicada. Para atribuir uma melhora ao tutorial, compare grupos em condições semelhantes e registre mudanças simultâneas na interface.
-
-A [AMEC, Integrated Evaluation Framework](https://amecorg.com/amecframework/) distingue **outputs** (materiais, exposição e outras entregas), **out-takes** (atenção, retenção, entendimento e reação inicial), **outcomes** (mudança em conhecimento, atitude, confiança, preferência e intenção) e **impactos** (contribuição para objetivos da organização). O [material oficial de planejamento da AMEC](https://amecorg.com/amecframework/home/supporting-material/planning/) esclarece que o enquadramento começa com objetivos, públicos, linha de base, indicadores e metas. A taxonomia é da **AMEC**, não uma divisão formalmente instituída para todos os órgãos públicos brasileiros.
-
-**Diferenças de classe com exemplos:** seis vídeos concluídos são **entrega/atividade**, e não efeito comprovado no cidadão; visualizações ou impressões são **medidas de circulação**, e não compreensão; resposta correta a uma tarefa ou pergunta bem construída pode fornecer **evidência de entendimento**; participação concluída pode medir um **comportamento**, exigindo ainda verificar elegibilidade, mudança de serviço e atribuição causal. Um mesmo indicador pode ser interpretado de maneiras diferentes conforme população, instrumento, período e desenho de avaliação. Usar **KPI** é escolher um indicador relevante para decisão, não criar automaticamente uma medida mais válida.
+**Aplicação:** a equipe acompanha por quatro semanas a proporção de participantes que encontram a pauta correta sem ajuda. Produzir um tutorial é atividade; publicar o tutorial é entrega; suas impressões indicam exposição. Encontrar a pauta sem ajuda é desempenho na tarefa, mas não revela sozinho o que a pessoa compreendeu. Para estimar o efeito do tutorial, compare grupos em condições semelhantes e registre mudanças simultâneas na interface.
 
 **Gabaritos preexistentes cotejados:** **item 1 Certo** (alcance não comprova entendimento); **item 2 Errado** (troca entrega por objetivo de comunicação); **item 3 Errado** (antes/depois não prova contribuição causal integral). A AMEC sustenta a distinção entre tipos de efeito e indicadores; o julgamento do item 3 incorpora também crítica metodológica à atribuição sem grupo de comparação ou controle.
 

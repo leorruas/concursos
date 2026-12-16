@@ -73,6 +73,8 @@ Uma persona pode ajudar equipes a compreender circunstâncias de uso, mas **não
 
 **Amostra de pesquisa** não é sinônimo de segmento. Entrevistar oito pessoas de perfis diversos pode revelar barreiras e hipóteses, mas não permite estimar automaticamente a proporção nacional de cada grupo. A seleção de público-alvo deve registrar o grau de evidência e as lacunas.
 
+**Como escolher na prática:** comece pela mudança que a ação precisa produzir. Identifique quem encontra a barreira e teste se as diferenças entre grupos pedem orientações distintas. Só então faça a escolha de canais. Por exemplo, se quem acessa pelo celular entende o convite, mas não consegue se inscrever, mandar mais anúncios ao mesmo grupo não resolve a barreira. Teste o formulário em celular antes de redirecionar a campanha.
+
 ## Estratégias de cobertura: indiferenciada, diferenciada e concentrada
 
 **Marketing indiferenciado ou de massa:** uma oferta ou comunicação ampla, com menor adaptação entre segmentos. Pode ser adequado para informação geral, embora não garanta compreensão uniforme.
@@ -107,7 +109,7 @@ Um segmento deve ser formulado a partir de dados compatíveis com seu objetivo: 
 
 ### LGPD, proteção e dados sensíveis
 
-A **Lei nº 13.709/2018 (LGPD)** exige finalidade, adequação, necessidade, transparência, segurança e não discriminação no tratamento de dados pessoais, entre outros princípios do art. 6º. Dados referentes a **opinião política, origem racial ou étnica, convicção religiosa, saúde, vida sexual, filiação sindical, dados genéticos ou biométricos vinculados a pessoa natural** integram a definição legal de dados pessoais sensíveis, nas condições do art. 5º, II.
+A **Lei Geral de Proteção de Dados Pessoais (LGPD, Lei nº 13.709/2018)** exige finalidade, adequação, necessidade, transparência, segurança e não discriminação no tratamento de dados pessoais, entre outros princípios do art. 6º. Dados referentes a **opinião política, origem racial ou étnica, convicção religiosa, saúde, vida sexual, filiação sindical, dados genéticos ou biométricos vinculados a pessoa natural** integram a definição legal de dados pessoais sensíveis, nas condições do art. 5º, II.
 
 **Segmentação estatística agregada** e **perfilamento individual identificável** envolvem riscos e requisitos diferentes. Não se deve pressupor que todo tratamento para direcionamento é autorizado por consentimento implícito ou que bastaria publicar aviso genérico. Para pessoas jurídicas de direito público, o [art. 23 da LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm#art23) vincula o tratamento à finalidade pública, ao interesse público e à execução de competências ou atribuições legais. Exige também a divulgação de informações sobre esse tratamento. Para dados sensíveis, é preciso identificar uma hipótese do [art. 11](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm#art11). A equipe pode orientar a participação em uma audiência sem coletar opiniões políticas individuais.
 
@@ -156,7 +158,7 @@ A **Lei nº 13.709/2018 (LGPD)** exige finalidade, adequação, necessidade, tra
 - OPENSTAX. [Principles of Marketing, 5.1: Market Segmentation and Consumer Markets](https://openstax.org/books/principles-marketing/pages/5-1-market-segmentation-and-consumer-markets).
 - OPENSTAX. [Principles of Marketing, 5.4: Essential Factors in Effective Market Segmentation](https://openstax.org/books/principles-marketing/pages/5-4-essential-factors-in-effective-market-segmentation).
 - OPENSTAX. [Principles of Marketing, Chapter 5 Key Terms](https://openstax.org/books/principles-marketing/pages/5-key-terms).
-- BRASIL. [Lei nº 13.709/2018, LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm), arts. 5º, 6º e 23.
+- BRASIL. [Lei nº 13.709/2018, LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm), arts. 5º, 6º, 11 e 23.
 - CÂMARA DOS DEPUTADOS. [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html).
 - BRASIL. [Constituição Federal, art. 37, § 1º](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm).
 

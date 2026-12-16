@@ -22,6 +22,8 @@ No **Manual de Linguagem Simples: como planejar, desenvolver e testar textos que
 
 ## A lei de 2025: objetivos, princípios e procedimentos
 
+**Para a prova:** o item 10.1 de Comunicação Social do [edital da Câmara](https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/arquivos-2025/edital-1-analista-legislativo-especialidades) cita o Manual. Use a lei como contexto normativo, sem atribuir a ela as etapas ou os instrumentos propostos pela autora.
+
 A [Lei nº 15.263/2025](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm) institui a Política Nacional de Linguagem Simples para a comunicação com a população por órgãos e entidades da administração direta e indireta de todos os Poderes e entes federativos (art. 1º). O art. 4º define a abordagem por **palavras, estrutura e leiaute** que permitam **encontrar, compreender e usar** a informação. O art. 2º trata de **objetivos**, como reduzir a necessidade de intermediários, ampliar transparência e facilitar o controle social. O art. 3º trata de **princípios**, como foco no cidadão e facilitação do exercício de direitos. Não confunda essas duas listas com as técnicas de redação.
 
 O art. 5º traz um rol **exemplificativo** de técnicas: ordem direta, frases curtas, uma ideia por parágrafo, explicação de termos técnicos, siglas por extenso na primeira ocorrência, voz preferencialmente ativa, informação importante primeiro e uso de listas, tabelas ou gráficos quando couber. Incluir acessibilidade e **testar a compreensão com o público-alvo** são técnicas expressas (XVII e XVIII). O inciso XI limita novas flexões de gênero e número incompatíveis com as referências gramaticais indicadas na lei, sem proibição geral de escolhas inclusivas compatíveis com a gramática.
@@ -83,7 +85,7 @@ A etapa de avaliação verifica se a mensagem funciona **para o público pretend
 | **Fórmulas de leiturabilidade** | Traços mensuráveis da superfície textual | Relações entre comprimento de palavras, frases e sílabas | Clareza semântica, precisão jurídica ou entendimento real |
 | **Inspeção** | Conformidade do documento às diretrizes | Especialista utiliza checklist e indica problemas e gravidade | Resultado empírico com o público-alvo |
 
-**Não atribuir a Roedel uma obrigação universal de testar toda postagem.** Nas pp. 94 e 95, a autora pondera que a necessidade de avaliação externa varia com a **maturidade da equipe**, a familiaridade com o público, a **vida útil da informação** e sua **importância para que o cidadão cumpra um objetivo**. Ela recomenda atenção especial a informações críticas, páginas duradouras, públicos novos e equipes sem experiência no método. Produções cotidianas de notícias e posts podem não comportar teste individual externo de cada peça.
+**Não atribuir a Roedel uma obrigação universal de testar toda postagem.** Nas pp. 94 e 95, a autora pondera que a necessidade de avaliação externa varia com a **maturidade da equipe**, a familiaridade com o público, a **vida útil da informação** e sua **importância para que o cidadão cumpra um objetivo**. Ela recomenda atenção especial a informações críticas, páginas duradouras, públicos novos e equipes sem experiência no método. Produções cotidianas de notícias e posts podem não comportar teste individual externo de cada peça. Essa é uma orientação do Manual sobre como planejar avaliações, não uma exceção prevista na lei. O art. 5º, XVIII, inclui testar a compreensão com o público-alvo, mas não fixa tamanho de amostra nem protocolo de teste por publicação.
 
 **Como conduzir a avaliação:** registre o público, a tarefa e as condições; observe tentativas sem mostrar a solução; anote êxitos, dúvidas e pedidos de ajuda. Revise e repita quando necessário. Para saber se alguém entendeu o texto, peça que explique uma consequência ou aplique uma exceção; para saber se consegue usá-lo, observe a execução da tarefa.
 
@@ -101,7 +103,7 @@ A consequência é metodológica: **orientar o usuário durante a execução pod
 
 **3. Preencher lacunas, ou teste de Cloze (p. 100):** retirar sistematicamente palavras e solicitar preenchimento. No procedimento apresentado, omite-se uma palavra a cada **cinco**, podendo desconsiderar artigos na contagem, e contam-se como corretas as correspondências **exatas**, sem incluir sinônimos. A autora informa que médias **abaixo de 45%** indicam necessidade de reescrita, enquanto **acima de 60%** podem ser consideradas satisfatórias. Esses valores pertencem ao **procedimento apresentado no Manual**, não a obrigação jurídica ou a limiar estatístico universal de compreensão.
 
-O teste de Cloze capta previsibilidade lexical e sintática, mas não demonstra, sozinho, que a pessoa compreendeu o significado jurídico ou consegue realizar uma tarefa. A avaliação deve considerar o tipo de informação.
+Além da média geral, observe onde as respostas erradas se concentram. Se participantes diferentes travam na mesma lacuna, confira se o obstáculo é o termo ou a estrutura da frase. Por exemplo, numa orientação sobre inscrições, uma lacuna pode estar difícil porque a condição de inscrição aparece separada do verbo por uma frase longa. O teste de Cloze capta previsibilidade lexical e sintática, mas não demonstra, sozinho, que a pessoa compreendeu o significado jurídico ou consegue realizar uma tarefa. A avaliação deve considerar o tipo de informação.
 
 ### Participantes: pertinência e limitação de pequenos testes
 
@@ -157,6 +159,6 @@ Para barreiras de acesso, siga para [[3 - Materias/Comunicacao/10 - linguagem si
 
 - ROEDEL, Patricia. [Manual de Linguagem Simples: como planejar, desenvolver e testar textos que funcionam](https://livraria.camara.leg.br/produto/manual-de-linguagem-simples/), página oficial da Edições Câmara; [PDF integral em cópia pública](https://abcpublica.org.br/wp-content/uploads/2024/12/linguagem_simples_roedel-1.pdf). Brasília: Câmara dos Deputados, Edições Câmara, 2024. Texto integral consultado, com remissões às pp. 13, 33 a 42, 44 a 93 e 94 a 104.
 - CÂMARA DOS DEPUTADOS. [Registro bibliográfico do Manual](https://bd.camara.leg.br/bd/items/706f93f7-3180-463c-a67a-47c57c2de847), edição 2024.
-- [[3 - Materias/Comunicacao/75 - linguagem simples tecnicas compreensao e limites|Linguagem simples: técnicas e limites]]: aplicação da legislação posterior; preservada.
+- [[3 - Materias/Comunicacao/75 - linguagem simples tecnicas compreensao e limites|Linguagem simples: técnicas, compreensão, testes e limites]]: casos de reescrita, interpretação e coesão.
 
 **Limite:** os instrumentos e índices de Roedel são orientações do método, não limiares jurídicos universais.

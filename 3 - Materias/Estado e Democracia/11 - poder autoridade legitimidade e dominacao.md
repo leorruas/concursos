@@ -119,15 +119,23 @@ Dahl distingue dois eixos. **Contestação pública** diz respeito à possibilid
 
 ## Steven Lukes: três dimensões do poder
 
-**Steven Lukes**, em *Power: A Radical View* (1974), amplia a análise com uma **terceira dimensão**, relacionada à formação de interesses, preferências e percepções, inclusive quando não há conflito aberto e quando as pessoas aceitam condições que podem contrariar seus interesses.
+**Steven Lukes**, em *Power: A Radical View* (1974), amplia a análise da decisão e da agenda com uma **terceira dimensão**. O poder pode atuar sobre como as pessoas interpretam uma situação, o que consideram legítimo reivindicar e quais alternativas enxergam. Assim, pode haver exercício de poder mesmo sem conflito aberto.
 
-| Dimensão | Pergunta central | Sinal empírico possível | Armadilha |
+| Dimensão | Definição | Sinal empírico possível | Armadilha |
 | :--- | :--- | :--- | :--- |
-| **1ª: decisão** | Quem prevalece em conflito observável? | Votação, negociação e mudança de decisão | Concluir que todo poder aparece em votações |
-| **2ª: agenda/não decisão** | Quem evita que assuntos ou demandas sejam debatidos? | Barreiras institucionais, regras de pauta e exclusões | Tratar mera pauta não votada como prova suficiente |
-| **3ª: formação de preferências** | Como percepções e desejos são moldados, inclusive sem oposição explícita? | Padrões de aceitação, discursos, socialização e construção de significados | Igualar toda concordância a manipulação comprovada |
+| **1ª: decisão** | Influenciar o resultado de uma decisão quando há posições em disputa. | Votação, negociação e mudança de decisão | Concluir que todo poder aparece em votações |
+| **2ª: agenda/não decisão** | Controlar quais demandas chegam à discussão ou à decisão. | Barreiras institucionais, regras de pauta e exclusões | Tratar mera pauta não votada como prova suficiente |
+| **3ª: formação de preferências** | Moldar como as pessoas percebem a situação e o que chegam a desejar ou reivindicar. | Padrões de aceitação, discursos, socialização e construção de significados | Igualar toda concordância a manipulação comprovada |
 
-**A crítica de Lukes:** relações de poder podem funcionar pela produção de consenso e definição do concebível, de modo que não se observa conflito aberto mesmo quando existem assimetrias relevantes. O conceito de **interesses reais** gera debate: **como identificar interesses de pessoas sem simplesmente substituir suas preferências pelas do pesquisador?** O modelo é influente, mas não fornece resposta empírica automática a essa pergunta.
+**O mesmo caso nas três dimensões:** numa empresa, trabalhadores fazem horas extras sem receber por elas. A dimensão depende de onde o poder atua:
+
+1. **Decisão:** os funcionários pedem o pagamento numa reunião, mas a chefia rejeita a reivindicação. O conflito chegou à mesa e um lado prevaleceu.
+2. **Agenda:** os funcionários querem cobrar o pagamento, mas a chefia impede que o pedido entre na pauta. A reivindicação existe, mas é barrada antes da discussão.
+3. **Formação de preferências:** chefias elogiam repetidamente quem trabalha além do horário sem cobrar, como se isso fosse prova de compromisso. Alguns funcionários passam a considerar a cobrança vergonhosa e deixam de ver o pagamento como algo que deveriam reivindicar. O poder atua sobre o que lhes parece normal ou legítimo, antes mesmo que o pedido se forme.
+
+**Silêncio não resolve a classificação.** Se alguém continua querendo o pagamento, mas fica calado por medo de retaliação, isso não demonstra, por si só, que sua preferência mudou. Na terceira dimensão, investiga-se **como a própria percepção ou preferência se formou**: por exemplo, quais discursos, recompensas e práticas fizeram a cobrança parecer ilegítima. As dimensões podem coexistir, e concordar com a chefia não é prova automática de manipulação.
+
+**A questão dos interesses reais:** pode não haver conflito aberto mesmo quando há assimetrias e a ordem aceita pode contrariar interesses dos próprios trabalhadores. Isso levanta uma questão de evidência: como reconhecer esses interesses sem simplesmente trocar o julgamento das pessoas pelo do pesquisador? O modelo indica o que investigar, mas não autoriza concluir apenas pelo silêncio ou pela concordância.
 
 **Poder sobre decisões × poder sobre pauta × poder sobre preferências:** o enunciado pode descrever corretamente uma face e atribuí-la ao autor ou nível errado. Memorizar autor e estrutura ajuda a reconhecer o mecanismo. **Dahl não é o autor da terceira face; Bachrach e Baratz são referência da segunda; Lukes sistematiza a terceira**.
 
@@ -260,7 +268,7 @@ Localize o mecanismo: **capacidade de impor vontade = poder (Weber); comando obe
 - Max Weber. *Economia e Sociedade*: poder, dominação e [os três tipos puros de dominação legítima](https://germanhistory-intersections.org/de/wissen-und-bildung/ghis%3Adocument-156) (cap. III, § 2). *A política como vocação*: Estado moderno e violência física legítima.
 - Robert A. Dahl. *The Concept of Power* (1957); *Polyarchy: Participation and Opposition* (1971).
 - Peter Bachrach; Morton S. Baratz. *Two Faces of Power* (1962).
-- Steven Lukes. *Power: A Radical View* (1974; edição ampliada, 2005).
+- Steven Lukes. [*Power: A Radical View*](https://www.bloomsbury.com/us/power-9781350544758/) (1974; edição ampliada, 2005), seção sobre a concepção tridimensional do poder.
 - Hannah Arendt. *On Violence* (1970): poder coletivo e violência instrumental.
 - Michel Foucault. *Vigiar e punir* (1975); *História da sexualidade I: A vontade de saber* (1976).
 - Jürgen Habermas. *Direito e democracia: entre facticidade e validade* (1992).

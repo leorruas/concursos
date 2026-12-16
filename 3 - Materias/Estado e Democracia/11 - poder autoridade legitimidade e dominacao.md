@@ -51,19 +51,21 @@ Em *Economia e Sociedade*, **Max Weber** distingue **poder (Macht)** e **domina�
 
 | Tipo ideal | Fundamento da crença de legitimidade | Relação com o comando | Estrutura característica | Principal distrator |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tradicional** | Santidade e validade de tradições estabelecidas | Obediência pessoal ao senhor investido pela tradição | Administração doméstica, patrimonial ou formas tradicionais | Tratar costume como lei formal moderna |
-| **Carismática** | Devoção à qualidade pessoal extraordinária atribuída ao líder | Obediência à pessoa reconhecida por suas qualidades ou missão | Seguidores e quadro formado por vínculo de confiança/devoção | Confundir carisma com mera popularidade eleitoral |
+| **Tradicional** | Crença na santidade das próprias tradições, tidas como legítimas desde sempre | Obediência pessoal ao senhor investido pela tradição | Administração doméstica, patrimonial ou formas tradicionais | Tratar costume como lei formal moderna |
+| **Carismática** | Devoção a qualidades extraordinárias atribuídas ao líder, como santidade pessoal ou heroísmo | Obediência à pessoa reconhecida por suas qualidades ou missão | Seguidores e quadro formado por vínculo de confiança/devoção | Confundir carisma com mera popularidade eleitoral |
 | **Legal-racional** | Crença na legalidade de regras instituídas e no direito de mando do investido segundo elas | Obediência à ordem impessoal, exercida pelo titular competente | Administração burocrática, competências, hierarquia, documentos | Afirmar que obediência é à vontade pessoal do ocupante |
 
 ### Dominação tradicional
 
-A ordem é considerada legítima porque **“sempre foi assim”** segundo tradições reconhecidas. A obediência dirige-se ao senhor em função do costume e de sua posição na ordem tradicional. **Patrimonialismo** é forma de organização vinculada a dominação tradicional, na qual a administração pode ser tratada como extensão da casa do governante e relações pessoais ganham centralidade.
+A ordem é considerada legítima porque **“sempre foi assim”** segundo tradições reconhecidas. A **santidade, nesse caso, é atribuída à tradição**: o costume é tido como sagrado e legitima quem ocupa a posição reconhecida por ele. Por exemplo, obedece-se a um rei porque a tradição reconhece naquela linhagem o direito de governar, mesmo que o rei pessoalmente não seja visto como extraordinário.
+
+**Patrimonialismo** é uma forma de organização vinculada à dominação tradicional, na qual a administração pode ser tratada como extensão da casa do governante e relações pessoais ganham centralidade.
 
 **Limite:** tradição não equivale a qualquer costume compartilhado num órgão moderno. Equipes contemporâneas também possuem rotinas, mas isso não torna automaticamente seu fundamento de autoridade **tradicional**. A pergunta é **de onde se acredita vir o direito de mandar**.
 
 ### Dominação carismática
 
-A autoridade se apoia no reconhecimento de uma qualidade **tida como extraordinária** do líder, como heroísmo, santidade ou exemplaridade. O ponto decisivo é a **crença dos seguidores**. Um líder pode ser considerado carismático por seguidores mesmo sem satisfazer um julgamento objetivo de mérito extraordinário; o pesquisador analisa a relação social.
+A autoridade se apoia no reconhecimento de uma qualidade **tida como extraordinária** do líder, como heroísmo, santidade ou exemplaridade. Se seguidores obedecem a um profeta por acreditarem que ele tem uma missão divina, o fundamento é carismático: a **santidade é atribuída à pessoa**, não ao costume que a colocou no cargo. A palavra “santidade”, sozinha, não distingue os tipos. O que decide é **de onde os seguidores acreditam vir o direito de mandar**. Um líder pode ser considerado carismático por seguidores mesmo sem satisfazer um julgamento objetivo de mérito extraordinário; o pesquisador analisa a relação social.
 
 **Carisma × popularidade:** número de votos, notoriedade midiática e aprovação em pesquisas podem coexistir com carisma, mas não são seus critérios conceituais suficientes. Uma autoridade eleita pode ter legitimidade legal-racional pelo procedimento eleitoral mesmo sem ser percebida como excepcional.
 
@@ -251,7 +253,7 @@ Localize o mecanismo: **capacidade de impor vontade = poder (Weber); comando obe
 
 ## Referências
 
-- Max Weber. *Economia e Sociedade*: poder, dominação e tipos de legitimidade. *A política como vocação*: Estado moderno e violência física legítima.
+- Max Weber. *Economia e Sociedade*: poder, dominação e [os três tipos puros de dominação legítima](https://germanhistory-intersections.org/de/wissen-und-bildung/ghis%3Adocument-156) (cap. III, § 2). *A política como vocação*: Estado moderno e violência física legítima.
 - Robert A. Dahl. *The Concept of Power* (1957); *Polyarchy: Participation and Opposition* (1971).
 - Peter Bachrach; Morton S. Baratz. *Two Faces of Power* (1962).
 - Steven Lukes. *Power: A Radical View* (1974; edição ampliada, 2005).

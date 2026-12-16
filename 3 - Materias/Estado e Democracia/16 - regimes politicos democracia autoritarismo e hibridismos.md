@@ -106,7 +106,13 @@ Em *Problems of Democratic Transition and Consolidation* (1996), **Juan Linz e A
 
 ## Democracia, autocracia fechada e autocracia eleitoral: quatro tipos do V-Dem
 
-A classificação **Regimes of the World (RoW)**, associada a **Anna Lührmann, Marcus Tannenberg e Staffan I. Lindberg**, utilizada pelo projeto **Varieties of Democracy (V-Dem)**, distingue quatro categorias centrais:
+**Autocracia** é um regime em que a população **não consegue escolher e substituir os governantes por meio de uma disputa política livre, justa e efetiva**. Não significa necessariamente governo de uma só pessoa: o poder pode estar concentrado em um líder, numa junta militar ou em um partido. A pergunta para distinguir de uma democracia é: **quem governa pode realmente perder o poder numa disputa em condições justas?**
+
+Uma autocracia pode realizar eleições. Em uma **autocracia fechada**, os principais cargos nacionais não são disputados em eleições multipartidárias. Em uma **autocracia eleitoral**, há mais de um partido na disputa, mas faltam condições essenciais para que a escolha seja democrática. Por exemplo, a oposição pode registrar candidato, mas não consegue fazer campanha livremente ou disputar em pé de igualdade porque sofre repressão sistemática. O problema não é um partido vencer várias vezes; é **a forma como se disputa o poder**.
+
+**Autocracia × totalitarismo:** autocracia é aqui a categoria ampla dos regimes não democráticos. Totalitarismo, em Linz, é um tipo específico, definido também pela ideologia abrangente e pela mobilização intensa da população. Uma autocracia não precisa ter nenhuma dessas duas características para ser não democrática.
+
+A classificação [**Regimes of the World (RoW)**, de Anna Lührmann, Marcus Tannenberg e Staffan I. Lindberg](https://www.cogitatiopress.com/politicsandgovernance/article/view/1214), baseada em dados do projeto **Varieties of Democracy (V-Dem)**, distingue quatro categorias centrais:
 
 | Categoria RoW | Critério essencial | Não concluir |
 | :--- | :--- | :--- |

@@ -27,6 +27,17 @@ Em discursivas, entregue o enunciado completo e reserve 20 minutos sem consulta,
 5. Após integração, conferir a saída do `publicar.sh` (inclui `verify-live-pages.js` contra o site no ar) e a publicação do SHA correspondente no Pages; diferenciar commit, checks, deploy e inspeção visual. Não afirmar inspeção visual sem abrir a página.
 6. Comunicar resultado, etapa atual, estado geral e pendências concretas. Não deixar tarefas rotineiras pela metade quando houver meios de concluí-las.
 
+### Como o Worker recebe o catálogo publicado (desde 16/12/2026)
+
+O Worker do cofre privado (`concurso-estudo`, código em `leorruas/concurso-dados`) não lê mais o catálogo direto do Pages. A cada minuto ele lê o commit atual da branch `gh-pages` e copia, para o banco D1 dele, o índice de análise, o índice compacto e os fragmentos daquele commit (pelo endereço `raw.githubusercontent.com/leorruas/concursos/<commit>/...`, que não tem cache velho). Uma versão nova só passa a valer quando a cópia termina, em cerca de 10 minutos; até lá o Worker usa a anterior, inteira. As versões antigas ficam guardadas por 24 horas. Por isso:
+
+- Publicar com `scripts/publicar.sh` como sempre; não há passo extra no Worker. Uma diferença de versão entre o Pages e o Worker nos primeiros ~10 minutos é esperada, não é erro.
+- Resposta a uma questão recém-publicada que o Worker ainda não copiou é salva como pendente e classificada quando a cópia chega; não é perdida.
+- Meus Resultados lê um resultado já calculado (o Worker recalcula a cada resposta salva).
+- Para conferir: `https://concurso-estudo.leoruas.workers.dev/v1/public/quiz/batch?concurso=camara-2026&count=1` traz o cabeçalho `X-Catalog-Source: d1` e o `sourceVersion` igual ao `catalogVersion` de `data/questoes-publicas-index.json` no Pages.
+- Mudança que depende do Worker (por exemplo, o teto do índice em `scripts/test-public-question-shards.mjs`): implantar o Worker antes de publicar o site.
+- Mudança no formato do índice ou dos fragmentos em `scripts/public-question-shards.js` exige mudança no Worker na mesma rodada; a ordem das chaves do fragmento (`version`, `catalogVersion`, `shardId`, `questions`) é conferida na cópia. Detalhes e diagnóstico no `AGENTS.md` do `concurso-dados`, seção **Catálogo com versões fixas e resultados prontos**.
+
 ## Qual guia abrir
 
 | Tarefa | Guia obrigatório |
@@ -56,7 +67,7 @@ Em discursivas, entregue o enunciado completo e reserve 20 minutos sem consulta,
 
 Detalhes em [05: Arquitetura de questões e regras editoriais de lote](1%20-%20Planejamento/Guias%20de%20agentes/05-arquitetura-questoes-e-resultados.md), de leitura obrigatória ao tocar `questoes.html`, `resultados.html`, `web/15*.js`, `web/13*.js`, o catálogo/shards, flashcards, casos compartilhados, definições ou lotes de questões. Invariantes que valem sempre:
 
-- Catálogo público em shards versionados: `catalogVersion` igual no índice e nos fragmentos; nunca atualizar um artefato isolado. Validar com `node scripts/test-public-question-shards.mjs`.
+- Catálogo público em shards versionados: `catalogVersion` igual no índice e nos fragmentos; nunca atualizar um artefato isolado. Validar com `node scripts/test-public-question-shards.mjs`. Teto do índice de análise: 5.000.000 bytes e 20.000 questões (o Worker copia o catálogo para o D1; ver **Como o Worker recebe o catálogo publicado**).
 - Resultados pessoais vêm só do endpoint autenticado `/v1/study/unified`; nunca de JSON público, Pages ou deste repositório.
 - Itens oficiais com texto integral só na área autenticada; reservados à avaliação ficam fora do treino público.
 - Separar aprendizagem, nota líquida Cebraspe e retenção; resposta assistida não é acerto independente.

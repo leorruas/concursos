@@ -56,6 +56,8 @@ export function buildPublicQuestionShards(bank){
    .filter(([short,value])=>!Object.hasOwn(questionDefaults,short)||value!==questionDefaults[short])
    .filter(([short,value])=>!(short==='m'&&value!==null&&value===item.conceptId)));
  });
+ // A ordem das chaves importa: o Worker (concurso-dados, services/study-api/catalog-store.mjs) confere o
+ // começo de cada fragmento ao copiá-lo para o D1.
  const shards=[...groups.values()].map(({shardId,questions})=>({shardId,
   text:JSON.stringify({version:1,catalogVersion,shardId,questions})}));
  const analysisText=JSON.stringify({version:1,analysisSchema:4,questionDefaults,catalogVersion,contests:bank.contests||[],

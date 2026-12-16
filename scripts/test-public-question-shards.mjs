@@ -37,7 +37,11 @@ assert.equal(analysis.questions[1].x,true);
 assert.deepEqual({...analysis.questionDefaults,...analysis.questions[2]}, {...analysis.questions[2],o:null,g:null,q:null,x:false});
 assert.equal(analysis.calibrationTypes[analysis.questions[2].k],'autoral-calibrada','calibration type travels in the analysis index');
 assert.ok(!Object.hasOwn(analysis.questions[0],'k'),'k omitted when the item has no calibration');
-assert.ok(Buffer.byteLength(built.analysisText)<2500000,'analysis index fits Worker response limit');
+// Teto do índice de análise. O Worker aceita até 6.000.000 caracteres (PUBLIC_ANALYSIS_MAX_CHARS) e
+// 20.000 questões (PUBLIC_MAX_QUESTIONS) desde 16/12/2026, quando passou a ler uma cópia no D1 com
+// resultados prontos; antes o teto era 2.500.000 e o banco de 7.111 questões ficou a 20 KB dele.
+const ANALYSIS_MAX_BYTES=5000000,MAX_QUESTIONS=20000;
+assert.ok(Buffer.byteLength(built.analysisText)<ANALYSIS_MAX_BYTES,'analysis index fits Worker response limit');
 assert.ok(index.questions.every(q=>q.id&&q.shardId&&q.concursoId&&q.subjectId&&q.unitId));
 assert.equal(new Set(index.questions.map(q=>q.id)).size,bank.questions.length);
 const found=new Map();
@@ -68,7 +72,8 @@ if(existsSync(generatedBankPath)){
  const generatedAnalysisText=readFileSync(path.join(generatedRoot,'data/questoes-publicas-analysis.json'),'utf8');
  const generatedAnalysis=JSON.parse(generatedAnalysisText);
  assert.equal(generatedAnalysis.analysisSchema,4);
- assert.ok(Buffer.byteLength(generatedAnalysisText)<2500000,'generated Worker analysis index fits safe limit');
+ assert.ok(Buffer.byteLength(generatedAnalysisText)<ANALYSIS_MAX_BYTES,'generated Worker analysis index fits safe limit');
+ assert.ok(generatedAnalysis.questions.length<=MAX_QUESTIONS,'public bank fits the Worker question limit');
  assert.equal(generatedIndex.catalogVersion,'sha256:'+createHash('sha256').update(fullText,'utf8').digest('hex'));
  assert.equal(generatedAnalysis.catalogVersion,generatedIndex.catalogVersion);
  assert.equal(generatedAnalysis.questions.length,fullBank.questions.length);

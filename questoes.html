@@ -248,6 +248,7 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 .questoes-page .qs-builder-heading>span{color:var(--muted);font:500 .73rem 'IBM Plex Mono',monospace}
 .questoes-page .qs-builder-heading h3{margin:0 0 3px;font-size:1.08rem;letter-spacing:-.02em;font-weight:630;color:var(--text)}
 .questoes-page .qs-builder-heading p{margin:0;color:var(--muted);font-size:.8rem;line-height:1.5}
+.questoes-page .qs-contest-selector{max-width:360px;margin:0 0 22px}
 .questoes-page .qs-builder-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 25px;align-items:start}
 .questoes-page .qs-builder-section[aria-labelledby="qs-content-title"]>.qs-builder-fields{grid-template-columns:minmax(200px,.8fr) minmax(0,1.4fr)}
 .questoes-page #qs-config .qs-field{min-width:0;gap:9px}
@@ -311,6 +312,7 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 <button type="button" class="qs-button" id="qs-recommended-start"></button>
 </section>
 <section class="qs-panel" id="qs-config" hidden>
+<div class="qs-contest-selector"><label class="qs-field" for="qs-concurso"><span class="qs-label">Concurso</span><select id="qs-concurso"></select></label></div>
 <section id="choice-lab" aria-labelledby="choice-title">
 <details>
 <summary id="choice-title">Outras bancas · FGV e FCC</summary>
@@ -340,7 +342,6 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 <div class="qs-builder-heading"><span aria-hidden="true">01</span><div><h3 id="qs-content-title">Conteúdo</h3><p>Defina o concurso e as matérias da bateria.</p></div></div>
 <div class="qs-builder-fields">
 <label class="qs-field" for="qs-pool"><span class="qs-label">Coleção de questões</span><select id="qs-pool"><option value="geral">Banco geral</option><option value="aprendizagem">Aprendizagem: Orçamento, capítulos 1–8</option></select></label>
-<label class="qs-field" for="qs-concurso"><span class="qs-label">Concurso</span><select id="qs-concurso"></select></label>
 <fieldset class="qs-field qs-scope-field" id="qs-scope-field"><legend class="qs-label">Matérias</legend><div class="qs-options qs-scope-options">
 <label><input type="radio" name="qs-scope" value="mixed" checked> Todas as matérias</label>
 <label><input type="radio" name="qs-scope" value="custom"> Combinar matérias</label>

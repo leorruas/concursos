@@ -309,10 +309,11 @@ function choose(n, pool=eligible()){
  const seenIds=new Set([...answeredQuestionIds(examId),...(seenByContest.get(examId)||[])]);
  return QuestionVariety.pickVaried(pool,n,{seenIds,catalog:available()});
 }
+function caseKey(question){return question?.caseId||question?.calibration?.caseId||null;}
 function sharedCasePracticeIds(pool,seen){
  const cases=new Map();
  for(const q of pool){
-  const caseId=q.caseId||q.calibration?.caseId;
+  const caseId=caseKey(q);
   if(!caseId)continue;
   if(!cases.has(caseId))cases.set(caseId,[]);
   cases.get(caseId).push(q.id);
@@ -324,8 +325,6 @@ function renderSuggestions(review,repeat,weekly,morning){
  list.replaceChildren();
  if(!exam || exam.id==='dataprev-2026'){toggle('qs-suggestions',false);return;}
  const pool=available().filter(q=>!q.annulled);
- const seen=new Set([...(seenByContest.get(exam.id)||[]), ...storeRead()
-  .filter(s=>s.concursoId===exam.id).flatMap(s=>s.answers.map(a=>a.questionId))]);
  function offer(title, reason, ids, mode='aprendizagem',sessionMeta={}){
   if(!ids.length)return;
   const quantity=ids.length+' '+(ids.length===1?'questão':'questões');
@@ -357,21 +356,6 @@ function renderSuggestions(review,repeat,weekly,morning){
   ' unidade(s) já estudadas; correção somente ao final.',weekly.ids,'simulado',
   {weeklyCumulative:true,weekStart:weekly.weekStart});
  offer('Diagnóstico misto','Questões distribuídas entre matérias de '+exam.nome+'.',choose(10,pool));
- const official=loggedIn?pool.filter(q=>q.officialSource&&!seen.has(q.id)):[];
- if(official.length&&(!loggedIn||seenByContest.has(exam.id))){
-  const relatedArticles=new Set(official.map(q=>q.articleId));
-  const authors=pool.filter(q=>q.origin==='inedita'&&relatedArticles.has(q.articleId)&&!seen.has(q.id));
-  const officialIds=choose(5,official);
-  const authorIds=choose(officialIds.length,authors);
-  const description=authorIds.length
-   ? officialIds.length+' '+(officialIds.length===1?'oficial':'oficiais')+
-    ' e '+authorIds.length+' '+(authorIds.length===1?'autoral relacionada.':'autorais relacionadas.')
-   : 'Itens oficiais da banca para responder nesta tela.';
-  offer(authorIds.length?'Praticar oficiais e autorais':'Praticar questões oficiais',description,
-   [...officialIds,...authorIds]);
- }
- offer('Praticar caso compartilhado','Julgue itens sobre o mesmo cenário. A correção aparece após cada resposta.',
-  loggedIn&&!seenByContest.has(exam.id)?[]:sharedCasePracticeIds(pool,seen),'aprendizagem');
  toggle('qs-suggestions',list.childElementCount>0);
 }
 // Itens de Finanças cujo cálculo é o centro e o método é periférico ao programa (edital 15.2.4, Cargo 1): tarifa em duas partes,
@@ -624,9 +608,14 @@ function start(recommended, directedMode='aprendizagem',sessionMeta={}){
  if(!directed&&availableCount<n&&!window.confirm('Há '+availableCount+' questões para esta seleção. Iniciar com essa quantidade?'))return;
  const selection=$('qs-unidade').value;
  const unitId=scope==='single'&&!directed?(singleSubjectRanges.get(selection)?.unitId??null):null;
+ let ids=directed?recommended:choose(Math.min(n,availableCount),pool);
+ if(!directed&&selected('qs-mode')==='aprendizagem'){
+  const seen=new Set([...answeredQuestionIds(contest().id),...(seenByContest.get(contest().id)||[])]);
+  ids=includeSharedCase(ids,pool,seen);
+ }
  const c=contest(),sessionId=sessionMeta.weeklyCumulative
   ?'simulado-cumulativo-'+sessionMeta.weekStart+'-'+recommended.length+'-'+id():id();
- session={version:1,id:sessionId,concursoId:c.id,concursoName:c.nome,directed,mode:directed?directedMode:selected('qs-mode'),scope:directed||custom?'mixed':scope,subjectId:!directed&&selected('qs-scope')==='single'?$('qs-materia').value:null,unitId,questionSelection:!directed&&scope==='single'?(selected('qs-content-filter')||'algorithm'):'algorithm',...sessionMeta,startedAt:new Date().toISOString(),finishedAt:null,ids:keepCasesTogether(groupSimuladoBySubject(directed?recommended:choose(Math.min(n,availableCount),pool),(directed?directedMode:selected('qs-mode'))==='simulado',sessionMeta.cguPartById||sessionMeta.partById)),answers:[]};
+ session={version:1,id:sessionId,concursoId:c.id,concursoName:c.nome,directed,mode:directed?directedMode:selected('qs-mode'),scope:directed||custom?'mixed':scope,subjectId:!directed&&selected('qs-scope')==='single'?$('qs-materia').value:null,unitId,questionSelection:!directed&&scope==='single'?(selected('qs-content-filter')||'algorithm'):'algorithm',...sessionMeta,startedAt:new Date().toISOString(),finishedAt:null,ids:keepCasesTogether(groupSimuladoBySubject(ids,(directed?directedMode:selected('qs-mode'))==='simulado',sessionMeta.cguPartById||sessionMeta.partById)),answers:[]};
  storeWrite();toggle('qs-config',false);toggle('qs-play',true);toggle('qs-summary',false);playing(true);render();readingStart();scheduleMorningReview();status(session.morningReview?'Revisão iniciada. Até 30 minutos, com correção ao final.':session.cguGeneralDiagnostic||session.camaraDivulgacaoSimulado?'Simulado iniciado. Correção ao final; tempo de referência: 5 horas.':'Bateria iniciada. Respostas registradas após cada envio.');
 }
 // Simulado: agrupa os itens por matéria (e por parte, no simulado geral da CGU), na ordem em que cada grupo aparece,
@@ -637,8 +626,21 @@ function groupSimuladoBySubject(ids,isSimulado,partById){
  for(const id of ids){const k=keyOf(id);if(!groups.has(k)){groups.set(k,[]);order.push(k);}groups.get(k).push(id);}
  return order.flatMap(k=>groups.get(k));
 }
+// Promove um caso elegível sem ampliar a bateria ou trocar a distribuição por matéria.
+function includeSharedCase(ids,pool,seen){
+ const group=sharedCasePracticeIds(pool,seen);
+ if(!group.length||group.length>ids.length)return ids;
+ const byId=new Map(pool.map(q=>[q.id,q]));
+ const subject=byId.get(group[0]).subjectId,groupIds=new Set(group);
+ if(group.some(id=>byId.get(id).subjectId!==subject))return ids;
+ const missing=group.filter(id=>!ids.includes(id));
+ const replacements=ids.filter(id=>!groupIds.has(id)&&byId.get(id)?.subjectId===subject&&!caseKey(byId.get(id))).slice(-missing.length);
+ if(!missing.length||replacements.length!==missing.length)return ids;
+ const replacementById=new Map(replacements.map((id,index)=>[id,missing[index]]));
+ return ids.map(id=>replacementById.get(id)||id);
+}
 function keepCasesTogether(ids){
- const caseOf=id=>data.map.get(id)?.caseId||null,orderOf=id=>{const n=data.map.get(id)?.caseOrder;return Number.isInteger(n)?n:0;};
+ const caseOf=id=>caseKey(data.map.get(id)),orderOf=id=>{const n=data.map.get(id)?.caseOrder;return Number.isInteger(n)?n:0;};
  const byCase=new Map(),placed=new Set(),out=[];
  for(const id of ids){const c=caseOf(id);if(!c)continue;if(!byCase.has(c))byCase.set(c,[]);byCase.get(c).push(id);}
  for(const id of ids){
@@ -650,8 +652,8 @@ function keepCasesTogether(ids){
  return out;
 }
 function caseProgress(q){
- if(!q?.caseId)return '';
- const siblings=session.ids.filter(id=>data.map.get(id)?.caseId===q.caseId);
+ const key=caseKey(q);if(!key)return '';
+ const siblings=session.ids.filter(id=>caseKey(data.map.get(id))===key);
  return siblings.length>1?' · caso compartilhado: item '+(siblings.indexOf(q.id)+1)+' de '+siblings.length:'';
 }
 function question(){return session?.mode==='avaliacao'?session.questions?.[session.answers.length]:data.map.get(session.ids[session.answers.length]);}
@@ -677,7 +679,7 @@ function render(){
  if(!session)return;if(session.answers.length>=session.ids.length){void finish();return;}
  const q=question();if(!q){status('Questão indisponível. Encerre esta bateria.');return;}
  $('qs-number').textContent='Questão '+(session.answers.length+1)+' / '+session.ids.length;
- $('qs-context').textContent=(session.cguPartById?.[q.id]||q.examPart||'')+' · '+(q.unitName||q.subjectName||q.subjectId)+(session.cguGeneralDiagnostic||session.camaraDivulgacaoSimulado?' · '+Math.floor((Date.now()-Date.parse(session.startedAt))/60000)+' / 300 min':'')+caseProgress(q);
+ $('qs-context').textContent=(session.cguPartById?.[q.id]||q.examPart||'')+' · '+(q.unitName||q.subjectName||q.subjectId)+(session.cguGeneralDiagnostic||session.camaraDivulgacaoSimulado?' · '+Math.floor((Date.now()-Date.parse(session.startedAt))/60000)+' / 300 min':'')+caseProgress(q)+(q.origin==='real'?' · Oficial':q.origin==='inedita'?' · Autoral':'');
  const levels={'muito-facil':'muito fácil',facil:'fácil',media:'média',dificil:'difícil','muito-dificil':'muito difícil'};
  $('qs-question-difficulty').textContent=q.estimatedDifficulty?'Dificuldade estimada: '+(levels[q.estimatedDifficulty]||q.estimatedDifficulty):'Dificuldade não classificada';
  $('qs-progress-bar').style.width=(100*session.answers.length/session.ids.length)+'%';questionStatement($('qs-statement'),q);
@@ -922,8 +924,18 @@ function scheduleMorningReview(){
 }
 function resume(){
  const key=localStorage.getItem(ACTIVE),s=storeRead().find(x=>x.id===key&&!x.finishedAt);
- if(!s||(s.mode==='avaliacao'?(!Array.isArray(s.questions)||!s.assessmentSessionId):!s.ids.every(x=>data.map.has(x))))return;
- session=s;if([...$('qs-concurso').options].some(o=>o.value===s.concursoId)) $('qs-concurso').value=s.concursoId;updateSubjects();toggle('qs-config',false);toggle('qs-play',true);playing(true);render();readingStart();scheduleMorningReview();status('Bateria anterior retomada.');
+ if(!s)return;
+ const retiredId='cam-da-l033-008-prazo-recursal-recebimento-autos';
+ const canRetire=s.concursoId==='camara-2026'&&['aprendizagem','reteste'].includes(s.mode)&&!data.map.has(retiredId);
+ if(s.mode==='avaliacao'?(!Array.isArray(s.questions)||!s.assessmentSessionId):!s.ids.every(x=>data.map.has(x)||(canRetire&&x===retiredId)))return;
+ const ids=canRetire?s.ids.filter((x,i)=>x!==retiredId||i<s.answers.length):s.ids;
+ const removed=ids.length!==s.ids.length;
+ if(removed&&!ids.length){status('A questão incompleta foi retirada. Você pode montar outra bateria.');return;}
+ session=removed?{...s,ids}:s;
+ if(removed)storeWrite();
+ if([...$('qs-concurso').options].some(o=>o.value===s.concursoId)) $('qs-concurso').value=s.concursoId;
+ updateSubjects();toggle('qs-config',false);toggle('qs-play',true);playing(true);render();readingStart();scheduleMorningReview();
+ status(removed?'Bateria retomada sem a questão incompleta. Suas respostas foram preservadas.':'Bateria anterior retomada.');
 }
 function exportJson(){
  if(!session)return;const obj={...session,answers:session.answers.map(({synced,...a})=>a)},u=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'})),a=elem('a');a.href=u;a.download='bateria-'+session.concursoId+'-'+session.id+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1500);

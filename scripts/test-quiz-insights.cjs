@@ -333,7 +333,17 @@ statementRenderer(card,camaraPool.find(q=>q.origin==='inedita'));
 assert.ok(card.textContent.trim());
 assert.notEqual(card.textContent,linkedOfficials[0].statement);
 assert.equal(card.children.length,0,'limpa o link ao mostrar o item autoral');
-const sharedCasePracticeIds=getFunction(quizSource,'sharedCasePracticeIds','renderSuggestions');
+const caseFunctions=quizSource.slice(quizSource.indexOf('function caseKey('),quizSource.indexOf('function renderSuggestions('));
+const groupFunction=quizSource.slice(quizSource.indexOf('function includeSharedCase('),quizSource.indexOf('function keepCasesTogether('));
+const {sharedCasePracticeIds,includeSharedCase}=vm.runInNewContext(caseFunctions+groupFunction+';({sharedCasePracticeIds,includeSharedCase})');
+const groupedPool=[
+ {id:'a',subjectId:'s1'},{id:'b',subjectId:'s2'},{id:'c',subjectId:'s1'},
+ {id:'case-1',subjectId:'s1',caseId:'k'},{id:'case-2',subjectId:'s1',caseId:'k'}
+];
+assert.deepEqual(Array.from(includeSharedCase(['a','b','c'],groupedPool,new Set())),['case-1','b','case-2']);
+assert.deepEqual(Array.from(includeSharedCase(['a','b'],groupedPool,new Set())),['a','b']);
+assert.deepEqual(Array.from(includeSharedCase(['a','b','c'],groupedPool,new Set(['case-1']))),['a','b','c']);
+assert.ok(!/Praticar caso compartilhado|Praticar oficiais e autorais|Praticar questões oficiais/.test(quizSource));
 for(const caseId of ['autotutela-vantagem-mensal','fiscalizacao-limpeza-dedicacao-exclusiva','orcamento-ponte-financiamento-e-execucao','orcamento-camara-auditorio-e-veto','orca-ampl-votacao-comissao']){
  const items=camaraPool.filter(q=>q.calibration?.caseId===caseId);
  const otherSeenIds=camaraPool.filter(q=>q.calibration?.caseId!==caseId).map(q=>q.id);

@@ -191,11 +191,12 @@ function updateChapterDisplay(){
  const questionCount=available().filter(q=>q.subjectId===$('qs-materia').value&&range?.ids.has(q.articleId)).length;
  const articleId=chapterIds[value-1],article=articleId?manifest.get(articleId):null;
  const chapterName=article?.tituloExibicao||article?.titulo||'';
- const title=chapterName?' Capítulo '+value+': '+chapterName+'.':'';
+ const title=chapterName?' '+chapterName+'.':'';
  const omitted=unmappedChapterQuestions
-  ?' '+unmappedChapterQuestions+' questão(ões) sem capítulo no catálogo ficaram fora do recorte.':'';
- $('qs-capitulo-description').textContent='Capítulos 1 a '+value+' incluídos, inclusive.'+
-  title+' '+questionCount+' questão(ões) revisada(s) disponível(is) até aqui.'+omitted;
+  ?' '+unmappedChapterQuestions+' sem capítulo definido, fora da seleção.':'';
+ const rangeLabel=value===1?'Capítulo 1':'Capítulos 1 a '+value;
+ const countLabel=questionCount===1?'1 questão disponível':questionCount+' questões disponíveis';
+ $('qs-capitulo-description').textContent=rangeLabel+' · '+countLabel+'.'+title+omitted;
 }
 function updateUnits(){
  const subjectId=$('qs-materia').value,examId=contest()?.id;
@@ -283,7 +284,7 @@ function availability(){
   :'Ainda não há questões disponíveis para esta seleção.';
  if(focused&&!chapterIds.length)$('qs-availability').textContent='Esta matéria ainda não tem capítulos registrados no catálogo editorial.';
  const contentFilter=scopedSelection?(selected('qs-content-filter')||'algorithm'):'algorithm';
- if(scopedSelection&&contentFilter==='unanswered')$('qs-content-filter-description').textContent='Filtra questões sem resposta nem exposição registradas no histórico consultado. Isso não significa que entraram recentemente no catálogo.';
+ if(scopedSelection&&contentFilter==='unanswered')$('qs-content-filter-description').textContent='Questões que ainda não aparecem no seu histórico.';
  else if(scopedSelection&&contentFilter==='retests'){
   $('qs-content-filter-description').textContent='Filtra itens ainda não expostos de conceitos liberados pela fila de revisão sincronizada.';
   if(!n){
@@ -1208,7 +1209,7 @@ async function init(){
   const generalCount=data.questions.filter(q=>!q.learningTrack&&!['supplemental-post-edital','retirada-escopo-cgu','reservada-simulado-cgu'].includes(q.practiceStatus)).length;
   const learningCount=data.questions.filter(q=>q.learningTrack==='aprendizagem-orcamento-camara-2026').length;
   $('qs-pool').options[0].textContent='Banco geral ('+generalCount+')';
-  $('qs-pool').options[1].textContent='Aprendizagem: Orçamento, capítulos 1–8 ('+learningCount+')';
+  $('qs-pool').options[1].textContent='Orçamento · capítulos 1–8 ('+learningCount+')';
   $('qs-pool').options[1].disabled=learningCount===0;
   try{const m=await fetch('manifest.json').then(r=>r.ok?r.json():[]);manifest=new Map(m.filter(x=>x.articleId).map(x=>[x.articleId,x]));}catch{}
   const catalogResponse=await fetch('data/catalogo-materias-por-concurso.json',{cache:'no-store'});

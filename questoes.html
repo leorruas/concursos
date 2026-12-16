@@ -239,43 +239,58 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 
 
 /* Montagem da bateria: conteúdo, formato e ação, nesta ordem. */
-.questoes-page #qs-config{padding:35px 40px}
-.questoes-page .qs-builder-intro{margin:0 0 26px}
+.questoes-page #qs-config{padding:clamp(16px,3.8vw,32px);container-type:inline-size;container-name:battery}
+.questoes-page .qs-builder-intro{margin:0 0 18px}
 .questoes-page .qs-builder-intro h2{font-size:1.48rem;margin:0 0 6px}
 .questoes-page .qs-builder-intro p{margin:0;font-size:.86rem;line-height:1.5;color:var(--muted)}
-.questoes-page .qs-builder-section{padding:24px 0 28px;border-top:1px solid color-mix(in srgb,var(--text) 17%,transparent)}
-.questoes-page .qs-builder-heading{display:flex;align-items:baseline;gap:17px;margin-bottom:20px}
+.questoes-page .qs-builder-section{padding:18px 0 22px;border-top:1px solid color-mix(in srgb,var(--text) 17%,transparent)}
+.questoes-page .qs-builder-heading{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
 .questoes-page .qs-builder-heading>span{color:var(--muted);font:500 .73rem 'IBM Plex Mono',monospace}
 .questoes-page .qs-builder-heading h3{margin:0 0 3px;font-size:1.08rem;letter-spacing:-.02em;font-weight:630;color:var(--text)}
 .questoes-page .qs-builder-heading p{margin:0;color:var(--muted);font-size:.8rem;line-height:1.5}
 .questoes-page .qs-contest-selector{max-width:360px;margin:0 0 22px}
-.questoes-page .qs-builder-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 25px;align-items:start}
-.questoes-page .qs-builder-section[aria-labelledby="qs-content-title"]>.qs-builder-fields{grid-template-columns:minmax(200px,.8fr) minmax(0,1.4fr)}
-.questoes-page #qs-config .qs-field{min-width:0;gap:9px}
+.questoes-page .qs-builder-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px;align-items:start}
+.questoes-page .qs-builder-section[aria-labelledby="qs-content-title"]>.qs-builder-fields{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}
+.questoes-page #qs-config .qs-field{min-width:0;gap:6px}
 .questoes-page #qs-config .qs-label{font:500 .72rem 'IBM Plex Mono',monospace;letter-spacing:.02em;line-height:1.5;color:var(--muted)}
 .questoes-page #qs-config fieldset.qs-field{border:0;min-width:0;margin:0;padding:0}
-.questoes-page #qs-config fieldset.qs-field legend{padding:0 0 9px}
+.questoes-page #qs-config fieldset.qs-field legend{padding:0 0 6px}
 .questoes-page #qs-config .qs-field select,.questoes-page #qs-config .qs-field input[type=number]{min-height:45px;box-sizing:border-box;padding:10px 12px;border:1px solid color-mix(in srgb,var(--text) 25%,transparent);border-radius:5px;background:var(--bg);color:var(--text);font-size:.9rem}
-.questoes-page #qs-config .qs-scope-options{display:grid;grid-template-columns:repeat(3,minmax(150px,max-content));gap:7px}
-.questoes-page #qs-config .qs-scope-options label{justify-content:center;padding:8px 14px;min-width:150px;min-height:45px;font-size:.8rem;line-height:1.3;text-align:center}
+.questoes-page #qs-config .qs-field select{appearance:none;-webkit-appearance:none;max-width:100%;padding-inline-end:34px;text-overflow:ellipsis;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14'%3E%3Cpath d='m3 5 4 4 4-4' fill='none' stroke='%23777' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+ background-repeat:no-repeat;background-position:right 11px center}
+.questoes-page #qs-config .qs-field select:disabled{opacity:.6}
+.questoes-page #qs-config .qs-scope-options,
+.questoes-page #qs-config .qs-content-filter-options,
+.questoes-page #qs-config .qs-mode-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.questoes-page #qs-config .qs-scope-options label,
+.questoes-page #qs-config .qs-content-filter-options label,
+.questoes-page #qs-config .qs-mode-options label{box-sizing:border-box;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.questoes-page #qs-config .qs-mode-options label:has(input:disabled){opacity:.6;cursor:not-allowed}
+.questoes-page .qs-option-copy{display:grid;min-width:0;gap:2px}
+.questoes-page .qs-option-copy strong{font-weight:600}
+.questoes-page .qs-option-copy small{font-size:.75rem;color:var(--muted);line-height:1.35}
+@media(forced-colors:active){.questoes-page #qs-config .qs-field select{appearance:auto;-webkit-appearance:auto;background-image:none}}
+.questoes-page #qs-config .qs-scope-options label{justify-content:flex-start;padding:8px 10px;min-height:45px;font-size:.8rem;line-height:1.3;text-align:start}
 .questoes-page #qs-config .qs-scope-options input{margin:0}
-.questoes-page #qs-config .qs-specific-range{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 25px}
+.questoes-page #qs-config .qs-specific-range{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px}
 .questoes-page #qs-config .qs-specific-range:has(> [hidden]:first-child):has(> [hidden]:last-child){display:none}
 .questoes-page #qs-config .qs-content-filter{grid-column:1/-1}
-.questoes-page #qs-config .qs-content-filter-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .questoes-page #qs-config .qs-content-filter-options label{align-items:flex-start;min-width:0;font-size:.74rem;line-height:1.3}
 .questoes-page #qs-config #qs-content-filter-description{margin:2px 0 0}
 .questoes-page #qs-config .qs-chapter-field{grid-column:auto;align-items:stretch}
-.questoes-page #qs-config .qs-chapter-picker{width:100%;max-width:100%;grid-template-columns:34px minmax(50px,1fr) 34px 47px}
-.questoes-page #qs-config .qs-chapter-caption{max-width:none}
+.questoes-page #qs-config .qs-chapter-picker{width:100%;max-width:100%;grid-template-columns:34px minmax(0,1fr) 34px 47px}
+.questoes-page #qs-config .qs-chapter-caption{max-width:none;margin-block:6px 0;font-size:.78rem;line-height:1.45}
 .questoes-page #qs-config #qs-custom-wrap{grid-column:1/-1}
 .questoes-page #qs-config #qs-custom{grid-template-columns:repeat(2,minmax(0,1fr))}
 .questoes-page #qs-config .qs-mode-field{grid-column:1/-1}
-.questoes-page #qs-config .qs-count-row{min-height:45px}
-.questoes-page #qs-config .qs-count-row input{max-width:76px;min-width:60px}
+.questoes-page #qs-config .qs-count-row{display:grid;grid-template-columns:minmax(0,1fr) 66px;min-height:45px}
+.questoes-page #qs-config .qs-preset{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));min-width:0;gap:5px}
+.questoes-page #qs-config .qs-preset button{min-width:0}
+.questoes-page #qs-config .qs-count-row input{max-width:100%;min-width:0}
 .questoes-page #qs-config .qs-preset button{min-height:45px;padding:9px;border-radius:5px;font-size:.9rem}
-.questoes-page #qs-config .qs-mode-field .qs-options label{font-size:.8rem;line-height:1.4;min-height:45px;padding:10px 14px;max-width:100%;white-space:normal}
-.questoes-page .qs-builder-footer{display:flex;justify-content:space-between;align-items:center;gap:14px 20px;flex-wrap:wrap;padding-top:22px;border-top:1px solid color-mix(in srgb,var(--text) 22%,transparent)}
+.questoes-page #qs-config .qs-mode-field .qs-options label{font-size:.8rem;line-height:1.4;min-height:45px;padding:9px 10px;max-width:100%;white-space:normal}
+.questoes-page .qs-builder-footer{display:flex;justify-content:space-between;align-items:center;gap:14px 20px;flex-wrap:wrap;padding-top:16px;border-top:1px solid color-mix(in srgb,var(--text) 22%,transparent)}
 .questoes-page .qs-builder-footer #qs-availability{margin:0;flex:1 1 240px;max-width:50ch;font-size:.86rem;line-height:1.5;color:var(--text)}
 .questoes-page .qs-builder-footer .qs-actions{margin:0;justify-content:flex-end}
 .questoes-page #qs-recommended{
@@ -291,14 +306,21 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
  .questoes-page #qs-recommended{align-items:stretch;flex-direction:column;padding:17px 19px}
  .questoes-page #qs-recommended .qs-button{width:100%}
 
- .questoes-page .qs-builder-fields,.questoes-page .qs-builder-section[aria-labelledby="qs-content-title"]>.qs-builder-fields,.questoes-page #qs-config .qs-specific-range{grid-template-columns:1fr;gap:19px}
- .questoes-page #qs-config .qs-scope-options{grid-template-columns:1fr}
- .questoes-page #qs-config .qs-scope-options label{justify-content:flex-start;text-align:left}
- .questoes-page #qs-config .qs-content-filter-options{grid-template-columns:1fr}
- .questoes-page #qs-config #qs-custom{grid-template-columns:1fr}
+ .questoes-page .qs-builder-fields,.questoes-page .qs-builder-section[aria-labelledby="qs-content-title"]>.qs-builder-fields,.questoes-page #qs-config .qs-specific-range{grid-template-columns:minmax(0,1fr);gap:14px}
+ .questoes-page #qs-config #qs-custom{grid-template-columns:minmax(0,1fr)}
  .questoes-page .qs-builder-footer{flex-direction:column;align-items:stretch}
+ .questoes-page .qs-builder-footer #qs-availability{flex:0 1 auto}
  .questoes-page .qs-builder-footer .qs-actions{flex-direction:column;align-items:stretch}
  .questoes-page .qs-builder-footer #qs-start{width:100%}
+}
+@container battery (max-width:680px){
+ .questoes-page .qs-scope-field{grid-column:1/-1}
+ .questoes-page #qs-config .qs-collection-field{grid-column:1/-1}
+}
+@container battery (max-width:375px){
+ .questoes-page #qs-config .qs-content-filter-options,
+ .questoes-page #qs-config .qs-mode-options{grid-template-columns:minmax(0,1fr)}
+ .questoes-page #qs-config .qs-scope-options label{padding-inline:7px}
 }
 </style>
 </head>
@@ -314,11 +336,11 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 <section class="qs-panel" id="qs-config" hidden>
 <div class="qs-contest-selector"><label class="qs-field" for="qs-concurso"><span class="qs-label">Concurso</span><select id="qs-concurso"></select></label></div>
 <section id="qs-suggestions" aria-labelledby="qs-suggestions-heading" hidden><h2 id="qs-suggestions-heading">Baterias sugeridas</h2><div class="qs-suggestion-list" id="qs-suggestion-list"></div><div class="qs-divider"></div></section>
-<div class="qs-builder-intro"><h2>Montar bateria</h2><p>Escolha a coleção, o conteúdo e depois como quer praticar.</p></div>
+<div class="qs-builder-intro"><h2>Montar bateria</h2><p>Escolha o que você quer praticar.</p></div>
 <section class="qs-builder-section" aria-labelledby="qs-content-title">
-<div class="qs-builder-heading"><span aria-hidden="true">01</span><div><h3 id="qs-content-title">Conteúdo</h3><p>Defina o concurso e as matérias da bateria.</p></div></div>
+<div class="qs-builder-heading"><span aria-hidden="true">01</span><div><h3 id="qs-content-title">Conteúdo</h3><p>Matérias e capítulos da bateria.</p></div></div>
 <div class="qs-builder-fields">
-<label class="qs-field" for="qs-pool"><span class="qs-label">Coleção de questões</span><select id="qs-pool"><option value="geral">Banco geral</option><option value="aprendizagem">Aprendizagem: Orçamento, capítulos 1–8</option></select></label>
+<label class="qs-field qs-collection-field" for="qs-pool"><span class="qs-label">Coleção de questões</span><select id="qs-pool"><option value="geral">Banco geral</option><option value="aprendizagem">Orçamento · capítulos 1–8</option></select></label>
 <fieldset class="qs-field qs-scope-field" id="qs-scope-field"><legend class="qs-label">Matérias</legend><div class="qs-options qs-scope-options">
 <label><input type="radio" name="qs-scope" value="mixed" checked> Todas as matérias</label>
 <label><input type="radio" name="qs-scope" value="custom"> Combinar matérias</label>
@@ -334,24 +356,24 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 <input id="qs-capitulo" type="range" min="1" max="1" step="1" value="1" aria-describedby="qs-capitulo-description">
 <button type="button" class="qs-chapter-step" id="qs-capitulo-next" aria-label="Aumentar capítulo">+</button>
 <output for="qs-capitulo" id="qs-capitulo-value">1</output>
-</div><p class="qs-chapter-caption" id="qs-capitulo-description" aria-live="polite">Capítulos do início até o limite escolhido, inclusive.</p>
+</div><p class="qs-chapter-caption" id="qs-capitulo-description" aria-live="polite">Inclui os capítulos do início até o limite escolhido.</p>
 <select id="qs-unidade" hidden aria-hidden="true" tabindex="-1"></select>
 </div>
 </div>
 <fieldset class="qs-field qs-conditional qs-content-filter" id="qs-content-filter-wrap" hidden><legend class="qs-label" id="qs-content-filter-title">Questões desta matéria</legend><div class="qs-options qs-content-filter-options">
-<label><input type="radio" name="qs-content-filter" value="unanswered" checked> Só questões novas para mim (padrão)</label>
+<label><input type="radio" name="qs-content-filter" value="unanswered" checked> Só questões que não vi</label>
 <label><input type="radio" name="qs-content-filter" value="algorithm"> Pelo algoritmo</label>
-<label><input type="radio" name="qs-content-filter" value="retests"> Só retestes (conceitos já estudados)</label>
+<label><input type="radio" name="qs-content-filter" value="retests"> Só retestes</label>
 </div><p class="qs-chapter-caption" id="qs-content-filter-description" aria-live="polite">O algoritmo continua escolhendo a bateria como de costume.</p></fieldset></div></section>
 <section class="qs-builder-section" aria-labelledby="qs-practice-title">
 <div class="qs-builder-heading"><span aria-hidden="true">02</span><div><h3 id="qs-practice-title">Formato da bateria</h3><p>Escolha a quantidade, dificuldade e momento da correção.</p></div></div>
 <div class="qs-builder-fields">
 <div class="qs-field" id="qs-count-field"><label class="qs-label" for="qs-count">Quantidade de questões</label><div class="qs-count-row"><div class="qs-preset" id="qs-presets" role="group" aria-label="Quantidade de questões"><button type="button" data-count="10" aria-pressed="true">10</button><button type="button" data-count="20" aria-pressed="false">20</button><button type="button" data-count="30" aria-pressed="false">30</button></div><input type="number" min="1" max="100" step="1" value="10" id="qs-count" aria-label="Quantidade personalizada"></div></div>
 <label class="qs-field" id="qs-difficulty-field" for="qs-difficulty-filter"><span class="qs-label">Dificuldade</span><select id="qs-difficulty-filter"><option value="">Todas as dificuldades</option><option value="muito-facil">Muito fácil</option><option value="facil">Fácil</option><option value="media">Média</option><option value="dificil">Difícil</option><option value="muito-dificil">Muito difícil</option></select></label>
-<fieldset class="qs-field qs-mode-field"><legend class="qs-label">Modalidade</legend><div class="qs-options">
-<label><input type="radio" name="qs-mode" value="aprendizagem" checked> Aprendizagem · correção imediata</label>
-<label><input type="radio" name="qs-mode" value="reteste"> Reteste · conceito estudado em questão diferente</label>
-<label><input type="radio" name="qs-mode" value="avaliacao" disabled> Avaliação independente · sem consulta e correção ao final</label>
+<fieldset class="qs-field qs-mode-field"><legend class="qs-label">Modalidade</legend><div class="qs-options qs-mode-options">
+<label><input type="radio" name="qs-mode" value="aprendizagem" checked> <span class="qs-option-copy"><strong>Aprendizagem</strong><small>Correção imediata</small></span></label>
+<label><input type="radio" name="qs-mode" value="reteste"> <span class="qs-option-copy"><strong>Reteste</strong><small>Questão diferente sobre o mesmo conceito</small></span></label>
+<label><input type="radio" name="qs-mode" value="avaliacao" disabled> <span class="qs-option-copy"><strong>Avaliação independente</strong><small>Sem consulta, correção ao final</small></span></label>
 </div><p class="qs-chapter-caption" id="qs-mode-description">Resolva e veja a explicação após cada resposta.</p>
 <div class="qs-field" id="qs-assessment-options" hidden><label class="qs-label" for="qs-assessment-pool">Bateria inédita</label><select id="qs-assessment-pool"><option value="cpl-distribuida">Constitucional e Processo Legislativo · 100 itens</option><option value="etica-decoro">Ética e Decoro Parlamentar · 100 itens</option></select><p class="qs-chapter-caption">A disponibilidade é confirmada na versão autenticada conforme a calibração e a exposição anterior. A bateria só é corrigida depois do envio final.</p></div>
 </fieldset>

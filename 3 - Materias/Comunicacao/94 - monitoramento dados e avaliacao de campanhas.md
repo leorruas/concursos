@@ -39,6 +39,8 @@ A AMEC distingue **outputs, out-takes, outcomes e impact**. O [material de plane
 
 A **AMEC atualizou os Princípios de Barcelona para a versão 4.0 em 2025**. Eles defendem objetivos claros e mensuráveis, avaliação em todas as etapas, uso de métodos qualitativos e quantitativos apropriados, consideração de públicos e contexto e reporte de **outputs, outcomes e impacto**. A ideia essencial é que comunicação não deve ser julgada apenas por volume de produção e exposição.
 
+**Um atalho que a AMEC rejeita:** a equivalência de valor publicitário (*advertising value equivalent*, AVE) estima quanto custaria comprar como anúncio o espaço ocupado por uma matéria. Isso não mostra se a cobertura foi positiva, compreendida ou teve efeito. A versão 4.0 pede medidas válidas nos canais relevantes e transparência sobre dados, métodos e tecnologia. [Princípios de Barcelona 4.0, AMEC](https://amecorg.com/wp-content/uploads/2025/06/Barcelona-Principles-V4.0-eBook-Finalv-compressed.pdf)
+
 **Atenção histórica:** AMEC Integrated Evaluation Framework e Princípios de Barcelona são instrumentos relacionados, mas não são a mesma lista de categorias. Os Princípios definem orientações; o framework organiza operacionalmente planejamento e avaliação. A versão 4.0 não transforma exemplos antigos em falsos por mera mudança de redação, mas a versão citada importa quando se pergunta pelo texto normativo da associação.
 
 ## Indicadores por etapa: o mesmo painel não responde todas as perguntas
@@ -63,7 +65,7 @@ A **AMEC atualizou os Princípios de Barcelona para a versão 4.0 em 2025**. Ele
 
 **Exemplo:** um teste indica 40% de respostas corretas antes e 55% depois da campanha. Houve aumento de **15 pontos percentuais**, equivalente a **37,5% de aumento relativo** sobre a taxa inicial. É incorreto dizer que a compreensão aumentou “15%” sem esclarecer a unidade. O aumento pode ter relação com a campanha, mas **não comprova sua causalidade exclusiva**.
 
-**Outro exemplo:** duas campanhas apresentam CTR de 2%, mas uma alcança cidadãos que procuram instrução e outra usuários sem necessidade do serviço. Métricas com nomes idênticos podem esconder diferenças de população e pertinência.
+**Outro exemplo:** duas campanhas apresentam taxa de cliques (CTR, *click-through rate*) de 2%, mas uma alcança cidadãos que procuram instrução e outra usuários sem necessidade do serviço. Métricas com nomes idênticos podem esconder diferenças de população e pertinência.
 
 Comparações exigem cautela com **sazonalidade, mudanças de plataforma, definição de evento, janela de atribuição, qualidade da amostra, dispositivos, registros duplicados, fatores externos e alterações do serviço**.
 
@@ -92,6 +94,8 @@ O acompanhamento eficaz define antes da execução **responsável, indicador, fr
 ## Causalidade: monitorar, estimar e atribuir
 
 **Correlação:** duas medidas variam juntas. **Causalidade:** uma alteração produz efeito sobre outra sob determinada estrutura de condições. **Atribuição:** tentativa de estimar a parcela ou natureza da mudança explicada pela intervenção. **Contribuição:** reconhecer que a comunicação pode ser uma entre várias causas do resultado.
+
+O **contrafactual** é o resultado que se esperaria sem a campanha. Um pré-teste descreve o ponto de partida, mas não representa automaticamente esse cenário: o serviço pode ter mudado de qualquer maneira.
 
 Uma comparação **antes/depois sem grupo comparável** pode indicar mudança, mas não descarta sazonalidade, mudanças operacionais, cobertura jornalística ou efeitos de outras campanhas. Uma diferença entre regiões também pode refletir características distintas dos públicos.
 
@@ -157,7 +161,7 @@ A **LGPD** exige finalidade, necessidade, adequação, transparência, seguranç
 
 O [caderno original CESPE/UnB de Correios 2011, cargo 28, Publicidade e Propaganda](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf), foi confrontado com o [gabarito definitivo oficial](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/Gab_Definitivo_ECT11_028_83.PDF). **Item 81: Certo**, reconhece que a avaliação de campanha precisa examinar **recepção** e não somente produção/veiculação. **Item 84: Errado**, transforma a utilidade de pré-testar ideias e conceitos em exigência de avaliação necessariamente padronizada, com pré-teste obrigatório. A palavra que determina a resposta não é “pré-teste”, mas a **universalidade da prescrição**.
 
-**Consequência para a wiki:** ao revisar um plano de avaliação, perguntar se o indicador mede atividade, exposição, recepção ou resultado. Pré-testes podem ser apropriados, mas o método deve depender da pergunta, do risco, dos recursos e do contexto; a existência de uma técnica não prova que ela seja obrigatória em toda campanha. Esses são **itens reais**, distintos dos três C/E inéditos já apresentados nesta nota.
+**Como aplicar na prova:** ao revisar um plano de avaliação, perguntar se o indicador mede atividade, exposição, recepção ou resultado. Pré-testes podem ser apropriados, mas o método deve depender da pergunta, do risco, dos recursos e do contexto; a existência de uma técnica não prova que ela seja obrigatória em toda campanha. Esses são **itens reais**, distintos dos três C/E inéditos já apresentados nesta nota.
 
 A ligação para a prova consta no [[4 - Projetos/camara-2026/Indice de questoes reais Cebraspe|índice de questões reais]], junto com os dez itens 81–90 agora verificados individualmente. **Limite:** a prova é de 2011; não se deve inferir, apenas a partir desses dois itens, a distribuição atual de temas ou regras jurídicas da Câmara.
 

@@ -14,7 +14,7 @@ updated: 2026-12-12
 
 **Situação:** a Câmara quer ampliar o uso de informações sobre audiências públicas. Uma equipe sugere simplesmente anunciar mais. Outra pergunta se os cidadãos conseguem encontrar o serviço, se entendem sua utilidade, quanto tempo precisam investir, se os canais funcionam e quais barreiras impedem a participação. O segundo diagnóstico expressa uma visão mais ampla de **marketing como criação e entrega de valor**, que envolve a oferta, as condições de acesso, o relacionamento e a comunicação.
 
-A [American Marketing Association (AMA)](https://www.ama.org/the-definition-of-marketing-what-is-marketing/) define marketing como atividade, conjunto de instituições e processos voltados à **criação, comunicação, entrega e troca de ofertas de valor** para clientes, parceiros e a sociedade. Nessa formulação, marketing é mais amplo que publicidade ou vendas: contempla decisões sobre necessidades, ofertas, públicos, canais e relações.
+A [American Marketing Association (AMA)](https://www.ama.org/the-definition-of-marketing-what-is-marketing/) define marketing como atividade, conjunto de instituições e processos voltados à **criação, comunicação, entrega e troca de ofertas de valor** para compradores, clientes, parceiros e a sociedade em geral. Nessa formulação, marketing é mais amplo que publicidade ou vendas: contempla decisões sobre necessidades, ofertas, públicos, canais e relações.
 
 **Troca (exchange)** é processo em que partes fornecem algo de valor uma à outra para satisfazer necessidades ou desejos. **Transação** é um episódio ou realização específica de troca, em determinadas condições; **relacionamento** supõe continuidade de interações e compromissos ao longo do tempo. **Valor percebido** é avaliação, pelo destinatário, da relação entre benefícios e sacrifícios, inclusive não monetários. A entrega de valor não se reduz a mensagens que prometem benefícios: depende da experiência real da oferta.
 
@@ -109,7 +109,7 @@ A taxonomia tratada na [seção 1.4 de *Principles of Marketing* (OpenStax)](htt
 
 **Marketing versus societal:** marketing orientado às necessidades do público pode não considerar plenamente externalidades e consequências para terceiros. A perspectiva societal incorpora **interesses coletivos de longo prazo**, além do atendimento individual e dos objetivos da organização.
 
-**Marketing societal versus marketing social:** *societal marketing* é **orientação filosófica de gestão** que inclui o bem-estar social nas decisões de mercado. *Social marketing* é aplicação de princípios de marketing para **estimular comportamentos de benefício social**, em tradições associadas a Kotler e Zaltman. Uma campanha de vacinação pode ser ação de marketing social; isso não significa que “societal” e “social” sejam nomes intercambiáveis.
+**Marketing societal versus marketing social:** *societal marketing* é **orientação filosófica de gestão** que inclui o bem-estar social nas decisões de mercado. *Social marketing* é aplicação de princípios de marketing para **estimular comportamentos de benefício social**, em tradições associadas a Kotler e Zaltman. Por exemplo, uma empresa pode mudar embalagem e distribuição para reduzir resíduos sem piorar o acesso: isso ilustra uma decisão societal. Uma campanha para aumentar a devolução de medicamentos vencidos, com pontos de coleta mais convenientes, pode ser marketing social: o comportamento é o alvo, não apenas a divulgação. Nenhum dos dois é sinônimo de postar em redes sociais.
 
 ## Mercados, consumidores e públicos
 
@@ -119,7 +119,7 @@ A taxonomia tratada na [seção 1.4 de *Principles of Marketing* (OpenStax)](htt
 
 **Mercado consumidor versus mercado organizacional:** no primeiro, compradores adquirem para uso pessoal ou doméstico; no segundo, organizações adquirem bens ou serviços para operação, revenda ou transformação. Essa distinção não deve ser transposta literalmente à participação democrática.
 
-**Segmentação** divide um universo em grupos; **targeting** seleciona grupos prioritários; **posicionamento** define percepção pretendida. A teoria STP está desenvolvida no [[3 - Materias/Comunicacao/85 - publico alvo e segmentacao publicitaria|Público-alvo e segmentação publicitária: bases, seleção e limites]].
+**Segmentação** divide um universo em grupos; **targeting** seleciona grupos prioritários; **posicionamento** define percepção pretendida. A sequência STP (*segmentation, targeting, positioning*) está desenvolvida no [[3 - Materias/Comunicacao/85 - publico alvo e segmentacao publicitaria|Público-alvo e segmentação publicitária: bases, seleção e limites]].
 
 ## Aplicação à Câmara: valor público e finalidade constitucional
 

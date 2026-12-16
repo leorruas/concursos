@@ -41,9 +41,9 @@ Pré-requisitos: [[3 - Materias/Comunicacao/54 - riscos prevencao e diagnostico 
 
 ### CDC/CERC: ritmo da comunicação de emergências
 
-O **Crisis and Emergency Risk Communication (CERC)**, dos **Centers for Disease Control and Prevention (CDC)**, foi elaborado para **emergências e situações de risco**, especialmente em saúde pública e desastres. A [edição de 2012](https://stacks.cdc.gov/view/cdc/22159) apresenta cinco fases da comunicação: pré-crise, evento inicial, manutenção, resolução e avaliação. A [introdução revista em 2018, p. 5](https://stacks.cdc.gov/view/cdc/120677/cdc_120677_DS1.pdf#page=5) descreve quatro momentos: preparação, início, manutenção e recuperação. Nessa versão, avaliar a comunicação é um objetivo de todos os momentos. Durante uma interrupção, por exemplo, a equipe pode acompanhar as dúvidas sobre o canal alternativo e corrigir a orientação enquanto o serviço ainda está indisponível.
+O **Crisis and Emergency Risk Communication (CERC)**, dos **Centers for Disease Control and Prevention (CDC)**, foi elaborado para **emergências e situações de risco**, especialmente em saúde pública e desastres. A [edição de 2012](https://stacks.cdc.gov/view/cdc/22159) apresenta cinco fases da comunicação: pré-crise, evento inicial, manutenção, resolução e avaliação. A [introdução revista em 2018, p. 5](https://stacks.cdc.gov/view/cdc/120677/cdc_120677_DS1.pdf#page=5) descreve quatro momentos: preparação, início, manutenção e resolução. Nessa versão, avaliar a comunicação é um objetivo de todos os momentos. Durante uma interrupção, por exemplo, a equipe pode acompanhar as dúvidas sobre o canal alternativo e corrigir a orientação enquanto o serviço ainda está indisponível.
 
-**Preparação:** organizar contatos, responsabilidades, mensagens testadas, parceiros e porta-vozes. **Inicial:** reconhecer o que aconteceu, orientar ações de proteção, indicar fontes confiáveis. **Manutenção:** atualizar fatos, corrigir rumores, orientar grupos específicos e responder dúvidas. **Resolução:** explicar consequências, reparos e aprendizados. **Avaliação:** verificar eficácia das mensagens durante e após a crise.
+**Preparação:** organizar contatos, responsabilidades, mensagens testadas, parceiros e porta-vozes. **Inicial:** reconhecer o que aconteceu, orientar ações de proteção, indicar fontes confiáveis. **Manutenção:** atualizar fatos, corrigir rumores, orientar grupos específicos e responder dúvidas. **Resolução:** explicar consequências, reparos e aprendizados. **Avaliação ao longo de todo o processo:** verificar se as orientações chegam, são compreendidas e permitem agir. Na edição de 2012, a avaliação também aparece como fase formal de fechamento.
 
 A aplicação de princípios CERC a um órgão brasileiro pode ser útil, mas **não os torna obrigação legal universal**.
 
@@ -72,9 +72,11 @@ A avaliação considera também **histórico de crises semelhantes** e **reputa�
 | Postura | Finalidade | Estratégias típicas | Limite |
 | :--- | :--- | :--- | :--- |
 | **Negar (*deny*)** | Romper vínculo entre acusação e instituição quando não sustentado | Negação factual, contestação de acusação ou indicação de agente externo com prova | Negar fato comprovado não protege credibilidade |
-| **Atenuar (*diminish*)** | Reduzir responsabilidade percebida ou gravidade atribuída | Explicação de falta de controle, justificativa factual | Minimizar dano efetivo pode agravar o problema |
+| **Atenuar (*diminish*)** | Reduzir responsabilidade percebida ou gravidade atribuída | Alegação de controle limitado (*excuse*) reduz a responsabilidade atribuída; justificativa (*justification*) procura reduzir a gravidade percebida | Minimizar dano efetivo pode agravar o problema |
 | **Reconstruir (*rebuild*)** | Reparar relação quando responsabilidade é elevada | Desculpas com reconhecimento adequado, compensação e reparo | Discurso sem ação corretiva não repara o prejuízo |
 | **Reforçar (*bolstering*)** | Remeter a aspectos positivos e relações já existentes | Recordar contribuições, reconhecer colaboradores, indicar condição de vítima quando cabível | Geralmente **suplementar**, não resposta principal substitutiva |
+
+**Não confunda:** *excuse* é uma estratégia de atenuação; *apology* é um pedido de desculpas com reconhecimento da responsabilidade, uma estratégia de reconstrução.
 
 **Escolha contextual:** quanto maior a responsabilidade atribuída e a ameaça reputacional, maior a pertinência de respostas **acomodativas e reparadoras**. Contudo, não existe fórmula universal “vítima = negar, acidental = justificar, prevenível = desculpar-se”, independente do histórico e da prova. A SCCT organiza **hipóteses sobre reação dos públicos**, não concede licença para ocultar danos.
 
@@ -171,25 +173,13 @@ Quando há incidente envolvendo dados pessoais, por exemplo, as normas aplicáve
 
 **Gabarito: Certo.** Coombs destaca a proteção e as necessidades dos afetados como prioridade ética. **Mecanismo:** finalidade e ordem de prioridades.
 
-**Item 2, inédito, reformulado em 11/11/2026:** “Na SCCT de Coombs, uma crise inicialmente classificada como acidental pode apresentar ameaça reputacional ampliada quando há histórico de crises semelhantes ou relacionamento anterior desfavorável com os públicos.”
+**Item 2, inédito:** “Na SCCT de Coombs, uma crise inicialmente classificada como acidental pode apresentar ameaça reputacional ampliada quando há histórico de crises semelhantes ou relacionamento anterior desfavorável com os públicos.”
 
-**Gabarito: Certo.** A responsabilidade inicialmente atribuída é apenas um dos fatores de avaliação. **Histórico de crises** e **reputação relacional anterior** podem intensificar a ameaça. **Mecanismo:** associação entre tipo inicial de crise e fatores de agravamento, sem transformá-los em prova de culpa jurídica. Este item **substitui** a antiga questão 2, cujo enunciado sobre a confusão entre os grupos da SCCT e as fases de Fink duplicava praticamente a questão 2 do artigo 54. O histórico da substituição está registrado neste comentário; ambas as versões são **exercícios autorais inéditos**, não questões reais da Cebraspe.
+**Gabarito: Certo.** A responsabilidade inicialmente atribuída é apenas um dos fatores de avaliação. **Histórico de crises** e **reputação relacional anterior** podem intensificar a ameaça. **Mecanismo:** associação entre tipo inicial de crise e fatores de agravamento, sem transformá-los em prova de culpa jurídica.
 
 **Item 3, inédito:** “Uma declaração inicial pode informar a interrupção já confirmada, indicar alternativas para os afetados e distinguir a causa ainda desconhecida, em conformidade com os princípios de rapidez e precisão do CERC.”
 
 **Gabarito: Certo.** Comunicar o confirmado e reconhecer a incerteza permite ação sem especulação. **Mecanismo:** aplicação contextual, sem transformar rapidez em obrigação de inventar resposta.
-
-## Auditoria cruzada de questões: Coombs, Fink e CERC (11/11/2026)
-
-O confronto com o [artigo de Coombs (2007)](https://doi.org/10.1057/palgrave.crr.1550049) confirma três elementos da **ameaça reputacional** na SCCT: **atribuição inicial de responsabilidade**, **histórico de crises semelhantes** e **reputação relacional anterior**. Os dois últimos elementos podem elevar a ameaça percebida e devem ser considerados na escolha de resposta. Isso **não é uma determinação automática de culpa jurídica**. As categorias vítima, acidental e prevenível são agrupamentos de responsabilidade, e não fases temporais.
-
-A sistematização posterior de Coombs de [*Ongoing Crisis Communication*, capítulo 1 (SAGE, 2023)](https://au.sagepub.com/sites/default/files/upm-assets/120143_book_item_120143.pdf), descreve as **quatro fases de Fink (1986)**: prodrômica, aguda, crônica e resolução. A conferência foi feita pelo texto extraído do capítulo; a captura visual de página não pôde ser concluída. O artigo **54** já exercita especificamente a troca indevida dessas fases por grupos da SCCT, motivo pelo qual o item 2 desta nota foi **substituído por outra fronteira conceitual**, relativa aos intensificadores.
-
-A [página oficial do CDC sobre comunicação em emergências (CERC)](https://www.cdc.gov/radiation-emergencies/php/communication-resources/cerc-rad.html) distingue **be first** e **be right**, orientando divulgar rapidamente fatos **confirmados**, declarar o que permanece **desconhecido** e explicar alternativas práticas para proteger as pessoas. Os seis princípios CERC são recomendações de órgão norte-americano em contexto de emergência, não normas gerais obrigatórias para todas as publicações da Câmara. **Rapidez não é autorização para especulação**.
-
-**Gabaritos desta versão, examinados individualmente:** **1 Certo**: informação instrutiva e de adaptação atende às necessidades prioritárias dos afetados; **2 Certo, substituído**: histórico e relacionamento negativo podem intensificar a ameaça de crise inicialmente acidental; **3 Certo**: declaração inicial pode comunicar o fato confirmado, orientar pessoas e reconhecer causa desconhecida. A sequência **C, C, C** é consequência dos três enunciados desta versão, não alteração silenciosa de gabarito. O item 2 anterior era **Errado** e permanece identificável acima pelo registro da substituição.
-
-**Escopo pendente:** o conjunto completo de estratégias de resposta da SCCT, a íntegra da obra de Fink, o cotejo das recomendações do CDC com o contexto jurídico brasileiro e testes de leitura, links e GitHub Pages ainda não foram certificados. **Status: Corrigido no recorte de Coombs/Fink/CERC e dos três itens, não certificado integralmente.**
 
 ## Aplicação discursiva e heurísticas
 

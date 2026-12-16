@@ -191,7 +191,7 @@ A prova FGV da ALE-RO de 2026 já cobrou diretamente a Lei nº 15.263/2025 e uso
 
 O edital exige linguagem simples e o Manual da Câmara. Os itens seguintes são exercícios originais, **não questões históricas da banca**, e devem ser cotejados com a redação normativa e os critérios técnicos aplicáveis.
 
-**Da norma à prática.** A [Lei nº 15.263/2025](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm) institui a política nacional. Na Câmara, o [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html) prioriza linguagem simples para tornar o processo legislativo acessível (art. 9º, § 2º). O [Manual de Patrícia Roedel](https://www2.camara.leg.br/comunicacao/assessoria-de-imprensa/releases/18-11-24-edicoes-camara-lanca-manual-de-linguagem-simples) orienta como planejar, desenvolver e testar o texto; não substitui a lei.
+**Da norma à prática.** A [Lei nº 15.263/2025](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm), art. 5º, XVII, liga a redação acessível aos requisitos da Lei Brasileira de Inclusão. Na Câmara, o [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html), art. 9º, § 2º, prioriza linguagem simples para tornar o processo legislativo acessível. O [Manual de Patrícia Roedel](https://www2.camara.leg.br/comunicacao/assessoria-de-imprensa/releases/18-11-24-edicoes-camara-lanca-manual-de-linguagem-simples) ajuda a organizar e testar o texto. Nenhuma dessas medidas de redação, sozinha, garante que os controles da página possam ser operados.
 
 **Caso: convite para audiência pública.** Antes de escrever, defina a tarefa do público: encontrar data e horário, saber como participar e localizar o canal de inscrição. Ponha essas informações primeiro, preserve as condições de participação e teste com usuários: peça que encontrem a inscrição sem ajuda, em vez de perguntar apenas se o texto está claro. Depois revise o que causou dúvida. Se o botão de inscrição não puder ser acionado por teclado, há uma barreira de acessibilidade mesmo que o convite seja claro.
 
@@ -200,7 +200,7 @@ O edital exige linguagem simples e o Manual da Câmara. Os itens seguintes são 
 - **Item 3.** Em um botão com ícone cuja função é realizar busca, um nome acessível que descreva a ação pode ser mais útil do que a descrição meramente visual do desenho. **Certo.** Para elemento funcional, a finalidade deve ser comunicada ao usuário.
 - **Item 4.** Uma imagem puramente decorativa deve sempre receber texto alternativo extenso para satisfazer a acessibilidade. **Errado.** Conteúdo decorativo pode ser marcado de modo a não gerar descrição desnecessária para tecnologias assistivas, conforme o contexto técnico.
 
-**Remissões:** [[3 - Materias/Comunicacao/75 - linguagem simples tecnicas compreensao e limites|Princípios e verificação]], [[3 - Materias/Comunicacao/76 - manual de linguagem simples patricia roedel planejamento desenvolvimento e avaliacao|Manual de Linguagem Simples da Câmara]] e [[3 - Materias/Comunicacao/114 - producao digital responsividade acessibilidade e formatos|Produção digital acessível]]. **Limite:** este mapa não substitui a leitura do Manual nem a consulta à edição aplicável da norma técnica para certificar conformidade.
+**Remissões:** [[3 - Materias/Comunicacao/75 - linguagem simples tecnicas compreensao e limites|Princípios e verificação]], [[3 - Materias/Comunicacao/76 - manual de linguagem simples patricia roedel planejamento desenvolvimento e avaliacao|Manual de Linguagem Simples da Câmara]] e [[3 - Materias/Comunicacao/114 - producao digital responsividade acessibilidade e formatos|Produção digital acessível]] para aplicar os critérios durante a montagem e a publicação da página. Para observar pessoas tentando concluir uma tarefa, siga para [[3 - Materias/Comunicacao/77 - usabilidade metodos tecnicas e avaliacao|Usabilidade: métodos, técnicas e avaliação]]. **Limite:** este mapa não substitui a leitura do Manual nem a consulta à edição aplicável da norma técnica para certificar conformidade.
 <!-- /concurso -->
 
 ## Relações com outros temas
@@ -241,7 +241,7 @@ O edital exige linguagem simples e o Manual da Câmara. Os itens seguintes são 
 - Lei nº 15.263/2025, Política Nacional de Linguagem Simples.
 - Lei nº 13.146/2015, art. 63, Lei Brasileira de Inclusão.
 - W3C, Web Content Accessibility Guidelines (WCAG) 2.2.
-- ABNT NBR 17225:2025, Acessibilidade em conteúdo e aplicações web — Requisitos.
+- [ABNT NBR 17225:2025, Acessibilidade em conteúdo e aplicações web — Requisitos](https://abnt.org.br/lancamento-da-abnt-nbr-17225/).
 - Governo Digital, eMAG versão 3.1.
 - Governo Digital/ENAP, orientações sobre texto alternativo e imagens acessíveis.
 

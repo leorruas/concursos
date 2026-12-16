@@ -20,7 +20,7 @@ updated: 2026-12-11
 
 **Limite de escopo:** a ISO fornece definição e quadro de avaliação, mas não obriga que todo produto tenha um único valor de sucesso, um número fixo de participantes ou uma metodologia universal de coleta. O método deve ser definido conforme objetivo da avaliação.
 
-Esta nota é um aprofundamento de métodos de usabilidade para o edital da Câmara. [[3 - Materias/Comunicacao/76 - manual de linguagem simples patricia roedel planejamento desenvolvimento e avaliacao|Patricia Roedel]] aborda especificamente a avaliação de textos de linguagem simples; [[3 - Materias/Comunicacao/10 - linguagem simples|Linguagem simples e acessibilidade]] detalha acessibilidade digital no percurso da Câmara.
+O [edital da Câmara](https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/arquivos-2025/edital-1-analista-legislativo-especialidades) pede conceito e técnicas de usabilidade em Comunicação Social, item 10.2. A definição da ISO é uma referência; o edital não nomeia essa norma nesse item. [[3 - Materias/Comunicacao/76 - manual de linguagem simples patricia roedel planejamento desenvolvimento e avaliacao|Patricia Roedel]] aborda especificamente a avaliação de textos de linguagem simples; [[3 - Materias/Comunicacao/10 - linguagem simples|Linguagem simples e acessibilidade]] detalha acessibilidade digital no percurso da Câmara.
 
 ## Estrutura interna da definição ISO: distinguir as dimensões
 
@@ -84,7 +84,7 @@ As dimensões se relacionam, mas não se substituem. Uma página de linguagem si
 
 ## Indicadores: o que cada número permite afirmar
 
-**Taxa de conclusão correta:** tarefas concluídas corretamente divididas pelas tentativas observadas, para a unidade de análise definida.
+**Taxa de conclusão correta:** tarefas concluídas corretamente divididas pelas tentativas observadas, para a unidade de análise definida. Defina se a tarefa feita com ajuda conta como sucesso e mostre essa categoria separadamente. Se oito de doze chegaram ao resultado, mas três precisaram de uma dica, o sucesso sem ajuda foi de cinco em doze. Usar oito em doze para descrever autonomia esconderia a barreira.
 
 **Exemplo com uma tarefa hipotética:** dez pessoas tentam localizar a pauta de uma audiência. Sete chegam à pauta correta, duas abrem uma pauta desatualizada e uma desiste: **7 de 10 (70%)** concluíram corretamente. Se cinco declaram satisfação, são **5 de 10 (50%)** na pergunta aplicada. Ambas descrevem aquele teste, não toda a população. Sem medir tempo ou outro recurso e relacioná-lo ao resultado, não dá para concluir quanto a tarefa foi eficiente. Quem encontrou uma pauta errada em poucos segundos não teve sucesso.
 
@@ -116,7 +116,7 @@ No portal legislativo, um aviso “nenhum resultado encontrado” sem orientaç�
 
 A leitura de **Patricia Roedel** distingue avaliação de compreensão textual e usabilidade. **Teste de compreensão** pergunta se alguém entendeu o conteúdo; **teste de usabilidade** observa se consegue localizar informação ou realizar tarefa. **Fórmulas de leiturabilidade**, como Flesch, estimam características superficiais do texto, não a interpretação real. **Inspeção** utiliza critérios e experiência profissional.
 
-**Caso:** pessoa encontra o andamento do projeto em poucos segundos, mas afirma que o parecer aprovado tornou o projeto lei. O desempenho de navegação pode ser eficiente, enquanto a compreensão da informação está errada. Investigar apenas tempo para clicar não revela esse problema.
+**Caso:** pessoa encontra o andamento do projeto em poucos segundos, mas afirma que o parecer aprovado tornou o projeto lei. Se a tarefa era só localizar a página, a navegação teve êxito. Se a tarefa era dizer o que aconteceu com o projeto, achar a página não basta: a resposta foi incorreta. O tempo, sozinho, não prova nem compreensão nem eficiência na tarefa completa.
 
 Outro caso: pessoa entende integralmente um aviso que recebeu por e-mail, mas não encontra a mesma informação no portal. A compreensão textual está adequada; a encontrabilidade do sistema permanece problemática.
 
@@ -174,4 +174,4 @@ No [caderno oficial CNMP 2023, Cargo 3](https://cdn.cebraspe.org.br/concursos/cn
 - NIELSEN NORMAN GROUP. *Usability Testing 101*. https://www.nngroup.com/articles/usability-testing-101/.
 - ROEDEL, Patricia. *Manual de Linguagem Simples: como planejar, desenvolver e testar textos que funcionam*. Edições Câmara, 2024. https://www.gov.br/gestao/pt-br/acesso-a-informacao/estrategia-e-governanca/estrutura-de-governanca/Manualdelinguagemsimples_comoplanejardesenvolveretestartextosquefuncionam.pdf.
 
-**Limites:** a definição normativa é da ISO 9241-11; exemplos, classificações de métodos e instrumentos têm origem em literatura de usabilidade e pesquisa, não representam regra administrativa específica da Câmara. A observação de poucos participantes não prova representatividade estatística. Publicar a nota não comprova estudo ou retenção.
+**Limites:** a definição normativa é da ISO 9241-11; exemplos, classificações de métodos e instrumentos têm origem em literatura de usabilidade e pesquisa, não representam regra administrativa específica da Câmara. A observação de poucos participantes pode revelar barreiras concretas, mas não informa, por si só, quantas pessoas terão a mesma dificuldade.

@@ -415,6 +415,10 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 <footer class="qs-footer">
 <p id="qs-sync" role="status" aria-live="polite">Seu histórico não é publicado no repositório de questões.</p>
 <button class="qs-button secondary" id="qs-sync-retry" type="button" hidden>Tentar sincronizar novamente</button>
+<p class="qs-note" id="qs-sync-ledger" hidden></p>
+<button class="qs-button secondary" id="qs-sync-reverify" type="button" hidden>Reenviar respostas sem confirmação</button>
+<button class="qs-button secondary" id="qs-export-pending" type="button" hidden>Exportar respostas pendentes</button>
+<label class="qs-note" id="qs-import-pending-wrap" hidden>Importar respostas salvas em outro endereço (arquivo exportado) <input type="file" id="qs-import-pending" accept="application/json,.json"></label>
 </footer>
 </div>
 <script src="web/16-study-nav.js" defer></script>

@@ -48,13 +48,24 @@ function playing(on){document.body.classList.toggle('qs-is-playing',on);}
 const status=t=>{$('qs-status').textContent=t;};
 const selected=name=>document.querySelector('input[name="'+name+'"]:checked')?.value||$(name)?.value||'';
 function storeRead(){try{const x=JSON.parse(localStorage.getItem(STORE)||'[]');return Array.isArray(x)?x:[];}catch{return [];}}
+// Mantém as 50 sessões mais recentes, mas nunca descarta uma sessão que ainda tenha resposta sem
+// confirmação do servidor ou conclusão de simulado a enviar: cortar ali apagava a fila pendente.
+function keepRecentSessions(all){
+ const recent=new Set(all.slice(-50));
+ return all.filter(s=>recent.has(s)||
+  (s.mode!=='avaliacao'&&(s.answers||[]).some(a=>a.mode!=='avaliacao'&&!a.serverConfirmedAt))||
+  (s.mode==='simulado'&&s.finishedAt&&!s.completionSynced));
+}
 function storeWrite(){
  if(!session)return;
  const all=storeRead(),previous=all.find(x=>x.id===session.id);
- const synced=new Set((previous?.answers||[]).filter(a=>a.synced).map(a=>a.id));
- for(const answer of session.answers||[])if(synced.has(answer.id))answer.synced=true;
+ const saved=new Map((previous?.answers||[]).filter(a=>a.synced).map(a=>[a.id,a]));
+ for(const answer of session.answers||[]){
+  const stored=saved.get(answer.id);if(!stored)continue;
+  answer.synced=true;if(stored.serverConfirmedAt)answer.serverConfirmedAt=stored.serverConfirmedAt;
+ }
  const next=all.filter(x=>x.id!==session.id);next.push(session);
- localStorage.setItem(STORE,JSON.stringify(next.slice(-50)));localStorage.setItem(ACTIVE,session.id);
+ localStorage.setItem(STORE,JSON.stringify(keepRecentSessions(next)));localStorage.setItem(ACTIVE,session.id);
 }
 function id(){
  if(globalThis.crypto?.randomUUID)return crypto.randomUUID();
@@ -103,11 +114,13 @@ function quizArticleLink(articleId,section,contestId){
 function quizArticleName(articleId){
  const m=manifest.get(articleId);return m?.tituloExibicao||m?.titulo||'Artigo de estudo';
 }
+// Recebe só IDs que o servidor confirmou no corpo da resposta (ver confirmedQuizAttemptIds).
 function markSynced(attemptIds){
- const ids=new Set(attemptIds),all=storeRead();let matched=false;
- for(const row of all)for(const a of row.answers||[])if(ids.has(a.id)){a.synced=true;matched=true;}
- if(matched)localStorage.setItem(STORE,JSON.stringify(all.slice(-50)));
- if(session)for(const a of session.answers||[])if(ids.has(a.id))a.synced=true;
+ const ids=new Set(attemptIds),all=storeRead(),at=Date.now();let matched=false;
+ for(const row of all)for(const a of row.answers||[])if(ids.has(a.id)){a.synced=true;a.serverConfirmedAt=at;matched=true;}
+ if(matched)localStorage.setItem(STORE,JSON.stringify(keepRecentSessions(all)));
+ if(session)for(const a of session.answers||[])if(ids.has(a.id)){a.synced=true;a.serverConfirmedAt=at;}
+ renderSyncLedger();
 }
 
 function shuffle(a){let x=a.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
@@ -764,7 +777,7 @@ async function sync(a){
  if(!privateOrigin||!loggedIn)return;
  try{
   await postQuizAttempts([a]);
-  $('qs-sync').textContent='Resposta sincronizada no histórico privado.';
+  $('qs-sync').textContent='Resposta confirmada pelo servidor no histórico privado.';
   // Se uma resposta anterior ficou para trás, o servidor voltou a responder: envia as pendentes sem esperar um clique.
   if(pendingQuizAnswers().length>0)void syncPending();
   else toggle('qs-sync-retry',false);
@@ -784,7 +797,9 @@ function answer(ev){
   ?{responseMs,id:id(),sessionId:session.assessmentSessionId,concursoId:session.concursoId,questionId:q.id,answer:blank?null:v,
     confidence:blank?'unknown':$('qs-insecure').checked?'insecure':'secure',mode:'avaliacao',answeredAt:Date.now(),synced:false}
   :{responseMs,consulted:$('qs-consulted').checked,feedbackBefore:$('qs-feedback-before').checked,id:id(),sessionId:session.id,concursoId:session.concursoId,questionId:q.id,subjectId:q.subjectId,conceptId:q.conceptId||null,mechanism:q.mechanism||null,mode:session.mode,answer:blank?null:v,correctAnswer:q.correctAnswer,result:blank?'blank':v===q.correctAnswer?'correct':'incorrect',confidence:blank?'unknown':$('qs-insecure').checked?'insecure':'secure',answeredAt:Date.now(),synced:false};
- session.answers.push(a);storeWrite();if(session.mode!=='avaliacao')sync(a);
+ session.answers.push(a);storeWrite();
+ if(session.mode!=='avaliacao'){if(privateOrigin)sync(a);else describePublicStorage();}
+ renderSyncLedger();
  document.querySelectorAll('input[name="qs-answer"]').forEach(e=>e.disabled=true);
  $('qs-insecure').disabled=true;$('qs-consulted').disabled=true;$('qs-feedback-before').disabled=true;
  // Preserva a alternativa escolhida para o leitor comparar com o gabarito.
@@ -962,6 +977,7 @@ function pendingQuizAnswers(){
   .filter(answer=>!answer.synced&&answer.mode!=='avaliacao');
 }
 function showSyncFailure(error,count){
+ renderSyncLedger();
  if(error.message==='Sessão GitHub expirada.'){
   showSyncLogin('A sessão GitHub expirou. '+count+' resposta(s) continuam salvas neste navegador e aguardam envio.','Entrar novamente para sincronizar');
   return;
@@ -976,7 +992,19 @@ function showSyncFailure(error,count){
 // Falhas passageiras do servidor (5xx) ou da rede são repetidas antes de aparecerem como erro.
 // O envio é idempotente: o D1 usa a chave usuário + tentativa, então repetir não duplica respostas.
 const QUIZ_SYNC_RETRY_MS=[1500,4000];
+// HTTP 2xx não basta: só conta como gravada a tentativa que o servidor confirma no corpo.
+// Aceito: {ok:true, attemptIds:[...]} (IDs presentes no D1 depois da gravação, inclusive as que já
+// estavam lá) ou, no formato anterior, {ok:true, received:N} com N igual ao número enviado e sem recusas.
+function confirmedQuizAttemptIds(payload,sentIds){
+ if(!payload||typeof payload!=='object'||payload.ok!==true)return [];
+ const sent=new Set(sentIds);
+ if(Array.isArray(payload.attemptIds))return [...new Set(payload.attemptIds.filter(x=>typeof x==='string'&&sent.has(x)))];
+ const rejected=Array.isArray(payload.rejected)?payload.rejected.length:0;
+ if(Number.isInteger(payload.received)&&payload.received===sentIds.length&&rejected===0)return sentIds.slice();
+ return [];
+}
 async function postQuizAttempts(attempts){
+ const sentIds=attempts.map(a=>a.id);
  const body=JSON.stringify({version:1,attempts:attempts.map(quizSyncAttempt)});
  let r;
  for(let attempt=0;;attempt++){
@@ -991,22 +1019,41 @@ async function postQuizAttempts(attempts){
  }
  if(r.status===401){loggedIn=false;throw Error('Sessão GitHub expirada.');}
  if(!r.ok)throw Error('HTTP '+r.status);
- markSynced(attempts.map(a=>a.id));
- try{localStorage.setItem('concursos-quiz-sincronizado',String(Date.now()));}catch{}
+ let payload=null;try{payload=await r.json();}catch{}
+ const confirmed=confirmedQuizAttemptIds(payload,sentIds);
+ if(confirmed.length)markSynced(confirmed);
+ if(confirmed.length)try{localStorage.setItem('concursos-quiz-sincronizado',String(Date.now()));}catch{}
+ if(confirmed.length<sentIds.length){
+  const error=Error('o servidor respondeu sem confirmar '+(sentIds.length-confirmed.length)+' resposta(s)');
+  error.unconfirmed=sentIds.length-confirmed.length;throw error;
+ }
+ return confirmed.length;
+}
+// No GitHub Pages o localStorage pertence a outro endereço: o login no Worker não enxerga estas respostas.
+function describePublicStorage(){
+ const pending=pendingQuizAnswers().length;
+ $('qs-sync').textContent=pending
+  ?'Endereço público (GitHub Pages): '+pending+' resposta(s) estão salvas só neste endereço. Entrar no ambiente autenticado não as leva junto: exporte as respostas pendentes e importe o arquivo depois do login.'
+  :'Endereço público (GitHub Pages): as respostas ficam só neste endereço e não vão para o histórico privado. Para registrar no histórico, treine no ambiente autenticado.';
+ renderSyncLedger();
 }
 async function auth(){
  const link=$('qs-login');
  link.href=WORKER+'/v1/login/github?return=%2Fquestoes.html';
  link.textContent=privateOrigin?'Entrar ou renovar sessão GitHub':'Abrir ambiente autenticado';
  toggle('qs-login',true);
- if(!privateOrigin){$('qs-sync').textContent='GitHub Pages: gravação somente neste navegador. Use o ambiente autenticado para sincronizar.';return;}
+ if(!privateOrigin){describePublicStorage();return;}
  try{const r=await fetch('/v1/session',{credentials:'same-origin',cache:'no-store'});loggedIn=r.ok;}catch{loggedIn=false;}
  if(!loggedIn){
   const pending=pendingQuizAnswers().length;
-  showSyncLogin(pending?'Sessão GitHub necessária. '+pending+' resposta(s) continuam salvas neste navegador e aguardam envio.':'Sem login, respostas ficam apenas neste navegador.');return;
+  showSyncLogin(pending?'Sessão GitHub necessária. '+pending+' resposta(s) continuam salvas neste navegador e aguardam envio.':'Sem login, respostas ficam apenas neste navegador.');renderSyncLedger();return;
  }
  toggle('qs-login',true);toggle('qs-sync-retry',false);
- $('qs-sync').textContent='GitHub conectado. As respostas serão gravadas no banco privado.';
+ const waiting=pendingQuizAnswers().length;
+ $('qs-sync').textContent=waiting
+  ?'GitHub conectado. '+waiting+' resposta(s) deste navegador ainda aguardam confirmação do servidor.'
+  :'GitHub conectado. Novas respostas só contam como gravadas quando o servidor confirma.';
+ renderSyncLedger();
  await Promise.all([
   loadAuthenticatedCatalog('/v1/study/cgu-catalog','cgu-2026').then(()=>{cguCatalogLoaded=true;})
    .catch(()=>{$('qs-sync').textContent='GitHub conectado. O acervo privado de questões da CGU está indisponível.';}),
@@ -1069,16 +1116,117 @@ async function syncPending(){
   }
   $('qs-sync').textContent=incomplete?'As respostas continuam guardadas. Tente sincronizar de novo para abrir a revisão privada.':
    completions.length?'Simulado sincronizado. A revisão privada está disponível em Meus resultados.':
-   pending.length+' resposta(s) pendentes sincronizadas no histórico privado.';
+   pending.length+' resposta(s) pendentes enviadas e confirmadas pelo servidor.';
   toggle('qs-sync-retry',incomplete);
  }catch(error){
   if(!loggedIn&&pendingQuizAnswers().length===0)showSyncLogin(
    'Entre com o GitHub para sincronizar a conclusão e abrir a revisão privada.');
   else showSyncFailure(error,pendingQuizAnswers().length||pending.length);
- }finally{syncPendingRunning=false;retry.disabled=false;retry.textContent='Tentar sincronizar novamente';
+ }finally{syncPendingRunning=false;retry.disabled=false;retry.textContent='Tentar sincronizar novamente';renderSyncLedger();
   if(syncPendingAgain){syncPendingAgain=false;void syncPending();}}
 }
 $('qs-sync-retry').addEventListener('click',()=>void syncPending());
+// O que existe neste navegador, separado do que o servidor confirmou.
+// "Sem confirmação": marcadas como enviadas por versões anteriores, que confiavam só no HTTP 2xx.
+function localQuizLedger(){
+ const answers=storeRead().flatMap(s=>s.mode==='avaliacao'?[]:(s.answers||[])).filter(a=>a.mode!=='avaliacao');
+ const confirmed=answers.filter(a=>a.synced&&a.serverConfirmedAt).length;
+ const unverified=answers.filter(a=>a.synced&&!a.serverConfirmedAt).length;
+ return {saved:answers.length,confirmed,unverified,pending:answers.length-confirmed-unverified};
+}
+function renderSyncLedger(){
+ const box=$('qs-sync-ledger');if(!box)return;
+ const l=localQuizLedger();
+ box.hidden=!l.saved;
+ box.textContent=l.saved?'Neste navegador ('+location.host+'): '+l.saved+' resposta(s) salvas · '+l.confirmed+' confirmadas pelo servidor · '+l.pending+' pendentes'+
+  (l.unverified?' · '+l.unverified+' marcadas como enviadas sem confirmação do servidor':'')+'.':'';
+ const reverify=$('qs-sync-reverify');
+ reverify.hidden=!(privateOrigin&&loggedIn&&l.unverified>0);
+ reverify.textContent='Reenviar '+l.unverified+' resposta(s) sem confirmação';
+ toggle('qs-export-pending',!privateOrigin&&l.pending>0);
+ toggle('qs-import-pending-wrap',privateOrigin&&loggedIn);
+}
+// Reenvio seguro: o Worker grava por (usuário, tentativa), então o que já estiver no banco não duplica.
+function requeueUnconfirmedAnswers(){
+ if(!privateOrigin||!loggedIn)return;
+ const all=storeRead();let count=0;
+ for(const s of all)if(s.mode!=='avaliacao')for(const a of s.answers||[])
+  if(a.synced&&!a.serverConfirmedAt&&a.mode!=='avaliacao'){a.synced=false;count++;}
+ if(!count)return;
+ localStorage.setItem(STORE,JSON.stringify(all));
+ if(session)for(const a of session.answers||[])if(a.synced&&!a.serverConfirmedAt)a.synced=false;
+ $('qs-sync').textContent='Reenviando '+count+' resposta(s) para o servidor confirmar…';
+ void syncPending();
+}
+$('qs-sync-reverify').addEventListener('click',requeueUnconfirmedAnswers);
+const PENDING_EXPORT_FORMAT='concursos-quiz-respostas-pendentes';
+function exportPendingAnswers(){
+ const attempts=pendingQuizAnswers().map(({synced,serverConfirmedAt,...a})=>a);
+ if(!attempts.length){status('Não há respostas pendentes neste endereço.');return;}
+ const file={format:PENDING_EXPORT_FORMAT,version:1,exportedAt:new Date().toISOString(),sourceOrigin:location.origin,attempts};
+ const u=URL.createObjectURL(new Blob([JSON.stringify(file,null,2)],{type:'application/json'})),a=elem('a');
+ a.href=u;a.download='respostas-pendentes-'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1500);
+ status('Arquivo com '+attempts.length+' resposta(s) baixado neste aparelho. Nada foi apagado daqui. Depois do login, use “Importar respostas” no ambiente autenticado.');
+}
+$('qs-export-pending').addEventListener('click',exportPendingAnswers);
+const IMPORTABLE_MODES=new Set(['aprendizagem','reteste','simulado']);
+// Valida cada tentativa contra o catálogo carregado. Não completa campos ausentes, não troca gabarito
+// e não substitui tentativa que já existe neste navegador.
+function validateImportedAttempts(file,knownIds,now=Date.now()){
+ const accepted=[],rejected=[];
+ if(!file||file.format!==PENDING_EXPORT_FORMAT||file.version!==1||!Array.isArray(file.attempts))
+  return {accepted,rejected,invalidFile:'arquivo em formato desconhecido'};
+ if(file.attempts.length>2000)return {accepted,rejected,invalidFile:'arquivo com mais de 2000 respostas'};
+ const seen=new Set();
+ for(const raw of file.attempts){
+  const a=raw&&typeof raw==='object'?raw:{};
+  const fail=reason=>rejected.push({id:typeof a.id==='string'?a.id:null,reason});
+  if(typeof a.id!=='string'||!/^[A-Za-z0-9-]{8,80}$/.test(a.id)){fail('identificador inválido');continue;}
+  if(seen.has(a.id)){fail('repetida no arquivo');continue;}
+  seen.add(a.id);
+  if(knownIds.has(a.id)){fail('já está neste navegador');continue;}
+  if(!IMPORTABLE_MODES.has(a.mode)){fail('modalidade que não se importa');continue;}
+  const q=data?.map.get(a.questionId);
+  if(!q||q.concursoId!==a.concursoId||q.format!=='CE'){fail('questão fora do catálogo atual');continue;}
+  if(a.correctAnswer!==q.correctAnswer){fail('gabarito diferente do catálogo atual');continue;}
+  if(!(a.answer===null||a.answer==='C'||a.answer==='E')){fail('resposta inválida');continue;}
+  const expected=a.answer===null?'blank':a.answer===q.correctAnswer?'correct':'incorrect';
+  if(a.result!==expected){fail('resultado não confere com a resposta');continue;}
+  if(!Number.isFinite(a.answeredAt)||a.answeredAt>now+300000||a.answeredAt<Date.parse('2025-01-01T00:00:00Z')){fail('data inválida');continue;}
+  if(typeof a.sessionId!=='string'||!a.sessionId||a.sessionId.length>120){fail('sessão ausente');continue;}
+  if(!['secure','insecure','unknown'].includes(a.confidence)){fail('confiança inválida');continue;}
+  if(typeof a.consulted!=='boolean'||typeof a.feedbackBefore!=='boolean'){fail('falta o registro de consulta');continue;}
+  if(!(a.responseMs===null||a.responseMs===undefined||(Number.isFinite(a.responseMs)&&a.responseMs>=0&&a.responseMs<=86400000))){fail('tempo de resposta inválido');continue;}
+  accepted.push({responseMs:a.responseMs??null,consulted:a.consulted,feedbackBefore:a.feedbackBefore,id:a.id,sessionId:a.sessionId,
+   concursoId:a.concursoId,questionId:a.questionId,subjectId:typeof a.subjectId==='string'?a.subjectId:q.subjectId,
+   conceptId:typeof a.conceptId==='string'?a.conceptId:null,mechanism:typeof a.mechanism==='string'?a.mechanism:null,
+   mode:a.mode,answer:a.answer,correctAnswer:a.correctAnswer,result:a.result,confidence:a.confidence,answeredAt:a.answeredAt,synced:false});
+ }
+ return {accepted,rejected};
+}
+async function importPendingAnswers(event){
+ const input=event.target,fileRef=input.files?.[0];input.value='';
+ if(!fileRef)return;
+ if(!privateOrigin||!loggedIn){status('Entre com GitHub antes de importar respostas.');return;}
+ let file;
+ try{file=JSON.parse(await fileRef.text());}catch{status('Não foi possível ler o arquivo: JSON inválido. Nada foi importado.');return;}
+ const all=storeRead(),known=new Set(all.flatMap(s=>(s.answers||[]).map(a=>a.id)));
+ const {accepted,rejected,invalidFile}=validateImportedAttempts(file,known);
+ if(invalidFile){status('Nada foi importado: '+invalidFile+'.');return;}
+ const reasons=[...rejected.reduce((m,r)=>m.set(r.reason,(m.get(r.reason)||0)+1),new Map())].map(([r,n])=>n+' '+r).join(', ');
+ if(!accepted.length){status('Nenhuma resposta importada'+(reasons?': '+reasons:'')+'.');return;}
+ const origin=typeof file.sourceOrigin==='string'&&/^https:\/\/[a-z0-9.-]+$/i.test(file.sourceOrigin)?file.sourceOrigin:null;
+ const byContest=new Map();
+ for(const a of accepted){if(!byContest.has(a.concursoId))byContest.set(a.concursoId,[]);byContest.get(a.concursoId).push(a);}
+ for(const [concursoId,answers] of byContest)all.push({id:'importacao-'+id(),mode:'importacao',concursoId,importedFrom:origin,
+  importedAt:new Date().toISOString(),ids:answers.map(a=>a.questionId),answers,finishedAt:new Date().toISOString()});
+ localStorage.setItem(STORE,JSON.stringify(keepRecentSessions(all)));
+ status(accepted.length+' resposta(s) importadas como pendentes'+(rejected.length?'; '+rejected.length+' recusadas ('+reasons+')':'')+'. Enviando ao servidor…');
+ renderSyncLedger();
+ await syncPending();
+ status(accepted.length+' resposta(s) importadas'+(rejected.length?'; '+rejected.length+' recusadas ('+reasons+')':'')+'. '+$('qs-sync').textContent);
+}
+$('qs-import-pending').addEventListener('change',event=>void importPendingAnswers(event));
 window.addEventListener('online',()=>{if(loggedIn)void syncPending();});
 function theme(){const t=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=t;localStorage.setItem('tema-concursos',t);$('qs-theme').textContent=t==='light'?'modo escuro':'modo claro';}
 function saveBatchForLogin(){

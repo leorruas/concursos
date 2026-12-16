@@ -1534,9 +1534,13 @@ async function loadQuizResults(examId,version){
   renderQuizLearning(attempts,examId,now);
   try{showQuizPriorities(attempts,await quizQuestions(examId),examId,now);}
   catch{$('results-quiz-priority-description').textContent='Seus resultados foram recuperados, mas os vínculos com os artigos estão temporariamente indisponíveis.';}
-  statusQuiz.textContent=attempts.length
-   ?'Respostas sincronizadas no banco privado. As prioridades abaixo já incluem suas tentativas do site.'
-   :'Ainda não há questões sincronizadas para este concurso.';
+  // Mostra o que o banco tem e, à parte, o que este navegador ainda não viu confirmado:
+  // ter tentativas antigas no banco não prova que as respostas mais recentes chegaram.
+  const waiting=localUnconfirmedQuizAnswers(examId);
+  statusQuiz.textContent=(attempts.length
+   ?attempts.length+' resposta(s) deste concurso estão no banco privado. As prioridades abaixo usam essas tentativas.'
+   :'O banco privado ainda não tem respostas deste concurso.')+
+   (waiting?' Este navegador ainda tem '+waiting+' resposta(s) sem confirmação do servidor; abra Questões neste endereço para enviá-las.':'');
   return {authenticated:true};
  }catch(e){
   if(version!==loadVersion)return {authenticated:false,stale:true};
@@ -1568,6 +1572,15 @@ async function manifestLoad(){
  catch{manifest=new Map();}
 }
 const quizSyncKey = 'concursos-quiz-sincronizado';
+// Respostas do treino guardadas neste navegador que o servidor ainda não confirmou.
+function localUnconfirmedQuizAnswers(examId){
+ try{
+  const saved=JSON.parse(localStorage.getItem('concursos-quiz-sessoes-v1')||'[]');
+  if(!Array.isArray(saved))return 0;
+  return saved.flatMap(s=>s?.mode==='avaliacao'?[]:(s?.answers||[]))
+   .filter(a=>a&&a.concursoId===examId&&a.mode!=='avaliacao'&&!a.serverConfirmedAt).length;
+ }catch{return 0;}
+}
 const studyDay = new Intl.DateTimeFormat('sv-SE', {timeZone:'America/Sao_Paulo'});
 let lastStudyDay = null, loading = false, pendingRefresh = false;
 function refreshIfNeeded(force = false) {

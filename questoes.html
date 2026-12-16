@@ -313,29 +313,6 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 </section>
 <section class="qs-panel" id="qs-config" hidden>
 <div class="qs-contest-selector"><label class="qs-field" for="qs-concurso"><span class="qs-label">Concurso</span><select id="qs-concurso"></select></label></div>
-<section id="choice-lab" aria-labelledby="choice-title">
-<details>
-<summary id="choice-title">Outras bancas · FGV e FCC</summary>
-<p>Pesquise provas ou pratique questões de múltipla escolha. Este treino não altera a nota nem as estatísticas de Certo/Errado da Câmara.</p>
-<p><a href="https://conhecimento.fgv.br/concursos" target="_blank" rel="noopener">Pesquisar provas na FGV</a> · <a href="https://www.concursosfcc.com.br/" target="_blank" rel="noopener">Pesquisar provas na FCC</a></p>
-<label for="choice-board">Banca</label>
-<select id="choice-board"><option value="fgv">FGV</option><option value="fcc">FCC</option></select>
-<button type="button" id="choice-load">Listar provas para praticar</button>
-<p role="status" id="choice-status"></p>
-<a href="https://concurso-estudo.leoruas.workers.dev/v1/login/github?return=%2Fquestoes.html" id="choice-login" hidden>Entrar com GitHub para praticar</a>
-<div id="choice-sources" hidden><label for="choice-source">Prova</label>
-<select id="choice-source"></select>
-<button type="button" id="choice-start">Abrir prova</button></div>
-<form id="choice-form" hidden>
-<p id="choice-locator"></p><p><a id="choice-original" href="" target="_blank" rel="noopener" hidden>Abrir questão no caderno oficial (nova aba)</a></p><p id="choice-context" hidden style="white-space:pre-wrap"></p>
-<fieldset><legend id="choice-statement"></legend><div id="choice-options"></div></fieldset>
-<p id="choice-feedback" aria-live="polite"></p><p><a id="choice-key" href="" target="_blank" rel="noopener" hidden>Consultar gabarito oficial</a></p>
-<button id="choice-answer" type="submit">Conferir resposta</button>
-<button id="choice-next" type="button" hidden>Próxima questão</button>
-</form>
-</details>
-</section>
-
 <section id="qs-suggestions" aria-labelledby="qs-suggestions-heading" hidden><h2 id="qs-suggestions-heading">Baterias sugeridas</h2><div class="qs-suggestion-list" id="qs-suggestion-list"></div><div class="qs-divider"></div></section>
 <div class="qs-builder-intro"><h2>Montar bateria</h2><p>Escolha a coleção, o conteúdo e depois como quer praticar.</p></div>
 <section class="qs-builder-section" aria-labelledby="qs-content-title">
@@ -421,5 +398,4 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 <script src="web/16-study-nav.js" defer></script>
 <script src="web/15a-question-variety.js" defer></script>
 <script src="web/15-questoes-ui.js" defer></script>
-<script src="web/15c-choice-practice.js" defer></script>
 </body></html>

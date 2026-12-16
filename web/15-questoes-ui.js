@@ -454,8 +454,19 @@ function camaraDivulgacaoScore(ids,partById,answers){
 function offerCamaraDivulgacao(list,offer,exam){
  if(exam.id!=='camara-2026')return;
  const plan=camaraDivulgacaoPlan(data.questions.filter(q=>q.concursoId===exam.id&&q.format==='CE'&&!q.annulled));
- if(!plan)return;
+ if(!plan||(loggedIn&&!seenByContest.has(exam.id)))return;
+ if(camaraDivulgacaoAlreadySeen(plan.ids,storeRead(),seenByContest.get(exam.id)))return;
  offer('Simulado Câmara · Divulgação Institucional','180 itens inéditos no padrão Cebraspe: P1 90 (conhecimentos básicos) e P2 90 (conhecimentos específicos), agrupados por matéria dentro de cada prova. Correção ao final e referência de 5 horas.',plan.ids,'simulado',{camaraDivulgacaoSimulado:true,partById:plan.partById});
+}
+// O caderno fixo não é inédito depois que todos os seus itens foram vistos.
+function camaraDivulgacaoAlreadySeen(ids,saved,exposed){
+ const required=new Set(ids);
+ if(saved.some(s=>{
+  if(s.concursoId!=='camara-2026'||s.mode!=='simulado'||!s.finishedAt||!Array.isArray(s.answers))return false;
+  const answered=new Set(s.answers.map(a=>a.questionId).filter(id=>required.has(id)));
+  return answered.size===required.size;
+ }))return true;
+ return Boolean(exposed&&ids.every(id=>exposed.has(id)));
 }
 async function updateSuggestions(){
  const request=++suggestionRequest, exam=contest()?.id;

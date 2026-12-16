@@ -137,7 +137,7 @@ Em *Do contrato social*, **Rousseau** procura conciliar associação política e
 
 **Materialismo histórico:** investiga como formas de produção e reprodução da vida social se relacionam a instituições, conflitos e ideias. **Base econômica × superestrutura:** distinção analítica entre relações materiais de produção e formas políticas, jurídicas e ideológicas; interpretá-la como **determinação mecânica e invariável de cada decisão política pela economia** apaga mediações e disputas presentes na tradição.
 
-**Exploração em Marx:** relaciona-se à apropriação de **mais-valor** no modo de produção capitalista. **Mais-valor × lucro contábil:** categorias pertencem a modelos analíticos diferentes. Exploração, no sentido técnico marxiano, não é sinônimo de toda relação moralmente desagradável entre empregador e empregado.
+**Exploração em Marx:** relaciona-se à apropriação de **mais-valia** no modo de produção capitalista. **Mais-valia × lucro contábil:** categorias pertencem a modelos analíticos diferentes. Exploração, no sentido técnico marxiano, não é sinônimo de toda relação moralmente desagradável entre empregador e empregado.
 
 **Estado e classes:** em formulações marxistas clássicas, o Estado e suas instituições são analisados em relação a conflitos de classe, propriedade e reprodução social. Reduzir toda a tradição à tese de que o Estado é **sempre mero executor direto e sem autonomia** de uma única vontade privada é simplificação. Correntes posteriores examinam hegemonia, autonomia relativa e disputas internas.
 

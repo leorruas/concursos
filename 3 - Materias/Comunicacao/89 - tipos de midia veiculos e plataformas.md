@@ -14,6 +14,8 @@ updated: 2026-12-12
 
 **Meio** é a categoria de circulação, como rádio, televisão, internet, impresso ou mídia exterior. **Veículo** é o operador ou suporte identificável, como uma emissora ou jornal. **Plataforma** é um ambiente de distribuição e interação, como uma rede social ou mecanismo de busca. **Formato** é a configuração da peça, como spot, anúncio, vídeo ou cartaz; **canal** é a via concreta de contato entre instituição e público. As palavras podem se sobrepor na prática profissional, mas não respondem à mesma pergunta.
 
+**Um mesmo anúncio em quatro níveis:** num aviso de serviço transmitido por uma emissora regional, rádio é o meio, a emissora é o veículo e o *spot* é o formato. Se a mesma peça circular também num aplicativo, esse ambiente é uma plataforma; o acesso digital não transforma o áudio em outro formato.
+
 A escolha de mídia depende de objetivo, público, natureza da mensagem, recursos, período, acesso, condições técnicas e critérios de resultado. Não existe meio universalmente superior. A [[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|Campanhas e planejamento de mídia]] já reúne PESO, métricas e planejamento; aqui o foco é a **comparação entre veículos e plataformas**. [[3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e investimento|Plano de mídia]] desenvolve alcance, frequência e investimento.
 
 ## Estrutura e categorias
@@ -23,8 +25,8 @@ A escolha de mídia depende de objetivo, público, natureza da mensagem, recurso
 | **Rádio** | Áudio, mobilidade, repetição e públicos regionais | Mensagens em fluxo; conteúdos complexos podem exigir fonte complementar |
 | **Televisão** | Linguagem audiovisual e demonstração | Produção, custos e acesso variam conforme público e veículo |
 | **Impresso** | Leitura no próprio ritmo, consulta posterior, detalhamento | Distribuição física e tiragem não demonstram leitores efetivos |
-| **Mídia exterior (OOH)** | Visibilidade contextual em trajetos e espaços | Atenção breve, distância de leitura e pouco texto |
-| **Mídia exterior digital (DOOH)** | Mensagens programáveis em suporte eletrônico | Digitalização não implica interatividade ou identificação individual |
+| **Mídia exterior (OOH, *out of home*)** | Visibilidade contextual em trajetos e espaços | Atenção breve, distância de leitura e pouco texto |
+| **Mídia exterior digital (DOOH, *digital out of home*)** | Mensagens programáveis em suporte eletrônico | Digitalização não implica interatividade ou identificação individual |
 | **Busca patrocinada** | Relação com consultas e intenção de informação | Depende dos termos procurados, relevância e condições de compra |
 | **Redes sociais** | Diversos formatos, interação, compartilhamento e anúncios | Dependência de algoritmos, regras e hábitos de plataforma |
 | **Portal institucional** | Conteúdo detalhado, organização e atualização oficial | Encontrabilidade, manutenção e acessibilidade |
@@ -58,11 +60,11 @@ Essas categorias não equivalem a rádio, TV, impresso e internet. Um post no pe
 
 **Tempo e recursos:** produção, aprovação, programação de mídia, distribuição, custo e avaliação devem ser considerados conjuntamente. Uma postagem orgânica pode demandar trabalho, mesmo sem compra de espaço.
 
-**Indicadores:** impressões e visualizações demonstram registros de distribuição sob regras específicas, não compreensão, intenção ou ação. O [[3 - Materias/Comunicacao/84 - objetivos de comunicacao objetivos de campanha e indicadores|Objetivos de comunicação e campanha: resultados, entregas e indicadores]] diferencia resultados.
+**Indicadores:** impressões e visualizações demonstram registros de distribuição sob regras específicas, não compreensão, intenção ou ação. O artigo [[3 - Materias/Comunicacao/84 - objetivos de comunicacao objetivos de campanha e indicadores|Objetivos de comunicação e campanha: resultados, entregas e indicadores]] diferencia resultados.
 
 **Capacidade operacional:** campanha não corrige automaticamente falhas de serviço. Consulte o [[3 - Materias/Comunicacao/83 - diagnostico publicitario evidencias e problema de comunicacao|diagnóstico]].
 
-O art. 37, § 1º, da Constituição exige caráter educativo, informativo ou de orientação social na publicidade dos órgãos públicos e impede promoção pessoal. O Ato da Mesa nº 218/2025 estabelece imparcialidade, pluralismo, equilíbrio, transparência e precisão para a comunicação da Câmara. Escolher veículo não afasta essas exigências. Direcionamento de dados pessoais precisa observar os princípios e regras da LGPD.
+O art. 37, § 1º, da Constituição exige caráter educativo, informativo ou de orientação social na publicidade dos órgãos públicos e impede promoção pessoal. O Ato da Mesa nº 218/2025 estabelece imparcialidade, pluralismo, equilíbrio, transparência e precisão para a comunicação da Câmara. Escolher veículo não afasta essas exigências. Direcionamento de dados pessoais precisa observar os princípios e regras da Lei Geral de Proteção de Dados Pessoais (LGPD).
 
 ## Exemplos comentados
 
@@ -104,7 +106,7 @@ O art. 37, § 1º, da Constituição exige caráter educativo, informativo ou de
 
 ## Fontes e delimitação
 
-- [Editais do concurso da Câmara](https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/concurso-para-analista-legislativo-especialidades).
+- [Editais do concurso da Câmara](https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/concurso-para-analista-legislativo-especialidades). No [Edital nº 1/2026 consolidado](https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/arquivos-2025/edital-1-analista-legislativo-especialidades), cargo 1, Divulgação Institucional, o item 1.5 pede características de veículos e plataformas, plano de mídia, monitoramento e análise.
 - [Constituição Federal, art. 37](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm).
 - [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm).
 - [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html).

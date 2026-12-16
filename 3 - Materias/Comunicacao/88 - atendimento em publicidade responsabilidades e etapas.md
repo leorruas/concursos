@@ -52,7 +52,7 @@ A sequência é modelo de trabalho, podendo ter retornos e versões. **Não é u
 
 **6. Produção, revisão e autorização.** São conferidos conteúdo, dados, condições técnicas, conformidade institucional e autorizações. A equipe deve distinguir validação técnica da arte, validação de informação e aprovação por autoridade competente. A ausência de uma etapa necessária não é compensada pela boa relação com o cliente.
 
-**7. Veiculação e acompanhamento.** O atendimento acompanha o cumprimento do combinado e articula correções. Para publicidade em canais externos, a equipe de mídia ou os responsáveis contratualmente definidos cuidam de programação e comprovação de veiculação. Nas contratações regidas pela [Lei nº 12.232/2010, art. 15](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12232.htm#art15), a documentação demonstra o valor devido ao veículo e inclui tabela de preços, descontos e pedidos de inserção. O relatório de checagem por empresa independente é exigido sempre que possível. Esses documentos comprovam a veiculação. Para avaliar compreensão, a equipe precisa de evidência sobre o público.
+**7. Veiculação e acompanhamento.** O atendimento acompanha o cumprimento do combinado e articula correções. Para publicidade em canais externos, a equipe de mídia ou os responsáveis contratualmente definidos cuidam de programação e comprovação de veiculação. Nas contratações regidas pela [Lei nº 12.232/2010, art. 15](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12232.htm#art15), a documentação demonstra o valor devido ao veículo e inclui tabela de preços, descontos e pedidos de inserção. O relatório de checagem da veiculação, a cargo de empresa independente, acompanha a cobrança sempre que possível. Separe as evidências: o pedido de inserção informa o que foi contratado; a checagem ajuda a verificar o que foi ao ar; um teste com o público mostra se a mensagem foi compreendida.
 
 **8. Avaliação e relacionamento.** Compara-se execução e resultados com critérios acordados, documentando problemas, acertos e recomendações. Relatório de execução não comprova, por si, mudança de compreensão nem efetividade da campanha.
 
@@ -158,7 +158,7 @@ A [Lei nº 12.232/2010, art. 2º](https://www2.camara.leg.br/legin/fed/lei/2010/
 
 ## Fontes e limites
 
-- BRASIL. [Lei nº 12.232/2010](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12232.htm), arts. 1º e 2º, contratação pública de serviços de publicidade.
+- BRASIL. [Lei nº 12.232/2010](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12232.htm), arts. 1º, 2º e 15, contratação pública de serviços de publicidade.
 - BRASIL. [Lei nº 14.133/2021](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm), art. 117, acompanhamento e fiscalização da execução contratual.
 - BRASIL. [Constituição Federal](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm), art. 37, caput e § 1º.
 - CÂMARA DOS DEPUTADOS. [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html).

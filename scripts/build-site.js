@@ -445,8 +445,14 @@ for (const links of officialLinks) {
     officialCodeByQuestion.set(id, code);
   }
 }
+// Quarentena editorial: a fonte traz apenas uma remissão sem afirmação
+// julgável. Não altere o registro canônico nem snapshots de respostas.
+const quarantinedCamaraQuestion = arquivoQuestoes.expansao.find(q =>
+  q.id === 'cam-da-l033-008-prazo-recursal-recebimento-autos' && typeof q.statement === 'string' && q.statement.trim() === '59, § 1º'
+);
+if (quarantinedCamaraQuestion) console.warn('Questão não distribuída (enunciado incompleto): ' + quarantinedCamaraQuestion.id);
 const questoesPublicas = arquivoQuestoes.expansao.filter(q =>
-  !reservedQuestionIds.has(q.id) && q.reviewStatus === 'validada' && typeof q.reviewEvidence === 'string' && q.reviewEvidence.trim() &&
+  q !== quarantinedCamaraQuestion && !reservedQuestionIds.has(q.id) && q.reviewStatus === 'validada' && typeof q.reviewEvidence === 'string' && q.reviewEvidence.trim() &&
   typeof q.id === 'string' && typeof q.statement === 'string' &&
   typeof q.explanation === 'string' && ['C','E'].includes(q.correctAnswer) && q.format === 'CE'
 ).map(q => ({id:q.id,concursoId:q.concursoId,subjectId:q.subjectId,subjectName:materiasQuestoes[q.subjectId] || q.subjectId,

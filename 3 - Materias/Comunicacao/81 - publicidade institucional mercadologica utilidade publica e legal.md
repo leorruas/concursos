@@ -67,7 +67,7 @@ A publicidade legal tem como finalidade **cumprir exigência normativa de divulg
 
 **Fronteira:** uma campanha institucional explica ao público o conteúdo de um edital e orienta como participar. Esse conteúdo explicativo **não substitui automaticamente** o aviso ou publicação formal que a norma específica exija. Também não significa que a divulgação legal, por ser obrigatória, deva seguir obrigatoriamente o formato estético de campanha publicitária.
 
-**Importante:** a Secom informa que, na sua organização operacional, a publicidade legal é a modalidade com possibilidade de execução sem mediação de agência. Essa é uma característica apresentada pela **Secom no contexto do Executivo federal**, que não deve ser transposta automaticamente para todos os procedimentos e contratações da Câmara.
+**Importante:** a Secom informa que, na sua organização operacional, somente a publicidade legal pode ser executada sem intermediação de agência. A possibilidade não significa que a execução direta seja obrigatória. Essa é uma característica apresentada pela **Secom no contexto do Executivo federal**, que não deve ser transposta automaticamente para todos os procedimentos e contratações da Câmara.
 
 ## Matriz de fronteiras: quatro variações do mesmo tema
 
@@ -86,6 +86,8 @@ Imagine uma **campanha sobre acesso a um serviço público**.
 ## Classificação do Executivo federal versus disciplina da Câmara
 
 O **Decreto nº 6.555/2008** organiza ações de comunicação do Poder Executivo federal e o **Sicom**. A Secom detalha as quatro espécies de publicidade no portal oficial. São fontes legítimas para compreender categorias utilizadas na administração federal, mas **não integram automaticamente a Política de Comunicação da Câmara como se fossem seu regulamento interno**.
+
+O art. 3º do decreto também distingue **publicidade institucional** (uma espécie de publicidade, inciso V, alínea b) de **comunicação institucional** (inciso VI, com relações com a imprensa e relações públicas). O adjetivo é o mesmo, mas a categoria e o serviço não são. Essa distinção ajuda a entender por que classificar uma peça não resolve como contratar o trabalho.
 
 A Câmara é órgão do **Poder Legislativo federal** e possui o **Ato da Mesa nº 218/2025**, que estabelece princípios de imparcialidade, pluralismo, equilíbrio, transparência e precisão. Seu art. 12 veda favorecimento de posições ou opiniões políticas pela comunicação institucional. O [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos e linguagem|Manual de Comunicação da Câmara]] trata das funções e práticas das áreas técnicas da Casa.
 
@@ -126,7 +128,7 @@ Uma classificação útil também ajuda a definir que resultado avaliar, sem con
 
 **Período eleitoral:** legislação eleitoral pode impor restrições adicionais às espécies de publicidade e prever hipóteses específicas de exceção. As regras dependem do ente, órgão, agente, campanha, momento e regime jurídico. Não inferir autorização universal a partir da simples classificação “utilidade pública” ou “mercadológica”, nem importar automaticamente instrução dirigida ao Executivo para a Câmara.
 
-**Contratação:** a **Lei nº 12.232/2010** disciplina serviços de publicidade contratados nos termos de seu objeto legal. A classificação editorial de uma peça, por si, não basta para concluir qual procedimento licitatório ou contratado incide, devendo-se examinar o serviço e a disciplina aplicável.
+**Contratação:** a **Lei nº 12.232/2010** disciplina serviços de publicidade contratados nos termos de seu objeto legal. A classificação editorial de uma peça, por si, não basta para concluir qual procedimento licitatório ou regime contratual se aplica, devendo-se examinar o serviço e a disciplina aplicável.
 
 ## Como o Cebraspe cobra: itens inéditos Certo/Errado
 
@@ -144,13 +146,9 @@ Uma classificação útil também ajuda a definir que resultado avaliar, sem con
 
 ## Conferência da taxonomia Secom e delimitação do Executivo (11/11/2026)
 
-A página oficial da **Secom/PR, “Ações de publicidade”**, apresenta, sob o **Decreto nº 6.555/2008**, quatro espécies para o âmbito do **Poder Executivo federal**: **institucional, de utilidade pública, legal e mercadológica**. Segundo as definições ali publicadas, a institucional divulga atuação, serviços e resultados dos órgãos; a de utilidade pública trabalha **tema social e comando de ação claro** voltado a benefício individual ou coletivo; a legal divulga informações cuja publicação é **exigida por lei ou regulamento**; e a mercadológica volta-se à promoção de bens ou serviços em contexto de mercado. O simples fato de uma peça estar disponível em canal governamental **não define sua espécie**.
+**Teste de classificação:** se uma equipe precisa divulgar um aviso por exigência de norma, consulte **Publicidade legal**. Se pretende orientar uma ação de interesse social, comece pela finalidade descrita em **Publicidade de utilidade pública**. Em ambos os casos, confira de qual órgão e de qual regime trata o enunciado. A classificação de uma peça e as regras de sua contratação não são a mesma decisão.
 
-**Fronteira de competência:** a Secom/PR coordena o **Sicom do Executivo**, conforme material oficial do próprio órgão. A Câmara integra o **Poder Legislativo** e possui o **Ato da Mesa nº 218/2025** e outras regras próprias. As quatro espécies são úteis como **comparação teórica**, mas não permitem aplicar automaticamente à Câmara os procedimentos administrativos, o controle da Secom/PR ou todas as regras de execução de campanhas do Sicom. A **Lei nº 12.232/2010** disciplina contratos de serviços de publicidade em seu campo de aplicação; sua definição de objeto não torna cada peça pública um anúncio comercial.
-
-**Reexame dos três C/E inéditos preexistentes:** item **1 Certo**, a definição de utilidade pública ressalta comando de ação e benefício social; item **2 Errado**, a existência da espécie mercadológica refuta proibição universal a toda entidade estatal; item **3 Errado**, regras operacionais do Sicom não incidem automaticamente sobre a Câmara. Os três gabaritos permanecem, sem acréscimo de item real da Cebraspe.
-
-**Fontes oficiais:** [Secom/PR: ações de publicidade](https://www.gov.br/secom/pt-br/assuntos/publicidade/agentes-de-veiculacao-de-publicidade/acoes-de-publicidade), [Secom/PR: publicidade no governo federal](https://www.gov.br/secom/pt-br/assuntos/publicidade/agentes-de-veiculacao-de-publicidade/publicidade-no-governo-federal), [Lei nº 12.232/2010](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.pdf), [Ato nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html). **Limite:** o cotejo não certifica a incidência de cada hipótese em órgãos específicos ou todas as alterações infralegais da Secom. **Status: Corrigido no recorte de classificação e competências; certificação integral pendente.**
+**Fontes oficiais:** [Secom/PR: ações de publicidade](https://www.gov.br/secom/pt-br/assuntos/publicidade/agentes-de-veiculacao-de-publicidade/acoes-de-publicidade), [Secom/PR: publicidade no governo federal](https://www.gov.br/secom/pt-br/assuntos/publicidade/agentes-de-veiculacao-de-publicidade/publicidade-no-governo-federal), [Lei nº 12.232/2010](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.pdf), [Ato nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html).
 
 ## Relações e heurísticas
 
@@ -167,4 +165,4 @@ A página oficial da **Secom/PR, “Ações de publicidade”**, apresenta, sob 
 - BRASIL. [Lei nº 12.232/2010](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12232.htm).
 - CÂMARA DOS DEPUTADOS. [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html).
 
-**Limite:** a taxonomia de quatro espécies está fundamentada no marco organizacional e na explicação oficial do Executivo federal. Sua utilidade para examinar situações da Câmara é **analítica**, e não prova automática de incidência de todas as normas da Secom/PR sobre o Legislativo. Exemplos são casos didáticos, sem atribuição de fatos ou irregularidades a agentes reais. Publicação editorial não comprova estudo, acertos ou retenção.
+**Limite:** a taxonomia de quatro espécies está fundamentada no marco organizacional e na explicação oficial do Executivo federal. Sua utilidade para examinar situações da Câmara é **analítica**, e não prova automática de incidência de todas as normas da Secom/PR sobre o Legislativo. Os exemplos são didáticos e não descrevem condutas de agentes reais.

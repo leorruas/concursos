@@ -68,7 +68,7 @@ Entre os **insumos**, uma organização comum é **fonte, mensagem, canal, recep
 
 ## Petty e Cacioppo: Modelo da Probabilidade de Elaboração (ELM)
 
-**Richard E. Petty e John T. Cacioppo (1986)** procuram explicar **por quais processos a mensagem persuasiva altera atitudes**. A variável organizadora é a **probabilidade ou nível de elaboração cognitiva**, isto é, quanto a pessoa examina e relaciona os argumentos relevantes ao objeto.
+**Richard E. Petty e John T. Cacioppo (1986)** procuram explicar **por quais processos a mensagem persuasiva altera atitudes**. A variável organizadora é a **probabilidade ou nível de elaboração cognitiva**, isto é, quanto a pessoa examina e relaciona os argumentos relevantes ao objeto. As rotas representam extremos de um contínuo de elaboração, não dois tipos fixos de pessoa: a mesma pessoa pode examinar um anúncio em detalhe e recorrer a pistas simples em outro.
 
 **Rota central:** quando existem **motivação e capacidade para processar**, a pessoa examina a qualidade dos argumentos, considera evidências e elabora respostas cognitivas relativas ao assunto. Argumentos sólidos são particularmente importantes; mudanças de atitude apoiadas em reflexão relevante tendem, em certas condições, a ser mais persistentes, resistentes e relacionadas a comportamento.
 
@@ -97,7 +97,7 @@ Entre os **insumos**, uma organização comum é **fonte, mensagem, canal, recep
 2. **Norma subjetiva**: pressão social percebida ou percepção de expectativas de pessoas e grupos relevantes.
 3. **Controle comportamental percebido**: avaliação de facilidade, dificuldade e capacidade de executar a ação, considerando oportunidades e obstáculos.
 
-A **intenção** é antecedente próximo do comportamento, mas a ação também depende de oportunidades e controle, de modo que intenção favorável não assegura comportamento. O **controle percebido** pode influenciar intenção e, em condições pertinentes, contribuir diretamente para a previsão da ação.
+A **intenção** é antecedente próximo do comportamento, mas a ação também depende de oportunidades e controle, de modo que intenção favorável não assegura comportamento. O **controle percebido** pode influenciar a intenção e também ajudar a prever a ação quando reflete razoavelmente o controle real. Se a pessoa não sabe que o sistema está indisponível, sua confiança não remove a barreira, e a previsão baseada nela fica menos confiável.
 
 **Exemplo:** alguém considera importante acompanhar uma audiência (**atitude**), percebe incentivo de colegas e familiares (**norma subjetiva**), mas acredita não conseguir acessar o sistema pelo celular (**baixo controle percebido**). A publicidade pode melhorar conhecimento e intenção, mas a dificuldade de acesso continua sendo barreira real. Por isso, **um problema de serviço não se resolve apenas com publicidade persuasiva**.
 
@@ -159,13 +159,9 @@ Duas pessoas veem o mesmo anúncio de uma consulta. Uma examina a justificativa 
 
 ## Cotejo autoral dirigido: ELM, Ajzen e matriz de McGuire (11/11/2026)
 
-O resumo editorial do capítulo original de **Petty e Cacioppo (1986)** distingue a rota central, baseada em **consideração cuidadosa dos argumentos**, da rota periférica, apoiada em **associações afetivas ou inferências simples a partir de pistas**. A diferença central é o processamento, não o meio utilizado nem a garantia de mudança de atitude. O artigo original de **Ajzen (1991)**, em resumo editorial e reprodução acadêmica, relaciona **atitude frente ao comportamento, norma subjetiva e controle comportamental percebido** à intenção, distinguindo-a do comportamento efetivo. Norma subjetiva refere-se a expectativas ou pressão social percebida, **não** a norma jurídica compulsória; o controle percebido **não se identifica necessariamente** com a existência objetiva de recursos.
+**Como escolher o modelo:** para explicar por que duas pessoas dão pesos diferentes aos argumentos de um mesmo anúncio, use o ELM. Para investigar por que uma pessoa quer agir, mas não age, separe intenção e controle com Ajzen. Para identificar qual característica da comunicação se relaciona com uma resposta como compreensão ou retenção, use a matriz de McGuire.
 
-Na matriz de persuasão de **McGuire**, a categorização de **fonte, mensagem, canal, receptor e destino** descreve variáveis de **entrada**, enquanto **atenção, compreensão, aceitação, retenção e comportamento** descrevem resultados ou etapas a serem investigados. A enumeração e a granularidade das saídas variam conforme a versão do modelo. Foi consultada uma **reprodução acadêmica da matriz**; a edição original integral de McGuire ainda necessita de cotejo bibliográfico específico. Os esquemas de AIDA e Lavidge/Steiner também permanecem distintos do ELM e da TCP.
-
-**Reexame dos C/E inéditos preexistentes:** item **1 Certo**, rota central e pistas periféricas estão diferenciadas corretamente; item **2 Errado**, há troca entre norma subjetiva e comando legal e entre controle percebido e recurso material; item **3 Errado**, o item inverte os eixos da matriz de McGuire. Não houve inversão de gabaritos nem novo confronto de questão histórica Cebraspe.
-
-**Fontes:** [Petty e Cacioppo (1986), Elsevier](https://doi.org/10.1016/S0065-2601(08)60214-2); [Ajzen (1991), Elsevier](https://doi.org/10.1016/0749-5978(91)90020-T); [reprodução acadêmica da matriz de McGuire em estudo da Universidade da Geórgia](https://openscholar.uga.edu/nanna/record/11808/files/deshpande_aparna_d_200408_phd.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0). **Limites:** o cotejo usou resumos editoriais e recorte da matriz; não equivale à leitura integral de todas as obras, nem certifica a autoria originária de AIDA ou as condições experimentais. **Status: Corrigido em recorte autoral e dos itens, certificação integral pendente.**
+**Fontes:** [Petty e Cacioppo (1986), Elsevier](https://doi.org/10.1016/S0065-2601(08)60214-2); [Ajzen (1991), Elsevier](https://doi.org/10.1016/0749-5978(91)90020-T); [reprodução acadêmica da matriz de McGuire em estudo da Universidade da Geórgia](https://openscholar.uga.edu/nanna/record/11808/files/deshpande_aparna_d_200408_phd.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0).
 
 ## Relações e heurísticas
 
@@ -178,9 +174,9 @@ Na matriz de persuasão de **McGuire**, a categorização de **fonte, mensagem, 
 - PETTY, Richard E.; CACIOPPO, John T. (1986). [The Elaboration Likelihood Model of Persuasion](https://doi.org/10.1016/S0065-2601(08)60214-2). *Advances in Experimental Social Psychology*, v. 19, p. 123-205.
 - PETTY; CACIOPPO (1986). [Communication and Persuasion: Central and Peripheral Routes to Attitude Change](https://doi.org/10.1007/978-1-4612-4964-1).
 - AJZEN, Icek (1991). [The theory of planned behavior](https://doi.org/10.1016/0749-5978(91)90020-T). *Organizational Behavior and Human Decision Processes*, v. 50, p. 179-211.
-- LAVIDGE, Robert J.; STEINER, Gary A. (1961). *A Model for Predictive Measurements of Advertising Effectiveness*. *Journal of Marketing*, v. 25, n. 6, p. 59-62. A sequência original deve ser atribuída a esses autores, não a AIDA.
-- MCGUIRE, William J. (1972; 1980). Matriz de persuasão e modelo de processamento da informação. Ver síntese acadêmica [University of Pennsylvania, Cognition in Persuasion](https://www.asc.upenn.edu/sites/default/files/2021-07/e3eff4_a0897b66efa746c895850d30adc6fd67.pdf).
+- LAVIDGE, Robert J.; STEINER, Gary A. (1961). [*A Model for Predictive Measurements of Advertising Effectiveness*](https://doi.org/10.1177/002224296102500611). *Journal of Marketing*, v. 25, n. 6, p. 59-62. A sequência original deve ser atribuída a esses autores, não a AIDA.
+- MCGUIRE, William J. (1972; 1980). Matriz de persuasão e modelo de processamento da informação. Ver também o registro do capítulo de McGuire [Theoretical foundations of campaigns (1981), National Library of Medicine](https://www.ncbi.nlm.nih.gov/nlmcatalog/101015350), e a síntese acadêmica [University of Pennsylvania, Cognition in Persuasion](https://www.asc.upenn.edu/sites/default/files/2021-07/e3eff4_a0897b66efa746c895850d30adc6fd67.pdf).
 - IWAMOTO, Akinori (2024). [The origin of AIDA: Who invented and formulated the AIDA model?](https://doi.org/10.51102/jmhr.3.2_53). *Japan Marketing History Review*, v. 3, n. 2, p. 150-166.
 - CÂMARA DOS DEPUTADOS. [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html).
 
-**Limites:** a atribuição histórica de AIDA é objeto de debate; a nota não apresenta Lewis como criador incontestável. As aplicações de modelos originalmente comerciais à participação legislativa são **analogias didáticas**, com finalidade diferente da compra. Não atribuir à Câmara a adoção formal desses modelos sem norma ou documento específico. Publicação editorial não representa estudo ou retenção.
+**Limites:** a atribuição histórica de AIDA é objeto de debate; a nota não apresenta Lewis como criador incontestável. As aplicações de modelos originalmente comerciais à participação legislativa são **analogias didáticas**, com finalidade diferente da compra. Não atribuir à Câmara a adoção formal desses modelos sem norma ou documento específico. Na matriz de McGuire, a quantidade de etapas depende da versão consultada.

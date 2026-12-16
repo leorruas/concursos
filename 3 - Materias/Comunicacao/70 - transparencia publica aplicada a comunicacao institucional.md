@@ -46,6 +46,10 @@ Entre as informações legislativas expressamente previstas no ato estão **cont
 
 **Transparência passiva:** a pessoa formula pedido de acesso, com identificação e especificação da informação, por meio legítimo, sem obrigação de justificar **por que** deseja a informação. O órgão deve conceder acesso imediato à informação disponível quando possível. Quando não for possível, a LAI, art. 11, e o Ato da Mesa nº 45/2012, art. 8º, preveem resposta em até **20 dias**, prorrogáveis por **10 dias** com justificativa expressa. Resposta pode indicar forma de consulta, apresentar razões de negativa ou esclarecer que a informação não está sob guarda do órgão.
 
+**Se a informação pedida já estiver pública**, o art. 8º, § 6º, prevê indicar ao requerente, **por escrito, onde e como** consultar, obter ou reproduzir o registro. Isso dispensa o fornecimento direto, salvo se ele declarar que não dispõe de meios para obtê-lo por conta própria. A prorrogação do prazo exige justificativa expressa e ciência do requerente.
+
+**Pedir um registro existente é diferente de pedir que a Câmara produza uma análise.** O art. 7º, § 4º, exclui pedidos que exijam trabalho adicional de análise, interpretação ou consolidação. Se a pessoa pede um contrato existente com um trecho protegido, porém, aplica-se a regra de **acesso à parte não sigilosa** do art. 4º, § 2º. A existência de um trecho a ocultar não torna o pedido uma encomenda de análise.
+
 **Fronteira:** divulgar o procedimento para fazer pedidos é atuação comunicacional que favorece o acesso; **atender e processar o requerimento** integra o regime da transparência passiva. Publicar espontaneamente dados que antes foram solicitados também pode ampliar transparência ativa, mas não transforma retroativamente o pedido original em divulgação espontânea.
 
 ## O que o Ato da Mesa nº 45/2012 exige do sítio oficial
@@ -80,13 +84,11 @@ Quando parte do documento estiver legitimamente protegida, o art. 4º, § 2º, d
 
 ## Casos progressivos e fronteiras
 
-No atendimento a um pedido, o art. 8º determina acesso imediato à informação disponível sob responsabilidade do órgão. Quando isso for inviável, o Serviço de Informação ao Cidadão tem até 20 dias para indicar como consultar, fundamentar eventual recusa ou informar que a Câmara não possui o registro. A prorrogação por até dez dias exige justificativa expressa e ciência do requerente. Se a informação já for pública, o § 6º permite indicar por escrito onde e como obtê-la, ressalvada a declaração de que o interessado não dispõe dos meios necessários. Ao indicar a página de uma proposição, confira se o registro corresponde à fase solicitada: o parecer do relator e a deliberação da comissão documentam atos diferentes.
-
 **Caso A, divulgação ativa:** há uma votação nominal e resultado oficial disponível. A equipe prepara síntese com link para a votação e identifica o objeto e a data. A postagem favorece descoberta, mas a obrigação de disponibilização do resultado oficial possui fundamento próprio.
 
 **Caso B, conteúdo técnico:** o público não entende a diferença entre aprovação na comissão e aprovação final. A equipe acrescenta explicação sobre a fase legislativa com referência à tramitação. A variável alterada é a **inteligibilidade**, mantendo o documento original acessível.
 
-**Caso C, pedido individual:** uma pessoa solicita documento não encontrado no portal. A situação envolve **transparência passiva** e procedimento próprio do SIC; a equipe pode orientar sobre o canal, mas não inventar prazo editorial para substituir a regra jurídica.
+**Caso C, pedido individual:** uma pessoa solicita uma deliberação que não encontrou no portal. No atendimento pelo SIC, a indicação de onde consultar a informação só resolve o pedido se levar ao registro certo. O parecer do relator e a deliberação da comissão documentam atos diferentes.
 
 **Caso D, documento parcialmente protegido:** um documento de interesse público contém dados pessoais sujeitos a restrição. O tratamento exige avaliar proteção e oferecer, quando possível, acesso à parte não sigilosa. A variável alterada é a presença de informação protegida.
 

@@ -1,0 +1,103 @@
+/* Navegador real, com respostas e justificativas fictícias de dois dias. */
+const assert=require('node:assert/strict'), fs=require('node:fs'), path=require('node:path');
+const {chromium}=require('playwright'), root=path.resolve(__dirname,'..');
+const origin='https://concurso-estudo.leoruas.workers.dev', exam='camara-2026';
+const day='2026-04-08', prior='2026-04-07', com='comunicacao', pol='estado-democracia';
+const at=(id,date,subjectId,hasJustification,options={})=>({id,questionId:'q-'+id,sessionId:'fixture',concursoId:exam,
+ subjectId,hasJustification,mode:'aprendizagem',answer:'C',correctAnswer:'E',result:'incorrect',confidence:'secure',
+ answeredAt:Date.parse(date+'T15:00:00Z'),...options});
+const entries=[
+ at('hoje-pendente',day,com,false),at('hoje-salva',day,com,true),
+ at('hoje-acerto',day,pol,false,{correctAnswer:'C',result:'correct',confidence:'insecure'}),
+ at('ontem-pendente',prior,com,false),at('simulado',day,com,null,{mode:'simulado'}),
+];
+const manifest=[{articleId:'art-test',articleSlug:'teste'}];
+const mock={version:2,concursoId:exam,summary:{valid:6,correct:1,incorrect:5,blank:0},sources:{chat:{total:1},site:{total:5}},
+ bySubject:[{id:com,subjectId:com,total:5,incorrect:5,correct:0,blank:0},{id:pol,subjectId:pol,total:1,incorrect:0,correct:1,blank:0}],
+ articles:[{articleId:'art-test',subjectId:com,mistakes:[{id:'chat-fixture',date:day,subjectId:com,statement:'Questão antiga do chat',userAnswer:'C',correctAnswer:'E'}]}],concepts:[]};
+const qs=entries.map(a=>({id:a.questionId,subjectId:a.subjectId,statement:'Questão sintética: '+a.id,explanation:'Explicação de teste.',articleId:'art-test'}));
+(async()=>{const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_TEST_PATH});
+try{
+ for(const width of [1280,390]){
+  const page=await browser.newPage({viewport:{width,height:850}});
+  page.setDefaultTimeout(12000);
+  const errors=[],calls=[];
+  const notes=new Map([['hoje-salva',{note:'Já anotada',revision:1}]]);
+  let statusAvailable=true;
+  page.on('pageerror',e=>errors.push(e.message));
+  await page.route('**/*',async route=>{
+   const u=new URL(route.request().url());
+   if(u.origin!==origin)return route.abort();
+   const json=data=>route.fulfill({json:data});
+   if(u.pathname==='/v1/session')return json({authenticated:true});
+   if(u.pathname==='/v1/study/unified')return json(mock);
+   if(u.pathname==='/v1/study/quiz'){
+    assert.equal(u.searchParams.get('reviewStatus'),'1');
+    return json({version:1,...(statusAvailable?{reviewStatusAvailable:true}:{}),attempts:entries.map(row=>{
+     const {hasJustification,...other}=row;
+     return statusAvailable?{...other,hasJustification:hasJustification===null?null:Boolean(notes.get(row.id)?.note)}:other;
+    })});
+   }
+   if(u.pathname==='/v1/study/quiz-review-note'){
+    const b=route.request().postDataJSON();calls.push(b.action+':'+b.attemptId);
+    const cur=notes.get(b.attemptId)||{note:'',revision:0};
+    if(b.action==='read')return json(cur);
+    assert.equal(b.revision,cur.revision);const next={note:b.note.trim(),revision:cur.revision+1};
+    notes.set(b.attemptId,next);return json(next);
+   }
+   if(u.pathname==='/manifest.json')return json(manifest);
+   if(u.pathname==='/data/questoes-publicas.json')return json({questions:qs});
+   if(u.pathname==='/data/catalogo-materias-por-concurso.json')return route.fulfill({path:path.join(root,'data/catalogo-materias-por-concurso.json')});
+   if(u.pathname.startsWith('/data/'))return json({});
+   const local=path.resolve(root,u.pathname.startsWith('/resultados')?'resultados.html':u.pathname.slice(1));
+   if(!local.startsWith(root+path.sep)||!fs.existsSync(local)||!fs.statSync(local).isFile())return route.fulfill({status:404});
+   return route.fulfill({path:local});
+  });
+  await page.clock.install({time:new Date(day+'T16:00:00Z')});
+  await page.goto(origin+'/resultados-historico.html?concurso='+exam+'&visao=erros');
+  const area=page.locator('#results-errors'), filter=page.getByRole('button',{name:'Sem justificativa',exact:true});
+  const row=(name)=>area.locator('.results-daily-card').filter({hasText:'Questão sintética: '+name});
+  const status=area.locator('#results-justification-count');
+  await area.getByText('3 justificativas pendentes',{exact:true}).waitFor();
+  assert.deepEqual(calls,[],'não abre notas para descobrir o estado');
+  assert.equal(await row('hoje-salva').count(),1);
+  await filter.click();
+  assert.equal(await filter.getAttribute('aria-pressed'),'true');
+  assert.equal(await row('hoje-salva').count(),0);
+  assert.equal(await area.getByText('Questão antiga do chat').count(),0);
+  assert.equal(await row('simulado').count(),0);
+  await page.selectOption('#results-daily-date',prior);
+  assert.equal(await status.textContent(),'1 justificativa pendente');
+  assert.equal(await row('ontem-pendente').count(),1);
+  await page.selectOption('#results-daily-date',day);
+  await page.selectOption('#results-subject-filter',com);
+  assert.equal(await row('hoje-acerto').count(),0);
+  assert.equal(await status.textContent(),'1 justificativa pendente');
+  await row('hoje-pendente').getByText('Justificar resposta (opcional)').click();
+  await row('hoje-pendente').getByRole('textbox').fill('Raciocínio fictício teste');
+  await row('hoje-pendente').getByRole('button',{name:'Salvar justificativa'}).click();
+  await area.getByText('0 justificativas pendentes',{exact:true}).waitFor();
+  assert.equal(await row('hoje-pendente').count(),0);
+  assert.equal(await filter.evaluate(el=>el===document.activeElement),true);
+  assert.match(await area.innerText(),/saiu da lista de pendências/);
+  assert.deepEqual(calls,['read:hoje-pendente','save:hoje-pendente']);
+  await filter.click();
+  await row('hoje-pendente').getByText('Justificativa salva',{exact:true}).waitFor();
+  await row('hoje-pendente').getByText('Justificar resposta (opcional)').click();
+  await row('hoje-pendente').getByRole('textbox').fill('');
+  await row('hoje-pendente').getByRole('button',{name:'Salvar justificativa'}).click();
+  await area.getByText('1 justificativa pendente',{exact:true}).waitFor();
+  await filter.click();
+  await row('hoje-pendente').waitFor();
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false);
+  if(process.env.RESULTS_TEST_SCREENSHOTS)await page.screenshot({path:path.join(process.env.RESULTS_TEST_SCREENSHOTS,'justificativas-'+width+'.png')});
+  statusAvailable=false;
+  await page.reload();
+  await area.getByText('Não foi possível consultar as pendências.',{exact:true}).waitFor();
+  assert.equal(await filter.isDisabled(),true);
+  await row('hoje-pendente').waitFor();
+  assert.deepEqual(errors,[]);
+  console.log('OK: '+width+' px, filtro, data, matéria, salvar/remover, foco, privacidade e API anterior.');
+  await page.close();
+ }
+}finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

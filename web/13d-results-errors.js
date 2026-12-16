@@ -6,6 +6,7 @@
  const $=id=>document.getElementById(id);
  const worker='https://concurso-estudo.leoruas.workers.dev';
  let unified=null,records=[],loadedExam='',pending=0,errorMessage='',visibleDays=1,includeSimulations=false,classifying=false;
+ let noteStatusAvailable=false,pendingOnly=false,dayFilter='',notice='';
  const dayFormat=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'});
  const date=s=>/^\d{4}-\d{2}-\d{2}$/.test(s)?s.split('-').reverse().join('/'):'Data não registrada';
  const text=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=String(value);return n;};
@@ -37,14 +38,14 @@
  async function siteReviewRows(exam,simulationIds){
   // Reaproveita o pedido que Meus resultados já fez neste carregamento, quando disponível.
   const response=window.ResultsQuizAttempts?await window.ResultsQuizAttempts(exam):
-   await fetch('/v1/study/quiz?concurso='+encodeURIComponent(exam),{credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}})
+   await fetch('/v1/study/quiz?concurso='+encodeURIComponent(exam)+(exam==='camara-2026'?'&reviewStatus=1':''),{credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}})
     .then(async r=>({ok:r.ok,data:r.ok?await r.json():null}));
   if(!response.ok)throw Error('Não foi possível consultar as respostas do site.');
   const data=response.data;
   if(data?.version!==1||!Array.isArray(data.attempts))throw Error('Formato de respostas do site incompatível.');
   const reviewRows=data.attempts.filter(a=>a?.concursoId===exam&&(a.result==='incorrect'||
    (a.result==='correct'&&['insecure','guess'].includes(a.confidence))));
-  if(!reviewRows.length)return [];
+  if(!reviewRows.length)return {rows:[],noteStatusAvailable:data.reviewStatusAvailable===true};
   let questions=new Map();
   try{
    const bank=await fetch('/data/questoes-publicas.json',{cache:'no-store'});
@@ -56,12 +57,12 @@
    if(seen.has(key))continue;seen.add(key);
    const q=questions.get(a.questionId)||{};
    const timestamp=Number(a.answeredAt);
-   out.push({result:a.result==='incorrect'?'incorrect':'uncertain',origin:'Site',mode:a.mode,simulation:a.mode==='simulado'||simulationIds.has(a.sessionId),attemptId:a.id||'',day:Number.isFinite(timestamp)&&timestamp>0?dayFormat.format(new Date(timestamp)):'',
+   out.push({result:a.result==='incorrect'?'incorrect':'uncertain',origin:'Site',mode:a.mode,confidence:a.confidence,hasJustification:typeof a.hasJustification==='boolean'?a.hasJustification:null,simulation:a.mode==='simulado'||simulationIds.has(a.sessionId),attemptId:a.id||'',day:Number.isFinite(timestamp)&&timestamp>0?dayFormat.format(new Date(timestamp)):'',
     subject:a.subjectId||q.subjectId||'',statement:q.statement||'',caseText:q.caseText||'',
     mine:a.answer,correct:a.correctAnswer??q.correctAnswer,explanation:q.explanation||'',
     articleId:q.articleId||'',section:q.section||'',questionId:a.questionId||'',topic:q.topic||q.subjectName||''});
   }
-  return out;
+  return {rows:out,noteStatusAvailable:data.reviewStatusAvailable===true};
  }
  // O histórico unificado já contém os registros do site: conciliar pelo ID da
  // tentativa, sem eliminar retestes distintos nem atribuir a origem errada.
@@ -114,7 +115,7 @@
   }
   if(cursor<source.length)parent.append(document.createTextNode(source.slice(cursor)));
  }
- function noteField(attemptId){
+ function noteField(attemptId,onSave){
   const box=text('details','results-simulation-note results-daily-note');
   box.append(text('summary','','Justificar resposta (opcional)'));
   const form=text('form','');
@@ -144,6 +145,7 @@
     const data=await requestNote({action:'save',attemptId,note:field.value,revision});
     revision=data.revision;field.value=data.note;
     status.textContent=data.note?'Justificativa salva.':'Justificativa removida.';
+    onSave(Boolean(data.note.trim()));
    }catch(e){
     if(e.code==='conflict')revision=null;
     status.textContent=e.message;
@@ -165,8 +167,25 @@
    item.append(context);
   }
   item.append(text('p','results-daily-statement',statement));
-  if(exam==='camara-2026'&&r.origin==='Site'&&r.attemptId&&!r.simulation&&reviewModes.has(r.mode))
-   item.append(noteField(r.attemptId));
+  if(exam==='camara-2026'&&r.origin==='Site'&&r.attemptId&&!r.simulation&&reviewModes.has(r.mode)&&
+    (r.result==='incorrect'||r.confidence==='insecure')){
+   const state=text('span','results-daily-note-state','');
+   const refreshBadge=()=>{
+    state.hidden=typeof r.hasJustification!=='boolean';
+    state.dataset.state=r.hasJustification?'saved':'pending';
+    state.textContent=r.hasJustification?'Justificativa salva':'Sem justificativa';
+   };
+   refreshBadge();head.append(state);
+   item.append(noteField(r.attemptId,saved=>{
+    // Uma resposta de outra matéria/concurso não deve redesenhar a aba que está aberta agora.
+    if(!records.includes(r))return;
+    r.hasJustification=saved;refreshBadge();
+    if(pendingOnly&&saved){
+     notice='Justificativa salva. A questão saiu da lista de pendências.';
+     draw();target.querySelector('#results-only-unjustified')?.focus();
+    }else updateReviewCount(selectedRows());
+   }));
+  }
   const answers=text('div','results-daily-answers');
   const mine=text('p','');mine.append(text('strong','','Sua resposta: '),document.createTextNode(answer(r.mine)));
   const correct=text('p','');correct.append(text('strong','','Resposta correta: '),document.createTextNode(answer(r.correct)));
@@ -193,16 +212,69 @@
   const uncertain=rows.length-errors;
   return errors+' '+(errors===1?'erro':'erros')+' · '+uncertain+' '+(uncertain===1?'acerto inseguro':'acertos inseguros');
  }
+ const dayKey=r=>r.day||'sem-data';
+ const pendingJustification=r=>r.hasJustification===false;
+ function scopedRows(){
+  const subject=$('results-subject-filter')?.value||'';
+  return records.filter(r=>(!subject||r.subject===subject)&&
+   (includeSimulations||r.simulation===false||(!classifying&&r.simulation===null&&!Array.isArray(unified.cguSimulations))));
+ }
+ function selectedRows(scoped=scopedRows()){
+  return dayFilter?scoped.filter(r=>dayKey(r)===dayFilter):scoped;
+ }
+ function orderedDays(rows,today,withToday){
+  const keys=rows.map(dayKey);
+  return [...new Set(withToday?[today,...keys]:keys)]
+   .sort((a,b)=>a===today?-1:b===today?1:a==='sem-data'?1:b==='sem-data'?-1:b.localeCompare(a));
+ }
+ const dayTitle=(key,today)=>key===today?'Hoje · '+date(key):key==='sem-data'?'Data não registrada':date(key);
+ function updateReviewCount(rows){
+  const total=rows.filter(pendingJustification).length;
+  const counter=target.querySelector('#results-justification-count');
+  if(counter)counter.textContent=total===1?'1 justificativa pendente':total+' justificativas pendentes';
+ }
+ function reviewControls(scoped,today){
+  const tray=text('div','results-daily-review-toolbar');
+  const content=text('div','results-daily-review-intro');
+  const title=text('strong','','Justificativas do treino');
+  const status=text('p','results-caption','');status.id='results-justification-count';
+  if(!noteStatusAvailable)status.textContent=classifying?'Consultando as pendências…':'Não foi possível consultar as pendências.';
+  content.append(title,status);
+  const controls=text('div','results-daily-review-controls');
+  const label=text('label','results-daily-date-label','Data');
+  const select=text('select','results-daily-date');select.id='results-daily-date';
+  const option=(value,label)=>{const o=text('option','',label);o.value=value;return o;};
+  select.append(option('','Todas as datas'));
+  for(const key of orderedDays(scoped,today,true))select.append(option(key,dayTitle(key,today)));
+  select.value=dayFilter;
+  select.addEventListener('change',()=>{
+   dayFilter=select.value;visibleDays=1;notice='';draw();target.querySelector('#results-daily-date')?.focus();
+  });
+  label.append(select);
+  const filter=text('button','results-button'+(pendingOnly?' primary':''),'Sem justificativa');
+  filter.id='results-only-unjustified';filter.type='button';filter.disabled=!noteStatusAvailable;
+  filter.setAttribute('aria-pressed',String(pendingOnly));
+  filter.addEventListener('click',()=>{pendingOnly=!pendingOnly;visibleDays=1;notice='';draw();target.querySelector('#results-only-unjustified')?.focus();});
+  controls.append(label,filter);
+  tray.append(content,controls);
+  tray.append(text('p','results-daily-review-hint','Inclui erros e acertos inseguros do treino que aceitam justificativa. As dos simulados ficam na revisão do simulado.'));
+  return tray;
+ }
  function draw(){
   if(!unified)return;
-  const exam=unified.concursoId,subject=$('results-subject-filter')?.value||'';
-  const rows=records.filter(r=>(!subject||r.subject===subject)&&
-   (includeSimulations||r.simulation===false||(!classifying&&r.simulation===null&&!Array.isArray(unified.cguSimulations))));
-  const today=dayFormat.format(new Date());
-  const days=[today,...new Set(rows.map(r=>r.day||'sem-data').filter(d=>d!==today))]
-   .sort((a,b)=>a===today?-1:b===today?1:a==='sem-data'?1:b==='sem-data'?-1:b.localeCompare(a));
+  const exam=unified.concursoId,scoped=scopedRows(),today=dayFormat.format(new Date());
+  if(dayFilter&&!orderedDays(scoped,today,true).includes(dayFilter))dayFilter='';
+  const selected=selectedRows(scoped);
+  const rows=pendingOnly?selected.filter(pendingJustification):selected;
+  const days=dayFilter?(pendingOnly&&!rows.length?[]:[dayFilter]):orderedDays(rows,today,!pendingOnly);
   const count=Math.min(visibleDays,days.length);
   target.replaceChildren();
+  if(exam==='camara-2026'){
+   target.append(reviewControls(scoped,today));
+   if(noteStatusAvailable)updateReviewCount(selected);
+  }
+  if(notice)target.append(text('p','results-caption',notice));
+  if(noteStatusAvailable&&pendingOnly&&!rows.length)target.append(text('p','results-daily-empty','Nenhuma justificativa pendente nesta seleção. Troque a data ou a matéria, ou desative o filtro.'));
   if(Array.isArray(unified.cguSimulations)){
    const controls=text('div','results-daily-scope');
    controls.setAttribute('role','group');controls.setAttribute('aria-label','Origem dos erros');
@@ -219,13 +291,13 @@
    if(classifying&&!includeSimulations)target.append(text('p','results-caption','Separando as respostas do site entre treino e simulado…'));
   }
   const caption=text('p','results-caption',reviewCount(rows)+
-   ' na matéria selecionada. Dias em ordem do mais recente para o mais antigo.');
+   ' nesta seleção. Dias do mais recente para o mais antigo.');
   target.append(caption);
   if(errorMessage)target.append(text('p','results-caption',errorMessage));
   for(const day of days.slice(0,count)){
    const items=rows.filter(r=>(r.day||'sem-data')===day);
    const section=text('section','results-daily-group');
-   const title=day===today?'Hoje · '+date(day):day==='sem-data'?'Data não registrada':date(day);
+   const title=dayTitle(day,today);
    const heading=text('h3','results-daily-day',title);
    heading.append(text('span','results-daily-count',reviewCount(items)));
    section.append(heading);
@@ -250,8 +322,8 @@
  async function load(data){
   unified=data;
   const exam=data.concursoId,seq=++pending;
-  errorMessage='';visibleDays=1;classifying=true;
-  if(loadedExam!==exam)includeSimulations=false;
+  errorMessage='';notice='';visibleDays=1;classifying=true;noteStatusAvailable=false;
+  if(loadedExam!==exam){includeSimulations=false;pendingOnly=false;dayFilter='';}
   target.replaceChildren(text('p','results-caption','Consultando erros e acertos inseguros…'));
   // Mostra os erros do chat imediatamente, sem aguardar catálogo e D1.
   records=normalizeChat(data);
@@ -261,8 +333,11 @@
   const [,siteResult]=await Promise.allSettled([getManifest(),siteReviewRows(exam,simulationIds)]);
   if(seq!==pending)return;
   classifying=false;
-  if(siteResult.status==='fulfilled')records=reconcileRows(records,siteResult.value);
-  else errorMessage='Não foi possível separar as respostas do site. O filtro Só treino mostra apenas registros com origem confirmada.';
+  if(siteResult.status==='fulfilled'){
+   noteStatusAvailable=siteResult.value.noteStatusAvailable;
+   records=reconcileRows(records,siteResult.value.rows);
+  }else errorMessage='Não foi possível separar as respostas do site. O filtro Só treino mostra apenas registros com origem confirmada.';
+  if(!noteStatusAvailable)pendingOnly=false;
   draw();
  }
  let pendingData=null,drawnData=null;

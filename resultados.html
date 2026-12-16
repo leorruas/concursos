@@ -208,8 +208,22 @@
     .results-daily-toolbar p{flex:1 1 100%;margin:0;color:var(--muted);font-size:13px}
     .results-daily-toolbar label{font-size:12px;color:var(--muted)}
     .results-daily-toolbar select{background:transparent;color:var(--text);border:1px solid color-mix(in srgb,var(--text) 28%,transparent);border-radius:4px;padding:9px 12px;font:13px 'Archivo',sans-serif;min-width:160px;max-width:100%}
+    .results-daily-review-toolbar{display:grid;grid-template-columns:minmax(160px,1fr) auto;align-items:center;gap:12px 20px;padding:15px 16px;margin:0 0 16px;border:1px solid color-mix(in srgb,var(--accent-blue) 24%,transparent);border-radius:8px;background:color-mix(in srgb,var(--accent-blue) 4%,transparent)}
+    .results-daily-review-intro strong{font-size:14px;color:var(--text)}
+    .results-daily-review-intro .results-caption{margin:4px 0 0}
+    .results-daily-review-controls{display:flex;flex-wrap:wrap;align-items:end;gap:8px}
+    .results-daily-date-label{display:grid;gap:4px;color:var(--muted);font-size:12px}
+    .results-daily-date{max-width:100%;border:1px solid color-mix(in srgb,var(--text) 29%,transparent);border-radius:5px;background:var(--bg);color:var(--text);padding:8px;font:13px 'Archivo',sans-serif}
+    .results-daily-review-controls button:disabled{opacity:.55;cursor:not-allowed}
+    .results-daily-review-hint{grid-column:1/-1;margin:0;color:var(--muted);font-size:12px;line-height:1.5}
+    .results-daily-empty{padding:16px;border-left:2px solid var(--accent-blue);color:var(--text);font-size:14px}
+    .results-daily-card-head .results-daily-note-state{border:1px solid color-mix(in srgb,var(--text) 22%,transparent);border-radius:4px;padding:4px 7px;color:var(--text);font-family:'Archivo',sans-serif}
+    .results-daily-note-state[data-state="pending"]{background:color-mix(in srgb,var(--accent-blue) 9%,transparent)}
+    @media(max-width:590px){.results-daily-review-toolbar{grid-template-columns:minmax(0,1fr);gap:10px;padding:12px}.results-daily-review-controls>*{min-width:0}}
     .results-daily-group{margin:28px 0 38px}
     .results-daily-group h3{font-size:17px;letter-spacing:-.025em;color:var(--text);font-weight:620;margin:0 0 10px}
+    .results-daily-day{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px}
+    .results-daily-count{font-size:12px;letter-spacing:0;font-weight:400;color:var(--muted)}
     .results-daily-card{border-top:1px solid color-mix(in srgb,var(--text) 23%,transparent);padding:20px 0 23px}
     .results-daily-card-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px}
     .results-daily-card-head strong{font-size:14px;font-weight:620;color:var(--text)}

@@ -1692,7 +1692,7 @@ async function load({keepCurrent = false} = {}){
 let quizAttemptsRequest=null;
 function fetchQuizAttempts(examId,version){
  if(quizAttemptsRequest?.examId===examId&&quizAttemptsRequest.version===version)return quizAttemptsRequest.promise;
- const promise=fetch('/v1/study/quiz?concurso='+encodeURIComponent(examId),{
+ const promise=fetch('/v1/study/quiz?concurso='+encodeURIComponent(examId)+(examId==='camara-2026'?'&reviewStatus=1':''),{
   credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}
  }).then(async response=>({ok:response.ok,status:response.status,data:response.ok?await response.json():null}));
  quizAttemptsRequest={examId,version,promise};

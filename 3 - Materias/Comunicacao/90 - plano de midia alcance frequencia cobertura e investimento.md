@@ -46,7 +46,7 @@ O guia do Interactive Advertising Bureau (IAB) e os padrões do Media Rating Cou
 
 **Exemplo 4:** com investimento de R$ 24.000 e 160 pontos de audiência, o custo é R$ 150 por ponto. Com 120 pontos, os mesmos R$ 24.000 correspondem a R$ 200 por ponto. Compare os valores apenas se público, período e método forem compatíveis.
 
-**Exemplo 5:** veículo A alcança 50 mil pessoas, B alcança 40 mil, e 20 mil estão em ambos. O alcance líquido é **50 + 40 − 20 = 70 mil**, não 90 mil. Sem conhecer a sobreposição, não é possível inferir exatamente o alcance combinado.
+**Exemplo 5:** veículo A alcança 50 mil pessoas, B alcança 40 mil, e 20 mil estão em ambos. O alcance líquido é **50 + 40 − 20 = 70 mil**, não 90 mil. Sem conhecer a sobreposição, não é possível inferir exatamente o alcance combinado, mas é possível dar limites se as duas medições usam a mesma unidade, período e universo. Neste exemplo, o mínimo é **50 mil** (todo o público de B já está em A) e o máximo é **90 mil** (nenhuma pessoa em comum). Se o universo comum tiver apenas **75 mil** pessoas, o máximo cai para **75 mil**: pelo menos 15 mil estão nas duas audiências. A [norma de vídeo multiplataforma do Media Rating Council, seção 3.2.3](https://www.mediaratingcouncil.org/sites/default/files/Standards/MRC%20Cross-Media%20Audience%20Measurement%20Standards%20%28Phase%20I%20Video%29%20Final.pdf#page=29), exige deduplicação na medida de alcance único; somar ou calcular a média dos alcances não a substitui.
 
 ## Cobertura e alcance efetivo
 
@@ -72,7 +72,7 @@ O planejamento financeiro considera produção, adaptação, compra de mídia, g
 
 **Eficiência de distribuição** pode utilizar CPM, CPC ou CPP; **eficácia comunicacional** depende de efeitos alinhados ao objetivo, como conhecimento e compreensão; **efetividade** considera mudanças relevantes no contexto institucional ou social. Menor CPM não equivale automaticamente a melhor campanha.
 
-A distribuição deve considerar o público que precisa da mensagem, e não apenas quem é mais barato alcançar. O art. 37, § 1º, da Constituição veda promoção pessoal na publicidade dos órgãos públicos e exige caráter educativo, informativo ou de orientação social. O Ato da Mesa nº 218/2025 fixa princípios da comunicação da Câmara. Dados utilizados para segmentação e deduplicação devem observar a LGPD.
+A distribuição deve considerar o público que precisa da mensagem, e não apenas quem é mais barato alcançar. O art. 37, § 1º, da Constituição veda promoção pessoal na publicidade dos órgãos públicos e exige caráter educativo, informativo ou de orientação social. O Ato da Mesa nº 218/2025 fixa princípios da comunicação da Câmara. Dados pessoais utilizados para segmentação e deduplicação devem observar a Lei Geral de Proteção de Dados Pessoais (LGPD, Lei nº 13.709/2018).
 
 ## Como o Cebraspe cobra: itens inéditos Certo/Errado
 

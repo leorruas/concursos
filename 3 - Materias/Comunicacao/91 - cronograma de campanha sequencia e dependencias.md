@@ -54,7 +54,7 @@ As quatro relações descrevem lógica de precedência; não são categorias exc
 
 ## Caminho crítico: exemplo com cálculo
 
-Considere seis atividades, com durações hipotéticas em **dias úteis**, sem feriados, alocação limitada de recursos nem outras restrições além das precedências indicadas:
+Considere seis atividades, com durações hipotéticas em **dias úteis**, sem feriados, limitações de recursos ou outras restrições além das precedências indicadas:
 
 | Código | Atividade | Duração | Predecessora |
 | :--- | :--- | ---: | :--- |
@@ -69,7 +69,7 @@ Considere seis atividades, com durações hipotéticas em **dias úteis**, sem f
 
 **Percurso A-C-D-E-F:** 2 + 4 + 2 + 3 + 1 = **12 dias úteis**.
 
-O **caminho crítico é A-C-D-E-F**, com duração de **12 dias úteis**. D precisa aguardar B e C. B termina ao fim do quinto dia e C, ao fim do sexto. B pode atrasar um dia sem adiar D nem a conclusão. Nesse exemplo, a **folga livre** (sem adiar o início mais cedo de D) e a **folga total** (sem adiar a conclusão) valem um dia para B. Em outras redes podem diferir: uma tarefa pode deslocar a seguinte sem empurrar o prazo final. [Cálculo do caminho crítico e das folgas, Project Management Institute](https://www.pmi.org/learning/library/critical-path-method-calculations-scheduling-8040).
+O **caminho crítico é A-C-D-E-F**, com duração de **12 dias úteis**. D precisa aguardar B e C. B termina ao fim do quinto dia e C, ao fim do sexto. B pode atrasar um dia sem adiar D nem a conclusão. Nesse exemplo, a **folga livre** (sem adiar o início mais cedo de D) e a **folga total** (sem adiar a conclusão) valem um dia para B. **Se as folgas diferirem:** suponha que B passe a durar **dois dias** e seja seguida de uma checagem do roteiro de **um dia**. Agora D espera por essa checagem e por C. Ao atrasar B em um dia, a checagem começa um dia mais tarde, mas ainda acaba junto com C, no fim do sexto dia. Logo, B tem **folga livre zero** (já desloca sua sucessora imediata) e **folga total de um dia** (o prazo de 12 dias não muda). [Cálculo do caminho crítico e das folgas, Project Management Institute](https://www.pmi.org/learning/library/critical-path-method-calculations-scheduling-8040).
 
 **Pegadinha:** o caminho crítico não é necessariamente a tarefa mais cara, mais difícil ou mais longa isoladamente. Ele é a sequência que condiciona a conclusão total segundo o modelo de dependências e durações. Também podem existir **múltiplos caminhos críticos** quando diferentes sequências têm a mesma duração máxima.
 

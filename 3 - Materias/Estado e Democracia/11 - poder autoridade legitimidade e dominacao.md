@@ -101,7 +101,11 @@ No ensaio *A política como vocação*, Weber define o Estado moderno, em termos
 
 **Exemplo legislativo:** uma liderança obtém votos suficientes para aprovar requerimento que, na ausência de sua articulação, provavelmente seria rejeitado. A descrição pode exemplificar poder no sentido de Dahl, mas demonstrar o contrafactual é empiricamente difícil. **Correlação entre fala de líder e votação favorável não comprova causalidade do comando**.
 
-**Poliarquia em Dahl:** é conceito distinto do poder relacional. Dahl usa **poliarquia** para analisar regimes com elevados níveis de **contestação pública e inclusividade/participação**, não como sinônimo de domínio de uma minoria qualquer. A abordagem permite examinar instituições democráticas reais sem presumir que todas realizam plenamente ideal normativo de democracia.
+**Poliarquia em Dahl:** é um regime em que a oposição pode disputar o poder de verdade e essa disputa é aberta à grande maioria da população. Enquanto o poder relacional examina a influência de um ator sobre outro em uma decisão, a poliarquia descreve como um **regime político** organiza a competição e a participação.
+
+Dahl distingue dois eixos. **Contestação pública** diz respeito à possibilidade de a oposição se organizar, criticar o governo e concorrer em eleições livres e justas. **Inclusão** diz respeito a quem tem direito de participar dessa disputa, por exemplo, pelo voto e pela possibilidade de concorrer a cargos. Os eixos podem variar separadamente: se quase todos podem votar, mas a oposição é proibida, o sufrágio é amplo e a competição é baixa. Se há disputa livre, mas só uma elite pode votar, há competição sem inclusão ampla, caso que Dahl aproxima de uma **oligarquia competitiva**.
+
+**Poliarquia exige níveis altos nos dois eixos.** É uma aproximação institucional à democracia, não sua realização perfeita. A existência de eleições, por si só, não basta: é preciso perguntar **se há disputa efetiva e quem tem direito de participar dela**. Ver [Robert A. Dahl, *Polyarchy: Participation and Opposition*, cap. 1, pp. 4–8](https://moodle2.units.it/pluginfile.php/785418/mod_resource/content/1/Dahl%20Poliarchy001.pdf#page=6).
 
 ## Bachrach e Baratz: segunda face do poder
 

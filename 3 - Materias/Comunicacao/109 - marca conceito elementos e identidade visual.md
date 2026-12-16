@@ -67,7 +67,7 @@ Aplicação visual acessível considera **contraste**, legibilidade, hierarquia,
 
 Uma paleta pode expressar a identidade e, ao mesmo tempo, exigir variações funcionais para leitura em diferentes fundos. O símbolo pode atuar como sinal de identificação, mas a navegação de um portal não deve depender exclusivamente de reconhecimento desse símbolo. **Um sistema graficamente consistente pode falhar em acessibilidade e usabilidade**. A exceção para texto que integra o logotipo, no [critério 1.4.3 das WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), não dispensa rótulos de formulário, instruções ou outros textos. Se o símbolo também for um link para a página inicial, o link ainda precisa de nome acessível, foco visível e operação por teclado.
 
-**Caso de fronteira:** trocar uma cor oficial por tom de maior contraste em componente de interface, quando previsto ou necessário para acessibilidade, não equivale automaticamente a descaracterizar a marca. A análise deve preservar a função dos sinais e as condições concretas de uso.
+**Caso de fronteira:** o cabeçalho traz o logotipo da instituição e, ao lado, um botão “Acompanhar votação”, ambos no mesmo tom claro. A exceção de contraste pode alcançar o texto que faz parte do logotipo, mas não o rótulo comum do botão. Ajustar o botão para permitir leitura preserva a função de identificar a instituição e melhora a tarefa que a pessoa veio fazer.
 
 ## Arquitetura de marca: organização dos sinais e relações
 
@@ -80,6 +80,8 @@ Uma paleta pode expressar a identidade e, ao mesmo tempo, exigir variações fun
 | **Marca endossada** | Marca específica acompanhada por sinal identificador da organização responsável | Programa identificado com nome próprio e assinatura institucional explícita |
 | **Submarca (*subbrand*)** | Marca principal e nome subordinado compartilham, em graus variáveis, o papel na identificação da oferta | Programa com nome próprio vinculado de modo visível à marca institucional |
 | **Híbrida (configuração do portfólio)** | Combina estratégias do espectro em diferentes ofertas | Alguns projetos com marca principal; outros com identificação mais autônoma |
+
+**Como distinguir endosso de submarca na prática:** imagine dois programas hipotéticos da Câmara. Em um, o cidadão procura “Escola Aberta” pelo nome próprio; no rodapé, “uma iniciativa da Câmara dos Deputados” só confirma quem o apoia. Há **endosso**. Em outro, o serviço é apresentado e procurado como “Câmara Visitas”: o nome da Câmara participa da identificação do serviço, enquanto “Visitas” distingue a oferta. Há **submarca** nesse exemplo. Antes de classificar, veja se a instituição apenas dá respaldo ou se o nome institucional ajuda a identificar o que a pessoa quer acessar.
 
 **Marca de produto**, **marca institucional/corporativa** e **marca de programa ou serviço** descrevem **níveis ou objetos** de identificação, não necessariamente arquiteturas completas. Uma marca de programa pode coexistir com marca institucional, sem exigir rebranding da instituição.
 

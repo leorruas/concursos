@@ -89,11 +89,11 @@ Indicadores de custo só são comparáveis quando a unidade, janela temporal e q
 
 O segundo resultado é **contrafactual**: não se observa simultaneamente a mesma pessoa ou unidade no mesmo momento com e sem a campanha. Por isso, métodos causais procuram construir comparação válida, em vez de subtrair indiscriminadamente o resultado posterior do anterior.
 
-**Exemplo numérico com grupo comparável:**
-- Grupo exposto: inscrições equivalentes a 12% dos elegíveis.
-- Grupo de controle: inscrições equivalentes a 9% dos elegíveis.
-- **Diferença observada:** 3 pontos percentuais.
-- Se a alocação, medição e demais condições sustentarem comparabilidade causal, essa diferença pode estimar efeito incremental de 3 pontos percentuais. Sem isso, é apenas uma diferença entre grupos.
+**Exemplo numérico com sorteio de convites:**
+- Entre as pessoas sorteadas para **receber o convite**, 12% se inscreveram. Esse grupo inclui quem recebeu e não abriu a mensagem.
+- Entre as sorteadas para **não receber o convite**, 9% se inscreveram.
+- A diferença é de **3 pontos percentuais**, ou cerca de **3 inscrições adicionais por 100 pessoas convidadas**, se o sorteio foi preservado, a medida é comparável e não houve interferência relevante entre os grupos.
+- Comparar só quem **abriu** a mensagem com quem não abriu responde a outra pergunta. Pessoas com interesse prévio podem abrir e se inscrever com maior frequência. Selecioná-las depois do sorteio descarta justamente a comparação que sustenta a estimativa.
 
 **Diferença antes/depois** pode refletir sazonalidade, outras notícias, mudanças no serviço ou composição dos participantes. **Diferença entre expostos e não expostos**, sem desenho apropriado, pode refletir maior interesse prévio de quem se expôs à mensagem. Ambas exigem cautela.
 

@@ -5,7 +5,7 @@ title: "Comunicação, informação e produção de sentido"
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 # Comunicação, informação e produção de sentido
@@ -20,7 +20,7 @@ Imagine que a Câmara dos Deputados divulgue, em seu site, a alteração do loca
 
 **Informação** pode ter sentidos diferentes conforme a abordagem. No uso social cotidiano, costuma referir-se a conteúdo capaz de reduzir uma dúvida ou oferecer um dado significativo a alguém. Já na teoria matemática de Claude Shannon, o foco é a seleção e transmissão de sinais entre possibilidades, sem medir o significado social do conteúdo. Portanto, a palavra *informação* exige a identificação do referencial teórico antes de qualquer classificação.
 
-O artigo original de [Claude E. Shannon, *A Mathematical Theory of Communication* (1948), publicado no acervo Bell Labs](https://www.nokia.com/bell-labs/publications-and-media/publications/a-mathematical-theory-of-communication/) delimita o problema de engenharia à reprodução aproximada ou exata de uma mensagem selecionada entre possibilidades e registra que **aspectos semânticos ficam fora desse problema técnico específico**. Isso significa que a medida matemática de informação não mede diretamente a compreensão social da mensagem; **não significa que toda pesquisa da comunicação deva ignorar sentidos**. A distinção entre sinal transmitido, mensagem apresentada, significado interpretado e efeito no comportamento utilizada nesta nota é **síntese didática**, não uma sequência de resultados atribuída inteira a Shannon.
+O artigo original de [Claude E. Shannon, *A Mathematical Theory of Communication* (1948), *Bell System Technical Journal*, introdução](https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf#page=1) delimita o problema de engenharia à reprodução aproximada ou exata de uma mensagem selecionada entre possibilidades e registra que **aspectos semânticos ficam fora desse problema técnico específico**. Isso significa que a medida matemática de informação não mede diretamente a compreensão social da mensagem; **não significa que toda pesquisa da comunicação deva ignorar sentidos**. A distinção entre sinal transmitido, mensagem apresentada, significado interpretado e efeito no comportamento utilizada nesta nota é **síntese didática**, não uma sequência de resultados atribuída inteira a Shannon.
 
 **Mensagem** é aquilo que se apresenta ou circula como conteúdo organizado em determinada forma: fala, texto, imagem, sinal sonoro, vídeo ou combinação de recursos. **Sentido** é a interpretação construída na relação entre mensagem, códigos, experiência e contexto. Uma mensagem idêntica pode receber interpretações diferentes sem que o arquivo, a transmissão ou a redação sejam alterados.
 
@@ -95,6 +95,6 @@ Ao ler um item, identificar **qual fenômeno está sendo medido ou explicado**: 
 
 - [Edital da Câmara dos Deputados 2026, item 14.2.4, Comunicação Social: teorias, escolas, paradigmas e modelos](https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/arquivos-2025/edital-1-analista-legislativo-especialidades).
 - [John Fiske, *Introduction to Communication Studies*, 3ª edição, Routledge](https://www.routledge.com/Introduction-to-Communication-Studies-3rd-Edition/Fiske/p/book/9780415596497): distinções entre estudos de processo, significação e signos.
-- [Claude E. Shannon, *A Mathematical Theory of Communication*, Bell Labs, 1948](https://www.nokia.com/bell-labs/publications-and-media/publications/a-mathematical-theory-of-communication/): delimitação do problema técnico da transmissão.
+- [Claude E. Shannon, *A Mathematical Theory of Communication*, *Bell System Technical Journal*, 1948](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x): delimitação do problema técnico da transmissão.
 
 **Limite:** os exemplos sobre a audiência são hipotéticos e didáticos, sem alegação de evento real. A estrutura de perguntas é uma síntese editorial que prepara o estudo de modelos específicos, não uma taxonomia universal de autores.

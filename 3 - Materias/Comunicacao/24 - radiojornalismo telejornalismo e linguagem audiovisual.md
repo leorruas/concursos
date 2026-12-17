@@ -5,7 +5,7 @@ title: "Radiojornalismo, telejornalismo e linguagem audiovisual"
 type: "conceito"
 status: "ativo"
 created: 2026-10-03
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 # Radiojornalismo, telejornalismo e linguagem audiovisual
@@ -17,6 +17,10 @@ updated: 2026-11-11
 ### Radiojornalismo: escrever para ser ouvido
 
 O texto de rádio é recebido de forma **linear e efêmera**. Isso aumenta o valor de frases curtas, ordem direta, clareza, vocabulário familiar e informações compreensíveis já na primeira audição. O objetivo não é empobrecer o conteúdo, mas reduzir o custo de processamento oral.
+
+<!-- concurso:camara-2026 -->
+**O que muda do ao vivo para a gravação:** num boletim ao vivo, quem perdeu o horário anunciado não consegue voltar à frase. Na versão sob demanda, pode pausar e voltar, mas a fala ainda chega em sequência. Por isso, deixe a informação de serviço clara já na primeira escuta. Em vez de “às quatorze horas ocorrerá a abertura das inscrições”, prefira “As inscrições abrem às duas da tarde”. Antes de gravar, leia o roteiro em voz alta, como orienta o [guia de produção de notícias em áudio da BBC Academy](https://downloads.bbc.co.uk/academy/academyfiles/Making%20news%20for%20radio%20or%20a%20podcast.pdf#page=1).
+<!-- /concurso -->
 
 ### Texto manchetado
 

@@ -5,7 +5,7 @@ title: "Publicidade e propaganda: conceitos, funções e limites"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 # Publicidade e propaganda: conceitos, funções e limites
@@ -91,7 +91,7 @@ No composto de marketing dos **4 Ps de McCarthy**, publicidade integra instrumen
 
 **“Promoção” em marketing não é sinônimo de “promoção pessoal” no art. 37, § 1º, da Constituição.** A primeira é categoria do composto de marketing; a segunda é vedação constitucional ligada ao uso da publicidade pública para favorecer indivíduo.
 
-**Paid, owned e earned media** classificam a circulação: mídia paga, própria e espontaneamente obtida. O modelo está detalhado em [[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|Campanhas e planejamento de mídia]]. Essas categorias não são teorias rivais de publicidade e propaganda.
+O modelo **PESO** classifica a circulação como paga (*paid*), conquistada por decisão de terceiros (*earned*), compartilhada (*shared*) ou própria (*owned*). Veja as fronteiras em [[3 - Materias/Comunicacao/89 - tipos de midia veiculos e plataformas|Tipos de mídia, veículos e plataformas]]. Essa classificação responde **como a mensagem circulou**, não se ela é publicidade, propaganda ou jornalismo.
 
 ## Publicidade institucional, de utilidade pública e mercadológica
 
@@ -129,13 +129,13 @@ A **Lei nº 12.232/2010** dispõe sobre normas gerais para licitação e contrat
 
 O art. 2º associa esses serviços ao **conjunto de atividades realizadas integradamente**, tendo por objetivo o estudo, planejamento, conceituação, concepção, criação, execução interna, intermediação e supervisão da execução externa e distribuição de publicidade aos veículos e demais meios de divulgação. O conjunto pode servir para promover vendas, difundir ideias ou informar o público. O § 1º admite atividades complementares nas condições legais, como pesquisas, avaliação de campanhas e produção técnica de peças, observadas regras do dispositivo.
 
-**Fronteira essencial:** “serviços de publicidade” como objeto da Lei nº 12.232/2010 **não é sinônimo de qualquer atividade de comunicação institucional, assessoria de imprensa ou relações públicas**. A lei impõe recortes para contratação e delimita atividades que não podem ser incluídas como simples extensão do objeto publicitário. O art. 2º, § 2º, impede incluir relações públicas e assessoria de imprensa no objeto de uma licitação de publicidade. Isso não significa que esses serviços fiquem fora de toda a lei: em contratação própria de comunicação institucional, os arts. 20-A e 20-B disciplinam relações com a imprensa e relações públicas, e o art. 20-A remete ao art. 5º. A distinção é entre os objetos contratados.
+**Fronteira essencial:** “serviços de publicidade” como objeto da Lei nº 12.232/2010 **não é sinônimo de qualquer atividade de comunicação institucional, assessoria de imprensa ou relações públicas**. A lei impõe recortes para contratação e delimita atividades que não podem ser incluídas como simples extensão do objeto publicitário. O art. 2º, § 2º, impede incluir assessoria de imprensa, comunicação e relações públicas ou atividades que tenham por finalidade a realização de eventos festivos no objeto de uma licitação de publicidade. Isso não significa que esses serviços fiquem fora de toda a lei: em contratação própria de comunicação institucional, os arts. 20-A e 20-B disciplinam relações com a imprensa e relações públicas, e o art. 20-A remete ao art. 5º. A distinção é entre os objetos contratados.
 
-Também não se deve presumir que a mera existência de anúncio significa, em todos os casos, que houve contratação de agência pública sob essa lei. Uma peça pode ter outros processos de produção e distribuição, e a incidência da norma depende de seu objeto e condições.
+**Mesmo vídeo, perguntas diferentes:** se a equipe da Câmara produz um aviso e publica no portal próprio, o conteúdo pode informar ou orientar e continua sujeito à impessoalidade. A existência do vídeo não demonstra que houve licitação de serviços de publicidade. Se a Administração contrata um conjunto integrado de criação, produção e distribuição por agência, a análise muda para o objeto e as condições contratuais dos [arts. 1º e 2º da Lei nº 12.232/2010, texto atualizado](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.pdf). A finalidade pública da mensagem e o modo de contratar são dimensões diferentes.
 
 ## Casos progressivos: critério que muda a classificação
 
-Uma equipe da Câmara cria internamente um aviso sobre uma audiência. A finalidade pública e os limites constitucionais importam desde a concepção da peça. Se a Administração licita serviços prestados por intermédio de agência, o art. 2º da Lei nº 12.232/2010 delimita o conjunto integrado de atividades do contrato. Seu § 2º exclui desse objeto, entre outras atividades, assessoria de imprensa, comunicação e relações públicas e eventos festivos. Essa delimitação contratual preserva a distinção entre o trabalho cotidiano da equipe e os serviços que podem integrar a licitação de publicidade.
+Nos casos a seguir, observe o que muda mesmo quando o formato da peça permanece igual.
 
 **Caso A, orientação pública:** a Câmara publica um vídeo explicando como acompanhar uma audiência, incluindo data, local e link oficial. O caráter informativo e de orientação social é identificável. O vídeo pode ser um produto publicitário institucional ou informativo, conforme finalidade, linguagem e organização do trabalho.
 
@@ -162,12 +162,6 @@ Uma equipe da Câmara cria internamente um aviso sobre uma audiência. A finalid
 **Item 3.** À luz do art. 37, § 1º, da Constituição, uma campanha institucional que informe corretamente o acesso a serviço público pode, ainda assim, afrontar a vedação constitucional se seus elementos caracterizarem promoção pessoal de autoridade ou servidor.
 
 **Gabarito: Certo.** Informação verdadeira não supre isoladamente o exame de finalidade e personalismo, vedado pelo dispositivo.
-
-## Conferência dirigida: publicidade, processo contratado e impessoalidade (11/11/2026)
-
-Para aplicar estes conceitos, compare o aviso produzido pela própria Câmara com o serviço licitado por intermédio de agência, na seção **Contratação pública: publicidade como serviço**. Para o uso de nomes, imagens e símbolos, consulte **Limites constitucionais e éticos da publicidade pública**.
-
-**Fontes oficiais:** [Lei nº 12.232/2010, texto atualizado na Câmara](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.pdf), [Constituição Federal, art. 37](https://www4.planalto.gov.br/legislacao/portal-legis/legislacao-1/constituicao), [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html).
 
 ## Relações com outros temas e heurísticas
 

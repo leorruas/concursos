@@ -5,7 +5,7 @@ title: "Capa, legenda, marcação, palavras-chave e chamada para ação"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 # Capa, legenda, marcação, palavras-chave e chamada para ação
@@ -63,6 +63,8 @@ Uma CTA adequada reúne **ação possível, objeto compreensível e destino ou c
 Distinguem-se CTAs de **consulta informacional** (“Leia o documento”), **serviço** (“Verifique os requisitos”), **participação** (“Envie contribuição pelo formulário oficial”) e **interação social** (“Comente”). Trata-se de uma classificação didática pela finalidade, não de taxonomia legal. Comentar em rede social não se converte automaticamente em manifestação formal perante a instituição.
 
 **Armadilha:** uma CTA pode ser visualmente evidente e operacionalmente inviável se aponta para link inválido, pressupõe função indisponível ou omite exigência de acesso.
+
+**Teste o caminho, não só o endereço.** Se a chamada é “Inscreva-se na audiência”, abra a publicação como uma pessoa do público, sem a conta usada pela equipe, e siga o link até o formulário. Uma página que abre no computador do editor pode exigir acesso interno, apontar para a edição anterior ou só mostrar a pauta, sem permitir inscrição. Se o destino publica apenas instruções, escreva “Veja como se inscrever”; se houver login obrigatório, informe a condição. Um rótulo que indique o destino também facilita a navegação por links, como orienta o [W3C, critério 2.4.4 das WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html).
 
 ## Composição, fluxo e avaliação
 

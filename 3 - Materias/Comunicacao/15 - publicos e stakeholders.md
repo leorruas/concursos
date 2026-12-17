@@ -35,7 +35,7 @@ Grunig trabalha com quatro estados básicos:
 
 Os quatro estados descrevem relações possíveis com um problema. Uma pessoa pode permanecer em qualquer deles enquanto as circunstâncias se mantêm. Na [extensão proposta por Kim e Grunig (2011)](https://academic.oup.com/joc/article-abstract/61/1/120/4098453), a pergunta passa a abranger como as pessoas buscam, selecionam e compartilham informações para resolver problemas. [DOI do artigo](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1460-2466.2010.01529.x).
 
-A teoria clássica também utiliza variáveis como **reconhecimento do problema, reconhecimento de restrições e nível de envolvimento** para explicar diferenças no comportamento comunicacional.
+A teoria clássica usa três variáveis para explicar por que pessoas na mesma situação se comunicam de formas diferentes: **reconhecimento do problema** (percebo que o novo horário dificulta participar?), **reconhecimento de restrições** (percebo barreiras para fazer algo a respeito?) e **nível de envolvimento** (quanto sinto que o problema me diz respeito?). Duas pessoas podem reconhecer o problema e se importar com a audiência. Se uma delas não identifica um canal acessível para pedir mudança, a restrição percebida ajuda a explicar por que ela não age. **Não agir não significa necessariamente não reconhecer o problema.**
 
 > [!WARNING]
 > Não transforme esses estados numa tipologia universal de todos os “stakeholders”. Trata-se da **Teoria Situacional dos Públicos de Grunig**, usada para explicar comportamento comunicacional diante de problemas.

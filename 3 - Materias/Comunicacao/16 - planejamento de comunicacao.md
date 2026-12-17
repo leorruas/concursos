@@ -9,6 +9,8 @@ updated: 2026-11-11
 ---
 # Planejamento de comunicação
 
+**Pergunta central:** antes de escolher o canal, que problema o plano precisa resolver e o que vai mostrar que ele funcionou?
+
 ## Núcleo do conceito
 
 O planejamento estratégico de comunicação é um processo estruturado que alinha decisões comunicacionais aos objetivos institucionais ou organizacionais, superando a execução reativa de peças e canais. Seu núcleo não é a produção de entregas, mas a construção de uma sequência lógica em que diagnóstico, objetivos, estratégia, táticas e avaliação respondem a perguntas diferentes.
@@ -21,7 +23,7 @@ A ordem importa porque uma decisão posterior depende da anterior. Escolher cana
 Diagnóstico → Objetivos → Estratégias → Ações/Táticas → Indicadores → Avaliação
 ```
 
-A fronteira entre as etapas é um dos pontos de maior valor para prova:
+A seta indica a dependência entre decisões, não uma sequência rígida. Como no [quadro de avaliação da Associação Internacional para Medição e Avaliação da Comunicação (AMEC)](https://amecorg.com/amecframework/), defina indicadores, situação inicial e metas ao planejar, e use os dados da execução para ajustar o plano. A fronteira entre as etapas é um dos pontos de maior valor para prova:
 
 <!-- concurso:camara-2026 -->
 Na tabela, **KPI** significa *key performance indicator*, ou **indicador-chave de desempenho**.
@@ -168,6 +170,8 @@ Também são plausíveis casos em que o problema observado não é exclusivament
 **Uma instituição percebe queda no uso de um serviço e decide imediatamente criar vídeos para redes sociais.** O problema central é a antecipação da tática. Ainda não se demonstrou a causa da queda, o público afetado nem a mudança pretendida. Os vídeos podem até ser uma boa ação, mas a decisão ainda não está estrategicamente sustentada.
 
 **Um plano estabelece como objetivo “publicar quatro posts semanais durante três meses”.** A formulação mede produção, não resultado. Pode funcionar como meta operacional de execução, mas não responde que mudança de compreensão, percepção ou comportamento se pretende alcançar.
+
+**Uma equipe mede se o público sabe identificar o documento exigido para uma inscrição.** Antes da campanha, 60 de 100 participantes acertam; depois, 80 de 100 acertam. Se a pergunta, o público e a forma de coleta forem comparáveis, a diferença observada é de 20 pontos percentuais e alcança a meta descritiva de 80%. Se no segundo teste só responderam pessoas que já concluíram a inscrição, o resultado não representa o mesmo público. Mesmo com grupos comparáveis, a comparação antes/depois não basta para demonstrar que a campanha causou toda a diferença.
 
 **Uma campanha foi entregue antes do prazo e abaixo do orçamento, mas a compreensão do serviço permaneceu inalterada.** Há evidência de eficiência operacional, mas não de eficácia quanto ao objetivo de compreensão. Se a alternativa equiparar as duas dimensões, a classificação está errada.
 

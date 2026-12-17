@@ -95,13 +95,15 @@ O acompanhamento eficaz define antes da execução **responsável, indicador, fr
 
 **Correlação:** duas medidas variam juntas. **Causalidade:** uma alteração produz efeito sobre outra sob determinada estrutura de condições. **Atribuição:** tentativa de estimar a parcela ou natureza da mudança explicada pela intervenção. **Contribuição:** reconhecer que a comunicação pode ser uma entre várias causas do resultado.
 
-O **contrafactual** é o resultado que se esperaria sem a campanha. Um pré-teste descreve o ponto de partida, mas não representa automaticamente esse cenário: o serviço pode ter mudado de qualquer maneira.
+O **contrafactual** é o que teria acontecido com o mesmo público, no mesmo período, **se a campanha não tivesse ocorrido**. Como não podemos observar as duas situações para as mesmas pessoas, tentamos aproximar esse cenário com um grupo de comparação ou outro desenho justificável. O pré-teste mostra de onde o público partiu; não mostra, sozinho, aonde ele teria chegado sem a campanha.
 
 Uma comparação **antes/depois sem grupo comparável** pode indicar mudança, mas não descarta sazonalidade, mudanças operacionais, cobertura jornalística ou efeitos de outras campanhas. Uma diferença entre regiões também pode refletir características distintas dos públicos.
 
 **Experimento aleatorizado (A/B)** pode estimar efeito de duas variantes sob condições apropriadas de randomização, definição de resultado e comparação. **Quase-experimentos** utilizam estratégias comparativas sem randomização plena, como diferenças-em-diferenças quando pressupostos são plausíveis. **Séries temporais** podem observar padrões, mas a interpretação causal depende de desenho e controle de fatores concorrentes.
 
-**Cuidado com A/B:** comparar duas chamadas pode demonstrar qual produziu mais cliques entre usuários estudados; isso não prova qual gerou maior compreensão, legitimidade ou participação. A variável analisada limita a conclusão.
+**Exemplo de diferenças-em-diferenças:** na região com campanha, o percentual de pessoas que sabem consultar uma pauta vai de 30% a 48% (**+18 pontos percentuais**). Na região comparável sem campanha, vai de 40% a 50% (**+10 pontos**). Se as regiões teriam tendências paralelas sem a campanha e não houve outra mudança específica a uma delas, a estimativa do efeito é **+8 pontos percentuais**: 18 − 10. O contrafactual estimado para a primeira região é **40%** (30% + 10 pontos), não seus 30% iniciais nem os 50% finais da segunda região. As regiões não precisam partir do mesmo nível; é a evolução sem intervenção que precisa ser comparável. Dados anteriores ajudam a avaliar essa hipótese, sem prová-la. [Magenta Book, anexo A: métodos de avaliação, HM Treasury](https://www.gov.uk/government/publications/the-magenta-book/magenta-book-annex-a-analytical-methods-for-use-within-an-evaluation-html).
+
+**Cuidado com A/B:** comparar duas chamadas pode mostrar qual gerou mais cliques entre os usuários estudados. Não mostra, por si, qual gerou mais compreensão. E, se todos receberam uma chamada, o teste compara as duas versões, não o efeito de anunciar em relação a não anunciar. A variável medida e a alternativa de comparação limitam a conclusão.
 
 **Viés de seleção:** os expostos podem ter características diferentes dos não expostos. **Confundimento:** uma terceira variável afeta simultaneamente exposição e resultado. **Atribuição de plataforma:** modelos de anúncios distribuem crédito por ações segundo regras técnicas; essa atribuição operacional **não é equivalente** a estimativa causal de impacto social.
 
@@ -121,7 +123,7 @@ O **art. 37, § 1º, da Constituição** exige caráter educativo, informativo o
 
 Assim, **popularidade de autoridade ou adesão a posição partidária** não pode ser assumida como objetivo legítimo de publicidade institucional apenas porque é mensurável. A avaliação precisa partir de objetivo compatível com a finalidade pública.
 
-A **LGPD** exige finalidade, necessidade, adequação, transparência, segurança e não discriminação no tratamento de dados pessoais. Métricas agregadas podem reduzir riscos, mas a avaliação de identificadores individuais, dados sensíveis ou rastreamento entre plataformas exige exame do tratamento concreto. **Ter uma ferramenta capaz de coletar dados não autoriza qualquer coleta.**
+A **Lei Geral de Proteção de Dados Pessoais (LGPD, Lei nº 13.709/2018)** exige finalidade, necessidade, adequação, transparência, segurança e não discriminação no tratamento de dados pessoais. Métricas agregadas podem reduzir riscos, mas a avaliação de identificadores individuais, dados sensíveis ou rastreamento entre plataformas exige exame do tratamento concreto. **Ter uma ferramenta capaz de coletar dados não autoriza qualquer coleta.**
 
 **Caso de fronteira:** monitorar se uma página pública está acessível pode ser feito com métricas técnicas agregadas; inferir convicção política individual para selecionar destinatários de campanha oficial envolve natureza e riscos distintos.
 

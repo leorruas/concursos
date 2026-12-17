@@ -5,7 +5,7 @@ title: "Fluxos de comunicação organizacional: direção e hierarquia"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 # Fluxos de comunicação organizacional: direção e hierarquia
@@ -71,7 +71,7 @@ Uma situação entre pessoas do mesmo nível, mesmo que de unidades distintas, p
 
 ### Fayol e a passarela
 
-**Henri Fayol** propôs uma cadeia escalar de autoridade e o mecanismo de **passarela (*gang plank*)**, pelo qual posições equivalentes podem comunicar-se diretamente sem percorrer um caminho hierárquico longo, preservada a coordenação. A passarela ajuda a entender comunicação lateral em estruturas hierarquizadas; não é uma quinta modalidade de Kunsch nem um quinto fluxo de Curvello.
+**Henri Fayol** propôs uma cadeia escalar de autoridade e o mecanismo de **passarela (*gang plank*)**, pelo qual posições equivalentes podem comunicar-se diretamente sem percorrer um caminho hierárquico longo, preservada a coordenação. No [exemplo de Fayol](https://fr.wikisource.org/wiki/Page:Fayol,_Henri_-_Administration_industrielle_et_g%C3%A9n%C3%A9rale,_1917.djvu/57), agentes de serviços diferentes acertam diretamente uma questão, com autorização e ciência das chefias. Se não houver acordo ou a aprovação das chefias faltar, volta-se à via hierárquica. O atalho muda o percurso da informação, não a autoridade para decidir. A passarela exemplifica comunicação lateral em uma estrutura hierarquizada; não é uma quinta modalidade de Kunsch nem um quinto fluxo de Curvello.
 
 ## Fluxo, rede, canal e finalidade
 

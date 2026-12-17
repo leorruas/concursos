@@ -5,14 +5,14 @@ title: "Redes formais e informais: grapevine e circulação da informação"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 # Redes formais e informais: grapevine e circulação da informação
 
 ## Núcleo do conceito
 
-**Situação concreta:** um órgão publica uma norma em seu sistema oficial. Mais tarde, colegas comentam a medida num grupo espontâneo e uma servidora comunica uma dúvida diretamente à chefia. A primeira circulação é formal e a segunda informal, mas qual delas é ascendente? A informação informal é necessariamente incorreta?
+**Situação concreta:** colegas comentam uma regra nova num grupo criado por eles. Uma servidora leva a dúvida à chefia numa conversa espontânea. Depois, registra a mesma pergunta no canal oficial de consultas. Nos dois relatos à chefia, a informação sobe na hierarquia. O que muda entre eles: a direção do fluxo ou a formalidade da rede?
 
 **Rede de comunicação** é o conjunto de **vínculos e percursos** pelos quais mensagens e sentidos circulam entre pessoas e unidades. A distinção entre **formal e informal** refere-se à maneira como os contatos, procedimentos e responsabilidades são **instituídos ou formados socialmente**. Esse critério é diferente da direção do fluxo, da tecnologia usada, da finalidade e da qualidade factual da informação.
 

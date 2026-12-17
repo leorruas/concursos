@@ -10,6 +10,7 @@ const config={id:exam,nome:'Câmara fictícia'},subject='comunicacao';
 const item={id:'q-test',concursoId:exam,subjectId:subject,subjectName:'Comunicação',format:'CE',statement:'Item fictício.'};
 const repeat={...item,correctAnswer:'C',explanation:'Gabarito sintético.'};
 const variant={...repeat,id:'q-new',statement:'Outro item.'};
+const more=Array.from({length:39},(_,i)=>({...variant,id:'q-history-'+i}));
 (async()=>{
  const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_TEST_PATH});
  try {
@@ -21,14 +22,14 @@ const variant={...repeat,id:'q-new',statement:'Outro item.'};
    if(u.origin!==base)return route.abort();
    const json=data=>route.fulfill({json:data});
    if(u.pathname==='/v1/session')return json({authenticated:true});
-   if(u.pathname.endsWith('/study/unified'))return json({adaptive:{asOf:'2026-12-16',yesterdayRepeatIds:[repeat.id],exposedQuestionIds:[repeat.id],recommendations:[{title:'Vencida',state:'review-pending',nextReview:'2026-12-16',questionIds:[variant.id]}]}});
+   if(u.pathname.endsWith('/study/unified'))return json({adaptive:{asOf:'2026-12-16',yesterdayRepeatIds:[repeat.id],exposedQuestionIds:[repeat.id],recommendations:[{title:'Vencida',state:'review-pending',nextReview:'2026-12-16',questionIds:[variant.id,...more.map(q=>q.id)]}]}});
    if(u.pathname.endsWith('/study/camara-official')||u.pathname.endsWith('/study/cgu-catalog'))
     return json({version:1,concursoId:exam,questions:[]});
    if(u.pathname==='/v1/study/quiz'){if(route.request().method()==='POST')posted.push(route.request().postDataJSON());return json({ok:true,attempts:[],received:1});}
    if(u.pathname==='/v1/study/simulation-complete'){completions++;return json({ok:true});}
    if(u.pathname.startsWith('/v1/'))return json({});
    if(u.pathname==='/manifest.json')return json([]);
-   if(u.pathname==='/data/questoes-publicas.json')return json({version:1,contests:[config],questions:[repeat,variant]});
+   if(u.pathname==='/data/questoes-publicas.json')return json({version:1,contests:[config],questions:[repeat,variant,...more]});
    if(u.pathname==='/data/avaliacao-reservada-camara-2026.json')
     return json({schemaVersion:1,contestId:exam,reservedQuestionIds:[]});
    if(u.pathname==='/data/catalogo-materias-por-concurso.json')
@@ -39,20 +40,33 @@ const variant={...repeat,id:'q-new',statement:'Outro item.'};
   });
   await page.clock.install({time:new Date('2026-12-16T13:00Z')});
   await page.goto(base+'/questoes.html');
-  const button=page.getByRole('button',{name:/Antes de estudar · Refazer questões de ontem/});
+  const button=page.getByRole('button',{name:/^Antes de estudar ·/});
   await button.waitFor();
-  assert.match(await page.locator('#qs-suggestion-list button').first().innerText(),/Refazer questões de ontem/);
-  await page.getByRole('button',{name:/Antes de estudar · Retestes vencidos/}).waitFor();
-  await button.click();
+  assert.equal(await button.count(),1);
+  assert.match(await button.innerText(),/40 questões/);
+  await page.goto(base+'/questoes.html#concurso='+exam+'&antes=2026-12-16&questoes='+[repeat.id,...more.map(q=>q.id)].join(','));
+  const curated=page.getByRole('button',{name:'Começar revisão Antes de estudar (40)'});
+  await curated.waitFor();
+  assert.equal(await button.count(),0);
+  await curated.click();
   await page.locator('input[name=qs-answer][value=C]').check();
   await page.locator('#qs-answer-form button[type=submit]').click();
   await page.locator('#qs-pending').waitFor();
   assert.equal(await page.getByText('Gabarito sintético.').isVisible(),false);
-  await page.clock.fastForward(30*60*1000+500);
+  for(let i=1;i<40;i++){
+   await page.locator('#qs-next').click();
+   await page.locator('input[name=qs-answer][value=C]').check();
+   await page.locator('#qs-answer-form button[type=submit]').click();
+  }
+  await page.locator('#qs-next').click();
   await page.locator('#qs-summary').waitFor();
-  assert.match(await page.locator('#qs-result-context').innerText(),/repetição literal/);
+  assert.match(await page.locator('#qs-result-context').innerText(),/revisão mista/);
+  await page.goto(base+'/questoes.html#concurso='+exam+'&antes=2026-12-16&questoes='+[repeat.id,...more.map(q=>q.id)].join(','));
+  await page.getByText('Esta revisão não está mais pendente.',{exact:true}).waitFor();
+  assert.equal(await curated.count(),0);
+  assert.equal(await button.count(),0);
   assert.ok(posted.some(body=>Array.isArray(body.attempts)&&body.attempts.some(a=>a.mode==='reteste')));
   assert.equal(completions,0);
-  console.log('OK: fila antes do estudo em tela estreita, separação de modalidades, correção final e limite de tempo.');
+  console.log('OK: fila unificada, limite de 40, curadoria autenticada, correção final e conclusão persistida.');
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

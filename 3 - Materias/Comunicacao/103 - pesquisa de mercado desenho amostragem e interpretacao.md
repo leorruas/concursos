@@ -5,7 +5,7 @@ title: "Pesquisa de mercado: desenho, amostragem e interpretação"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 # Pesquisa de mercado: desenho, amostragem e interpretação
@@ -76,7 +76,9 @@ Aqui, **\(\hat p\)** é a proporção estimada, **\(n\)** o número de unidades 
 
 **Peso amostral** ajusta a contribuição das unidades no estimador. Pode refletir **probabilidade de seleção**, **não resposta** ou **calibração** para margens conhecidas da população. Sob desenho probabilístico, um peso básico pode ser inversamente proporcional à probabilidade de inclusão.
 
-**Exemplo:** se determinado grupo foi sorteado com probabilidade maior para permitir análise específica, combinar resultados sem considerar o desenho pode super-representá-lo. Ponderar pode reduzir a distorção para estimativas gerais. Contudo, **ponderação não cria observações inexistentes**, não recupera todos os fatores de seleção desconhecidos e não transforma automaticamente uma amostra de conveniência em probabilística.
+**Exemplo hipotético:** um cadastro de 1.000 pessoas tem 800 no grupo A e 200 no grupo B. A equipe sorteia 100 pessoas de cada grupo, e todas respondem. No grupo A, 60 concluem a tarefa; no B, 90. A conta sem pesos dá 150 de 200, ou 75%: é a proporção observada na amostra, na qual os grupos têm o mesmo tamanho. No cadastro, porém, A representa 80% e B, 20%. Como cada pessoa de A tinha chance de seleção de 100/800, seu peso de desenho é 8; em B, com chance de 100/200, é 2. A estimativa ponderada para o cadastro é (60 × 8 + 90 × 2) ÷ (100 × 8 + 100 × 2) = **66%**. O [manual da Statistics Canada, cap. 7](https://www150.statcan.gc.ca/n1/en/pub/12-587-x/12-587-x2003001-eng.pdf#page=131), descreve esse peso como o inverso da probabilidade de inclusão.
+
+O ajuste corrige a representação desigual **criada pelo sorteio desse desenho**. Não cria observações inexistentes, não recupera todos os fatores de seleção desconhecidos e não transforma automaticamente uma amostra de conveniência em probabilística. No exemplo, ninguém deixou de responder; se isso ocorresse, seria necessário examinar a não resposta separadamente.
 
 **Risco de prova:** “a amostra foi ponderada por idade e sexo” informa um ajuste, mas ainda não comprova representatividade em relação a acesso digital, escolaridade, interesse político ou outros atributos relevantes. É preciso examinar **o mecanismo de seleção, a cobertura e o resultado medido**. Uma enquete aberta ponderada ainda pode ser útil para descrever seus respondentes ou levantar hipóteses. Por exemplo, dois grupos podem passar a ter o peso correto por faixa etária e ainda super-representar pessoas interessadas em política dentro de cada faixa. Qualquer extrapolação requer pressupostos adicionais e transparência sobre como a participação foi definida. Ao ler o relatório, procure como as pessoas foram recrutadas, o que os pesos ajustaram e que cálculo de precisão acompanha os resultados. Esses são elementos distintos nos [padrões de transparência da AAPOR](https://aapor.org/standards-and-ethics/disclosure-standards/). O que faz uma amostra ser probabilística é o mecanismo de seleção, não o modo de coleta: um questionário on-line pode integrar tanto um levantamento aleatório quanto uma enquete por adesão ([AAPOR](https://aapor.org/standards-and-ethics/best-practices/)).
 

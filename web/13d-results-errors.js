@@ -7,6 +7,12 @@
  const worker='https://concurso-estudo.leoruas.workers.dev';
  let unified=null,records=[],loadedExam='',pending=0,errorMessage='',visibleDays=1,includeSimulations=false,classifying=false;
  let noteStatusAvailable=false,pendingOnly=false,dayFilter='',notice='';
+ // Só memória da aba autenticada: não persistir justificativas em navegador, link ou cache compartilhado.
+ const noteDrafts=new Map(),daySaves=new Map(),dayNotices=new Map();
+ const noteKey=(exam,id)=>exam+':'+id;
+ const changed=m=>m.value!==m.original;
+ const getDayDrafts=(exam,day)=>[...noteDrafts.values()].filter(m=>m.exam===exam&&m.day===day&&changed(m));
+
  const dayFormat=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'});
  const date=s=>/^\d{4}-\d{2}-\d{2}$/.test(s)?s.split('-').reverse().join('/'):'Data não registrada';
  const text=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=String(value);return n;};
@@ -95,7 +101,7 @@
    headers:{'Content-Type':'application/json','X-Quiz-Review':'1'},body:JSON.stringify(body)
   });
   if(response.status===409){
-   const conflict=Error('A nota mudou em outra aba ou dispositivo. Copie o seu texto antes de fechar e reabrir o campo.');
+   const conflict=Error('A justificativa mudou em outra aba ou dispositivo. Seu texto foi mantido. Feche e reabra o campo para conferir antes de salvar novamente.');
    conflict.code='conflict';throw conflict;
   }
   if(response.status===401)throw Error('Sua sessão expirou. Entre novamente antes de salvar.');
@@ -115,7 +121,50 @@
   }
   if(cursor<source.length)parent.append(document.createTextNode(source.slice(cursor)));
  }
- function noteField(attemptId,onSave){
+ function notifyDay(exam,day){
+  const state=daySaves.get(noteKey(exam,day));
+  const drafts=getDayDrafts(exam,day);
+  for(const rail of target.querySelectorAll('.results-daily-save')){
+   if(rail.dataset.key!==noteKey(exam,day))continue;
+   rail.querySelector('button').disabled=Boolean(state)||!drafts.some(m=>m.revision!==null&&!m.busy);
+   rail.querySelector('.results-daily-drafts').textContent=drafts.length?
+    drafts.length+(drafts.length===1?' edição não salva':' edições não salvas'):'';
+   rail.querySelector('[role=status]').textContent=dayNotices.get(noteKey(exam,day))||'';
+  }
+ }
+ function syncNoteField(model){
+  const view=model.view;if(!view||!view.box.isConnected)return;
+  view.field.disabled=model.busy||(!model.loaded&&model.revision===null);
+  view.save.disabled=model.busy||model.revision===null||!changed(model)||daySaves.has(noteKey(model.exam,model.day));
+  if(view.field.value!==model.value)view.field.value=model.value;
+  view.status.textContent=model.message;
+ }
+ async function saveNote(model){
+  if(model.busy||model.revision===null||!changed(model))return false;
+  model.busy=true;model.message='Salvando…';syncNoteField(model);notifyDay(model.exam,model.day);
+  try{
+   const data=await requestNote({action:'save',attemptId:model.attemptId,note:model.value,revision:model.revision});
+   model.revision=data.revision;model.value=model.original=data.note;
+   const saved=Boolean(data.note.trim());
+   model.message=saved?'Justificativa salva.':'Justificativa removida.';
+   if(unified?.concursoId===model.exam){
+    for(const r of records)if(r.attemptId===model.attemptId&&r.origin==='Site')r.hasJustification=saved;
+    model.view?.refreshBadge(saved);
+   }
+   return true;
+  }catch(e){
+   if(e.code==='conflict')model.revision=null;
+   model.message=e.message;
+   return false;
+  }finally{model.busy=false;syncNoteField(model);notifyDay(model.exam,model.day);}
+ }
+ function noteField(r,exam,refreshBadge){
+  const attemptId=r.attemptId,key=noteKey(exam,attemptId);
+  let model=noteDrafts.get(key);
+  if(!model){
+   model={exam,day:dayKey(r),attemptId,revision:null,loaded:false,value:'',original:'',busy:false,message:'',view:null};
+   noteDrafts.set(key,model);
+  }
   const box=text('details','results-simulation-note results-daily-note');
   box.append(text('summary','','Justificar resposta (opcional)'));
   const form=text('form','');
@@ -126,33 +175,72 @@
   const save=text('button','results-button primary','Salvar justificativa');save.type='submit';
   const status=text('p','results-caption','');status.setAttribute('role','status');
   form.append(label,save,status);box.append(form);
-  let revision=null,busy=false;
-  const disable=value=>{field.disabled=value;save.disabled=value;};
-  disable(true);
+  model.view={box,field,save,status,refreshBadge};
+  field.value=model.value;field.disabled=!model.loaded||model.busy;save.disabled=true;
+  status.textContent=model.message;
+  field.addEventListener('input',()=>{
+   model.value=field.value;dayNotices.delete(noteKey(exam,model.day));
+   syncNoteField(model);notifyDay(exam,model.day);
+  });
   box.addEventListener('toggle',async()=>{
-   if(!box.open||busy||revision!==null)return;
-   busy=true;status.textContent='Carregando…';
+   if(!box.open||!box.isConnected)return;
+   syncNoteField(model);
+   if(model.busy||model.revision!==null)return;
+   const recovering=model.loaded&&changed(model);
+   model.busy=true;model.message='Carregando…';syncNoteField(model);notifyDay(exam,model.day);
    try{
     const data=await requestNote({action:'read',attemptId});
-    revision=data.revision;field.value=data.note;disable(false);status.textContent='';
-   }catch(e){status.textContent=e.message+' Feche e reabra o campo para tentar novamente.';}
-   finally{busy=false;}
+    model.revision=data.revision;model.original=data.note;
+    if(!recovering)model.value=data.note;
+    model.loaded=true;model.message=recovering&&changed(model)?
+     'Seu rascunho foi mantido. Salvar agora substitui a versão salva na outra aba ou dispositivo.':'';
+   }catch(e){model.message=e.message+' Feche e reabra o campo para tentar novamente.';}
+   finally{model.busy=false;syncNoteField(model);notifyDay(exam,model.day);}
   });
+  if(changed(model)&&model.revision!==null)box.open=true;
   form.addEventListener('submit',async e=>{
-   e.preventDefault();if(busy||revision===null)return;
-   busy=true;disable(true);status.textContent='Salvando…';
-   try{
-    const data=await requestNote({action:'save',attemptId,note:field.value,revision});
-    revision=data.revision;field.value=data.note;
-    status.textContent=data.note?'Justificativa salva.':'Justificativa removida.';
-    onSave(Boolean(data.note.trim()));
-   }catch(e){
-    if(e.code==='conflict')revision=null;
-    status.textContent=e.message;
-   }
-   finally{busy=false;disable(false);save.disabled=revision===null;}
+   e.preventDefault();
+   if(daySaves.has(noteKey(exam,model.day))||!await saveNote(model)||unified?.concursoId!==exam)return;
+   if(pendingOnly&&model.value.trim()){
+    notice='Justificativa salva. A questão saiu da lista de pendências.';
+    draw();target.querySelector('#results-only-unjustified')?.focus();
+   }else updateReviewCount(selectedRows());
   });
   return box;
+ }
+ function daySaveControls(exam,day,title){
+  const key=noteKey(exam,day),controls=text('div','results-daily-save');
+  controls.dataset.key=key;
+  const button=text('button','results-button primary','Salvar todas');button.type='button';
+  button.setAttribute('aria-label','Salvar todas as justificativas de '+title);
+  const draftCount=text('p','results-caption results-daily-drafts');
+  const status=text('p','results-caption','');status.setAttribute('role','status');
+  controls.append(button,draftCount,status);
+  button.addEventListener('click',async()=>{
+   if(daySaves.has(key))return;
+   const drafts=getDayDrafts(exam,day);
+   const actionable=drafts.filter(m=>!m.busy&&m.revision!==null);
+   if(!actionable.length)return;
+   daySaves.set(key,true);dayNotices.set(key,'Salvando as justificativas do dia…');
+   notifyDay(exam,day);drafts.forEach(syncNoteField);
+   let saved=0;
+   try{
+    // Enfileira no endpoint existente sem disparar requisições simultâneas.
+    for(const model of actionable)if(await saveNote(model))saved++;
+   }finally{daySaves.delete(key);drafts.forEach(syncNoteField);}
+   const remaining=getDayDrafts(exam,day).length;
+   const done=saved+(saved===1?' alteração salva.':' alterações salvas.');
+   const left=remaining?' '+remaining+(remaining===1?' rascunho mantido.':' rascunhos mantidos.'):'';
+   dayNotices.set(key,done+left);
+   notifyDay(exam,day);
+   if(unified?.concursoId!==exam)return;
+   if(pendingOnly&&saved){
+    notice=done+left;draw();
+    const next=[...target.querySelectorAll('.results-daily-save')].find(x=>x.dataset.key===key)?.querySelector('button');
+    (next&&!next.disabled?next:target.querySelector('#results-only-unjustified'))?.focus();
+   }else updateReviewCount(selectedRows());
+  });
+  return controls;
  }
  function card(r,exam,manifest){
   const item=text('article','results-daily-card');
@@ -176,15 +264,7 @@
     state.textContent=r.hasJustification?'Justificativa salva':'Sem justificativa';
    };
    refreshBadge();head.append(state);
-   item.append(noteField(r.attemptId,saved=>{
-    // Uma resposta de outra matéria/concurso não deve redesenhar a aba que está aberta agora.
-    if(!records.includes(r))return;
-    r.hasJustification=saved;refreshBadge();
-    if(pendingOnly&&saved){
-     notice='Justificativa salva. A questão saiu da lista de pendências.';
-     draw();target.querySelector('#results-only-unjustified')?.focus();
-    }else updateReviewCount(selectedRows());
-   }));
+   item.append(noteField(r,exam,refreshBadge));
   }
   const answers=text('div','results-daily-answers');
   const mine=text('p','');mine.append(text('strong','','Sua resposta: '),document.createTextNode(answer(r.mine)));
@@ -301,7 +381,11 @@
    const title=dayTitle(day,today);
    const heading=text('h3','results-daily-day',title);
    heading.append(text('span','results-daily-count',reviewCount(items)));
-   section.append(heading);
+   if(split){
+    const rail=text('div','results-daily-rail');rail.append(heading);
+    rail.append(daySaveControls(exam,day,title));
+    section.append(rail);
+   }else section.append(heading);
    const list=split?text('div','results-daily-items'):section;
    if(split)section.append(list);
    if(!items.length)list.append(text('p','results-caption',day===today?'Nenhum erro ou acerto inseguro registrado hoje para esta matéria.':'Nenhum erro ou acerto inseguro registrado nesta data.'));
@@ -314,6 +398,7 @@
     }
    }else for(const item of items)section.append(card(item,exam,manifest));
    target.append(section);
+   if(split)notifyDay(exam,day);
   }
   if(count<days.length){
    const more=text('button','results-concept-more','Ver mais: '+(days.length-count)+' '+(days.length-count===1?'dia':'dias')+' anteriores');

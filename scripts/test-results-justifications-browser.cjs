@@ -23,7 +23,7 @@ try{
   page.setDefaultTimeout(12000);
   const errors=[],calls=[];
   const notes=new Map([['hoje-salva',{note:'Já anotada',revision:1}]]);
-  let statusAvailable=true;
+  let statusAvailable=true,failSaveFor='';
   page.on('pageerror',e=>errors.push(e.message));
   await page.route('**/*',async route=>{
    const u=new URL(route.request().url());
@@ -42,6 +42,7 @@ try{
     const b=route.request().postDataJSON();calls.push(b.action+':'+b.attemptId);
     const cur=notes.get(b.attemptId)||{note:'',revision:0};
     if(b.action==='read')return json(cur);
+    if(b.attemptId===failSaveFor)return route.fulfill({status:503});
     assert.equal(b.revision,cur.revision);const next={note:b.note.trim(),revision:cur.revision+1};
     notes.set(b.attemptId,next);return json(next);
    }
@@ -64,7 +65,7 @@ try{
   const group=area.locator('.results-daily-group').first();
   const mobile=width<960;
   const layout=await group.evaluate((section)=>{
-   const heading=section.querySelector('.results-daily-day'),list=section.querySelector('.results-daily-items');
+   const heading=section.querySelector('.results-daily-rail'),list=section.querySelector('.results-daily-items');
    const h=heading.getBoundingClientRect(),l=list.getBoundingClientRect();
    return {position:getComputedStyle(heading).position,title:heading.textContent,right:h.left>=l.right,above:h.bottom<=l.top};
   });
@@ -74,7 +75,7 @@ try{
   if(!mobile){
    await page.setViewportSize({width,height:450});
    const scroll=await group.evaluate((section)=>{
-    const heading=section.querySelector('.results-daily-day');
+    const heading=section.querySelector('.results-daily-rail');
     const start=section.getBoundingClientRect().top+scrollY;
     const read=()=>({top:heading.getBoundingClientRect().top,bottom:heading.getBoundingClientRect().bottom,
      sectionBottom:section.getBoundingClientRect().bottom});
@@ -117,6 +118,39 @@ try{
   await area.getByText('1 justificativa pendente',{exact:true}).waitFor();
   await filter.click();
   await row('hoje-pendente').waitFor();
+  await filter.click();
+  await page.selectOption('#results-subject-filter','');
+  const chooseDate=day=>page.selectOption('#results-daily-date',day);
+  const openRow=async name=>{
+   const field=row(name).getByRole('textbox');
+   if(!await field.isVisible())await row(name).getByText('Justificar resposta (opcional)').click();
+   return field;
+  };
+  await chooseDate(prior);
+  await (await openRow('ontem-pendente')).fill('Rascunho de outro dia');
+  await chooseDate(day);
+  const rail=area.locator('.results-daily-rail').first();
+  const saveAll=rail.getByRole('button',{name:/Salvar todas as justificativas/});
+  assert.equal(await saveAll.isDisabled(),true);
+  await (await openRow('hoje-pendente')).fill('Primeiro rascunho');
+  await (await openRow('hoje-acerto')).fill('Rascunho que vai falhar uma vez');
+  await rail.getByText('2 edições não salvas').waitFor();
+  failSaveFor='hoje-acerto';
+  const offset=calls.length;
+  await saveAll.click();
+  await rail.getByText('1 alteração salva. 1 rascunho mantido.',{exact:true}).waitFor();
+  assert.deepEqual(calls.slice(offset),['save:hoje-pendente','save:hoje-acerto']);
+  assert.equal(notes.get('hoje-pendente').note,'Primeiro rascunho');
+  assert.equal(notes.has('ontem-pendente'),false,'nunca salva o rascunho de outro dia');
+  assert.equal(await row('hoje-acerto').getByRole('textbox').inputValue(),'Rascunho que vai falhar uma vez');
+  failSaveFor='';
+  await saveAll.click();
+  await rail.getByText('1 alteração salva.',{exact:true}).waitFor();
+  assert.deepEqual(calls.slice(offset),['save:hoje-pendente','save:hoje-acerto','save:hoje-acerto']);
+  assert.equal(notes.get('hoje-acerto').note,'Rascunho que vai falhar uma vez');
+  assert.equal(await saveAll.isDisabled(),true);
+  await chooseDate(prior);
+  assert.equal(await row('ontem-pendente').getByRole('textbox').inputValue(),'Rascunho de outro dia');
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false);
   if(process.env.RESULTS_TEST_SCREENSHOTS)await page.screenshot({path:path.join(process.env.RESULTS_TEST_SCREENSHOTS,'justificativas-'+width+'.png')});
   statusAvailable=false;

@@ -5,7 +5,7 @@ title: "Tipos de mídia, veículos e plataformas"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 # Tipos de mídia, veículos e plataformas
@@ -20,7 +20,7 @@ A escolha de mídia depende de objetivo, público, natureza da mensagem, recurso
 
 ## Estrutura e categorias
 
-| Meio | Possibilidades típicas | Restrições e fronteiras |
+| Meio, plataforma ou canal | Possibilidades típicas | Restrições e fronteiras |
 | :--- | :--- | :--- |
 | **Rádio** | Áudio, mobilidade, repetição e públicos regionais | Mensagens em fluxo; conteúdos complexos podem exigir fonte complementar |
 | **Televisão** | Linguagem audiovisual e demonstração | Produção, custos e acesso variam conforme público e veículo |
@@ -32,7 +32,7 @@ A escolha de mídia depende de objetivo, público, natureza da mensagem, recurso
 | **Portal institucional** | Conteúdo detalhado, organização e atualização oficial | Encontrabilidade, manutenção e acessibilidade |
 | **E-mail e mensagens** | Relação direta e continuidade, quando pertinente | Entregabilidade, adequação e proteção de dados |
 
-**Rádio linear versus podcast:** programação transmitida em fluxo é diferente de episódios geralmente disponíveis por demanda, ainda que ambos usem áudio. **Spot** é peça publicitária em áudio; **jingle** utiliza música de forma central.
+**Rádio linear, escuta sob demanda e podcast:** se a pessoa abre o aplicativo da emissora às 9h e ouve a programação que está no ar, a distribuição é **linear**. Se escolhe a gravação do programa das 9h e aperta o play às 14h, é **sob demanda**. Disponibilizar a íntegra depois não faz do programa, por si só, um podcast. A mesma plataforma pode reunir rádio ao vivo, gravações sob demanda e podcasts, como mostra o [guia de produção da BBC World Service](https://downloads.bbc.co.uk/radio/commissioning/Guidelines_to_Making_Programmes_for_BBC_World_Service.pdf#page=6). Para distinguir os modos, pergunte **quem escolhe a hora de iniciar aquele conteúdo: a programação do veículo ou o ouvinte?** **Spot** é peça publicitária em áudio; **jingle** utiliza música de forma central.
 
 **TV versus vídeo digital:** televisão é meio ou serviço de circulação; vídeo é formato que pode aparecer em TV, portal, aplicativo ou rede social. Uma transmissão ao vivo pode posteriormente circular como gravação.
 

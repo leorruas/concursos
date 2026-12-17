@@ -1402,7 +1402,8 @@ async function init(){
    const option=elem('option',c.nome+' ('+count+')');option.value=c.id;return option;
   });
   $('qs-concurso').replaceChildren(...options);
-  const saved=localStorage.getItem('concurso_ativo_id');
+  const requested=new URLSearchParams(location.search).get('concurso');
+  const saved=options.some(o=>o.value===requested)?requested:localStorage.getItem('concurso_ativo_id');
   $('qs-concurso').value=options.some(o=>o.value===saved)?saved:options.find(o=>o.value==='camara-2026')?.value||options[0]?.value||'';
   updateSubjects();toggle('qs-config',true);status('');
   restoreBatchAfterLogin();resume();offerRecommendedBatch();offerChapterBatch();

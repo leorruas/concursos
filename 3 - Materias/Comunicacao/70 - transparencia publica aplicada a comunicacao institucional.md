@@ -5,7 +5,7 @@ title: "Transparência pública aplicada à comunicação institucional"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 # Transparência pública aplicada à comunicação institucional
@@ -16,7 +16,7 @@ updated: 2026-11-11
 
 **Transparência pública** é a disponibilização e a possibilidade de acesso a informações sobre a atuação estatal, respeitadas restrições legais. **Transparência ativa** consiste na divulgação de informações de interesse coletivo ou geral por iniciativa do órgão, independentemente de pedido. **Transparência passiva** consiste no atendimento de solicitações de acesso feitas por interessados. **Comunicação institucional orientada à transparência** organiza, explica, contextualiza e encaminha o público a essas informações sem modificar seu significado ou substituir o dever legal de disponibilização.
 
-**Publicidade administrativa**, como princípio constitucional, relaciona-se à divulgação e à transparência da atuação pública. **Publicidade institucional**, como atividade comunicacional, produz mensagens de divulgação sobre atos, programas, serviços e campanhas; está sujeita, entre outras normas, ao art. 37, § 1º, da Constituição, cuja análise aprofundada pertence à unidade CAM-CO-032. **Acesso** é a possibilidade efetiva de obter informação. **Compreensão** exige que a informação seja inteligível para o público relevante. As categorias se relacionam, mas não são sinônimas.
+**Publicidade administrativa**, como princípio constitucional, relaciona-se à divulgação e à transparência da atuação pública. **Publicidade institucional**, como atividade comunicacional, produz mensagens de divulgação sobre atos, programas, serviços e campanhas; está sujeita, entre outras normas, ao art. 37, § 1º, da Constituição, cuja análise aprofundada está em [[3 - Materias/Comunicacao/78 - publicidade institucional promocao pessoal e artigo 37 paragrafo 1|Publicidade institucional e promoção pessoal]]. **Acesso** é a possibilidade efetiva de obter informação. **Compreensão** exige que a informação seja inteligível para o público relevante. As categorias se relacionam, mas não são sinônimas.
 
 A obrigação de transparência decorre da Constituição, da **Lei nº 12.527/2011 (Lei de Acesso à Informação, LAI)** e, no caso específico da Câmara, do **Ato da Mesa nº 45/2012**, entre outras normas. A comunicação pode facilitar esses deveres; divulgar uma síntese em rede social não comprova, por si só, seu atendimento.
 
@@ -79,6 +79,8 @@ O acesso à informação encontra limites legalmente previstos. A LAI e o Ato da
 O art. 27 do Ato da Mesa nº 45/2012, atualizado pelo Ato da Mesa nº 246/2018, prevê proteção às informações pessoais com respeito à intimidade, vida privada, honra e imagem. Trata-se de regime distinto de classificação por grau de sigilo; a proteção, quando cabível, independe dessa classificação. A LAI prevê, para informações pessoais relativas à intimidade, vida privada, honra e imagem, restrição de acesso observadas as regras e o limite máximo legal de 100 anos.
 
 Quando parte do documento estiver legitimamente protegida, o art. 4º, § 2º, do Ato da Mesa nº 45/2012 garante acesso à **parte não sigilosa**, por certidão, extrato ou cópia com ocultação do trecho protegido. Portanto, a presença de dado restrito em parte do documento não autoriza negar automaticamente todo o material.
+
+**Como responder quando só parte pode ser entregue:** imagine um relatório sobre a execução de um contrato com uma linha que contenha dados de saúde protegidos. A equipe entrega a parte acessível e informa, sem revelar o dado, **qual restrição aplicou e por quê**. A resposta também indica **como recorrer, em que prazo e a qual autoridade** se houver negativa por sigilo total ou parcial, nos termos do [art. 8º, § 1º, II, e § 4º, do Ato da Mesa nº 45/2012](https://www2.camara.leg.br/legin/int/atomes/2012/atodamesa-45-16-julho-2012-773823-normaatualizada-cd-mesa.html). Entregar a cópia com ocultação e comunicar a decisão fundamentada são tarefas complementares.
 
 **Pegadinha:** confundir **informação pessoal** com **informação necessariamente secreta** ou afirmar que todo documento que contenha algum dado protegido deve permanecer totalmente indisponível. O exame é específico e pode exigir ocultação parcial.
 

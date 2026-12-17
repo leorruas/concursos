@@ -5,7 +5,7 @@ title: "Usabilidade: métodos, técnicas e avaliação"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 # Usabilidade: métodos, técnicas e avaliação
@@ -89,6 +89,8 @@ As dimensões se relacionam, mas não se substituem. Uma página de linguagem si
 **Exemplo com uma tarefa hipotética:** dez pessoas tentam localizar a pauta de uma audiência. Sete chegam à pauta correta, duas abrem uma pauta desatualizada e uma desiste: **7 de 10 (70%)** concluíram corretamente. Se cinco declaram satisfação, são **5 de 10 (50%)** na pergunta aplicada. Ambas descrevem aquele teste, não toda a população. Sem medir tempo ou outro recurso e relacioná-lo ao resultado, não dá para concluir quanto a tarefa foi eficiente. Quem encontrou uma pauta errada em poucos segundos não teve sucesso.
 
 **Tempo de tarefa:** duração entre início e conclusão ou abandono, com critério de medição definido. Comparações de tempo exigem considerar tarefas efetivamente concluídas e desistências, para não transformar falhas rápidas em “eficiência”.
+
+**Tempo menor não significa melhora para todos.** No teste da versão A, 8 de 10 pessoas localizaram a pauta correta, em 45 segundos em média entre as que conseguiram. Na versão B, 3 de 10 conseguiram, em 25 segundos em média entre as que conseguiram. A média menor em B descreve só as três conclusões corretas: ela não mostra que o portal ficou mais rápido para o mesmo conjunto de usuários. Para interpretar o teste, informe **taxa de êxito e tempo entre os êxitos** lado a lado e registre falhas e desistências separadamente. O [NIST](https://www.nist.gov/programs-projects/usability-testing) trata tempo, erros e taxa de conclusão como medidas distintas.
 
 **Erros e desvios:** ações que impedem ou atrasam a tarefa. Devem ser definidos por impacto e objetivo, não apenas por número de cliques. Voltar uma página pode representar exploração legítima e não erro.
 

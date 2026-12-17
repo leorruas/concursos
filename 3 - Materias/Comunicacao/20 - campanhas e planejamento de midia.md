@@ -55,7 +55,7 @@ Compare rádio e mídia exterior pelo público, situação de uso, alcance, orç
 
 ## 3. Paid, Owned e Earned Media
 
-A classificação POE distingue três relações básicas com a circulação da mensagem:
+A classificação de mídia paga, própria e conquistada (*Paid, Owned, Earned*, POE) distingue três relações básicas com a circulação da mensagem:
 
 ### Paid media
 
@@ -125,13 +125,16 @@ Realizado **após a veiculação**, procura avaliar resultados da campanha em re
 
 Cobertura, alcance, frequência, impressões, cliques, lembrança e conversão medem dimensões diferentes. O indicador adequado depende do objetivo.
 
-- **Cobertura/alcance**: quantas pessoas/unidades foram alcançadas.
-- **Frequência**: intensidade média de exposição.
+- **Alcance**: número de pessoas ou outras unidades distintas expostas ao menos uma vez no período. A **cobertura**, quando expressa em percentual, divide o alcance pelo tamanho do público de referência.
+- **Impressões**: total de exibições contabilizadas, incluindo repetições para a mesma pessoa. Exibição não prova atenção.
+- **Frequência média**: número médio de impressões por pessoa alcançada, na mesma base e no mesmo período.
 - **Engajamento**: interações, conforme definição da plataforma.
 - **Conversão**: realização da ação desejada.
 - **Lembrança**: capacidade de reconhecer ou recordar campanha/mensagem.
 
-Detalhes de métricas digitais e KPIs estão em [[3 - Materias/Comunicacao/06 - comunicacao digital|Comunicação digital]].
+**Exemplo:** uma campanha para incentivar o uso de um serviço tem como público-alvo 2.000 pessoas. No recorte desse público, registrou 1.200 impressões e alcançou 400 pessoas distintas. Isso dá **20% de cobertura** (400 ÷ 2.000) e **frequência média 3** (1.200 ÷ 400). A média não significa que cada pessoa viu a peça três vezes, e somar o alcance de dois canais pode contar a mesma pessoa duas vezes. Se o objetivo era aumentar o uso do serviço, é preciso medir o uso: impressões não substituem essa medida. A [documentação de alcance do Google Ads](https://support.google.com/google-ads/answer/9427120?hl=pt-BR) ilustra a distinção entre impressões, alcance e frequência.
+
+Detalhes de métricas digitais e indicadores-chave de desempenho (KPIs, na sigla em inglês) estão em [[3 - Materias/Comunicacao/06 - comunicacao digital|Comunicação digital]].
 
 ### Da entrega ao impacto
 

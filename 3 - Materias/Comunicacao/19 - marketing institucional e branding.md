@@ -9,6 +9,8 @@ updated: 2026-12-11
 ---
 # Marketing institucional e branding
 
+**Pergunta central:** o que muda quando uma instituição divulga melhor um serviço, melhora a entrega ou apenas troca sua identidade visual?
+
 Marketing é o processo de criação, comunicação, entrega e gestão de valor para públicos. Branding é a gestão estratégica dos significados, sinais, experiências e associações vinculados a uma marca. No setor público, essas práticas não se orientam apenas por competição ou venda: podem buscar adesão, confiança, legitimidade, compreensão de serviços e geração de valor público.
 
 > [!NOTE]
@@ -94,7 +96,7 @@ Persona não substitui público-alvo nem stakeholder. São ferramentas com final
 
 ### Posicionamento
 
-Posicionamento é a posição que a organização pretende construir na mente de um público em relação a alternativas, expectativas e associações relevantes. O posicionamento é uma intenção estratégica; a **imagem percebida** pelo público pode não coincidir com ele.
+Posicionamento é a posição que a organização pretende construir na mente de um público em relação a alternativas, expectativas e associações relevantes. O posicionamento é uma intenção estratégica; a **imagem percebida** pelo público pode não coincidir com ele. Por exemplo, uma instituição quer que seu portal seja reconhecido como o caminho mais simples para acompanhar uma consulta pública. Esse é o posicionamento pretendido. Se o público ainda acha mais fácil telefonar, essa percepção é parte da imagem atual. Trocar cores e logotipo altera a identidade visual, mas não demonstra que a percepção mudou.
 
 > [!WARNING]
 > A organização pode **propor** posicionamento e gerir sinais de marca, mas não controla integralmente a percepção produzida no receptor.

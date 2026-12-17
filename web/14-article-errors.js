@@ -74,7 +74,7 @@
   const contest=window.obterProgramaSelecionado?.()?.concursoId||'camara-2026';
   const practice=el('p','erros-artigo-pratica');
   const go=el('a','erros-artigo-link erros-artigo-treino','Fazer questões só deste capítulo');
-  go.href='questoes.html#capitulo='+encodeURIComponent(article.articleId)+'&concurso='+encodeURIComponent(contest);
+  go.href=WORKER+'/questoes.html#capitulo='+encodeURIComponent(article.articleId)+'&concurso='+encodeURIComponent(contest);
   practice.append(go);
   const waiting=location.origin===WORKER?pendingQuizAnswers():0;
   if(waiting){

@@ -5,6 +5,16 @@ const $=id=>document.getElementById(id),WORKER='https://concurso-estudo.leoruas.
 const STORE='concursos-quiz-sessoes-v1',ACTIVE='concursos-quiz-ativa-v1';
 const LOGIN_BATCH='concursos-quiz-retorno-login';
 const privateOrigin=location.origin===WORKER;
+const publicOriginNotice=$('qs-public-origin');
+if(publicOriginNotice&&!privateOrigin){
+ const account=$('qs-open-account');
+ const target=new URL('/questoes.html',WORKER);
+ const selectedContest=new URLSearchParams(location.search).get('concurso');
+ if(selectedContest)target.searchParams.set('concurso',selectedContest);
+ target.hash=location.hash;
+ if(account)account.href=target.href;
+ publicOriginNotice.hidden=false;
+}
 let cguCatalogLoaded=false;
 let data=null,session=null,loggedIn=false,manifest=new Map(),chapterCatalog=null,shownAt=null;
 let seenByContest=new Map(), retestsByContest=new Map(), reviewQueueLoaded=new Set(), suggestionRequest=0;

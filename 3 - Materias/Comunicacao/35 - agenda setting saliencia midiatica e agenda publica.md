@@ -56,6 +56,8 @@ Desenvolvimentos posteriores propõem um segundo nível, chamado **attribute age
 
 No [estudo de McCombs, López-Escobar e Llamas (2000)](https://academic.oup.com/joc/article-abstract/50/2/77/4109998), o objeto são os candidatos na eleição espanhola de 1996. A pesquisa comparou o destaque de descrições substantivas e afetivas na mídia e entre eleitores. A pergunta era quais características de cada candidato se destacavam. Os autores recomendam desenhos longitudinais para investigar a influência em nível agregado e individual.
 
+Num **estudo longitudinal**, as medições são repetidas em momentos diferentes. Imagine acompanhar, semana a semana, quais características de um candidato os jornais destacam e quais os eleitores citam. No **nível agregado**, a comparação mostra se mudou a ordem das características mais citadas pelo grupo. No **nível individual**, um painel que entrevista as mesmas pessoas mais de uma vez permite ver quem mudou de avaliação. Se a mudança na cobertura veio antes da mudança nas respostas, isso reforça a hipótese de influência, mas não exclui outras causas, como um debate que tenha chamado a atenção de jornalistas e eleitores ao mesmo tempo.
+
 Se vários veículos destacam principalmente **custos** de um projeto e o público passa a mencionar **custos** como sua característica principal, a pesquisa pode investigar uma relação de saliência de atributos.
 
 **Critério:** quais propriedades de um objeto se tornam proeminentes nas mensagens e entre as pessoas? **Limite:** a proximidade entre agendamento de atributos e **framing** é objeto de debate teórico. Não existe obrigação de tratar todo framing como segundo nível de agenda-setting, nem todo destaque de atributo como quadro completo de definição causal e moral.

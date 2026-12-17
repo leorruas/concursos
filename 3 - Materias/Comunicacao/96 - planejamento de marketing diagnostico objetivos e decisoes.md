@@ -5,7 +5,7 @@ title: "Planejamento de marketing: diagnóstico, objetivos e decisões"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-12-12
+updated: 2026-12-16
 ---
 
 # Planejamento de marketing: diagnóstico, objetivos e decisões
@@ -133,6 +133,8 @@ O **plano estratégico** orienta escolhas de longo alcance; **plano tático** or
 O **orçamento** estima e aloca recursos; o **cronograma** ordena atividades e dependências; o **plano de mídia** organiza distribuição e investimento de divulgação. O simples cumprimento do cronograma não assegura eficácia de marketing.
 
 **Controle estratégico:** reexamina se a direção escolhida continua apropriada. **Controle operacional:** acompanha execução de tarefas, custos e indicadores. **Avaliação:** interpreta efeitos frente aos objetivos e aos fatores concorrentes. Um indicador pode sinalizar desvio sem identificar sua causa.
+
+**Como o controle muda a decisão:** suponha que o plano para uma audiência tenha duas metas: fazer pelo menos 60% do público prioritário saber onde acompanhar o evento e fazer pelo menos 80% das pessoas que tentam encontrar o link conseguirem localizá-lo. Se 68% sabem onde procurar, mas só 45% dos que tentam acham o link, ampliar a divulgação não é a primeira resposta: vale testar e corrigir o caminho até o link. Se só 30% sabem onde procurar, mas 85% dos que tentam acham o link, faz mais sentido examinar distribuição e mensagem. Os percentuais são hipotéticos e têm denominadores diferentes. Eles orientam **o que investigar e ajustar**, não provam sozinhos por que a meta foi atingida ou não.
 
 **Eficiência** considera relação entre recursos e entregas/resultados; **eficácia** considera alcance dos objetivos; **efetividade** considera resultados relevantes na realidade. São dimensões diferentes da avaliação.
 

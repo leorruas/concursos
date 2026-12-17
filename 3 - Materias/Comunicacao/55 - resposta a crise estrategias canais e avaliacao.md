@@ -78,7 +78,9 @@ A avaliação considera também **histórico de crises semelhantes** e **reputa�
 
 **Não confunda:** *excuse* é uma estratégia de atenuação; *apology* é um pedido de desculpas com reconhecimento da responsabilidade, uma estratégia de reconstrução.
 
-**Escolha contextual:** quanto maior a responsabilidade atribuída e a ameaça reputacional, maior a pertinência de respostas **acomodativas e reparadoras**. Contudo, não existe fórmula universal “vítima = negar, acidental = justificar, prevenível = desculpar-se”, independente do histórico e da prova. A SCCT organiza **hipóteses sobre reação dos públicos**, não concede licença para ocultar danos.
+**Escolha contextual:** no [quadro 3 de Coombs (2007, p. 172)](https://link.springer.com/content/pdf/10.1057/palgrave.crr.1550049.pdf#page=11), a orientação e o acolhimento podem bastar quando a organização também é vítima e não há fatores agravantes. Em uma crise acidental, o autor propõe **atenuação** se não há histórico semelhante e a relação anterior é neutra ou positiva; com histórico semelhante ou relação desfavorável, indica **reconstrução**. A reconstrução também é indicada quando a responsabilidade atribuída já é alta, como em crises preveníveis. **Negar** pode fazer sentido para contestar um boato verificavelmente falso, não para negar uma pane real. São orientações sobre resposta reputacional, não regras para determinar culpa nem para adiar a proteção dos afetados.
+
+**Exemplo:** duas panes técnicas igualmente imprevistas podem pedir a mesma orientação imediata sobre um canal alternativo. Se uma delas ocorre num serviço com histórico de panes semelhantes, a SCCT aponta para uma resposta que também repare a relação com os usuários, em vez de apenas explicar por que a falha estava fora do controle da equipe.
 
 **Benoit é outra referência:** **William L. Benoit**, em *Accounts, Excuses, and Apologies* (1995), trabalha teoria de **reparação da imagem**, com categorias como negação, evasão de responsabilidade, redução da ofensividade, ação corretiva e mortificação. Essas categorias não são as quatro fases de Fink, nem devem ser atribuídas integralmente ao esquema de Coombs.
 

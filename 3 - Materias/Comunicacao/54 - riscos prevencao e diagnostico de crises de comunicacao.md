@@ -114,7 +114,7 @@ O esquema **antes, durante e depois**, já presente na [[3 - Materias/Comunicaca
 
 ## Preparação: reduzir improviso antes do episódio
 
-**Plano de crise:** define condições de ativação, responsáveis, contatos, funções, autorização de mensagem, atualização e canais. **Cenário:** simulação de ocorrência e consequência a considerar, sem promessa de previsão exata. **Comitê:** coordenação interdisciplinar entre comunicação, operação, gestão, atendimento, jurídico e demais áreas pertinentes. **Porta-voz:** representante preparado para comunicar fatos verificados; não precisa ser a única pessoa da organização a conhecer os fatos.
+**Plano de crise:** define condições de ativação, responsáveis, contatos, funções, autorização de mensagem, atualização e canais. **Cenário:** descrição de uma ocorrência possível e de suas consequências. O cenário diz o que poderia acontecer; o simulado testa como a equipe responderia. **Comitê:** coordenação interdisciplinar entre comunicação, operação, gestão, atendimento, jurídico e demais áreas pertinentes. **Porta-voz:** representante preparado para comunicar fatos verificados; não precisa ser a única pessoa da organização a conhecer os fatos.
 
 **Simulado ou exercício:** testa decisões e caminhos de informação; não elimina a possibilidade de crise. **Holding statement:** modelo de manifestação inicial que depende de adaptação aos fatos confirmados; nunca deve antecipar causa desconhecida. **Dark site:** página preparada para ativação e atualização em situação de crise; possibilidade técnica, não obrigação jurídica geral.
 

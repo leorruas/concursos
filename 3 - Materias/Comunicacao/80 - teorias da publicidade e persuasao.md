@@ -5,7 +5,7 @@ title: "Teorias da publicidade e persuasão: AIDA, hierarquia de efeitos, ELM e 
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 # Teorias da publicidade e persuasão: AIDA, hierarquia de efeitos, ELM e mudança de atitudes
@@ -115,7 +115,7 @@ A Teoria do Comportamento Planejado não foi criada especificamente como teoria 
 | **Petty e Cacioppo** | Como a profundidade de processamento afeta mudança de atitude? | Rotas central/periférica, motivação e capacidade | Central = texto, periférica = imagem |
 | **Ajzen** | O que ajuda a explicar intenção e comportamento? | Atitude, norma subjetiva e controle percebido | Intenção = ação; norma subjetiva = lei |
 
-AIDA e Lavidge/Steiner são estruturas de **progressão de efeitos**; McGuire analisa **condições e estágios do processamento**; Petty e Cacioppo explicam **profundidade e mecanismos de mudança de atitude**; Ajzen modela **antecedentes de intenção e comportamento**. A semelhança no objeto persuasivo não torna suas categorias intercambiáveis.
+AIDA e Lavidge/Steiner são estruturas de **progressão de efeitos**; McGuire analisa **condições e estágios do processamento**; Petty e Cacioppo explicam **profundidade e mecanismos de mudança de atitude**; Ajzen modela **antecedentes de intenção e comportamento**. A semelhança no objeto persuasivo não torna suas categorias intercambiáveis. Para estudar uma mesma campanha de audiência pública, mudar o canal e medir a compreensão cruza **um insumo e uma etapa de resposta** (McGuire); investigar por que pessoas que viram a mesma peça examinaram os argumentos em graus diferentes trata de **elaboração** (ELM); investigar por que alguém que pretende participar não consegue fazê-lo trata de **intenção e controle** (Ajzen).
 
 ## Limites éticos: persuasão, autonomia e comunicação pública
 
@@ -157,12 +157,6 @@ Duas pessoas veem o mesmo anúncio de uma consulta. Uma examina a justificativa 
 
 **Gabarito: Errado.** O item inverte os eixos da matriz. Fonte, mensagem e canal são insumos; compreensão e retenção pertencem às etapas de resposta à persuasão.
 
-## Cotejo autoral dirigido: ELM, Ajzen e matriz de McGuire (11/11/2026)
-
-**Como escolher o modelo:** para explicar por que duas pessoas dão pesos diferentes aos argumentos de um mesmo anúncio, use o ELM. Para investigar por que uma pessoa quer agir, mas não age, separe intenção e controle com Ajzen. Para identificar qual característica da comunicação se relaciona com uma resposta como compreensão ou retenção, use a matriz de McGuire.
-
-**Fontes:** [Petty e Cacioppo (1986), Elsevier](https://doi.org/10.1016/S0065-2601(08)60214-2); [Ajzen (1991), Elsevier](https://doi.org/10.1016/0749-5978(91)90020-T); [reprodução acadêmica da matriz de McGuire em estudo da Universidade da Geórgia](https://openscholar.uga.edu/nanna/record/11808/files/deshpande_aparna_d_200408_phd.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0).
-
 ## Relações e heurísticas
 
 [[3 - Materias/Comunicacao/79 - publicidade e propaganda conceitos funcoes e limites|Publicidade e propaganda: conceitos, funções e limites]] fornece o conceito e as funções da publicidade; [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing]] diferencia promoção e valor; [[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|Planejamento de mídia]] trata de circulação e indicadores; [[3 - Materias/Comunicacao/71 - comunicacao publica governamental e politico partidaria|Comunicação pública e política]] contextualiza o regime da Câmara.
@@ -175,7 +169,7 @@ Duas pessoas veem o mesmo anúncio de uma consulta. Uma examina a justificativa 
 - PETTY; CACIOPPO (1986). [Communication and Persuasion: Central and Peripheral Routes to Attitude Change](https://doi.org/10.1007/978-1-4612-4964-1).
 - AJZEN, Icek (1991). [The theory of planned behavior](https://doi.org/10.1016/0749-5978(91)90020-T). *Organizational Behavior and Human Decision Processes*, v. 50, p. 179-211.
 - LAVIDGE, Robert J.; STEINER, Gary A. (1961). [*A Model for Predictive Measurements of Advertising Effectiveness*](https://doi.org/10.1177/002224296102500611). *Journal of Marketing*, v. 25, n. 6, p. 59-62. A sequência original deve ser atribuída a esses autores, não a AIDA.
-- MCGUIRE, William J. (1972; 1980). Matriz de persuasão e modelo de processamento da informação. Ver também o registro do capítulo de McGuire [Theoretical foundations of campaigns (1981), National Library of Medicine](https://www.ncbi.nlm.nih.gov/nlmcatalog/101015350), e a síntese acadêmica [University of Pennsylvania, Cognition in Persuasion](https://www.asc.upenn.edu/sites/default/files/2021-07/e3eff4_a0897b66efa746c895850d30adc6fd67.pdf).
+- MCGUIRE, William J. (1972; 1980). Matriz de persuasão e modelo de processamento da informação. Ver também o registro do capítulo de McGuire [Theoretical foundations of campaigns (1981), National Library of Medicine](https://www.ncbi.nlm.nih.gov/nlmcatalog/101015350), a síntese acadêmica [University of Pennsylvania, Cognition in Persuasion](https://www.asc.upenn.edu/sites/default/files/2021-07/e3eff4_a0897b66efa746c895850d30adc6fd67.pdf) e esta [reprodução acadêmica da matriz de McGuire](https://openscholar.uga.edu/nanna/record/11808/files/deshpande_aparna_d_200408_phd.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0).
 - IWAMOTO, Akinori (2024). [The origin of AIDA: Who invented and formulated the AIDA model?](https://doi.org/10.51102/jmhr.3.2_53). *Japan Marketing History Review*, v. 3, n. 2, p. 150-166.
 - CÂMARA DOS DEPUTADOS. [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html).
 

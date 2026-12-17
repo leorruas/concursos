@@ -5,7 +5,7 @@ title: "Publicidade institucional, mercadológica, de utilidade pública e legal
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 # Publicidade institucional, mercadológica, de utilidade pública e legal
@@ -65,7 +65,7 @@ A publicidade legal tem como finalidade **cumprir exigência normativa de divulg
 
 **Exemplo:** a administração veicula aviso de edital cuja publicidade é exigida pelo procedimento normativo correspondente. A divulgação tem efeito de conhecimento público ou publicidade legal, com forma, prazo, veículo e demais requisitos que dependem da norma aplicável.
 
-**Fronteira:** uma campanha institucional explica ao público o conteúdo de um edital e orienta como participar. Esse conteúdo explicativo **não substitui automaticamente** o aviso ou publicação formal que a norma específica exija. Também não significa que a divulgação legal, por ser obrigatória, deva seguir obrigatoriamente o formato estético de campanha publicitária.
+**Fronteira:** uma campanha institucional explica ao público o conteúdo de um edital e orienta como participar. Esse conteúdo explicativo **não substitui automaticamente** o aviso ou publicação formal que a norma específica exija. O próprio órgão pode produzir, sobre um mesmo edital, o **aviso exigido pela norma** e um **guia para ajudar as pessoas a se inscrever**. Ainda que usem as mesmas cores e sejam divulgados no mesmo portal, o primeiro cumpre a obrigação formal; o segundo orienta uma ação. A aparência e o canal não classificam a peça.
 
 **Importante:** a Secom informa que, na sua organização operacional, somente a publicidade legal pode ser executada sem intermediação de agência. A possibilidade não significa que a execução direta seja obrigatória. Essa é uma característica apresentada pela **Secom no contexto do Executivo federal**, que não deve ser transposta automaticamente para todos os procedimentos e contratações da Câmara.
 
@@ -144,12 +144,6 @@ Uma classificação útil também ajuda a definir que resultado avaliar, sem con
 
 **Gabarito: Errado.** O decreto organiza o **Poder Executivo federal**. A Câmara pertence ao Legislativo e possui disciplina própria, sem prejuízo de normas gerais ou constitucionais aplicáveis. A transposição indevida de competência é a armadilha.
 
-## Conferência da taxonomia Secom e delimitação do Executivo (11/11/2026)
-
-**Teste de classificação:** se uma equipe precisa divulgar um aviso por exigência de norma, consulte **Publicidade legal**. Se pretende orientar uma ação de interesse social, comece pela finalidade descrita em **Publicidade de utilidade pública**. Em ambos os casos, confira de qual órgão e de qual regime trata o enunciado. A classificação de uma peça e as regras de sua contratação não são a mesma decisão.
-
-**Fontes oficiais:** [Secom/PR: ações de publicidade](https://www.gov.br/secom/pt-br/assuntos/publicidade/agentes-de-veiculacao-de-publicidade/acoes-de-publicidade), [Secom/PR: publicidade no governo federal](https://www.gov.br/secom/pt-br/assuntos/publicidade/agentes-de-veiculacao-de-publicidade/publicidade-no-governo-federal), [Lei nº 12.232/2010](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.pdf), [Ato nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html).
-
 ## Relações e heurísticas
 
 [[3 - Materias/Comunicacao/79 - publicidade e propaganda conceitos funcoes e limites|Publicidade e propaganda: conceitos, funções e limites]] apresenta conceitos e funções da publicidade; [[3 - Materias/Comunicacao/80 - teorias da publicidade e persuasao|Teorias da publicidade e persuasão: AIDA, hierarquia de efeitos, ELM e mudança de atitudes]] estuda efeitos e persuasão; [[3 - Materias/Comunicacao/78 - publicidade institucional promocao pessoal e artigo 37 paragrafo 1|Publicidade institucional, promoção pessoal e art. 37, § 1º, da Constituição]] trata de promoção pessoal; [[3 - Materias/Comunicacao/70 - transparencia publica aplicada a comunicacao institucional|Transparência pública aplicada à comunicação institucional]] discute dever de acesso; [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Ato da Mesa nº 218/2025: política de comunicação social da Câmara]] aborda regras próprias da Câmara.
@@ -162,7 +156,7 @@ Uma classificação útil também ajuda a definir que resultado avaliar, sem con
 - SECOM/PR. [Ações de publicidade: definições de quatro espécies](https://www.gov.br/secom/pt-br/assuntos/publicidade/agentes-de-veiculacao-de-publicidade/acoes-de-publicidade), consulta em 06/11/2026.
 - SECOM/PR. [Publicidade no Governo Federal](https://www.gov.br/secom/pt-br/assuntos/publicidade/agentes-de-veiculacao-de-publicidade/publicidade-no-governo-federal), atualizado em 09/03/2026.
 - BRASIL. [Constituição Federal, art. 37, caput e § 1º](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm).
-- BRASIL. [Lei nº 12.232/2010](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12232.htm).
+- BRASIL. [Lei nº 12.232/2010, texto atualizado na Câmara](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.pdf).
 - CÂMARA DOS DEPUTADOS. [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html).
 
 **Limite:** a taxonomia de quatro espécies está fundamentada no marco organizacional e na explicação oficial do Executivo federal. Sua utilidade para examinar situações da Câmara é **analítica**, e não prova automática de incidência de todas as normas da Secom/PR sobre o Legislativo. Os exemplos são didáticos e não descrevem condutas de agentes reais.

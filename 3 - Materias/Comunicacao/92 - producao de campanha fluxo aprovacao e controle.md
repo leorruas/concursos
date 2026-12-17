@@ -85,7 +85,7 @@ Acessibilidade de comunicação considera barreiras de percepção, compreensão
 
 A necessidade de cada recurso depende do meio, das pessoas e das normas incidentes. Não se deve afirmar que uma legenda, isoladamente, torna qualquer vídeo universalmente acessível, ou que texto alternativo substitui integralmente informação visual complexa.
 
-**Distinção importante:** testes de acessibilidade e de compreensão complementam, mas não se substituem. Um vídeo pode ter legendas corretas e ainda empregar termos que o público não compreende.
+**Planejar antes de gravar:** a [Iniciativa de Acessibilidade na Web do W3C (WAI)](https://www.w3.org/WAI/media/av/planning/) recomenda definir, já na preparação, quais informações precisam de legendas, descrição visual ou transcrição. No roteiro de um vídeo sobre inscrição, preveja que o prazo também seja dito, não apenas mostrado na tela; depois confira se o áudio e as legendas realmente trazem a data. Testar acessibilidade e testar compreensão são tarefas complementares: uma pessoa pode acessar a informação e ainda não entender o procedimento.
 
 ## Produção interna, terceiros e contratação
 
@@ -95,7 +95,7 @@ O art. 2º da **Lei nº 12.232/2010** define serviços publicitários como ativi
 
 O art. 2º, § 2º, da Lei nº 12.232/2010 delimita o objeto dos contratos de publicidade e veda a inclusão de atividades alheias ao escopo, entre elas assessoria de imprensa e relações públicas, que exigem tratamento contratual próprio. **Produzir evento festivo não se torna serviço de publicidade** apenas porque contém peças gráficas de divulgação.
 
-Os [arts. 20-A e 20-B da Lei nº 12.232/2010](https://legis.senado.gov.br/norma/575874/publicacao/35916945), incluídos pela Lei nº 14.356/2022, disciplinam a contratação de comunicação institucional. O art. 20-A remete ao art. 5º. Seu § 1º abrange atividades digitais, entre elas produção de conteúdo institucional e gestão de redes. Pelo § 2º, compra de espaço ou de amplificação da mensagem segue o art. 2º. Manter páginas institucionais e comprar inserções para divulgar uma campanha são objetos distintos. O § 3º admite a prestação dos serviços por servidores. Havendo contratação, aplicam-se os controles correspondentes.
+Os [arts. 20-A e 20-B da Lei nº 12.232/2010](https://legis.senado.gov.br/norma/575874/publicacao/35916945), incluídos pela Lei nº 14.356/2022, disciplinam a contratação de comunicação institucional. O art. 20-A remete aos critérios de **melhor técnica** ou **técnica e preço** do art. 5º. Seu § 1º estende esse tratamento a atividades digitais, como gestão de redes e produção de conteúdo institucional. O art. 20-B distingue a relação com a imprensa, que se dá por interação com profissionais da imprensa, das relações públicas, que organizam o relacionamento e os fluxos de informação com públicos de interesse. Pelo § 2º, compra de espaço ou de amplificação da mensagem segue o art. 2º. Manter páginas institucionais e comprar inserções para divulgar uma campanha são objetos distintos. O § 3º admite a prestação dos serviços por servidores. Havendo contratação, aplicam-se os controles correspondentes.
 
 ## Evidências de execução versus efeitos da campanha
 

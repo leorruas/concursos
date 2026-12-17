@@ -92,7 +92,7 @@ A comunicação falada precisa considerar ritmo, pronúncia, pausas, identifica�
 
 **Locução**, **texto em tela**, **elementos visuais** e **legendas** cumprem funções distintas. Uma imagem pode demonstrar um procedimento enquanto a fala contextualiza. Se houver informação essencial apenas por cor ou gesto, parte do público pode ter dificuldade de acesso.
 
-Texto na tela precisa de tempo para leitura; legendas e recursos de acessibilidade devem ser considerados na produção. A chamada “veja na descrição” não funciona igualmente em todos os modos de exibição.
+Texto na tela precisa de tempo para leitura. Se a data-limite só aparece num grafismo, **legendar a fala não recupera um dado que ninguém pronunciou**. Inclua a data na locução ou ofereça uma descrição sonora que cubra essa informação, conforme o formato e os requisitos aplicáveis. É a diferença entre disponibilizar em texto o que se ouve e tornar audível o que só se vê. A [orientação do W3C para roteiros e descrição visual](https://www.w3.org/WAI/media/av/description/) recomenda incluir no áudio as informações visuais necessárias. A chamada “veja na descrição” não funciona igualmente em todos os modos de exibição.
 
 ### Mídia exterior: reconhecimento rápido
 

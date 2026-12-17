@@ -19,6 +19,15 @@ updated: 2026-11-20
 
 **Origem e triagem:** qualquer cidadão pode requerer representação à **Mesa da Câmara dos Deputados** com fatos e provas. Partido político representado no Congresso Nacional apresenta representação que a Mesa remete diretamente ao Conselho, no prazo de **3 sessões ordinárias**. Para requerimento de cidadão, a Mesa faz o exame preliminar regulamentado e, se houver indícios suficientes e não houver inépcia, encaminha em **3 sessões ordinárias** ao Conselho quando cabível suspensão ou perda; se a hipótese for censura, segue arts. 11 ou 12 (art. 9º, §§ 1º a 3º). Não confundir a unidade *sessão* com *dia útil*.
 
+## Mapa rápido: qual vínculo foi atingido?
+
+- **Mandato de deputado:** a cautelar e a sanção de suspensão interrompem o exercício; a perda extingue aquele mandato. A cautelar tem rito próprio ([[3 - Materias/Direito Constitucional/40 - blueprint da responsabilizacao por decoro parlamentar#Rota E: suspensão cautelar do exercício do mandato|rota E]]); para sanções por decoro, veja a [[3 - Materias/Direito Constitucional/40 - blueprint da responsabilizacao por decoro parlamentar#Rota D: suspensão do exercício ou perda do mandato|rota D]]. Na suspensão sancionatória por **mais de 120 dias**, a Câmara convoca o suplente **imediatamente após publicar a resolução**, não no 121º dia. No texto da Constituição, o art. 55, §§ 2º e 3º, separa decisão da Casa por maioria absoluta (incisos I, II e VI) de declaração pela Mesa (incisos III a V). Ausência a **um terço das sessões ordinárias da Casa** na sessão legislativa, salvo licença ou missão autorizada, não é a contagem de faltas no Conselho.
+- **Prerrogativas regimentais:** o Plenário pode suspender as prerrogativas do art. 13 por até seis meses, todas ou só as especificadas, sem suspender o exercício do mandato ([[3 - Materias/Direito Constitucional/40 - blueprint da responsabilizacao por decoro parlamentar#Rota C: suspensão de prerrogativas regimentais|rota C]]). Entre elas estão certas candidaturas e funções internas e a possibilidade de ser designado relator. **Relatar matéria de interesse específico de financiador de campanha** está no art. 5º, VIII, e não no art. 4º.
+- **Conselho de Ética:** **processo disciplinar por decoro em curso** impede integrar o órgão; **condenação criminal colegiada** também impede, ainda que sem trânsito em julgado. Não são o mesmo gatilho. Já o afastamento imediato de quem é membro exige processo instaurado no Conselho com prova inequívoca ([[3 - Materias/Direito Constitucional/40 - blueprint da responsabilizacao por decoro parlamentar#Rota F: afastamento de quem já integra o Conselho|rota F]]). O mandato de membro dura dois anos, com exercício até a posse dos novos integrantes, salvo o fim da última sessão legislativa da legislatura. Perder a vaga por faltas é outra hipótese ([[3 - Materias/Direito Constitucional/40 - blueprint da responsabilizacao por decoro parlamentar#Rota G: perda da vaga por faltas no Conselho ou em comissão|rota G]]).
+- **Comissão:** perder a vaga no colegiado ([[3 - Materias/Direito Constitucional/40 - blueprint da responsabilizacao por decoro parlamentar#Rota G: perda da vaga por faltas no Conselho ou em comissão|rota G]]), perder a presidência ou vice-presidência ([[3 - Materias/Direito Constitucional/40 - blueprint da responsabilizacao por decoro parlamentar#Rota H: impedimento temporário ou perda do cargo de direção de comissão|rota H]]) e deixar de relatar uma matéria ([[3 - Materias/Direito Constitucional/40 - blueprint da responsabilizacao por decoro parlamentar#Rota I: substituição de relator no Conselho ou em comissão|rota I]]) atingem vínculos distintos. Pergunte sempre **qual posição mudou e quem tem competência para praticar o ato**.
+
+Fundamentos: [Constituição Federal, arts. 55 e 56](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art55), [Código de Ética, arts. 7º, 13, 14 e 16](https://www2.camara.leg.br/legin/fed/rescad/2001/resolucaodacamaradosdeputados-25-10-outubro-2001-320496-normaatualizada-pl.html), [Regimento Interno da Câmara](https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html) e [Ato da Mesa nº 180/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-180-7-maio-2025-797421-republicacao-175370-cd-mesa.html). Aprofunde no [[3 - Materias/Direito Constitucional/34 - codigo de etica e decoro parlamentar da camara|Código de Ética e Decoro Parlamentar]].
+
 ## Rota preliminar: entrada das representações e apuração eventual pela Corregedoria
 
 **Quando esta rota se aplica:** esta matriz descreve a **entrada e a triagem de representações dirigidas à Mesa**, antes do encaminhamento à rota disciplinar correspondente. **Não é uma etapa obrigatória e idêntica para todas as sanções.** O requerimento de **cidadão** exige apreciação preliminar pela Mesa, com exame de indícios e inépcia. A representação de **partido político representado no Congresso Nacional** é remetida pela Mesa **diretamente ao Conselho de Ética**, em até **3 sessões ordinárias**, sem passar obrigatoriamente pela apuração da Corregedoria (art. 9º, §§ 1º a 3º). A **censura verbal** também pode ser aplicada diretamente pelo Presidente da Câmara dos Deputados, em sessão, ou pelo presidente de comissão, em reunião, diante das condutas do art. 5º, I e II (art. 11). Para a **censura escrita**, a Mesa atua conforme a provocação do ofendido ou a solicitação da Presidência por reincidência (art. 12). **Por que a dúvida existe:** o Ato da Mesa nº 37/2009, art. 1º, prevê remessa à Corregedoria de representações consideradas aptas pelo Presidente da Câmara. Já a redação de 2011 do art. 9º, § 3º, do Código de Ética determina especificamente a **remessa direta de representações partidárias ao Conselho**, sem apuração obrigatória prévia da Corregedoria. O caminho da Corregedoria é aplicável quando houver encaminhamento para análise preliminar; ela não substitui o Conselho nem o Plenário.
@@ -141,6 +150,86 @@ updated: 2026-11-20
 | **Processos de suporte** | Sistema de protocolo | Intimações, defesa e testemunhas | Documentos e diligências | Parecer, projeto de resolução, controle recursal | Painel nominal e publicação | Resolução; registros de mandato e de suplência; Sistema de Acompanhamento e Informações do Mandato Parlamentar (art. 17) |
 | **Prazos, marcos e efeitos** | Mesa remete em **3 sessões ordinárias** conforme hipótese | Após receber o teor da representação, deputado tem **10 dias úteis** para defesa | Apresentada a defesa: **30 dias úteis** de instrução para suspensão ou **40 dias úteis** para perda, sem prorrogação; depois, **10 dias úteis** para parecer | **5 dias úteis** para recurso à CCJC, que tem **5 dias úteis** para decidir; efeito suspensivo | Prazo global: **60 dias úteis** na suspensão ou **90 dias úteis** na perda; Mesa pauta em **2 sessões ordinárias** após recebimento nas condições do art. 16 | **Suspensão:** até **6 meses**, com todas as prerrogativas regimentais afastadas enquanto durar; se superior a **120 dias**, suplente convocado após publicação (art. 14, §§ 1º e 2º). **Perda:** definitiva quanto ao mandato atingido (art. 14, § 3º) |
 | **Quórum e consequência** | Sem votação final nesta etapa | Só para representação partidária: inépcia ou falta de justa causa encerra o processo, salvo recurso ao Plenário da Câmara subscrito por **1/10 (52) deputados** | Possibilidade de requalificação com encaminhamento ao órgão competente | CCJC controla vício, não substitui decisão de mérito | **257 votos favoráveis** no Plenário, votação ostensiva; suspensão até **6 meses**, ou perda do mandato. Se suspensão superar **120 dias**, convoca-se suplente | Com **257 votos favoráveis**: **suspensão** afasta temporariamente o exercício do mandato; **perda** encerra o mandato. Se o Plenário rejeitar a proposta, não há essa penalidade; registro do processo não equivale a condenação |
+## Rota E: suspensão cautelar do exercício do mandato
+
+**Fundamento:** Regimento Interno da Câmara dos Deputados (RICD), art. 15, XXX e §§ 1º a 6º; Ato da Mesa nº 180/2025, arts. 2º a 4º. A cautelar não é uma sanção nem um passo obrigatório das rotas C e D.
+
+| Camadas / fases | 1. Notícia | 2. Proposta da Mesa | 3. Decisão do Conselho | 4. Saídas e efeitos |
+| :--- | :--- | :--- | :--- | :--- |
+| **Evidências e documentos** | Comunicação circunstanciada, se houver | Representação de autoria da Mesa com proposta cautelar | Decisão do Conselho publicada no Diário da Câmara | Decisão eficaz do Conselho ou decisão do Plenário, conforme o caso |
+| **Ações do representado ou membro** | Deputado pode provocar a Corregedoria | Deputado representado acompanha a proposta | Deputado representado toma ciência da decisão | Representado pode recorrer se suspenso; Mesa pode recorrer se a cautelar for recusada |
+| *Linha de interação* | ↕ | ↕ | ↕ | ↕ |
+| **Frontstage: atos institucionais** | Corregedor comunica o fato à Mesa, de ofício ou provocado por deputado | Mesa decide colegiadamente e comunica de imediato o Conselho de Ética | Conselho de Ética decide em votação aberta e com prioridade | Sem recurso, prevalece a decisão do Conselho. Com recurso ou omissão do Conselho, Plenário da Câmara aprecia na sessão imediatamente subsequente |
+| *Linha de visibilidade* | ··· | ··· | ··· | ··· |
+| **Backstage: instrução** | Corregedoria reúne elementos sobre o fato | Mesa delibera por maioria absoluta; sem comunicação do Corregedor, ainda pode agir no prazo restante | Conselho registra a decisão para publicação | Em caso de omissão do Conselho, Mesa envia a proposta ao Plenário; em caso de recurso da Mesa, exige-se maioria absoluta para interpô-lo |
+| *Linha de interação interna* | ··· | ··· | ··· | ··· |
+| **Processos de suporte** | Registro do conhecimento do fato | Protocolo da representação | Diário da Câmara dos Deputados | Pauta, registro da votação e execução da decisão |
+| **Prazos, marcos e efeitos** | Corregedoria: 48 horas do conhecimento do fato | Mesa: 5 dias úteis do conhecimento do fato; não são cinco dias a partir da comunicação do Corregedor | Conselho: 3 dias úteis para decidir sobre a proposta comunicada | Recurso: 1 dia útil da publicação. Cautelar: até 6 meses; o mandato não é perdido. No Plenário: 257 votos favoráveis para aprovar ou manter, em votação aberta |
+
+## Rota F: afastamento de quem já integra o Conselho
+
+**Fundamento:** Código de Ética e Decoro Parlamentar, art. 7º, §§ 2º e 7º. Impedimento para integrar o Conselho e afastamento imediato de membro já investido têm pressupostos distintos.
+
+| Camadas / fases | 1. Processo instaurado | 2. Condição de prova | 3. Afastamento de ofício | 4. Decisão final |
+| :--- | :--- | :--- | :--- | :--- |
+| **Evidências e documentos** | Ato de instauração no âmbito do Conselho | Prova inequívoca da acusação | Decisão do Presidente do Conselho | Decisão final no processo disciplinar |
+| **Ações do representado ou membro** | Deputado já exerce função no Conselho | Acompanha a apuração e pode exercer sua defesa | Afasta-se da função no colegiado | Toma ciência da decisão final |
+| *Linha de interação* | ↕ | ↕ | ↕ | ↕ |
+| **Frontstage: atos institucionais** | Conselho instaura processo contra um de seus próprios membros | Presidente do Conselho verifica a condição de prova inequívoca | Presidente do Conselho afasta da função de ofício, sem votação prévia | O fim da medida não substitui o registro nem os efeitos da decisão final |
+| *Linha de visibilidade* | ··· | ··· | ··· | ··· |
+| **Backstage: instrução** | Secretaria registra a instauração | Autos distinguem prova inequívoca de mera alegação | Secretaria registra a medida e seu alcance | Autos registram o desfecho |
+| *Linha de interação interna* | ··· | ··· | ··· | ··· |
+| **Processos de suporte** | Autos disciplinares | Provas do processo | Registro do colegiado | Publicação ou registro do desfecho |
+| **Prazos, marcos e efeitos** | Mera representação não equivale a instauração | Sem a condição de prova, não se aplica este afastamento imediato do § 7º | Imediato: só a função no Conselho; não suspende o exercício do mandato de deputado | A medida dura até a decisão final |
+
+## Rota G: perda da vaga por faltas no Conselho ou em comissão
+
+**Fundamento:** Conselho: Código de Ética, art. 7º, §§ 1º e 6º. Comissão: RICD, arts. 41, XVI, e 45. São dois caminhos alternativos: não some as faltas entre colegiados.
+
+| Camadas / fases | 1. Registro de presença | 2. Limiar e justificativa | 3. Declaração de perda | 4. Efeito na vaga |
+| :--- | :--- | :--- | :--- | :--- |
+| **Evidências e documentos** | Atas e lista de presença do respectivo órgão | Contagem de faltas e eventual justificativa escrita | Declaração da autoridade competente | Registro de vacância e, em comissão, designação para preenchê-la |
+| **Ações do representado ou membro** | Deputado comparece às reuniões do colegiado | Pode justificar por escrito motivo de força maior | Toma ciência da declaração de perda da vaga | Continua deputado; o que perdeu foi o lugar no colegiado |
+| *Linha de interação* | ↕ | ↕ | ↕ | ↕ |
+| **Frontstage: atos institucionais** | Cada colegiado registra suas próprias reuniões | Conselho: justificativa ao seu Presidente. Comissão: justificativa à própria comissão | Conselho: seu Presidente declara a perda. Comissão: seu Presidente comunica e o Presidente da Câmara declara | Em comissão, Presidente da Câmara designa para a vaga conforme indicação do líder; se não houver indicação no prazo, designa sem ela |
+| *Linha de visibilidade* | ··· | ··· | ··· | ··· |
+| **Backstage: instrução** | Secretaria acompanha presença ao longo da sessão legislativa | Confere faltas e força maior conforme o órgão | Secretaria registra separadamente a autoridade e o efeito | Comissão atualiza composição; no Conselho, registra-se a vacância |
+| *Linha de interação interna* | ··· | ··· | ··· | ··· |
+| **Processos de suporte** | Atas do órgão | Justificativa escrita | Comunicação ou declaração | Registro de composição |
+| **Prazos, marcos e efeitos** | A contagem intercalada é por sessão legislativa, não por toda a legislatura | Conselho: 5 reuniões consecutivas ou 1/3 intercaladas. Comissão: 5 reuniões ordinárias consecutivas ou 1/4 intercaladas | Sem votação de cassação. Em comissão, quem perde o lugar não retorna à mesma comissão na mesma sessão legislativa | Comissão: preenchimento da vaga em 3 sessões (art. 45, § 3º). No Conselho, término do mandato interno, renúncia e falecimento também geram vacância |
+
+## Rota H: impedimento temporário ou perda do cargo de direção de comissão
+
+**Fundamento:** RICD, arts. 40, 43 e 232. O art. 40, § 2º, e o art. 232 não se aplicam aos membros do Conselho de Ética (Código, art. 7º, § 1º).
+
+| Camadas / fases | 1. Fato que afeta a direção | 2. Substituição ou vacância | 3. Preenchimento | 4. Alcance |
+| :--- | :--- | :--- | :--- | :--- |
+| **Evidências e documentos** | Impedimento em reunião, ou registro de mudança de legenda | Registro de quem preside ou da vacância | Ata da eleição ou registro de provimento pelo art. 40 | Composição da direção da comissão |
+| **Ações do representado ou membro** | Presidente da comissão não preside debate ou votação de matéria da qual seja autor ou relator | Deputado que muda de legenda perde automaticamente o cargo de presidente ou vice-presidente da comissão | Membros elegem sucessor se houver vaga e couber eleição | A perda da direção não é cassação do mandato; o direito a lugar vinculado à bancada é questão distinta |
+| *Linha de interação* | ↕ | ↕ | ↕ | ↕ |
+| **Frontstage: atos institucionais** | No impedimento do presidente da comissão, assume um vice na ordem; na falta, membro mais idoso dentre os de mais legislaturas | Distingue-se substituição na reunião de vacância de cargo | Em vaga, realiza-se nova eleição; se faltarem menos de 3 meses, aplica-se a ordem de substituição do art. 40 | Registra-se se houve substituição temporária ou provimento de vaga |
+| *Linha de visibilidade* | ··· | ··· | ··· | ··· |
+| **Backstage: instrução** | Secretaria registra o impedimento ou alteração de legenda | Identifica a ordem de substituição ou a necessidade de eleição | Registra a decisão e o sucessor | Atualiza a direção da comissão |
+| *Linha de interação interna* | ··· | ··· | ··· | ··· |
+| **Processos de suporte** | Ata da reunião | Registro partidário | Ata ou designação | Registro de composição |
+| **Prazos, marcos e efeitos** | Impedimento temporário: limitado ao ato ou reunião, conforme o caso | Mudança de legenda: perda automática do cargo de direção na comissão | O corte é menos de 3 meses para acabar o mandato da direção; não é prazo de espera | Art. 232 trata dos cargos ou funções ocupados em razão da bancada, não de cassação da cadeira de deputado |
+
+## Rota I: substituição de relator no Conselho ou em comissão
+
+**Fundamento:** Conselho: Código de Ética, arts. 13, I, 14, § 4º, V, e 16, § 4º. Comissão: RICD, arts. 41, VI e XXI, 52, §§ 1º a 4º, e 57, XII e XIII.
+
+| Camadas / fases | 1. Designação | 2. Gatilho de troca | 3. Nova relatoria | 4. Parecer e efeito |
+| :--- | :--- | :--- | :--- | :--- |
+| **Evidências e documentos** | Lista de três sorteados no Conselho; distribuição de proposição em comissão | Prazo vencido ou rejeição do parecer ou voto, conforme a rota | Registro de avocação, substituição ou novo relator | Parecer ou voto em separado, quando cabível |
+| **Ações do representado ou membro** | Relator instrui ou examina matéria e apresenta seu voto | Relator deixa vencer o prazo ou submete voto que não prevalece | Novo relator ou substituto assume a tarefa segundo a hipótese | Relator anterior não perde por isso a vaga no colegiado nem o mandato de deputado |
+| *Linha de interação* | ↕ | ↕ | ↕ | ↕ |
+| **Frontstage: atos institucionais** | No Conselho, seu Presidente escolhe entre os três sorteados, observados os impedimentos. Na comissão, seu Presidente designa o relator | Conselho: prazo dos arts. 13 ou 14 descumprido, ou parecer original rejeitado na rota do art. 14. Comissão: prazo de relato vencido, ou voto não adotado | Conselho: por atraso, seu Presidente pode avocar ou substituir; se rejeitado o parecer no art. 14, designa-se novo relator. Comissão: seu Presidente avoca ou designa novo membro por prazo vencido, nas hipóteses do art. 52 | Em comissão, voto vencido: substituto redige o parecer vencedor; se estiver vencido ou ausente, Presidente da comissão designa outro deputado |
+| *Linha de visibilidade* | ··· | ··· | ··· | ··· |
+| **Backstage: instrução** | Secretaria registra designação e marcos | Apoio verifica prazo, ata e resultado da votação | Conselho confere impedimentos: mesmo partido, bloco ou estado do representado, ou partido autor. Comissão registra a nova distribuição | Secretaria formaliza parecer ou voto em separado |
+| *Linha de interação interna* | ··· | ··· | ··· | ··· |
+| **Processos de suporte** | Distribuição e autos | Ata e controle dos prazos | Despacho de designação | Parecer e registro da votação |
+| **Prazos, marcos e efeitos** | Comissão: relator tem metade do prazo dado à comissão; pode haver prorrogação fundamentada, exceto na urgência | Trocar a relatoria não é suspender a prerrogativa geral de ser designado relator (Código, art. 13, VI, d) | Conselho, art. 16, § 4º: novo relator tem até 5 dias úteis para concluir a instrução pendente ou entregar o parecer se já instruído. Comissão, art. 52, § 3º: 2 sessões na prioridade ou 5 no ordinário | Comissão, art. 57, XII: parecer vencedor até a reunião ordinária seguinte. Conselho, art. 14, § 4º, V: preferência por quem se manifestou contra o primeiro parecer |
+
 ## Relógios, competências e exceções para revisar
 
 - **Corregedoria:** uma apuração prévia própria (Ato da Mesa nº 37/2009), com manifestação do deputado em 5 dias úteis, instrução de decoro até 45 dias úteis e possível prorrogação por igual período. O prazo específico de 15 dias úteis do mesmo ato refere-se às hipóteses constitucionais distintas do art. 55, IV e V.

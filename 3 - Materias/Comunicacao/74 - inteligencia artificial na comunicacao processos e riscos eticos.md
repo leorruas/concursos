@@ -5,7 +5,7 @@ title: "Inteligência artificial na comunicação: processos, validação e risc
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 # Inteligência artificial na comunicação: processos, validação e riscos éticos
@@ -77,7 +77,7 @@ A seção [Uso da inteligência artificial](https://infograficos.camara.leg.br/m
 | **Resumo × registro integral** | Síntese não substitui a fonte completa nem permite omitir ressalva decisiva |
 | **Transparência × explicabilidade** | Avisar que houve IA é diferente de explicar como a saída foi obtida e validada |
 | **Viés × alucinação** | Viés altera sistematicamente seleção ou tratamento; alucinação produz conteúdo não fundamentado |
-| **Anonimização × pseudonimização** | Retirar identificadores diretos não assegura anonimização irreversível |
+| **Anonimização × pseudonimização** | Retirar identificadores diretos não basta se a pessoa ainda puder ser identificada com meios razoáveis |
 | **Revisão humana × controle efetivo** | Ter revisor nominal não garante poder, tempo ou evidências suficientes para corrigir |
 | **Recomendação × obrigação jurídica** | Diretrizes profissionais não têm automaticamente a mesma força de ato aplicável |
 
@@ -90,6 +90,8 @@ A **qualidade da entrada** influencia a saída: áudio ruim, documento sem conte
 **Viés e pluralismo:** análise automatizada pode identificar melhor determinados estilos de escrita, idiomas e grupos, ou privilegiar vozes mais frequentes no treinamento ou na entrada. Controle: testar por subgrupos e verificar diversidade de fontes, sem confundir visibilidade com representatividade.
 
 **Privacidade e proteção de dados:** transferir arquivos a serviço externo cria riscos adicionais de tratamento, retenção e exposição. Controle: classificação do material, minimização, condições contratuais, permissões e avaliação de base jurídica aplicável. A **Lei Geral de Proteção de Dados Pessoais (LGPD, Lei nº 13.709/2018)** não é afastada pela conveniência tecnológica.
+
+**Exemplo:** uma equipe troca os nomes em mensagens de atendimento por códigos antes de classificá-las com IA. Se guarda uma tabela separada que liga os códigos aos autores, trata-se de **pseudonimização**, não de anonimização. Mesmo sem a tabela, o texto pode conter detalhes que permitam identificar a pessoa. O [art. 12 da LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm#art12) considera a possibilidade de reverter a anonimização com meios próprios ou esforços razoáveis, não uma garantia abstrata de irreversibilidade. Antes de enviar os textos a uma ferramenta externa, reduza os dados ao necessário e confira as permissões e condições de tratamento.
 
 **Autenticidade e desinformação:** imagens, vídeos ou áudios sintéticos podem representar falsamente acontecimentos. Controle: identificação apropriada, documentação da origem e proibição de uso como evidência documental quando não correspondem a registro real.
 

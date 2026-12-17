@@ -5,7 +5,7 @@ title: "Segmentação de mercado: B2B, atratividade e decisões de escolha"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-12-12
+updated: 2026-12-16
 ---
 
 # Segmentação de mercado: B2B, atratividade e decisões de escolha
@@ -106,7 +106,9 @@ Algumas fontes agrupam papéis de modo diferente, especialmente **decisor, aprov
 | :--- | :--- | :--- |
 | **Recency/recência** | Há quanto tempo ocorreu a última transação? | Confundir com duração total do relacionamento |
 | **Frequency/frequência** | Quantas transações ocorreram na janela analisada? | Confundir com frequência de exposição publicitária |
-| **Monetary/valor** | Qual valor monetário acumulado nas transações? | Confundir com satisfação ou valor público |
+| **Monetary/valor** | Qual foi o gasto no período: total acumulado ou valor médio por compra, conforme o método? | Tratar total e média como medidas equivalentes |
+
+**Total e média podem inverter a comparação.** Na mesma janela, A fez quatro compras de R$ 50 (R$ 200 no total; média de R$ 50) e B fez duas de R$ 80 (R$ 160 no total; média de R$ 80). A tem maior gasto acumulado, mas B tem maior valor por compra. Isso não torna um cliente mais valioso em qualquer sentido: o resultado depende da pergunta. No estudo citado de Fader, Hardie e Lee, o componente monetário observado é a média das compras repetidas; a soma responde à pergunta sobre gasto acumulado.
 
 **Duas frequências diferentes:** frequência RFM conta **transações**; frequência do plano de mídia conta **exposições**. Esse deslocamento entre disciplinas é um distrator particularmente bom.
 

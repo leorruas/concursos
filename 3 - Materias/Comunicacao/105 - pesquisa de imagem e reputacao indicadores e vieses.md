@@ -5,7 +5,7 @@ title: "Pesquisa de imagem e reputação: indicadores, desenho e vieses"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 # Pesquisa de imagem e reputação: indicadores, desenho e vieses
@@ -53,6 +53,8 @@ Uma pesquisa precisa separar **identidade reivindicada**, **imagem pretendida**,
 | Intenção de recomendar | Disposição declarada a recomendar | Recomendação efetiva ou legitimidade democrática |
 
 Um **índice composto** agrega indicadores, frequentemente por normalização e pesos. Para ser interpretável, exige explicitar dimensões, escala, direção, pesos, tratamento de valores ausentes e justificativa. Um número geral de reputação pode ocultar diferenças entre grupos, atributos e momentos.
+
+**Exemplo hipotético:** um mesmo portal foi avaliado por dois públicos, em escalas de 0 a 100. O grupo A deu 90 para confiabilidade e 50 para facilidade de uso; o grupo B deu 70 e 80, respectivamente. Com peso igual, os índices são 70 para A e 75 para B. Se confiabilidade valer 70% e facilidade, 30%, passam a 78 para A e 73 para B. A ordem se inverte sem mudar nenhuma resposta. Isso é **análise de sensibilidade**: testar se a conclusão se mantém sob escolhas plausíveis de pesos. Se não se mantiver, apresente também as notas por dimensão e explique por quê. Esses pesos expressam a importância dos **atributos no índice**, não a chance de seleção dos **respondentes**. O [manual da OCDE e do Centro Comum de Investigação (JRC) sobre indicadores compostos, etapa 7](https://www.oecd.org/content/dam/oecd/en/publications/reports/2008/08/handbook-on-constructing-composite-indicators-methodology-and-user-guide_g1gh9301/9789264043466-en.pdf#page=119) orienta verificar essa sensibilidade. As duas notas, por si só, não formam uma escala validada de reputação.
 
 ## Escalas, dimensões e modelos
 

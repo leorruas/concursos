@@ -5,7 +5,7 @@ title: "Comportamento do consumidor: decisão e influências"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 # Comportamento do consumidor: decisão e influências
@@ -37,6 +37,8 @@ Uma [representação didática difundida em marketing](https://openstax.org/book
 **Busca de informações:** a busca **interna** recupera experiências e conhecimentos; a **externa** procura recomendações, informações institucionais, avaliações, comparadores ou vendedores. A busca pode variar em intensidade e duração. Fontes diferentes têm interesses, qualidade e credibilidade distintos.
 
 **Avaliação de alternativas:** envolve critérios de escolha como preço, risco, conveniência, acessibilidade, confiabilidade e atributos funcionais ou simbólicos. Uma pessoa pode utilizar regras **compensatórias**, em que a vantagem em certo atributo compensa desvantagem em outro, ou **não compensatórias**, em que um atributo mínimo pode eliminar a opção. Esses mecanismos são modelos analíticos; a decisão real pode combinar atalhos, emoções, hábito e avaliação explícita.
+
+**O mesmo curso, duas regras de escolha.** Uma pessoa aceita pagar R$ 600 em vez de R$ 450 porque considera que as tutorias justificam os R$ 150 extras: a tutoria compensa o preço mais alto. Se a regra for eliminar todo curso acima de R$ 500, o de R$ 600 sai da disputa, por melhor que seja a tutoria. As duas estratégias podem coexistir: primeiro se aplica o teto de preço e, entre os cursos que restaram, ponderam-se tutoria, duração e custo. Essa combinação de triagem e comparação é discutida por [Bettman, Luce e Payne (1998, pp. 189–191)](https://academic.oup.com/jcr/article-abstract/25/3/187/1795625). O critério é **se a desvantagem pode ser compensada**, não se a pessoa consultou um ou vários atributos.
 
 **Decisão de compra:** a preferência formada pode não se concretizar. Falta de recursos, indisponibilidade, influência inesperada ou alteração de condições pode separar **intenção** de **comportamento efetivo**. A decisão sobre marca também pode diferir das decisões sobre momento, canal e forma de pagamento.
 

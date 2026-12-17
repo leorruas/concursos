@@ -5,7 +5,7 @@ title: "Mensagem publicitária: apelos, argumentos e provas"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 # Mensagem publicitária: apelos, argumentos e provas
@@ -103,7 +103,7 @@ Um recurso retórico não é uma falácia por definição. A comparação torna-
 | **Tom** | De que maneira a mensagem é expressa? | Direto, respeitoso, explicativo |
 | **CTA** | Qual é o próximo passo? | Consulte a programação no portal |
 
-**CTA não é objetivo da campanha:** o comando “acesse a página” é parte da mensagem. A mudança em compreensão ou uso precisa ser medida por indicadores. **Slogan não é argumento:** pode ajudar a lembrar a campanha sem demonstrar a promessa. **Prova não é apelo:** a documentação pode sustentar o argumento enquanto a forma de apresentação busca interessar o público.
+**CTA não é objetivo da campanha:** o comando “acesse a página” é parte da mensagem. A mudança em compreensão ou uso precisa ser medida por indicadores. **Slogan não é argumento:** pode ajudar a lembrar a campanha sem demonstrar a promessa. **Prova e apelo têm funções diferentes, mas podem aparecer no mesmo elemento.** Um card anuncia: “A audiência começa às 14h”. O brasão pode ajudar o público a reconhecer a origem do aviso, mas não comprova o horário. Já a programação oficial atualizada, com link para conferência, faz duas coisas: reforça a confiança na fonte e oferece evidência para a alegação específica. Ela não prova, por exemplo, que todas as pessoas conseguirão abrir a transmissão. Para testar a diferença, pergunte **o que a fonte permite verificar**, além de quem assina a mensagem.
 
 ## Linguagem simples, enquadramento e interpretação
 

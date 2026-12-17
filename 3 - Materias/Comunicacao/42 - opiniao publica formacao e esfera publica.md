@@ -5,7 +5,7 @@ title: "Opinião pública: formação social, públicos, esfera pública e sonda
 type: "conceito"
 status: "ativo"
 created: 2026-11-05
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 # Opinião pública: formação social, públicos, esfera pública e sondagens
@@ -85,11 +85,15 @@ Em *Mudança estrutural da esfera pública* (**1962**), **Jürgen Habermas** rec
 
 ### Pierre Bourdieu: o que uma sondagem pressupõe
 
-No ensaio [*A opinião pública não existe*](https://classiques.uqam.ca/collection_methodologie/bourdieu_pierre/complicite_repr_sondages/complicite_repr_sondages_texte.html), apresentado em 1972 e publicado em 1973, **Pierre Bourdieu** questiona três pressupostos das sondagens. O primeiro é que qualquer pessoa pode formar uma opinião sobre um assunto quando lhe perguntam. O segundo é que todas as opiniões têm o mesmo peso social. O terceiro aparece antes mesmo da coleta: fazer as mesmas perguntas a todos pressupõe acordo sobre quais problemas merecem ser colocados. Contar cada resposta uma vez não resolve essa questão sobre quem definiu a pauta. [Tradução do ensaio](https://is.muni.cz/el/fss/podzim2019/POLn4102/um/blok1/Bourdieu_PO_Does_Not_Exist.pdf).
+No ensaio [*A opinião pública não existe*](https://zintv.org/outil/pierre-bourdieu-lopinion-publique-nexiste-pas/), apresentado em 1972 e publicado em 1973, **Pierre Bourdieu** não diz que ninguém tem opinião. Ele questiona como uma sondagem transforma respostas de pessoas em situações diferentes numa aparente vontade coletiva. A crítica vale mesmo quando a amostra é bem desenhada: ela começa antes da coleta, na escolha do que perguntar.
 
-O título é uma **provocação metodológica e sociológica**, não a alegação literal de que ninguém possua opiniões. Uma pesquisa pode produzir dados úteis se o método e as condições sociais da produção das respostas forem examinados criticamente.
+1. **Todo mundo teria uma opinião pronta.** Às vezes a pessoa só começa a pensar no assunto quando ouve a pergunta. Deixar a questão em branco também pode dizer algo sobre o tema ou sobre quem teve condições de formular uma posição.
+2. **Todas as opiniões teriam a mesma força social.** Cada resposta pode contar uma vez na planilha. Fora dela, uma posição defendida por um grupo organizado e com acesso à imprensa pode ter mais força política que várias opiniões dispersas. A crítica não é uma proposta de dar mais votos ao grupo organizado.
+3. **Todo mundo concordaria sobre o que vale perguntar.** Se a Câmara pergunta se a audiência deveria ser presencial ou on-line, já definiu o formato como problema. Se pudesse formular a pergunta, parte do público talvez quisesse discutir outra coisa: por que a audiência só acontece quando a decisão já está praticamente tomada?
 
-**Fronteira decisiva:** medir a distribuição das respostas é uma operação; concluir que essas respostas expressam uma vontade unificada da sociedade é outra, que exige justificativa adicional.
+**O que muda quando as não respostas saem da conta?** No exemplo do próprio ensaio, de cada 100 entrevistados, 20 apoiam o governo, 50 são contrários e 30 não respondem. Os contrários são **50% de todos os entrevistados**. Se forem consideradas apenas as 70 pessoas que tomaram posição, o mesmo grupo vira **cerca de 71% de quem respondeu** (50 ÷ 70). Os dois cálculos são válidos para seus respectivos grupos. O salto injustificado é anunciar que 71% da população é contra sem dizer quem ficou fora da conta. Para Bourdieu, as não respostas também merecem análise, especialmente quando se concentram em certos grupos.
+
+**Fronteira decisiva:** uma sondagem pode medir a distribuição de respostas a uma pergunta. Isso, por si só, não mostra que todos reconheceram o mesmo problema nem que já existia uma vontade coletiva unificada. [Tradução do ensaio](https://is.muni.cz/el/fss/podzim2019/POLn4102/um/blok1/Bourdieu_PO_Does_Not_Exist.pdf).
 
 ## Sondagens: objeto, operação e inferência
 

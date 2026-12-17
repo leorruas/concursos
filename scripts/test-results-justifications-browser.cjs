@@ -61,6 +61,34 @@ try{
   await area.getByText('3 justificativas pendentes',{exact:true}).waitFor();
   assert.deepEqual(calls,[],'não abre notas para descobrir o estado');
   assert.equal(await row('hoje-salva').count(),1);
+  const group=area.locator('.results-daily-group').first();
+  const mobile=width<960;
+  const layout=await group.evaluate((section)=>{
+   const heading=section.querySelector('.results-daily-day'),list=section.querySelector('.results-daily-items');
+   const h=heading.getBoundingClientRect(),l=list.getBoundingClientRect();
+   return {position:getComputedStyle(heading).position,title:heading.textContent,right:h.left>=l.right,above:h.bottom<=l.top};
+  });
+  assert.match(layout.title,/Hoje · 08\/04\/2026/);
+  assert.equal(layout.position,mobile?'static':'sticky');
+  assert.equal(mobile?layout.above:layout.right,true,'a data fica acima no celular e à direita no desktop');
+  if(!mobile){
+   await page.setViewportSize({width,height:450});
+   const scroll=await group.evaluate((section)=>{
+    const heading=section.querySelector('.results-daily-day');
+    const start=section.getBoundingClientRect().top+scrollY;
+    const read=()=>({top:heading.getBoundingClientRect().top,bottom:heading.getBoundingClientRect().bottom,
+     sectionBottom:section.getBoundingClientRect().bottom});
+    window.scrollTo({top:start+80,behavior:'instant'});
+    const during=read();
+    window.scrollTo({top:start+180,behavior:'instant'});
+    const later=read();
+    window.scrollTo({top:0,behavior:'instant'});
+    return {during,later};
+   });
+   assert.ok(Math.abs(scroll.during.top-24)<2 && Math.abs(scroll.later.top-24)<2,'data acompanha a rolagem');
+   assert.ok(scroll.later.bottom<=scroll.later.sectionBottom,'a data pertence ao próprio grupo');
+   await page.setViewportSize({width,height:850});
+  }
   await filter.click();
   assert.equal(await filter.getAttribute('aria-pressed'),'true');
   assert.equal(await row('hoje-salva').count(),0);

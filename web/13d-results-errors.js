@@ -296,18 +296,21 @@
   if(errorMessage)target.append(text('p','results-caption',errorMessage));
   for(const day of days.slice(0,count)){
    const items=rows.filter(r=>(r.day||'sem-data')===day);
-   const section=text('section','results-daily-group');
+   const split=exam==='camara-2026';
+   const section=text('section','results-daily-group'+(split?' results-daily-group--date-rail':''));
    const title=dayTitle(day,today);
    const heading=text('h3','results-daily-day',title);
    heading.append(text('span','results-daily-count',reviewCount(items)));
    section.append(heading);
-   if(!items.length)section.append(text('p','results-caption',day===today?'Nenhum erro ou acerto inseguro registrado hoje para esta matéria.':'Nenhum erro ou acerto inseguro registrado nesta data.'));
-   if(exam==='camara-2026'){
+   const list=split?text('div','results-daily-items'):section;
+   if(split)section.append(list);
+   if(!items.length)list.append(text('p','results-caption',day===today?'Nenhum erro ou acerto inseguro registrado hoje para esta matéria.':'Nenhum erro ou acerto inseguro registrado nesta data.'));
+   if(split){
     for(const [type,title] of [['incorrect','Erros'],['uncertain','Acertos com dúvida']]){
      const group=items.filter(item=>item.result===type);
      if(!group.length)continue;
-     section.append(text('h4','',title));
-     for(const item of group)section.append(card(item,exam,manifest));
+     list.append(text('h4','',title));
+     for(const item of group)list.append(card(item,exam,manifest));
     }
    }else for(const item of items)section.append(card(item,exam,manifest));
    target.append(section);

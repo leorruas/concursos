@@ -224,6 +224,12 @@
     .results-daily-group h3{font-size:17px;letter-spacing:-.025em;color:var(--text);font-weight:620;margin:0 0 10px}
     .results-daily-day{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px}
     .results-daily-count{font-size:12px;letter-spacing:0;font-weight:400;color:var(--muted)}
+    @media(min-width:960px){
+      .results-daily-group--date-rail{display:grid;grid-template-columns:minmax(0,1fr) 168px;column-gap:32px;align-items:start}
+      .results-daily-group--date-rail .results-daily-items{grid-column:1;grid-row:1;min-width:0}
+      .results-daily-group--date-rail .results-daily-day{grid-column:2;grid-row:1;position:sticky;top:24px;display:grid;gap:6px;margin:0;padding:4px 0 4px 14px;border-inline-start:1px solid color-mix(in srgb,var(--text) 23%,transparent)}
+      .results-daily-group--date-rail .results-daily-count{line-height:1.45}
+    }
     .results-daily-card{border-top:1px solid color-mix(in srgb,var(--text) 23%,transparent);padding:20px 0 23px}
     .results-daily-card-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px}
     .results-daily-card-head strong{font-size:14px;font-weight:620;color:var(--text)}

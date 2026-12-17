@@ -5,7 +5,7 @@ title: "Plataformas digitais: públicos, linguagens e proporções de imagem"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 # Plataformas digitais: públicos, linguagens e proporções de imagem
@@ -38,7 +38,7 @@ O *Social Media Playbook* do Government Digital Service (GDS, serviço digital d
 
 ## Tipos de canais: função predominante não é exclusividade
 
-**Portal institucional:** tende a ser mais adequado como fonte organizada, pesquisável e mantida de documentos, serviços e orientações, mas exige arquitetura da informação, navegação e revisão de conteúdo. **Rede social:** favorece circulação, descoberta, compartilhamento e interação, embora a entrega dependa de regras de plataforma e a informação possa perder visibilidade com o tempo. **Mensageria ou correio eletrônico:** pode atender comunicação dirigida e alertas, desde que respeitados consentimento, dados pessoais e regras do serviço. **Canal de vídeo:** acomoda registros, explicações audiovisuais e transmissões, com exigências de legendas, contexto e organização. **Atendimento e participação:** requer canais de resposta e encaminhamento institucional, não apenas publicação unidirecional.
+**Portal institucional:** tende a ser mais adequado como fonte organizada, pesquisável e mantida de documentos, serviços e orientações, mas exige arquitetura da informação, navegação e revisão de conteúdo. **Rede social:** favorece circulação, descoberta, compartilhamento e interação, embora a entrega dependa de regras de plataforma e a informação possa perder visibilidade com o tempo. **Mensageria ou correio eletrônico:** pode atender comunicação dirigida e alertas, observadas as regras do serviço e a proteção de dados pessoais. O consentimento é uma das hipóteses legais de tratamento, não um requisito universal da [LGPD, arts. 7º e 23](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm#art7). **Canal de vídeo:** acomoda registros, explicações audiovisuais e transmissões, com exigências de legendas, contexto e organização. **Atendimento e participação:** requer canais de resposta e encaminhamento institucional, não apenas publicação unidirecional.
 
 Essas funções são **tendências de uso**, não propriedades exclusivas: uma rede pode armazenar vídeos longos; um portal pode ter interação; uma plataforma de vídeo pode permitir comentários. A escolha também depende das funcionalidades efetivamente disponíveis na instituição e de como os canais se conectam.
 

@@ -5,7 +5,7 @@ title: "Marketing digital: canais, jornadas e integração"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 # Marketing digital: canais, jornadas e integração
@@ -18,7 +18,7 @@ updated: 2026-12-12
 
 A digitalização altera possibilidades de distribuição, mensuração e interação, mas **marketing digital não é sinônimo de redes sociais, publicidade paga ou tecnologia de rastreamento**. Uma página de serviço acessível, um mecanismo de busca compreensível e um e-mail de confirmação podem ser decisivos mesmo sem anúncio.
 
-Relacionar com [[3 - Materias/Comunicacao/95 - marketing troca valor necessidades e publicos|Marketing: troca, valor, necessidades e públicos]], [[3 - Materias/Comunicacao/96 - planejamento de marketing diagnostico objetivos e decisoes|Planejamento de marketing: diagnóstico, objetivos e decisões]], [[3 - Materias/Comunicacao/85 - publico alvo e segmentacao publicitaria|Público-alvo e segmentação publicitária: bases, seleção e limites]], [[3 - Materias/Comunicacao/89 - tipos de midia veiculos e plataformas|Tipos de mídia, veículos e plataformas]], [[3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e investimento|Plano de mídia: alcance, frequência, cobertura e investimento]] e [[3 - Materias/Comunicacao/94 - monitoramento dados e avaliacao de campanhas|Monitoramento, dados e avaliação de campanhas]]. Esta nota trata especialmente das **relações entre os canais e a continuidade da jornada**; as fórmulas de métricas ficam para CAM-DI-029.
+Relacionar com [[3 - Materias/Comunicacao/95 - marketing troca valor necessidades e publicos|Marketing: troca, valor, necessidades e públicos]], [[3 - Materias/Comunicacao/96 - planejamento de marketing diagnostico objetivos e decisoes|Planejamento de marketing: diagnóstico, objetivos e decisões]], [[3 - Materias/Comunicacao/85 - publico alvo e segmentacao publicitaria|Público-alvo e segmentação publicitária: bases, seleção e limites]], [[3 - Materias/Comunicacao/89 - tipos de midia veiculos e plataformas|Tipos de mídia, veículos e plataformas]], [[3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e investimento|Plano de mídia: alcance, frequência, cobertura e investimento]] e [[3 - Materias/Comunicacao/94 - monitoramento dados e avaliacao de campanhas|Monitoramento, dados e avaliação de campanhas]]. Esta nota trata especialmente das **relações entre os canais e a continuidade da jornada**; as taxas e a instrumentação são explicadas em [[3 - Materias/Comunicacao/107 - metricas digitais impressao clique conversao e interpretacao|Métricas digitais]].
 
 ## Canais e meios: categorias que se cruzam
 

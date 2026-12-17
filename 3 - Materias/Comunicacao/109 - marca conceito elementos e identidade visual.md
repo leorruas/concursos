@@ -5,7 +5,7 @@ title: "Marca: conceito, elementos e identidade visual"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 # Marca: conceito, elementos e identidade visual
@@ -16,7 +16,7 @@ updated: 2026-12-12
 
 **Marca (brand)** tem ao menos dois níveis úteis para o estudo. Em sentido de **identificação**, envolve nome, termo, sinal, símbolo, desenho ou combinação usados para identificar bens, serviços ou organizações e distingui-los. Em sentido de **marketing e comunicação**, envolve ainda o conjunto de significados, expectativas, memórias e associações ligados ao objeto identificado. **Elemento de marca** é um componente reconhecível e selecionável dessa identificação, como nome, símbolo, logotipo, slogan ou personagem, quando pertinente. **Identidade visual** é o sistema coerente de elementos gráficos, regras e aplicações que expressa a organização em interfaces, materiais e outros pontos de contato.
 
-A [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing institucional e branding]] já apresenta os fundamentos do branding; a [[3 - Materias/Comunicacao/53 - identidade imagem e reputacao organizacional conceitos autores e fronteiras|Identidade, imagem e reputação organizacional: conceitos, autores e fronteiras]] detalha identidade, imagem e reputação, incluindo Albert e Whetten, Brown e coautores e Hatch e Schultz. A presente unidade examina **a estrutura de uma marca e de seus elementos visuais, a diferença entre sinal e significado, a arquitetura básica de identificação e os limites do sistema gráfico**. A próxima, CAM-DI-032, aprofundará a **gestão estratégica dos significados e da experiência**, sem repor esta taxonomia.
+A [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing institucional e branding]] já apresenta os fundamentos do branding; a [[3 - Materias/Comunicacao/53 - identidade imagem e reputacao organizacional conceitos autores e fronteiras|Identidade, imagem e reputação organizacional: conceitos, autores e fronteiras]] detalha identidade, imagem e reputação, incluindo Albert e Whetten, Brown e coautores e Hatch e Schultz. A presente unidade examina **a estrutura de uma marca e de seus elementos visuais, a diferença entre sinal e significado, a arquitetura básica de identificação e os limites do sistema gráfico**. O artigo [[3 - Materias/Comunicacao/110 - branding significados experiencia e valor de marca|Branding: significados, experiência e valor de marca]] aprofunda a **gestão estratégica dos significados e da experiência**, sem repor esta taxonomia.
 
 ## Seis objetos distintos: evitar troca de categoria
 
@@ -152,7 +152,7 @@ Cuidado com frases que deslocam uma propriedade do **símbolo** para a **organiz
 
 ## Heurísticas
 
-Em enunciados sobre marca, pergunte se o objeto é **sinal**, **sistema visual**, **associação**, **autocompreensão organizacional** ou **avaliação externa**. Para Keller, memorize os pares **transferibilidade = outros contextos** e **adaptabilidade = mudança no tempo**. Para arquitetura, identifique **quem assina e quanto aparece a marca principal**. Para setor público, observe **reconhecimento de fonte oficial, legibilidade, acesso e impessoalidade**.
+Em enunciados sobre marca, pergunte se o objeto é **sinal**, **sistema visual**, **associação**, **autocompreensão organizacional** ou **avaliação externa**. Para Keller, memorize os pares **transferibilidade = outros contextos** e **adaptabilidade = mudança no tempo**. Para arquitetura, pergunte **qual marca identifica a oferta para o público e qual apenas lhe dá respaldo**. O tamanho ou a posição da assinatura são pistas, não o critério. Para setor público, observe **reconhecimento de fonte oficial, legibilidade, acesso e impessoalidade**.
 
 ## Referências
 

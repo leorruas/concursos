@@ -139,7 +139,7 @@ Busca mensurar opiniões, atitudes ou percepções de um público. Quando o obje
 Um **painel** acompanha as mesmas unidades ou um conjunto definido de participantes ao longo do tempo. Portanto, é apropriado para observar mudança e evolução; não é um simples corte estático de um único momento.
 
 > [!WARNING]
-> **Painel ≠ pesquisa transversal.** Em levantamentos transversais repetidos em datas diferentes, não se acompanham necessariamente as mesmas pessoas.
+> **Painel ≠ pesquisa transversal.** Em levantamentos transversais repetidos em datas diferentes, com amostras comparáveis, você pode observar se o percentual do público que entendeu uma notícia subiu, mas não dizer **quais pessoas** mudaram de entendimento. Num painel, você pode comparar a primeira e a segunda resposta de cada participante. Se os que tiveram mais dificuldade abandonarem o estudo, porém, a conclusão sobre o grupo pode ficar otimista demais. Ver o [relatório metodológico da AAPOR sobre painéis](https://aapor.org/wp-content/uploads/2023/02/Task-Force-Report-FINAL.pdf#page=16).
 
 ### Auditoria de opinião
 

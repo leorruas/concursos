@@ -105,6 +105,8 @@ Um fluxo seguro de checagem envolve:
 5. **verificar contexto**, incluindo data, local, autoria e integridade de imagem ou vídeo;
 6. **explicar o veredito e as evidências**, sem esconder incertezas ou limitações.
 
+**Exemplo de checagem:** uma foto circula com a legenda “a fila desta manhã na entrada da Câmara”. A mesma foto aparece numa publicação anterior, de outro evento. A publicação original permite contestar a legenda; não revela quem fez a primeira postagem com a data errada nem se houve intenção de enganar. Se a origem não for encontrada, informe o que não foi possível verificar: ausência de confirmação não basta para classificar a foto como fabricada. Ao publicar a checagem, mostre as fontes e o caminho que levou à conclusão. Os [princípios da Rede Internacional de Checagem de Fatos (IFCN, na sigla em inglês)](https://ifcncodeofprinciples.poynter.org/the-commitments) também orientam corrigir erros de modo visível.
+
 Rótulos como verdadeiro, falso, enganoso, impreciso ou fora de contexto variam entre organizações de checagem. Eles não constituem uma taxonomia universal equivalente à de Wardle e Derakhshan.
 
 ## Desinformação e inteligência artificial

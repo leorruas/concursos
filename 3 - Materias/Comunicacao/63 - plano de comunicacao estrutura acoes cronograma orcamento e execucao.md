@@ -5,7 +5,7 @@ title: "Plano de comunicação: estrutura, ações, cronograma, orçamento e exe
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 # Plano de comunicação: estrutura, ações, cronograma, orçamento e execução
@@ -156,6 +156,8 @@ Cada letra identifica uma **atividade**. As durações abaixo são em **dias de 
 | E | Validar e publicar | 1 dia | C e D |
 
 **A → B → C → E:** 2 + 3 + 2 + 1 = **8 dias**. **A → D → E:** 2 + 2 + 1 = **5 dias**. Como E espera C **e** D, o término mais cedo é no oitavo dia. O ramo de D tem **3 dias de folga total** neste exemplo: se D durar 5 dias em vez de 2, os ramos empatam em 8 dias; se D durar 6, o prazo mínimo sobe para 9 dias. Somar todas as atividades como sucessivas ignoraria o paralelismo.
+
+**Folga livre × total, no mesmo exemplo.** Divida D em duas tarefas sucessivas de um dia: D1 (redigir o roteiro) e D2 (revisá-lo). Se D1 atrasar um dia, D2 deixa de começar na primeira data possível. Logo, **a folga livre de D1 é zero**. Mesmo assim, D1 pode atrasar até três dias sem mudar o fim do projeto: E ainda espera o ramo de C. Então **a folga total de D1 é três dias**. É a mesma margem do ramo, não três dias adicionais para cada tarefa.
 
 **Exemplo:** a área de comunicação finaliza o texto em dois dias, mas a publicação depende de validação jurídica que dura uma semana. O esforço de redação foi pequeno; o prazo total é governado também por dependências externas. Publicar por urgência sem a validação exigida pode criar risco.
 

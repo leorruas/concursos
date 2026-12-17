@@ -5,7 +5,7 @@ title: "Métricas digitais: impressões, alcance, cliques, conversões e interpr
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 # Métricas digitais: impressões, alcance, cliques, conversões e interpretação
@@ -62,6 +62,8 @@ Essas medidas **não são intercambiáveis**. Uma sessão pode conter mais de um
 **Exemplo completo:** 100 mil impressões, 4 mil cliques, 3 mil sessões e 600 inscrições. A **CTR é 4%** (4 mil ÷ 100 mil). A relação de **inscrições por sessão é 20%** (600 ÷ 3 mil), admitindo que os 600 eventos correspondam às sessões observadas e que essa seja a taxa definida. A relação **inscrições por clique é 15%** (600 ÷ 4 mil), mas não equivale à taxa por sessão. Comparar 4% com 20% como se medíssemos o mesmo estágio confunde denominadores. Se as 600 inscrições ocorreram em 500 sessões distintas, foram 500 ÷ 3.000 ≈ 16,7% de sessões com inscrição. Eventos por sessão e sessões com evento não são a mesma medida.
 
 **Evento-chave (key event)** é a terminologia operacional usada no GA4 para eventos especialmente importantes. A [taxa de eventos-chave da sessão](https://support.google.com/analytics/answer/12923437?hl=pt-BR) usa as **sessões em que o evento ocorreu**, não o total de ocorrências. Se a mesma sessão registrar duas inscrições, ela entra uma única vez no numerador dessa taxa. A marcação depende da configuração e não comprova relevância pública por si só. **Conversão publicitária** pode ser registrada por regras de atribuição específicas da ferramenta de anúncios.
+
+**Contagem por evento ou por sessão:** no GA4, o [método de contagem de um evento-chave](https://support.google.com/analytics/answer/13366706?hl=pt-BR) pode contar cada ocorrência ou apenas a primeira na sessão. Imagine dez sessões, duas delas com inscrições confirmadas: uma registrou três inscrições distintas e a outra registrou uma. São quatro eventos-chave no primeiro método, ou dois no segundo. A taxa de sessões com inscrição é 2 ÷ 10 = **20%** nos dois casos. Se o relatório passar de quatro para dois só porque a configuração mudou, isso não demonstra queda nas inscrições. A alteração vale para os registros futuros, não refaz a série passada. Contar uma vez por sessão também não deduplica a mesma inscrição registrada em sessões diferentes.
 
 ## Funil e perdas entre etapas
 

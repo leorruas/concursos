@@ -9,7 +9,7 @@ updated: 2026-11-11
 ---
 # Decomposição de comandos e quesitos na discursiva Cebraspe
 
-**Unidade editorial:** CAM-DIS-001. **Prova-alvo:** Câmara dos Deputados, Cargo 1, Comunicação Social, Divulgação Institucional. **Natureza:** método didático para transformar comando em roteiro verificável. O método não reproduz um espelho de correção inexistente.
+**Unidade editorial:** CAM-DIS-001. **Prova-alvo:** Câmara dos Deputados, Cargo 1, Comunicação Social, Divulgação Institucional. **Natureza:** método didático para transformar comando em roteiro verificável. O método usa padrões já publicados para ensinar a leitura dos quesitos; não antecipa o espelho da Câmara.
 
 ## Situação de prova: o risco de responder apenas o tema
 
@@ -29,7 +29,7 @@ Para Divulgação Institucional (Cargo 1) e Registro e Redação (Cargo 11), o e
 
 Uma resposta é **corrigível** quando cada exigência pode ser localizada em frase concreta. O texto pode estar formalmente correto e ainda ser insuficiente por deixar aspectos implícitos.
 
-## Exemplo ancorado em padrão oficial, sem reproduzir enunciado inexistente
+## Exemplo ancorado em padrão oficial, com comando didático autoral
 
 O **padrão definitivo** da prova discursiva da Polícia Federal de 2025, Cargo 14, Técnico em Comunicação Social, inclui expressamente estes dois quesitos: **2.1**, efeitos das mídias digitais sobre cultura organizacional e relações de poder; **2.2**, desafios e benefícios do compartilhamento de informações sob a lógica colaborativa. Esta descrição dos quesitos foi conferida no padrão oficial, **mas não é transcrição do enunciado completo da prova**. Não se deve apresentar a formulação abaixo como comando oficial.
 

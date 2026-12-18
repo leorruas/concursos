@@ -162,7 +162,7 @@ Se o comando disser **“elabore um briefing”**, a mesma situação vira uma d
 
 ## Oficina CAM-DIS-006: diagnóstico de comunicação escrito como peça
 
-**Decisão editorial:** aprofundamento desta nota de peça técnica, sem novo artigo. O conceito de diagnóstico e seus métodos já são canônicos em [[3 - Materias/Comunicacao/61 - planejamento estrategico de comunicacao e diagnostico organizacional|Planejamento estratégico e diagnóstico organizacional]]. O objetivo aqui é **escrever diagnóstico corrigível** em espaço restrito.
+Para fundamentar a análise, consulte [[3 - Materias/Comunicacao/61 - planejamento estrategico de comunicacao e diagnostico organizacional|Planejamento estratégico e diagnóstico organizacional]]. O objetivo aqui é **escrever diagnóstico corrigível** em espaço restrito.
 
 **Caso fictício:** cidadãos relatam que não localizam instruções para participar de determinada atividade legislativa no portal. A direção supõe que é “falta de campanha”. O sintoma observável é dificuldade relatada de localização; a causa pode envolver navegação, vocabulário, organização da informação ou divulgação insuficiente. **Não tratar a hipótese da direção como resultado de pesquisa.**
 
@@ -178,7 +178,7 @@ Se o comando disser **“elabore um briefing”**, a mesma situação vira uma d
 
 ## Oficina CAM-DIS-007: plano de comunicação como resposta técnica
 
-**Decisão editorial:** aprofundamento do mesmo artigo, pois a construção de **gênero e peça sob 50 linhas** é seu objeto; métodos gerais de planejamento pertencem à [[3 - Materias/Comunicacao/61 - planejamento estrategico de comunicacao e diagnostico organizacional|nota de planejamento]], e a estrutura de um [[3 - Materias/Comunicacao/82 - briefing publicitario problema contexto informacoes e qualidade|briefing]] não deve ser repetida aqui.
+Antes de escrever o plano em até 50 linhas, recupere os métodos gerais na [[3 - Materias/Comunicacao/61 - planejamento estrategico de comunicacao e diagnostico organizacional|nota de planejamento]], e a estrutura de um [[3 - Materias/Comunicacao/82 - briefing publicitario problema contexto informacoes e qualidade|briefing]] não deve ser repetida aqui.
 
 **Conceitos necessários:** objetivo especifica mudança buscada; público é o grupo cujo comportamento ou compreensão importa; estratégia é a escolha geral para atingir o objetivo; ação é execução concreta; meio/canal é o suporte de circulação; restrição é limite de recursos, norma ou prazo; acompanhamento verifica a implementação e os efeitos. Objetivo, entrega e ação não são intercambiáveis: “publicar cinco vídeos” é entrega, não objetivo de compreensão.
 
@@ -194,7 +194,7 @@ O texto acima é uma **estrutura de conteúdo**, ainda não uma peça completa. 
 
 ## Oficina CAM-DIS-008: justificativa técnica, indicadores e avaliação
 
-**Decisão editorial:** aprofundamento da seção de peça técnica. Indicadores e teoria de avaliação pertencem à Comunicação; esta oficina treina **como justificar medidas e escrevê-las no documento em relação aos quesitos**.
+Justifique cada medida antes de propor como acompanhá-la: a razão para agir e a evidência de que a ação funcionou não são a mesma coisa.
 
 **Conceitos operacionais:** justificativa indica por que a medida é apropriada diante do diagnóstico; **indicador** é variável observável usada para acompanhar uma dimensão; **linha de base** é valor inicial medido; **meta** é resultado pretendido e precisa ser definida de modo justificável; **produto** é entrega realizada; **resultado** é mudança percebida no público; **impacto** é efeito mais amplo, cuja atribuição causal demanda evidência mais forte. Contar vídeos produzidos não demonstra compreensão do usuário; aumento de acesso ao portal não comprova, por si só, que uma campanha o causou.
 

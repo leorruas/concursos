@@ -113,7 +113,7 @@ Os exemplos digitados mostram conteúdo, mas **não comprovam que uma redação 
 20 _______________________________________________
 ```
 
-**Comando para o teste A (autoral):** “Diferencie alcance e compreensão de uma comunicação institucional e descreva dois procedimentos para verificar compreensão.” Faça grade de objetos antes de escrever: distinção, procedimento 1, procedimento 2, condição de validade. Produza sem consultar [[05 - resposta conceitual curta de 20 linhas|os modelos comentados de questão curta]].
+**Comando para o teste A (autoral):** “Após divulgar um calendário legislativo simplificado, a equipe registrou 12 mil visualizações. Em um teste com 30 leitores, 9 conseguiram explicar corretamente a diferença entre a data de discussão e a de votação. Em até 20 linhas, explique o que cada dado permite concluir e o que não permite. Proponha uma mudança no calendário e um modo de verificar se ela reduziu a confusão entre as duas datas.” Faça uma grade de cobertura antes de escrever. Produza sem consultar [[05 - resposta conceitual curta de 20 linhas|os modelos comentados de questão curta]].
 
 ### Peça: 50 linhas de simulação
 
@@ -170,7 +170,7 @@ Os exemplos digitados mostram conteúdo, mas **não comprovam que uma redação 
 50 _______________________________________________
 ```
 
-**Comando para o teste B (autoral):** “Elabore nota técnica, em até 50 linhas, para investigar dificuldades de localização de informações de uma audiência pública, propondo três medidas distintas e um modo pertinente de acompanhar cada uma.” O gênero foi escolhido para este exercício, **não previsto como formato obrigatório pela banca**. Consulte o modelo e o contramodelo em [[06 - planejamento e escrita de peca tecnica|planejamento e escrita de peça técnica]] **somente após a primeira tentativa**.
+**Comando para o teste B (autoral):** “Uma consulta pública recebeu muitas visitas, mas poucos formulários concluídos. Num teste pequeno, a maioria dos participantes localizou as instruções; parte deles abandonou o formulário depois de uma mensagem de erro. A coordenação quer contratar uma campanha para aumentar a adesão. Em até 50 linhas, redija nota técnica que diferencie os dados das hipóteses, compare ampliar a divulgação com corrigir o formulário, recomende o que fazer primeiro e explicite que evidências fariam você rever a recomendação.” O gênero foi escolhido para este exercício, **não previsto como formato obrigatório pela banca**. Consulte o modelo e o contramodelo em [[06 - planejamento e escrita de peca tecnica|planejamento e escrita de peça técnica]] **somente após a primeira tentativa**.
 
 ### Ficha de correção, preenchida depois de cada escrita
 

@@ -152,7 +152,7 @@ Portanto, não basta perguntar “qual número aumentou?”. É preciso pergunta
 - **Impressões**: número total de exibições, podendo incluir repetições.
 - **Frequência média**: impressões divididas pelo alcance, quando as duas métricas são comparáveis.
 - **Engajamento**: conjunto de interações; sua taxa depende do denominador adotado pela plataforma ou análise.
-- **CTR**: normalmente cliques ÷ impressões × 100, conforme definição da ferramenta.
+- **CTR (taxa de cliques, do inglês *click-through rate*)**: normalmente cliques ÷ impressões × 100, conforme definição da ferramenta.
 - **Conversão**: conclusão da ação desejada; o denominador deve ser explicitado.
 
 > [!IMPORTANT]
@@ -253,7 +253,7 @@ A banca pode deslocar conceitos entre categorias próximas. Os mecanismos mais p
 
 **Caso 1:** um órgão mantém portal, aplicativo, telefone e atendimento presencial, mas cada canal exige novo cadastro e não compartilha histórico. Há multicanalidade, mas não omnichannel plenamente integrado.
 
-**Caso 2:** uma campanha atinge 2 milhões de impressões e 100 mil curtidas, porém o objetivo era aumentar a conclusão de um serviço e essa taxa não mudou. Houve alcance e engajamento, mas os dados não demonstram eficácia em relação ao objetivo definido.
+**Caso 2:** uma campanha atinge 2 milhões de impressões e 100 mil curtidas, porém o objetivo era aumentar a conclusão de um serviço e essa taxa não mudou. Houve exibições e interações. Sem a contagem de pessoas ou contas únicas, os dados não mostram quantas foram alcançadas. E como a taxa de conclusão não mudou, eles também não demonstram eficácia em relação ao objetivo definido.
 
 **Caso 3:** a interface informa `O arquivo deve ter até 10 MB` antes do upload. Isso exemplifica prevenção de erro. Se, após uma tentativa inválida, informa `Arquivo acima de 10 MB. Escolha outro arquivo`, exemplifica recuperação de erro.
 

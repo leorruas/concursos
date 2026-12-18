@@ -6,7 +6,7 @@ title: "Câmara 2026: Comunicação Social e Divulgação Institucional — resu
 type: "hub"
 status: "ativo"
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-18
 ---
 
 # Câmara 2026: Comunicação Social e Divulgação Institucional — resumo
@@ -193,6 +193,8 @@ Escolha o bloco pelo tema do edital ou pela dúvida da questão. A ordem dentro 
 
 ## Como usar
 
-Use esta lista para localizar a explicação correspondente ao tópico da questão. Ela não registra avanço, desempenho ou conclusão pessoal de estudo. O conteúdo teórico está nos artigos vinculados; as respostas e dados individuais ficam fora deste repositório público.
+Use esta lista para localizar a explicação correspondente ao tópico da questão. Os blocos acompanham os temas do edital, mas um único tópico pode aparecer em mais de um artigo: um apresenta a regra, outro mostra a aplicação. Se estiver revisando pela prova, entre pelo tópico em que travou; deixe as leituras transversais e de consulta para quando precisar delas. A lista não registra avanço ou desempenho individual.
 
 **Ética e publicidade.** Comece por [[3 - Materias/Comunicacao/120 - etica da comunicacao e da publicidade fronteiras|Ética da comunicação e da publicidade: princípios, regimes e fronteiras]] para distinguir o que se aplica a uma peça publicitária, a uma ação institucional ou a uma reportagem. Em seguida, estude a norma expressamente prevista em Divulgação Institucional: [[3 - Materias/Comunicacao/122 - codigo brasileiro de autorregulamentacao publicitaria principios e aplicacao|Código Brasileiro de Autorregulamentação Publicitária: princípios e aplicação]]. Use [[3 - Materias/Comunicacao/11 - etica em comunicacao|Ética em comunicação]] como aprofundamento para questões sobre apuração, sigilo da fonte e assessoria, sem substituir a leitura do código de publicidade.
+
+**Contratação de publicidade.** Se a dúvida é **o que pode entrar no contrato**, comece por [[3 - Materias/Comunicacao/123 - lei 12232 2010 objeto agencias e contratacao de publicidade|Objeto, agências e contratação]]: publicidade integrada, comunicação institucional e previsão orçamentária (art. 21). Se a dúvida é **como selecionar a agência e fiscalizar a execução**, vá a [[3 - Materias/Comunicacao/124 - lei 12232 2010 procedimento julgamento execucao e fiscalizacao|Procedimento, julgamento, execução e fiscalização]]. Gestão de equipe ajuda a entender quem faz o trabalho, mas não substitui a leitura das regras legais sobre quem decide e fiscaliza.

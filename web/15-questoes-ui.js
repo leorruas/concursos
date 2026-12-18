@@ -907,6 +907,52 @@ function quizReviewNoteField(a){
  });
  paint();return box;
 }
+function renderBatchReview(s){
+ const review=$('qs-reviews'),filters=$('qs-review-filters'),notice=$('qs-review-filter-status');
+ const panel=review.closest('details');
+ panel.open=false;
+ const label={correct:'Acerto',insecure:'Acerto inseguro',incorrect:'Erro',blank:'Em branco'};
+ const rows=[];
+ for(const [i,a] of s.answers.entries()){
+  const q=data.map.get(a.questionId);if(!q)continue;
+  const state=a.result==='correct'&&a.confidence==='insecure'?'insecure':a.result;
+  const d=elem('details');d.className='qs-review';d.dataset.state=state;
+  const summary=elem('summary'),index=elem('span',String(i+1).padStart(2,'0')),subject=elem('span',q.subjectName||q.subjectId),badge=elem('span',label[state]);
+  index.className='qs-review-index';subject.className='qs-review-subject';badge.className='qs-review-badge';
+  summary.append(index,subject,badge);
+  const body=elem('div');body.className='qs-review-content';
+  const statement=elem('div');questionStatement(statement,q);
+  const answers=elem('div');answers.className='qs-feedback-answers';
+  const answerLabel=v=>v==='C'?'Certo':v==='E'?'Errado':'Em branco';
+  for(const [caption,value] of [['Sua resposta',a.answer],['Gabarito',q.correctAnswer]]){
+   const card=elem('div');card.className='qs-feedback-answer';card.append(elem('span',caption),elem('strong',answerLabel(value)));answers.append(card);
+  }
+  body.append(statement,answers,explanationContent(q.explanation),questionProvenance(q));
+  const link=theory(q);if(link)body.append(link);
+  if(canReviewQuizAnswer(s,a))body.append(quizReviewNoteField(a));
+  d.append(summary,body);rows.push({d,state});
+ }
+ review.replaceChildren(...rows.map(x=>x.d));
+ const unsure=rows.filter(x=>x.state==='insecure').length;
+ $('qs-review-count').textContent=String(rows.length);
+ $('qs-review-description').textContent=unsure
+  ?unsure+(unsure===1?' acerto inseguro nesta bateria.':' acertos inseguros nesta bateria.')
+  :'Abra uma questão para ver a correção.';
+ const options=[['all','Todas'],['incorrect','Erros'],['insecure','Acertos inseguros'],['blank','Em branco']];
+ const buttons=options.map(([key,caption])=>{
+  const count=key==='all'?rows.length:rows.filter(x=>x.state===key).length;
+  const b=elem('button',caption+' ('+count+')');b.type='button';b.className='qs-review-filter';
+  b.addEventListener('click',()=>apply(key));return {key,b};
+ });
+ function apply(key){
+  let visible=0;
+  for(const {d,state} of rows){d.hidden=key!=='all'&&key!==state;if(!d.hidden)visible++;}
+  for(const item of buttons)item.b.setAttribute('aria-pressed',String(item.key===key));
+  notice.textContent=visible?visible+' de '+rows.length+' '+(rows.length===1?'questão':'questões'):'Nenhuma questão neste filtro.';
+ }
+ filters.replaceChildren(...buttons.map(x=>x.b));
+ apply('all');
+}
 async function finish(){
  if(!session||session.finishedAt||session.finishing)return;
  if(session.mode==='avaliacao'){
@@ -1020,7 +1066,9 @@ async function finish(){
  const container=$('qs-priorities');container.replaceChildren();
  $('qs-priorities-note').textContent=priorities.length?
   'Baseadas nos erros, acertos inseguros e acertos com apoio nesta bateria. Erros com segurança merecem atenção especial.':
-  'Sem erros ou acertos inseguros nesta bateria. Uma revisão em outro dia ajudará a testar a retenção.';
+  (wrong||unsure
+   ?'Nenhum trecho foi vinculado às respostas que merecem revisão. Confira os itens acima.'
+   :'Sem erros ou acertos inseguros nesta bateria. Uma revisão em outro dia ajudará a testar a retenção.');
  for(const [i,g] of priorities.entries()){
   const card=elem('article');card.className='qs-recommendation';
   const left=elem('div'),rank=elem('span',String(i+1).padStart(2,'0')+' / '+(g.errors?'prioridade':'reforço'));rank.className='qs-meta';
@@ -1030,9 +1078,7 @@ async function finish(){
   const link=elem('a','Ler o trecho');link.href=quizArticleLink(g.articleId,g.section,session.concursoId);link.rel='noreferrer';card.append(left,link);
   container.append(card);
  }
- $('qs-review-count').textContent='('+session.answers.length+')';
- const review=$('qs-reviews');review.replaceChildren();
- session.answers.forEach((a,i)=>{const q=data.map.get(a.questionId);if(!q)return;const d=elem('details');d.className='qs-review';const statement=elem('div');questionStatement(statement,q);d.append(elem('summary',(i+1)+'. '+(q.subjectName||q.subjectId)+' · '+(a.result==='correct'?'acerto':a.result==='blank'?'em branco':'erro')),statement,elem('p','Sua resposta: '+(a.answer==='C'?'Certo':a.answer==='E'?'Errado':'Em branco')+' · Gabarito: '+(q.correctAnswer==='C'?'Certo':'Errado')),explanationContent(q.explanation),questionProvenance(q));const link=theory(q);if(link)d.append(link);if(canReviewQuizAnswer(session,a))d.append(quizReviewNoteField(a));review.append(d);});
+ renderBatchReview(session);
  status('Bateria concluída. Prioridades de leitura calculadas a partir desta sessão.');
 }
 let morningTimer;

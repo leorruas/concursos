@@ -129,9 +129,43 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 .qs-recommendation p{color:var(--muted);font-size:.87rem;margin:0;line-height:1.6}
 .qs-recommendation a{font-size:.85rem;color:var(--accent-blue);text-decoration:none;white-space:nowrap;text-underline-offset:4px}
 .qs-recommendation a:hover{text-decoration:underline}
-.qs-review-all{border-top:1px solid color-mix(in srgb,var(--text) 25%,transparent);padding-top:21px}
-.qs-review-all>summary{cursor:pointer;font-size:.94rem;color:var(--text)}
-.qs-review-all>summary span{color:var(--muted)}
+.qs-review-all{margin:24px 0 30px;border:1px solid color-mix(in srgb,var(--text) 17%,transparent);border-radius:12px;background:color-mix(in srgb,var(--text) 2%,var(--bg));overflow:hidden}
+.qs-review-all>summary,.qs-review>summary{list-style:none;display:grid;align-items:center;gap:12px;cursor:pointer;color:var(--text)}
+.qs-review-all>summary::-webkit-details-marker,.qs-review>summary::-webkit-details-marker{display:none}
+.qs-review-all>summary::after,.qs-review>summary::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);color:var(--muted);margin:0 4px 4px 0}
+.qs-review-all[open]>summary::after,.qs-review[open]>summary::after{transform:rotate(225deg);margin-bottom:0}
+.qs-review-all>summary:focus-visible,.qs-review>summary:focus-visible{outline:2px solid var(--accent-blue);outline-offset:-3px}
+.qs-review-all>summary{grid-template-columns:minmax(0,1fr) auto auto;padding:17px 20px}
+.qs-review-heading{display:grid;gap:3px;min-width:0}
+.qs-review-heading strong{font-size:1rem}
+.qs-review-heading small,.qs-review-filter-status{color:var(--muted);font-size:.82rem;line-height:1.4}
+.qs-review-total{padding:4px 8px;border-radius:7px;background:color-mix(in srgb,var(--text) 8%,var(--bg));font-size:.79rem;font-weight:630;white-space:nowrap}
+.qs-review-list{border-top:1px solid color-mix(in srgb,var(--text) 13%,transparent);padding:14px 18px 18px}
+.qs-review-filters{display:flex;flex-wrap:wrap;gap:8px}
+.qs-review-filter{min-height:36px;padding:5px 10px;border-radius:8px;border:1px solid color-mix(in srgb,var(--text) 20%,transparent);background:var(--bg);color:var(--text);font:inherit;font-size:.8rem;cursor:pointer}
+.qs-review-filter[aria-pressed="true"]{font-weight:700;border-color:var(--accent-blue);box-shadow:inset 0 0 0 1px var(--accent-blue);background:var(--accent-blue-alpha-05)}
+.qs-review-filter:focus-visible{outline:2px solid var(--accent-blue);outline-offset:2px}
+.qs-review-filter-status{margin:10px 0}
+#qs-reviews{display:grid;gap:8px}
+#qs-reviews .qs-review{padding:0;border:1px solid color-mix(in srgb,var(--text) 15%,transparent);border-inline-start:3px solid color-mix(in srgb,var(--text) 22%,transparent);border-radius:9px;background:var(--bg);min-width:0}
+#qs-reviews .qs-review[hidden]{display:none}
+#qs-reviews .qs-review[data-state="insecure"]{border-inline-start-color:#ba8427}
+#qs-reviews .qs-review[data-state="incorrect"]{border-inline-start-color:#bc666b}
+.qs-review>summary{grid-template-columns:2.15rem minmax(0,1fr) auto auto;padding:10px 12px;min-height:46px;font-size:.88rem}
+.qs-review-index{color:var(--muted);font-variant-numeric:tabular-nums}
+.qs-review-subject{font-weight:620;overflow-wrap:anywhere}
+.qs-review-badge{border-radius:6px;padding:2px 7px;background:color-mix(in srgb,var(--text) 7%,var(--bg));color:var(--text);font-size:.75rem;font-weight:650;text-align:center}
+.qs-review[data-state="insecure"] .qs-review-badge{background:color-mix(in srgb,#ba8427 23%,var(--bg))}
+.qs-review[data-state="incorrect"] .qs-review-badge{background:color-mix(in srgb,#bc666b 19%,var(--bg))}
+.qs-review-content{border-top:1px solid color-mix(in srgb,var(--text) 13%,transparent);padding:16px;overflow-wrap:anywhere}
+.qs-review-content .qs-feedback-answers{margin:14px 0}
+@media(max-width:520px){
+ .qs-review-all>summary{padding:14px 12px;gap:8px}.qs-review-list{padding:12px 10px}
+ .qs-review>summary{grid-template-columns:1.4rem minmax(0,1fr) auto;gap:6px;padding:8px 9px}
+ .qs-review>summary::after{grid-column:3;grid-row:1;justify-self:end;margin-right:2px}
+ .qs-review-badge{grid-column:2;grid-row:2;justify-self:start}
+ .qs-review-content{padding:12px}.qs-review-filter{min-height:42px}
+}
 .qs-action-link{display:inline-flex;text-decoration:none;align-items:center}
 @media(max-width:640px){.qs-nav{align-items:flex-start;flex-wrap:wrap}.qs-links{gap:9px;justify-content:flex-start}.qs-panel{padding:20px}.qs-result-header{grid-template-columns:1fr;gap:13px}.qs-recommendation{display:block}.qs-recommendation a{display:inline-block;margin-top:11px;white-space:normal}.qs-hero h1{font-size:2.65rem}}
 
@@ -198,7 +232,6 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 .questoes-page .qs-recommendation{gap:26px;padding:24px 0}
 .questoes-page .qs-recommendation h4{font-size:1.15rem;line-height:1.4}
 .questoes-page .qs-recommendation p{font-size:.92rem}
-.questoes-page .qs-review-all{padding-top:24px}
 .questoes-page .qs-review summary{line-height:1.5}
 .questoes-page .qs-review p{font-size:.94rem;line-height:1.65}
 @media(max-width:700px){
@@ -422,10 +455,20 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 <span class="qs-meta" id="qs-result-context"></span>
 <h2 id="qs-summary-heading">Sua bateria</h2>
 <div class="qs-result-header"><div><strong class="qs-result-percent" id="qs-result-percent">0%</strong><p class="qs-note" id="qs-score"></p></div><div class="qs-stats" id="qs-stats"></div></div>
+<details class="qs-review-all">
+  <summary>
+    <span class="qs-review-heading"><strong>Conferir respostas e explicações</strong><small id="qs-review-description">Abra uma questão para ver a correção.</small></span>
+    <span class="qs-review-total" id="qs-review-count"></span>
+  </summary>
+  <div class="qs-review-list">
+    <div class="qs-review-filters" id="qs-review-filters" role="group" aria-label="Filtrar respostas"></div>
+    <p class="qs-note qs-review-filter-status" id="qs-review-filter-status" role="status"></p>
+    <div id="qs-reviews"></div>
+  </div>
+</details>
 <section class="qs-difficulty-result" aria-labelledby="qs-difficulty-title"><p class="qs-label">DESEMPENHO POR DIFICULDADE ESTIMADA</p><h3 id="qs-difficulty-title">Como foram as questões desta bateria</h3><div id="qs-battery-difficulty"></div><p class="qs-note">A classificação é editorial, e a taxa mostra apenas seu desempenho nesta bateria. Não é uma medida estável de domínio.</p></section>
 <section class="qs-recommendations" aria-labelledby="qs-priorities-title"><p class="qs-label">PRÓXIMO PASSO</p><h3 id="qs-priorities-title">Artigos para revisar</h3>
 <p class="qs-note" id="qs-priorities-note"></p><div id="qs-priorities"></div></section>
-<details class="qs-review-all"><summary>Conferir respostas e explicações <span id="qs-review-count"></span></summary><div id="qs-reviews"></div></details>
 <div class="qs-actions"><button class="qs-button" id="qs-restart" type="button">Montar outra bateria</button><a class="qs-button secondary qs-action-link" id="qs-results-link" href="resultados.html">Ver meus resultados</a><button class="qs-button secondary" id="qs-export" type="button">Exportar respostas</button></div>
 </section>
 <footer class="qs-footer">

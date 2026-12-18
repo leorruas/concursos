@@ -153,9 +153,11 @@ A república subdivide-se em **democrática** e **aristocrática**. Cada naturez
 
 ### Kant: republicanismo, representação e separação de poderes
 
-Em *À paz perpétua*, **Immanuel Kant** distingue **forma de soberania** (por quantas pessoas se concentra o poder supremo) e **forma de governo** no sentido de **como se exerce o poder**, valorizando a constituição **republicana**, vinculada à **representação e separação do Executivo e do Legislativo**, em contraste com o **despotismo**.
+No primeiro artigo definitivo de [*À paz perpétua* (1795)](https://forage.com/kant/perpetual-peace/definitive-articles/), **Immanuel Kant** separa duas perguntas: **quem detém o poder supremo?** (um, alguns ou todos) e **como se exerce esse poder?** (de modo republicano ou despótico). Para Kant, o governo **republicano** é representativo e separa quem faz as leis (Legislativo) de quem as executa (Executivo).
 
-**Advertência terminológica:** Kant emprega “democracia” em sua crítica à forma **direta** de governo em que todos poderiam reunir funções e decidir contra parte dos próprios cidadãos, chamando-a despótica em sentido específico. **Isso não autoriza concluir que Kant rejeitava toda democracia representativa no sentido atual**, nem que sua noção de república seja idêntica ao critério contemporâneo de presidente eletivo. **O autor e o vocabulário histórico precisam ser identificados.**
+**O que Kant critica:** naquilo que ele chama de **democracia em sentido estrito**, a mesma assembleia de cidadãos que faz as leis também exerce diretamente o poder de aplicá-las a pessoas concretas. Imagine que essa assembleia vote para fechar o jornal de um cidadão que discorda da medida. Se a maioria disser que foi a vontade de “todos”, Kant aponta a contradição: o cidadão atingido também faz parte desse todo. O problema não é simplesmente ele perder uma votação, e sim a maioria reunir as duas funções e tratar sua própria vontade como se fosse a vontade pública.
+
+**Para a prova:** chamar essa forma de democracia de **despótica** não equivale a rejeitar toda democracia representativa no sentido atual. E a **república** de Kant se distingue pelo modo de exercer o poder, não pela existência de um presidente eleito.
 
 **Kant × Montesquieu:** ambos valorizam limites ao poder, mas Kant enfatiza **modo republicano de exercício e representação**, enquanto a classificação de Montesquieu distingue **natureza e princípio** de república, monarquia e despotismo.
 

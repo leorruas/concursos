@@ -35,7 +35,7 @@ updated: 2026-11-07
 
 **QE = total de votos válidos proporcionais para o cargo / quantidade de cadeiras.** A fração do resultado é **desprezada quando igual ou inferior a 0,5** e arredondada para a unidade superior **quando maior que 0,5** (art. 106 do Código Eleitoral; art. 9º da Resolução 23.677).
 
-Exemplo: 100.000 votos válidos para **10 cadeiras** geram QE = **10.000**. Em 11 cadeiras e 11.455 votos válidos, o cálculo 11.455 ÷ 11 ≈ 1.041,36 produz **QE 1.041**. Com 11.458 votos válidos, ≈ 1.041,64 produz **QE 1.042**.
+Exemplo: 100.000 votos válidos para **10 cadeiras** geram QE = **10.000**. Em 11 cadeiras e 11.455 votos válidos, o cálculo 11.455 ÷ 11 ≈ 1.041,36 produz **QE 1.041**. Com 11.458 votos válidos, ≈ 1.041,64 produz **QE 1.042**. Na fronteira exata, em 10 cadeiras e 10.005 votos válidos, **1.000,5 dá QE 1.000**, não 1.001.
 
 **Votos válidos no sistema proporcional** incluem votos nominais e de legenda. Votos em branco e nulos ficam fora do cálculo. **Voto nominal ≠ voto de legenda**: o primeiro marca uma candidatura; o segundo vai diretamente à legenda, sem indicar candidato nominal.
 
@@ -51,13 +51,15 @@ Com QE de 10.000, uma federação com **47.000 votos** obtém QP **4** (4,7 não
 
 Para cada vaga remanescente, calcula-se a média da legenda **dividindo sua votação total pelo número de cadeiras que já conquistou acrescido de um**:
 
-**Média = votos válidos da legenda / (cadeiras já atribuídas à legenda + 1).**
+**Média = votos válidos da legenda ÷ (QP + sobras já atribuídas à legenda + 1).**
 
-A média é recalculada depois de cada atribuição: se A recebe uma cadeira, o denominador de A cresce na rodada seguinte. Cadeiras atribuídas nas sobras integram o denominador mesmo que haja particularidades em seu preenchimento. Avaliam-se também os requisitos e desempates específicos do art. 11 da Resolução.
+A média é recalculada depois de cada atribuição. Uma legenda com 47.000 votos e QP 4 começa com divisor **5**, mesmo que apenas três candidaturas tenham preenchido as quatro vagas iniciais. Se a legenda obtiver uma sobra, o divisor passa a **6** na rodada seguinte: sobras já atribuídas também contam, ainda que não preenchidas (Resolução TSE nº 23.677, art. 11, §§ 1º, 3º e 5º).
+
+**Se as médias empatarem**, compare primeiro a votação total das legendas. Se também empatar, compare os votos nominais das candidaturas que disputam a vaga. Isso é diferente de um empate nominal **dentro da mesma legenda ou federação**, resolvido pela maior idade (arts. 11, §§ 6º e 7º, e 12).
 
 **Primeira etapa das sobras: 80/20.** A legenda precisa alcançar **ao menos 80% do QE** e ter candidatura apta com **ao menos 20% do QE de votos nominais**. Com QE de 10.000, a legenda precisa de **8.000 votos no agregado** e a candidatura de **2.000 votos pessoais**. Essas são condições **diferentes** do mínimo de 10% para a eleição pelo QP.
 
-**Segunda etapa, se remanescerem cadeiras e não houver mais legendas com candidatos que satisfaçam 80/20:** todas as legendas ou federações participantes podem disputar as demais cadeiras pelas maiores médias **independentemente de alcançarem 80% do QE e da votação pessoal de 20%**. A regra decorre da interpretação do STF e está expressa no art. 11, § 4º, do texto compilado. **A primeira fase 80/20 não desapareceu; sua aplicação deixou de excluir universalmente candidaturas na fase final.**
+**Segunda etapa, se remanescerem cadeiras e não houver mais legendas com candidatos que satisfaçam 80/20:** todas as legendas ou federações participantes podem disputar as demais cadeiras pelas maiores médias **independentemente de alcançarem 80% do QE e da votação pessoal de 20%**. A regra decorre da interpretação do STF e está expressa no art. 11, § 4º, do texto compilado. **A primeira fase 80/20 não desapareceu; os pisos não se repetem na fase final.** Nos embargos das ADIs 7.228 e 7.263, o STF definiu que a abertura da etapa final vale desde a eleição de 2022 ([Informativo STF 1169](https://www.stf.jus.br/arquivo/informativo/documento/informativo1169.htm)).
 
 **Exceção estrutural:** se **nenhuma legenda atingir o QE**, a Resolução 23.677, art. 12-A, prevê distribuição de todas as cadeiras por médias, inicialmente na fase 80/20 e, depois, de modo aberto. Isso difere de simplesmente declarar eleitos os candidatos mais votados do território, sem considerar legendas. Essa era a regra do art. 111 do Código Eleitoral, declarado inconstitucional pelo [Supremo Tribunal Federal no julgamento conjunto das Ações Diretas de Inconstitucionalidade 7.228, 7.263 e 7.325](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6458957). O antigo art. 13 da resolução, que reproduzia essa regra, foi revogado pela Resolução nº 23.734/2024.
 
@@ -129,7 +131,7 @@ A prova pode deslocar a regra **de um sujeito para outro** (80% da votação nom
 
 ## Exemplos comentados
 
-No caso de 100.000 válidos e dez cadeiras, um partido de 47.000 votos obtém quatro pelo QP, não cinco. A quinta cadeira só será atribuída pelo cálculo de sobras, considerando **médias e candidaturas aptas na fase aplicável**. Se a prova disser que 4,7 é arredondado para 5 por analogia ao QE, o erro consiste em importar a operação de uma etapa para outra.
+**Empate de médias não é empate de votos.** Em outra eleição, A tem 30.000 votos e divisor 5; B tem 24.000 votos e divisor 4. Ambas alcançam média 6.000. Se as duas forem elegíveis na mesma etapa, **A leva a sobra**, porque tem maior votação total. Só se esse total também empatar é que se compara a votação nominal de quem disputa a vaga.
 
 ## Heurísticas
 

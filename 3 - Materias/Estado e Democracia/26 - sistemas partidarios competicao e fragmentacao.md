@@ -73,7 +73,7 @@ Aqui, \(p_i\) é a **proporção** de votos ou cadeiras de cada legenda (por exe
 
 **Caso C: quatro legendas com 70%, 10%, 10% e 10%.** NEP = 1/(0,70² + 3 × 0,10²) = 1/0,52 ≈ **1,92**. Existem quatro siglas, mas a distribuição é um pouco mais concentrada do que a de **dois partidos de mesmo tamanho** (NEP = 2). O valor 1,92 não significa que existam 1,92 partidos físicos.
 
-**Por que elevar ao quadrado?** A operação aumenta o peso relativo das maiores legendas na medida de concentração, e a inversão transforma essa concentração em **número equivalente de partidos igualmente fortes**. Se N siglas têm participações idênticas, o NEP é N; se uma domina quase todos os votos ou cadeiras, o valor se aproxima de 1. O NEP descreve **distribuição**, não ideologia, grau de democracia nem qualidade de representação.
+**Por que elevar ao quadrado?** A operação aumenta o peso relativo das maiores legendas na medida de concentração, e a inversão transforma essa concentração em **número equivalente de partidos igualmente fortes**. Se N siglas têm participações idênticas, o NEP é N; se uma domina quase todos os votos ou cadeiras, o valor se aproxima de 1. O NEP descreve **distribuição**, não ideologia, grau de democracia nem qualidade de representação. Por exemplo, dois partidos com 70% e 30% têm NEP ≈ **1,72**; quatro partidos com 80%, 10%, 5% e 5% têm NEP ≈ **1,53**. O segundo sistema tem mais siglas com votos, mas os votos estão **mais concentrados**.
 
 ### Dispersão eleitoral e parlamentar podem divergir
 
@@ -89,9 +89,9 @@ V = \frac{1}{2}\sum_i |p_{i,t}-p_{i,t-1}|
 
 Com proporções entre 0 e 1, o resultado também fica entre **0 e 1**; em pontos percentuais, pode ser apresentado de **0 a 100**. O fator 1/2 evita contar duas vezes a mesma mudança agregada entre partidos.
 
-**Exemplo progressivo:** na eleição anterior, A recebeu 50%, B 30% e C 20%. Na atual, A recebe 40%, B 35% e C 25%. As diferenças absolutas são 10, 5 e 5 pontos: V = (10+5+5)/2 = **10 pontos percentuais**. O resultado indica mudança na distribuição agregada, **não permite saber qual eleitor individual mudou de partido**.
+**Exemplo progressivo:** na eleição anterior, A recebeu 50%, B 30% e C 20%. Na atual, A recebe 40%, B 35% e C 25%. As diferenças absolutas são 10, 5 e 5 pontos: V = (10+5+5)/2 = **10 pontos percentuais**. A perde 10 pontos; B e C juntos ganham os mesmos 10. Somar as perdas e os ganhos contaria essa redistribuição duas vezes. O resultado indica mudança na distribuição agregada, **não permite saber qual eleitor individual mudou de partido**.
 
-**Caso de fronteira:** se todos os percentuais partidários permanecem iguais, V=0, mas eleitores individuais podem ter trocado escolhas em direções compensatórias. Volatilidade agregada nula **não prova fidelidade individual**. Fusões, federações e mudanças de sigla exigem critérios explícitos de comparabilidade ao aplicar o índice a dados reais.
+**Caso de fronteira:** se todos os percentuais partidários permanecem iguais, V=0, mas eleitores individuais podem ter trocado escolhas em direções compensatórias. Volatilidade agregada nula **não prova fidelidade individual**. Inclua o conjunto de partidos das duas eleições: uma legenda efetivamente nova que obteve 5% entra como **0% → 5%**, e uma legenda que saiu entra como sua votação anterior → **0%**. Fusões, federações e mudanças de nome exigem explicitar como foram identificadas as continuidades. Se apenas o rótulo de A mudou e sua votação ficou igual, tratar A e o novo nome como partidos distintos criaria volatilidade onde só houve uma mudança de nome.
 
 ## Mainwaring e Scully: institucionalização do sistema partidário
 
@@ -104,7 +104,7 @@ Com proporções entre 0 e 1, o resultado também fica entre **0 e 1**; em ponto
 
 **Institucionalização não significa ausência de alternância:** partidos podem perder eleições e o sistema conservar competição estável, vínculos sociais e legitimidade. **Estabilidade não significa automaticamente democracia:** estruturas políticas pouco competitivas também podem persistir; o julgamento democrático requer critérios adicionais.
 
-**Limite importante:** estudos posteriores questionam a suposição de que as quatro dimensões evoluem sempre juntas. Pode haver competição eleitoral estável com **fraco enraizamento social**. Por isso, não diagnosticar “sistema institucionalizado” a partir apenas de uma série de votos relativamente constante.
+**Limite importante:** estudos posteriores questionam a suposição de que as quatro dimensões evoluem sempre juntas. Pode haver competição eleitoral estável com **fraco enraizamento social**. Por isso, não diagnosticar “sistema institucionalizado” a partir apenas de uma série de votos relativamente constante. Por exemplo, se as siglas mantêm seus percentuais, mas a escolha de candidatos e o financiamento dependem de uma só liderança, há evidência de **estabilidade da competição**, não de **autonomia ou solidez organizacional**.
 
 ## Relação entre regras eleitorais, clivagens e coalizões
 

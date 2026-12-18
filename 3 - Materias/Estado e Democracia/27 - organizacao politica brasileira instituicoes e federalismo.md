@@ -25,9 +25,9 @@ Para aprofundar a repartição jurídica dos arts. 18 a 36 da Constituição, ve
 | Eixo | Pergunta | Configuração brasileira | Confusão provável |
 | :--- | :--- | :--- | :--- |
 | Forma de Estado | Como se distribui territorialmente o poder? | Federação | Federação ≠ separação horizontal de Poderes |
-| Forma de governo | Como se configura a chefia política do Estado? | República | República ≠ democracia em qualquer circunstância |
+| Forma de governo | Como se constitui e se renova a chefia de Estado? | República | Chefia não hereditária ≠ garantia de democracia |
 | Sistema de governo | Como Executivo e Legislativo se relacionam para formar e sustentar governo? | Presidencialismo | Presidencialismo ≠ presidente hierarquicamente superior ao Congresso |
-| Regime político | Como o poder é disputado e limitado? | Democracia constitucional | Eleições ≠ ausência de controles |
+| Regime político | Quem pode disputar o poder, com quais direitos e controles? | Democracia constitucional | Realizar eleições, por si só, não garante competição efetiva |
 | Separação funcional | Quem legisla, administra e julga? | Legislativo, Executivo e Judiciário | Independência ≠ isolamento |
 | Sistema partidário | Como organizações partidárias disputam e coordenam poder? | Competição multipartidária | Várias legendas ≠ fragmentação ou polarização automaticamente elevadas |
 
@@ -35,7 +35,7 @@ A [[3 - Materias/Estado e Democracia/17 - formas de governo republica e monarqui
 
 ## Federação: autonomia, soberania e competências
 
-**Autonomia federativa** abrange capacidade de auto-organização, autogoverno, autolegislação e autoadministração, exercida dentro dos limites constitucionais. **Soberania** pertence ao Estado brasileiro. Os **Territórios Federais** integram a União, sem constituir entes federativos autônomos (art. 18, § 2º). O **Distrito Federal** não se divide em municípios e reúne competências legislativas estaduais e municipais, respeitadas competências federais específicas (art. 32).
+**Autonomia federativa** abrange capacidade de auto-organização, autogoverno, autolegislação e autoadministração, exercida dentro dos limites constitucionais. Na prática, o município se organiza por **lei orgânica** (art. 29), elege prefeito e vereadores, legisla sobre interesse local e administra seus serviços. Já o estado se organiza por **constituição estadual** (art. 25). A autonomia não exige que os entes tenham os mesmos órgãos ou instrumentos. **Soberania** pertence ao Estado brasileiro. Os **Territórios Federais** integram a União, sem constituir entes federativos autônomos (art. 18, § 2º). O **Distrito Federal** não se divide em municípios e reúne competências legislativas estaduais e municipais, respeitadas competências federais específicas (art. 32).
 
 A Constituição distribui funções para preservar autonomia e viabilizar políticas conjuntas. Os verbos da questão fazem diferença:
 
@@ -49,7 +49,7 @@ A Constituição distribui funções para preservar autonomia e viabilizar polí
 | Art. 30 | Interesse local e suplementação normativa; serviços locais | Municípios | Interesse local ≠ soberania municipal |
 | Art. 32, § 1º | Competências legislativas estaduais e municipais | DF | Acumular competências ≠ dividir o DF em municípios |
 
-Na concorrência legislativa (art. 24), a União estabelece **normas gerais**; estados e DF suplementam. Sem lei federal de normas gerais, os estados podem exercer competência legislativa plena para atender a suas peculiaridades. A superveniência de lei federal **suspende a eficácia**, no que lhe for contrário, da lei estadual anterior, **sem revogação integral automática**. Os municípios podem legislar sobre interesse local e suplementar legislação federal e estadual no que couber (art. 30), embora não estejam enumerados no art. 24.
+Na concorrência legislativa (art. 24), a União estabelece **normas gerais**; estados e DF suplementam. Sem lei federal de normas gerais, os estados podem exercer competência legislativa plena para atender a suas peculiaridades. A superveniência de lei federal **suspende a eficácia**, no que lhe for contrário, da lei estadual anterior, **sem revogação integral automática**. Os municípios podem legislar sobre interesse local e suplementar legislação federal e estadual no que couber (art. 30), embora não estejam enumerados no art. 24. Compare os pontos de partida: **no art. 22**, a lei complementar federal é que pode autorizar legislação estadual sobre questão específica; **no art. 24**, a própria Constituição atribui a competência concorrente. A suplementação estadual do art. 24 não depende dessa autorização.
 
 **Competência × capacidade:** uma prefeitura pode ser juridicamente responsável por atuar em determinada política, mas não possuir orçamento, equipe, conectividade ou dados suficientes para cumpri-la com o mesmo nível de qualidade de outra. **Competência não comprova capacidade de entrega**.
 

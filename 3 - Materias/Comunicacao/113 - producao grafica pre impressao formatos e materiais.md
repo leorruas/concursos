@@ -18,7 +18,7 @@ updated: 2026-12-12
 
 **Produção gráfica** é o conjunto de decisões e operações que materializam conteúdos visuais em suportes impressos, considerando formato, tiragem, processo de impressão, cor, papel, acabamento e controle de qualidade. **Pré-impressão** prepara e verifica arquivos para a reprodução; **impressão** transfere imagem e texto ao suporte; **acabamento** transforma ou finaliza o material por operações como corte, dobra, vinco, encadernação e aplicação de revestimentos.
 
-A [[3 - Materias/Comunicacao/12 - producao editorial e design|Produção editorial e design]] já apresenta os fundamentos de **RGB/CMYK, raster/vetor, PPI/DPI, sangria, PDF/X, papel e acabamentos**. A [[3 - Materias/Comunicacao/112 - design grafico hierarquia composicao e legibilidade|Design gráfico: hierarquia, composição e legibilidade]] aprofunda composição e legibilidade. Esta unidade organiza o **fluxo de decisão e os mecanismos técnicos**, com comparações de processos, imposição de páginas, perfis de cor, fechamento, prova e erros de produção; evita repetir definições elementares sem acrescentar consequências.
+A [[3 - Materias/Comunicacao/12 - producao editorial e design|Produção editorial e design]] já apresenta os fundamentos de cor, formatos de imagem, resolução, fechamento de arquivos, papel e acabamentos. A [[3 - Materias/Comunicacao/112 - design grafico hierarquia composicao e legibilidade|Design gráfico: hierarquia, composição e legibilidade]] aprofunda composição e legibilidade. Esta unidade organiza o **fluxo de decisão e os mecanismos técnicos**, com comparações de processos, imposição de páginas, perfis de cor, fechamento, prova e erros de produção; evita repetir definições elementares sem acrescentar consequências.
 
 ## Fluxo: do projeto ao impresso
 
@@ -75,7 +75,7 @@ Se a mesma fotografia for ampliada para **40 cm**, a densidade aproximada cai pa
 
 ## Cor: modelo, espaço, perfil e separação
 
-**RGB** é modelo de formação aditiva de cor por luz; **CMYK** é conjunto de componentes de impressão por tintas de processo. A saída final depende ainda de **espaço de cor, perfil ICC, papel, tinta, condição de impressão e gerenciamento de cor**. A simples frase “converter tudo para CMYK” é orientação incompleta quando falta especificação do processo.
+**RGB** (vermelho, verde e azul) é um modelo de formação aditiva de cor por luz. **CMYK** (ciano, magenta, amarelo e preto) designa os quatro componentes de tinta de processo na impressão. A saída final depende ainda de **espaço de cor, perfil ICC, papel, tinta, condição de impressão e gerenciamento de cor**. A simples frase “converter tudo para CMYK” é orientação incompleta quando falta especificação do processo.
 
 **Perfil ICC (*International Color Consortium*)** descreve comportamento de reprodução de dispositivos ou condições de saída, apoiando conversões controladas. **Gamut** é conjunto de cores reproduzíveis em determinado espaço ou condição. **Soft proof** simula, no monitor devidamente configurado, aparência provável de uma condição de saída; **prova física** examina reprodução material em processo definido. Nenhuma simulação elimina integralmente diferenças de suporte e luz.
 
@@ -108,7 +108,7 @@ Se a mesma fotografia for ampliada para **40 cm**, a densidade aproximada cai pa
 
 **Fontes incorporadas** preservam informações tipográficas necessárias; **texto em curvas** torna os caracteres formas geométricas, afetando busca, extração e acessibilidade. **Arquivos abertos** de editoração podem depender de vínculos, imagens e fontes; um **pacote de produção** reúne os recursos necessários sob regras de licença e envio.
 
-**Preflight** pode identificar falta de sangria, imagens abaixo da resolução exigida, fonts ausentes, inconsistência de perfil, cor de registro em conteúdo, excesso de carga de tinta, problemas de transparência e texto excedente (*overset text*). A lista depende do software, versão e perfil: **preflight aprovado não substitui revisão de conteúdo, links e prova de cor**.
+**Preflight** pode identificar falta de sangria, imagens abaixo da resolução exigida, fontes ausentes, inconsistência de perfil, cor de registro em conteúdo, excesso de carga de tinta, problemas de transparência e texto excedente (*overset text*). A lista depende do software, versão e perfil: **preflight aprovado não substitui revisão de conteúdo, links e prova de cor**.
 
 ## Processos de impressão: diferenças que mudam o projeto
 
@@ -201,7 +201,7 @@ Se a mesma fotografia for ampliada para **40 cm**, a densidade aproximada cai pa
 
 No [caderno oficial CESPE/UnB, Correios 2011, Cargo 28](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_028_83.pdf) e no [gabarito definitivo](https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/Gab_Definitivo_ECT11_028_83.PDF), foram conferidos **65 C** (combinação de tintas primárias subtrativas e reprodução de cores aditivas, conforme o enunciado da banca) e **67 C** (reconhecimento óptico de caracteres convertendo imagem de texto impresso em caracteres digitais editáveis).
 
-**Precisão de tecnologia e de cor:** o **OCR** permite reconhecimento de caracteres, mas a saída pode exigir revisão e correção: texto reconhecido não é necessariamente texto sem erro. A formulação do **item 65** pertence ao contexto didático de combinação de primárias e de reprodução gráfica; não dispensar estudo de diferenças entre modelos aditivos e subtrativos, limites de gamute, pigmentos reais e perfil de cor. Não generalizar a resposta histórica da banca para qualquer mistura física de tinta.
+**Precisão de tecnologia e de cor:** o **reconhecimento óptico de caracteres (OCR)** permite converter a imagem do texto em caracteres digitais, mas a saída pode exigir revisão e correção: texto reconhecido não é necessariamente texto sem erro. A formulação do **item 65** pertence ao contexto didático de combinação de primárias e de reprodução gráfica; não dispensar estudo de diferenças entre modelos aditivos e subtrativos, limites de gamute, pigmentos reais e perfil de cor. Não generalizar a resposta histórica da banca para qualquer mistura física de tinta.
 
 **Nota de prova:** esses dois julgamentos são **itens reais** e não foram criados pelo material didático. As questões atuais sobre PDF/X, sangria, resolução e qualidade precisam de análise própria, pois os itens 65 e 67 não as certificam. [Índice do corpus e confronto dos itens 65–80](https://github.com/leorruas/concursos/blob/main/4%20-%20Projetos/camara-2026/Indice%20de%20questoes%20reais%20Cebraspe.md).
 

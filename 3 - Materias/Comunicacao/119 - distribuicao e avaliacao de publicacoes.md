@@ -68,7 +68,7 @@ Esta unidade é uma continuação de [[3 - Materias/Comunicacao/118 - producao e
 
 ## Distribuição digital: eventos, pessoas e conteúdo
 
-**Pageview/visualização de página:** registro de carregamento ou visualização definido pela ferramenta. **Sessão:** agrupamento operacional de interações conforme regras da ferramenta. **Usuário identificado/estimado:** unidade técnica ou modelada que procura representar visitante, frequentemente sujeita a limites de cookies, dispositivos e consentimento. **Download:** evento de transferência ou acionamento, não necessariamente leitura completa.
+**Pageview/visualização de página:** registro de carregamento ou visualização definido pela ferramenta. **Sessão:** agrupamento operacional de interações conforme regras da ferramenta. **Usuário identificado/estimado:** unidade técnica ou modelada que procura representar visitante, frequentemente sujeita a limites de cookies, dispositivos e consentimento. **Download:** o nome da métrica pode designar um clique no link ou um evento de transferência, conforme o que a ferramenta mede. Na medição otimizada do Google Analytics 4, `file_download` é acionado pelo clique em um link para um tipo de arquivo reconhecido, como PDF. Se a transferência falhar depois do clique, esse evento não prova que o arquivo chegou ao leitor. Mesmo uma transferência concluída não comprova leitura. [Google Analytics: eventos de medição otimizada](https://support.google.com/analytics/answer/9216061?hl=pt-BR).
 
 **Download único** pode significar identificador único da ferramenta, arquivo, conta ou pessoa, dependendo da metodologia. **Visitas únicas** não equivalem necessariamente a cidadãos distintos. Bloqueadores, navegação privada, compartilhamento de dispositivos, bots e diferentes critérios de rastreamento podem afetar medições. A [[3 - Materias/Comunicacao/106 - pesquisa de midia audiencia alcance e metodos|Pesquisa de mídia: audiência, alcance e métodos de medição]] aprofunda essas limitações.
 
@@ -147,7 +147,7 @@ O [Integrated Evaluation Framework](https://amecorg.com/amecframework/) da Assoc
 
 A nota [[3 - Materias/Comunicacao/94 - monitoramento dados e avaliacao de campanhas|Monitoramento e avaliação de campanhas]] apresenta a estrutura completa da AMEC e limites de causalidade. **Não confundir "out-take" com "output":** ouvir, notar ou interpretar uma mensagem pertence à recepção, enquanto produzir e entregar materiais pertence ao produto/atividade de comunicação. **Outcome × impacto:** mudança mais direta em públicos versus contribuição ampla, com outras causas relevantes.
 
-**Como avaliar a cartilha de audiências?** Cinco mil downloads registram acessos ao arquivo. Se 72 de 100 participantes explicam corretamente, logo após a leitura, a diferença entre assistir e participar, há evidência de compreensão imediata entre os testados (*out-take*). Para investigar mudança de conhecimento (*outcome*), aplique tarefas comparáveis antes da leitura e em um acompanhamento posterior. Registre quem completou cada etapa. Uma diferença entre os dois momentos exige considerar outras explicações antes de atribuí-la à cartilha. Participação em audiências e contribuição aos objetivos institucionais exigem evidências próprias. [AMEC, planejamento da avaliação](https://amecorg.com/amecframework/home/supporting-material/planning/).
+**Como avaliar a cartilha de audiências?** Cinco mil eventos de download registram acionamentos ou transferências, conforme a definição da métrica; não demonstram cinco mil leituras. Se 72 de 100 participantes explicam corretamente, logo após a leitura, a diferença entre assistir e participar, há evidência de compreensão imediata entre os testados (*out-take*). Para investigar mudança de conhecimento (*outcome*), aplique tarefas comparáveis antes da leitura e em um acompanhamento posterior. Registre quem completou cada etapa. Uma diferença entre os dois momentos exige considerar outras explicações antes de atribuí-la à cartilha. Participação em audiências e contribuição aos objetivos institucionais exigem evidências próprias. [AMEC, planejamento da avaliação](https://amecorg.com/amecframework/home/supporting-material/planning/).
 
 ## Avaliação de eficiência, eficácia e efetividade
 
@@ -201,7 +201,7 @@ A nota [[3 - Materias/Comunicacao/94 - monitoramento dados e avaliacao de campan
 
 **Item 2.** Se um portal registra 8 mil downloads de uma cartilha, pode-se concluir que 8 mil cidadãos distintos compreenderam seu conteúdo, pois o evento de transferência identifica de forma inequívoca a pessoa e o resultado cognitivo.
 
-**Errado.** Download é evento técnico, sujeito a repetição e não equivalente à compreensão. **Mecanismo do erro:** transposição de unidade e resultado.
+**Errado.** A métrica pode contar cliques repetidos sem confirmar a transferência e, mesmo quando mede transferências concluídas, não identifica pessoas distintas nem comprova compreensão. **Mecanismo do erro:** transposição de unidade e resultado.
 
 **Item 3.** A distribuição de conteúdo por redes sociais e por bibliotecas pode ser considerada multicanal, mas a disponibilidade de ambos os meios não demonstra, por si só, continuidade da jornada de acesso nem cobertura adequada de todos os públicos.
 

@@ -841,6 +841,69 @@ function answer(ev){
  $('qs-next').focus({preventScroll:true});
  status('Resposta registrada. '+((session.morningReview||session.mode==='avaliacao'||session.mode==='simulado')?'Correção disponível ao final.':'Confira o comentário junto ao enunciado.'));
 }
+function canReviewQuizAnswer(s,a){
+ return privateOrigin&&loggedIn&&s.concursoId==='camara-2026'&&
+  ['aprendizagem','reteste'].includes(s.mode)&&
+  (a.result==='incorrect'||(a.result==='correct'&&a.confidence==='insecure'));
+}
+async function quizReviewNoteRequest(body){
+ const r=await fetch('/v1/study/quiz-review-note',{method:'POST',credentials:'same-origin',cache:'no-store',
+  headers:{'Content-Type':'application/json','X-Quiz-Review':'1'},body:JSON.stringify(body)});
+ if(r.status===409){const e=Error('A justificativa mudou em outra aba. Seu texto foi mantido.');e.conflict=true;throw e;}
+ if(r.status===401)throw Error('A sessão expirou. Não feche esta aba se ainda há texto por salvar.');
+ if(!r.ok)throw Error('Não foi possível acessar a justificativa. Tente de novo.');
+ const x=await r.json();
+ if(typeof x.note!=='string'||!Number.isSafeInteger(x.revision)||x.revision<0)throw Error('Não foi possível confirmar o salvamento.');
+ return x;
+}
+function quizReviewNoteField(a){
+ const box=elem('details');box.className='qs-review-note';
+ const form=elem('form'),label=elem('label','Qual detalhe do enunciado decidiu sua resposta?');
+ const field=elem('textarea');field.maxLength=2500;field.rows=3;
+ const save=elem('button','Salvar justificativa');save.type='submit';save.className='qs-button';
+ const reload=elem('button','Carregar de novo');reload.type='button';reload.className='qs-button secondary';
+ const notice=elem('p');notice.setAttribute('role','status');
+ const previous=elem('p');previous.hidden=true;
+ label.append(field);form.append(label,previous,save,reload,notice);
+ box.append(elem('summary','Justificar resposta (opcional)'),form);
+ let revision=null,original='',busy=false,loaded=false;
+ // Rascunho só em memória. Não guardar justificativas no armazenamento público, no URL ou no ledger local.
+ const paint=()=>{
+  field.disabled=busy||!loaded;
+  save.disabled=busy||revision===null||field.value.trim()===original;
+  reload.hidden=busy||revision!==null;
+ };
+ async function load(){
+  if(busy||revision!==null)return;
+  if(!a.synced){notice.textContent='Sua resposta ainda está sincronizando. Depois da confirmação, carregue o campo de novo.';paint();return;}
+  busy=true;notice.textContent='Carregando…';paint();
+  try{
+   const draft=loaded&&field.value.trim()!==original;
+   const x=await quizReviewNoteRequest({action:'read',attemptId:a.id});
+   revision=x.revision;original=x.note;loaded=true;
+   if(!draft)field.value=x.note;
+   previous.hidden=!draft;previous.textContent=draft?'Versão salva: '+(x.note||'(vazia)'):'';
+   notice.textContent=draft?'Seu rascunho foi mantido. Confira a versão salva antes de substituir.':'';
+  }catch(e){notice.textContent=e.message;}
+  finally{busy=false;paint();}
+ }
+ box.addEventListener('toggle',()=>{if(box.open&&box.isConnected)void load();});
+ reload.addEventListener('click',()=>void load());
+ field.addEventListener('input',paint);
+ form.addEventListener('submit',async ev=>{
+  ev.preventDefault();if(busy||revision===null||field.value.trim()===original)return;
+  busy=true;notice.textContent='Salvando…';paint();
+  try{
+   const x=await quizReviewNoteRequest({action:'save',attemptId:a.id,note:field.value,revision});
+   revision=x.revision;field.value=original=x.note;previous.hidden=true;
+   notice.textContent=x.note?'Justificativa salva.':'Justificativa removida.';
+  }catch(e){
+   if(e.conflict)revision=null;
+   notice.textContent=e.message;
+  }finally{busy=false;paint();}
+ });
+ paint();return box;
+}
 async function finish(){
  if(!session||session.finishedAt||session.finishing)return;
  if(session.mode==='avaliacao'){
@@ -966,7 +1029,7 @@ async function finish(){
  }
  $('qs-review-count').textContent='('+session.answers.length+')';
  const review=$('qs-reviews');review.replaceChildren();
- session.answers.forEach((a,i)=>{const q=data.map.get(a.questionId);if(!q)return;const d=elem('details');d.className='qs-review';const statement=elem('div');questionStatement(statement,q);d.append(elem('summary',(i+1)+'. '+(q.subjectName||q.subjectId)+' · '+(a.result==='correct'?'acerto':a.result==='blank'?'em branco':'erro')),statement,elem('p','Sua resposta: '+(a.answer==='C'?'Certo':a.answer==='E'?'Errado':'Em branco')+' · Gabarito: '+(q.correctAnswer==='C'?'Certo':'Errado')),explanationContent(q.explanation),questionProvenance(q));const link=theory(q);if(link)d.append(link);review.append(d);});
+ session.answers.forEach((a,i)=>{const q=data.map.get(a.questionId);if(!q)return;const d=elem('details');d.className='qs-review';const statement=elem('div');questionStatement(statement,q);d.append(elem('summary',(i+1)+'. '+(q.subjectName||q.subjectId)+' · '+(a.result==='correct'?'acerto':a.result==='blank'?'em branco':'erro')),statement,elem('p','Sua resposta: '+(a.answer==='C'?'Certo':a.answer==='E'?'Errado':'Em branco')+' · Gabarito: '+(q.correctAnswer==='C'?'Certo':'Errado')),explanationContent(q.explanation),questionProvenance(q));const link=theory(q);if(link)d.append(link);if(canReviewQuizAnswer(session,a))d.append(quizReviewNoteField(a));review.append(d);});
  status('Bateria concluída. Prioridades de leitura calculadas a partir desta sessão.');
 }
 let morningTimer;

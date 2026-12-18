@@ -30,7 +30,7 @@ A [[3 - Materias/Estado e Democracia/02 - democracia representacao e accountabil
 
 **Eleição × participação × deliberação:** uma votação escolhe ou autoriza uma alternativa; uma consulta coleta posições; uma deliberação permite confrontar razões, ouvir objeções, ponderar evidências e rever entendimentos. **Uma enquete pode registrar preferências sem oferecer intercâmbio de argumentos**. Uma audiência pode permitir manifestação sem **delegar voto parlamentar**. Um comitê decisório pode deliberar intensamente com **poucos membros**, embora sua legitimidade também exija avaliar quem ficou excluído e por quê.
 
-**Democracia direta × participativa:** instrumentos de **democracia direta** permitem ao eleitorado decidir certas matérias por voto, como plebiscito e referendo nas hipóteses legais. **Participação** é categoria mais ampla, que inclui informar, consultar, propor, fiscalizar, negociar e, em alguns arranjos, decidir. **Toda manifestação participativa não é exercício direto de voto vinculante**.
+**Democracia direta × participativa:** instrumentos de **democracia direta** permitem ao eleitorado decidir certas matérias por voto, como plebiscito e referendo nas hipóteses legais. **Participação** é categoria mais ampla, que inclui informar, consultar, propor, fiscalizar, negociar e, em alguns arranjos, decidir. **Nem toda manifestação participativa é decisão direta do eleitorado.** Uma consulta sobre prioridades pode influenciar o governo sem deslocar a competência final de decidir.
 
 **Deliberação × negociação:** deliberar enfatiza razões e justificações discutíveis publicamente; negociar pode envolver trocas estratégicas e compromissos entre interesses. Um processo real pode combinar ambos, mas **acordo por barganha não comprova, isoladamente, que razões foram examinadas em condições de igualdade**.
 
@@ -135,7 +135,7 @@ A **International Association for Public Participation (IAP2)** desenvolveu um *
 
 **Regra de design institucional:** prometer **“você decide”** quando a autoridade apenas coleta sugestões gera expectativa equivocada de vinculação. Prometer **“será considerado”** e demonstrar o destino da contribuição favorece transparência, mas ainda não equivale a **empoderamento**.
 
-[Fonte IAP2, descrição e níveis](https://www.fws.gov/stakeholder-engagement/levels-of-engagement); [quadro de cinco níveis em Penn State](https://aese.psu.edu/research/centers/cecd/engagement-toolbox/facilitation/pick-the-tools-for-the-approach-based-on-your-engagement-purpose).
+[IAP2, quadro oficial dos cinco níveis de participação](https://www.iap2.org/resource/resmgr/pillars/iap2_spectrum_2024.pdf#page=1).
 
 ## Deliberação: o que distingue discussão de mera soma de votos?
 
@@ -261,7 +261,7 @@ A **Constituição de 1988** combina soberania popular, representação e instru
 
 ### Plebiscito, referendo e iniciativa popular: três institutos, três funções
 
-**Lei nº 9.709/1998, art. 2º:**
+**Lei nº 9.709/1998, arts. 2º e 13:**
 - **Plebiscito:** consulta convocada **antes** do ato legislativo ou administrativo relevante, para aprovação ou rejeição do que foi submetido.
 - **Referendo:** consulta convocada **depois** do ato, para **ratificar ou rejeitar** o que foi adotado.
 - **Iniciativa popular:** possibilidade de **apresentar projeto de lei** à Câmara segundo requisitos legais; **não é votação direta que produz automaticamente lei**.
@@ -271,6 +271,8 @@ A **Constituição de 1988** combina soberania popular, representação e instru
 **Iniciativa popular municipal:** CF, **art. 29, XIII**: projetos de lei de interesse específico do município, da cidade ou de bairros, mediante manifestação de **pelo menos 5% do eleitorado**. **5% não substitui a regra federal de 1%**.
 
 **Plebiscito e referendo × enquete legislativa:** nos instrumentos jurídicos regulados, a consulta é realizada segundo **competências, eleitorado e efeitos legais**. Uma votação aberta em site ou rede social pode produzir informação e mobilização, **mas não adquire natureza de plebiscito ou referendo por apenas ter opções “sim” e “não”**.
+
+**Quem convoca no âmbito nacional?** Nas matérias de relevância nacional de competência do Legislativo ou do Executivo, plebiscito e referendo são convocados por decreto legislativo, por proposta de pelo menos um terço dos integrantes de uma das Casas do Congresso (Lei nº 9.709/1998, art. 3º). O eleitorado decide o que foi submetido à consulta; isso não torna iniciativa popular ou enquete um substituto do decreto.
 
 [Lei nº 9.709/1998, texto oficial no TSE](https://www.tse.jus.br/legislacao/codigo-eleitoral/leis-ordinarias/lei-nb0-9.709-de-18-de-novembro-de-1998); [CF, arts. 14, 29 e 61, TSE](https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil).
 

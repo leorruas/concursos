@@ -14,7 +14,7 @@ updated: 2026-11-11
 Ética em comunicação não é uma lista genérica de comportamentos desejáveis. Em prova, é necessário identificar **qual regime normativo ou deontológico está sendo mobilizado**. Para jornalismo, a referência central desta nota é o **Código de Ética dos Jornalistas Brasileiros**, mantido pela Federação Nacional dos Jornalistas (FENAJ). Para comunicação pública, publicidade, proteção de dados e transparência, existem normas próprias que devem ser consultadas nas notas correspondentes.
 
 > [!IMPORTANT]
-> A [página oficial da FENAJ](https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/) apresenta o Código, registra o texto de 2007 e assinala uma redação aprovada no 40º Congresso Nacional dos Jornalistas, em 13 de dezembro de 2025. Em questão que indique edição ou artigo, confira o dispositivo correspondente; a nota de atualização não significa que todos os artigos tenham mudado.
+> A [página oficial da FENAJ](https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/) apresenta o Código, registra o texto de 2007 e assinala com um asterisco a nova redação do **art. 7º, I**, aprovada em 13 de dezembro de 2025. Esse inciso trata de condições de trabalho e da vedação à precarização, não do conflito de interesses na cobertura.
 
 ## Núcleo do Código de Ética dos Jornalistas
 
@@ -50,7 +50,7 @@ O Código contém proibições específicas. Para julgar sua aplicação, identi
 
 ### Assessor de imprensa × cobertura jornalística
 
-O art. 7º estabelece uma incompatibilidade importante: o jornalista não pode realizar, para o veículo em que trabalha, cobertura jornalística sobre organização da qual seja **assessor, empregado, prestador de serviço ou proprietário**, nem usar o veículo para defender os interesses dessa organização ou de autoridades a ela relacionadas.
+O art. 7º, VI, estabelece uma incompatibilidade importante: o jornalista não pode realizar, para o veículo em que trabalha, cobertura jornalística sobre organização da qual seja **assessor, empregado, prestador de serviço ou proprietário**, nem usar o veículo para defender os interesses dessa organização ou de autoridades a ela relacionadas.
 
 Isso não significa que o assessor deixe de ter direito ao sigilo da fonte, à cláusula de consciência ou ao dever de apurar corretamente. A restrição incide sobre o **conflito de interesses na cobertura**.
 

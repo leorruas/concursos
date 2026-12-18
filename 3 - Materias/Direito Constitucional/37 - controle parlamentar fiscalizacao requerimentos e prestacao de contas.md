@@ -49,7 +49,7 @@ As Mesas da Câmara dos Deputados e do Senado Federal podem encaminhar **pedidos
 - Titulares de órgãos diretamente subordinados à Presidência da República;
 - **Presidente do Comitê Gestor do IBS** (EC nº 132/2023).
 
-O **art. 50, § 2º**, refere-se às pessoas indicadas no caput. A forma de encaminhamento pela Mesa e o prazo constitucional de 30 dias devem ser distinguidos da convocação para comparecimento pessoal.
+O **art. 50, § 2º**, define quem pode receber o pedido e dá **30 dias para responder**. Na Câmara, o pedido ao ministro segue um rito interno distinto: **o Presidente despacha, ouvida a Mesa, e o Primeiro-Secretário encaminha** (RICD, arts. 115 e 116). O despacho tem prazo de cinco sessões; isso não reduz o prazo de resposta do ministro nem transforma o pedido escrito em convocação pessoal.
 
 ```mermaid
 flowchart TD
@@ -107,9 +107,10 @@ A **Comissão de Fiscalização Financeira e Controle (CFFC)** é comissão **pe
 A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta abrange a legalidade, a legitimidade, a economicidade, a aplicação das subvenções e a renúncia de receitas.
 
 Prestará contas **qualquer pessoa física ou jurídica, pública ou privada**, que:
-- Utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos federais;
-- Assuma obrigações de natureza pecuniária em nome da União;
-- Receba recursos da União mediante transferências voluntárias (convênios, contratos de repasse, termos de parceria ou emendas com finalidade definida).
+- Utilize, arrecade, guarde, gerencie ou administre recursos, bens ou valores públicos ou pelos quais a União responda; ou
+- Assuma obrigações pecuniárias em nome da União.
+
+O critério é o **vínculo com os recursos ou as obrigações**, não a natureza pública ou privada do responsável. Uma entidade privada que administra verba federal por convênio, por exemplo, deve prestar contas dessa aplicação. [Constituição Federal, art. 70, parágrafo único, e art. 71, VI](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm).
 
 ### 3.2 Competências do TCU: atos de julgamento versus parecer prévio consultivo
 

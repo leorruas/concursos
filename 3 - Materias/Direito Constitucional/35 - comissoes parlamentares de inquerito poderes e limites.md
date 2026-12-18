@@ -16,7 +16,7 @@ updated: 2026-11-11
 
 Além de elaborar leis, o Congresso fiscaliza a atuação do governo e o uso de recursos públicos (Constituição Federal, arts. 70 a 74). Se surgirem indícios de irregularidade em um contrato público, parlamentares podem propor uma Comissão Parlamentar de Inquérito (CPI) para investigar fatos determinados. A criação da comissão depende de requisitos próprios e não significa que alguém já tenha sido considerado culpado.
 
-Para dotar o Parlamento de instrumentos de eficácia real diante de desvios, lesões ao erário e abusos de autoridade, a Constituição da República instituiu, em seu **artigo 58, § 3º**, as **Comissões Parlamentares de Inquérito (CPIs)**, que podem ser criadas separadamente pela Câmara dos Deputados ou pelo Senado Federal, ou **em conjunto pelas duas Casas**, quando se forma uma **Comissão Parlamentar Mista de Inquérito (CPMI)**. A CPMI reúne deputados e senadores em uma comissão de investigação; **não é uma sessão conjunta dos Plenários**:
+Para dotar o Parlamento de instrumentos de eficácia real diante de desvios, lesões ao erário e abusos de autoridade, a Constituição da República instituiu, em seu **artigo 58, § 3º**, as **Comissões Parlamentares de Inquérito (CPIs)**, que podem ser criadas separadamente pela Câmara dos Deputados ou pelo Senado Federal, ou **em conjunto pelas duas Casas**, quando se forma uma **Comissão Parlamentar Mista de Inquérito (CPMI)**. A CPMI é criada em sessão conjunta do Congresso Nacional, conforme o [Regimento Comum, art. 21](https://www.congressonacional.leg.br/documents/59501/95383161/Regimento.pdf/933b504d-a653-4df5-9329-d4f38c42f64f#page=29). Depois de criada, funciona como comissão de investigação, e não como sessão conjunta dos Plenários:
 
 > *"As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos nos regimentos das respectivas Casas, serão criadas pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores."* (CF, art. 58, § 3º).
 
@@ -175,9 +175,9 @@ Encerrada a instrução probatória, o relator da CPI elabora o **Relatório Fin
 ## 7. CPMI: particularidades da Comissão Parlamentar Mista de Inquérito
 
 A CPMI é disciplinada conjuntamente pelo art. 58, § 3º, da CF e pelos arts. 9º a 21 do Regimento Comum do Congresso Nacional (RCCN - Resolução nº 1/1970-CN):
-- **Criação simultânea:** requerimento subscrito por **pelo menos um terço dos Deputados (171) E um terço dos Senadores (27)**;
+- **Criação em sessão conjunta:** o pedido exige **pelo menos um terço dos deputados (171) e um terço dos senadores (27)**, fato determinado e prazo certo. Satisfeitos esses requisitos, não se vota a conveniência de criar a comissão. Ter assinaturas suficientes na Câmara não compensa a falta delas no Senado;
 - **Composição paritária:** composta por igual número de Deputados e Senadores (com igual número de suplentes), observada a representação proporcional partidária em cada Casa;
-- **Direção alternada:** tradicionalmente, se a Presidência da CPMI couber a uma das Casas (ex.: Senado), a Relatoria é atribuída a membro da outra Casa (Câmara), assegurando equilíbrio federativo;
+- **Direção alternada:** tradicionalmente, se a Presidência da CPMI couber a uma das Casas (ex.: Senado), a Relatoria é atribuída a membro da outra Casa (Câmara), como prática de equilíbrio entre as duas Casas;
 - **Deliberação:** para a aprovação das matérias e decisões da CPMI, aplicam-se as normas regimentais do Congresso Nacional, funcionando o colegiado com quórum próprio.
 
 ## 8. Casos progressivos e situações práticas em prova

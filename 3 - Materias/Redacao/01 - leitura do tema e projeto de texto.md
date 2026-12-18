@@ -110,6 +110,8 @@ Em um texto **dissertativo-argumentativo**, não basta explicar o assunto: é ne
 
 Em uma resposta discursiva mais técnica, o comando pode exigir enumeração de requisitos, explicação de procedimentos ou aplicação de conceitos sem pedir uma tese opinativa.
 
+**Na Câmara (Cargos 1 e 11):** o projeto de uma questão curta começa pela lista de entregas do comando. Se ele pedir “diferencie transparência ativa e passiva e dê um exemplo de cada”, planeje uma distinção pelo critério da iniciativa e dois exemplos, não uma tese sobre a importância da transparência. Se pedir uma peça, planeje o documento pela finalidade e pelo destinatário. Veja a [[04 - decomposicao de comandos e quesitos cebraspe|grade de quesitos]] e o [[06 - planejamento e escrita de peca tecnica|planejamento da peça técnica]]. Os limites e pontos estão no [edital consolidado, item 9.1](https://cdn.cebraspe.org.br/concursos/cd_26_analista/arquivos/560D92CE673D575FC9D1F95DF564F68524BC7CA9146A6E113C2F0C04313D67EB.pdf#page=40).
+
 A primeira pergunta, portanto, não deve ser “qual argumento eu vou usar?”, mas:
 
 > **que tipo de resposta este comando exige?**

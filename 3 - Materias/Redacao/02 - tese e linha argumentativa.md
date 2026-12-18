@@ -79,7 +79,7 @@ A segunda formulação cria uma direção muito mais clara.
 
 ### Sustentabilidade
 
-Você consegue formular dois ou três eixos que sustentem a tese?
+Você consegue formular razões distintas que sustentem a tese no espaço disponível? Dois ou três eixos são possibilidades de planejamento, não uma exigência da banca.
 
 Se não consegue, a tese pode estar vaga, excessiva ou mal recortada.
 
@@ -252,7 +252,7 @@ Em uma prova discursiva, a qualidade da tese aparece indiretamente em critérios
 - coerência entre introdução, desenvolvimento e conclusão;
 - completude da resposta ao comando.
 
-Um texto pode ter boa gramática e repertório adequado, mas continuar fraco se não houver uma resposta central reconhecível.
+Um texto pode ter boa gramática e repertório adequado, mas continuar fraco se não houver uma resposta central reconhecível. Se o comando pede uma recomendação, a posição pode ser técnica: “corrigir primeiro o formulário, porque os testes localizaram a barreira nessa etapa”. Se pede apenas descrever o problema, afirmar essa recomendação já extrapola o pedido.
 
 ## Relações com outros temas
 

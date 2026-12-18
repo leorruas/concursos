@@ -237,7 +237,7 @@ Reconhecer um benefício não destrói a tese. Pode apenas delimitar seu alcance
 
 A refutação vai além: apresenta uma objeção e mostra por que ela é insuficiente, incorreta ou limitada.
 
-Esse mecanismo será aprofundado em Contra-argumentação e refutação (tema geral planejado, ainda sem artigo próprio).
+**No mesmo caso:** diante da afirmação de que o atendimento digital torna desnecessário o presencial, você pode conceder que ele reduz deslocamentos. Para refutar a conclusão, explique por que esse ganho não elimina a necessidade de alternativa: parte do público ainda precisa de atendimento compatível com suas condições de acesso. Conceder reconhece um ponto; refutar mostra por que ele não basta para a conclusão.
 
 ## Escolha da estratégia pela função
 
@@ -285,7 +285,7 @@ Exemplo:
 
 **conexão:** por isso, digitalização e ampliação de acesso não são automaticamente equivalentes.
 
-Isso prepara o tópico de aprofundamento: Construção do parágrafo argumentativo (tema geral planejado, ainda sem artigo próprio).
+Em resposta técnica curta, conserve só os passos que o quesito exige. Se o verbo for “justifique”, mostre a razão e sua ligação com a conclusão. Se for “identifique”, não ocupe a pauta com uma defesa que não foi pedida.
 
 ## Como costuma ser cobrado
 
@@ -313,7 +313,7 @@ O próximo passo é transformar essas operações em parágrafos completos e pro
 
 ### Contra-argumentação e refutação (tema geral planejado, ainda sem artigo próprio)
 
-Concessão e refutação merecem aprofundamento próprio.
+Para distinguir as duas operações, volte ao exemplo de atendimento digital na seção 9.
 
 ### Repertório, exemplos e evidências (tema geral planejado, ainda sem artigo próprio)
 

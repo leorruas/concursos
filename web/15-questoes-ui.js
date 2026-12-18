@@ -555,7 +555,7 @@ async function updateSuggestions(){
   if(request===suggestionRequest){renderSuggestions();availability();}
  }
 }
-const MORNING_MAX=40;
+const MORNING_MAX=50;
 let coachReviewLink=false;
 function morningSession(day){return {morningReview:'mixed',morningReviewDay:day,reviewLimitMs:60*60*1000};}
 function questionsAnsweredOn(exam,day){

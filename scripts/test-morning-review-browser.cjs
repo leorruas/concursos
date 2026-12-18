@@ -10,12 +10,12 @@ const config={id:exam,nome:'Câmara fictícia'},subject='comunicacao';
 const item={id:'q-test',concursoId:exam,subjectId:subject,subjectName:'Comunicação',format:'CE',statement:'Item fictício.'};
 const repeat={...item,correctAnswer:'C',explanation:'Gabarito sintético.'};
 const variant={...repeat,id:'q-new',statement:'Outro item.'};
-const more=Array.from({length:39},(_,i)=>({...variant,id:'q-history-'+i}));
+const more=Array.from({length:49},(_,i)=>({...variant,id:'q-history-'+i}));
 (async()=>{
  const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_TEST_PATH});
  try {
   const posted=[]; let completions=0;
- const page=await browser.newPage({viewport:{width:390,height:820}});
+ const page=await browser.newPage({viewport:{width:Number(process.env.BROWSER_TEST_WIDTH||390),height:820}});
 
   await page.route('**/*',async route=>{
    const u=new URL(route.request().url());
@@ -43,9 +43,15 @@ const more=Array.from({length:39},(_,i)=>({...variant,id:'q-history-'+i}));
   const button=page.getByRole('button',{name:/^Antes de estudar ·/});
   await button.waitFor();
   assert.equal(await button.count(),1);
-  assert.match(await button.innerText(),/40 questões/);
+  assert.match(await button.innerText(),/50 questões/);
   await page.goto(base+'/questoes.html#concurso='+exam+'&antes=2026-12-16&questoes='+[repeat.id,...more.map(q=>q.id)].join(','));
-  const curated=page.getByRole('button',{name:'Começar revisão Antes de estudar (40)'});
+  const curated=page.getByRole('button',{name:'Começar revisão Antes de estudar (50)'});
+  await curated.waitFor();
+  const overflow=[repeat.id,variant.id,...more.map(q=>q.id)].join(',');
+  await page.goto(base+'/questoes.html#concurso='+exam+'&antes=2026-12-16&questoes='+overflow);
+  await page.getByText('A bateria recomendada está indisponível no catálogo atual.',{exact:true}).waitFor();
+  assert.equal(await curated.count(),0);
+  await page.goto(base+'/questoes.html#concurso='+exam+'&antes=2026-12-16&questoes='+[repeat.id,...more.map(q=>q.id)].join(','));
   await curated.waitFor();
   assert.equal(await button.count(),0);
   await curated.click();
@@ -53,7 +59,7 @@ const more=Array.from({length:39},(_,i)=>({...variant,id:'q-history-'+i}));
   await page.locator('#qs-answer-form button[type=submit]').click();
   await page.locator('#qs-pending').waitFor();
   assert.equal(await page.getByText('Gabarito sintético.').isVisible(),false);
-  for(let i=1;i<40;i++){
+  for(let i=1;i<50;i++){
    await page.locator('#qs-next').click();
    await page.locator('input[name=qs-answer][value=C]').check();
    await page.locator('#qs-answer-form button[type=submit]').click();
@@ -67,6 +73,6 @@ const more=Array.from({length:39},(_,i)=>({...variant,id:'q-history-'+i}));
   assert.equal(await button.count(),0);
   assert.ok(posted.some(body=>Array.isArray(body.attempts)&&body.attempts.some(a=>a.mode==='reteste')));
   assert.equal(completions,0);
-  console.log('OK: fila unificada, limite de 40, curadoria autenticada, correção final e conclusão persistida.');
+  console.log('OK: fila unificada, limite de 50, curadoria autenticada, correção final e conclusão persistida.');
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

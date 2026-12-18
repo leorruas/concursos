@@ -37,7 +37,7 @@ A [[3 - Materias/Comunicacao/11 - etica em comunicacao|Ética em comunicação]]
 
 ## CONAR: princípios e artigos que diferenciam categorias
 
-O [Código Brasileiro de Autorregulamentação Publicitária](https://www.conar.org.br/codigos) contém, na parte geral, artigos cuja localização é relevante para questões objetivas:
+A tabela reúne os dispositivos do [Código Brasileiro de Autorregulamentação Publicitária](https://www.conar.org.br/codigos) que ajudam a distinguir os regimes discutidos aqui. Para o estudo artigo por artigo, com responsabilidades, medidas e anexos, veja [[3 - Materias/Comunicacao/122 - codigo brasileiro de autorregulamentacao publicitaria principios e aplicacao|Código Brasileiro de Autorregulamentação Publicitária: princípios e aplicação]].
 
 | Artigo | Núcleo | Erro plausível |
 | :--- | :--- | :--- |
@@ -55,7 +55,7 @@ O [Código Brasileiro de Autorregulamentação Publicitária](https://www.conar.
 | **28** | Identificação clara do anúncio, qualquer que seja forma ou meio | Restringir identificação aos comerciais televisivos |
 | **30** | Peça jornalística veiculada mediante pagamento deve ser identificada apropriadamente | Tomar pagamento oculto por reportagem editorial independente |
 
-**Armadilha central dos arts. 9º, 11 e 12:** o Código admite tratamento particular de *teasers*, afasta propaganda político-partidária de seu objeto e inclui publicidade governamental em seu âmbito nos termos do art. 12. Essas três classificações **não são equivalentes**. A exclusão de propaganda partidária não retira, por analogia, a publicidade institucional de órgãos públicos do alcance do Código.
+**Armadilha central dos arts. 9º, 11 e 12:** o *teaser* cria expectativa e, pelo art. 9º, § 2º, pode omitir quem anuncia ou qual produto ou serviço anuncia. Isso não é licença para disfarçar publicidade como reportagem independente. Já o art. 11 trata de propaganda política e político-partidária, que fica fora do Código; a publicidade governamental segue a regra distinta do art. 12, ressalvada proibição legal.
 
 **Identificação no art. 28 × verdade no art. 27:** identificar corretamente o patrocínio de um anúncio não o torna verdadeiro; apresentar dados verdadeiros não dispensa identificação quando ela é exigida. São deveres cumuláveis com objetos distintos.
 
@@ -97,7 +97,7 @@ A [orientação da Secretaria de Comunicação Social sobre identificação de c
 
 **Caso de prova:** um influenciador publica vídeo pago em formato semelhante a reportagem e só informa o vínculo comercial após vários cliques. O problema inclui **identificação**; verificar a verdade das afirmações é uma segunda questão. O fato de o conteúdo ser verdadeiro não elimina a obrigação de distinguir sua natureza publicitária.
 
-**Transparência de patrocínio × transparência da fonte:** identificar anunciante e vínculo comercial não equivale a informar a origem de todos os dados apresentados. São controles complementares. **Sinalização de uso de IA:** pode envolver deveres e boas práticas específicos, mas o simples aviso de que uma imagem é sintética não torna automaticamente lícito ou ético induzir o público a crer em evento inexistente.
+**Transparência de patrocínio × transparência da fonte:** identificar anunciante e vínculo comercial não equivale a informar a origem de todos os dados apresentados. São controles complementares. **Sinalização de uso de inteligência artificial (IA):** pode envolver deveres e boas práticas específicos, mas o simples aviso de que uma imagem é sintética não torna automaticamente lícito ou ético induzir o público a crer em evento inexistente.
 
 ## Jornalismo: critérios próprios que não se transferem mecanicamente
 

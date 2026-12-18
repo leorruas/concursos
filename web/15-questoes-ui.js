@@ -721,10 +721,13 @@ function questionStatement(el,q){
   box.className='qs-case';context.className='qs-case-text';lead.className='qs-case-lead';statement.className='qs-case-statement';
   box.append(context,lead,statement);el.replaceChildren(box);
  }else el.textContent=q.statement;
- if(q.format!=='reference'||!q.officialSource)return;
  const source=q.officialSource;
+ if(!source||(q.format!=='reference'&&!(q.format==='CE'&&source.presentation==='source-pdf'&&loggedIn)))return;
+ let pdf;
+ try{pdf=new URL(source.url);}catch{return;}
+ if(pdf.protocol!=='https:')return;
  const link=elem('a','Abrir caderno no item '+source.numero+' (PDF)');
- link.href=source.url;
+ link.href=pdf.href;
  link.target='_blank';
  link.rel='noopener noreferrer';
  el.replaceChildren(link,document.createTextNode(' e julgar o enunciado. O PDF abre em outra aba.'));

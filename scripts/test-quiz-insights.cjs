@@ -325,9 +325,10 @@ const mockElement=(tag,text='')=>({
 });
 const startRender=quizSource.indexOf('function questionStatement(');
 const endRender=quizSource.indexOf('function render(){',startRender);
-const statementRenderer=vm.runInNewContext('('+quizSource.slice(startRender,endRender).trim()+')',{
- elem:mockElement,document:{createTextNode:text=>text}
+const makeRenderer=loggedIn=>vm.runInNewContext('('+quizSource.slice(startRender,endRender).trim()+')',{
+ URL,loggedIn,elem:mockElement,document:{createTextNode:text=>text}
 });
+const statementRenderer=makeRenderer(true);
 const card=mockElement('p');
 statementRenderer(card,linkedOfficials.find(q=>q.format==='reference'));
 assert.equal(card.children[0].href,linkedOfficials[0].officialSource.url);
@@ -337,6 +338,14 @@ const directOfficial={...linkedOfficials[0],format:'CE',statement:'Enunciado ofi
 statementRenderer(card,directOfficial);
 assert.equal(card.textContent,directOfficial.statement);
 assert.equal(card.children.length,0,'item oficial direto não exige abrir o PDF');
+const pdfOfficial={...directOfficial,officialSource:{...directOfficial.officialSource,presentation:'source-pdf'}};
+statementRenderer(card,pdfOfficial);
+assert.equal(card.children[0].href,pdfOfficial.officialSource.url,'o item C/E com localizador abre o caderno quando logado');
+assert.ok(!card.children.some(child=>child.href===pdfOfficial.officialSource.gabarito),'gabarito não aparece antes da resposta');
+makeRenderer(false)(card,pdfOfficial);
+assert.equal(card.children.length,0,'o localizador do piloto não aparece sem sessão');
+statementRenderer(card,{...pdfOfficial,officialSource:{...pdfOfficial.officialSource,url:'http://example.test/prova.pdf'}});
+assert.equal(card.children.length,0,'não exibe localizador que não seja HTTPS');
 statementRenderer(card,camaraPool.find(q=>q.origin==='inedita'));
 assert.ok(card.textContent.trim());
 assert.notEqual(card.textContent,linkedOfficials[0].statement);

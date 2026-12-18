@@ -32,7 +32,7 @@ A [[3 - Materias/Estado e Democracia/02 - democracia representacao e accountabil
 
 **Mandato imperativo × disciplina de bancada:** instrução juridicamente vinculante dada por mandantes é conceito diferente de **orientação ou disciplina partidária** numa votação. Uma bancada pode exigir posicionamento programático sob regras partidárias, mas isso não converte automaticamente o mandato parlamentar em mandato imperativo de cada eleitor, nem autoriza ignorar as condições constitucionais de perda do cargo.
 
-**Mandato livre × cheque em branco:** a autonomia decisória evita redução de toda atividade legislativa à soma de instruções imediatas, mas não elimina **represtação de contas, opinião pública, revisão de preferências, eleições competitivas e controle jurídico**. A tensão entre independência e responsividade acompanha praticamente toda teoria da representação.
+**Mandato livre × cheque em branco:** a autonomia decisória evita redução de toda atividade legislativa à soma de instruções imediatas, mas não elimina **prestação de contas, crítica pública, julgamento eleitoral e controle jurídico**. A tensão entre independência e responsividade acompanha praticamente toda teoria da representação.
 
 ## Edmund Burke: representante fiduciário e julgamento próprio
 
@@ -54,7 +54,7 @@ Em seu **discurso aos eleitores de Bristol (1774)**, **Edmund Burke** apresenta 
 
 **Fiduciário não significa “representante sem responsabilidade”**. Mesmo que não exista instrução vinculante a cada voto, o representante pode ser criticado, não reeleito e responsabilizado nos casos legais. **Delegado não significa burocrata do Executivo:** trata-se de um modelo de comportamento do representante **em relação aos representados**.
 
-**Fonte:** [Stanford Encyclopedia of Philosophy, *Political Representation*, seção “Delegate vs. Trustee”](https://plato.stanford.edu/entries/political-representation/).
+**Fonte primária:** [Edmund Burke, discurso aos eleitores de Bristol (1774)](https://press-pubs.uchicago.edu/founders/documents/v1ch13s7.html). Para o contraste entre delegado e fiduciário, ver a [*Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/political-representation/).
 
 ## Hanna Pitkin: quatro perspectivas de representação
 
@@ -204,9 +204,9 @@ A teoria **principal-agente** investiga a relação em que um **principal** conf
 
 **Art. 53:** deputados e senadores são **invioláveis, civil e penalmente, por opiniões, palavras e votos**, nos termos da Constituição e de sua interpretação jurídica. Essa **imunidade material** protege função representativa, mas **não equivale a impunidade geral por todo e qualquer ato desvinculado do exercício do mandato**.
 
-**Art. 55:** enumera hipóteses de perda do mandato parlamentar e distingue procedimentos e competências conforme o inciso. **Art. 56:** prevê situações em que deputado ou senador **não perde o mandato** apesar de afastamento ou investidura em funções indicadas. **Licenciamento ou convocação de suplente, quando permitido, não equivale automaticamente à cassação do mandato.**
+**Art. 55:** enumera hipóteses de perda do mandato parlamentar e distingue procedimentos e competências conforme o inciso. **Art. 56:** prevê situações em que deputado ou senador **não perde o mandato** apesar de afastamento ou investidura em funções indicadas. **Convocar o suplente não prova que houve cassação.** O art. 56, § 1º, prevê convocação por vaga, por investidura em função indicada no artigo ou por licença superior a 120 dias. Nos dois últimos casos, o titular pode conservar o mandato apesar de temporariamente não exercer a função parlamentar. O primeiro caso é diferente: há vaga, mas sua causa também não precisa ser cassação.
 
-| Dispositivo | Núcleo | Melhor distractor |
+| Dispositivo | Núcleo | Confusão comum |
 | :--- | :--- | :--- |
 | **1º, parágrafo único** | Soberania popular exercida por representantes ou diretamente, conforme regras | Eleição exclui participação direta |
 | **44** | Congresso bicameral e legislatura de quatro anos | Afirmar que todo senador tem mandato de quatro anos |
@@ -216,7 +216,7 @@ A teoria **principal-agente** investiga a relação em que um **principal** conf
 | **55** | Hipóteses e procedimentos de perda de mandato | Tratar derrota política ordinária como cassação automática |
 | **56** | Afastamentos e investiduras sem perda automática | Tratar toda licença como vacância definitiva |
 
-**Fontes primárias:** [Constituição atualizada no portal da Câmara](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html); [TSE, Constituição e notas jurisprudenciais](https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil). A Câmara informa **atualização até a EC nº 141/2026** em seu portal; a interpretação de detalhes legais deve ser contextualizada em relação a essa versão.
+**Fontes primárias:** [Constituição atualizada no portal da Câmara](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html); [TSE, Constituição e notas jurisprudenciais](https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil). Para conferir os dispositivos, use a redação constitucional vigente na data de corte da prova.
 
 ## Fidelidade partidária e liberdade de voto: duas coisas diferentes
 

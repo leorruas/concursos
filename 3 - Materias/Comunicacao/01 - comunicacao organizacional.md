@@ -48,7 +48,7 @@ Edgar Schein é a principal referência teórica em concursos para o estudo da *
 > [!IMPORTANT]
 > **Heurística de Prova (Schein - Descompasso Discurso vs. Prática)**:
 > - Valores declarados **podem divergir abertamente** dos pressupostos básicos. Uma empresa pode ter em seu mural formal o valor da "colaboração" (Nível 2), mas operar sob o pressuposto básico tácito de que "quem discorda do chefe é punido" (Nível 3).
-> - A existência de contradições não anula a cultura; ela apenas revela que a cultura real é governada pelos pressupostos básicos, e não pelos discursos formais.
+> - A contradição é uma pista, não uma prova automática do pressuposto. Se discordar da chefia é repetidamente punido e o grupo passa a tratar o silêncio como a única conduta segura, esse padrão sustenta a hipótese de um pressuposto compartilhado. Um episódio isolado pode ter outra explicação.
 
 ---
 

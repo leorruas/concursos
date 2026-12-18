@@ -51,7 +51,7 @@ A forma de apropriar o consumo depende de que tipo de ativo é.
 
 Os termos que decidem o cálculo:
 
-- **Valor depreciável** = valor do ativo menos o **valor residual** (quanto a entidade espera obter pela venda no fim da vida útil).
+- **Valor depreciável** = valor contábil bruto do ativo menos o **valor residual** (quanto a entidade estima obter, líquido dos custos de alienação, se o bem já estivesse na idade e nas condições esperadas ao fim da vida útil).
 - **Vida útil** = período ou quantidade de uso que a entidade espera tirar do bem; pode ser diferente da vida física.
 
 No **método linear**, se nada mudar, a parcela é igual todo ano:
@@ -71,8 +71,19 @@ No **método linear**, se nada mudar, a parcela é igual todo ano:
 | Método | Como apropria | Limite |
 | :--- | :--- | :--- |
 | **Linear** | Parcela igual por período. | Não depende do volume de uso. |
-| **Saldos decrescentes** | Parcelas maiores no início. | Exige padrão de consumo compatível. |
+| **Saldos decrescentes** | Parcelas maiores no início e menores depois. | Exige padrão de consumo compatível. |
+| **Soma dos dígitos** | Divide o valor depreciável em parcelas decrescentes, ponderadas pelos anos restantes. | É uma forma de apropriação decrescente; não se somam os algarismos do preço. |
 | **Unidades produzidas** | Conforme o volume de uso. | Sem produção, o encargo pode ser zero. |
+
+**Exemplo: soma dos dígitos.** Um veículo de R$ 70 mil tem valor residual de R$ 10 mil e vida útil estimada de três anos. Primeiro, calcule **quanto** depreciar: R$ 70 mil − R$ 10 mil = **R$ 60 mil**. Depois, calcule **como dividir o total**: some os números dos anos, 3 + 2 + 1 = 6, e use como numerador os anos restantes, incluindo o ano corrente.
+
+| Ano de uso | Fração dos R$ 60 mil | Depreciação no ano |
+| :--- | :--- | ---: |
+| 1º | 3/6 | R$ 30 mil |
+| 2º | 2/6 | R$ 20 mil |
+| 3º | 1/6 | R$ 10 mil |
+
+Pelo método linear, seriam **R$ 20 mil por ano**. Nos dois métodos, o total depreciado é R$ 60 mil e o valor contábil ao fim é R$ 10 mil, supondo que as estimativas não mudem e que não haja outros ajustes. A escolha depende de como o potencial de serviços é consumido; o [Manual de Contabilidade Aplicada ao Setor Público (MCASP), 11ª ed., seções 11.5.1–11.5.2, p. 232](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf#page=232) cita veículos como exemplo de consumo maior nos primeiros anos, não como uma obrigação de usar o método em todo veículo.
 
 **Revisão.** Vida útil e valor residual são revistos pelo menos ao fim de cada exercício (item 67); o método é revisto quando o padrão de consumo muda (itens 76 a 78). Mudança justificada é **mudança de estimativa**, aplicada daí em diante; não corrige erro antigo.
 

@@ -5,7 +5,7 @@ title: "Lei nº 12.232/2010: objeto, agências e contratação de publicidade"
 type: "conceito"
 status: "ativo"
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 # Lei nº 12.232/2010: objeto, agências e contratação de publicidade
@@ -130,6 +130,12 @@ A **Lei nº 14.356, de 31 de maio de 2022**, acrescentou os arts. **20-A e 20-B*
 **Fronteira especial do 20-B:** imprensa é categoria **mais específica pelo intermediário profissional**; relações públicas trabalha **padrões de relacionamento e fluxos** em escopo amplo. A proximidade entre ambos não autoriza usá-los como sinônimos nem considerá-los automaticamente atividades complementares dentro do contrato de publicidade do art. 2º.
 
 **Exemplo operacional da Câmara:** uma equipe mantém o portal, prepara um vídeo de serviço e o publica no perfil institucional. Se o órgão contratar essa manutenção e produção de conteúdo, o enquadramento pode ser o do art. 20-A, § 1º; o § 3º também admite trabalho interno por servidores. Agora, se a Câmara pagar à plataforma para ampliar a veiculação do mesmo vídeo, a compra desse espaço é publicidade: aplica-se a ressalva do art. 20-A, § 2º, que remete ao art. 2º, caput. A peça e o canal podem ser os mesmos. O que muda é **o serviço contratado**, de produzir e manter conteúdo para comprar mídia.
+
+## Art. 21: previsão orçamentária da publicidade pública
+
+Além de definir como se contrata, a [Lei nº 12.232/2010, art. 21](https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.html) determina que as dotações para **publicidade institucional** e **publicidade de utilidade pública** sejam discriminadas em **categorias de programação específicas**, tanto no **projeto de lei orçamentária anual** quanto na **lei orçamentária anual** aprovada.
+
+**Contratar e prever no orçamento são perguntas diferentes.** Se um órgão produz e veicula internamente uma campanha de utilidade pública, a ausência de agência contratada não dispensa a identificação das dotações que financiam essa despesa. O art. 21 alcança expressamente a publicidade produzida **ou** veiculada por órgão ou entidade integrante da Administração. Ele trata da previsão da despesa, não de obrigar a contratação externa.
 
 ## Lei nº 14.133/2021 e remissões à Lei nº 8.666/1993: leitura cautelosa
 

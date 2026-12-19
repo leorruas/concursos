@@ -80,6 +80,8 @@ async function carregarTodosOsArtigos() {
             articleSlug: item.articleSlug,
             articleSlugAliases: item.articleSlugAliases || [],
             articleAliases: item.articleAliases || [],
+            articleRedirectTo: item.articleRedirectTo,
+            articleRedirectSections: item.articleRedirectSections,
             sourcePath: item.sourcePath,
                 categoria: item.categoria
             };
@@ -94,6 +96,7 @@ async function carregarTodosOsArtigos() {
 
     todasAsPastas = {};
     todosOsArtigos.forEach(artigo => {
+        if (artigo.articleRedirectTo) return;
         if (!todasAsPastas[artigo.categoria]) {
             todasAsPastas[artigo.categoria] = [];
         }
@@ -189,7 +192,7 @@ function obterArtigosDaMateria(categoria) {
 
     const porCaminho = new Map(todosOsArtigos.map(artigo => [artigo.sourcePath, artigo]));
     const caminhos = [materia.hubSourcePath, ...materia.articleSourcePaths];
-    return [...new Set(caminhos)].map(caminho => porCaminho.get(caminho)).filter(Boolean);
+    return [...new Set(caminhos)].map(caminho => porCaminho.get(caminho)).filter(artigo => artigo && !artigo.articleRedirectTo);
 }
 
 function obterBlueprintDaMateria(categoria) {

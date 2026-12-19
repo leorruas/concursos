@@ -82,6 +82,12 @@ function filtrarMarkdownPorConcurso(markdown, concursoId) {
 }
 
 async function abrirArtigo(artigo, atualizarRota = true, secao = "", origem = "") {
+    // Também cobre a chamada direta dos wikilinks, além da rota por hash.
+    const redirecionamento = artigo.articleRedirectTo && resolverRedirecionamentoArtigo(todosOsArtigos, artigo, secao);
+    if (redirecionamento) {
+        artigo = redirecionamento.artigo;
+        secao = redirecionamento.secao;
+    }
     if (window.CONCURSOS_MOSTRAR_TRANSICAO) {
         window.CONCURSOS_MOSTRAR_TRANSICAO();
         await new Promise(resolve => requestAnimationFrame(resolve));
@@ -92,8 +98,10 @@ async function abrirArtigo(artigo, atualizarRota = true, secao = "", origem = ""
         .some(item => item.sourcePath === artigo.sourcePath) ? origem : (obterProgramaSelecionado() ? "" : artigo.categoria);
     atualizarDestinoIndiceTopo(categoriaOrigem);
     const rotaDestino = rotaDoArtigo(artigo, secao, categoriaOrigem);
-    if (atualizarRota && window.location.hash !== rotaDestino) {
-        history.pushState({ artigo: artigo.titulo, categoria: artigo.categoria, secao }, "", rotaDestino);
+    if ((atualizarRota || redirecionamento) && window.location.hash !== rotaDestino) {
+        const state = { artigo: artigo.titulo, categoria: artigo.categoria, secao };
+        if (atualizarRota) history.pushState(state, "", rotaDestino);
+        else history.replaceState(state, "", rotaDestino);
     }
 
     document.getElementById("glossario-pagina")?.classList.add("escondido");

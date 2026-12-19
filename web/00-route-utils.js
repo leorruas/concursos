@@ -79,6 +79,20 @@
         return artigos.find(a => lower(a.categoria)===lower(rota.categoria) && lower(a.titulo)===lower(rota.titulo)) ||
             artigos.find(a => (a.articleAliases||[]).some(p => lower(p.split('/')[1])===lower(rota.categoria) && lower(p.split('/').at(-1).replace(/\.md$/, ""))===lower(rota.titulo)));
     }
+    function resolverRedirecionamentoArtigo(artigos, artigo, secao = "") {
+        if (!artigo?.articleRedirectTo) return null;
+        const destino = artigos.find(a => a.articleId === artigo.articleRedirectTo);
+        if (!destino || destino === artigo || destino.articleRedirectTo) return null;
+        const anchor = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+            .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+        const mapa = artigo.articleRedirectSections;
+        if (!mapa || typeof mapa !== "object" || Array.isArray(mapa)) return null;
+        const chave = anchor(secao);
+        const pair = secao ? Object.entries(mapa).find(([origem]) => origem && anchor(origem) === chave) : null;
+        const secaoDestino = secao ? pair?.[1] : (Object.hasOwn(mapa, "") ? mapa[""] : undefined);
+        return typeof secaoDestino === "string" && secaoDestino.trim() ? { artigo: destino, secao: secaoDestino } : null;
+    }
+    global.resolverRedirecionamentoArtigo = resolverRedirecionamentoArtigo;
     global.resolverArtigoRota = resolverArtigoRota;
     global.construirRotaArtigoId = construirRotaArtigoId;
     global.construirRotaGlossario = construirRotaGlossario;

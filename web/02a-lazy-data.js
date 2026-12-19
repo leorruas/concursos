@@ -44,6 +44,8 @@ carregarTodosOsArtigos = async function carregarTodosOsArtigosLeve() {
             articleSlug: item.articleSlug,
             articleSlugAliases: item.articleSlugAliases || [],
             articleAliases: item.articleAliases || [],
+            articleRedirectTo: item.articleRedirectTo,
+            articleRedirectSections: item.articleRedirectSections,
             sourcePath: item.sourcePath,
             path: item.path,
             categoria: item.categoria
@@ -52,6 +54,7 @@ carregarTodosOsArtigos = async function carregarTodosOsArtigosLeve() {
 
     todasAsPastas = {};
     todosOsArtigos.forEach((artigo) => {
+        if (artigo.articleRedirectTo) return;
         if (!todasAsPastas[artigo.categoria]) todasAsPastas[artigo.categoria] = [];
         todasAsPastas[artigo.categoria].push(artigo);
     });

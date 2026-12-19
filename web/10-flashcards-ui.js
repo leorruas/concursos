@@ -17,7 +17,7 @@
     }
     function chapterTrack(exam=$('exam').value,subject=$('subject').value) {return catalog?.chapterTracks?.find(t=>t.examId===exam&&t.subjectId===subject)||null;}
     function subjectLabel(exam,subject) {return chapterTrack(exam,subject)?.subjectLabel||catalog.subjects.find(s=>s.id===subject)?.title||subject;}
-    function selectedChapterIds(track=chapterTrack(),through=Number($('chapter-through')?.value)) {return track?track.chapters.filter(c=>c.sequence<=through).map(c=>c.articleId):null;}
+    function selectedChapterIds(track=chapterTrack(),through=Number($('chapter-through')?.value)) {return track?[...new Set(track.chapters.filter(c=>c.sequence<=through).flatMap(c=>[c.articleId,...(c.legacyArticleIds||[])]))]:null;}
     function updateChapterFilter(restore=false) {
         const track=chapterTrack(), root=$('chapter-filter');show('chapter-filter',!!track);
         if(!track){root.dataset.track='';return;}

@@ -456,6 +456,7 @@ function filtrarArtigos(termoBusca) {
     const permitidos = obterCaminhosPermitidosBusca();
     const ranqueados = indiceBuscaArtigos
         .filter(entrada => !permitidos || permitidos.has(entrada.artigo.sourcePath))
+        .filter(entrada => !entrada.artigo.articleRedirectTo)
         .map(entrada => {
             const score = pontuarEntradaBusca(entrada, consultaNormalizada, termos);
             const diagnostico = modoDebugBuscaAtivo() && typeof detalharPontuacaoEntradaBusca === "function"

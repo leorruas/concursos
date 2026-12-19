@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { articleMetadata, validateIdentities, resolveCatalog } from './article-identity.js';
+import { articleMetadata, validateArticleRedirects, validateIdentities, resolveCatalog } from './article-identity.js';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -225,7 +225,7 @@ function criarRegistroIndice(relPath, conteudo) {
 
   // Avanços são publicados para navegação/desempenho, mas a busca teórica já os
   // exclui. Não carregar seu corpo no índice evita bytes que nunca pontuariam.
-  if (fileName === 'avancos.md') {
+  if (fileName === 'avancos.md' || tipo === 'article-redirect') {
     return { sourcePath: relPath, tipo, secoes: [] };
   }
 
@@ -283,6 +283,7 @@ const manifesto = arquivosPublicos.map((relPath) => {
 });
 
 validateIdentities(manifesto);
+validateArticleRedirects(manifesto, source=>conteudosPorPath.get(source));
 for(const item of manifesto)if(item.sourcePath.startsWith('3 - Materias/')&&!item.sourcePath.endsWith('/Avancos.md')&&(!item.articleId||!item.articleSlug))throw Error('Nota canônica sem identidade ou slug: '+item.sourcePath);
 manifesto.sort((a, b) => a.sourcePath.localeCompare(b.sourcePath, 'pt-BR', { numeric: true }));
 

@@ -201,7 +201,8 @@ function quizChapterIds(catalog,contestId,subjectId){
  const exam=catalog?.contests?.find(c=>c.concursoId===contestId);
  const subject=exam?.subjects?.find(s=>s.subjectId===subjectId);
  return Array.isArray(subject?.articleIds)
-  ?[...new Set(subject.articleIds.filter(id=>typeof id==='string'&&id.trim()))]:[];
+  ?[...new Set(subject.articleIds.filter(id=>typeof id==='string'&&id.trim())
+   .map(id=>typeof manifest==='undefined'?id:manifest.get(id)?.articleRedirectTo||id))]:[];
 }
 function updateChapterDisplay(){
  const chapter=$('qs-capitulo'),value=Number(chapter.value);
@@ -225,7 +226,9 @@ function updateUnits(){
  const subjectId=$('qs-materia').value,examId=contest()?.id;
  const related=available().filter(q=>q.subjectId===subjectId);
  chapterIds=quizChapterIds(chapterCatalog,examId,subjectId);
+ const legacy=[...manifest.values()].filter(a=>a.articleRedirectTo);
  const known=new Set(chapterIds);
+ for(const a of legacy)if(known.has(a.articleRedirectTo))known.add(a.articleId);
  unmappedChapterQuestions=related.filter(q=>!known.has(q.articleId)).length;
  const max=chapterIds.length;
  const select=$('qs-unidade');
@@ -233,6 +236,7 @@ function updateUnits(){
  singleSubjectRanges.clear();
  for(let n=1;n<=max;n++){
   const ids=new Set(chapterIds.slice(0,n));
+  for(const a of legacy)if(ids.has(a.articleRedirectTo))ids.add(a.articleId);
   const option=elem('option',String(n));option.value='capitulo:'+n;select.append(option);
   singleSubjectRanges.set(option.value,{field:'articleId',ids,unitId:null});
  }
@@ -1486,16 +1490,18 @@ function offerChapterBatch() {
  if (params.has('depois')||!articleId) return;
  const exam = params.get('concurso');
  if (!data.contests.some(c => c.id === exam) || exam === 'dataprev-2026') { status('Concurso do capítulo indisponível.'); return; }
+ const canonicalId=manifest.get(articleId)?.articleRedirectTo||articleId;
+ const compatibleIds=new Set([canonicalId,...[...manifest.values()].filter(a=>a.articleRedirectTo===canonicalId).map(a=>a.articleId)]);
  $('qs-concurso').value = exam;
  let ids = [];
  for (const pool of ['geral', 'aprendizagem']) {
   const poolSelect = $('qs-pool');
   if ([...poolSelect.options].some(o => o.value === pool && !o.disabled)) poolSelect.value = pool;
-  ids = available().filter(q => q.articleId === articleId && !q.annulled).map(q => q.id);
+  ids = available().filter(q => compatibleIds.has(q.articleId) && !q.annulled).map(q => q.id);
   if (ids.length) break;
  }
  updateSubjects();
- const m = manifest.get(articleId), name = m?.tituloExibicao || m?.titulo || 'este capítulo';
+ const m = manifest.get(canonicalId), name = m?.tituloExibicao || m?.titulo || 'este capítulo';
  if (!ids.length) {
   status(privateOrigin && !loggedIn && exam === 'cgu-2026'
    ? 'Entre com GitHub para abrir as questões deste capítulo da CGU.'

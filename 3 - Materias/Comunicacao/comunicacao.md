@@ -68,8 +68,6 @@ A trilha TC-001 a TC-024 possui notas editoriais vinculadas à Câmara, incluind
 - [[3 - Materias/Comunicacao/51 - gestao do clima pela comunicacao alcance limites e avaliacao|51. Gestão do clima pela comunicação: alcance e limites]]: CAM-CO-005, percepção de justiça, voz, segurança psicológica, avaliação e itens C/E.
 - [[3 - Materias/Comunicacao/52 - comunicacao institucional finalidade funcoes e publicos|52. Comunicação institucional: finalidade, funções e públicos]]: CAM-CO-006, Kunsch, Relações Públicas, públicos e C/E.
 - [[3 - Materias/Comunicacao/53 - identidade imagem e reputacao organizacional conceitos autores e fronteiras|53. Identidade, imagem e reputação organizacional]]: CAM-CO-007, Albert/Whetten, Brown e coautores, Hatch/Schultz, Fombrun, RQ e itens C/E.
-- [[3 - Materias/Comunicacao/54 - riscos prevencao e diagnostico de crises de comunicacao|54. Riscos, prevenção e diagnóstico de crises]]: CAM-CO-008, issues management, Fink e Coombs.
-- [[3 - Materias/Comunicacao/55 - resposta a crise estrategias canais e avaliacao|55. Resposta a crises: estratégias, canais e avaliação]]: CAM-CO-009, SCCT, CERC, públicos e itens C/E.
 - [[3 - Materias/Comunicacao/56 - dimensoes e escopo da comunicacao organizacional kunsch|56. Comunicação organizacional: escopo e dimensões de Kunsch]]: CAM-CO-010, quatro dimensões (2014), três (2012), categorias vizinhas e C/E.
 - [[3 - Materias/Comunicacao/57 - comunicacao integrada modalidades articulacao e governanca|57. Comunicação integrada: modalidades e governança]]: CAM-CO-011, composto de Kunsch, finalidade, integração, meios e C/E.
 - [[3 - Materias/Comunicacao/58 - fluxos da comunicacao organizacional direcao hierarquia e transversalidade|58. Fluxos: direção, hierarquia e transversalidade]]: CAM-CO-012, Curvello, quatro fluxos, Fayol e diferenças entre direção, rede e canal.
@@ -171,7 +169,7 @@ A trilha TC-001 a TC-024 possui notas editoriais vinculadas à Câmara, incluind
 
 ## Comunicação Digital, Crise e Assessoria
 - [[3 - Materias/Comunicacao/06 - comunicacao digital|06 • Comunicação digital]]
-- [[3 - Materias/Comunicacao/07 - gestao de crises|07 • Gestão de crises]]
+- [[3 - Materias/Comunicacao/07 - gestao de crises|07 • Gestão de crises]]: CAM-CO-008 e CAM-CO-009, prevenção, Fink, SCCT, CERC, públicos e avaliação.
 - [[3 - Materias/Comunicacao/08 - assessoria de imprensa|08 • Assessoria de imprensa]]
 - [[3 - Materias/Comunicacao/11 - etica em comunicacao|11 • Ética em comunicação]]
 

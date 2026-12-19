@@ -789,7 +789,8 @@
   const known={'direito-constitucional':'Direito Constitucional','direito-administrativo':'Direito Administrativo',
    'administracao-publica':'Administração Pública','orcamento-publico':'Orçamento Público',
    'portugues':'Língua Portuguesa','ingles':'Língua Inglesa','comunicacao':'Comunicação Social',
-   'informatica':'Tecnologia da Informação','etica-publica':'Ética Pública'};
+   'informatica':'Tecnologia da Informação','etica-publica':'Ética Pública',
+   'estado-democracia':weeklyData.concursoId==='camara-2026'?'Ciência Política':'Estado e democracia'};
   const matters=[...matterTotals].sort((a,b)=>b[1].total-a[1].total||a[0].localeCompare(b[0],'pt-BR'));
   if(matters.length){
    const matterRow=(name,v)=>[name,v.total,v.correct,weeklyAccuracy(v),v.incorrect,v.blank,v.retests];

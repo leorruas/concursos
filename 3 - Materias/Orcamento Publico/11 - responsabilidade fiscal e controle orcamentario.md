@@ -127,6 +127,16 @@ A LRF estabelece requisitos além dos limites de pessoal:
 **Despesa obrigatória de caráter continuado** não é qualquer gasto que dure mais de um ano: a definição do art. 17 exige despesa **corrente**, criada por lei, medida provisória ou ato normativo, com obrigação de execução por período superior a dois exercícios. **Despesa de capital**, como investimento em obra, é outra classificação, ligada à natureza do gasto. Uma obra que se estenda por três anos não se torna despesa obrigatória continuada apenas por sua duração.
 
 
+### O que conta como renúncia de receita
+
+Imagine que uma lei dispense um imposto só para um grupo de contribuintes ou perdoe tributos já devidos. Nos dois casos, o poder público abre mão de receita, mas por mecanismos diferentes.
+
+- **Anistia:** perdoa penalidades por infrações tributárias, como uma multa. **Remissão:** extingue, total ou parcialmente, um crédito tributário já existente. **Isenção em caráter não geral:** dispensa o tributo para beneficiários que se enquadram em condições específicas.
+- **Subsídio e crédito presumido:** também aparecem na lista legal. No caso do crédito presumido, a lei atribui um crédito calculado por um critério próprio, reduzindo o tributo a pagar.
+- **Redução seletiva:** baixar a alíquota ou reduzir a base de cálculo pode ser renúncia quando a medida reduz tributos ou contribuições de forma diferenciada. A lei também alcança outros benefícios com tratamento diferenciado: a lista não é fechada.
+
+Exemplo: se uma lei perdoa a multa por atraso de um grupo, pense em **anistia**. Se perdoa o valor do próprio imposto já devido, pense em **remissão**. Uma queda de arrecadação porque as vendas caíram não é renúncia: não houve concessão de benefício. As **formas** estão no § 1º; as **condições para conceder, ampliar ou prorrogar** estão no caput e nos incisos. [Lei de Responsabilidade Fiscal, art. 14](https://legis.senado.gov.br/norma/572856/publicacao/34621009).
+
 ### Benefícios tributários para pessoas jurídicas: LRF art. 14-A (LC nº 224/2025)
 
 Desde **1º de janeiro de 2026**, o **art. 14-A da LRF**, incluído pela Lei Complementar nº 224/2025, exige documentos adicionais para uma **proposta de lei** que conceda, amplie ou prorrogue benefício **tributário** com redução de receita quando o beneficiário for uma **pessoa jurídica**, como uma empresa. É necessário informar **quantos beneficiários se estimam**, estabelecer prazo de vigência **em regra de até cinco anos**, definir **metas mensuráveis** de desempenho econômico, social e ambiental, indicar o efeito esperado sobre desigualdades regionais quando aplicável e prever como os resultados serão acompanhados e divulgados. **Art. 14** disciplina a renúncia de receita em geral; **art. 14-A** acrescenta exigências específicas à proposição legislativa dirigida a pessoas jurídicas. O atendimento ao art. 14-A não substitui o exame das condições gerais pertinentes.

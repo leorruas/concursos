@@ -19,6 +19,7 @@ let cguCatalogLoaded=false;
 let data=null,session=null,loggedIn=false,manifest=new Map(),chapterCatalog=null,shownAt=null;
 let seenByContest=new Map(), retestsByContest=new Map(), reviewQueueLoaded=new Set(), suggestionRequest=0;
 let reservedQuestionIds=new Set();
+let afterStudyCardBatch=null,afterStudyCardRequest=null;
 // practiceStatus 'retirada-escopo-cgu': item segue no banco (ID, enunciado e histórico intactos), mas sai do treino, reteste, bateria e simulado.
 const assessmentAvailabilityCache=new Map(),assessmentAvailabilityRequests=new Map();
 const singleSubjectRanges=new Map();
@@ -348,10 +349,90 @@ function sharedCasePracticeIds(pool,seen){
  }
  return [...cases.values()].find(ids=>ids.length>=2&&ids.every(id=>!seen.has(id)))||[];
 }
+function canShowAfterStudyCard(){
+ return privateOrigin&&loggedIn&&contest()?.id==='camara-2026'&&!afterStudyCardBatch?.unauthorized;
+}
+function afterStudySession(exam,day){
+ return storeRead().find(s=>s.concursoId===exam&&s.afterStudyDay===day);
+}
+function validAfterStudyQuestion(exam,id){
+ const q=data?.map.get(id);
+ return q?.concursoId===exam&&q.format==='CE'&&!q.annulled&&!reservedQuestionIds.has(id)&&
+  !['supplemental-post-edital','retirada-escopo-cgu','reservada-simulado-cgu'].includes(q.practiceStatus);
+}
+function hasSuggestions(){
+ return Array.from($('qs-suggestion-list').children).some(child=>!child.hidden);
+}
+function renderAfterStudyCard(){
+ const card=$('qs-after-study-card');
+ if(!canShowAfterStudyCard()){card.hidden=true;card.disabled=true;card.onclick=null;return;}
+ const exam='camara-2026',day=studyDay(Date.now()),existing=afterStudySession(exam,day),
+  state=afterStudyCardBatch?.day===day?afterStudyCardBatch:null;
+ const ids=existing?.ids??state?.ids??[];
+ const localAnswered=questionsAnsweredOn(exam,day);
+ const count=existing?(existing.finishedAt?existing.answers.length:existing.ids.length-existing.answers.length)
+  :ids.filter(id=>!localAnswered.has(id)).length;
+ const availableIds=Boolean(ids.length)&&ids.every(id=>validAfterStudyQuestion(exam,id));
+ const canOpen=Boolean(existing)||(availableIds&&count>0);
+ const description=existing?.finishedAt?'Bateria concluída. Consulte suas respostas.'
+  :existing?'Continue de onde parou. Correção ao final.'
+  :canOpen?'Revisão de conteúdos já estudados há mais tempo sem treino. Correção ao final.'
+  :availableIds?'As questões desta bateria já foram respondidas hoje.'
+  :ids.length?'A bateria de hoje está indisponível no catálogo atual.'
+  :state?.failed?'Não foi possível consultar a bateria de hoje. Tente recarregar a página.'
+  :'A bateria de hoje ainda não está pronta';
+ const action=existing?.finishedAt?'Rever respostas':existing?'Continuar bateria':canOpen?'Começar bateria':'';
+ card.hidden=false;card.disabled=!canOpen;
+ card.setAttribute('aria-label','Depois de estudar'+(action?' · '+action:''));
+ for(const [id,value] of [
+  ['qs-after-study-count',canOpen?(count+' '+(count===1?'questão':'questões')):''],
+  ['qs-after-study-reason',description],
+  ['qs-after-study-action',action]
+ ]){
+  const element=$(id);
+  if(element.textContent!==value)element.textContent=value;
+  element.hidden=!value;
+ }
+ card.onclick=canOpen?()=>{
+  if(!canShowAfterStudyCard()||day!==studyDay(Date.now()))return;
+  const params=new URLSearchParams({concurso:exam,depois:day,questoes:ids.join(',')});
+  // Change the address only after the shared flow actually opens/continues the session.
+  offerAfterStudyBatch(params,false,true);
+  if(session?.concursoId===exam&&session.afterStudyDay===day)
+   history.replaceState(null,'',location.pathname+location.search+'#'+params.toString().replace(/%2C/gi,','));
+ }:null;
+}
+async function refreshAfterStudyCard(){
+ if(!canShowAfterStudyCard()||afterStudyCardRequest||document.hidden)return;
+ const day=studyDay(Date.now()),now=Date.now();
+ if(afterStudyCardBatch?.day===day&&now-afterStudyCardBatch.checkedAt<60000)return;
+ const request={day};afterStudyCardRequest=request;
+ try{
+  const response=await fetch('/v1/study/after-study-batch?concurso=camara-2026',{
+   cache:'no-store',credentials:'same-origin'
+  });
+  if(response.status===401||response.status===403){
+   afterStudyCardBatch={day,checkedAt:Date.now(),unauthorized:true};return;
+  }
+  if(!response.ok)throw Error('Bateria não disponível');
+  const payload=await response.json();
+  const ids=payload?.questionIds;
+  if(payload?.studyDay!==day||!Array.isArray(ids)||ids.length>AFTER_STUDY_MAX||
+   new Set(ids).size!==ids.length||ids.some(id=>typeof id!=='string'||!id.trim()))
+   throw Error('Bateria inválida');
+  afterStudyCardBatch={day,ids,checkedAt:Date.now()};
+ }catch{
+  afterStudyCardBatch={day,checkedAt:Date.now(),failed:true};
+ }finally{
+  if(afterStudyCardRequest===request)afterStudyCardRequest=null;
+  renderAfterStudyCard();
+  toggle('qs-suggestions',hasSuggestions());
+ }
+}
 function renderSuggestions(review,repeat,weekly,morning){
  const list=$('qs-suggestion-list'), exam=contest();
- list.replaceChildren();
- if(!exam || exam.id==='dataprev-2026'){toggle('qs-suggestions',false);return;}
+ for(const node of Array.from(list.children))if(node.id!=='qs-after-study-card')node.remove();
+ if(!exam || exam.id==='dataprev-2026'){renderAfterStudyCard();toggle('qs-suggestions',false);return;}
  const pool=available().filter(q=>!q.annulled);
  function offer(title, reason, ids, mode='aprendizagem',sessionMeta={}){
   if(!ids.length)return;
@@ -367,7 +448,8 @@ function renderSuggestions(review,repeat,weekly,morning){
    if(sessionMeta.morningReview&&session&&!session.finishedAt&&!window.confirm('Começar esta revisão e sair da bateria anterior?'))return;
    start(ids,mode,sessionMeta);
   });
-  list.append(button);
+  if(sessionMeta.morningReview)list.insertBefore(button,$('qs-after-study-card'));
+  else list.append(button);
  }
  if(morning?.ids.length&&!coachReviewLink)offer('Antes de estudar',
   'Revisão mista de conteúdos já estudados. Correção ao final.',
@@ -383,7 +465,8 @@ function renderSuggestions(review,repeat,weekly,morning){
   ' unidade(s) já estudadas; correção somente ao final.',weekly.ids,'simulado',
   {weeklyCumulative:true,weekStart:weekly.weekStart});
  offer('Diagnóstico misto','Questões distribuídas entre matérias de '+exam.nome+'.',choose(10,pool));
- toggle('qs-suggestions',list.childElementCount>0);
+ renderAfterStudyCard();
+ toggle('qs-suggestions',hasSuggestions());
 }
 // Itens de Finanças cujo cálculo é o centro e o método é periférico ao programa (edital 15.2.4, Cargo 1): tarifa em duas partes,
 // custo de abatimento, perda de bem-estar, divisão do ônus por elasticidades, equalização e projetos. Ficam no treino, fora do sorteio do simulado geral.
@@ -498,6 +581,7 @@ function camaraDivulgacaoAlreadySeen(ids,saved,exposed){
 async function updateSuggestions(){
  const request=++suggestionRequest, exam=contest()?.id;
  renderSuggestions();
+ void refreshAfterStudyCard();
  if(!loggedIn||!exam||exam==='dataprev-2026')return;
  try{
   // view=adaptive pede só as recomendações; o histórico completo fica para Meus resultados.
@@ -1376,7 +1460,7 @@ function restoreBatchAfterLogin(){
    history.replaceState(null,'',location.pathname+location.search+pending.hash);
  }catch{}
 }
-function offerAfterStudyBatch(params,resumeActive){
+function offerAfterStudyBatch(params,resumeActive,openImmediately=false){
  const exam=params.get('concurso'), day=params.get('depois');
  if(!privateOrigin||!loggedIn){status('Entre com GitHub para abrir Depois de estudar.');return;}
  if(exam!=='camara-2026'||params.has('antes')||params.has('capitulo')||!/^\d{4}-\d{2}-\d{2}$/.test(day)){
@@ -1387,13 +1471,9 @@ function offerAfterStudyBatch(params,resumeActive){
  if(!contestInfo||!ids.length||ids.length>AFTER_STUDY_MAX){
   status('Depois de estudar aceita de 1 a 50 questões.');return;
  }
- const stored=()=>storeRead().find(s=>s.concursoId===exam&&s.afterStudyDay===day);
+ const stored=()=>afterStudySession(exam,day);
  const currentItems=()=>{const answered=questionsAnsweredOn(exam,day);return ids.filter(id=>!answered.has(id));};
- const valid=id=>{
-  const q=data.map.get(id);
-  return q?.concursoId===exam&&q.format==='CE'&&!q.annulled&&!reservedQuestionIds.has(id)&&
-   !['supplemental-post-edital','retirada-escopo-cgu','reservada-simulado-cgu'].includes(q.practiceStatus);
- };
+ const valid=id=>validAfterStudyQuestion(exam,id);
  const existing=stored();
  if(!existing&&day!==studyDay(Date.now())){status('Este link de Depois de estudar não é para hoje.');return;}
  if(!existing&&!ids.every(valid)){status('A bateria Depois de estudar está indisponível no catálogo atual.');return;}
@@ -1431,7 +1511,8 @@ function offerAfterStudyBatch(params,resumeActive){
   $('qs-concurso').value=exam;updateSubjects();toggle('qs-recommended',false);
   start(fresh,'reteste',{afterStudyDay:day});
  };
- toggle('qs-recommended',true);
+ if(openImmediately)button.onclick();
+ else toggle('qs-recommended',true);
 }
 function offerRecommendedBatch(resumeActive=false) {
  const params = new URLSearchParams(location.hash.slice(1));
@@ -1598,7 +1679,17 @@ async function init(){
   });
   // Envia as respostas pendentes antes de pedir as recomendações: os dois pedidos ao mesmo tempo
   // disputavam memória no servidor, e as recomendações já consideram o que acabou de ser enviado.
-  if(loggedIn){renderSuggestions();void syncPending().finally(updateSuggestions);}
+  if(loggedIn){
+   renderSuggestions();void refreshAfterStudyCard();void syncPending().finally(updateSuggestions);
+   if(privateOrigin){
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden){renderAfterStudyCard();void refreshAfterStudyCard();}});
+    window.setInterval(()=>{
+     if(document.hidden||$('qs-config').hidden||!canShowAfterStudyCard())return;
+     const state=afterStudyCardBatch;
+     if(state?.day!==studyDay(Date.now())||!state.ids?.length){renderAfterStudyCard();void refreshAfterStudyCard();}
+    },60000);
+   }
+  }
   else updateSuggestions();
  }catch(e){status('Não foi possível abrir o banco: '+e.message);}
 }

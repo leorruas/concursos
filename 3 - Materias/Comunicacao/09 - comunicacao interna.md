@@ -5,7 +5,7 @@ title: "Comunicação interna"
 type: "conceito"
 status: "ativo"
 created: 2026-07-10
-updated: 2026-11-11
+updated: 2026-12-19
 ---
 # Comunicação interna
 
@@ -13,11 +13,19 @@ updated: 2026-11-11
 
 Comunicação interna é o conjunto de processos de informação, escuta, relacionamento e coordenação voltados aos públicos internos da organização. Ela pode apoiar alinhamento estratégico, circulação de decisões, integração entre áreas, cultura, clima e processos de mudança, mas não se reduz a campanhas motivacionais nem substitui gestão, liderança, treinamento ou condições concretas de trabalho.
 
+Imagine que um órgão avise por e-mail que o horário de atendimento mudou. O e-mail chega a todas as caixas, mas quem trabalha em outro turno continua seguindo o horário antigo e não sabe a quem perguntar. A organização fez o envio; ainda falta saber se as equipes tiveram acesso, entenderam a mudança e conseguiram aplicá-la.
+
+Vale separar três perguntas. **Finalidade:** para quê se comunica (informar, escutar, integrar equipes ou coordenar decisões)? **Público:** quem precisa receber a informação ou participar da conversa? **Resultado:** o que as pessoas compreenderam ou conseguiram fazer depois? Enviar um comunicado é uma entrega; compreender a instrução é um resultado a verificar. Uma mudança no clima é um efeito mais amplo, que não se deduz de nenhum dos dois.
+
 ## 1. Comunicação interna × endomarketing × gestão da mudança
 
 ### Comunicação interna
 
 Tem escopo amplo. Inclui fluxos informacionais formais e informais, canais, escuta, coordenação, comunicação de decisões, integração e construção de sentido dentro da organização.
+
+Na comunicação integrada de Margarida Kunsch, a comunicação organizacional abrange as relações internas e externas da organização e articula quatro modalidades: institucional, mercadológica, interna e administrativa. A comunicação interna, como área planejada, viabiliza o diálogo com os públicos internos e pode empregar técnicas institucionais ou mercadológicas sem se confundir com essas modalidades.
+
+Uma instrução de trabalho pode ser **administrativa** pela função de organizar um procedimento e, ao mesmo tempo, **dirigida ao público interno** pelo destinatário. As duas classificações respondem a perguntas diferentes: o que a mensagem faz e a quem se dirige. Isso não significa que as modalidades do modelo sejam sinônimas.
 
 ### Endomarketing
 
@@ -115,6 +123,10 @@ A FGV já cobrou que comunicação entre seções do mesmo nível segue **direç
 > [!TIP]
 > Chefia → equipe = descendente. Equipe → chefia = ascendente. Pares/setores equivalentes = horizontal/lateral. Cruzamento de áreas e níveis = transversal.
 
+Na mudança de horário, a chefia que transmite a regra usa um fluxo descendente. Quando a equipe devolve dúvidas à chefia, há fluxo ascendente. Se duas unidades de mesmo nível combinam quem atende em cada turno, há fluxo horizontal. Quando a conversa cruza tanto áreas como níveis hierárquicos, pode ser transversal. A mesma ferramenta pode servir a todos esses fluxos.
+
+Um canal aberto para sugestões, por si só, não prova escuta. Uma equipe pode conseguir enviar comentários sem receber resposta nem influenciar a decisão. Para avaliar o retorno, é preciso observar o que a organização fez com as dúvidas e propostas.
+
 ## 6. Canais e adequação
 
 Canal deve ser escolhido segundo objetivo, urgência, complexidade, necessidade de registro, interação e possibilidade de consulta futura.
@@ -132,6 +144,8 @@ Canal deve ser escolhido segundo objetivo, urgência, complexidade, necessidade 
 
 O público interno não é homogêneo. Áreas, funções, jornadas, níveis hierárquicos, locais de trabalho e grau de contato com usuários podem criar necessidades comunicacionais diferentes.
 
+Welch e Jackson propõem olhar para os públicos internos como grupos distintos, em vez de tratar todos os trabalhadores como uma audiência única. O critério não é só o vínculo formal: servidores, gestores, estagiários e terceirizados podem integrar o público interno conforme sua relação com a organização e a informação de que precisam para atuar.
+
 Em empresas de serviços, uma distinção frequente é:
 
 - **linha de frente**: contato direto com usuário/cliente;
@@ -145,19 +159,15 @@ A FGV NAV Brasil 2026 cobrou essa segmentação e considerou relevante porque gr
 > Segmentar a comunicação não significa restringir informação estratégica necessária. O núcleo factual precisa continuar coerente entre públicos.
 
 
-## Expansão conceitual para a Câmara: finalidade, sujeitos e resultados (CAM-CO-001)
+<!-- concurso:camara-2026 -->
+### Públicos internos na Câmara dos Deputados
 
-**Situação concreta:** uma unidade administrativa informa por e-mail que haverá mudança de horário. A mensagem alcança todas as caixas institucionais, mas parte dos empregados trabalha em outro turno e não consegue fazer perguntas. Houve **envio da informação**, porém seria precipitado concluir que a comunicação interna alcançou integralmente sua finalidade.
+A [Política de Comunicação Social da Câmara, instituída pelo Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html), orienta a comunicação interna a valorizar e motivar as equipes e a fornecer informações precisas e pertinentes ao trabalho (art. 7º, XVI). O [Anexo Único](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-anexo-cd-mesa.pdf) inclui parlamentares, servidores do quadro, pessoal contratado por gabinetes, terceirizados e estagiários. Se a regra mudar para terceirizados de mais de um turno, a distribuição precisa alcançar os grupos afetados e prever uma forma de esclarecer dúvidas. Contar e-mails mede o envio; pedir às equipes que expliquem como aplicarão a nova regra ajuda a verificar compreensão.
+<!-- /concurso -->
 
-A pergunta central é **como os processos de informação, diálogo, escuta e coordenação entre a organização e os públicos internos ajudam as pessoas a compreender e participar da vida organizacional**. A comunicação interna engloba **relações e práticas**, não apenas veículos. A leitura de Kunsch sobre comunicação integrada e a proposta de **Welch e Jackson (2007)** contra a visão dos trabalhadores como público homogêneo reforçam a necessidade de considerar objetivos e grupos diferentes.
+## Como avaliar a comunicação interna
 
-### Três camadas que devem ser separadas
-
-**Finalidade** responde **para quê** se comunica: informar uma mudança; permitir diálogo; favorecer coordenação entre áreas; apoiar integração; abrir canais de escuta; sustentar processos de mudança. São funções que podem coexistir. Uma comunicação operacional obrigatória integra a dimensão interna, mas pode também ser descrita como **administrativa** pela finalidade normativa, segundo o esquema de Kunsch. Classificações por **destinatário** e por **função** podem se sobrepor.
-
-**Sujeito ou público** responde **com quem** se comunica: servidores, equipes de atendimento, gestores, estagiários, pessoas com contratos específicos, colaboradores em outras localidades e turnos. O critério de **público interno** depende da relação com a organização, e sua composição concreta deve ser definida no diagnóstico. Não inferir que todos têm acesso e necessidades idênticos.
-
-**Resultado** responde **o que se observa ou procura verificar**: ciência, capacidade de encontrar uma regra, compreensão, participação, correção do procedimento, confiança em processos ou qualidade de coordenação. **Enviar um comunicado** é uma entrega; **compreender a instrução** é um resultado a investigar; **mudar o clima** é um efeito coletivo mais amplo que não decorre automaticamente da entrega.
+A avaliação começa pela pergunta que a ação tenta responder. Para saber se uma orientação nova chegou a quem precisava dela, compare o alcance por público. Para saber se foi compreendida, peça que pessoas de turnos diferentes expliquem ou apliquem a instrução. Se um turno continua usando a regra antiga, investigue separadamente acesso à mensagem, clareza e barreiras práticas antes de decidir entre mudar o canal, a instrução ou o próprio procedimento.
 
 | Dimensão | Pergunta de diagnóstico | Exemplo | Erro de inferência |
 | :--- | :--- | :--- | :--- |
@@ -166,47 +176,6 @@ A pergunta central é **como os processos de informação, diálogo, escuta e co
 | Coordenação | Que decisões dependem de cooperação entre unidades? | Novo fluxo de atendimento | Mensagem de chefia não resolve falta de recursos |
 | Integração e identidade | Como são percebidos propósitos e relações? | Acolhimento de recém-ingressos | Evento isolado não muda cultura profunda |
 | Acompanhamento de mudança | Quais dúvidas, barreiras e práticas mudaram? | Alteração do sistema de trabalho | Resistência não se reduz a falha de comunicação |
-
-### Comunicação interna e outras dimensões de Kunsch
-
-**Comunicação organizacional** abrange o fenômeno comunicativo dentro e nas relações da organização com a sociedade. No modelo integrado de **Margarida Kunsch**, articulam-se **institucional, mercadológica, interna e administrativa**. A **comunicação interna**, como área planejada, busca viabilizar interação com seus públicos e pode recorrer a técnicas institucionais e mercadológicas.
-
-**Fronteira mais importante:** um procedimento interno pode ser classificado como **comunicação administrativa** pela operação que viabiliza e como comunicação **destinada a públicos internos** por sua circulação. O enunciado precisa esclarecer qual **critério** pretende cobrar. Não transformar as quatro modalidades em quatro caixas sempre mutuamente exclusivas, nem presumir que comunicação interna seja idêntica à propaganda para trabalhadores.
-
-### Exemplos progressivos
-
-**Caso 1:** a chefia divulga uma nova regra. Há informação **descendente**.
-
-**Caso 2:** os trabalhadores respondem com dúvidas e a chefia esclarece. Aparece fluxo **ascendente** e um mecanismo de retorno. Isso pode melhorar a comunicação, mas não prova aceitação.
-
-**Caso 3:** unidades equivalentes discutem responsabilidades e ajustam procedimentos. Há coordenação **horizontal**; se participam níveis e áreas diferentes, pode haver relações **transversais**.
-
-**Caso 4:** uma equipe verifica que empregados em turno alternativo continuam executando a regra antiga. A avaliação evidencia uma falha de **acesso e compreensão** que a taxa de disparo não havia demonstrado. A escolha de canais deve ser revisada.
-
-**Contraexemplo:** um órgão anuncia que “comunicação interna é apenas divulgar decisões de direção” porque todas as pessoas recebem a newsletter. O conceito contempla também **escuta, interação, negociação e relações entre setores**; canal ativo não assegura comunicação em duas vias.
-
-### Como a Cebraspe pode cobrar: itens C/E inéditos
-
-**Item 1:** “A comunicação interna pode ser entendida como prática de informação e interação com públicos internos, e sua avaliação não deve se limitar à quantidade de comunicados distribuídos.”
-
-**Gabarito: Certo.** Diferencia **entrega** e **resultado** e preserva o escopo relacional.
-
-**Item 2:** “No modelo de comunicação integrada de Kunsch, a classificação de determinada mensagem como administrativa exclui sua circulação e análise no âmbito das relações com públicos internos.”
-
-**Gabarito: Errado.** A finalidade operacional e o destinatário interno são **eixos sobrepostos**, e as modalidades precisam ser articuladas. **Distrator:** falsas exclusões entre critérios.
-
-**Item 3:** “A existência de um canal ascendente para sugestões demonstra que os trabalhadores participam efetivamente das decisões e que suas recomendações são incorporadas.”
-
-**Gabarito: Errado.** **Disponibilidade de canal** não prova escuta, resposta, participação decisória ou incorporação. É necessária evidência dessas etapas.
-
-### Relações, fontes e heurísticas
-
-A escolha dos veículos é desenvolvida em [[3 - Materias/Comunicacao/48 - canais de comunicacao interna intranet mural newsletter e eventos|Canais internos]]; as relações com motivação são discutidas em [[3 - Materias/Comunicacao/49 - endomarketing fundamentos objetivos e fronteiras|Endomarketing]]. Noções sobre cultura e clima aparecem nesta nota e em [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional]]. Use cultura, mudança e fluxos para responder perguntas diferentes: por que um grupo resiste, por onde a orientação circula e se o público a compreendeu.
-
-**Fontes:** Margarida M. Krohling Kunsch, verbete *Comunicação Integrada* em *Dicionário de Comunicação Organizacional* (UFSM, 2018) e *Planejamento de relações públicas na comunicação integrada* (2003); Mary Welch e Paul R. Jackson, [*Rethinking internal communication: a stakeholder approach* (2007)](https://doi.org/10.1108/13563280710744847); João José Azevedo Curvello, [*A comunicação organizacional como fenômeno, como processo e como sistema* (2009)](https://doi.org/10.11606/issn.2238-2593.organicom.2009.139012).
-
-**Heurística:** finalidade ≠ público ≠ resultado; comunicar ≠ apenas disparar mensagens; canal disponível ≠ diálogo efetivo; destinatário interno ≠ marketing interno automático. Os casos são hipotéticos e os itens são inéditos.
-
 
 <!-- concurso:dataprev-2026 -->
 ## Como a FGV cobra
@@ -225,19 +194,31 @@ Os mecanismos recorrentes são muito claros:
 - aplicar os oito passos de Kotter como se fossem categorias de canais internos.
 <!-- /concurso -->
 
+## Questões de treino
+
+Os itens abaixo são inéditos, no formato certo ou errado; não são transcrições de provas anteriores.
+
+### Finalidade, públicos e escuta
+
+**Item 1:** “A comunicação interna pode ser entendida como prática de informação e interação com públicos internos, e sua avaliação não deve se limitar à quantidade de comunicados distribuídos.”
+
+**Gabarito: Certo.** Diferencia **entrega** e **resultado** e preserva o escopo relacional.
+
+**Item 2:** “No modelo de comunicação integrada de Kunsch, a classificação de determinada mensagem como administrativa exclui sua circulação e análise no âmbito das relações com públicos internos.”
+
+**Gabarito: Errado.** A finalidade operacional e o destinatário interno são **eixos sobrepostos**, e as modalidades precisam ser articuladas. **Distrator:** falsas exclusões entre critérios.
+
+**Item 3:** “A existência de um canal ascendente para sugestões demonstra que os trabalhadores participam efetivamente das decisões e que suas recomendações são incorporadas.”
+
+**Gabarito: Errado.** **Disponibilidade de canal** não prova escuta, resposta, participação decisória ou incorporação. É necessária evidência dessas etapas.
+
 <!-- concurso:camara-2026 -->
-## Adaptação Câmara 2026: treino Cebraspe (itens inéditos)
-
-Este bloco complementa a expansão CAM-CO-001 acima. **Não é uma transcrição de questões anteriores da Cebraspe.** A aplicação institucional deve ser cruzada com o Anexo Único do Ato da Mesa nº 218/2025 e com o programa que diferencia os fluxos descendente, ascendente, horizontal e transversal.
-
-**Aplicação da política da Câmara.** A comunicação interna deve contribuir para valorizar e motivar as equipes e transmitir a informação pertinente ao trabalho (art. 7º, XVI, do [Ato da Mesa nº 218/2025](https://www2.camara.leg.br/legin/int/atomes/2025/atodamesa-218-30-setembro-2025-798137-publicacaooriginal-176730-cd-mesa.html)). O Anexo Único inclui públicos além dos servidores efetivos. Se uma regra mudar para equipes terceirizadas em mais de um turno, inclua os dois grupos na distribuição e deixe um canal para dúvidas. Contar e-mails mede envio; verificar quando e como as equipes aplicariam o novo procedimento mede compreensão.
+### Conceitos e política da Câmara
 
 - **Item 1.** Em uma organização, toda comunicação interna voltada à circulação de informações e à escuta dos trabalhadores pode ser classificada, necessariamente, como endomarketing. **Errado.** Comunicação interna abrange processos mais amplos, enquanto endomarketing é uma abordagem específica.
 - **Item 2.** Uma mudança no clima percebido pelos integrantes de uma organização não comprova, por si só, alteração dos pressupostos básicos de sua cultura. **Certo.** Clima e cultura são conceitos relacionados, mas distintos.
 - **Item 3.** A comunicação entre unidades de níveis hierárquicos diferentes, quando cruza linhas formais entre áreas, pode caracterizar fluxo transversal. **Certo.** A identificação depende da direção e da estrutura de relacionamento, não apenas do canal empregado.
 - **Item 4.** A definição de público interno da política de comunicação da Câmara limita-se aos servidores efetivos do quadro permanente. **Errado.** O Anexo Único inclui outros integrantes, como parlamentares, terceirizados e estagiários.
-
-**Remissões:** [[3 - Materias/Comunicacao/48 - canais de comunicacao interna intranet mural newsletter e eventos|Canais internos]], [[3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras|Cultura e clima]] e [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Ato da Mesa nº 218/2025]]. **Limite:** os modelos de cultura e mudança apoiam as distinções conceituais; isso não equivale a cobrança nominal pelo edital.
 <!-- /concurso -->
 
 ## Relações com outros temas
@@ -246,6 +227,14 @@ Este bloco complementa a expansão CAM-CO-001 acima. **Não é uma transcrição
 - [[3 - Materias/Comunicacao/15 - publicos e stakeholders|Públicos e stakeholders]]: segmentação e relação com públicos internos.
 - [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|Planejamento de comunicação]]: diagnóstico, objetivos e avaliação de ações internas.
 - [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing institucional e branding]]: marketing interno, segmentação e experiência nos touchpoints.
+
+- [[3 - Materias/Comunicacao/48 - canais de comunicacao interna intranet mural newsletter e eventos|Canais internos]]: escolha de veículos e mecanismos de retorno.
+- [[3 - Materias/Comunicacao/49 - endomarketing fundamentos objetivos e fronteiras|Endomarketing]]: fronteiras e usos de marketing para públicos internos.
+- [[3 - Materias/Comunicacao/50 - cultura e clima organizacional schein schneider e fronteiras|Cultura e clima]]: como distinguir percepções atuais de pressupostos duradouros.
+
+<!-- concurso:camara-2026 -->
+Para a aplicação institucional, veja [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Política de Comunicação da Câmara]]. Os modelos de cultura e mudança ajudam a entender os conceitos; isso não equivale a cobrança nominal pelo edital.
+<!-- /concurso -->
 
 ## Tensões e pegadinhas
 
@@ -278,6 +267,8 @@ Este bloco complementa a expansão CAM-CO-001 acima. **Não é uma transcrição
 ---
 **Fontes Brutas:**
 - [[00 inbox/00 ingestão]]
+
+**Fontes:** Margarida M. Krohling Kunsch, verbete *Comunicação Integrada* em *Dicionário de Comunicação Organizacional* (UFSM, 2018) e *Planejamento de relações públicas na comunicação integrada* (2003); Mary Welch e Paul R. Jackson, [*Rethinking internal communication: a stakeholder approach* (2007)](https://doi.org/10.1108/13563280710744847); João José Azevedo Curvello, [*A comunicação organizacional como fenômeno, como processo e como sistema* (2009)](https://doi.org/10.11606/issn.2238-2593.organicom.2009.139012).
 
 **Referências de modelos:**
 - Schein, Edgar H.: níveis da cultura organizacional.

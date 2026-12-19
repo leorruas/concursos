@@ -158,7 +158,11 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 .qs-review[data-state="insecure"] .qs-review-badge{background:color-mix(in srgb,#ba8427 23%,var(--bg))}
 .qs-review[data-state="incorrect"] .qs-review-badge{background:color-mix(in srgb,#bc666b 19%,var(--bg))}
 .qs-review-content{border-top:1px solid color-mix(in srgb,var(--text) 13%,transparent);padding:16px;overflow-wrap:anywhere}
-.qs-review-content .qs-feedback-answers{margin:14px 0}
+.qs-review-content>div:first-child{line-height:1.55}
+.qs-review-content>.qs-feedback-answers{margin:16px 0}
+.qs-review-content>small{display:block;margin-top:14px;color:var(--muted);font-size:.78rem;line-height:1.5}
+.qs-review-content>a{display:block;width:fit-content;max-width:100%;margin:7px 0 12px;line-height:1.45;text-underline-offset:.18em}
+@media(max-width:480px){.qs-review-content>.qs-feedback-answers{grid-template-columns:1fr;gap:8px}}
 @media(max-width:520px){
  .qs-review-all>summary{padding:14px 12px;gap:8px}.qs-review-list{padding:12px 10px}
  .qs-review>summary{grid-template-columns:1.4rem minmax(0,1fr) auto;gap:6px;padding:8px 9px}

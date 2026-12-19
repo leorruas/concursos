@@ -20,7 +20,9 @@ O portal público de agendamento fica fora do ar às vésperas de um prazo. A pa
 
 **Antes**, descubra o que pode dar errado e prepare a equipe. **Quando a ocorrência acontece**, diagnostique e proteja os afetados: não espere a conclusão da investigação para divulgar uma instrução segura já disponível. **Depois**, acompanhe reparação, confiança e lições aprendidas. É um roteiro de trabalho, não uma sequência rígida nem uma taxonomia de autor.
 
-## Antes: prevenção e preparação
+### Antes: prevenção e preparação
+
+Antes de uma crise, a organização acompanha sinais, avalia riscos e prepara as pessoas e os canais que serão acionados. São três tarefas diferentes: perceber o que mudou, decidir o que merece prioridade e preparar como agir.
 
 ### Incidente, emergência e crise
 

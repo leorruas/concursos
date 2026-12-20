@@ -190,7 +190,13 @@ function renderSimulationReview(target,items,sample,contestId){
   for(const [i,q] of [...rows].sort((a,b)=>rank(a)-rank(b)).entries()){
    const detail=el('details','results-question results-simulation-question');
    const state=q.result==='blank'?'Em branco':q.result==='correct'?'Acerto com dúvida':q.confidence==='secure'?'Erro com segurança':'Erro';
-   detail.append(el('summary','','Questão '+(i+1)+' · '+state));
+   const summary=el('summary','','Questão '+(i+1)+' · '+state);
+   const savedCheck=el('span','results-simulation-note-check','✓');
+   savedCheck.setAttribute('role','img');
+   savedCheck.setAttribute('aria-label','Justificativa salva');
+   savedCheck.title='Justificativa salva';
+   const refreshSavedCheck=()=>{savedCheck.hidden=typeof q.note!=='string'||!q.note.trim();};
+   refreshSavedCheck();summary.append(savedCheck);detail.append(summary);
    let hydrated=false;
    detail.addEventListener('toggle',()=>{
     if(!detail.open||hydrated)return;
@@ -250,7 +256,7 @@ function renderSimulationReview(target,items,sample,contestId){
        const result=await writeSimulationNotes(sample.sessionId,'save',[{questionId:q.questionId,note:value}],contestId);
        const saved=result.find(n=>n.questionId===q.questionId);
        if(!saved||saved.note!==(value.trim()?value:''))throw Error('Salvamento não confirmado.');
-       q.note=saved.note;
+       q.note=saved.note;refreshSavedCheck();
        if(distinctDraft)clearReferenceDraft(key,value);
        else if(!referenceSimulation)clearImportedSimulationNote(key,value);
        if(input.value===value){

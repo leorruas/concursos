@@ -69,6 +69,7 @@ async function scenario(browser,width,origin=worker){
    await card.waitFor();assert.equal(await card.isEnabled(),false);
    assert.equal(await page.locator('#qs-after-study-reason').innerText(),'A bateria de hoje ainda não está pronta');
    await page.getByRole('button',{name:/^Antes de estudar ·/}).waitFor();
+   assert.equal(await page.getByRole('button',{name:/^Antes de estudar ·/}).isEnabled(),false);
    assert.equal(counters.after,1);assert.equal(counters.attempts,0);
    const bounds=await card.boundingBox();assert.ok(bounds.x>=0&&bounds.x+bounds.width<=width);
    setPayload(ids);

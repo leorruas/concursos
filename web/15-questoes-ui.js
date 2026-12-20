@@ -429,7 +429,7 @@ async function refreshAfterStudyCard(){
   toggle('qs-suggestions',hasSuggestions());
  }
 }
-function renderSuggestions(review,repeat,weekly,morning){
+function renderSuggestions(review,repeat,weekly){
  const list=$('qs-suggestion-list'), exam=contest();
  for(const node of Array.from(list.children))if(node.id!=='qs-after-study-card')node.remove();
  if(!exam || exam.id==='dataprev-2026'){renderAfterStudyCard();toggle('qs-suggestions',false);return;}
@@ -451,9 +451,18 @@ function renderSuggestions(review,repeat,weekly,morning){
   if(sessionMeta.morningReview)list.insertBefore(button,$('qs-after-study-card'));
   else list.append(button);
  }
- if(morning?.ids.length&&!coachReviewLink)offer('Antes de estudar',
-  'Revisão mista de conteúdos já estudados. Correção ao final.',
-  morning.ids,'reteste',morningSession(morning.day));
+ // A tentativa anterior comprova exposição, não estudo confirmado. A seleção
+ // matinal vem exclusivamente do link datado de curadoria; não há fallback
+ // por histórico, mesmo se existirem recomendações de retestes vencidos.
+ if(exam.id==='camara-2026'&&privateOrigin&&loggedIn&&!coachReviewLink&&
+    !morningDone(exam.id,studyDay(Date.now()))){
+  const button=elem('button'),reason=elem('span','Abra o link da seleção diária curada no chat. Não há sorteio automático de temas não estudados.');
+  button.type='button';button.className='qs-suggestion';button.disabled=true;
+  button.setAttribute('aria-label','Antes de estudar · aguardando seleção curada');
+  reason.className='qs-suggestion-reason';
+  button.append(elem('strong','Antes de estudar'),reason);
+  list.insertBefore(button,$('qs-after-study-card'));
+ }
  offerCguDiagnostic(list,offer,exam);
  offerCamaraDivulgacao(list,offer,exam);
  if(exam.id!=='camara-2026'){
@@ -631,13 +640,7 @@ async function updateSuggestions(){
   retestsByContest.set(exam,retests);
   reviewQueueLoaded.add(exam);
   const repeat=(adaptive?.recommendations||[]).find(item=>item.state==='review-pending'&&valid(item.repeatQuestionId));
-  const today=studyDay(Date.now());
-  const answeredToday=questionsAnsweredOn(exam,today);
-  const repeats=[...(adaptive?.yesterdayRepeatIds||[]),...pending.map(item=>item.repeatQuestionId)];
-  const variants=topics.flatMap(topic=>topic.ids);
-  const morning=exam==='camara-2026'&&adaptive?.asOf===today&&!morningDone(exam,today)
-   ?{day:today,ids:interleaveMorning(repeats,variants,id=>valid(id)&&!answeredToday.has(id))}:null;
-  renderSuggestions(review,repeat,weekly,morning);
+  renderSuggestions(review,repeat,weekly);
   availability();
  }catch{
   if(request===suggestionRequest){renderSuggestions();availability();}
@@ -654,16 +657,6 @@ function questionsAnsweredOn(exam,day){
 function morningDone(exam,day){
  return storeRead().some(s=>s.concursoId===exam&&s.morningReview==='mixed'&&
   s.morningReviewDay===day&&s.finishedAt&&s.ids.length>0&&s.answers.length>=s.ids.length);
-}
-function interleaveMorning(repeats,variants,valid){
- const ids=new Set();
- for(let i=0;i<Math.max(repeats.length,variants.length)&&ids.size<MORNING_MAX;i++){
-  for(const id of [variants[i],repeats[i]]){
-   if(id&&valid(id))ids.add(id);
-   if(ids.size===MORNING_MAX)break;
-  }
- }
- return [...ids];
 }
 function studyDay(ms){
  if(!Number.isFinite(Number(ms))||Number(ms)<=0)return null;

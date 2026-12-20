@@ -155,6 +155,7 @@ window.ResultsAttachReviewSource=(box,q,contestId)=>{
    if(box.isConnected)paint(sources.get(q.questionId));
   };
   box.addEventListener('toggle',()=>void lookup());
+  if(box.open)void lookup();
  }
  return {holder,fromAttempt:source=>paint({officialSource:source,format:'reference'})};
 };

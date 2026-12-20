@@ -74,7 +74,7 @@ function flushReferenceDrafts(){
 function queueReferenceDraft(key,value){
  pendingReferenceDrafts.set(key,value);
  clearTimeout(referenceDraftTimer);
- referenceDraftTimer=setTimeout(flushReferenceDrafts,280);
+ referenceDraftTimer=setTimeout(flushReferenceDrafts,1500);
 }
 function clearReferenceDraft(key,saved){
  if(readReferenceDraft(key)!==saved)return;
@@ -179,85 +179,119 @@ function renderSimulationReview(target,items,sample,contestId){
  const rank=q=>q.result==='blank'?3:q.result==='correct'?2:q.confidence==='secure'?0:1;
  const entries=[...groups].sort(([a],[b])=>a.localeCompare(b,'pt-BR'));
  const buttons=[],drafts=new Map();
+ let activeEditor=null,activeSubject=-1;
  const referenceSimulation=isReferenceSimulation(sample.sessionId,contestId);
  function showSubject(index){
+  if(activeSubject===index)return;
+  activeSubject=index;activeEditor=null;flushReferenceDrafts();
   buttons.forEach((btn,i)=>btn.setAttribute('aria-pressed',i===index?'true':'false'));
   const [name,rows]=entries[index];body.replaceChildren(el('h5','',name));
   for(const [i,q] of [...rows].sort((a,b)=>rank(a)-rank(b)).entries()){
    const detail=el('details','results-question results-simulation-question');
    const state=q.result==='blank'?'Em branco':q.result==='correct'?'Acerto com dúvida':q.confidence==='secure'?'Erro com segurança':'Erro';
    detail.append(el('summary','','Questão '+(i+1)+' · '+state));
-   const caseText=typeof q.caseText==='string'?q.caseText.trim():'';
-   const statement=q.statement||'Enunciado não disponível no registro histórico.';
-   if(caseText&&!statement.includes(caseText)){
-    const context=el('div','results-simulation-case');
-    context.append(el('p','results-simulation-kicker','Contexto da questão'),el('p','results-simulation-case-text',caseText));
-    detail.append(context,el('p','results-simulation-kicker','Item a julgar'));
-   }
-   const source=window.ResultsAttachReviewSource(detail,q,contestId);
-   if(source.holder.hidden||statement!=='Leia o item indicado no caderno oficial.')
-    detail.append(el('p','results-simulation-statement',statement));
-   detail.append(source.holder);
-   const chosen=el('div','results-simulation-choice');
-   chosen.append(el('span','','O que marquei'),el('strong','',q.result==='blank'?'Em branco':simulationAnswer(q.userAnswer)));
-   detail.append(chosen);
-   const note=el('details','results-simulation-note');
-   note.append(el('summary','',q.result==='blank'?'Por que deixei em branco?':'Por que marquei isso?'));
-   note.append(window.ResultsAttachReviewSource(note,q,contestId).holder);
-   const label=el('label','','Minha justificativa (opcional)');
-   const input=el('textarea');input.rows=3;input.maxLength=2500;
-   input.placeholder=q.result==='blank'?'O que faltou para eu conseguir responder?':'Qual regra ou detalhe me fez marcar assim?';
-   label.append(input);
-   const distinctDraft=referenceSimulation&&Boolean(q.questionId);
-   const key=distinctDraft?referenceDraftKey(sample.sessionId,q.questionId):simulationNoteKey(sample.sessionId,q,contestId);
-   const local=distinctDraft?readReferenceDraft(key):referenceSimulation?null:readLocalSimulationNote(key);
-   input.value=drafts.get(key)??local??q.note??'';
-   const save=el('button','results-button primary','Salvar anotação');save.type='button';
-   const localConflict=local!==null&&q.note!==null&&q.note!==undefined&&local!==q.note;
-   const noteStatus=el('span','results-caption',localConflict?
-    'Este navegador tem uma versão diferente da salva na conta. Confira antes de substituir.':
-    local!==null?(distinctDraft?'Rascunho nesta aba. Salve para enviar à sua conta.':'Há uma cópia local ainda não confirmada na conta.'):'Privada e sincronizada na sua conta.');
-   noteStatus.setAttribute('role','status');
-   if(localConflict){
-    const serverCopy=el('details','results-simulation-saved-copy');
-    serverCopy.append(el('summary','','Ver a versão já salva na conta'),el('p','',q.note||'Sem texto salvo na conta.'));
-    note.append(serverCopy);
-   }
-   save.addEventListener('click',async()=>{
-    const value=input.value;
-    // Preserva o que a pessoa escreveu se perder conexão ou mudar de aba.
-    if(distinctDraft){queueReferenceDraft(key,value);flushReferenceDrafts();}
-    const localSaved=distinctDraft?!pendingReferenceDrafts.has(key):!referenceSimulation&&storeLocalSimulationNote(key,value);
-    if(!q.questionId){noteStatus.textContent=localSaved?'Guardada neste navegador. Ainda não sincronizou.':'Não foi possível salvar.';return;}
-    save.disabled=true;noteStatus.textContent='Salvando na sua conta…';
-    try{
-     const result=await writeSimulationNotes(sample.sessionId,'save',[{questionId:q.questionId,note:value}],contestId);
-     const saved=result.find(n=>n.questionId===q.questionId);
-     if(!saved||saved.note!==(value.trim()?value:''))throw Error('Salvamento não confirmado.');
-     q.note=saved.note;
-     if(distinctDraft)clearReferenceDraft(key,value);
-     else if(!referenceSimulation)clearImportedSimulationNote(key,value);
-     if(input.value===value){
-      drafts.delete(key);noteStatus.textContent=value.trim()?'Salva na sua conta.':'Anotação limpa na sua conta.';
-     }else noteStatus.textContent='Alteração ainda não salva.';
-    }catch{noteStatus.textContent=localSaved?'Não sincronizou. Sua cópia está guardada neste navegador.':'Não foi possível salvar. Não feche a página.';}
-    finally{save.disabled=false;}
+   let hydrated=false;
+   detail.addEventListener('toggle',()=>{
+    if(!detail.open||hydrated)return;
+    hydrated=true;
+    const caseText=typeof q.caseText==='string'?q.caseText.trim():'';
+    const statement=q.statement||'Enunciado não disponível no registro histórico.';
+    if(caseText&&!statement.includes(caseText)){
+     const context=el('div','results-simulation-case');
+     context.append(el('p','results-simulation-kicker','Contexto da questão'),el('p','results-simulation-case-text',caseText));
+     detail.append(context,el('p','results-simulation-kicker','Item a julgar'));
+    }
+    const source=window.ResultsAttachReviewSource(detail,q,contestId);
+    if(source.holder.hidden||statement!=='Leia o item indicado no caderno oficial.')
+     detail.append(el('p','results-simulation-statement',statement));
+    detail.append(source.holder);
+    const chosen=el('div','results-simulation-choice');
+    chosen.append(el('span','','O que marquei'),el('strong','',q.result==='blank'?'Em branco':simulationAnswer(q.userAnswer)));
+    detail.append(chosen);
+    const note=el('details','results-simulation-note');
+    note.append(el('summary','',q.result==='blank'?'Por que deixei em branco?':'Por que marquei isso?'));
+    note.append(window.ResultsAttachReviewSource(note,q,contestId).holder);
+    let mounted=null;
+    function releaseEditor(){
+     if(!mounted||mounted.save.disabled)return;
+     mounted.editor.remove();mounted=null;
+    }
+    function buildEditor(){
+     const editor=el('div','results-simulation-editor');
+     const label=el('label','','Minha justificativa (opcional)');
+     const input=el('textarea');input.rows=3;input.maxLength=2500;
+     input.spellcheck=false;input.setAttribute('autocorrect','off');input.setAttribute('writingsuggestions','false');
+     input.placeholder=q.result==='blank'?'O que faltou para eu conseguir responder?':'Qual regra ou detalhe me fez marcar assim?';
+     label.append(input);
+     const distinctDraft=referenceSimulation&&Boolean(q.questionId);
+     const key=distinctDraft?referenceDraftKey(sample.sessionId,q.questionId):simulationNoteKey(sample.sessionId,q,contestId);
+     const local=distinctDraft?readReferenceDraft(key):referenceSimulation?null:readLocalSimulationNote(key);
+     input.value=drafts.get(key)??local??q.note??'';
+     const save=el('button','results-button primary','Salvar anotação');save.type='button';
+     const localConflict=local!==null&&q.note!==null&&q.note!==undefined&&local!==q.note;
+     const noteStatus=el('span','results-caption',localConflict?
+      'Este navegador tem uma versão diferente da salva na conta. Confira antes de substituir.':
+      local!==null?(distinctDraft?'Rascunho nesta aba. Salve para enviar à sua conta.':'Há uma cópia local ainda não confirmada na conta.'):'Privada e sincronizada na sua conta.');
+     noteStatus.setAttribute('role','status');
+     if(localConflict){
+      const serverCopy=el('details','results-simulation-saved-copy');
+      serverCopy.append(el('summary','','Ver a versão já salva na conta'),el('p','',q.note||'Sem texto salvo na conta.'));
+      editor.append(serverCopy);
+     }
+     save.addEventListener('click',async()=>{
+      const value=input.value;
+      // Preserva o que a pessoa escreveu se perder conexão ou mudar de aba.
+      if(distinctDraft){queueReferenceDraft(key,value);flushReferenceDrafts();}
+      const localSaved=distinctDraft?!pendingReferenceDrafts.has(key):!referenceSimulation&&storeLocalSimulationNote(key,value);
+      if(!q.questionId){noteStatus.textContent=localSaved?'Guardada neste navegador. Ainda não sincronizou.':'Não foi possível salvar.';return;}
+      save.disabled=true;noteStatus.textContent='Salvando na sua conta…';
+      try{
+       const result=await writeSimulationNotes(sample.sessionId,'save',[{questionId:q.questionId,note:value}],contestId);
+       const saved=result.find(n=>n.questionId===q.questionId);
+       if(!saved||saved.note!==(value.trim()?value:''))throw Error('Salvamento não confirmado.');
+       q.note=saved.note;
+       if(distinctDraft)clearReferenceDraft(key,value);
+       else if(!referenceSimulation)clearImportedSimulationNote(key,value);
+       if(input.value===value){
+        drafts.delete(key);noteStatus.textContent=value.trim()?'Salva na sua conta.':'Anotação limpa na sua conta.';
+       }else noteStatus.textContent='Alteração ainda não salva.';
+      }catch{noteStatus.textContent=localSaved?'Não sincronizou. Sua cópia está guardada neste navegador.':'Não foi possível salvar. Não feche a página.';}
+      finally{save.disabled=false;if(!note.open)releaseEditor();}
+     });
+     input.addEventListener('input',()=>{
+      drafts.set(key,input.value);
+      if(distinctDraft)queueReferenceDraft(key,input.value);
+      if(noteStatus.textContent!=='Alteração ainda não salva.')noteStatus.textContent='Alteração ainda não salva.';
+     });
+     input.addEventListener('blur',flushReferenceDrafts);
+     editor.append(label,save,noteStatus);note.append(editor);
+     return {editor,save};
+    }
+    // A lista não cria dezenas de textareas invisíveis. Mantenha ativo só o
+    // editor aberto; o rascunho por item sobrevive a fechar/reabrir.
+    note.addEventListener('toggle',()=>{
+     if(note.open){
+      if(activeEditor&&activeEditor!==note&&activeEditor.isConnected)activeEditor.open=false;
+      activeEditor=note;
+      if(!mounted)mounted=buildEditor();
+     }else{
+      if(activeEditor===note)activeEditor=null;
+      flushReferenceDrafts();releaseEditor();
+     }
+    });
+    detail.addEventListener('toggle',()=>{if(!detail.open&&note.open)note.open=false;});
+    detail.append(note);
+    const correction=el('details','results-simulation-correction');
+    correction.append(el('summary','','Ver gabarito e explicação'),
+     el('p','','Gabarito: '+simulationAnswer(q.correctAnswer)),
+     el('p','',q.explanation||'Explicação não disponível no registro histórico.'));
+    if(q.articleId&&manifest.has(q.articleId)){
+     const link=el('a','results-link',q.section?'Ir à teoria: '+q.section:'Ir ao artigo relacionado');
+     link.href=articleLink(q,q.section);correction.append(link);
+    }
+    detail.append(correction);
    });
-   input.addEventListener('input',()=>{
-    drafts.set(key,input.value);
-    if(distinctDraft)queueReferenceDraft(key,input.value);
-    if(noteStatus.textContent!=='Alteração ainda não salva.')noteStatus.textContent='Alteração ainda não salva.';
-   });
-   note.append(label,save,noteStatus);detail.append(note);
-   const correction=el('details','results-simulation-correction');
-   correction.append(el('summary','','Ver gabarito e explicação'),
-    el('p','','Gabarito: '+simulationAnswer(q.correctAnswer)),
-    el('p','',q.explanation||'Explicação não disponível no registro histórico.'));
-   if(q.articleId&&manifest.has(q.articleId)){
-    const link=el('a','results-link',q.section?'Ir à teoria: '+q.section:'Ir ao artigo relacionado');
-    link.href=articleLink(q,q.section);correction.append(link);
-   }
-   detail.append(correction);body.append(detail);
+   body.append(detail);
   }
  }
  entries.forEach(([name,rows],index)=>{

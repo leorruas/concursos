@@ -65,7 +65,7 @@
    if(seen.has(key))continue;seen.add(key);
    const q=questions.get(a.questionId)||{};
    const timestamp=Number(a.answeredAt);
-   out.push({result:a.result==='correct'?'uncertain':a.result,origin:'Site',mode:a.mode,confidence:a.confidence,hasJustification:typeof a.hasJustification==='boolean'?a.hasJustification:null,simulation:a.mode==='simulado'||simulationIds.has(a.sessionId),referenceSimulation:a.mode==='simulado'&&a.classificationSource==='assessment-pool:camara-divulgacao-real',attemptId:a.id||'',day:Number.isFinite(timestamp)&&timestamp>0?dayFormat.format(new Date(timestamp)):'',
+   out.push({result:a.result==='correct'?'uncertain':a.result,origin:'Site',mode:a.mode,confidence:a.confidence,hasJustification:typeof a.hasJustification==='boolean'?a.hasJustification:null,simulation:a.mode==='simulado'||simulationIds.has(a.sessionId),sessionId:a.sessionId,referenceSimulation:a.mode==='simulado'&&a.classificationSource==='assessment-pool:camara-divulgacao-real',attemptId:a.id||'',day:Number.isFinite(timestamp)&&timestamp>0?dayFormat.format(new Date(timestamp)):'',
     subject:a.subjectId||q.subjectId||'',statement:q.statement||'',caseText:q.caseText||'',
     mine:a.answer,correct:a.correctAnswer??q.correctAnswer,explanation:q.explanation||'',
     articleId:q.articleId||'',section:q.section||'',questionId:a.questionId||'',topic:q.topic||q.subjectName||'',format:q.format,officialSource:q.officialSource});
@@ -248,6 +248,29 @@
   });
   return controls;
  }
+ // A revisão completa exige a sessão própria. Só carregar e renderizar
+ // explicações quando a pessoa abrir o gabarito, nunca ao abrir a justificativa.
+ const simulationExplanations=new Map();
+ async function loadSimulationExplanation(r,exam,output){
+  if(!r.sessionId||!r.questionId)return;
+  const id=exam+':'+r.sessionId;
+  if(!simulationExplanations.has(id))simulationExplanations.set(id,fetch('/v1/study/simulation-review',{
+   method:'POST',credentials:'same-origin',cache:'no-store',
+   headers:{'Content-Type':'application/json',Accept:'application/json'},
+   body:JSON.stringify({concursoId:exam,sessionId:r.sessionId})
+  }).then(async res=>{
+   if(!res.ok)throw Error('Não foi possível consultar a explicação.');
+   const data=await res.json();if(!Array.isArray(data.review))throw Error('Revisão indisponível.');
+   return new Map(data.review.filter(q=>typeof q.explanation==='string'&&q.explanation.trim()&&
+    q.explanation.trim()!=='Confira a resposta no gabarito definitivo do caderno oficial.')
+    .map(q=>[q.questionId,q.explanation]));
+  }).catch(e=>{simulationExplanations.delete(id);throw e;}));
+  output.textContent='Carregando explicação…';
+  try{
+   const explanations=await simulationExplanations.get(id);output.replaceChildren();
+   appendExplanation(output,explanations.get(r.questionId)||'Ainda não há explicação disponível neste item.');
+  }catch{output.textContent='Não foi possível carregar a explicação. Feche e reabra para tentar novamente.';}
+ }
  function card(r,exam,manifest){
   const item=text('article','results-daily-card');
   const head=text('div','results-daily-card-head');
@@ -280,9 +303,12 @@
   const explanation=text('p','');
   appendExplanation(explanation,r.explanation||'A explicação não foi armazenada com este registro.');
   why.append(text('strong','','Por que essa resposta está correta'),explanation);
-  if(r.result==='blank'){
+  if(r.result==='blank'||r.referenceSimulation){
    const correction=text('details','results-simulation-correction');
    correction.append(text('summary','','Ver gabarito e explicação'),answers,why);
+   if(r.referenceSimulation)correction.addEventListener('toggle',()=>{
+    if(correction.open)void loadSimulationExplanation(r,exam,explanation);
+   });
    item.append(correction);
   }else item.append(answers,why);
   const link=articleUrl(r.articleId,r.section,exam,manifest);

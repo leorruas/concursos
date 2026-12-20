@@ -184,8 +184,9 @@
   field.value=model.value;field.disabled=!model.loaded||model.busy;save.disabled=true;
   status.textContent=model.message;
   field.addEventListener('input',()=>{
-   model.value=field.value;dayNotices.delete(noteKey(exam,model.day));
-   syncNoteField(model);notifyDay(exam,model.day);
+   const wasDirty=changed(model),hadNotice=dayNotices.delete(noteKey(exam,model.day));
+   model.value=field.value;
+   if(wasDirty!==changed(model)||hadNotice){syncNoteField(model);notifyDay(exam,model.day);}
   });
   box.addEventListener('toggle',async()=>{
    if(!box.open||!box.isConnected)return;

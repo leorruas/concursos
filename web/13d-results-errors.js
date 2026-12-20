@@ -50,7 +50,9 @@
   const data=response.data;
   if(data?.version!==1||!Array.isArray(data.attempts))throw Error('Formato de respostas do site incompatível.');
   const reviewRows=data.attempts.filter(a=>a?.concursoId===exam&&(a.result==='incorrect'||
-   (a.result==='correct'&&['insecure','guess'].includes(a.confidence))));
+   (a.result==='correct'&&['insecure','guess'].includes(a.confidence))||
+   (exam==='camara-2026'&&a.result==='blank'&&a.mode==='simulado'&&
+    a.classificationSource==='assessment-pool:camara-divulgacao-real'&&typeof a.hasJustification==='boolean')));
   if(!reviewRows.length)return {rows:[],noteStatusAvailable:data.reviewStatusAvailable===true};
   let questions=new Map();
   try{
@@ -63,7 +65,7 @@
    if(seen.has(key))continue;seen.add(key);
    const q=questions.get(a.questionId)||{};
    const timestamp=Number(a.answeredAt);
-   out.push({result:a.result==='incorrect'?'incorrect':'uncertain',origin:'Site',mode:a.mode,confidence:a.confidence,hasJustification:typeof a.hasJustification==='boolean'?a.hasJustification:null,simulation:a.mode==='simulado'||simulationIds.has(a.sessionId),referenceSimulation:a.mode==='simulado'&&a.classificationSource==='assessment-pool:camara-divulgacao-real',attemptId:a.id||'',day:Number.isFinite(timestamp)&&timestamp>0?dayFormat.format(new Date(timestamp)):'',
+   out.push({result:a.result==='correct'?'uncertain':a.result,origin:'Site',mode:a.mode,confidence:a.confidence,hasJustification:typeof a.hasJustification==='boolean'?a.hasJustification:null,simulation:a.mode==='simulado'||simulationIds.has(a.sessionId),referenceSimulation:a.mode==='simulado'&&a.classificationSource==='assessment-pool:camara-divulgacao-real',attemptId:a.id||'',day:Number.isFinite(timestamp)&&timestamp>0?dayFormat.format(new Date(timestamp)):'',
     subject:a.subjectId||q.subjectId||'',statement:q.statement||'',caseText:q.caseText||'',
     mine:a.answer,correct:a.correctAnswer??q.correctAnswer,explanation:q.explanation||'',
     articleId:q.articleId||'',section:q.section||'',questionId:a.questionId||'',topic:q.topic||q.subjectName||'',format:q.format,officialSource:q.officialSource});
@@ -167,11 +169,11 @@
    noteDrafts.set(key,model);
   }
   const box=text('details','results-simulation-note results-daily-note');
-  box.append(text('summary','','Justificar resposta (opcional)'));
+  box.append(text('summary','',r.result==='blank'?'Por que deixei em branco?':'Justificar resposta (opcional)'));
   const form=text('form','');
-  const label=text('label','','Qual detalhe do enunciado decidiu sua resposta?');
+  const label=text('label','',r.result==='blank'?'O que fez você deixar este item sem resposta?':'Qual detalhe do enunciado decidiu sua resposta?');
   const field=text('textarea','');field.maxLength=2500;field.rows=3;
-  field.placeholder='Qual regra ou detalhe me fez marcar assim?';
+  field.placeholder=r.result==='blank'?'O que faltou para eu conseguir responder?':'Qual regra ou detalhe me fez marcar assim?';
   label.append(field);
   const save=text('button','results-button primary','Salvar justificativa');save.type='submit';
   const status=text('p','results-caption','');status.setAttribute('role','status');
@@ -249,10 +251,10 @@
  function card(r,exam,manifest){
   const item=text('article','results-daily-card');
   const head=text('div','results-daily-card-head');
-  head.append(text('strong','',r.topic||r.subject||'Questão registrada'),text('span','',(r.result==='uncertain'?'Acerto inseguro':'Erro')+' · '+(r.simulation?'Simulado':r.origin)));
+  head.append(text('strong','',r.topic||r.subject||'Questão registrada'),text('span','',(r.result==='blank'?'Em branco':r.result==='uncertain'?'Acerto inseguro':'Erro')+' · '+(r.simulation?'Simulado':r.origin)));
   item.append(head);
   const caseText=typeof r.caseText==='string'?r.caseText.trim():'';
-  const statement=r.statement||'Enunciado não disponível neste registro.';
+  const statement=r.statement||(r.result==='blank'&&r.referenceSimulation?'Abra a justificativa para consultar o item no caderno oficial.':'Enunciado não disponível neste registro.');
   if(caseText&&!statement.includes(caseText)){
    const context=text('div','results-simulation-case');
    context.append(text('p','results-simulation-kicker','Contexto da questão'),text('p','results-simulation-case-text',caseText));
@@ -260,7 +262,7 @@
   }
   item.append(text('p','results-daily-statement',statement));
   if(exam==='camara-2026'&&r.origin==='Site'&&r.attemptId&&(r.referenceSimulation||(!r.simulation&&reviewModes.has(r.mode)))&&
-    (r.result==='incorrect'||r.confidence==='insecure')){
+    (r.result==='incorrect'||r.confidence==='insecure'||(r.result==='blank'&&r.referenceSimulation))){
    const state=text('span','results-daily-note-state','');
    const refreshBadge=()=>{
     state.hidden=typeof r.hasJustification!=='boolean';
@@ -271,14 +273,18 @@
    item.append(noteField(r,exam,refreshBadge));
   }
   const answers=text('div','results-daily-answers');
-  const mine=text('p','');mine.append(text('strong','','Sua resposta: '),document.createTextNode(answer(r.mine)));
+  const mine=text('p','');mine.append(text('strong','','Sua resposta: '),document.createTextNode(r.result==='blank'?'Em branco':answer(r.mine)));
   const correct=text('p','');correct.append(text('strong','','Resposta correta: '),document.createTextNode(answer(r.correct)));
-  answers.append(mine,correct);item.append(answers);
+  answers.append(mine,correct);
   const why=text('div','results-daily-explanation');
   const explanation=text('p','');
   appendExplanation(explanation,r.explanation||'A explicação não foi armazenada com este registro.');
   why.append(text('strong','','Por que essa resposta está correta'),explanation);
-  item.append(why);
+  if(r.result==='blank'){
+   const correction=text('details','results-simulation-correction');
+   correction.append(text('summary','','Ver gabarito e explicação'),answers,why);
+   item.append(correction);
+  }else item.append(answers,why);
   const link=articleUrl(r.articleId,r.section,exam,manifest);
   if(link){const a=text('a','results-link','Ler a matéria'+(r.section?': '+r.section:''));a.href=link;a.rel='noreferrer';item.append(a);}
   else item.append(text('p','results-caption','Matéria ainda sem vínculo direto confirmado.'));
@@ -293,8 +299,10 @@
  }
  function reviewCount(rows){
   const errors=rows.filter(r=>r.result==='incorrect').length;
-  const uncertain=rows.length-errors;
-  return errors+' '+(errors===1?'erro':'erros')+' · '+uncertain+' '+(uncertain===1?'acerto inseguro':'acertos inseguros');
+  const uncertain=rows.filter(r=>r.result==='uncertain').length;
+  const blanks=rows.filter(r=>r.result==='blank').length;
+  return errors+' '+(errors===1?'erro':'erros')+' · '+uncertain+' '+(uncertain===1?'acerto inseguro':'acertos inseguros')+
+   (blanks?' · '+blanks+' em branco':'');
  }
  const dayKey=r=>r.day||'sem-data';
  const pendingJustification=r=>r.hasJustification===false;
@@ -341,7 +349,7 @@
   filter.addEventListener('click',()=>{pendingOnly=!pendingOnly;visibleDays=1;notice='';draw();target.querySelector('#results-only-unjustified')?.focus();});
   controls.append(label,filter);
   tray.append(content,controls);
-  tray.append(text('p','results-daily-review-hint','Inclui erros e acertos inseguros do treino que aceitam justificativa. As dos simulados ficam na revisão do simulado.'));
+  tray.append(text('p','results-daily-review-hint','Por padrão, só treino. Use Incluir simulados para ver também os itens em branco do simulado da Câmara e justificar sem alterar a nota.'));
   return tray;
  }
  function draw(){
@@ -394,7 +402,7 @@
    if(split)section.append(list);
    if(!items.length)list.append(text('p','results-caption',day===today?'Nenhum erro ou acerto inseguro registrado hoje para esta matéria.':'Nenhum erro ou acerto inseguro registrado nesta data.'));
    if(split){
-    for(const [type,title] of [['incorrect','Erros'],['uncertain','Acertos com dúvida']]){
+    for(const [type,title] of [['incorrect','Erros'],['uncertain','Acertos com dúvida'],['blank','Em branco']]){
      const group=items.filter(item=>item.result===type);
      if(!group.length)continue;
      list.append(text('h4','',title));

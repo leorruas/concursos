@@ -170,11 +170,11 @@ function renderSimulationReview(target,items,sample,contestId){
    chosen.append(el('span','','O que marquei'),el('strong','',q.result==='blank'?'Em branco':simulationAnswer(q.userAnswer)));
    detail.append(chosen);
    const note=el('details','results-simulation-note');
-   note.append(el('summary','','Por que marquei isso?'));
+   note.append(el('summary','',q.result==='blank'?'Por que deixei em branco?':'Por que marquei isso?'));
    note.append(window.ResultsAttachReviewSource(note,q,contestId).holder);
    const label=el('label','','Minha justificativa (opcional)');
    const input=el('textarea');input.rows=3;input.maxLength=2500;
-   input.placeholder='Qual regra ou detalhe me fez marcar assim?';
+   input.placeholder=q.result==='blank'?'O que faltou para eu conseguir responder?':'Qual regra ou detalhe me fez marcar assim?';
    label.append(input);
    const key=simulationNoteKey(sample.sessionId,q,contestId);
    const local=readLocalSimulationNote(key);

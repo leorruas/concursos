@@ -54,6 +54,34 @@ function storeLocalSimulationNote(key,value){try{localStorage.setItem(key,value)
 function clearImportedSimulationNote(key,note){
  try{if(localStorage.getItem(key)===note)localStorage.removeItem(key);}catch{}
 }
+// O texto dos itens em PDF é igual em todo o caderno; a antiga chave de
+// conteúdo não serve como ID. Rascunho novo fica só na aba e nunca é enviado
+// automaticamente, inclusive após recarregar.
+const isReferenceSimulation=(sessionId,contestId)=>contestId==='camara-2026'&&String(sessionId).startsWith('camara-real-assessment-');
+const referenceDraftKey=(sessionId,questionId)=>'concursos:reference-draft:v2:'+sessionId+':'+questionId;
+const pendingReferenceDrafts=new Map();
+let referenceDraftTimer=null;
+function readReferenceDraft(key){
+ if(pendingReferenceDrafts.has(key))return pendingReferenceDrafts.get(key);
+ try{return sessionStorage.getItem(key);}catch{return null;}
+}
+function flushReferenceDrafts(){
+ clearTimeout(referenceDraftTimer);referenceDraftTimer=null;
+ for(const [key,value] of pendingReferenceDrafts){
+  try{sessionStorage.setItem(key,value);pendingReferenceDrafts.delete(key);}catch{/* Mantém em memória até salvar. */}
+ }
+}
+function queueReferenceDraft(key,value){
+ pendingReferenceDrafts.set(key,value);
+ clearTimeout(referenceDraftTimer);
+ referenceDraftTimer=setTimeout(flushReferenceDrafts,280);
+}
+function clearReferenceDraft(key,saved){
+ if(readReferenceDraft(key)!==saved)return;
+ pendingReferenceDrafts.delete(key);
+ try{sessionStorage.removeItem(key);}catch{}
+}
+window.addEventListener('pagehide',flushReferenceDrafts);
 async function writeSimulationNotes(sessionId,action,notes,contestId){
  const response=await fetch('/v1/study/simulation-notes',{method:'POST',credentials:'same-origin',cache:'no-store',
   headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({sessionId,action,notes,...(contestId&&contestId!=='cgu-2026'?{concursoId:contestId}:{})})});
@@ -63,6 +91,9 @@ async function writeSimulationNotes(sessionId,action,notes,contestId){
  return data.notes;
 }
 async function importSimulationNotes(sessionId,items,contestId){
+ // O mesmo texto-placeholder pode representar várias questões. Portanto não
+ // atribuir nem sincronizar chaves anteriores a um item desse simulado.
+ if(isReferenceSimulation(sessionId,contestId))return;
  const pending=items.map(q=>({q,key:simulationNoteKey(sessionId,q,contestId),note:readLocalSimulationNote(simulationNoteKey(sessionId,q,contestId))}))
   .filter(x=>x.q.questionId&&x.note?.trim());
  for(let i=0;i<pending.length;i+=40){
@@ -148,6 +179,7 @@ function renderSimulationReview(target,items,sample,contestId){
  const rank=q=>q.result==='blank'?3:q.result==='correct'?2:q.confidence==='secure'?0:1;
  const entries=[...groups].sort(([a],[b])=>a.localeCompare(b,'pt-BR'));
  const buttons=[],drafts=new Map();
+ const referenceSimulation=isReferenceSimulation(sample.sessionId,contestId);
  function showSubject(index){
   buttons.forEach((btn,i)=>btn.setAttribute('aria-pressed',i===index?'true':'false'));
   const [name,rows]=entries[index];body.replaceChildren(el('h5','',name));
@@ -176,14 +208,15 @@ function renderSimulationReview(target,items,sample,contestId){
    const input=el('textarea');input.rows=3;input.maxLength=2500;
    input.placeholder=q.result==='blank'?'O que faltou para eu conseguir responder?':'Qual regra ou detalhe me fez marcar assim?';
    label.append(input);
-   const key=simulationNoteKey(sample.sessionId,q,contestId);
-   const local=readLocalSimulationNote(key);
+   const distinctDraft=referenceSimulation&&Boolean(q.questionId);
+   const key=distinctDraft?referenceDraftKey(sample.sessionId,q.questionId):simulationNoteKey(sample.sessionId,q,contestId);
+   const local=distinctDraft?readReferenceDraft(key):referenceSimulation?null:readLocalSimulationNote(key);
    input.value=drafts.get(key)??local??q.note??'';
    const save=el('button','results-button primary','Salvar anotação');save.type='button';
    const localConflict=local!==null&&q.note!==null&&q.note!==undefined&&local!==q.note;
    const noteStatus=el('span','results-caption',localConflict?
     'Este navegador tem uma versão diferente da salva na conta. Confira antes de substituir.':
-    local!==null?'Há uma cópia local ainda não confirmada na conta.':'Privada e sincronizada na sua conta.');
+    local!==null?(distinctDraft?'Rascunho nesta aba. Salve para enviar à sua conta.':'Há uma cópia local ainda não confirmada na conta.'):'Privada e sincronizada na sua conta.');
    noteStatus.setAttribute('role','status');
    if(localConflict){
     const serverCopy=el('details','results-simulation-saved-copy');
@@ -193,20 +226,28 @@ function renderSimulationReview(target,items,sample,contestId){
    save.addEventListener('click',async()=>{
     const value=input.value;
     // Preserva o que a pessoa escreveu se perder conexão ou mudar de aba.
-    const localSaved=storeLocalSimulationNote(key,value);
+    if(distinctDraft){queueReferenceDraft(key,value);flushReferenceDrafts();}
+    const localSaved=distinctDraft?!pendingReferenceDrafts.has(key):!referenceSimulation&&storeLocalSimulationNote(key,value);
     if(!q.questionId){noteStatus.textContent=localSaved?'Guardada neste navegador. Ainda não sincronizou.':'Não foi possível salvar.';return;}
     save.disabled=true;noteStatus.textContent='Salvando na sua conta…';
     try{
      const result=await writeSimulationNotes(sample.sessionId,'save',[{questionId:q.questionId,note:value}],contestId);
      const saved=result.find(n=>n.questionId===q.questionId);
      if(!saved||saved.note!==(value.trim()?value:''))throw Error('Salvamento não confirmado.');
-     q.note=saved.note;clearImportedSimulationNote(key,value);
-     if(input.value===value)drafts.delete(key);
-     noteStatus.textContent=value.trim()?'Salva na sua conta.':'Anotação limpa na sua conta.';
+     q.note=saved.note;
+     if(distinctDraft)clearReferenceDraft(key,value);
+     else if(!referenceSimulation)clearImportedSimulationNote(key,value);
+     if(input.value===value){
+      drafts.delete(key);noteStatus.textContent=value.trim()?'Salva na sua conta.':'Anotação limpa na sua conta.';
+     }else noteStatus.textContent='Alteração ainda não salva.';
     }catch{noteStatus.textContent=localSaved?'Não sincronizou. Sua cópia está guardada neste navegador.':'Não foi possível salvar. Não feche a página.';}
     finally{save.disabled=false;}
    });
-   input.addEventListener('input',()=>{drafts.set(key,input.value);noteStatus.textContent='Alteração ainda não salva.';});
+   input.addEventListener('input',()=>{
+    drafts.set(key,input.value);
+    if(distinctDraft)queueReferenceDraft(key,input.value);
+    if(noteStatus.textContent!=='Alteração ainda não salva.')noteStatus.textContent='Alteração ainda não salva.';
+   });
    note.append(label,save,noteStatus);detail.append(note);
    const correction=el('details','results-simulation-correction');
    correction.append(el('summary','','Ver gabarito e explicação'),
@@ -230,6 +271,17 @@ function renderSimulationReview(target,items,sample,contestId){
  });
  subjectArea.append(toolbar);
  const layout=el('div','results-simulation-layout');layout.append(subjectArea,body);
+ if(referenceSimulation){
+  const legacyKeys=new Set(items.map(q=>simulationNoteKey(sample.sessionId,q,contestId)));
+  const ambiguous=[...legacyKeys].map(readLocalSimulationNote).filter(value=>value!==null&&value.trim());
+  if(ambiguous.length){
+   const recovery=el('details','results-simulation-saved-copy');
+   recovery.append(el('summary','','Recuperar rascunhos antigos neste navegador'),
+    el('p','results-caption','A versão anterior não guardava o número do item com esses textos. Copie o rascunho para a questão certa; nenhum deles foi enviado automaticamente.'));
+   for(const value of ambiguous)recovery.append(el('p','',value));
+   target.append(recovery);
+  }
+ }
  target.append(layout);
  const first=entries.findIndex(([,rows])=>rows.some(q=>q.result==='incorrect'));
  showSubject(Math.max(0,first));
@@ -1636,10 +1688,15 @@ function localUnconfirmedQuizAnswers(examId){
 }
 const studyDay = new Intl.DateTimeFormat('sv-SE', {timeZone:'America/Sao_Paulo'});
 let lastStudyDay = null, loading = false, pendingRefresh = false;
+function noteEditorOpen(){
+ return Boolean(document.querySelector(
+  '#results-view-simulados:not([hidden]) .results-simulation-review[open] .results-simulation-question[open] .results-simulation-note[open],'+
+  '#results-view-erros:not([hidden]) .results-daily-note[open]'));
+}
 function refreshIfNeeded(force = false) {
  if (!current || document.hidden) return;
  if (force || lastStudyDay !== studyDay.format(new Date())) pendingRefresh = true;
- if (pendingRefresh && !loading) {
+ if (pendingRefresh && !loading && !noteEditorOpen()) {
   pendingRefresh = false;
   void load({keepCurrent:true});
  }
@@ -1673,6 +1730,7 @@ async function load({keepCurrent = false} = {}){
    await new Promise(resolve=>setTimeout(resolve,2000));
   }
   if(version!==loadVersion)return;
+  if(keepCurrent&&noteEditorOpen()){pendingRefresh=true;return;}
   if(res.status===401){
    
    current=null;
@@ -1694,6 +1752,7 @@ async function load({keepCurrent = false} = {}){
   const data=await res.json();
   if(data?.version!==2||data.concursoId!==examId||!data.sources)throw Error('Contrato de diagnóstico desatualizado.');
   if(version!==loadVersion)return;
+  if(keepCurrent&&noteEditorOpen()){pendingRefresh=true;return;}
   current=data;
   
   retestLoadFailed=false;
@@ -1716,6 +1775,7 @@ async function load({keepCurrent = false} = {}){
   void loadRetests(examId,version);
  }catch(e){
   if(version!==loadVersion)return;
+  if(keepCurrent&&noteEditorOpen()){pendingRefresh=true;return;}
   if (keepCurrent && current) {
    status.textContent='Atualização indisponível. Exibindo a última consulta bem-sucedida.';
    $('results-login').hidden=false;
@@ -1803,7 +1863,10 @@ $('results-logout').addEventListener('click',async()=>{
  
 });
 window.addEventListener('pageshow', event => { if (event.persisted) refreshIfNeeded(true); });
-document.addEventListener('visibilitychange', () => refreshIfNeeded(true));
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden)flushReferenceDrafts();
+ else refreshIfNeeded(true);
+});
 window.addEventListener('storage', event => {
  if (event.key !== quizSyncKey) return;
  pendingRefresh = true;

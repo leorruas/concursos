@@ -173,6 +173,7 @@
   const form=text('form','');
   const label=text('label','',r.result==='blank'?'O que fez você deixar este item sem resposta?':'Qual detalhe do enunciado decidiu sua resposta?');
   const field=text('textarea','');field.maxLength=2500;field.rows=3;
+  field.spellcheck=false;field.setAttribute('autocorrect','off');field.setAttribute('writingsuggestions','false');
   field.placeholder=r.result==='blank'?'O que faltou para eu conseguir responder?':'Qual regra ou detalhe me fez marcar assim?';
   label.append(field);
   const save=text('button','results-button primary','Salvar justificativa');save.type='submit';

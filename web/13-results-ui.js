@@ -88,7 +88,9 @@ function referenceSourceLink(q){
  const banca=['cdn.cebraspe.org.br','www.cebraspe.org.br','www.cespe.unb.br','cdn.cespe.unb.br'].includes(url.hostname)&&/\.pdf$/i.test(url.pathname);
  const camara=url.hostname==='www2.camara.leg.br'&&url.pathname.startsWith('/transparencia/recursos-humanos/concursos/');
  if(url.protocol!=='https:'||url.username||url.password||url.port||(!banca&&!camara))return null;
- const link=el('a','results-link','Abrir caderno no item '+source.numero+' (PDF)');
+ const pageMatch=/^#page=(\d+)$/i.exec(url.hash),page=pageMatch?Number(pageMatch[1]):null;
+ const link=el('a','results-link','Abrir caderno oficial (PDF) · item '+source.numero+
+  (Number.isSafeInteger(page)&&page>0?' · página '+page:''));
  link.href=url.href;link.target='_blank';link.rel='noopener noreferrer';
  return link;
 }
@@ -96,7 +98,12 @@ window.ResultsAttachReviewSource=(box,q,contestId)=>{
  const holder=el('p','results-caption');holder.hidden=true;
  const paint=(item)=>{
   const link=referenceSourceLink(item);
-  if(link){holder.replaceChildren(link);holder.hidden=false;}
+  if(link){
+   holder.replaceChildren(link);holder.hidden=false;
+   const source=item.officialSource;
+   const exam=[source.orgao,source.aplicacao].filter(v=>typeof v==='string'&&v.trim()).join(' · ');
+   if(exam)holder.append(document.createElement('br'),document.createTextNode(exam));
+  }
   return Boolean(link);
  };
  const hasSource=paint(q);
@@ -155,7 +162,10 @@ function renderSimulationReview(target,items,sample,contestId){
     context.append(el('p','results-simulation-kicker','Contexto da questão'),el('p','results-simulation-case-text',caseText));
     detail.append(context,el('p','results-simulation-kicker','Item a julgar'));
    }
-   detail.append(el('p','results-simulation-statement',statement));
+   const source=window.ResultsAttachReviewSource(detail,q,contestId);
+   if(source.holder.hidden||statement!=='Leia o item indicado no caderno oficial.')
+    detail.append(el('p','results-simulation-statement',statement));
+   detail.append(source.holder);
    const chosen=el('div','results-simulation-choice');
    chosen.append(el('span','','O que marquei'),el('strong','',q.result==='blank'?'Em branco':simulationAnswer(q.userAnswer)));
    detail.append(chosen);

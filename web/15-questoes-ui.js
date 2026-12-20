@@ -16,6 +16,22 @@ if(publicOriginNotice&&!privateOrigin){
  publicOriginNotice.hidden=false;
 }
 let cguCatalogLoaded=false;
+// Questões oficiais C/E da área logada chegam sem gabarito; o servidor corrige cada uma depois da resposta.
+// O gabarito e o comentário recebidos ficam só na memória desta aba.
+const serverGraded=new Map();
+const keyOf=q=>['C','E'].includes(q?.correctAnswer)?q.correctAnswer:serverGraded.get(q?.id)?.correctAnswer;
+const explanationOf=q=>typeof q?.explanation==='string'&&q.explanation?q.explanation:serverGraded.get(q?.id)?.explanation||'';
+const needsServerGrade=q=>Boolean(q)&&q.format==='CE'&&!['C','E'].includes(q.correctAnswer);
+async function gradeOnServer(q,answer){
+ const r=await fetch('/v1/study/camara-official',{method:'POST',credentials:'same-origin',cache:'no-store',
+  headers:{'Content-Type':'application/json','X-Quiz-Sync':'1'},body:JSON.stringify({id:q.id,answer})});
+ if(r.status===401){loggedIn=false;throw Error('Sessão GitHub expirada. Entre de novo para corrigir esta questão.');}
+ if(!r.ok)throw Error('Não foi possível corrigir agora. A resposta não foi registrada; tente de novo.');
+ const g=await r.json();
+ if(g?.id!==q.id||!['C','E'].includes(g.correctAnswer))throw Error('Correção inválida do servidor.');
+ serverGraded.set(q.id,{correctAnswer:g.correctAnswer,explanation:typeof g.explanation==='string'?g.explanation:''});
+ return g.correctAnswer;
+}
 let data=null,session=null,loggedIn=false,manifest=new Map(),chapterCatalog=null,shownAt=null;
 let seenByContest=new Map(), retestsByContest=new Map(), reviewQueueLoaded=new Set(), suggestionRequest=0;
 let reservedQuestionIds=new Set();
@@ -871,7 +887,7 @@ function questionProvenance(q){
 function feedback(q,a){
  const el=$('qs-feedback');
  const chosen=a.answer==='C'?'Certo':a.answer==='E'?'Errado':'Em branco';
- const solution=q.correctAnswer==='C'?'Certo':'Errado';
+ const solution=(a.correctAnswer??keyOf(q))==='C'?'Certo':'Errado';
  const status=elem('strong',a.result==='correct'?'Acertou':a.result==='blank'?'Em branco':'Errou');
  status.className='qs-feedback-status';
  const answers=elem('div');
@@ -882,7 +898,7 @@ function feedback(q,a){
   item.append(elem('span',label),elem('strong',value));
   answers.append(item);
  }
- el.replaceChildren(status,answers,explanationContent(q.explanation));
+ el.replaceChildren(status,answers,explanationContent(explanationOf(q)));
  el.append(questionProvenance(q));
  const link=theory(q);if(link)el.append(link);toggle('qs-feedback',true);
 }
@@ -902,8 +918,9 @@ async function sync(a){
   else toggle('qs-sync-retry',false);
  }catch(error){showSyncFailure(error,Math.max(1,pendingQuizAnswers().length));}
 }
-function answer(ev){
- ev.preventDefault();if(!session||session.finishedAt)return;
+let grading=false;
+async function answer(ev){
+ ev.preventDefault();if(!session||session.finishedAt||grading)return;
  if(session.morningReview&&Date.now()>=Date.parse(session.startedAt)+session.reviewLimitMs){
   finish();status('Tempo da revisão encerrado.');return;
  }
@@ -911,11 +928,21 @@ function answer(ev){
  const q=question();if(!q)return;const v=c.value,blank=v==='blank';
  const elapsed=shownAt===null?null:Math.round(performance.now()-shownAt);
  const responseMs=elapsed!==null&&elapsed>=0&&elapsed<=86400000?elapsed:null;
+ if(session.mode!=='avaliacao'&&needsServerGrade(q)&&!keyOf(q)){
+  // Sem gabarito local: a correção vem do servidor só agora, depois da resposta marcada.
+  const button=$('qs-answer-form').querySelector('[type="submit"]');
+  grading=true;if(button)button.disabled=true;status('Corrigindo no servidor…');
+  try{await gradeOnServer(q,blank?null:v);}
+  catch(error){status(error.message);return;}
+  finally{grading=false;if(button)button.disabled=false;}
+  if(question()!==q||!session||session.finishedAt)return;
+ }
  shownAt=null;
+ const key=keyOf(q);
  const a=session.mode==='avaliacao'
   ?{responseMs,id:id(),sessionId:session.assessmentSessionId,concursoId:session.concursoId,questionId:q.id,answer:blank?null:v,
     confidence:blank?'unknown':$('qs-insecure').checked?'insecure':'secure',mode:'avaliacao',answeredAt:Date.now(),synced:false}
-  :{responseMs,consulted:$('qs-consulted').checked,feedbackBefore:$('qs-feedback-before').checked,id:id(),sessionId:session.id,concursoId:session.concursoId,questionId:q.id,subjectId:q.subjectId,conceptId:q.conceptId||null,mechanism:q.mechanism||null,mode:session.mode,answer:blank?null:v,correctAnswer:q.correctAnswer,result:blank?'blank':v===q.correctAnswer?'correct':'incorrect',confidence:blank?'unknown':$('qs-insecure').checked?'insecure':'secure',answeredAt:Date.now(),synced:false};
+  :{responseMs,consulted:$('qs-consulted').checked,feedbackBefore:$('qs-feedback-before').checked,id:id(),sessionId:session.id,concursoId:session.concursoId,questionId:q.id,subjectId:q.subjectId,conceptId:q.conceptId||null,mechanism:q.mechanism||null,mode:session.mode,answer:blank?null:v,correctAnswer:key,result:blank?'blank':v===key?'correct':'incorrect',confidence:blank?'unknown':$('qs-insecure').checked?'insecure':'secure',answeredAt:Date.now(),synced:false};
  session.answers.push(a);storeWrite();
  if(session.mode!=='avaliacao'){if(privateOrigin)sync(a);else describePublicStorage();}
  renderSyncLedger();
@@ -1013,10 +1040,14 @@ function renderBatchReview(s){
   const statement=elem('div');questionStatement(statement,q);
   const answers=elem('div');answers.className='qs-feedback-answers';
   const answerLabel=v=>v==='C'?'Certo':v==='E'?'Errado':'Em branco';
-  for(const [caption,value] of [['Sua resposta',a.answer],['Gabarito',q.correctAnswer]]){
+  for(const [caption,value] of [['Sua resposta',a.answer],['Gabarito',a.correctAnswer??keyOf(q)]]){
    const card=elem('div');card.className='qs-feedback-answer';card.append(elem('span',caption),elem('strong',answerLabel(value)));answers.append(card);
   }
-  body.append(statement,answers,explanationContent(q.explanation),questionProvenance(q));
+  const comment=elem('div');comment.append(explanationContent(explanationOf(q)));
+  // Depois de recarregar a página o comentário oficial não fica guardado; pede de novo, já respondida.
+  if(!explanationOf(q)&&needsServerGrade(q)&&privateOrigin&&loggedIn)
+   d.addEventListener('toggle',()=>{if(d.open&&!explanationOf(q))gradeOnServer(q,a.answer).then(()=>comment.replaceChildren(explanationContent(explanationOf(q)))).catch(()=>{});});
+  body.append(statement,answers,comment,questionProvenance(q));
   const link=theory(q);if(link)body.append(link);
   if(canReviewQuizAnswer(s,a))body.append(quizReviewNoteField(a,q));
   d.append(summary,body);rows.push({d,state});
@@ -1282,6 +1313,7 @@ async function auth(){
   showSyncLogin(pending?'Sessão GitHub necessária. '+pending+' resposta(s) continuam salvas neste navegador e aguardam envio.':'Sem login, respostas ficam apenas neste navegador.');renderSyncLedger();return;
  }
  toggle('qs-login',true);toggle('qs-sync-retry',false);
+ toggle('qs-choice-entry',true);
  const waiting=pendingQuizAnswers().length;
  $('qs-sync').textContent=waiting
   ?'GitHub conectado. '+waiting+' resposta(s) deste navegador ainda aguardam confirmação do servidor.'
@@ -1297,7 +1329,7 @@ async function loadAuthenticatedCatalog(path,concursoId){
  const response=await fetch(path,{credentials:'same-origin',cache:'no-store'});
  if(!response.ok)throw Error('Acervo indisponível');
  const catalog=await response.json();
- if(catalog.version!==1||catalog.concursoId!==concursoId||!Array.isArray(catalog.questions))
+ if(![1,2].includes(catalog.version)||catalog.concursoId!==concursoId||!Array.isArray(catalog.questions))
   throw Error('Formato inválido');
  for(const question of catalog.questions){
   const previous=data.map.get(question.id);
@@ -1404,9 +1436,10 @@ function validateImportedAttempts(file,knownIds,now=Date.now()){
   if(!IMPORTABLE_MODES.has(a.mode)){fail('modalidade que não se importa');continue;}
   const q=data?.map.get(a.questionId);
   if(!q||q.concursoId!==a.concursoId||q.format!=='CE'){fail('questão fora do catálogo atual');continue;}
-  if(a.correctAnswer!==q.correctAnswer){fail('gabarito diferente do catálogo atual');continue;}
+  const catalogKey=keyOf(q);
+  if(!['C','E'].includes(a.correctAnswer)||(catalogKey&&a.correctAnswer!==catalogKey)){fail('gabarito diferente do catálogo atual');continue;}
   if(!(a.answer===null||a.answer==='C'||a.answer==='E')){fail('resposta inválida');continue;}
-  const expected=a.answer===null?'blank':a.answer===q.correctAnswer?'correct':'incorrect';
+  const expected=a.answer===null?'blank':a.answer===a.correctAnswer?'correct':'incorrect';
   if(a.result!==expected){fail('resultado não confere com a resposta');continue;}
   if(!Number.isFinite(a.answeredAt)||a.answeredAt>now+300000||a.answeredAt<Date.parse('2025-01-01T00:00:00Z')){fail('data inválida');continue;}
   if(typeof a.sessionId!=='string'||!a.sessionId||a.sessionId.length>120){fail('sessão ausente');continue;}

@@ -149,6 +149,35 @@ assert(!alreadySeen(divulgacaoFull.ids,[{...finishedFixed,concursoId:'cgu-2026'}
 assert(alreadySeen(divulgacaoFull.ids,[],new Set(divulgacaoFull.ids)),'caderno inteiramente já visto em outro navegador não é anunciado como inédito');
 assert(!alreadySeen(divulgacaoFull.ids,[],new Set(divulgacaoFull.ids.slice(0,-1))),'histórico remoto parcial não oculta prova inteira');
 assert(!quizHtml.includes('id="choice-lab"')&&!quizHtml.includes('web/15c-choice-practice.js'),'piloto por PDF não é montado na tela principal');
+// Provas A–E: entrada própria para a página logada, sem montar o piloto nem misturar com o Certo/Errado.
+{
+ const entry=quizHtml.match(/<p id="qs-choice-entry"[^>]*>[\s\S]*?<\/p>/)?.[0]||'';
+ assert(entry.includes(' hidden')&&entry.includes('href="/provas-multipla.html"'),'entrada A–E existe e começa oculta');
+ assert(/Certo\/Errado/.test(entry),'entrada A–E diz que a pontuação é separada');
+ const authBody=quizSource.slice(quizSource.indexOf('async function auth('),quizSource.indexOf('async function loadAuthenticatedCatalog('));
+ assert(authBody.indexOf("toggle('qs-choice-entry',true)")>authBody.indexOf('if(!loggedIn)'),'entrada A–E só aparece depois do login confirmado');
+ assert(authBody.indexOf('if(!privateOrigin)')<authBody.indexOf("toggle('qs-choice-entry',true)"),'entrada A–E nunca aparece na cópia pública');
+}
+// C/E oficial: a lista logada chega sem gabarito (versão 2) e a correção é pedida ao servidor depois da resposta.
+{
+ const start=quizSource.indexOf('const serverGraded=new Map();'),end=quizSource.indexOf('async function gradeOnServer(');
+ assert(start>=0&&end>start,'auxiliares de correção no servidor presentes');
+ const ctx={Map};
+ vm.runInNewContext(quizSource.slice(start,end).replace(/^const /gm,'var '),ctx);
+ const official={id:'oficial-sintetica',format:'CE',officialSource:{}};
+ assert.equal(ctx.needsServerGrade(official),true,'item sem gabarito local pede correção ao servidor');
+ assert.equal(ctx.needsServerGrade({id:'autoral',format:'CE',correctAnswer:'E'}),false,'item público mantém a correção local');
+ assert.equal(ctx.keyOf(official),undefined,'sem gabarito antes da resposta');
+ ctx.serverGraded.set('oficial-sintetica',{correctAnswer:'C',explanation:'Comentário sintético.'});
+ assert.equal(ctx.keyOf(official),'C');assert.equal(ctx.explanationOf(official),'Comentário sintético.');
+ assert.equal(ctx.keyOf({id:'autoral',correctAnswer:'E'}),'E');
+ const answerBody=quizSource.slice(quizSource.indexOf('async function answer('),quizSource.indexOf('function canReviewQuizAnswer('));
+ assert(answerBody.indexOf('await gradeOnServer(q,blank?null:v)')>answerBody.indexOf(`querySelector('input[name="qs-answer"]:checked')`),'correção só depois da alternativa marcada');
+ assert(answerBody.indexOf('await gradeOnServer(')<answerBody.indexOf('session.answers.push(a)'),'resposta só é registrada depois da correção');
+ assert(/correctAnswer:key,result:blank\?'blank':v===key/.test(answerBody),'registro usa o gabarito devolvido pelo servidor');
+ assert(quizSource.includes("if(![1,2].includes(catalog.version)"),'aceita a lista oficial sem gabarito (versão 2)');
+ assert(quizSource.includes("fetch('/v1/study/camara-official',{method:'POST'"),'correção pela rota autenticada');
+}
 const divulgacaoResult=divulgacaoScore(divulgacaoFull.ids,divulgacaoFull.partById,divulgacaoAnswers);
 assert.equal(divulgacaoResult.totals.P1.net,50,'P1: +1 por acerto e -1 por erro');
 assert.equal(divulgacaoResult.totals.P2.net,30,'P2: saldo calculado à parte');

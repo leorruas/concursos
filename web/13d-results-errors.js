@@ -36,7 +36,7 @@
     const fromSite=id.startsWith('site:');
     rows.push({result,origin:fromSite?'Site':'ChatGPT',simulation:fromSite?null:false,attemptId:fromSite?id.slice(5):'',day:validDate(q.date),subject:q.subjectId||a.subjectId||a.materiaId||'',
      statement:q.statement||'',caseText:q.caseText||'',mine:q.userAnswer,correct:q.correctAnswer,explanation:q.explanation||'',
-     articleId:a.articleId,section:q.section||'',questionId:id,topic:q.topic||q.subtopic||''});
+     articleId:a.articleId,section:q.section||'',questionId:q.questionId||id,topic:q.topic||q.subtopic||'',format:q.format,officialSource:q.officialSource});
    }
   }
   return rows;
@@ -63,10 +63,10 @@
    if(seen.has(key))continue;seen.add(key);
    const q=questions.get(a.questionId)||{};
    const timestamp=Number(a.answeredAt);
-   out.push({result:a.result==='incorrect'?'incorrect':'uncertain',origin:'Site',mode:a.mode,confidence:a.confidence,hasJustification:typeof a.hasJustification==='boolean'?a.hasJustification:null,simulation:a.mode==='simulado'||simulationIds.has(a.sessionId),attemptId:a.id||'',day:Number.isFinite(timestamp)&&timestamp>0?dayFormat.format(new Date(timestamp)):'',
+   out.push({result:a.result==='incorrect'?'incorrect':'uncertain',origin:'Site',mode:a.mode,confidence:a.confidence,hasJustification:typeof a.hasJustification==='boolean'?a.hasJustification:null,simulation:a.mode==='simulado'||simulationIds.has(a.sessionId),referenceSimulation:a.mode==='simulado'&&a.classificationSource==='assessment-pool:camara-divulgacao-real',attemptId:a.id||'',day:Number.isFinite(timestamp)&&timestamp>0?dayFormat.format(new Date(timestamp)):'',
     subject:a.subjectId||q.subjectId||'',statement:q.statement||'',caseText:q.caseText||'',
     mine:a.answer,correct:a.correctAnswer??q.correctAnswer,explanation:q.explanation||'',
-    articleId:q.articleId||'',section:q.section||'',questionId:a.questionId||'',topic:q.topic||q.subjectName||''});
+    articleId:q.articleId||'',section:q.section||'',questionId:a.questionId||'',topic:q.topic||q.subjectName||'',format:q.format,officialSource:q.officialSource});
   }
   return {rows:out,noteStatusAvailable:data.reviewStatusAvailable===true};
  }
@@ -85,6 +85,7 @@
      explanation:previous.explanation||row.explanation,
      articleId:previous.articleId||row.articleId,
      section:previous.section||row.section,
+     format:row.format||previous.format,officialSource:row.officialSource||previous.officialSource,
      subject:row.subject||previous.subject,
      topic:row.topic||previous.topic,
      correct:row.correct??previous.correct,
@@ -174,6 +175,8 @@
   label.append(field);
   const save=text('button','results-button primary','Salvar justificativa');save.type='submit';
   const status=text('p','results-caption','');status.setAttribute('role','status');
+  const source=window.ResultsAttachReviewSource?.(box,r,exam);
+  if(source)form.append(source.holder);
   form.append(label,save,status);box.append(form);
   model.view={box,field,save,status,refreshBadge};
   field.value=model.value;field.disabled=!model.loaded||model.busy;save.disabled=true;
@@ -190,6 +193,7 @@
    model.busy=true;model.message='Carregando…';syncNoteField(model);notifyDay(exam,model.day);
    try{
     const data=await requestNote({action:'read',attemptId});
+    if(data.officialSource)source?.fromAttempt(data.officialSource);
     model.revision=data.revision;model.original=data.note;
     if(!recovering)model.value=data.note;
     model.loaded=true;model.message=recovering&&changed(model)?
@@ -255,7 +259,7 @@
    item.append(context);
   }
   item.append(text('p','results-daily-statement',statement));
-  if(exam==='camara-2026'&&r.origin==='Site'&&r.attemptId&&!r.simulation&&reviewModes.has(r.mode)&&
+  if(exam==='camara-2026'&&r.origin==='Site'&&r.attemptId&&(r.referenceSimulation||(!r.simulation&&reviewModes.has(r.mode)))&&
     (r.result==='incorrect'||r.confidence==='insecure')){
    const state=text('span','results-daily-note-state','');
    const refreshBadge=()=>{
@@ -355,7 +359,7 @@
   }
   if(notice)target.append(text('p','results-caption',notice));
   if(noteStatusAvailable&&pendingOnly&&!rows.length)target.append(text('p','results-daily-empty','Nenhuma justificativa pendente nesta seleção. Troque a data ou a matéria, ou desative o filtro.'));
-  if(Array.isArray(unified.cguSimulations)){
+  if(Array.isArray(unified.cguSimulations)||records.some(r=>r.referenceSimulation)){
    const controls=text('div','results-daily-scope');
    controls.setAttribute('role','group');controls.setAttribute('aria-label','Origem dos erros');
    for(const [label,value] of [['Só treino',false],['Incluir simulados',true]]){

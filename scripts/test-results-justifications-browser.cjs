@@ -10,6 +10,7 @@ const entries=[
  at('hoje-pendente',day,com,false),at('hoje-salva',day,com,true),
  at('hoje-acerto',day,pol,false,{correctAnswer:'C',result:'correct',confidence:'insecure'}),
  at('ontem-pendente',prior,com,false),at('simulado',day,com,null,{mode:'simulado'}),
+ at('real-com-pdf',day,com,false,{mode:'simulado',classificationSource:'assessment-pool:camara-divulgacao-real'}),
 ];
 const manifest=[{articleId:'art-test',articleSlug:'teste'}];
 const mock={version:2,concursoId:exam,summary:{valid:6,correct:1,incorrect:5,blank:0},sources:{chat:{total:1},site:{total:5}},
@@ -23,7 +24,8 @@ try{
   page.setDefaultTimeout(12000);
   const errors=[],calls=[];
   const notes=new Map([['hoje-salva',{note:'Já anotada',revision:1}]]);
-  let statusAvailable=true,failSaveFor='';
+  let statusAvailable=true,failSaveFor='',catalogReads=0;
+  const officialPage='https://cdn.cebraspe.org.br/fixture/prova.pdf#page=7';
   page.on('pageerror',e=>errors.push(e.message));
   await page.route('**/*',async route=>{
    const u=new URL(route.request().url());
@@ -38,10 +40,14 @@ try{
      return statusAvailable?{...other,hasJustification:hasJustification===null?null:Boolean(notes.get(row.id)?.note)}:other;
     })});
    }
+   if(u.pathname==='/v1/study/camara-official'){
+    catalogReads++;
+    return json({concursoId:exam,questions:[{id:'q-hoje-pendente',format:'CE',officialSource:{presentation:'source-pdf',numero:18,url:officialPage,gabarito:'https://cdn.cebraspe.org.br/fixture/key.pdf'}},{id:'q-hoje-acerto',format:'CE',officialSource:{presentation:'source-pdf',numero:2,url:'https://maliciosa.example/prova.pdf#page=5'}}]});
+   }
    if(u.pathname==='/v1/study/quiz-review-note'){
     const b=route.request().postDataJSON();calls.push(b.action+':'+b.attemptId);
     const cur=notes.get(b.attemptId)||{note:'',revision:0};
-    if(b.action==='read')return json(cur);
+    if(b.action==='read')return json(b.attemptId==='real-com-pdf'?{...cur,officialSource:{url:officialPage,numero:45,presentation:'source-pdf'}}:cur);
     if(b.attemptId===failSaveFor)return route.fulfill({status:503});
     assert.equal(b.revision,cur.revision);const next={note:b.note.trim(),revision:cur.revision+1};
     notes.set(b.attemptId,next);return json(next);
@@ -61,6 +67,7 @@ try{
   const status=area.locator('#results-justification-count');
   await area.getByText('3 justificativas pendentes',{exact:true}).waitFor();
   assert.deepEqual(calls,[],'não abre notas para descobrir o estado');
+  assert.equal(catalogReads,0,'não carrega o acervo antes de abrir uma justificativa');
   assert.equal(await row('hoje-salva').count(),1);
   const group=area.locator('.results-daily-group').first();
   const mobile=width<960;
@@ -103,6 +110,12 @@ try{
   assert.equal(await row('hoje-acerto').count(),0);
   assert.equal(await status.textContent(),'1 justificativa pendente');
   await row('hoje-pendente').getByText('Justificar resposta (opcional)').click();
+  const paper=row('hoje-pendente').getByRole('link',{name:'Abrir caderno no item 18 (PDF)'});
+  await paper.waitFor();
+  assert.equal(await paper.getAttribute('href'),officialPage);
+  assert.equal(await paper.getAttribute('target'),'_blank');
+  assert.equal(await paper.getAttribute('rel'),'noopener noreferrer');
+  assert.equal(await row('hoje-pendente').locator('form a[href*=key]').count(),0);
   await row('hoje-pendente').getByRole('textbox').fill('Raciocínio fictício teste');
   await row('hoje-pendente').getByRole('button',{name:'Salvar justificativa'}).click();
   await area.getByText('0 justificativas pendentes',{exact:true}).waitFor();
@@ -134,6 +147,8 @@ try{
   assert.equal(await saveAll.isDisabled(),true);
   await (await openRow('hoje-pendente')).fill('Primeiro rascunho');
   await (await openRow('hoje-acerto')).fill('Rascunho que vai falhar uma vez');
+  assert.equal(catalogReads,1,'reutiliza o índice no mesmo carregamento');
+  assert.equal(await row('hoje-acerto').locator('form a').count(),0,'host fora das fontes oficiais não vira link');
   await rail.getByText('2 edições não salvas').waitFor();
   failSaveFor='hoje-acerto';
   const offset=calls.length;
@@ -153,6 +168,15 @@ try{
   assert.equal(await row('ontem-pendente').getByRole('textbox').inputValue(),'Rascunho de outro dia');
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false);
   if(process.env.RESULTS_TEST_SCREENSHOTS)await page.screenshot({path:path.join(process.env.RESULTS_TEST_SCREENSHOTS,'justificativas-'+width+'.png')});
+  await filter.click();
+  await chooseDate(day);
+  await area.getByRole('button',{name:'Incluir simulados'}).click();
+  const real=row('real-com-pdf');
+  await real.getByText('Justificar resposta (opcional)').click();
+  const previousPdf=real.getByRole('link',{name:'Abrir caderno no item 45 (PDF)'});
+  await previousPdf.waitFor();
+  assert.equal(await previousPdf.getAttribute('href'),officialPage);
+  assert.equal(await row('simulado').getByText('Justificar resposta (opcional)').count(),0,'não altera a revisão de simulados comuns');
   statusAvailable=false;
   await page.reload();
   await area.getByText('Não foi possível consultar as pendências.',{exact:true}).waitFor();

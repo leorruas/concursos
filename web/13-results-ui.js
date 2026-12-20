@@ -78,6 +78,48 @@ async function importSimulationNotes(sessionId,items,contestId){
   }catch{/* O texto local permanece para nova tentativa. */}
  }
 }
+// O acervo de referências é privado: consultar uma vez, apenas na origem autenticada,
+ // quando a pessoa abre uma justificativa sem metadados da fonte na tentativa.
+let reviewOfficialSources;
+function referenceSourceLink(q){
+ const source=q?.officialSource;
+ if(!source||(q.format!=='reference'&&source.presentation!=='source-pdf')||!Number.isSafeInteger(source.numero)||source.numero<1)return null;
+ let url;try{url=new URL(source.url);}catch{return null;}
+ const banca=['cdn.cebraspe.org.br','www.cebraspe.org.br','www.cespe.unb.br','cdn.cespe.unb.br'].includes(url.hostname)&&/\.pdf$/i.test(url.pathname);
+ const camara=url.hostname==='www2.camara.leg.br'&&url.pathname.startsWith('/transparencia/recursos-humanos/concursos/');
+ if(url.protocol!=='https:'||url.username||url.password||url.port||(!banca&&!camara))return null;
+ const link=el('a','results-link','Abrir caderno no item '+source.numero+' (PDF)');
+ link.href=url.href;link.target='_blank';link.rel='noopener noreferrer';
+ return link;
+}
+window.ResultsAttachReviewSource=(box,q,contestId)=>{
+ const holder=el('p','results-caption');holder.hidden=true;
+ const paint=(item)=>{
+  const link=referenceSourceLink(item);
+  if(link){holder.replaceChildren(link);holder.hidden=false;}
+  return Boolean(link);
+ };
+ const hasSource=paint(q);
+ if(!hasSource&&contestId==='camara-2026'&&q.questionId&&location.origin===WORKER){
+  const lookup=async()=>{
+   if(!box.open||!box.isConnected)return;
+   // Não guardar enunciados, gabaritos ou texto da justificativa nesse índice.
+   if(!reviewOfficialSources)reviewOfficialSources=fetch('/v1/study/camara-official',{credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}})
+    .then(async r=>{
+     if(!r.ok)throw Error('Fonte indisponível.');
+     const bank=await r.json();
+     if(bank?.concursoId!=='camara-2026'||!Array.isArray(bank.questions))throw Error('Fonte inválida.');
+     return new Map(bank.questions.filter(item=>item.officialSource?.presentation==='source-pdf').map(item=>[item.id,{
+      format:item.format,officialSource:{url:item.officialSource.url,numero:item.officialSource.numero,presentation:'source-pdf'}
+     }]));
+    }).catch(()=>{reviewOfficialSources=null;return new Map();});
+   const sources=await reviewOfficialSources;
+   if(box.isConnected)paint(sources.get(q.questionId));
+  };
+  box.addEventListener('toggle',()=>void lookup());
+ }
+ return {holder,fromAttempt:source=>paint({officialSource:source,format:'reference'})};
+};
 function simulationAnswer(value){
  return value==='C'?'Certo':value==='E'?'Errado':value??'Não registrada';
 }
@@ -119,6 +161,7 @@ function renderSimulationReview(target,items,sample,contestId){
    detail.append(chosen);
    const note=el('details','results-simulation-note');
    note.append(el('summary','','Por que marquei isso?'));
+   note.append(window.ResultsAttachReviewSource(note,q,contestId).holder);
    const label=el('label','','Minha justificativa (opcional)');
    const input=el('textarea');input.rows=3;input.maxLength=2500;
    input.placeholder='Qual regra ou detalhe me fez marcar assim?';

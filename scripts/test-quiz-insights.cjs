@@ -325,7 +325,7 @@ const mockElement=(tag,text='')=>({
 });
 const startRender=quizSource.indexOf('function questionStatement(');
 const endRender=quizSource.indexOf('function render(){',startRender);
-const makeRenderer=loggedIn=>vm.runInNewContext('('+quizSource.slice(startRender,endRender).trim()+')',{
+const makeRenderer=loggedIn=>vm.runInNewContext(quizSource.slice(startRender,endRender)+'\nquestionStatement',{
  URL,loggedIn,elem:mockElement,document:{createTextNode:text=>text}
 });
 const statementRenderer=makeRenderer(true);
@@ -346,6 +346,8 @@ makeRenderer(false)(card,pdfOfficial);
 assert.equal(card.children.length,0,'o localizador do piloto não aparece sem sessão');
 statementRenderer(card,{...pdfOfficial,officialSource:{...pdfOfficial.officialSource,url:'http://example.test/prova.pdf'}});
 assert.equal(card.children.length,0,'não exibe localizador que não seja HTTPS');
+statementRenderer(card,{...pdfOfficial,officialSource:{...pdfOfficial.officialSource,url:'https://example.test/prova.pdf#page=1'}});
+assert.equal(card.children.length,0,'não exibe localizador fora dos sites da banca');
 statementRenderer(card,camaraPool.find(q=>q.origin==='inedita'));
 assert.ok(card.textContent.trim());
 assert.notEqual(card.textContent,linkedOfficials[0].statement);

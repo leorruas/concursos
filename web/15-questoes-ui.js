@@ -810,16 +810,21 @@ function questionStatement(el,q){
   box.className='qs-case';context.className='qs-case-text';lead.className='qs-case-lead';statement.className='qs-case-statement';
   box.append(context,lead,statement);el.replaceChildren(box);
  }else el.textContent=q.statement;
- const source=q.officialSource;
- if(!source||(q.format!=='reference'&&!(q.format==='CE'&&source.presentation==='source-pdf'&&loggedIn)))return;
+ const link=officialQuestionPdfLink(q);
+ if(link)el.replaceChildren(link,document.createTextNode(' e julgar o enunciado. O PDF abre em outra aba.'));
+}
+function officialQuestionPdfLink(q){
+ const source=q?.officialSource;
+ if(!source||(q.format!=='reference'&&!(q.format==='CE'&&source.presentation==='source-pdf'&&loggedIn)))return null;
+ if(!Number.isSafeInteger(source.numero)||source.numero<1)return null;
  let pdf;
- try{pdf=new URL(source.url);}catch{return;}
- if(pdf.protocol!=='https:')return;
+ try{pdf=new URL(source.url);}catch{return null;}
+ const banca=['cdn.cebraspe.org.br','www.cebraspe.org.br','www.cespe.unb.br','cdn.cespe.unb.br'].includes(pdf.hostname)&&/\.pdf$/i.test(pdf.pathname);
+ const camara=pdf.hostname==='www2.camara.leg.br'&&pdf.pathname.startsWith('/transparencia/recursos-humanos/concursos/');
+ if(pdf.protocol!=='https:'||pdf.username||pdf.password||pdf.port||(!banca&&!camara))return null;
  const link=elem('a','Abrir caderno no item '+source.numero+' (PDF)');
- link.href=pdf.href;
- link.target='_blank';
- link.rel='noopener noreferrer';
- el.replaceChildren(link,document.createTextNode(' e julgar o enunciado. O PDF abre em outra aba.'));
+ link.href=pdf.href;link.target='_blank';link.rel='noopener noreferrer';
+ return link;
 }
 function render(){
  if(!session)return;if(session.answers.length>=session.ids.length){void finish();return;}
@@ -948,7 +953,7 @@ async function quizReviewNoteRequest(body){
  if(typeof x.note!=='string'||!Number.isSafeInteger(x.revision)||x.revision<0)throw Error('Não foi possível confirmar o salvamento.');
  return x;
 }
-function quizReviewNoteField(a){
+function quizReviewNoteField(a,q){
  const box=elem('details');box.className='qs-review-note';
  const form=elem('form'),label=elem('label','Qual detalhe do enunciado decidiu sua resposta?');
  const field=elem('textarea');field.maxLength=2500;field.rows=3;
@@ -956,6 +961,8 @@ function quizReviewNoteField(a){
  const reload=elem('button','Carregar de novo');reload.type='button';reload.className='qs-button secondary';
  const notice=elem('p');notice.setAttribute('role','status');
  const previous=elem('p');previous.hidden=true;
+ const source=officialQuestionPdfLink(q);
+ if(source)form.append(source);
  label.append(field);form.append(label,previous,save,reload,notice);
  box.append(elem('summary','Justificar resposta (opcional)'),form);
  let revision=null,original='',busy=false,loaded=false;
@@ -1018,7 +1025,7 @@ function renderBatchReview(s){
   }
   body.append(statement,answers,explanationContent(q.explanation),questionProvenance(q));
   const link=theory(q);if(link)body.append(link);
-  if(canReviewQuizAnswer(s,a))body.append(quizReviewNoteField(a));
+  if(canReviewQuizAnswer(s,a))body.append(quizReviewNoteField(a,q));
   d.append(summary,body);rows.push({d,state});
  }
  review.replaceChildren(...rows.map(x=>x.d));

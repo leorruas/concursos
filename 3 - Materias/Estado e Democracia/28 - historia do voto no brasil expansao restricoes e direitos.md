@@ -12,7 +12,7 @@ updated: 2026-12-14
 
 ## Núcleo do conceito
 
-**Situação concreta:** uma questão afirma que a Lei Saraiva de 1881 democratizou o voto porque implantou eleições diretas. A mudança para o **voto direto** ocorreu, mas o mesmo diploma **excluiu analfabetos do eleitorado** e manteve exigências restritivas. Uma alteração no **modo de escolher representantes** pode ocorrer junto com uma **redução do grupo habilitado a votar**.
+**Situação concreta:** uma questão afirma que a Lei Saraiva de 1881 democratizou o voto porque implantou eleições diretas. A mudança para o **voto direto** ocorreu, mas a mesma reforma **restringiu novas inscrições de pessoas analfabetas** e manteve exigências restritivas. Uma alteração no **modo de escolher representantes** pode ocorrer junto com uma **redução do grupo habilitado a votar**.
 
 A história do voto no Brasil reúne mudanças em **quem pode votar**, **como o voto é exercido**, **quem pode ser eleito**, **como se organizam e fiscalizam as eleições** e **se o eleitor realmente dispõe de alternativas competitivas**. São dimensões distintas. A ampliação jurídica do eleitorado não elimina automaticamente coerção econômica, desigualdade de participação, fraudes, repressão ou exclusão social.
 
@@ -61,13 +61,13 @@ O voto imperial, embora limitado, **não excluía genericamente todos os analfab
 
 ### Lei Saraiva de 1881: modernização e exclusão simultâneas
 
-O **Decreto nº 3.029, de 9 de janeiro de 1881**, conhecido como **Lei Saraiva**, estabeleceu eleições diretas e regras mais estruturadas de cadastro e título eleitoral, mas **retirou do eleitorado os analfabetos**, com exigências e comprovações de alfabetização. A mudança reduziu fortemente a base de participação. O ponto histórico é a **dupla direção**: reforma do procedimento e fechamento do sufrágio.
+O **Decreto nº 3.029, de 9 de janeiro de 1881**, conhecido como **Lei Saraiva**, estabeleceu eleições diretas e regras mais estruturadas de cadastro e título eleitoral. O [art. 8º, II](https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-3029-9-janeiro-1881-546079-publicacaooriginal-59786-pl.html) exigiu saber ler e escrever para novas inclusões nas revisões anuais do alistamento, a partir de 1882. A reforma restringiu o acesso ao eleitorado, sem que o art. 8º determinasse cancelar de uma vez todos os títulos de pessoas analfabetas. O ponto histórico é a **dupla direção**: reforma do procedimento e fechamento do sufrágio.
 
 **Pegadinha:** “Com a Lei Saraiva, o Brasil instituiu o voto direto e ampliou o eleitorado ao eliminar o requisito de alfabetização”. A primeira parte é verdadeira; a segunda inverte a consequência. O instrumento de exclusão foi exatamente a **exigência de alfabetização**.
 
 ## Primeira República: instituições republicanas e coerção eleitoral
 
-A Constituição de **1891** substituiu a monarquia por uma república federativa e reorganizou instituições políticas. Contudo, a eleição e o regime republicano **não asseguraram participação universal**: continuaram restrições ao alistamento e práticas de dominação local.
+A Constituição de **1891** substituiu a monarquia por uma república federativa e reorganizou instituições políticas. Contudo, a eleição e o regime republicano **não asseguraram participação universal**: continuaram restrições ao alistamento e práticas de dominação local. O [art. 70, § 1º, da Constituição de 1891](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao91.htm) vedou expressamente o alistamento de analfabetos nas eleições federais e estaduais.
 
 **Coronelismo**, estudado por **Victor Nunes Leal**, remete à relação entre poder local, dependência política e estrutura representativa em contexto de desigualdade e federalismo. **Voto de cabresto** descreve coação ou controle político-eleitoral por relações de dependência. **Fraude eleitoral** envolve manipulação do registro, da votação ou do resultado. Esses fenômenos podem coexistir, mas não são termos rigorosamente equivalentes.
 
@@ -77,7 +77,7 @@ A distinção teórica é importante: **coronelismo ≠ mero chefe local autorit
 
 O **Decreto nº 21.076, de 24 de fevereiro de 1932**, primeiro Código Eleitoral nacional, criou a **Justiça Eleitoral**, instituiu o **voto secreto** e reconheceu, nacionalmente, o direito de voto feminino. O Código definia eleitor como cidadão maior de **21 anos**, sem distinção de sexo, alistado na forma legal. O art. 4º mantinha grupos impedidos de se alistar, como os analfabetos. Já o art. 121 permitia que mulheres de qualquer idade e homens com mais de 60 anos se dispensassem de obrigações eleitorais. A permissão de votar e a obrigação de fazê-lo eram coisas diferentes. [Código Eleitoral de 1932, publicação original](https://www2.camara.leg.br/legin/fed/decret/1930-1939/decreto-21076-24-fevereiro-1932-507583-publicacaooriginal-1-pe.html/).
 
-A **Constituição de 1934** constitucionalizou o sufrágio feminino, com referência a brasileiras e brasileiros **maiores de 18 anos**, observados requisitos de alistamento. Seu art. 109 previa **alistamento e voto obrigatórios para homens e para mulheres que exercessem função pública remunerada**. A generalização de que o sufrágio feminino foi criado pela Constituição de 1934 confunde **reconhecimento em 1932** com **consolidação constitucional em 1934**.
+A **Constituição de 1934** constitucionalizou o sufrágio feminino, com referência a brasileiras e brasileiros **maiores de 18 anos**, observados requisitos de alistamento. Seu art. 109 previa **alistamento e voto obrigatórios para homens e para mulheres que exercessem função pública remunerada**. A generalização de que o sufrágio feminino foi criado pela Constituição de 1934 confunde **reconhecimento nacional em 1932** com **consolidação constitucional em 1934**. Isso não apaga experiências anteriores: o [Rio Grande do Norte já admitia o alistamento feminino em 1927](https://www.tse.jus.br/servicos-eleitorais/glossario/termos/voto-da-mulher), por legislação estadual.
 
 **Direito ao voto × dever de votar:** obter capacidade eleitoral ativa e estar sujeito a alistamento e voto obrigatórios são questões jurídicas separadas. Uma mulher podia ter direito ao voto e estar fora da categoria submetida à obrigatoriedade.
 
@@ -93,7 +93,7 @@ A **Constituição de 1934** constitucionalizou o sufrágio feminino, com refer�
 
 ## 1985, 1988 e 1989: direitos reconhecidos e eleições realizadas
 
-A **Emenda Constitucional nº 25/1985** restabeleceu a possibilidade de **alistamento e voto facultativos dos analfabetos**, após a exclusão formal iniciada em 1881. **A Constituição de 1988 manteve e consolidou essa conquista**, mas não foi o primeiro ato a permitir novamente seu voto.
+A [Emenda Constitucional nº 25/1985](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc_anterior1988/emc25-85.htm) abriu novamente o alistamento e o voto aos analfabetos, conforme a regulamentação legal, e previu a volta da eleição presidencial direta. Isso ocorreu **depois** da eleição presidencial indireta de janeiro de 1985 e antes que a primeira eleição presidencial direta fosse realizada em 1989. **A Constituição de 1988 manteve e consolidou essa conquista**, mas não foi o primeiro ato a permitir novamente seu voto.
 
 A **Constituição Federal de 1988**, art. 14, estabeleceu o sufrágio universal e o **voto direto e secreto, com valor igual para todos**, com participação também por plebiscito, referendo e iniciativa popular nos termos da lei. O art. 14, § 1º, classifica **obrigatório** o alistamento e o voto dos maiores de 18 anos, ressalvadas as categorias facultativas, e **facultativo** para analfabetos, maiores de 70 e jovens de **16 a menos de 18 anos**. O § 2º veda alistamento a estrangeiros e conscritos durante o serviço militar obrigatório. O § 4º considera **inalistáveis e analfabetos inelegíveis**.
 
@@ -115,7 +115,7 @@ O art. 60, § 4º, II, protege o **voto direto, secreto, universal e periódico*
 
 **Caso 1, Império antes de 1881:** um homem livre, analfabeto, que satisfaz outros requisitos vigentes, poderia participar de determinadas eleições. A simples condição de analfabeto não impede genericamente todo voto nesse período.
 
-**Caso 2, após a Lei Saraiva:** mantenha suas demais condições e altere o ano para 1881: o analfabetismo passa a impedir o alistamento. Houve avanço na eleição direta, mas exclusão na composição do eleitorado.
+**Caso 2, após a Lei Saraiva:** mantenha suas demais condições e suponha um novo pedido numa revisão de alistamento a partir de 1882: o analfabetismo impede a inclusão pela regra do art. 8º, II. Houve avanço na eleição direta, mas exclusão na composição do eleitorado.
 
 **Caso 3, mulher em 1932:** uma cidadã de 25 anos passa a poder alistar-se sob o Código Eleitoral, nas condições da época. Seu direito **não equivale à obrigatoriedade universal imediata para todas as mulheres**.
 

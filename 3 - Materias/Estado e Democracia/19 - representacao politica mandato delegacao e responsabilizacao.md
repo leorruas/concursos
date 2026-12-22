@@ -246,6 +246,8 @@ A teoria **principal-agente** investiga a relação em que um **principal** conf
 
 **Participação social e mediação:** audiências, conselhos, associações e movimentos podem ampliar canais de informação e contestação, mas **consulta não transfere automaticamente competência de votar leis**. A próxima unidade [[3 - Materias/Estado e Democracia/20 - democracia representativa participativa e deliberativa|Democracia representativa, participativa e deliberativa]] aprofundará esse contraste.
 
+**Representação discursiva:** [John Dryzek e Simon Niemeyer](https://doi.org/10.1017/S0003055408080325) propõem representar também os discursos presentes num debate, e não só pessoas ou grupos. Um discurso reúne maneiras de interpretar um problema e de justificar uma resposta. Em uma audiência sobre transporte, por exemplo, o mesmo grupo de moradores pode defender posições distintas sobre acesso, custo e impacto ambiental; uma dessas posições pode ser compartilhada por moradores e técnicos. Os autores discutem tanto uma Câmara de Discursos, como proposta institucional, quanto processos informais na esfera pública. **Representar discursos complementa a representação de pessoas; não implica transferir o voto parlamentar nem supor que cada grupo tenha uma única posição.**
+
 **A crise de representação não é demonstrada por discordância pontual do eleitor com uma votação.** Sua investigação exige olhar para **inclusão, competição, responsividade, igualdade de voz, transparência, capacidade de controle e persistência dos problemas ao longo do tempo**.
 
 ## Caso progressivo: gabinete parlamentar e audiência na Câmara

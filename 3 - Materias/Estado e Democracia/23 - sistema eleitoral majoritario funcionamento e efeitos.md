@@ -76,6 +76,10 @@ Esta unidade **[[3 - Materias/Estado e Democracia/23 - sistema eleitoral majorit
 
 **Arend Lijphart:** compara desenhos democráticos e eleitorais, observando que sistemas majoritários e proporcionais tendem a criar incentivos representativos diferentes. A expressão **democracia majoritária** em Lijphart descreve **um conjunto mais amplo de instituições**, não apenas a regra de maioria usada em uma eleição presidencial.
 
+Na comparação de [Lijphart em *Patterns of Democracy*, cap. 1](https://yalebooks.yale.edu/book/9780300189124/patterns-of-democracy/), as instituições formam **duas dimensões**. A de **Executivos e partidos** inclui composição do gabinete, equilíbrio entre Executivo e Legislativo, sistema partidário, proporcionalidade da eleição e organização dos grupos de interesse. A **federal-unitária** inclui divisão territorial do poder, força da segunda câmara, rigidez constitucional, revisão judicial e independência do banco central.
+
+**Como testar a diferença:** um país pode eleger parlamentares por regra majoritária e, ao mesmo tempo, dividir poder entre governo central e governos regionais, ter uma segunda câmara forte e admitir revisão judicial. Conhecer a regra da eleição ajuda a descrever uma dimensão, mas não classifica as duas.
+
 | Autor | Conceito ou mecanismo | Limite interpretativo |
 | :--- | :--- | :--- |
 | Duverger | Efeitos mecânicos e psicológicos; tendência bipartidária em pluralidade uninominal | Tendência condicionada, não destino universal |

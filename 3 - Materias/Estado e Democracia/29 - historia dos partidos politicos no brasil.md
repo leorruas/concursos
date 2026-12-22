@@ -27,7 +27,7 @@ Este artigo focaliza períodos e rupturas brasileiros. Reutiliza [[3 - Materias/
 | 1930–1937 | Reorganização, partidos e movimentos com projetos distintos | Crises institucionais e polarização | Movimento político ≠ partido registrado |
 | Estado Novo, 1937–1945 | Supressão da vida partidária e da competição nacional | Ditadura e fechamento institucional | Desenvolvimento administrativo ≠ democracia partidária |
 | 1945–1965 | Multiplicidade de partidos nacionais, destaque para PSD, PTB e UDN | Competição multipartidária, com exclusões | PSD de 1945 ≠ PSD de fundação posterior |
-| 1965–1979 | Arena e MDB após AI-2 e Ato Complementar nº 4 | Bipartidarismo **imposto** sob ditadura | Duas legendas legais ≠ competição democrática plena |
+| 1965–1979 | AI-2 extingue as legendas em 1965; Arena e MDB estruturam a disputa a partir de 1966 | Bipartidarismo **imposto** sob ditadura | Duas legendas legais ≠ competição democrática plena |
 | 1979–1988 | Reforma partidária, PMDB, PDS, PT, PDT, PTB e outras organizações | Abertura política progressiva, com restrições e transições | Reforma de 1979 ≠ Constituição de 1988 |
 | Desde 1988 | Pluripartidarismo constitucional e novas regras eleitorais | Competição democrática e rearranjos institucionais | Mais siglas ≠ maior representatividade necessariamente |
 | Décadas de 2010 e 2020 | Proibição de coligações proporcionais, federações, alterações em financiamento e desempenho | Regras de coordenação e de sobrevivência partidária em mudança | Federação ≠ coligação; fusão ≠ mera troca de nome |
@@ -50,11 +50,11 @@ O **coronelismo**, em Victor Nunes Leal, caracteriza relações entre poder loca
 
 A Revolução de **1930** alterou as bases de poder e a organização do Estado. A reorganização eleitoral e partidária conviveu com projetos divergentes, incluindo movimentos de forte organização política como a **Ação Integralista Brasileira (AIB)** e a **Aliança Nacional Libertadora (ANL)**. Essas organizações tinham naturezas e trajetórias distintas, que devem ser identificadas no contexto de cada fase, sem supor que todo movimento possuía idêntico estatuto de partido eleitoral.
 
-O golpe de **1937** instituiu o **Estado Novo**, com fechamento de instituições representativas e extinção dos partidos políticos. O avanço de estruturas administrativas, legislação trabalhista e formas de mobilização vinculadas ao Estado não constitui prova de abertura partidária. **Modernização burocrática ≠ pluralismo democrático**.
+O golpe de novembro de **1937** instituiu o **Estado Novo** e fechou instituições representativas. Em dezembro, o [Decreto-Lei nº 37/1937](https://www2.camara.leg.br/legin/fed/declei/1930-1939/decreto-lei-37-2-dezembro-1937-354175-publicacaooriginal-1-pe.html) dissolveu os partidos políticos. O avanço de estruturas administrativas, legislação trabalhista e formas de mobilização vinculadas ao Estado não constitui prova de abertura partidária. **Modernização burocrática ≠ pluralismo democrático**.
 
 ## 1945–1965: o sistema partidário da redemocratização
 
-O encerramento do Estado Novo, em **1945**, abriu a reorganização de partidos com maior alcance nacional. **Partido Social Democrático (PSD)**, **Partido Trabalhista Brasileiro (PTB)** e **União Democrática Nacional (UDN)** foram protagonistas, mas **não os únicos partidos**: a presença de outras legendas faz parte da compreensão do período. A Constituição de **1946** restabeleceu a ordem constitucional democrática, embora analfabetos permanecessem excluídos do eleitorado.
+O encerramento do Estado Novo, em **1945**, abriu a reorganização de partidos com maior alcance nacional. Ainda naquele ano, a [Lei Agamenon](https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-7586-28-maio-1945-417387-publicacaooriginal-1-pe.html) passou a exigir alcance nacional para o registro. Redes estaduais não desapareceram: também passaram a operar por dentro de legendas organizadas nacionalmente. **Partido Social Democrático (PSD)**, **Partido Trabalhista Brasileiro (PTB)** e **União Democrática Nacional (UDN)** foram protagonistas, mas **não os únicos partidos**: a presença de outras legendas faz parte da compreensão do período. A Constituição de **1946** restabeleceu a ordem constitucional democrática, embora analfabetos permanecessem excluídos do eleitorado.
 
 | Legenda histórica | Base ou perfil de formação | Papel político, sem reduzir sua trajetória |
 | :--- | :--- | :--- |
@@ -69,7 +69,7 @@ O encerramento do Estado Novo, em **1945**, abriu a reorganização de partidos 
 
 ## Regime militar: extinção dos partidos e bipartidarismo controlado
 
-O golpe de **1964** inaugurou o regime militar. Em **27 de outubro de 1965**, o **Ato Institucional nº 2 (AI-2)** extinguiu os partidos existentes. O **Ato Complementar nº 4** fixou condições para novas organizações, das quais resultaram a **Arena**, base de apoio governamental, e o **MDB**, oposição institucional. O período de **1966 a 1979** é reconhecido como bipartidarismo institucionalmente imposto.
+O golpe de **1964** inaugurou o regime militar. Em **27 de outubro de 1965**, o [Ato Institucional nº 2 (AI-2), art. 18](https://www2.camara.leg.br/legin/fed/atoins/1960-1969/atoinstitucional-2-27-outubro-1965-363603-publicacaooriginal-1-pe.html), extinguiu os partidos e cancelou seus registros. O [Ato Complementar nº 4](https://www2.camara.leg.br/legin/fed/atocom/1960-1969/atocomplementar-4-20-novembro-1965-351199-publicacaooriginal-1-pe.html) condicionou a formação de organizações com atribuições partidárias à iniciativa parlamentar, com no mínimo 120 deputados e 20 senadores. Dessa reorganização surgiram a **Arena**, base governista, e o **MDB**, oposição institucional; o ato não criou as siglas textualmente. O período de **1966 a 1979** é reconhecido como bipartidarismo institucionalmente imposto.
 
 **Arena × MDB** descreve uma estrutura de governo e oposição sob **restrições autoritárias**, e não competição eleitoral plena. O MDB reuniu políticos de várias origens, inclusive setores provenientes de PSD, PTB e UDN, além de correntes que buscaram atuar legalmente dentro dos limites do sistema. A Arena também incorporou políticos de diferentes partidos anteriores. Nenhuma das duas organizações pode ser tratada como continuação automática e exclusiva de uma única legenda de 1945.
 
@@ -87,7 +87,7 @@ A partir dessa reorganização, apareceram ou foram consolidados:
 - **PDS**, articulado a partir da base governista antes abrigada na Arena.
 - **PT**, ligado a novos movimentos trabalhistas, sindicais e sociais, com registro no TSE em 1982.
 - **PDT**, articulado por setores trabalhistas associados, entre outros, a Leonel Brizola.
-- **PTB de 1980**, cujo registro não deve ser confundido com a identidade jurídica do PTB de 1945.
+- **PTB reorganizado no início dos anos 1980**, cujo registro não deve ser confundido com a identidade jurídica do PTB de 1945.
 
 **MDB histórico → PMDB → MDB atual:** em 1979, o art. 2º da Lei nº 6.767 extinguiu Arena e MDB, com cancelamento dos registros pelo Tribunal Superior Eleitoral (TSE). Parte da oposição do MDB se reorganizou no PMDB, registrado em 1981: houve continuidade política, mas não do registro anterior. Em 2018, o TSE aprovou a mudança de nome e sigla de PMDB para MDB, sem criar outro partido. Assim, a sigla atual recupera o nome histórico, mas o registro é o do PMDB. A formação do PDS a partir da antiga base da Arena também foi uma reorganização, não a preservação do registro da Arena.
 

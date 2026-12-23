@@ -113,7 +113,7 @@ Crianças (ECA Digital) ─────────► ANPD: regulamenta e fisca
         │
         │ perfilamento, decisões automatizadas, práticas manipulativas
         ▼
-IA ─────────────────────────────► ANPD: art. 20 da LGPD (revisão e auditoria); IA generativa para crianças (Decreto 12.880/2026, art. 11); deveres de provedores (Decreto 8.771/2016, art. 19-A)
+IA ─────────────────────────────► ANPD: art. 20 da LGPD (revisão e auditoria); IA generativa para crianças (Decreto 12.880/2026, art. 11); deveres de provedores (Decreto 8.771/2016, art. 19-A, incluído pelo Decreto 12.975/2026)
 ```
 
 **Ideia de síntese:** a ANPD é ponto de convergência, mas **não** é a formuladora exclusiva: a Política de proteção de dados tem o CNPD como proponente e avaliador; a Política do ambiente digital infantil é coordenada por comitê intersetorial; a política de IA envolve ministérios de ciência e tecnologia e o Congresso.

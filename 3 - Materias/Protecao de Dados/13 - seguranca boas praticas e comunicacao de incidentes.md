@@ -41,7 +41,7 @@ O **programa de governança em privacidade** (art. 50, § 2º, I) também é fac
 
 ## Incidente de segurança: o que é e quando comunicar
 
-O regulamento traz 19 definições no art. 3º; a de **incidente de segurança** está no inciso XII: "qualquer evento adverso confirmado", relacionado à violação da **confidencialidade, integridade, disponibilidade e autenticidade** da segurança **de dados pessoais**. Dois pontos decidem itens: o evento tem de ser **confirmado** (suspeita ainda não é incidente) e tem de atingir **dados pessoais** (sem dado pessoal afetado, a falha é só de segurança da informação). Também não precisa haver vazamento: perder a disponibilidade (dados apagados ou sequestrados) já é incidente.
+O regulamento traz 19 definições no art. 3º; a de **incidente de segurança** está no inciso XII: "qualquer evento adverso confirmado", relacionado à violação das propriedades de **confidencialidade, integridade, disponibilidade e autenticidade** da segurança **de dados pessoais**. Dois pontos decidem itens: o evento tem de ser **confirmado** (suspeita ainda não é incidente) e tem de atingir **dados pessoais** (sem dado pessoal afetado, a falha é só de segurança da informação). Também não precisa haver vazamento: perder a disponibilidade (dados apagados ou sequestrados) já é incidente.
 
 **Nem todo incidente é comunicado.** A LGPD manda o **controlador** comunicar à ANPD **e** ao titular o incidente **que possa acarretar risco ou dano relevante** aos titulares (art. 48, caput). O regulamento transforma "relevante" em um teste com **dois requisitos cumulativos** (arts. 4º e 5º):
 
@@ -50,11 +50,13 @@ O regulamento traz 19 definições no art. 3º; a de **incidente de segurança**
    - dados pessoais **sensíveis**;
    - dados de **crianças, adolescentes ou idosos**;
    - dados **financeiros**;
-   - dados de **autenticação** em sistemas (como senhas);
-   - dados protegidos por **sigilo legal ou profissional**;
+   - dados de **autenticação** em sistemas, isto é, dados usados como credencial de acesso, como login, token e senha (art. 3º, VI);
+   - dados protegidos por **sigilo legal, judicial ou profissional**;
    - dados em **larga escala**.
 
-A **larga escala** é avaliada pelo número de titulares, volume de dados, duração, frequência e extensão geográfica (art. 5º, § 2º). O § 1º traz exemplos de afetação significativa e o § 3º prevê guias da ANPD.
+**O que é afetar significativamente.** O § 1º do art. 5º dá exemplos, sem esgotá-los ("dentre outras situações"): o incidente afeta significativamente quando pode **impedir o exercício de direitos ou a utilização de um serviço**, ou **causar danos materiais ou morais**, como **discriminação**, violação à **integridade física**, ao direito à **imagem e à reputação**, **fraudes financeiras** ou **roubo de identidade**. Os dois requisitos continuam cumulativos: um incidente com dados financeiros (critério do inciso III) que não possa afetar significativamente os titulares, por esses ou por outros efeitos, não precisa ser comunicado (mas é registrado); um incidente que possa causar discriminação, mas não envolva nenhum critério do art. 5º, também não.
+
+A **larga escala** é avaliada pelo número de titulares, volume de dados, duração, frequência e extensão geográfica (art. 5º, § 2º). O § 3º prevê orientações da ANPD para a avaliação.
 
 **Aplicando:** a clínica do início vazou resultados de exames (dado de saúde, sensível) de 40 mil pessoas (possível larga escala), com risco de discriminação e constrangimento. Os dois requisitos estão presentes: comunicação obrigatória. **Mude um fato:** se a planilha contivesse apenas nomes e cargos de 30 funcionários, públicos no portal da empresa, sem nenhum critério do art. 5º, o incidente **não** seria de comunicação obrigatória, mas **continuaria tendo de ser registrado** (ver adiante).
 
@@ -89,8 +91,9 @@ Esse registro é o que permite à ANPD fiscalizar a **decisão de não comunicar
 
 - A ANPD pode **requisitar informações a qualquer tempo**, inclusive o registro das operações de tratamento e o relatório de impacto (arts. 8º e 16, § 1º).
 - O incidente pode ser objeto de **processo de fiscalização** próprio, instaurado **de ofício** ou a partir da comunicação, com auditorias e inspeções a qualquer tempo e **medidas preventivas imediatas**, inclusive com possível multa diária (arts. 11 a 15).
-- A ANPD **verifica a gravidade** e pode **determinar** ao controlador providências para salvaguardar os direitos dos titulares, como **ampla divulgação do fato em meios de comunicação** (às custas do controlador) e **medidas para reverter ou mitigar** os efeitos (LGPD, art. 48, § 2º; Res. 15/2024, art. 19).
+- A ANPD **verifica a gravidade**, pelos critérios do art. 5º, e pode **determinar** ao controlador providências ligadas ao incidente: **ampla divulgação do fato em meios de comunicação** (mídia impressa, radiodifusão ou internet), às custas do controlador quando a comunicação feita por ele não alcançou parcela significativa dos titulares, e **medidas para reverter ou mitigar** os efeitos (LGPD, art. 48, § 2º; Res. 15/2024, art. 19, §§ 1º a 5º). Essa ampla divulgação **não é a sanção de publicização** do art. 52, IV, da LGPD (art. 19, § 6º): as providências do art. 19 não são sanções e equiparam-se a medidas preventivas (art. 22).
 - No juízo de gravidade conta a prova de que os dados foram tornados **ininteligíveis** para terceiros (criptografia) (LGPD, art. 48, § 3º). Dados criptografados com chave segura reduzem o risco, mas não apagam o dever de avaliar e registrar.
+- O processo de comunicação é **extinto**, entre outros casos, quando não há evidência suficiente do incidente, quando ele não tem potencial de risco ou dano relevante (mesmo assim a ANPD pode determinar medidas de segurança), quando não envolve dados pessoais ou quando as medidas e a comunicação aos titulares já foram feitas (art. 23).
 - O descumprimento das obrigações pode levar ao **processo administrativo sancionador** (arts. 17, § 1º, e 21), estudado em [[3 - Materias/Protecao de Dados/09 - fiscalizacao e processo sancionador da anpd|Processo de fiscalização e processo administrativo sancionador (Resolução CD/ANPD nº 1/2021)]].
 
 ## Tabela de distinções
@@ -159,6 +162,7 @@ Itens reais da Cebraspe, conferidos com o gabarito definitivo no corpus. Sem rep
 ## Fontes
 
 - [Lei nº 13.709/2018 (LGPD), texto compilado](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm): arts. 6º, III, 44, 46 a 51 e 52, § 1º.
-- [Resolução CD/ANPD nº 15/2024, Biblioteca Digital do Ministério da Justiça e Segurança Pública (HTML integral)](https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html): Anexo, arts. 3º a 21 (leitura por dispositivo; redação literal não transcrita).
+- [Resolução CD/ANPD nº 15/2024, Biblioteca Digital do Ministério da Justiça e Segurança Pública (HTML)](https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html): Resolução, arts. 1º a 3º, e Regulamento, arts. 1º a 24.
+- [Resolução CD/ANPD nº 15/2024, DOU de 26/04/2024, Seção 1, nº 81, pp. 114–115 (PDF na Biblioteca Digital do MJSP)](https://bibliotecadigital.mj.gov.br/bitstream/1/12879/1/RES_ANPD_2024_15.pdf): conferência dos arts. 5º, 6º e 9º.
 
-<!-- pendente-fonte: a Resolução CD/ANPD nº 15/2024 foi lida por dispositivo na Biblioteca Digital do MJSP (WebFetch, com citações curtas), sem texto integral baixado; arts. 3º, XII, 6º, 9º e 10 conferidos por resumo do dispositivo em 23/12/2026; os exemplos do art. 5º, § 1º, seguem não conferidos. -->
+<!-- revisão 23/12/2026 (auditoria de normas 2): Regulamento, arts. 1º a 24, conferido por dispositivo no HTML da Biblioteca Digital do MJSP e arts. 5º, 6º e 9º no PDF do DOU; art. 5º, § 1º (exemplos de afetação significativa), conferido. Redação literal integral não transcrita; citações limitadas a trechos curtos. -->

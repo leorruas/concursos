@@ -51,9 +51,9 @@ A Lei Geral de Proteção de Dados Pessoais (LGPD, Lei nº 13.709/2018) espera q
 - na comunicação de incidente, o controlador informa "as medidas que foram ou que serão adotadas para reverter ou mitigar os efeitos do prejuízo" (art. 48, § 1º, VI);
 - vazamentos individuais ou acessos não autorizados podem ser objeto de **conciliação direta** entre controlador e titular; sem acordo, o controlador fica sujeito às sanções (art. 52, § 7º).
 
-E premia quem remedia: entre os critérios para aplicar sanções estão "a adoção reiterada e demonstrada de mecanismos e procedimentos internos capazes de minimizar o dano", "a adoção de política de boas práticas e governança" e "a pronta adoção de medidas corretivas" (art. 52, § 1º, VIII, IX e X). O regulamento de dosimetria da ANPD (Resolução do Conselho Diretor da ANPD, Res. CD/ANPD nº 4/2023) prevê, entre as atenuantes, a cessação da infração, a existência de mecanismos de governança e a adoção de medidas para reverter ou mitigar os efeitos.
+E premia quem remedia: entre os critérios para aplicar sanções estão "a adoção reiterada e demonstrada de mecanismos e procedimentos internos capazes de minimizar o dano", "a adoção de política de boas práticas e governança" e "a pronta adoção de medidas corretivas" (art. 52, § 1º, VIII, IX e X). O regulamento de dosimetria da ANPD (Resolução do Conselho Diretor da ANPD, Res. CD/ANPD nº 4/2023) prevê, entre as atenuantes, a **cessação** da infração (redução de 75%, 50% ou 30%, conforme ocorra antes do procedimento preparatório, antes do processo sancionador ou até a decisão de primeira instância), a política de **boas práticas e governança** ou mecanismos internos para minimizar o dano (20%) e a **reversão ou mitigação** dos efeitos (20% ou 10%, conforme o momento). Cessação ou mitigação feita **só por determinação** administrativa ou judicial não conta como atenuante: o desconto premia a iniciativa (art. 13, I a III e § 1º).
 
-<!-- pendente-fonte: a Res. CD/ANPD nº 4/2023 só foi lida em mapa por dispositivo (fontes/res-4-2023.md); os percentuais e a redação das atenuantes do art. 13 e das agravantes do art. 12 não foram conferidos no texto integral e por isso não são reproduzidos aqui. -->
+<!-- revisão 23/12/2026 (auditoria de normas 2): Res. CD/ANPD nº 4/2023, arts. 12 e 13, conferidos no HTML da Biblioteca Digital do Ministério da Justiça e Segurança Pública; percentuais acima conforme o texto oficial. -->
 
 ### 2.2 Remediação induzida: as medidas preventivas da ANPD
 
@@ -127,7 +127,7 @@ Responder só à primeira pergunta é verificar **cumprimento** (eficácia da en
 - **As instâncias de governança**, que acompanham a execução e **avaliam resultados e efetividade**; entre os mecanismos mínimos de governança estão "formas de acompanhamento de resultados" (Decreto nº 9.203/2017, art. 6º, parágrafo único, I).
 - **A auditoria**, que **monitora a implementação** das recomendações: o trabalho não acaba quando o gestor apresenta o plano de ação; o monitoramento continua até a implementação, e pode verificar os benefícios obtidos. Ver [[3 - Materias/Auditoria Governamental/monitoramento-de-recomendacoes-e-beneficios|Monitoramento de recomendações, ações corretivas e benefícios]].
 
-**Reincidência é o principal sinal de remediação ineficaz.** A LGPD a inclui entre os critérios de dosimetria (art. 52, § 1º, V), e a Res. CD/ANPD nº 4/2023 a trata como agravante (pendente de conferência no texto integral, ver nota acima).
+**Reincidência é o principal sinal de remediação ineficaz.** A LGPD a inclui entre os critérios de dosimetria (art. 52, § 1º, V), e a Res. CD/ANPD nº 4/2023 a trata como agravante: 10% por reincidência específica (até 40%) e 5% por reincidência genérica (até 20%), contada em até 5 anos do trânsito em julgado administrativo do processo anterior (arts. 2º, VIII e IX, e 12, I e II).
 
 ## Caso progressivo: a rede de farmácias
 
@@ -200,5 +200,5 @@ Questões reais com gabarito definitivo (status conferido ou validado), do corpu
 - [Decreto-Lei nº 4.657/1942 (LINDB)](https://planalto.gov.br/ccivil_03/decreto-lei/Del4657compilado.htm): art. 26.
 - [Lei nº 14.133/2021](https://planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14133.htm): arts. 163 e 169, § 3º.
 - [Decreto nº 9.203/2017](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Decreto/D9203.htm): arts. 6º, parágrafo único, I, e 19.
-- Resolução CD/ANPD nº 4/2023: lida apenas em mapa por dispositivo; atenuantes e agravantes citadas sem percentuais, pendentes de conferência no texto integral.
+- [Resolução CD/ANPD nº 4/2023, Biblioteca Digital do Ministério da Justiça e Segurança Pública](https://bibliotecadigital.mj.gov.br/bitstream/1/9179/2/RES_ANPD_2023_4.html): Regulamento, arts. 2º, VIII e IX, 12 e 13, conferidos em 23/12/2026.
 - Questões reais: corpus de referência da preparação ANPD 2026, gabarito definitivo (status conferido ou validado).

@@ -69,7 +69,7 @@ Uma plataforma estrangeira de vídeos curtos, muito usada por adolescentes brasi
 
 **Empresa estrangeira** (§ 2º): **filial, sucursal, escritório ou estabelecimento** no País respondem **solidariamente** pela **multa**.
 
-**Atualização** (§ 4º): os valores da multa são atualizados **anualmente pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA)**, publicados pelo órgão competente do Executivo.
+**Atualização** (§ 4º): os valores da multa são atualizados **anualmente pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA)**, publicados pelo órgão competente do Executivo. No Regimento Interno da ANPD, essa atualização anual pelo IPCA, com publicação na imprensa oficial, é competência da **Superintendência de Fiscalização** (Resolução CD/ANPD nº 36/2026, Anexo, art. 25, XX).
 
 **Execução das sanções judiciais** (§ 6º; Decreto nº 12.622/2025, art. 3º): suspensão e proibição, **quando não implementadas pelo próprio infrator**, executam-se por **ordem de bloqueio** dirigida a prestadoras de conexão, pontos de troca de tráfego, serviços de resolução de nomes de domínio e demais agentes de conexão. A **Anatel** recebe e distribui as ordens às prestadoras e demais agentes; o **CGI.br** recebe as ordens relativas a domínios **".br"**; ambos podem definir a **técnica** mais adequada.
 
@@ -154,4 +154,4 @@ Não há, no corpus de questões reais, itens da Cebraspe sobre governança e sa
 - [Decreto nº 12.880/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm): arts. 1º, 7º, 8º, 10, 11, 14, 16, 19, 23, 24, 29, 30, 32, 36, 40, 44, 47 a 50.
 - [Lei nº 15.504/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15504.htm): art. 3º (inclui o art. 36-A no ECA Digital).
 - [Lei nº 8.069/1990 (ECA), texto compilado](https://planalto.gov.br/ccivil_03/leis/l8069compilado.htm): arts. 194 e 195.
-- [Resolução CD/ANPD nº 36/2026](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=323&data=18%2F12%2F2026&captchafield=firstAccess): Anexo, art. 1º.
+- [Resolução CD/ANPD nº 36/2026](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=323&data=18%2F12%2F2026&captchafield=firstAccess): Anexo, art. 1º; art. 25, XX, na [p. 327](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=327&data=18%2F12%2F2026&captchafield=firstAccess) (conferido em 23/12/2026).

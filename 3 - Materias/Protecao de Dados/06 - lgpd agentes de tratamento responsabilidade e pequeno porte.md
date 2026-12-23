@@ -135,7 +135,7 @@ O agente deve **comprovar** o enquadramento em até **quinze dias** quando a ANP
 
 Na comunicação de incidentes, o próprio Regulamento de Comunicação de Incidente de Segurança (Resolução CD/ANPD nº 15/2024) fixa **3 dias úteis** para comunicar à ANPD e aos titulares e manda contar **em dobro** os prazos para o agente de pequeno porte (arts. 6º, § 8º, e 9º, § 6º); o detalhamento está no artigo sobre segurança e incidentes desta matéria.
 
-<!-- pendente-fonte: Res. CD/ANPD nº 15/2024 conferida por mapa de dispositivos (fontes/res-15-2024.md, leitura do HTML integral da Biblioteca Digital MJSP); a redação literal integral não está na pasta. -->
+<!-- revisão 23/12/2026 (auditoria de normas 2): Res. CD/ANPD nº 15/2024 conferida por dispositivo no HTML da Biblioteca Digital do MJSP e no PDF do DOU de 26/04/2024 (arts. 6º, caput e § 8º, e 9º, caput e § 6º; art. 2º da resolução, que deu nova redação ao art. 14, II, da Res. CD/ANPD nº 2/2022). Redação literal integral não transcrita. -->
 
 ## Caso progressivo: a secretaria e a empresa de tecnologia
 

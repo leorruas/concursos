@@ -119,13 +119,15 @@ O Risco B é prioritário, embora ocorra menos. A frequência isolada enganaria 
 
 Este é o subitem 1.4 do edital. A classificação responde a uma pergunta diferente da matriz: **quem é atingido e de que maneira o dano se espalha?** Não há, nas fontes legais consultadas, uma definição legal única dos três termos; o quadro abaixo é a construção doutrinária usada na gestão de riscos e na regulação de dados e plataformas, ancorada nos dispositivos indicados.
 
-<!-- pendente-fonte: definição oficial de "risco individual, coletivo e sistêmico" não localizada em norma brasileira na pasta de fontes; o texto do Regulamento dos Serviços Digitais da União Europeia (DSA), que trata de riscos sistêmicos, está vazio na pasta e não foi usado. -->
+<!-- pendente-fonte: definição oficial de "risco individual, coletivo e sistêmico" não localizada em norma brasileira na pasta de fontes. O Regulamento dos Serviços Digitais da União Europeia (DSA) foi lido no EUR-Lex em 23/12/2026: o art. 34, n.º 1, enumera as categorias de riscos sistémicos que as plataformas de muito grande dimensão avaliam, mas não foi localizada no texto lido uma definição geral de "risco sistémico" (o art. 3º, de definições, não foi conferido). -->
 
 | Tipo | Critério | Exemplo em proteção de dados e ambiente digital | Âncora normativa |
 | --- | --- | --- | --- |
 | **Individual** | O dano recai sobre **uma pessoa determinada**, e sua avaliação depende da situação dela | Um titular tem seus dados de saúde expostos por erro de envio de um e-mail | A LGPD fala em incidente que possa acarretar **risco ou dano relevante aos titulares** (art. 48) e protege o titular individualmente |
 | **Coletivo** | O dano recai sobre **um grupo ou uma coletividade** de pessoas, ao mesmo tempo, pela mesma causa; o conjunto importa mais do que cada caso | Vazamento de base com dados de milhões de clientes; tratamento discriminatório de um grupo inteiro por um algoritmo de crédito | A defesa dos direitos dos titulares pode ser exercida em juízo **individual ou coletivamente** (LGPD, art. 22) |
 | **Sistêmico** | O dano **se propaga por interdependências** e compromete o **funcionamento de um sistema** inteiro (um mercado, um ecossistema digital, o debate público), além da soma de danos individuais | Circulação massiva de conteúdo ilícito numa grande plataforma; algoritmos de recomendação que reforçam repetidamente o mesmo conteúdo e fragmentam o debate (filtro-bolha); falha de um provedor de nuvem que derruba muitos serviços ao mesmo tempo | Provedores de aplicações devem **monitorar, identificar, avaliar e gerir, de forma diligente, os riscos sistêmicos criados ou potencializados** por suas atividades (Decreto nº 8.771/2016, art. 16-C, incluído pelo Decreto nº 12.975/2026) |
+
+**Comparação com a União Europeia.** O Regulamento dos Serviços Digitais (DSA, Regulamento (UE) 2022/2065) também trata o risco sistêmico pela **conceção e funcionamento do serviço**, e não por casos isolados: plataformas e motores de pesquisa de muito grande dimensão avaliam, pelo menos uma vez por ano, os riscos sistémicos decorrentes do seu serviço e dos seus **sistemas algorítmicos**, como a difusão de conteúdos ilegais e os efeitos negativos sobre direitos fundamentais, sobre o **discurso cívico e os processos eleitorais** e em relação à violência de género, à saúde pública e aos **menores** (art. 34, n.º 1). Detalhes em [[3 - Materias/Politicas Publicas Digitais/07 - regulacao de plataformas uniao europeia gdpr dsa ai act|Regulação digital na União Europeia]].
 
 **Como decidir num item:**
 
@@ -212,5 +214,6 @@ Questões reais com gabarito definitivo conferido, do corpus de referência da p
 - [Decreto nº 12.975/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm), que alterou o [Decreto nº 8.771/2016](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2016/Decreto/D8771.htm): arts. 16-B, §§ 1º a 3º, e 16-C, conferidos no texto oficial baixado.
 - [Lei nº 15.211/2025 (Estatuto Digital da Criança e do Adolescente)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm): arts. 6º e 8º, I.
 - [Lei nº 14.133/2021](https://planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14133.htm): art. 170.
+- [Regulamento (UE) 2022/2065 (Regulamento dos Serviços Digitais), texto oficial em português no EUR-Lex](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A32022R2065): art. 34, n.º 1, lido em 23/12/2026.
 - Referenciais técnicos (ABNT NBR ISO 31000:2018, COSO) e classificações por natureza do risco: descritos conforme a doutrina e os manuais de gestão de riscos do setor público; texto das normas técnicas não reproduzido.
 - Questões reais: corpus de referência da preparação ANPD 2026, gabarito definitivo conferido.

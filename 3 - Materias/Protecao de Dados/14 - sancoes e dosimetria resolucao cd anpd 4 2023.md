@@ -18,7 +18,7 @@ Duas empresas cometem a mesma infração: tratam dados sem hipótese legal. A pr
 
 **Dosimetria** é o cálculo da dose da sanção: escolher qual sanção e, se for multa, quanto. A LGPD lista os critérios (art. 52, § 1º, I a XI), mas não diz quanto vale cada um. O art. 53 exigiu que a ANPD definisse, **em regulamento submetido a consulta pública**, as **metodologias** para o cálculo do **valor-base** das multas, **previamente publicadas**, com **fundamentação detalhada** de todos os elementos e com as circunstâncias para a adoção de multa simples ou diária (§§ 1º e 2º). A finalidade é previsibilidade: o agente sabe de antemão como a multa será calculada, e a decisão pode ser controlada.
 
-A Resolução CD/ANPD nº 4/2023 tem 28 artigos e dois apêndices (Apêndice I, valor-base; Apêndice II, valores mínimos). Ela também **alterou** a Resolução CD/ANPD nº 1/2021 (arts. 32, 55 e 62) e revogou dispositivos dela (art. 35, § 4º, e art. 36, § 3º). Vigora desde a publicação e se aplica **aos processos em curso** (art. 28).
+A Resolução CD/ANPD nº 4/2023, publicada no Diário Oficial da União (DOU) de 27/02/2023, aprova um regulamento de 28 artigos com dois apêndices: o Apêndice I traz a metodologia de cálculo da multa e o Apêndice II, os valores mínimos da multa simples. Ela também **alterou** a Resolução CD/ANPD nº 1/2021 (arts. 32, 55 e 62) e revogou dispositivos dela (art. 35, § 4º, e art. 36, § 3º). Vigora desde a publicação e se aplica **aos processos em curso** (art. 28).
 
 ## Passo 1: as sanções disponíveis (art. 3º)
 
@@ -50,15 +50,40 @@ As infrações são **leves, médias ou graves**.
 - **Multa simples** (art. 10): cabe quando o infrator **não atendeu medidas preventivas ou corretivas** no prazo, quando a infração é **grave**, ou quando, pela natureza da infração ou dos dados, outra sanção não for adequada. A LGPD manda o regulamento fixar as circunstâncias de multa simples e diária (art. 53, § 2º).
 - **Multa diária** (art. 16): serve para assegurar, em prazo certo, o cumprimento de sanção não pecuniária ou de determinação da ANPD; cabe, por exemplo, quando as irregularidades não são sanadas no prazo após notificação, para desobstruir a fiscalização ou diante de infração permanente não cessada até a decisão (§ 3º). A intimação indica a obrigação, o prazo e o valor diário (LGPD, art. 54, parágrafo único).
 - **Publicização** (arts. 20 e 21): a ANPD pode aplicá-la considerando a relevância e o interesse público; é a divulgação da infração, depois de confirmada, **pelo próprio infrator, às suas custas**, com teor, meio, duração e prazo definidos pela ANPD. **Não se confunde** com a publicação da decisão no Diário Oficial (art. 21), que ocorre em todo caso: o resumo da decisão de primeira instância é publicado no Diário Oficial da União (DOU) (Resolução CD/ANPD nº 1/2021, art. 55).
-- **Bloqueio, eliminação, suspensões e proibição:** atingem os dados ou a atividade; as três últimas só depois de outra sanção dos incisos II a VI no mesmo caso.
+- **Bloqueio, eliminação, suspensões e proibição:** atingem os dados ou a atividade; as três últimas só depois de outra sanção dos incisos II a VI no mesmo caso. Cada suspensão dura até 6 meses, prorrogáveis por igual período (arts. 24 e 25), e a proibição cabe, por exemplo, na reincidência em infração já punida com suspensão (art. 26).
 
 ## Passo 4: calcular a multa simples
 
 ### Valor-base (art. 11)
 
-O **valor-base** é definido pela **classificação da infração**, pelo **faturamento** do infrator e pelo **grau do dano**, conforme a metodologia do **Apêndice I**. Conta o faturamento do último exercício disponível, excluídos os tributos, **no ramo de atividade** em que ocorreu a infração (art. 11). Ele é apurado pela **receita bruta** (nos termos do Decreto-Lei nº 1.598/1977); para optantes do **Simples Nacional**, pela receita da Lei Complementar nº 123/2006; para **entidades sem fins lucrativos**, pelos recursos auferidos; ou é um **valor definido pela ANPD** (art. 11, § 1º), que pode considerar, entre outros, o faturamento total do grupo quando o ramo for desconhecido e a soma dos rendimentos de **pessoas naturais** que tratam dados. Se vários ramos foram afetados, os faturamentos se somam (§ 2º); com documentação inidônea, incompleta ou fora do prazo, a ANPD **arbitra** o faturamento (§ 3º). A LGPD já permitia usar o **faturamento total** da empresa ou grupo quando a ANPD não dispuser do faturamento do ramo da infração ou ele for incompleto ou não demonstrado (art. 52, § 4º).
+O **valor-base** é definido pela **classificação da infração**, pelo **faturamento** do infrator e pelo **grau do dano**, conforme a metodologia do **Apêndice I**. Conta o faturamento do **último exercício disponível anterior à aplicação da sanção**, excluídos os tributos, **no ramo de atividade** em que ocorreu a infração (art. 11, II). Ele é apurado pela **receita bruta** (nos termos do Decreto-Lei nº 1.598/1977); para optantes do **Simples Nacional**, pela receita da Lei Complementar nº 123/2006; para **entidades sem fins lucrativos**, pelos recursos auferidos; ou é um **valor definido pela ANPD** (art. 11, § 1º), que pode considerar, entre outros, o faturamento total do grupo quando o ramo for desconhecido e a soma dos rendimentos de **pessoas naturais** que tratam dados. Se vários ramos foram afetados, os faturamentos se somam (§ 2º); com documentação inidônea, incompleta ou fora do prazo, a ANPD **arbitra** o faturamento (§ 3º). A LGPD já permitia usar o **faturamento total** da empresa ou grupo quando a ANPD não dispuser do faturamento do ramo da infração ou ele for incompleto ou não demonstrado (art. 52, § 4º). Se o infrator comprovadamente **não teve faturamento** no último exercício, usa-se o último faturamento apurado, atualizado, e, na falta dele, as **faixas de valores absolutos** do Apêndice I (art. 11, § 4º).
 
-<!-- pendente-fonte: alíquotas, faixas de faturamento e graus de dano do Apêndice I e valores mínimos do Apêndice II da Resolução CD/ANPD nº 4/2023 não foram lidos; não citar percentuais ou valores até conferir. -->
+### Como o Apêndice I monta a multa
+
+O Apêndice I organiza o cálculo em quatro etapas.
+
+1. **Alíquota-base.** A classificação da infração fixa um intervalo de alíquotas sobre o faturamento, e o **grau do dano** (escala de 0 a 3) posiciona a alíquota-base dentro desse intervalo:
+
+   | Classe | Alíquota mínima | Alíquota máxima |
+   | --- | --- | --- |
+   | leve | 0,08% | 0,15% |
+   | média | 0,13% | 0,50% |
+   | grave | 0,45% | 1,50% |
+
+   | Grau do dano | Quando se aplica (resumo da Tabela 2 do Apêndice I) |
+   | --- | --- |
+   | 0 | não há dano, ou ele é insignificante e decorre de situação corriqueira |
+   | 1 | poucos titulares, impacto limitado e de fácil reversão; ou prazo descumprido sem prejuízo direto ao processo |
+   | 2 | dano material ou moral que não se encaixa nos graus 0, 1 ou 3; ou informação enviada fora do prazo com prejuízo direto ao processo, sem má-fé |
+   | 3 | impacto irreversível ou de difícil reversão; ou litigância de má-fé ou impedimento da atuação da ANPD |
+
+2. **Valor-base.** Para quem tem faturamento, aplica-se a alíquota-base ao faturamento bruto, excluídos os tributos. Para **pessoa natural ou pessoa jurídica sem faturamento**, não há percentual: o valor-base sai de faixas em reais, também conforme a classe e o grau do dano (leve, R$ 1.500 a R$ 3.500; média, R$ 3.000 a R$ 7.000; grave, R$ 6.750 a R$ 15.750).
+3. **Valor da multa.** Sobre o valor-base somam-se os agravantes e descontam-se os atenuantes (arts. 12 a 14, a seguir).
+4. **Limites.** O resultado respeita um piso e um teto (art. 15, adiante).
+
+Note a diferença entre dois percentuais que a prova pode trocar: **1,50%** é a maior **alíquota-base** (infração grave); **2%** é o **teto da multa** depois de agravantes e atenuantes.
+
+<!-- pendente-fonte: Apêndice I da Res. CD/ANPD nº 4/2023 lido no PDF do DOU de 27/02/2023 (pp. 62–64) em 23/12/2026; obtidos títulos, variáveis e as três tabelas, mas não as 4 expressões matemáticas (alíquota-base, valor-base com e sem faturamento, valor da multa), que não estão na camada de texto do PDF. Não afirmar como o grau do dano é convertido em alíquota (por exemplo, se o grau 3 leva à alíquota máxima) até ler a fórmula. -->
 
 ### Agravantes (art. 12)
 
@@ -90,13 +115,20 @@ As atenuantes também se somam (art. 13, § 2º). **Não contam** a cessação o
 
 ### Limites (art. 15) e multa diária (art. 16)
 
-- **Mínimo:** o valor do **Apêndice II**, salvo quando a vantagem econômica for estimável: nesse caso, o mínimo é o **dobro da vantagem econômica** decorrente da infração (art. 15, I).
-- **Máximo:** **2% do faturamento** da pessoa jurídica de direito privado, grupo ou conglomerado **no Brasil** no último exercício, excluídos os tributos, **limitado a R$ 50 milhões por infração** (LGPD, art. 52, II).
+- **Mínimo:** o valor do **Apêndice II**; se a vantagem econômica for estimável, o piso considera o **dobro da vantagem econômica** decorrente da infração (art. 15, I), e a etapa 4 do Apêndice I manda adotar o **maior** dos dois valores. Os mínimos do Apêndice II são:
+
+  | Classe | Pessoa natural ou pessoa jurídica sem faturamento | Demais infratores |
+  | --- | --- | --- |
+  | leve | R$ 1.000 | R$ 3.000 |
+  | média | R$ 2.000 | R$ 6.000 |
+  | grave | R$ 4.000 | R$ 12.000 |
+
+- **Máximo:** **2% do faturamento** da pessoa jurídica de direito privado, grupo ou conglomerado **no Brasil** no último exercício, excluídos os tributos, **limitado a R$ 50 milhões por infração** (art. 15, II; LGPD, art. 52, II); a etapa 4 do Apêndice I manda adotar o **menor** dos dois valores.
 - **Multa diária:** acumula-se pelo tempo de atraso até **R$ 50 milhões por infração** (art. 16, § 1º; LGPD, art. 52, III), com valor fundamentado na gravidade e na extensão do dano (LGPD, art. 54).
 
 ### Afastamento motivado da metodologia (art. 27)
 
-A ANPD pode **deixar de aplicar a metodologia**, de forma **motivada**, quando ela levar a resultado **desproporcional** (critério do art. 52, § 1º, XI, da LGPD). A motivação não pode se basear em **valores jurídicos abstratos** sem considerar as consequências práticas, em linha com a Lei de Introdução às Normas do Direito Brasileiro (LINDB).
+A ANPD pode **deixar de aplicar a metodologia** de multa ou **substituir a sanção** por outra do regulamento, de forma **motivada**, quando houver prejuízo à proporcionalidade entre a gravidade da infração e a intensidade da sanção (critério do art. 52, § 1º, XI, da LGPD). A motivação não pode se basear em **valores jurídicos abstratos** sem considerar as consequências práticas, em linha com a Lei de Introdução às Normas do Direito Brasileiro (LINDB).
 
 ## Passo 5: pagamento (arts. 17 a 19)
 
@@ -111,14 +143,14 @@ A ANPD pode **deixar de aplicar a metodologia**, de forma **motivada**, quando e
 | Infrator | Pode receber multa? | Pode receber as demais? |
 | --- | --- | --- |
 | pessoa jurídica de direito privado | sim, até 2% do faturamento no Brasil, limitada a R$ 50 milhões por infração | sim |
-| órgão ou entidade pública | **não** (art. 52, § 3º, não inclui os incisos II e III) | advertência, publicização, bloqueio, eliminação, suspensões e proibição |
-| pessoa natural que trata dados com fins econômicos | sim: sem faturamento de pessoa jurídica, a ANPD define o valor de referência, podendo somar os rendimentos da pessoa natural com atividades de tratamento (art. 11, § 1º, IV) | sim |
+| órgão ou entidade pública | **não** (art. 52, § 3º, não inclui os incisos II e III) | advertência, publicização, bloqueio, eliminação, suspensões e proibição (Res. 4/2023, art. 3º, § 5º: incisos I e IV a IX) |
+| pessoa natural que trata dados com fins econômicos | sim: o Apêndice I prevê faixas de valor-base em reais para pessoa natural ou pessoa jurídica sem faturamento, e o Apêndice II, mínimos próprios; a ANPD também pode considerar os rendimentos da pessoa natural com atividades de tratamento (art. 11, § 1º, IV) | sim |
 
 ## Caso progressivo: as duas empresas
 
 1. **Classificação:** ambas cometeram infração **grave** (sem hipótese legal, impacto significativo).
 2. **Sanção:** a advertência do art. 9º é pensada para infrações leves ou médias sem reincidência específica; nenhuma das duas está nessa faixa. A infração **grave** é hipótese de multa simples (art. 10), e a varejista ainda descumpriu medida preventiva, outra hipótese do mesmo artigo.
-3. **Valor-base:** a varejista parte de faturamento muito maior.
+3. **Valor-base:** para infração grave, a alíquota-base fica entre 0,45% e 1,50% do faturamento, conforme o grau do dano. Se a loja faturou R$ 2 milhões no ramo, o valor-base ficará entre R$ 9 mil e R$ 30 mil; a varejista parte de faturamento muito maior. O piso da multa grave para quem tem faturamento é R$ 12 mil (Apêndice II).
 4. **Agravantes da varejista:** reincidência específica (+10%, até 40%) e descumprimento de solicitação de regularização, que é medida preventiva (+20%, até 80%).
 5. **Atenuantes da loja:** cessou a infração por iniciativa própria assim que foi procurada: se isso ocorreu antes da instauração de procedimento preparatório, a redução é de 75%; se depois dele e antes do processo sancionador, 50%. Somam-se 5% pela cooperação. Se tivesse parado só porque a ANPD determinou, a cessação não contaria (art. 13, § 1º).
 6. **Limites:** nenhuma das multas passa de 2% do faturamento no Brasil nem de R$ 50 milhões por infração.
@@ -153,9 +185,13 @@ Itens reais da Cebraspe, conferidos com o gabarito definitivo no corpus. Sem rep
 
 **Gabarito: Errado.** A publicização é sanção executada **pelo próprio infrator, às suas custas**, e não se confunde com a publicação da decisão (Res. 4/2023, arts. 20 e 21).
 
+**Item autoral (não é questão de prova).** Uma empresa de comércio eletrônico cometeu infração classificada como grave, com dano de difícil reversão aos titulares. Nessa situação, pela metodologia do Apêndice I do regulamento de dosimetria, a alíquota-base aplicada ao faturamento da empresa pode chegar a 2%.
+
+**Gabarito: Errado.** Para infração grave, a alíquota-base fica entre 0,45% e 1,50% do faturamento (Apêndice I, Tabela 1). Os 2% são o **teto da multa** depois de agravantes e atenuantes, ao lado do limite de R$ 50 milhões por infração (art. 15, II; LGPD, art. 52, II). Se o item falasse no valor final da multa, e não na alíquota-base, o limite de 2% estaria correto.
+
 **Item autoral (não é questão de prova).** A ANPD pode afastar a metodologia de dosimetria, de forma motivada, se o resultado for desproporcional, vedada a fundamentação apenas em valores jurídicos abstratos.
 
-**Gabarito: Certo.** Res. 4/2023, art. 27; LGPD, art. 52, § 1º, XI.
+**Gabarito: Certo.** Res. 4/2023, art. 27, que também permite substituir a sanção por outra do regulamento; LGPD, art. 52, § 1º, XI.
 
 ## Relações com outros temas
 
@@ -168,6 +204,7 @@ Itens reais da Cebraspe, conferidos com o gabarito definitivo no corpus. Sem rep
 ## Fontes
 
 - [Lei nº 13.709/2018 (LGPD), texto compilado](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm): arts. 52 a 54.
-- [Resolução CD/ANPD nº 4/2023, Biblioteca Digital do Ministério da Justiça e Segurança Pública (HTML integral)](https://bibliotecadigital.mj.gov.br/bitstream/1/9179/2/RES_ANPD_2023_4.html): Regulamento, arts. 1º a 28 (leitura por dispositivo; Apêndices I e II não lidos).
+- [Resolução CD/ANPD nº 4/2023, Biblioteca Digital do Ministério da Justiça e Segurança Pública (HTML)](https://bibliotecadigital.mj.gov.br/bitstream/1/9179/2/RES_ANPD_2023_4.html): Resolução, arts. 1º a 4º, e Regulamento, arts. 1º a 28 (o HTML não traz os apêndices).
+- [Resolução CD/ANPD nº 4/2023, DOU de 27/02/2023, Seção 1, nº 39 (PDF na Biblioteca Digital do MJSP)](https://bibliotecadigital.mj.gov.br/bitstream/1/9179/1/RES_ANPD_2023_4.pdf): Apêndice I (pp. 62–64) e Apêndice II (p. 65).
 
-<!-- pendente-fonte: Resolução CD/ANPD nº 4/2023 lida por dispositivo (WebFetch na Biblioteca Digital do MJSP, citações curtas), sem texto integral baixado; arts. 2º, 3º, 8º a 21 e 27–28 conferidos em 23/12/2026. Os Apêndices I (metodologia, alíquotas, faixas e graus de dano) e II (valores mínimos) não aparecem na página e não foram lidos: não descrever fórmula, alíquotas nem valores. -->
+<!-- revisão 23/12/2026 (auditoria de normas 2): Regulamento, arts. 1º a 28, conferido no HTML da Biblioteca Digital do MJSP; Apêndices I e II conferidos no PDF do DOU de 27/02/2023 (tabelas e valores). Pendente só a expressão das fórmulas do Apêndice I (ver nota na seção do Apêndice I). A etapa 4 do Apêndice I remete a "art. 13, parágrafo único, I" para o dobro da vantagem; a regra está no art. 15, I, do Regulamento. -->

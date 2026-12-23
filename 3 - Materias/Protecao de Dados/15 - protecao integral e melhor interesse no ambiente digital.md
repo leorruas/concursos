@@ -26,7 +26,7 @@ A distinção importa: a LGPD prevê consentimento parental específico e em des
 
 **O que é:** a criança e o adolescente são **titulares de todos os direitos fundamentais** da pessoa humana **e**, além disso, de uma **proteção especial** decorrente de sua condição de pessoas em desenvolvimento (ECA, arts. 1º e 3º). A proteção é **integral** porque:
 
-1. cobre **todos os direitos** (vida, saúde, educação, lazer, cultura, dignidade, respeito, liberdade, convivência familiar e comunitária) e não só situações de abandono ou infração (Constituição Federal, art. 227; ECA, art. 4º);
+1. cobre **todos os direitos** (vida, saúde, alimentação, educação, esporte, lazer, profissionalização, cultura, dignidade, respeito, liberdade, natureza e convivência familiar e comunitária) e não só situações de abandono ou infração (Constituição Federal, art. 227; ECA, art. 4º, na redação dada pela Lei nº 15.512/2026);
 2. obriga **todos**: família, comunidade, sociedade em geral e poder público (CF, art. 227; ECA, art. 4º) e, por força do art. 70 do ECA, **é dever de todos prevenir** ameaça ou violação desses direitos;
 3. vale **para todas** as crianças e adolescentes, **sem discriminação** de nascimento, situação familiar, idade, sexo, raça, etnia, religião, deficiência, condição econômica, região ou outra condição (ECA, art. 3º, parágrafo único).
 

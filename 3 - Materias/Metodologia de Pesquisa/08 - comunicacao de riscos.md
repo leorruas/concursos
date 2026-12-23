@@ -90,7 +90,7 @@ A comunicação de riscos tem regra jurídica no caso dos incidentes de seguran�
 - **Poder da ANPD:** verificar a gravidade e, se necessário, determinar ao controlador providências como **ampla divulgação do fato em meios de comunicação** e medidas para reverter ou mitigar os efeitos (art. 48, § 2º). No juízo de gravidade, conta a comprovação de medidas técnicas que tornem os dados **ininteligíveis** para terceiros não autorizados (§ 3º), por exemplo, criptografia robusta.
 - **Regulamento (Resolução do Conselho Diretor da ANPD, Resolução CD/ANPD nº 15/2024):** fixa prazo de **3 dias úteis** para a comunicação ao titular, com conteúdo mínimo, **linguagem simples** e comunicação **direta e individual** quando possível; quando a comunicação individual não for possível, prevê divulgação pública por, no mínimo, três meses (art. 9º). Os detalhes estão em [[3 - Materias/Protecao de Dados/09 - fiscalizacao e processo sancionador da anpd|Fiscalização e processo sancionador da ANPD]] e no artigo próprio sobre incidentes.
 
-<!-- pendente-fonte: a Resolução CD/ANPD nº 15/2024 está na pasta apenas como mapa de leitura (res-15-2024.md), sem redação literal integral; os elementos do art. 9º acima seguem esse mapa e devem ser conferidos no texto oficial antes de citação literal. -->
+<!-- revisão 23/12/2026 (auditoria de normas 2): art. 9º, caput e §§ 1º a 3º, da Res. CD/ANPD nº 15/2024 conferido no HTML da Biblioteca Digital do MJSP e no PDF do DOU de 26/04/2024; redação literal não transcrita. -->
 
 **Ligação com o conceito:** o dever legal transforma em obrigação três princípios da comunicação de riscos: **oportunidade** (prazo), **clareza** (linguagem simples) e **orientação para ação** (medidas e riscos).
 
@@ -149,5 +149,5 @@ Questões reais com gabarito definitivo, do corpus de referência da preparaçã
 
 - Lei nº 13.709/2018 (LGPD), art. 48: [texto oficial](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm).
 - Lei nº 14.129/2021, art. 3º, VII: [texto oficial](https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14129.htm).
-- Resolução CD/ANPD nº 15/2024, art. 9º (mapa de leitura do texto integral na Biblioteca Digital do Ministério da Justiça): [texto](https://www.irib.org.br/noticias/detalhes/resolucao-cd-anpd-n-15-de-24-de-abril-de-2024).
+- Resolução CD/ANPD nº 15/2024, art. 9º: [Biblioteca Digital do Ministério da Justiça e Segurança Pública](https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html).
 - Percepção de risco, amplificação social, frequências naturais e risco absoluto/relativo: doutrina consolidada de comunicação de riscos e psicologia da decisão, sem citação literal; os números do caso são hipotéticos.

@@ -67,7 +67,7 @@ Pelo regulamento, a indicação de encarregado **por operadores é facultativa**
 
 **Atenção à mudança de 2026:** a Lei nº 15.352/2026 passou a definir o encarregado como pessoa indicada "pelo controlador **e operador**" (art. 5º, VIII), enquanto o dever do art. 41 continua dirigido ao **controlador** e o regulamento de 2024 trata a indicação pelo operador como faculdade. Em prova, distinga a **definição** (art. 5º, VIII) da **regra de obrigatoriedade** (art. 41, caput) e da **regra regulamentar** (art. 6º da Resolução CD/ANPD nº 18/2024). A mesma lei determinou que a ANPD divulgue o planejamento de adequação de sua regulamentação aos novos preceitos (Lei nº 15.352/2026, art. 16).
 
-<!-- pendente-fonte: conferir no texto compilado da Resolução CD/ANPD nº 18/2024 (gov.br/anpd) se houve alteração do art. 6º após a Lei nº 15.352/2026; o texto baixado é a publicação original no Diário Oficial da União (DOU) de 17/07/2024. O art. 13 do Regulamento de Dosimetria (Resolução CD/ANPD nº 4/2023) foi conferido só por mapa de dispositivos (fontes/res-4-2023.md): é a lista de atenuantes, com redução de 20% por política de boas práticas e governança. -->
+<!-- pendente-fonte: conferir no texto compilado da Resolução CD/ANPD nº 18/2024 (gov.br/anpd) se houve alteração do art. 6º após a Lei nº 15.352/2026; o texto baixado é a publicação original no Diário Oficial da União (DOU) de 17/07/2024. O art. 13, II, do Regulamento de Dosimetria (Resolução CD/ANPD nº 4/2023) foi conferido no HTML da Biblioteca Digital do MJSP em 23/12/2026 (auditoria de normas 2): redução de 20% por política de boas práticas e governança ou mecanismos internos, até a decisão de primeira instância. -->
 
 ### Qualificação (art. 7º e art. 14)
 

@@ -103,11 +103,11 @@ Penalidades civis, notificações de infração, compromissos executáveis e inj
 
 | Aspecto | Reino Unido | Austrália | União Europeia (DSA) | Brasil |
 | --- | --- | --- | --- | --- |
-| Regulador | Ofcom | eSafety Commissioner | Comissão Europeia e coordenadores nacionais | ANPD (Decreto nº 8.771/2016, art. 19-A; para o Estatuto Digital da Criança e do Adolescente, ECA Digital, Decreto nº 12.880/2026, art. 1º, parágrafo único) |
+| Regulador | Ofcom | eSafety Commissioner | Comissão Europeia e coordenadores dos serviços digitais nacionais (DSA, art. 56) | ANPD (Decreto nº 8.771/2016, art. 19-A; para o Estatuto Digital da Criança e do Adolescente, ECA Digital, Decreto nº 12.880/2026, art. 1º, parágrafo único) |
 | Lógica dominante | Deveres de cuidado e avaliação de risco | Reclamação e remoção de material específico, mais expectativas e códigos | Camadas por tipo e tamanho; riscos sistêmicos | Deveres de cuidado e falha sistêmica; notificação e remoção |
-| Crianças | Proteção mais elevada; verificação de idade altamente eficaz | Esquema de cyberbullying; idade mínima para redes sociais | Vedação de publicidade por perfilamento a menores; riscos | ECA Digital; Decreto nº 12.880/2026 |
-| Modulação por porte | Categorias 1, 2A, 2B | Por tipo de serviço | Muito grande dimensão (≥ 45 milhões) | Critérios diferenciados por porte e risco (Decreto nº 8.771/2016, art. 16-P) |
-| Sanção máxima | £ 18 milhões ou 10% da receita mundial, o maior | Penalidades civis (valores não conferidos) | 6% do volume de negócios mundial | ECA Digital: multa de até 10% do faturamento do grupo econômico no Brasil (ou de R$ 10 a R$ 1.000 por usuário cadastrado, se não houver faturamento), limitada no total a R$ 50 milhões por infração (art. 35, II) |
+| Crianças | Proteção mais elevada; verificação de idade altamente eficaz | Esquema de cyberbullying; idade mínima para redes sociais | Vedação de publicidade por perfilamento a menores (DSA, art. 28, n.º 2); riscos aos menores na avaliação de riscos sistémicos (art. 34) | ECA Digital; Decreto nº 12.880/2026 |
+| Modulação por porte | Categorias 1, 2A, 2B | Por tipo de serviço | Muito grande dimensão (≥ 45 milhões de destinatários ativos; DSA, art. 33) | Critérios diferenciados por porte e risco (Decreto nº 8.771/2016, art. 16-P) |
+| Sanção máxima | £ 18 milhões ou 10% da receita mundial, o maior | Penalidades civis (valores não conferidos) | 6% do volume de negócios anual mundial (DSA, arts. 52, n.º 3, e 74, n.º 1) | ECA Digital: multa de até 10% do faturamento do grupo econômico no Brasil (ou de R$ 10 a R$ 1.000 por usuário cadastrado, se não houver faturamento), limitada no total a R$ 50 milhões por infração (art. 35, II) |
 
 **Ideia central para prova:** o Reino Unido regula **sistemas e processos** (o regulador não decide se cada postagem fica ou sai); a Austrália dá ao comissário poder de **ordenar remoções específicas** a partir de reclamações, além de instrumentos sistêmicos.
 
@@ -154,6 +154,7 @@ Não há item real no corpus de referência sobre o Reino Unido ou a Austrália.
 
 - Online Safety Act 2023 (Reino Unido), seções 1 a 4, 7, 12, 35 a 38, 77, 81, 83, 84, 86, 95, 103, 110, 121, 144, 146, 179, 181 e anexo 13: [texto oficial](https://www.legislation.gov.uk/ukpga/2023/50).
 - Online Safety Act 2021 (Austrália), versão compilada de dezembro de 2026 (sumário de partes e seções): [texto oficial](https://www.legislation.gov.au/C2021A00076/latest/text).
+- Regulamento (UE) 2022/2065 (Regulamento dos Serviços Digitais, DSA), arts. 28, 33, 34, 52, 56 e 74, texto oficial em português lido em 23/12/2026: [EUR-Lex](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A32022R2065).
 - Decreto nº 8.771/2016, arts. 16-P e 19-A, com redação do Decreto nº 12.975/2026: [texto oficial](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm).
 - Lei nº 15.211/2025 (ECA Digital), art. 35: [texto oficial](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm).
 - Decreto nº 12.880/2026, art. 1º, parágrafo único: [texto oficial](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm).

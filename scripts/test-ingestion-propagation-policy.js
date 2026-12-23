@@ -31,8 +31,8 @@ const bateriaSemErro = destinosObrigatoriosIngestao({
   disciplina: 'Português',
   hasErrors: false
 });
-assert('Bateria exige Avanços local', bateriaSemErro.includes('3 - Materias/Portugues/Avancos.md'));
-assert('Bateria exige Avanços globais', bateriaSemErro.includes('00 - Desempenho/00 Avancos globais.md'));
+assert('Bateria exige ledger canônico', bateriaSemErro.includes('data/questoes-ledger.json'));
+assert('Bateria não recria projeções aposentadas', !bateriaSemErro.some(p=>/Avancos|saturacao diaria/.test(p)));
 assert('Bateria sem erro não exige Log de erros', !bateriaSemErro.includes('4 - Projetos/dataprev-2026/Log de erros.md'));
 
 const bateriaComErro = destinosObrigatoriosIngestao({
@@ -48,6 +48,7 @@ const simulado = destinosObrigatoriosIngestao({
   hasErrors: true,
   sourcePath: '00 - Desempenho/Simulados/Simulado-fixture.md'
 });
+assert('Simulado não recria projeções aposentadas', !simulado.some(p=>/Avancos|saturacao diaria/.test(p)));
 assert('Simulado exige catálogo', simulado.includes('00 - Desempenho/Simulados/00 - Catalogo de simulados.md'));
 assert('Simulado exige dashboard', simulado.includes('4 - Projetos/dataprev-2026/00 Dashboard.md'));
 

@@ -101,8 +101,13 @@ export function validateSession(s, filename, root, concursos) {
     assert(rep && ['new', 'thematic', 'mechanical', 'exact'].includes(rep.classification) && Array.isArray(rep.similarTo) && typeof rep.intentional === 'boolean', `${s.id}: repetição inválida`);
     if (rep.classification !== 'new') assert(rep.similarTo.length > 0, `${s.id}: repetição sem origem`);
     if (['mechanical', 'exact'].includes(rep.classification)) assert(rep.intentional && text(rep.transformation), `${s.id}: repetição exige transformação intencional`);
-    const avancos = `3 - Materias/${q.discipline}/Avancos.md`;
-    assert(!q.discipline.includes('/') && !q.discipline.includes('..') && (s.schemaVersion >= 2 || fs.existsSync(path.join(root, avancos))), `${s.id}: criar/indexar avanços da disciplina antes: ${avancos}`);
+    assert(!q.discipline.includes('/') && !q.discipline.includes('..') && !q.discipline.includes('\\'), `${s.id}: disciplina inválida`);
+    if (s.schemaVersion === 1) {
+      const folder = path.join(root, '3 - Materias', q.discipline);
+      assert(fs.existsSync(folder) && fs.statSync(folder).isDirectory() &&
+        fs.readdirSync(folder).some(name => name.endsWith('.md') && name !== 'Avancos.md'),
+        `${s.id}: disciplina legada sem nota canônica: ${q.discipline}`);
+    }
   }
 }
 export function mergeSessions(legacy, sessions, questionBank = []) {
@@ -170,7 +175,6 @@ export function stats(qs) {
 const tableCell = x => String(x ?? '').replace(/\|/g, '\\|').replace(/[\r\n]+/g, ' ');
 function table(headers, rows) { return [headers, headers.map(() => ':---'), ...rows].map(r => '| ' + r.map(tableCell).join(' | ') + ' |').join('\n'); }
 function dayShift(date, n) { const d = new Date(date + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
-function week(date) { const d = new Date(date + 'T12:00:00Z'); return dayShift(date, -((d.getUTCDay() + 6) % 7)); }
 function grouped(qs, key) {
   const m = new Map(); for (const q of qs) { const k = key(q); if (!m.has(k)) m.set(k, []); m.get(k).push(q); }
   return [...m].sort(([a], [b]) => b.localeCompare(a)).map(([key, questions]) => ({ key, questions, ...stats(questions) }));
@@ -209,13 +213,6 @@ export function retentionMetrics(questions, cut, windowDays = null) {
     methodology: 'reteste explícito >=3 dias, mesmo concurso/conceito, questão não literal nem mecânica; acerto seguro / tentativas válidas. Consulta a material não verificada.'
   };
 }
-function retentionTable(questions, cut) {
-  const ranges = [['Global: todo o histórico', null], ['Últimos 30 dias', 30], ['Últimos 7 dias', 7]];
-  return table(['Janela', 'Acertos seguros', 'Tentativas espaçadas', 'Índice', 'Conceitos', 'Leitura'], ranges.map(([label, days]) => {
-    const r = retentionMetrics(questions, cut, days);
-    return [label, r.successful, r.attempts, r.rate === null ? 'Não mensurável' : (r.rate * 100).toFixed(1) + '%', r.distinctConcepts, r.status];
-  }));
-}
 export function managedBlock(content, body) {
   const block = START + '\n' + body + '\n' + END;
   const begin = content.indexOf(START), end = content.indexOf(END);
@@ -248,18 +245,10 @@ export function prepare(root = ROOT, asOf) {
   assert(dateOK(cut), 'Sem data de referência válida');
   const mode = q => q.trainingMode || source.get(q.sourceId)?.trainingModes?.join('+') || (source.get(q.sourceId)?.isSimulado === false ? 'não classificada' : 'simulado histórico');
   const key = q => `${q.concursoId} / ${q.discipline} / ${mode(q)}`;
-  const dated = qs.filter(q => dateOK(q.date || source.get(q.sourceId)?.date)).map(q => ({ ...q, date: q.date || source.get(q.sourceId).date }));
-  const recent = dated.filter(q => q.date >= dayShift(cut, -29) && q.date <= cut);
   const notice = `## Indicadores automáticos\n\nCorte: **${cut}**. Fonte: itens individualizados no ledger, incluindo sessões do chat. Histórico parcialmente recuperado não equivale ao volume total estudado. Percentual = acertos / (acertos + erros); brancos e anulados separados. Modalidades e concursos permanecem separados. Volume de 50 itens não comprova domínio. Sem estimativa de nota oficial ou inferência de fadiga.\n`;
   const outputs = new Map([['data/questoes-ledger.json', json(ledger)]]);
   const projection = (p, body) => outputs.set(p, managedBlock(read(p), notice + '\n' + body));
-  projection('00 - Desempenho/00 Avancos globais.md', '### Índice global de retenção observada\n\n' + retentionTable(dated, cut) + '\n\n**Critério:** reteste identificado pelo registro original, após pelo menos 3 dias, com questão distinta e confiança declarada. O índice é acertos seguros divididos por tentativas válidas, incluindo respostas erradas ou inseguras no denominador. Repetições literais/mecânicas e recuperações imediatas ficam fora. A ausência de registro de consulta ao material impede afirmar retenção sem ajuda. Os percentuais, mesmo quando calculáveis, não equivalem ao domínio do edital. A janela móvel usa a data de corte documentada acima.\n\n### Janela de 30 dias\n\n' + metrics(recent, key, 'Concurso / disciplina / modalidade') + '\n\n### Volume semanal\n\n' + metrics(dated, q => `${week(q.date)} / ${key(q)}`, 'Segunda-feira / concurso / disciplina / modalidade'));
-  projection('00 - Desempenho/01 Log de saturacao diaria.md', metrics(dated, q => `${q.date} / ${key(q)}`, 'Dia / concurso / disciplina / modalidade') + '\n\nCarga cognitiva e sintomas só podem ser registrados quando relatados pelo estudante.');
   projection('00 - Desempenho/Provas/00 - Desempenho por edital e prova.md', metrics(qs, key, 'Concurso / disciplina / modalidade') + '\n\nMicrotreinos são diagnósticos do recorte, sem nota integral. Simulados históricos mantêm seus resultados próprios abaixo.');
-  for (const discipline of [...new Set(sessions.flatMap(s => s.questions.map(q => q.discipline)))]) {
-    if (!fs.existsSync(path.join(root, `3 - Materias/${discipline}/Avancos.md`))) continue;
-    projection(`3 - Materias/${discipline}/Avancos.md`, '### Janela de 30 dias\n\n' + metrics(recent.filter(q => q.discipline === discipline), key, 'Concurso / disciplina / modalidade') + '\n\n### Volume diário\n\n' + metrics(dated.filter(q => q.discipline === discipline), q => `${q.date} / ${q.concursoId} / ${mode(q)}`, 'Dia / concurso / modalidade'));
-  }
   const contexts = concursos.map(c => {
     const all = qs.filter(q => q.concursoId === c.id);
     const last = ledger.simulations.filter(s => s.concursoId === c.id).reverse().sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);

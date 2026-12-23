@@ -18,7 +18,7 @@ Auditoria e implementação de **03/11/2026**, sobre o estado-base `b2125b4d5b58
 | Sessões | Um arquivo por bateria, respostas completas, correção sem dupla contagem | Apenas questões; unidade, exposição e próximo passo em texto livre | Formato 2 com metadados pedagógicos no mesmo arquivo; formato 1 preservado |
 | Ledger | Questões individualizadas, origem, confiança e mecanismos | Dados antigos incompletos e unidades não indexadas | Preservar legado; mapear fontes auditadas, sem inventar itens |
 | Hubs | Teoria organizada e roteiro de Auditoria de 14 unidades | Situação textual já divergente do último checkpoint da unidade 07 | Hub organiza conhecimento; progressão nova é projeção das sessões |
-| `Avancos.md` | Histórico e métricas locais | Ausência do arquivo impedia estudar matéria nova | Projetar onde já existe; contexto em dados funciona sem criar Avancos |
+| `Avancos.md` | Histórico e métricas locais | Ausência do arquivo impedia estudar matéria nova | Projeção descontinuada; sessões, ledger e contextos são canônicos |
 | Contextos | Resumo compacto por concurso | Só três sessões recentes, sem unidades ou isolamento por matéria | Contextos por concurso/matéria, índice leve e filas paginadas |
 | Edital | Checklist distingue cobertura de estudo | `data/edital-itens.json` só continha amostra Dataprev; CGU não estruturada | Catalogar as rotas da síntese CGU, sem alterar a fonte nem misturar resultados |
 | Publicação | Pipeline valida, deriva, salva e publica | Rotas novas e retenção ainda sem testes | Integrar testes de continuidade ao preflight e workflow existentes |

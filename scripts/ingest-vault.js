@@ -417,29 +417,20 @@ export class IngestionEngine {
       return;
     }
 
-    if (facts.disciplina) {
-      const matFolder = this.mapearPastaMateria(facts.disciplina);
-      if (matFolder) {
-        const avPath = path.join(rootDir, `3 - Materias/${matFolder}/Avancos.md`);
-        if (fs.existsSync(avPath)) {
-          this.logRead(`3 - Materias/${matFolder}/Avancos.md`);
-          const avContent = fs.readFileSync(avPath, 'utf8');
-
-          const dataIso = facts.data;
-          const dataPt = facts.dataFormatadaPt;
-
-          // Buscar linha da tabela de volume correspondente àquela data
-          // Padrão de linha da tabela: | 04/09/2026 | 12 | Raciocínio Lógico | ...
-          const lines = avContent.split(/\r?\n/);
-          for (const line of lines) {
-            if (line.includes(dataPt) || (dataIso && line.includes(dataIso))) {
-              if (line.includes(`${facts.totalQuestoes}`) || line.includes(`${facts.acertos}/${facts.totalQuestoes}`)) {
-                throw new Error(`DUPLICATA DETECTADA: Sessão de ${facts.disciplina} na data ${dataPt} com volume de ${facts.totalQuestoes} questões já existe em 3 - Materias/${matFolder}/Avancos.md.`);
-              }
-            }
-          }
-        }
-      }
+    const ledgerRel = 'data/questoes-ledger.json';
+    const ledgerPath = path.join(rootDir, ledgerRel);
+    if (!fs.existsSync(ledgerPath)) throw new Error('Ledger canônico ausente; use o cofre privado para ingestão de desempenho.');
+    this.logRead(ledgerRel);
+    const ledger = JSON.parse(fs.readFileSync(ledgerPath, 'utf8'));
+    const concurso = this.options.concurso || 'dataprev-2026';
+    const folder = this.mapearPastaMateria(facts.disciplina);
+    if (!folder || !facts.totalQuestoes) return;
+    const matching = ledger.simulations.filter(session => session.date === facts.data &&
+      session.concursoId === concurso && session.totalQuestions === facts.totalQuestoes &&
+      ledger.questions.some(q => q.sourceId === session.id &&
+        (q.discipline === folder || this.mapearPastaMateria(q.discipline) === folder)));
+    if (matching.length) {
+      throw new Error(`Possível duplicata de dia/disciplina/volume no ledger; conferir o registro existente e corrigir pelo mesmo ID: ${matching.map(x=>x.id).join(', ')}`);
     }
   }
 
@@ -463,8 +454,7 @@ export class IngestionEngine {
 
     if (classification === 'simulado') {
       targets.desempenho.push('00 - Desempenho/Simulados/00 - Catalogo de simulados.md');
-      targets.desempenho.push('00 - Desempenho/00 Avancos globais.md');
-      targets.desempenho.push('00 - Desempenho/01 Log de saturacao diaria.md');
+      targets.desempenho.push('data/questoes-ledger.json');
       targets.projetos.push(`${projeto}/Questoes e Simulados.md`);
       targets.projetos.push(`${projeto}/Log de erros.md`);
       targets.projetos.push(`${projeto}/00 Dashboard.md`);
@@ -472,12 +462,7 @@ export class IngestionEngine {
       targets.projetos.push('data/provas.json');
       targets.desempenho.push('00 - Desempenho/Provas/00 - Desempenho por edital e prova.md');
     } else if (classification === 'bateria_dirigida') {
-      const matFolder = this.mapearPastaMateria(facts.disciplina);
-      if (matFolder) {
-        targets.desempenho.push(`3 - Materias/${matFolder}/Avancos.md`);
-      }
-      targets.desempenho.push('00 - Desempenho/00 Avancos globais.md');
-      targets.desempenho.push('00 - Desempenho/01 Log de saturacao diaria.md');
+      targets.desempenho.push('data/questoes-ledger.json');
       targets.projetos.push(`${projeto}/Questoes e Simulados.md`);
       targets.projetos.push(`${projeto}/Log de erros.md`);
       targets.projetos.push('data/erros-recorrentes.json');
@@ -609,6 +594,7 @@ export class IngestionEngine {
 
   applyPlan(plan, parsedInput) {
     const { facts, classification } = plan;
+    if (classification !== 'teoria' || facts.erros.length) throw new Error('Desempenho exige ingest-safe.js com change set e ledger canônico.');
 
     const logPath = path.join(rootDir, 'log.md');
     this.tx.stage(logPath);
@@ -625,29 +611,7 @@ export class IngestionEngine {
     this.tx.write('log.md', logContent);
     this.report.filesModified.push('log.md');
 
-    if (facts.erros.length > 0) {
-      const errosJsonPath = path.join(rootDir, 'data/erros-recorrentes.json');
-      this.tx.stage(errosJsonPath);
-      const listaErros = JSON.parse(fs.readFileSync(errosJsonPath, 'utf8'));
 
-      for (const err of facts.erros) {
-        const id = `err-${facts.data.replace(/-/g, '')}-q${err.questao}`;
-        if (!listaErros.some((e) => e.id === id)) {
-          listaErros.push({
-            id,
-            concursoId: this.options.concurso || 'dataprev-2026',
-            disciplina: facts.disciplina || 'Geral',
-            assunto: err.assunto,
-            notaPath: `3 - Materias/${this.mapearPastaMateria(facts.disciplina) || 'Logica'}/Avancos.md`,
-            tipoErro: err.taxonomia[0] || 'C',
-            sourcePath: this.options.input,
-            status: 'pendente'
-          });
-        }
-      }
-      this.tx.write('data/erros-recorrentes.json', JSON.stringify(listaErros, null, 2));
-      this.report.filesModified.push('data/erros-recorrentes.json');
-    }
   }
 }
 

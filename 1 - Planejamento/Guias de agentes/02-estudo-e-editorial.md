@@ -283,7 +283,7 @@ Para expressões compostas como **IN SFC nº 3/2017**, desenvolver **IN** e **SF
 
 **Migração em partes:** (1) mapear os conceitos, os títulos e os links existentes; (2) extrair um assunto fechado com teoria, exemplos, fontes e fronteiras relevantes; (3) preservar as âncoras antigas por pequenos encaminhamentos quando já forem referenciadas; (4) atualizar nota, hub da matéria e índice global no mesmo commit, e corrigir links diretos de revisões; (5) verificar integridade e publicação antes de avançar para a próxima divisão. Preservar o registro de desempenho, as respostas e os gabaritos.
 
-**Separação entre teoria e histórico:** explicações, regras e sínteses de erros úteis pertencem à nota de estudo; datas de sessões, respostas, notas e diagnósticos completos permanecem em `Avancos.md`, ledger e sessões. A reorganização não deve reduzir a profundidade necessária para a prova. Aplicar também a régua de `1 - Planejamento/Padrao editorial multi-edital.md`.
+**Separação entre teoria e histórico:** explicações, regras e sínteses de erros úteis pertencem à nota de estudo; datas de sessões, respostas, notas e diagnósticos completos permanecem no ledger e sessões; Avanços antigos são apenas arquivo histórico. A reorganização não deve reduzir a profundidade necessária para a prova. Aplicar também a régua de `1 - Planejamento/Padrao editorial multi-edital.md`.
 
 ### Protocolo para o intensivão de matérias
 

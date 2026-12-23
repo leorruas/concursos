@@ -18,7 +18,18 @@ try {
   const s = {schemaVersion:1,id:'cgu-2026-2026-11-03-teste',date:'2026-11-03',startedAt:'2026-11-03T18:00:00-03:00',status:'parcial',concursoId:'cgu-2026',banca:'Cebraspe',kind:'microtreino',trainingMode:'aprendizagem',diagnosis:'Diagnóstico',nextStep:'Continuar',questions:[{number:1,discipline:'Auditoria Governamental',topic:'Tema',subtopic:'Subtema',questionType:'comparison',mechanism:'comparar-competencias',distractorMechanism:'inversao',statement:'Enunciado',explanation:'Explicação',format:'CE',correctAnswer:'C',userAnswer:'E',confidence:'unknown',origin:'inedita',destinations:['metrica_apenas'],annulled:false,errorType:'confusao_conceitual',theoryRefs:['3 - Materias/Auditoria Governamental/nota#Seção exata'],repetition:{classification:'new',similarTo:[],intentional:false}}]};
   validateSession(s,s.id+'.json',root,contests);
   write('data/sessoes/'+s.id+'.json',JSON.stringify(s));
-  let p = prepare(root); aplicarChangeSet(root,p);
+  const retiredPaths = ['00 - Desempenho/00 Avancos globais.md','00 - Desempenho/01 Log de saturacao diaria.md','3 - Materias/Auditoria Governamental/Avancos.md'];
+  const oldContents = new Map(retiredPaths.map(p=>[p,fs.readFileSync(path.join(root,p),'utf8')]));
+  write('data/sessoes-saidas.json',JSON.stringify(retiredPaths));
+  fs.unlinkSync(path.join(root, retiredPaths[2]));
+  let p = prepare(root);
+  assert.ok(p.operations.every(op => !retiredPaths.includes(op.path)), 'Projeções aposentadas não são recriadas, alteradas nem deletadas');
+  aplicarChangeSet(root,p);
+  assert.ok(!JSON.parse(fs.readFileSync(path.join(root,'data/sessoes-saidas.json'),'utf8')).some(p=>retiredPaths.includes(p)));
+  for (const retired of retiredPaths.slice(0,2)) assert.equal(fs.readFileSync(path.join(root,retired),'utf8'),oldContents.get(retired));
+  assert.ok(!fs.existsSync(path.join(root,retiredPaths[2])));
+  assert.ok(JSON.parse(fs.readFileSync(path.join(root,'data/contexto-estudo/cgu-2026.json'),'utf8')).retention.global);
+
   assert.equal(prepare(root).operations.length,0,'Reexecução deve ser idempotente');
   const projected = JSON.parse(fs.readFileSync(path.join(root,'data/questoes-ledger.json')));
   assert.equal(projected.questions.length,1);
@@ -91,7 +102,8 @@ try {
   assert.throws(()=>prepare(root));
   assert.equal(fs.readFileSync(path.join(root,'data/questoes-ledger.json'),'utf8'),before);
   const actualRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-  const actual = JSON.parse(fs.readFileSync(path.join(actualRoot,'data/questoes-ledger.json'),'utf8'));
+  const actualLedger = path.join(actualRoot,'data/questoes-ledger.json');
+  const actual = fs.existsSync(actualLedger) ? JSON.parse(fs.readFileSync(actualLedger,'utf8')) : ledger;
   const integration = structuredClone(s);
   integration.banca = 'Cebraspe';
   integration.questions[0].theoryRefs = [];

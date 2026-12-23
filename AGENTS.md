@@ -68,6 +68,7 @@ O Worker do cofre privado (`concurso-estudo`, código em `leorruas/concurso-dado
 Detalhes em [05: Arquitetura de questões e regras editoriais de lote](1%20-%20Planejamento/Guias%20de%20agentes/05-arquitetura-questoes-e-resultados.md), de leitura obrigatória ao tocar `questoes.html`, `resultados.html`, `web/15*.js`, `web/13*.js`, o catálogo/shards, flashcards, casos compartilhados, definições ou lotes de questões. Invariantes que valem sempre:
 
 - Catálogo público em shards versionados: `catalogVersion` igual no índice e nos fragmentos; nunca atualizar um artefato isolado. Validar com `node scripts/test-public-question-shards.mjs`. Teto do índice de análise: 5.000.000 bytes e 20.000 questões (o Worker copia o catálogo para o D1; ver **Como o Worker recebe o catálogo publicado**).
+- Avanços locais/globais e log de saturação: projeções descontinuadas. Preservar sessões, ledger, contextos e registros históricos no cofre; não recriar os Markdown obsoletos.
 - Resultados pessoais vêm só do endpoint autenticado `/v1/study/unified`; nunca de JSON público, Pages ou deste repositório.
 - Itens oficiais com texto integral só na área autenticada; reservados à avaliação ficam fora do treino público.
 - Separar aprendizagem, nota líquida Cebraspe e retenção; resposta assistida não é acerto independente.

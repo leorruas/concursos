@@ -32,12 +32,9 @@ export function destinosObrigatoriosIngestao({ classification, disciplina = null
     if (!pasta) {
       throw new Error(`Não foi possível mapear a disciplina da bateria para uma pasta canônica: ${disciplina || '(ausente)'}`);
     }
-    required.add(`3 - Materias/${pasta}/Avancos.md`);
-    required.add('00 - Desempenho/00 Avancos globais.md');
-    required.add('00 - Desempenho/01 Log de saturacao diaria.md');
+    required.add('data/questoes-ledger.json');
     if (semProjeto) {
       required.add(desempenhoCGU);
-      required.add('data/questoes-ledger.json');
     } else {
       required.add(`${projeto}/Questoes e Simulados.md`);
     }
@@ -56,8 +53,6 @@ export function destinosObrigatoriosIngestao({ classification, disciplina = null
     required.add('data/questoes-ledger.json');
     required.add('00 - Desempenho/Simulados/00 - Catalogo de simulados.md');
     required.add('00 - Desempenho/Provas/00 - Desempenho por edital e prova.md');
-    required.add('00 - Desempenho/00 Avancos globais.md');
-    required.add('00 - Desempenho/01 Log de saturacao diaria.md');
     if (!semProjeto) {
       required.add(`${projeto}/Questoes e Simulados.md`);
       required.add(`${projeto}/00 Dashboard.md`);

@@ -74,8 +74,8 @@ A entrada de edital exige busca **documentada** por cadernos oficiais e gabarito
 ### Roteamento por concurso e banca
 
 - **O vault é multi-edital.** A banca, o formato das questões, a composição, a pontuação, o corpus de provas e os registros de desempenho devem seguir o concurso explicitamente citado na conversa.
-- **Até 11/10/2026, a Dataprev continua sendo a prioridade temporal padrão.** Em pedidos genéricos ou ambíguos de estudo ou simulado, assumir Dataprev até a realização da prova. A existência do projeto Câmara não muda automaticamente o foco global antes dessa data.
-- **Se houver referência explícita à Dataprev:** aplicar o protocolo FGV-Dataprev. Nesta reta final, o fluxo padrão é de **simulados integrais**, com teoria apenas como microrevisão derivada da autópsia dos erros. Pedido explícito de explicação teórica continua sendo atendido.
+- **Histórico até 11/10/2026: a Dataprev foi a prioridade temporal padrão.** A preparação foi encerrada; não selecionar Dataprev automaticamente nem gerar nova rotina de preparação por essa regra antiga.
+- **Se houver referência explícita à Dataprev:** consultar a documentação e os resultados históricos preservados. A rotina FGV anterior é referência, não preparação ativa. Pedido explícito de explicação teórica continua sendo atendido.
 - **Se houver referência explícita à Câmara dos Deputados:** aplicar o projeto Câmara 2026 e o protocolo Cebraspe-Câmara. Estudo teórico, revisão, questões e simulados da Câmara continuam permitidos e devem seguir o edital, o formato C/E e o corpus próprio da Câmara/Cebraspe.
 - **Separação de banca é obrigatória:** não aplicar o DNA FGV à Câmara nem o DNA Cebraspe à Dataprev. Conteúdo teórico comum pode ser reutilizado; o mecanismo de cobrança deve seguir a prova-alvo.
 - **Português exige calibração conservadora de dificuldade:** não usar bom desempenho em simulados como evidência suficiente de domínio se o bloco estiver resolvível por reconhecimento de regra. Em cada concurso, calibrar Português pelo corpus real da banca e tornar os distratores semanticamente próximos. Para FGV, dar peso alto a coerência, referenciação, valor semântico, tipologia, reescrita e classificações limítrofes, além da gramática normativa; para Cebraspe, preservar o mecanismo próprio de julgamento C/E e não transplantar artificialmente o estilo FGV. O objetivo é reduzir falsos positivos de domínio em Português.
@@ -109,7 +109,7 @@ A entrada de edital exige busca **documentada** por cadernos oficiais e gabarito
 - **Housekeeping**: Deletar scripts e workflows temporários imediatamente após o uso. Não deletar o arquivo de ingestão (`00 inbox/00 ingestão.md`), apenas limpar o seu conteúdo mantendo o arquivo com o seu título.
 - **Atualização de Progresso do Edital (Dataprev)**: Sempre que houver qualquer atualização no checklist de conteúdos estudados em [[4 - Projetos/dataprev-2026/O que estudar|O que estudar (Checklist)]], o agente deve obrigatoriamente recalcular a quantidade de itens concluídos por matéria (considerando apenas os itens finais/folhas de cada subseção para evitar dupla contagem) e atualizar a tabela correspondente em [[00 Dashboard|Dataprev 2026 (Dashboard)]].
 
-### Diretrizes Temporárias de Reta Final — Dataprev 2026 (Vigência: 01/09/2026 a 11/10/2026)
+### Arquivo histórico — Diretrizes de Reta Final Dataprev (vigência encerrada: 01/09/2026 a 11/10/2026)
 > [!IMPORTANT]
 > As regras abaixo possuem vigência estrita até o dia da prova (**11 de outubro de 2026**) e complementam os workflows gerais do vault:
 >

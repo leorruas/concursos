@@ -1867,6 +1867,11 @@ themeButton.addEventListener('click',()=>{
 themeButton.textContent=document.documentElement.getAttribute('data-theme')==='light'?'modo escuro':'modo claro';
 const initialParams=new URLSearchParams(location.search);
 const requestedContest=initialParams.get('concurso');
+if(requestedContest==='dataprev-2026'){
+ // Endereço histórico explícito: preservar consulta ao resultado, não oferecer o concurso no seletor ativo.
+ const archived=el('option','','Dataprev · histórico');
+ archived.value=requestedContest;archived.hidden=true;select.append(archived);
+}
 if([...select.options].some(x=>x.value===requestedContest))select.value=requestedContest;
 selectedSubject=initialParams.get('materia')||'';
 
@@ -1888,7 +1893,7 @@ function syncResultsFilters(){
   a.href=target.href;
  }
 }
-select.addEventListener('change',()=>{selectedSubject='';syncResultsFilters();load();});
+select.addEventListener('change',()=>{if(select.value!=='dataprev-2026')select.querySelector('option[value="dataprev-2026"]')?.remove();selectedSubject='';syncResultsFilters();load();});
 $('results-subject-filter').addEventListener('change',value=>{
  selectedSubject=value.target.value;syncResultsFilters();render();
   window.dispatchEvent(new CustomEvent('results:filter',{detail:{subject:selectedSubject}}));

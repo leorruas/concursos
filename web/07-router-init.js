@@ -5,7 +5,7 @@ function sincronizarContextoDaRota(rota) {
         modoBibliotecaCompleta = true;
     } else {
         modoBibliotecaCompleta = false;
-        if (rota.concursoId && dadosConcursosEstrategicos.some(item => item.id === rota.concursoId)) {
+        if (rota.concursoId && dadosConcursosEstrategicos.some(item => item.id === rota.concursoId && concursoElegivelNavegacao(item))) {
             concursoSelecionadoId = rota.concursoId;
             localStorage.setItem("concurso_ativo_id", concursoSelecionadoId);
         }

@@ -1,7 +1,7 @@
 ---
 title: "Wiki do Edital - Legislação de SI e Proteção de Dados"
 type: "hub"
-status: "ativo"
+status: "arquivado"
 created: 2026-07-05
 updated: 2026-07-05
 ---

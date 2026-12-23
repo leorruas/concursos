@@ -41,17 +41,13 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
 - [[1 - Planejamento/Auditoria editorial do vault|Auditoria editorial do vault]]
 - [[1 - Planejamento/concursos abertos|Concursos abertos]]
 - [[1 - Planejamento/horarios|Cronograma e horários]]
-- [[1 - Planejamento/Roadmap Dataprev e proximos alvos|Roadmap Dataprev e próximos alvos]]
 
 ## 2 - Editais
 - [[2 - Editais/Fundacao Florestal SP 2026|Fundação Florestal SP 2026]]
-- [[2 - Editais/Dataprev 2026 (Original)|Dataprev 2026 (Original)]]
 - [[2 - Editais/Camara dos Deputados 2026 - Divulgacao Institucional|Câmara dos Deputados 2026: Divulgação Institucional]]
 - [[2 - Editais/CGU 2026 - Auditoria|CGU 2026: Auditoria — edital e checklist]]
 
 ## 4 - Projetos
-- Dataprev 2026: os registros individuais, checklists e diagnósticos históricos estão no cofre privado `leorruas/concurso-dados`.
-  - [[4 - Projetos/dataprev-2026/Estrategia|Estratégia editorial da prova]]
 - [[4 - Projetos/camara-2026/O que estudar|Câmara 2026: O que estudar]]
   - [[4 - Projetos/camara-2026/Corpus de provas e padrao Cebraspe|Corpus de provas e padrão Cebraspe]]
   - [[4 - Projetos/camara-2026/Indice de questoes reais Cebraspe|Índice de questões reais Cebraspe]]
@@ -60,18 +56,26 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
 ## 5 - Desempenho
 - [[3 - Materias/Relatorio de Estudos/relatorio-de-estudos|Relatório público de estudos da Câmara (sem resultados individuais)]]
 - [[00 Avancos globais|Avanços e desempenho global]]
-- [[01 Log de saturacao diaria|Log de saturação diária]]
 - [[02 Metricas e metas|Métricas e metas]]
 - [[00 - Desempenho/Provas/00 - Desempenho por edital e prova|Desempenho por edital e prova]]
   - [[00 - Desempenho/Provas/CGU 2026 - Corpus de provas-espelho|CGU 2026: corpus de provas-espelho]]
   - [[00 - Desempenho/Provas/CGU 2026 - Discursivas e correcoes|Discursivas CGU: correções e evolução]]
-  - [[00 - Desempenho/Provas/Dataprev 2024 - Comunicacao Social|Dataprev 2024: Comunicação Social]]
   - [[00 - Desempenho/Provas/MPU 2025 - Comunicacao Social|MPU 2025: Comunicação Social]]
 - [[00 - Desempenho/Simulados/00 - Catalogo de simulados|Catálogo de simulados]]
   - [[00 - Desempenho/Simulados/Prompt - gerar simulados por prova-espelho|Prompt para gerar simulados por prova-espelho]]
   - [[00 - Desempenho/Simulados/Simulado-01|Simulado 01 — Diagnóstico e erros]]
   - [[00 - Desempenho/Simulados/Simulado-02|Simulado 02 — Diagnóstico e erros]]
-  - [[00 - Desempenho/Simulados/Bateria-Mista-2026-09-14|Bateria mista Dataprev/FGV — 14/09/2026]]
+
+## Arquivo — Dataprev e registros históricos
+
+A preparação Dataprev está encerrada. As matérias reutilizáveis, o edital, os identificadores e as referências editoriais são preservados. O histórico pessoal continua exclusivamente no cofre privado; a Dataprev não é opção nos seletores de estudo ativo.
+
+- [[1 - Planejamento/Roadmap Dataprev e proximos alvos|Roadmap histórico]]
+- [[1 - Planejamento/Instruções para estudo – Dataprev|Protocolo FGV histórico]]
+- [[2 - Editais/Dataprev 2026 (Original)|Edital original]]
+- [[4 - Projetos/dataprev-2026/Estrategia|Estratégia editorial histórica]]
+
+O log de saturação não faz parte da navegação ativa; seu histórico e projeção técnica ficam no cofre privado.
 
 ## 3 - Matérias
 

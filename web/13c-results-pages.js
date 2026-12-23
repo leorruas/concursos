@@ -481,7 +481,7 @@
  }
  function show(){
   const id=current();
-  document.title=descriptions[id][0]+' · Meus resultados · concursos';
+  document.title='Concursos';
   more.open=views.some(v=>v.id===id&&v.secondary);
   for(const [key,panel] of panels){
    panel.hidden=key!==id;

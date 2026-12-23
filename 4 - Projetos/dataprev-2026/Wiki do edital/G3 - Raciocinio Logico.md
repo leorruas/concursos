@@ -1,7 +1,7 @@
 ---
 title: "Wiki do Edital - Raciocínio Lógico (FGV)"
 type: "hub"
-status: "ativo"
+status: "arquivado"
 created: 2026-07-05
 updated: 2026-07-05
 ---

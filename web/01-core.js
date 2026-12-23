@@ -86,7 +86,7 @@ const informacoesDisciplinas = {
     "Atualidades": { numero: "12", nome: "atualidades", resumo: "inteligência artificial, tecnologia e sociedade" },
     "Redacao": { numero: "13", nome: "redação discursiva", resumo: "técnicas discursivas, estrutura argumentativa e repertório" },
     "Auditoria Governamental": { numero: "14", nome: "auditoria governamental", resumo: "avaliação, consultoria, apuração, três linhas, controles e evidências" },
-    "04. Projetos & Edital": { numero: "15", nome: "projetos & edital", resumo: "dashboards, cronogramas e wiki do edital dataprev/tcdf" },
+    "04. Projetos & Edital": { numero: "15", nome: "projetos & edital", resumo: "dashboards, cronogramas e wikis dos editais" },
     "01. Planejamento": { numero: "16", nome: "planejamento", resumo: "cronogramas, horários e editais abertos/previstos" },
     "Avaliacao de Politicas Publicas": { numero: "17", nome: "avaliação de políticas públicas", resumo: "teoria da mudança, implementação, avaliação e inferência" },
     "Estado e Democracia": { numero: "18", nome: "estado e democracia", resumo: "legitimidade, democracia, federalismo e controle" },

@@ -1,7 +1,7 @@
 ---
 title: "Edital comentado - Dataprev 2026"
 type: "guia"
-status: "ativo"
+status: "arquivado"
 created: 2026-07-05
 updated: 2026-07-05
 ---

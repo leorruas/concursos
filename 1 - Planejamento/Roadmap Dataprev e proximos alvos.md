@@ -1,7 +1,7 @@
 ---
 title: "Roadmap Dataprev e próximos alvos"
 type: "planejamento"
-status: "ativo"
+status: "arquivado"
 created: 2026-07-10
 updated: 2026-10-09
 ---

@@ -89,12 +89,15 @@ Uma plataforma estrangeira de vídeos curtos, muito usada por adolescentes brasi
 | --- | --- | --- |
 | Teto percentual da multa | **2%** do faturamento da pessoa jurídica, grupo ou conglomerado no Brasil, excluídos tributos | **10%** do faturamento do **grupo econômico** no Brasil |
 | Sem faturamento | a lei usa o faturamento; a base para outros casos está no regulamento de dosimetria | **R$ 10 a R$ 1.000 por usuário cadastrado** |
-| Teto absoluto | R$ 50 milhões por infração | R$ 50 milhões por infração, **atualizado pelo IPCA** |
+| Teto absoluto | R$ 50 milhões por infração | a lei diz "limitada, no total, a R$ 50 milhões por infração" logo depois da multa por usuário (veja a nota abaixo), **atualizado pelo IPCA** |
 | Advertência | com prazo para medidas corretivas | com prazo de **até 30 dias** |
 | Suspensão e proibição | aplicadas pela **ANPD** (após sanção prévia no mesmo caso) | aplicadas pelo **Judiciário** |
 | Multa diária, publicização, bloqueio e eliminação de dados | sim | não previstas no art. 35 |
 | Destino da multa | Fundo de Defesa de Direitos Difusos | Fundo Nacional para a Criança e o Adolescente (5 anos) |
 | Empresa estrangeira | — | filial responde solidariamente pela multa |
+
+**Leitura do limite de R$ 50 milhões.** No art. 35, II, a expressão "limitada, no total, a R$ 50.000.000,00 por infração" vem logo depois da multa de R$ 10 a R$ 1.000 por usuário cadastrado, usada quando falta o faturamento. A redação admite duas leituras: o teto vale só para a multa por usuário, ou vale para toda a multa simples, inclusive a de 10% do faturamento. Em item da Cebraspe, a reprodução literal do inciso é segura; uma afirmação de que a multa de 10% do faturamento pode passar de R$ 50 milhões, ou de que nunca pode, depende da leitura e deve ser julgada com cautela.
+<!-- pendente-fonte: não há regulamento ou decisão da ANPD conferida que resolva o alcance do limite do art. 35, II. -->
 
 O mesmo fato pode violar as duas leis (coleta excessiva de dados de crianças viola a LGPD; falta de supervisão parental viola o ECA Digital). As sanções do ECA Digital são "sem prejuízo" das demais (art. 35, caput).
 
@@ -102,7 +105,7 @@ O mesmo fato pode violar as duas leis (coleta excessiva de dados de crianças vi
 
 1. **Competência:** a ANPD fiscaliza, em todo o território, inclusive empresa estrangeira (art. 1º; Decreto nº 12.622/2025).
 2. **Abordagem responsiva:** começou por solicitações; a recusa reiterada justifica subir a resposta.
-3. **Sanção administrativa:** advertência com até 30 dias para corrigir ou multa de até 10% do faturamento do grupo no Brasil, limitada a R$ 50 milhões por infração (atualizados pelo IPCA). A **filial brasileira** responde solidariamente.
+3. **Sanção administrativa:** advertência com até 30 dias para corrigir ou multa de até 10% do faturamento do grupo no Brasil ou, sem faturamento, de R$ 10 a R$ 1.000 por usuário, com o limite de R$ 50 milhões por infração do inciso II (atualizado pelo IPCA; veja a leitura do limite acima). A **filial brasileira** responde solidariamente.
 4. **Tirar do ar:** a ANPD **não** pode suspender nem proibir: só o **Judiciário**. Se a empresa não cumprir a decisão, a ordem de bloqueio vai à Anatel (conexões) e ao CGI.br (domínio ".br").
 5. **Destino:** a multa vai ao Fundo Nacional para a Criança e o Adolescente.
 6. **Variação:** se a empresa fosse uma pequena desenvolvedora sem faturamento, a multa seria calculada por usuário cadastrado (R$ 10 a R$ 1.000), com a mesma proporcionalidade e a consideração da capacidade econômica.

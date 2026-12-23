@@ -108,6 +108,70 @@ Um programa nacional busca reduzir a evasão escolar por meio do transporte de e
 
 Os três casos permitem separar **decisão local, capacidade de execução, conformidade e resultado**. Essas dimensões podem se influenciar, mas não são sinônimas.
 
+<!-- concurso:anpd-2026 -->
+## Avaliação de implementação (ou de processo)
+
+O edital da Agência Nacional de Proteção de Dados (ANPD) cobra, em avaliação de políticas públicas, o subitem 5.2: **avaliação de implementação**. As seções anteriores explicam **como** uma política é executada e por que a execução varia; esta explica **como se avalia** essa execução: que perguntas se fazem, contra que critério se compara o que aconteceu e o que essa avaliação pode ou não concluir.
+
+### O que é e o que decide se um estudo é de implementação
+
+**Avaliação de implementação**, também chamada **avaliação de processo**, é o estudo que examina se os recursos da política se transformaram nas atividades e entregas previstas, do modo previsto, para as pessoas previstas, e por que isso aconteceu ou não. O guia federal de avaliação *ex post* (isto é, de políticas já em execução), publicado em 2018 pela Casa Civil, por ministérios, pela Controladoria-Geral da União (CGU) e pelo Instituto de Pesquisa Econômica Aplicada (Ipea), descreve essa avaliação como a que investiga "a transformação dos insumos utilizados pelas políticas públicas em processos e produtos" e diz que ela opera na "engenharia de produção" das políticas, em contraste com avaliações que têm foco nas consequências da intervenção.
+
+**Critério que decide:** o objeto é o **funcionamento da intervenção** (fluxos, entregas, acesso, prazos, quem foi alcançado), e não a mudança na situação dos destinatários. Exemplo: verificar se os pedidos chegam, são triados e respondidos no prazo é avaliação de implementação. Contraexemplo: verificar se a vida das pessoas atendidas melhorou é avaliação de resultado; verificar se essa melhora foi **causada** pela política, descontadas outras causas, é avaliação de impacto.
+
+O Decreto nº 9.203/2017 distingue concepção, implementação e resultados como objetos de avaliação ao fixar como diretriz de governança "monitorar o desempenho e avaliar a concepção, a implementação e os resultados das políticas e das ações prioritárias" (art. 4º, III). E a Constituição obriga órgãos e entidades a "realizar avaliação das políticas públicas, inclusive com divulgação do objeto a ser avaliado e dos resultados alcançados, na forma da lei" (art. 37, § 16). O dever é de avaliar e de divulgar; **o tipo de avaliação e o método não estão fixados no dispositivo**, que remete à lei.
+
+### Perguntas típicas
+
+| Pergunta | O que mede | Critério de comparação | Erro comum |
+| --- | --- | --- | --- |
+| **Fidelidade** (ou conformidade ao desenho) | A execução seguiu as normas, o desenho e os procedimentos previstos? | Norma, desenho do programa, manual; na falta deles, boas práticas reconhecidas | Tratar toda adaptação como desvio. A adaptação pode ser legítima (ver a seção sobre burocracia de nível de rua) |
+| **Cobertura** | Que parte do público-alvo foi alcançada? | Atendidos que são elegíveis ÷ total de elegíveis | Usar o número absoluto de atendidos, sem denominador |
+| **Focalização** | Os alcançados pertencem ao público-alvo? | Atendidos elegíveis ÷ total de atendidos | Confundir com cobertura: uma mede quem ficou de fora (erro de exclusão), a outra quem entrou sem ser alvo (erro de inclusão) |
+| **Qualidade da entrega** | A entrega chegou no prazo, no padrão e de forma compreensível? | Padrão de serviço, prazo legal ou regulamentar, satisfação dos usuários | Medir só a quantidade entregue |
+| **Insumos e gargalos** | Onde o fluxo trava e por quê (pessoal, sistemas, coordenação, regras)? | Capacidade necessária × capacidade disponível em cada etapa | Atribuir o atraso a "falta de recursos" sem localizar a etapa |
+
+**Exemplo numérico de cobertura e focalização.** Há 1.000 pessoas elegíveis; o serviço atendeu 600, das quais 500 eram elegíveis. A **cobertura** é de 50% (500 de 1.000 elegíveis atendidos; 500 ficaram de fora). A **focalização** é de cerca de 83% (500 dos 600 atendidos eram alvo; 100 entraram sem ser). Ampliar o atendimento para 900 pessoas sem melhorar a triagem pode aumentar a cobertura e piorar a focalização ao mesmo tempo.
+
+### Implementação, monitoramento, resultado e impacto
+
+| | Monitoramento | Avaliação de implementação | Avaliação de resultados | Avaliação de impacto |
+| --- | --- | --- | --- | --- |
+| **Pergunta** | Os indicadores estão no rumo? | Por que a execução está como está e onde melhorar? | Os resultados esperados aconteceram? | Quanto da mudança se deve à política? |
+| **Ritmo** | Contínuo, rotineiro | Estudo pontual ou periódico | Estudo pontual ou periódico | Estudo pontual, com desenho próprio |
+| **Parte da cadeia** | Insumos, atividades, produtos e, às vezes, resultados | Insumos → atividades → produtos e acesso | Resultados nos destinatários | Diferença entre o observado e o que ocorreria sem a política (contrafactual) |
+| **Evidências típicas** | Painéis, registros administrativos | Registros, mapeamento de processos, entrevistas, observação, documentos | Indicadores de resultado, pesquisas | Grupo de comparação ou outra estratégia de identificação causal |
+| **Não permite concluir** | Por que um indicador piorou | Que a política causou a mudança | Que a mudança foi causada pela política | Por que a execução falhou, se não examinar o processo |
+
+**Monitoramento e avaliação de implementação andam juntos, mas não são a mesma coisa.** O monitoramento acompanha indicadores de forma contínua e emite sinais; a avaliação de implementação investiga o sinal e explica a causa operacional. Os dois acontecem **durante a execução**: nenhum se restringe à fase de formulação, e identificar dificuldades no meio do caminho para corrigir o rumo é tarefa de monitoramento e de avaliação de processo, **não** de avaliação de impacto. A diferença entre indicadores de processo, resultado e impacto está em [[3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas|Monitoramento e avaliação de políticas públicas]].
+
+### Ligação com a teoria da mudança
+
+A [[3 - Materias/Avaliacao de Politicas Publicas/01 - teoria da mudanca|teoria da mudança]] descreve a cadeia esperada (insumos → atividades → produtos → resultados → impactos) e os pressupostos que precisam se confirmar. A avaliação de implementação examina **os primeiros elos e os pressupostos de execução**. Isso permite separar dois diagnósticos:
+
+- **Falha de implementação:** a entrega não aconteceu, aconteceu tarde ou não chegou ao público certo. Nesse caso, o resultado fraco não testa a teoria, porque a política nem chegou a ser aplicada como desenhada.
+- **Falha de teoria (ou de desenho):** a entrega aconteceu com fidelidade, cobertura e qualidade, e o resultado não veio. A suspeita passa para a hipótese causal ou para o contexto.
+
+Por isso faz sentido avaliar a implementação **antes** de interpretar um resultado ruim ou de investir numa avaliação de impacto: sem saber o que foi efetivamente entregue, não se sabe o que está sendo avaliado.
+
+### Aplicação a uma política de proteção de dados (caso hipotético)
+
+A Lei Geral de Proteção de Dados Pessoais (LGPD) atribui à ANPD a competência de "apreciar petições de titular contra controlador após comprovada pelo titular a apresentação de reclamação ao controlador não solucionada no prazo estabelecido em regulamentação" (Lei nº 13.709/2018, art. 55-J, V). **Titular** é a pessoa a quem os dados se referem; **controlador** é quem decide sobre o tratamento. Imagine que a agência receba essas petições por um formulário digital e queira avaliar como o canal funciona. Os números e o fluxo são ilustrativos.
+
+- **Fidelidade:** o fluxo verifica a comprovação da reclamação prévia, como exige a lei? Se aceita petições sem essa prova, desvia da regra; se passa a exigir documento não previsto, cria uma barreira, como a exigência documental do Município C.
+- **Cobertura:** quantos titulares com reclamação não resolvida chegam ao canal? O denominador é difícil de conhecer; a avaliação precisa declarar a estimativa usada (pesquisa, amostra) em vez de tomar o número de petições como cobertura.
+- **Focalização:** quantas petições recebidas cabem de fato na competência (titular contra controlador, com reclamação prévia)? Pedidos que deveriam ir a outro órgão ou ao próprio controlador ocupam a triagem e atrasam os demais.
+- **Qualidade da entrega:** tempo de resposta, clareza da decisão, satisfação. A Lei do Governo Digital exige, nas plataformas de governo digital, painel de monitoramento com quantidade de solicitações em andamento e concluídas, tempo médio de atendimento e grau de satisfação dos usuários (Lei nº 14.129/2021, arts. 20, II, e 22). Esses dados alimentam a avaliação, mas, sozinhos, são monitoramento.
+- **Gargalos:** a fila cresce na triagem manual? Falta integração entre o canal e a área de fiscalização? A resposta indica onde agir.
+
+**Variação que muda a conclusão.** Se as petições são respondidas no prazo, com fidelidade e boa focalização, e mesmo assim as reclamações contra os mesmos controladores não diminuem, a execução não explica o problema: a suspeita recai sobre a teoria (por exemplo, a resposta à petição pode não mudar o comportamento do controlador sem outros instrumentos, como a fiscalização). Afirmar que o canal **reduziu** as violações exigiria avaliação de impacto, com comparação ao que ocorreria sem ele; ver [[3 - Materias/Avaliacao de Politicas Publicas/05 - identificacao causal e avaliacao economica|Identificação causal e avaliação econômica]].
+
+**Regra de decisão:** pergunte qual é o objeto. Se é o caminho entre o recurso e a entrega (fidelidade, cobertura, focalização, qualidade, gargalos), é implementação; se é a mudança nos destinatários, é resultado; se é a parcela dessa mudança atribuível à política, é impacto.
+
+<!-- pendente-fonte: o capítulo 6 do Guia prático de análise ex post (Avaliação de implementação, pp. 175-186) não foi lido; as citações vêm da Apresentação (p. 8) e do capítulo 1 (p. 31), lidas por extração automática do PDF em cópia hospedada no gov.br. A lista de perguntas (fidelidade, cobertura, focalização, qualidade, gargalos) e a distinção falha de implementação × falha de teoria são apresentadas como conceito doutrinário, sem atribuição ao guia. -->
+
+<!-- /concurso -->
+
 ## Refinamento: processos, projetos e marcos de execução (CGU P3.3, 2.2)
 
 **Processo** é uma sequência recorrente ou repetível de atividades que transforma entradas em entregas para destinatários: cadastrar beneficiários, validar elegibilidade, programar transporte, executar rotas e registrar ocorrências. **Projeto** é esforço temporário para produzir uma entrega ou mudança específica: implantar novo sistema de rotas em seis municípios, treinar equipes e transferir a solução à operação. Um projeto pode criar ou melhorar um processo; depois do encerramento, a rotina segue exigindo responsável e controles.
@@ -167,6 +231,20 @@ Para a Controladoria-Geral da União (CGU) 2026, em itens de **Certo ou Errado (
 
 A fronteira mais difícil combina duas afirmações parcialmente verdadeiras: **os agentes locais podem adaptar procedimentos** e **os agentes devem respeitar normas e controles**. O acerto exige identificar se a adaptação concreta respeitou os limites e objetivos da política.
 
+<!-- concurso:anpd-2026 -->
+### Como a Cebraspe pode cobrar avaliação de implementação
+
+Questões reais da banca Cebraspe (Centro Brasileiro de Pesquisa em Avaliação e Seleção e de Promoção de Eventos) com gabarito definitivo conferido, do corpus de referência da preparação ANPD; enunciados não reproduzidos.
+
+- **Monitoramento acompanha a execução.** Secretaria de Planejamento e Orçamento de Roraima (SEPLAN-RR) 2022, caderno 781_SEPLAN_RR_002_01, item 57: a armadilha é prender o monitoramento a uma fase anterior à execução. Monitorar é acompanhar a política enquanto ela é implementada, para gerar sinais de correção.
+- **Corrigir rumo durante a execução não é avaliar impacto.** Fundo Nacional de Desenvolvimento da Educação (FNDE) 2023, caderno 913_FNDE_002_01, item 118: o item rotula como avaliação de impacto o trabalho de identificar dificuldades durante a execução para corrigi-las. Esse trabalho é monitoramento e avaliação de processo; impacto exige estimar a mudança atribuível à política.
+- **Avaliar programas e serviços serve à gestão da implementação.** Tribunal Regional Federal da 6ª Região (TRF6) 2024, caderno 034_TRF6_021_01, item 69: a avaliação de programas e serviços acompanha a implementação e serve para racionalizar a gestão e melhorar a qualidade do que é entregue, não apenas para julgar a política depois de encerrada.
+- **De onde vem o critério de comparação.** Tribunal de Contas do Distrito Federal (TCDF) 2024, caderno 012_TCDF_AUDITOR_CG1_01, item 46 (auditoria operacional e avaliação de programas): o critério contra o qual se compara a execução não precisa estar numa norma; pode vir de boas práticas conhecidas pelo avaliador ou auditor. Isso importa para a pergunta de fidelidade quando o desenho é omisso.
+
+Armadilhas plausíveis, sem frequência observada: trocar cobertura por focalização; tratar número de atendidos como cobertura; concluir impacto a partir de execução fiel; tratar toda diferença entre plano e execução como irregularidade.
+
+<!-- /concurso -->
+
 ## Questões comentadas
 
 *Itens inéditos de aprendizagem, não calibrados por prova-espelho.*
@@ -212,3 +290,12 @@ Em qualquer caso de implementação, identificar: **quem decidiu**, **em qual n�
 - Pires, Roberto Rocha Coelho; Gomide, Alexandre de Ávila. *Arranjos de implementação e ativação de capacidades estatais para políticas públicas: uma abordagem analítica*. Revista de Sociologia e Política, 2024. https://www.scielo.br/j/rsocp/a/F74NYCkzkVfKPMFp3q6Bx9B/?lang=pt
 - Escola Nacional de Administração Pública (Enap). *Implementação de Políticas Públicas*. https://repositorio.enap.gov.br/handle/1/3364
 - [[2 - Editais/CGU 2026 - Auditoria|CGU 2026]], bloco P3, item 3.2: implementação, coordenação, burocracia de linha de frente, processos, capacidades e riscos.
+
+<!-- concurso:anpd-2026 -->
+- Brasil. Casa Civil da Presidência da República et al.; Instituto de Pesquisa Econômica Aplicada (Ipea). [*Avaliação de políticas públicas: guia prático de análise ex post*, volume 2](https://repositorio.ipea.gov.br/entities/book/61a5b71e-5257-46bf-8670-515bfcd381b6). Brasília: Ipea, 2018. Apresentação (p. 8) e capítulo 1 (p. 31).
+- [Constituição Federal de 1988](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm): art. 37, § 16.
+- [Decreto nº 9.203/2017](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Decreto/D9203.htm): art. 4º, III.
+- [Lei nº 13.709/2018 (LGPD)](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm): art. 55-J, V.
+- [Lei nº 14.129/2021 (Governo Digital)](https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14129.htm): arts. 20, II, e 22.
+- Questões reais: corpus de referência da preparação ANPD 2026, gabarito definitivo conferido.
+<!-- /concurso -->

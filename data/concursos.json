@@ -146,5 +146,58 @@
       },
       "sourcePath": "2 - Editais/Camara dos Deputados 2026 - Divulgacao Institucional.md"
     }
+  },
+  {
+    "id": "anpd-2026",
+    "nome": "ANPD 2026",
+    "banca": "Cebraspe",
+    "cargo": "Especialista em Regulação de Proteção de Dados: Cargo 3, Qualquer Formação",
+    "dataProva": "2027-04-18T00:00:00-03:00",
+    "status": "edital_publicado",
+    "sourcePath": "2 - Editais/ANPD 2026 - Cargo 3 Qualquer Formacao.md",
+    "fonteOficial": "https://www.cebraspe.org.br/concursos/anpd_26",
+    "estruturaProva": {
+      "objetiva": {
+        "totalItens": 120,
+        "p1": {
+          "nome": "Conhecimentos básicos",
+          "itens": 50,
+          "minimo": 10
+        },
+        "p2": {
+          "nome": "Conhecimentos específicos",
+          "itens": 70,
+          "minimo": 21
+        },
+        "julgamento": "Certo ou Errado",
+        "pontuacao": {
+          "acerto": 1,
+          "erro": -1,
+          "brancoOuMarcacaoDupla": 0
+        },
+        "minimoGlobal": 36
+      },
+      "discursiva": {
+        "pontuacaoMaxima": 40,
+        "notaMinima": 20,
+        "peso": 3,
+        "questoes": [
+          {
+            "tipo": "redação",
+            "conteudo": "conhecimentos básicos",
+            "linhasMaximas": 20,
+            "pontos": 20
+          },
+          {
+            "tipo": "situação-problema",
+            "conteudo": "conhecimentos específicos",
+            "linhasMaximas": 20,
+            "pontos": 20
+          }
+        ]
+      },
+      "notaFinalPrimeiraEtapa": "NFPO + 3 x NFPD + NFAT",
+      "sourcePath": "2 - Editais/ANPD 2026 - Cargo 3 Qualquer Formacao.md"
+    }
   }
 ]

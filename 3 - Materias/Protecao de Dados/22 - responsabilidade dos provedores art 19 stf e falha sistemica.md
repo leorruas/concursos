@@ -1,0 +1,153 @@
+---
+articleId: art-7e21633fbf350e23
+articleAliases: ["3 - Materias/Protecao de Dados/22 - responsabilidade dos provedores art 19 stf e falha sistemica.md"]
+title: "Responsabilidade dos provedores por conteúdo de terceiros: art. 19, STF e Decreto nº 12.975/2026"
+type: "conceito"
+status: "ativo"
+created: 2026-12-23
+updated: 2026-12-23
+---
+
+# Responsabilidade dos provedores por conteúdo de terceiros: art. 19, Supremo Tribunal Federal (STF) e Decreto nº 12.975/2026
+
+Um usuário publica numa rede social um vídeo que incita ataques a uma escola; outro publica um texto chamando um vereador de corrupto; um terceiro paga para impulsionar um anúncio com golpe financeiro. **Em qual desses casos a plataforma responde se não retirar o conteúdo? Precisa haver ordem judicial? Basta uma notificação? E se o problema for um único post que escapou da moderação?** Por anos, a resposta brasileira foi o **art. 19 do Marco Civil da Internet (Lei nº 12.965/2014)**: em regra, o provedor de aplicações só respondia civilmente se descumprisse **ordem judicial específica**. Esse quadro mudou em duas frentes: o **Supremo Tribunal Federal (STF)** julgou a constitucionalidade do art. 19 nos Temas 987 e 533 da repercussão geral, e o **Decreto nº 12.975/2026** incluiu no Decreto nº 8.771/2016 um capítulo sobre a **responsabilidade dos provedores de aplicações**, com **dever de cuidado**, **falha sistêmica** e **indisponibilização mediante notificação**.
+
+**O que o edital cobra (concurso de 2026/27 da Agência Nacional de Proteção de Dados (ANPD), Cargo 3, Proteção de Dados, item 4 e subitem 4.2):** Marco Civil da Internet e Decretos nº 12.975/2026 e 12.976/2026; regime de responsabilidade dos provedores de aplicação por conteúdo gerado por terceiros e interpretação do STF. A base do Marco Civil (princípios, neutralidade, direitos, guarda de registros e a leitura detalhada dos Temas 987 e 533) está em [[3 - Materias/Informatica/01 - marco civil da internet|Marco Civil da Internet]]. Os deveres de transparência e riscos sistêmicos estão em [[3 - Materias/Protecao de Dados/23 - deveres dos provedores transparencia denuncia e riscos sistemicos|Deveres dos provedores: transparência, canais de denúncia e riscos sistêmicos]].
+
+## Provedor de conexão e provedor de aplicações
+
+- **Provedor de conexão** habilita o terminal a enviar e receber pacotes (a operadora de banda larga). **Não é responsabilizado civilmente** por danos de conteúdo gerado por terceiros (Marco Civil, art. 18). É uma regra **sem exceção** no texto da lei.
+- **Provedor de aplicações** oferece funcionalidades acessíveis por terminal conectado (rede social, buscador, plataforma de vídeos). É sobre ele que recai o regime do art. 19 e do decreto.
+
+## O texto do art. 19 do Marco Civil
+
+**Regra:** "com o intuito de assegurar a liberdade de expressão e impedir a censura", o provedor de aplicações **somente** poderá ser responsabilizado **civilmente** por danos de conteúdo de terceiros se, **após ordem judicial específica**, **não tomar as providências** para, no âmbito e nos limites técnicos do serviço e no prazo assinalado, tornar o conteúdo indisponível, **ressalvadas as disposições legais em contrário** (caput).
+
+- A ordem deve conter, **sob pena de nulidade**, **identificação clara e específica** do conteúdo, que permita sua **localização inequívoca** (§ 1º).
+- **Direitos autorais** dependem de previsão legal específica (§ 2º).
+- Causas sobre honra, reputação ou direitos da personalidade podem ir aos **juizados especiais**, com tutela antecipada (§§ 3º e 4º).
+- Sempre que possível, o provedor comunica ao usuário que publicou os motivos da indisponibilização (art. 20).
+
+**A exceção da própria lei (art. 21):** conteúdo com **nudez ou atos sexuais de caráter privado**, divulgado sem autorização: o provedor responde **subsidiariamente** se, **após notificação do participante** ou de seu representante (**sem ordem judicial**), não indisponibilizar o material de forma diligente. A notificação deve identificar especificamente o material e permitir verificar a legitimidade de quem pede (parágrafo único).
+
+**O Marco Civil não impõe monitoramento prévio:** a lei não cria dever geral de filtrar previamente o que os usuários publicam; os deveres do decreto, como se verá, também se medem por diligência e sistema, não por controle total.
+
+## A interpretação do STF (Temas 987 e 533)
+
+O STF julgou a constitucionalidade do art. 19 em dois recursos extraordinários com repercussão geral (Tema 987, no recurso extraordinário (RE) 1.037.396, e Tema 533). Os **itens da tese** (o que mudou em relação à exigência de ordem judicial, as exceções, o marco temporal dos efeitos) **não foram conferidos no texto oficial** e por isso não são descritos aqui; a leitura do acervo está em [[3 - Materias/Informatica/01 - marco civil da internet|Marco Civil da Internet]]. Neste artigo, o regime descrito em detalhe é o do **texto da lei** e do **Decreto nº 12.975/2026**, que são as fontes conferidas.
+
+<!-- pendente-fonte: a tese oficial dos Temas 987 e 533 (itens numerados, efeito sobre a exigência de ordem judicial, marco temporal de efeitos, regime de anúncios e de falha sistêmica, ressalva de legislação superveniente) não está na pasta de fontes. Em 23/12/2026 a busca no domínio stf.jus.br confirmou apenas a vinculação Tema 987 = RE 1.037.396 (endereço da página do tema); a página do Tema 987, o informativo 1222, o documento "Informação à sociedade" e a notícia oficial do julgamento retornaram erro de acesso por WebFetch. Não descrever itens da tese até conferir o texto oficial. -->
+
+**Para a prova:** distinga sempre (1) a **literalidade** do art. 19 (ordem judicial como regra, com a exceção do art. 21) e (2) o **regime vigente** após o STF e o decreto. Um item que pergunte "segundo o Marco Civil" pode querer o texto; um que pergunte "segundo o entendimento do STF" ou "segundo a regulamentação vigente" quer o regime atual.
+
+## O regime do Decreto nº 12.975/2026
+
+O decreto, de 20 de maio de 2026 (publicado em 21 de maio e em vigor **60 dias** após a publicação), incluiu no Decreto nº 8.771/2016 o **Capítulo III-A**, "Da responsabilidade dos provedores de aplicações de internet". A ANPD regula, fiscaliza e apura infrações relativas a esses deveres (art. 19-A, estudado em [[3 - Materias/Protecao de Dados/24 - anpd no marco civil e protecao de mulheres no ambiente digital|Competências da ANPD no Marco Civil e proteção de mulheres (Decretos nº 12.975 e 12.976/2026)]]).
+
+### 1. Dever de cuidado e falha sistêmica (art. 16-B)
+
+**Quem:** provedores de aplicações que fazem **intermediação de conteúdo gerado por terceiro**.
+
+**Quando respondem:** em caso de **falha sistêmica** na **indisponibilização imediata** de conteúdo que caracterize:
+
+1. **terrorismo** ou atos preparatórios (Lei nº 13.260/2016);
+2. **induzimento, instigação ou auxílio a suicídio ou automutilação** (Código Penal, art. 122);
+3. **incitação à discriminação** por raça, cor, etnia, religião, procedência nacional, sexualidade ou identidade de gênero, inclusive condutas homofóbicas e transfóbicas (Lei nº 7.716/1989);
+4. **crimes contra a mulher** em razão da condição do sexo feminino, inclusive ódio ou aversão a mulheres;
+5. **crimes sexuais contra vulneráveis**, exploração sexual e crimes graves contra crianças e adolescentes;
+6. **tráfico de pessoas**;
+7. condutas contra o **Estado Democrático de Direito** tipificadas no Código Penal (incitação a animosidade das Forças Armadas contra os Poderes e crimes dos arts. 359-L a 359-R).
+
+**O que é falha sistêmica (§ 1º):** o provedor que **não comprovar** medidas adequadas de prevenção ou remoção que (I) forneçam, **conforme o estado da técnica**, os **níveis mais elevados de segurança** para o tipo de serviço e (II) **inibam a circulação massiva** desses conteúdos. **Ônus:** é do provedor comprovar; por isso deve disponibilizar às autoridades as informações que permitam verificar as medidas (§ 4º).
+
+**Limites:** a avaliação é feita pela autoridade **a partir de mecanismos de supervisão e análise periódica** (§ 2º); a **existência isolada** de conteúdo ilícito **não caracteriza, por si só**, falha sistêmica (§ 3º), caso em que se aplica o regime de notificação do art. 16-G. Para crimes contra crianças, aplica-se no que couber o Estatuto Digital da Criança e do Adolescente (§ 5º).
+
+**Riscos sistêmicos:** além do dever de cuidado, o provedor deve **monitorar, identificar, avaliar e gerir** de forma diligente os riscos sistêmicos criados ou potencializados por suas atividades ou pela circulação desses conteúdos (art. 16-C).
+
+### 2. Indisponibilização mediante notificação (arts. 16-D a 16-I)
+
+**Regra (art. 16-G):** sem prejuízo do dever de cuidado, o provedor deve **indisponibilizar**, em resposta a **notificações**, o conteúdo de terceiros que **configure crime** conforme a legislação nacional, **excetuados os crimes contra a honra**.
+
+- **Notificação válida** (art. 16-D): pelo canal de denúncia do provedor, com, **sob pena de nulidade**, elementos que identifiquem a possível conduta, identificação **específica** do conteúdo e **identificação do notificante** (e fundamento da legitimidade, se couber). A autoridade pode regulamentar forma, prazos, legitimados e contestação.
+- **Devido processo** (art. 16-E): confirmar o recebimento; avaliar; comunicar a remoção (ao notificante e ao autor, com fundamento e meios de contestação) ou a manutenção (ao notificante, com fundamento e contestação); comunicar a reconsideração.
+- **Dúvida razoável** (art. 16-G, § 1º): o provedor pode **manter** o conteúdo se, após análise **diligente e fundamentada**, houver dúvida razoável sobre o caráter criminoso, ponderada a **gravidade** do crime, e comunica as razões ao notificante.
+- **Liberdade de expressão** (§ 2º): consideram-se o **contexto**, a **liberdade religiosa e de crença** e a finalidade **informativa, educativa, de crítica, sátira e paródia**.
+- **Abuso das notificações** (art. 16-F): o provedor deve coibir o uso ilícito ou abusivo das notificações, em especial contra a liberdade de expressão.
+- **Comunicação ao Poder Público** (art. 16-H): identificado conteúdo criminoso, o provedor encaminha conteúdo e informações de autoria e materialidade.
+- **Como a autoridade avalia** (art. 16-I): na apuração da **responsabilidade administrativa** pelo art. 16-G, avalia a atuação **diligente, proporcional e célere** no tratamento das notificações, **vedada a responsabilização** fundada **exclusivamente** na manutenção ou remoção **isolada** de um conteúdo; e é **vedado à autoridade** notificar provedores para moderar conteúdos **de forma isolada** (parágrafo único).
+
+### 3. Onde a ordem judicial continua exigida (art. 16-J)
+
+A responsabilização do provedor por conteúdo de terceiro **depende de ordem judicial específica**, nos termos do art. 19 do Marco Civil, nas hipóteses de: (I) **crimes e atos ilícitos contra a honra** (calúnia, difamação, injúria); e (II) serviços do art. 16-O (**e-mail**, **mensageria instantânea** em comunicações interpessoais e **videoconferência** em grupo restrito). **Exceção à exceção** (parágrafo único): reconhecido por decisão judicial um fato ofensivo, **réplicas idênticas** devem ser removidas por **todos** os provedores de intermediação **sem novas decisões**, a partir de notificação judicial ou extrajudicial.
+
+### 4. Anúncios, impulsionamentos e redes artificiais (arts. 16-K a 16-N)
+
+- Quem vende anúncio ou impulsionamento adota medidas para **vedar a contratação** de conteúdo criminoso ou ilícito (art. 16-K).
+- **Presume-se a responsabilidade** do provedor quando o conteúdo ilícito for veiculado em **anúncios, impulsionamentos pagos** ou por **redes artificiais de distribuição**, **independentemente de notificação**; a presunção cai se o provedor **comprovar** que agiu **diligentemente e em tempo razoável** (art. 16-L).
+- Publicidade **enganosa, abusiva ou fraudulenta** (Código de Defesa do Consumidor, art. 37) é indisponibilizada mediante notificação de autoridade do Sistema Nacional de Defesa do Consumidor ou, se ligada a políticas públicas, da **Advocacia-Geral da União**; conteúdo não identificável como publicidade é considerado **publicidade enganosa** (art. 16-N).
+
+## Quadro-síntese: qual regime se aplica?
+
+| Conteúdo | Regime | Ordem judicial? | Fonte |
+| --- | --- | --- | --- |
+| qualquer conteúdo, para o provedor de **conexão** | não responde civilmente | — | Marco Civil, art. 18 |
+| crimes graves do rol (terrorismo, suicídio, discriminação, mulher, crianças, tráfico, Estado Democrático) em circulação massiva | **dever de cuidado**: responde por **falha sistêmica** | não | Decreto nº 8.771/2016, art. 16-B |
+| outros crimes, notificados | **indisponibilizar** após notificação válida, salvo dúvida razoável | não | art. 16-G |
+| crimes e ilícitos **contra a honra** | responde só após **ordem judicial específica** | **sim** (salvo réplicas) | art. 16-J; Marco Civil, art. 19 |
+| e-mail, mensageria privada, videoconferência restrita | ordem judicial | **sim** | arts. 16-J, II, e 16-O |
+| nudez íntima sem autorização | responde **subsidiariamente** após notificação | não | Marco Civil, art. 21 |
+| conteúdo ilícito em **anúncio pago** ou rede artificial | **responsabilidade presumida**, afastável por diligência | não (nem notificação) | art. 16-L |
+
+## Caso progressivo: os três posts do início
+
+1. **Incitação a ataque a escola:** cai no dever de cuidado (crimes graves contra crianças e terrorismo, conforme o enquadramento). Se a plataforma não tinha medidas no estado da técnica para inibir circulação massiva, há **falha sistêmica**; um único post que escapou, isoladamente, não basta (§ 3º), mas, notificado, deve ser indisponibilizado (art. 16-G).
+2. **"Vereador corrupto":** possível crime contra a honra; a responsabilização depende de **ordem judicial específica** (art. 16-J, I). A plataforma pode manter o post enquanto não houver ordem.
+3. **Anúncio de golpe impulsionado:** responsabilidade **presumida**, independentemente de notificação; a plataforma afasta a presunção provando diligência e tempo razoável (art. 16-L).
+4. **Variação:** se o vídeo sobre a escola circulasse num grupo privado de mensageria, o regime seria o da ordem judicial (arts. 16-J, II, e 16-O), resguardado o sigilo das comunicações.
+
+## Como a Cebraspe pode cobrar
+
+Itens reais da Cebraspe, conferidos com o gabarito definitivo no corpus. Sem reprodução do enunciado e sem lista de julgamentos; a descrição mostra a regra decisiva e a armadilha. Os itens são anteriores ao Decreto nº 12.975/2026: leia-os com o quadro acima.
+
+- **Sem monitoramento prévio.** [Cebraspe, EMBRAPA 2025, caderno 042_EMBRAPA_ANALISTA_035_01, item 99](https://cdn.cebraspe.org.br/concursos/embrapa_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf) afirma que o Marco Civil impõe ao provedor de aplicações o dever de filtrar previamente o conteúdo dos usuários; a lei não cria esse dever.
+- **Provedor de conexão.** [Cebraspe, ANATEL 2024, caderno 961_ANATEL_003_01, item 61](https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_003_01.PDF) e [Cebraspe, ANTT 2024, caderno 951_ANTT_002_01, item 92](https://cdn.cebraspe.org.br/concursos/antt_23/arquivos/951_ANTT_002_01.PDF) atribuem responsabilidade civil ao provedor de conexão por conteúdo de terceiros (e, no item da ANTT, guarda de registros de acesso a aplicações); o art. 18 afasta a responsabilidade e o art. 14 veda essa guarda.
+- **Base do Marco Civil.** [Cebraspe, ANATEL 2024, caderno 961_ANATEL_003_01, item 64](https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_003_01.PDF) restringe ao consentimento a exceção ao não fornecimento de dados a terceiros, omitindo as hipóteses legais; [Cebraspe, Funpresp-Exe 2022, caderno 648_FUNPRESP_EXE_008_01, item 65](https://cdn.cebraspe.org.br/concursos/funpresp_21/arquivos/648_FUNPRESP_EXE_008_01.PDF) cobra a nulidade de pleno direito de cláusulas que violem o sigilo das comunicações; [Cebraspe, CAPES 2024, caderno 947_CAPES_005_01, item 76](https://cdn.cebraspe.org.br/concursos/capes_23/arquivos/947_CAPES_005_01.PDF) cobra que o sigilo alcança fluxo e comunicações armazenadas; [Cebraspe, AGU 2023, caderno 804_AGU_ADVOGADO_001_01, questão 56 (múltipla escolha)](https://cdn.cebraspe.org.br/concursos/agu_22_advogado/arquivos/804_AGU_ADVOGADO_001_01.PDF) e [Cebraspe, INPI 2024, caderno 930_INPI_CC2_01, item 89](https://cdn.cebraspe.org.br/concursos/inpi_23/arquivos/930_INPI_CC2_01.PDF) cobram a neutralidade de rede e sua regulamentação por decreto.
+
+## Itens autorais (não são questões de prova)
+
+**Item autoral (não é questão de prova).** De acordo com o Decreto nº 8.771/2016, com a redação do Decreto nº 12.975/2026, a existência isolada de conteúdo de incitação ao suicídio numa rede social caracteriza, por si só, falha sistêmica do provedor.
+
+**Gabarito: Errado.** A existência isolada não caracteriza, por si só, falha sistêmica (art. 16-B, § 3º); aplica-se o regime de notificação do art. 16-G.
+
+**Item autoral (não é questão de prova).** Para os crimes contra a honra, a responsabilização do provedor de aplicações por conteúdo de terceiro continua a depender de ordem judicial específica, mas réplicas idênticas de fato ofensivo já reconhecido judicialmente devem ser removidas mediante notificação, sem nova decisão.
+
+**Gabarito: Certo.** Art. 16-J, I e parágrafo único.
+
+**Item autoral (não é questão de prova).** Presume-se a responsabilidade do provedor de aplicações por conteúdo ilícito veiculado em impulsionamento pago, independentemente de notificação, presunção que pode ser afastada se o provedor comprovar atuação diligente e em tempo razoável.
+
+**Gabarito: Certo.** Art. 16-L e parágrafo único.
+
+**Item autoral (não é questão de prova).** Na apuração da responsabilidade administrativa do provedor que deixa de indisponibilizar conteúdo criminoso notificado, a autoridade pode responsabilizá-lo com base exclusivamente na manutenção de um único conteúdo objeto de notificação.
+
+**Gabarito: Errado.** É vedada a responsabilização fundada exclusivamente na manutenção ou remoção isolada; avalia-se a atuação diligente, proporcional e célere (art. 16-I).
+
+**Item autoral (não é questão de prova).** Os deveres de cuidado e de indisponibilização mediante notificação aplicam-se às comunicações interpessoais em serviços de mensageria instantânea.
+
+**Gabarito: Errado.** Os deveres dos arts. 16-B a 16-J não se aplicam a e-mail, mensageria instantânea (comunicações interpessoais) e videoconferência em grupo restrito (art. 16-O).
+
+**Item autoral (não é questão de prova).** O provedor de aplicações notificado sobre conteúdo potencialmente criminoso pode mantê-lo disponível se, após análise diligente e fundamentada, concluir haver dúvida razoável sobre seu caráter criminoso, comunicando as razões ao notificante.
+
+**Gabarito: Certo.** Art. 16-G, § 1º.
+
+## Relações com outros temas
+
+- [[3 - Materias/Informatica/01 - marco civil da internet|Marco Civil da Internet]]: base da lei e leitura dos Temas 987 e 533.
+- [[3 - Materias/Protecao de Dados/23 - deveres dos provedores transparencia denuncia e riscos sistemicos|Deveres dos provedores: transparência, canais de denúncia e riscos sistêmicos]]: representante legal, canal de denúncia, riscos sistêmicos e relatórios.
+- [[3 - Materias/Protecao de Dados/24 - anpd no marco civil e protecao de mulheres no ambiente digital|Competências da ANPD no Marco Civil e proteção de mulheres (Decretos nº 12.975 e 12.976/2026)]]: quem aplica e o regime das mulheres.
+- [[3 - Materias/Protecao de Dados/20 - violacoes graves notificacao remocao e transparencia|Violações graves, notificação, remoção e relatórios de transparência]]: retirada sem ordem judicial no ECA Digital.
+
+## Fontes
+
+- [Lei nº 12.965/2014 (Marco Civil da Internet)](https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm): arts. 14, 18 a 21.
+- [Decreto nº 8.771/2016, texto compilado](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2016/Decreto/D8771.htm): arts. 16-B a 16-O.
+- [Decreto nº 12.975/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm): art. 1º (inclusão do Capítulo III-A) e art. 2º (vigência).

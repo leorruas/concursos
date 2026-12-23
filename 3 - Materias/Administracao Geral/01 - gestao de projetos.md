@@ -36,6 +36,64 @@ A visão tradicional destaca a chamada **restrição tripla**, normalmente expre
 
 Um projeto pode cumprir orçamento e cronograma e ainda produzir pouco valor. Abordagens atuais de gerenciamento ampliam a avaliação para resultados, benefícios, qualidade, satisfação de stakeholders, riscos e alinhamento estratégico.
 
+<!-- concurso:anpd-2026 -->
+## Elaboração, análise e avaliação de projetos
+
+O edital da Agência Nacional de Proteção de Dados (ANPD) cobra, em Gestão pública, o subitem 2.1 (elaboração, análise e avaliação de projetos). As seções anteriores explicam **o que é** um projeto e como se mede seu sucesso; esta explica **como um projeto nasce, é julgado antes de começar e é avaliado depois**. Exemplo que acompanha a seção: a agência quer criar um sistema para receber, triar e responder petições de titulares de dados.
+
+### Elaborar: do problema ao termo de abertura
+
+Elaborar um projeto é transformar um **problema** ou uma **oportunidade** em uma proposta executável. A sequência lógica:
+
+1. **Problema e justificativa:** o que está errado, para quem, com que evidência? ("o tempo médio de resposta é de 120 dias e cresce").
+2. **Objetivos e resultados esperados:** que mudança o projeto deve produzir, e como será medida.
+3. **Escopo:** o que está dentro e o que está fora (o sistema inclui atendimento por telefone?).
+4. **Alternativas:** que caminhos resolvem o problema (sistema próprio, contratado, mudança de processo sem sistema)?
+5. **Plano preliminar:** prazos, custos, riscos, partes interessadas, equipe.
+
+Projetos de intervenção pública devem propor solução para **problema socialmente relevante**, e não apenas descrever uma atividade. O **termo de abertura** formaliza a existência do projeto e dá autoridade ao gerente: é documento de **alto nível** (propósito, objetivos, requisitos gerais, riscos principais, marcos, orçamento resumido). O escopo detalhado, os critérios de aceitação de cada entrega e a **estrutura analítica do projeto** (EAP) vêm depois, no planejamento.
+
+**Matriz de marco lógico** (ou quadro lógico) é ferramenta de elaboração muito usada em projetos públicos. Organiza, em linhas, a **hierarquia de objetivos** (fim ou objetivo de desenvolvimento → propósito → produtos ou componentes → atividades) e, em colunas, os **indicadores**, os **meios de verificação** e os **pressupostos** (condições externas que precisam ocorrer). A lógica vertical é de causa e efeito: se as atividades forem feitas e os pressupostos se confirmarem, os produtos surgem; se os produtos existirem, o propósito é alcançado.
+
+### Analisar: o projeto vale a pena?
+
+**Análise de projetos** (ou análise de viabilidade) é o julgamento **antes** da decisão de executar. Dimensões típicas:
+
+| Viabilidade | Pergunta | Ferramentas |
+| --- | --- | --- |
+| **Técnica** | É possível fazer com a tecnologia e a capacidade disponíveis? | Prova de conceito, protótipo |
+| **Econômico-financeira** | O retorno compensa o custo? | Valor presente líquido (VPL), taxa interna de retorno (TIR), prazo de retorno (*payback*) |
+| **Econômica e social** (projetos públicos) | Os benefícios para a sociedade superam os custos para a sociedade? | Análise **custo-benefício** (tudo em valores monetários) e análise **custo-efetividade** (custo por unidade de resultado, quando o benefício não é monetizável) |
+| **Jurídica e institucional** | Há base legal, competência e capacidade de gestão? | Parecer jurídico, análise de competências |
+| **Operacional** | A organização consegue manter o resultado depois do projeto? | Plano de sustentação |
+
+Regras de decisão que a banca cobra: um projeto é economicamente viável quando o **VPL, calculado com a taxa mínima de atratividade** (TMA, o retorno mínimo exigido), **é maior ou igual a zero** (VPL igual a zero indica que o projeto apenas remunera a TMA) ou, de forma equivalente em projetos convencionais (investimento inicial seguido de retornos), quando a **TIR é igual ou superior à TMA**. **Custo-efetividade não é sinônimo de avaliação econômica**: é uma de suas modalidades, ao lado da análise custo-benefício.
+
+No setor público, a análise prévia tem apoio normativo: a governança deve "avaliar as propostas de criação, expansão ou aperfeiçoamento de políticas públicas [...] e aferir, sempre que possível, seus custos e benefícios" (Decreto nº 9.203/2017, art. 4º, VII); e a União mantém registro centralizado de projetos de investimento com, pelo menos, "análises de viabilidade, estimativas de custos e informações sobre a execução física e financeira" (Constituição Federal, art. 165, § 15).
+
+**Análise de riscos faz parte da análise do projeto.** Projeto sem análise de riscos pode perder alinhamento estratégico e resultados; e a falta de integração entre riscos, qualidade e custos compromete o sucesso. Ver [[3 - Materias/Governanca Riscos e Integridade/10 - respostas ao risco e planos de tratamento|Estratégias de resposta ao risco, planos de tratamento e medidas corretivas e preventivas]].
+
+### Escolher entre projetos: portfólio, governança e escritório de projetos
+
+Projetos podem ser conduzidos **isoladamente**, sem integrar obrigatoriamente um programa ou portfólio. Quando a organização tem muitos, a escolha passa a ser de **portfólio**: priorizam-se os projetos mais alinhados à estratégia, com recursos alocados conforme especialidades e baixa ociosidade. A **governança de projetos** define quem tem autoridade para decidir (aprovar, mudar escopo, encerrar) e se alinha à governança da organização. O **escritório de gerenciamento de projetos** (em inglês, *project management office*, PMO) padroniza processos, aloca recursos, acompanha projetos e favorece alinhamento estratégico, análise contínua de riscos e uso de métricas; não se limita a fornecer modelos e treinamento.
+
+Na 7ª edição do Guia PMBOK (*Project Management Body of Knowledge*, do Project Management Institute), essa visão aparece no **sistema de entrega de valor**: projetos, programas e portfólios existem para gerar valor para a organização e para as partes interessadas, e os **resultados** são os benefícios percebidos. A mesma edição consagra o **ajuste** (em inglês, *tailoring*): adaptar processos, governança e abordagem ao contexto de cada projeto.
+
+### Avaliar: antes, durante e depois
+
+| Momento | Pergunta | No exemplo |
+| --- | --- | --- |
+| **Ex ante** (análise) | Devemos fazer? Qual alternativa? | Comparar sistema próprio × contratado |
+| **Durante** (monitoramento) | Estamos no rumo de prazo, custo, escopo e riscos? | Painel quinzenal do gerente |
+| **Encerramento** | Entregamos o que foi combinado? (eficácia) | Sistema implantado e aceito |
+| **Ex post** (avaliação de resultados) | Os benefícios esperados se realizaram? (efetividade) A que custo? (eficiência) | Tempo médio de resposta caiu de 120 para 60 dias? |
+
+**Entregar não é o mesmo que gerar resultado.** Um projeto pode cumprir prazo, custo e escopo (eficácia da entrega) e não reduzir o tempo de resposta (sem efetividade). A avaliação de desempenho pode usar **indicadores estratégicos**, inclusive com a visão de atores externos (usuários, parceiros), e deve registrar **lições aprendidas** para os próximos projetos. A diferença entre eficácia e efetividade está em [[3 - Materias/Governanca Riscos e Integridade/09 - indicadores de risco conformidade e efetividade|Indicadores de risco, de conformidade e de efetividade]].
+
+<!-- pendente-fonte: PMBOK (7ª e 8ª edições), matriz de marco lógico e técnicas de análise de viabilidade são descritos conforme a doutrina, sem citação literal; não estão na pasta de fontes. -->
+
+<!-- /concurso -->
+
 ## Ciclo de vida × processos de gerenciamento
 
 **Ciclo de vida do projeto** é a sequência de fases pelas quais o projeto passa desde seu início até o encerramento. As fases concretas dependem do tipo de projeto e da abordagem usada.
@@ -144,6 +202,23 @@ FGV e Cebraspe podem explorar:
 
 Quando o enunciado citar explicitamente **PMBOK 6, 7 ou 8**, essa referência temporal muda a resposta e deve ser tratada como parte do comando.
 
+<!-- concurso:anpd-2026 -->
+### Como a Cebraspe pode cobrar elaboração, análise e avaliação de projetos
+
+Questões reais com gabarito definitivo (status conferido ou validado), do corpus de referência da preparação ANPD; enunciados não reproduzidos.
+
+- **Termo de abertura é de alto nível.** Tribunal de Contas da União (TCU) 2026, caderno 142_TCUAUFC_CB1_01, item 59: o item atribuía ao termo de abertura o detalhamento do escopo, dos critérios de aceitação e da EAP.
+- **Viabilidade.** Conselho Nacional do Ministério Público (CNMP) 2023, 814_CNMP_007_01, item 56 (TIR igual ou superior à TMA indica viabilidade); Secretaria de Estado de Controle e Transparência do Espírito Santo (SECONT-ES) 2022, 690_SECONT_ES_001_01, item 83 (custo-efetividade é modalidade de avaliação econômica, não sinônimo).
+- **Riscos na análise.** Agência Nacional de Mineração (ANM) 2024, 038_ANM_023_01, itens 91 (ausência de análise de riscos compromete alinhamento e resultados) e 95 (integração entre riscos, qualidade e custos).
+- **Escolha da abordagem.** ANM 2024, 038_ANM_023_01, item 93 (cascata para requisitos fixos ou regulados; ágil para flexibilidade e entregas incrementais, inclusive no setor público).
+- **Ambiente e maturidade.** ANM 2024, 038_ANM_001_01, item 107 (a execução do projeto é influenciada pelo ambiente, pela estrutura e pela maturidade da organização).
+- **PMO e portfólio.** ANM 2024, 038_ANM_023_01, item 88 (o PMO favorece alinhamento estratégico, análise contínua de riscos e uso de métricas); Ministério do Planejamento e Orçamento (MPO) 2024, 958_MPO_ANALISTA_003_01, item 66 (o PMO padroniza processos, aloca recursos e acompanha projetos); Tribunal de Contas do Estado do Acre (TCE-AC) 2024, 993_TCE_AC_008_01, itens 55 (entrega orientada a resultados) e 57 (o PMO não se limita a diretrizes, modelos e treinamento); CNMP 2023, 814_CNMP_007_01, item 57 (portfólio com baixa ociosidade e alocação por especialidade).
+- **Projetos, programas e governança.** Justiça Eleitoral (concurso unificado) 2024, 988_CPNUJE_019_01, itens 62 (projetos podem ser conduzidos isoladamente) e 63 (governança de projeto define autoridade e se alinha à governança organizacional).
+- **Valor e princípios (PMBOK 7).** TCU 2025, 108_TCUTEFC_001_01, item 63 (sistema de entrega de valor); TCE-AC 2024, 993_TCE_AC_008_01, itens 52 (*tailoring*), 53 (resultados como benefícios percebidos) e 54 (componentes do sistema de entrega de valor descritos de forma incorreta); MPO 2024, 958_MPO_ANALISTA_003_01, item 70 (princípios), e 958_MPO_ANALISTA_002_01, item 84 (padrão baseado em princípios); Fundação de Previdência Complementar do Servidor Público Federal do Poder Executivo (FUNPRESP-EXE) 2025, 040_FUNPRESPEXE_009_01, item 57 (propriedade compartilhada em equipes de alto desempenho).
+- **Avaliação com indicadores e relevância social.** Instituto Nacional da Propriedade Industrial (INPI) 2024, 930_INPI_001_01, item 66 (indicadores estratégicos com visão de atores externos); TCE-AC 2024, 993_TCE_AC_014_01, item 64 (projetos de intervenção propõem solução para problema socialmente relevante).
+
+<!-- /concurso -->
+
 ## Relações com outros temas
 
 - [[3 - Materias/Administracao Geral/administracao-geral|Administração geral]]: planejamento, organização, direção e controle.
@@ -183,3 +258,9 @@ Quando o enunciado citar explicitamente **PMBOK 6, 7 ou 8**, essa referência te
 - Project Management Institute. *PMBOK® Guide — Eighth Edition* e *The Standard for Project Management*, 2025.
 - PMI, página oficial do PMBOK Guide, consultada em 2026.
 - Materiais da FGV Educação Executiva de 2026 foram usados para identificar a coexistência, em contextos de ensino e prova, da linguagem clássica de grupos de processos e áreas de conhecimento.
+
+<!-- concurso:anpd-2026 -->
+- [Decreto nº 9.203/2017](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Decreto/D9203.htm): art. 4º, VII.
+- [Constituição Federal de 1988](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm): art. 165, § 15.
+- Questões reais: corpus de referência da preparação ANPD 2026, gabarito definitivo (status conferido ou validado).
+<!-- /concurso -->

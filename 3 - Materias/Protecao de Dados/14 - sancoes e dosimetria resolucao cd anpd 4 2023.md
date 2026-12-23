@@ -1,0 +1,173 @@
+---
+articleId: art-82f956c5d90c54ce
+articleAliases: ["3 - Materias/Protecao de Dados/14 - sancoes e dosimetria resolucao cd anpd 4 2023.md"]
+title: "Sanções administrativas e dosimetria (Resolução CD/ANPD nº 4/2023)"
+type: "conceito"
+status: "ativo"
+created: 2026-12-23
+updated: 2026-12-23
+---
+
+# Sanções administrativas e dosimetria (Resolução CD/ANPD nº 4/2023)
+
+Duas empresas cometem a mesma infração: tratam dados sem hipótese legal. A primeira é uma varejista de grande porte, reincidente, que lucrou com a venda das listas e ignorou uma solicitação de regularização. A segunda é uma pequena loja que parou o tratamento assim que a Agência Nacional de Proteção de Dados (ANPD) a procurou. **Devem receber a mesma sanção?** Não. A Lei Geral de Proteção de Dados Pessoais (LGPD, Lei nº 13.709/2018) manda aplicar as sanções de forma **gradativa, isolada ou cumulativa**, conforme critérios como gravidade, vantagem, reincidência, cooperação e proporcionalidade (art. 52, § 1º), e exige que a ANPD publique a **metodologia** do cálculo das multas (art. 53). Essa metodologia é o **Regulamento de Dosimetria e Aplicação de Sanções Administrativas**, aprovado pela **Resolução do Conselho Diretor da ANPD (Resolução CD/ANPD) nº 4/2023**.
+
+**O que o edital cobra (concurso de 2026/27 da ANPD, Cargo 3, Proteção de Dados, item 2.11, "noções de fiscalização e sanções administrativas"):** as sanções e quem as aplica, os critérios legais e a lógica da dosimetria: classificação da infração, escolha da sanção, valor-base, agravantes, atenuantes, limites e pagamento. A lista de sanções do art. 52, as regras para órgãos públicos e o rito do processo estão em [[3 - Materias/Protecao de Dados/09 - fiscalizacao e processo sancionador da anpd|Processo de fiscalização e processo administrativo sancionador (Resolução CD/ANPD nº 1/2021)]]; aqui o foco é **como a sanção é escolhida e calculada**.
+
+## Por que existe um regulamento de dosimetria
+
+**Dosimetria** é o cálculo da dose da sanção: escolher qual sanção e, se for multa, quanto. A LGPD lista os critérios (art. 52, § 1º, I a XI), mas não diz quanto vale cada um. O art. 53 exigiu que a ANPD definisse, **em regulamento submetido a consulta pública**, as **metodologias** para o cálculo do **valor-base** das multas, **previamente publicadas**, com **fundamentação detalhada** de todos os elementos e com as circunstâncias para a adoção de multa simples ou diária (§§ 1º e 2º). A finalidade é previsibilidade: o agente sabe de antemão como a multa será calculada, e a decisão pode ser controlada.
+
+A Resolução CD/ANPD nº 4/2023 tem 28 artigos e dois apêndices (Apêndice I, valor-base; Apêndice II, valores mínimos). Ela também **alterou** a Resolução CD/ANPD nº 1/2021 (arts. 32, 55 e 62) e revogou dispositivos dela (art. 35, § 4º, e art. 36, § 3º). Vigora desde a publicação e se aplica **aos processos em curso** (art. 28).
+
+## Passo 1: as sanções disponíveis (art. 3º)
+
+O regulamento reorganiza as sanções do art. 52 da LGPD numa lista de nove incisos: (I) advertência; (II) multa simples; (III) multa diária; (IV) publicização da infração; (V) bloqueio dos dados; (VI) eliminação dos dados; (VII) suspensão parcial do funcionamento do banco de dados; (VIII) suspensão do exercício da atividade de tratamento; (IX) proibição parcial ou total de atividades de tratamento.
+
+- **Ordem obrigatória para as mais graves:** as sanções dos incisos **VII a IX** só podem ser aplicadas **depois** de imposta ao menos uma das sanções dos incisos **II a VI** no **mesmo caso concreto** (art. 3º, § 1º, que reproduz a lógica do art. 52, § 6º, I, da LGPD).
+- **Ciência ao regulador setorial:** quando o infrator for submetido a outro órgão ou entidade com competência sancionatória, a ANPD dá ciência a esse órgão **durante a fase de instrução**, para que se manifeste sobre os efeitos da sanção nas atividades reguladas, em até **20 dias úteis**, prorrogável **uma vez** por igual período; sem manifestação, o processo segue, e o infrator pode comentar essas informações nas alegações finais (art. 3º, §§ 2º a 4º). É a forma regulamentar do "ouvidos esses órgãos" do art. 52, § 6º, II, da LGPD.
+
+Atenção à numeração: na LGPD as suspensões e a proibição estão nos incisos **X a XII** (os incisos VII a IX foram vetados). No regulamento, as mesmas sanções são os incisos **VII a IX**. A regra é a mesma; muda o número.
+
+## Passo 2: classificar a infração (art. 8º)
+
+As infrações são **leves, médias ou graves**.
+
+| Classe | Critério | Fonte |
+| --- | --- | --- |
+| **Média** | a infração **pode afetar significativamente** interesses e direitos fundamentais dos titulares (por exemplo, impedindo ou limitando o exercício de direitos, ou causando discriminação, violação à integridade física, dano à imagem ou fraude), desde que não seja grave | art. 8º, § 2º |
+| **Grave** | é média **e** apresenta **ao menos uma** destas circunstâncias: (a) tratamento em **larga escala**; (b) **vantagem econômica** auferida ou pretendida; (c) **risco à vida** dos titulares; (d) dados **sensíveis** ou de **crianças, adolescentes ou idosos**; (e) tratamento **sem hipótese legal**; (f) efeitos **discriminatórios** ilícitos ou abusivos; (g) prática irregular **sistemática** | art. 8º, § 3º, I |
+| **Grave por obstrução** | constitui **obstrução à atividade de fiscalização**, mesmo sem os demais requisitos | art. 8º, § 3º, II |
+| **Leve** | quando não se verifica nenhuma das hipóteses de média ou grave | art. 8º, § 1º |
+
+**A lógica é em degraus.** Média exige impacto significativo; grave exige impacto significativo **mais** um fator de agravamento do rol. Não basta envolver dado sensível para ser grave: é preciso também a possibilidade de afetar significativamente direitos (salvo a obstrução, que é grave por si).
+
+**Aplicando:** a varejista do início tratou dados sem hipótese legal e obteve vantagem econômica, com impacto significativo: **grave**. A pequena loja tratou dados de clientes sem hipótese legal com impacto significativo: também **grave** pelo critério da ausência de hipótese legal. A diferença entre as duas aparecerá nos passos seguintes (escolha da sanção, valor-base pelo faturamento, agravantes e atenuantes).
+
+## Passo 3: escolher a sanção
+
+- **Advertência** (art. 9º): pode ser aplicada a infração **leve ou média** quando **não houver reincidência específica**, ou quando houver necessidade de impor **medidas corretivas**.
+- **Multa simples** (art. 10): cabe quando o infrator **não atendeu medidas preventivas ou corretivas** no prazo, quando a infração é **grave**, ou quando, pela natureza da infração ou dos dados, outra sanção não for adequada. A LGPD manda o regulamento fixar as circunstâncias de multa simples e diária (art. 53, § 2º).
+- **Multa diária** (art. 16): serve para assegurar, em prazo certo, o cumprimento de sanção não pecuniária ou de determinação da ANPD; cabe, por exemplo, quando as irregularidades não são sanadas no prazo após notificação, para desobstruir a fiscalização ou diante de infração permanente não cessada até a decisão (§ 3º). A intimação indica a obrigação, o prazo e o valor diário (LGPD, art. 54, parágrafo único).
+- **Publicização** (arts. 20 e 21): a ANPD pode aplicá-la considerando a relevância e o interesse público; é a divulgação da infração, depois de confirmada, **pelo próprio infrator, às suas custas**, com teor, meio, duração e prazo definidos pela ANPD. **Não se confunde** com a publicação da decisão no Diário Oficial (art. 21), que ocorre em todo caso: o resumo da decisão de primeira instância é publicado no Diário Oficial da União (DOU) (Resolução CD/ANPD nº 1/2021, art. 55).
+- **Bloqueio, eliminação, suspensões e proibição:** atingem os dados ou a atividade; as três últimas só depois de outra sanção dos incisos II a VI no mesmo caso.
+
+## Passo 4: calcular a multa simples
+
+### Valor-base (art. 11)
+
+O **valor-base** é definido pela **classificação da infração**, pelo **faturamento** do infrator e pelo **grau do dano**, conforme a metodologia do **Apêndice I**. Conta o faturamento do último exercício disponível, excluídos os tributos, **no ramo de atividade** em que ocorreu a infração (art. 11). Ele é apurado pela **receita bruta** (nos termos do Decreto-Lei nº 1.598/1977); para optantes do **Simples Nacional**, pela receita da Lei Complementar nº 123/2006; para **entidades sem fins lucrativos**, pelos recursos auferidos; ou é um **valor definido pela ANPD** (art. 11, § 1º), que pode considerar, entre outros, o faturamento total do grupo quando o ramo for desconhecido e a soma dos rendimentos de **pessoas naturais** que tratam dados. Se vários ramos foram afetados, os faturamentos se somam (§ 2º); com documentação inidônea, incompleta ou fora do prazo, a ANPD **arbitra** o faturamento (§ 3º). A LGPD já permitia usar o **faturamento total** da empresa ou grupo quando a ANPD não dispuser do faturamento do ramo da infração ou ele for incompleto ou não demonstrado (art. 52, § 4º).
+
+<!-- pendente-fonte: alíquotas, faixas de faturamento e graus de dano do Apêndice I e valores mínimos do Apêndice II da Resolução CD/ANPD nº 4/2023 não foram lidos; não citar percentuais ou valores até conferir. -->
+
+### Agravantes (art. 12)
+
+Os agravantes incidem em percentual **sobre o valor-base** (art. 14) e **somam-se** entre si (art. 12, § 1º):
+
+| Agravante | Acréscimo | Teto |
+| --- | --- | --- |
+| reincidência **específica** | 10% por caso | até 40% |
+| reincidência **genérica** | 5% por caso | até 20% |
+| descumprimento de **medida de orientação ou preventiva** | 20% por medida | até 80% |
+| descumprimento de **medida corretiva** | 30% por medida | até 90% |
+
+**Reincidência específica** é a repetição de infração ao **mesmo dispositivo** legal ou regulamentar; **genérica** é nova infração a **qualquer dispositivo**, excluída a específica. Nas duas, a nova infração ocorre em até **5 anos** contados do **trânsito em julgado** administrativo do processo anterior (art. 2º, VIII a X). Reincidências específicas que passarem do teto de 40% passam a contar como genéricas (art. 12, § 2º).
+
+O agravante de medida preventiva descumprida conversa com o Regulamento de Fiscalização: a Resolução CD/ANPD nº 4/2023 incluiu nele a regra de que **não atender medida preventiva** é circunstância agravante no processo sancionador (Resolução CD/ANPD nº 1/2021, art. 32, § 2º).
+
+### Atenuantes (art. 13)
+
+| Atenuante | Redução |
+| --- | --- |
+| **cessação** da infração | **75%** antes da instauração de procedimento preparatório; **50%** depois do procedimento preparatório e antes da instauração do processo sancionador; **30%** depois da instauração do processo e até a decisão de primeira instância |
+| **governança**: política de boas práticas e governança ou mecanismos internos para minimizar o dano | 20%, até a decisão de primeira instância |
+| **reversão ou mitigação** dos efeitos sobre os titulares | **20%** antes do procedimento preparatório ou do processo; **10%** entre o procedimento preparatório e a instauração do processo |
+| **cooperação** ou **boa-fé** | 5% |
+
+As atenuantes também se somam (art. 13, § 2º). **Não contam** a cessação ou a mitigação que decorram **apenas de determinação** administrativa ou judicial (§ 1º): o desconto premia a iniciativa. O **ônus de provar** a atenuante é do **infrator** (§ 3º).
+
+**Ligação com a lei:** cada atenuante corresponde a um critério do art. 52, § 1º: cooperação (VII), mecanismos internos (VIII), boas práticas e governança (IX), pronta adoção de medidas corretivas (X) e boa-fé (II).
+
+### Limites (art. 15) e multa diária (art. 16)
+
+- **Mínimo:** o valor do **Apêndice II**, salvo quando a vantagem econômica for estimável: nesse caso, o mínimo é o **dobro da vantagem econômica** decorrente da infração (art. 15, I).
+- **Máximo:** **2% do faturamento** da pessoa jurídica de direito privado, grupo ou conglomerado **no Brasil** no último exercício, excluídos os tributos, **limitado a R$ 50 milhões por infração** (LGPD, art. 52, II).
+- **Multa diária:** acumula-se pelo tempo de atraso até **R$ 50 milhões por infração** (art. 16, § 1º; LGPD, art. 52, III), com valor fundamentado na gravidade e na extensão do dano (LGPD, art. 54).
+
+### Afastamento motivado da metodologia (art. 27)
+
+A ANPD pode **deixar de aplicar a metodologia**, de forma **motivada**, quando ela levar a resultado **desproporcional** (critério do art. 52, § 1º, XI, da LGPD). A motivação não pode se basear em **valores jurídicos abstratos** sem considerar as consequências práticas, em linha com a Lei de Introdução às Normas do Direito Brasileiro (LINDB).
+
+## Passo 5: pagamento (arts. 17 a 19)
+
+- **Prazo:** **20 dias úteis** contados da ciência oficial da decisão (na multa diária, da decisão que apura o montante), **em dobro** para agentes de pequeno porte (art. 17, caput e §§ 1º e 2º).
+- **Atraso:** juros pela **taxa Selic** e multa de mora de **0,33% ao dia**, limitada a **20%** (art. 17, § 3º).
+- **Desconto:** redução de **25%** para quem **renuncia expressamente ao recurso** e **paga no prazo** (art. 18). O pagamento sem renúncia não impede o recurso, mas não dá o desconto; se o recurso for provido, o valor é restituído com Selic (art. 19).
+- **Inadimplência:** intimação sobre o débito e sobre a inscrição no Cadastro Informativo de Créditos não Quitados do Setor Público Federal (Cadin) e encaminhamento para a Dívida Ativa da União (Resolução CD/ANPD nº 1/2021, art. 67, § 2º).
+- **Destino:** o produto das multas vai para o **Fundo de Defesa de Direitos Difusos** (LGPD, art. 52, § 5º).
+
+## Quem pode receber o quê
+
+| Infrator | Pode receber multa? | Pode receber as demais? |
+| --- | --- | --- |
+| pessoa jurídica de direito privado | sim, até 2% do faturamento no Brasil, limitada a R$ 50 milhões por infração | sim |
+| órgão ou entidade pública | **não** (art. 52, § 3º, não inclui os incisos II e III) | advertência, publicização, bloqueio, eliminação, suspensões e proibição |
+| pessoa natural que trata dados com fins econômicos | sim: sem faturamento de pessoa jurídica, a ANPD define o valor de referência, podendo somar os rendimentos da pessoa natural com atividades de tratamento (art. 11, § 1º, IV) | sim |
+
+## Caso progressivo: as duas empresas
+
+1. **Classificação:** ambas cometeram infração **grave** (sem hipótese legal, impacto significativo).
+2. **Sanção:** a advertência do art. 9º é pensada para infrações leves ou médias sem reincidência específica; nenhuma das duas está nessa faixa. A infração **grave** é hipótese de multa simples (art. 10), e a varejista ainda descumpriu medida preventiva, outra hipótese do mesmo artigo.
+3. **Valor-base:** a varejista parte de faturamento muito maior.
+4. **Agravantes da varejista:** reincidência específica (+10%, até 40%) e descumprimento de solicitação de regularização, que é medida preventiva (+20%, até 80%).
+5. **Atenuantes da loja:** cessou a infração por iniciativa própria assim que foi procurada: se isso ocorreu antes da instauração de procedimento preparatório, a redução é de 75%; se depois dele e antes do processo sancionador, 50%. Somam-se 5% pela cooperação. Se tivesse parado só porque a ANPD determinou, a cessação não contaria (art. 13, § 1º).
+6. **Limites:** nenhuma das multas passa de 2% do faturamento no Brasil nem de R$ 50 milhões por infração.
+7. **Pagamento:** a loja, se for agente de pequeno porte, tem 40 dias úteis; se renunciar ao recurso e pagar no prazo, ganha 25% de desconto.
+8. **Variação:** se a loja fosse uma **autarquia municipal**, não haveria multa; a ANPD aplicaria advertência, publicização ou outra sanção do art. 52, § 3º.
+
+## Como a Cebraspe pode cobrar
+
+Itens reais da Cebraspe, conferidos com o gabarito definitivo no corpus. Sem reprodução do enunciado e sem lista de julgamentos; a descrição mostra a regra decisiva e a armadilha.
+
+- **Teto da multa.** [Cebraspe, DATAPREV 2023, caderno 893_DATAPREV_020_01, item 67](https://cdn.cebraspe.org.br/concursos/dataprev_23/arquivos/893_DATAPREV_020_01.PDF) troca o percentual do faturamento (o limite é 2%, com teto de R$ 50 milhões por infração); [Cebraspe, TCE/AC 2024, caderno 993_TCE_AC_010_01, item 120](https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_010_01.PDF) cobra a multa diária sujeita ao mesmo limite total.
+- **Critérios.** [Cebraspe, IBAMA 2022, caderno 651_IBAMA_CB2_01, item 24](https://cdn.cebraspe.org.br/concursos/IBAMA_21/arquivos/651_IBAMA_CB2_01.PDF) cobra a condição econômica do infrator como critério; [Cebraspe, CAPES 2024, caderno 947_CAPES_001_01, item 72](https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_001_01.PDF) cobra a forma de aplicação das sanções (gradativa, isolada ou cumulativa, conforme o art. 52, § 1º).
+- **Quem sanciona.** [Cebraspe, TCE/AC 2024, caderno 993_TCE_AC_010_01, item 119](https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_010_01.PDF) cobra a competência da ANPD para fiscalizar e aplicar sanções mediante processo administrativo.
+- **Órgão público.** [Cebraspe, ANM 2025, caderno 038_ANM_013_01, item 66](https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/038_ANM_013_01.PDF) cobra a resposta própria para infração de órgão público (informe com medidas para cessar a violação), que se soma à vedação de multas ao Poder Público.
+- **Obstrução.** [Cebraspe, Polícia Civil do Maranhão 2026, caderno 244_PCMA_DELEGADO_001_01, questão 3 (múltipla escolha)](https://cdn.cebraspe.org.br/concursos/pc_ma_26_delegado/arquivos/656D00BAE831C932D2309E85E6891E3D78938C176E115A3AFEEF23B66F3D607E.pdf) cobra que não atender requisições pode configurar obstrução, o que, na dosimetria, é critério de infração grave.
+
+## Itens autorais (não são questões de prova)
+
+**Item autoral (não é questão de prova).** Infração que envolva dados pessoais sensíveis é classificada como grave pelo regulamento de dosimetria da ANPD, independentemente de poder afetar significativamente interesses e direitos fundamentais dos titulares.
+
+**Gabarito: Errado.** A infração grave exige os requisitos da média (possibilidade de afetar significativamente direitos fundamentais) **mais** uma circunstância do rol, como dados sensíveis (Res. 4/2023, art. 8º). A exceção é a obstrução à fiscalização.
+
+**Item autoral (não é questão de prova).** A suspensão do exercício da atividade de tratamento pode ser a primeira sanção aplicada a um controlador num caso concreto, desde que a infração seja grave.
+
+**Gabarito: Errado.** As suspensões e a proibição exigem a prévia imposição, no mesmo caso, de ao menos uma sanção entre multa simples, multa diária, publicização, bloqueio ou eliminação (Res. 4/2023, art. 3º, § 1º; LGPD, art. 52, § 6º, I).
+
+**Item autoral (não é questão de prova).** O infrator que renunciar ao direito de recorrer e pagar a multa no prazo terá redução de 25% sobre o valor aplicado.
+
+**Gabarito: Certo.** Res. 4/2023, art. 18 (renúncia expressa ao recurso e pagamento no prazo do art. 17).
+
+**Item autoral (não é questão de prova).** A publicização da infração consiste na publicação, no Diário Oficial da União, do resumo da decisão condenatória da ANPD.
+
+**Gabarito: Errado.** A publicização é sanção executada **pelo próprio infrator, às suas custas**, e não se confunde com a publicação da decisão (Res. 4/2023, arts. 20 e 21).
+
+**Item autoral (não é questão de prova).** A ANPD pode afastar a metodologia de dosimetria, de forma motivada, se o resultado for desproporcional, vedada a fundamentação apenas em valores jurídicos abstratos.
+
+**Gabarito: Certo.** Res. 4/2023, art. 27; LGPD, art. 52, § 1º, XI.
+
+## Relações com outros temas
+
+- [[3 - Materias/Protecao de Dados/09 - fiscalizacao e processo sancionador da anpd|Processo de fiscalização e processo administrativo sancionador (Resolução CD/ANPD nº 1/2021)]]: lista das sanções, regras para órgãos públicos e rito.
+- [[3 - Materias/Protecao de Dados/13 - seguranca boas praticas e comunicacao de incidentes|Segurança, boas práticas e comunicação de incidentes (Resolução CD/ANPD nº 15/2024)]]: governança como atenuante.
+- [[3 - Materias/Protecao de Dados/06 - lgpd agentes de tratamento responsabilidade e pequeno porte|Agentes de tratamento: deveres, responsabilidade, ressarcimento e pequeno porte]]: prazos em dobro e regime do pequeno porte.
+- [[3 - Materias/Regulacao/12 - lindb arts 20 a 30 decisao publica e seguranca juridica|LINDB, arts. 20 a 30: consequências, transição, compromisso, erro grosseiro e consulta pública]]: vedação de decidir com base em valores jurídicos abstratos.
+- [[3 - Materias/Regulacao/08 - regulacao responsiva piramide e fiscalizacao responsiva|Regulação responsiva: pirâmide regulatória e fiscalização responsiva]]: a escada de sanções como pirâmide.
+
+## Fontes
+
+- [Lei nº 13.709/2018 (LGPD), texto compilado](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm): arts. 52 a 54.
+- [Resolução CD/ANPD nº 4/2023, Biblioteca Digital do Ministério da Justiça e Segurança Pública (HTML integral)](https://bibliotecadigital.mj.gov.br/bitstream/1/9179/2/RES_ANPD_2023_4.html): Regulamento, arts. 1º a 28 (leitura por dispositivo; Apêndices I e II não lidos).
+
+<!-- pendente-fonte: Resolução CD/ANPD nº 4/2023 lida por dispositivo (WebFetch na Biblioteca Digital do MJSP, citações curtas), sem texto integral baixado; arts. 2º, 3º, 8º a 21 e 27–28 conferidos em 23/12/2026. Os Apêndices I (metodologia, alíquotas, faixas e graus de dano) e II (valores mínimos) não aparecem na página e não foram lidos: não descrever fórmula, alíquotas nem valores. -->

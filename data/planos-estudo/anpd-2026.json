@@ -1,0 +1,1915 @@
+{
+  "schemaVersion": 1,
+  "concursoId": "anpd-2026",
+  "editalPath": "2 - Editais/ANPD 2026 - Cargo 3 Qualquer Formacao.md",
+  "programSource": "Itens 17.2.2 e 17.2.3 (Cargo 3) do Edital nº 1 – ANPD, de 18/12/2026, lidos no HTML oficial do Cebraspe em 23/12/2026; nenhuma retificação publicada até essa data.",
+  "blocks": [
+    {
+      "id": "P1.1",
+      "heading": "1. Língua Portuguesa",
+      "weight": 1
+    },
+    {
+      "id": "P1.2",
+      "heading": "2. Ética pública e responsabilidade profissional",
+      "weight": 1
+    },
+    {
+      "id": "P1.3",
+      "heading": "3. Noções de regulação e agências reguladoras",
+      "weight": 1
+    },
+    {
+      "id": "P1.4",
+      "heading": "4. Noções de direito administrativo",
+      "weight": 1
+    },
+    {
+      "id": "P1.5",
+      "heading": "5. Proteção de dados, crianças e adolescentes no ambiente digital e plataformas",
+      "weight": 1
+    },
+    {
+      "id": "P2.1",
+      "heading": "1. Gestão de riscos, governança e conformidade",
+      "weight": 1
+    },
+    {
+      "id": "P2.2",
+      "heading": "2. Metodologia de pesquisa e produção de conhecimento",
+      "weight": 1
+    },
+    {
+      "id": "P2.3",
+      "heading": "3. Políticas públicas digitais",
+      "weight": 1
+    },
+    {
+      "id": "P2.4",
+      "heading": "4. Gestão pública",
+      "weight": 1
+    },
+    {
+      "id": "P2.5",
+      "heading": "5. Direito constitucional e administrativo",
+      "weight": 1
+    }
+  ],
+  "sources": {
+    "edital": {
+      "label": "Edital nº 1 – ANPD, de 18/12/2026, itens 17.2.2 e 17.2.3, Cargo 3",
+      "ref": "2 - Editais/ANPD 2026 - Cargo 3 Qualquer Formacao#Programa oficial (itens 17.2.2 e 17.2.3, Cargo 3)",
+      "url": "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/FADDE4A9EB6170A9F36B0D8CB754C2BDA4DAC115D16022CF436ACE3E681DC242.html",
+      "catalogUrl": "https://www.cebraspe.org.br/concursos/anpd_26",
+      "verifiedAt": "2026-12-23"
+    }
+  },
+  "subjects": [
+    {
+      "id": "portugues",
+      "name": "Língua Portuguesa",
+      "aliases": [
+        "Língua Portuguesa"
+      ],
+      "hub": "3 - Materias/Portugues/Resumo ANPD 2026 - portugues",
+      "priority": {
+        "tier": "B",
+        "rationale": "Cerca de 14 itens estimados na P1 e base da redação",
+        "nature": "hipotese-de-planejamento-sem-distribuicao-oficial"
+      },
+      "units": [
+        {
+          "id": "lp-u1",
+          "title": "Compreensão, tipologia e gêneros",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.1.1",
+            "P1.1.2"
+          ],
+          "editalSubitems": [
+            "anpd3-lp-1",
+            "anpd3-lp-2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Portugues/12 - texto contexto e producao de sentido",
+            "3 - Materias/Portugues/13 - tema tese e progressao tematica",
+            "3 - Materias/Portugues/14 - informacao explicita pressuposto e inferencia",
+            "3 - Materias/Portugues/15 - tipologia textual criterios de distincao e sequencias prototipicas",
+            "3 - Materias/Portugues/16 - genero textual situacao de uso suporte e finalidade"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "lp-u2",
+          "title": "Ortografia",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.1.3"
+          ],
+          "editalSubitems": [
+            "anpd3-lp-3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Portugues/17 - ortografia convencoes da escrita acentuacao e hifenizacao"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "lp-u3",
+          "title": "Coesão: referenciação, conectores e tempos verbais",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.1.4"
+          ],
+          "editalSubitems": [
+            "anpd3-lp-4",
+            "anpd3-lp-4.1",
+            "anpd3-lp-4.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Portugues/18 - referencia textual anafora catafora e deixis",
+            "3 - Materias/Portugues/19 - substituicao elipse repeticao e coesao lexical",
+            "3 - Materias/Portugues/20 - conectores relacoes logicas e sequenciacao",
+            "3 - Materias/Portugues/21 - tempo modo e aspecto verbal na construcao do texto"
+          ],
+          "requires": [
+            "lp-u1"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "lp-u4",
+          "title": "Morfossintaxe do período",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.1.5"
+          ],
+          "editalSubitems": [
+            "anpd3-lp-5",
+            "anpd3-lp-5.1",
+            "anpd3-lp-5.2",
+            "anpd3-lp-5.3",
+            "anpd3-lp-5.4",
+            "anpd3-lp-5.5",
+            "anpd3-lp-5.6",
+            "anpd3-lp-5.7",
+            "anpd3-lp-5.8"
+          ],
+          "noteRefs": [
+            "3 - Materias/Portugues/22 - classes de palavras e suas funcoes no periodo",
+            "3 - Materias/Portugues/23 - termos essenciais integrantes e acessorios da oracao",
+            "3 - Materias/Portugues/24 - coordenacao relacoes sintaticas e semanticas",
+            "3 - Materias/Portugues/25 - subordinacao substantiva adjetiva e adverbial",
+            "3 - Materias/Portugues/26 - pontuacao e efeitos na estrutura e no sentido",
+            "3 - Materias/Portugues/27 - concordancia verbal e nominal regras e casos de fronteira",
+            "3 - Materias/Portugues/28 - regencia verbal e nominal transitividade e sentidos",
+            "3 - Materias/Portugues/29 - crase condicoes de ocorrencia casos facultativos e impedimentos",
+            "3 - Materias/Portugues/30 - colocacao dos pronomes atonos proclise mesoclise e enclise"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "lp-u5",
+          "title": "Reescrita e significação",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.1.6"
+          ],
+          "editalSubitems": [
+            "anpd3-lp-6",
+            "anpd3-lp-6.1",
+            "anpd3-lp-6.2",
+            "anpd3-lp-6.3",
+            "anpd3-lp-6.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Portugues/31 - significacao lexical polissemia homonimia paronimia e ambiguidade",
+            "3 - Materias/Portugues/32 - reescrita substituicao lexical e preservacao de sentido",
+            "3 - Materias/Portugues/33 - reorganizacao sintatica e equivalencia semantica",
+            "3 - Materias/Portugues/34 - reescrita entre registros formalidade e generos textuais"
+          ],
+          "requires": [
+            "lp-u3",
+            "lp-u4"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "lp-u6",
+          "title": "Redação oficial (Manual de Redação da Presidência da República)",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.1.7"
+          ],
+          "editalSubitems": [
+            "anpd3-lp-7",
+            "anpd3-lp-7.1",
+            "anpd3-lp-7.2",
+            "anpd3-lp-7.3",
+            "anpd3-lp-7.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Portugues/35 - redacao oficial aspectos gerais e linguagem",
+            "3 - Materias/Portugues/36 - expedientes oficiais finalidade e formato"
+          ],
+          "requires": [
+            "lp-u5"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        }
+      ]
+    },
+    {
+      "id": "etica-publica",
+      "name": "Ética pública e responsabilidade profissional",
+      "aliases": [
+        "Ética pública e responsabilidade profissional"
+      ],
+      "hub": "3 - Materias/Etica Publica/Resumo ANPD 2026 - etica-publica",
+      "priority": {
+        "tier": "C",
+        "rationale": "Cerca de 5 itens estimados na P1",
+        "nature": "hipotese-de-planejamento-sem-distribuicao-oficial"
+      },
+      "units": [
+        {
+          "id": "et-u1",
+          "title": "Fundamentos da ética pública e Código de Ética do servidor",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.2.1"
+          ],
+          "editalSubitems": [
+            "anpd3-etica-1",
+            "anpd3-etica-1.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Etica Publica/01 - etica moralidade e interesse publico",
+            "3 - Materias/Etica Publica/07 - codigo de etica do servidor decreto 1171 1994",
+            "3 - Materias/Etica Publica/06 - integridade institucional e comissoes de etica"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "et-u2",
+          "title": "Deveres profissionais (Lei nº 8.112/1990)",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.2.2"
+          ],
+          "editalSubitems": [
+            "anpd3-etica-2",
+            "anpd3-etica-2.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Etica Publica/02 - deveres e conduta profissional",
+            "3 - Materias/Direito Administrativo/21 - lei 8112 direitos vantagens deveres e proibicoes"
+          ],
+          "requires": [
+            "et-u1"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "et-u3",
+          "title": "Conflito de interesses, impedimento e suspeição",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.2.3"
+          ],
+          "editalSubitems": [
+            "anpd3-etica-3",
+            "anpd3-etica-3.1",
+            "anpd3-etica-3.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Etica Publica/03 - conflito de interesses lei 12813",
+            "3 - Materias/Etica Publica/04 - impedimento e suspeicao processo administrativo",
+            "3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos"
+          ],
+          "requires": [
+            "et-u2"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        }
+      ]
+    },
+    {
+      "id": "regulacao",
+      "name": "Noções de regulação e agências reguladoras",
+      "aliases": [
+        "Noções de regulação e agências reguladoras"
+      ],
+      "hub": "3 - Materias/Regulacao/Resumo ANPD 2026 - regulacao",
+      "priority": {
+        "tier": "A",
+        "rationale": "Núcleo da carreira de regulação; cerca de 10 itens estimados na P1",
+        "nature": "hipotese-de-planejamento-sem-distribuicao-oficial"
+      },
+      "units": [
+        {
+          "id": "rg-u1",
+          "title": "Por que o Estado regula: falhas de mercado e de governo",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.3.1"
+          ],
+          "editalSubitems": [
+            "anpd3-regulacao-1",
+            "anpd3-regulacao-1.1",
+            "anpd3-regulacao-1.2",
+            "anpd3-regulacao-1.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Financas Publicas/01 - funcoes economicas do estado bens publicos e falhas de mercado",
+            "3 - Materias/Financas Publicas/03 - bens publicos clube e recursos comuns",
+            "3 - Materias/Financas Publicas/04 - externalidades e monopolios naturais",
+            "3 - Materias/Regulacao/01 - estado regulador pressupostos objetivos e instrumentos",
+            "3 - Materias/Regulacao/02 - teorias da regulacao falhas de governo desregulacao e re-regulacao"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "rg-u2",
+          "title": "Agências reguladoras: conceito, regime e controle",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.3.10",
+            "P1.3.11"
+          ],
+          "editalSubitems": [
+            "anpd3-regulacao-10",
+            "anpd3-regulacao-11",
+            "anpd3-regulacao-11.1",
+            "anpd3-regulacao-11.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/01 - evolucao da administracao publica",
+            "3 - Materias/Regulacao/03 - agencias reguladoras historico conceito caracteristicas e controle",
+            "3 - Materias/Regulacao/04 - autonomia e poder normativo das agencias reguladoras"
+          ],
+          "requires": [
+            "rg-u1"
+          ],
+          "requiresUnitsOutside": [
+            "ad-u4"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "rg-u3",
+          "title": "Lei Geral das Agências e governança regulatória",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.3.2",
+            "P1.3.3"
+          ],
+          "editalSubitems": [
+            "anpd3-regulacao-2",
+            "anpd3-regulacao-3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Regulacao/05 - lei 13848 processo decisorio prestacao de contas e articulacao",
+            "3 - Materias/Regulacao/06 - governanca regulatoria e qualidade regulatoria"
+          ],
+          "requires": [
+            "rg-u2"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "rg-u4",
+          "title": "Estratégias de intervenção e regulação responsiva",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.3.4",
+            "P1.3.9"
+          ],
+          "editalSubitems": [
+            "anpd3-regulacao-4",
+            "anpd3-regulacao-9"
+          ],
+          "noteRefs": [
+            "3 - Materias/Regulacao/07 - estrategias e instrumentos de intervencao regulatoria",
+            "3 - Materias/Regulacao/08 - regulacao responsiva piramide e fiscalizacao responsiva"
+          ],
+          "requires": [
+            "rg-u1"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "rg-u5",
+          "title": "Planejamento regulatório, participação e avaliação",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.3.5",
+            "P1.3.6",
+            "P1.3.7",
+            "P1.3.8"
+          ],
+          "editalSubitems": [
+            "anpd3-regulacao-5",
+            "anpd3-regulacao-6",
+            "anpd3-regulacao-7",
+            "anpd3-regulacao-8"
+          ],
+          "noteRefs": [
+            "3 - Materias/Avaliacao de Politicas Publicas/01 - teoria da mudanca",
+            "3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas",
+            "3 - Materias/Regulacao/09 - agenda regulatoria participacao controle social e revisoes",
+            "3 - Materias/Regulacao/10 - air e ferramentas de planejamento regulatorio",
+            "3 - Materias/Regulacao/11 - arr avaliacao de resultado regulatorio"
+          ],
+          "requires": [
+            "rg-u3"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "rg-u6",
+          "title": "Segurança jurídica e liberdade econômica",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.3.13",
+            "P1.3.14"
+          ],
+          "editalSubitems": [
+            "anpd3-regulacao-13",
+            "anpd3-regulacao-14"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/18 - parecer administrativo natureza tipos e responsabilidade do parecerista",
+            "3 - Materias/Regulacao/12 - lindb arts 20 a 30 decisao publica e seguranca juridica",
+            "3 - Materias/Regulacao/13 - lei 13874 declaracao de direitos de liberdade economica"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [
+            "ad-u2"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "rg-u7",
+          "title": "Transformação digital e regulação",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.3.12"
+          ],
+          "editalSubitems": [
+            "anpd3-regulacao-12",
+            "anpd3-regulacao-12.1",
+            "anpd3-regulacao-12.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Informatica/23 - etica em ia vieses discriminacao transparencia e revisao humana",
+            "3 - Materias/Informatica/21 - ia generativa modelos llms difusao usos e limites",
+            "3 - Materias/Evidencias Dados e IA/05 - ia responsavel e validacao de decisoes publicas",
+            "3 - Materias/Regulacao/14 - dados e ia na atuacao regulatoria e fiscalizatoria"
+          ],
+          "requires": [
+            "rg-u4"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        }
+      ]
+    },
+    {
+      "id": "direito-administrativo",
+      "name": "Noções de direito administrativo",
+      "aliases": [
+        "Noções de direito administrativo"
+      ],
+      "hub": "3 - Materias/Direito Administrativo/Resumo ANPD 2026 - direito-administrativo",
+      "priority": {
+        "tier": "B",
+        "rationale": "Cerca de 9 itens estimados na P1, muito material já estudado na Câmara",
+        "nature": "hipotese-de-planejamento-sem-distribuicao-oficial"
+      },
+      "units": [
+        {
+          "id": "ad-u1",
+          "title": "Conceito, fontes e regime jurídico-administrativo",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.4.1",
+            "P1.4.5"
+          ],
+          "editalSubitems": [
+            "anpd3-adm-1",
+            "anpd3-adm-1.1",
+            "anpd3-adm-1.2",
+            "anpd3-adm-5",
+            "anpd3-adm-5.1",
+            "anpd3-adm-5.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/28 - conceito fontes e regime juridico administrativo",
+            "3 - Materias/Direito Administrativo/12 - estado governo administracao e funcao administrativa",
+            "3 - Materias/Direito Administrativo/01 - principios e lei de acesso a informacao"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "ad-u2",
+          "title": "Ato administrativo",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.4.2"
+          ],
+          "editalSubitems": [
+            "anpd3-adm-2",
+            "anpd3-adm-2.1",
+            "anpd3-adm-2.2",
+            "anpd3-adm-2.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/14 - ato administrativo conceito e distincao de fato administrativo",
+            "3 - Materias/Direito Administrativo/03 - atos administrativos",
+            "3 - Materias/Direito Administrativo/15 - atributos do ato administrativo presuncao imperatividade autoexecutoriedade e tipicidade",
+            "3 - Materias/Direito Administrativo/16 - classificacoes e especies de atos administrativos",
+            "3 - Materias/Direito Administrativo/17 - anulacao revogacao convalidacao e extincao de atos administrativos"
+          ],
+          "requires": [
+            "ad-u1"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "ad-u3",
+          "title": "Poderes e competência",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.4.4",
+            "P1.4.9"
+          ],
+          "editalSubitems": [
+            "anpd3-adm-4",
+            "anpd3-adm-4.1",
+            "anpd3-adm-4.2",
+            "anpd3-adm-9",
+            "anpd3-adm-9.1",
+            "anpd3-adm-9.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/04 - poderes administrativos",
+            "3 - Materias/Direito Administrativo/27 - poder hierarquico e poder disciplinar limites e distincoes",
+            "3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao"
+          ],
+          "requires": [
+            "ad-u2"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "ad-u4",
+          "title": "Organização administrativa",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.4.6"
+          ],
+          "editalSubitems": [
+            "anpd3-adm-6",
+            "anpd3-adm-6.1",
+            "anpd3-adm-6.2",
+            "anpd3-adm-6.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/13 - centralizacao descentralizacao concentracao e desconcentracao",
+            "3 - Materias/Direito Administrativo/02 - organizacao administrativa"
+          ],
+          "requires": [
+            "ad-u1"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "ad-u5",
+          "title": "Agentes públicos e dirigentes de agências",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.4.3",
+            "P1.4.11"
+          ],
+          "editalSubitems": [
+            "anpd3-adm-3",
+            "anpd3-adm-3.1",
+            "anpd3-adm-3.2",
+            "anpd3-adm-11",
+            "anpd3-adm-11.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/05 - agentes publicos",
+            "3 - Materias/Direito Administrativo/20 - lei 8112 provimento posse exercicio e vacancia",
+            "3 - Materias/Direito Administrativo/21 - lei 8112 direitos vantagens deveres e proibicoes",
+            "3 - Materias/Direito Administrativo/22 - lei 8112 responsabilidades e penalidades disciplinares",
+            "3 - Materias/Direito Administrativo/24 - sindicancia processo administrativo disciplinar e seus ritos",
+            "3 - Materias/Direito Administrativo/29 - lei 9986 dirigentes mandatos vedacoes e quarentena"
+          ],
+          "requires": [
+            "ad-u4"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "ad-u6",
+          "title": "Processo administrativo e controle",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.4.7",
+            "P1.4.8"
+          ],
+          "editalSubitems": [
+            "anpd3-adm-7",
+            "anpd3-adm-7.1",
+            "anpd3-adm-7.2",
+            "anpd3-adm-7.3",
+            "anpd3-adm-7.4",
+            "anpd3-adm-8",
+            "anpd3-adm-8.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos",
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica",
+            "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas",
+            "3 - Materias/Direito Administrativo/31 - controle judicial da administracao e de atos regulatorios",
+            "3 - Materias/Direito Administrativo/07 - improbidade administrativa"
+          ],
+          "requires": [
+            "ad-u2"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "ad-u7",
+          "title": "Acesso à informação (LAI e decretos)",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.4.10"
+          ],
+          "editalSubitems": [
+            "anpd3-adm-10"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados",
+            "3 - Materias/Direito Administrativo/30 - lai regulamentada decretos 7724 e 7845"
+          ],
+          "requires": [
+            "ad-u6"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        }
+      ]
+    },
+    {
+      "id": "protecao-de-dados",
+      "name": "Proteção de dados pessoais, crianças e adolescentes no ambiente digital e plataformas",
+      "aliases": [
+        "Proteção de dados pessoais, crianças e adolescentes no ambiente digital e plataformas"
+      ],
+      "hub": "3 - Materias/Protecao de Dados/Resumo ANPD 2026 - protecao-de-dados",
+      "priority": {
+        "tier": "A",
+        "rationale": "Objeto do cargo; 37 subitens, a maioria de normas de 2025–2026",
+        "nature": "hipotese-de-planejamento-sem-distribuicao-oficial"
+      },
+      "units": [
+        {
+          "id": "pd-u1",
+          "title": "Direitos fundamentais e ambiente digital",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.5.1"
+          ],
+          "editalSubitems": [
+            "anpd3-pdp-1",
+            "anpd3-pdp-1.1",
+            "anpd3-pdp-1.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais",
+            "3 - Materias/Protecao de Dados/01 - privacidade e protecao de dados como direito fundamental"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "pd-u2",
+          "title": "LGPD: estrutura, conceitos, princípios e bases legais",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.5.2"
+          ],
+          "editalSubitems": [
+            "anpd3-pdp-2",
+            "anpd3-pdp-2.1",
+            "anpd3-pdp-2.2",
+            "anpd3-pdp-2.3",
+            "anpd3-pdp-2.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados",
+            "3 - Materias/Protecao de Dados/02 - lgpd ambito de aplicacao conceitos e exclusoes",
+            "3 - Materias/Protecao de Dados/03 - lgpd dados sensiveis anonimizacao e pseudonimizacao",
+            "3 - Materias/Protecao de Dados/04 - lgpd hipoteses legais consentimento e legitimo interesse"
+          ],
+          "requires": [
+            "pd-u1"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "pd-u3",
+          "title": "Titulares, agentes e encarregado",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.5.2"
+          ],
+          "editalSubitems": [
+            "anpd3-pdp-2.5",
+            "anpd3-pdp-2.6",
+            "anpd3-pdp-2.7",
+            "anpd3-pdp-2.8"
+          ],
+          "noteRefs": [
+            "3 - Materias/Protecao de Dados/05 - lgpd direitos dos titulares e procedimento",
+            "3 - Materias/Protecao de Dados/06 - lgpd agentes de tratamento responsabilidade e pequeno porte",
+            "3 - Materias/Protecao de Dados/07 - encarregado e resolucao cd anpd 18 2024"
+          ],
+          "requires": [
+            "pd-u2"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "pd-u4",
+          "title": "Segurança, incidentes e transferência internacional",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.5.2"
+          ],
+          "editalSubitems": [
+            "anpd3-pdp-2.9",
+            "anpd3-pdp-2.10"
+          ],
+          "noteRefs": [
+            "3 - Materias/Protecao de Dados/13 - seguranca boas praticas e comunicacao de incidentes",
+            "3 - Materias/Protecao de Dados/08 - transferencia internacional e resolucao cd anpd 19 2024"
+          ],
+          "requires": [
+            "pd-u3"
+          ],
+          "requiresUnitsOutside": [
+            "gr-u1"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "pd-u5",
+          "title": "Fiscalização, sanções e setor público",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.5.2"
+          ],
+          "editalSubitems": [
+            "anpd3-pdp-2.11",
+            "anpd3-pdp-2.12"
+          ],
+          "noteRefs": [
+            "3 - Materias/Protecao de Dados/09 - fiscalizacao e processo sancionador da anpd",
+            "3 - Materias/Protecao de Dados/14 - sancoes e dosimetria resolucao cd anpd 4 2023",
+            "3 - Materias/Protecao de Dados/10 - lgpd no setor publico tratamento e compartilhamento"
+          ],
+          "requires": [
+            "pd-u3"
+          ],
+          "requiresUnitsOutside": [
+            "ad-u6"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "pd-u6",
+          "title": "ECA Digital: fundamentos e tratamento de dados de crianças",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.5.3"
+          ],
+          "editalSubitems": [
+            "anpd3-pdp-3",
+            "anpd3-pdp-3.1",
+            "anpd3-pdp-3.2",
+            "anpd3-pdp-3.3",
+            "anpd3-pdp-3.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Protecao de Dados/15 - protecao integral e melhor interesse no ambiente digital",
+            "3 - Materias/Protecao de Dados/16 - dados de criancas e adolescentes lgpd e eca digital"
+          ],
+          "requires": [
+            "pd-u2"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "pd-u7",
+          "title": "ECA Digital: deveres dos fornecedores",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.5.3"
+          ],
+          "editalSubitems": [
+            "anpd3-pdp-3.5",
+            "anpd3-pdp-3.6",
+            "anpd3-pdp-3.7",
+            "anpd3-pdp-3.8",
+            "anpd3-pdp-3.9"
+          ],
+          "noteRefs": [
+            "3 - Materias/Protecao de Dados/17 - eca digital ambito conceitos e deveres de prevencao",
+            "3 - Materias/Protecao de Dados/18 - afericao de idade e supervisao parental",
+            "3 - Materias/Protecao de Dados/19 - jogos eletronicos publicidade e redes sociais no eca digital"
+          ],
+          "requires": [
+            "pd-u6"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "pd-u8",
+          "title": "ECA Digital: violações graves, transparência, governança e sanções",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.5.3"
+          ],
+          "editalSubitems": [
+            "anpd3-pdp-3.10",
+            "anpd3-pdp-3.11",
+            "anpd3-pdp-3.12"
+          ],
+          "noteRefs": [
+            "3 - Materias/Protecao de Dados/20 - violacoes graves notificacao remocao e transparencia",
+            "3 - Materias/Protecao de Dados/21 - eca digital governanca e sancoes"
+          ],
+          "requires": [
+            "pd-u7"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "pd-u9",
+          "title": "Marco Civil da Internet e obrigações das plataformas",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.5.4"
+          ],
+          "editalSubitems": [
+            "anpd3-pdp-4",
+            "anpd3-pdp-4.1",
+            "anpd3-pdp-4.2",
+            "anpd3-pdp-4.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Informatica/01 - marco civil da internet",
+            "3 - Materias/Protecao de Dados/22 - responsabilidade dos provedores art 19 stf e falha sistemica",
+            "3 - Materias/Protecao de Dados/23 - deveres dos provedores transparencia denuncia e riscos sistemicos",
+            "3 - Materias/Protecao de Dados/24 - anpd no marco civil e protecao de mulheres no ambiente digital"
+          ],
+          "requires": [
+            "pd-u2"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "pd-u10",
+          "title": "A Agência Nacional de Proteção de Dados",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P1.5.5"
+          ],
+          "editalSubitems": [
+            "anpd3-pdp-5",
+            "anpd3-pdp-5.1",
+            "anpd3-pdp-5.2",
+            "anpd3-pdp-5.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Protecao de Dados/11 - anpd natureza competencias e estrutura",
+            "3 - Materias/Protecao de Dados/12 - atuacao regulatoria e fiscalizatoria da anpd",
+            "3 - Materias/Protecao de Dados/25 - regimento interno da anpd resolucao 36 2026"
+          ],
+          "requires": [
+            "pd-u5"
+          ],
+          "requiresUnitsOutside": [
+            "rg-u2"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        }
+      ]
+    },
+    {
+      "id": "gestao-de-riscos",
+      "name": "Gestão de riscos, governança e conformidade",
+      "aliases": [
+        "Gestão de riscos, governança e conformidade"
+      ],
+      "hub": "3 - Materias/Governanca Riscos e Integridade/Resumo ANPD 2026 - gestao-de-riscos",
+      "priority": {
+        "tier": "A",
+        "rationale": "Cerca de 14 itens estimados na P2 e base da situação-problema",
+        "nature": "hipotese-de-planejamento-sem-distribuicao-oficial"
+      },
+      "units": [
+        {
+          "id": "gr-u1",
+          "title": "Processo de gestão de riscos",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.1.1"
+          ],
+          "editalSubitems": [
+            "anpd3-riscos-1",
+            "anpd3-riscos-1.1",
+            "anpd3-riscos-1.2",
+            "anpd3-riscos-1.3",
+            "anpd3-riscos-1.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Auditoria Governamental/05 - governanca riscos controles e tres linhas",
+            "3 - Materias/Governanca Riscos e Integridade/04 - processo de gestao de riscos iso 31000",
+            "3 - Materias/Governanca Riscos e Integridade/05 - probabilidade impacto niveis e tipos de risco"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "gr-u2",
+          "title": "Riscos a direitos fundamentais",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.1.2"
+          ],
+          "editalSubitems": [
+            "anpd3-riscos-2",
+            "anpd3-riscos-2.1",
+            "anpd3-riscos-2.2",
+            "anpd3-riscos-2.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Informatica/23 - etica em ia vieses discriminacao transparencia e revisao humana",
+            "3 - Materias/Sociedade Brasileira/04 - diversidade interseccionalidade e acesso efetivo",
+            "3 - Materias/Governanca Riscos e Integridade/06 - riscos a direitos fundamentais ripd e grupos vulneraveis",
+            "3 - Materias/Governanca Riscos e Integridade/07 - apetite tolerancia e limites juridicos ao risco"
+          ],
+          "requires": [
+            "gr-u1"
+          ],
+          "requiresUnitsOutside": [
+            "pd-u2"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "gr-u3",
+          "title": "Controles e monitoramento",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.1.3"
+          ],
+          "editalSubitems": [
+            "anpd3-riscos-3",
+            "anpd3-riscos-3.1",
+            "anpd3-riscos-3.2",
+            "anpd3-riscos-3.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Governanca Riscos e Integridade/03 - maturidade controles e incentivos",
+            "3 - Materias/Auditoria Governamental/modelo-das-tres-linhas-e-controle",
+            "3 - Materias/Governanca Riscos e Integridade/08 - controles preventivos detectivos corretivos e monitoramento",
+            "3 - Materias/Governanca Riscos e Integridade/09 - indicadores de risco conformidade e efetividade"
+          ],
+          "requires": [
+            "gr-u1"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "gr-u4",
+          "title": "Tratamento e remediação",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.1.4"
+          ],
+          "editalSubitems": [
+            "anpd3-riscos-4",
+            "anpd3-riscos-4.1",
+            "anpd3-riscos-4.2",
+            "anpd3-riscos-4.3",
+            "anpd3-riscos-4.4",
+            "anpd3-riscos-4.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Auditoria Governamental/monitoramento-de-recomendacoes-e-beneficios",
+            "3 - Materias/Governanca Riscos e Integridade/10 - respostas ao risco e planos de tratamento",
+            "3 - Materias/Governanca Riscos e Integridade/11 - remediacao de irregularidades e avaliacao das medidas"
+          ],
+          "requires": [
+            "gr-u3"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        }
+      ]
+    },
+    {
+      "id": "metodologia-pesquisa",
+      "name": "Metodologia de pesquisa e produção de conhecimento",
+      "aliases": [
+        "Metodologia de pesquisa e produção de conhecimento"
+      ],
+      "hub": "3 - Materias/Metodologia de Pesquisa/Resumo ANPD 2026 - metodologia-pesquisa",
+      "priority": {
+        "tier": "A",
+        "rationale": "Maior bloco estimado da P2, cerca de 18 itens",
+        "nature": "hipotese-de-planejamento-sem-distribuicao-oficial"
+      },
+      "units": [
+        {
+          "id": "mp-u1",
+          "title": "Metodologia científica e desenho de pesquisa",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.2.1"
+          ],
+          "editalSubitems": [
+            "anpd3-metodologia-1",
+            "anpd3-metodologia-1.1",
+            "anpd3-metodologia-1.2",
+            "anpd3-metodologia-1.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Estado e Democracia/10 - ciencia politica objeto metodos e limites",
+            "3 - Materias/Comunicacao/102 - perguntas de pesquisa abordagens e metodos mistos",
+            "3 - Materias/Metodologia de Pesquisa/01 - problema de pesquisa hipoteses e validacao"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "mp-u2",
+          "title": "Pesquisa jurídica",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.2.2"
+          ],
+          "editalSubitems": [
+            "anpd3-metodologia-2",
+            "anpd3-metodologia-2.1",
+            "anpd3-metodologia-2.2",
+            "anpd3-metodologia-2.3",
+            "anpd3-metodologia-2.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Metodologia de Pesquisa/02 - pesquisa normativa e jurisprudencial",
+            "3 - Materias/Metodologia de Pesquisa/03 - pesquisa doutrinaria e direito comparado"
+          ],
+          "requires": [
+            "mp-u1"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "mp-u3",
+          "title": "Pesquisa empírica",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.2.3"
+          ],
+          "editalSubitems": [
+            "anpd3-metodologia-3",
+            "anpd3-metodologia-3.1",
+            "anpd3-metodologia-3.2",
+            "anpd3-metodologia-3.3",
+            "anpd3-metodologia-3.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Avaliacao de Politicas Publicas/04 - metodos qualitativos e mistos na avaliacao",
+            "3 - Materias/Comunicacao/17 - pesquisa em comunicacao",
+            "3 - Materias/Auditoria Governamental/amostragem-e-generalizacao",
+            "3 - Materias/Informatica/25 - transformacao de dados limpeza agregacao e qualidade"
+          ],
+          "requires": [
+            "mp-u1"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "mp-u4",
+          "title": "Análise de dados e produção de evidências",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.2.4"
+          ],
+          "editalSubitems": [
+            "anpd3-metodologia-4",
+            "anpd3-metodologia-4.1",
+            "anpd3-metodologia-4.2",
+            "anpd3-metodologia-4.3",
+            "anpd3-metodologia-4.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Avaliacao de Politicas Publicas/05 - identificacao causal e avaliacao economica",
+            "3 - Materias/Avaliacao de Politicas Publicas/06 - conclusoes e recomendacoes de avaliacoes",
+            "3 - Materias/Evidencias Dados e IA/03 - inferencias falacias e falsos positivos",
+            "3 - Materias/Metodologia de Pesquisa/04 - estatistica descritiva e inferencia",
+            "3 - Materias/Metodologia de Pesquisa/05 - regressao linear interpretacao e limites",
+            "3 - Materias/Metodologia de Pesquisa/06 - padroes tendencias e series temporais"
+          ],
+          "requires": [
+            "mp-u3"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "mp-u5",
+          "title": "Avaliação de políticas públicas",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.2.5"
+          ],
+          "editalSubitems": [
+            "anpd3-metodologia-5",
+            "anpd3-metodologia-5.1",
+            "anpd3-metodologia-5.2",
+            "anpd3-metodologia-5.3",
+            "anpd3-metodologia-5.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Avaliacao de Politicas Publicas/01 - teoria da mudanca",
+            "3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas",
+            "3 - Materias/Avaliacao de Politicas Publicas/02 - implementacao de politicas publicas",
+            "3 - Materias/Evidencias Dados e IA/02 - indicadores denominadores e subnotificacao"
+          ],
+          "requires": [
+            "mp-u4"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "mp-u6",
+          "title": "Prospecção e cenários",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.2.6"
+          ],
+          "editalSubitems": [
+            "anpd3-metodologia-6",
+            "anpd3-metodologia-6.1",
+            "anpd3-metodologia-6.2",
+            "anpd3-metodologia-6.3",
+            "anpd3-metodologia-6.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Metodologia de Pesquisa/07 - cenarios prospeccao e estudos de futuro"
+          ],
+          "requires": [
+            "mp-u1"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "mp-u7",
+          "title": "Comunicação e visualização",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.2.7"
+          ],
+          "editalSubitems": [
+            "anpd3-metodologia-7",
+            "anpd3-metodologia-7.1",
+            "anpd3-metodologia-7.2",
+            "anpd3-metodologia-7.3",
+            "anpd3-metodologia-7.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Informatica/26 - visualizacao de dados selecao de grafico pela pergunta analitica",
+            "3 - Materias/Informatica/27 - histograma barras e linhas distincao dos eixos e aplicacoes",
+            "3 - Materias/Informatica/28 - dispersao e box plot relacoes distribuicao e resumo estatistico",
+            "3 - Materias/Informatica/29 - power bi tableau e data studio comparativo e funcoes",
+            "3 - Materias/Informatica/30 - storytelling com dados estrutura narrativa contexto e persuasao",
+            "3 - Materias/Metodologia de Pesquisa/08 - comunicacao de riscos"
+          ],
+          "requires": [
+            "mp-u4"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        }
+      ]
+    },
+    {
+      "id": "politicas-digitais",
+      "name": "Políticas públicas digitais",
+      "aliases": [
+        "Políticas públicas digitais"
+      ],
+      "hub": "3 - Materias/Politicas Publicas Digitais/Resumo ANPD 2026 - politicas-digitais",
+      "priority": {
+        "tier": "B",
+        "rationale": "Cerca de 10 itens estimados na P2",
+        "nature": "hipotese-de-planejamento-sem-distribuicao-oficial"
+      },
+      "units": [
+        {
+          "id": "pp-u1",
+          "title": "Políticas públicas: conceitos, ciclo, atores e instrumentos",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.3.1"
+          ],
+          "editalSubitems": [
+            "anpd3-politicas-1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Politicas Publicas Digitais/01 - politicas publicas conceito ciclo e atores",
+            "3 - Materias/Politicas Publicas Digitais/02 - instrumentos de politicas publicas",
+            "3 - Materias/Avaliacao de Politicas Publicas/02 - implementacao de politicas publicas"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "pp-u2",
+          "title": "Governo digital e governança da internet",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.3.2",
+            "P2.3.3"
+          ],
+          "editalSubitems": [
+            "anpd3-politicas-2",
+            "anpd3-politicas-2.1",
+            "anpd3-politicas-3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Informatica/17 - governanca digital e responsabilidade no servico publico",
+            "3 - Materias/Politicas Publicas Digitais/03 - lei 14129 2021 governo digital",
+            "3 - Materias/Politicas Publicas Digitais/04 - governanca da internet e modelo multissetorial"
+          ],
+          "requires": [
+            "pp-u1"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "pp-u3",
+          "title": "Políticas de dados, crianças e IA; inclusão digital",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.3.4",
+            "P2.3.5"
+          ],
+          "editalSubitems": [
+            "anpd3-politicas-4",
+            "anpd3-politicas-5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Politicas Publicas Digitais/05 - politicas de protecao de dados criancas e ia",
+            "3 - Materias/Politicas Publicas Digitais/06 - cidadania e inclusao digital e grupos vulneraveis",
+            "3 - Materias/Comunicacao/10 - linguagem simples"
+          ],
+          "requires": [
+            "pp-u1"
+          ],
+          "requiresUnitsOutside": [
+            "pd-u6"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "pp-u4",
+          "title": "Regulação de plataformas: experiências estrangeiras",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.3.6"
+          ],
+          "editalSubitems": [
+            "anpd3-politicas-6"
+          ],
+          "noteRefs": [
+            "3 - Materias/Politicas Publicas Digitais/07 - regulacao de plataformas uniao europeia gdpr dsa ai act",
+            "3 - Materias/Politicas Publicas Digitais/08 - regulacao de plataformas reino unido e australia"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [
+            "pd-u9"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "pp-u5",
+          "title": "Monitoramento e avaliação de políticas digitais",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.3.7"
+          ],
+          "editalSubitems": [
+            "anpd3-politicas-7"
+          ],
+          "noteRefs": [
+            "3 - Materias/Politicas Publicas Digitais/09 - monitoramento e avaliacao de politicas digitais"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [
+            "mp-u5"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        }
+      ]
+    },
+    {
+      "id": "gestao-publica",
+      "name": "Gestão pública",
+      "aliases": [
+        "Gestão pública"
+      ],
+      "hub": "3 - Materias/Administracao Geral/Resumo ANPD 2026 - gestao-publica",
+      "priority": {
+        "tier": "A",
+        "rationale": "Cerca de 16 itens estimados na P2",
+        "nature": "hipotese-de-planejamento-sem-distribuicao-oficial"
+      },
+      "units": [
+        {
+          "id": "gp-u1",
+          "title": "Planejamento estratégico, valor público e desempenho",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.4.1"
+          ],
+          "editalSubitems": [
+            "anpd3-gestao-1",
+            "anpd3-gestao-1.1",
+            "anpd3-gestao-1.2",
+            "anpd3-gestao-1.3",
+            "anpd3-gestao-1.4",
+            "anpd3-gestao-1.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Geral/02 - planejamento estrategico",
+            "3 - Materias/Administracao Publica/02 - governanca publica",
+            "3 - Materias/Orcamento Publico/02 - ppa ldo e loa",
+            "3 - Materias/Comunicacao/96 - planejamento de marketing diagnostico objetivos e decisoes",
+            "3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas",
+            "3 - Materias/Informatica/24 - dado informacao variavel atributo indicador e metrica",
+            "3 - Materias/Informatica/29 - power bi tableau e data studio comparativo e funcoes",
+            "3 - Materias/Administracao Geral/06 - planejamento integrado riscos integridade ppa e resultados"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "gp-u2",
+          "title": "Projetos",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.4.2"
+          ],
+          "editalSubitems": [
+            "anpd3-gestao-2",
+            "anpd3-gestao-2.1",
+            "anpd3-gestao-2.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Geral/01 - gestao de projetos"
+          ],
+          "requires": [
+            "gp-u1"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "gp-u3",
+          "title": "Qualidade e processos",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.4.3"
+          ],
+          "editalSubitems": [
+            "anpd3-gestao-3",
+            "anpd3-gestao-3.1",
+            "anpd3-gestao-3.2",
+            "anpd3-gestao-3.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Geral/05 - gestao da qualidade",
+            "3 - Materias/Administracao Geral/03 - gestao de processos"
+          ],
+          "requires": [
+            "gp-u1"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "gp-u4",
+          "title": "Desempenho, compras, contratos, controle e accountability",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.4.4"
+          ],
+          "editalSubitems": [
+            "anpd3-gestao-4",
+            "anpd3-gestao-4.1",
+            "anpd3-gestao-4.2",
+            "anpd3-gestao-4.3",
+            "anpd3-gestao-4.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/08 - licitacoes e contratos",
+            "3 - Materias/Contratacoes e Transferencias/09 - planejamento da contratacao e riscos",
+            "3 - Materias/Contratacoes e Transferencias/10 - fiscalizacao medicao e recebimento contratual",
+            "3 - Materias/Contratacoes e Transferencias/07 - prestacao de contas e tomada de contas especial",
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica"
+          ],
+          "requires": [
+            "gp-u1"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "gp-u5",
+          "title": "Inovação e mentalidade digital",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.4.5",
+            "P2.4.6"
+          ],
+          "editalSubitems": [
+            "anpd3-gestao-5",
+            "anpd3-gestao-6",
+            "anpd3-gestao-6.1",
+            "anpd3-gestao-6.2",
+            "anpd3-gestao-6.3",
+            "anpd3-gestao-6.4",
+            "anpd3-gestao-6.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Geral/07 - inovacao na gestao publica",
+            "3 - Materias/Administracao Geral/08 - servicos publicos digitais centrados no usuario",
+            "3 - Materias/Comunicacao/10 - linguagem simples",
+            "3 - Materias/Comunicacao/114 - producao digital responsividade acessibilidade e formatos",
+            "3 - Materias/Administracao Geral/09 - governanca de dados e interoperabilidade",
+            "3 - Materias/Informatica/25 - transformacao de dados limpeza agregacao e qualidade",
+            "3 - Materias/Administracao Geral/10 - ia generativa no trabalho publico e protecao de dados",
+            "3 - Materias/Informatica/21 - ia generativa modelos llms difusao usos e limites",
+            "3 - Materias/Informatica/23 - etica em ia vieses discriminacao transparencia e revisao humana",
+            "3 - Materias/Evidencias Dados e IA/05 - ia responsavel e validacao de decisoes publicas"
+          ],
+          "requires": [
+            "gp-u3"
+          ],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        }
+      ]
+    },
+    {
+      "id": "direito-constitucional-administrativo",
+      "name": "Direito constitucional e administrativo",
+      "aliases": [
+        "Direito constitucional e administrativo"
+      ],
+      "hub": "3 - Materias/Direito Constitucional/Resumo ANPD 2026 - direito-constitucional-administrativo",
+      "priority": {
+        "tier": "B",
+        "rationale": "Cerca de 12 itens estimados na P2",
+        "nature": "hipotese-de-planejamento-sem-distribuicao-oficial"
+      },
+      "units": [
+        {
+          "id": "ca-u1",
+          "title": "Princípios, poderes e organização (revisão aplicada)",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.5.1",
+            "P2.5.2"
+          ],
+          "editalSubitems": [
+            "anpd3-constadm-1",
+            "anpd3-constadm-2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/01 - principios e lei de acesso a informacao",
+            "3 - Materias/Direito Administrativo/04 - poderes administrativos",
+            "3 - Materias/Direito Administrativo/13 - centralizacao descentralizacao concentracao e desconcentracao",
+            "3 - Materias/Direito Administrativo/02 - organizacao administrativa"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [
+            "ad-u3",
+            "ad-u4"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "ca-u2",
+          "title": "Autarquias especiais e a ANPD",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.5.3"
+          ],
+          "editalSubitems": [
+            "anpd3-constadm-3",
+            "anpd3-constadm-3.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Regulacao/03 - agencias reguladoras historico conceito caracteristicas e controle",
+            "3 - Materias/Regulacao/05 - lei 13848 processo decisorio prestacao de contas e articulacao",
+            "3 - Materias/Protecao de Dados/11 - anpd natureza competencias e estrutura"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [
+            "rg-u2"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "ca-u3",
+          "title": "Organização do Estado",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.5.4"
+          ],
+          "editalSubitems": [
+            "anpd3-constadm-4",
+            "anpd3-constadm-4.1",
+            "anpd3-constadm-4.2",
+            "anpd3-constadm-4.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Constitucional/11 - organizacao do estado",
+            "3 - Materias/Estado e Democracia/03 - federalismo e capacidades estatais",
+            "3 - Materias/Direito Constitucional/41 - uniao bens e competencias"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "ca-u4",
+          "title": "Administração pública na Constituição",
+          "plannedConcepts": [],
+          "editalItems": [
+            "P2.5.5"
+          ],
+          "editalSubitems": [
+            "anpd3-constadm-5",
+            "anpd3-constadm-5.1",
+            "anpd3-constadm-5.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/05 - agentes publicos",
+            "3 - Materias/Direito Administrativo/06 - responsabilidade civil do estado",
+            "3 - Materias/Direito Administrativo/20 - lei 8112 provimento posse exercicio e vacancia",
+            "3 - Materias/Direito Administrativo/21 - lei 8112 direitos vantagens deveres e proibicoes"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [
+            "ad-u5"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        }
+      ]
+    },
+    {
+      "id": "redacao",
+      "name": "Prova discursiva",
+      "aliases": [
+        "Prova discursiva"
+      ],
+      "hub": "3 - Materias/Redacao/Resumo ANPD 2026 - redacao",
+      "priority": {
+        "tier": "A",
+        "rationale": "Discursiva com peso 3 na nota da primeira etapa (10.1 e 13.1)",
+        "nature": "hipotese-de-planejamento-sem-distribuicao-oficial"
+      },
+      "units": [
+        {
+          "id": "ds-u1",
+          "title": "Redação dissertativa de 20 linhas",
+          "plannedConcepts": [],
+          "editalItems": [],
+          "editalSubitems": [],
+          "noteRefs": [
+            "3 - Materias/Redacao/01 - leitura do tema e projeto de texto",
+            "3 - Materias/Redacao/02 - tese e linha argumentativa",
+            "3 - Materias/Redacao/03 - estrategias de argumentacao",
+            "3 - Materias/Redacao/07 - revisao e autocorrecao de discursivas e pecas",
+            "3 - Materias/Redacao/10 - redacao dissertativa de 20 linhas na cebraspe"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [
+            "lp-u5"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        },
+        {
+          "id": "ds-u2",
+          "title": "Questão discursiva de 20 linhas em conhecimentos específicos",
+          "plannedConcepts": [],
+          "editalItems": [],
+          "editalSubitems": [],
+          "noteRefs": [
+            "3 - Materias/Redacao/04 - decomposicao de comandos e quesitos cebraspe",
+            "3 - Materias/Redacao/05 - resposta conceitual curta de 20 linhas",
+            "3 - Materias/Redacao/09 - resposta normativa aplicada em 20 linhas",
+            "3 - Materias/Redacao/11 - situacao problema de 20 linhas em regulacao e protecao de dados"
+          ],
+          "requires": [],
+          "requiresUnitsOutside": [
+            "gr-u1",
+            "pd-u2"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "artigos-revisados"
+        }
+      ]
+    }
+  ],
+  "reviewPolicy": {
+    "intervalDays": [
+      1,
+      7,
+      21
+    ],
+    "minimumSpacingDays": 1,
+    "nature": "heuristica-pedagogica-ajustavel-sem-promessa-de-dominio"
+  },
+  "questionFormat": "CE",
+  "discursivePractice": {
+    "status": "planejado; nenhuma produção registrada",
+    "sourceRef": "3 - Materias/Redacao/Resumo ANPD 2026 - redacao",
+    "exam": {
+      "date": "2027-04-18",
+      "redacao": {
+        "maxLines": 20,
+        "maxPoints": 20,
+        "content": "conhecimentos básicos"
+      },
+      "situacaoProblema": {
+        "maxLines": 20,
+        "maxPoints": 20,
+        "content": "conhecimentos específicos"
+      },
+      "minimumNFPD": 20,
+      "weight": 3
+    },
+    "routine": {
+      "suggestedSessionsPerWeek": 1,
+      "startWindow": "a partir da semana de 01/02/2027",
+      "alternate": "alternar redação e situação-problema; das semanas 12 e 13, a P3 entra nos simulados integrais"
+    },
+    "practiceTypes": [
+      {
+        "id": "redacao-p3",
+        "part": "P3",
+        "objective": "Dissertar em até 20 linhas sobre tema de conhecimentos básicos, cobrindo cada quesito do comando."
+      },
+      {
+        "id": "situacao-problema-p3",
+        "part": "P3",
+        "objective": "Resolver caso de conhecimentos específicos em até 20 linhas: identificar o problema, a norma aplicável e a solução fundamentada."
+      }
+    ],
+    "attemptsLocation": "leorruas/concurso-dados:00 - Desempenho/Provas/ (tentativas, textos e correções ficam só no cofre privado)"
+  }
+}

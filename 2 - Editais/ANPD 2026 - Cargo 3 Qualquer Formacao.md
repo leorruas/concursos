@@ -35,7 +35,11 @@ O estudo segue a trilha ANPD 2026, separada das trilhas da Câmara e da CGU: os 
 
 ## Programa oficial (itens 17.2.2 e 17.2.3, Cargo 3)
 
-### P1: Língua portuguesa
+Transcrição dos tópicos do edital, na numeração oficial. Os subitens aparecem recuados sob o tópico a que pertencem.
+
+### P1: Conhecimentos básicos (17.2.2), 50 itens
+
+### 1. Língua Portuguesa
 
 - [ ] 1 Compreensão e interpretação de textos de gêneros variados
 - [ ] 2 Reconhecimento de tipos e gêneros textuais
@@ -63,7 +67,7 @@ O estudo segue a trilha ANPD 2026, separada das trilhas da Câmara e da CGU: os 
   - [ ] 7.3 Adequação da linguagem ao tipo de documento
   - [ ] 7.4 Adequação do formato do texto ao gênero
 
-### P1: Ética pública e responsabilidade profissional
+### 2. Ética pública e responsabilidade profissional
 
 - [ ] 1 Decreto 1.171/1994: Fundamentos da ética pública
   - [ ] 1.1 Interesse público, dignidade, justiça e responsabilidade; relações entre deveres, consequências e virtudes profissionais; conflitos entre valores em decisões públicas
@@ -73,7 +77,7 @@ O estudo segue a trilha ANPD 2026, separada das trilhas da Câmara e da CGU: os 
   - [ ] 3.1 Identificação de interesses privados em conflito com a função pública e medidas de prevenção, consulta e encaminhamento, nos termos dos arts. 3º a 5º, 8º e 10 da Lei nº 12.813/2013
   - [ ] 3.2 Impedimento e suspeição no processo administrativo federal, nos termos dos arts. 18 a 21 da Lei nº 9.784/1999; comunicação e abstenção quando exigidas
 
-### P1: Noções de regulação e agências reguladoras
+### 3. Noções de regulação e agências reguladoras
 
 - [ ] 1 O papel regulador do Estado
   - [ ] 1.1 pressupostos, objetivos e instrumentos
@@ -97,7 +101,7 @@ O estudo segue a trilha ANPD 2026, separada das trilhas da Câmara e da CGU: os 
 - [ ] 13 LINDB (Decreto-Lei nº 4.657/1942, arts. 20 a 30)
 - [ ] 14 Lei nº 13.874/2019 (Lei da Liberdade Econômica)
 
-### P1: Noções de direito administrativo
+### 4. Noções de direito administrativo
 
 - [ ] 1 Conceito e fontes do direito administrativo
   - [ ] 1.1 Regime jurídico administrativo: princípios do direito administrativo
@@ -133,7 +137,7 @@ O estudo segue a trilha ANPD 2026, separada das trilhas da Câmara e da CGU: os 
 - [ ] 11 Lei nº 9.986/2000
   - [ ] 11.1 Requisitos para investidura dos dirigentes, mandatos não coincidentes, vedações, perda do mandato e período de quarentena
 
-### P1: Noções de proteção de dados pessoais, proteção de crianças e adolescentes no ambiente digital e obrigações das plataformas digitais
+### 5. Noções de proteção de dados pessoais, proteção de crianças e adolescentes no ambiente digital e obrigações das plataformas digitais
 
 - [ ] 1 Direitos fundamentais e ambiente digital
   - [ ] 1.1 Privacidade e proteção de dados pessoais
@@ -173,7 +177,9 @@ O estudo segue a trilha ANPD 2026, separada das trilhas da Câmara e da CGU: os 
   - [ ] 5.2 Atuação regulatória e fiscalizatória em matéria de proteção de dados pessoais, de proteção de crianças e adolescentes no ambiente digital e de obrigações de plataformas digitais
   - [ ] 5.3 Regimento interno da ANPD (Resolução CD/ANPD nº 36/2026)
 
-### P2: Gestão de riscos, governança e conformidade
+### P2: Conhecimentos específicos do Cargo 3 (17.2.3), 70 itens
+
+### 1. Gestão de riscos, governança e conformidade
 
 - [ ] 1 Fundamentos da gestão de riscos
   - [ ] 1.1 Identificação, análise, avaliação, tratamento e monitoramento de riscos
@@ -195,7 +201,7 @@ O estudo segue a trilha ANPD 2026, separada das trilhas da Câmara e da CGU: os 
   - [ ] 4.4 Remediação de irregularidades
   - [ ] 4.5 Acompanhamento e avaliação da efetividade das medidas implementadas
 
-### P2: Metodologia de pesquisa e produção de conhecimento
+### 2. Metodologia de pesquisa e produção de conhecimento
 
 - [ ] 1 Metodologia científica
   - [ ] 1.1 Formulação de problemas de pesquisa
@@ -232,7 +238,7 @@ O estudo segue a trilha ANPD 2026, separada das trilhas da Câmara e da CGU: os 
   - [ ] 7.3 Comunicação de resultados de pesquisa
   - [ ] 7.4 Comunicação de riscos
 
-### P2: Políticas públicas digitais
+### 3. Políticas públicas digitais
 
 - [ ] 1 Políticas públicas: conceitos, ciclo, atores e instrumentos
 - [ ] 2 Transformação digital do Estado e governo digital
@@ -243,7 +249,7 @@ O estudo segue a trilha ANPD 2026, separada das trilhas da Câmara e da CGU: os 
 - [ ] 6 Regulação de plataformas digitais: noções das experiências da União Europeia (Regulamento Geral sobre a Proteção de Dados, Regulamento dos Serviços Digitais e Regulamento da Inteligência Artificial), do Reino Unido (Online Safety Act) e da Austrália
 - [ ] 7 Monitoramento e avaliação de políticas públicas digitais
 
-### P2: Gestão pública
+### 4. Gestão pública
 
 - [ ] 1 Planejamento Estratégico, Governança e Gestão Contemporânea
   - [ ] 1.1 Planejamento estratégico no setor público: evolução conceitual, estratégia deliberada vs. emergente, métodos clássicos (SWOT, PESTEL) e ágeis (OKRs, cenários prospectivos)
@@ -271,7 +277,7 @@ O estudo segue a trilha ANPD 2026, separada das trilhas da Câmara e da CGU: os 
   - [ ] 6.4 Digitalização, redesenho e automação de processos de trabalho
   - [ ] 6.5 Uso de inteligência artificial no trabalho do setor público: aplicações de IA generativa, supervisão humana, verificação de resultados e proteção de dados pessoais e de informações sigilosas
 
-### P2: Direito constitucional e administrativo
+### 5. Direito constitucional e administrativo
 
 - [ ] 1 Princípios e poderes da Administração Pública
 - [ ] 2 Organização administrativa: descentralização, desconcentração e órgãos públicos

@@ -22,8 +22,15 @@ const serverGraded=new Map();
 const keyOf=q=>['C','E'].includes(q?.correctAnswer)?q.correctAnswer:serverGraded.get(q?.id)?.correctAnswer;
 const explanationOf=q=>typeof q?.explanation==='string'&&q.explanation?q.explanation:serverGraded.get(q?.id)?.explanation||'';
 const needsServerGrade=q=>Boolean(q)&&q.format==='CE'&&!['C','E'].includes(q.correctAnswer);
+// Cada acervo logado tem a própria rota de correção; a da Câmara continua a padrão.
+const OFFICIAL_GRADE_ROUTES={'anpd-2026':'/v1/study/anpd-official'};
+const AUTORAL_LABEL='Item autoral, não oficial';
+// Concursos ainda sem Meus Resultados no servidor: as respostas são registradas, mas não há revisão de simulado.
+const WITHOUT_PRIVATE_RESULTS=new Set(['anpd-2026']);
+const isAutoral=q=>q?.origin==='autoral';
+const officialGradeRoute=q=>OFFICIAL_GRADE_ROUTES[q?.concursoId]||'/v1/study/camara-official';
 async function gradeOnServer(q,answer){
- const r=await fetch('/v1/study/camara-official',{method:'POST',credentials:'same-origin',cache:'no-store',
+ const r=await fetch(officialGradeRoute(q),{method:'POST',credentials:'same-origin',cache:'no-store',
   headers:{'Content-Type':'application/json','X-Quiz-Sync':'1'},body:JSON.stringify({id:q.id,answer})});
  if(r.status===401){loggedIn=false;throw Error('Sessão GitHub expirada. Entre de novo para corrigir esta questão.');}
  if(!r.ok)throw Error('Não foi possível corrigir agora. A resposta não foi registrada; tente de novo.');
@@ -81,7 +88,7 @@ function keepRecentSessions(all){
  const recent=new Set(all.slice(-50));
  return all.filter(s=>recent.has(s)||
   (s.mode!=='avaliacao'&&(s.answers||[]).some(a=>a.mode!=='avaliacao'&&!a.synced))||
-  (s.mode==='simulado'&&s.finishedAt&&!s.completionSynced));
+  (s.mode==='simulado'&&s.finishedAt&&!s.completionSynced&&!WITHOUT_PRIVATE_RESULTS.has(s.concursoId)));
 }
 function storeWrite(){
  if(!session)return;
@@ -607,7 +614,8 @@ async function updateSuggestions(){
  const request=++suggestionRequest, exam=contest()?.id;
  renderSuggestions();
  void refreshAfterStudyCard();
- if(!loggedIn||!exam||exam==='dataprev-2026')return;
+ // Meus Resultados ainda não cobre a ANPD: sem recomendações adaptativas para ela.
+ if(!loggedIn||!exam||exam==='dataprev-2026'||exam==='anpd-2026')return;
  try{
   // view=adaptive pede só as recomendações; o histórico completo fica para Meus resultados.
   const response=await fetch('/v1/study/unified?concurso='+encodeURIComponent(exam)+'&view=adaptive',{
@@ -839,7 +847,7 @@ function render(){
  if(!session)return;if(session.answers.length>=session.ids.length){void finish();return;}
  const q=question();if(!q){status('Questão indisponível. Encerre esta bateria.');return;}
  $('qs-number').textContent='Questão '+(session.answers.length+1)+' / '+session.ids.length;
- $('qs-context').textContent=(session.cguPartById?.[q.id]||q.examPart||'')+' · '+(q.unitName||q.subjectName||q.subjectId)+(session.cguGeneralDiagnostic||session.camaraDivulgacaoSimulado?' · '+Math.floor((Date.now()-Date.parse(session.startedAt))/60000)+' / 300 min':'')+caseProgress(q)+(q.origin==='real'?' · Oficial':q.origin==='inedita'?' · Autoral':'');
+ $('qs-context').textContent=(session.cguPartById?.[q.id]||q.examPart||'')+' · '+(q.unitName||q.subjectName||q.subjectId)+(session.cguGeneralDiagnostic||session.camaraDivulgacaoSimulado?' · '+Math.floor((Date.now()-Date.parse(session.startedAt))/60000)+' / 300 min':'')+caseProgress(q)+(q.origin==='real'?' · Oficial':q.origin==='inedita'?' · Autoral':isAutoral(q)?' · '+AUTORAL_LABEL:'');
  const levels={'muito-facil':'muito fácil',facil:'fácil',media:'média',dificil:'difícil','muito-dificil':'muito difícil'};
  $('qs-question-difficulty').textContent=q.estimatedDifficulty?'Dificuldade estimada: '+(levels[q.estimatedDifficulty]||q.estimatedDifficulty):'Dificuldade não classificada';
  $('qs-progress-bar').style.width=(100*session.answers.length/session.ids.length)+'%';questionStatement($('qs-statement'),q);
@@ -866,6 +874,7 @@ function skipQuestion(){
  status('Questão adiada para o fim da bateria. Nenhuma resposta foi registrada.');
 }
 function questionProvenance(q){
+ if(isAutoral(q))return elem('small',AUTORAL_LABEL+' (elaborado e revisado por IA para treinar o edital; não é questão de prova)');
  const label=q.origin==='real'?'Questão oficial':q.calibration?.type==='autoral-calibrada'?
   'Questão autoral calibrada (elaborada e revisada por IA; gabarito sem conferência de especialista)':
   'Questão autoral de aprendizagem (elaborada e revisada por IA; gabarito sem conferência de especialista)';
@@ -1322,7 +1331,8 @@ async function auth(){
  await Promise.all([
   loadAuthenticatedCatalog('/v1/study/cgu-catalog','cgu-2026').then(()=>{cguCatalogLoaded=true;})
    .catch(()=>{$('qs-sync').textContent='GitHub conectado. O acervo privado de questões da CGU está indisponível.';}),
-  loadAuthenticatedCatalog('/v1/study/camara-official','camara-2026').catch(()=>{})
+  loadAuthenticatedCatalog('/v1/study/camara-official','camara-2026').catch(()=>{}),
+  loadAuthenticatedCatalog('/v1/study/anpd-official','anpd-2026').catch(()=>{})
  ]);
 }
 async function loadAuthenticatedCatalog(path,concursoId){
@@ -1345,7 +1355,7 @@ async function loadAuthenticatedCatalog(path,concursoId){
  }
 }
 function pendingSimulationCompletions(){
- return storeRead().filter(s=>s.mode==='simulado'&&s.finishedAt&&!s.completionSynced&&
+ return storeRead().filter(s=>s.mode==='simulado'&&s.finishedAt&&!s.completionSynced&&!WITHOUT_PRIVATE_RESULTS.has(s.concursoId)&&
   Array.isArray(s.ids)&&s.ids.length>0&&s.ids.length<=250&&
   s.answers?.length===s.ids.length&&new Set(s.ids).size===s.ids.length&&
   s.answers.every(a=>s.ids.includes(a.questionId))&&new Set(s.answers.map(a=>a.questionId)).size===s.ids.length);

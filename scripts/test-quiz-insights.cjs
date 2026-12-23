@@ -176,7 +176,11 @@ assert(!quizHtml.includes('id="choice-lab"')&&!quizHtml.includes('web/15c-choice
  assert(answerBody.indexOf('await gradeOnServer(')<answerBody.indexOf('session.answers.push(a)'),'resposta só é registrada depois da correção');
  assert(/correctAnswer:key,result:blank\?'blank':v===key/.test(answerBody),'registro usa o gabarito devolvido pelo servidor');
  assert(quizSource.includes("if(![1,2].includes(catalog.version)"),'aceita a lista oficial sem gabarito (versão 2)');
- assert(quizSource.includes("fetch('/v1/study/camara-official',{method:'POST'"),'correção pela rota autenticada');
+ assert(quizSource.includes("fetch(officialGradeRoute(q),{method:'POST'"),'correção pela rota autenticada');
+ assert.equal(ctx.officialGradeRoute({id:'c',concursoId:'camara-2026'}),'/v1/study/camara-official','Câmara segue na rota dela');
+ assert.equal(ctx.officialGradeRoute({id:'a',concursoId:'anpd-2026'}),'/v1/study/anpd-official','ANPD corrige pela rota própria');
+ assert.equal(ctx.isAutoral({origin:'autoral'}),true);assert.equal(ctx.AUTORAL_LABEL,'Item autoral, não oficial');
+ assert(quizSource.includes("loadAuthenticatedCatalog('/v1/study/anpd-official','anpd-2026')"),'acervo ANPD carregado só no login');
 }
 const divulgacaoResult=divulgacaoScore(divulgacaoFull.ids,divulgacaoFull.partById,divulgacaoAnswers);
 assert.equal(divulgacaoResult.totals.P1.net,50,'P1: +1 por acerto e -1 por erro');

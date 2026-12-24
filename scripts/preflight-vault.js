@@ -41,6 +41,7 @@ const checks = [
   ['Privacidade do artefato público', 'scripts/test-public-privacy.js'],
   ['Publicação dos flashcards', 'scripts/validate-flashcards.js', '--site'],
   ['Recomendações e filtros das questões', 'scripts/test-quiz-insights.cjs'],
+  ['ANPD na tela Questões: simulados reservados e retestes', 'scripts/test-anpd-questoes.cjs'],
   ['Variedade de conceitos no sorteio', 'scripts/test-question-variety.js'],
   ['Pistas lexicais no banco (legado em aviso)', 'scripts/test-lexical-cues.js', '--warn']
 ];

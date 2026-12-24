@@ -630,9 +630,10 @@ function camaraDivulgacaoAlreadySeen(ids,saved,exposed){
 async function updateSuggestions(){
  const request=++suggestionRequest, exam=contest()?.id;
  renderSuggestions();
+ renderAnpdSimuladoEntry();
  void refreshAfterStudyCard();
- // A ANPD tem Meus Resultados, mas ainda sem a análise adaptativa: sem recomendações para ela.
- if(!loggedIn||!exam||exam==='dataprev-2026'||exam==='anpd-2026')return;
+ // A ANPD recebe só a fila de retestes da visão adaptive (sem reservados, inéditos nem item fora do diagnóstico).
+ if(!loggedIn||!exam||exam==='dataprev-2026')return;
  try{
   // view=adaptive pede só as recomendações; o histórico completo fica para Meus resultados.
   const response=await fetch('/v1/study/unified?concurso='+encodeURIComponent(exam)+'&view=adaptive',{
@@ -648,12 +649,17 @@ async function updateSuggestions(){
    typeof item.nextReview==='string'&&item.nextReview<=adaptive.asOf);
   const valid=id=>{
    const question=data.map.get(id);
-   return question?.concursoId===exam&&question.format==='CE'&&!question.annulled&&!['supplemental-post-edital','retirada-escopo-cgu','reservada-simulado-cgu'].includes(question.practiceStatus)&&!reservedQuestionIds.has(id);
+   return question?.concursoId===exam&&question.format==='CE'&&!question.annulled&&!['supplemental-post-edital','retirada-escopo-cgu','reservada-simulado-cgu'].includes(question.practiceStatus)&&!reservedQuestionIds.has(id)&&
+    retestEligibleQuestion(question);
   };
-  const topics=pending.map(item=>({
+  // Irmãos (siblingGroup): o irmão de um item respondido neste navegador há menos de 7 dias fica de fora,
+  // e cada grupo entra uma vez só na fila (o servidor aplica a mesma regra às tentativas sincronizadas).
+  const siblingBlocked=QuestionVariety.siblingBlockedIds([...new Set(pending.flatMap(item=>item.questionIds||[]))].map(id=>data.map.get(id)).filter(Boolean),
+   storeRead().filter(s=>s.concursoId===exam).flatMap(s=>s.answers||[]),data.map);
+  const topics=dedupeSiblingTopics(pending.map(item=>({
    title:item.title,
-   ids:(item.questionIds||[]).filter(id=>valid(id)&&!local.has(id))
-  })).filter(topic=>topic.ids.length);
+   ids:(item.questionIds||[]).filter(id=>valid(id)&&!local.has(id)&&!siblingBlocked.has(id))
+  }))).filter(topic=>topic.ids.length);
   const questionIds=new Set(), includedTopics=new Set();
   // Keep the priority order and give each theme a turn before taking a second item.
   for(let round=0;questionIds.size<10 && topics.some(topic=>round<topic.ids.length);round++){
@@ -680,12 +686,69 @@ async function updateSuggestions(){
   }
   retestsByContest.set(exam,retests);
   reviewQueueLoaded.add(exam);
-  const repeat=(adaptive?.recommendations||[]).find(item=>item.state==='review-pending'&&valid(item.repeatQuestionId));
+  const repeat=(adaptive?.recommendations||[]).find(item=>item.state==='review-pending'&&valid(item.repeatQuestionId)&&!siblingBlocked.has(item.repeatQuestionId));
   renderSuggestions(review,repeat,weekly);
   availability();
  }catch{
   if(request===suggestionRequest){renderSuggestions();availability();}
  }
+}
+// Fila de retestes: item reservado a simulado, autoral inédito (escrito só para as baterias da ANPD) e item fora
+// do diagnóstico competitivo (diagnosticoCompetitivo:false) nunca voltam como reteste.
+function retestEligibleQuestion(q){
+ return Boolean(q)&&q.reserved===undefined&&q.origin!=='autoral-inedito'&&q.diagnosticoCompetitivo!==false;
+}
+// Mantém a ordem de prioridade e a primeira ocorrência de cada siblingGroup em toda a fila.
+function dedupeSiblingTopics(topics){
+ const used=new Set();
+ return topics.map(topic=>({...topic,ids:topic.ids.filter(id=>{
+  const group=data?.map.get(id)?.siblingGroup;
+  if(!group)return true;
+  if(used.has(group))return false;
+  used.add(group);return true;
+ })}));
+}
+// Simulados reservados da ANPD (A, B, C1, C2): link para a página logada do Worker, só com login e só na ANPD.
+// A disponibilidade vem de /v1/study/anpd-assessment/availability; a tela guarda só bateria, estado e contagens
+// (nunca ids de itens nem gabarito). A Câmara não tem este link e mantém o seu simulado como está.
+const ANPD_SIMULADO_BATTERIES=['A','B','C1','C2'];
+const anpdSimuladoAvailability=new Map();let anpdSimuladoRequest=null;
+function anpdSimuladoBatteryState(battery,payload){
+ if(!payload||payload.battery!==battery||typeof payload.available!=='boolean')return {battery,state:'unknown'};
+ const count=n=>Number.isSafeInteger(n)&&n>=0?n:null;
+ if(payload.reason==='not-reserved')return {battery,state:'not-reserved'};
+ if(!payload.available)return {battery,state:'exposed',remaining:count(payload.itemCount),total:count(payload.total)};
+ return {battery,state:payload.reason==='in-progress'?'in-progress':'ready',total:count(payload.total)};
+}
+function anpdSimuladoSummary(states){
+ const label=s=>s.state==='ready'?s.battery+' pronta'+(s.total?' ('+s.total+' itens)':'')
+  :s.state==='in-progress'?s.battery+' em andamento'
+  :s.state==='exposed'?s.battery+' já exposta'
+  :s.state==='not-reserved'?s.battery+' sem reserva':s.battery+' sem verificação';
+ return ANPD_SIMULADO_BATTERIES.map(b=>label(states.find(s=>s.battery===b)||{battery:b,state:'unknown'})).join(' · ')+'.';
+}
+function renderAnpdSimuladoEntry(){
+ const entry=$('qs-anpd-simulado-entry');
+ if(!entry)return;
+ const show=privateOrigin&&loggedIn&&contest()?.id==='anpd-2026';
+ entry.hidden=!show;
+ if(!show)return;
+ const states=ANPD_SIMULADO_BATTERIES.map(b=>anpdSimuladoAvailability.get(b)).filter(Boolean);
+ const fresh=states.length===ANPD_SIMULADO_BATTERIES.length&&states.every(s=>Date.now()-s.checkedAt<30000);
+ $('qs-anpd-simulado-status').textContent=states.length?anpdSimuladoSummary(states):'Verificando a disponibilidade das baterias…';
+ if(!fresh&&!anpdSimuladoRequest)anpdSimuladoRequest=Promise.all(ANPD_SIMULADO_BATTERIES.map(battery=>
+  fetch('/v1/study/anpd-assessment/availability',{method:'POST',credentials:'same-origin',cache:'no-store',
+   headers:{'Content-Type':'application/json','X-Quiz-Sync':'1'},body:JSON.stringify({battery,localExposureIds:[]})})
+   .then(async response=>{
+    if(response.status===401)loggedIn=false;
+    return anpdSimuladoBatteryState(battery,response.ok?await response.json():null);
+   }).catch(()=>({battery,state:'unknown'}))
+   .then(state=>anpdSimuladoAvailability.set(battery,{...state,checkedAt:Date.now()}))))
+  .finally(()=>{anpdSimuladoRequest=null;if(contest()?.id==='anpd-2026'){
+   const entryNow=$('qs-anpd-simulado-entry');
+   if(!loggedIn){entryNow.hidden=true;return;}
+   $('qs-anpd-simulado-status').textContent=anpdSimuladoSummary(ANPD_SIMULADO_BATTERIES.map(b=>anpdSimuladoAvailability.get(b)).filter(Boolean));
+  }});
 }
 const MORNING_MAX=50, AFTER_STUDY_MAX=50;
 let coachReviewLink=false;

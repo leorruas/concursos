@@ -45,6 +45,7 @@ passo node scripts/test-changeset-transaction.js
 passo node scripts/validate-search-governance.js
 passo node scripts/build-site.js
 passo node scripts/test-quiz-insights.cjs
+passo node scripts/test-anpd-questoes.cjs
 passo node scripts/test-results-by-subject.cjs
 passo node scripts/test-results-retests.cjs
 passo node scripts/test-daily-plan.cjs

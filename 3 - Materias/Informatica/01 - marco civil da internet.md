@@ -261,6 +261,8 @@ Itens com gabarito definitivo conferido; enunciados não reproduzidos.
 
 ## Fontes
 
+- [PDF oficial da tese revisada do STF em 17/06/2026](https://noticias-stf-wp-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/wpallimport/uploads/2026/06/17180658/MCI_tese.pdf) — [cópia de consulta arquivada, 4 páginas](https://github.com/leorruas/concursos/blob/c1fc0bac08e848868947f07e8fa4326067d4cf7f/assets/fontes-normativas/anpd/stf-tema-987-tese-revisada-2026-06-17.pdf). A tese não equivale à íntegra dos votos/acórdãos dos embargos.
+
 - Lei nº 12.965, de 23 de abril de 2014, especialmente arts. 2º, 3º, 7º, 9º, 13, 15, 19 e 21.
 - Supremo Tribunal Federal, Tema 987 da repercussão geral, RE 1.037.396: tese de 2025 e tese ajustada fixada em 17/06/2026, após os embargos do Facebook (conhecidos e parcialmente providos em 11/06/2026); andamento oficial conferido em 24/12/2026 (a íntegra da tese ajustada ainda não foi lida: os demais itens seguem descritos em termos gerais).
 - Supremo Tribunal Federal, Tema 533 da repercussão geral, RE 1.057.258.

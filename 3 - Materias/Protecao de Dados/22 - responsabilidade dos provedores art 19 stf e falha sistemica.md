@@ -197,6 +197,8 @@ Itens reais da Cebraspe, conferidos com o gabarito definitivo no corpus. Sem rep
 
 ## Fontes
 
+- [PDF oficial da tese revisada do STF em 17/06/2026](https://noticias-stf-wp-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/wpallimport/uploads/2026/06/17180658/MCI_tese.pdf) — [cópia de consulta arquivada, 4 páginas](https://github.com/leorruas/concursos/blob/c1fc0bac08e848868947f07e8fa4326067d4cf7f/assets/fontes-normativas/anpd/stf-tema-987-tese-revisada-2026-06-17.pdf). A tese não equivale à íntegra dos votos/acórdãos dos embargos.
+
 - [Lei nº 12.965/2014 (Marco Civil da Internet)](https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm): arts. 14, 18 a 21.
 - [Lei nº 12.965/2014 (Marco Civil da Internet)](https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm), guarda de registros e responsabilidade do provedor de conexão: arts. 5º, VI e VIII; 13; 14; 15; 18.
 - [Decreto nº 8.771/2016, texto compilado](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2016/Decreto/D8771.htm): arts. 16-B a 16-O.

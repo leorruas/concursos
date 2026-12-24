@@ -1,0 +1,2 @@
+*.pdf binary
+*.xhtml.txt -text -diff

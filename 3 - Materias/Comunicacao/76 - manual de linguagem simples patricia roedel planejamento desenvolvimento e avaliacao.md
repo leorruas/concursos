@@ -18,7 +18,7 @@ No **Manual de Linguagem Simples: como planejar, desenvolver e testar textos que
 
 **Nota de autoria e escopo:** na apresentação, a autora esclarece que o livro **não constitui um manual exclusivo de Linguagem Simples do Poder Legislativo**. Foi produzido por demanda do Conselho Consultivo de Comunicação Social da Câmara, com foco em situações legislativas, mas os conceitos também podem ser usados por outras instituições. É obra didática e profissional de 2024, e **não se confunde com a Lei nº 15.263/2025**, posterior, nem com o [[3 - Materias/Comunicacao/73 - manual de comunicacao da camara procedimentos e linguagem|Manual de Comunicação da Câmara]], de escopo editorial mais amplo.
 
-**Fonte primária analisada:** [Manual de Linguagem Simples, registro e acesso pela Livraria da Câmara](https://livraria.camara.leg.br/produto/manual-de-linguagem-simples/) e [cópia pública do PDF integral da edição de 2024](https://abcpublica.org.br/wp-content/uploads/2024/12/linguagem_simples_roedel-1.pdf), edição Edições Câmara, 2024, e [registro na Biblioteca Digital da Câmara](https://bd.camara.leg.br/bd/items/706f93f7-3180-463c-a67a-47c57c2de847). Páginas referidas adiante são as **páginas impressas no livro**, não índices de arquivo.
+**Fonte primária analisada:** [Manual de Linguagem Simples, registro e acesso pela Livraria da Câmara](https://livraria.camara.leg.br/produto/manual-de-linguagem-simples/) e [Baixar PDF oficial integral da edição de 2024](https://bd-rest.camara.leg.br/server/api/core/bitstreams/e0d3210c-4891-40cc-9e1f-84f4e941a7c7/content), edição Edições Câmara, 2024, e [registro na Biblioteca Digital da Câmara](https://bd.camara.leg.br/bd/items/706f93f7-3180-463c-a67a-47c57c2de847). Páginas referidas adiante são as **páginas impressas no livro**, não índices de arquivo.
 
 ## A lei de 2025: objetivos, princípios e procedimentos
 
@@ -157,7 +157,7 @@ Para barreiras de acesso, siga para [[3 - Materias/Comunicacao/10 - linguagem si
 
 ## Fontes e limites
 
-- ROEDEL, Patricia. [Manual de Linguagem Simples: como planejar, desenvolver e testar textos que funcionam](https://livraria.camara.leg.br/produto/manual-de-linguagem-simples/), página oficial da Edições Câmara; [PDF integral em cópia pública](https://abcpublica.org.br/wp-content/uploads/2024/12/linguagem_simples_roedel-1.pdf). Brasília: Câmara dos Deputados, Edições Câmara, 2024. Texto integral consultado, com remissões às pp. 13, 33 a 42, 44 a 93 e 94 a 104.
+- ROEDEL, Patricia. [Manual de Linguagem Simples: como planejar, desenvolver e testar textos que funcionam](https://livraria.camara.leg.br/produto/manual-de-linguagem-simples/), página oficial da Edições Câmara; [PDF integral oficial — download direto](https://bd-rest.camara.leg.br/server/api/core/bitstreams/e0d3210c-4891-40cc-9e1f-84f4e941a7c7/content). Brasília: Câmara dos Deputados, Edições Câmara, 2024. Texto integral consultado, com remissões às pp. 13, 33 a 42, 44 a 93 e 94 a 104.
 - CÂMARA DOS DEPUTADOS. [Registro bibliográfico do Manual](https://bd.camara.leg.br/bd/items/706f93f7-3180-463c-a67a-47c57c2de847), edição 2024.
 - [[3 - Materias/Comunicacao/75 - linguagem simples tecnicas compreensao e limites|Linguagem simples: técnicas, compreensão, testes e limites]]: casos de reescrita, interpretação e coesão.
 

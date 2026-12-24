@@ -22,14 +22,16 @@ Aqui, a pergunta é **quem atua, por quais regras e com quais capacidades**. Em 
 
 | Conceito | Definição operacional | Exemplo | Pegadinha |
 | :--- | :--- | :--- | :--- |
-| **Estado soberano** | Autoridade política e jurídica sobre território e população, reconhecida no plano internacional | Brasil | Governo de turno ≠ Estado permanente |
-| **OIG** | Estrutura criada por Estados para objetivos e procedimentos definidos | ONU, OMC | Participação estatal não implica poder supranacional geral |
+| **Estado soberano** | Organização política com população, território, governo e capacidade de relações internacionais; reconhecimento é questão distinta | Brasil | Governo de turno ≠ Estado permanente |
+| **OIG** | Estrutura criada por Estados para objetivos e procedimentos definidos | ONU, Organização Mundial do Comércio (OMC) | Participação estatal não implica poder supranacional geral |
 | **ONG transnacional** | Organização civil que atua em mais de um território | Organização humanitária internacional | Atuação global ≠ soberania |
 | **Empresa transnacional** | Empresa com operações e interesses em vários países | Operador global de tecnologia | Poder econômico ≠ voto no Conselho de Segurança |
 | **Rede epistêmica** | Especialistas com crenças causais ou normativas compartilhadas que influenciam políticas | Comunidade científica internacional | Conhecimento técnico ≠ autoridade jurídica automaticamente vinculante |
 | **Regime internacional** | Princípios, normas, regras e procedimentos de decisão em área temática | Regime climático e suas conferências | Regime ≠ prédio ou órgão único |
 | **Fórum ou agrupamento** | Espaço de articulação entre participantes, com maior ou menor formalidade | BRICS, G20 | Foro político ≠ necessariamente OIG criada por tratado |
 | **Instituição** | Regras e expectativas duráveis, formais ou informais | Diplomacia, procedimentos de solução de controvérsias | Instituição ≠ apenas organização com sede |
+
+A ausência de reconhecimento por outro governo não torna automaticamente inexistente um Estado: a [Convenção sobre Direitos e Deveres dos Estados](https://www.planalto.gov.br/ccivil_03/decreto/1930-1949/d1570.htm), promulgada pelo Decreto nº 1.570/1937, distingue existência política (arts. 1º e 3º) e reconhecimento (art. 6º). A admissão na ONU é outro procedimento, com recomendação do Conselho de Segurança e decisão da Assembleia Geral (Carta, art. 4º).
 
 **Governança global** é o conjunto de regras, mecanismos e processos pelos quais diferentes atores coordenam ou disputam respostas a problemas transfronteiriços, **com ou sem governo mundial central**. O termo não significa que exista uma autoridade superior com competência geral para legislar sobre todos os Estados.
 
@@ -72,9 +74,9 @@ Para **Hans Morgenthau**, a política internacional deve ser analisada levando e
 
 A **Organização das Nações Unidas (ONU)** foi criada pela Carta de 1945. Seus **seis órgãos principais** são: **Assembleia Geral**, **Conselho de Segurança**, **Conselho Econômico e Social (ECOSOC)**, **Conselho de Tutela**, **Corte Internacional de Justiça (CIJ)** e **Secretariado**.
 
-**Assembleia Geral:** espaço universal de deliberação entre Estados-membros, com **193 Estados-membros** segundo a fonte oficial consultada em novembro de 2026. Em regra, cada Estado possui um voto. Suas resoluções não são automaticamente equivalentes às decisões obrigatórias do Conselho de Segurança. A Assembleia pode formular recomendações, aprovar orçamento e exercer outras competências da Carta.
+**Assembleia Geral:** espaço universal de deliberação entre Estados-membros, com **193 Estados-membros** segundo a fonte oficial consultada em novembro de 2026. Cada Estado-membro possui um voto. Pelo art. 18 da Carta, as questões importantes (como orçamento, admissão de membros e recomendações sobre paz e segurança) exigem dois terços dos presentes e votantes; as demais, maioria dos presentes e votantes. Abstenções não compõem esse denominador. Suas resoluções não são automaticamente equivalentes às decisões obrigatórias do Conselho de Segurança. A Assembleia pode formular recomendações, aprovar orçamento e exercer outras competências da Carta.
 
-**Conselho de Segurança:** órgão com responsabilidade primária pela manutenção da paz e segurança internacionais. Possui **15 membros**, dos quais **5 permanentes** (China, França, Rússia, Reino Unido e Estados Unidos) e **10 eleitos para mandatos de dois anos**. Pelo **art. 27 da Carta**, matéria de procedimento exige **nove votos favoráveis**, sem veto. Nas demais matérias, além de **nove votos favoráveis**, é preciso que nenhum membro permanente vote contra: esse voto contrário é o **veto**. Na prática do Conselho, a abstenção de um membro permanente não é veto nem conta como voto favorável. Decisões do Conselho podem ser juridicamente obrigatórias nos termos da Carta, mas sua execução e eficácia concreta dependem de instrumentos e contexto.
+**Conselho de Segurança:** órgão com responsabilidade primária pela manutenção da paz e segurança internacionais. Possui **15 membros**, dos quais **5 permanentes** (China, França, Rússia, Reino Unido e Estados Unidos) e **10 eleitos para mandatos de dois anos**. Pelo **art. 27 da Carta**, matéria de procedimento exige **nove votos favoráveis**, sem veto. Nas demais matérias, além de **nove votos favoráveis**, é preciso que nenhum membro permanente vote contra: esse voto contrário é o **veto**. Na prática do Conselho, a abstenção de um membro permanente não é veto nem conta como voto favorável. Há também uma regra específica no art. 27, § 3º: em decisões do Capítulo VI (solução pacífica de controvérsias) e do art. 52, § 3º, a parte na controvérsia deve abster-se. Não confundir essa previsão com um dever geral de abstenção em toda votação. Decisões do Conselho podem ser juridicamente obrigatórias nos termos da Carta, mas sua execução e eficácia concreta dependem de instrumentos e contexto.
 
 **Conselho Econômico e Social (ECOSOC):** promove coordenação, estudos e debates em campos econômico e social, atuando com órgãos e entidades relacionados. **Conselho de Tutela:** suspendeu operações regulares em 1994, após encerrar-se o último território sob tutela; **continua previsto como órgão principal** na Carta. Confundir inatividade com supressão formal é um erro de literalidade.
 
@@ -187,7 +189,7 @@ Organize uma análise de governança global pela sequência **problema transnaci
 
 ## Fontes
 
-- [Carta das Nações Unidas, texto integral, arts. 7, 23, 24, 25 e 27](https://www.un.org/en/about-us/un-charter/full-text).
+- [Carta das Nações Unidas, texto integral, arts. 4, 7, 18, 23, 24, 25 e 27](https://www.un.org/en/about-us/un-charter/full-text).
 - [ONU: órgãos principais e suas competências](https://www.un.org/about-us/main-bodies).
 - [ONU: composição do Conselho de Segurança](https://www.un.org/en/about-us/membership-of-principal-un-organs).
 - [Conselho de Segurança da ONU: regras e prática de votação](https://main.un.org/securitycouncil/en/content/voting-system).

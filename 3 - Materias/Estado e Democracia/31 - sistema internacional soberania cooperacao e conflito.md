@@ -63,7 +63,7 @@ Em *Man, the State and War*, **Kenneth Waltz** distingue três imagens das causa
 
 Na **interdependência complexa**, atores interagem por múltiplos canais, temas variados e em contextos nos quais a força militar não domina toda relação. **Sensibilidade** é o grau de resposta a mudanças externas antes de alterar políticas; **vulnerabilidade** envolve o custo de ajustamento diante de alternativas disponíveis. Um país pode ser muito sensível a aumento de preços externos e relativamente menos vulnerável se conseguir diversificar fornecedores rapidamente.
 
-**Poder brando (*soft power*), Joseph Nye:** capacidade de obter resultados por **atração e persuasão**, associada a cultura, valores e políticas percebidas como legítimas, e não simplesmente propaganda ou ausência de interesses. **Poder duro (*hard power*)** envolve recursos coercitivos, inclusive militares e econômicos. **Poder inteligente (*smart power*)** combina instrumentos. A propaganda pode fracassar em gerar atração quando percebida como ilegítima.
+**Poder brando (*soft power*), Joseph Nye:** capacidade de obter resultados por **atração e persuasão**, associada a cultura, valores e políticas percebidas como legítimas, e não simplesmente propaganda ou ausência de interesses. **Poder duro (*hard power*)** influencia o comportamento pela coerção ou por incentivos materiais, inclusive econômicos. O mecanismo importa mais do que o recurso: uma política econômica percebida como admirável pode gerar atração, mas um pagamento condicionado à adesão é indução material. [Nye, Public Diplomacy and Soft Power (2008)](https://doi.org/10.1177/0002716207311699). **Poder inteligente (*smart power*)** combina instrumentos. A propaganda pode fracassar em gerar atração quando percebida como ilegítima.
 
 ### Construtivismo: Alexander Wendt
 
@@ -86,15 +86,17 @@ Na **interdependência complexa**, atores interagem por múltiplos canais, temas
 
 ## Soberania, autodeterminação e Direito Internacional
 
-A **Carta da ONU**, art. 2º, reúne: **igualdade soberana**, cumprimento de obrigações de boa-fé, **solução pacífica de controvérsias**, proibição geral da **ameaça ou uso da força** contra integridade territorial ou independência política dos Estados e princípio de não intervenção em matérias essencialmente domésticas. Esse último princípio não prejudica as medidas coercitivas do **Capítulo VII**.
+A **Carta da ONU**, art. 2º, reúne: **igualdade soberana**, cumprimento de obrigações de boa-fé, **solução pacífica de controvérsias**, proibição geral da **ameaça ou uso da força** contra integridade territorial ou independência política dos Estados e a limitação da intervenção da própria ONU em questões essencialmente internas de um Estado (art. 2º, § 7º). Essa limitação não impede a aplicação de medidas coercitivas do **Capítulo VII**. Distinga a competência da organização internacional do princípio mais amplo da não intervenção nas relações entre Estados.
 
 **Autodeterminação dos povos** não equivale a um direito automático de cada região declarar independência e obter reconhecimento universal. As situações históricas e jurídicas exigem análise específica, envolvendo direito internacional, integridade territorial, descolonização e eventuais condições próprias.
+
+Na Constituição brasileira, o art. 4º associa independência nacional, igualdade entre Estados, não intervenção e autodeterminação à prevalência dos direitos humanos, à defesa da paz e à solução pacífica dos conflitos. São princípios que coexistem; não se deduz de apenas um deles uma resposta automática a toda crise internacional.
 
 **Soberania ≠ impunidade**; o Estado assume obrigações por tratados e pelo direito costumeiro e pode ser responsabilizado internacionalmente, nos procedimentos pertinentes. **Reconhecimento diplomático ≠ condição suficiente para legitimidade democrática interna**: são categorias diferentes.
 
 ### Fontes de Direito Internacional e o art. 38 do Estatuto da CIJ
 
-O **art. 38 do Estatuto da Corte Internacional de Justiça** menciona **convenções internacionais**, **costume internacional como prova de prática geral aceita como direito**, **princípios gerais de direito** e, como meios auxiliares para determinar normas, **decisões judiciais e doutrina qualificada**. Não se deve interpretar essa enumeração como hierarquia rígida e universal em que todo tratado supera necessariamente qualquer norma costumeira; a relação de fontes é mais complexa, com regras sobre normas imperativas e conflitos entre obrigações.
+O **art. 38 do Estatuto da Corte Internacional de Justiça** menciona **convenções internacionais**, **costume internacional como prova de prática geral aceita como direito**, **princípios gerais de direito** e, como meios auxiliares para determinar normas, **decisões judiciais e doutrina qualificada**. Não se deve interpretar essa enumeração como hierarquia rígida e universal em que todo tratado supera necessariamente qualquer norma costumeira; a relação de fontes é mais complexa, com regras sobre normas imperativas e conflitos entre obrigações. Há uma regra expressa de precedência: se uma obrigação assumida em outro acordo internacional conflitar com uma obrigação prevista na Carta da ONU, para um membro da organização prevalece a obrigação decorrente da Carta (art. 103). Isso não cria uma hierarquia geral para todas as fontes.
 
 **Tratado** depende de condições de formação, consentimento e vigência; **costume** envolve prática e percepção de obrigatoriedade jurídica (*opinio juris*); **declaração política** pode influenciar normas sem ser, só por isso, tratado vinculante. **Resolução de organização internacional** exige identificar órgão, competência e regra de produção de efeitos; recomendações não se convertem automaticamente em dever jurídico universal.
 
@@ -126,7 +128,7 @@ O **art. 38 do Estatuto da Corte Internacional de Justiça** menciona **convenç
 
 **Equilíbrio de poder** pode ser visto como distribuição de capacidades ou estratégia para evitar predominância ameaçadora. **Balanceamento** inclui esforços internos (armamentos, economia) ou externos (alianças). **Bandwagoning**, na literatura realista, é alinhamento com ator poderoso ou ameaçador em certas condições; não é sinônimo de balancear contra ele. **Stephen Walt** enfatiza **equilíbrio de ameaças**: proximidade, capacidade ofensiva e intenções percebidas podem pesar além da capacidade bruta.
 
-**Dissuasão** procura impedir ação adversária pela expectativa de custos inaceitáveis; **compellence** procura levar o oponente a alterar comportamento já em curso, frequentemente exigindo ação positiva. A ameaça de custos pode ter papel em ambos, mas sua **finalidade temporal e comportamental** distingue os conceitos.
+**Dissuasão** procura impedir uma ação que se teme; **compellence**, no contraste de Thomas Schelling (*Arms and Influence*, cap. 2), procura fazer o outro adotar ou modificar uma conduta, inclusive interromper uma ação já iniciada. A ameaça de custos pode ter papel em ambos, mas sua **finalidade temporal e comportamental** distingue os conceitos.
 
 **Guerra** é forma intensa de conflito armado; **conflito** pode existir sem violência. **Paz negativa**, associada a **Johan Galtung**, designa ausência de violência direta; **paz positiva** envolve transformação de estruturas e relações que sustentam violência e injustiça. Ausência de combate não prova automaticamente ausência de violência estrutural.
 
@@ -137,6 +139,8 @@ O **art. 38 do Estatuto da Corte Internacional de Justiça** menciona **convenç
 **Ganhos absolutos:** quanto cada ator melhora em relação a sua situação anterior. **Ganhos relativos:** como os benefícios se distribuem entre parceiros e alteram sua posição comparativa. A preocupação com ganhos relativos pode dificultar cooperação quando a vantagem do outro se converte em capacidade futura de ameaça. A preocupação com ganhos relativos não elimina os ganhos absolutos. **Exemplo:** num acordo comercial, A amplia suas exportações em 10 unidades e B em 30. Ambos melhoram em relação ao ponto de partida; B obtém um benefício maior nessa medida. A pode aceitar se valorizar o próprio ganho ou hesitar se julgar que a vantagem comercial de B vai se converter em influência futura. O resultado não é automático.
 
 **Reciprocidade:** expectativa de respostas condicionadas a comportamentos anteriores, podendo sustentar acordos em interações repetidas. **Monitoramento e verificação** reduzem incerteza sobre cumprimento. **Custos de saída** e **vulnerabilidades assimétricas** afetam poder de barganha.
+
+**Regime internacional:** arranjo de expectativas relativamente estáveis, sustentado por princípios, normas, regras e procedimentos em uma área específica. Na formulação de [Stephen Krasner](https://www.cambridge.org/core/journals/international-organization/article/abs/structural-causes-and-regime-consequences-regimes-as-intervening-variables/19A9938FE30759F777EA8EDC38BF1227), não se confunde com uma negociação isolada nem depende necessariamente de uma organização formal única. Por exemplo, a cooperação climática envolve compromissos, procedimentos de transparência e expectativas de comportamento; não é apenas o secretariado de uma instituição.
 
 **Regimes de clima, comércio e saúde:** Estados podem cooperar para reduzir riscos e estabelecer procedimentos mesmo quando existem controvérsias em segurança. **Cooperação em um tema ≠ alinhamento integral em todos os demais**.
 
@@ -209,6 +213,7 @@ Em análise de crise internacional, apresente **contexto e distribuição de pod
 - [ONU: organizações regionais, Capítulo VIII](https://main.un.org/securitycouncil/en/content/regional-arrangements-chapter-viii-un-charter).
 - [Estatuto da Corte Internacional de Justiça, art. 38](https://www.icj-cij.org/statute).
 - [Kenneth Waltz, *Man, the State, and War*](https://cup.columbia.edu/book/man-the-state-and-war/9780231188050/), três imagens das causas da guerra.
+- Thomas Schelling, *Arms and Influence*, cap. 2 (distinção entre dissuasão e *compellence*).
 - [Joseph Grieco, *Anarchy and the limits of cooperation*](https://doi.org/10.1017/S0020818300027715), debate sobre ganhos relativos.
 - [Constituição Federal, art. 4º, princípios das relações internacionais do Brasil](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html).
 - Morgenthau, Hans. *Politics Among Nations*; Waltz, Kenneth. *Man, the State and War*; *Theory of International Politics*; Herz, John. *Political Realism and Political Idealism*; Jervis, Robert. *Perception and Misperception in International Politics*; Keohane, Robert. *After Hegemony*; Keohane e Nye. *Power and Interdependence*; Wendt, Alexander. *Social Theory of International Politics*; Bull, Hedley. *The Anarchical Society*; Nye, Joseph. *Soft Power*; Galtung, Johan. “Violence, Peace and Peace Research”.

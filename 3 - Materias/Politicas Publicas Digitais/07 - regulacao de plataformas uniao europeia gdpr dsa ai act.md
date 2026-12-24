@@ -177,7 +177,7 @@ Um mesmo caso pode acionar os três: um sistema de recomendação de uma grande 
 | Supervisão | ANPD atua na regulação e fiscalização dos deveres dos provedores de aplicações (Decreto nº 8.771/2016, art. 19-A) |
 | AI Act | Marco legal de IA em discussão; a LGPD já prevê revisão de decisões automatizadas e auditoria de aspectos discriminatórios (art. 20) |
 
-**Diferença importante:** no Brasil, os deveres de cuidado dos provedores foram introduzidos por **decreto** regulamentador do Marco Civil, ao passo que na UE vieram por **regulamento** do legislador europeu. E a regra brasileira de responsabilização exige ordem judicial específica nos crimes contra a honra (Decreto nº 8.771/2016, art. 16-J), ao passo que prevê responsabilização por **falha sistêmica** quanto a crimes graves listados (art. 16-B).
+**Diferença importante:** no Brasil, os deveres de cuidado dos provedores foram introduzidos por **decreto** regulamentador do Marco Civil, ao passo que na UE vieram por **regulamento** do legislador europeu. E a regra brasileira de responsabilização exige ordem judicial específica nos crimes e atos ilícitos contra a honra (Decreto nº 8.771/2016, art. 16-J, I, em linha com o item 3.2 da tese ajustada do Tema 987 do STF), ao passo que prevê responsabilização por **falha sistêmica** quanto a crimes graves listados (art. 16-B).
 
 ## Como a Cebraspe pode cobrar
 

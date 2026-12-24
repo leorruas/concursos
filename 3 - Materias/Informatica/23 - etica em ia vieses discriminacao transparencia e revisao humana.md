@@ -133,12 +133,12 @@ A governança ética recomenda supervisão proporcional ao risco, mas a obrigaç
 Ter um servidor público assinando a decisão gerada pela IA não garante, por si só, supervisão humana efetiva.
 - **Conceito de Viés de Automação:** A tendência psicológica do ser humano de confiar cegamente nas recomendações fornecidas por sistemas automatizados, negligenciando erros óbvios ou deixando de exercer seu julgamento crítico independente.
 - **Decisão "Carimbo" (*Rubber-Stamping*):** Quando um agente público homologa centenas de despachos gerados por IA por minuto sem capacidade temporal de conferência, a supervisão é puramente fictícia e ilusória, configurando desvio de finalidade e violação do devido processo legal.
-
 <!-- concurso:anpd-2026 -->
+
 **Viés de automação no direito europeu (comparação).** O Regulamento da IA da União Europeia (Regulamento (UE) 2024/1689) dá nome jurídico ao fenômeno: nos sistemas de **risco elevado**, as pessoas encarregadas da supervisão humana devem estar conscientes da **"possível tendência para confiar automaticamente ou confiar excessivamente nos resultados"** do sistema, o **"enviesamento da automatização"**, em especial quando ele presta informações ou recomendações para decisões humanas (art. 14, n.º 4, alínea b). A mesma regra exige que possam **não usar, ignorar, anular ou reverter** o resultado e **interromper** o sistema (alíneas d e e) e, na identificação biométrica à distância, que nenhuma decisão seja tomada sem verificação separada por **pelo menos duas pessoas** (n.º 5). Esses requisitos só se aplicam na UE a partir de **2/12/2027** (usos do anexo III) ou **2/8/2028** (produtos do anexo I), pelo art. 113, alínea c, na redação de 2026, e não obrigam o Brasil: servem para comparar com o art. 20 da LGPD e com o PL nº 2.338/2023.
 <!-- fonte-conferida: Regulamento (UE) 2024/1689, consolidado em 27/7/2026, arts. 14 e 113, lidos em 24/12/2026 na transcrição do HTML oficial em português do Serviço das Publicações da UE (publications.europa.eu/resource/celex/02024R1689-20260727). -->
-<!-- /concurso -->
 
+<!-- /concurso -->
 ---
 
 ## 6. Marco regulatório e parâmetros jurídicos brasileiros

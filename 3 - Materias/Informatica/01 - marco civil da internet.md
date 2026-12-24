@@ -184,13 +184,25 @@ O precedente diferencia situações. Entre os pontos relevantes:
 - replicações idênticas de fato ofensivo já reconhecido por decisão judicial dispensam novas decisões judiciais, bastando a notificação (item 3.3 da tese ajustada);
 - determinadas hipóteses de **conteúdos criminosos graves**, enumeradas taxativamente na tese, geram dever de cuidado reforçado e podem responsabilizar plataformas por falha sistêmica na prevenção ou remoção;
 - anúncios, impulsionamentos pagos e mecanismos artificiais de disseminação possuem tratamento próprio na tese;
-- o art. 19 continua a valer para e-mail interpessoal, reuniões fechadas de voz ou vídeo, mensageria interpessoal privada e aplicações sem interferência no fluxo informacional (item 3.4 da tese ajustada; na tese de 2025, item 6, sem esta última categoria);
+- o art. 19 continua a valer para e-mail e mensageria instantânea quanto às comunicações interpessoais, reuniões fechadas de voz ou vídeo e provedores sem interferência no fluxo comunicativo e informacional (item 3.4 da tese ajustada; na tese de 2025, item 6, sem esta última categoria);
 - legislação eleitoral e atos do TSE permanecem ressalvados.
 
 > [!IMPORTANT]
 > Em 2026, a resposta depende do comando:
 > - **literalidade do art. 19** → ordem judicial específica é a fórmula legal original;
 > - **entendimento atual do STF / Tema 987** → o art. 19 é parcialmente inconstitucional e não existe uma exigência universal de ordem judicial para toda responsabilidade de plataforma.
+
+<!-- concurso:anpd-2026 -->
+**Tese ajustada de 17/06/2026: os pontos que mais mudaram (redação final conferida no PDF oficial do STF).** A leitura item por item está em [[3 - Materias/Protecao de Dados/22 - responsabilidade dos provedores art 19 stf e falha sistemica|Responsabilidade dos provedores por conteúdo de terceiros]]. Em resumo:
+
+- **item 3:** em crime ou ato ilícito, responsabilidade **solidária**, nos termos do art. 21 (notificação), salvo **dúvida razoável** quanto à ilicitude demonstrada **após diligência qualificada**; **item 3.1:** a mesma regra para **contas denunciadas como não autênticas**;
+- **item 4:** **presunção relativa de culpa** em anúncios e impulsionamentos pagos e em mecanismos artificiais de disseminação inorgânica, sem necessidade de notificação, afastável por atuação diligente e em tempo razoável;
+- **item 5.6 (novo):** no dever de cuidado, o provedor ou o autor da publicação pode pedir **tutela provisória** para impedir a retirada;
+- **item 11 (antigo 12):** **não há responsabilidade objetiva**;
+- **item 12:** o apelo ao Congresso passou a ressalvar a competência do **Executivo** para regulamentar e organizar a regulação, a fiscalização e a apuração das obrigações dos provedores;
+- **item 13 (antigo 14):** efeitos **ex nunc** desde a ata de julgamento de **5/8/2025**, ressalvados da modulação os **atos continuados ou permanentes** e respeitada a coisa julgada;
+- **item 14 (novo):** **60 dias**, contados da publicação da ata dos **embargos**, para implementar as obrigações do **item 5**.
+<!-- /concurso -->
 
 ### Dever de cuidado não é monitoramento ilimitado
 
@@ -264,7 +276,7 @@ Itens com gabarito definitivo conferido; enunciados não reproduzidos.
 - [PDF oficial da tese revisada do STF em 17/06/2026](https://noticias-stf-wp-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/wpallimport/uploads/2026/06/17180658/MCI_tese.pdf) — [cópia de consulta arquivada, 4 páginas](https://github.com/leorruas/concursos/blob/c1fc0bac08e848868947f07e8fa4326067d4cf7f/assets/fontes-normativas/anpd/stf-tema-987-tese-revisada-2026-06-17.pdf). A tese não equivale à íntegra dos votos/acórdãos dos embargos.
 
 - Lei nº 12.965, de 23 de abril de 2014, especialmente arts. 2º, 3º, 7º, 9º, 13, 15, 19 e 21.
-- Supremo Tribunal Federal, Tema 987 da repercussão geral, RE 1.037.396: tese de 2025 e tese ajustada fixada em 17/06/2026, após os embargos do Facebook (conhecidos e parcialmente providos em 11/06/2026); andamento oficial conferido em 24/12/2026 (a íntegra da tese ajustada ainda não foi lida: os demais itens seguem descritos em termos gerais).
+- Supremo Tribunal Federal, Tema 987 da repercussão geral, RE 1.037.396: tese de 2025 e tese ajustada fixada em 17/06/2026, após os embargos do Facebook (conhecidos e parcialmente providos em 11/06/2026); andamento oficial conferido em 24/12/2026 (redação final dos 14 itens da tese ajustada conferida no PDF oficial do STF; a íntegra dos acórdãos dos embargos não foi lida).
 - Supremo Tribunal Federal, Tema 533 da repercussão geral, RE 1.057.258.
 <!-- concurso:anpd-2026 -->
 - Lei nº 12.965/2014, arts. 5º, 8º, 9º, 10, 13 a 16 e 18, conferidos no [texto compilado oficial do Planalto](https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm) em 24/12/2026, inclusive as anotações sobre a Medida Provisória nº 1.068/2021.

@@ -13,3 +13,5 @@ Acervo de consulta, obtido em 24/12/2026. Versões e recortes são identificados
 | [stf-tema-987-tese-revisada-2026-06-17.pdf](stf-tema-987-tese-revisada-2026-06-17.pdf) | Tese final revisada do Tema 987, 14 itens. Não corresponde à íntegra dos acórdãos ou votos de embargos | [Origem oficial](https://noticias-stf-wp-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/wpallimport/uploads/2026/06/17180658/MCI_tese.pdf) | 4 páginas | `dec1173939f66c9577b9216fd8ee43f8e2eb79bf842283a71d634239a5f4dcd8` |
 
 **RITCU, art. 239:** consultado no [PDF oficial indexado pelo TCU](https://portal.tcu.gov.br/data/files/5A/54/AE/28/EE157810ED256058E18818A8/RITCU.pdf), na página impressa 128, mas o download integral foi bloqueado. Não se arquivou a página de bloqueio como PDF.
+
+**Normas brasileiras:** 34 leis, decretos e resoluções da ANPD em texto extraído do HTML oficial, com origem, data e SHA-256, estão em [br/README.md](br/README.md).

@@ -5,7 +5,7 @@ title: "Estado regulador: pressupostos, objetivos, regulação econômica e soci
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Estado regulador: pressupostos, objetivos, regulação econômica e social e falhas de mercado
@@ -36,6 +36,19 @@ Três consequências práticas decorrem do texto.
 3. **Planejamento não obriga o particular.** Um plano governamental que fixe metas de produção para empresas privadas viola o art. 174 se pretender ser **determinante** para elas: para o setor privado ele é **indicativo**.
 
 **Contraexemplo útil.** Uma lei que cria uma empresa estatal para vender passagens aéreas em concorrência com companhias privadas, sem demonstrar relevante interesse coletivo definido em lei, não é "regulação do setor aéreo"; é intervenção direta por participação e precisa satisfazer o art. 173. Já a fixação de regras de segurança operacional para companhias privadas é regulação.
+
+### Controle de abastecimento: intervenção por direção
+
+**Controle de abastecimento** é o conjunto de medidas com que o Estado procura manter no mercado **bens e serviços essenciais** em quantidade, distribuição e preço compatíveis com a demanda da população: regras de produção, transporte, armazenamento e comercialização, estoques reguladores, fixação de preços e, em situações extremas, requisição. Na classificação de Eros Grau vista acima, é intervenção **indireta por direção**: o Estado não produz o bem, impõe normas de comportamento a quem produz e distribui. Por isso aparece nas listas doutrinárias de formas de intervenção ao lado da repressão ao abuso do poder econômico e do tabelamento de preços.
+
+**Quem pode exercê-lo: atenção à base normativa.**
+
+- **Regime histórico.** Por décadas, a base foi a Lei Delegada nº 4/1962, que autorizava **a União** a intervir no domínio econômico "para assegurar a livre distribuição de mercadorias e serviços essenciais" (art. 1º), inclusive por fixação de preços e **controle do abastecimento** (art. 2º, II); aos **Estados** cabia **executar** as normas federais e fiscalizar seu cumprimento (art. 10). A competência para intervir era federal; os demais entes atuavam como executores.
+- **Regime atual.** A Lei Delegada nº 4/1962 foi **revogada** pela Lei de Liberdade Econômica (Lei nº 13.874/2019, art. 19, I). A Constituição, por sua vez, inclui entre as competências **comuns** da União, dos Estados, do Distrito Federal e dos Municípios "fomentar a produção agropecuária e organizar o abastecimento alimentar" (art. 23, VIII). Organizar o abastecimento alimentar (política de fomento e logística) não se confunde com a antiga intervenção por fixação de preços e requisição, que dependia de lei federal específica.
+
+**Consequência para itens:** a resposta depende do regime que o item pressupõe. Itens antigos que negavam a "todos os entes" o poder de intervir pelo controle de abastecimento foram construídos sobre a Lei Delegada nº 4/1962, hoje revogada; não os use como regra vigente sem conferir a data e a base.
+
+<!-- pendente-fonte: Lei Delegada nº 4/1962 conferida na página do Planalto em 24/12/2026 (com a indicação de revogação pela Lei nº 13.874/2019); a revogação e o art. 23, VIII, da CF foram conferidos na pasta de fontes. A definição de controle de abastecimento segue a doutrina de direito administrativo e econômico, sem citação literal. -->
 
 ### Da produção estatal à regulação: o Estado regulador
 
@@ -69,6 +82,21 @@ A regulação busca o **interesse público**, mas não ignora os interesses priv
 <!-- pendente-fonte: Lei 8.987/1995 (art. 23, critérios de qualidade no contrato de concessão) não está na pasta de fontes da preparação; conferir o texto antes de detalhar. -->
 
 **Relação com as funções do Estado (Musgrave).** Na classificação de Richard Musgrave (*The Theory of Public Finance*), corrigir falhas de mercado e regular a concorrência é **função alocativa**; redistribuir renda é função **distributiva**; estabilizar emprego e preços é função **estabilizadora**. Por isso, item que diga que regular a concorrência é função distributiva troca as categorias. A teoria das três funções está em [[3 - Materias/Financas Publicas/01 - funcoes economicas do estado bens publicos e falhas de mercado|Funções econômicas do Estado, bens públicos e falhas de mercado]].
+
+### Eficiência produtiva (operacional) × eficiência alocativa na avaliação
+
+As duas eficiências respondem a perguntas diferentes, e a banca troca as definições:
+
+| | Eficiência **produtiva** ou **operacional** | Eficiência **alocativa** |
+| --- | --- | --- |
+| **Pergunta** | Os insumos estão sendo bem usados para gerar os **produtos**? | Os recursos estão nas **finalidades** (programas, setores, bens) que geram **mais valor** para a sociedade? |
+| **Relação medida** | Insumos (recursos e atividades) → **produtos** (*outputs*): custo por fiscalização concluída, prazo médio por processo | Distribuição dos recursos entre usos alternativos, comparada ao valor (benefício) que cada uso gera |
+| **Falha típica** | Desperdício: produzir o mesmo com mais recursos do que o necessário | Produzir com custo mínimo algo de pouco valor, enquanto falta o que a sociedade mais valoriza |
+| **No mercado regulado** | Empresa operando ao menor custo possível | Preço próximo do custo marginal, sem restrição artificial da quantidade |
+
+Na **avaliação de políticas públicas**, a pergunta da eficiência operacional é "a entrega usa bem os insumos?", e a da alocativa é "o dinheiro está nos programas certos?". A relação entre recursos e **resultados ou impactos** (*outcomes*), e não produtos, é medida por análises de **custo-efetividade** e **custo-benefício**. Por isso estão trocadas as definições que dizem que a eficiência operacional relaciona recursos a resultados e que a alocativa relaciona recursos e atividades aos produtos obtidos: essa última relação é a da eficiência operacional.
+
+<!-- pendente-fonte: tipos de eficiência conforme a doutrina de economia do setor público e de avaliação de políticas, sem citação literal. -->
 
 ## Regulação econômica e regulação social
 
@@ -124,6 +152,34 @@ Exemplos de cobrança: a falta de acesso a cadastros de crédito agrava a **sele
 
 **Teoria do agente-principal.** O **principal** delega uma tarefa ao **agente**, que tem informação ou ações que o principal não observa. Na concessão, a sociedade (representada pelo poder concedente e pelo regulador) é o principal e a concessionária é o agente. Na proteção de dados, o titular confia seus dados ao controlador sem observar o que este faz com eles. A fiscalização por uma agência **reduz** a assimetria de informação entre concessionária e poder concedente, mas não a elimina; daí a exigência de relatórios, auditorias e dados regulatórios. O tema também é tratado em [[3 - Materias/Estado e Democracia/07 - principal agente acao coletiva e captura|Principal-agente, ação coletiva e captura]].
 
+#### Contratos de incentivo no modelo de ação oculta
+
+O **modelo de ação oculta** (perigo moral entre principal e agente) responde: **como o principal deve pagar o agente quando não vê o esforço dele?** A estrutura padrão dos itens de cálculo:
+
+- o **agente** escolhe um nível de esforço; esforço maior custa mais ao agente (desutilidade) e aumenta a probabilidade de um **resultado** bom para o principal;
+- o agente é, em regra, **avesso ao risco** (utilidade côncava no salário, como a raiz quadrada) e o principal, **neutro ao risco**;
+- o agente só aceita o contrato se a utilidade esperada for pelo menos a **utilidade de reserva** (o que ganharia fora).
+
+Duas restrições decidem o contrato:
+
+| Restrição | O que exige | Quando é necessária |
+| --- | --- | --- |
+| **Participação** (racionalidade individual) | Utilidade esperada do agente com o contrato ≥ utilidade de reserva | Sempre |
+| **Compatibilidade de incentivos** | O agente prefere, por conta própria, o esforço que o principal deseja a qualquer outro esforço | Só quando o esforço **não é observável** |
+
+**Esforço observável (informação simétrica).** O principal escolhe o esforço que maximiza seu ganho esperado menos o custo de remunerar o agente, e paga **salário fixo** condicionado ao esforço verificável, no menor valor que satisfaz a **restrição de participação**: utilidade do salário menos custo do esforço igual à utilidade de reserva. Não há prêmio de risco: o agente avesso ao risco recebe salário certo. Quem define o esforço, nesse caso, é o contrato: o agente não consegue escolher outro esforço sem perder o pagamento.
+
+**Esforço não observável.** Salário fixo eliminaria o incentivo (o agente escolheria o menor esforço). O principal passa a pagar conforme o **resultado** (salário alto quando o resultado é bom, baixo quando é ruim), respeitando **participação** e **compatibilidade de incentivos**. Como o resultado depende também da sorte, o agente avesso ao risco passa a correr risco e exige compensação: o **salário médio pago é maior** que no caso observável. Essa diferença é o **prêmio de risco**, custo da assimetria de informação para o principal.
+
+**Exemplo numérico (autoral).** Utilidade do agente: raiz do salário menos o custo do esforço; utilidade de reserva igual a 1. Esforço alto custa 1 e dá resultado bom com probabilidade 0,8; esforço baixo custa 0 e dá resultado bom com probabilidade 0,4. O principal quer esforço alto.
+
+- *Observável:* raiz de w − 1 = 1, logo w = 4 (salário fixo).
+- *Não observável:* sejam a e b as raízes dos salários no resultado bom e no ruim. Participação: 0,8a + 0,2b − 1 = 1. Compatibilidade: 0,8a + 0,2b − 1 = 0,4a + 0,6b. Resolvendo, a − b = 2,5 e a = 2,5, b = 0: salário 6,25 no resultado bom e 0 no ruim. Salário médio = 0,8 × 6,25 = 5, maior que 4. O prêmio de risco é 1.
+
+Cada item de cálculo tem seus próprios números; o método é sempre o mesmo: escrever a restrição de participação, acrescentar a de compatibilidade só se o esforço for oculto, e resolver.
+
+<!-- pendente-fonte: modelo principal-agente com ação oculta conforme a microeconomia da informação, sem citação literal; o exemplo numérico é autoral. -->
+
 ### Poder de mercado, monopólio natural e barreiras de entrada
 
 **Poder de mercado** é a capacidade de manter o preço acima do nível competitivo sem perder vendas significativas. Ele surge quando há poucos concorrentes, e a concorrência é pequena porque existem **barreiras de entrada**: fatores que impedem ou encarecem a entrada de novas empresas.
@@ -140,6 +196,32 @@ Exemplos de cobrança: a falta de acesso a cadastros de crédito agrava a **sele
 **Monopólio natural** é o caso em que **uma única empresa atende todo o mercado a custo menor que duas ou mais**, propriedade chamada **subaditividade da função custo**. Ocorre quando os custos fixos são muito altos e o custo médio cai com a quantidade (redes de água, energia, gás). Duplicar a rede seria desperdício, então o Estado aceita o monopólio e **regula** preço e qualidade. O monopólio natural é regulado **justamente porque tem poder de mercado**; a regulação de preço impede lucros extraordinários. Há um dilema: fixar o preço igual ao **custo marginal** (o que maximizaria a eficiência alocativa) gera **prejuízo**, porque com custo médio decrescente o custo marginal fica abaixo do custo médio; por isso a solução viável costuma ser preço próximo ao custo médio, tarifas em duas partes ou subsídio. Os métodos de regulação de preço (taxa de retorno, preço-teto) e seus efeitos estão em [[3 - Materias/Regulacao/07 - estrategias e instrumentos de intervencao regulatoria|Estratégias e instrumentos de intervenção regulatória: comando e controle, incentivos, autorregulação, corregulação, risco, desempenho e sandbox]].
 
 **A própria regulação pode ser barreira.** Requisitos técnicos desnecessários, licenças limitadas sem justificativa e regras que impedem novos modelos de negócio restringem a concorrência. A [Lei nº 13.874/2019](https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874.htm), art. 4º, II e III, qualifica como **abuso do poder regulatório** redigir enunciados que impeçam a entrada de novos competidores e exigir especificação técnica desnecessária ao fim desejado (ver [[3 - Materias/Regulacao/13 - lei 13874 declaracao de direitos de liberdade economica|Lei nº 13.874/2019: Declaração de Direitos de Liberdade Econômica, abuso do poder regulatório e AIR]]).
+
+### Condutas horizontais e verticais
+
+Quem tem poder de mercado pode usá-lo de forma abusiva. A análise antitruste e a regulatória separam as condutas pela **posição dos agentes na cadeia produtiva**:
+
+| | Condutas **horizontais** | Condutas **verticais** |
+| --- | --- | --- |
+| **Entre quem** | Concorrentes que atuam **no mesmo mercado** (mesmo elo da cadeia) | Agentes de **elos diferentes** da cadeia (fornecedor e distribuidor, fabricante e revendedor, dono da rede e usuário da rede) |
+| **Exemplos** | Cartel, acordo de preços, divisão de mercado ou de clientes, combinação em licitação | Fixação do preço de revenda, exclusividade, venda casada, recusa de contratar, discriminação no acesso à infraestrutura |
+| **Efeito típico** | Elimina a concorrência entre os participantes | Pode fechar o mercado a concorrentes a montante ou a jusante, mas também pode gerar eficiências (por isso costuma ser analisada caso a caso) |
+
+**Armadilha:** chamar de "vertical" qualquer relação entre empresas grandes e pequenas, ou acordos entre concorrentes do mesmo mercado. O critério é o **elo da cadeia**, não o tamanho nem a hierarquia entre as empresas.
+
+### Desverticalização: separar a rede do que pode competir
+
+Setores de infraestrutura costumam ter segmentos com características diferentes. Na energia elétrica: **geração** e **comercialização** admitem competição; **transmissão** e **distribuição** (as redes) são **monopólios naturais**. A **desverticalização** separa esses segmentos, em empresas ou atividades distintas, para:
+
+- **introduzir competição** onde ela é viável: decisões de investimento e de capacidade tomadas por vários geradores em disputa tendem a ser mais eficientes que as de um único monopolista integrado;
+- **regular só o que é monopólio natural** (tarifa e qualidade das redes), com regras de **livre acesso** não discriminatório à rede;
+- **evitar subsídio cruzado e discriminação**: a empresa integrada poderia cobrar caro pela rede para favorecer a própria geração.
+
+**Armadilha:** estender a lógica do monopólio natural a toda a cadeia ("o setor é monopólio natural, logo não cabe competição em nenhum segmento"). O monopólio natural é característica do **segmento**, não do setor inteiro.
+
+<!-- pendente-fonte: condutas horizontais e verticais (direito da concorrência, Lei nº 12.529/2011, fora da pasta de fontes) e desverticalização do setor elétrico conforme a doutrina, sem citação literal. -->
+
+**Como a Cebraspe pode cobrar (seções acima).** Agência Nacional do Cinema (ANCINE) 2013, caderno ANCINE13_CBNS2_01, itens 47 a 50 (modelo de ação oculta: esforço observável e não observável, salários ótimos e prêmio de risco do agente avesso ao risco); Agência Nacional de Energia Elétrica (ANEEL) 2025 (curso de formação), 063_ANEEL_CF_001_01, item 13 (práticas verticais e horizontais trocadas); ANEEL 2014 (curso de formação), 101ANEELCF14_CB_01, item 17 (competição na geração e eficiência das decisões de investimento); Conselho Nacional do Ministério Público (CNMP) 2023, 814_CNMP_007_01, item 67 (definições de eficiência operacional e alocativa trocadas).
 
 ## Instrumentos de regulação
 
@@ -228,4 +310,8 @@ Diante de um item, pergunte nesta ordem: (1) o Estado está **produzindo** ou **
 - [Lei nº 13.848/2019, art. 4º](https://planalto.gov.br/ccivil_03/_Ato2019-2022/2019/Lei/L13848.htm), conferido em 23/12/2026.
 - [Lei nº 13.874/2019, art. 4º](https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874.htm), conferido em 23/12/2026.
 - Doutrina consolidada, citada por autor e obra sem transcrição: Eros Roberto Grau (*A ordem econômica na Constituição de 1988*), Richard Musgrave (*The Theory of Public Finance*), George Akerlof (mercado de "limões"), Ronald Coase (custos de transação), Elinor Ostrom (*Governing the Commons*).
+- [Constituição Federal, art. 23, VIII](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm) e [Lei nº 13.874/2019, art. 19, I](https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874.htm) (revogação da Lei Delegada nº 4/1962), conferidos na pasta de fontes em 24/12/2026.
+- [Lei Delegada nº 4/1962](https://planalto.gov.br/ccivil_03/leis/ldl/ldl04.htm), arts. 1º, 2º e 10, revogada; consultada na página do Planalto em 24/12/2026 apenas para o regime histórico.
+- Microeconomia da informação (modelo principal-agente com ação oculta), tipos de eficiência, condutas horizontais e verticais e desverticalização: doutrina, sem citação literal; o exemplo numérico é autoral.
+
 - Itens reais: corpus Cebraspe da preparação ANPD 2026/27 (cadernos e gabaritos definitivos oficiais), referenciados por caderno e número.

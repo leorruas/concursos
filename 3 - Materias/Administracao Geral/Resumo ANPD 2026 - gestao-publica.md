@@ -54,6 +54,7 @@ Leia as unidades na ordem. Dentro de cada uma, os artigos estão na sequência p
 6. [[3 - Materias/Informatica/24 - dado informacao variavel atributo indicador e metrica|Dado, informação, variável, atributo, indicador e métrica: hierarquia e distinções operacionais]] — teoria principal; reaproveitado da trilha Câmara 2026.
 7. [[3 - Materias/Informatica/29 - power bi tableau e data studio comparativo e funcoes|Power BI, Tableau e Looker Studio: arquitetura, modelagem, funções DAX e casos de uso no setor público]] — teoria principal; reaproveitado da trilha Câmara 2026.
 8. [[3 - Materias/Administracao Geral/06 - planejamento integrado riscos integridade ppa e resultados|Planejamento organizacional integrado: estratégia, riscos, integridade, PPA e gestão para resultados]] — artigo novo desta trilha.
+9. [[3 - Materias/Administracao Geral/11 - governanca publica teorias mecanismos e indicadores|Governança pública: teorias de fundamento, princípios, mecanismos e indicadores]] — artigo novo da trilha ANPD, com os pontos que as questões reais cobram e o artigo-base não trata.
 
 ### 2. Projetos
 
@@ -104,6 +105,8 @@ Leia as unidades na ordem. Dentro de cada uma, os artigos estão na sequência p
 3. [[3 - Materias/Contratacoes e Transferencias/10 - fiscalizacao medicao e recebimento contratual|Fiscalização, medição e recebimento contratual]] — teoria principal; reaproveitado da trilha CGU 2026.
 4. [[3 - Materias/Contratacoes e Transferencias/07 - prestacao de contas e tomada de contas especial|Prestação de contas e tomada de contas especial]] — teoria principal; reaproveitado da trilha CGU 2026.
 5. [[3 - Materias/Direito Administrativo/11 - controle da administracao publica|Controle da Administração Pública]] — teoria principal; reaproveitado das trilhas Câmara 2026 e CGU 2026.
+6. [[3 - Materias/Direito Administrativo/32 - lei 14133 pontos complementares para a anpd|Lei nº 14.133/2021: pontos complementares cobrados pela Cebraspe (trilha ANPD)]] — artigo novo da trilha ANPD, com os pontos que as questões reais cobram e o artigo-base não trata.
+7. [[3 - Materias/Direito Administrativo/33 - controle externo instrumentos do tcu normas de auditoria e controle orcamentario|Controle externo: dever de prestar contas, instrumentos do TCU, normas de auditoria e controle orçamentário]] — artigo novo da trilha ANPD, com os pontos que as questões reais cobram e o artigo-base não trata.
 
 ### 5. Inovação e mentalidade digital
 

@@ -5,7 +5,7 @@ title: "Competências da ANPD no Marco Civil e proteção de mulheres (Decretos 
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Competências da ANPD no Marco Civil e proteção de mulheres (Decretos nº 12.975 e 12.976/2026)
@@ -68,6 +68,22 @@ Orientam a atuação normativa, fiscalizatória e sancionatória: (I) **não dis
 | **Ataques coordenados** | medidas técnicas e proporcionais para **reduzir alcance e visibilidade** de ataques coordenados, **de ofício**, **independentemente de notificação**; **prioridade** para violência política e mulheres com exposição pública profissional, como jornalistas | art. 8º |
 | **IA geradora** | **vedadas** a geração e a modificação de conteúdo íntimo de terceiro por IA ou recurso que altere imagem ou som da vítima; provedores baseados em IA implementam **salvaguardas** para identificar e bloquear esses pedidos, de forma escalonada e proporcional ao volume e ao risco | arts. 9º e 10 |
 | **Comunicação ao Poder Público** | guarda e encaminhamento de informações de autoria e materialidade | art. 13 |
+
+### Atribuição da Polícia Federal para crimes misóginos na internet (Lei nº 10.446/2002)
+
+O rol de crimes do decreto remete à Lei nº 10.446/2002, que trata de **quando a Polícia Federal pode investigar** infrações penais além das de competência da Justiça Federal. A regra tem três peças:
+
+1. **Condição geral (caput do art. 1º):** a infração deve ter **repercussão interestadual ou internacional que exija repressão uniforme**. É essa repercussão que justifica a investigação pela Polícia Federal.
+2. **Sem prejuízo dos demais órgãos:** a atribuição se soma, e não exclui, a das polícias dos Estados e dos demais órgãos de segurança pública do art. 144 da Constituição.
+3. **Hipóteses do rol:** entre elas, o inciso VII, incluído pela Lei nº 13.642/2018: **crimes praticados por meio da rede mundial de computadores que difundam conteúdo misógino**, definidos como os que propagam o ódio ou a aversão às mulheres. Fora do rol, a Polícia Federal pode apurar outros casos que atendam ao caput se o **Ministro de Estado da Justiça** autorizar ou determinar (parágrafo único).
+
+**Consequências para itens:**
+
+- **Nem todo crime digital é federal.** Sem repercussão interestadual ou internacional que exija repressão uniforme, a investigação de um crime misógino na internet fica com a polícia estadual.
+- **A Polícia Federal pode investigar sem que o crime seja de competência da Justiça Federal.** A lei trata de **atribuição investigativa**, não de competência para julgar: a ação penal pode correr na Justiça estadual.
+- **Ligação com o decreto:** o Decreto nº 12.976/2026 inclui os crimes que difundam ódio ou aversão às mulheres no conceito de violência contra mulheres em ambiente digital (art. 3º, II) e lista a Lei nº 10.446/2002, art. 1º, VII, no rol do dever de cuidado (art. 4º). A investigação criminal (Polícia Federal ou estadual) e a fiscalização administrativa dos provedores são trilhas diferentes.
+
+<!-- pendente-fonte: a Lei nº 10.446/2002 não está na pasta de fontes; o caput, o inciso VII e o parágrafo único do art. 1º foram conferidos na página do Planalto em 24/12/2026. -->
 
 ### Prazos de transição (art. 12)
 
@@ -143,4 +159,5 @@ Não há, no corpus, itens sobre os Decretos nº 12.975 e 12.976/2026 (de maio d
 - [Decreto nº 12.975/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm): inclusão do art. 19-A; vigência.
 - [Decreto nº 12.976/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12976.htm): arts. 1º a 15.
 - [Lei nº 12.965/2014 (Marco Civil da Internet)](https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm): arts. 10 a 12 e 21.
+- [Lei nº 10.446/2002](https://planalto.gov.br/ccivil_03/leis/2002/L10446.htm): art. 1º, caput, VII e parágrafo único (conferido na página do Planalto em 24/12/2026).
 - [Resolução CD/ANPD nº 36/2026](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=323&data=18%2F12%2F2026&captchafield=firstAccess): Anexo, art. 1º.

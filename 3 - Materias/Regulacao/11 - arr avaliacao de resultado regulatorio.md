@@ -5,7 +5,7 @@ title: "Avaliação de resultado regulatório e efetividade regulatória"
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Avaliação de resultado regulatório e efetividade regulatória
@@ -62,6 +62,39 @@ O decreto não lista métodos de ARR (a lista de metodologias do art. 7º é par
 **A distinção mais cobrada.** Uma ARR **descritiva** mostra o que aconteceu, mas **não estima relações causais**. Para afirmar que a norma **causou** o resultado, é preciso um **contrafactual**: o que teria acontecido sem ela. A **regressão descontínua** (comparação de unidades logo acima e logo abaixo de um limiar de aplicação da norma) é método de **avaliação de impacto**, isto é, causal, e não descritivo. Os desenhos causais estão em [[3 - Materias/Avaliacao de Politicas Publicas/05 - identificacao causal e avaliacao economica|Identificação causal e avaliação econômica]].
 
 **Exemplo hipotético.** Suponha que uma obrigação de comunicar incidentes valesse só para empresas com mais de 50 empregados. Nesse caso, comparar empresas com 45 a 50 e com 51 a 55 empregados permite estimar o efeito da obrigação (regressão descontínua), porque empresas de tamanho quase igual diferem principalmente pela sujeição à norma. Já comparar o número de comunicações antes e depois do regulamento, sem grupo de comparação, é descritivo: o aumento poderia vir de mais ataques, de mais cobertura jornalística ou do próprio crescimento do setor.
+
+### Abordagens para medir o efeito da regulação: intertemporal, intermercados e contrafactual
+
+A economia da regulação organiza a pergunta "que diferença a regulação fez?" em três abordagens, que se distinguem pelo **termo de comparação**:
+
+| Abordagem | Compara o mercado regulado com... | Exemplo | Limite |
+| :--- | :--- | :--- | :--- |
+| **Intertemporal** (dentro do mesmo mercado, antes × depois; às vezes chamada **intramercado**) | **o próprio mercado em outro momento**, antes da regulação ou de sua mudança | Preço das passagens antes e depois da desregulação do setor aéreo | Outros fatores mudaram no mesmo período (tecnologia, demanda) |
+| **Intermercados** | **outro mercado semelhante, no mesmo período**, que não está sujeito à regulação (ou está a outra regulação): outro estado, outro país, outro segmento | Tarifa de táxi em cidades com e sem limite de licenças | Os mercados podem diferir por razões que não a regulação (comparabilidade) |
+| **Contrafactual por simulação** | **uma estimativa de como o mercado regulado funcionaria sem a regulação**, construída por modelo econômico ou econométrico | Simular preços e quantidades de um setor como se fosse competitivo | Depende das hipóteses do modelo |
+
+**O ponto decisivo:** a abordagem **intermercados** usa como contrafactual um **outro mercado observado**; estimar diretamente, por modelo, "como os mercados da indústria regulada funcionariam se não houvesse regulamentação" é a abordagem de **simulação contrafactual**. Item que dá à abordagem intermercados a definição da simulação troca as categorias. Nenhuma das três prova causalidade automaticamente: todas exigem argumentar que o termo de comparação é bom (ver a família de impacto, acima).
+
+<!-- pendente-fonte: classificação das abordagens (intertemporal, intermercados e simulação contrafactual) conforme a literatura de economia da regulação (Viscusi, Vernon e Harrington, Economics of Regulation and Antitrust), sem citação literal; a terminologia "intramercado" varia entre autores. A razão do gabarito do item 15 do caderno 019_ANTTCF_001_01 foi inferida dessa classificação, sem texto da banca que a explicite. -->
+
+### Ler uma relação não monotônica: a curva em U invertido
+
+Avaliações e estudos de regulação às vezes mostram que o efeito de "mais regulação" **muda de sinal** conforme o nível. A forma típica é a **curva em U invertido** entre **intensidade regulatória** (eixo horizontal, variável explicativa) e **inovação ou investimento em pesquisa e desenvolvimento** (eixo vertical, resposta):
+
+- **Trecho ascendente (regulação baixa → moderada):** um pouco de regulação **estimula** a inovação, porque dá segurança jurídica, define padrões e cria demanda por soluções (por exemplo, tecnologias de proteção de dados);
+- **Ponto ótimo:** o **máximo de inovação** ocorre em nível **intermediário** de regulação, não no mais alto;
+- **Trecho descendente (regulação alta → muito alta):** a regulação **adicional** passa a **reduzir** a inovação, por custo de conformidade e rigidez.
+
+Quatro regras de leitura que decidem itens:
+
+1. **Não é monotônica:** nem "quanto mais regulação, mais inovação", nem "toda regulação reduz inovação". Nos **dois extremos** (regulação muito baixa e muito alta), a inovação fica **abaixo** do ótimo.
+2. **O ótimo não está no extremo:** "regulação muito alta" fica no trecho descendente.
+3. **Direção da relação:** o gráfico lê-se do eixo horizontal para o vertical. Depois do ótimo, é a **regulação adicional que se associa à queda da inovação**, e não a inovação que reduz a regulação. Inverter a variável explicativa e a resposta é erro de leitura.
+4. **Associação não é causalidade:** um gráfico de relação, sozinho, mostra associação; afirmar causa exige o contrafactual discutido acima.
+
+<!-- pendente-fonte: leitura de gráfico e relação em U invertido entre regulação e inovação conforme a doutrina de economia da inovação; os itens reais usam um gráfico próprio do caderno, não reproduzido. -->
+
+**Como a Cebraspe pode cobrar.** Agência Nacional de Transportes Terrestres (ANTT) 2024 (curso de formação), caderno 019_ANTTCF_001_01, item 15 (caracterização da abordagem intermercados); Centro de Tecnologia da Informação Renato Archer, do Ministério da Ciência, Tecnologia e Inovação (MCTI/CTI Renato Archer) 2023, 922_MCTI_RENATO_ARCHER_007_01, itens 56 (regulação inicial estimulando pesquisa e desenvolvimento), 57 (ótimo situado na regulação muito alta), 58 (direção da relação invertida depois do ótimo) e 59 (regulação baixa e alta reduzindo a inovação).
 
 ### Critérios de avaliação: efetividade regulatória
 
@@ -155,4 +188,6 @@ Para classificar uma avaliação, pergunte: (1) o ato **já está em vigor**? Se
 
 - [Decreto nº 10.411/2020, arts. 2º, III e VI, 4º, § 2º, 6º, XII, 12, 13, 14 e 23](https://planalto.gov.br/ccivil_03/_Ato2019-2022/2020/Decreto/D10411.htm), conferido em 23/12/2026.
 - Métodos de avaliação (descritiva, processo, impacto, econômica) e critérios (eficácia, eficiência, efetividade): doutrina consolidada de avaliação de políticas públicas, sem transcrição.
+- Abordagens intertemporal, intermercados e de simulação contrafactual (economia da regulação) e leitura de relação em U invertido: doutrina, sem transcrição.
+
 - Itens reais: corpus Cebraspe da preparação ANPD 2026/27, referenciados por caderno e número.

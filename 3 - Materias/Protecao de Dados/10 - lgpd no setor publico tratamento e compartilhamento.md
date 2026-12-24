@@ -5,7 +5,7 @@ title: "Proteção de dados no setor público: tratamento, compartilhamento e LA
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Proteção de dados no setor público: tratamento, compartilhamento e LAI
@@ -92,6 +92,31 @@ A informação à ANPD será objeto de regulamentação (parágrafo único). Fix
 
 O processo e as medidas estão em [[3 - Materias/Protecao de Dados/09 - fiscalizacao e processo sancionador da anpd|Processo de fiscalização e processo administrativo sancionador (Resolução CD/ANPD nº 1/2021)]].
 
+## Programa de Privacidade e Segurança da Informação (PPSI) no Executivo federal
+
+A LGPD exige dos agentes de tratamento, inclusive órgãos públicos, **medidas de segurança, técnicas e administrativas** (art. 46) e admite programas de governança em privacidade (art. 50). No Executivo federal, a Secretaria de Governo Digital do Ministério da Gestão e da Inovação em Serviços Públicos (SGD/MGI) organizou essas medidas num programa: o **Programa de Privacidade e Segurança da Informação** (PPSI), instituído pela Portaria SGD/MGI nº 852/2023.
+
+| Elemento | Regra (Portaria SGD/MGI nº 852/2023) |
+| --- | --- |
+| **Âmbito** | Órgãos e entidades da administração federal **direta, autárquica e fundacional** com unidades do Sistema de Administração dos Recursos de Tecnologia da Informação (SISP) (art. 1º) |
+| **Objetivo** | Elevar a **maturidade** e a **resiliência** dos órgãos em privacidade e segurança da informação (art. 3º) |
+| **Eixos** | Governança, maturidade, metodologia, pessoas e tecnologia (art. 4º) |
+| **Iniciativas** | Entre outras: definir a estrutura de controles, diagnosticar a maturidade, coordenar o CISC Gov.br (estrutura do Governo Digital dedicada a incidentes cibernéticos), promover boas práticas e **identificar e disseminar informações sobre vulnerabilidades** (art. 4º, § 1º, X) |
+| **Quem implementa no órgão** | A estrutura de governança local: gestor de tecnologia da informação, gestor de segurança da informação, **encarregado** pelo tratamento de dados pessoais e responsável pela unidade de controle interno (arts. 6º e 8º) |
+| **Como se implementa** | Em etapas: **autoavaliação**, **análise de lacunas**, **planejamento** e **implementação**; a SGD define os controles prioritários; plano de trabalho revisado periodicamente (arts. 9º e 10) |
+| **Medida obrigatória não implementada** | A decisão de não implementar exige **motivação adequada, com base em análise de riscos** (art. 8º, parágrafo único) |
+
+**Duas regras que decidem itens:**
+
+1. **Não é "tudo ou nada sem exceção".** O programa admite deixar de adotar uma medida obrigatória, desde que a decisão seja **motivada em análise de riscos**, e implementa os controles por etapas e prioridades. Item que diz que o órgão não pode deixar de implementar as medidas "sob nenhuma justificativa" erra pelo absoluto.
+2. **Divulgar vulnerabilidades é medida de prevenção.** Identificar e disseminar informação sobre vulnerabilidades, de forma coordenada, permite que os órgãos as corrijam antes do ataque; é coerente com o dever de segurança da LGPD (arts. 46 e 50) e não contradiz o sigilo, porque a divulgação é dirigida e coordenada.
+
+**Vigência.** A página oficial do Governo Digital informa que a Portaria SGD/MGI nº 852/2023 teve **vigência até 31/12/2025** e que a Portaria SGD/MGI nº 9.511/2025 (PPSI 2.0) vigora **desde 1º/1/2026**, mantendo as áreas de governança, maturidade, metodologia, pessoas e tecnologia. Itens anteriores a 2026 foram feitos sobre a portaria de 2023; antes de usar uma regra específica como vigente, confira o texto do PPSI 2.0.
+
+<!-- pendente-fonte: a Portaria SGD/MGI nº 852/2023 não está na pasta de fontes; foi conferida em cópia publicada em sítio federal (ipea.gov.br) e na página do Governo Digital (gov.br/governodigital) em 24/12/2026. O texto da Portaria SGD/MGI nº 9.511/2025 (PPSI 2.0) não foi lido; as regras acima valem para o programa de 2023 e não foram confirmadas para o PPSI 2.0. -->
+
+**Como a Cebraspe pode cobrar.** Ministério do Planejamento e Orçamento (MPO) 2024, caderno 958_MPO_ANALISTA_008_01, itens 89 (o programa não admitiria, "sob nenhuma justificativa", deixar de implementar suas medidas) e 90 (iniciativa de identificação e divulgação de vulnerabilidades).
+
 ## LAI e LGPD: transparência e proteção no mesmo pedido
 
 As duas leis não se anulam; cada uma responde a uma pergunta.
@@ -163,3 +188,4 @@ Itens reais da Cebraspe, conferidos com o gabarito definitivo no corpus. Sem rep
 - [Lei nº 13.709/2018 (LGPD), texto compilado](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm): arts. 5º, XVI; 6º; 7º, II e III; 11, II e § 2º; 23 a 32; 52, § 3º; 55-J, XI, XVI e XXII.
 - [Lei nº 12.527/2011 (LAI)](https://planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm): arts. 1º, parágrafo único; 3º; 4º, IV; 6º, III; 7º, § 2º; 10, § 3º; 31.
 - [Resolução CD/ANPD nº 18/2024](https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-18-de-16-de-julho-de-2024-572632074): Anexo, art. 5º.
+- [Portaria SGD/MGI nº 852/2023 (PPSI)](https://ipea.gov.br/portal/acessoainformacao/diretoriacolegiada/2025/2025.07.31/PORTARIA%20SGD_MGI%20N%c2%ba%20852,%20DE%2028%20DE%20MAR%c3%87O%20DE%202023%20PPSI.pdf): arts. 1º, 3º, 4º, 6º, 8º, 9º e 10; e [página do PPSI no Governo Digital](https://www.gov.br/governodigital/pt-br/privacidade-e-seguranca) (vigência e PPSI 2.0), consultadas em 24/12/2026.

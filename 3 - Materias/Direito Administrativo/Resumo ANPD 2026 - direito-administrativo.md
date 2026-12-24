@@ -103,6 +103,7 @@ Leia as unidades na ordem. Dentro de cada uma, os artigos estão na sequência p
 
 1. [[3 - Materias/Direito Administrativo/13 - centralizacao descentralizacao concentracao e desconcentracao|Centralização, Descentralização, Concentração e Desconcentração no Direito Administrativo]] — teoria principal; reaproveitado da trilha Câmara 2026.
 2. [[3 - Materias/Direito Administrativo/02 - organizacao administrativa|Administração Direta e Indireta: Entidades, Vínculos e Regime Jurídico]] — teoria principal; reaproveitado da trilha Câmara 2026.
+3. [[3 - Materias/Direito Administrativo/36 - consorcios publicos fundacoes de apoio e bens das autarquias|Consórcios públicos, fundações de apoio e bens das autarquias]] — artigo novo da trilha ANPD, com os pontos que as questões reais cobram e o artigo-base não trata.
 
 ### 5. Agentes públicos e dirigentes de agências
 
@@ -124,6 +125,7 @@ Leia as unidades na ordem. Dentro de cada uma, os artigos estão na sequência p
 4. [[3 - Materias/Direito Administrativo/22 - lei 8112 responsabilidades e penalidades disciplinares|Lei nº 8.112/1990: responsabilidades e penalidades disciplinares]] — teoria principal; reaproveitado da trilha Câmara 2026.
 5. [[3 - Materias/Direito Administrativo/24 - sindicancia processo administrativo disciplinar e seus ritos|Sindicância, processo administrativo disciplinar e seus ritos: ordinário e sumário]] — teoria principal; reaproveitado da trilha Câmara 2026.
 6. [[3 - Materias/Direito Administrativo/29 - lei 9986 dirigentes mandatos vedacoes e quarentena|Lei nº 9.986/2000: investidura dos dirigentes, mandatos não coincidentes, vedações, perda do mandato e quarentena]] — artigo novo desta trilha.
+7. [[3 - Materias/Direito Administrativo/35 - agentes publicos e lei 8112 pontos complementares para a anpd|Agentes públicos e Lei nº 8.112/1990: pontos complementares cobrados pela Cebraspe (trilha ANPD)]] — artigo novo da trilha ANPD, com os pontos que as questões reais cobram e o artigo-base não trata.
 
 ### 6. Processo administrativo e controle
 
@@ -147,6 +149,8 @@ Leia as unidades na ordem. Dentro de cada uma, os artigos estão na sequência p
 4. [[3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas|Controle parlamentar: fiscalização contábil, financeira, requerimentos e prestação de contas]] — apoio (pré-requisito ou consulta); reaproveitado da trilha Câmara 2026; controle legislativo.
 5. [[3 - Materias/Direito Administrativo/31 - controle judicial da administracao e de atos regulatorios|Controle judicial da Administração e de atos regulatórios técnicos]] — artigo novo desta trilha.
 6. [[3 - Materias/Direito Administrativo/07 - improbidade administrativa|Improbidade administrativa]] — teoria principal; reaproveitado das trilhas Câmara 2026 e CGU 2026.
+7. [[3 - Materias/Direito Administrativo/34 - improbidade e lei anticorrupcao pontos complementares para a anpd|Improbidade e Lei Anticorrupção: pontos complementares cobrados pela Cebraspe (trilha ANPD)]] — artigo novo da trilha ANPD, com os pontos que as questões reais cobram e o artigo-base não trata.
+8. [[3 - Materias/Direito Administrativo/37 - lei 9784 formularios padronizados e prioridade de tramitacao|Lei nº 9.784/1999: direitos do administrado, formulários padronizados e prioridade de tramitação]] — artigo novo da trilha ANPD, com os pontos que as questões reais cobram e o artigo-base não trata.
 
 ### 7. Acesso à informação (LAI e decretos)
 

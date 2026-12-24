@@ -238,6 +238,42 @@ Regras de prova: análise de cenários **não é desaconselhada em ambientes est
 
 <!-- /concurso -->
 
+<!-- concurso:anpd-2026 -->
+## Planejamento como função administrativa: o ciclo PODC
+
+O planejamento é a primeira das quatro **funções administrativas** clássicas, conhecidas pela sigla **PODC**: **planejar** (definir objetivos e os meios para alcançá-los), **organizar** (dividir o trabalho, atribuir responsabilidades e recursos, desenhar a estrutura), **dirigir** (liderar, motivar, comunicar e coordenar as pessoas na execução) e **controlar** (medir o desempenho, comparar com o planejado e corrigir desvios).
+
+**A ordem é didática; a relação é de ciclo e interdependência.** Cada função usa o produto da anterior e alimenta a seguinte:
+
+- o **controle** só existe se houver o que foi **planejado** para servir de padrão de comparação;
+- a **direção** conduz pessoas dentro da estrutura que a **organização** desenhou;
+- a **organização** distribui tarefas e recursos para cumprir o **plano**;
+- o que o **controle** revela volta ao **planejamento**, que é revisto: o processo é contínuo, não uma linha com começo e fim.
+
+**Consequência para itens:** dizer que as funções podem ser conduzidas separadamente, como etapas estanques, ou que o controle independe do planejamento, é errado. Também é errado o oposto absoluto, "as funções ocorrem sempre na sequência P, O, D, C, e só uma de cada vez": na prática, o gestor planeja, organiza, dirige e controla ao mesmo tempo, em níveis diferentes.
+
+**Exemplo na agência.** A coordenação de fiscalização planeja reduzir à metade o estoque de processos em um ano (planejar), redistribui os servidores por tipo de caso (organizar), orienta e acompanha as equipes (dirigir) e mede mensalmente o estoque (controlar). Quando o controle mostra que um tipo de caso demora o triplo do previsto, a meta e a distribuição são revistas: o controle realimentou o planejamento e a organização. **Contraexemplo:** um plano aprovado e arquivado, sem indicadores nem acompanhamento, não fecha o ciclo; há planejamento formal, mas não administração.
+
+<!-- pendente-fonte: funções administrativas (Fayol e a síntese PODC) conforme a doutrina de Administração Geral, sem citação literal. -->
+
+**Como a Cebraspe pode cobrar.** Agência Nacional de Mineração (ANM) 2024, caderno 038_ANM_001_01, item 54: o item tratava as funções administrativas como etapas que podem ser conduzidas separadamente, ignorando sua interdependência.
+
+## Administração por objetivos (APO): ênfase em resultados e eficácia
+
+**Administração por objetivos** (APO), difundida por Peter Drucker nos anos 1950, é o modelo em que **chefe e subordinado definem em conjunto objetivos e metas** para um período, o subordinado tem autonomia para escolher os meios, e o **desempenho é avaliado pelo resultado alcançado**, em revisões periódicas. Os elementos que decidem itens:
+
+1. **Foco nos fins (resultados), não nos meios (atividades).** A pergunta de avaliação é "o objetivo foi atingido?", não "a rotina foi cumprida?". Por isso a APO **privilegia a eficácia** (alcance de objetivos) em relação à **eficiência** (relação entre recursos e produtos). Privilegiar não é ignorar: os recursos continuam limitados e contam, mas o critério principal é o resultado.
+2. **Objetivos negociados e desdobrados:** os objetivos da organização se desdobram para unidades e pessoas; cada nível sabe como contribui para o nível de cima.
+3. **Autocontrole e revisão periódica:** a pessoa acompanha o próprio desempenho com os indicadores combinados, e há ciclos de revisão e replanejamento.
+
+**Contraste com conceitos vizinhos.** A gestão para resultados no setor público retoma a lógica da APO (metas, indicadores, responsabilização), em escala de políticas e organizações; ver [[3 - Materias/Administracao Geral/06 - planejamento integrado riscos integridade ppa e resultados|Planejamento organizacional integrado: estratégia, riscos, integridade, PPA e gestão para resultados]]. Os objetivos e resultados-chave (OKR) também partem de objetivos, mas usam ciclos curtos e metas ambiciosas que não precisam ser 100% atingidas. Críticas clássicas à APO: metas fáceis negociadas para garantir a avaliação, excesso de foco no curto prazo e no que é mensurável.
+
+<!-- pendente-fonte: administração por objetivos (Drucker) conforme a doutrina, sem citação literal. -->
+
+**Como a Cebraspe pode cobrar.** Justiça Eleitoral (concurso unificado) 2024, caderno 988_CPNUJE_001_01, item 56 (a administração por objetivos concentra-se nas finalidades e privilegia a eficácia em relação à eficiência).
+
+<!-- /concurso -->
+
 ## Como a banca cobra
 
 No recorte da Controladoria-Geral da União (CGU), use estas distinções para classificar decisões e instrumentos de planejamento:

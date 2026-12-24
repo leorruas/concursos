@@ -5,7 +5,7 @@ title: "LAI regulamentada: Decreto nº 7.724/2012 e Decreto nº 7.845/2012"
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 aliases:
   - "Decreto 7.724/2012"
   - "Decreto 7.845/2012"
@@ -60,6 +60,24 @@ O decreto repete e amplia as definições da LAI. As que a banca mais cobra:
 ### Transparência ativa no decreto (arts. 7º e 8º)
 
 O decreto detalha a seção específica que cada órgão mantém no sítio na internet: estrutura e competências, principais cargos e ocupantes, horários; programas e ações com metas e resultados; repasses; execução orçamentária e financeira detalhada; licitações, contratos e notas de empenho; **remuneração e subsídio individualizados** de ocupantes de cargo, posto, função e emprego, incluindo auxílios, jetons e outras vantagens (art. 7º, § 3º, VI); perguntas frequentes; contato da autoridade de monitoramento e do Serviço de Informações ao Cidadão (SIC). Os sítios devem ter, entre outros, **formulário de pedido**, ferramenta de pesquisa, relatórios em **formatos abertos e não proprietários**, **acesso automatizado por sistemas externos em formatos legíveis por máquina** e **acessibilidade para pessoas com deficiência** (art. 8º).
+
+### O que o direito de acesso compreende (LAI, art. 7º)
+
+Antes de saber **como** pedir, é preciso saber **o que** se pode obter. O art. 7º da Lei nº 12.527/2011 (Lei de Acesso à Informação, LAI) diz que o acesso compreende, **entre outros**, os direitos de obter: (I) **orientação** sobre como e onde conseguir a informação; (II) informação contida em registros ou documentos produzidos ou acumulados pelos órgãos, recolhidos ou não a arquivos públicos; (III) informação produzida ou custodiada por **pessoa física ou entidade privada** em razão de vínculo com o órgão, **mesmo que o vínculo já tenha cessado**; (IV) informação **primária, íntegra, autêntica e atualizada**; (V) informação sobre **atividades** exercidas pelos órgãos e entidades, **inclusive as relativas à sua política, organização e serviços**; (VI) informação pertinente à **administração do patrimônio público, utilização de recursos públicos, licitação e contratos administrativos**; (VII) informação sobre implementação, acompanhamento e **resultados** de programas, projetos e ações, com metas e indicadores, e sobre o **resultado de inspeções, auditorias, prestações e tomadas de contas** dos órgãos de controle interno e externo, inclusive de exercícios anteriores.
+
+**Como ler o rol:** "entre outros" indica rol **exemplificativo do conteúdo** do direito, não lista de exclusões. Por isso não há exceção para "política, organização e serviços": o inciso V os inclui expressamente ("inclusive"). E as informações sobre gastos, licitações e contratos (inciso VI) podem ser **pedidas por qualquer pessoa**, sem prejuízo de também constarem da transparência ativa (LAI, art. 8º, § 1º, IV; decreto, art. 7º, § 3º, IV e V); não são reservadas ao licitante interessado.
+
+**Limites que o próprio artigo traz:** não alcança projetos de pesquisa e desenvolvimento científico ou tecnológico cujo sigilo seja imprescindível à segurança da sociedade e do Estado (§ 1º); havendo parte sigilosa, assegura-se acesso à parte não sigilosa por certidão, extrato ou cópia com ocultação (§ 2º); documentos que fundamentam decisão ficam acessíveis com a edição do ato (§ 3º, o mesmo critério do documento preparatório do decreto, art. 20); negativa não fundamentada sujeita o responsável a medidas disciplinares (§ 4º).
+
+**Exemplo na ANPD:** um cidadão pede cópia do contrato de nuvem da agência e dos relatórios de fiscalização desse contrato. O pedido se apoia nos incisos VI e VII, independe de motivação e não depende de o cidadão ter participado da licitação.
+
+### Remuneração individualizada de servidores e o Tema 483 do STF
+
+O decreto manda divulgar, na transparência ativa, **remuneração e subsídio** de ocupantes de cargo, posto, graduação, função e emprego público, incluídos auxílios, ajudas de custo, jetons e outras vantagens, e proventos e pensões, **de maneira individualizada** (art. 7º, § 3º, VI). O Supremo Tribunal Federal (STF), no **Tema 483** de repercussão geral (Recurso Extraordinário com Agravo 652.777), considerou **legítima** a publicação, inclusive em sítio eletrônico da Administração, dos **nomes dos servidores** e do **valor dos vencimentos e vantagens pecuniárias**.
+
+<!-- pendente-fonte: o texto literal da tese do Tema 483 não pôde ser aberto nas páginas oficiais do STF nesta rodada; a regra de divulgação individualizada foi conferida no Decreto nº 7.724/2012, art. 7º, § 3º, VI. -->
+
+**Por que prevalece a publicidade:** a remuneração é paga com recursos públicos e interessa ao controle social; não é informação pessoal protegida pelo art. 31 da LAI no que se refere a nome, cargo e valor recebido. **O que continua protegido:** dados que não dizem respeito à remuneração paga pelo Estado e cuja exposição não serve ao controle, como número completo de documento pessoal, endereço residencial, dados bancários e descontos de natureza particular. **Armadilha:** tratar o contracheque do servidor como dado pessoal sigiloso em bloco; a solução é divulgar o que é público e ocultar o que é pessoal.
 
 ### O pedido de acesso (arts. 9º a 14)
 
@@ -237,6 +255,8 @@ Questões reais com gabarito definitivo conferido, do corpus de referência da p
 - **SIC.** CNJ 2024, 979_CNJ_CB2_01, item 23: a função do SIC começa antes do pedido (atender e orientar).
 - **Conceitos.** ANTT 2024, 951_ANTT_001_01, item 30, e Tribunal de Contas do Estado de Santa Catarina (TCE-SC) 2022, 660_TCESC_003_01, item 67 (integridade × primariedade); Instituto Nacional da Propriedade Industrial (INPI) 2024, 930_INPI_CC2_01, item 92 (documento em qualquer suporte).
 - **Ilícitos de militares.** MPSC 2023, 808_MPSC_PROMOTOR_002_01, item 108; SERPRO 2023, 846_SERPRO_23_CB1_01, item 47.
+- **Conteúdo do direito de acesso (LAI, art. 7º).** Agência Nacional de Mineração (ANM) 2025, 038_ANM_CG4_01, item 31, e CNMP 2023, 814_CNMP_002_01, item 60 (patrimônio, recursos, licitações e contratos, inciso VI); CAPES 2024, 947_CAPES_001_01, item 70 (exclusão inexistente de política, organização e serviços, inciso V).
+- **Remuneração nominal.** Ministério da Previdência Social (MPS) 2025, 049_MPS_CG1_01, item 33: divulgação de nomes e vencimentos de servidores em sítio oficial.
 
 **Mecanismos de erro recorrentes:** trocar graus (secreto × reservado) nas competências da CMRI; contar o prazo da classificação em vez da produção; tratar a CGU como última instância; exigir motivos do pedido; negar documento inteiro quando cabe acesso parcial ou ocultação; confundir integridade com primariedade; inventar categoria "confidencial"; pôr a marcação no envelope externo.
 
@@ -268,7 +288,7 @@ Questões reais com gabarito definitivo conferido, do corpus de referência da p
 
 ## Fontes
 
-- [Lei nº 12.527/2011 (LAI)](https://planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm): arts. 10, § 3º; 15; 16; 23; 24; 27; 28; 31; 35; 37.
+- [Lei nº 12.527/2011 (LAI)](https://planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm): arts. 7º; 8º, § 1º; 10, § 3º; 15; 16; 23; 24; 27; 28; 31; 35; 37.
 - [Decreto nº 7.724/2012, texto compilado](https://planalto.gov.br/ccivil_03/_Ato2011-2014/2012/Decreto/D7724.htm): arts. 1º a 68, nas redações vigentes (inclusive Decretos nº 11.489/2023 e nº 11.527/2023), conferidos no texto oficial baixado em 23/12/2026.
 - [Decreto nº 7.845/2012, texto compilado](https://planalto.gov.br/ccivil_03/_Ato2011-2014/2012/Decreto/D7845.htm): arts. 1º a 3º, 7º a 13, 18 a 40, 48, 50 e 51.
 - [Lei nº 13.709/2018 (LGPD)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm): art. 55-J, II.

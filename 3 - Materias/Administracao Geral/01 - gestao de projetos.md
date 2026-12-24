@@ -5,7 +5,7 @@ title: "Gestão de projetos"
 type: "conceito"
 status: "ativo"
 created: 2026-09-10
-updated: 2026-09-10
+updated: 2026-12-24
 ---
 
 # Gestão de projetos
@@ -185,6 +185,176 @@ A edição organiza a prática em **sete domínios de desempenho**:
 > [!IMPORTANT]
 > **Dez áreas de conhecimento ≠ sete domínios.** As duas estruturas pertencem a arquiteturas diferentes do PMBOK e são excelentes materiais para distratores por transposição conceitual.
 
+<!-- concurso:anpd-2026 -->
+## PMBOK 7ª edição: princípios, domínios de desempenho, entregas e artefatos
+
+Muitos itens reais usados na preparação para a Agência Nacional de Proteção de Dados (ANPD) dizem no próprio comando que devem ser julgados **"segundo o PMBOK 7ª edição"** (Guia do Conhecimento em Gerenciamento de Projetos, do Project Management Institute, PMI). A 8ª edição, de novembro de 2025, **mantém a base de princípios e domínios de desempenho criada na 7ª**, mas troca as listas. Por isso a regra de leitura é: **o comando escolhe a edição, e a resposta segue a taxonomia daquela edição**. Se o comando não cita edição, julgue pelo conceito estável (o que é princípio, o que é domínio, o que é entrega) e desconfie de listas fechadas.
+
+### O que muda entre a 7ª e a 8ª edição
+
+| Elemento | 7ª edição (2021) | 8ª edição (2025) |
+| --- | --- | --- |
+| **Princípios** | Enunciados de comportamento, não processos. A lista que a doutrina e os itens atribuem à 7ª inclui: ser um administrador diligente e respeitoso (*stewardship*), criar ambiente colaborativo de equipe, engajar as partes interessadas, focar no valor, pensamento sistêmico, liderança, ajuste (*tailoring*), qualidade nos processos e nas entregas, navegar na complexidade, otimizar as respostas a riscos, adaptabilidade e resiliência, e possibilitar a mudança | Seis princípios centrais: visão holística, foco em valor, qualidade incorporada, liderança responsável, sustentabilidade integrada e equipes capacitadas |
+| **Domínios de desempenho** | Partes interessadas; equipe; abordagem de desenvolvimento e ciclo de vida; planejamento; trabalho do projeto; entrega; medição; incerteza | Sete domínios: governança, escopo, cronograma, finanças, partes interessadas, recursos e riscos |
+| **Processos** | Não prescreve processos; remete a métodos e artefatos | Reintroduz orientação de processos, de forma não prescritiva |
+
+<!-- pendente-fonte: a página oficial do PMI (pmi.org/standards/pmbok, consultada em 24/12/2026) confirma os seis princípios e os sete domínios da 8ª edição e diz que ela mantém a base da 7ª, mas não traz as listas nem a contagem da 7ª edição; os nomes da 7ª acima seguem a doutrina e os itens reais, sem conferência no texto do guia, que não está na pasta de fontes. -->
+
+**Domínio de desempenho** é um grupo de atividades relacionadas, críticas para a entrega eficaz dos resultados do projeto. Três consequências decidem itens:
+
+1. Domínios são **áreas de foco que interagem ao mesmo tempo**, não fases nem etapas sequenciais. O domínio de incerteza atua do início ao fim, junto com o de entrega.
+2. Domínio **não é área de conhecimento**. "Cronograma" é área de conhecimento na linguagem clássica e domínio na 8ª edição; na 7ª, cronograma aparece dentro do domínio de planejamento. Item que transporta uma lista para outra edição está errado.
+3. Domínio não é processo: a 7ª edição não diz "faça A, depois B"; diz o que precisa estar presente para o projeto ter bom desempenho naquela área.
+
+### Entrega × resultado; método × artefato
+
+| Par | Primeiro termo | Segundo termo | Teste |
+| --- | --- | --- | --- |
+| **Entrega (produto) × resultado** | **Entrega** é o produto, serviço ou capacidade que o projeto produz (o sistema de petições instalado) | **Resultado** (*outcome*) é o efeito ou benefício que a entrega gera (o tempo de resposta ao titular caiu à metade) | O valor está no resultado. Item que atribui ao produto o foco em benefícios e valor troca os termos |
+| **Método × artefato** | **Método** é o meio para obter um resultado ou uma saída: técnica, prática (estimativa de três pontos, retrospectiva, entrevista) | **Artefato** é modelo, documento, saída ou entrega do projeto (termo de abertura, registro de riscos, plano, quadro de tarefas) | Pergunte "isto se faz ou isto se produz?". Chamar de método "qualquer modelo, documento ou saída" é descrever artefato |
+
+**Cadência de entregas.** Na 7ª edição, a entrega pode ser **única** (no fim do projeto), **múltipla** (em marcos) ou **periódica e contínua**, em pequenos incrementos, conforme a abordagem (preditiva, incremental, adaptativa). Não há cadência obrigatória: dizer que todo projeto entrega só no encerramento é errado.
+
+**Revisão de processos × controle de qualidade do produto.** A revisão de processos verifica se a equipe segue os processos combinados e se eles são eficazes, e gera melhorias e lições aprendidas para o restante do projeto. Localizar defeitos nas entregas à medida que saem é controle de qualidade do produto. Reduzir a revisão de processos a "rastrear erros das entregas" confunde garantia do processo com inspeção do produto.
+
+### Equipe do projeto, equipe de gerenciamento e equipes de alto desempenho
+
+- **Equipe do projeto:** todas as pessoas que **executam** o trabalho do projeto para atingir seus objetivos.
+- **Equipe de gerenciamento do projeto:** o subconjunto que **planeja, coordena e controla** (gerente e quem o apoia diretamente em atividades de gerenciamento). Em projeto pequeno, as pessoas podem acumular os dois papéis, mas os conceitos continuam distintos: quem executa o trabalho é a equipe do projeto.
+- **Patrocinador:** fornece recursos e apoio, defende o projeto na organização e decide o que excede a autoridade do gerente. **Gerente do projeto:** pessoa designada para liderar a equipe responsável por alcançar os objetivos.
+
+**Equipes de alto desempenho** (domínio de equipe da 7ª edição) têm, entre outros fatores, comunicação aberta, entendimento compartilhado, **propriedade compartilhada** (a equipe inteira se sente dona do resultado, e não só o gerente), confiança, colaboração, adaptabilidade, resiliência, empoderamento e reconhecimento. Contraexemplo: equipe em que só o gerente responde pelo resultado e os demais "cumprem tarefas" não tem propriedade compartilhada, ainda que seja disciplinada. <!-- pendente-fonte: fatores de equipes de alto desempenho conforme a doutrina sobre o PMBOK 7, sem citação literal do guia. -->
+
+**Como a Cebraspe pode cobrar.** Tribunal de Contas do Estado do Acre (TCE-AC) 2024, caderno 993_TCE_AC_008_01: item 51 (definição de artefato apresentada como se fosse de método), item 58 (definição de domínio de desempenho) e item 63 (execução do trabalho atribuída à equipe de gerenciamento); Polícia Civil do Distrito Federal (PCDF) 2024, 021_PCDF_001_01, itens 79 (cadência de entregas, inclusive contínua) e 83 (domínios de desempenho da 7ª edição); Fundação de Previdência Complementar do Servidor Público Federal do Poder Executivo (FUNPRESP-EXE) 2025, 040_FUNPRESPEXE_009_01, itens 57 (propriedade compartilhada), 58 (produto descrito com o traço do resultado) e 59 (revisão de processos reduzida a rastrear erros das entregas).
+
+## Estruturas organizacionais, ambiente e escritório de projetos
+
+O projeto não acontece no vácuo: a **estrutura da organização** define quanta autoridade o gerente do projeto tem sobre pessoas e orçamento.
+
+| Estrutura | Quem manda nas pessoas | Autoridade do gerente do projeto | Vantagem | Custo típico |
+| --- | --- | --- | --- | --- |
+| **Funcional** | Gerente da área (departamento) | Baixa ou nenhuma; o projeto é coordenado dentro da área | Especialização técnica | Coordenação difícil entre áreas |
+| **Matricial fraca** | Gerente funcional, com coordenador de projeto | Baixa | Pouca mudança na estrutura | O "gerente" é quase um facilitador |
+| **Matricial balanceada** | Os dois, em equilíbrio | Moderada | Equilíbrio entre especialização e coordenação | Conflitos de prioridade |
+| **Matricial forte** | Os dois, com peso maior para o projeto | Moderada a alta | Coordenação horizontal forte | Dupla subordinação |
+| **Projetizada** | Gerente do projeto | Alta, quase total | Foco e rapidez | Duplicação de recursos; "o que fazer com a equipe depois?" |
+
+Na **estrutura matricial**, a pessoa responde ao gerente funcional e ao gerente do projeto ao mesmo tempo. Ela combina áreas funcionais e projetos e é útil quando o trabalho é complexo e exige especialistas de várias áreas; o preço é a **dupla subordinação**, que não elimina conflitos de autoridade, apenas os torna explícitos. <!-- pendente-fonte: tipologia de estruturas conforme a doutrina e o PMBOK 6, sem citação literal. -->
+
+**Fatores ambientais da empresa e ativos de processos organizacionais.** Na linguagem clássica do guia, **fatores ambientais da empresa** são condições fora do controle da equipe que influenciam o projeto (cultura, estrutura, sistemas de informação, normas, mercado); **ativos de processos organizacionais** são planos, processos, políticas, modelos e bases de conhecimento da organização (lições aprendidas de projetos anteriores, modelos de cronograma). A **maturidade em gerenciamento de projetos** (o quanto a organização tem processos definidos, medidos e melhorados) também condiciona os resultados. Consequência: a execução de um mesmo projeto muda conforme ambiente, estrutura e maturidade; a metodologia, sozinha, não determina o resultado.
+
+**Tipos de escritório de projetos.** A classificação clássica (PMBOK 6) distingue o escritório de projetos (*project management office*, PMO) **de suporte** (consultivo: fornece modelos, treinamento e lições aprendidas; baixo controle), **de controle** (exige conformidade a metodologia, modelos e governança; controle moderado) e **diretivo** (assume o gerenciamento direto dos projetos; alto controle). Pode existir em nível de projeto, de departamento ou da organização inteira (escritório corporativo). Qual modelo convém depende do contexto; a banca já julgou errado item que recomendava, sem mais, um escritório em nível empresarial para organização com muitos departamentos e projetos estratégicos, e esse tipo de item exige conferir o referencial exato que o comando adota. <!-- pendente-fonte: tipos de PMO conforme o PMBOK 6, sem citação literal; a razão do gabarito do item 56 do caderno 993_TCE_AC_008_01 não foi conferida no texto do PMBOK 7. -->
+
+**Como a Cebraspe pode cobrar.** Justiça Eleitoral (concurso unificado) 2024, caderno 988_CPNUJE_019_01, item 53 (estrutura matricial em contexto de alta complexidade); Agência Nacional de Mineração (ANM) 2024, 038_ANM_001_01, item 107 (ambiente, estrutura e maturidade influenciam a execução).
+
+## Ciclo de vida: custo, risco e influência ao longo do projeto
+
+Três curvas do ciclo de vida genérico decidem itens, e a armadilha é trocar uma pela outra:
+
+| O que se mede | Início | Meio (execução) | Fim | Por quê |
+| --- | --- | --- | --- | --- |
+| **Custo e pessoal** | Baixos | **Máximos** | Caem rapidamente | A execução concentra o trabalho e as aquisições |
+| **Risco e incerteza** | **Máximos** | Diminuem | Mínimos | Decisões tomadas e entregas aceitas reduzem o desconhecido |
+| **Influência das partes interessadas** (capacidade de mudar o projeto sem custo alto) | **Máxima** | Diminui | Mínima | Quanto mais avançado, mais caro mudar |
+| **Custo de mudanças e de correção de erros** | Baixo | Cresce | **Máximo** | Mudar o que já foi construído exige refazer |
+
+**Fases podem se sobrepor.** As fases do ciclo de vida podem ser **sequenciais** (uma começa quando a anterior termina) ou **sobrepostas** (uma começa antes de a anterior terminar, como na compressão de cronograma por paralelismo, o *fast tracking*), e abordagens iterativas repetem fases. Exigir que as fases sejam sempre controladas para nunca se sobreporem é absoluto indevido. Contraexemplo: começar a construir a base de dados do sistema de petições enquanto a interface ainda está em desenho é sobreposição legítima, com risco aceito.
+
+**Como a Cebraspe pode cobrar.** TCE-AC 2024, caderno 993_TCE_AC_009_01, itens 85 (fases proibidas de se sobrepor), 87 (curva de custo e recursos) e 90 (risco descrito como baixo no início e crescente); Conselho Nacional do Ministério Público (CNMP) 2023, 814_CNMP_007_01, item 59 (comportamento da incerteza ao longo das fases).
+
+## Grupos de processos: o que acontece em cada um
+
+A linguagem clássica (PMBOK 6 e anteriores) organiza o gerenciamento em cinco grupos de processos. Itens sem edição no comando costumam usar essa linguagem. Saber **onde** fica cada processo típico decide o item:
+
+| Grupo | Processos e documentos típicos | Erro que a banca usa |
+| --- | --- | --- |
+| **Iniciação** | Desenvolver o **termo de abertura** (alto nível); identificar as partes interessadas | Elaborar na iniciação o **plano detalhado**, com cronograma e orçamento completos |
+| **Planejamento** | Desenvolver o **plano de gerenciamento do projeto** e os planos auxiliares (do escopo, do cronograma, dos custos, dos recursos); coletar requisitos; criar a estrutura analítica do projeto (EAP); planejar o gerenciamento dos recursos (papéis, responsabilidades, organograma) | Tratar planejamento como etapa única, feita só no início |
+| **Execução** | Orientar e gerenciar o trabalho; **adquirir (mobilizar) os recursos e a equipe**; desenvolver e gerenciar a equipe; conduzir aquisições | Confundir planejar os papéis com mobilizar as pessoas |
+| **Monitoramento e controle** | **Validar o escopo** (aceite formal das entregas pelo cliente, com inspeção e tomada de decisão, como votação); **controlar o escopo** (gerenciar mudanças na linha de base); controlar cronograma, custos e qualidade | Situar o controle do escopo no encerramento |
+| **Encerramento** | Encerrar o projeto ou a fase: formalizar a conclusão, transferir o produto, arquivar documentos e registrar as lições aprendidas finais | Achar que só no encerramento se registram lições aprendidas |
+
+Duas distinções:
+
+- **Validar o escopo × controlar a qualidade.** Validar é obter o **aceite** formal das entregas pelo cliente ou patrocinador; controlar a qualidade verifica se a entrega está **correta** frente aos requisitos técnicos, normalmente antes da validação. O registro de lições aprendidas é documento atualizado ao longo do projeto, não ferramenta ou técnica de validar o escopo.
+- **Controlar o escopo acontece durante todo o projeto**, sempre que há pedido de mudança; o plano de gerenciamento do escopo orienta esse controle, que pertence ao monitoramento e controle, não ao encerramento.
+
+<!-- pendente-fonte: processos, entradas, ferramentas e saídas conforme a doutrina sobre o PMBOK 6, sem citação literal; o guia não está na pasta de fontes. -->
+
+**Como a Cebraspe pode cobrar.** TCE-AC 2024, caderno 993_TCE_AC_009_01, itens 86 (plano detalhado na iniciação), 88 (controle do escopo situado no encerramento) e 92 (lições aprendidas listadas como técnica de validar o escopo).
+
+## Gerenciamento da integração
+
+**Gerenciamento da integração** é a área que **coordena todas as outras**: identifica, combina e unifica os processos e as decisões do projeto para que funcionem como um todo. Na linguagem clássica, inclui desenvolver o termo de abertura e o plano de gerenciamento do projeto, orientar o trabalho, gerenciar o conhecimento, monitorar o trabalho, fazer o **controle integrado de mudanças** e encerrar o projeto ou a fase. Na 7ª edição, a mesma ideia aparece no pensamento sistêmico e na interação entre os domínios.
+
+**Por que existe:** decisões numa área repercutem nas outras. Cortar 20% do orçamento (custo) obriga a reduzir escopo, aceitar mais risco ou baixar a qualidade; antecipar o prazo exige mais recursos ou mais risco. Quem otimiza uma restrição isoladamente piora o projeto. Por isso o **controle integrado de mudanças** analisa cada pedido de mudança pelo impacto em escopo, prazo, custo, qualidade e risco antes de aprovar.
+
+**Exemplo e contraexemplo.** A agência aprova, no comitê de mudanças, incluir atendimento por telefone no sistema de petições só depois de ver o efeito no cronograma, no custo e nos riscos: integração. A equipe de compras troca o fornecedor por um mais barato sem consultar quem responde pela qualidade e pelos riscos: falta de integração, que compromete o sucesso mesmo com "economia". <!-- pendente-fonte: processos da área de integração conforme a doutrina sobre o PMBOK 6, sem citação literal. -->
+
+**Como a Cebraspe pode cobrar.** ANM 2024, caderno 038_ANM_023_01, item 95 (falta de integração entre riscos, qualidade e custos compromete o sucesso do projeto).
+
+## Ferramentas de cronograma, custo e responsabilidade
+
+| Ferramenta | O que mostra | O que não é |
+| --- | --- | --- |
+| **Gráfico de Gantt** | Atividades em barras sobre um eixo de tempo: início, duração, término; pode marcar dependências e marcos | Não é diagrama de rede, cujo foco é a lógica das dependências e o caminho crítico |
+| **PERT** (*Program Evaluation and Review Technique*) | Estimativa de **três pontos** que incorpora incerteza: otimista (O), mais provável (M) e pessimista (P); na distribuição beta, duração esperada = (O + 4M + P) ÷ 6 | Não é estimativa de ponto único |
+| **Gráfico de burndown** | O **trabalho que falta** ao longo do tempo da iteração ou do projeto; pela inclinação da linha, projeta-se **quando** o trabalho termina | Não é burnup, que mostra o trabalho **concluído** |
+| **Matriz RACI** | Para cada atividade, quem **executa** (*Responsible*), quem **responde** pelo resultado (*Accountable*, em regra uma só pessoa), quem é **consultado** (*Consulted*) e quem é **informado** (*Informed*) | Não avalia nem acompanha riscos; isso é da matriz de probabilidade e impacto e do registro de riscos |
+
+**Gerenciamento do valor agregado** (em inglês, *earned value management*, EVM) integra escopo, prazo e custo para medir o **desempenho de custo e de cronograma**. Três valores de base:
+
+- **Valor planejado (VP):** orçamento do trabalho que **deveria** estar pronto até a data.
+- **Valor agregado (VA):** orçamento do trabalho que **está** pronto.
+- **Custo real (CR):** quanto **se gastou** para fazer o que está pronto.
+
+| Indicador | Fórmula | Leitura |
+| --- | --- | --- |
+| Variação de custo (VC) | VA − CR | Negativa: gastou-se mais do que o trabalho feito vale |
+| Variação de prazo (VPr) | VA − VP | Negativa: fez-se menos do que o planejado até a data |
+| Índice de desempenho de custo (IDC) | VA ÷ CR | Menor que 1: acima do orçamento |
+| Índice de desempenho de prazo (IDP) | VA ÷ VP | Menor que 1: atrasado |
+
+Exemplo: VP = 100, VA = 80, CR = 90. VC = −10 e IDC ≈ 0,89 (acima do custo); VPr = −20 e IDP = 0,8 (atrasado). O EVM não mede demanda de pessoal nem satisfação do cliente: demanda de pessoal é tema de planejamento de recursos. <!-- pendente-fonte: siglas em português conforme a tradução usual do PMBOK; fórmulas de valor agregado e de PERT conforme a doutrina, sem citação literal. -->
+
+**Como a Cebraspe pode cobrar.** TCE-AC 2024, caderno 993_TCE_AC_008_01, itens 107 (RACI apresentada como ferramenta de riscos), 108 (três estimativas do PERT), 109 (valor agregado descrito como medida de demanda de pessoal) e 110 (Gantt); TCE-AC 2024, 993_TCE_AC_009_01, item 53 (burndown e projeção do término).
+
+## Scrum (Guia do Scrum 2020)
+
+O **Scrum** é um *framework* leve para gerar valor por soluções adaptativas a problemas complexos. Não é o PMBOK nem um processo completo: define **três responsabilidades**, **cinco eventos** e **três artefatos**, cada artefato com um **compromisso**. Texto conferido na versão em português do Guia do Scrum de novembro de 2020.
+
+**Responsabilidades (quem responde por quê):**
+
+| Responsabilidade | Responde por | O que **não** é dela |
+| --- | --- | --- |
+| **Developers** | Criar o plano da Sprint (o Sprint Backlog), garantir qualidade aderindo à **Definição de Pronto**, adaptar o plano diariamente rumo à Meta da Sprint. Só eles decidem **como** transformar itens do Product Backlog em Incremento | Definir a ordem do Product Backlog |
+| **Product Owner** | Maximizar o valor do produto e **gerenciar o Product Backlog**: desenvolver e comunicar a **Meta do Produto**, criar e comunicar os itens, ordená-los e mantê-los transparentes. Pode delegar essas tarefas, mas **continua responsável**. É uma pessoa, não um comitê | Dizer aos Developers como fazer o trabalho |
+| **Scrum Master** | A eficácia do Scrum Team e a compreensão do Scrum na equipe e na organização; **líder que serve**: ensina, facilita e promove a **remoção de impedimentos** ao progresso | Distribuir tarefas como chefe; gerenciar o Product Backlog |
+
+**Eventos** (limites máximos para Sprint de um mês; Sprints mais curtas usam eventos mais curtos):
+
+| Evento | Para quê | Limite |
+| --- | --- | --- |
+| **Sprint** | Contêiner dos demais eventos; só o Product Owner pode cancelá-la | Até um mês |
+| **Sprint Planning** | Responde três perguntas: **por que** a Sprint é valiosa (o Scrum Team define a **Meta da Sprint**), **o que** pode ser feito (itens selecionados) e **como** será feito (os Developers planejam e podem decompor itens) | 8 horas |
+| **Daily Scrum** | Inspecionar o progresso rumo à Meta da Sprint e adaptar o Sprint Backlog | 15 minutos |
+| **Sprint Review** | Inspecionar o resultado da Sprint com as partes interessadas e definir adaptações; **o Product Backlog pode ser ajustado** para novas oportunidades | 4 horas |
+| **Sprint Retrospective** | Planejar formas de aumentar qualidade e eficácia (pessoas, interações, processos, ferramentas, Definição de Pronto) | 3 horas |
+
+**Artefatos e compromissos:**
+
+| Artefato | Composição | Compromisso | De quem |
+| --- | --- | --- | --- |
+| **Product Backlog** | Lista ordenada e emergente do que é necessário para melhorar o produto | **Meta do Produto** | Product Owner |
+| **Sprint Backlog** | Meta da Sprint (**por quê**) + itens selecionados (**o quê**) + plano de ação para entregar o Incremento (**como**) | **Meta da Sprint** | Developers |
+| **Incremento** | Passo concreto rumo à Meta do Produto, utilizável e somado aos anteriores | **Definição de Pronto** (trabalho que não a atende não é Incremento) | Scrum Team |
+
+**Pares que a banca troca:** Review (produto e backlog, com partes interessadas) × Retrospectiva (processo do time); Product Backlog (do Product Owner) × Sprint Backlog (dos Developers); Meta do Produto × Meta da Sprint; Scrum Master (facilita e remove impedimentos) × gerente de projeto tradicional.
+
+**Como a Cebraspe pode cobrar.** Tribunal de Contas da União (TCU) 2026, caderno 142_TCUAUFC_CB1_01, item 57 (Scrum Master como líder que serve e remove impedimentos); TCE-AC 2024, caderno 993_TCE_AC_009_01, itens 51 (o que se define na Sprint Planning), 52 (responsabilidade pelo Product Backlog e pela Meta do Produto atribuída a outro papel), 108 (composição do Sprint Backlog), 109 (os Developers planejam como atender à Definição de Pronto) e 110 (ajuste do Product Backlog na Sprint Review).
+
+<!-- /concurso -->
+
 ## Como a banca cobra
 
 FGV e Cebraspe podem explorar:
@@ -262,5 +432,9 @@ Questões reais com gabarito definitivo (status conferido ou validado), do corpu
 <!-- concurso:anpd-2026 -->
 - [Decreto nº 9.203/2017](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Decreto/D9203.htm): art. 4º, VII.
 - [Constituição Federal de 1988](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm): art. 165, § 15.
+- [Guia do Scrum 2020, versão em português do Brasil](https://ScrumGuides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf): responsabilidades, eventos, artefatos e compromissos.
+- [PMI, página oficial do PMBOK Guide](https://www.pmi.org/standards/pmbok), consultada em 24/12/2026: seis princípios e sete domínios da 8ª edição e manutenção da base da 7ª.
+- PMBOK 6 e 7 (estruturas organizacionais, tipos de escritório de projetos, grupos de processos, valor agregado, PERT, equipes de alto desempenho): doutrina, sem citação literal.
+
 - Questões reais: corpus de referência da preparação ANPD 2026, gabarito definitivo (status conferido ou validado).
 <!-- /concurso -->

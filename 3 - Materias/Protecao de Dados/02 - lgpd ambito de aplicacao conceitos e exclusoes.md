@@ -5,7 +5,7 @@ title: "LGPD: âmbito de aplicação, conceitos do art. 5º e hipóteses de não
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # LGPD: âmbito de aplicação, conceitos do art. 5º e hipóteses de não aplicação
@@ -52,6 +52,20 @@ O art. 5º tem dezenove incisos. Aprenda cada conceito com o **critério que dec
 - **Titular** (inciso V): "pessoa natural a quem se referem os dados pessoais que são objeto de tratamento". Nunca é pessoa jurídica.
 
 **Exemplo:** a lista de matrículas de servidores sem nomes ainda contém dados pessoais, porque o órgão consegue associar cada matrícula à pessoa. **Contraexemplo:** o número de servidores por cargo, sem nenhuma informação que permita individualizar alguém, é dado agregado, não dado pessoal.
+
+#### Pessoa falecida: o que está escrito e o que a banca julgou
+
+A LGPD **não tem regra expressa** sobre dados de pessoas falecidas. O que decide os itens é o conceito: dado pessoal é informação relacionada a **pessoa natural** identificada ou identificável (art. 5º, I), e titular é a **pessoa natural** a quem os dados se referem (art. 5º, V). Daí duas leituras que a banca exige separar:
+
+| Pergunta | Resposta segura |
+| --- | --- |
+| A LGPD proíbe ou disciplina expressamente o tratamento de dados de falecidos? | **Não.** Afirmar que a lei tem regra própria sobre falecidos é inventar texto |
+| A quem a proteção da LGPD se dirige? | À **pessoa natural**, titular de direitos; em prova de arquivologia sobre documentos de pessoas falecidas, o gabarito definitivo da Cebraspe seguiu a leitura de que a proteção da lei se dirige à pessoa natural **viva** |
+| As informações de um morto ficam desprotegidas? | **Não necessariamente.** Outras normas protegem: no acesso à informação, as informações pessoais relativas à intimidade, vida privada, honra e imagem têm acesso restrito por até cem anos, e, se o titular estiver **morto ou ausente**, os direitos correspondentes cabem ao cônjuge ou companheiro, aos descendentes ou ascendentes (Decreto nº 7.724/2012, art. 55 e parágrafo único) |
+
+**Atenção ao cruzamento:** dados de um falecido podem continuar a ser **dados pessoais de pessoas vivas** quando revelam algo sobre elas (a causa genética da morte revela risco de saúde dos filhos; o endereço do falecido é o da viúva). Nesse caso, a LGPD protege os vivos identificáveis. Trate a leitura da banca como entendimento aplicado ao item, não como regra escrita.
+
+**Como a Cebraspe pode cobrar.** Justiça Eleitoral (concurso unificado) 2024, caderno 988_CPNUJE_004_01, item 57 (proteção da LGPD ligada à pessoa natural identificada ou identificável, em contexto de documentos de arquivo).
 
 ### Tratamento e banco de dados
 
@@ -193,3 +207,4 @@ Itens reais da Cebraspe, conferidos com o gabarito definitivo no corpus da prepa
 - [Lei nº 13.709/2018 (LGPD), texto compilado](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm): arts. 1º a 5º.
 - [Lei nº 15.352/2026](https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2026/Lei/L15352.htm): nova redação do art. 5º, VIII e XIX, e do Capítulo IX da LGPD.
 - [Resolução CD/ANPD nº 19/2024](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024): Anexo I, arts. 6º a 8º.
+- [Decreto nº 7.724/2012](https://planalto.gov.br/ccivil_03/_Ato2011-2014/2012/Decreto/D7724.htm): art. 55 e parágrafo único (informações pessoais de titular morto ou ausente).

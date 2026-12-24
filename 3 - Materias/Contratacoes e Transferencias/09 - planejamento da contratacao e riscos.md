@@ -31,6 +31,40 @@ Um processo pode conter ETP, TR e orçamento formalmente assinados e, ainda assi
 
 **Restrição legítima × direcionamento:** certos requisitos técnicos podem ser indispensáveis; seu impacto na concorrência deve ser avaliado à luz do objeto e da justificativa. A existência de poucos licitantes não demonstra, isoladamente, fraude. **Fracionamento indevido** exige examinar planejamento, objetos, contexto e regime: compras em processos distintos não são automaticamente ilícitas apenas por serem múltiplas.
 
+<!-- concurso:anpd-2026 -->
+## Pesquisa de preços: parâmetros, prazos e cálculo do preço estimado
+
+A linha "Pesquisa de preços" da tabela acima pergunta se as fontes são comparáveis, rastreáveis e atuais. A Lei nº 14.133/2021 e o regulamento federal transformam essa pergunta em regras objetivas, que a banca cobra com números.
+
+### Parâmetros e prazos (Lei nº 14.133/2021, art. 23, § 1º)
+
+Para **bens e serviços em geral**, o valor estimado é definido com base no **melhor preço aferido**, usando, de forma combinada ou não, os parâmetros:
+
+| Parâmetro | Condição temporal ou de qualidade |
+| --- | --- |
+| I - composição de custos unitários **menores ou iguais à mediana** do item no painel de preços ou no banco de preços em saúde do Portal Nacional de Contratações Públicas (PNCP) | Mediana como teto |
+| II - **contratações similares** da Administração, em execução ou concluídas | No período de **1 ano** anterior à data da pesquisa, com índice de atualização |
+| III - pesquisa publicada em mídia especializada, tabela de referência aprovada pelo Executivo federal, sítios especializados ou de domínio amplo | Com **data e hora de acesso** |
+| IV - **pesquisa direta** com no mínimo **3 fornecedores**, por solicitação formal e justificativa da escolha | Orçamentos com no máximo **6 meses** de antecedência da divulgação do edital |
+| V - base nacional de notas fiscais eletrônicas | Na forma de regulamento |
+
+**Armadilha de prazos:** 1 ano é o limite das **contratações similares**; 6 meses é o limite dos **orçamentos de fornecedores**. Um item que admite contratações similares de até 18 meses mistura os prazos. Na **Instrução Normativa (IN) da Secretaria de Gestão do Ministério da Economia (SEGES/ME) nº 65/2021**, que regulamenta a pesquisa de preços no Executivo federal, os mesmos parâmetros aparecem no art. 5º, e os dos incisos I e II têm **prioridade**; se não forem usados, a justificativa consta dos autos (art. 5º, § 1º).
+
+### Cálculo do preço estimado e análise crítica (IN SEGES/ME nº 65/2021, art. 6º)
+
+**Como se calcula (caput):** o preço estimado é obtido pela **média**, pela **mediana** ou pelo **menor dos valores** obtidos na pesquisa, desde que o cálculo incida sobre **conjunto de três ou mais preços**. **Não** se usa o maior valor: a lei exige o **melhor preço aferido** (art. 23, § 1º), e adotar o maior valor puxa a estimativa para o sobrepreço. **Excepcionalmente**, admite-se preço com base em menos de três preços, com justificativa do gestor e aprovação da autoridade competente (§ 5º).
+
+**O que se descarta e como:** valores **inexequíveis, inconsistentes ou excessivamente elevados** são **desconsiderados**, com base em **critérios fundamentados e descritos no processo** (§ 3º); os preços coletados devem ser **analisados de forma crítica**, sobretudo quando houver grande variação entre eles (§ 4º); a justificativa da metodologia, inclusive do descarte, integra a pesquisa (art. 3º, VI).
+
+**Por que justificar o descarte:** sem registro, não há como o controle verificar se a exclusão serviu para inflar ou reduzir a estimativa. Valor evidentemente destoante não é "simplesmente ignorado": é excluído com motivo escrito.
+
+**Exemplo na Agência Nacional de Proteção de Dados (ANPD):** quatro cotações de licença de software: R$ 90, R$ 100, R$ 110 e R$ 400. A equipe registra que R$ 400 é excessivamente elevado (fornecedor cotou versão corporativa diferente), descarta-o com essa motivação e calcula a mediana dos três restantes (R$ 100). **Contraexemplo:** adotar R$ 400 "por prudência" contraria a regra do melhor preço.
+
+**Como a Cebraspe pode cobrar:** Polícia Civil do Distrito Federal (PCDF) 2024, caderno 021_PCDF_001_01, item 110 (maior valor como preço estimado); Tribunal Regional do Trabalho da 10ª Região (TRT-10) 2024, 050_TRT10_014_01, itens 101 (prazo das contratações similares) e 103 (justificativa do descarte de valores destoantes).
+
+**Fontes do bloco:** [Lei nº 14.133/2021](https://planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14133.htm), art. 23, § 1º; [IN SEGES/ME nº 65/2021](https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/instrucoes-normativas/instrucao-normativa-seges-me-no-65-de-7-de-julho-de-2021), arts. 3º, VI, 5º e 6º.
+<!-- /concurso -->
+
 ## Caso comentado: equipamentos de saúde
 
 Uma secretaria pretende comprar 100 equipamentos. O ETP calcula necessidade de 60 unidades, mas o TR exige 100, apresenta característica de fabricante específico sem justificativa técnica e utiliza preço de catálogo sem considerar descontos usuais. A auditoria precisa investigar **três hipóteses separadas**: quantidade excessiva, especificação restritiva e possível sobrepreço. Nenhuma dessas suspeitas prova por si só conluio ou dolo de um agente.

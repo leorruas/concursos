@@ -5,7 +5,7 @@ title: "Responsabilidade dos provedores por conteúdo de terceiros: art. 19, STF
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Responsabilidade dos provedores por conteúdo de terceiros: art. 19, Supremo Tribunal Federal (STF) e Decreto nº 12.975/2026
@@ -18,6 +18,21 @@ Um usuário publica numa rede social um vídeo que incita ataques a uma escola; 
 
 - **Provedor de conexão** habilita o terminal a enviar e receber pacotes (a operadora de banda larga). **Não é responsabilizado civilmente** por danos de conteúdo gerado por terceiros (Marco Civil, art. 18). É uma regra **sem exceção** no texto da lei.
 - **Provedor de aplicações** oferece funcionalidades acessíveis por terminal conectado (rede social, buscador, plataforma de vídeos). É sobre ele que recai o regime do art. 19 e do decreto.
+
+### Guarda de registros: o que cada provedor pode e deve guardar
+
+A diferença entre os dois provedores vale também para a **guarda de registros**, e a banca costuma cruzar esse regime com o da responsabilidade civil:
+
+| Provedor | Pode ou deve guardar | Prazo | Proibição | Dispositivo |
+| --- | --- | --- | --- | --- |
+| **De conexão** (o administrador do sistema autônomo) | **Deve** manter os **registros de conexão** (data e hora de início e término da conexão, duração e endereço IP), sob sigilo, em ambiente controlado e de segurança | **1 ano** | **É vedado guardar os registros de acesso a aplicações de internet**, seja a conexão onerosa ou gratuita | Marco Civil, arts. 13 e 14 |
+| **De aplicações** (pessoa jurídica que exerce a atividade de forma organizada, profissional e com fins econômicos) | **Deve** manter os **registros de acesso a aplicações** (data e hora de uso de uma aplicação a partir de um endereço IP), sob sigilo | **6 meses** | | Marco Civil, art. 15 |
+
+**Por que a vedação do art. 14:** quem fornece a conexão enxerga o tráfego de todos os usuários; se pudesse guardar quais aplicações cada um acessa, formaria um histórico completo de navegação. A lei separa os papéis: o provedor de conexão guarda **quando** o usuário esteve conectado; o de aplicações guarda **quando** o usuário usou **aquela** aplicação.
+
+**Regra combinada que decide itens sobre o provedor de conexão:** ele **não pode** guardar registros de acesso a aplicações (art. 14) e **não responde** civilmente por danos decorrentes de conteúdo gerado por terceiros (art. 18). Item que atribui ao provedor de conexão o dever de guardar registros de acesso a aplicações, ou a responsabilidade pelo conteúdo de terceiros, aplica a ele regras do provedor de aplicações.
+
+**Como a Cebraspe pode cobrar.** Agência Nacional de Transportes Terrestres (ANTT) 2024, caderno 951_ANTT_002_01, item 92 (regime de guarda de registros e de responsabilidade do provedor de conexão).
 
 ## O texto do art. 19 do Marco Civil
 
@@ -149,5 +164,6 @@ Itens reais da Cebraspe, conferidos com o gabarito definitivo no corpus. Sem rep
 ## Fontes
 
 - [Lei nº 12.965/2014 (Marco Civil da Internet)](https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm): arts. 14, 18 a 21.
+- [Lei nº 12.965/2014 (Marco Civil da Internet)](https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm), guarda de registros: arts. 5º, VI e VIII; 13; 15.
 - [Decreto nº 8.771/2016, texto compilado](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2016/Decreto/D8771.htm): arts. 16-B a 16-O.
 - [Decreto nº 12.975/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm): art. 1º (inclusão do Capítulo III-A) e art. 2º (vigência).

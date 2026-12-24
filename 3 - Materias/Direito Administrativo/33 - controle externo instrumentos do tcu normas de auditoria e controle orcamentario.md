@@ -1,0 +1,165 @@
+---
+articleId: art-c14e72b10a37be09
+articleAliases: ["3 - Materias/Direito Administrativo/33 - controle externo instrumentos do tcu normas de auditoria e controle orcamentario.md"]
+title: "Controle externo: dever de prestar contas, instrumentos do TCU, normas de auditoria e controle orçamentário"
+type: "conceito"
+status: "ativo"
+created: 2026-12-24
+updated: 2026-12-24
+---
+
+# Controle externo: dever de prestar contas, instrumentos do TCU, normas de auditoria e controle orçamentário
+
+## Problema de partida
+
+A Agência Nacional de Proteção de Dados (ANPD) firma convênio com uma associação privada para capacitar pequenas empresas em proteção de dados. A associação recebe recursos federais. Ela precisa prestar contas? A quem? O Tribunal de Contas da União (TCU) pode examinar a execução enquanto ela acontece ou só depois? Quando o TCU audita as demonstrações financeiras da agência, em que referencial contábil se apoia e que tipo de conclusão emite? E se uma comissão parlamentar de inquérito (CPI) quiser investigar o mesmo convênio que a polícia já investiga?
+
+O mapa geral do controle da Administração (espécies, momentos, controle interno, externo, judicial e social) está em [[3 - Materias/Direito Administrativo/11 - controle da administracao publica|Controle da Administração Pública]]; o controle judicial, em [[3 - Materias/Direito Administrativo/31 - controle judicial da administracao e de atos regulatorios|Controle judicial da Administração e de atos regulatórios técnicos]]. Este artigo ensina pontos que itens reais cobraram e que lá não estão desenvolvidos: **quem deve prestar contas, o controle da execução orçamentária na Lei nº 4.320/1964, os instrumentos de fiscalização do TCU, as normas de auditoria do setor público e a independência da CPI em relação a outras investigações.**
+
+**O que o edital da ANPD cobra:** em Gestão pública, subitens 4.3 (controles interno e externo) e 4.4 (responsabilização e prestação de contas); em Direito administrativo, subitem 7.3 (controle legislativo); em Metodologia de pesquisa, subitem 5 (avaliação de políticas, na parte em que o controle externo avalia programas).
+
+## Quem deve prestar contas: art. 70, parágrafo único
+
+**Regra:** **prestará contas qualquer pessoa física ou jurídica, pública ou privada**, que **utilize, arrecade, guarde, gerencie ou administre** dinheiros, bens e valores públicos, ou pelos quais a União responda, ou que, em nome dela, assuma obrigações de natureza pecuniária (Constituição Federal, art. 70, parágrafo único, redação da Emenda Constitucional nº 19/1998).
+
+**Critério que decide:** o **recurso público** (ou a obrigação assumida em nome da União), **não a natureza jurídica** de quem o maneja. Uma associação privada que recebe recursos de convênio presta contas; uma empresa privada que só vende um produto à agência, sem gerir recursos públicos, presta contas do contrato pela via contratual, não como gestora de recursos.
+
+**Âmbito do controle (art. 70, caput):** fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta, quanto à **legalidade, legitimidade, economicidade**, aplicação das subvenções e renúncia de receitas, pelo Congresso Nacional (controle externo, com auxílio do TCU) e pelo **sistema de controle interno de cada Poder**. O controle interno também avalia a aplicação de recursos públicos **por entidades de direito privado** (art. 74, II) e, ao conhecer irregularidade, deve dar ciência ao TCU sob pena de responsabilidade solidária (art. 74, § 1º).
+
+**Armadilha:** limitar o controle às entidades da Administração. O controle alcança todos os órgãos e entidades e também particulares que gerenciem recursos públicos ou exerçam função estatal com esses recursos.
+
+## Controle da execução orçamentária na Lei nº 4.320/1964
+
+A Lei nº 4.320/1964, que estatui normas gerais de direito financeiro, dedica um título ao **controle da execução orçamentária** (arts. 75 a 82). Ele organiza o controle em três objetos, define o momento e reparte as funções:
+
+**O que se controla (art. 75):** (I) a **legalidade** dos atos de que resultem arrecadação de receita ou realização de despesa, o nascimento ou a extinção de direitos e obrigações; (II) a **fidelidade funcional** dos agentes responsáveis por bens e valores públicos; (III) o **cumprimento do programa de trabalho**, expresso em termos monetários **e** em termos de realização de obras e prestação de serviços. O terceiro objeto mostra que o controle orçamentário **não é só formal**: verifica também resultado físico.
+
+**Quando se controla (art. 77):** a verificação da legalidade dos atos de execução orçamentária será **prévia, concomitante e subsequente**. Não há controle orçamentário só posterior.
+
+**Quem controla:**
+
+- o **Poder Executivo** exerce os três tipos de controle do art. 75, sem prejuízo das atribuições do Tribunal de Contas (art. 76): é o controle **interno**;
+- o órgão de elaboração da proposta orçamentária (ou outro indicado em lei) controla o cumprimento do programa de trabalho (art. 79), quando for o caso em unidades de medida previamente estabelecidas (parágrafo único);
+- os serviços de contabilidade verificam a observância dos limites das cotas trimestrais de cada unidade orçamentária (art. 80);
+- o **Poder Legislativo** controla para verificar a probidade da administração, a guarda e o legal emprego dos dinheiros públicos e o cumprimento da Lei de Orçamento (art. 81); o Executivo presta contas anualmente ao Legislativo, com **parecer prévio** do Tribunal de Contas (art. 82, § 1º).
+
+**Além da prestação ou tomada de contas anual**, pode haver **a qualquer tempo** levantamento, prestação ou tomada de contas de todos os responsáveis por bens ou valores públicos (art. 78).
+
+**Contraexemplo:** "o controle orçamentário é posterior, formal e externo" erra três vezes: o momento (é também prévio e concomitante), o objeto (inclui o programa de trabalho em termos físicos) e o sujeito (o Executivo exerce controle interno).
+
+<!-- pendente-fonte: conformidade de registro de gestão e conformidade documental no Sistema Integrado de Administração Financeira do Governo Federal (SIAFI), responsáveis, periodicidade, delegação, efeitos sobre o pagamento e responsabilidade solidária com o ordenador de despesa: a macrofunção SIAFI e a norma da Secretaria do Tesouro Nacional não puderam ser lidas em página oficial nesta rodada; não descrever sem fonte. Rol de responsáveis: a Instrução Normativa-TCU nº 84/2020 (art. 7º) define quem compõe o rol e manda manter as informações no sítio da unidade, mas não usa a expressão "permanentemente atualizado". -->
+
+## Instrumentos de fiscalização do TCU
+
+O Regimento Interno do TCU disciplina os **instrumentos de fiscalização** com que o tribunal exerce as competências do art. 71 da Constituição. São cinco: **levantamento, auditoria, inspeção, acompanhamento e monitoramento**.
+
+**Levantamento (art. 238 do Regimento Interno):** é o instrumento de **coleta e sistematização de informações** sobre o objeto fiscalizado. Segundo a página de apoio à auditoria do próprio TCU, serve para conhecer a organização e o funcionamento de órgãos, entidades, sistemas e programas sob a jurisdição do tribunal, **identificar oportunidades e instrumentos viáveis** para fiscalizações específicas e verificar se o objeto demanda abordagem mais aprofundada. O levantamento **prepara**; não conclui sobre irregularidades.
+
+**Os demais instrumentos**, segundo as páginas oficiais de apoio à auditoria do TCU:
+
+- **Inspeção (art. 240):** instrumento para **suprir omissões e lacunas de informação**, **esclarecer dúvidas** ou **apurar denúncias e representações** quanto à legalidade, à legitimidade e à economicidade de fatos e atos da administração. É pontual e complementa outras ações de controle.
+- **Acompanhamento (arts. 241 e 242):** modalidade de controle **periódica e concomitante** à execução dos atos de gestão, para **prevenir** atos danosos ao interesse público: evitar atos que descumpram as normas e evitar que a gestão deixe de alcançar resultados de forma econômica, eficiente, eficaz, efetiva e equitativa.
+- **Monitoramento (art. 243):** instrumento para **verificar o cumprimento das deliberações** do tribunal e os **resultados** delas advindos, isto é, seus benefícios efetivos.
+- **Auditoria:** examina a legalidade, a legitimidade e o desempenho do objeto e chega a conclusões; é o instrumento de exame aprofundado.
+
+<!-- pendente-fonte: o art. 239 do Regimento Interno do TCU (auditoria) não foi conferido em texto oficial nesta rodada; os arts. 238, 240, 241, 242 e 243 foram conferidos pelas páginas oficiais de apoio à auditoria do TCU (apoioauditoria.tcu.gov.br), que reproduzem as definições e citam os artigos. -->
+
+**Inspeção × acompanhamento, a troca que a banca faz:** a inspeção é **pontual** e reativa (lacuna, dúvida, denúncia); o acompanhamento é **contínuo durante um período** e preventivo. Item que descreve como inspeção o exame periódico e concomitante da gestão ao longo de um período descreve, na verdade, o acompanhamento.
+
+**Critério de distinção útil:** pergunte **para que** serve e **por quanto tempo**. Preparar e conhecer → levantamento. Examinar e concluir → auditoria. Esclarecer ponto específico ou apurar denúncia → inspeção. Examinar continuamente durante um período → acompanhamento. Verificar se a deliberação foi cumprida → monitoramento.
+
+## Auditorias por iniciativa do Congresso e informações ao Legislativo (art. 71, IV e VII)
+
+O TCU auxilia o Congresso Nacional no controle externo (CF, art. 71, caput). Duas competências mostram que o tribunal **não age só por iniciativa própria**:
+
+- **inciso IV:** realizar, **por iniciativa própria, da Câmara dos Deputados, do Senado Federal, de comissão técnica ou de inquérito**, **inspeções e auditorias** de natureza contábil, financeira, orçamentária, **operacional** e patrimonial nas unidades administrativas dos três Poderes e nas demais entidades do inciso II;
+- **inciso VII:** **prestar as informações solicitadas** pelo Congresso, por qualquer de suas Casas ou por qualquer das respectivas comissões sobre a fiscalização e sobre **resultados de auditorias e inspeções** realizadas.
+
+**Consequência:** o Legislativo pode **pedir** ao tribunal uma auditoria operacional, que é o instrumento com que o TCU avalia programas e políticas públicas quanto a economicidade, eficiência, eficácia e efetividade (ver a NBASP 100, abaixo). Uma comissão da Câmara que queira saber se a política nacional de proteção de dados está produzindo resultados pode solicitar a auditoria e, depois, as informações sobre seus resultados. **Quem pede não executa:** a auditoria continua sendo do TCU, com seus métodos e conclusões; a comissão não dirige o trabalho. **Armadilha:** supor que o tribunal só fiscaliza por iniciativa própria, ou que a iniciativa parlamentar é exclusiva do Plenário de uma das Casas (o texto inclui comissões técnicas e de inquérito).
+
+## Normas de auditoria do setor público (NBASP)
+
+As **Normas Brasileiras de Auditoria do Setor Público (NBASP)**, editadas pelo Instituto Rui Barbosa (IRB) para os tribunais de contas, adaptam os princípios da Organização Internacional das Entidades Fiscalizadoras Superiores (Intosai) e suas normas internacionais (International Standards of Supreme Audit Institutions, ISSAI). A **NBASP 100** trata dos princípios fundamentais de auditoria do setor público: os elementos da auditoria são as **três partes** (auditor, parte responsável e usuários previstos), o **objeto**, os **critérios** e os **tipos de trabalho**.
+
+### Tipos de auditoria: financeira, de conformidade e operacional
+
+Pela NBASP 100, na versão simplificada publicada pelo IRB:
+
+- **Auditoria financeira:** determina se as demonstrações financeiras estão em conformidade com a **estrutura de relatório financeiro aplicável**. No setor público brasileiro, essa estrutura é a das normas de contabilidade aplicadas ao setor público, não a das empresas: o critério é o referencial próprio da entidade auditada.
+- **Auditoria operacional:** determina se intervenções, programas e ações funcionam segundo **economicidade, eficiência, eficácia e efetividade**.
+- **Auditoria de conformidade:** determina se um objeto está em conformidade com as **normas identificadas como critérios**.
+
+**Armadilha:** supor que "auditoria financeira" importa automaticamente o referencial contábil das empresas privadas. O critério é a estrutura aplicável à entidade.
+
+### Trabalho de certificação × trabalho de relatório direto
+
+A diferença está em **quem mensura o objeto**:
+
+- no trabalho de **certificação** (também chamado de atestação; a versão simplificada das NBASP usa "asseguração"), a **parte responsável** mensura o objeto segundo os critérios e apresenta a informação; o auditor obtém evidência sobre essa informação e emite conclusão;
+- no trabalho de **relatório direto**, é **o auditor** quem mensura e avalia o objeto segundo os critérios.
+
+As auditorias financeiras são, em regra, trabalhos de certificação (a entidade elabora as demonstrações; o auditor opina sobre elas); as auditorias operacionais são, em regra, trabalhos de relatório direto. **Armadilha:** atribuir ao auditor a mensuração no trabalho de certificação.
+
+### Asseguração razoável × limitada
+
+- **Razoável:** nível alto, mas não absoluto; o auditor expressa a opinião **de forma positiva**: o objeto está, em todos os aspectos relevantes, de acordo com o critério.
+- **Limitada:** procedimentos menos extensos; o auditor expressa a conclusão **de forma negativa**: nada chegou ao seu conhecimento que o leve a crer que o objeto não esteja de acordo com o critério.
+
+A **forma** da conclusão revela o nível: "nada chegou ao nosso conhecimento" é a marca da asseguração limitada. Ela não é "opinião sem valor": é asseguração, em nível menor.
+
+### Princípios das entidades fiscalizadoras: independência, transparência, accountability e integridade
+
+As entidades fiscalizadoras superiores (no Brasil, os tribunais de contas) se submetem aos mesmos valores que cobram. Nas NBASP: a **independência** é essencial para agir com imparcialidade (NBASP 10); **transparência e accountability** são elementos centrais da boa governança da própria entidade (NBASP 20), sendo accountability a obrigação de responder por uma responsabilidade conferida; a **integridade** é princípio ético do código de ética (NBASP 130). Quem fiscaliza também presta contas e dá o exemplo; estranhar que o tribunal precise ser transparente e responsável é a armadilha.
+
+## Controle parlamentar: CPI e investigações paralelas sobre o mesmo fato
+
+**Regra (CF, art. 58, § 3º):** as **comissões parlamentares de inquérito** têm **poderes de investigação próprios das autoridades judiciais**, além de outros previstos nos regimentos, e são criadas pela Câmara e pelo Senado, em conjunto ou separadamente, mediante **requerimento de um terço** dos membros, para apuração de **fato determinado** e por **prazo certo**; suas conclusões, se for o caso, são encaminhadas ao **Ministério Público**, para que promova a responsabilidade civil ou criminal.
+
+**O que a Constituição não exige:** que não exista inquérito policial, investigação do Ministério Público ou processo judicial sobre o mesmo fato. Os três requisitos são os únicos; a investigação parlamentar tem finalidade própria (subsidiar a função legislativa e fiscalizatória) e coexiste com a investigação policial e a ministerial. O próprio § 3º pressupõe essa coexistência ao mandar as conclusões ao Ministério Público, que pode já estar atuando.
+
+<!-- pendente-fonte: precedentes do Supremo Tribunal Federal sobre a independência entre CPI e inquérito policial ou procedimento do Ministério Público não foram conferidos em página oficial nesta rodada; a regra acima decorre do texto do art. 58, § 3º. -->
+
+**Contraexemplo:** a CPI **não** pode julgar nem aplicar pena: ela investiga e encaminha. A existência de investigação paralela não lhe tira competência; o que limita a CPI é a falta de fato determinado, de prazo certo ou do quórum de criação, além das matérias reservadas à jurisdição.
+
+## Como a Cebraspe pode cobrar
+
+Itens reais com gabarito definitivo conferido, do corpus de referência da preparação; enunciados não reproduzidos.
+
+- **Prestação de contas.** Tribunal de Contas da União (TCU) 2025, Técnico Federal de Controle Externo, caderno 108_TCUTEFC_001_01, item 64: alcance do controle sobre entidades privadas que gerem recursos públicos.
+- **Controle orçamentário.** Superior Tribunal Militar (STM) 2025, 072_STM_001_01, item 83: o item restringia o controle orçamentário ao momento posterior e ao aspecto formal ou externo.
+- **Instrumentos do TCU.** TCU 2026, Auditor Federal de Controle Externo, 142_TCUAUFC_CB1_01, item 88 (finalidade do levantamento); item 87 do mesmo caderno troca inspeção por acompanhamento.
+- **NBASP.** TCU 2026, 142_TCUAUFC_CB1_01, itens 91 (referencial da auditoria financeira) e 92 (princípios das entidades fiscalizadoras); Tribunal de Contas do Estado do Acre (TCE-AC) 2024, 993_TCE_AC_014_01, itens 107 (forma da conclusão na asseguração limitada) e 109 (quem mensura o objeto no trabalho de certificação).
+- **CPI.** Tribunal de Contas do Distrito Federal (TCDF) 2024, Auditor, 012_TCDF_AUDITOR_CG1_01, item 72: investigação policial ou ministerial tratada como impedimento à CPI.
+- **Iniciativa do Legislativo.** TCDF 2024, 012_TCDF_AUDITOR_CG1_01, item 48: pedido do Legislativo ao tribunal de contas para avaliar uma política pública.
+
+## Tensões e pegadinhas
+
+- "Só entidades públicas prestam contas": não; o critério é o recurso público (art. 70, parágrafo único).
+- "Controle orçamentário é sempre posterior": não; prévio, concomitante e subsequente (Lei nº 4.320/1964, art. 77).
+- "Levantamento conclui sobre irregularidades": não; prepara fiscalizações.
+- "No trabalho de certificação, o auditor mensura o objeto": não; quem mensura é a parte responsável.
+- "Conclusão negativa é ausência de asseguração": não; é a forma da asseguração limitada.
+- "O tribunal de contas só audita por iniciativa própria": não; também por iniciativa da Câmara, do Senado e de comissões (CF, art. 71, IV).
+- "Havendo inquérito policial, a CPI não pode investigar o mesmo fato": não; os requisitos são só os do art. 58, § 3º.
+
+## Heurísticas
+
+- Quem presta contas? Pergunte se a pessoa **gerencia recurso público** ou assume obrigação em nome da União.
+- Qual instrumento? Pergunte **para que** e **por quanto tempo**.
+- Qual trabalho de auditoria? Pergunte **quem produziu a informação** sobre o objeto.
+- Qual nível de asseguração? Leia a **forma** da conclusão (positiva × negativa).
+
+## Relações com outros temas
+
+- [[3 - Materias/Direito Administrativo/11 - controle da administracao publica|Controle da Administração Pública]]: mapa geral do controle.
+- [[3 - Materias/Auditoria Governamental/modelo-das-tres-linhas-e-controle|Modelo das três linhas e sistema de controle]]: controle interno, auditoria interna e controle externo.
+- [[3 - Materias/Direito Administrativo/32 - lei 14133 pontos complementares para a anpd|Lei nº 14.133/2021: pontos complementares]]: critérios do art. 170 na fiscalização das contratações.
+
+## Fontes
+
+- [Constituição Federal, texto compilado](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm): arts. 58, § 3º, 70, 71, IV e VII, e 74.
+- [Lei nº 4.320/1964, texto compilado](https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm): arts. 75 a 82.
+- TCU, páginas de apoio à auditoria: [levantamento](https://apoioauditoria.tcu.gov.br/levantamento/sobre-levantamento/) (art. 238 do Regimento Interno), [inspeção](https://apoioauditoria.tcu.gov.br/inspecao/inspecoe/) (art. 240), [acompanhamento](https://apoioauditoria.tcu.gov.br/acompanhamento/sobre-acompanhamento/) (arts. 241 e 242) e [monitoramento](https://apoioauditoria.tcu.gov.br/monitoramento/sobre-monitoramento/) (art. 243). Art. 239 (auditoria) pendente de conferência.
+- [IRB, NBASP 100: princípios fundamentais de auditoria do setor público](https://nbasp.irbcontas.org.br/nbasp/principios-fundamentais-de-auditoria-do-setor-publico/) e [NBASP, versão simplificada (IRB, 2023)](https://s3-site.irbcontas.org.br/irbcontas/2023/11/nbasp-vs.pdf): NBASP 10, 20, 100 e 130.
+- [Instrução Normativa-TCU nº 84/2020](https://www.gov.br/gestao/pt-br/acesso-a-informacao/estrategia-e-governanca/estrutura-de-governanca/INTCU84.pdf): art. 7º (rol de responsáveis).
+- Questões reais: corpus de referência da preparação ANPD 2026, gabarito definitivo conferido.

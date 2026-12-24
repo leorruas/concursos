@@ -5,7 +5,7 @@ title: "Inovação na gestão pública: tipos, laboratórios e condições"
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 aliases:
   - "Inovação no setor público"
   - "Laboratórios de inovação"
@@ -52,6 +52,20 @@ A ideia é nova para a agência, pode dar errado, exige mudar rotinas e mexe com
 - **Incremental:** melhora o que já existe, em passos pequenos e contínuos. Baixo risco, ganho limitado. Exemplo: simplificar o formulário de reclamação.
 - **Radical** (às vezes chamada de **disruptiva**): rompe com a forma anterior, criando uma lógica nova. Risco e ganho maiores. Exemplo: substituir a análise individual por triagem automatizada com revisão humana por amostragem.
 - **Sistêmica** (ou transformadora): muda várias organizações e suas relações ao mesmo tempo. Exemplo: integração dos canais de reclamação de várias agências.
+
+### Destruição criativa: quando o novo torna o velho obsoleto
+
+**Destruição criativa** é o conceito do economista Joseph Schumpeter para o processo pelo qual **inovações substituem e tornam obsoletos** produtos, processos, empresas e modos de organização existentes, reorganizando mercados e organizações. O "criativo" e o "destrutivo" são o mesmo movimento: o novo arranjo só se instala porque desloca o antigo. Na formulação de Schumpeter, o agente típico é o **empreendedor** que introduz novas combinações (novos produtos, métodos, mercados, fontes de insumo, formas de organização).
+
+**Relação com o grau de inovação.** A destruição criativa é a face econômica da **inovação radical**: a inovação incremental melhora o que existe sem eliminá-lo; a radical torna o arranjo anterior desnecessário. A **transformação digital** é o exemplo atual: substituir procedimentos em papel por plataformas digitais com automação e inteligência artificial elimina rotinas, postos de trabalho, formulários e até fornecedores antigos, e cria novas competências e novos prestadores.
+
+**Aplicação à gestão pública.** O conceito nasceu para explicar a dinâmica do capitalismo, mas descreve bem o redesenho digital do serviço público: o protocolo físico de reclamações e o contrato de digitalização de papel deixam de existir quando o titular passa a peticionar em plataforma com triagem automatizada. Estranhar o uso de um conceito da economia para descrever mudança na administração é a armadilha; a banca o aplica a organizações públicas.
+
+**Contraexemplo.** Digitalizar o mesmo formulário em PDF, mantendo o fluxo, as etapas e os fornecedores, é modernização de insumo, não destruição criativa: nada ficou obsoleto.
+
+<!-- pendente-fonte: destruição criativa conforme Schumpeter (Capitalismo, socialismo e democracia) e a doutrina de inovação, sem citação literal. -->
+
+**Como a Cebraspe pode cobrar.** Fundação de Amparo à Pesquisa do Estado de Alagoas (FAPEAL) 2026, caderno 219_FAPEAL_001_01, item 110 (troca de procedimentos em papel por plataformas digitais com inteligência artificial, com substituição de fornecedores e práticas antigas, como exemplo de destruição criativa).
 
 ### Pela origem: de onde vem
 
@@ -212,4 +226,6 @@ Questões reais com gabarito definitivo (status conferido ou validado), do corpu
 - [Lei nº 14.133/2021](https://planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14133.htm): arts. 6º, XLII; 11, IV; 32; 81.
 - [Decreto-Lei nº 4.657/1942 (LINDB)](https://planalto.gov.br/ccivil_03/decreto-lei/Del4657compilado.htm): arts. 22 e 28.
 - Tipologias de inovação, governo empreendedor (Osborne e Gaebler), reforma gerencial (Bresser-Pereira) e modelos de excelência em gestão: doutrina, sem citação literal.
+- Destruição criativa (Schumpeter): doutrina, sem citação literal.
+
 - Questões reais: corpus de referência da preparação ANPD 2026, gabarito definitivo (status conferido ou validado).

@@ -37,6 +37,40 @@ updated: 2026-11-05
 
 **Revisão humana** pode examinar documentos, mas não corrige automaticamente viés se os revisores só veem registros selecionados por modelo. **Precisão de classificação ≠ prova jurídica.**
 
+<!-- concurso:anpd-2026 -->
+### Curva ROC: sensibilidade contra taxa de falsos positivos em cada limiar
+
+Um classificador (um modelo que dá a cada caso uma **pontuação** de risco) só vira "positivo" ou "negativo" depois que alguém escolhe um **limiar de decisão**: acima dele, o caso é sinalizado. Mudar o limiar troca um erro pelo outro. Baixar o limiar sinaliza mais casos: a sensibilidade sobe, mas os falsos positivos também. Subir o limiar faz o inverso.
+
+A **curva ROC** (do inglês *receiver operating characteristic*, característica de operação do receptor) mostra essa troca para **todos os limiares possíveis**:
+
+| Eixo | O que mede | Fórmula | Outro nome |
+|---|---|---|---|
+| **Vertical (y)** | proporção de positivos reais que o modelo sinaliza | VP / (VP + FN) | **sensibilidade**, taxa de verdadeiros positivos, *recall* |
+| **Horizontal (x)** | proporção de negativos reais sinalizados por engano | FP / (FP + VN) | **1 − especificidade**, taxa de falsos positivos |
+
+VP = verdadeiros positivos; FN = falsos negativos; FP = falsos positivos; VN = verdadeiros negativos.
+
+**Como ler a curva:**
+
+- Cada ponto é **um limiar**. O canto inferior esquerdo (0, 0) é o limiar que não sinaliza ninguém; o canto superior direito (1, 1) é o que sinaliza todos.
+- O ponto ideal é o canto **superior esquerdo** (0, 1): todos os positivos detectados, nenhum falso positivo.
+- A **diagonal** liga (0, 0) a (1, 1) e representa um classificador **sem poder de discriminação** (equivalente a sortear).
+- A **área sob a curva** (AUC, do inglês *area under the curve*) resume o desempenho em um número: **1** é discriminação perfeita; **0,5** é a diagonal, igual ao acaso. A AUC pode ser lida como a probabilidade de o modelo dar pontuação maior a um positivo sorteado do que a um negativo sorteado.
+
+**Aplicação com o exemplo dos contratos acima:** o ponto do detector (sensibilidade 90%, especificidade 95%) fica em x = 0,05 e y = 0,90. Se a equipe baixar o limiar e passar a detectar 98 dos 100 contratos problemáticos (sensibilidade 98%), mas sinalizar 1.980 contratos regulares (20% de 9.900), o novo ponto é x = 0,20 e y = 0,98: subiu na curva e andou para a direita.
+
+**Limites que a banca explora:**
+
+- Os eixos usam denominadores **dentro de cada classe real** (positivos reais no eixo y; negativos reais no eixo x). Por isso a curva ROC e a AUC **não dependem da prevalência**, ao contrário do **valor preditivo positivo**, que despenca quando o problema é raro. Uma AUC alta não garante que a maioria dos alertas seja verdadeira.
+- O eixo horizontal é **1 − especificidade**, não a especificidade. Trocar os eixos, ou pôr a especificidade no lugar de seu complemento, descreve outra figura.
+- A curva compara **modelos** e ajuda a **escolher o limiar**; a escolha final depende do custo de cada erro (deixar escapar uma irregularidade grave × sobrecarregar a fiscalização com alertas falsos).
+
+**Situação aplicada à Agência Nacional de Proteção de Dados (ANPD):** um modelo pontua comunicações de incidente de segurança para priorizar a análise. Dois modelos têm AUC de 0,85 e 0,70: o primeiro discrimina melhor em geral. Ainda assim, se só 2% das comunicações exigirem medida urgente, a equipe precisa calcular o valor preditivo positivo no limiar escolhido antes de dizer que "a maioria dos alertas é procedente".
+
+**Como a Cebraspe pode cobrar:** [Cebraspe, Petróleo Brasileiro S.A. (Petrobras) 2022, caderno 658_PETROBRAS_007_01, item 53](https://cdn.cebraspe.org.br/concursos/petrobras_21_ns/arquivos/658_PETROBRAS_007_01.PDF) (ênfase em ciência de dados) trocou os eixos da curva ROC. O detalhe decisivo é saber que o eixo vertical é a sensibilidade e o horizontal é 1 − especificidade.
+<!-- /concurso -->
+
 ## Caso comentado
 
 A região X possui maior número de denúncias e o órgão lança ali mais auditorias. O aumento de achados depois das auditorias pode refletir maior capacidade de detecção, mudança de critérios, nova propensão a denunciar ou aumento de ilícitos. A conclusão causal exige estratégia adequada para separar explicações.

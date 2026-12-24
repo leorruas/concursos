@@ -52,6 +52,29 @@ O conhecimento científico se distingue do senso comum por quatro traços, todos
 
 **Fronteira cobrada:** exploratória, descritiva e explicativa classificam a pesquisa **quanto aos objetivos**. Questionário, entrevista e observação são **técnicas de coleta**; uma pesquisa descritiva pode usar questionário ou registros administrativos.
 
+### Explicar e compreender: Dilthey e a raiz da oposição entre quantitativo e qualitativo
+
+A divisão entre pesquisa **quantitativa** e **qualitativa** tem uma origem filosófica que a banca já cobrou por autor. No fim do século XIX, o filósofo alemão **Wilhelm Dilthey** (1833–1911) sustentou que há dois tipos de ciência, separados pelo **objeto** e pela **operação** que fazem sobre ele:
+
+| | Ciências da natureza | Ciências do espírito (humanas, históricas) |
+|---|---|---|
+| Objeto | fenômenos físicos, exteriores ao pesquisador | a vida psíquica, histórica e social, da qual o pesquisador faz parte |
+| Operação | **explicar** (em alemão, *Erklären*): ligar o fenômeno a causas e leis gerais | **compreender** (*Verstehen*): apreender o **sentido** que a ação ou a obra tem para quem a vive |
+| Pergunta típica | o que causa e com que regularidade? | o que isso significa para quem age? |
+| Herdeira metodológica | abordagem **quantitativa** (medir, comparar, estimar relações) | abordagem **qualitativa** (interpretar discursos, práticas e experiências) |
+
+**A fórmula curta de Dilthey:** "explicamos a natureza, compreendemos a vida psíquica". É contra a ideia **positivista** de um método único para todas as ciências (a do físico aplicada também à sociedade) que ele afirma a autonomia das ciências do espírito.
+
+**Limites para não errar:**
+
+- A distinção é a **raiz histórica** da oposição, não uma regra atual de que as duas abordagens se excluem: hoje elas são combináveis em **métodos mistos** (ver [[3 - Materias/Comunicacao/102 - perguntas de pesquisa abordagens e metodos mistos|Perguntas de pesquisa: abordagens qualitativas, quantitativas e métodos mistos]]).
+- Os pares não se trocam: **explicar** vai com natureza e causas; **compreender** vai com sentido e vida psíquica. Item que associe Dilthey à "compreensão das leis da natureza" inverte os termos.
+- Dilthey não propôs técnicas de coleta (questionário, entrevista); ele fundamentou **por que** as ciências humanas pedem outra operação de conhecimento. Max Weber retomou a ideia de compreensão na sua sociologia compreensiva, que procura compreender o sentido da ação **e** explicá-la causalmente.
+
+**Exemplo aplicado:** estimar quantos controladores comunicaram incidentes no prazo é uma pergunta de **explicação e medida**; entender por que encarregados de pequenas empresas consideram o formulário de comunicação confuso é uma pergunta de **compreensão** do sentido que atribuem à tarefa.
+
+<!-- pendente-fonte: atribuição doutrinária (Dilthey, Introdução às ciências do espírito, 1883; Weber, sociologia compreensiva) apresentada conforme a literatura metodológica e o item real TRF6 2024; não há fonte primária na pasta de fontes. A frase entre aspas é a formulação usual na literatura, sem citação literal de edição. -->
+
 ## 2. Problema de pesquisa: de uma inquietação a uma pergunta respondível
 
 **Problema de pesquisa** é a pergunta que a pesquisa pretende responder, formulada de modo que a resposta possa ser obtida com evidência. Um bom problema tem quatro qualidades:
@@ -151,6 +174,7 @@ Questões reais com gabarito definitivo conferido, do corpus de referência da p
 - **Desenho de pesquisa.** Tribunal Regional Federal da 6ª Região (TRF 6ª Região) 2024, 034_TRF6_021_01, item 72: o item atribuía ao delineamento um caráter conclusivo do conhecimento; o conhecimento científico é provisório. Mesmo caderno, item 73: o grupo controle serve de comparação (contrafactual), não para dar voz aos sujeitos.
 - **Classificação pelos objetivos.** Agência Nacional de Mineração (ANM) 2024, 038_ANM_012_01, item 104: o item tratava exploratória, descritiva e causal como classificação pela técnica de coleta.
 - **Abordagens combináveis.** Fundação de Amparo à Pesquisa do Estado de Alagoas (FAPEAL) 2026, 219_FAPEAL_004_01, item 67: qualitativa e quantitativa não são excludentes.
+- **Origem da oposição quantitativo × qualitativo.** [Cebraspe, TRF 6ª Região 2024, caderno 034_TRF6_021_01, item 76](https://cdn.cebraspe.org.br/concursos/trf6_24/arquivos/034_TRF6_021_01.PDF): o item atribuía corretamente a Dilthey a distinção entre explicar a natureza e compreender a vida psíquica. A armadilha possível é trocar o autor ou inverter explicar e compreender.
 - **Fator × resposta.** Fundação Universidade de Brasília (FUB) 2022, 678_FUB_007_01, item 92: fator é a variável categórica que define os grupos.
 - **Delineamentos experimentais.** MCTI/INSA 2024, 036_MCTIINSA_CB1_01, itens 45 e 46 (com texto-base): teste não paramétrico inadequado ao desenho e estudo que não era de medidas repetidas; Agência Nacional de Telecomunicações (ANATEL) 2014, 106ANATEL14_011_26, item 115: em blocos completos casualizados, perdas podem desequilibrar os blocos e complicar a análise.
 - **Gestão baseada em evidências e validação.** Tribunal de Contas do Distrito Federal (TCDF) 2024, 012_TCDF_AUDITOR_002_01, item 145: decisão fundamentada no pensamento científico e nas melhores evidências; Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA) 2024, 042_EMBRAPA_ANALISTA_034_01, item 94: no CRISP-DM, critérios de sucesso são definidos no entendimento do negócio, não na modelagem; FAPEAL 2026, 219_FAPEAL_004_01, item 102: narrativa com dados não dispensa verificar a fonte primária.

@@ -5,7 +5,7 @@ title: "Estatística descritiva e inferência: amostra, estimativa, intervalo de
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 aliases:
   - "Estatística descritiva"
   - "Inferência estatística"
@@ -86,6 +86,42 @@ A visualização desses resumos está em [[3 - Materias/Informatica/28 - dispers
 **Erro amostral × erro não amostral.** O **erro amostral** decorre de observar só parte da população e diminui com o tamanho da amostra. O **erro não amostral** vem de outras fontes (questionário mal formulado, não resposta, erro de registro, cadastro incompleto) e pode ser **sistemático** (viés): aumentar a amostra não o corrige.
 
 **Tamanho da amostra.** Depende da margem de erro desejada, do nível de confiança e da variabilidade. Para proporções, a variância de uma observação é *p*(1 − *p*), **máxima em 0,25** quando *p* = 0,5; quando não se conhece *p*, usa-se esse pior caso ou uma estimativa prévia. Não é preciso conhecer a variância populacional exata.
+
+## Probabilidade: condicional, independência e distribuições
+
+A inferência usa a linguagem da probabilidade. Dois blocos decidem itens: a **probabilidade condicional** (com a ideia de independência) e a diferença entre **distribuições discretas e contínuas**.
+
+### Probabilidade condicional e independência
+
+**Probabilidade condicional** de A dado B é a probabilidade de A **sabendo que B ocorreu**: P(A|B) = P(A ∩ B) ÷ P(B), com P(B) > 0. Daí a **regra do produto**: P(A ∩ B) = P(A|B) · P(B) = P(B|A) · P(A).
+
+**Independência.** A e B são **independentes** quando saber que um ocorreu não muda a probabilidade do outro: **P(A|B) = P(A)**, o que equivale a **P(A ∩ B) = P(A) · P(B)**.
+
+Três armadilhas:
+
+| Afirmação | Julgamento | Por quê |
+| --- | --- | --- |
+| "Se P(A\|B) = P(B\|A), então A e B são independentes" | **Não decorre** | Pela regra do produto, P(A\|B) · P(B) = P(B\|A) · P(A); se as condicionais são iguais (e positivas), conclui-se só que **P(A) = P(B)**. Contraexemplo: A = B, com P(A) = 0,5; P(A\|B) = P(B\|A) = 1, mas P(A ∩ B) = 0,5 ≠ 0,25 = P(A) · P(B) |
+| "Eventos mutuamente exclusivos são independentes" | **Errado** (se ambos têm probabilidade positiva) | Se são disjuntos, P(A ∩ B) = 0 ≠ P(A) · P(B); saber que A ocorreu garante que B não ocorreu: é dependência máxima |
+| "P(A\|B) = P(B\|A) sempre" | **Errado** | A probabilidade de um incidente ser grave dado que foi comunicado não é a de ser comunicado dado que é grave; a inversão exige o teorema de Bayes: P(A\|B) = P(B\|A) · P(A) ÷ P(B) |
+
+**No caso das comunicações:** se 30% das comunicações vêm do setor financeiro e 40% são incompletas, os eventos "financeiro" e "incompleta" são independentes só se 12% (0,3 × 0,4) forem financeiras **e** incompletas. Se forem 20%, P(incompleta | financeiro) = 0,20 ÷ 0,30 ≈ 0,67, maior que 0,40: o setor financeiro tem mais comunicações incompletas.
+
+### Distribuições discretas e contínuas
+
+| | Variável **discreta** | Variável **contínua** |
+| --- | --- | --- |
+| **Valores** | Contáveis (0, 1, 2, …) | Qualquer valor num intervalo |
+| **Descrita por** | **Função de probabilidade**: P(X = x) ≥ 0 e a soma de todas é 1 | **Função densidade** f(x) ≥ 0, com área total sob a curva igual a 1 |
+| **Probabilidade de um valor exato** | Pode ser positiva: P(X = 2) | **Zero**: P(X = x) = 0 para qualquer x |
+| **Probabilidade de um intervalo** | Soma das probabilidades dos valores | **Área** sob a densidade entre a e b |
+| **Exemplos** | Binomial (número de sucessos em *n* tentativas), Poisson (número de eventos num período) | Normal, uniforme, exponencial |
+
+**Consequências:** numa variável contínua, P(a ≤ X ≤ b) = P(a < X < b), porque os extremos têm probabilidade zero; e o **valor da densidade num ponto não é probabilidade** (pode até ser maior que 1, se o intervalo for curto). Exemplo: se o tempo até a comunicação de um incidente é uniforme entre 0 e 72 horas, P(X = 24) = 0, mas P(20 ≤ X ≤ 30) = 10/72 ≈ 0,14.
+
+<!-- pendente-fonte: probabilidade condicional, independência e distribuições conforme a doutrina consolidada de estatística, sem citação literal; os números dos exemplos são autorais. -->
+
+**Como a Cebraspe pode cobrar.** Agência Nacional de Telecomunicações (ANATEL) 2014, caderno 106ANATEL14_011_26, item 77 (independência concluída a partir da igualdade entre as duas probabilidades condicionais); Fundação Universidade de Brasília (FUB) 2022, 678_FUB_007_01, item 59 (probabilidade positiva atribuída a um valor exato de variável contínua).
 
 ## 4. Inferência: da amostra para a população
 
@@ -193,4 +229,5 @@ Questões reais com gabarito definitivo conferido, do corpus de referência da p
 ## Fontes
 
 - Conteúdo estatístico (descritiva, amostragem, TCL, estimação, IC, testes, ANOVA, qui-quadrado): doutrina consolidada de estatística, apresentada sem citação literal; os números do caso foram calculados neste artigo.
+- Probabilidade condicional, independência e distribuições discretas e contínuas: doutrina consolidada de estatística, sem citação literal; exemplos autorais.
 - Itens reais: corpus de referência da preparação ANPD 2026/27, com cadernos e gabaritos definitivos oficiais da Cebraspe.

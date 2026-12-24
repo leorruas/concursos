@@ -5,7 +5,7 @@ title: "Gestão da qualidade"
 type: "conceito"
 status: "ativo"
 created: 2026-09-10
-updated: 2026-09-10
+updated: 2026-12-24
 ---
 
 # Gestão da qualidade
@@ -185,6 +185,141 @@ A **cadeia de valor** de uma organização pública (macroprocessos finalístico
 
 <!-- /concurso -->
 
+<!-- concurso:anpd-2026 -->
+## Evolução da qualidade: da inspeção à gestão da qualidade total
+
+A gestão da qualidade passou por fases que a banca usa como régua: **inspeção** (separar o produto defeituoso no fim da linha), **controle estatístico** (acompanhar o processo por amostras e gráficos), **garantia da qualidade** (prevenir por sistemas e procedimentos) e **gestão da qualidade total** (qualidade como responsabilidade de toda a organização e de todas as pessoas). Cada fase incorpora a anterior; a inspeção não desaparece, mas deixa de ser a base da qualidade.
+
+### Inspeção total × inspeção por amostragem
+
+| | Inspeção total (100%) | Inspeção por amostragem |
+| --- | --- | --- |
+| **Como funciona** | Examina todos os itens | Examina uma amostra e decide sobre o lote inteiro (aceitar ou rejeitar) |
+| **Custo e tempo** | Altos | Menores: é o procedimento que privilegia a **redução de custos** |
+| **Risco** | Parece eliminar o erro, mas a fadiga e a rotina deixam passar defeitos | Aceita um risco calculado de decidir mal sobre o lote (aceitar lote ruim ou rejeitar lote bom) |
+| **Quando é a escolha natural** | Itens críticos, lotes pequenos, defeito com consequência grave | Lotes grandes, ensaios **destrutivos** (testar estraga a peça), custo de inspeção alto |
+
+Amostragem não é "controle malfeito": é escolha deliberada de custo-benefício. E nenhuma das duas é o centro da qualidade moderna, que procura **prevenir** o defeito no processo.
+
+### Controle da qualidade total (TQC) e gestão da qualidade total (TQM)
+
+O **controle da qualidade total** (em inglês, *total quality control*, TQC), na formulação difundida por Armand Feigenbaum e por Kaoru Ishikawa (controle da qualidade por toda a empresa), estende o controle do produto final para **todas as fases** (projeto, compras, produção, entrega, atendimento) e para **todos os trabalhadores e áreas**, e não só para um setor de inspeção. A **gestão da qualidade total** (em inglês, *total quality management*, TQM) leva essa ideia à gestão da organização inteira. Seus princípios usuais:
+
+- **foco no cliente** (e, no setor público, no cidadão-usuário);
+- **participação e envolvimento de todos**, com **capacitação** e **empoderamento**: as pessoas têm autoridade para propor e fazer melhorias no próprio trabalho, inclusive participando do planejamento das melhorias (círculos de controle da qualidade, grupos de melhoria);
+- **melhoria contínua** (*kaizen*) e **constância de propósito**;
+- **gestão por processos** e visão sistêmica;
+- **decisões baseadas em fatos e dados**;
+- **prevenção** em vez de correção e **parceria com fornecedores**.
+
+**Regras de prova:** a lista de princípios da TQM **não se resume** a três ou quatro elementos, e um item que diga "os princípios se resumem a X, Y e Z" cai pelo quantificador, mesmo que X, Y e Z estejam corretos. Controle centralizado em especialistas e inspeção final como base da qualidade são justamente o que a TQM superou. Item que afirma que gestão da qualidade exige aprendizado, desenvolvimento e envolvimento das pessoas está de acordo com essa lógica, por mais genérico que pareça.
+
+### Os 14 pontos de Deming: os que mais caem
+
+W. Edwards Deming resumiu sua filosofia em 14 pontos para a administração. Os mais cobrados, cada um com o que ele **rejeita**:
+
+| Ponto (síntese) | O que rejeita |
+| --- | --- |
+| Criar **constância de propósito** para a melhoria do produto e do serviço | Gestão guiada só pelo resultado trimestral |
+| **Cessar a dependência da inspeção em massa**: construir a qualidade no processo desde o início | Qualidade "garantida" por mais inspetores no fim da linha |
+| Não comprar **só pelo menor preço**; buscar relação de longo prazo e confiança com fornecedores | Trocar de fornecedor a cada compra pelo preço |
+| **Melhorar constantemente** o sistema de produção e de serviço | Melhoria só quando há crise |
+| Instituir **treinamento** e **educação** para todos | Capacitação como custo dispensável |
+| **Afastar o medo** e **derrubar as barreiras entre departamentos** | Silos e punição de quem aponta problemas |
+| Eliminar **slogans, exortações e cotas numéricas** que não mudam o sistema | Metas impostas sem método para alcançá-las |
+
+<!-- pendente-fonte: evolução da qualidade, TQC, TQM e os 14 pontos de Deming conforme a doutrina, sem citação literal; a síntese dos pontos é paráfrase. -->
+
+## Garvin: cinco abordagens e oito dimensões da qualidade
+
+David Garvin organizou as definições de qualidade em **cinco abordagens**, cada uma com um critério diferente:
+
+| Abordagem | Critério de qualidade | Exemplo |
+| --- | --- | --- |
+| **Transcendental** | Excelência inata, reconhecida pela experiência e difícil de definir ou medir | "Sei que é um bom serviço quando vejo" |
+| **Baseada no produto** | Quantidade de um atributo mensurável do produto | Mais memória, mais funcionalidades |
+| **Baseada no usuário** | Satisfação das preferências e necessidades de quem usa (adequação ao uso) | O titular achou o canal fácil e resolutivo |
+| **Baseada na produção** | Conformidade com especificações e requisitos | Resposta dentro do prazo e do modelo padronizado |
+| **Baseada no valor** | Relação entre desempenho e custo ou preço | Bom atendimento a custo aceitável |
+
+**Armadilha clássica:** atribuir à abordagem transcendental a definição pela satisfação do consumidor. Satisfação do usuário é a abordagem **baseada no usuário**; a transcendental não se mede.
+
+Garvin também propôs **oito dimensões** em que um produto ou serviço pode ser avaliado:
+
+| Dimensão | O que avalia | Natureza |
+| --- | --- | --- |
+| **Desempenho** | Características operacionais básicas | Mensurável |
+| **Características** (acessórios) | Itens que complementam o básico | Mensurável |
+| **Confiabilidade** | Probabilidade de não falhar em certo período | Mensurável |
+| **Conformidade** | Atendimento a especificações e padrões | Mensurável |
+| **Durabilidade** | Vida útil | Mensurável |
+| **Atendimento** (assistência técnica) | Rapidez, cortesia e competência no reparo e no suporte | Parcialmente mensurável |
+| **Estética** | Aparência, som, sabor, sensação | **Subjetiva**, ligada a preferências individuais |
+| **Qualidade percebida** | Reputação, imagem, marca | Subjetiva, indireta |
+
+Consequência: nem toda dimensão da qualidade é objetiva e mensurável; estética e qualidade percebida dependem do julgamento de quem usa.
+
+<!-- pendente-fonte: abordagens e dimensões de Garvin conforme a doutrina, sem citação literal; as traduções dos nomes variam entre autores. -->
+
+## Custos da qualidade
+
+O modelo de **custos da qualidade** separa quatro categorias. As duas primeiras são custos de **controle** (investimento para não errar); as duas últimas são custos de **falha** (custos da não qualidade, ou da má qualidade):
+
+| Categoria | O que é | Exemplos |
+| --- | --- | --- |
+| **Prevenção** | Evitar que o defeito aconteça | Treinamento, projeto do processo, manutenção preventiva, padronização |
+| **Avaliação** | Detectar o defeito antes da entrega | Inspeção, testes, auditorias da qualidade |
+| **Falhas internas** | Defeito descoberto **antes** de chegar ao cliente | Retrabalho, **reinspeção** do que foi refeito, refugo, **horas extras** para recuperar atraso causado por erro |
+| **Falhas externas** | Defeito descoberto **depois** da entrega | Reclamações, garantia, devolução, perda de reputação, ações judiciais |
+
+A lógica de Philip Crosby ("a qualidade é gratuita") é que gastar em prevenção reduz muito mais os custos de falha. Item que trata retrabalho e reinspeção como "custo normal da operação" erra: são custos de falha interna.
+
+<!-- pendente-fonte: modelo de custos da qualidade (prevenção, avaliação, falhas internas e externas) conforme a doutrina, sem citação literal. -->
+
+## Princípios da gestão da qualidade e o sistema de gestão da qualidade (ISO 9000 e ISO 9001)
+
+A família de normas da Organização Internacional de Normalização (em inglês, *International Organization for Standardization*, ISO) sobre qualidade separa dois papéis: a **ISO 9000** traz os **fundamentos, o vocabulário e os princípios**; a **ISO 9001** traz os **requisitos** de um **sistema de gestão da qualidade** (SGQ), que podem ser auditados e certificados. A página oficial da ISO, consultada em 24/12/2026, lista **sete princípios**, sem ordem de prioridade, e indica as edições de 2026 das duas normas:
+
+| Princípio | O que exige | Contraexemplo |
+| --- | --- | --- |
+| **Foco no cliente** | Entender e atender às necessidades atuais e futuras de quem recebe a entrega | Medir só o cumprimento de rotinas internas |
+| **Liderança** | Direção clara e condições para que todos se engajem | Qualidade delegada só ao setor de qualidade |
+| **Engajamento das pessoas** | Pessoas competentes, capacitadas, com autonomia e envolvidas em todos os níveis | Melhorias impostas sem participação |
+| **Abordagem por processos** | Gerir atividades como processos inter-relacionados, num sistema coerente | Otimizar cada setor isoladamente |
+| **Melhoria** | Foco permanente em melhorar | "Atingimos o padrão; não há o que mudar" |
+| **Tomada de decisão baseada em evidências** | Decidir com base em **análise de dados e informações** | Decidir por crença, intuição ou hábito, sem analisar dados |
+| **Gestão de relacionamentos** | Gerir a relação com partes interessadas, como fornecedores e parceiros | Fornecedor tratado só como custo |
+
+**Decisão baseada em evidências** é o princípio que liga a qualidade à **gestão orientada por dados**: fatos, dados e indicadores analisados são o insumo da decisão. Experiência e julgamento continuam contando, mas não substituem a análise; um item que admite decisões apoiadas em crenças dentro do sistema de qualidade contraria o princípio, ainda que mencione indicadores. Ver [[3 - Materias/Administracao Geral/09 - governanca de dados e interoperabilidade|Dados como ativo: qualidade, governança de dados, interoperabilidade e uso de evidências]].
+
+**O que compõe um sistema de gestão da qualidade.** Um SGQ integra **política e objetivos da qualidade**, **processos** definidos e documentados (informação documentada), **controles** e monitoramento, acompanhamento da **satisfação do cliente**, auditorias internas, análise crítica pela direção e **melhoria contínua**. A **certificação** por organismo independente atesta que o sistema existe e funciona conforme a ISO 9001; não atesta que o produto é o melhor do mercado.
+
+**Benefícios além do financeiro.** Reduzir custos de falha e retrabalho é um benefício, mas não o único: um SGQ também produz **satisfação do usuário**, **previsibilidade** dos processos, **aprendizado organizacional**, confiança e **imagem** da instituição; no setor público, isso se traduz em valor público. Item que reduz os benefícios ao ganho financeiro erra pelo recorte.
+
+<!-- pendente-fonte: a página oficial da ISO (iso.org/quality-management/principles) confirma os sete princípios e as edições de 2026 da ISO 9000 e da ISO 9001; o texto das normas não está na pasta de fontes, e os componentes do SGQ são descritos conforme a doutrina, sem citação de cláusulas. -->
+
+## 5S: os termos japoneses
+
+A correspondência entre o termo japonês e o senso é fixa, ainda que a tradução brasileira varie:
+
+| Termo japonês | Senso | O que se faz |
+| --- | --- | --- |
+| **Seiri** | Utilização (ou descarte) | Separar o necessário do desnecessário |
+| **Seiton** | **Ordenação** (arrumação) | Um lugar para cada coisa, cada coisa no seu lugar |
+| **Seiso** | Limpeza | Limpar e inspecionar o ambiente |
+| **Seiketsu** | **Padronização** (ou saúde, higiene) | Manter e padronizar os três primeiros sensos |
+| **Shitsuke** | Disciplina (ou autodisciplina) | Tornar hábito o cumprimento dos padrões |
+
+Ordem e arrumação são **seiton**, não seiketsu: a banca troca sensos vizinhos na sequência.
+
+## PDCA: quando a verificação aponta falha
+
+O caráter cíclico do PDCA não significa recomeçar do zero a cada erro. Se a etapa de **verificação** mostra que o resultado não foi alcançado, a etapa **agir** trata o desvio com **ações corretivas** sobre as causas e, se for preciso, um novo giro do ciclo, aproveitando o que se aprendeu. Se o resultado foi alcançado, a etapa agir **padroniza** a melhoria, que vira o ponto de partida do próximo ciclo. Item que afirma que qualquer falha na execução **obriga** a reiniciar todo o ciclo transforma uma possibilidade em obrigação.
+
+**Como a Cebraspe pode cobrar.** Agência Nacional de Mineração (ANM) 2024, caderno 038_ANM_001_01, itens 63 (estética e preferências individuais), 64 (amostragem e redução de custos), 65 (controle da qualidade total em todas as fases e com todos os trabalhadores), 66 (abordagem transcendental confundida com a baseada no usuário) e 102 (benefícios do sistema de qualidade além do financeiro); ANM 2024, 038_ANM_023_01, itens 66 (aprendizado, desenvolvimento e envolvimento das pessoas) e 68 (falha na execução tratada como reinício obrigatório do ciclo); Conselho Nacional do Ministério Público (CNMP) 2023, 814_CNMP_007_01, itens 60 (princípios da TQM "resumidos" a três elementos) e 63 (seiketsu confundido com ordenação); Instituto Nacional da Propriedade Industrial (INPI) 2024, 930_INPI_001_01, itens 61 (inspeção em massa e Deming) e 63 (reinspeção e horas extras como custos da má qualidade); Justiça Eleitoral (concurso unificado) 2024, 988_CPNUJE_001_01, itens 64 (empoderamento na TQM) e 70 (crenças misturadas à decisão baseada em evidências), e 988_CPNUJE_019_01, item 64 (componentes do sistema de gestão da qualidade).
+
+<!-- /concurso -->
+
 ## Como a banca cobra
 
 FGV e Cebraspe exploram principalmente:
@@ -255,5 +390,8 @@ Questões reais com gabarito definitivo (status conferido ou validado), do corpu
 - [Lei nº 14.129/2021](https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14129.htm): arts. 21, V, e 24, II.
 - [Constituição Federal de 1988](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm): art. 37, caput.
 - MEG (FNQ) e MEGP: doutrina, sem citação literal.
+- [ISO, princípios da gestão da qualidade](https://www.iso.org/quality-management/principles), consultada em 24/12/2026: sete princípios; ISO 9000 e ISO 9001, edições de 2026.
+- Garvin (abordagens e dimensões), Deming (14 pontos), Feigenbaum e Ishikawa (TQC), Crosby e o modelo de custos da qualidade, 5S e inspeção por amostragem: doutrina, sem citação literal.
+
 - Questões reais: corpus de referência da preparação ANPD 2026, gabarito definitivo (status conferido ou validado).
 <!-- /concurso -->

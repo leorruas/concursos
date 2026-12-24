@@ -5,7 +5,7 @@ title: "Planejamento organizacional integrado: estratégia, riscos, integridade,
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 aliases:
   - "Planejamento organizacional integrado"
   - "Gestão para resultados e valor público"
@@ -59,6 +59,23 @@ O Decreto nº 9.203/2017 exige expressamente a "integração da gestão de risco
 
 **Integridade** aparece em três lugares do Decreto nº 9.203/2017: como **princípio** da governança (art. 3º, II); como condição da **liderança** (art. 5º, I, *a*); e como **programa** que órgãos e entidades devem instituir para prevenir, detectar, punir e remediar fraudes e corrupção, estruturado em quatro eixos: comprometimento da alta administração; unidade responsável; **análise, avaliação e gestão dos riscos associados ao tema da integridade**; e monitoramento contínuo (art. 19). O terceiro eixo é a ponte: riscos de integridade (conflito de interesses, fraude, vazamento de informação privilegiada) entram no **mesmo** processo de gestão de riscos, ligados aos **mesmos** objetivos. Ver [[3 - Materias/Governanca Riscos e Integridade/01 - integridade publica prevencao e sitai|Integridade pública]].
 
+### Comitê interno de governança
+
+Além do programa de integridade, o Decreto nº 9.203/2017 prevê, em cada órgão ou entidade da administração federal direta, autárquica e fundacional (a ANPD é autarquia de natureza especial), um **comitê interno de governança**, com quatro competências (art. 15-A, incluído pelo Decreto nº 9.901/2019):
+
+1. **auxiliar a alta administração** na implementação e na manutenção de processos, estruturas e mecanismos adequados à incorporação dos princípios e das diretrizes da governança;
+2. **incentivar e promover iniciativas** de acompanhamento de resultados, de melhoria do desempenho institucional e de aprimoramento do processo decisório;
+3. **promover e acompanhar** a implementação das medidas, mecanismos e práticas de governança definidos pelo Comitê Interministerial de Governança (CIG) em seus manuais e resoluções;
+4. **elaborar manifestação técnica** sobre os temas de sua competência.
+
+Os comitês internos **publicam suas atas e resoluções** em sítio eletrônico, ressalvado o conteúdo sigiloso (art. 16), e devem observar os manuais e guias do CIG (art. 13, § 1º, II).
+
+**Comitê × programa de integridade: quem faz o quê.** O comitê é **instância de apoio à governança**: auxilia a alta administração, que continua sendo quem decide e responde. O **programa de integridade** é **conjunto de medidas** contra fraude e corrupção, que órgãos e entidades **instituirão** (art. 19), com os quatro eixos vistos acima. Um não substitui o outro: o comitê pode acompanhar o programa, mas não é ele. Contraexemplo: dizer que o programa de integridade é facultativo, ou que só empresas privadas o adotam (a lógica da Lei Anticorrupção), erra o âmbito do decreto.
+
+**Nota de vigência.** A redação original fixava prazo de 180 dias para instituir o comitê ou atribuir suas competências a colegiado existente (art. 14); esse artigo foi **revogado** pelo Decreto nº 9.901/2019, que passou a tratar das competências dos comitês "instituídos pelos órgãos e entidades" (art. 15-A). O texto vigente pressupõe o comitê e lhe dá competências; o dever expresso de instituir, com o verbo no imperativo, é o do programa de integridade (art. 19).
+
+**Como a Cebraspe pode cobrar.** Agência Nacional de Mineração (ANM) 2024, caderno 038_ANM_023_01, item 109 (comitê interno de governança e programa de integridade nos órgãos e entidades).
+
 ## 3. Os instrumentos governamentais: plano plurianual, diretrizes orçamentárias e orçamento anual
 
 A Constituição Federal (CF) cria a cadeia de planejamento e orçamento por três leis de iniciativa do Poder Executivo (art. 165):
@@ -98,6 +115,24 @@ A Lei de Licitações e Contratos (Lei nº 14.133/2021) torna a **alta administr
 
 <!-- pendente-fonte: o regulamento federal do plano de contratações anual (Decreto nº 10.947/2022), que trata de sua revisão e alteração durante a execução, não está na pasta de fontes. -->
 
+### Plano de contratações anual: o regulamento federal
+
+A Lei nº 14.133/2021 diz que o plano de contratações anual (PCA) será elaborado "na forma de regulamento" (art. 12, VII). No Executivo federal, o regulamento é o **Decreto nº 10.947/2022**, que vale para a administração federal **direta, autárquica e fundacional** (art. 1º), portanto para a ANPD.
+
+- **O que é:** documento que **consolida as demandas** que o órgão ou a entidade planeja contratar **no exercício seguinte** (art. 2º, V), montado a partir dos **documentos de formalização de demanda** (art. 2º, IV).
+- **Objetivos** (art. 5º): racionalizar as contratações, inclusive por contratações centralizadas e compartilhadas; alinhar-se ao planejamento estratégico e a outros instrumentos de governança; subsidiar as leis orçamentárias; **evitar o fracionamento de despesas**; e sinalizar intenções ao mercado fornecedor, para ampliar a competitividade.
+- **Por que o PCA combate o fracionamento:** ao consolidar as demandas do ano, o órgão enxerga compras da mesma natureza que, feitas separadamente, caberiam cada uma no limite de dispensa por valor. A lei manda somar, para aferir esses limites, o que se gastar no exercício pela unidade gestora e a despesa com objetos de mesma natureza, isto é, do mesmo ramo de atividade (Lei nº 14.133/2021, art. 75, § 1º). Planejar para **fracionar** é o oposto da finalidade do plano. Não confundir com o **parcelamento** técnico do objeto, que é lícito quando técnica e economicamente viável.
+- **O que fica fora do plano** (art. 7º): contratações com **informações sigilosas**; as feitas por **suprimento de fundos**; as hipóteses de dispensa dos incisos VI, VII e VIII do art. 75 da Lei nº 14.133/2021 (entre elas, situações de guerra, estado de defesa ou de sítio e **emergência ou calamidade pública**); e as **pequenas compras e serviços de pronto pagamento** (art. 95, § 2º, da lei). Havendo sigilo só de parte, a parte não sigilosa é cadastrada. Logo, o PCA **não** é inventário absoluto de todas as compras do órgão.
+- **Calendário** (arts. 6º, 10, 11, 12 e 14): os requisitantes lançam as demandas no sistema de planejamento e gerenciamento de contratações até 1º de abril; o setor de contratações consolida até 30 de abril; a autoridade competente aprova até a primeira quinzena de maio; o plano aprovado é disponibilizado no Portal Nacional de Contratações Públicas, e o órgão publica o endereço de acesso em seu sítio em até quinze dias.
+
+### Lei nacional × regulamento federal
+
+A Lei nº 14.133/2021 estabelece **normas gerais** para as administrações diretas, autárquicas e fundacionais da União, dos Estados, do Distrito Federal e dos Municípios (art. 1º): é lei **nacional**. Já decretos e portarias do Executivo federal que a regulamentam (como o Decreto nº 10.947/2022 e a Portaria da Secretaria de Gestão do então Ministério da Economia, Portaria SEGES/ME nº 8.678/2021, sobre **governança das contratações**) valem para a **administração federal**: a portaria declara seu âmbito como a "Administração Pública federal direta, autárquica e fundacional" (art. 1º). Estados, Distrito Federal e Municípios editam regulamentos próprios ou **podem** aplicar os da União (Lei nº 14.133/2021, art. 187); a portaria de governança admite que entes que contratam com recursos de transferências voluntárias da União adotem suas disposições no que couber (art. 1º, § 2º). Regra para o item: **a lei obriga todos os entes; o regulamento federal só obriga a União, salvo adoção pelo ente**.
+
+<!-- pendente-fonte: o Decreto nº 10.947/2022 e a Portaria SEGES/ME nº 8.678/2021 não estão na pasta de fontes; o decreto foi conferido na página do Planalto e a portaria em cópia publicada por universidade federal, ambos em 24/12/2026; a lista oficial de regulamentos da Lei nº 14.133/2021 (gov.br/compras) não registra revogação de nenhum dos dois. -->
+
+**Como a Cebraspe pode cobrar.** Instituto Nacional da Propriedade Industrial (INPI) 2024, caderno 930_INPI_001_01, itens 74 (portaria federal de governança das contratações estendida aos municípios) e 75 (plano de contratações como instrumento para planejar o fracionamento); Tribunal Regional do Trabalho da 10ª Região (TRT-10) 2024, 050_TRT10_014_01, item 91 (plano que incluiria todas as demandas do órgão).
+
 ## 4. Gestão orientada para resultados
 
 **Gestão orientada para resultados** (ou gestão para resultados) é o modelo em que a organização **define previamente** os resultados que pretende entregar à sociedade, com **objetivos, metas e indicadores**, organiza recursos e processos para alcançá-los, **monitora** o desempenho e **responsabiliza** gestores pelos resultados, e não apenas pelo cumprimento de procedimentos.
@@ -115,6 +150,19 @@ A Lei de Licitações e Contratos (Lei nº 14.133/2021) torna a **alta administr
 O Decreto nº 9.203/2017 traduz o modelo em diretrizes: "direcionar ações para a busca de resultados para a sociedade" (art. 4º, I); "monitorar o desempenho e avaliar a concepção, a implementação e os resultados das políticas" (art. 4º, III); e manter "formas de acompanhamento de resultados" e "processo decisório fundamentado em evidências" (art. 6º, parágrafo único, I e III).
 
 **Orçamento-programa** é a técnica orçamentária coerente com a gestão para resultados: organiza a despesa por **programas** e **ações**, com **produtos** e **metas físicas**, ligando o gasto ao que se entrega. Contrasta com o **orçamento tradicional**, centrado no controle contábil do que se compra (pessoal, material), sem dizer para quê. Críticas clássicas ao orçamento-programa: dificuldade de definir **produtos finais** e padrões de mensuração do trabalho em muitas atividades públicas.
+
+### Gestão matricial de resultados
+
+**Gestão matricial de resultados** é um modelo de gestão para resultados que cruza duas dimensões, como linhas e colunas de uma matriz: a **dimensão dos programas e projetos** (o que o governo quer alcançar, com suas metas) e a **dimensão das organizações** que executam (órgãos, unidades, equipes). Cada célula mostra **qual organização contribui para qual resultado**, e a gestão consiste em **alinhar** as duas dimensões. Seus elementos usuais:
+
+1. **construção da agenda estratégica** (resultados e metas prioritários);
+2. **desdobramento** da agenda em programas e projetos e **alinhamento das estruturas** que os implementam;
+3. **contratualização** de resultados entre o centro de governo e os órgãos (metas pactuadas, responsabilidades, recursos, incentivos);
+4. **monitoramento e avaliação** do desempenho, com correção de rumo.
+
+Capacitar, conscientizar e difundir conhecimento ajudam a implantar o modelo, mas são **componentes de apoio**, não o modelo. Item que "limita" a gestão matricial a essas ações confunde componente com o todo. <!-- pendente-fonte: gestão matricial de resultados conforme a doutrina brasileira de gestão pública (Marini e Martins), sem citação literal. -->
+
+**Como a Cebraspe pode cobrar.** Justiça Eleitoral (concurso unificado) 2024, caderno 988_CPNUJE_019_01, item 76 (gestão matricial de resultados limitada a conscientizar, capacitar e difundir conhecimento).
 
 ## 5. Valor público
 
@@ -239,4 +287,10 @@ Questões reais com gabarito definitivo (status conferido ou validado), do corpu
 - [Lei nº 14.133/2021](https://planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14133.htm): arts. 11, parágrafo único; 12, VII e § 1º.
 - [Lei nº 14.129/2021](https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14129.htm): art. 48, I.
 - Doutrina de administração pública sobre gestão para resultados, orçamento-programa e valor público (Mark Moore): descrita sem citação literal.
+- [Decreto nº 9.203/2017](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Decreto/D9203.htm), comitês internos de governança: arts. 13, § 1º, II; 14 (revogado); 15-A; 16.
+- [Decreto nº 10.947/2022](https://planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/D10947.htm): arts. 1º, 2º, 5º, 6º, 7º, 10 a 12 e 14 (conferido na página do Planalto em 24/12/2026).
+- [Lei nº 14.133/2021](https://planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14133.htm): arts. 1º; 75, § 1º; 187.
+- Portaria SEGES/ME nº 8.678/2021: art. 1º e § 2º (cópia publicada, conferida em 24/12/2026; não está na pasta de fontes).
+- Gestão matricial de resultados: doutrina (Marini e Martins), sem citação literal.
+
 - Questões reais: corpus de referência da preparação ANPD 2026, gabarito definitivo (status conferido ou validado).

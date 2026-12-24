@@ -95,7 +95,8 @@
             "3 - Materias/Portugues/13 - tema tese e progressao tematica",
             "3 - Materias/Portugues/14 - informacao explicita pressuposto e inferencia",
             "3 - Materias/Portugues/15 - tipologia textual criterios de distincao e sequencias prototipicas",
-            "3 - Materias/Portugues/16 - genero textual situacao de uso suporte e finalidade"
+            "3 - Materias/Portugues/16 - genero textual situacao de uso suporte e finalidade",
+            "3 - Materias/Portugues/37 - vozes modalizacao e argumentacao na interpretacao"
           ],
           "requires": [],
           "requiresUnitsOutside": [],
@@ -178,7 +179,8 @@
             "3 - Materias/Portugues/27 - concordancia verbal e nominal regras e casos de fronteira",
             "3 - Materias/Portugues/28 - regencia verbal e nominal transitividade e sentidos",
             "3 - Materias/Portugues/29 - crase condicoes de ocorrencia casos facultativos e impedimentos",
-            "3 - Materias/Portugues/30 - colocacao dos pronomes atonos proclise mesoclise e enclise"
+            "3 - Materias/Portugues/30 - colocacao dos pronomes atonos proclise mesoclise e enclise",
+            "3 - Materias/Portugues/38 - aspas periodos enquanto silepse e infinitivo"
           ],
           "requires": [],
           "requiresUnitsOutside": [],
@@ -656,7 +658,8 @@
           ],
           "noteRefs": [
             "3 - Materias/Direito Administrativo/13 - centralizacao descentralizacao concentracao e desconcentracao",
-            "3 - Materias/Direito Administrativo/02 - organizacao administrativa"
+            "3 - Materias/Direito Administrativo/02 - organizacao administrativa",
+            "3 - Materias/Direito Administrativo/36 - consorcios publicos fundacoes de apoio e bens das autarquias"
           ],
           "requires": [
             "ad-u1"
@@ -688,7 +691,8 @@
             "3 - Materias/Direito Administrativo/21 - lei 8112 direitos vantagens deveres e proibicoes",
             "3 - Materias/Direito Administrativo/22 - lei 8112 responsabilidades e penalidades disciplinares",
             "3 - Materias/Direito Administrativo/24 - sindicancia processo administrativo disciplinar e seus ritos",
-            "3 - Materias/Direito Administrativo/29 - lei 9986 dirigentes mandatos vedacoes e quarentena"
+            "3 - Materias/Direito Administrativo/29 - lei 9986 dirigentes mandatos vedacoes e quarentena",
+            "3 - Materias/Direito Administrativo/35 - agentes publicos e lei 8112 pontos complementares para a anpd"
           ],
           "requires": [
             "ad-u4"
@@ -722,7 +726,9 @@
             "3 - Materias/Direito Administrativo/11 - controle da administracao publica",
             "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas",
             "3 - Materias/Direito Administrativo/31 - controle judicial da administracao e de atos regulatorios",
-            "3 - Materias/Direito Administrativo/07 - improbidade administrativa"
+            "3 - Materias/Direito Administrativo/07 - improbidade administrativa",
+            "3 - Materias/Direito Administrativo/34 - improbidade e lei anticorrupcao pontos complementares para a anpd",
+            "3 - Materias/Direito Administrativo/37 - lei 9784 formularios padronizados e prioridade de tramitacao"
           ],
           "requires": [
             "ad-u2"
@@ -1370,7 +1376,8 @@
             "3 - Materias/Informatica/28 - dispersao e box plot relacoes distribuicao e resumo estatistico",
             "3 - Materias/Informatica/29 - power bi tableau e data studio comparativo e funcoes",
             "3 - Materias/Informatica/30 - storytelling com dados estrutura narrativa contexto e persuasao",
-            "3 - Materias/Metodologia de Pesquisa/08 - comunicacao de riscos"
+            "3 - Materias/Metodologia de Pesquisa/08 - comunicacao de riscos",
+            "3 - Materias/Informatica/31 - paineis graficos de indicador e divulgacao cientifica"
           ],
           "requires": [
             "mp-u4"
@@ -1556,7 +1563,8 @@
             "3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas",
             "3 - Materias/Informatica/24 - dado informacao variavel atributo indicador e metrica",
             "3 - Materias/Informatica/29 - power bi tableau e data studio comparativo e funcoes",
-            "3 - Materias/Administracao Geral/06 - planejamento integrado riscos integridade ppa e resultados"
+            "3 - Materias/Administracao Geral/06 - planejamento integrado riscos integridade ppa e resultados",
+            "3 - Materias/Administracao Geral/11 - governanca publica teorias mecanismos e indicadores"
           ],
           "requires": [],
           "requiresUnitsOutside": [],
@@ -1634,7 +1642,9 @@
             "3 - Materias/Contratacoes e Transferencias/09 - planejamento da contratacao e riscos",
             "3 - Materias/Contratacoes e Transferencias/10 - fiscalizacao medicao e recebimento contratual",
             "3 - Materias/Contratacoes e Transferencias/07 - prestacao de contas e tomada de contas especial",
-            "3 - Materias/Direito Administrativo/11 - controle da administracao publica"
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica",
+            "3 - Materias/Direito Administrativo/32 - lei 14133 pontos complementares para a anpd",
+            "3 - Materias/Direito Administrativo/33 - controle externo instrumentos do tcu normas de auditoria e controle orcamentario"
           ],
           "requires": [
             "gp-u1"

@@ -174,6 +174,24 @@ A coluna de planejamento causal **não equivale a uma estimativa de impacto já 
 
 **Avaliação executiva** é uma análise panorâmica que pode identificar pontos da política que merecem aprofundamento, enquanto análises de desenho, implementação, impacto e eficiência podem aprofundar perguntas particulares. Sua rapidez ou amplitude não transforma automaticamente suas conclusões em demonstração causal. Ver [[3 - Materias/Avaliacao de Politicas Publicas/05 - identificacao causal e avaliacao economica|Identificação causal]].
 
+<!-- concurso:anpd-2026 -->
+### Avaliação executiva × avaliação de governança (Guia prático de análise ex post)
+
+O *Guia prático de análise ex post* (Casa Civil da Presidência da República e outros, 2018, volume 2 de *Avaliação de políticas públicas*) dedica um capítulo a cada tipo de avaliação: executiva, diagnóstico do problema, desenho, implementação, **governança da política pública**, resultados, impacto, avaliação econômica e eficiência. Dois deles a banca troca:
+
+| | Avaliação executiva (cap. 3) | Avaliação de governança (cap. 7) |
+| --- | --- | --- |
+| Pergunta | Em que ponto da cadeia de valor da política há mais chance de aprimoramento? | As estruturas, funções e processos que conduzem a política permitem executar o planejado e alcançar os objetivos de forma transparente? |
+| Amplitude e profundidade | **Ampla e rápida**, "panorâmica": percorre problema, teoria do programa, atividades, produtos, resultados, custos e indicadores, sem aprofundar cada um | **Focada** nos arranjos de condução: estruturas, funções, processos e tradições organizacionais, coordenação entre atores e níveis de governo, liderança, estratégia e controle (conceito do Decreto nº 9.203/2017) |
+| Uso | **Porta de entrada**: indica quais avaliações aprofundar | Uma das avaliações de aprofundamento |
+
+**Critério que decide:** a executiva é definida pela **amplitude e pela rapidez** (vê tudo, superficialmente, e aponta onde olhar); a de governança é definida pelo **objeto** (como a política é dirigida, coordenada e controlada). Item que atribui à executiva o exame aprofundado das estruturas de coordenação, ou à de governança a varredura rápida de toda a política, troca os focos. **Exemplo na Agência Nacional de Proteção de Dados (ANPD):** para uma política de proteção de dados de crianças executada com outros órgãos, a avaliação executiva aponta que o gargalo parece estar na articulação entre os órgãos; a avaliação de governança examina então quem coordena, como as decisões são compartilhadas, que instâncias existem e como se presta contas. **Contraexemplo:** constatar, numa leitura rápida, que os indicadores de resultado estão incompletos é achado típico da executiva, não uma avaliação de governança.
+
+**Como a Cebraspe pode cobrar:** Ministério do Planejamento e Orçamento (MPO) 2024, caderno 958_MPO_ANALISTA_001_01, item 46 (focos das duas avaliações trocados).
+
+**Fonte do bloco:** [Casa Civil, *Avaliação de políticas públicas: guia prático de análise ex post* (2018)](https://www.gov.br/casacivil/pt-br/assuntos/governanca/comite-interministerial-de-governanca/arquivos/avaliacao-de-politicas-publicas-guia-pratico-de-analise-ex-post.pdf), capítulos 3 e 7.
+<!-- /concurso -->
+
 ## Refinamento: pré-teste, estudo-piloto, critérios e seleção do desenho (CGU P3.3, 3.4)
 
 **Pré-teste** verifica componentes delimitados de um instrumento ou procedimento **antes de seu uso principal**. Pode examinar se entrevistados compreendem uma pergunta, se categorias de resposta são suficientes, se o aplicativo registra corretamente os eventos ou se o indicador possui ambiguidades. Seu objeto pode ser um questionário, roteiro, formulário, regra operacional ou sistema.

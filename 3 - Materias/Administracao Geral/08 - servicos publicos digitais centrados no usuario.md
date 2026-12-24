@@ -5,7 +5,7 @@ title: "Mentalidade digital e serviços públicos digitais centrados no usuário
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 aliases:
   - "Serviços públicos digitais centrados no usuário"
   - "Design de serviços e jornada do usuário no setor público"
@@ -72,6 +72,33 @@ A Lei do Governo Digital (Lei nº 14.129/2021) aplica-se aos órgãos e entidade
 **Direitos do usuário da prestação digital** (art. 27): gratuidade no acesso às plataformas, atendimento conforme a Carta de Serviços, padronização de formulários, **recebimento de protocolo** e indicação de canal preferencial de comunicação. O número do Cadastro de Pessoas Físicas (CPF) ou do Cadastro Nacional da Pessoa Jurídica (CNPJ) é suficiente para identificar o cidadão ou a empresa nos bancos de dados de serviços públicos (art. 28), e documentos enviados com assinatura eletrônica têm autenticidade presumida (art. 26).
 
 <!-- pendente-fonte: a Lei nº 13.460/2017 (direitos do usuário de serviços públicos e Carta de Serviços), a Lei nº 13.726/2018 (desburocratização), a Lei nº 13.146/2015 (Estatuto da Pessoa com Deficiência), o Modelo de Acessibilidade em Governo Eletrônico e a lei de assinaturas eletrônicas não estão na pasta de fontes; são citados apenas por remissão da Lei nº 14.129/2021 ou pelo conceito cobrado nos itens. -->
+
+### Desburocratização: a Lei nº 13.726/2018
+
+A Lei nº 13.726/2018 **racionaliza atos e procedimentos administrativos** dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios **mediante a supressão ou a simplificação de formalidades ou exigências desnecessárias ou superpostas**, cujo custo econômico ou social supere o eventual risco de fraude, e institui o **Selo de Desburocratização e Simplificação** (art. 1º). É lei **nacional**: vale para todos os entes e Poderes, não só para o Executivo federal.
+
+**O que o órgão não pode exigir do cidadão** na relação com o Poder Público (art. 3º):
+
+| Exigência dispensada | O que a substitui |
+| --- | --- |
+| **Reconhecimento de firma** | O agente confere a assinatura com o documento de identidade |
+| **Autenticação de cópia** de documento | O próprio agente compara a cópia com o original e atesta a autenticidade |
+| Juntada de **documento pessoal do usuário** | Cópia autenticada pelo próprio agente |
+| **Certidão de nascimento** | Outros documentos de identificação válidos, como cédula de identidade, título de eleitor, carteira de trabalho e passaporte |
+| **Título de eleitor** | Dispensado, salvo para votar ou registrar candidatura |
+| **Autorização com firma reconhecida para viagem de menor** | Dispensada se os pais estiverem presentes no embarque |
+
+**Outras regras do art. 3º:** é vedado exigir **prova de fato já comprovado** pela apresentação de outro documento válido (§ 1º); quando não for possível obter diretamente do órgão a prova de um fato, por motivo não imputável ao interessado, cabe **declaração escrita e assinada** do cidadão, que responde por declaração falsa (§ 2º); e os órgãos **não podem exigir certidão ou documento expedido por outro órgão do mesmo Poder** do mesmo ente, salvo antecedentes criminais, informações sobre pessoa jurídica e outras expressamente previstas em lei (§ 3º).
+
+**Comunicação e melhoria contínua.** Salvo quando a lei exigir forma própria ou quando houver imposição de deveres, ônus, sanções ou restrições ao cidadão, a comunicação entre o Poder Público e o cidadão pode ser feita **por qualquer meio**, inclusive verbal, telefônico ou eletrônico, com registro quando necessário (art. 6º). Podem ser criados **grupos setoriais de trabalho** para identificar normas e exigências excessivas e propor medidas de desburocratização (art. 5º).
+
+**Desburocratizar não é desregular.** A lei elimina **formalidade inútil ou repetida**, não o controle necessário: o agente continua conferindo documentos e o cidadão continua respondendo pela veracidade do que declara. A mesma lógica aparece na Lei do Governo Digital (eliminar exigências cujo custo supere o risco; não exigir prova de fato já comprovado; art. 3º, XI e XIII).
+
+**Exemplo e contraexemplo.** O titular que reclama à agência anexa cópia simples da identidade, conferida pelo sistema ou pelo servidor: correto. Exigir firma reconhecida em cartório na procuração simples para acompanhar a reclamação contraria o art. 3º, I. Já exigir certidão de antecedentes criminais de outro órgão, quando a lei o prevê para aquele ato, é exceção admitida pelo § 3º.
+
+<!-- pendente-fonte: a Lei nº 13.726/2018 não está na pasta de fontes; os arts. 1º, 3º, 5º, 6º e 7º foram conferidos na página do Planalto em 24/12/2026 (os arts. 2º e 4º foram vetados). A lista de documentos substitutos da certidão de nascimento segue o texto legal em síntese. -->
+
+**Como a Cebraspe pode cobrar.** Conselho Nacional de Justiça (CNJ) 2024, caderno 979_CNJ_007_01, item 52 (desburocratização elimina formalidades, agiliza processos e facilita a vida do cidadão).
 
 ## 3. Centrado no usuário não é tratar o cidadão como cliente
 
@@ -199,4 +226,6 @@ Questões reais com gabarito definitivo (status conferido ou validado), do corpu
 - [Decreto nº 9.203/2017](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Decreto/D9203.htm): art. 4º, II.
 - [Lei nº 13.709/2018 (LGPD)](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm): arts. 6º, VI; 55-J, XIX.
 - Design de serviços, jornada do usuário, blueprint, experiência do usuário e paradigma do cliente: doutrina de design e de administração pública, sem citação literal.
+- [Lei nº 13.726/2018](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13726.htm): arts. 1º, 3º, 5º e 6º (conferidos na página do Planalto em 24/12/2026).
+
 - Questões reais: corpus de referência da preparação ANPD 2026, gabarito definitivo (status conferido ou validado).

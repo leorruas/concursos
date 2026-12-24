@@ -158,6 +158,7 @@ Leia as unidades na ordem. Dentro de cada uma, os artigos estão na sequência p
 4. [[3 - Materias/Informatica/29 - power bi tableau e data studio comparativo e funcoes|Power BI, Tableau e Looker Studio: arquitetura, modelagem, funções DAX e casos de uso no setor público]] — teoria principal; reaproveitado da trilha Câmara 2026.
 5. [[3 - Materias/Informatica/30 - storytelling com dados estrutura narrativa contexto e persuasao|Storytelling com dados: estrutura narrativa, contexto, decluttering e eficácia comunicativa]] — teoria principal; reaproveitado da trilha Câmara 2026.
 6. [[3 - Materias/Metodologia de Pesquisa/08 - comunicacao de riscos|Comunicação de riscos: incerteza, percepção e públicos]] — artigo novo desta trilha.
+7. [[3 - Materias/Informatica/31 - paineis graficos de indicador e divulgacao cientifica|Painéis, gráficos de indicador e divulgação científica]] — artigo novo da trilha ANPD, com os pontos que as questões reais cobram e o artigo-base não trata.
 
 ## Pré-requisitos
 

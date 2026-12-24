@@ -5,7 +5,7 @@ title: "Monitoramento e avaliação de políticas públicas digitais"
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 aliases:
   - "Monitoramento de políticas digitais"
   - "Avaliação de políticas digitais"
@@ -64,6 +64,23 @@ Três anos depois de instituída a Política Nacional de Promoção e Proteção
 | **Pela função** | **Descritivos** (retratam) ou **normativos** (embutem juízo de valor, comparando a um padrão desejado) | "% de domicílios com acesso" (descritivo); "% abaixo do patamar mínimo de conectividade significativa" (normativo) |
 
 **Indicador social** é o que tem **significado social substantivo**; indicador de desempenho é **espécie** voltada a medir a atuação de uma organização ou programa, não a definição geral de indicador.
+
+#### Indicadores de desenvolvimento sustentável: quatro dimensões
+
+Uma classificação temática que a banca cobra é a dos **indicadores de desenvolvimento sustentável**. O Instituto Brasileiro de Geografia e Estatística (IBGE), na série Indicadores de Desenvolvimento Sustentável (IDS), organiza-os em **quatro dimensões**:
+
+| Dimensão | O que mede | Exemplo |
+| --- | --- | --- |
+| **Ambiental** | Uso dos recursos naturais e degradação ambiental | Qualidade da água, desmatamento, emissões |
+| **Social** | Satisfação das necessidades humanas, qualidade de vida, justiça social | Saúde, educação, renda, segurança |
+| **Econômica** | Desempenho macroeconômico e financeiro, padrões de produção e consumo | Produto interno bruto per capita, consumo de energia |
+| **Institucional** | Orientação política, capacidade e esforço do Estado e da sociedade para as mudanças necessárias | Acesso a serviços de telefonia e internet, gastos com pesquisa e desenvolvimento, existência de conselhos |
+
+**A regra que decide o item:** desenvolvimento sustentável **não é só ambiental**. Reduzir os indicadores de sustentabilidade à dimensão ambiental, ou omitir a institucional, contraria o referencial. Repare que acesso à internet e capacidade institucional aparecem como indicadores de sustentabilidade: a política digital também é medida por essa lente.
+
+<!-- pendente-fonte: as quatro dimensões foram conferidas em publicação da Biblioteca do IBGE que aplica os IDS (consultada em 24/12/2026); o conteúdo descrito de cada dimensão e os exemplos seguem a doutrina e os relatórios IDS, sem citação literal. Edições recentes do IBGE também acompanham os indicadores dos Objetivos de Desenvolvimento Sustentável, o que não foi conferido aqui. -->
+
+**Como a Cebraspe pode cobrar.** Tribunal de Contas da União (TCU) 2015, caderno 173TCUAUFC_001_01, item 199 (indicadores de desenvolvimento sustentável nas dimensões ambiental, social, econômica e institucional).
 
 ### Propriedades desejáveis
 
@@ -172,3 +189,4 @@ Questões reais com gabarito definitivo conferido, do corpus de referência da p
 - Decreto nº 10.411/2020, art. 2º, III: [texto oficial](https://planalto.gov.br/ccivil_03/_Ato2019-2022/2020/Decreto/D10411.htm).
 - Decreto nº 8.771/2016, arts. 16-B, § 4º, e 20-A, com redação do Decreto nº 12.975/2026: [texto oficial](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm).
 - Classificações de indicadores, gestão para resultados e dimensões do desempenho: doutrina consolidada e referenciais de auditoria operacional, sem citação literal.
+- IBGE, Indicadores de Desenvolvimento Sustentável: [publicação da Biblioteca do IBGE que aplica os IDS](https://biblioteca.ibge.gov.br/visualizacao/livros/liv94508_cap5.pdf), com as dimensões ambiental, social, econômica e institucional (consultada em 24/12/2026).

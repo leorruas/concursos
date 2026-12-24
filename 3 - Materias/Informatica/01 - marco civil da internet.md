@@ -26,6 +26,29 @@ A lei disciplina relações entre usuários, provedores de conexão e provedores
 > [!WARNING]
 > Provedor de conexão e provedor de aplicação possuem deveres diferentes. A banca costuma transportar regra de guarda ou responsabilidade de um para o outro.
 
+<!-- concurso:anpd-2026 -->
+### Conceitos legais do art. 5º e o que o Marco Civil não define
+
+O edital da Agência Nacional de Proteção de Dados (ANPD) cobra o Marco Civil da Internet no subitem 4 de Proteção de dados pessoais. Muitos itens começam por uma definição: antes de julgar um dever, é preciso saber a que objeto a lei o atribui. O art. 5º define oito termos, "para os efeitos desta Lei":
+
+| Inciso | Termo | O que decide se o caso se encaixa |
+|---|---|---|
+| I | internet | sistema de protocolos lógicos, em escala mundial, para uso público e irrestrito, que permite a comunicação de dados entre terminais por diferentes redes |
+| II | terminal | computador ou **qualquer** dispositivo que se conecte à internet (celular, televisor conectado, sensor) |
+| III | endereço de protocolo de internet (endereço IP) | código atribuído a um terminal para identificá-lo, segundo parâmetros internacionais |
+| IV | administrador de sistema autônomo | pessoa física ou jurídica que administra blocos de endereço IP e o respectivo sistema autônomo de roteamento, cadastrada no ente nacional de registro de endereços IP |
+| V | conexão à internet | habilitação de um terminal para enviar e receber pacotes de dados, **mediante atribuição ou autenticação de um endereço IP** |
+| VI | registro de conexão | data e hora de início e término da conexão, duração e endereço IP usado |
+| VII | aplicações de internet | conjunto de funcionalidades acessíveis por um terminal conectado |
+| VIII | registros de acesso a aplicações de internet | data e hora de uso de **uma determinada aplicação** a partir de um endereço IP |
+
+**O que não está no art. 5º.** O Marco Civil **não define rede social nem moderação de conteúdo**, e o capítulo de direitos dos usuários **não tem rol próprio de direitos de usuários de redes sociais**. Essas regras chegaram a ser inseridas pela Medida Provisória (MP) nº 1.068/2021: incisos IX (rede social) e X (moderação) do art. 5º e arts. 8º-A a 8º-D (justa causa e motivação para excluir conta ou conteúdo, contraditório e restabelecimento de conta). No texto compilado oficial do Planalto, todos esses dispositivos aparecem tachados com a anotação "(Rejeitada)", e a redação original foi restabelecida. Medida provisória que não se converte em lei não deixa redação em vigor: o art. 5º vigente termina no inciso VIII.
+
+- **Regra:** os conceitos do art. 5º valem "para os efeitos desta Lei"; outro diploma pode definir o mesmo termo de outro modo (a Lei Geral de Proteção de Dados Pessoais, LGPD, define dado pessoal e tratamento; o Marco Civil não).
+- **Contraexemplo:** um item que diga que "o Marco Civil conceitua rede social como aplicação com ao menos dez milhões de usuários" reproduz a MP rejeitada; está errado no direito vigente.
+- **Onde estão hoje os deveres de plataformas:** na interpretação do Supremo Tribunal Federal (STF) sobre o art. 19, no Estatuto Digital da Criança e do Adolescente (ECA Digital) e nos Decretos nº 12.975/2026 e nº 12.976/2026, estudados em [[3 - Materias/Protecao de Dados/22 - responsabilidade dos provedores art 19 stf e falha sistemica|Responsabilidade dos provedores por conteúdo de terceiros: art. 19, STF e Decreto nº 12.975/2026]] e [[3 - Materias/Protecao de Dados/24 - anpd no marco civil e protecao de mulheres no ambiente digital|Competências da ANPD no Marco Civil e proteção de mulheres (Decretos nº 12.975 e 12.976/2026)]].
+<!-- /concurso -->
+
 ## Fundamentos e princípios
 
 O art. 2º traz fundamentos como direitos humanos, desenvolvimento da personalidade, exercício da cidadania em meios digitais, pluralidade, diversidade, abertura, colaboração, livre iniciativa, livre concorrência, defesa do consumidor e finalidade social da rede.
@@ -63,6 +86,27 @@ O art. 7º assegura, entre outros:
 - informações sobre coleta, uso, armazenamento e tratamento de dados;
 - exclusão definitiva dos dados pessoais fornecidos a determinada aplicação ao término da relação, a requerimento, ressalvadas hipóteses de guarda obrigatória.
 
+<!-- concurso:anpd-2026 -->
+### Cláusulas contratuais nulas de pleno direito (art. 8º)
+
+O art. 8º afirma que a garantia do direito à privacidade e à liberdade de expressão nas comunicações é **condição** para o pleno exercício do direito de acesso à internet. O parágrafo único tira daí uma consequência contratual: **são nulas de pleno direito** as cláusulas que violem essa garantia, **tais como** as que:
+
+1. impliquem ofensa à **inviolabilidade e ao sigilo das comunicações privadas** pela internet (inciso I); ou
+2. em **contrato de adesão**, não ofereçam ao contratante a alternativa do **foro brasileiro** para controvérsias sobre serviços prestados no Brasil (inciso II).
+
+| Elemento | Como a regra funciona |
+|---|---|
+| Âmbito | cláusulas de contratos de serviços de internet (termos de uso, contratos de conexão ou de aplicação) |
+| Condição | a cláusula viola privacidade ou liberdade de expressão nas comunicações; os incisos são **exemplos** ("tais como"), não lista fechada |
+| Consequência | **nulidade de pleno direito**: a cláusula não produz efeito desde a origem; o juiz, se provocado, apenas **declara** a nulidade, não a cria |
+| Inciso II, condição adicional | só alcança **contrato de adesão** e só exige que o foro brasileiro seja **oferecido como alternativa**, não que seja o único foro |
+
+**Contraexemplo 1:** termo de uso que autoriza o provedor a ler mensagens privadas para "melhorar a experiência" não vale até que alguém o anule: já nasce sem efeito (inciso I).
+**Contraexemplo 2:** contrato de adesão que **oferece** ao usuário brasileiro a escolha entre o foro estrangeiro e o brasileiro não viola o inciso II; viola se impuser só o estrangeiro.
+
+**Distinção com a exceção do art. 7º, II e III:** o sigilo das comunicações cede por **ordem judicial**, na forma da lei; nunca por cláusula contratual nem por consentimento genérico no termo de uso.
+<!-- /concurso -->
+
 ## Guarda de registros
 
 | Registro | Responsável | Prazo legal básico |
@@ -74,6 +118,46 @@ O acesso aos registros deve observar a proteção legal e, quando a lei exige, o
 
 > [!TIP]
 > **Conexão = 1 ano; aplicação = 6 meses.** Não transforme o prazo de um tipo de registro no outro.
+
+<!-- concurso:anpd-2026 -->
+### Vedações ao provedor de conexão: conteúdo dos pacotes e registros de aplicações
+
+Duas proibições recaem sobre quem **provê conexão** e são o espelho das obrigações do provedor de aplicações:
+
+| Dispositivo | Quem está sujeito | O que é vedado | Vale também |
+|---|---|---|---|
+| Art. 9º, § 3º | quem provê conexão, onerosa ou gratuita, e quem faz transmissão, comutação ou roteamento | **bloquear, monitorar, filtrar ou analisar o conteúdo** dos pacotes de dados | respeitado o próprio art. 9º: a discriminação ou degradação de **tráfego** só cabe por requisitos técnicos indispensáveis ou priorização de serviços de emergência (§ 1º), com transparência e proporcionalidade (§ 2º) |
+| Art. 14 | quem provê conexão, onerosa ou gratuita | **guardar os registros de acesso a aplicações** de internet | a guarda desses registros é dever do **provedor de aplicações** (art. 15), não do de conexão |
+
+**Por que a regra existe:** o provedor de conexão vê todo o tráfego do usuário. Se pudesse guardar quais aplicações o usuário acessou, ou inspecionar o conteúdo dos pacotes, teria o perfil completo da vida digital da pessoa. A lei separa as funções: o provedor de conexão guarda **só registros de conexão**, por **1 ano** (art. 13); cada provedor de aplicações guarda os **seus** registros de acesso, por **6 meses** (art. 15).
+
+**Pares que a banca troca:**
+
+- **Gerenciar tráfego ≠ analisar conteúdo.** Degradar tráfego por requisito técnico indispensável é exceção prevista (art. 9º, § 1º, I); abrir o pacote para ver o que ele contém é vedado (§ 3º).
+- **Conexão ≠ aplicações.** O dever de guarda de registros de acesso a aplicações é do provedor de aplicações; para o provedor de conexão, guardar esses registros é proibido, não apenas facultativo.
+- **Provedor de aplicações também tem vedação própria (art. 16):** não pode guardar registros de acesso a **outras** aplicações sem consentimento prévio do titular, nem dados pessoais excessivos em relação à finalidade consentida, ressalvadas as hipóteses da LGPD.
+- **Responsabilidade civil:** o provedor de conexão **não** responde civilmente por conteúdo gerado por terceiros (art. 18); a discussão sobre o art. 19 é só do provedor de aplicações.
+
+### Acesso a registros e dados: ordem judicial, guarda cautelar e dados cadastrais
+
+O art. 10 trata de dois momentos diferentes, **guarda** e **disponibilização**, e exige em ambos a preservação da intimidade, da vida privada, da honra e da imagem.
+
+| O que se quer obter | Quem pode obter e como | Dispositivo |
+|---|---|---|
+| Registros de conexão ou de acesso a aplicações, sozinhos ou associados a dados pessoais que identifiquem o usuário ou o terminal | o provedor só é **obrigado** a disponibilizar **mediante ordem judicial** | art. 10, § 1º |
+| Conteúdo das comunicações privadas | **somente** mediante ordem judicial, nas hipóteses e na forma da lei | art. 10, § 2º; art. 7º, II e III |
+| **Dados cadastrais** que informem **qualificação pessoal, filiação e endereço** | **autoridades administrativas com competência legal** para requisitá-los, na forma da lei, **sem** ordem judicial | art. 10, § 3º |
+| Guarda por prazo **maior** que o legal (cautelar) | autoridade policial ou administrativa ou Ministério Público pode **requerer** a guarda; deve pedir autorização judicial de acesso em **60 dias**, sob pena de o requerimento perder eficácia | art. 13, §§ 2º a 4º; art. 15, § 2º |
+| Entrega dos registros guardados cautelarmente | **sempre precedida de autorização judicial** | art. 13, § 5º; art. 15, § 3º |
+
+**Regra e exceção, em uma frase:** registros e conteúdo exigem juiz; só os **dados cadastrais** (quem é, filiação, onde mora) podem ser requisitados diretamente por autoridade administrativa que tenha competência legal para isso.
+
+**Contraexemplos:**
+
+- Um órgão do Poder Executivo, por mais alto que seja, não obtém **registros de conexão** de um usuário só por ofício: precisa de ordem judicial. Se pedir apenas **nome, filiação e endereço** e tiver competência legal de requisição, o § 3º permite.
+- A autoridade pode pedir que o provedor **guarde** os registros além de 1 ano (conexão) ou 6 meses (aplicações), mas **guardar não é entregar**: o acesso continua dependendo do juiz.
+- Ordem judicial pode obrigar até provedor de aplicações **não** sujeito ao art. 15 (por exemplo, pessoa física ou sem fins econômicos) a guardar registros, desde que de **fatos específicos em período determinado** (art. 15, § 1º).
+<!-- /concurso -->
 
 ## Responsabilidade por conteúdo de terceiros: duas camadas de prova
 
@@ -132,6 +216,17 @@ Os melhores distratores atualmente exploram **camadas normativas diferentes**:
 - dizer que plataformas possuem responsabilidade objetiva e automática por todo conteúdo de usuários;
 - ignorar o tratamento específico de crimes contra a honra e comunicações privadas no Tema 987.
 
+<!-- concurso:anpd-2026 -->
+### Como a Cebraspe pode cobrar: itens reais do recorte ANPD
+
+Itens com gabarito definitivo conferido; enunciados não reproduzidos.
+
+- **Dados cadastrais × registros.** [Cebraspe, Tribunal de Contas do Estado do Rio Grande do Norte (TCE/RN) 2026, caderno 165_TCERN_CG1_01, item 22](https://cdn.cebraspe.org.br/concursos/tce_rn_25/arquivos/ED8518BD51BAD9A2B1B81E90E0F8A6D26AD846B7FD2B3B3BCC0D4DEB6DF415DE.pdf): o item condicionava a disponibilização de registros a pedido de órgão do Executivo. Registros exigem ordem judicial; a exceção do art. 10, § 3º, alcança só dados cadastrais e só autoridade administrativa com competência legal.
+- **Nulidade de cláusula.** [Cebraspe, Fundação de Previdência Complementar do Servidor Público Federal do Poder Executivo (Funpresp-Exe) 2022, caderno 648_FUNPRESP_EXE_008_01, item 65](https://cdn.cebraspe.org.br/concursos/funpresp_21/arquivos/648_FUNPRESP_EXE_008_01.PDF): cláusula que ofende o sigilo das comunicações privadas é nula de pleno direito (art. 8º, parágrafo único, I). A armadilha é supor que ela vale até ser anulada.
+- **Conceitos do art. 5º e MP rejeitada.** [Cebraspe, Agência Nacional de Transportes Terrestres (ANTT) 2024, caderno 951_ANTT_002_01, item 93](https://cdn.cebraspe.org.br/concursos/antt_23/arquivos/951_ANTT_002_01.PDF): o item atribuía ao Marco Civil definições e direitos próprios de redes sociais, que só existiram na MP 1.068/2021.
+- **Vedações ao provedor de conexão.** [Cebraspe, Agência Nacional de Telecomunicações (Anatel) 2024, caderno 961_ANATEL_003_01, item 65](https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_003_01.PDF), com texto-base: o item contrariava o art. 14 (guarda de registros de acesso a aplicações) e o art. 9º, § 3º (análise do conteúdo dos pacotes).
+<!-- /concurso -->
+
 ## Relações com outros temas
 
 - [[3 - Materias/Comunicacao/03 - lai lgpd e transparencia|LAI, LGPD e transparência]]: proteção de dados pessoais e transparência possuem regimes próprios.
@@ -169,6 +264,9 @@ Os melhores distratores atualmente exploram **camadas normativas diferentes**:
 - Lei nº 12.965, de 23 de abril de 2014, especialmente arts. 2º, 3º, 7º, 9º, 13, 15, 19 e 21.
 - Supremo Tribunal Federal, Tema 987 da repercussão geral, RE 1.037.396, tese final após embargos concluídos em 17/06/2026.
 - Supremo Tribunal Federal, Tema 533 da repercussão geral, RE 1.057.258.
+<!-- concurso:anpd-2026 -->
+- Lei nº 12.965/2014, arts. 5º, 8º, 9º, 10, 13 a 16 e 18, conferidos no [texto compilado oficial do Planalto](https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm) em 24/12/2026, inclusive as anotações sobre a Medida Provisória nº 1.068/2021.
+<!-- /concurso -->
 
 ---
 **Fonte bruta interna:**

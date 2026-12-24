@@ -5,7 +5,7 @@ title: "Processo de gestão de riscos: identificação, análise, avaliação, t
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 aliases:
   - "Processo de gestão de riscos"
   - "ISO 31000: princípios, estrutura e processo"
@@ -69,6 +69,24 @@ A medição do risco (probabilidade, impacto, matriz, níveis), a distinção en
 A mesma ideia aparece como diretriz de governança: **implementar controles internos fundamentados na gestão de risco, que privilegiará ações estratégicas de prevenção antes de processos sancionadores** (art. 4º, VI). Para uma agência reguladora, essa diretriz é o elo entre gestão de riscos e regulação responsiva: prevenir e orientar antes de punir.
 
 **Contraexemplo frequente em prova:** afirmar que a gestão de riscos no Poder Executivo federal "ainda carece de regulamentação" ou depende só de boas práticas voluntárias. O Decreto nº 9.203/2017 e a IN Conjunta MP/CGU nº 1/2016 regulam o tema.
+
+### O cubo do COSO ERM (2004) e o que mudou em 2017
+
+O COSO ERM de 2004 representa a gestão de riscos corporativos como um **cubo** de três dimensões, para mostrar que cada componente se aplica a cada categoria de objetivo em cada nível da organização:
+
+| Dimensão do cubo | Conteúdo |
+| --- | --- |
+| **Categorias de objetivos** (colunas) | **Estratégicos** (metas de alto nível, alinhadas à missão), **operacionais** (uso eficaz e eficiente dos recursos), de **comunicação** (confiabilidade dos relatórios) e de **conformidade** (leis e regulamentos aplicáveis) |
+| **Componentes** (linhas) | Oito: **ambiente interno**, **fixação de objetivos**, **identificação de eventos**, **avaliação de riscos**, **resposta a riscos**, **atividades de controle**, **informação e comunicação** e **monitoramento** |
+| **Unidades da organização** (profundidade) | Nível da entidade, divisões, unidades de negócio, subsidiárias |
+
+A leitura do cubo permite olhar a gestão de riscos como um todo ou focar uma categoria, um componente ou uma unidade. A IN Conjunta MP/CGU nº 1/2016 se inspira nesses oito componentes.
+
+**Versão de 2017.** O *Enterprise Risk Management — Integrating with Strategy and Performance* **abandona o cubo** e passa a usar **cinco componentes inter-relacionados** (governança e cultura; estratégia e definição de objetivos; desempenho; análise e revisão; informação, comunicação e divulgação) sustentados por **vinte princípios**, com ênfase na ligação entre risco, estratégia e desempenho. **Armadilha:** misturar as representações, como atribuir à versão de 2017 o cubo ou os oito componentes, ou à de 2004 os vinte princípios. Quando o item descreve "matriz tridimensional que relaciona objetivos, componentes e unidades da organização", está falando do modelo de 2004.
+
+<!-- pendente-fonte: categorias, componentes e cubo conferidos no sumário executivo oficial do COSO ERM de 2004 e componentes e princípios da versão de 2017 no sumário executivo de 2017 (coso.org), em 24/12/2026; as traduções dos nomes seguem o uso corrente em português. -->
+
+**Como a Cebraspe pode cobrar.** Conselho Nacional do Ministério Público (CNMP) 2023, caderno 814_CNMP_007_01, item 90 (cubo da matriz tridimensional com objetivos, componentes e unidades da organização).
 
 ### Os três pilares da ISO 31000
 
@@ -237,4 +255,6 @@ Questões reais com gabarito definitivo conferido, do corpus de referência da p
 - [Decreto nº 9.203/2017](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Decreto/D9203.htm): art. 2º, III e IV; art. 4º, VI; art. 17; art. 18.
 - [Lei nº 13.709/2018 (LGPD)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm): art. 5º, XVII; art. 48; art. 50, § 1º.
 - ABNT NBR ISO 31000:2018 e documentos COSO (2004 e 2017): referenciais técnicos descritos conforme a doutrina e os materiais do TCU; o texto das normas não foi reproduzido nem conferido literalmente nesta rodada.
+- [COSO ERM, sumários executivos de 2004](https://www.coso.org/_files/ugd/3059fc_ae81f45d98474c9188045cbacbd510bf.pdf) [e de 2017](https://www.coso.org/_files/ugd/3059fc_61ea5985b03c4293960642fdce408eaa.pdf): cubo, oito componentes e categorias de objetivos (2004); cinco componentes e vinte princípios (2017); conferidos em 24/12/2026.
+
 - Questões reais: corpus de referência da preparação ANPD 2026, gabarito definitivo conferido.

@@ -5,7 +5,7 @@ title: "Governança da internet e modelo multissetorial"
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 aliases:
   - "Governança da internet"
   - "Modelo multissetorial"
@@ -58,6 +58,25 @@ Os dois modelos convivem: tratados e leis nacionais (multilateral/estatal) regul
 - **Fundamentos e princípios:** reconhecimento da **escala mundial da rede**, abertura e colaboração (art. 2º); **preservação da natureza participativa da rede**, neutralidade, estabilidade, segurança e funcionalidade (art. 3º).
 - **Papel consultivo do CGI.br em regulamentação:** a discriminação ou degradação do tráfego será regulamentada por decreto, **ouvidos o Comitê Gestor da Internet e a Agência Nacional de Telecomunicações (Anatel)** (art. 9º, § 1º).
 - Outras diretrizes do art. 24: interoperabilidade dos serviços de governo eletrônico, adoção preferencial de **tecnologias, padrões e formatos abertos e livres**, publicidade de dados públicos de forma aberta, capacitação para uso da internet, promoção da cultura e da cidadania.
+
+#### Diretrizes para as aplicações de internet do Poder Público (art. 25)
+
+Além das diretrizes de atuação dos entes no desenvolvimento da internet (art. 24), o Marco Civil diz o que **as aplicações de internet de entes do Poder Público** (portais, sistemas e aplicativos governamentais) **devem buscar** (art. 25):
+
+1. **compatibilidade** dos serviços de governo eletrônico com diversos terminais, sistemas operacionais e aplicativos;
+2. **acessibilidade a todos os interessados**, **independentemente de suas capacidades físico-motoras, perceptivas, sensoriais, intelectuais, mentais, culturais e sociais**, **resguardados os aspectos de sigilo e restrições administrativas e legais**;
+3. compatibilidade tanto com a **leitura humana** quanto com o **tratamento automatizado** das informações;
+4. **facilidade de uso** dos serviços de governo eletrônico;
+5. **fortalecimento da participação social** nas políticas públicas.
+
+**Como ler os verbos.** O art. 24 fala em **diretrizes** de atuação e o art. 25 em aplicações que **devem buscar** certos atributos: são deveres de orientação, não promessas absolutas. Duas consequências:
+
+- **"Preferencial" não é "exclusivo":** a adoção de tecnologias, padrões e formatos abertos e livres é **preferencial** (art. 24, V); item que a transforma em obrigação de usar só software livre exagera.
+- **A acessibilidade tem ressalva expressa:** ela é para todos, independentemente de capacidades, mas **sem afastar o sigilo** e as restrições administrativas e legais. Acessível não significa acesso irrestrito a informação protegida.
+
+**Contraexemplo:** um portal governamental que só funciona num navegador específico contraria a compatibilidade com diversos terminais e aplicativos (art. 25, I); um formulário inacessível a leitores de tela contraria a acessibilidade (art. 25, II).
+
+**Como a Cebraspe pode cobrar.** Agência Nacional de Transportes Terrestres (ANTT) 2024, caderno 951_ANTT_002_01, item 94 (diretrizes do Poder Público no Marco Civil: preferência por tecnologias abertas e livres e acessibilidade a todos, resguardados sigilo e restrições legais).
 
 ### Decreto nº 8.771/2016
 
@@ -138,6 +157,7 @@ Questões reais com gabarito definitivo conferido, do corpus de referência da p
 ## Fontes
 
 - Lei nº 12.965/2014 (Marco Civil da Internet), arts. 2º, 3º, 9º e 24: [texto oficial](https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm).
+- Lei nº 12.965/2014 (Marco Civil da Internet), art. 25 (aplicações de internet do Poder Público): [texto oficial](https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm).
 - Decreto nº 8.771/2016, arts. 5º, § 2º, 6º, 13, § 1º, 16-A, 19-A e 20: [texto oficial](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2016/Decreto/D8771.htm); alterações do [Decreto nº 12.975/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm).
 - Lei nº 13.709/2018 (LGPD), arts. 55-C, 58-A e 58-B: [texto oficial](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm).
 - Lei nº 15.211/2025 (ECA Digital), art. 40: [texto oficial](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm).

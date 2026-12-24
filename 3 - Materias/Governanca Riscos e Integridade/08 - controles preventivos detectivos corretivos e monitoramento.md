@@ -5,7 +5,7 @@ title: "Controles preventivos, detectivos e corretivos e monitoramento contínuo
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 aliases:
   - "Controles preventivos, detectivos e corretivos"
   - "Monitoramento contínuo de controles"
@@ -75,6 +75,50 @@ O **controle concomitante** limita danos porque intervém durante a execução: 
 - **Proporcionalidade e custo-benefício.** Os controles devem ser "proporcionais aos riscos", "observada a relação custo-benefício" (Decreto nº 9.203/2017, art. 17, III). Um controle que custa mais do que o dano esperado que ele evita não se justifica.
 - **Adaptação ao contexto.** Catálogos de controles, como os de segurança cibernética, são pontos de partida; a seleção depende do porte, do risco e dos recursos da organização.
 
+### COSO de controle interno × COSO de gestão de riscos corporativos
+
+O COSO publica **dois referenciais distintos** que a banca tenta fundir ou opor:
+
+| | *Internal Control — Integrated Framework* (controle interno, 1992, atualizado em 2013) | *Enterprise Risk Management* (gestão de riscos corporativos, ERM; 2004, atualizado em 2017 como *Integrating with Strategy and Performance*) |
+| --- | --- | --- |
+| **Foco** | Segurança razoável quanto a operações, informação e conformidade | Riscos ligados à **estratégia** e ao **desempenho**: definir apetite a risco, escolher estratégia, gerir riscos para criar, preservar e realizar valor |
+| **Estrutura** | Cinco componentes de controle interno | Na versão de 2017, **cinco componentes** (governança e cultura; estratégia e definição de objetivos; desempenho; análise e revisão; informação, comunicação e divulgação) e **vinte princípios**; na de 2004, oito componentes no cubo |
+
+**A relação entre eles:** o COSO afirma, no sumário executivo do ERM de 2017, que as duas publicações "são distintas e têm focos diferentes; nenhuma substitui a outra", embora se conectem; e o ERM "trata de mais do que o controle interno". O ERM de 2004 já dizia que o controle interno é **parte integrante** da gestão de riscos corporativos e incorporava por referência o referencial de controle interno. Consequência: **adotar o COSO ERM não dispensa o controle interno**; a gestão de riscos pressupõe controles internos funcionando. Contraexemplo: "a entidade que adota o ERM pode abandonar os controles internos tradicionais" trata como alternativos referenciais complementares.
+
+<!-- pendente-fonte: relação ERM × controle interno, componentes e princípios do ERM conferidos nos sumários executivos oficiais do COSO ERM de 2004 e de 2017 (coso.org) em 24/12/2026; datas e componentes do referencial de controle interno seguem a doutrina; o texto integral dos referenciais não está na pasta de fontes. -->
+
+### COSO 2013: componentes de controle interno e princípios da avaliação de riscos
+
+O *Internal Control — Integrated Framework* de 2013 organiza o controle interno em **cinco componentes** sustentados por **dezessete princípios**. Os componentes: (1) **ambiente de controle**; (2) **avaliação de riscos**; (3) **atividades de controle**; (4) **informação e comunicação**; (5) **atividades de monitoramento**. Não confundir com os cinco componentes do COSO ERM de 2017, tratados acima, que têm outros nomes.
+
+O componente **avaliação de riscos** tem **quatro princípios** (6 a 9 do referencial):
+
+| Princípio | O que a organização faz |
+| --- | --- |
+| 6 | **Especifica objetivos** com clareza suficiente para permitir identificar e avaliar os riscos a eles relacionados |
+| 7 | **Identifica** os riscos ao alcance dos objetivos em toda a entidade e os **analisa** como base para decidir como geri-los |
+| 8 | **Considera o potencial de fraude** ao avaliar os riscos ao alcance dos objetivos |
+| 9 | **Identifica e avalia mudanças** que possam afetar significativamente o sistema de controle interno |
+
+**Ponto decisivo:** fraude e mudança são parte da **avaliação de riscos feita pela gestão**, não assunto exclusivo da auditoria nem etapa posterior. Uma reestruturação da área de fiscalização, a troca do sistema de petições ou uma nova competência legal são mudanças que a Agência Nacional de Proteção de Dados (ANPD) precisa avaliar quanto ao efeito sobre seus controles (princípio 9); a possibilidade de servidor ou terceiro manipular a distribuição de processos é risco de fraude a considerar já na avaliação (princípio 8). **Contraexemplo:** dizer que a avaliação de riscos se limita a riscos externos ou que o risco de fraude só é examinado quando há denúncia contraria os princípios 8 e 9.
+
+**Como a Cebraspe pode cobrar:** Fundação de Previdência Complementar do Servidor Público Federal do Poder Executivo (FUNPRESP-EXE) 2025, caderno 040_FUNPRESPEXE_002_01, item 99 (fraude e mudanças relevantes na avaliação de riscos).
+
+<!-- fonte conferida: COSO, Internal Control — Integrated Framework, Executive Summary (maio de 2013), coso.org, componentes e princípios 1 a 17, em 24/12/2026; tradução dos nomes segundo o uso corrente em português. -->
+
+### Grupos de implementação dos CIS Controls
+
+Os **CIS Controls** (controles críticos de segurança do Center for Internet Security, CIS), versão 8, organizam as salvaguardas em **três grupos de implementação** (em inglês, *Implementation Groups*, IG), escolhidos conforme o **perfil de risco** e os **recursos** da organização:
+
+- **IG1:** a "higiene cibernética essencial", conjunto básico que **toda** organização deve aplicar contra os ataques mais comuns; é o ponto de partida;
+- **IG2:** acrescenta salvaguardas ao IG1, para organizações com mais recursos, dados mais sensíveis ou exposição maior;
+- **IG3:** inclui **todos** os controles e salvaguardas.
+
+Os grupos são **cumulativos** (o IG2 contém o IG1; o IG3 contém tudo). É a aplicação concreta da regra geral de **proporcionalidade**: um referencial escalonado não é lista única que toda organização aplica de modo uniforme. Item que exige aplicar todas as salvaguardas igualmente, sem adaptação ao contexto, erra.
+
+<!-- pendente-fonte: conferido na página oficial do CIS (cisecurity.org/controls/implementation-groups) em 24/12/2026; o número de salvaguardas por grupo não foi conferido e não é afirmado. -->
+
 ## 3. Por que se combinam os três tipos
 
 Nenhum controle é "definitivo". As respostas a riscos combinam controles **preventivos e detectivos**, e preparam controles **corretivos**, porque cada tipo tem limites:
@@ -110,6 +154,16 @@ Elas não se excluem: as avaliações independentes **complementam** o monitoram
 **Monitorar não é rever o mapa de riscos a cada dois ou três anos.** Riscos são dinâmicos; o monitoramento é **contínuo**. Revisões formais periódicas (de políticas de segurança, por exemplo) existem, mas não substituem o acompanhamento permanente.
 
 **O que a norma pede.** O Decreto nº 9.203/2017 manda "monitorar" o sistema de gestão de riscos e controles (art. 17) e usar seus resultados "para apoio à melhoria contínua" (art. 17, IV). A Lei nº 14.133/2021 exige nas contratações "práticas contínuas e permanentes de gestão de riscos e de controle preventivo, inclusive mediante adoção de recursos de tecnologia da informação" (art. 169, caput). A LGPD prevê que o programa de governança em privacidade seja "atualizado constantemente com base em informações obtidas a partir de monitoramento contínuo e avaliações periódicas" (art. 50, § 2º, I, *h*). Nos programas de integridade, um dos eixos é o "monitoramento contínuo dos atributos do programa" (Decreto nº 9.203/2017, art. 19, IV).
+
+### Revisão periódica da política de segurança da informação
+
+A **política de segurança da informação** não é documento definitivo. A norma ABNT NBR ISO/IEC 27002 (código de prática de controles de segurança da informação) orienta que as políticas sejam **analisadas criticamente a intervalos planejados** e **quando ocorrerem mudanças significativas** (no negócio, na tecnologia, nos riscos, na legislação), para continuarem **pertinentes, adequadas e eficazes**. Os dois gatilhos são cumulativos: há revisão periódica programada **e** revisão extraordinária quando algo relevante muda. A aprovação cabe à direção, e a política revisada é comunicada às pessoas e partes interessadas pertinentes.
+
+**Relação com o monitoramento:** a revisão periódica da política é um ponto formal do ciclo; o monitoramento dos controles é contínuo. Um não substitui o outro. Item que dispensa a revisão periódica porque a política "já foi aprovada" trata a aprovação como fim do ciclo.
+
+<!-- pendente-fonte: a ISO/IEC 27002 é norma paga e não está na pasta de fontes; a regra é descrita conforme a doutrina, sem citação de numeração de cláusula ou de edição. -->
+
+**Como a Cebraspe pode cobrar.** Superintendência de Seguros Privados (SUSEP) 2025, caderno 065_SUSEP_003_01, item 121 (adoção do COSO ERM como se dispensasse os controles internos tradicionais); Fundação de Previdência Complementar do Servidor Público Federal do Poder Executivo (FUNPRESP-EXE) 2025, 040_FUNPRESPEXE_009_01, itens 77 (aplicação uniforme dos CIS Controls, sem adaptação ao contexto) e 80 (dispensa da revisão periódica da política de segurança da informação).
 
 ### O que fazer com o que o monitoramento encontra
 
@@ -229,4 +283,9 @@ Questões reais com gabarito definitivo (status conferido ou validado), do corpu
 - [Lei nº 13.709/2018 (LGPD)](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm): arts. 46, caput e § 2º; 48, § 1º, VI; 50, § 2º, I, *g* e *h*.
 - [Resolução CD/ANPD nº 1/2021](https://www.gov.br/anpd/pt-br/documentos-e-publicacoes/resolucao-cd-anpd-no1-2021): Anexo, art. 15, § 1º.
 - COSO 2013, IN Conjunta MP/CGU nº 1/2016 e normas do Instituto dos Auditores Internos (The Institute of Internal Auditors, IIA): referenciais descritos conforme a doutrina, sem citação literal; textos não conferidos nesta rodada.
+- [COSO, *Internal Control — Integrated Framework*, Executive Summary (2013)](https://www.coso.org/_files/ugd/3059fc_1df7d5dd38074006bce8fdf621a942cf.pdf): cinco componentes e dezessete princípios, conferidos em 24/12/2026.
+- [COSO, *Enterprise Risk Management — Integrating with Strategy and Performance*, sumário executivo (2017)](https://www.coso.org/_files/ugd/3059fc_61ea5985b03c4293960642fdce408eaa.pdf) e [*Enterprise Risk Management — Integrated Framework*, sumário executivo (2004)](https://www.coso.org/_files/ugd/3059fc_ae81f45d98474c9188045cbacbd510bf.pdf): relação com o controle interno, componentes e princípios.
+- [CIS, grupos de implementação](https://www.cisecurity.org/controls/implementation-groups): IG1 a IG3.
+- ABNT NBR ISO/IEC 27002: revisão das políticas de segurança, descrita conforme a doutrina, sem citação literal.
+
 - Questões reais: corpus de referência da preparação ANPD 2026, gabarito definitivo conferido.

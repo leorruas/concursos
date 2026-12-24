@@ -5,7 +5,7 @@ title: "Pesquisa doutrinária e análise comparativa de marcos regulatórios"
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 aliases:
   - "Pesquisa doutrinária"
   - "Direito comparado"
@@ -97,6 +97,21 @@ O erro mais comum é comparar **rótulos**. Dois sistemas podem usar o mesmo nom
 
 Quando muitos países adotam regras parecidas, diz-se que há convergência. A doutrina descreve, entre outras explicações, a influência de grandes mercados que impõem padrões às empresas que querem acessá-los, a cooperação entre autoridades e a difusão de modelos por organismos internacionais. A convergência facilita transferências e cooperação, mas não dispensa adaptação ao contexto.
 
+### 2.5 Comparar números entre países: os manuais da OCDE
+
+Comparar marcos regulatórios exige comparar também **indicadores**, e indicadores só são comparáveis se forem medidos com os mesmos conceitos e métodos. Para ciência, tecnologia e inovação, a Organização para a Cooperação e o Desenvolvimento Econômico (OCDE) mantém manuais metodológicos que funcionam como padrão internacional:
+
+| Manual | O que padroniza | Uso |
+| --- | --- | --- |
+| **Manual de Frascati** (edição de 2015) | Definições de **pesquisa e desenvolvimento** (P&D), diretrizes de coleta e classificações para estatísticas de P&D (gastos, pessoal, fontes de financiamento) | Metodologia "internacionalmente reconhecida" para coletar e usar estatísticas de P&D |
+| **Manual de Oslo** (edição de 2018) | Conceitos e diretrizes para coletar, interpretar e usar dados sobre **inovação** (em empresas e outros setores) | Pesquisas nacionais de inovação, como a Pesquisa de Inovação (Pintec) do Instituto Brasileiro de Geografia e Estatística (IBGE) |
+
+**A função é facilitar a comparação, não dificultá-la.** O Manual de Oslo declara que busca **facilitar a comparabilidade internacional**; o de Frascati se apresenta como a metodologia internacionalmente reconhecida para estatísticas de P&D. Item que diz que esses manuais **dificultam** a comparação entre países inverte a função de um padrão. O limite é outro: padronizar o método não elimina diferenças de contexto (estrutura econômica, sistemas de incentivo), e por isso a comparação de indicadores pede o mesmo cuidado funcional da comparação de normas, visto acima.
+
+<!-- pendente-fonte: propósito dos manuais conferido nas páginas oficiais da OCDE (Frascati Manual 2015; Oslo Manual 2018, sumário executivo) em 24/12/2026; o exemplo da Pintec segue a prática estatística brasileira, sem conferência do questionário. -->
+
+**Como a Cebraspe pode cobrar.** Centro de Tecnologia da Informação Renato Archer, do Ministério da Ciência, Tecnologia e Inovação (MCTI/CTI Renato Archer) 2023, caderno 922_MCTI_RENATO_ARCHER_007_01, item 65 (manuais da OCDE descritos como se dificultassem a comparação internacional de indicadores).
+
 ## 3. Caso progressivo
 
 1. **Versão 1:** a nota lista os tetos de multa de cinco países e recomenda adotar o maior. Defeitos: compara rótulos, ignora contexto e resultado, não explica o critério de escolha dos países.
@@ -150,3 +165,4 @@ Questão real com gabarito definitivo conferido, do corpus de referência da pre
 - Regulamento (UE) 2016/679 (RGPD), texto oficial em português, versão consolidada no EUR-Lex, arts. 4º, 6º, 8º e 83 (lido em 23/12/2026): [texto oficial](https://eur-lex.europa.eu/eli/reg/2016/679/pt).
 - Comissão Europeia (leitura complementar): [Legal grounds for processing personal data](https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/legal-grounds-processing-data_en); [Are there any specific safeguards for data about children?](https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/legal-grounds-processing-data/are-there-any-specific-safeguards-data-about-children_en); [Questions and Answers - Data protection reform package (MEMO/17/1441)](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/memo_17_1441/MEMO_17_1441_EN.pdf).
 - Método funcional, *tertium comparationis*, transplantes e convergência regulatória: doutrina consolidada de direito comparado, sem citação literal.
+- OCDE: [Manual de Frascati 2015](https://www.oecd.org/en/publications/frascati-manual-2015_9789264239012-en.html) e [Manual de Oslo 2018, sumário executivo](https://www.oecd-ilibrary.org/science-and-technology/oslo-manual-2018/executive-summary_9789264304604-3-en), consultados em 24/12/2026.

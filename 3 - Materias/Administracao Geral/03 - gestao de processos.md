@@ -5,7 +5,7 @@ title: "Gestão de processos"
 type: "conceito"
 status: "ativo"
 created: 2026-09-10
-updated: 2026-09-10
+updated: 2026-12-24
 ---
 
 # Gestão de processos
@@ -207,6 +207,55 @@ Ferramentas como Lean, Kanban, PDCA, análise de causa e outras podem apoiar ges
 
 Ver [[3 - Materias/Administracao Geral/05 - gestao da qualidade|Gestão da qualidade]].
 
+<!-- concurso:anpd-2026 -->
+## Cadeia de valor: de Porter ao setor público
+
+**Cadeia de valor** é a representação das atividades de uma organização decompostas para mostrar **onde se gera custo e onde se gera valor**. Na formulação de Michael Porter, ela serve à estratégia competitiva: entender os custos de cada atividade e as fontes de **diferenciação**.
+
+| Atividades **primárias** (criam e entregam o produto ao cliente) | Atividades **de apoio** (sustentam as primárias e umas às outras) |
+| --- | --- |
+| Logística de entrada | Infraestrutura da empresa (direção, planejamento, finanças, jurídico) |
+| Operações | Gestão de recursos humanos |
+| Logística de saída | Desenvolvimento de tecnologia |
+| **Marketing e vendas** | Aquisição (compras) |
+| Serviço (pós-venda) | |
+
+**Armadilha:** marketing e vendas são atividades **primárias**, não de apoio. O critério não é "o que não é fábrica é apoio", e sim "a atividade participa diretamente de levar o produto ao cliente?".
+
+**No setor público**, a cadeia de valor representa, em visão estratégica e integrada, os **macroprocessos finalísticos** (que entregam os resultados da missão à sociedade), **de gestão** e **de suporte**, ligados aos produtos e resultados que geram. Ela evidencia o **valor público entregue** e o **modelo de atuação organizado por processos**, e é a ponte entre a estratégia e a gestão por processos: de cada macroprocesso se desdobram processos, subprocessos e atividades. Cadeia de valor **não é organograma**: o organograma mostra quem manda em quem; a cadeia mostra como o valor é produzido, atravessando as unidades. Exemplo na agência: fiscalizar e sancionar, regulamentar e orientar são macroprocessos finalísticos; gestão estratégica é de gestão; contratações e tecnologia são de suporte.
+
+## Processos de suporte: a quem apoiam
+
+A definição usual ("processos de suporte sustentam os finalísticos") é correta como regra geral, mas **não é exclusiva**. Processos de suporte apoiam também os **processos gerenciais** e **outros processos de suporte**: a área de tecnologia mantém o sistema da fiscalização (finalístico), o painel de indicadores da diretoria (gerencial) e o sistema de folha de pagamento (suporte). Item que diz que eles existem **estritamente** ou **apenas** para apoiar os primários erra pelo advérbio.
+
+## Papéis na gestão por processos: dono do processo, analista e escritório
+
+| Papel | Responde por | Limite |
+| --- | --- | --- |
+| **Dono do processo** | Desempenho e melhoria do **próprio processo**, de ponta a ponta, articulando as áreas por onde ele passa, mesmo as que não chefia | Não lidera a melhoria de processos de **outros donos**; a coordenação entre processos é da governança de processos |
+| **Analista de processos** | Levantar, modelar, analisar e propor melhorias com **visão transversal** do fluxo e da geração de valor | Não decide sozinho o redesenho |
+| **Escritório de processos** | Metodologia, padrões de modelagem, apoio aos donos, portfólio de melhorias e coordenação entre processos | Não substitui os donos |
+
+**Analista de processos × organização e métodos (O&M).** A organização e métodos clássica volta-se à **estrutura**: organogramas, rotinas, formulários e manuais de cada unidade, numa visão **funcional**. O analista de processos olha o **fluxo de ponta a ponta** que atravessa as unidades e o valor entregue ao destinatário. Os papéis são vizinhos, mas não iguais: item que os iguala troca o objeto de análise.
+
+## Padronização: na coleta e no processo
+
+**Padronizar a coleta de informações** no levantamento de processos (mesmos nomes para atividades, mesmas unidades de medida, mesmo formato de registro e de notação) evita informações **divergentes** e **convenções diferentes** entre quem levanta dados, e permite comparar e consolidar o que várias pessoas coletaram. É a mesma lógica da qualidade de dados: sem padrão, dois levantamentos do mesmo processo não se somam.
+
+**Padronizar o processo** reduz a variação, o retrabalho e as dúvidas sobre como fazer; por isso **reduz custos**, **aumenta a produtividade** e torna os desvios mais fáceis de **identificar e corrigir**. Padronizar não congela o processo: o padrão é a base do próximo ciclo de melhoria (no PDCA, a melhoria bem-sucedida é padronizada na etapa agir, e o padrão vigente é o ponto de partida do ciclo seguinte).
+
+## Kanban: o limite de trabalho em andamento
+
+O **Kanban** torna o fluxo visível em um quadro com colunas (por exemplo, a fazer, em análise, em revisão, concluído) e **limita o trabalho em andamento** (em inglês, *work in progress*, WIP) **em cada etapa**. O limite fixa **quantos itens podem estar ao mesmo tempo numa coluna**: quando a coluna "em análise" tem limite 3 e já tem 3 processos, ninguém puxa um quarto até que um saia. Uma nova tarefa entra **quando há vaga na etapa**, e não quando tudo terminou. O objetivo é reduzir filas, multitarefa e tempo de atravessamento, e expor gargalos. O Kanban busca **mudança evolutiva e incremental** a partir do processo atual, sem grandes rupturas.
+
+**Contraexemplo:** "com limite de WIP, é preciso concluir todas as tarefas em andamento antes de iniciar qualquer nova" transforma um limite de quantidade por etapa numa proibição geral de começar trabalho.
+
+<!-- pendente-fonte: cadeia de valor (Porter e setor público), papéis da gestão por processos, O&M e Kanban conforme a doutrina, sem citação literal. -->
+
+**Como a Cebraspe pode cobrar.** Superior Tribunal Militar (STM) 2025, caderno 072_STM_002_01, itens 71 (marketing e vendas classificados como apoio) e 72 (a cadeia de valor decompõe atividades para entender custos e diferenciação), e 072_STM_001_01, item 67 (padrões de coleta); Fundação de Previdência Complementar do Servidor Público Federal do Poder Executivo (FUNPRESP-EXE) 2025, 040_FUNPRESPEXE_009_01, itens 103 (dono do processo liderando melhorias em processos alheios) e 104 (cadeia de valor no setor público); Agência Nacional de Mineração (ANM) 2024, 038_ANM_001_01, item 105 (processos de suporte "estritamente" voltados aos primários); Conselho Nacional do Ministério Público (CNMP) 2023, 814_CNMP_007_01, item 61 (efeitos da padronização); Justiça Eleitoral (concurso unificado) 2024, 988_CPNUJE_019_01, item 57 (analista de processos igualado ao de O&M); Tribunal de Contas do Estado do Acre (TCE-AC) 2024, 993_TCE_AC_009_01, item 55 (limite de WIP).
+
+<!-- /concurso -->
+
 ## Como a banca cobra
 
 FGV e Cebraspe costumam explorar:
@@ -280,5 +329,7 @@ Questões reais com gabarito definitivo (status conferido ou validado), do corpu
 - [Decreto nº 9.203/2017](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Decreto/D9203.htm): art. 4º, II.
 - [Lei nº 13.709/2018 (LGPD)](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm): art. 20, caput e § 1º.
 - BPMN 2.0, mineração de processos e RPA: doutrina e documentação técnica, sem citação literal.
+- Cadeia de valor (Porter e setor público), papéis da gestão por processos, organização e métodos e Kanban: doutrina, sem citação literal.
+
 - Questões reais: corpus de referência da preparação ANPD 2026, gabarito definitivo (status conferido ou validado).
 <!-- /concurso -->

@@ -5,7 +5,7 @@ title: "Dados como ativo: qualidade, governança de dados, interoperabilidade e 
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 aliases:
   - "Gestão orientada por dados"
   - "Governança de dados e qualidade dos dados"
@@ -82,6 +82,18 @@ O critério que distingue uma organização que trata dados como ativo: ela **sa
 2. **Papéis não se dispensam por automação.** Ferramentas ajudam a medir qualidade e a catalogar, mas alguém precisa decidir e responder.
 3. **Governança de dados é também gestão de riscos.** Regras de classificação, proteção, retenção e descarte previnem incidentes e sua repetição; um processo de gestão de dados inclui classificar, proteger, reter e descartar.
 
+### Processo de gestão de dados nos CIS Controls (controle 3)
+
+Os **CIS Controls** (controles críticos de segurança do Center for Internet Security, CIS) dedicam o **controle 3, proteção de dados**, a "desenvolver processos e controles técnicos para identificar, classificar, tratar com segurança, reter e descartar dados" (tradução da página oficial do CIS). A primeira providência é **estabelecer e manter um processo de gestão de dados** que defina, para cada tipo de dado, **sensibilidade**, **responsável**, **forma de manuseio**, **prazos de retenção** e **descarte**. Três consequências:
+
+1. **Classificar vem antes de proteger:** a proteção é proporcional à classe (dado público, interno, pessoal, pessoal sensível, sigiloso).
+2. **Descartar também é gestão.** Reter tudo indefinidamente **não** é a prática mais segura: aumenta a superfície de ataque e, quando o dado é pessoal, contraria a LGPD, que manda eliminar os dados após o término do tratamento, salvo as hipóteses de conservação (art. 16).
+3. **É a mesma pauta da governança de dados:** as políticas de classificação, retenção e descarte definidas pela governança (acima) são executadas por esse processo.
+
+<!-- pendente-fonte: a página oficial do CIS (cisecurity.org/controls/data-protection, consultada em 24/12/2026) confirma o propósito do controle 3; o conteúdo exato da salvaguarda sobre o processo de gestão de dados segue a doutrina, sem citação literal. -->
+
+**Como a Cebraspe pode cobrar.** Agência Nacional de Mineração (ANM) 2024, caderno 038_ANM_025_01, item 73 (processo de gestão de dados com classificação, proteção, retenção e descarte).
+
 ## 4. Interoperabilidade
 
 **Interoperabilidade** é a capacidade de sistemas e organizações **trocarem dados e usá-los com o mesmo significado**, sem retrabalho manual. A doutrina distingue níveis:
@@ -122,6 +134,42 @@ No governo federal, padrões de interoperabilidade de governo eletrônico regula
 **Governo como plataforma** (art. 4º, VII) é a etapa seguinte: o Estado oferece infraestrutura e dados para que a própria sociedade crie serviços e análises, com uso "preferencialmente anonimizado" e resguardadas as hipóteses legais de tratamento (art. 3º, XXIII).
 
 **Transparência útil exige granularidade.** Publicar só totais agregados, sem detalhar unidade, natureza da despesa, credor e objeto, limita o controle social; e publicar em formato pouco acessível ou sem padrão aberto não garante transparência.
+
+### Política de Dados Abertos do Executivo federal (Decreto nº 8.777/2016)
+
+O Decreto nº 8.777/2016 institui a **Política de Dados Abertos** do Poder Executivo federal, com objetivos como publicar em formato aberto os dados de órgãos e entidades, fortalecer a transparência e o controle social, fomentar a pesquisa e a inovação e promover serviços digitais (art. 1º).
+
+| Elemento | Regra | Dispositivo |
+| --- | --- | --- |
+| **Gestão da política** | Coordenada pela **Controladoria-Geral da União (CGU)**, por meio da **Infraestrutura Nacional de Dados Abertos (INDA)** (redação dada pelo Decreto nº 9.903/2019; antes, era o Ministério do Planejamento) | Art. 5º, caput |
+| **INDA** | Governança **multiparticipativa**, de caráter gerencial e normativo | Art. 5º, § 1º |
+| **Plano de Dados Abertos (PDA)** | Documento de cada órgão que orienta a abertura: no mínimo, **inventários e catálogos** de dados, critérios de priorização, cronograma, responsabilidades e mecanismos de engajamento do cidadão | Art. 5º, § 2º |
+| **Normas complementares** | A INDA pode editar normas sobre a **elaboração do PDA** e sobre a **proteção de informações pessoais** na publicação de bases | Art. 5º, § 3º |
+| **Quem assegura o PDA no órgão** | A autoridade de monitoramento da Lei de Acesso à Informação (Lei nº 12.527/2011, art. 40): assegura publicação e atualização, orienta as unidades, monitora e apresenta relatórios periódicos | Art. 5º, § 4º |
+| **Pedido de abertura de base** | Prazos e procedimentos dos pedidos de acesso à informação (Lei de Acesso à Informação e Decreto nº 7.724/2012); negativa por custo desproporcional exige análise que quantifique o custo | Art. 6º |
+| **Bases automaticamente passíveis de abertura** | As que não contêm informação protegida pela Lei de Acesso à Informação, e as partes não protegidas das que contêm | Art. 8º |
+
+**Vigência do PDA: dois anos.** O decreto não fixa a vigência do plano; ela vem da norma complementar da INDA (Resolução do Comitê Gestor da INDA, CGINDA, nº 3/2017, art. 3º, segundo o manual de PDA da CGU): **dois anos** a contar da publicação, com aprovação pelo **dirigente máximo** do órgão (art. 6º da mesma resolução). Associar o PDA ao ciclo **anual** do orçamento é a armadilha.
+
+**Dados abertos e dados pessoais se tocam.** A política não autoriza abrir dado pessoal sem proteção: a própria INDA pode normatizar a proteção de informações pessoais nas bases abertas, e a LGPD continua valendo. Ver a seção anterior e [[3 - Materias/Protecao de Dados/10 - lgpd no setor publico tratamento e compartilhamento|Proteção de dados no setor público: tratamento, compartilhamento e LAI]].
+
+### Política Nacional de Governo Aberto (Decreto nº 10.160/2019)
+
+**Governo aberto** reúne transparência, participação social, prestação de contas e inovação tecnológica. O Decreto nº 10.160/2019 institui a **Política Nacional de Governo Aberto** no Poder Executivo federal, operacionalizada por **planos de ação nacionais** (arts. 1º a 3º), no âmbito da Parceria para Governo Aberto (em inglês, *Open Government Partnership*, OGP).
+
+| Elemento | Regra | Dispositivo |
+| --- | --- | --- |
+| **Planos de ação** | Priorizam **iniciativas inovadoras** e têm **duração de até dois anos** | Art. 3º, parágrafo único |
+| **Comitê Interministerial de Governo Aberto (CIGA)** | Instituído **no âmbito da CGU**; aprova as propostas de plano, orienta sua elaboração e monitoramento, avalia resultados e propõe revisões | Arts. 4º e 5º |
+| **Coordenação** | Pela CGU, que elabora as propostas de plano e coordena consultas, implementação e avaliação | Art. 7º |
+| **Grupos de trabalho** | O coordenador pode instituir **até dois grupos de trabalho temporários**, com **no máximo sete membros** cada e duração **não superior a um ano** | Art. 7º, parágrafo único |
+| **Participação social** | A elaboração dos planos prevê **consultas públicas** para definir os temas | Art. 8º |
+
+**Por que os limites dos grupos de trabalho importam:** o decreto admite grupos **temporários e limitados** em número, composição e duração, e não grupos permanentes ou ilimitados; o item que fala em grupos temporários dentro desses limites está de acordo com o decreto. **Por que dois anos:** o ciclo curto permite revisar compromissos com frequência; quem associa o plano ao horizonte do Plano Plurianual (quatro anos) ou fala em cinco anos erra.
+
+<!-- pendente-fonte: os Decretos nº 8.777/2016 e nº 10.160/2019 não estão na pasta de fontes; foram conferidos nas páginas do Planalto em 24/12/2026 (a do Decreto nº 10.160/2019 sem alterações registradas). A Resolução CGINDA nº 3/2017 não foi lida no original: a vigência de dois anos e a aprovação pelo dirigente máximo vêm do Manual de Elaboração de Planos de Dados Abertos da CGU (2020). -->
+
+**Como a Cebraspe pode cobrar.** Tribunal de Contas do Estado do Acre (TCE-AC) 2024, caderno 993_TCE_AC_009_01, itens 59 (normas complementares da INDA sobre o PDA e a proteção de informações pessoais), 60 (gestão da política atribuída a outro órgão que não a CGU), 61 (grupos de trabalho temporários do comitê de governo aberto) e 62 (duração dos planos de ação nacionais); Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq) 2023, 917_CNPQ_ANALISTA_005_01, item 76 (vigência do PDA).
 
 ## 6. Uso de evidências na tomada de decisão
 
@@ -213,4 +261,10 @@ Questões reais com gabarito definitivo (status conferido ou validado), do corpu
 - [Decreto nº 9.203/2017](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Decreto/D9203.htm): arts. 4º, VIII; 6º, parágrafo único, III.
 - [Resolução CD/ANPD nº 1/2021](https://www.gov.br/anpd/pt-br/documentos-e-publicacoes/resolucao-cd-anpd-no1-2021): Anexo, art. 17, II.
 - Dimensões de qualidade, papéis de governança de dados (DAMA-DMBOK, guia de conhecimento em gestão de dados da Data Management Association), níveis de interoperabilidade e CRISP-DM: doutrina, sem citação literal.
+- [Decreto nº 8.777/2016](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2016/Decreto/D8777.htm): arts. 1º, 5º, 6º, 8º e 9º (conferidos na página do Planalto em 24/12/2026).
+- [Decreto nº 10.160/2019](https://planalto.gov.br/ccivil_03/_Ato2019-2022/2019/Decreto/D10160.htm): arts. 1º a 8º (conferidos na página do Planalto em 24/12/2026).
+- [CGU, Manual de Elaboração de Planos de Dados Abertos (2020)](https://www.gov.br/cgu/pt-br/centrais-de-conteudo/publicacoes/transparencia-publica/arquivos/manual-pda.pdf): vigência de dois anos e aprovação pelo dirigente máximo (Resolução CGINDA nº 3/2017, arts. 3º e 6º, citada pelo manual).
+- [CIS, controle 3 (proteção de dados)](https://www.cisecurity.org/controls/data-protection): propósito do controle.
+- [Lei nº 13.709/2018 (LGPD)](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm): art. 16.
+
 - Questões reais: corpus de referência da preparação ANPD 2026, gabarito definitivo (status conferido ou validado).

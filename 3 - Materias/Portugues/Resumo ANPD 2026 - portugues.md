@@ -47,6 +47,7 @@ Leia as unidades na ordem. Dentro de cada uma, os artigos estão na sequência p
 3. [[3 - Materias/Portugues/14 - informacao explicita pressuposto e inferencia|Informação explícita, pressuposto e inferência: marcas linguísticas, subentendidos e limites da dedução no padrão Cebraspe]] — teoria principal; reaproveitado da trilha Câmara 2026.
 4. [[3 - Materias/Portugues/15 - tipologia textual criterios de distincao e sequencias prototipicas|Tipologia textual: critérios de distinção, sequências prototípicas e formas híbridas no padrão Cebraspe]] — teoria principal; reaproveitado da trilha Câmara 2026.
 5. [[3 - Materias/Portugues/16 - genero textual situacao de uso suporte e finalidade|Gênero textual: situação de uso, suporte, finalidade sociocomunicativa e intergenericidade no padrão Cebraspe]] — teoria principal; reaproveitado da trilha Câmara 2026.
+6. [[3 - Materias/Portugues/37 - vozes modalizacao e argumentacao na interpretacao|Vozes, modalização e argumentação: pontos complementares de interpretação]] — artigo novo da trilha ANPD, com os pontos que as questões reais cobram e o artigo-base não trata.
 
 ### 2. Ortografia
 
@@ -104,6 +105,7 @@ Leia as unidades na ordem. Dentro de cada uma, os artigos estão na sequência p
 7. [[3 - Materias/Portugues/28 - regencia verbal e nominal transitividade e sentidos|Regência verbal e nominal: transitividade, preposições e mudanças de sentido no padrão Cebraspe]] — teoria principal; reaproveitado da trilha Câmara 2026.
 8. [[3 - Materias/Portugues/29 - crase condicoes de ocorrencia casos facultativos e impedimentos|Crase: condições de ocorrência, casos facultativos e impedimentos no padrão Cebraspe]] — teoria principal; reaproveitado da trilha Câmara 2026.
 9. [[3 - Materias/Portugues/30 - colocacao dos pronomes atonos proclise mesoclise e enclise|Colocação dos pronomes átonos: próclise, mesóclise, ênclise e locuções verbais no padrão Cebraspe]] — teoria principal; reaproveitado da trilha Câmara 2026.
+10. [[3 - Materias/Portugues/38 - aspas periodos enquanto silepse e infinitivo|Aspas, divisão de períodos, valores de enquanto, silepse e infinitivo: pontos complementares de gramática]] — artigo novo da trilha ANPD, com os pontos que as questões reais cobram e o artigo-base não trata.
 
 ### 5. Reescrita e significação
 

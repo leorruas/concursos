@@ -101,7 +101,7 @@ A literatura de governança classifica os mecanismos pelo **lugar de onde agem**
 
 **Regra decisiva:** **nenhum dos grupos basta sozinho**. Mecanismos externos não substituem a responsabilidade interna de dirigir e monitorar; mecanismos internos sem fiscalização externa ficam sem contrapeso. Item que diz que mecanismos externos, isoladamente, asseguram governança eficiente transfere aos órgãos de controle uma função que é da alta administração.
 
-**Exemplo na ANPD:** o conselho diretor aprova o plano estratégico e acompanha indicadores (interno); o Tribunal de Contas da União (TCU) audita a gestão e o Congresso convoca o diretor-presidente (externo). Retirar um dos lados enfraquece o outro.
+**Exemplo na ANPD:** o conselho diretor aprova o plano estratégico e acompanha indicadores (interno); o Tribunal de Contas da União (TCU) audita a gestão e uma comissão do Congresso chama o diretor-presidente a prestar esclarecimentos (externo). Retirar um dos lados enfraquece o outro.
 
 ## Comitê Interministerial de Governança: membros, convidados e voto
 

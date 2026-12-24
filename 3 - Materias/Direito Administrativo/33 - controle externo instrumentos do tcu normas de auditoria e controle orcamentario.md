@@ -20,7 +20,7 @@ O mapa geral do controle da Administração (espécies, momentos, controle inter
 
 ## Quem deve prestar contas: art. 70, parágrafo único
 
-**Regra:** **prestará contas qualquer pessoa física ou jurídica, pública ou privada**, que **utilize, arrecade, guarde, gerencie ou administre** dinheiros, bens e valores públicos, ou pelos quais a União responda, ou que, em nome dela, assuma obrigações de natureza pecuniária (Constituição Federal, art. 70, parágrafo único, redação da Emenda Constitucional nº 19/1998).
+**Regra:** **prestará contas qualquer pessoa física ou jurídica, pública ou privada**, que **utilize, arrecade, guarde, gerencie ou administre** dinheiros, bens e valores públicos, ou pelos quais a União responda, ou que, em nome dela, assuma obrigações de natureza pecuniária (Constituição Federal, CF, art. 70, parágrafo único, redação da Emenda Constitucional nº 19/1998).
 
 **Critério que decide:** o **recurso público** (ou a obrigação assumida em nome da União), **não a natureza jurídica** de quem o maneja. Uma associação privada que recebe recursos de convênio presta contas; uma empresa privada que só vende um produto à agência, sem gerir recursos públicos, presta contas do contrato pela via contratual, não como gestora de recursos.
 

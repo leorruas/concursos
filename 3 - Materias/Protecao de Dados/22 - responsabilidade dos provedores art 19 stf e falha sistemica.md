@@ -164,6 +164,6 @@ Itens reais da Cebraspe, conferidos com o gabarito definitivo no corpus. Sem rep
 ## Fontes
 
 - [Lei nº 12.965/2014 (Marco Civil da Internet)](https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm): arts. 14, 18 a 21.
-- [Lei nº 12.965/2014 (Marco Civil da Internet)](https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm), guarda de registros: arts. 5º, VI e VIII; 13; 15.
+- [Lei nº 12.965/2014 (Marco Civil da Internet)](https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm), guarda de registros e responsabilidade do provedor de conexão: arts. 5º, VI e VIII; 13; 14; 15; 18.
 - [Decreto nº 8.771/2016, texto compilado](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2016/Decreto/D8771.htm): arts. 16-B a 16-O.
 - [Decreto nº 12.975/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm): art. 1º (inclusão do Capítulo III-A) e art. 2º (vigência).

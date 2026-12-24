@@ -33,6 +33,8 @@ A Lei nº 9.784/1999 regula o processo administrativo no âmbito da administraç
 - **Finalidade:** facilitar o acesso do administrado e permitir análise **isonômica** e mais rápida.
 - **Limite:** o formulário é instrumento de facilitação; não pode se tornar barreira. Combinado com o art. 6º, parágrafo único, um pedido fora do modelo não é recusado sem motivação; o servidor orienta.
 
+**Regra vizinha (art. 8º):** quando os pedidos de **vários interessados** têm **conteúdo e fundamentos idênticos**, eles **podem** ser formulados em **um único requerimento**, salvo preceito legal em contrário. O art. 7º é dever do órgão (padronizar o modelo); o art. 8º é faculdade dos interessados (pedir em conjunto).
+
 **Contraexemplo:** a ANPD cria formulário eletrônico para petições de titulares (dever do art. 7º) e rejeita, sem explicação, uma petição enviada em papel por um idoso sem acesso à internet (recusa imotivada vedada pelo art. 6º, parágrafo único).
 
 ## Prioridade de tramitação (art. 69-A)

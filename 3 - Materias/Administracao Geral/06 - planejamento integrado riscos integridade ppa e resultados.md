@@ -68,7 +68,7 @@ Além do programa de integridade, o Decreto nº 9.203/2017 prevê, em cada órg�
 3. **promover e acompanhar** a implementação das medidas, mecanismos e práticas de governança definidos pelo Comitê Interministerial de Governança (CIG) em seus manuais e resoluções;
 4. **elaborar manifestação técnica** sobre os temas de sua competência.
 
-Os comitês internos **publicam suas atas e resoluções** em sítio eletrônico, ressalvado o conteúdo sigiloso (art. 16), e devem observar os manuais e guias do CIG (art. 13, § 1º, II).
+Os comitês internos **publicam suas atas e resoluções** em sítio eletrônico, ressalvado o conteúdo sigiloso (art. 16), e o órgão ou a entidade executa a política de governança incorporando as recomendações dos manuais, guias e resoluções do CIG (art. 13-A, I).
 
 **Comitê × programa de integridade: quem faz o quê.** O comitê é **instância de apoio à governança**: auxilia a alta administração, que continua sendo quem decide e responde. O **programa de integridade** é **conjunto de medidas** contra fraude e corrupção, que órgãos e entidades **instituirão** (art. 19), com os quatro eixos vistos acima. Um não substitui o outro: o comitê pode acompanhar o programa, mas não é ele. Contraexemplo: dizer que o programa de integridade é facultativo, ou que só empresas privadas o adotam (a lógica da Lei Anticorrupção), erra o âmbito do decreto.
 
@@ -287,7 +287,7 @@ Questões reais com gabarito definitivo (status conferido ou validado), do corpu
 - [Lei nº 14.133/2021](https://planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14133.htm): arts. 11, parágrafo único; 12, VII e § 1º.
 - [Lei nº 14.129/2021](https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14129.htm): art. 48, I.
 - Doutrina de administração pública sobre gestão para resultados, orçamento-programa e valor público (Mark Moore): descrita sem citação literal.
-- [Decreto nº 9.203/2017](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Decreto/D9203.htm), comitês internos de governança: arts. 13, § 1º, II; 14 (revogado); 15-A; 16.
+- [Decreto nº 9.203/2017](https://planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Decreto/D9203.htm), comitês internos de governança: arts. 13-A, I; 14 (revogado); 15-A; 16.
 - [Decreto nº 10.947/2022](https://planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/D10947.htm): arts. 1º, 2º, 5º, 6º, 7º, 10 a 12 e 14 (conferido na página do Planalto em 24/12/2026).
 - [Lei nº 14.133/2021](https://planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14133.htm): arts. 1º; 75, § 1º; 187.
 - Portaria SEGES/ME nº 8.678/2021: art. 1º e § 2º (cópia publicada, conferida em 24/12/2026; não está na pasta de fontes).

@@ -129,7 +129,7 @@ Duas proibições recaem sobre quem **provê conexão** e são o espelho das obr
 | Art. 9º, § 3º | quem provê conexão, onerosa ou gratuita, e quem faz transmissão, comutação ou roteamento | **bloquear, monitorar, filtrar ou analisar o conteúdo** dos pacotes de dados | respeitado o próprio art. 9º: a discriminação ou degradação de **tráfego** só cabe por requisitos técnicos indispensáveis ou priorização de serviços de emergência (§ 1º), com transparência e proporcionalidade (§ 2º) |
 | Art. 14 | quem provê conexão, onerosa ou gratuita | **guardar os registros de acesso a aplicações** de internet | a guarda desses registros é dever do **provedor de aplicações** (art. 15), não do de conexão |
 
-**Por que a regra existe:** o provedor de conexão vê todo o tráfego do usuário. Se pudesse guardar quais aplicações o usuário acessou, ou inspecionar o conteúdo dos pacotes, teria o perfil completo da vida digital da pessoa. A lei separa as funções: o provedor de conexão guarda **só registros de conexão**, por **1 ano** (art. 13); cada provedor de aplicações guarda os **seus** registros de acesso, por **6 meses** (art. 15).
+**Por que a regra existe:** o provedor de conexão vê todo o tráfego do usuário. Se pudesse guardar quais aplicações o usuário acessou, ou inspecionar o conteúdo dos pacotes, teria o perfil completo da vida digital da pessoa. A lei separa as funções: na provisão de conexão, o dever de manter **só registros de conexão**, por **1 ano**, é do **administrador de sistema autônomo** respectivo, que não pode transferi-lo a terceiros (art. 13, caput e § 1º); cada provedor de aplicações guarda os **seus** registros de acesso, por **6 meses** (art. 15).
 
 **Pares que a banca troca:**
 

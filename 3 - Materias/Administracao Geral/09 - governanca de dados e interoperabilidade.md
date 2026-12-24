@@ -147,7 +147,7 @@ O Decreto nº 8.777/2016 institui a **Política de Dados Abertos** do Poder Exec
 | **Normas complementares** | A INDA pode editar normas sobre a **elaboração do PDA** e sobre a **proteção de informações pessoais** na publicação de bases | Art. 5º, § 3º |
 | **Quem assegura o PDA no órgão** | A autoridade de monitoramento da Lei de Acesso à Informação (Lei nº 12.527/2011, art. 40): assegura publicação e atualização, orienta as unidades, monitora e apresenta relatórios periódicos | Art. 5º, § 4º |
 | **Pedido de abertura de base** | Prazos e procedimentos dos pedidos de acesso à informação (Lei de Acesso à Informação e Decreto nº 7.724/2012); negativa por custo desproporcional exige análise que quantifique o custo | Art. 6º |
-| **Bases automaticamente passíveis de abertura** | As que não contêm informação protegida pela Lei de Acesso à Informação, e as partes não protegidas das que contêm | Art. 8º |
+| **Bases presumidamente passíveis de abertura** | Presumem-se abertas as que não contêm informação protegida pela Lei de Acesso à Informação, e as partes não protegidas das que contêm | Art. 8º |
 
 **Vigência do PDA: dois anos.** O decreto não fixa a vigência do plano; ela vem da norma complementar da INDA (Resolução do Comitê Gestor da INDA, CGINDA, nº 3/2017, art. 3º, segundo o manual de PDA da CGU): **dois anos** a contar da publicação, com aprovação pelo **dirigente máximo** do órgão (art. 6º da mesma resolução). Associar o PDA ao ciclo **anual** do orçamento é a armadilha.
 

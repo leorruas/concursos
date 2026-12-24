@@ -235,7 +235,7 @@ O projeto não acontece no vácuo: a **estrutura da organização** define quant
 | --- | --- | --- | --- | --- |
 | **Funcional** | Gerente da área (departamento) | Baixa ou nenhuma; o projeto é coordenado dentro da área | Especialização técnica | Coordenação difícil entre áreas |
 | **Matricial fraca** | Gerente funcional, com coordenador de projeto | Baixa | Pouca mudança na estrutura | O "gerente" é quase um facilitador |
-| **Matricial balanceada** | Os dois, em equilíbrio | Moderada | Equilíbrio entre especialização e coordenação | Conflitos de prioridade |
+| **Matricial balanceada** | Os dois, em equilíbrio | Baixa a moderada | Equilíbrio entre especialização e coordenação | Conflitos de prioridade |
 | **Matricial forte** | Os dois, com peso maior para o projeto | Moderada a alta | Coordenação horizontal forte | Dupla subordinação |
 | **Projetizada** | Gerente do projeto | Alta, quase total | Foco e rapidez | Duplicação de recursos; "o que fazer com a equipe depois?" |
 

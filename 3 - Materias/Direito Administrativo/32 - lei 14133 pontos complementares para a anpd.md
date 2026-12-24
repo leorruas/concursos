@@ -62,7 +62,7 @@ O **art. 8º** é mais rígido para uma função específica: o **agente de cont
 
 **Regra:** os atos do processo licitatório são públicos (art. 13, caput). **Ressalvas:** (1) informações cujo sigilo seja **imprescindível à segurança da sociedade e do Estado**, na forma da lei (caput); (2) publicidade **diferida** do conteúdo das propostas, até a abertura (parágrafo único, I); (3) publicidade diferida do **orçamento da Administração**, nos termos do art. 24 (parágrafo único, II). Diferir não é ocultar para sempre: a informação fica reservada até um momento e depois se torna pública.
 
-Ligado a isso, o **art. 25, § 3º**, manda divulgar todos os elementos do edital (minuta de contrato, TR, projetos e anexos) no sítio oficial **na mesma data** do edital, **sem registro ou identificação** para acesso.
+Ligado a isso, o **art. 25, § 3º**, manda divulgar todos os elementos do edital (minuta de contrato, termo de referência (TR), projetos e anexos) no sítio oficial **na mesma data** do edital, **sem registro ou identificação** para acesso.
 
 ### Orçamento sigiloso e a exceção do maior desconto (art. 24)
 
@@ -172,7 +172,7 @@ Regime de execução responde **como se remunera e se organiza a execução**; n
 
 **Regra geral da alienação (art. 76, caput):** interesse público **justificado** e **avaliação prévia**. **Imóveis (inciso I):** além disso, **autorização legislativa** e licitação na modalidade **leilão**, inclusive para imóveis de autarquias e fundações. **Licitação dispensada** em hipóteses como **dação em pagamento** (alínea a), doação a outro órgão ou entidade (b), permuta (c), investidura (d) e venda a outro órgão ou entidade (e).
 
-**Ponto decisivo:** a dispensa atinge **só o certame**. A dação em pagamento de imóvel continua exigindo interesse público justificado, avaliação e autorização legislativa. Quem lê "licitação dispensada" como "requisitos dispensados" erra.
+**Ponto decisivo:** a dispensa atinge **só o certame**. A dação em pagamento de imóvel continua exigindo interesse público justificado, avaliação e autorização legislativa. Quem lê "licitação dispensada" como "requisitos dispensados" erra. **Regra vizinha (art. 76, § 1º):** quando o imóvel **foi adquirido** pela Administração por procedimento judicial ou por dação em pagamento, a alienação posterior **dispensa a autorização legislativa** e exige só avaliação prévia e leilão. Uma coisa é alienar **por** dação (alínea a); outra é alienar o que se recebeu **em** dação (§ 1º).
 
 ## 8. Julgamento e recursos
 

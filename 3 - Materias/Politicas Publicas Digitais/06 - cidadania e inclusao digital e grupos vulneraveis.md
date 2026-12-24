@@ -34,7 +34,7 @@ Um serviço público passa a ser oferecido **só** por aplicativo. Para a maiori
 A **Lei nº 14.533/2023** institui a Política Nacional de Educação Digital (PNED) (art. 1º) e a organiza em **quatro eixos estruturantes** (art. 1º, § 2º): **inclusão digital**, **educação digital escolar**, **capacitação e especialização digital** e **pesquisa e desenvolvimento em tecnologias da informação e comunicação**. Atenção à localização: os eixos estão no § 2º do art. 1º; o art. 2º detalha as estratégias do eixo de inclusão digital.
 
 <!-- fonte-conferida: Lei nº 14.533/2023, art. 1º, caput e § 2º, e art. 2º (objeto), lidos por WebFetch na página do Planalto (planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14533.htm) em 24/12/2026; arts. 9º e 10 vetados, sem revogações na página. -->
-<!-- pendente-fonte: a Estratégia Brasileira de Educação Midiática não foi lida; o artigo só registra sua menção no Decreto nº 12.880/2026. -->
+<!-- pendente-fonte: lacuna não decisiva: a menção à Estratégia Brasileira de Educação Midiática no Decreto nº 12.880/2026 foi conferida (fontes/decreto-12-880-2026.txt, rol com a PNED e a política de prevenção ao abuso sexual de crianças), mas o documento da Estratégia não foi lido; o artigo não descreve objetivos, eixos ou órgão responsável. -->
 
 ## 2. Inclusão digital
 

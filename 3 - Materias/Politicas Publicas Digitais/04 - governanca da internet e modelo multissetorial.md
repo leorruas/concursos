@@ -25,7 +25,9 @@ Quem decide como um endereço como "gov.br" é registrado, como os pacotes de da
 
 A formulação mais usada internacionalmente, construída na Cúpula Mundial sobre a Sociedade da Informação (em Túnis, 2005), descreve a governança da internet como o desenvolvimento e a aplicação, **por governos, setor privado e sociedade civil, em seus respectivos papéis**, de princípios, normas, regras, procedimentos de decisão e programas compartilhados que moldam a evolução e o uso da internet.
 
-<!-- pendente-fonte: a Agenda de Túnis (2005) e os documentos do Fórum de Governança da Internet não estão na pasta de fontes; a definição acima é paráfrase doutrinária, sem citação literal. -->
+Essa é a **definição de trabalho** do parágrafo 34 da **Agenda de Túnis para a Sociedade da Informação** (documento WSIS-05/TUNIS/DOC/6(Rev.1), 18/11/2005). A mesma Agenda pediu ao Secretário-Geral da ONU que convocasse o **Fórum de Governança da Internet (IGF)**, espaço de diálogo **multissetorial** (§ 72), de processo **não vinculante** e **sem função de supervisão** sobre os arranjos existentes (§ 77).
+
+<!-- fonte-conferida: Tunis Agenda for the Information Society, WSIS-05/TUNIS/DOC/6(Rev.1)-E, 18/11/2005, §§ 34, 72, 73 e 77, lida por WebFetch no sítio oficial da UIT (itu.int/net/wsis) em 24/12/2026; o texto do artigo é tradução livre do § 34. -->
 
 A definição tem duas consequências:
 

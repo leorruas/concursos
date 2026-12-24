@@ -95,7 +95,7 @@ A Constituição Federal (CF) cria a cadeia de planejamento e orçamento por tr�
 
 **Contraexemplos frequentes em prova:** dizer que o PPA fixa as metas de política fiscal ou da dívida (isso é da **LDO**); supor que a LDO pode extinguir programas sem revisão do PPA; tratar o PPA como peça isolada do ciclo de planejamento e orçamento. A integração entre a LOA e o PPA se dá pelos **programas**. O detalhamento técnico das três leis está em [[3 - Materias/Orcamento Publico/02 - ppa ldo e loa|Plano Plurianual (PPA), Lei de Diretrizes Orçamentárias (LDO) e Lei Orçamentária Anual (LOA)]].
 
-<!-- pendente-fonte: a lei do PPA 2024-2027 e a mensagem presidencial que o apresenta não estão na pasta de fontes; o que se diz sobre esse PPA vem apenas dos conceitos cobrados nos itens reais citados, sem descrição de seu conteúdo. -->
+<!-- fonte-conferida: Constituição Federal, arts. 165, §§ 1º, 2º, 4º, 7º e 16, e 74, I, conferidos no texto compilado do arquivo de fontes do projeto em 24/12/2026. O artigo não descreve o conteúdo do PPA 2024-2027 (Lei nº 14.802/2024), que não está na pasta de fontes. -->
 
 ### A cadeia de planejamento de uma agência reguladora
 
@@ -131,7 +131,7 @@ A Lei nº 14.133/2021 diz que o plano de contratações anual (PCA) será elabor
 
 A Lei nº 14.133/2021 estabelece **normas gerais** para as administrações diretas, autárquicas e fundacionais da União, dos Estados, do Distrito Federal e dos Municípios (art. 1º): é lei **nacional**. Já decretos e portarias do Executivo federal que a regulamentam (como o Decreto nº 10.947/2022 e a Portaria da Secretaria de Gestão do então Ministério da Economia, Portaria SEGES/ME nº 8.678/2021, sobre **governança das contratações**) valem para a **administração federal**: a portaria declara seu âmbito como a "Administração Pública federal direta, autárquica e fundacional" (art. 1º). Estados, Distrito Federal e Municípios editam regulamentos próprios ou **podem** aplicar os da União (Lei nº 14.133/2021, art. 187); a portaria de governança admite que entes que contratam com recursos de transferências voluntárias da União adotem suas disposições no que couber (art. 1º, § 2º). Regra para o item: **a lei obriga todos os entes; o regulamento federal só obriga a União, salvo adoção pelo ente**.
 
-<!-- pendente-fonte: o Decreto nº 10.947/2022 e a Portaria SEGES/ME nº 8.678/2021 não estão na pasta de fontes; o decreto foi conferido na página do Planalto e a portaria em cópia publicada por universidade federal, ambos em 24/12/2026; a lista oficial de regulamentos da Lei nº 14.133/2021 (gov.br/compras) não registra revogação de nenhum dos dois. -->
+<!-- fonte-conferida: Portaria SEGES/ME nº 8.678/2021, art. 1º, caput, §§ 1º e 2º, lida em 24/12/2026 na página oficial do Portal de Compras (gov.br/compras, acesso à informação, legislação, portarias), que a lista como vigente e "atualizada", sem nota de alteração no art. 1º; Decreto nº 10.947/2022, arts. 1º, 2º, 5º, 7º e 15 e 16, conferido na página do Planalto em 24/12/2026; Lei nº 14.133/2021, arts. 1º e 187, no arquivo de fontes. -->
 
 **Como a Cebraspe pode cobrar.** Instituto Nacional da Propriedade Industrial (INPI) 2024, caderno 930_INPI_001_01, itens 74 (portaria federal de governança das contratações estendida aos municípios) e 75 (plano de contratações como instrumento para planejar o fracionamento); Tribunal Regional do Trabalho da 10ª Região (TRT-10) 2024, 050_TRT10_014_01, item 91 (plano que incluiria todas as demandas do órgão).
 
@@ -162,7 +162,7 @@ O Decreto nº 9.203/2017 traduz o modelo em diretrizes: "direcionar ações para
 3. **contratualização** de resultados entre o centro de governo e os órgãos (metas pactuadas, responsabilidades, recursos, incentivos);
 4. **monitoramento e avaliação** do desempenho, com correção de rumo.
 
-Capacitar, conscientizar e difundir conhecimento ajudam a implantar o modelo, mas são **componentes de apoio**, não o modelo. Item que "limita" a gestão matricial a essas ações confunde componente com o todo. <!-- pendente-fonte: gestão matricial de resultados conforme a doutrina brasileira de gestão pública (Marini e Martins), sem citação literal. -->
+Capacitar, conscientizar e difundir conhecimento ajudam a implantar o modelo, mas são **componentes de apoio**, não o modelo. Item que "limita" a gestão matricial a essas ações confunde componente com o todo. <!-- fonte-doutrinaria: Caio Marini e Humberto Falcão Martins, "Um governo matricial: estruturas em rede para geração de resultados de desenvolvimento", IX Congreso Internacional del CLAD, Madri, 2004, e Humberto Falcão Martins e Caio Marini, Um guia de governança para resultados na administração pública, Brasília, Publix, 2010; os quatro elementos do texto são síntese, sem citação literal. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 **Como a Cebraspe pode cobrar.** Justiça Eleitoral (concurso unificado) 2024, caderno 988_CPNUJE_019_01, item 76 (gestão matricial de resultados limitada a conscientizar, capacitar e difundir conhecimento).
 

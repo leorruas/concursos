@@ -82,7 +82,8 @@ A teoria geral da vírgula entre orações está em [[3 - Materias/Portugues/26 
 
 **O que diz o Manual de Redação (item 12.2):** registra *enquanto* como conjunção que equivale a "ao passo que" e "à medida que" e manda **evitar a construção coloquial "enquanto que"**. O uso de *enquanto* como "na qualidade de" foi censurado por parte da tradição normativa como imitação do francês (*en tant que*), mas é corrente no português culto, e a banca cobra o reconhecimento do seu sentido.
 
-<!-- pendente-fonte: o Manual de Redação da Presidência (item de vocabulário "Enquanto") foi conferido no arquivo de fontes; a observação sobre a censura normativa ao uso "na qualidade de" segue a tradição gramatical, sem obra específica citada. -->
+<!-- fonte-conferida: Manual de Redação da Presidência da República, 3ª ed., 2018, item 12.2, verbete "Enquanto" ("conjunção proporcional equivalente a 'ao passo que', 'à medida que'"; evitar "enquanto que"), conferido no arquivo de fontes em 24/12/2026. -->
+<!-- fonte-doutrinaria: a censura de parte da tradição normativa ao uso de "enquanto" como "na qualidade de" (galicismo, do francês en tant que) é registrada pelos dicionários de dificuldades da língua; observação lateral, sem obra específica citada e sem efeito sobre gabarito. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 ## 4. Silepse: concordância com o sentido
 

@@ -57,7 +57,8 @@ A medição do risco (probabilidade, impacto, matriz, níveis), a distinção en
 | **ABNT NBR ISO 31000:2018** | Norma técnica voluntária | Princípios, estrutura e processo de gestão de riscos, aplicáveis a qualquer organização |
 | **COSO ERM (2004 e 2017)** | Referencial do COSO para gestão de riscos corporativos (ERM, do inglês *enterprise risk management*) | Gestão de riscos corporativos integrada à estratégia e ao desempenho |
 
-<!-- pendente-fonte: o texto da ABNT NBR ISO 31000:2018 e dos documentos COSO não está na pasta de fontes; as descrições abaixo seguem a doutrina e os materiais do TCU que os explicam, sem citação literal. A IN Conjunta MP/CGU nº 1/2016 também não está na pasta; remete-se ao artigo que a trata. -->
+<!-- fonte-conferida: IN Conjunta MP/CGU nº 1/2016, art. 11 (cinco componentes dos controles internos da gestão) e art. 16 (oito componentes da estrutura de gestão de riscos: ambiente interno, fixação de objetivos, identificação de eventos, avaliação de riscos, resposta a riscos, atividades de controles internos, informação e comunicação, monitoramento), lida em 24/12/2026 na cópia publicada pela Infra S.A. (infrasa.gov.br). -->
+<!-- fonte-doutrinaria: ABNT NBR ISO 31000:2018, seção 4 (princípios), seção 5 (estrutura) e seção 6 (processo); o texto pago da norma não foi lido, e as descrições seguem a doutrina e os materiais do TCU que a explicam, sem citação literal. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 **Princípios do art. 17 do Decreto nº 9.203/2017** (para julgar itens sobre "como" gerir riscos no setor público federal):
 
@@ -84,7 +85,7 @@ A leitura do cubo permite olhar a gestão de riscos como um todo ou focar uma ca
 
 **Versão de 2017.** O *Enterprise Risk Management — Integrating with Strategy and Performance* **abandona o cubo** e passa a usar **cinco componentes inter-relacionados** (governança e cultura; estratégia e definição de objetivos; desempenho; análise e revisão; informação, comunicação e divulgação) sustentados por **vinte princípios**, com ênfase na ligação entre risco, estratégia e desempenho. **Armadilha:** misturar as representações, como atribuir à versão de 2017 o cubo ou os oito componentes, ou à de 2004 os vinte princípios. Quando o item descreve "matriz tridimensional que relaciona objetivos, componentes e unidades da organização", está falando do modelo de 2004.
 
-<!-- pendente-fonte: categorias, componentes e cubo conferidos no sumário executivo oficial do COSO ERM de 2004 e componentes e princípios da versão de 2017 no sumário executivo de 2017 (coso.org), em 24/12/2026; as traduções dos nomes seguem o uso corrente em português. -->
+<!-- fonte-conferida: categorias, componentes e cubo conferidos no sumário executivo oficial do COSO ERM de 2004, e componentes e princípios da versão de 2017 no sumário executivo de 2017 (coso.org), em 24/12/2026; IN Conjunta MP/CGU nº 1/2016, art. 16 (oito componentes), conferida em 24/12/2026; as traduções dos nomes seguem o uso corrente em português. -->
 
 **Como a Cebraspe pode cobrar.** Conselho Nacional do Ministério Público (CNMP) 2023, caderno 814_CNMP_007_01, item 90 (cubo da matriz tridimensional com objetivos, componentes e unidades da organização).
 

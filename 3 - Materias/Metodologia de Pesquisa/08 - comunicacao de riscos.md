@@ -40,7 +40,7 @@ As duas, juntas, buscam reunir diferentes áreas de especialidade, garantir que 
 
 **Vieses e divergências na análise de riscos** (por exemplo, especialistas que discordam sobre a probabilidade) **devem ser documentados e comunicados aos decisores**, em vez de escondidos: a incerteza faz parte da informação.
 
-<!-- pendente-fonte: o texto da ABNT NBR ISO 31000:2018 não está na pasta de fontes; a distinção entre comunicação e consulta segue a doutrina que a descreve e os itens reais citados abaixo, sem citação literal. -->
+<!-- fonte-doutrinaria: ABNT NBR ISO 31000:2018, subseção 6.2 (Comunicação e consulta: a comunicação busca promover a conscientização e o entendimento do risco; a consulta envolve obter retorno e informação para apoiar a tomada de decisão); o texto pago da norma não foi lido, e o artigo a descreve pela doutrina e pelos itens reais, sem citação literal. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 ## 2. Percepção de risco: por que o público e o técnico discordam
 

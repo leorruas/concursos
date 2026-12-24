@@ -29,7 +29,7 @@ O processo em que essas medidas são usadas (contexto, identificação, análise
 
 **O que o edital da Agência Nacional de Proteção de Dados (ANPD) cobra:** em Gestão de riscos, governança e conformidade, subitens 1.2 (probabilidade, impacto e níveis de risco), 1.3 (riscos inerentes e residuais) e 1.4 (riscos individuais, coletivos e sistêmicos).
 
-<!-- pendente-fonte: escalas, matrizes e faixas de nível usadas neste artigo são exemplos didáticos coerentes com a doutrina e com os referenciais técnicos (ABNT NBR ISO 31000 e COSO), cujo texto não está na pasta de fontes. Nenhuma escala aqui é norma oficial. -->
+<!-- fonte-doutrinaria: escalas, matrizes e faixas deste artigo são exemplos didáticos, como o próprio texto declara; a lógica segue ABNT NBR ISO 31000:2018, subseção 6.4.3 (análise de riscos), e IEC 31010:2019 (técnicas de avaliação de riscos, entre elas a matriz de consequência e probabilidade). Nenhuma escala aqui é norma oficial. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 ## 1. Probabilidade e impacto
 
@@ -119,7 +119,7 @@ O Risco B é prioritário, embora ocorra menos. A frequência isolada enganaria 
 
 Este é o subitem 1.4 do edital. A classificação responde a uma pergunta diferente da matriz: **quem é atingido e de que maneira o dano se espalha?** Não há, nas fontes legais consultadas, uma definição legal única dos três termos; o quadro abaixo é a construção doutrinária usada na gestão de riscos e na regulação de dados e plataformas, ancorada nos dispositivos indicados.
 
-<!-- pendente-fonte: definição oficial de "risco individual, coletivo e sistêmico" não localizada em norma brasileira na pasta de fontes. Quanto à UE, conferido: o art. 34, n.º 1, do Regulamento dos Serviços Digitais (DSA), lido no EUR-Lex em 23/12/2026, enumera as categorias de riscos sistémicos que as plataformas de muito grande dimensão avaliam, e o art. 3º (definições, alíneas a a x), lido em 24/12/2026 nas páginas originais 42 a 44 do PDF oficial em português enviadas pelo Léo, não define "risco sistémico". Fica pendente só a definição brasileira. -->
+<!-- fonte-conferida: não há definição legal de risco individual, coletivo ou sistêmico nas normas lidas: o Decreto nº 8.771/2016, com a redação do Decreto nº 12.975/2026, usa "riscos sistêmicos" sem defini-los (art. 16-C) e define apenas "falha sistêmica" (art. 16-B, § 1º), conferidos no arquivo de fontes em 24/12/2026; a LGPD (arts. 22 e 48) não define os termos. Na UE, o art. 34, n.º 1, do DSA (EUR-Lex, 23/12/2026) enumera as categorias de riscos sistémicos, e o art. 3º (PDF oficial em português, pp. 42 a 44, lido em 24/12/2026) não define "risco sistémico". O quadro é construção doutrinária, como o texto declara. -->
 
 | Tipo | Critério | Exemplo em proteção de dados e ambiente digital | Âncora normativa |
 | --- | --- | --- | --- |

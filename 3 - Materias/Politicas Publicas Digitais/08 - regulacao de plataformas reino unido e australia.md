@@ -70,7 +70,7 @@ A lei também criou **crimes de comunicação**, como o de comunicação falsa e
 
 ## 2. Austrália: Online Safety Act 2021
 
-<!-- pendente-fonte: a pasta de fontes tem apenas o sumário (títulos das partes e seções) da versão compilada de dezembro de 2026 do Online Safety Act 2021, não o texto das seções. A descrição abaixo limita-se ao que os títulos sustentam; prazos de remoção, valores de penalidades, o valor da idade mínima para redes sociais (parte 4A) e as condições em que o comissário pode determinar padrões setoriais não foram conferidos e não constam. -->
+<!-- fonte-conferida: Online Safety Act 2021 (Austrália), Compilation No. 4, de 12/09/2026 (C2026C00396), lida por WebFetch no Federal Register of Legislation (legislation.gov.au) em 24/12/2026: seção 4 (visão geral: reasonable steps para impedir contas abaixo da idade mínima), seção 5 (age-restricted user: menor de 16 anos) e título da seção 63D (penalidade civil). --> <!-- pendente-fonte: lacuna não decisiva (nenhum item do banco sobre a Austrália): a pasta de fontes tem só o sumário da versão compilada; prazos de remoção, valores de penalidades em penalty units e as condições em que o comissário pode determinar padrões setoriais não foram conferidos e não constam. -->
 
 ### Regulador
 
@@ -93,7 +93,7 @@ A marca do modelo australiano é a **atuação a partir de reclamações** sobre
 
 - **Expectativas básicas de segurança on-line** (*Basic Online Safety Expectations*), com **expectativas centrais** e **relatórios periódicos e não periódicos** que os provedores devem apresentar quando notificados (parte 4).
 - **Códigos e padrões setoriais:** códigos da indústria registrados pelo comissário, que pode **requisitá-los** (seção 141) e **determinar padrões setoriais** (seção 145), os quais **prevalecem** sobre códigos inconsistentes (seção 150) (parte 9, divisão 7).
-- **Idade mínima para redes sociais:** a parte 4A ("Social media minimum age") define **plataformas de mídia social com restrição de idade** e prevê **penalidade civil** para quem não adotar **medidas razoáveis** para impedir que usuários abaixo da idade tenham contas, com regras de **privacidade** sobre as informações coletadas, inclusive **informações que não podem ser coletadas** e uso de material de identificação.
+- **Idade mínima para redes sociais:** a parte 4A ("Social media minimum age") define **plataformas de mídia social com restrição de idade** e prevê **penalidade civil** para quem não adotar **medidas razoáveis** para impedir que usuários abaixo da idade tenham contas (seção 63D); o usuário com restrição de idade é a criança australiana que **não completou 16 anos** (seção 5, definição de *age-restricted user*), com regras de **privacidade** sobre as informações coletadas, inclusive **informações que não podem ser coletadas** e uso de material de identificação.
 
 ### Fiscalização
 

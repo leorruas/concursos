@@ -71,7 +71,7 @@ A Lei do Governo Digital (Lei nº 14.129/2021) aplica-se aos órgãos e entidade
 
 **Direitos do usuário da prestação digital** (art. 27): gratuidade no acesso às plataformas, atendimento conforme a Carta de Serviços, padronização de formulários, **recebimento de protocolo** e indicação de canal preferencial de comunicação. O número do Cadastro de Pessoas Físicas (CPF) ou do Cadastro Nacional da Pessoa Jurídica (CNPJ) é suficiente para identificar o cidadão ou a empresa nos bancos de dados de serviços públicos (art. 28), e documentos enviados com assinatura eletrônica têm autenticidade presumida (art. 26).
 
-<!-- pendente-fonte: a Lei nº 13.460/2017 (direitos do usuário de serviços públicos e Carta de Serviços), a Lei nº 13.726/2018 (desburocratização), a Lei nº 13.146/2015 (Estatuto da Pessoa com Deficiência), o Modelo de Acessibilidade em Governo Eletrônico e a lei de assinaturas eletrônicas não estão na pasta de fontes; são citados apenas por remissão da Lei nº 14.129/2021 ou pelo conceito cobrado nos itens. -->
+<!-- fonte-conferida: Lei nº 14.129/2021, arts. 3º, 4º, 14, 18, 20, 21, 24 e 26 a 28, no arquivo de fontes do projeto (arts. 26 e 28 relidos em 24/12/2026). A Lei nº 13.726/2018 é tratada e conferida na seção seguinte. A Lei nº 13.460/2017, a Lei nº 13.146/2015 e o Modelo de Acessibilidade em Governo Eletrônico não são descritos neste artigo. -->
 
 ### Desburocratização: a Lei nº 13.726/2018
 
@@ -96,7 +96,7 @@ A Lei nº 13.726/2018 **racionaliza atos e procedimentos administrativos** dos P
 
 **Exemplo e contraexemplo.** O titular que reclama à agência anexa cópia simples da identidade, conferida pelo sistema ou pelo servidor: correto. Exigir firma reconhecida em cartório na procuração simples para acompanhar a reclamação contraria o art. 3º, I. Já exigir certidão de antecedentes criminais de outro órgão, quando a lei o prevê para aquele ato, é exceção admitida pelo § 3º.
 
-<!-- pendente-fonte: a Lei nº 13.726/2018 não está na pasta de fontes; os arts. 1º, 3º, 5º, 6º e 7º foram conferidos na página do Planalto em 24/12/2026 (os arts. 2º e 4º foram vetados). A lista de documentos substitutos da certidão de nascimento segue o texto legal em síntese. -->
+<!-- fonte-conferida: Lei nº 13.726/2018, arts. 1º, 3º, 5º, 6º e 7º, conferidos na página do Planalto em 24/12/2026 (os arts. 2º e 4º foram vetados); a lista de documentos substitutos da certidão de nascimento segue o art. 3º em síntese. -->
 
 **Como a Cebraspe pode cobrar.** Conselho Nacional de Justiça (CNJ) 2024, caderno 979_CNJ_007_01, item 52 (desburocratização elimina formalidades, agiliza processos e facilita a vida do cidadão).
 

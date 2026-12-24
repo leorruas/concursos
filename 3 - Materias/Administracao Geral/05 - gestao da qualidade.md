@@ -160,7 +160,7 @@ O edital da Agência Nacional de Proteção de Dados (ANPD) cobra, em Gestão p�
 
 O **Modelo de Excelência em Gestão Pública** (MEGP) adapta essa lógica à administração pública, acrescentando o que é próprio dela: **legalidade, impessoalidade, moralidade, publicidade e eficiência** (Constituição Federal, art. 37), foco no **interesse público** e na **cidadania**, e **controle social**. Organiza a avaliação da gestão em dimensões como governança, estratégia e planos, público-alvo, interesse público e cidadania, informação e conhecimento, pessoas, processos e resultados, e inclui entre seus fundamentos, por exemplo, a **cultura da inovação**, o foco no cidadão e na sociedade, o pensamento sistêmico e o aprendizado organizacional.
 
-<!-- pendente-fonte: os documentos do MEG (FNQ) e do MEGP não estão na pasta de fontes; dimensões e fundamentos são citados de forma exemplificativa, conforme a doutrina e os itens reais, sem lista fechada nem citação literal. -->
+<!-- fonte-doutrinaria: Brasil, Ministério do Planejamento, Orçamento e Gestão (SEGEP), Modelo de Excelência em Gestão Pública, Programa GesPública, Brasília, 2014 (dimensões e fundamentos); Fundação Nacional da Qualidade, Modelo de Excelência da Gestão (MEG). Dimensões e fundamentos são citados de forma exemplificativa, sem lista fechada; os documentos não foram lidos no original nesta rodada e não decidem gabarito por lista. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 ### Excelência no setor público: o que a distingue
 
@@ -228,7 +228,7 @@ W. Edwards Deming resumiu sua filosofia em 14 pontos para a administração. Os 
 | **Afastar o medo** e **derrubar as barreiras entre departamentos** | Silos e punição de quem aponta problemas |
 | Eliminar **slogans, exortações e cotas numéricas** que não mudam o sistema | Metas impostas sem método para alcançá-las |
 
-<!-- pendente-fonte: evolução da qualidade, TQC, TQM e os 14 pontos de Deming conforme a doutrina, sem citação literal; a síntese dos pontos é paráfrase. -->
+<!-- fonte-doutrinaria: W. Edwards Deming, Out of the Crisis, Cambridge (MA), MIT Center for Advanced Engineering Study, 1986, cap. 2 (os 14 pontos); TQC: Armand V. Feigenbaum, Total Quality Control; Kaoru Ishikawa, What Is Total Quality Control? The Japanese Way, 1985. A síntese dos pontos é paráfrase. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 ## Garvin: cinco abordagens e oito dimensões da qualidade
 
@@ -259,7 +259,7 @@ Garvin também propôs **oito dimensões** em que um produto ou serviço pode se
 
 Consequência: nem toda dimensão da qualidade é objetiva e mensurável; estética e qualidade percebida dependem do julgamento de quem usa.
 
-<!-- pendente-fonte: abordagens e dimensões de Garvin conforme a doutrina, sem citação literal; as traduções dos nomes variam entre autores. -->
+<!-- fonte-doutrinaria: David A. Garvin, "What does 'product quality' really mean?", Sloan Management Review, 1984 (cinco abordagens); "Competing on the eight dimensions of quality", Harvard Business Review, nov.-dez. 1987 (oito dimensões); Managing Quality, Free Press, 1988. As traduções dos nomes variam entre autores. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 ## Custos da qualidade
 
@@ -274,7 +274,7 @@ O modelo de **custos da qualidade** separa quatro categorias. As duas primeiras 
 
 A lógica de Philip Crosby ("a qualidade é gratuita") é que gastar em prevenção reduz muito mais os custos de falha. Item que trata retrabalho e reinspeção como "custo normal da operação" erra: são custos de falha interna.
 
-<!-- pendente-fonte: modelo de custos da qualidade (prevenção, avaliação, falhas internas e externas) conforme a doutrina, sem citação literal. -->
+<!-- fonte-doutrinaria: modelo prevenção, avaliação e falhas (internas e externas) conforme Armand V. Feigenbaum, "Total quality control", Harvard Business Review, 1956, e Total Quality Control; Philip B. Crosby, Quality Is Free, McGraw-Hill, 1979. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 ## Princípios da gestão da qualidade e o sistema de gestão da qualidade (ISO 9000 e ISO 9001)
 
@@ -296,7 +296,8 @@ A família de normas da Organização Internacional de Normalização (em inglê
 
 **Benefícios além do financeiro.** Reduzir custos de falha e retrabalho é um benefício, mas não o único: um SGQ também produz **satisfação do usuário**, **previsibilidade** dos processos, **aprendizado organizacional**, confiança e **imagem** da instituição; no setor público, isso se traduz em valor público. Item que reduz os benefícios ao ganho financeiro erra pelo recorte.
 
-<!-- pendente-fonte: a página oficial da ISO (iso.org/quality-management/principles) confirma os sete princípios e as edições de 2026 da ISO 9000 e da ISO 9001; o texto das normas não está na pasta de fontes, e os componentes do SGQ são descritos conforme a doutrina, sem citação de cláusulas. -->
+<!-- fonte-conferida: página oficial da ISO (iso.org/quality-management/principles), consultada em 24/12/2026, confirma os sete princípios e as edições de 2026 da ISO 9000 e da ISO 9001. -->
+<!-- fonte-doutrinaria: os componentes do SGQ seguem a estrutura harmonizada da ISO 9001 (seções 4 a 10: contexto, liderança, planejamento, apoio, operação, avaliação de desempenho e melhoria), descrita em síntese, sem citação de cláusula; o texto pago da norma não foi lido. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 ## 5S: os termos japoneses
 

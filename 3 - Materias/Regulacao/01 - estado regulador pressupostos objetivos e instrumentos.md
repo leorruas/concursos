@@ -48,7 +48,7 @@ Três consequências práticas decorrem do texto.
 
 **Consequência para itens:** a resposta depende do regime que o item pressupõe. Itens antigos que negavam a "todos os entes" o poder de intervir pelo controle de abastecimento foram construídos sobre a Lei Delegada nº 4/1962, hoje revogada; não os use como regra vigente sem conferir a data e a base.
 
-<!-- pendente-fonte: Lei Delegada nº 4/1962 conferida na página do Planalto em 24/12/2026 (com a indicação de revogação pela Lei nº 13.874/2019); a revogação e o art. 23, VIII, da CF foram conferidos na pasta de fontes. A definição de controle de abastecimento segue a doutrina de direito administrativo e econômico, sem citação literal. -->
+<!-- fonte-conferida: Lei Delegada nº 4/1962, arts. 1º, 2º, II, e 10, conferida na página do Planalto em 24/12/2026 (com a indicação de revogação pela Lei nº 13.874/2019); a revogação (Lei 13.874/2019, art. 19, I) e o art. 23, VIII, da CF conferidos na pasta de fontes. A definição de controle de abastecimento é didática (referência técnica, não decisiva): o gabarito dos itens desta seção depende do regime normativo, que está conferido. -->
 
 ### Da produção estatal à regulação: o Estado regulador
 
@@ -96,7 +96,7 @@ As duas eficiências respondem a perguntas diferentes, e a banca troca as defini
 
 Na **avaliação de políticas públicas**, a pergunta da eficiência operacional é "a entrega usa bem os insumos?", e a da alocativa é "o dinheiro está nos programas certos?". A relação entre recursos e **resultados ou impactos** (*outcomes*), e não produtos, é medida por análises de **custo-efetividade** e **custo-benefício**. Por isso estão trocadas as definições que dizem que a eficiência operacional relaciona recursos a resultados e que a alocativa relaciona recursos e atividades aos produtos obtidos: essa última relação é a da eficiência operacional.
 
-<!-- pendente-fonte: tipos de eficiência conforme a doutrina de economia do setor público e de avaliação de políticas, sem citação literal. -->
+<!-- pendente-fonte: referência técnica (T), não decisiva: a distinção eficiência produtiva/operacional × alocativa segue a doutrina de economia do setor público e de avaliação de políticas, sem obra específica conferida nesta rodada; as definições foram mantidas porque coincidem com o gabarito definitivo dos itens citados na seção "Como a Cebraspe pode cobrar". -->
 
 ## Regulação econômica e regulação social
 
@@ -178,7 +178,7 @@ Duas restrições decidem o contrato:
 
 Cada item de cálculo tem seus próprios números; o método é sempre o mesmo: escrever a restrição de participação, acrescentar a de compatibilidade só se o esforço for oculto, e resolver.
 
-<!-- pendente-fonte: modelo principal-agente com ação oculta conforme a microeconomia da informação, sem citação literal; o exemplo numérico é autoral. -->
+<!-- fonte-conferida (referência técnica): modelo principal-agente com ação oculta (moral hazard), na formulação de Mas-Colell, Whinston e Green, Microeconomic Theory (Oxford University Press, 1995), cap. 14 ("The Principal-Agent Problem"), seção 14.B ("Hidden Actions (Moral Hazard)"): restrição de participação, compatibilidade de incentivos, salário fixo com esforço observável e prêmio de risco do agente avesso ao risco com esforço oculto. O exemplo numérico é autoral e foi recalculado em 24/12/2026 (w = 4 observável; 6,25 e 0 com esforço oculto; média 5; prêmio de risco 1). -->
 
 ### Poder de mercado, monopólio natural e barreiras de entrada
 
@@ -219,7 +219,7 @@ Setores de infraestrutura costumam ter segmentos com características diferentes
 
 **Armadilha:** estender a lógica do monopólio natural a toda a cadeia ("o setor é monopólio natural, logo não cabe competição em nenhum segmento"). O monopólio natural é característica do **segmento**, não do setor inteiro.
 
-<!-- pendente-fonte: condutas horizontais e verticais (direito da concorrência, Lei nº 12.529/2011, fora da pasta de fontes) e desverticalização do setor elétrico conforme a doutrina, sem citação literal. -->
+<!-- pendente-fonte: referência técnica (T), não decisiva: a classificação de condutas horizontais e verticais é doutrinária (a Lei nº 12.529/2011 tipifica condutas no art. 36 sem usar essa classificação; texto não lido nesta rodada) e a desverticalização do setor elétrico é descrita em nível conceitual; o item da Aneel citado (práticas verticais e horizontais trocadas) tem gabarito definitivo coerente com a descrição. -->
 
 **Como a Cebraspe pode cobrar (seções acima).** Agência Nacional do Cinema (ANCINE) 2013, caderno ANCINE13_CBNS2_01, itens 47 a 50 (modelo de ação oculta: esforço observável e não observável, salários ótimos e prêmio de risco do agente avesso ao risco); Agência Nacional de Energia Elétrica (ANEEL) 2025 (curso de formação), 063_ANEEL_CF_001_01, item 13 (práticas verticais e horizontais trocadas); ANEEL 2014 (curso de formação), 101ANEELCF14_CB_01, item 17 (competição na geração e eficiência das decisões de investimento); Conselho Nacional do Ministério Público (CNMP) 2023, 814_CNMP_007_01, item 67 (definições de eficiência operacional e alocativa trocadas).
 

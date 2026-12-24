@@ -49,7 +49,20 @@ A inclusão da ANPD entre as agências reguladoras (Lei nº 13.848/2019, art. 2�
 
 No campo da LGPD, a ANPD já editou regulamentos que estão neste edital: fiscalização e processo sancionador (Resolução do Conselho Diretor, Resolução CD/ANPD nº 1/2021), agentes de pequeno porte (nº 2/2022), dosimetria e sanções (nº 4/2023), comunicação de incidentes (nº 15/2024), encarregado (nº 18/2024) e transferência internacional (nº 19/2024), além de **enunciados** interpretativos, como o Enunciado CD/ANPD nº 1/2023 sobre hipóteses legais para dados de crianças e adolescentes, editado com base na competência de interpretação do art. 55-J, XX. Cada um tem artigo próprio nesta matéria.
 
-<!-- pendente-fonte: agenda regulatória vigente (Resoluções CD/ANPD nº 23/2024 e 31/2025), mapa de temas prioritários 2026-2027 (Resolução CD/ANPD nº 30/2025) e agenda de avaliação de resultado regulatório (Resolução CD/ANPD nº 5/2023), mencionadas na arquitetura, não estão na pasta de fontes; não citar temas ou prazos até conferir. -->
+### Planejamento regulatório e fiscalizatório em vigor
+
+Quatro atos do Conselho Diretor organizam o que a ANPD regula, fiscaliza e avalia:
+
+| Instrumento | Ato | O que planeja |
+| :--- | :--- | :--- |
+| **Agenda Regulatória 2025-2026** | Resolução CD/ANPD nº 23/2024, alterada pela nº 31/2025 | **normas** do biênio (19 itens na versão alterada); a alteração de 2025 incluiu três temas do ECA Digital (aferição de idade, fornecedores de tecnologia da informação e revisão das Resoluções nº 1/2021 e nº 4/2023 para fiscalização e sanção) e um item para adequar o processo normativo da ANPD à Lei nº 13.848/2019 |
+| **Agenda Regulatória 2027-2028** | Resolução CD/ANPD nº 37/2026 (DOU de 22/12/2026) | **21 ações** em dois eixos (crianças e adolescentes e ambiente digital seguro; privacidade e proteção de dados), cada uma com metas de **análise de impacto regulatório**, **consulta à sociedade** e **deliberação final** (art. 2º) |
+| **Mapa de Temas Prioritários 2026-2027** | Resolução CD/ANPD nº 30/2025 | **fiscalização**: direitos dos titulares; crianças e adolescentes no ambiente digital; tratamento de dados pelo Poder Público; inteligência artificial e tecnologias emergentes |
+| **Agenda de Avaliação de Resultado Regulatório 2023-2026** | Resolução CD/ANPD nº 5/2023 | **avaliação** dos regulamentos de fiscalização e processo sancionador (nº 1/2021) e de dosimetria (nº 4/2023) |
+
+**Armadilha:** agenda regulatória planeja **normas**; o mapa de temas prioritários planeja **fiscalização** (Resolução CD/ANPD nº 1/2021); a agenda de ARR planeja a **avaliação** de normas já editadas (Decreto nº 10.411/2020, art. 13).
+
+<!-- fonte-conferida: página oficial "Regulamentações da ANPD" (gov.br/anpd, WebFetch 24/12/2026, cópia de 21/12/2026) para números, datas e assuntos das Res. 5/2023, 23/2024, 30/2025 e 31/2025; página "Agenda Regulatória" (gov.br/anpd/pt-br/assuntos/regulacao/agenda-regulatoria-1, cópia de 22/12/2026) para os 19 itens; notícia oficial de 24/12/2025 sobre o Mapa 2026-2027 e a alteração da agenda; DOU de 22/12/2026, Seção 1, p. 196 (visualizador da Imprensa Nacional), para a Res. 37/2026, arts. 1º a 3º; notícia oficial de 22/12/2026 para os 21 itens e dois eixos; notícia oficial de 14/03/2023 para os regulamentos da agenda de ARR. O status de cada item da agenda muda com frequência e não foi descrito. -->
 
 ### Cooperação e articulação
 

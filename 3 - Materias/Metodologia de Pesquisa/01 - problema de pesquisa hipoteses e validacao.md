@@ -73,7 +73,7 @@ A divisão entre pesquisa **quantitativa** e **qualitativa** tem uma origem filo
 
 **Exemplo aplicado:** estimar quantos controladores comunicaram incidentes no prazo é uma pergunta de **explicação e medida**; entender por que encarregados de pequenas empresas consideram o formulário de comunicação confuso é uma pergunta de **compreensão** do sentido que atribuem à tarefa.
 
-<!-- pendente-fonte: atribuição doutrinária (Dilthey, Introdução às ciências do espírito, 1883; Weber, sociologia compreensiva) apresentada conforme a literatura metodológica e o item real TRF6 2024; não há fonte primária na pasta de fontes. A frase entre aspas é a formulação usual na literatura, sem citação literal de edição. -->
+<!-- fonte-doutrinaria: Wilhelm Dilthey, Einleitung in die Geisteswissenschaften (Introdução às ciências do espírito), 1883, para a autonomia das ciências do espírito; a fórmula "explicamos a natureza, compreendemos a vida psíquica" vem de Ideen über eine beschreibende und zergliedernde Psychologie (Ideias para uma psicologia descritiva e analítica), 1894, Gesammelte Schriften, v. V, p. 144, citada em tradução livre; Max Weber, Economia e Sociedade, parte I, cap. I, § 1 (sociologia compreensiva: compreender interpretativamente a ação social e explicá-la causalmente). (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 ## 2. Problema de pesquisa: de uma inquietação a uma pergunta respondível
 

@@ -39,7 +39,9 @@ A LGPD menciona expressamente uma **Política Nacional de Proteção de Dados Pe
 
 **Leitura de política pública:** o desenho separa **formulação de diretrizes** (ANPD, com proposta do CNPD) de **avaliação** (relatórios anuais do CNPD), e o CNPD é colegiado **multissetorial** (art. 58-A), com 23 representantes do Executivo federal, do Senado, da Câmara, do Conselho Nacional de Justiça, do Conselho Nacional do Ministério Público, do Comitê Gestor da Internet no Brasil, da sociedade civil, de instituições científicas, do setor produtivo, do setor empresarial e do setor laboral.
 
-<!-- pendente-fonte: não há na pasta de fontes ato que tenha formalmente instituído o texto da Política Nacional de Proteção de Dados Pessoais e da Privacidade; o artigo se limita ao desenho previsto na LGPD. -->
+**Onde está a política hoje.** Cumprindo o art. 55-J, III, a ANPD encaminhou ao Ministério da Justiça e Segurança Pública um documento de **diretrizes** para a Política Nacional, elaborado com subsídios dos grupos de trabalho do CNPD, com **cinco eixos**: cultura de proteção de dados como base da cidadania digital; governança de dados pessoais como valor estratégico; transparência e participação social; cooperação com autoridades nacionais e internacionais; e proteção de titulares em situação de vulnerabilidade. A **política em si** depende de **decreto do Presidente da República**, ainda não editado na última consulta. Na Agenda Regulatória 2025-2026, o item "Diretrizes para a Política Nacional" aparece como **concluído**. **Armadilha:** dizer que a ANPD "instituiu" a Política Nacional; ela elabora as diretrizes.
+
+<!-- fonte-conferida: notícia oficial da ANPD "ANPD avança na formulação da Política Nacional de Proteção de Dados Pessoais e da Privacidade" (gov.br/anpd, lida por WebFetch em 24/12/2026, cópia de 04/12/2026): encaminhamento ao MJSP, cinco eixos, instituição por decreto presidencial; documento de diretrizes publicado na página da ANPD (arquivo criado em 12/06/2026); página "Agenda Regulatória" (cópia de 22/12/2026), item 10 concluído. Busca no Planalto em 24/12/2026 não localizou decreto que institua a política (o Decreto nº 13.201/2026 trata de governança de dados do Executivo federal, não da Política Nacional). -->
 
 ### Instrumentos da política de proteção de dados (LGPD)
 
@@ -100,7 +102,9 @@ A LGPD menciona expressamente uma **Política Nacional de Proteção de Dados Pe
 
 O Brasil tem estratégia e plano federais para IA e discute um marco legal no Congresso, inspirado em parte na abordagem **baseada em risco** do Regulamento da Inteligência Artificial da União Europeia (ver [[3 - Materias/Politicas Publicas Digitais/07 - regulacao de plataformas uniao europeia gdpr dsa ai act|Regulação digital na União Europeia]]). A discussão sobre instrumentos rígidos (*hard law*) e flexíveis (*soft law*) está em [[3 - Materias/Atualidades/14 - governanca e regulacao de inteligencia artificial|Governança e regulação de inteligência artificial]].
 
-<!-- pendente-fonte: a Estratégia Brasileira de Inteligência Artificial, o Plano Brasileiro de Inteligência Artificial e o projeto de lei do marco legal de IA não estão na pasta de fontes; nomes oficiais, datas, eixos, metas e o papel previsto para a ANPD no sistema de governança de IA devem ser conferidos antes de serem acrescentados. -->
+**Marco legal ainda não aprovado.** O projeto de lei do marco legal da IA (PL nº 2.338/2023) teve a votação no Plenário da Câmara dos Deputados **adiada para fevereiro de 2027**, segundo a Rádio Câmara (21/12/2026). Até lá, não há lei geral de IA no Brasil; o que vale são as regras setoriais acima (LGPD, ECA Digital e decretos de 2026).
+
+<!-- fonte-conferida: Rádio Câmara, "Deputados adiam regulamentação da inteligência artificial para fevereiro" (camara.leg.br, 21/12/2026), lida por WebFetch em 24/12/2026. --> <!-- pendente-fonte: lacuna não decisiva: a Estratégia Brasileira de Inteligência Artificial, o Plano Brasileiro de Inteligência Artificial e o texto do PL nº 2.338/2023 (inclusive o papel previsto para a ANPD) não foram lidos; nomes oficiais, datas, eixos e metas não são descritos. -->
 
 ## 4. Como as três políticas se conectam na ANPD
 

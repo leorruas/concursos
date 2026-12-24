@@ -44,7 +44,7 @@ Uma classificação muito usada separa os painéis pelo **nível de decisão** q
 | **Tático** (ou analítico) | gerências | tendências, comparações, filtros para investigar causas | tempo médio de análise por tipo de incidente, por trimestre |
 | **Operacional** | equipes | acompanhamento do dia a dia, atualização frequente | fila de comunicações aguardando triagem hoje |
 
-<!-- pendente-fonte: a classificação de painéis em estratégico, tático (analítico) e operacional é a usual na literatura de visualização e inteligência de negócios; não há fonte primária na pasta de fontes. -->
+<!-- fonte-doutrinaria: Stephen Few, Information Dashboard Design, O'Reilly, 2006, cap. 2 (painéis por papel: estratégico, analítico e operacional); Wayne W. Eckerson, Performance Dashboards, 2ª ed., Wiley, 2010 (operacional, tático e estratégico). Sem citação literal. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 **Limites que a banca pode explorar:**
 
@@ -96,7 +96,7 @@ Uma taxonomia muito usada no Brasil separa os termos pelo **público**:
 | **Disseminação** (comunicação científica) | **especialistas**, entre pares, com linguagem técnica | artigo em periódico sobre eficácia de sanções de proteção de dados |
 | **Divulgação** | **público leigo** | guia em linguagem simples, nota à imprensa, vídeo explicativo sobre os resultados |
 
-<!-- pendente-fonte: atribuições doutrinárias (Authier-Revuz, divulgação como reformulação de discurso-fonte em discurso segundo; crítica que trata a divulgação como gênero próprio; taxonomia difusão/disseminação/divulgação usual na literatura brasileira de comunicação científica) apresentadas conforme a literatura e o item real MCTI/INSA 2025, sem obra na pasta de fontes e sem citação literal. -->
+<!-- fonte-doutrinaria: Jacqueline Authier-Revuz, "La mise en scène de la communication dans des discours de vulgarisation scientifique", Langue française, n. 53, 1982 (divulgação como reformulação de um discurso-fonte em discurso segundo); Lilian Márcia Simões Zamboni, Cientistas, jornalistas e a divulgação científica, Autores Associados, 2001 (divulgação como gênero discursivo próprio); Wilson da Costa Bueno, "Comunicação científica e divulgação científica: aproximações e rupturas", Informação & Informação, v. 15, n. esp., 2010 (difusão, disseminação e divulgação). Sem citação literal. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 **Situação aplicada:** a pesquisa da ANPD concluiu que comunicações de incidente feitas por empresas com encarregado nomeado são, **em média**, mais completas, num estudo observacional. A nota de divulgação pode dizer "empresas com encarregado tendem a comunicar incidentes de forma mais completa". Não pode dizer "nomear encarregado faz as comunicações ficarem completas": isso transforma associação em causa, alterando o conteúdo do discurso-fonte.
 

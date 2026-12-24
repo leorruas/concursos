@@ -78,7 +78,7 @@ Uma classificação temática que a banca cobra é a dos **indicadores de desenv
 
 **A regra que decide o item:** desenvolvimento sustentável **não é só ambiental**. Reduzir os indicadores de sustentabilidade à dimensão ambiental, ou omitir a institucional, contraria o referencial. Repare que acesso à internet e capacidade institucional aparecem como indicadores de sustentabilidade: a política digital também é medida por essa lente.
 
-<!-- pendente-fonte: as quatro dimensões foram conferidas em publicação da Biblioteca do IBGE que aplica os IDS (consultada em 24/12/2026); o conteúdo descrito de cada dimensão e os exemplos seguem a doutrina e os relatórios IDS, sem citação literal. Edições recentes do IBGE também acompanham os indicadores dos Objetivos de Desenvolvimento Sustentável, o que não foi conferido aqui. -->
+<!-- fonte-conferida: as quatro dimensões (ambiental, social, econômica e institucional), que decidem o item real TCU AUFC (173TCUAUFC_001_01, item 199), foram conferidas em publicação da Biblioteca do IBGE que aplica os IDS (consultada em 24/12/2026). A descrição de cada dimensão e os exemplos são didáticos (referência técnica, não decisiva), sem citação literal; o acompanhamento dos indicadores dos Objetivos de Desenvolvimento Sustentável em edições recentes do IBGE não foi conferido e não é afirmado. -->
 
 **Como a Cebraspe pode cobrar.** Tribunal de Contas da União (TCU) 2015, caderno 173TCUAUFC_001_01, item 199 (indicadores de desenvolvimento sustentável nas dimensões ambiental, social, econômica e institucional).
 

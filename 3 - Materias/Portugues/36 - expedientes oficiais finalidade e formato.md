@@ -165,7 +165,7 @@ Finalidades mais usuais listadas pelo Manual:
 
 **Valor documental (item 6.4.2).** Segundo o Manual, com base na Medida Provisória nº 2.200-2/2001, o e-mail tem valor de documento original quando há **certificação digital** que ateste a identidade do remetente nos parâmetros da Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil). O destinatário **pode** aceitar e-mail sem certificação ou com certificação fora da ICP-Brasil; havendo questionamento, o ato deve ser repetido por documento físico assinado ou meio eletrônico reconhecido pela ICP-Brasil. Salvo lei específica, o ente público não pode impor a aceitação de documento eletrônico fora desses parâmetros.
 
-<!-- pendente-fonte: a regra de valor documental está descrita como o Manual (2018) a apresenta; a MP 2.200-2/2001 e normas posteriores sobre assinaturas eletrônicas não estão na pasta de fontes. Não afirmar o regime atual de assinaturas eletrônicas a partir deste artigo. -->
+<!-- fonte-conferida: Manual de Redação da Presidência da República, 3ª ed., 2018, item 6.4.2 (valor documental, com remissão à MP nº 2.200-2/2001), conferido no arquivo de fontes em 24/12/2026. Escopo: a regra é a do Manual; o regime atual de assinaturas eletrônicas (MP nº 2.200-2/2001 e normas posteriores) não está na pasta de fontes e não é afirmado a partir deste artigo. -->
 
 **Estrutura (item 6.4.3).** O Manual não padroniza a mensagem, por causa da flexibilidade do meio, mas orienta:
 

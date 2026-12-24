@@ -103,7 +103,7 @@ O **inciso XXII** fixa a única pena do Código: **"A pena aplicável ao servido
 **Contraexemplo clássico:** "A comissão de ética, verificando falta grave, aplicou suspensão de 30 dias." Errado: suspensão é sanção disciplinar estatutária. A comissão aplica censura e, quando a conduta também configurar infração disciplinar, o caso segue para a instância competente.
 
 **Incisos revogados.** Os incisos **XVII, XIX, XX, XXI, XXIII e XXV** constam do texto oficial como **revogados pelo Decreto nº 6.029/2007**: tratavam de instauração de ofício e denúncias, rito sumário, encaminhamento à comissão disciplinar, divulgação de ementas, analogia na fundamentação e compromisso solene na posse. Quem cita esses incisos como regra vigente erra. As regras atuais de apuração (prazos de manifestação, reserva, provocação por qualquer cidadão) estão no Decreto nº 6.029/2007 e são tratadas em [[3 - Materias/Etica Publica/06 - integridade institucional e comissoes de etica#Apuração de infração ética: direitos e consequências|Apuração de infração ética]].
-<!-- pendente-fonte: texto do Decreto nº 6.029/2007 não está na pasta de fontes desta rodada; as afirmações sobre ele ficam no artigo Etica Publica/06, não aqui. -->
+<!-- fonte-conferida: Decreto nº 1.171/1994, Anexo, incisos XVII, XIX, XX, XXI, XXIII e XXV, marcados como "Revogado pelo Decreto nº 6.029, de 2007" no texto do arquivo de fontes, conferido em 24/12/2026. O texto do Decreto nº 6.029/2007 não está na pasta; as regras de apuração ficam no artigo Etica Publica/06. -->
 
 ## Código × Lei nº 8.112/1990 × Lei de Improbidade
 

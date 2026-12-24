@@ -227,4 +227,4 @@ Item autoral, não oficial. Textos escritos para este artigo.
 - Funções da linguagem (Jakobson), polifonia, tipos de argumento e modalização: doutrina linguística consolidada, apresentada sem citação literal.
 - Itens reais: corpus de referência da preparação ANPD 2026/27, com cadernos e gabaritos definitivos oficiais da Cebraspe.
 
-<!-- pendente-fonte: não há fonte primária na pasta para a teoria linguística (Jakobson; polifonia em Bakhtin e Ducrot; classificações de argumento e de modalização). O conteúdo segue a doutrina usual de gramáticas e manuais de leitura, sem atribuir numeração de capítulo ou edição. -->
+<!-- fonte-doutrinaria: Roman Jakobson, "Linguística e poética" (1960), em Linguística e comunicação, Cultrix; Oswald Ducrot, O dizer e o dito, Pontes, 1987, cap. VIII (esboço de uma teoria polifônica da enunciação); Mikhail Bakhtin, Problemas da poética de Dostoiévski; Ingedore Villaça Koch, Argumentação e linguagem, Cortez. O conteúdo segue a doutrina usual, sem citação literal nem numeração de página. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->

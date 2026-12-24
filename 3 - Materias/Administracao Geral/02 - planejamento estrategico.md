@@ -151,7 +151,7 @@ Henry Mintzberg distingue o que a organização **pretendia** do que ela **reali
 
 **Filosofias de planejamento (Ackoff):** a filosofia da **satisfação** busca resultado **satisfatório**, suficiente, e não o máximo possível; a da **otimização** busca o melhor resultado possível, com modelos quantitativos; a da **adaptação** (ou adaptativa) busca equilíbrio com o ambiente e aprendizado. Confundir satisfação com otimização é armadilha conhecida.
 
-<!-- pendente-fonte: Mintzberg, Ackoff, Kaplan e Norton (BSC), a metodologia de objetivos e resultados-chave e as técnicas de cenários são descritos conforme a doutrina, sem citação literal; não estão na pasta de fontes. -->
+<!-- fonte-doutrinaria: Henry Mintzberg e James A. Waters, "Of strategies, deliberate and emergent", Strategic Management Journal, v. 6, n. 3, 1985; Russell L. Ackoff, A Concept of Corporate Planning, Wiley, 1970, cap. 1 (filosofias de satisfação, otimização e adaptação); Robert S. Kaplan e David P. Norton, The Balanced Scorecard, Harvard Business School Press, 1996; objetivos e resultados-chave: John Doerr, Measure What Matters, 2018; cenários: Peter Schwartz, The Art of the Long View, 1991. Sem citação literal. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 <!-- /concurso -->
 
@@ -254,7 +254,7 @@ O planejamento é a primeira das quatro **funções administrativas** clássicas
 
 **Exemplo na agência.** A coordenação de fiscalização planeja reduzir à metade o estoque de processos em um ano (planejar), redistribui os servidores por tipo de caso (organizar), orienta e acompanha as equipes (dirigir) e mede mensalmente o estoque (controlar). Quando o controle mostra que um tipo de caso demora o triplo do previsto, a meta e a distribuição são revistas: o controle realimentou o planejamento e a organização. **Contraexemplo:** um plano aprovado e arquivado, sem indicadores nem acompanhamento, não fecha o ciclo; há planejamento formal, mas não administração.
 
-<!-- pendente-fonte: funções administrativas (Fayol e a síntese PODC) conforme a doutrina de Administração Geral, sem citação literal. -->
+<!-- fonte-doutrinaria: Henri Fayol, Administration industrielle et générale, 1916 (cinco elementos: prever, organizar, comandar, coordenar e controlar); a sigla PODC é a síntese didática das funções na abordagem neoclássica, usual nos manuais brasileiros de Teoria Geral da Administração. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 **Como a Cebraspe pode cobrar.** Agência Nacional de Mineração (ANM) 2024, caderno 038_ANM_001_01, item 54: o item tratava as funções administrativas como etapas que podem ser conduzidas separadamente, ignorando sua interdependência.
 
@@ -268,7 +268,7 @@ O planejamento é a primeira das quatro **funções administrativas** clássicas
 
 **Contraste com conceitos vizinhos.** A gestão para resultados no setor público retoma a lógica da APO (metas, indicadores, responsabilização), em escala de políticas e organizações; ver [[3 - Materias/Administracao Geral/06 - planejamento integrado riscos integridade ppa e resultados|Planejamento organizacional integrado: estratégia, riscos, integridade, PPA e gestão para resultados]]. Os objetivos e resultados-chave (OKR) também partem de objetivos, mas usam ciclos curtos e metas ambiciosas que não precisam ser 100% atingidas. Críticas clássicas à APO: metas fáceis negociadas para garantir a avaliação, excesso de foco no curto prazo e no que é mensurável.
 
-<!-- pendente-fonte: administração por objetivos (Drucker) conforme a doutrina, sem citação literal. -->
+<!-- fonte-doutrinaria: Peter F. Drucker, The Practice of Management, Harper, 1954, cap. 11 (Management by Objectives and Self-Control); críticas e desdobramentos conforme a doutrina, sem citação literal. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 **Como a Cebraspe pode cobrar.** Justiça Eleitoral (concurso unificado) 2024, caderno 988_CPNUJE_001_01, item 56 (a administração por objetivos concentra-se nas finalidades e privilegia a eficácia em relação à eficiência).
 

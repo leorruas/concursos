@@ -75,7 +75,10 @@ Uma plataforma estrangeira de vídeos curtos, muito usada por adolescentes brasi
 
 **Procedimento** (§ 3º): a apuração e a aplicação das sanções regem-se pelas disposições do **Estatuto da Criança e do Adolescente (ECA, Lei nº 8.069/1990)** sobre apuração de **infrações administrativas** às normas de proteção da criança. No ECA, esse procedimento começa por **representação do Ministério Público ou do Conselho Tutelar** ou por **auto de infração** lavrado por servidor, e o requerido tem **dez dias** para defesa (ECA, arts. 194 e 195).
 
-<!-- pendente-fonte: como a ANPD compatibilizou o procedimento do ECA (arts. 194 a 197, concebido para a autoridade judiciária) com seu processo administrativo sancionador (regulamento próprio da ANPD para o ECA Digital, se editado) não consta das fontes baixadas; não afirmar o rito interno da ANPD para o ECA Digital até conferir. -->
+**Rito interno ainda em regulamentação.** O Regimento Interno remete os procedimentos de apuração de infrações e aplicação de sanções a **regulamento próprio** (Resolução CD/ANPD nº 36/2026, Anexo, art. 73), e a adaptação dos regulamentos de fiscalização e de dosimetria (Resoluções CD/ANPD nº 1/2021 e nº 4/2023) ao ECA Digital é item **em andamento** da Agenda Regulatória 2025-2026. Não afirme, por ora, um rito interno da ANPD próprio do ECA Digital além do § 3º do art. 35.
+
+<!-- fonte-conferida: Res. CD/ANPD nº 36/2026, Anexo, art. 73 (DOU de 18/12/2026, p. 329, leitura de 23/12/2026 em leituras/res-36-2026-integral.md); página oficial "Agenda Regulatória" (gov.br/anpd, WebFetch 24/12/2026, cópia de 22/12/2026), item 14, "Fiscalização e sanção do ECA Digital (revisão das Resoluções nº 1/2021 e nº 4/2023)", em andamento; Decreto nº 12.880/2026 (fontes) sem rito sancionador. -->
+<!-- pendente-fonte: lacuna efetiva, não decisiva: a revisão das Res. 1/2021 e 4/2023 para o ECA Digital não foi publicada até a cópia consultada; quando sair, descrever como fica a compatibilização com os arts. 194 a 197 do ECA. -->
 
 **Falha reincidente em violações graves:** o descumprimento do dever de remover e comunicar conteúdo de abuso, sequestro e aliciamento sujeita às sanções do art. 35 quando há **falha reincidente** de moderação, não por falha isolada inerente ao estado da técnica (Decreto nº 12.880/2026, art. 40).
 
@@ -97,7 +100,7 @@ Uma plataforma estrangeira de vídeos curtos, muito usada por adolescentes brasi
 | Empresa estrangeira | — | filial responde solidariamente pela multa |
 
 **Leitura do limite de R$ 50 milhões.** No art. 35, II, a expressão "limitada, no total, a R$ 50.000.000,00 por infração" vem logo depois da multa de R$ 10 a R$ 1.000 por usuário cadastrado, usada quando falta o faturamento. A redação admite duas leituras: o teto vale só para a multa por usuário, ou vale para toda a multa simples, inclusive a de 10% do faturamento. Em item da Cebraspe, a reprodução literal do inciso é segura; uma afirmação de que a multa de 10% do faturamento pode passar de R$ 50 milhões, ou de que nunca pode, depende da leitura e deve ser julgada com cautela.
-<!-- pendente-fonte: não há regulamento ou decisão da ANPD conferida que resolva o alcance do limite do art. 35, II. -->
+<!-- pendente-fonte: lacuna efetiva, não decisiva: o texto do art. 35, II, foi conferido (fontes/lei-15-211-2025-eca-digital.txt), mas nem o Decreto nº 12.880/2026 nem regulamento ou decisão da ANPD resolvem o alcance do limite de R$ 50 milhões; o artigo apresenta as duas leituras e nenhum item do banco depende de uma delas (busca de 24/12/2026). -->
 
 O mesmo fato pode violar as duas leis (coleta excessiva de dados de crianças viola a LGPD; falta de supervisão parental viola o ECA Digital). As sanções do ECA Digital são "sem prejuízo" das demais (art. 35, caput).
 

@@ -168,7 +168,7 @@ A Lei Geral de Proteção de Dados Pessoais (LGPD) atribui à ANPD a competênci
 
 **Regra de decisão:** pergunte qual é o objeto. Se é o caminho entre o recurso e a entrega (fidelidade, cobertura, focalização, qualidade, gargalos), é implementação; se é a mudança nos destinatários, é resultado; se é a parcela dessa mudança atribuível à política, é impacto.
 
-<!-- pendente-fonte: o capítulo 6 do Guia prático de análise ex post (Avaliação de implementação, a partir da p. 175) não foi lido; as citações da Apresentação (p. 8) e do capítulo 1 (p. 31) foram conferidas na revisão de 23/12/2026 no PDF do repositório oficial do Ipea (a extração automática alcança só os capítulos iniciais). A lista de perguntas (fidelidade, cobertura, focalização, qualidade, gargalos) e a distinção falha de implementação × falha de teoria são apresentadas como conceito doutrinário, sem atribuição ao guia. -->
+<!-- fonte-conferida: Apresentação (p. 8) e capítulo 1 (p. 31) do Guia prático de análise ex post, conferidos na revisão de 23/12/2026 no PDF do repositório oficial do Ipea; LGPD, art. 55-J, V, e Lei nº 14.129/2021, arts. 20, II, e 22, no arquivo de fontes. O capítulo 6 do guia (p. 175 em diante) não foi lido; a lista de perguntas de implementação e a distinção falha de implementação × falha de teoria são apresentadas como conceito doutrinário, sem atribuição ao guia. -->
 
 <!-- /concurso -->
 

@@ -99,7 +99,7 @@ A interpretação combina métodos: **gramatical** (sentido das palavras), **sis
 | Decisão isolada em caso concreto | Vincula as partes; vale como indicativo de entendimento | — |
 | Súmulas administrativas e respostas a consultas | Vinculam o órgão ou entidade a que se destinam, até revisão | LINDB, art. 30 |
 
-<!-- pendente-fonte: Código de Processo Civil (Lei nº 13.105/2015), art. 927 (precedentes de observância obrigatória) e Lei nº 11.417/2006 (súmula vinculante) não estão na pasta de fontes; o rol acima se limita aos dispositivos constitucionais e da LINDB conferidos. -->
+<!-- pendente-fonte: lacuna de conteúdo, não de afirmação: o quadro não trata do art. 927 do Código de Processo Civil (Lei nº 13.105/2015, precedentes de observância obrigatória) nem da Lei nº 11.417/2006 (súmula vinculante), que não estão na pasta de fontes e não puderam ser lidos na página do Planalto em 24/12/2026 (texto longo demais para a ferramenta). Nada é afirmado sobre eles; o rol se limita aos dispositivos constitucionais e da LINDB conferidos. Não decisivo. -->
 
 ### 2.2 Procedimento
 

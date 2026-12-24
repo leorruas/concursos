@@ -107,7 +107,9 @@ A doutrina discute **por que** um colegiado não eleito pode editar normas que o
 - **Crítica democrática.** Há corrente que sustenta a **ilegitimidade** do poder normativo de colegiados não eleitos, ou ao menos um **déficit de legitimidade democrática**, associado também ao risco de captura e aos custos da regulação. A resposta institucional é a **legitimidade pelo procedimento**: motivação, AIR, consulta e audiência públicas, reuniões públicas e prestação de contas ao Congresso.
 
 O que é pacífico para a prova: o poder normativo **existe**, é **técnico**, é **infralegal** e **depende de lei**. Afirmações extremas ("a agência só pode fazer especificações técnicas mínimas" ou "a agência pode inovar livremente na ordem jurídica") tendem a estar erradas.
-<!-- pendente-fonte: posição do STF sobre o poder normativo técnico das agências (julgados específicos) não foi conferida em fonte primária nesta redação; mantida em nível de doutrina. -->
+
+**No STF, a questão está em aberto.** Os contornos e limites da função normativa das agências são o objeto do **Tema 1.252** da repercussão geral (ARE 1.348.238), a partir da Resolução da Diretoria Colegiada (RDC) nº 14/2012 da Agência Nacional de Vigilância Sanitária (Anvisa), que proíbe aditivos em cigarros; a descrição oficial do tema registra que a ADI 4.874, sobre a mesma norma, foi julgada **sem efeitos vinculantes**. Em 16/12/2026 o julgamento do tema foi **suspenso** e o processo seguiu para **tentativa de conciliação** (90 dias), sem tese fixada. Não afirme uma "tese do STF" sobre o alcance do poder normativo das agências.
+<!-- fonte-conferida: página oficial do Tema 1.252 (portal.stf.jus.br/jurisprudenciaRepercussao, ARE 1.348.238), descrição e andamentos de 16/12/2026 (julgamento suspenso) e 20/12/2026 (despacho de remessa ao Nusol, prazo de 90 dias), lida pelo navegador remoto em 24/12/2026. --> <!-- pendente-fonte: lacuna efetiva, não decisiva: o STF não fixou tese sobre o poder normativo das agências (Tema 1.252 pendente); o artigo mantém o debate em nível de doutrina. -->
 
 ### Atos normativos conjuntos
 

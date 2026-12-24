@@ -119,7 +119,7 @@ Três armadilhas:
 
 **Consequências:** numa variável contínua, P(a ≤ X ≤ b) = P(a < X < b), porque os extremos têm probabilidade zero; e o **valor da densidade num ponto não é probabilidade** (pode até ser maior que 1, se o intervalo for curto). Exemplo: se o tempo até a comunicação de um incidente é uniforme entre 0 e 72 horas, P(X = 24) = 0, mas P(20 ≤ X ≤ 30) = 10/72 ≈ 0,14.
 
-<!-- pendente-fonte: probabilidade condicional, independência e distribuições conforme a doutrina consolidada de estatística, sem citação literal; os números dos exemplos são autorais. -->
+<!-- fonte-doutrinaria: Wilton de O. Bussab e Pedro A. Morettin, Estatística Básica, 9ª ed., Saraiva, 2017, caps. 5 (probabilidades), 6 (variáveis aleatórias discretas) e 7 (variáveis aleatórias contínuas); conteúdo pacífico; os números dos exemplos são autorais. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 **Como a Cebraspe pode cobrar.** Agência Nacional de Telecomunicações (ANATEL) 2014, caderno 106ANATEL14_011_26, item 77 (independência concluída a partir da igualdade entre as duas probabilidades condicionais); Fundação Universidade de Brasília (FUB) 2022, 678_FUB_007_01, item 59 (probabilidade positiva atribuída a um valor exato de variável contínua).
 

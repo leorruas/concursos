@@ -46,7 +46,9 @@ Os dois instrumentos dependem um do outro. A AIR deve trazer a **estratégia de 
 | Regra de transição: a primeira agenda de ARR deveria ser divulgada até 14/10/2022 e concluída até 31/12/2022 | Art. 23 |
 
 **Estoque regulatório e sua atualização.** O **estoque regulatório** é o conjunto de normas em vigor sob responsabilidade do órgão. **Atualizar o estoque** é examiná-lo periodicamente para verificar se cada norma deve ser mantida, alterada ou revogada (art. 2º, VI). Ao editar ou alterar um ato, o órgão registra no relatório de AIR (ou na nota técnica) o **prazo máximo** para verificar a necessidade de atualizá-lo (art. 14). A ARR é a ferramenta que fornece a evidência para essa decisão.
-<!-- pendente-fonte: a agenda de ARR da ANPD (citada na arquitetura como Res. CD/ANPD 5/2023) não está na pasta de fontes da preparação; conteúdo não descrito. -->
+**Exemplo da ANPD.** A **Agenda de ARR 2023-2026** foi aprovada pela Resolução CD/ANPD nº 5, de 13 de março de 2023 (primeiro ano do mandato presidencial, como manda o art. 13, § 4º), e incluiu os regulamentos de **fiscalização e processo sancionador** (Resolução CD/ANPD nº 1/2021) e de **dosimetria e sanções** (Resolução CD/ANPD nº 4/2023), com conclusão prevista para 2026.
+
+<!-- fonte-conferida: página oficial "Regulamentações da ANPD" (gov.br/anpd, WebFetch 24/12/2026, cópia de 21/12/2026: Res. 5/2023, de 13/03/2023, "Agenda de Avaliação de Resultado Regulatório 2023-2026") e notícia oficial da ANPD de 14/03/2023 (regulamentos incluídos e conclusão em 2026). -->
 
 ## Métodos de avaliação de resultado
 
@@ -75,7 +77,7 @@ A economia da regulação organiza a pergunta "que diferença a regulação fez?
 
 **O ponto decisivo:** a abordagem **intermercados** usa como contrafactual um **outro mercado observado**; estimar diretamente, por modelo, "como os mercados da indústria regulada funcionariam se não houvesse regulamentação" é a abordagem de **simulação contrafactual**. Item que dá à abordagem intermercados a definição da simulação troca as categorias. Nenhuma das três prova causalidade automaticamente: todas exigem argumentar que o termo de comparação é bom (ver a família de impacto, acima).
 
-<!-- pendente-fonte: classificação das abordagens (intertemporal, intermercados e simulação contrafactual) conforme a literatura de economia da regulação (Viscusi, Vernon e Harrington, Economics of Regulation and Antitrust), sem citação literal; a terminologia "intramercado" varia entre autores. A razão do gabarito do item 15 do caderno 019_ANTTCF_001_01 foi inferida dessa classificação, sem texto da banca que a explicite. -->
+<!-- pendente-fonte: referência técnica (T), não decisiva: a tripartição intertemporal × intermercados × contrafactual vem de Viscusi, Vernon e Harrington, Economics of Regulation and Antitrust (4. ed., MIT Press, 2005), capítulo introdutório da regulação econômica, parte sobre métodos de estimar os efeitos da regulação; capítulo e seção não foram relidos nesta rodada, e a terminologia "intramercado" varia entre autores. O gabarito do item 15 do caderno 019_ANTTCF_001_01 é definitivo; só a razão explicada foi inferida da classificação. -->
 
 ### Ler uma relação não monotônica: a curva em U invertido
 
@@ -92,7 +94,7 @@ Quatro regras de leitura que decidem itens:
 3. **Direção da relação:** o gráfico lê-se do eixo horizontal para o vertical. Depois do ótimo, é a **regulação adicional que se associa à queda da inovação**, e não a inovação que reduz a regulação. Inverter a variável explicativa e a resposta é erro de leitura.
 4. **Associação não é causalidade:** um gráfico de relação, sozinho, mostra associação; afirmar causa exige o contrafactual discutido acima.
 
-<!-- pendente-fonte: leitura de gráfico e relação em U invertido entre regulação e inovação conforme a doutrina de economia da inovação; os itens reais usam um gráfico próprio do caderno, não reproduzido. -->
+<!-- pendente-fonte: referência técnica (T), não decisiva: as regras de leitura de gráfico são gerais e a relação em U invertido entre regulação e inovação é apresentada como forma típica, sem obra específica conferida; os itens reais usam um gráfico próprio do caderno, não reproduzido, e seus gabaritos definitivos decorrem da leitura do gráfico. -->
 
 **Como a Cebraspe pode cobrar.** Agência Nacional de Transportes Terrestres (ANTT) 2024 (curso de formação), caderno 019_ANTTCF_001_01, item 15 (caracterização da abordagem intermercados); Centro de Tecnologia da Informação Renato Archer, do Ministério da Ciência, Tecnologia e Inovação (MCTI/CTI Renato Archer) 2023, 922_MCTI_RENATO_ARCHER_007_01, itens 56 (regulação inicial estimulando pesquisa e desenvolvimento), 57 (ótimo situado na regulação muito alta), 58 (direção da relação invertida depois do ótimo) e 59 (regulação baixa e alta reduzindo a inovação).
 

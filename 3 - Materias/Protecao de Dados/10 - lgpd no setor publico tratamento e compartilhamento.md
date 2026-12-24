@@ -56,6 +56,10 @@ Isso significa que o compartilhamento entre órgãos **não é livre** só porqu
 
 <!-- fonte-conferida: notícia oficial do STF "STF valida compartilhamento de dados mediante requisitos" (portal.stf.jus.br/noticias, idConteudo 494227, 15/09/2022), lida pelo navegador remoto em 24/12/2026 (sessão F2). É a síntese oficial do voto condutor (relator Ministro Gilmar Mendes), não o texto do acórdão nem a ementa; números de itens da tese e efeitos sobre o Decreto nº 10.046/2019 além do que a notícia diz não foram conferidos. -->
 
+**Atenção à mudança de dezembro de 2026:** o **Decreto nº 10.046/2019 foi revogado** pelo **Decreto nº 13.201, de 9 de dezembro de 2026** (art. 54, II), que institui a **Política de Governança de Dados do Poder Executivo Federal** e passou a disciplinar a interoperabilidade e o compartilhamento de dados na administração federal direta, autárquica e fundacional (arts. 26 a 38), com a regra de que o compartilhamento de dados pessoais ocorrerá, **sempre que possível**, com **anonimização ou pseudonimização** prévia (art. 27, § 3º); vigência na publicação (art. 55; DOU de 10/12/2026). Os parâmetros fixados pelo STF na ADI 6.649 e na ADPF 695 decorrem da LGPD e da Constituição e continuam a orientar a leitura; o que mudou é o decreto que regulamenta o compartilhamento. Item que cite o Decreto nº 10.046/2019 como vigente depois de dezembro de 2026 está desatualizado.
+
+<!-- fonte-conferida: Decreto nº 13.201/2026, arts. 1º, 26, 27, § 3º, 54 e 55, lido por WebFetch no Planalto (d13201.htm) em 24/12/2026, trechos literais curtos. -->
+
 ## Transferência do Poder Público a entidades privadas: art. 26, § 1º
 
 A regra é a **vedação**: "É vedado ao Poder Público transferir a entidades privadas dados pessoais constantes de bases de dados a que tenha acesso, **exceto**":
@@ -96,7 +100,7 @@ O processo e as medidas estão em [[3 - Materias/Protecao de Dados/09 - fiscaliz
 
 ## Programa de Privacidade e Segurança da Informação (PPSI) no Executivo federal
 
-A LGPD exige dos agentes de tratamento, inclusive órgãos públicos, **medidas de segurança, técnicas e administrativas** (art. 46) e admite programas de governança em privacidade (art. 50). No Executivo federal, a Secretaria de Governo Digital do Ministério da Gestão e da Inovação em Serviços Públicos (SGD/MGI) organizou essas medidas num programa: o **Programa de Privacidade e Segurança da Informação** (PPSI), instituído pela Portaria SGD/MGI nº 852/2023.
+A LGPD exige dos agentes de tratamento, inclusive órgãos públicos, **medidas de segurança, técnicas e administrativas** (art. 46) e admite programas de governança em privacidade (art. 50). No Executivo federal, a Secretaria de Governo Digital do Ministério da Gestão e da Inovação em Serviços Públicos (SGD/MGI) organizou essas medidas num programa: o **Programa de Privacidade e Segurança da Informação** (PPSI), instituído pela Portaria SGD/MGI nº 852/2023 e, desde **1º/1/2026**, regido pela **Portaria SGD/MGI nº 9.511/2025** ("PPSI 2.0"), que revogou a de 2023. A tabela abaixo descreve a portaria de 2023, base dos itens de 2024; as mudanças de 2026 vêm logo depois.
 
 | Elemento | Regra (Portaria SGD/MGI nº 852/2023) |
 | --- | --- |
@@ -108,14 +112,21 @@ A LGPD exige dos agentes de tratamento, inclusive órgãos públicos, **medidas 
 | **Como se implementa** | Em etapas: **autoavaliação**, **análise de lacunas**, **planejamento** e **implementação**; a SGD define os controles prioritários; plano de trabalho revisado periodicamente (arts. 9º e 10) |
 | **Medida obrigatória não implementada** | A decisão de não implementar exige **motivação adequada, com base em análise de riscos** (art. 8º, parágrafo único) |
 
-**Duas regras que decidem itens:**
+**Duas regras que decidiram itens de 2024 (portaria de 2023):**
 
-1. **Não é "tudo ou nada sem exceção".** O programa admite deixar de adotar uma medida obrigatória, desde que a decisão seja **motivada em análise de riscos**, e implementa os controles por etapas e prioridades. Item que diz que o órgão não pode deixar de implementar as medidas "sob nenhuma justificativa" erra pelo absoluto.
+1. **Não era "tudo ou nada sem exceção".** A portaria de 2023 admitia deixar de adotar uma medida obrigatória, desde que a decisão fosse **motivada em análise de riscos** (art. 8º, parágrafo único), e implementava os controles por etapas e prioridades. Por isso o item que dizia que o órgão não podia deixar de implementar as medidas "sob nenhuma justificativa" errava pelo absoluto.
 2. **Divulgar vulnerabilidades é medida de prevenção.** Identificar e disseminar informação sobre vulnerabilidades, de forma coordenada, permite que os órgãos as corrijam antes do ataque; é coerente com o dever de segurança da LGPD (arts. 46 e 50) e não contradiz o sigilo, porque a divulgação é dirigida e coordenada.
 
-**Vigência.** A página oficial do Governo Digital informa que a Portaria SGD/MGI nº 852/2023 teve **vigência até 31/12/2025** e que a Portaria SGD/MGI nº 9.511/2025 (PPSI 2.0) vigora **desde 1º/1/2026**, mantendo as áreas de governança, maturidade, metodologia, pessoas e tecnologia. Itens anteriores a 2026 foram feitos sobre a portaria de 2023; antes de usar uma regra específica como vigente, confira o texto do PPSI 2.0.
+**O que mudou com a Portaria SGD/MGI nº 9.511/2025 (vigente desde 1º/1/2026):**
 
-<!-- pendente-fonte: a Portaria SGD/MGI nº 852/2023 não está na pasta de fontes; foi conferida em cópia publicada em sítio federal (ipea.gov.br) e na página do Governo Digital (gov.br/governodigital) em 24/12/2026. O texto da Portaria SGD/MGI nº 9.511/2025 (PPSI 2.0) não foi lido; as regras acima valem para o programa de 2023 e não foram confirmadas para o PPSI 2.0. -->
+- **Revogação e vigência:** revoga a Portaria nº 852/2023 (art. 25) e entra em vigor em 1º de janeiro de 2026 (art. 26).
+- **Mesmas áreas e objetivo:** governança, maturidade, metodologia, pessoas e tecnologia; elevar a maturidade e a resiliência dos órgãos (art. 3º), com iniciativas fundamentadas em **gestão de riscos** (art. 3º, § 2º, II).
+- **Estrutura de governança no órgão (art. 7º):** alta administração, gestor de tecnologia da informação e comunicação, gestor de segurança da informação, **encarregado** pelo tratamento de dados pessoais e **responsável setorial pela gestão da integridade** (a portaria de 2023 falava no responsável pela unidade de controle interno). O encarregado conduz o **diagnóstico de privacidade**; o gestor de segurança, o de segurança.
+- **Etapas (art. 15):** **diagnóstico**, **análise de lacunas**, **planejamento** e **implementação** das medidas priorizadas; a SGD pode definir medidas prioritárias (parágrafo único).
+- **Vulnerabilidades:** continuam como iniciativa (art. 3º, § 2º, X e XI), e o **CISC Gov.br** pode fazer testes de intrusão, análises de ameaças e vulnerabilidades e determinar prazos para corrigir vulnerabilidades de alta criticidade (art. 19); os órgãos devem notificar ao CISC os incidentes cibernéticos (art. 20).
+- **Ponto de cautela:** o texto publicado de 2025 **não repete** a regra expressa de motivação em análise de riscos para deixar de implementar medida obrigatória. Em item sobre o programa vigente, não a afirme como regra literal; a regra 2 (vulnerabilidades) continua sustentada.
+
+<!-- fonte-conferida: Portaria SGD/MGI nº 852/2023 conferida em cópia publicada em sítio federal (ipea.gov.br) e na página do Governo Digital (gov.br/governodigital) em 24/12/2026; Portaria SGD/MGI nº 9.511, de 28/10/2025, lida por WebFetch no DOU de 31/10/2025, Seção 1, pp. 91 e 92 (visualizador da Imprensa Nacional), em 24/12/2026: arts. 3º, 7º a 12, 15, 19, 20, 25 e 26; busca no texto da p. 91 sem ocorrência de "justificativa", "motivação" ou "análise de riscos" (há "gestão de riscos", art. 3º, § 2º, II, e art. 8º). -->
 
 **Como a Cebraspe pode cobrar.** Ministério do Planejamento e Orçamento (MPO) 2024, caderno 958_MPO_ANALISTA_008_01, itens 89 (o programa não admitiria, "sob nenhuma justificativa", deixar de implementar suas medidas) e 90 (iniciativa de identificação e divulgação de vulnerabilidades).
 
@@ -155,7 +166,7 @@ Itens reais da Cebraspe, conferidos com o gabarito definitivo no corpus. Sem rep
 - **Normas internas de adequação.** [Cebraspe, Superior Tribunal de Justiça (STJ) 2024, caderno 018_STJ_CB1_01, item 25](https://cdn.cebraspe.org.br/concursos/stj_24/arquivos/018_STJ_CB1_01.PDF) (encarregado definido em norma interna de tribunal), [Cebraspe, Conselho Nacional de Justiça (CNJ) 2024, caderno 979_CNJ_CB2_01, item 27](https://cdn.cebraspe.org.br/concursos/cnj_24/arquivos/979_CNJ_CB2_01.PDF) (medidas de adequação de tribunais, como revisar contratos e convênios que autorizem compartilhamento) e [Cebraspe, Ministério do Planejamento e Orçamento (MPO) 2024, caderno 958_MPO_ANALISTA_008_01, item 89](https://cdn.cebraspe.org.br/concursos/mpo_24/arquivos/958_MPO_ANALISTA_008_01.PDF) e [Cebraspe, MPO 2024, caderno 958_MPO_ANALISTA_008_01, item 90](https://cdn.cebraspe.org.br/concursos/mpo_24/arquivos/958_MPO_ANALISTA_008_01.PDF) (programa federal de privacidade e segurança da informação) mostram que a banca também cobra atos infralegais de adequação dos órgãos ao seu edital próprio.
 - **Discursivas reais.** [Cebraspe, Tribunal de Contas do Estado de Minas Gerais (TCE/MG) 2026, Cargos 6 a 10, questão discursiva 1 (padrão de resposta definitivo)](https://cdn.cebraspe.org.br/concursos/tce_mg_25/arquivos/B26F6F66008C6FC7414EAC00D8409313BB82DAE5C021D23B87FBBCDE1A8A74D9.pdf) juntou privacidade, publicidade, LGPD e LAI; [Cebraspe, Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba (CODEVASF) 2021, Cargo 14 – Analista em Desenvolvimento Regional – Tecnologia da Informação, questão discursiva 1 (padrão de resposta definitivo)](https://cdn.cebraspe.org.br/concursos/codevasf_20/arquivos/CARGO_14__REA__TECNOLOGIA_DA_INFORMAO.PDF) cobrou a LGPD aplicada a pessoa jurídica de direito público.
 
-<!-- pendente-fonte: a Resolução CNJ nº 363/2021 e a Portaria SGD/MGI nº 852/2023 (Programa de Privacidade e Segurança da Informação), citadas pelos itens do CNJ 2024 e do MPO 2024, não estão na pasta de fontes; o artigo não descreve seu conteúdo. Avaliar se entram no edital da ANPD antes de aprofundar. -->
+<!-- pendente-fonte: lacuna não decisiva: a Resolução CNJ nº 363/2021 (adequação dos tribunais à LGPD), citada pelo item do CNJ 2024, não foi lida e o artigo não descreve seu conteúdo; ela não consta do edital da ANPD (conferido em edital-raw.txt) e o item do CNJ 2024 (979_CNJ_CB2_01, item 27) já está marcado como não pertinente no banco. A Portaria SGD/MGI nº 852/2023 e a nº 9.511/2025 já estão descritas e conferidas na seção do PPSI. -->
 
 ## Questões inéditas para aprendizagem (autorais, Certo ou Errado)
 

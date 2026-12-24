@@ -133,7 +133,7 @@ Por **sorteio**, de forma **igualitária**, na ordem de recebimento, sem suspens
 - **Administrativas**: tratam de gestão interna e encaminhamentos procedimentais; convocadas pelo Diretor-Presidente ou pela maioria dos Diretores; as síncronas instalam-se com **maioria absoluta**; pauta com **3 dias úteis** (ou 24 horas, em urgência); aprovação por **maioria absoluta** (arts. 62 a 65).
 - **Circuito deliberativo**: votação **eletrônica e assíncrona**, para matéria consensual, vinda de reunião administrativa, urgente ou que dispense debate oral, com duração **não inferior a 7 nem superior a 30 dias** (a maioria pode reduzir o mínimo); votos fora do prazo são desconsiderados; decisão por **maioria absoluta**; sem quórum, a matéria vai à Reunião Deliberativa seguinte; ata e publicação (arts. 66 a 71).
 
-<!-- pendente-fonte: o art. 28, § 1º, fala em "maioria de seus membros" para as reuniões ordinárias, sem dizer se simples ou absoluta; não afirmar quórum diferente. -->
+<!-- fonte-conferida: Res. CD/ANPD nº 36/2026, Regimento, art. 28, § 1º, literal "O Conselho Diretor reunir-se-á com a maioria de seus membros." (sem "simples" nem "absoluta"), art. 33, caput ("maioria absoluta") e art. 46 (instalação da deliberativa por maioria absoluta), lidos por WebFetch no visualizador da Imprensa Nacional, DOU de 18/12/2026, Seção 1, p. 328, em 24/12/2026 (cópia de 23/12/2026). Não afirmar quórum diferente para o art. 28, § 1º. -->
 
 ## Processo decisório, normas e recursos (arts. 72 a 91)
 

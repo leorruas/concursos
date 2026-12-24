@@ -48,7 +48,9 @@ A teoria geral dos agentes públicos (espécies, cargo, emprego e função, conc
 
 **Contexto:** regimes anteriores permitiam incorporar parcelas (os chamados "quintos" ou "décimos") pelo exercício prolongado de função. A emenda fechou essa porta para o futuro.
 
-<!-- pendente-fonte: a regra de transição da Emenda Constitucional nº 103/2019 para incorporações efetivadas antes de sua vigência não está no texto compilado da Constituição da pasta de fontes; conferir no texto da emenda antes de detalhar. -->
+**Transição (EC nº 103/2019, art. 13):** a vedação **não se aplica** às parcelas decorrentes de incorporação dessas vantagens **efetivada até a entrada em vigor da emenda** (publicada e vigente em 13/11/2019, art. 36, III). Quem já tinha incorporado mantém a parcela; o que a emenda proíbe é incorporar depois dela. **Armadilha:** dizer que a EC 103 suprimiu parcelas já incorporadas.
+
+<!-- fonte-conferida: Emenda Constitucional nº 103/2019, arts. 1º (redação do art. 39, § 9º), 13 e 36, III, lida por WebFetch na publicação original do portal legin da Câmara (camara.leg.br) em 24/12/2026, trechos literais curtos; publicação no DOU de 13/11/2019. -->
 
 **Armadilhas:** restringir a vedação a uma só das espécies (só temporárias, ou só função de confiança); admitir incorporação após longo tempo de exercício.
 
@@ -101,11 +103,14 @@ São **requisitos básicos** para investidura em cargo público: (I) **nacionali
 
 ### Licença à gestante e o pai monoparental (art. 207 e Tema 1.182 do STF)
 
-**Na lei:** licença à **servidora gestante** de **120 dias consecutivos**, sem prejuízo da remuneração (art. 207), com regras para início, parto prematuro, natimorto e aborto (§§ 1º a 4º); licença-paternidade de **5 dias** pelo nascimento ou adoção (art. 208); intervalo para amamentação até os 6 meses (art. 209); licença à **adotante** ou a quem obtém guarda judicial (art. 210). A lei remete ao Decreto nº 6.690/2008, que trata da prorrogação da licença à gestante no Executivo federal.
+**Na lei:** licença à **servidora gestante** de **120 dias consecutivos**, sem prejuízo da remuneração (art. 207), com regras para início, parto prematuro, natimorto e aborto (§§ 1º a 4º); licença-paternidade de **5 dias** pelo nascimento ou adoção (art. 208); intervalo para amamentação até os 6 meses (art. 209); licença à **adotante** ou a quem obtém guarda judicial (art. 210). O texto compilado traz, junto ao art. 207, a nota "Vide Decreto nº 6.690, de 2008" (prorrogação da licença no Executivo federal).
 
 **Na jurisprudência:** o Supremo Tribunal Federal (STF) fixou, no **Tema 1.182** de repercussão geral (julgado em 12/05/2022), que, à luz do art. 227 da Constituição (proteção integral da criança com absoluta prioridade) e do princípio da paternidade responsável, a **licença-maternidade**, prevista no art. 7º, XVIII, da Constituição e regulamentada pelo **art. 207 da Lei nº 8.112/1990**, **estende-se ao pai genitor monoparental**. O foco é a **criança**, não o critério biológico da gestação; a notícia oficial do STF registra a extensão da licença de 180 dias a servidores federais pais solo.
 
-<!-- pendente-fonte: equiparação dos prazos da licença à adotante aos da gestante (jurisprudência do STF) e o texto do Decreto nº 6.690/2008 não foram conferidos nesta rodada; não detalhar sem fonte. -->
+**Adotante na jurisprudência (Tema 782):** o art. 210 da Lei nº 8.112/1990 ainda prevê **90 dias** para adoção ou guarda de criança de até 1 ano e **30 dias** acima dessa idade, mas o STF fixou que **os prazos da licença adotante não podem ser inferiores aos da licença gestante**, inclusive nas prorrogações, e que **não se pode fixar prazos diferentes conforme a idade** da criança adotada (Tema 782 da repercussão geral, RE 778.889, julgado em 10/03/2016). Em prova, item que aplique hoje os 90/30 dias como limite válido erra pela tese; item que pergunte "segundo a Lei nº 8.112/1990" pode cobrar o texto literal.
+
+<!-- fonte-conferida: tese do Tema 782 (RE 778.889, mérito em 10/03/2016, trânsito em 26/08/2016) lida pelo navegador remoto na página oficial de repercussão geral do STF em 24/12/2026; Lei nº 8.112/1990, arts. 207 e 210, no texto compilado (fontes/lei-8-112-1990.txt), com notas "Vide Decreto nº 6.690, de 2008" (art. 207) e "Vide Decreto nº 6.691, de 2008" (art. 210). -->
+<!-- pendente-fonte: lacuna não decisiva: o texto dos Decretos nº 6.690/2008 e nº 6.691/2008 (prorrogação das licenças no Executivo federal) não foi lido; o artigo não descreve sua regra, e as notas de remissão do texto compilado são só "Vide". -->
 
 **Armadilha:** limitar a licença-maternidade a quem gestou. **Contraexemplo:** o pai que divide a guarda com a mãe (não é monoparental) tem a licença-paternidade, não a extensão do Tema 1.182.
 

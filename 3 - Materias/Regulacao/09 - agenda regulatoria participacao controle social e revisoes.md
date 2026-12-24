@@ -39,7 +39,10 @@ flowchart LR
 Consequências práticas: (1) a agenda é aprovada pelo **colegiado**, não por uma superintendência; (2) como integra o plano de gestão anual, segue a lógica desse plano, aprovado com **antecedência mínima de 10 dias úteis** do início da vigência e levado ao conhecimento do Senado, da Câmara e do Tribunal de Contas da União (TCU) em até 20 dias úteis (art. 18, §§ 2º e 3º); (3) a lei geral **não fixa** a duração da agenda nem uma data-limite para aprová-la: cada agência define o período (anual, bienal) e as datas em regimento. Por isso, um item que cite data específica de aprovação de agenda deve ser conferido no regimento da agência mencionada.
 
 **Exemplo e contraexemplo.** Um tema que a agência pretende regular no biênio entra na agenda e no plano de gestão anual. Já a priorização de **fiscalizações** não é agenda regulatória: na ANPD, o instrumento para isso é o **Mapa de Temas Prioritários**, bianual, da Resolução do Conselho Diretor da ANPD (Resolução CD/ANPD) nº 1/2021 (art. 21), voltado ao "estudo e planejamento da atividade de fiscalização". Agenda regulatória planeja **normas**; o mapa planeja **fiscalização**.
-<!-- pendente-fonte: as resoluções da ANPD que aprovaram suas agendas regulatórias (citadas na arquitetura como Res. 23/2024 e 31/2025) não estão na pasta de fontes da preparação; conteúdo da agenda da ANPD não descrito. -->
+
+**Na ANPD**, a agenda é **bienal** e aprovada por resolução do Conselho Diretor: a de **2025-2026** pela Resolução CD/ANPD nº 23/2024, **alterada** no curso do biênio pela nº 31/2025 (a agenda pode ser revista); a de **2027-2028** pela Resolução CD/ANPD nº 37/2026, que fixa para cada ação metas de análise de impacto regulatório, consulta à sociedade e deliberação final (art. 2º). O conteúdo está em [[3 - Materias/Protecao de Dados/12 - atuacao regulatoria e fiscalizatoria da anpd|Atuação regulatória e fiscalizatória da ANPD em dados, crianças e plataformas]].
+
+<!-- fonte-conferida: página oficial "Regulamentações da ANPD" e página "Agenda Regulatória" (gov.br/anpd, WebFetch 24/12/2026, cópias de 21 e 22/12/2026) para as Res. 23/2024 e 31/2025; DOU de 22/12/2026, Seção 1, p. 196, para a Res. 37/2026, arts. 1º a 3º. -->
 
 ## Como se elabora uma agenda
 

@@ -43,7 +43,7 @@ O critério que distingue uma organização que trata dados como ativo: ela **sa
 | **Validade** (conformidade) | O dado segue o formato e as regras definidas? | CNPJ com número de dígitos errado |
 | **Unicidade** | Cada entidade aparece uma vez só? | Mesmo titular cadastrado três vezes |
 
-<!-- pendente-fonte: as dimensões de qualidade, os papéis de governança de dados (DAMA-DMBOK) e os níveis de interoperabilidade seguem a doutrina; o Decreto nº 10.046/2019 (governança no compartilhamento de dados na administração federal), o Decreto nº 8.777/2016 (política de dados abertos) e o Decreto nº 10.160/2019 (governo aberto) não estão na pasta de fontes e não são descritos aqui. -->
+<!-- fonte-doutrinaria: dimensões de qualidade e papéis de governança de dados conforme DAMA International, DAMA-DMBOK: Data Management Body of Knowledge, 2ª ed., 2017, cap. 3 (Data Governance) e cap. 13 (Data Quality); as listas do texto são síntese, e as dimensões variam entre autores. Os níveis de interoperabilidade (técnica, sintática, semântica, organizacional) são formulação doutrinária, sem atribuição a norma. Os Decretos nº 8.777/2016 e nº 10.160/2019 são tratados e conferidos mais adiante neste artigo; o Decreto nº 10.046/2019 não é descrito aqui. -->
 
 **A lei usa esse vocabulário.**
 
@@ -84,13 +84,13 @@ O critério que distingue uma organização que trata dados como ativo: ela **sa
 
 ### Processo de gestão de dados nos CIS Controls (controle 3)
 
-Os **CIS Controls** (controles críticos de segurança do Center for Internet Security, CIS) dedicam o **controle 3, proteção de dados**, a "desenvolver processos e controles técnicos para identificar, classificar, tratar com segurança, reter e descartar dados" (tradução da página oficial do CIS). A primeira providência é **estabelecer e manter um processo de gestão de dados** que defina, para cada tipo de dado, **sensibilidade**, **responsável**, **forma de manuseio**, **prazos de retenção** e **descarte**. Três consequências:
+Os **CIS Controls** (controles críticos de segurança do Center for Internet Security, CIS) dedicam o **controle 3, proteção de dados**, a "desenvolver processos e controles técnicos para identificar, classificar, tratar com segurança, reter e descartar dados" (tradução da página oficial do CIS). A primeira providência é **estabelecer e manter um processo de gestão de dados** que defina, para cada tipo de dado, **sensibilidade**, **responsável**, **forma de manuseio**, **prazos de retenção** e **descarte** (salvaguarda 3.1), com revisão da documentação **anual** ou quando houver mudança significativa na organização. Três consequências:
 
 1. **Classificar vem antes de proteger:** a proteção é proporcional à classe (dado público, interno, pessoal, pessoal sensível, sigiloso).
 2. **Descartar também é gestão.** Reter tudo indefinidamente **não** é a prática mais segura: aumenta a superfície de ataque e, quando o dado é pessoal, contraria a LGPD, que manda eliminar os dados após o término do tratamento, salvo as hipóteses de conservação (art. 16).
 3. **É a mesma pauta da governança de dados:** as políticas de classificação, retenção e descarte definidas pela governança (acima) são executadas por esse processo.
 
-<!-- pendente-fonte: a página oficial do CIS (cisecurity.org/controls/data-protection, consultada em 24/12/2026) confirma o propósito do controle 3; o conteúdo exato da salvaguarda sobre o processo de gestão de dados segue a doutrina, sem citação literal. -->
+<!-- fonte-conferida: CIS Controls v8, controle 3, salvaguarda 3.1 ("Establish and Maintain a Data Management Process": sensibilidade, proprietário, manuseio, limites de retenção e descarte; revisão anual ou após mudança significativa), lida em 24/12/2026 na Controls Assessment Specification oficial do CIS (cas8.docs.cisecurity.org); propósito do controle 3 na página cisecurity.org/controls/data-protection, em 24/12/2026. -->
 
 **Como a Cebraspe pode cobrar.** Agência Nacional de Mineração (ANM) 2024, caderno 038_ANM_025_01, item 73 (processo de gestão de dados com classificação, proteção, retenção e descarte).
 
@@ -167,7 +167,7 @@ O Decreto nº 8.777/2016 institui a **Política de Dados Abertos** do Poder Exec
 
 **Por que os limites dos grupos de trabalho importam:** o decreto admite grupos **temporários e limitados** em número, composição e duração, e não grupos permanentes ou ilimitados; o item que fala em grupos temporários dentro desses limites está de acordo com o decreto. **Por que dois anos:** o ciclo curto permite revisar compromissos com frequência; quem associa o plano ao horizonte do Plano Plurianual (quatro anos) ou fala em cinco anos erra.
 
-<!-- pendente-fonte: os Decretos nº 8.777/2016 e nº 10.160/2019 não estão na pasta de fontes; foram conferidos nas páginas do Planalto em 24/12/2026 (a do Decreto nº 10.160/2019 sem alterações registradas). A Resolução CGINDA nº 3/2017 não foi lida no original: a vigência de dois anos e a aprovação pelo dirigente máximo vêm do Manual de Elaboração de Planos de Dados Abertos da CGU (2020). -->
+<!-- fonte-conferida: Decretos nº 8.777/2016 e nº 10.160/2019 conferidos nas páginas do Planalto em 24/12/2026 (o nº 10.160/2019 sem alterações registradas). Resolução CGINDA nº 3/2017, art. 3º (vigência de dois anos a contar da publicação) e art. 6º (aprovação pelo dirigente máximo), conforme as remissões expressas do Manual de Elaboração de Planos de Dados Abertos da CGU (edição de julho de 2020, pp. 5, 7 e 13, gov.br/cgu), lido em 24/12/2026; o texto original da resolução não abriu na cópia do portal gov.br consultada. -->
 
 **Como a Cebraspe pode cobrar.** Tribunal de Contas do Estado do Acre (TCE-AC) 2024, caderno 993_TCE_AC_009_01, itens 59 (normas complementares da INDA sobre o PDA e a proteção de informações pessoais), 60 (gestão da política atribuída a outro órgão que não a CGU), 61 (grupos de trabalho temporários do comitê de governo aberto) e 62 (duração dos planos de ação nacionais); Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq) 2023, 917_CNPQ_ANALISTA_005_01, item 76 (vigência do PDA).
 

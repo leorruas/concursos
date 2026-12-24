@@ -86,7 +86,16 @@ A ANPD avalia o nível de proteção do país ou organismo considerando: (I) as 
 
 O procedimento pode ser instaurado por decisão do **Conselho Diretor**, **de ofício** ou após solicitação das **pessoas jurídicas de direito público** referidas na Lei de Acesso à Informação (o art. 33, parágrafo único, da LGPD já lhes permitia requerer a avaliação). A área técnica instrui, a Procuradoria Federal Especializada se manifesta e o Conselho Diretor delibera. A decisão de adequação é proferida **por resolução do Conselho Diretor** e publicada na página da ANPD.
 
-<!-- pendente-fonte: a decisão de adequação da União Europeia (Resolução CD/ANPD nº 32/2026, segundo a arquitetura) não está na pasta de fontes; não citar conteúdo, data ou alcance até conferir o texto oficial. -->
+### A primeira decisão: União Europeia (Resolução CD/ANPD nº 32/2026)
+
+A **Resolução CD/ANPD nº 32, de 26 de janeiro de 2026**, reconhece a **União Europeia como organismo internacional** com grau de proteção de dados pessoais adequado ao da LGPD, para transferências com base no **art. 33, I** (art. 1º). O reconhecimento abrange os **Estados-membros da UE**, **Islândia, Liechtenstein e Noruega** (Espaço Econômico Europeu) e as **instituições, órgãos e agências da UE** (art. 1º, parágrafo único). Quatro pontos de prova:
+
+- **Exclusão:** a decisão **não se aplica** a transferências para fins exclusivos de **segurança pública, defesa nacional, segurança do Estado ou investigação e repressão de infrações penais** (art. 2º), em linha com o art. 4º, III, da LGPD.
+- **Monitoramento e reavaliação:** a ANPD faz **monitoramento contínuo** e **reavalia** a decisão **no prazo de quatro anos** a contar da vigência (art. 4º e § 1º).
+- **Não exclusividade:** a decisão **não impede** transferências para esses destinos com base nos **demais mecanismos** do art. 33 (art. 5º); ela acrescenta uma via, não elimina as outras.
+- **Vigência** na data da publicação (art. 6º); a cooperação com a Comissão Europeia e as autoridades europeias é **facultativa** ("poderá", art. 3º).
+
+<!-- fonte-conferida: Res. CD/ANPD nº 32/2026, arts. 1º a 6º, lidos por WebFetch no HTML da Biblioteca Digital do MJSP (bibliotecadigital.mj.gov.br, handle 1/16638) em 24/12/2026, com trechos literais do art. 2º e do art. 4º, § 1º; metadados da mesma página: DOU de 27/01/2026, Seção 1, p. 49; a página "Regulamentações da ANPD" (gov.br/anpd) lista a resolução como vigente. -->
 
 ## Cláusulas-padrão contratuais
 

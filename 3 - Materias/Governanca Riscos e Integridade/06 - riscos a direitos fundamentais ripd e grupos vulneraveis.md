@@ -92,7 +92,9 @@ O mesmo regulamento define, para seus fins, o **tratamento de alto risco**: aque
 
 **Conteúdo mínimo**, quando o RIPD é determinado (art. 38, parágrafo único): descrição dos **tipos de dados coletados**; a **metodologia** usada para a coleta e para a **garantia da segurança** das informações; e a **análise do controlador** sobre **medidas, salvaguardas e mecanismos de mitigação de risco** adotados. Segredos comercial e industrial são observados (caput).
 
-<!-- pendente-fonte: o regulamento específico da ANPD sobre relatório de impacto (art. 55-J, XIII) não está na pasta de fontes; nada além da LGPD, da Res. CD/ANPD nº 2/2022 e do ECA Digital foi descrito aqui. -->
+**Regulamento da ANPD ainda não editado.** O regulamento sobre RIPD para tratamentos de alto risco (art. 55-J, XIII) consta da Agenda Regulatória 2025-2026 da ANPD como ação **em andamento**, em elaboração interna e sem consulta pública (situação em 21/12/2026). Enquanto isso, vale o conteúdo mínimo legal do art. 38, parágrafo único.
+
+<!-- fonte-conferida: na página oficial de acompanhamento da Agenda Regulatória 2025-2026 da ANPD (gov.br/anpd, regulação, agenda regulatória), atualizada em 21/12/2026 e lida em 24/12/2026, a ação 2 (Relatório de Impacto à Proteção de Dados Pessoais, art. 55-J, XIII) está "em andamento", em elaboração interna, sem consulta à sociedade; não há regulamento editado. Nada além da LGPD, da Res. CD/ANPD nº 2/2022 e do ECA Digital é descrito aqui. -->
 
 ### O RIPD não se confunde com outros documentos
 

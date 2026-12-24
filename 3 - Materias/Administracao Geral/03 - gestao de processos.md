@@ -193,7 +193,7 @@ A governança pública federal tem entre suas diretrizes "promover a simplifica�
 
 **Limite de proteção de dados.** Se a automação **decide** sobre pessoas (deferir ou indeferir um pedido, classificar risco de um cidadão) unicamente por tratamento automatizado de dados pessoais, e a decisão afeta os interesses do titular, ele pode pedir **revisão**, e o controlador deve informar, quando solicitado, os **critérios e procedimentos** da decisão, observados os segredos comercial e industrial (Lei Geral de Proteção de Dados Pessoais, LGPD, Lei nº 13.709/2018, art. 20, caput e § 1º).
 
-<!-- pendente-fonte: mineração de processos, RPA, BPMN 2.0 e tipos de fluxo de plataformas de automação são descritos conforme a doutrina e a documentação técnica corrente, sem citação literal; não estão na pasta de fontes. -->
+<!-- fonte-doutrinaria: Object Management Group, Business Process Model and Notation (BPMN) 2.0, jan. 2011; Wil van der Aalst, Process Mining: Data Science in Action, 2ª ed., Springer, 2016; automação robótica de processos: IEEE 2755-2017 (guia de termos de automação inteligente de processos). Os tipos de fluxo das plataformas seguem a documentação técnica corrente, sem citação literal. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 <!-- /concurso -->
 
@@ -250,7 +250,7 @@ O **Kanban** torna o fluxo visível em um quadro com colunas (por exemplo, a faz
 
 **Contraexemplo:** "com limite de WIP, é preciso concluir todas as tarefas em andamento antes de iniciar qualquer nova" transforma um limite de quantidade por etapa numa proibição geral de começar trabalho.
 
-<!-- pendente-fonte: cadeia de valor (Porter e setor público), papéis da gestão por processos, O&M e Kanban conforme a doutrina, sem citação literal. -->
+<!-- fonte-doutrinaria: cadeia de valor: Michael E. Porter, Competitive Advantage, Free Press, 1985, cap. 2; papéis da gestão por processos: ABPMP, BPM CBOK, versão 3.0, 2013; Kanban e limite de trabalho em andamento por etapa: David J. Anderson, Kanban: Successful Evolutionary Change for Your Technology Business, Blue Hole Press, 2010; organização e métodos conforme a doutrina brasileira de administração. Sem citação literal. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 **Como a Cebraspe pode cobrar.** Superior Tribunal Militar (STM) 2025, caderno 072_STM_002_01, itens 71 (marketing e vendas classificados como apoio) e 72 (a cadeia de valor decompõe atividades para entender custos e diferenciação), e 072_STM_001_01, item 67 (padrões de coleta); Fundação de Previdência Complementar do Servidor Público Federal do Poder Executivo (FUNPRESP-EXE) 2025, 040_FUNPRESPEXE_009_01, itens 103 (dono do processo liderando melhorias em processos alheios) e 104 (cadeia de valor no setor público); Agência Nacional de Mineração (ANM) 2024, 038_ANM_001_01, item 105 (processos de suporte "estritamente" voltados aos primários); Conselho Nacional do Ministério Público (CNMP) 2023, 814_CNMP_007_01, item 61 (efeitos da padronização); Justiça Eleitoral (concurso unificado) 2024, 988_CPNUJE_019_01, item 57 (analista de processos igualado ao de O&M); Tribunal de Contas do Estado do Acre (TCE-AC) 2024, 993_TCE_AC_009_01, item 55 (limite de WIP).
 

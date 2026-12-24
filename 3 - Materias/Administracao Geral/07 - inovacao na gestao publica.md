@@ -32,7 +32,7 @@ A ideia é nova para a agência, pode dar errado, exige mudar rotinas e mexe com
 
 **Contraexemplos:** comprar computadores mais novos para fazer exatamente o mesmo trabalho é **modernização de insumos**, não necessariamente inovação de processo; trocar o nome de um setor é mudança cosmética.
 
-<!-- pendente-fonte: tipologias de inovação (Manual de Oslo e literatura de inovação no setor público), governo empreendedor (Osborne e Gaebler) e o Modelo de Excelência em Gestão Pública não estão na pasta de fontes; são descritos conforme a doutrina, sem citação literal. -->
+<!-- fonte-doutrinaria: definição e tipos de inovação conforme OCDE/Eurostat, Oslo Manual 2018, 4ª ed. (caps. 2 e 3); graus incremental, radical e sistêmico conforme Geoff Mulgan e David Albury, Innovation in the Public Sector, Strategy Unit, Cabinet Office (Reino Unido), 2003; governo empreendedor: David Osborne e Ted Gaebler, Reinventing Government, 1992; Modelo de Excelência em Gestão Pública: Brasil, MP/SEGEP, GesPública, 2014. Sem citação literal. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 ## 2. Tipos de inovação
 
@@ -63,7 +63,7 @@ A ideia é nova para a agência, pode dar errado, exige mudar rotinas e mexe com
 
 **Contraexemplo.** Digitalizar o mesmo formulário em PDF, mantendo o fluxo, as etapas e os fornecedores, é modernização de insumo, não destruição criativa: nada ficou obsoleto.
 
-<!-- pendente-fonte: destruição criativa conforme Schumpeter (Capitalismo, socialismo e democracia) e a doutrina de inovação, sem citação literal. -->
+<!-- fonte-doutrinaria: Joseph A. Schumpeter, Capitalism, Socialism and Democracy, 1942, cap. VII (The Process of Creative Destruction); novas combinações em The Theory of Economic Development, 1911 (trad. inglesa de 1934), cap. II. Sem citação literal. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 **Como a Cebraspe pode cobrar.** Fundação de Amparo à Pesquisa do Estado de Alagoas (FAPEAL) 2026, caderno 219_FAPEAL_001_01, item 110 (troca de procedimentos em papel por plataformas digitais com inteligência artificial, com substituição de fornecedores e práticas antigas, como exemplo de destruição criativa).
 

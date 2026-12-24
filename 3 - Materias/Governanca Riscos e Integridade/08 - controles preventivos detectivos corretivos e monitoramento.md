@@ -34,7 +34,8 @@ Pré-requisitos: [[3 - Materias/Governanca Riscos e Integridade/04 - processo de
 
 **Controle interno** é o conjunto desses mecanismos **dentro** da organização, desenhado e operado **pela gestão**. Nos referenciais técnicos, em especial o COSO (*Committee of Sponsoring Organizations of the Treadway Commission*) de 2013, controle interno é um **processo** conduzido pela administração e pelo pessoal da organização para dar **segurança razoável** quanto a três categorias de objetivos: **operações**, **informação (relatórios)** e **conformidade**.
 
-<!-- pendente-fonte: o COSO 2013, a IN Conjunta MP/CGU nº 1/2016 e as normas do Instituto dos Auditores Internos (IIA) não estão na pasta de fontes; são descritos conforme a doutrina, sem citação literal. -->
+<!-- fonte-conferida: IN Conjunta MP/CGU nº 1/2016, art. 11 (cinco componentes dos controles internos da gestão), lida em 24/12/2026 na cópia publicada pela Infra S.A. (infrasa.gov.br); COSO, Internal Control — Integrated Framework, sumário executivo de 2013 (coso.org), conferido em 24/12/2026 (ver nota adiante). -->
+<!-- fonte-doutrinaria: separação entre gestão e auditoria interna conforme The Institute of Internal Auditors, Modelo das Três Linhas do IIA, 2020 (independência da terceira linha); a base normativa do texto é o Decreto nº 9.203/2017, arts. 17 e 18. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 **Controle interno não é auditoria interna.** Os procedimentos que os gestores estabelecem para assegurar os objetivos são controle interno. A auditoria interna **avalia** esses controles de forma independente e **não os implementa**: implantar controles preventivos, detectivos ou corretivos é responsabilidade da gestão (Decreto nº 9.203/2017, art. 18, que dá à auditoria a função de "avaliar e melhorar a eficácia" dos processos de riscos, controles e governança). Se o auditor desenha e opera o controle, perde a independência para avaliá-lo.
 
@@ -86,7 +87,7 @@ O COSO publica **dois referenciais distintos** que a banca tenta fundir ou opor:
 
 **A relação entre eles:** o COSO afirma, no sumário executivo do ERM de 2017, que as duas publicações "são distintas e têm focos diferentes; nenhuma substitui a outra", embora se conectem; e o ERM "trata de mais do que o controle interno". O ERM de 2004 já dizia que o controle interno é **parte integrante** da gestão de riscos corporativos e incorporava por referência o referencial de controle interno. Consequência: **adotar o COSO ERM não dispensa o controle interno**; a gestão de riscos pressupõe controles internos funcionando. Contraexemplo: "a entidade que adota o ERM pode abandonar os controles internos tradicionais" trata como alternativos referenciais complementares.
 
-<!-- pendente-fonte: relação ERM × controle interno, componentes e princípios do ERM conferidos nos sumários executivos oficiais do COSO ERM de 2004 e de 2017 (coso.org) em 24/12/2026; datas e componentes do referencial de controle interno seguem a doutrina; o texto integral dos referenciais não está na pasta de fontes. -->
+<!-- fonte-conferida: relação ERM × controle interno, componentes e princípios do ERM conferidos nos sumários executivos oficiais do COSO ERM de 2004 e de 2017 (coso.org) em 24/12/2026; componentes do referencial de controle interno (1992, atualizado em 2013) no sumário executivo de 2013 (coso.org), em 24/12/2026. -->
 
 ### COSO 2013: componentes de controle interno e princípios da avaliação de riscos
 
@@ -117,7 +118,7 @@ Os **CIS Controls** (controles críticos de segurança do Center for Internet Se
 
 Os grupos são **cumulativos** (o IG2 contém o IG1; o IG3 contém tudo). É a aplicação concreta da regra geral de **proporcionalidade**: um referencial escalonado não é lista única que toda organização aplica de modo uniforme. Item que exige aplicar todas as salvaguardas igualmente, sem adaptação ao contexto, erra.
 
-<!-- pendente-fonte: conferido na página oficial do CIS (cisecurity.org/controls/implementation-groups) em 24/12/2026; o número de salvaguardas por grupo não foi conferido e não é afirmado. -->
+<!-- fonte-conferida: grupos de implementação conferidos na página oficial do CIS (cisecurity.org/controls/implementation-groups) em 24/12/2026; o número de salvaguardas por grupo não é afirmado. -->
 
 ## 3. Por que se combinam os três tipos
 
@@ -161,7 +162,7 @@ A **política de segurança da informação** não é documento definitivo. A no
 
 **Relação com o monitoramento:** a revisão periódica da política é um ponto formal do ciclo; o monitoramento dos controles é contínuo. Um não substitui o outro. Item que dispensa a revisão periódica porque a política "já foi aprovada" trata a aprovação como fim do ciclo.
 
-<!-- pendente-fonte: a ISO/IEC 27002 é norma paga e não está na pasta de fontes; a regra é descrita conforme a doutrina, sem citação de numeração de cláusula ou de edição. -->
+<!-- fonte-doutrinaria: ABNT NBR ISO/IEC 27002:2022, controle 5.1 (Políticas de segurança da informação: análise crítica a intervalos planejados e quando ocorrerem mudanças significativas), correspondente ao controle 5.1.2 da edição de 2013; o texto pago da norma não foi lido, e a regra é descrita em síntese. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 **Como a Cebraspe pode cobrar.** Superintendência de Seguros Privados (SUSEP) 2025, caderno 065_SUSEP_003_01, item 121 (adoção do COSO ERM como se dispensasse os controles internos tradicionais); Fundação de Previdência Complementar do Servidor Público Federal do Poder Executivo (FUNPRESP-EXE) 2025, 040_FUNPRESPEXE_009_01, itens 77 (aplicação uniforme dos CIS Controls, sem adaptação ao contexto) e 80 (dispensa da revisão periódica da política de segurança da informação).
 

@@ -32,7 +32,8 @@ Pré-requisitos: a etapa de tratamento em [[3 - Materias/Governanca Riscos e Int
 
 **Resposta ao risco** é a decisão sobre **o que fazer** com um risco já avaliado. Os referenciais usam nomes um pouco diferentes para as mesmas ideias; o que a banca cobra é reconhecer **o efeito** de cada estratégia.
 
-<!-- pendente-fonte: a IN Conjunta MP/CGU nº 1/2016, a ABNT NBR ISO 31000:2018, o COSO ERM, a ABNT NBR ISO/IEC 27005 e o PMBOK não estão na pasta de fontes; as estratégias são descritas conforme a doutrina, sem citação literal. -->
+<!-- fonte-conferida: IN Conjunta MP/CGU nº 1/2016, art. 16, V ("evitar, transferir, aceitar ou tratar"), lida em 24/12/2026 na cópia publicada pela Infra S.A. (infrasa.gov.br). -->
+<!-- fonte-doutrinaria: opções de tratamento conforme ABNT NBR ISO 31000:2018, subseção 6.5.2; COSO ERM, 2004 (evitar, reduzir, compartilhar, aceitar); ABNT NBR ISO/IEC 27005; PMI, PMBOK Guide, 6ª ed., 2017, seções 11.5.2.4 e 11.5.2.5 (estratégias para ameaças e oportunidades). Sem citação literal. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
 | Estratégia | Também chamada | Efeito sobre o risco | Quando faz sentido | No caso da agência |
 | --- | --- | --- | --- | --- |
@@ -91,11 +92,11 @@ Nas contratações públicas, dois instrumentos com nomes parecidos cumprem pap�
 | | Mapa de riscos | Matriz de riscos (de alocação de riscos) |
 | --- | --- | --- |
 | O que é | Documento **interno de gestão** que registra os riscos da contratação, sua avaliação e as ações de tratamento | **Cláusula contratual** que define riscos e responsabilidades entre as partes e caracteriza o equilíbrio econômico-financeiro inicial |
-| Fundamento | Normas infralegais do órgão central de contratações de tecnologia (como a Instrução Normativa da Secretaria de Governo Digital do Ministério da Economia, IN SGD/ME nº 94/2022) | Lei nº 14.133/2021, art. 6º, XXVII, e arts. 22 e 103 |
+| Fundamento | Normas infralegais do órgão central de contratações de tecnologia (como a Instrução Normativa da Secretaria de Governo Digital do Ministério da Economia, IN SGD/ME nº 94/2022, arts. 2º, XVIII, e 38) | Lei nº 14.133/2021, art. 6º, XXVII, e arts. 22 e 103 |
 | Quando | Elaborado na **fase de planejamento**, pela equipe de planejamento, e atualizado nas fases seguintes, inclusive na seleção do fornecedor e na gestão do contrato | No **edital e no contrato**; obrigatória em obras e serviços de grande vulto e nos regimes de contratação integrada e semi-integrada (art. 22, § 3º) |
 | Efeito | Orienta a gestão de riscos do órgão | Vincula as partes; permite considerar **taxa de risco** no valor estimado (art. 22, caput) |
 
-<!-- pendente-fonte: a IN SGD/ME nº 94/2022 (contratações de soluções de tecnologia da informação e comunicação) não está na pasta de fontes; o que se diz sobre o mapa de riscos segue os conceitos cobrados nos itens reais e a doutrina, sem citação literal. -->
+<!-- fonte-conferida: IN SGD/ME nº 94/2022, art. 2º, XVIII (mapa de gerenciamento de riscos), art. 8º, § 1º, e art. 38, §§ 1º a 6º (elaboração pela equipe de planejamento na fase de planejamento; atualização na seleção do fornecedor e, continuamente, na gestão do contrato; juntada aos autos; subsídio à matriz de alocação de riscos), lidos em 24/12/2026 no texto publicado no portal Governo Digital (gov.br/governodigital, contratações de TIC, legislação). -->
 
 A governança das contratações deve implementar processos e estruturas "inclusive de gestão de riscos e controles internos" (Lei nº 14.133/2021, art. 11, parágrafo único), e as contratações se submetem a "práticas contínuas e permanentes de gestão de riscos e de controle preventivo" (art. 169).
 

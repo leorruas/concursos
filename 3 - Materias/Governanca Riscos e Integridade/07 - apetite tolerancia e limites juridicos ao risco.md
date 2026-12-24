@@ -38,9 +38,10 @@ Além disso, a governança pública manda buscar "soluções tempestivas e inova
 
 ## 2. Os conceitos e suas fronteiras
 
-<!-- pendente-fonte: a Instrução Normativa Conjunta MP/CGU nº 1/2016, a ABNT NBR ISO 31000:2018, o COSO ERM e o COBIT 2019 não estão na pasta de fontes. As definições abaixo seguem a formulação corrente na doutrina e nos materiais de controle, sem citação literal. -->
+<!-- fonte-conferida: IN Conjunta MP/CGU nº 1/2016, art. 2º, II (apetite a risco), lida em 24/12/2026 na cópia publicada pela Infra S.A. (infrasa.gov.br); o art. 2º não define tolerância. -->
+<!-- fonte-doutrinaria: apetite, tolerância e capacidade conforme o glossário de COSO, Enterprise Risk Management: Integrating with Strategy and Performance, 2017; critérios de risco conforme ABNT NBR ISO 31000:2018, subseção 6.3.4; COBIT 2019, objetivos EDM03 (otimização do risco) e APO12 (gestão de riscos), distintos de APO13 (gestão da segurança). Sem citação literal. (referência bibliográfica indicada, texto da obra não consultado nesta revisão) -->
 
-**Apetite a risco** é a **quantidade e o tipo de risco que a organização está disposta a aceitar na busca de seus objetivos e da geração de valor**. É uma decisão **ampla e estratégica**, tomada pela alta administração, que diz em que tipos de risco a organização aceita se expor e em quais não aceita. Exemplo: "aceitamos risco moderado em projetos de inovação digital; temos apetite baixo para riscos que afetem a segurança de dados pessoais sob nossa guarda".
+**Apetite a risco** é a **quantidade e o tipo de risco que a organização está disposta a aceitar na busca de seus objetivos e da geração de valor**. É uma decisão **ampla e estratégica**, tomada pela alta administração, que diz em que tipos de risco a organização aceita se expor e em quais não aceita. Exemplo: "aceitamos risco moderado em projetos de inovação digital; temos apetite baixo para riscos que afetem a segurança de dados pessoais sob nossa guarda". No Executivo federal, a definição normativa é mais curta: apetite a risco é o "nível de risco que uma organização está disposta a aceitar" (IN Conjunta MP/CGU nº 1/2016, art. 2º, II); a instrução normativa não define tolerância, que vem dos referenciais técnicos.
 
 **Tolerância ao risco** é a **variação aceitável em torno de um objetivo específico**, medida em termos concretos. Traduz o apetite para o nível de cada objetivo ou indicador. Exemplo: "o prazo de resposta a petições de titulares pode variar até 10% acima da meta sem ação extraordinária".
 

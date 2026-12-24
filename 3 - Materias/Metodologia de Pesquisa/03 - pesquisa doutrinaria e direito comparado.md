@@ -108,7 +108,8 @@ Comparar marcos regulatórios exige comparar também **indicadores**, e indicado
 
 **A função é facilitar a comparação, não dificultá-la.** O Manual de Oslo declara que busca **facilitar a comparabilidade internacional**; o de Frascati se apresenta como a metodologia internacionalmente reconhecida para estatísticas de P&D. Item que diz que esses manuais **dificultam** a comparação entre países inverte a função de um padrão. O limite é outro: padronizar o método não elimina diferenças de contexto (estrutura econômica, sistemas de incentivo), e por isso a comparação de indicadores pede o mesmo cuidado funcional da comparação de normas, visto acima.
 
-<!-- pendente-fonte: propósito dos manuais conferido nas páginas oficiais da OCDE (Frascati Manual 2015; Oslo Manual 2018, sumário executivo) em 24/12/2026; o exemplo da Pintec segue a prática estatística brasileira, sem conferência do questionário. -->
+<!-- fonte-conferida: propósito dos manuais conferido nas páginas oficiais da OCDE (Frascati Manual 2015; Oslo Manual 2018, sumário executivo) em 24/12/2026. -->
+<!-- pendente-fonte: a menção à Pintec como pesquisa que aplica o Manual de Oslo não foi conferida em página do IBGE (a página da pesquisa não abriu em 24/12/2026); é exemplo ilustrativo e não decide gabarito. -->
 
 **Como a Cebraspe pode cobrar.** Centro de Tecnologia da Informação Renato Archer, do Ministério da Ciência, Tecnologia e Inovação (MCTI/CTI Renato Archer) 2023, caderno 922_MCTI_RENATO_ARCHER_007_01, item 65 (manuais da OCDE descritos como se dificultassem a comparação internacional de indicadores).
 

@@ -66,7 +66,9 @@ O [art. 8º](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709comp
 
 No setor público, o consentimento costuma ser a base menos apropriada justamente porque o cidadão não pode recusar livremente o tratamento necessário à atuação estatal.
 
-<!-- pendente-fonte: o "Guia orientativo de tratamento de dados pessoais pelo Poder Público" da ANPD, citado em itens do TRF 6ª Região 2025 sobre consentimento e obrigação legal no setor público, não está na pasta de fontes deste lote; as explicações acima se apoiam só no texto da LGPD (arts. 5º, XII, 7º, II e III, e 23). -->
+O **Guia orientativo da ANPD sobre tratamento de dados pessoais pelo Poder Público** (versão 2.0, junho de 2023) segue a mesma linha: o consentimento "em muitas ocasiões" não será a base mais apropriada no setor público e só cabe quando a utilização dos dados **não é compulsória** (por exemplo, o e-mail pedido numa inscrição facultativa, e não os dados exigidos para a matrícula numa universidade pública). O guia também separa, na obrigação legal, as **normas de conduta** (que impõem um dever com consequência pelo descumprimento) das **normas de organização** (que estruturam órgãos e competências), e lembra que, para **dados sensíveis**, a hipótese de políticas públicas se limita às previstas em **leis ou regulamentos**, sem a menção a contratos e convênios do art. 7º, III (art. 11, II, *b*). O guia é orientação, não norma; a regra cobrada continua sendo a da LGPD.
+
+<!-- fonte-conferida: ANPD, Guia orientativo "Tratamento de dados pessoais pelo Poder Público", versão 2.0, jun. 2023, pp. 10-21 (consentimento, pp. 11-13; obrigação legal, pp. 15-17; políticas públicas e dados sensíveis, pp. 18-21), lido por WebFetch em gov.br/anpd (centrais de conteúdo) em 24/12/2026, trechos curtos; LGPD, arts. 7º, II e III, 11, II, b, e 23. -->
 
 ## Legítimo interesse: a hipótese mais flexível e mais condicionada
 
@@ -90,7 +92,9 @@ Além disso, o controlador e o operador devem manter registro das operações, "
 
 O RIPD **não** é exigido automaticamente em todo tratamento por legítimo interesse: a lei diz que a autoridade **poderá solicitá-lo**.
 
-<!-- pendente-fonte: o guia orientativo da ANPD sobre legítimo interesse (teste de balanceamento) não está na pasta de fontes; os quatro passos acima são extraídos do texto dos arts. 7º, IX, 10, 18, § 2º, e 37. -->
+O **Guia orientativo da ANPD sobre legítimo interesse** (versão 1.0, fevereiro de 2024) organiza o teste de balanceamento em **três fases**: (1) **finalidade**, (2) **necessidade** e (3) **balanceamento e salvaguardas**; os quatro passos acima só separam a terceira fase em duas. O guia recomenda que órgãos e entidades públicas, **em geral, evitem** o legítimo interesse, inadequado quando o tratamento é compulsório ou decorre de atribuição legal, e orienta a registrar o teste, quando feito, junto ao registro das operações (art. 37).
+
+<!-- fonte-conferida: ANPD, Guia orientativo "Hipóteses legais de tratamento de dados pessoais: legítimo interesse", versão 1.0, fev. 2024, pp. 27-28 (Poder Público), 32-33 e Anexo ii, pp. 47-52 (três fases), p. 44 (registro), lido por WebFetch em gov.br/anpd (centrais de conteúdo) em 24/12/2026; o guia do Poder Público (v. 2.0, p. 14) traz a mesma recomendação. LGPD, arts. 7º, IX, 10, 18, § 2º, e 37. -->
 
 ## Dados públicos e dados tornados manifestamente públicos
 

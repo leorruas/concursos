@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Identificação causal e avaliação econômica · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#metodologia-pesquisa">Metodologia de pesquisa e produção de conhecimento</a></nav><h1>Identificação causal e avaliação econômica</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#nucleo-do-conceito">Núcleo do conceito</a></li><li><a href="#contrafactual-selecao-e-confundimento-5-1">Contrafactual, seleção e confundimento (5.1)</a></li><li style="margin-left:1rem"><a href="#experimentos-e-quase-experimentos">Experimentos e quase experimentos</a></li><li><a href="#diferencas-em-diferencas-did-mudancas-nao-niveis-5-2">Diferenças em diferenças (DiD): mudanças, não níveis (5.2)</a></li><li><a href="#regressao-descontinua-rdd-perto-do-limiar-5-2">Regressão descontínua (RDD): perto do limiar (5.2)</a></li><li><a href="#pareamento-semelhanca-observavel-e-limites-5-2">Pareamento: semelhança observável e limites (5.2)</a></li><li style="margin-left:1rem"><a href="#verificacao-metodologica-dirigida-testes-de-identificacao-nao-certificados-de-causalidade">Verificação metodológica dirigida: testes de identificação, não certificados de causalidade</a></li><li><a href="#auditoria-metodologica-adocao-escalonada-rdd-difusa-e-pareamento">Auditoria metodológica: adoção escalonada, RDD difusa e pareamento</a></li><li style="margin-left:1rem"><a href="#diferencas-em-diferencas-com-adocao-escalonada">Diferenças em diferenças com adoção escalonada</a></li><li style="margin-left:1rem"><a href="#regressao-descontinua-difusa-fuzzy-rdd">Regressão descontínua difusa (fuzzy RDD)</a></li><li style="margin-left:1rem"><a href="#pareamento-e-confundimento-nao-observado">Pareamento e confundimento não observado</a></li><li><a href="#comparacao-dos-desenhos">Comparação dos desenhos</a></li><li><a href="#custo-beneficio-custo-efetividade-e-oportunidade-5-3">Custo-benefício, custo-efetividade e oportunidade (5.3)</a></li><li style="margin-left:1rem"><a href="#analise-de-custo-beneficio-acb">Análise de custo-benefício (ACB)</a></li><li style="margin-left:1rem"><a href="#analise-de-custo-efetividade-ace">Análise de custo-efetividade (ACE)</a></li><li style="margin-left:1rem"><a href="#sensibilidade-heterogeneidade-e-equidade">Sensibilidade, heterogeneidade e equidade</a></li><li><a href="#caso-integrado-dois-municipios-e-duas-perguntas">Caso integrado: dois municípios e duas perguntas</a></li><li><a href="#como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</a></li><li><a href="#relacoes-com-outros-temas">Relações com outros temas</a></li><li><a href="#tensoes-e-pegadinhas">Tensões e pegadinhas</a></li><li><a href="#heuristicas">Heurísticas</a></li><li><a href="#fontes-e-limites">Fontes e limites</a></li></ul></nav><h2 id="nucleo-do-conceito">Núcleo do conceito</h2>
+<p>Uma política pode ter sido executada, os indicadores podem ter melhorado e, ainda assim, <strong>não ser possível atribuir essa melhora à política</strong>. A pergunta de identificação causal é: <strong>o que teria ocorrido com as mesmas pessoas, organizações ou territórios na ausência da intervenção?</strong> A resposta é o <strong>resultado contrafactual</strong>, que não pode ser observado simultaneamente ao resultado sob tratamento para a mesma unidade e período. A avaliação de impacto procura estimá-lo com um grupo, regra de atribuição ou desenho de pesquisa defensável.</p>
+<p>A análise econômica responde a uma pergunta diferente: <strong>os benefícios ou resultados justificam os recursos sacrificados, em comparação com alternativas?</strong> Uma política com efeito causal positivo pode ter custo excessivo; outra pode custar menos por resultado, mas distribuir benefícios de forma desigual. Impacto, economicidade e equidade precisam de evidências próprias.</p>
+<p>Na CGU 2026 (Cebraspe, C/E), os subitens 5.1, 5.2 e 5.3 de <strong>Políticas públicas e métodos de investigação e avaliação</strong> exigem interpretação aplicada, hipóteses e ameaças à validade. Esta nota é uma base conceitual para estudo; publicação <strong>não</strong> constitui validação de aprendizagem nem auditoria de todas as fontes.</p>
+<h2 id="contrafactual-selecao-e-confundimento-5-1">Contrafactual, seleção e confundimento (5.1)</h2>
+<p>Para uma unidade, denote por <strong>Y(1)</strong> o resultado com a política e por <strong>Y(0)</strong> o resultado sem ela. O efeito individual é <code>Y(1) - Y(0)</code>, mas apenas um desses estados é observado. Uma estimativa de impacto compara resultados observados com um contrafactual estimado. O <strong>efeito médio sobre os tratados (ATT)</strong> é a média de <code>Y(1) - Y(0)</code> entre quem efetivamente recebeu a intervenção; difere do efeito médio na população (ATE).</p>
+<p><strong>Viés de seleção:</strong> participantes e não participantes podem ter características diferentes antes da política. Exemplo: famílias mais motivadas procuram reforço escolar e, independentemente do programa, tenderiam a ter maior presença em aulas. Comparar médias finais confundiria motivação com efeito do reforço.</p>
+<p><strong>Confundimento:</strong> uma variável afeta tanto o recebimento da política quanto o resultado, produzindo associação sem a interpretação causal pretendida. Um novo diretor pode aumentar simultaneamente adesão ao programa e qualidade do ensino. <strong>Seleção em resposta ao resultado</strong> é outro risco: municípios com indicadores ruins podem ser escolhidos justamente por esse desempenho. A direção da relação importa: o indicador anterior influenciou a entrada no programa, de modo que a diferença posterior entre grupos não pode ser atribuída automaticamente à intervenção.</p>
+<p><strong>Regressão à média:</strong> unidades selecionadas após resultado excepcionalmente ruim tendem a apresentar valores menos extremos mesmo sem intervenção. <strong>Tendência temporal e choques externos:</strong> um aumento geral de renda ou mudança de regra pode alterar os resultados no mesmo período. Medir antes e depois ajuda a compreender tendências, mas <strong>não resolve sozinho</strong> a ausência de contrafactual.</p>
+<h3 id="experimentos-e-quase-experimentos">Experimentos e quase experimentos</h3>
+<p><strong>Experimento aleatorizado:</strong> quando a atribuição ao tratamento é realmente aleatória e o desenho é bem executado, grupos são comparáveis <em>em expectativa</em> quanto a características observadas e não observadas. Amostras pequenas, perdas de seguimento, contaminação, descumprimento da atribuição e interferência entre unidades podem comprometer interpretação. O efeito da <strong>oferta/atribuição</strong> (intention-to-treat, ITT) não é necessariamente igual ao efeito de efetivamente participar; comparar apenas quem aderiu pode reintroduzir seleção.</p>
+<p><strong>Quase experimento:</strong> usa uma fonte de variação que possibilita comparação causal plausível sem randomização individual, como regra de corte, mudança de política ou grupos com trajetórias comparáveis. A ausência de sorteio <strong>não implica</strong> automaticamente que o desenho seja inválido; tampouco um método estatístico, por si só, elimina viés. O ponto decisivo são as <strong>hipóteses de identificação</strong> e sua plausibilidade empírica e institucional.</p>
+<p><strong>Grupo de comparação</strong> não equivale necessariamente a grupo aleatório, e não é automaticamente um contrafactual adequado. <strong>Linha de base</strong> é a medida anterior à intervenção, útil para examinar equilíbrio, tendências e mudanças; em certos desenhos ela é fundamental, mas não substitui verificação das hipóteses.</p>
+<h2 id="diferencas-em-diferencas-did-mudancas-nao-niveis-5-2">Diferenças em diferenças (DiD): mudanças, não níveis (5.2)</h2>
+<p><strong>Ideia:</strong> comparar a mudança do resultado do grupo tratado com a mudança do grupo de comparação no mesmo intervalo:</p>
+<p><code>DiD = (Y_tratado,depois - Y_tratado,antes) - (Y_comparação,depois - Y_comparação,antes)</code>.</p>
+<table>
+<thead>
+<tr>
+<th align="left">Grupo</th>
+<th align="right">Antes</th>
+<th align="right">Depois</th>
+<th align="right">Mudança</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Com programa</td>
+<td align="right">40</td>
+<td align="right">58</td>
+<td align="right">+18</td>
+</tr>
+<tr>
+<td align="left">Sem programa</td>
+<td align="right">35</td>
+<td align="right">45</td>
+<td align="right">+10</td>
+</tr>
+</tbody></table>
+<p>Na fórmula, <code>Y</code> é o resultado médio no grupo e momento indicados. Para interpretar a tabela, suponha que <code>Y</code> seja a taxa de frequência, expressa em porcentagem. O estimador DiD é <strong>18 - 10 = 8 pontos percentuais</strong>. A diferença final entre grupos é de 13 pontos percentuais (58 - 45), e a inicial é de 5 pontos percentuais (40 - 35); <strong>13 - 5 = 8</strong>. Dizer que o impacto é 18 ou 13 confunde mudança bruta ou diferença final com mudança líquida.</p>
+<p><strong>Hipótese decisiva: tendências paralelas contrafactuais.</strong> Na ausência da política, a evolução média dos tratados teria acompanhado a evolução dos controles. Não é necessário que os níveis iniciais sejam iguais. Observar tendências semelhantes <strong>antes</strong> reforça a plausibilidade, mas não prova que continuariam paralelas sem a política.</p>
+<p><strong>Ameaças:</strong> choque simultâneo exclusivo dos tratados, antecipação do tratamento, mudança seletiva na composição dos grupos e política concorrente. Com implementação escalonada e efeitos heterogêneos ao longo do tempo, uma regressão convencional com efeitos fixos de grupo e período pode combinar comparações inadequadas: é necessário verificar estimador e desenho, não aplicar automaticamente a fórmula simples.</p>
+<p><strong>Como julgar:</strong> a constatação de duas séries ascendentes não basta; identificar o que torna plausível que a comparação represente a evolução sem o programa.</p>
+<h2 id="regressao-descontinua-rdd-perto-do-limiar-5-2">Regressão descontínua (RDD): perto do limiar (5.2)</h2>
+<p>Uma política concede benefício a municípios com índice de vulnerabilidade <strong>acima de 70</strong>. O método compara unidades com valores <strong>imediatamente de um lado e do outro do corte</strong> (por exemplo, 69,8 e 70,2), que podem ser semelhantes em características relevantes. Uma descontinuidade no resultado em torno do limiar pode indicar efeito causal <strong>local</strong>.</p>
+<p><strong>Hipóteses:</strong> na ausência do tratamento, os resultados potenciais deveriam variar de maneira contínua no índice ao redor do corte; não deve existir manipulação precisa do indicador que determina elegibilidade. Também é necessário examinar outras políticas ou regras que mudem no mesmo limiar. Escolha de janela (bandwidth), especificação e observações muito próximas ao corte influenciam precisão e robustez.</p>
+<p><strong>Desenho nítido (sharp):</strong> cruzar o limiar determina perfeitamente o tratamento. <strong>Desenho difuso (fuzzy):</strong> o limiar altera a probabilidade de tratamento, sem atribuição perfeita; a interpretação causal do efeito de receber o tratamento requer hipóteses adicionais, semelhantes às de variável instrumental.</p>
+<p><strong>Limite:</strong> efeito estimado perto do limiar não autoriza afirmar o mesmo efeito para municípios muito pobres ou muito ricos, longe do corte. Também não é válido chamar de RDD toda comparação entre elegíveis e não elegíveis sem examinar descontinuidade e manipulação.</p>
+<h2 id="pareamento-semelhanca-observavel-e-limites-5-2">Pareamento: semelhança observável e limites (5.2)</h2>
+<p><strong>Pareamento (matching)</strong> busca unidades não tratadas semelhantes às tratadas segundo variáveis observadas antes do programa: por exemplo, porte, renda inicial e escolaridade. O <strong>escore de propensão</strong> é a probabilidade estimada de receber o tratamento dadas essas covariáveis; parear escores não prova equivalência em fatores não medidos.</p>
+<p><strong>Hipóteses importantes:</strong> (a) não haver confundimento relevante <strong>não observado</strong>, condicional às covariáveis escolhidas (ignorabilidade condicional); (b) existir <strong>sobreposição ou suporte comum</strong>, isto é, tratados encontrarem controles plausíveis com perfis comparáveis. Incluir variável afetada pelo tratamento ou selecionar controles por resultados posteriores pode criar viés.</p>
+<p>Após parear, verificar equilíbrio das covariáveis e perda de observações sem correspondência. A melhora do equilíbrio nas características observáveis <strong>não resolve</strong> automaticamente motivação, capacidade administrativa ou choques não medidos. Pareamento e DiD podem ser combinados, mas as respectivas hipóteses ainda precisam ser avaliadas.</p>
+<h3 id="verificacao-metodologica-dirigida-testes-de-identificacao-nao-certificados-de-causalidade">Verificação metodológica dirigida: testes de identificação, não certificados de causalidade</h3>
+<p>A <a href="https://blogs.worldbank.org/en/impactevaluations/econometrics-sandbox-event-study-designs-co" rel="noopener noreferrer" target="_blank">síntese do Banco Mundial sobre estudos de eventos e diferenças em diferenças</a> explicita um risco especialmente útil: <strong>tendências anteriores aparentemente paralelas podem coexistir com viés quando a política é atribuída em resposta a choques contemporâneos não observados no período prévio</strong>. Portanto, verificar tendências prévias é um diagnóstico de plausibilidade, não prova lógica de validade futura. Um <em>placebo</em> sem efeito aparente reduz algumas preocupações, mas não elimina todos os confundidores.</p>
+<p>O <a href="https://publications.iadb.org/publications/english/document/Development-Effectiveness-Overview-%28DEO%29-2010.pdf" rel="noopener noreferrer" target="_blank">material do BID sobre métodos de avaliação de impacto</a> distingue o grupo de comparação construído por mudança temporal, proximidade de um limiar e semelhança de características observadas. A escolha depende da fonte de variação, da seleção para tratamento e de pressupostos passíveis de exame.</p>
+<table>
+<thead>
+<tr>
+<th align="left">Desenho</th>
+<th align="left">Verificação dirigida</th>
+<th align="left">O que a verificação não assegura</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>DiD</strong></td>
+<td align="left">Trajetórias prévias, choques simultâneos, antecipação, composição dos grupos</td>
+<td align="left">Tendências contrafactuais futuras comprovadas</td>
+</tr>
+<tr>
+<td align="left"><strong>RDD</strong></td>
+<td align="left">Distribuição do índice perto do corte, covariáveis e outras regras no mesmo limiar</td>
+<td align="left">Validade para unidades distantes do corte</td>
+</tr>
+<tr>
+<td align="left"><strong>Pareamento</strong></td>
+<td align="left">Equilíbrio das covariáveis <strong>pré-tratamento</strong>, suporte comum e exclusão de variáveis pós-tratamento</td>
+<td align="left">Ausência de confundidores não medidos</td>
+</tr>
+</tbody></table>
+<h2 id="auditoria-metodologica-adocao-escalonada-rdd-difusa-e-pareamento">Auditoria metodológica: adoção escalonada, RDD difusa e pareamento</h2>
+<h3 id="diferencas-em-diferencas-com-adocao-escalonada">Diferenças em diferenças com adoção escalonada</h3>
+<p>Na versão simples de DiD, há dois grupos e dois períodos. Em implantação escalonada, municípios entram em uma política em <strong>anos diferentes</strong>. Um modelo de efeitos fixos de unidade e tempo (<em>two-way fixed effects</em>, TWFE) pode comparar municípios tratados cedo com municípios tratados depois, inclusive em períodos nos quais ambos já recebem tratamento. Quando o efeito varia por coorte ou tempo desde a entrada, esses contrastes podem distorcer o efeito médio de interesse.</p>
+<p><strong>Goodman-Bacon (2021)</strong> demonstra que o estimador TWFE pode ser decomposto em comparações DiD de dois grupos e dois períodos, com pesos que, em certas situações de heterogeneidade temporal, produzem estimativa difícil de interpretar como média dos efeitos causais. <strong>Callaway e Sant&#39;Anna (2021)</strong> propõem estimar efeitos específicos por <strong>coorte de entrada</strong> e <strong>período</strong>: <code>ATT(g,t)</code>, em que <code>g</code> é a primeira data de tratamento e <code>t</code> o período observado. Essas estimativas podem depois ser agregadas com pesos e população-alvo explicitados.</p>
+<p><strong>Exemplo:</strong> municípios A entram no programa em 2024, B em 2026 e C não entram até 2027. Em 2025, B pode servir como controle ainda não tratado de A se as hipóteses forem plausíveis. Em 2027, A já tratado não é automaticamente um controle válido do início do tratamento de B, porque seu próprio efeito pode continuar evoluindo.</p>
+<p><strong>Fronteiras importantes:</strong> (a) escalonamento <strong>não invalida por si só</strong> uma avaliação; (b) testar tendências prévias não prova tendências contrafactuais; (c) grupos &quot;ainda não tratados&quot; e &quot;nunca tratados&quot; podem ser comparadores pertinentes, mas a escolha depende de antecipação, disponibilidade e pressupostos; (d) não basta calcular um coeficiente TWFE e chamá-lo de ATT médio sem avaliar heterogeneidade, composição e ponderação.</p>
+<h3 id="regressao-descontinua-difusa-fuzzy-rdd">Regressão descontínua difusa (<em>fuzzy RDD</em>)</h3>
+<p>Na RDD <strong>nítida</strong>, a passagem pelo corte altera a probabilidade de tratamento de 0 para 1. Na <strong>difusa</strong>, cruzar o corte altera a probabilidade, mas parte dos elegíveis pode não aderir e parte dos inelegíveis pode receber o programa. Logo, a descontinuidade observada no resultado mede inicialmente o efeito da <strong>regra de elegibilidade ou oferta</strong>, e não automaticamente o efeito de efetivamente receber a intervenção.</p>
+<p>Em uma RDD difusa com condições instrumentais adequadas, o efeito causal local para <strong>aderentes induzidos pelo corte</strong> (<em>compliers</em>) pode ser estimado pela razão entre a descontinuidade no resultado e a descontinuidade na probabilidade de tratamento:</p>
+<p><code>Efeito local ≈ salto no resultado / salto na participação</code>.</p>
+<p><strong>Exemplo hipotético:</strong> imediatamente junto ao limiar, a taxa de participação aumenta de 20% para 70% (salto de 0,50), enquanto a aprovação aumenta de 60% para 64% (salto de 0,04). A razão é <strong>0,04 / 0,50 = 0,08</strong>, isto é, oito pontos percentuais de efeito local estimado da participação para os aderentes induzidos pela regra, <strong>somente</strong> se forem sustentadas as condições de continuidade, relevância do salto, exclusão de outros canais relevantes, monotonicidade quando exigida e ausência de manipulação que invalide a comparação. O salto bruto de quatro pontos percentuais não deve ser confundido com essa estimativa.</p>
+<p><strong>Atenção:</strong> se o corte também desencadeia outra política que afeta aprovação, a razão pode deixar de identificar o efeito isolado da intervenção. Se a probabilidade de tratamento quase não muda, a identificação é fraca. Uma estimativa local não é uma previsão para toda a população.</p>
+<h3 id="pareamento-e-confundimento-nao-observado">Pareamento e confundimento não observado</h3>
+<p>O pareamento tenta equilibrar características <strong>medidas antes da intervenção</strong>. Com suporte comum e hipótese de ausência de confundimento não observado condicionada às covariáveis, pode aproximar um contrafactual. O escore de propensão é uma ferramenta para organizar a comparação; não é um certificado de causalidade.</p>
+<p><strong>Exemplo:</strong> dois municípios possuem renda, tamanho e indicador educacional semelhantes, mas apenas um tem diretor escolar excepcionalmente eficaz. Se a capacidade desse diretor influencia adesão e aprendizagem, e não foi medida, o pareamento não remove esse confundimento. Desse modo, <strong>equilíbrio estatístico das variáveis observadas é necessário à credibilidade do pareamento, mas não prova ignorabilidade condicional</strong>.</p>
+<p><strong>Três verificações complementares:</strong> (1) qualidade dos dados e temporalidade das covariáveis, evitando ajuste por variáveis afetadas pela política; (2) suporte comum e equilíbrio após parear; (3) análise de sensibilidade a confundimento não observado e coerência com conhecimento substantivo. Combinar pareamento com DiD pode lidar com certas diferenças de nível observadas e tendências, mas as hipóteses causais de ambos permanecem necessárias.</p>
+<h2 id="comparacao-dos-desenhos">Comparação dos desenhos</h2>
+<table>
+<thead>
+<tr>
+<th align="left">Método</th>
+<th align="left">O que aproxima o contrafactual</th>
+<th align="left">Hipótese ou limitação crítica</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Ensaio aleatorizado</td>
+<td align="left">Sorteio de atribuição</td>
+<td align="left">Integridade da randomização, perdas, adesão, interferências</td>
+</tr>
+<tr>
+<td align="left">DiD</td>
+<td align="left">Mudança em grupo comparável</td>
+<td align="left">Tendências paralelas na ausência da política</td>
+</tr>
+<tr>
+<td align="left">RDD</td>
+<td align="left">Unidades vizinhas ao corte</td>
+<td align="left">Continuidade dos potenciais resultados e ausência de manipulação precisa</td>
+</tr>
+<tr>
+<td align="left">Pareamento</td>
+<td align="left">Semelhança em características medidas antes</td>
+<td align="left">Confundidores relevantes observados e suporte comum</td>
+</tr>
+<tr>
+<td align="left">Antes/depois simples</td>
+<td align="left">A mesma unidade em momentos distintos</td>
+<td align="left">Sem controle dos choques, não identifica impacto por si só</td>
+</tr>
+</tbody></table>
+<p><strong>Validade interna</strong> diz respeito à credibilidade causal da estimativa no contexto estudado. <strong>Validade externa</strong> diz respeito à extensão a outras populações, lugares e períodos. Um RDD pode ter boa validade interna junto ao corte e baixa generalização para os demais grupos. Estatística precisa não corrige identificação inadequada.</p>
+<h2 id="custo-beneficio-custo-efetividade-e-oportunidade-5-3">Custo-benefício, custo-efetividade e oportunidade (5.3)</h2>
+<h3 id="analise-de-custo-beneficio-acb">Análise de custo-benefício (ACB)</h3>
+<p>Exemplo hipotético simplificado, com valores já trazidos a presente: benefícios R$ 15 milhões, custos R$ 12 milhões. VPL = <strong>R$ 3 milhões</strong> e razão benefício/custo = <strong>1,25</strong>. Há benefício líquido social positivo sob as estimativas usadas; isso não prova distribuição equitativa dos benefícios, financiamento viável, causalidade da estimativa de impactos ou ausência de efeitos não monetizados. Razões podem ser sensíveis à classificação de itens como benefícios ou reduções de custo; VPL costuma ser critério mais robusto de comparação entre projetos mutuamente exclusivos sob orçamento e escopo definidos.</p>
+<p><strong>Custo de oportunidade:</strong> valor da melhor alternativa sacrificada ao usar o recurso. É um conceito <strong>econômico</strong>, distinto do valor desembolsado no orçamento. Trabalho voluntário, terreno próprio e tempo dos usuários podem ter custo de oportunidade, ainda que não gerem despesa financeira. <strong>Transferências</strong> entre grupos podem alterar distribuição sem representar automaticamente custo líquido de recursos para a sociedade; é preciso definir perspectiva e evitar dupla contagem.</p>
+<h3 id="analise-de-custo-efetividade-ace">Análise de custo-efetividade (ACE)</h3>
+<p>Compara custos com <strong>resultados em unidades não monetárias</strong>, como abandono escolar evitado, anos de vida saudável ou casos prevenidos. Não exige atribuir preço em reais a cada resultado; exige <strong>mesma medida de efeito e denominador comparável</strong>.</p>
+<table>
+<thead>
+<tr>
+<th align="left">Alternativa hipotética</th>
+<th align="right">Custo</th>
+<th align="right">Evasões evitadas</th>
+<th align="right">Custo médio por evasão evitada</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">A</td>
+<td align="right">R$ 1.200.000</td>
+<td align="right">120</td>
+<td align="right">R$ 10.000</td>
+</tr>
+<tr>
+<td align="left">B</td>
+<td align="right">R$ 1.500.000</td>
+<td align="right">180</td>
+<td align="right">R$ 8.333,33</td>
+</tr>
+</tbody></table>
+<p>B tem <strong>menor custo médio por resultado</strong>, embora maior custo total. Comparando B com A, o <strong>custo-efetividade incremental (ICER)</strong> é <code>(1.500.000 - 1.200.000)/(180 - 120) = R$ 5.000 por evasão adicional evitada</code>. Esse valor incremental não é a média de B. A decisão depende do orçamento, do valor social da evasão evitada e das restrições. Se B custasse menos e evitasse mais evasões, <strong>dominaria</strong> A nessa comparação, desde que qualidade, horizonte e população fossem comparáveis.</p>
+<p><strong>ACB × ACE:</strong> na ACB os benefícios são monetizados; na ACE os efeitos permanecem em unidades substantivas. Uma ACE com custo por aluno atendido pode descrever apenas entrega: se o objetivo é reduzir evasão, o denominador relevante requer resultados ou efeitos estimados, não apenas volume de atendimento.</p>
+<h3 id="sensibilidade-heterogeneidade-e-equidade">Sensibilidade, heterogeneidade e equidade</h3>
+<p><strong>Análise de sensibilidade</strong> modifica pressupostos relevantes, por exemplo taxa de desconto, custo unitário, adesão, vida útil ou tamanho do efeito, para verificar se a conclusão muda. <strong>Cenário</strong> reúne um conjunto plausível de hipóteses; <strong>análise probabilística</strong>, quando apropriada, representa distribuições de incerteza. Resultado estável em vários cenários é mais robusto, mas não transforma dados ruins em bons.</p>
+<p><strong>Heterogeneidade de efeito</strong> significa que o impacto pode diferir por renda, gênero, município, capacidade local ou vulnerabilidade. Uma média nacional positiva pode ocultar impacto nulo ou negativo em parte dos territórios. Subgrupos exigem cuidado com amostras pequenas, comparações múltiplas e testes definidos após observar resultados. <strong>Equidade</strong> considera quem paga e quem recebe benefícios; menor custo médio não define sozinho a decisão pública.</p>
+<h2 id="caso-integrado-dois-municipios-e-duas-perguntas">Caso integrado: dois municípios e duas perguntas</h2>
+<p>Um município informa que o reforço escolar elevou a frequência de 60% a 75%. Outro município, sem o programa, passou de 62% a 72%. O ganho bruto dos tratados é de 15 pontos; uma DiD simples resulta em <strong>15 - 10 = 5 pontos</strong>, <em>sob a hipótese de tendências paralelas</em>. Esse é um candidato a impacto, não uma prova definitiva.</p>
+<p>Se o programa custou R$ 200 mil e evitou <strong>20 evasões adicionais atribuíveis</strong> à intervenção, o custo médio por evasão adicional evitada foi R$ 10 mil. A validade dessa razão depende da credibilidade dos 20 efeitos atribuídos, da definição de custos e da ausência de dupla contagem. Trocar 20 evasões evitadas por 100 matrículas atendidas mudaria o objeto do indicador, não apenas o número.</p>
+<p>Uma recomendação de expansão precisa ponderar se o grupo de comparação era adequado, se haveria capacidade para manter a intervenção, como o custo varia ao escalar e se regiões de maior vulnerabilidade apresentam outros efeitos.</p>
+<h2 id="como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</h2>
+<p>A banca pode apresentar números antes/depois e perguntar por efeito causal, deslocar <strong>tendências paralelas</strong> para a regressão descontínua, afirmar que pareamento elimina confundimento não observado ou extrapolar um efeito local do corte a toda a população. Em análise econômica, pode trocar custo médio por incremental, ACB por ACE ou confundir receita/desembolso com custo econômico.</p>
+<p>A indicação de cobrança é <strong>hipótese pedagógica baseada nas fronteiras do programa</strong>, não contagem estatística de incidência em provas reais.</p>
+<h2 id="relacoes-com-outros-temas">Relações com outros temas</h2>
+<ul>
+<li><a class="wikilink" href="regulacao--01-teoria-da-mudanca.html">Teoria da mudança</a>: explicação do mecanismo esperado; não substitui identificação causal.</li>
+<li><a class="wikilink" href="regulacao--03-monitoramento-e-avaliacao-de-politicas-publicas.html">Monitoramento e avaliação</a>: produto, resultado, impacto e atribuição.</li>
+<li><span class="wikilink-texto">Custos públicos</span>: identificação de custos e objetos, sem equivalência automática a custo-benefício social.</li>
+<li><a class="wikilink" href="metodologia-pesquisa--04-metodos-qualitativos-e-mistos-na-avaliacao.html">Métodos qualitativos e mistos</a>: seleção de casos, mecanismos da intervenção, triangulação e limites de inferência.</li>
+</ul>
+<h2 id="tensoes-e-pegadinhas">Tensões e pegadinhas</h2>
+<p><strong>Efeito observado ≠ efeito causado.</strong> <strong>Grupo semelhante ≠ contrafactual válido sem hipóteses.</strong> <strong>Tendências paralelas ≠ níveis iguais.</strong> <strong>Regressão descontínua ≠ regressão linear comum.</strong> <strong>Pareamento observável ≠ controle do não observado.</strong> <strong>Efeito local ≠ efeito nacional.</strong> <strong>Custo médio ≠ custo incremental.</strong> <strong>Custo contábil ≠ custo de oportunidade social.</strong> <strong>Eficiência média ≠ equidade territorial.</strong></p>
+<h2 id="heuristicas">Heurísticas</h2>
+<p>Identifique primeiro a <strong>pergunta</strong> (impacto, entrega, custo, distribuição), depois o <strong>desenho</strong> (sorteio, mudança temporal comparada, limiar, semelhança observada) e, em seguida, a <strong>hipótese que permitiria identificação</strong>. Para números de DiD, calcule duas mudanças e subtraia. Para RDD, procure o corte e a vizinhança. Para pareamento, procure confundidores observados e sobreposição. Em ACE, confira unidade de efeito e diferença entre custo médio e incremental.</p>
+<h2 id="fontes-e-limites">Fontes e limites</h2>
+<ul>
+<li><a href="https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/90B861E07F72AFB1ECB1B3AE8974443779FFF17388907D1F7F5FDB621761295F.html" rel="noopener noreferrer" target="_blank">Edital CGU 2026, Cargo 1, item 15.2.4</a>: delimitação dos subitens 5.1 a 5.3.</li>
+<li><a href="https://documents1.worldbank.org/curated/en/823791468325239704/pdf/Impact-evaluation-in-practice.pdf" rel="noopener noreferrer" target="_blank">World Bank, <em>Impact Evaluation in Practice</em></a>: desenhos de impacto e pressupostos (verificar edição e capítulos aplicáveis antes de citações literais).</li>
+<li><a href="https://www.gov.br/casacivil/pt-br/assuntos/governanca/avaliacao-de-politicas" rel="noopener noreferrer" target="_blank">Casa Civil, Avaliação de Políticas Públicas</a>: referências oficiais aos guias de análise ex ante e ex post.</li>
+<li><a href="https://www.gov.br/gestao/pt-br/acesso-a-informacao/estrategia-e-governanca/planejamento_estrategico_arquivos/livros_guias_publicacoes/avaliacao-de-politicas-publicas-guia-pratico-de-analise-ex-ante-volume-1-ipea-2018.pdf/%40%40download/file" rel="noopener noreferrer" target="_blank">Guia Prático de Análise Ex Ante, Ipea/Casa Civil (2018)</a>: análise de alternativas e custos-benefícios.</li>
+</ul>
+<p><strong>Confiabilidade:</strong> conceitos e cálculos hipotéticos conferidos aritmeticamente; recomenda-se cotejo metodológico mais fino dos detalhes de identificação, aplicações nacionais e escolhas de taxa de desconto. Não atribuir números ilustrativos a políticas reais.</p>
+<div class="navpe"><a href="metodologia-pesquisa--25-transformacao-de-dados-limpeza-agregacao-e-qualidade.html">← Transformação de dados: limpeza, tratamento de nulos, agregação e dimensões de qualidade</a><a href="metodologia-pesquisa--06-conclusoes-e-recomendacoes-de-avaliacoes.html">Conclusões e recomendações de avaliações de políticas públicas</a></div></main>
+</body></html>

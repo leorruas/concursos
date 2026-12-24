@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>IA generativa no trabalho do setor público: supervisão, verificação e proteção de dados e de sigilo · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#gestao-publica">Gestão pública</a></nav><h1>IA generativa no trabalho do setor público: supervisão, verificação e proteção de dados e de sigilo</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#problema-de-partida">Problema de partida</a></li><li><a href="#1-o-que-a-ia-generativa-faz-e-por-que-erra">1. O que a IA generativa faz, e por que erra</a></li><li><a href="#2-onde-a-ia-generativa-ajuda-no-trabalho-publico">2. Onde a IA generativa ajuda no trabalho público</a></li><li><a href="#3-supervisao-humana-a-responsabilidade-nao-e-transferida">3. Supervisão humana: a responsabilidade não é transferida</a></li><li><a href="#4-verificacao-de-resultados">4. Verificação de resultados</a></li><li><a href="#5-protecao-de-dados-pessoais-ao-usar-ia-generativa">5. Proteção de dados pessoais ao usar IA generativa</a></li><li><a href="#6-protecao-de-informacoes-sigilosas-e-de-segredos">6. Proteção de informações sigilosas e de segredos</a></li><li><a href="#7-governanca-do-uso-de-ia-na-organizacao">7. Governança do uso de IA na organização</a></li><li><a href="#caso-progressivo-a-nota-tecnica">Caso progressivo: a nota técnica</a></li><li><a href="#como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</a></li><li><a href="#tensoes-e-pegadinhas">Tensões e pegadinhas</a></li><li><a href="#relacoes-com-outros-temas">Relações com outros temas</a></li><li><a href="#heuristicas">Heurísticas</a></li><li><a href="#fontes">Fontes</a></li></ul></nav><h2 id="problema-de-partida">Problema de partida</h2>
+<p>Uma servidora de uma agência reguladora precisa, até o fim do dia, de uma nota técnica sobre um processo de fiscalização. Para ganhar tempo, ela cola em um assistente de inteligência artificial gratuito, disponível na internet, o relatório do processo, com nomes de titulares, descrições de problemas de saúde, trechos de um documento classificado como reservado e informações comerciais que a empresa fiscalizada pediu que fossem mantidas em segredo. Pede um resumo e uma minuta com &quot;a jurisprudência aplicável&quot;. Recebe, em segundos, um texto bem escrito que cita três decisões judiciais. Duas delas não existem.</p>
+<p>Em um só gesto, aconteceram quatro problemas: <strong>dados pessoais</strong>, inclusive sensíveis, foram enviados a um terceiro sem base nem contrato; <strong>informação sigilosa</strong> saiu do controle do órgão; <strong>segredo comercial</strong> de um regulado foi exposto; e um texto com <strong>erros fabricados</strong> quase virou documento oficial. A ferramenta não é o problema; o <strong>uso sem regras, sem verificação e sem supervisão</strong> é. Este artigo trata das aplicações, dos limites e dos deveres de quem usa inteligência artificial (IA) generativa no trabalho público.</p>
+<p><strong>O que o edital da Agência Nacional de Proteção de Dados (ANPD) cobra:</strong> em Gestão pública, o subitem 6.5 (uso de inteligência artificial no trabalho do setor público: aplicações de IA generativa, supervisão humana, verificação de resultados e proteção de dados pessoais e de informações sigilosas). A parte técnica (arquiteturas, modelos de linguagem, difusão, alucinações) está em <a class="wikilink" href="regulacao--21-ia-generativa-modelos-llms-difusao-usos-e-limites.html">Inteligência artificial generativa: arquiteturas, modelos de fundação, difusão, aplicações e alucinações</a>; vieses, explicabilidade e revisão humana em <a class="wikilink" href="regulacao--23-etica-em-ia-vieses-discriminacao-transparencia-e-revisao-humana.html">Ética em inteligência artificial</a>.</p>
+<h2 id="1-o-que-a-ia-generativa-faz-e-por-que-erra">1. O que a IA generativa faz, e por que erra</h2>
+<p><strong>Aprendizado de máquina</strong> é o ramo da IA em que sistemas <strong>reconhecem e reproduzem padrões</strong> a partir de exemplos (experiência prévia), em vez de seguirem regras escritas uma a uma. <strong>IA generativa</strong> é a que usa esses padrões para <strong>criar conteúdo novo</strong>: texto, imagem, áudio, vídeo, código. Gerar uma imagem a partir de uma descrição em texto, produzir um áudio ou redigir um parágrafo são usos de IA generativa. Os <strong>modelos de linguagem de grande escala</strong> (em inglês, <em>large language models</em>, LLM) produzem texto prevendo, a cada passo, a continuação mais provável.</p>
+<p>Daí decorrem três limites que todo usuário público precisa conhecer:</p>
+<ol>
+<li><strong>Plausível não é verdadeiro.</strong> O modelo gera o que <strong>parece</strong> correto. Pode inventar fatos, números, normas e decisões com aparência perfeita: são as chamadas <strong>alucinações</strong>. A IA generativa <strong>acelera a produção</strong> de conteúdo, mas <strong>não garante veracidade</strong>; exige verificação humana.</li>
+<li><strong>Encadear comandos não corrige o erro.</strong> Dividir a tarefa em uma sequência de pedidos (encadeamento de comandos, em inglês <em>prompt chaining</em>) pode melhorar a organização, mas <strong>não garante consistência factual</strong>: um erro na primeira etapa se <strong>propaga</strong> às seguintes.</li>
+<li><strong>Opacidade.</strong> Em muitos modelos, não é possível explicar por que a resposta saiu assim (problema de <strong>explicabilidade</strong> e <strong>interpretabilidade</strong>, típico dos modelos chamados de &quot;caixa-preta&quot;). E o modelo <strong>não neutraliza vieses</strong>: pode reproduzir os que estavam nos dados de treinamento, mesmo quando esses dados são diversos.</li>
+</ol>
+<h2 id="2-onde-a-ia-generativa-ajuda-no-trabalho-publico">2. Onde a IA generativa ajuda no trabalho público</h2>
+<table>
+<thead>
+<tr>
+<th>Uso</th>
+<th>Exemplo</th>
+<th>Cuidado principal</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Rascunho e revisão de textos</strong></td>
+<td>Primeira versão de ofício, nota, resposta padrão</td>
+<td>Conferir fatos, normas e tom; a assinatura é do servidor</td>
+</tr>
+<tr>
+<td><strong>Linguagem simples</strong></td>
+<td>Reescrever um aviso técnico para o cidadão</td>
+<td>Verificar se o sentido jurídico se manteve</td>
+</tr>
+<tr>
+<td><strong>Resumo e organização</strong></td>
+<td>Resumir manifestações de uma consulta pública</td>
+<td>Não inserir dados pessoais sem ferramenta autorizada; conferir se nada relevante foi omitido</td>
+</tr>
+<tr>
+<td><strong>Classificação e triagem</strong></td>
+<td>Agrupar reclamações por tema</td>
+<td>Medir erro por grupo; revisão humana de casos limítrofes</td>
+</tr>
+<tr>
+<td><strong>Apoio a análise</strong></td>
+<td>Sugerir hipóteses e consultas sobre uma base de dados</td>
+<td>Reproduzir os cálculos por meio confiável</td>
+</tr>
+<tr>
+<td><strong>Atendimento</strong></td>
+<td>Assistente que responde perguntas frequentes</td>
+<td>Respostas validadas; caminho para atendimento humano</td>
+</tr>
+<tr>
+<td><strong>Código e automação</strong></td>
+<td>Rotinas para limpar dados</td>
+<td>Revisar e testar antes de usar</td>
+</tr>
+</tbody></table>
+<p><strong>Contraexemplo:</strong> usar a IA para <strong>decidir</strong> sobre direitos de pessoas (conceder ou negar um pedido, aplicar sanção) sem revisão humana não é &quot;uso de apoio&quot;: é decisão automatizada, com regime próprio (ver seção 3).</p>
+<h2 id="3-supervisao-humana-a-responsabilidade-nao-e-transferida">3. Supervisão humana: a responsabilidade não é transferida</h2>
+<p><strong>Supervisão humana</strong> é a capacidade efetiva de uma pessoa <strong>entender, acompanhar, corrigir e, se necessário, recusar</strong> o resultado de um sistema de IA antes que ele produza efeitos. Três arranjos aparecem na literatura:</p>
+<table>
+<thead>
+<tr>
+<th>Arranjo</th>
+<th>Como funciona</th>
+<th>Quando é adequado</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Humano no circuito</strong> (<em>human-in-the-loop</em>)</td>
+<td>Cada resultado é revisto e aprovado por uma pessoa antes de valer</td>
+<td>Decisões que afetam direitos; documentos oficiais</td>
+</tr>
+<tr>
+<td><strong>Humano sobre o circuito</strong> (<em>human-on-the-loop</em>)</td>
+<td>O sistema age; uma pessoa monitora e pode intervir</td>
+<td>Triagem de grande volume com amostragem e alertas</td>
+</tr>
+<tr>
+<td><strong>Humano fora do circuito</strong></td>
+<td>O sistema age sozinho</td>
+<td>Só tarefas de baixo risco, sem efeito sobre pessoas</td>
+</tr>
+</tbody></table>
+<p><strong>Referência normativa estrangeira (UE).</strong> O Regulamento da IA da UE exige, para sistemas de <strong>alto risco</strong>, supervisão eficaz por <strong>pessoas singulares</strong> durante a utilização; quem supervisiona deve compreender capacidades e limitações do sistema, estar consciente do <strong>&quot;enviesamento da automatização&quot;</strong> (tendência a confiar automática ou excessivamente nos resultados), poder <strong>não usar, ignorar, anular ou reverter</strong> o resultado e <strong>interromper</strong> o sistema por um botão de «paragem» (Regulamento (UE) 2024/1689, art. 14, n.ºs 1 e 4, alíneas a, b, d e e). Para a identificação biométrica à distância, exige-se ainda verificação separada por <strong>pelo menos duas pessoas</strong> antes de qualquer decisão (n.º 5). Esses requisitos só se aplicam na UE a partir de 2/12/2027 ou 2/8/2028, conforme o tipo de sistema (art. 113, alínea c), e não obrigam a administração brasileira; servem como parâmetro de comparação.</p>
+<p><strong>Supervisão real exige condições:</strong> tempo para revisar, competência para entender o tema, informação sobre como o sistema funciona e <strong>autoridade para discordar</strong>. Um revisor que aprova 500 resultados por hora não supervisiona: carimba. Esse risco tem nome: <strong>viés de automação</strong>, a tendência de aceitar o que a máquina diz.</p>
+<p><strong>A responsabilidade continua do agente público.</strong> O servidor deve &quot;exercer com zelo e dedicação as atribuições do cargo&quot; (Lei nº 8.112/1990, art. 116, I); o texto que assina é dele, ainda que gerado com apoio de uma ferramenta. A IA é instrumento, não autora do ato administrativo.</p>
+<p><strong>Decisões automatizadas sobre pessoas.</strong> Quando uma decisão é tomada <strong>unicamente</strong> com base em tratamento automatizado de dados pessoais e afeta interesses do titular, ele pode pedir sua <strong>revisão</strong>, e o controlador deve informar, quando solicitado, os <strong>critérios e procedimentos</strong> usados (Lei Geral de Proteção de Dados Pessoais, LGPD, Lei nº 13.709/2018, art. 20, caput e § 1º). Se o controlador recusar com base em segredo comercial ou industrial, a ANPD pode fazer <strong>auditoria de aspectos discriminatórios</strong> (§ 2º).</p>
+<h2 id="4-verificacao-de-resultados">4. Verificação de resultados</h2>
+<p><strong>Verificar</strong> é conferir o resultado contra <strong>fonte independente e confiável</strong>, antes de usá-lo. Uma rotina mínima:</p>
+<ol>
+<li><strong>Fatos e citações:</strong> toda norma, decisão, número ou dado citado é conferido na <strong>fonte primária</strong> (o texto oficial da lei, o acórdão no sítio do tribunal, a base de dados de origem). Citação não encontrada é tratada como inexistente.</li>
+<li><strong>Cálculos:</strong> refeitos por meio confiável (planilha, sistema oficial).</li>
+<li><strong>Completude:</strong> o resumo omitiu algo relevante? Comparar com o original.</li>
+<li><strong>Vieses:</strong> o texto ou a classificação trata grupos de forma diferente sem justificativa?</li>
+<li><strong>Adequação jurídica e de tom:</strong> o conteúdo está de acordo com a competência do órgão e com a linguagem oficial?</li>
+<li><strong>Registro:</strong> documentar que houve uso de IA, para quê e como foi verificado, quando o resultado integra processo ou decisão.</li>
+</ol>
+<p>A intensidade da verificação é <strong>proporcional ao risco</strong> do uso: um rascunho de mensagem interna pede menos que uma minuta de decisão sancionadora.</p>
+<h2 id="5-protecao-de-dados-pessoais-ao-usar-ia-generativa">5. Proteção de dados pessoais ao usar IA generativa</h2>
+<p>Inserir dados pessoais em uma ferramenta de IA <strong>é tratamento de dados pessoais</strong>: a LGPD define tratamento como toda operação com dados, como &quot;coleta, produção, recepção, classificação, utilização, acesso, reprodução, transmissão, distribuição, processamento, arquivamento, armazenamento, eliminação, avaliação ou controle da informação, modificação, comunicação, transferência, difusão ou extração&quot; (art. 5º, X). Logo, todas as regras se aplicam:</p>
+<table>
+<thead>
+<tr>
+<th>Regra</th>
+<th>Dispositivo</th>
+<th>Pergunta antes de usar a ferramenta</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Hipótese legal</strong></td>
+<td>LGPD, arts. 7º e 11; no Poder Público, arts. 7º, III, e 23</td>
+<td>O tratamento cabe na finalidade pública e na competência do órgão?</td>
+</tr>
+<tr>
+<td><strong>Finalidade e necessidade</strong></td>
+<td>Art. 6º, I e III</td>
+<td>Preciso mesmo dos dados pessoais para esta tarefa? Posso <strong>anonimizar ou retirar</strong> nomes e identificadores antes?</td>
+</tr>
+<tr>
+<td><strong>Dados sensíveis e de crianças</strong></td>
+<td>Arts. 11 e 14</td>
+<td>Há dados de saúde, biometria, crianças? Exigem cuidado redobrado</td>
+</tr>
+<tr>
+<td><strong>Segurança</strong></td>
+<td>Art. 46</td>
+<td>A ferramenta tem controles adequados? Os dados ficam registrados ou são usados para treinar o modelo?</td>
+</tr>
+<tr>
+<td><strong>Operador e instruções</strong></td>
+<td>Art. 5º, VII, e art. 39</td>
+<td>O fornecedor trata os dados <strong>em nome do órgão</strong>, segundo suas instruções, por contrato?</td>
+</tr>
+<tr>
+<td><strong>Transferência a entidades privadas</strong></td>
+<td>Art. 26, § 1º</td>
+<td>Há exceção que permita? Por exemplo, previsão legal ou respaldo em contrato (inciso IV)</td>
+</tr>
+<tr>
+<td><strong>Transferência internacional</strong></td>
+<td>Art. 33</td>
+<td>Os servidores do fornecedor estão em outro país? Há uma das hipóteses do art. 33?</td>
+</tr>
+<tr>
+<td><strong>Relatório de impacto</strong></td>
+<td>Art. 38</td>
+<td>O uso é de alto risco a ponto de justificar avaliação de impacto?</td>
+</tr>
+</tbody></table>
+<p><strong>Ferramenta gratuita aberta ao público × ferramenta contratada.</strong> Serviços gratuitos de uso geral costumam ter termos que permitem guardar e reutilizar o conteúdo enviado, e não há contrato que torne o fornecedor <strong>operador</strong> sujeito às instruções do órgão. Por isso, <strong>não são adequados ao uso institucional com dados pessoais ou sigilosos</strong>, ainda que sejam rápidos e convenientes. Um fornecedor que usa os dados recebidos para <strong>finalidades próprias</strong> (como treinar seus modelos) deixa de agir só &quot;em nome do controlador&quot;, o que agrava o problema.</p>
+<h2 id="6-protecao-de-informacoes-sigilosas-e-de-segredos">6. Proteção de informações sigilosas e de segredos</h2>
+<p>Além dos dados pessoais, o servidor lida com informações que a lei manda proteger por outras razões.</p>
+<table>
+<thead>
+<tr>
+<th>Tipo de informação</th>
+<th>Regra</th>
+<th>Dispositivo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Informação sigilosa</strong> (classificada)</td>
+<td>&quot;Aquela submetida temporariamente à restrição de acesso público em razão de sua imprescindibilidade para a segurança da sociedade e do Estado&quot;</td>
+<td>Lei de Acesso à Informação (LAI, Lei nº 12.527/2011), art. 4º, III</td>
+</tr>
+<tr>
+<td></td>
+<td>É dever do Estado controlar seu acesso e divulgação; o acesso fica restrito a quem tem <strong>necessidade de conhecer</strong> e está <strong>credenciado</strong>; quem tem acesso fica <strong>obrigado a resguardar o sigilo</strong></td>
+<td>LAI, art. 25, caput, §§ 1º e 2º</td>
+</tr>
+<tr>
+<td></td>
+<td>Pessoa física ou entidade privada que, por vínculo com o poder público, trata informações sigilosas deve garantir que seus empregados e prepostos observem as medidas de segurança</td>
+<td>LAI, art. 26, parágrafo único</td>
+</tr>
+<tr>
+<td><strong>Informação pessoal</strong> relativa à intimidade, vida privada, honra e imagem</td>
+<td>Acesso restrito, independentemente de classificação, por até <strong>100 anos</strong>, a agentes autorizados e à própria pessoa</td>
+<td>LAI, art. 31, § 1º, I</td>
+</tr>
+<tr>
+<td><strong>Dever funcional</strong></td>
+<td>Guardar sigilo sobre assunto da repartição; a <strong>revelação de segredo</strong> apropriado em razão do cargo é hipótese de <strong>demissão</strong></td>
+<td>Lei nº 8.112/1990, arts. 116, VIII, e 132, IX</td>
+</tr>
+<tr>
+<td><strong>Conduta ilícita</strong></td>
+<td>Divulgar ou permitir a divulgação, ou acessar ou permitir acesso indevido, a informação sigilosa ou pessoal</td>
+<td>LAI, art. 32, IV</td>
+</tr>
+<tr>
+<td><strong>Informação privilegiada</strong></td>
+<td>Divulgar ou usar informação privilegiada, em proveito próprio ou de terceiro, configura <strong>conflito de interesses</strong></td>
+<td>Lei nº 12.813/2013, arts. 3º, II, e 5º, I</td>
+</tr>
+<tr>
+<td><strong>Segredos comercial e industrial</strong> dos regulados</td>
+<td>A ANPD deve <strong>zelar</strong> por sua observância</td>
+<td>LGPD, art. 55-J, II</td>
+</tr>
+</tbody></table>
+<p><strong>Aplicação ao caso.</strong> Colar o trecho do documento reservado em uma ferramenta externa, sem credenciamento e fora do controle do órgão, é <strong>permitir acesso indevido</strong> a informação sigilosa (LAI, art. 32, IV) e descumprir o dever de guardar sigilo (Lei nº 8.112/1990, art. 116, VIII). O segredo comercial da empresa fiscalizada, que a ANPD deve proteger, também foi exposto.</p>
+<h2 id="7-governanca-do-uso-de-ia-na-organizacao">7. Governança do uso de IA na organização</h2>
+<p>O uso seguro não depende só da prudência individual. A organização precisa de <strong>regras e controles</strong>, aplicando a gestão de riscos estudada na matéria de riscos:</p>
+<ul>
+<li><strong>política de uso</strong> que diga quais tarefas podem usar IA, com que ferramentas e com que nível de supervisão;</li>
+<li><strong>ferramentas autorizadas</strong>, contratadas com cláusulas de proteção de dados, segurança, localização e não reutilização dos dados;</li>
+<li><strong>classificação da informação</strong> que diga o que pode ser inserido em cada ferramenta (público, interno, pessoal, sigiloso);</li>
+<li><strong>capacitação</strong> sobre limites, verificação e proteção de dados;</li>
+<li><strong>avaliação de riscos</strong> dos usos de maior impacto, com registro e monitoramento;</li>
+<li><strong>transparência</strong> quando a IA for usada em serviços ou decisões que afetam o público.</li>
+</ul>
+<p>A heterogeneidade de usos de IA em uma mesma rede de órgãos dificulta avaliar a consistência e comparar resultados; daí a importância de padrões comuns. E os desafios técnicos, regulatórios e jurídicos da IA <strong>não estão superados</strong>: a cautela continua sendo parte da competência profissional.</p>
+<h2 id="caso-progressivo-a-nota-tecnica">Caso progressivo: a nota técnica</h2>
+<ol>
+<li><strong>Base.</strong> A servidora cola o relatório com dados pessoais e sigilosos em assistente gratuito. <em>Leitura:</em> tratamento de dados pessoais sem operador contratado; acesso indevido a informação sigilosa; exposição de segredo comercial.</li>
+<li><strong>Muda a ferramenta.</strong> O órgão contrata solução em que o fornecedor atua como operador, segundo instruções, sem reutilizar dados e com segurança definida. <em>Leitura:</em> LGPD, arts. 39 e 46; risco reduzido, não eliminado.</li>
+<li><strong>Muda o conteúdo.</strong> Antes de enviar, a servidora retira nomes, identificadores e o trecho reservado. <em>Leitura:</em> necessidade e minimização; o sigiloso não entra.</li>
+<li><strong>Muda a tarefa.</strong> O sistema passa a sugerir a sanção a aplicar, e o coordenador assina sem ler. <em>Leitura:</em> viés de automação; supervisão apenas formal.</li>
+<li><strong>Muda a verificação.</strong> A servidora confere as três decisões citadas no sítio dos tribunais e descobre que duas não existem; refaz a fundamentação com fontes primárias. <em>Leitura:</em> verificação de resultados; plausível não é verdadeiro.</li>
+<li><strong>Muda o público.</strong> O órgão lança assistente para responder titulares sobre seus direitos. <em>Leitura:</em> respostas validadas, caminho para atendimento humano, aviso de uso de IA, monitoramento de erros.</li>
+</ol>
+<h2 id="como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</h2>
+<ul>
+<li><strong>Encadear comandos não garante consistência.</strong> Tribunal de Contas do Distrito Federal (TCDF) 2026, Analista Administrativo de Controle Externo, área de Gestão, prova de conhecimentos específicos (P2), item 75: erros de uma etapa se propagam.</li>
+<li><strong>O que é IA generativa.</strong> Ministério do Planejamento e Orçamento (MPO) 2024, 958_MPO_ANALISTA_007_01, itens 46 (gerar imagens a partir de texto) e 47 (criar conteúdos novos, inclusive áudio); no mesmo caderno, item 48 (aprendizado de máquina reconhece e reproduz padrões a partir de experiência prévia).</li>
+<li><strong>Explicabilidade e discriminação.</strong> Tribunal de Contas da União (TCU) 2026, 142_TCUAUFC_001_01, itens 163 (modelos caixa-preta dificultam explicar previsões e decisões) e 164 (discriminação algorítmica).</li>
+<li><strong>Vieses não são neutralizados.</strong> Ministério da Ciência, Tecnologia e Inovação, Instituto Nacional do Semiárido (MCTI/INSA) 2025, 036_MCTIINSA_014_01, item 103: dados diversos não garantem equidade.</li>
+<li><strong>Desafios não superados.</strong> Tribunal Regional do Trabalho da 10ª Região (TRT-10) 2024, 050_TRT10_014_01, item 64: o item dava por superados os desafios técnicos, regulatórios e jurídicos da IA no Brasil.</li>
+<li><strong>Heterogeneidade de usos.</strong> Tribunal Regional Federal da 6ª Região (TRF-6) 2024, 034_TRF6_022_01, item 64: o uso crescente e heterogêneo de IA nos tribunais dificulta avaliar consistência e comparabilidade.</li>
+<li><strong>Ferramentas gratuitas e uso corporativo.</strong> Agência Nacional de Telecomunicações (ANATEL) 2025 (curso de formação), 074_ANATEL_001_01, item 75: ferramentas gratuitas da internet trazem riscos à segurança e à privacidade dos dados no uso institucional.</li>
+</ul>
+<p><strong>Mecanismos de erro recorrentes:</strong> atribuir à IA generativa garantia de verdade; supor que mais etapas ou mais dados eliminam erros e vieses; tratar a supervisão humana como formalidade; esquecer que inserir dados na ferramenta é tratamento sujeito à LGPD; ignorar o sigilo funcional e da LAI; dar por resolvidos os desafios regulatórios da IA.</p>
+<h2 id="tensoes-e-pegadinhas">Tensões e pegadinhas</h2>
+<ul>
+<li>&quot;Anonimizar os dados resolve tudo&quot;: <strong>quase</strong>; dados anonimizados não são considerados dados pessoais, salvo se a anonimização puder ser revertida com esforços razoáveis (LGPD, art. 12); a anonimização precisa ser efetiva, e informação sigilosa não pessoal continua protegida.</li>
+<li>&quot;Se a ferramenta é contratada, não há mais risco&quot;: <strong>errado</strong>; reduz o risco de vazamento, mas não elimina erros, vieses nem a necessidade de verificação.</li>
+<li>&quot;IA generativa é proibida no setor público&quot;: <strong>errado</strong>; o uso é legítimo com regras, supervisão e proteção de dados e sigilo.</li>
+<li>&quot;O fornecedor da IA responde pelo erro do documento&quot;: <strong>errado</strong> perante a administração e o cidadão; o agente que assina responde pelo ato.</li>
+</ul>
+<h2 id="relacoes-com-outros-temas">Relações com outros temas</h2>
+<ul>
+<li><a class="wikilink" href="regulacao--05-ia-responsavel-e-validacao-de-decisoes-publicas.html">IA responsável e validação de decisões públicas</a>: validação de decisões apoiadas por IA.</li>
+<li><a class="wikilink" href="gestao-de-riscos--06-riscos-a-direitos-fundamentais-ripd-e-grupos-vulneraveis.html">Riscos a direitos e liberdades</a>: discriminação algorítmica e relatório de impacto.</li>
+<li><a class="wikilink" href="regulacao--14-dados-e-ia-na-atuacao-regulatoria-e-fiscalizatoria.html">Dados, tecnologias digitais e IA na atuação regulatória e fiscalizatória</a>: IA no trabalho do regulador.</li>
+<li><a class="wikilink" href="gestao-publica--09-governanca-de-dados-e-interoperabilidade.html">Dados como ativo</a>: qualidade e governança dos dados que alimentam a IA.</li>
+</ul>
+<h2 id="heuristicas">Heurísticas</h2>
+<ul>
+<li><strong>Plausível ≠ verdadeiro: conferir na fonte primária.</strong></li>
+<li><strong>Inserir dado na IA = tratar dado: LGPD inteira.</strong></li>
+<li><strong>Sigiloso não entra em ferramenta não autorizada.</strong></li>
+<li><strong>Supervisão é poder e condição de dizer não, não assinatura.</strong></li>
+<li><strong>Quanto maior o efeito sobre pessoas, mais humano no circuito.</strong></li>
+</ul>
+<h2 id="fontes">Fontes</h2>
+<ul>
+<li><a href="https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm" rel="noopener noreferrer" target="_blank">Lei nº 13.709/2018 (LGPD)</a>: arts. 5º, II, VII e X; 6º, I e III; 7º, III; 11; 12; 14; 20; 23; 26, § 1º; 33; 38; 39; 46; 55-J, II.</li>
+<li><a href="https://planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm" rel="noopener noreferrer" target="_blank">Lei nº 12.527/2011 (LAI)</a>: arts. 4º, III; 25; 26, parágrafo único; 31, § 1º, I; 32, IV.</li>
+<li><a href="https://planalto.gov.br/ccivil_03/leis/l8112compilado.htm" rel="noopener noreferrer" target="_blank">Lei nº 8.112/1990</a>: arts. 116, I e VIII; 132, IX.</li>
+<li><a href="https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2013/Lei/L12813.htm" rel="noopener noreferrer" target="_blank">Lei nº 12.813/2013</a>: arts. 3º, II, e 5º, I.</li>
+<li>Tipologia de supervisão humana, viés de automação e boas práticas de verificação: doutrina, sem citação literal.</li>
+</ul>
+<div class="navpe"><a href="gestao-publica--09-governanca-de-dados-e-interoperabilidade.html">← Dados como ativo: qualidade, governança de dados, interoperabilidade e uso de evidências</a><a href="gestao-publica--32-lei-14133-pontos-complementares-para-a-anpd.html">Lei nº 14.133/2021: pontos complementares cobrados pela Cebraspe (trilha ANPD)</a></div></main>
+</body></html>

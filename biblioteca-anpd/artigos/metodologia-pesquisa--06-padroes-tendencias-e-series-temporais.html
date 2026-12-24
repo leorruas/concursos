@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Identificação de padrões e tendências: séries temporais, mineração de dados e anomalias · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#metodologia-pesquisa">Metodologia de pesquisa e produção de conhecimento</a></nav><h1>Identificação de padrões e tendências: séries temporais, mineração de dados e anomalias</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#problema-de-partida">Problema de partida</a></li><li><a href="#1-quatro-perguntas-analiticas">1. Quatro perguntas analíticas</a></li><li><a href="#2-analise-exploratoria-de-dados">2. Análise exploratória de dados</a></li><li><a href="#3-series-temporais">3. Séries temporais</a></li><li><a href="#4-mineracao-de-dados-padroes-em-grandes-bases">4. Mineração de dados: padrões em grandes bases</a></li><li><a href="#5-limitacoes">5. Limitações</a></li><li><a href="#como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</a></li><li><a href="#tensoes-e-pegadinhas">Tensões e pegadinhas</a></li><li><a href="#relacoes-com-outros-temas">Relações com outros temas</a></li><li><a href="#heuristicas">Heurísticas</a></li><li><a href="#fontes">Fontes</a></li></ul></nav><h2 id="problema-de-partida">Problema de partida</h2>
+<p>O painel de reclamações de titulares da Agência Nacional de Proteção de Dados (ANPD) mostra que, em novembro, as reclamações contra varejo on-line saltaram 40% em relação a outubro. A imprensa pergunta se &quot;as empresas pioraram&quot;. Antes de responder, a área de inteligência precisa separar quatro coisas: <strong>é tendência (movimento de longo prazo), é sazonalidade (repete todo novembro), é um choque isolado (um incidente grande) ou é ruído?</strong> Identificar padrões e tendências é exatamente essa separação, feita com método.</p>
+<p><strong>O que o edital da ANPD cobra:</strong> em Metodologia de pesquisa, o subitem 4.3 (identificação de padrões e tendências). A visualização desses padrões está em <a class="wikilink" href="metodologia-pesquisa--27-histograma-barras-e-linhas-distincao-dos-eixos-e-aplicacoes.html">Histograma, barras e linhas</a>; o aprendizado de máquina supervisionado e não supervisionado, em <span class="wikilink-texto">Aprendizagem supervisionada e não supervisionada</span>.</p>
+<h2 id="1-quatro-perguntas-analiticas">1. Quatro perguntas analíticas</h2>
+<p>A literatura de análise de dados organiza as perguntas em quatro níveis. A banca troca as definições:</p>
+<table>
+<thead>
+<tr>
+<th>Tipo de análise</th>
+<th>Pergunta</th>
+<th>Exemplo na ANPD</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Descritiva</strong></td>
+<td>O que aconteceu?</td>
+<td>Número de reclamações por mês e setor</td>
+</tr>
+<tr>
+<td><strong>Diagnóstica</strong></td>
+<td>Por que aconteceu?</td>
+<td>O salto de novembro coincide com promoções sazonais e com um incidente em uma grande empresa</td>
+</tr>
+<tr>
+<td><strong>Preditiva</strong></td>
+<td>O que provavelmente vai acontecer?</td>
+<td>Projeção de reclamações para o próximo trimestre</td>
+</tr>
+<tr>
+<td><strong>Prescritiva</strong></td>
+<td>O que devemos fazer?</td>
+<td>Qual alocação de fiscais minimiza o dano esperado</td>
+</tr>
+</tbody></table>
+<p><strong>Fronteira cobrada:</strong> prever é <strong>preditiva</strong>; recomendar a ação é <strong>prescritiva</strong>. Ferramentas de inteligência de negócios (<em>business intelligence</em>, BI) concentram-se tradicionalmente no que <strong>aconteceu</strong> (descritiva); a análise de negócios (<em>business analytics</em>) avança para previsão e recomendação.</p>
+<h2 id="2-analise-exploratoria-de-dados">2. Análise exploratória de dados</h2>
+<p><strong>Análise exploratória de dados (AED)</strong> é o primeiro contato sistemático com os dados: resumos, gráficos, verificação de qualidade. Serve para <strong>identificar padrões, anomalias e problemas</strong> nas fontes (campos vazios, códigos inconsistentes, duplicidades) e para <strong>formular hipóteses</strong>, antes de qualquer modelo. No processo padrão de mineração de dados entre setores (<em>Cross-Industry Standard Process for Data Mining</em>, CRISP-DM), ela pertence à fase de <strong>entendimento dos dados</strong>, não à preparação nem à modelagem.</p>
+<p>Ferramentas úteis para padrões:</p>
+<ul>
+<li><strong>Distribuições e diagramas de caixa:</strong> valores típicos e atípicos (ver <a class="wikilink" href="metodologia-pesquisa--04-estatistica-descritiva-e-inferencia.html">Estatística descritiva e inferência</a>).</li>
+<li><strong>Gráfico de dispersão:</strong> relação entre duas variáveis.</li>
+<li><strong>Diagrama de Pareto:</strong> barras ordenadas da maior para a menor frequência com linha acumulada. Mostra que, em geral, <strong>poucas causas (&quot;vitais&quot;) respondem pela maior parte</strong> dos problemas, e muitas causas (&quot;triviais&quot;) pela menor parte. Uso: priorizar as categorias de reclamação que concentram a maior parte do volume.</li>
+<li><strong>Folha de verificação:</strong> registro padronizado de ocorrências, que facilita detectar variações e anomalias no processo.</li>
+</ul>
+<h2 id="3-series-temporais">3. Séries temporais</h2>
+<p><strong>Série temporal</strong> é uma sequência de observações da mesma variável ao longo do tempo, em intervalos regulares (reclamações mensais, incidentes semanais). Sua análise começa pela <strong>decomposição</strong> em componentes:</p>
+<table>
+<thead>
+<tr>
+<th>Componente</th>
+<th>O que é</th>
+<th>Exemplo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Tendência</strong></td>
+<td>Movimento de longo prazo (crescimento, queda)</td>
+<td>Aumento contínuo de reclamações com a popularização do canal</td>
+</tr>
+<tr>
+<td><strong>Sazonalidade</strong></td>
+<td>Padrão que se repete em período fixo e conhecido (ano, semana)</td>
+<td>Pico todo novembro, com promoções do varejo</td>
+</tr>
+<tr>
+<td><strong>Ciclo</strong></td>
+<td>Oscilações de duração irregular, mais longas que a sazonalidade</td>
+<td>Fases da economia que afetam o comércio eletrônico</td>
+</tr>
+<tr>
+<td><strong>Componente irregular (ruído)</strong></td>
+<td>Variação aleatória restante</td>
+<td>Flutuações sem causa identificável</td>
+</tr>
+</tbody></table>
+<p><strong>Ferramentas básicas:</strong></p>
+<ul>
+<li><strong>Média móvel:</strong> média de uma janela que &quot;desliza&quot; no tempo (por exemplo, 12 meses). Suaviza ruído e, com janela igual ao período sazonal, atenua fortemente a sazonalidade (picos e vales se compensam dentro da janela), revelando a tendência.</li>
+<li><strong>Comparação com o mesmo período do ano anterior:</strong> compara novembro com novembro, neutralizando a sazonalidade anual.</li>
+<li><strong>Dessazonalização:</strong> retirar o componente sazonal estimado para comparar meses consecutivos.</li>
+<li><strong>Quebra estrutural (ponto de mudança):</strong> mudança abrupta e persistente no nível ou na tendência (por exemplo, após a entrada em vigor de uma norma ou a mudança de um formulário).</li>
+</ul>
+<p><strong>Caso de partida resolvido em etapas:</strong></p>
+<ol>
+<li>Novembro de 2026 teve 40% a mais que outubro de 2026. Leitura ingênua: piora.</li>
+<li>Comparado com novembro de 2025, o aumento é de 8%. Grande parte do salto mês a mês era <strong>sazonal</strong>.</li>
+<li>A média móvel de 12 meses vem crescendo cerca de 6% ao ano: há <strong>tendência</strong> de alta, compatível com o aumento de uso do canal.</li>
+<li>Retirando as reclamações ligadas a um único incidente de grande porte em novembro, o crescimento anual cai para 5%: o resto do salto era <strong>choque isolado</strong>.</li>
+<li>Conclusão defensável: não há evidência de piora generalizada das práticas; há tendência de alta de reclamações e um evento pontual a investigar.</li>
+</ol>
+<p><strong>Cuidado com regressão entre séries com tendência.</strong> Duas séries que crescem no tempo (reclamações e vendas on-line, por exemplo) tendem a apresentar correlação alta mesmo sem relação causal: é a <strong>regressão espúria</strong>. Séries com tendência estocástica precisam de tratamento específico (diferenciação, por exemplo). Quando uma <strong>combinação linear</strong> de duas séries não estacionárias é <strong>estacionária</strong>, diz-se que elas são <strong>cointegradas</strong>: guardam relação de equilíbrio de longo prazo. <strong>Estacionária</strong> é a série cujas propriedades estatísticas (média, variância e a covariância entre observações separadas por um mesmo intervalo) não mudam com o tempo; uma série com tendência não é estacionária.</p>
+<p><strong>Previsão (projeção).</strong> Modelos de séries temporais projetam valores futuros a partir do padrão passado. Toda projeção supõe que <strong>o padrão continuará</strong>; mudanças de regra, de tecnologia ou de comportamento quebram essa suposição. Por isso projeção não é prospecção de futuros alternativos (ver <a class="wikilink" href="metodologia-pesquisa--07-cenarios-prospeccao-e-estudos-de-futuro.html">Cenários, prospecção e estudos de futuro</a>).</p>
+<h2 id="4-mineracao-de-dados-padroes-em-grandes-bases">4. Mineração de dados: padrões em grandes bases</h2>
+<p><strong>Mineração de dados</strong> (parte do processo de descoberta de conhecimento em bases de dados, em inglês <em>knowledge discovery in databases</em>, KDD) é a aplicação de algoritmos para <strong>descobrir padrões e informação útil</strong> em grandes volumes de dados. Tarefas principais:</p>
+<table>
+<thead>
+<tr>
+<th>Tarefa</th>
+<th>O que faz</th>
+<th>Tipo de aprendizado</th>
+<th>Exemplo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Classificação</strong></td>
+<td>Prever uma <strong>categoria</strong></td>
+<td>Supervisionado (há rótulos conhecidos)</td>
+<td>Prever se uma comunicação de incidente é de alto risco</td>
+</tr>
+<tr>
+<td><strong>Estimação (regressão)</strong></td>
+<td>Prever um <strong>valor numérico</strong>; análoga à classificação, mas com alvo numérico</td>
+<td>Supervisionado</td>
+<td>Prever o número de titulares afetados</td>
+</tr>
+<tr>
+<td><strong>Agrupamento (clusterização)</strong></td>
+<td>Formar grupos de modo que os objetos de um mesmo grupo sejam <strong>mais semelhantes entre si</strong> do que aos de outros grupos</td>
+<td>Não supervisionado (sem rótulos)</td>
+<td>Agrupar reclamações por padrões de texto para descobrir temas emergentes</td>
+</tr>
+<tr>
+<td><strong>Associação</strong></td>
+<td>Encontrar itens que ocorrem juntos</td>
+<td>Não supervisionado</td>
+<td>Tipos de dado que costumam vazar juntos</td>
+</tr>
+<tr>
+<td><strong>Detecção de anomalias</strong></td>
+<td>Identificar casos que destoam do padrão</td>
+<td>Ambos</td>
+<td>Empresa com volume de incidentes muito acima do esperado para seu porte</td>
+</tr>
+</tbody></table>
+<p><strong>Padrão encontrado não é explicação.</strong> O algoritmo encontra regularidades; dizer por que elas existem é trabalho diagnóstico, com as cautelas de <a class="wikilink" href="metodologia-pesquisa--05-regressao-linear-interpretacao-e-limites.html">correlação e causalidade</a>.</p>
+<h2 id="5-limitacoes">5. Limitações</h2>
+<ul>
+<li><strong>Dados administrativos refletem o processo que os gera:</strong> mais reclamações podem significar mais divulgação do canal, não mais violações (ver <a class="wikilink" href="metodologia-pesquisa--02-indicadores-denominadores-e-subnotificacao.html">Indicadores, denominadores e subnotificação</a>).</li>
+<li><strong>Mudanças de definição</strong> (novo formulário, nova categoria) criam quebras artificiais na série.</li>
+<li><strong>Padrões em dados pessoais</strong> exigem atenção à proteção de dados: mineração e perfilamento de titulares estão sujeitos aos princípios da Lei Geral de Proteção de Dados Pessoais (LGPD), como finalidade e necessidade.</li>
+</ul>
+<h2 id="como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</h2>
+<ul>
+<li><strong>Estimação × classificação.</strong> Agência Nacional de Transportes Terrestres (ANTT) 2023, 951_ANTT_001_01, item 22: estimação é análoga à classificação, com alvo numérico.</li>
+<li><strong>Pareto.</strong> Agência Nacional de Aviação Civil (ANAC) 2023, 945_ANAC_23_003_01, item 101: o item atribuía a maior parte das perdas aos problemas triviais; são os poucos vitais.</li>
+<li><strong>Cointegração.</strong> ANTT 2023, 951_ANTT_003_01, item 78: combinação linear estacionária de séries integradas.</li>
+</ul>
+<p><strong>Lacuna:</strong> o corpus tem poucos itens reais sobre decomposição de séries temporais (tendência, sazonalidade, média móvel). Os itens abaixo são <strong>autorais</strong>, para treino de aprendizagem.</p>
+<h2 id="tensoes-e-pegadinhas">Tensões e pegadinhas</h2>
+<ul>
+<li>&quot;BI prevê cenários futuros&quot;: tradicionalmente <strong>descreve</strong>; previsão é da análise preditiva.</li>
+<li>&quot;Pareto: a maioria dos problemas vem das muitas causas pequenas&quot;: <strong>errado</strong>.</li>
+<li>&quot;Projeção estatística dispensa cenários alternativos&quot;: <strong>errado</strong>; projeção supõe continuidade do padrão.</li>
+</ul>
+<h2 id="relacoes-com-outros-temas">Relações com outros temas</h2>
+<ul>
+<li><a class="wikilink" href="metodologia-pesquisa--05-regressao-linear-interpretacao-e-limites.html">Correlação e regressão</a>.</li>
+<li><a class="wikilink" href="metodologia-pesquisa--07-cenarios-prospeccao-e-estudos-de-futuro.html">Cenários e prospecção</a>.</li>
+<li><a class="wikilink" href="metodologia-pesquisa--25-transformacao-de-dados-limpeza-agregacao-e-qualidade.html">Transformação de dados, limpeza e qualidade</a>.</li>
+<li><a class="wikilink" href="regulacao--14-dados-e-ia-na-atuacao-regulatoria-e-fiscalizatoria.html">Dados e inteligência artificial na atuação regulatória</a>.</li>
+</ul>
+<h2 id="heuristicas">Heurísticas</h2>
+<ul>
+<li>Antes de dizer &quot;aumentou&quot;, compare com o <strong>mesmo período do ano anterior</strong>.</li>
+<li>&quot;Categoria&quot; → classificação; &quot;número&quot; → estimação; &quot;sem rótulo&quot; → agrupamento.</li>
+</ul>
+<h2 id="fontes">Fontes</h2>
+<ul>
+<li>Conteúdo de séries temporais, análise exploratória, mineração de dados e tipos de análise: doutrina consolidada de estatística e ciência de dados, apresentada sem citação literal; os números do caso são hipotéticos.</li>
+</ul>
+<div class="navpe"><a href="metodologia-pesquisa--05-regressao-linear-interpretacao-e-limites.html">← Correlação e regressão: coeficientes, ajuste, controle de variáveis e limites causais</a><a href="metodologia-pesquisa--02-implementacao-de-politicas-publicas.html">Implementação de políticas públicas</a></div></main>
+</body></html>

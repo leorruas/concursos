@@ -1,0 +1,17 @@
+# Fontes normativas — ANPD
+
+Acervo de consulta, obtido em 24/12/2026. Versões e recortes são identificados para não confundir texto original, consolidação, alteração e tese. Fontes normativas oficiais públicas; nenhuma questão, gabarito ou dado pessoal. Antes de usar na prova, rever vigência e alterações posteriores em fonte oficial. Os arquivos XHTML preservam os bytes originais, com extensão .txt apenas para consulta segura.
+
+| Arquivo | Escopo | Proveniência | Formato | SHA-256 |
+| --- | --- | --- | --- | --- |
+| [ue-2024-1689-ai-act-original-2024-07-12-pt.pdf](ue-2024-1689-ai-act-original-2024-07-12-pt.pdf) | Regulamento (UE) 2024/1689 — publicação original em português, não consolidada | [Origem oficial](https://publications.europa.eu/resource/celex/32024R1689) | 144 páginas | `66f1408413065e35ceb9949c5045070e223ffc85977a26b659ec2866c855b0fe` |
+| [ue-2024-1689-ai-act-consolidado-2026-07-27-pt.xhtml.txt](ue-2024-1689-ai-act-consolidado-2026-07-27-pt.xhtml.txt) | Versão consolidada em português de 27/07/2026, bytes XHTML originais guardados como texto para consulta | [Origem oficial](https://publications.europa.eu/resource/celex/02024R1689-20260727) | texto | `fdd8f697da164883b1e99b89800171899a5de1476ae6016995b6a54a6ed95e24` |
+| [ue-2026-1744-omnibus-ia-pt.xhtml.txt](ue-2026-1744-omnibus-ia-pt.xhtml.txt) | Regulamento modificativo (UE) 2026/1744, português, HTML oficial guardado como texto | [Origem oficial](https://publications.europa.eu/resource/celex/32026R1744) | texto | `e2ec259ae89ed419d8efd04b0e528909689991e6fa7ba80de58d303d33572942` |
+| [ue-ai-act-consolidado-2026-07-27-recortes-pt.txt](ue-ai-act-consolidado-2026-07-27-recortes-pt.txt) | Recortes selecionados do texto oficial: arts. 9–15, capítulo VII, anexos I e III, arts. 2, 4-A e 113 e art. 4 do regulamento modificativo; não é o texto integral | [Origem oficial](https://publications.europa.eu/resource/celex/02024R1689-20260727) | texto | `1b0963dbfaba5e26435a7d639446a370317ebe0d1411a167e3307a00dbbd1731` |
+| [ue-2022-2065-dsa-original-2022-10-27-pt.pdf](ue-2022-2065-dsa-original-2022-10-27-pt.pdf) | Regulamento (UE) 2022/2065 — texto publicado no Jornal Oficial, português | [Origem oficial](https://publications.europa.eu/resource/celex/32022R2065) | 102 páginas | `e9cb8f5dc8212f10c7e8ba9e9b60aadabfd08e17f23a17956e687398a10d8403` |
+| [ue-2022-2065-dsa-recorte-arts-3-4-5-14-pt.pdf](ue-2022-2065-dsa-recorte-arts-3-4-5-14-pt.pdf) | Recorte sem alterações das páginas físicas 42–45 e 49 do PDF original; não é a íntegra | [Origem oficial](https://publications.europa.eu/resource/celex/32022R2065) | 5 páginas | `2889e39237b844d1e2705206b995accc1ba04ac8be44b035700939e19762bf73` |
+| [stf-tema-987-tese-revisada-2026-06-17.pdf](stf-tema-987-tese-revisada-2026-06-17.pdf) | Tese final revisada do Tema 987, 14 itens. Não corresponde à íntegra dos acórdãos ou votos de embargos | [Origem oficial](https://noticias-stf-wp-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/wpallimport/uploads/2026/06/17180658/MCI_tese.pdf) | 4 páginas | `dec1173939f66c9577b9216fd8ee43f8e2eb79bf842283a71d634239a5f4dcd8` |
+
+**RITCU, art. 239:** consultado no [PDF oficial indexado pelo TCU](https://portal.tcu.gov.br/data/files/5A/54/AE/28/EE157810ED256058E18818A8/RITCU.pdf), na página impressa 128, mas o download integral foi bloqueado. Não se arquivou a página de bloqueio como PDF.
+
+**Normas brasileiras:** 34 leis, decretos e resoluções da ANPD em texto extraído do HTML oficial, com origem, data e SHA-256, estão em [br/README.md](br/README.md).

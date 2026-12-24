@@ -1,0 +1,9 @@
+# Biblioteca estática da ANPD (prévia)
+
+Gerada por `scripts/build-biblioteca-anpd.mjs` a partir dos artigos do recorte `anpd-2026` e do acervo `assets/fontes-normativas/anpd`.
+Só HTML e CSS: não chama o Worker, não usa login, D1, catálogo de questões nem histórico. Questões, gabaritos,
+itens autorais, simulados e blocos de outros concursos ficam fora (ver `relatorio.json`).
+
+Para abrir: abrir `index.html` no navegador (file://) ou servir a pasta com qualquer servidor estático,
+por exemplo `python3 -m http.server -d biblioteca-anpd 8000`. Diagramas Mermaid usam o jsDelivr quando há rede;
+sem rede aparecem como texto.

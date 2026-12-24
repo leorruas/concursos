@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Ética em inteligência artificial: vieses, discriminação algorítmica, explicabilidade e supervisão humana · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"><link rel="stylesheet" href="../katex/katex.min.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#regulacao">Noções de regulação e agências reguladoras</a></nav><h1>Ética em inteligência artificial: vieses, discriminação algorítmica, explicabilidade e supervisão humana</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#1-situacao-concreta-e-problema-etico-institucional">1. Situação concreta e problema ético-institucional</a></li><li style="margin-left:1rem"><a href="#o-problema-da-falacia-da-neutralidade-matematica">O problema da falácia da neutralidade matemática</a></li><li><a href="#2-taxonomia-dos-vieses-algoritmicos-origens-e-manifestacoes">2. Taxonomia dos vieses algorítmicos: origens e manifestações</a></li><li style="margin-left:1rem"><a href="#2-1-vieses-originados-nos-dados-de-treinamento">2.1. Vieses originados nos dados de treinamento</a></li><li style="margin-left:1rem"><a href="#2-2-vieses-de-modelagem-e-ciclos-viciosos-de-retroalimentacao">2.2. Vieses de modelagem e ciclos viciosos de retroalimentação</a></li><li><a href="#3-discriminacao-algoritmica-direta-versus-indireta">3. Discriminação algorítmica direta versus indireta</a></li><li><a href="#4-o-dilema-da-caixa-preta-black-box-e-a-explicabilidade-xai">4. O dilema da Caixa-Preta (Black-Box) e a Explicabilidade (XAI)</a></li><li style="margin-left:1rem"><a href="#4-1-o-trade-off-entre-desempenho-e-interpretabilidade">4.1. O Trade-off entre Desempenho e Interpretabilidade</a></li><li style="margin-left:1rem"><a href="#4-2-explicabilidade-xai-explainable-artificial-intelligence">4.2. Explicabilidade (XAI - Explainable Artificial Intelligence)</a></li><li><a href="#5-supervisao-humana-modelos-de-integracao-e-falacias-de-controle">5. Supervisão humana: modelos de integração e falácias de controle</a></li><li style="margin-left:1rem"><a href="#o-vies-de-automacao-automation-bias">O Viés de Automação (Automation Bias)</a></li><li><a href="#6-marco-regulatorio-e-parametros-juridicos-brasileiros">6. Marco regulatório e parâmetros jurídicos brasileiros</a></li><li style="margin-left:1rem"><a href="#6-1-a-lei-geral-de-protecao-de-dados-lgpd-lei-n-13-709-2018">6.1. A Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018)</a></li><li style="margin-left:1rem"><a href="#6-2-estrategia-brasileira-de-inteligencia-artificial-ebia">6.2. Estratégia Brasileira de Inteligência Artificial (EBIA)</a></li><li style="margin-left:1rem"><a href="#6-3-marco-legal-da-ia-no-brasil-pl-n-2-338-2023-em-tramitacao-no-congresso">6.3. Marco Legal da IA no Brasil (PL nº 2.338/2023 - Em tramitação no Congresso)</a></li><li><a href="#7-casos-concretos-e-aplicacoes-progressivas">7. Casos concretos e aplicações progressivas</a></li><li style="margin-left:1rem"><a href="#caso-1-triagem-de-emendas-parlamentares-na-camara-dos-deputados">Caso 1: Triagem de emendas parlamentares na Câmara dos Deputados</a></li><li style="margin-left:1rem"><a href="#caso-2-reconhecimento-facial-nas-portarias-e-plenarios-do-congresso">Caso 2: Reconhecimento facial nas portarias e plenários do Congresso</a></li><li style="margin-left:1rem"><a href="#caso-3-descarte-de-curriculos-em-estagio-parlamentar-com-vies-por-faculdade">Caso 3: Descarte de currículos em estágio parlamentar com viés por faculdade</a></li><li style="margin-left:1rem"><a href="#caso-4-geracao-de-minutas-juridicas-com-citacoes-de-julgados-inexistentes">Caso 4: Geração de minutas jurídicas com citações de julgados inexistentes</a></li><li><a href="#9-referencias-conceituais-e-normativas">9. Referências conceituais e normativas</a></li></ul></nav><h2 id="1-situacao-concreta-e-problema-etico-institucional">1. Situação concreta e problema ético-institucional</h2>
+<p>No setor público contemporâneo, a adoção de sistemas de inteligência artificial (IA) migrou de meras ferramentas experimentais para a automação de processos decisórios de alto impacto sobre direitos fundamentais e políticas de Estado:</p>
+<ol>
+<li><strong>Triagem de benefícios sociais e previdenciários:</strong> algoritmos preditivos que classificam requerentes e elegibilidade com base em histórico socioeconômico.</li>
+<li><strong>Reconhecimento facial e segurança pública:</strong> vigilância algorítmica em grandes aglomerações e triagem de mandados de prisão.</li>
+<li><strong>Seleção de pessoal e contratações públicas:</strong> triagem automatizada de currículos e perfis funcionais.</li>
+<li><strong>Alocação de leitos de saúde e filas de atendimento:</strong> priorização automatizada por modelos probabilísticos de sobrevida ou gravidade.</li>
+<li><strong>Automação legislativa e processual:</strong> sumarização de emendas parlamentares, classificação de proposições e sugestões de minutas de pareceres na Câmara dos Deputados.</li>
+</ol>
+<h3 id="o-problema-da-falacia-da-neutralidade-matematica">O problema da falácia da neutralidade matemática</h3>
+<p>A cobrança recorrente em concursos (especialmente Cebraspe) parte do mito da &quot;imparcialidade tecnológica&quot;: a crença ingênua de que, por operarem com números, equações e códigos binários, algoritmos seriam imunes a preconceitos, distorções e injustiças humanas.</p>
+<p>Na realidade fática e jurídica, <strong>a inteligência artificial não é neutra</strong>:</p>
+<ul>
+<li>Ela reflete e amplifica os dados históricos com os quais foi alimentada (vieses de dados).</li>
+<li>Ela codifica as premissas e simplificações de seus desenvolvedores (vieses de desenho).</li>
+<li>Ela pode reproduzir exclusões sistêmicas históricas sob um manto pseudocientífico de legitimidade matemática.</li>
+</ul>
+<p>O desafio central da governança pública é garantir que a eficiência preditiva não atropele garantias constitucionais como a isonomia (CF/88, art. 5º, caput), o devido processo legal e contraditório (art. 5º, LIV e LV), a publicidade e motivação dos atos administrativos (art. 37, caput), e a autodeterminação informativa protegida pela LGPD (Lei nº 13.709/2018).</p>
+<hr>
+<h2 id="2-taxonomia-dos-vieses-algoritmicos-origens-e-manifestacoes">2. Taxonomia dos vieses algorítmicos: origens e manifestações</h2>
+<p>O <strong>viés algorítmico (<em>algorithmic bias</em>)</strong> ocorre quando um sistema computacional produz sistematicamente resultados distorcidos, preconceituosos ou injustos que colocam em desvantagem determinado grupo social ou demográfico.</p>
+<pre><code>                      FONTES DE VIÉS EM IA
+                               │
+       ┌───────────────────────┴───────────────────────┐
+       ▼                                               ▼
+VIESES DE DADOS (INTRÍNSECOS)             VIESES DE ALGORITMO E DESENHO
+- Viés Histórico                          - Viés de Agregação
+- Viés de Representatividade/Amostragem   - Viés de Confirmação/Loop de Feedback
+- Viés de Medição / Proxy Indireto        - Otimização Monodimensional de Métrica
+</code></pre>
+<h3 id="2-1-vieses-originados-nos-dados-de-treinamento">2.1. Vieses originados nos dados de treinamento</h3>
+<ol>
+<li><strong>Viés Histórico (<em>Historical Bias</em>):</strong><ul>
+<li><em>Conceito:</em> Ocorre quando os dados coletados refletem fielmente a realidade do passado, mas essa realidade histórica é intrinsecamente injusta, preconceituosa ou desigual.</li>
+<li><em>Exemplo clássico:</em> Um modelo de IA treinado para selecionar executivos ou analistas com base no histórico dos últimos 30 anos de promoções corporativas. Como historicamente homens brancos ocuparam desproporcionalmente cargos de chefia, o modelo aprende que o gênero masculino é uma &quot;variável preditiva positiva&quot; para liderança, desclassificando mulheres qualificadas mesmo que o campo &quot;gênero&quot; tenha sido formalmente removido (o modelo descobre palavras-gatilho correlacionadas, como esportes universitários masculinos ou colégios de origem).</li>
+</ul>
+</li>
+<li><strong>Viés de Representatividade ou Amostragem (<em>Sampling Bias / Representation Bias</em>):</strong><ul>
+<li><em>Conceito:</em> Acontece quando a base de dados utilizada para o treinamento não possui proporção equivalente ou qualidade suficiente em relação à população real sobre a qual o modelo operará.</li>
+<li><em>Exemplo de risco documentado na literatura:</em> O desempenho de sistemas de reconhecimento facial pode variar entre grupos demográficos e conforme a base de teste, o algoritmo, o limiar escolhido e a tarefa de identificação ou verificação. <strong>Não há uma proporção universal de falsos positivos entre grupos</strong>. Para citar multiplicadores numéricos em um caso concreto, é necessário indicar estudo, versão, população, tarefa e métrica; não transportar números de uma avaliação para qualquer implantação. Fonte metodológica: <a href="https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8280.pdf" rel="noopener noreferrer" target="_blank">NIST, Face Recognition Vendor Test: Demographic Effects</a>.</li>
+</ul>
+</li>
+<li><strong>Viés de Medição e Variáveis <em>Proxy</em> (<em>Measurement Bias &amp; Proxy Discrimination</em>):</strong><ul>
+<li><em>Conceito:</em> Ocorre quando a variável de interesse real (ex.: competência moral, propensão ao trabalho, honestidade) não pode ser medida diretamente e o desenvolvedor escolhe uma variável substituta (<em>proxy</em>). Se a variável substituta carregar viés estrutural, o modelo reproduzirá discriminação indireta.</li>
+<li><em>Exemplo no serviço público:</em> Um sistema de crédito ou concessão habitacional que utiliza o &quot;CEP de residência&quot; como substituto da capacidade de solvência. Como bairros periféricos concentram populações vulneráveis e minorias étnicas, o algoritmo nega direitos a indivíduos com renda suficiente apenas por residirem naquela região, incorrendo em discriminação racial e social indireta.</li>
+</ul>
+</li>
+</ol>
+<h3 id="2-2-vieses-de-modelagem-e-ciclos-viciosos-de-retroalimentacao">2.2. Vieses de modelagem e ciclos viciosos de retroalimentação</h3>
+<ol>
+<li><strong>Viés de Confirmação e Loops de Retroalimentação (<em>Feedback Loops</em>):</strong><ul>
+<li><em>Conceito:</em> Ocorre quando as predições do algoritmo alteram o mundo real de forma a gerar novos dados que confirmam e agravam a própria predição original.</li>
+<li><em>Cenário típico de prova (Policiamento Preditivo):</em> Um algoritmo prediz que determinado bairro periférico tem maior probabilidade de crime. O comando envia mais viaturas policiais para lá. Como há mais policiais abordando pedestres naquele bairro, mais pequenos delitos (como porte de entorpecentes) são registrados lá do que em bairros nobres onde não há blitz. Esses novos registros são alimentados no banco de dados da IA, que conclui: &quot;eu estava certa, ali tem mais crime, mandem ainda mais policiais&quot;. Trata-se de uma profecia autorrealizável matematicamente construída.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="3-discriminacao-algoritmica-direta-versus-indireta">3. Discriminação algorítmica direta versus indireta</h2>
+<p>No direito aplicado à tecnologia, a discriminação pode ocorrer por duas vias que são frequentemente exploradas pelo Cebraspe:</p>
+<table>
+<thead>
+<tr>
+<th align="left">Dimensão</th>
+<th align="left">Discriminação Direta (<em>Disparate Treatment</em>)</th>
+<th align="left">Discriminação Indireta (<em>Disparate Impact</em>)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Mecanismo</strong></td>
+<td align="left">O algoritmo utiliza explicitamente atributos sensíveis/protegidos (ex.: raça, gênero, orientação sexual, religião) como regra de decisão ou peso ponderado.</td>
+<td align="left">O algoritmo <strong>não utiliza</strong> nenhum atributo sensível diretamente. Ele baseia-se em dados aparentemente neutros (CEP, histórico de consumo, escola de ensino médio, vocabulário).</td>
+</tr>
+<tr>
+<td align="left"><strong>Intencionalidade</strong></td>
+<td align="left">Geralmente deliberada ou derivada de código explícito proibido.</td>
+<td align="left">Aparentemente neutra e desprovida de dolo inicial, mas com resultado prático discriminatório.</td>
+</tr>
+<tr>
+<td align="left"><strong>Resultado</strong></td>
+<td align="left">Tratamento desigual formal imediato.</td>
+<td align="left">Impacto adverso desproporcional sobre determinado grupo protegido.</td>
+</tr>
+<tr>
+<td align="left"><strong>Vedação Jurídica</strong></td>
+<td align="left">Ilegalidade manifesta (CF/88, art. 3º, IV, art. 5º; LGPD, art. 11).</td>
+<td align="left">Vedada pela doutrina constitucional e pela LGPD (art. 6º, IX - princípio da não discriminação).</td>
+</tr>
+</tbody></table>
+<div class="callout callout-important"><div class="callout-titulo">importante</div><p><strong>Pegadinha Clássica de Prova (Cebraspe):</strong> Afirmar que a eliminação de campos como &quot;gênero&quot;, &quot;raça&quot; ou &quot;etnia&quot; de um banco de dados garante que o modelo treinado será imune à discriminação. <strong>Isso é FALSO</strong>. Devido à alta dimensionalidade e correlação dos dados, algoritmos avançados descobrem facilmente correlações latentes (<em>proxies</em>) que reconstroem as variáveis protegidas de maneira indireta.</p>
+</div>
+<hr>
+<h2 id="4-o-dilema-da-caixa-preta-black-box-e-a-explicabilidade-xai">4. O dilema da Caixa-Preta (<em>Black-Box</em>) e a Explicabilidade (XAI)</h2>
+<h3 id="4-1-o-trade-off-entre-desempenho-e-interpretabilidade">4.1. O <em>Trade-off</em> entre Desempenho e Interpretabilidade</h3>
+<p>Historicamente, na ciência de dados e machine learning, existe uma tensão entre a capacidade preditiva do modelo e a sua capacidade de ter a lógica interna compreendida por seres humanos:</p>
+<pre><code>Alta   ▲
+       │  [Regressão Linear / Logística]
+       │  [Árvores de Decisão Simples]
+Inter- │  [Sistemas Baseados em Regras]
+preta- │                                 [Florestas Aleatórias / Random Forest]
+bili-  │                                 [Support Vector Machines - SVM]
+dade   │                                                          [Deep Learning / Redes Neurais]
+       │                                                          [Modelos Fundacionais / LLMs]
+Baixa  ▼────────────────────────────────────────────────────────────────────────────────────────►
+       Baixo                 Complexidade Preditiva e Parâmetros                     Alto
+</code></pre>
+<ol>
+<li><strong>Modelos Interpretáveis por Natureza (<em>White-Box</em> ou Transparentes):</strong><ul>
+<li>Modelos lineares simples e árvores de decisão rasas. É possível apontar exatamente qual variável contribuiu com quantos pontos percentuais para a decisão final.</li>
+</ul>
+</li>
+<li><strong>Modelos Opacos (<em>Black-Box</em>):</strong><ul>
+<li>Redes neurais profundas com milhões ou bilhões de parâmetros e relações não lineares complexas. O sistema recebe a entrada <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07847em;">X</span></span></span></span></span> e devolve a resposta <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi></mrow><annotation encoding="application/x-tex">Y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">Y</span></span></span></span></span> com desempenho que depende do problema, dos dados e da avaliação. Embora o cálculo matemático da saída possa ser reproduzido, explicar de forma fiel e inteligível o papel das variáveis em cada previsão pode ser difícil; a explicação estatística não equivale, por si só, a uma demonstração causal.</li>
+</ul>
+</li>
+</ol>
+<h3 id="4-2-explicabilidade-xai-explainable-artificial-intelligence">4.2. Explicabilidade (XAI - <em>Explainable Artificial Intelligence</em>)</h3>
+<p>Diante da exigência constitucional de motivação dos atos administrativos (CF/88, art. 37 e Lei nº 9.784/1999, art. 50), o Estado não pode se escudar na desculpa de que &quot;o computador decidiu e ninguém sabe como&quot;.</p>
+<p>A <strong>XAI</strong> abrange métodos e ferramentas que visam tornar as saídas de modelos complexos compreensíveis para humanos:</p>
+<ul>
+<li><strong>Transparência Global:</strong> Como o modelo funciona como um todo (quais variáveis gerais pesam mais no comportamento geral da máquina).</li>
+<li><strong>Transparência local (explicabilidade de uma previsão individual):</strong> métodos como SHAP (<em>SHapley Additive exPlanations</em>) e LIME (<em>Local Interpretable Model-agnostic Explanations</em>) podem indicar contribuições ou aproximações de atributos para determinada saída. Essas explicações <strong>não identificam necessariamente causas</strong>, nem garantem que mudar uma variável alterará a decisão administrativa ou será juridicamente possível. A motivação do ato exige também base legal, dados corretos e avaliação do caso concreto.</li>
+</ul>
+<hr>
+<h2 id="5-supervisao-humana-modelos-de-integracao-e-falacias-de-controle">5. Supervisão humana: modelos de integração e falácias de controle</h2>
+<p>A governança ética recomenda supervisão proporcional ao risco, mas a obrigação jurídica de intervenção humana depende da norma aplicável. O art. 20 da LGPD assegura ao titular solicitar revisão de decisões unicamente automatizadas que afetem seus interesses, sem exigir, como regra geral, que a revisão seja feita por pessoa natural. Existem três configurações de controle:</p>
+<pre><code>               ARQUITETURAS DE SUPERVISÃO HUMANA
+  
+  [Human-in-the-Loop]    --&gt; No desenho HITL, pessoa participa de etapa decisiva.
+      (HITL)                 A extensão da revisão depende do fluxo e da norma aplicável.
+  
+  [Human-on-the-Loop]    --&gt; O sistema opera com autonomia em tempo de execução,
+      (HOTL)                 mas um humano monitora e pode intervir/abortar (botão de emergência).
+  
+  [Human-out-of-the-Loop]--&gt; O sistema decide e executa totalmente sem interferência humana
+      (HOOTL)                (não é universalmente proibido por essa denominação; verificar a legislação aplicável a cada decisão).
+</code></pre>
+<h3 id="o-vies-de-automacao-automation-bias">O Viés de Automação (<em>Automation Bias</em>)</h3>
+<p>Ter um servidor público assinando a decisão gerada pela IA não garante, por si só, supervisão humana efetiva.</p>
+<ul>
+<li><strong>Conceito de Viés de Automação:</strong> A tendência psicológica do ser humano de confiar cegamente nas recomendações fornecidas por sistemas automatizados, negligenciando erros óbvios ou deixando de exercer seu julgamento crítico independente.</li>
+<li><strong>Decisão &quot;Carimbo&quot; (<em>Rubber-Stamping</em>):</strong> Quando um agente público homologa centenas de despachos gerados por IA por minuto sem capacidade temporal de conferência, a supervisão é puramente fictícia e ilusória, configurando desvio de finalidade e violação do devido processo legal.</li>
+</ul>
+<p><strong>Viés de automação no direito europeu (comparação).</strong> O Regulamento da IA da União Europeia (Regulamento (UE) 2024/1689) dá nome jurídico ao fenômeno: nos sistemas de <strong>risco elevado</strong>, as pessoas encarregadas da supervisão humana devem estar conscientes da <strong>&quot;possível tendência para confiar automaticamente ou confiar excessivamente nos resultados&quot;</strong> do sistema, o <strong>&quot;enviesamento da automatização&quot;</strong>, em especial quando ele presta informações ou recomendações para decisões humanas (art. 14, n.º 4, alínea b). A mesma regra exige que possam <strong>não usar, ignorar, anular ou reverter</strong> o resultado e <strong>interromper</strong> o sistema (alíneas d e e) e, na identificação biométrica à distância, que nenhuma decisão seja tomada sem verificação separada por <strong>pelo menos duas pessoas</strong> (n.º 5). Esses requisitos só se aplicam na UE a partir de <strong>2/12/2027</strong> (usos do anexo III) ou <strong>2/8/2028</strong> (produtos do anexo I), pelo art. 113, alínea c, na redação de 2026, e não obrigam o Brasil: servem para comparar com o art. 20 da LGPD e com o PL nº 2.338/2023.</p>
+<hr>
+<h2 id="6-marco-regulatorio-e-parametros-juridicos-brasileiros">6. Marco regulatório e parâmetros jurídicos brasileiros</h2>
+<h3 id="6-1-a-lei-geral-de-protecao-de-dados-lgpd-lei-n-13-709-2018">6.1. A Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018)</h3>
+<p>A LGPD estabelece parâmetros fundamentais para a governança de dados em IA:</p>
+<ol>
+<li><strong>Princípio da Não Discriminação (art. 6º, IX):</strong> Impossibilidade de realização de tratamento de dados para fins discriminatórios, ilícitos ou abusivos.</li>
+<li><strong>Princípio da Transparência (art. 6º, VI):</strong> Garantia, aos titulares, de informações claras, precisas e facilmente acessíveis sobre a realização do tratamento e os critérios utilizados.</li>
+<li><strong>Direito à Revisão de Decisões Automatizadas (art. 20):</strong><ul>
+<li>O titular dos dados tem direito a solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado de dados pessoais que afetem seus interesses (crédito, perfil profissional, pessoal ou de personalidade).</li>
+<li><strong>Histórico Legislativo e Atenção para Prova:</strong> No texto original aprovado pelo Congresso, previa-se que a revisão deveria ser feita &quot;por pessoa natural&quot;. Houve veto presidencial a essa expressão específica. Portanto, o texto legal vigente diz apenas <strong>&quot;solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado&quot;</strong>. No entanto, o § 1º assegura ao titular o direito de obter informações claras a respeito dos critérios e procedimentos utilizados para a decisão automatizada, resguardados os segredos comercial e industrial.</li>
+</ul>
+</li>
+</ol>
+<h3 id="6-2-estrategia-brasileira-de-inteligencia-artificial-ebia">6.2. Estratégia Brasileira de Inteligência Artificial (EBIA)</h3>
+<p>Instituída pela Portaria MCTI nº 4.617/2021, fixa 6 eixos verticais e 3 eixos transversais, colocando <strong>Legislação, Regulação e Uso Ético</strong> como eixo estruturante transversal, orientada pelos princípios da OCDE:</p>
+<ul>
+<li>Crescimento inclusivo, desenvolvimento sustentável e bem-estar.</li>
+<li>Valores centrados no ser humano e equidade (<em>fairness</em>).</li>
+<li>Transparência e explicabilidade (<em>transparency and explainability</em>).</li>
+<li>Robustez, segurança e proteção (<em>robustness, security and safety</em>).</li>
+<li>Responsabilidade e prestação de contas (<em>accountability</em>).</li>
+</ul>
+<h3 id="6-3-marco-legal-da-ia-no-brasil-pl-n-2-338-2023-em-tramitacao-no-congresso">6.3. Marco Legal da IA no Brasil (PL nº 2.338/2023 - Em tramitação no Congresso)</h3>
+<p><strong>Proposta legislativa, não direito vigente em 11/11/2026:</strong> a <a href="https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262" rel="noopener noreferrer" target="_blank">tramitação na Câmara</a> registra o PL nº 2.338/2023 ainda em comissão especial. O projeto discute uma abordagem baseada em risco. Suas categorias e deveres dependem do texto aprovado ao fim da tramitação e não podem ser cobrados como obrigações legais já em vigor:</p>
+<ul>
+<li><strong>Risco Excessivo / Inaceitável (proibições propostas no PL):</strong> Técnicas subliminares que induzam comportamento nocivo, exploração de vulnerabilidades (idade, deficiência) e avaliação social com ranqueamento pelo Estado (<em>social scoring</em>).</li>
+<li><strong>Alto Risco (obrigações propostas no PL):</strong> Aplicações em identificação biométrica remota em tempo real, gestão de infraestruturas críticas, avaliação de estudantes em exames de acesso, triagem em RH/recrutamento, concessão de crédito essencial e decisões judiciais/administrativas vinculantes. O projeto prevê mecanismos de avaliação de impacto algorítmico; o alcance e as condições de exigência dependem da redação final da eventual lei.</li>
+<li><strong>Baixo Risco:</strong> Aplicações corriqueiras com deveres gerais de transparência.</li>
+</ul>
+<hr>
+<h2 id="7-casos-concretos-e-aplicacoes-progressivas">7. Casos concretos e aplicações progressivas</h2>
+<h3 id="caso-1-triagem-de-emendas-parlamentares-na-camara-dos-deputados">Caso 1: Triagem de emendas parlamentares na Câmara dos Deputados</h3>
+<ul>
+<li><em>Cenário:</em> Um modelo de Processamento de Linguagem Natural classifica emendas orçamentárias recebidas para verificar pertinência temática e constitucionalidade aparente.</li>
+<li><em>Aplicação ética recomendada para o cenário hipotético:</em> projetar um fluxo <em>Human-in-the-Loop</em> (HITL) no qual a IA indica passagens e sugere classificação, mas um responsável autorizado confere os documentos e fundamenta a decisão institucional. Esta é uma <strong>escolha de governança para a hipótese</strong>, não uma regra universal de que toda operação assistida por IA deva obrigatoriamente ter chancela humana prévia. Atribuições concretas seguem a legislação, o Regimento e as normas internas aplicáveis.</li>
+</ul>
+<h3 id="caso-2-reconhecimento-facial-nas-portarias-e-plenarios-do-congresso">Caso 2: Reconhecimento facial nas portarias e plenários do Congresso</h3>
+<ul>
+<li><em>Cenário:</em> Implantação de câmeras com reconhecimento facial para controle de acesso ao Palácio do Congresso Nacional.</li>
+<li><em>Avaliação de risco:</em> reconhecimento facial para identificação pode envolver <strong>dados biométricos sensíveis vinculados a pessoa natural</strong> (LGPD, art. 5º, II, e art. 11). Sua classificação como alto risco e as obrigações correspondentes dependem do <strong>regime normativo aplicável</strong>, da finalidade e do desenho do sistema; não decorrem automaticamente do PL nº 2.338/2023 em tramitação.</li>
+<li><em>Medidas a avaliar conforme o risco e a base legal:</em> examinar necessidade de RIPD conforme a LGPD e orientações da ANPD, testar diferenças de erro entre grupos, definir supervisão e contestação adequadas, limitar coleta, retenção e acesso aos dados biométricos e observar as normas específicas de segurança pública. A classificação como alto risco e cada obrigação jurídica exigem fundamento normativo próprio; não decorrem automaticamente do PL enquanto ele estiver em tramitação.</li>
+</ul>
+<h3 id="caso-3-descarte-de-curriculos-em-estagio-parlamentar-com-vies-por-faculdade">Caso 3: Descarte de currículos em estágio parlamentar com viés por faculdade</h3>
+<ul>
+<li><em>Cenário:</em> Um gabinete implementa triagem algorítmica de currículos com modelo preditivo treinado no histórico de assessores anteriores que receberam elogios. O modelo descarta automaticamente candidatos que não estudaram em universidades de elite do eixo Sul-Sudeste.</li>
+<li><em>Diagnóstico:</em> Ocorre <strong>viés histórico</strong> e <strong>discriminação indireta por proxy geográfico/socioeconômico</strong>. A decisão perpetua barreiras estruturais históricas sem correlação direta com a competência do candidato, violando o princípio da impessoalidade e isonomia.</li>
+</ul>
+<h3 id="caso-4-geracao-de-minutas-juridicas-com-citacoes-de-julgados-inexistentes">Caso 4: Geração de minutas jurídicas com citações de julgados inexistentes</h3>
+<ul>
+<li><em>Cenário:</em> Uma procuradoria adota modelo generativo para redigir contestações em processos judiciais. O modelo gera uma fundamentação elegante, citando acórdãos inexistentes do STF com numeração e nomes de ministros fictícios (alucinação).</li>
+<li><em>Implicação de responsabilidade:</em> referências jurídicas inventadas exigem correção e conferência em base oficial antes de uso. A assinatura da peça <strong>não afasta o dever de diligência</strong>; eventual infração e responsabilidade individual dependem do contexto, das normas profissionais, da gravidade e de apuração concreta. Não se presume sanção automática pelo mero uso de IA.</li>
+</ul>
+<hr>
+<h2 id="9-referencias-conceituais-e-normativas">9. Referências conceituais e normativas</h2>
+<ol>
+<li><strong>BRASIL.</strong> <em>Constituição da República Federativa do Brasil de 1988.</em> Arts. 5º (caput, incisos LIV e LV) e 37 (princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência).</li>
+<li><strong>BRASIL.</strong> <em>Lei nº 13.709, de 14 de agosto de 2018.</em> Lei Geral de Proteção de Dados Pessoais (LGPD). Arts. 6º (princípios de transparência e não discriminação) e 20 (revisão de decisões automatizadas).</li>
+<li><strong>BRASIL.</strong> <em>Ministério da Ciência, Tecnologia e Inovações.</em> Portaria MCTI nº 4.617, de 6 de abril de 2021. Estratégia Brasileira de Inteligência Artificial (EBIA).</li>
+<li><strong>BRASIL.</strong> <em>Congresso Nacional.</em> Projeto de Lei nº 2.338/2023. Marco Legal da Inteligência Artificial no Brasil.</li>
+<li><strong>O&#39;NEIL, Cathy.</strong> <em>Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy.</em> Crown Publishing, 2016.</li>
+<li><strong>RUSSELL, Stuart; NORVIG, Peter.</strong> <em>Inteligência Artificial: uma abordagem moderna.</em> 4ª ed. Rio de Janeiro: GEN LTC, 2022.</li>
+<li><strong>BAROCAS, Solon; HARDT, Moritz; NARAYANAN, Arvind.</strong> <em>Fairness and Machine Learning: Limitations and Opportunities.</em> MIT Press, 2023.</li>
+</ol>
+<div class="navpe"><a href="regulacao--13-lei-13874-declaracao-de-direitos-de-liberdade-economica.html">← Lei nº 13.874/2019: Declaração de Direitos de Liberdade Econômica, abuso do poder regulatório e AIR</a><a href="regulacao--21-ia-generativa-modelos-llms-difusao-usos-e-limites.html">Inteligência artificial generativa: arquiteturas, modelos de fundação, difusão, aplicações e alucinações</a></div></main>
+</body></html>

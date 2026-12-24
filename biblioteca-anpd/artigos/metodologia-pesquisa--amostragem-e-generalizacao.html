@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Amostragem de auditoria e limites da generalização · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#metodologia-pesquisa">Metodologia de pesquisa e produção de conhecimento</a></nav><h1>Amostragem de auditoria e limites da generalização</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#nucleo-do-conceito">Núcleo do conceito</a></li><li><a href="#populacao-alvo-referenciada-e-amostrada">População-alvo, referenciada e amostrada</a></li><li><a href="#classificacao-e-fronteiras-metodo-probabilistico-e-nao-probabilistico">Classificação e fronteiras: método probabilístico e não probabilístico</a></li><li style="margin-left:1rem"><a href="#exemplos-de-metodos">Exemplos de métodos</a></li><li><a href="#risco-de-amostragem-duas-direcoes-possiveis">Risco de amostragem: duas direções possíveis</a></li><li style="margin-left:1rem"><a href="#conclusao-indevidamente-favoravel-problema-real-nao-identificado">Conclusão indevidamente favorável: problema real não identificado</a></li><li style="margin-left:1rem"><a href="#conclusao-indevidamente-desfavoravel-problema-apontado-sem-confirmacao-na-populacao">Conclusão indevidamente desfavorável: problema apontado sem confirmação na população</a></li><li style="margin-left:1rem"><a href="#o-censo-na-definicao-parametro-hipotetico-nao-obrigacao">O censo na definição: parâmetro hipotético, não obrigação</a></li><li style="margin-left:1rem"><a href="#risco-amostral-versus-erro-nao-amostral">Risco amostral versus erro não amostral</a></li><li><a href="#exemplo-aplicado-dois-exames-com-o-mesmo-resultado-numerico">Exemplo aplicado: dois exames com o mesmo resultado numérico</a></li><li><a href="#extensao-dos-testes-e-mudanca-do-escopo">Extensão dos testes e mudança do escopo</a></li><li><a href="#documentar-para-sustentar-a-conclusao">Documentar para sustentar a conclusão</a></li><li><a href="#como-o-cebraspe-pode-cobrar">Como o Cebraspe pode cobrar</a></li><li><a href="#tensoes-conexoes-e-heuristicas">Tensões, conexões e heurísticas</a></li><li><a href="#fontes">Fontes</a></li></ul></nav><h2 id="nucleo-do-conceito">Núcleo do conceito</h2>
+<p>Uma auditoria sobre 1.200 pagamentos seleciona 60 para exame. Encontrar 12 operações problemáticas permite afirmar que houve <strong>12 ocorrências nos 60 itens examinados</strong>, mas <strong>não basta</strong>, por si só, para concluir que 20% dos 1.200 pagamentos são irregulares. Os 20% descrevem os itens examinados. Projetar esse número para a população inteira exige verificar quem pôde ser selecionado, como se deu a seleção e qual é a incerteza da estimativa.</p>
+<p>A <strong>amostragem</strong> utiliza o exame de parte de uma população para produzir informações. O Manual de Orientações Técnicas (MOT) da Controladoria-Geral da União (CGU), seção <strong>4.3.4.7</strong>, exige definir corretamente a população, escolher método compatível com o objetivo e declarar se os resultados podem ser generalizados.</p>
+<p><strong>Qual é a finalidade de selecionar itens?</strong> O censo pode ser inviável ou custoso. A equipe pode querer <strong>investigar casos críticos</strong>, escolhidos por valor, risco e indícios, ou <strong>estimar características de uma população</strong>, generalizando resultados quando o desenho permitir. Na primeira situação, a seleção dirigida produz achados sobre os casos examinados; na segunda, a inferência estatística requer amostragem probabilística apropriada. A finalidade vem antes da escolha do método, e a seleção não substitui a qualidade dos procedimentos aplicados.</p>
+<p>Este artigo corresponde à <strong>unidade 08</strong> do roteiro de Auditoria Governamental. É material de entrada <strong>preparado antes da aula</strong>: sua publicação não equivale a exposição, exercício respondido ou conhecimento demonstrado.</p>
+<h2 id="populacao-alvo-referenciada-e-amostrada">População-alvo, referenciada e amostrada</h2>
+<table>
+<thead>
+<tr>
+<th align="left">Termo do MOT</th>
+<th align="left">Qual conjunto?</th>
+<th align="left">Exemplo hipotético</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>População-alvo</strong></td>
+<td align="left">Conjunto sobre o qual se deseja conhecer alguma característica</td>
+<td align="left">Todos os pagamentos de bolsas no exercício</td>
+</tr>
+<tr>
+<td align="left"><strong>População referenciada</strong></td>
+<td align="left">Conjunto definido por uma base ou cadastro usado como referência</td>
+<td align="left">Pagamentos que aparecem no sistema financeiro</td>
+</tr>
+<tr>
+<td align="left"><strong>População de pesquisa ou amostrada</strong></td>
+<td align="left">Conjunto efetivamente coberto pela pesquisa</td>
+<td align="left">Registros disponíveis e incluídos para seleção após conferir os filtros</td>
+</tr>
+</tbody></table>
+<p>Esses conjuntos <strong>podem não coincidir</strong>. Se uma extração excluiu pagamentos cancelados, estornados, manuais ou mantidos em outro sistema, o sorteio não alcança o universo pretendido. <strong>Aumentar a amostra retirada da mesma base defeituosa não corrige o erro de cobertura.</strong></p>
+<p><strong>Exemplo progressivo: erro de cobertura.</strong> O órgão realizou 1.200 pagamentos: 1.000 automáticos e 200 manuais. A base do sorteio possui apenas os automáticos. Mesmo uma amostra aleatória extensa, ou o exame dos 1.000 registros disponíveis, <strong>não oferece evidência sobre os 200 omitidos</strong>. A margem de erro calculada para o sorteio não mede essa omissão. É necessário incorporar a categoria ausente ou declarar a limitação da conclusão.</p>
+<p>A <strong>unidade amostral</strong> precisa ser especificada: estudante, concessão, processo ou pagamento? Um mesmo estudante pode gerar vários pagamentos, e contar cada um como indivíduo independente pode produzir conclusões equivocadas. O desenho deve preservar a ligação entre unidade, fonte, critério e pergunta de auditoria.</p>
+<p><strong>Mude a pergunta, mantenha os dados:</strong> foram examinados 100 pagamentos realizados a 25 beneficiários. Para estimar quantos <strong>pagamentos</strong> foram irregulares, o pagamento é unidade pertinente. Para estimar a proporção de <strong>beneficiários</strong> com alguma irregularidade, é preciso identificar as pessoas e associar seus pagamentos: 100 registros não equivalem a 100 indivíduos. Várias observações de uma mesma pessoa podem ser dependentes e exigem tratamento adequado no desenho e na estimativa.</p>
+<h2 id="classificacao-e-fronteiras-metodo-probabilistico-e-nao-probabilistico">Classificação e fronteiras: método probabilístico e não probabilístico</h2>
+<table>
+<thead>
+<tr>
+<th align="left">Questão</th>
+<th align="left"><strong>Amostragem probabilística</strong></th>
+<th align="left"><strong>Amostragem não probabilística</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Como seleciona?</td>
+<td align="left">Por processo aleatório definido</td>
+<td align="left">Por critério que não permite inferência probabilística, como julgamento e risco</td>
+</tr>
+<tr>
+<td align="left">Risco amostral</td>
+<td align="left">Pode ser calculado conforme o plano</td>
+<td align="left">Não é calculado objetivamente por método probabilístico</td>
+</tr>
+<tr>
+<td align="left">Generalização</td>
+<td align="left"><strong>Possível</strong>, nos limites do desenho e da incerteza</td>
+<td align="left"><strong>Não autoriza</strong> inferir estatisticamente o resultado ao conjunto</td>
+</tr>
+<tr>
+<td align="left">Uso</td>
+<td align="left">Estimar características de população delimitada</td>
+<td align="left">Examinar operações escolhidas por relevância, risco e indícios</td>
+</tr>
+</tbody></table>
+<p>O MOT indica que, quando o procedimento pretende <strong>generalizar à população</strong>, deve empregar amostragem probabilística. A não probabilística sustenta conclusões sobre <strong>os itens escolhidos</strong>, não estimativas válidas do universo inteiro.</p>
+<p><strong>Seleção dirigida por risco</strong> pode ser a melhor escolha para investigar pagamentos atípicos, grandes valores ou possíveis duplicidades. Não é, porém, sinônimo de seleção representativa. Uma amostra numerosa não adquire automaticamente capacidade de generalização.</p>
+<h3 id="exemplos-de-metodos">Exemplos de métodos</h3>
+<p><strong>Aleatória simples:</strong> selecionar elementos por sorteio a partir de um cadastro íntegro. <strong>Sistemática com início aleatório:</strong> selecionar em intervalos predefinidos após sorteio do ponto inicial, examinando eventual periodicidade na base. <strong>Estratificada:</strong> dividir a população em grupos e planejar seleção e eventual ponderação para cada grupo. São exemplos metodológicos gerais, e não uma lista fechada do MOT.</p>
+<p><strong>Periodicidade na amostragem sistemática:</strong> suponha registros ordenados por dia da semana, com padrão repetido a cada sete posições. Se o auditor selecionar cada sétimo registro, após sortear o primeiro, pode concentrar a amostra em um mesmo dia. Se as características investigadas variarem conforme o dia, isso compromete o exame. <strong>O início aleatório não elimina automaticamente o efeito de padrões periódicos</strong>; deve-se analisar a ordenação e o intervalo escolhido. Trata-se de exemplo metodológico complementar, não de regra específica adicional da seção 4.3.4.7 do MOT.</p>
+<p><strong>Ponderação na estratificação:</strong> considere 1.000 contratos: 900 de baixo valor e 100 de alto valor. Admita taxas de irregularidade estimadas validamente de 10% e 30%, respectivamente, dentro de cada estrato. A média simples seria 20%, mas a taxa global, ponderada pelos tamanhos, é <strong>(900 × 10% + 100 × 30%) / 1.000 = 12%</strong>. Quando as probabilidades de inclusão diferem, a estimação deve respeitar o plano e os pesos correspondentes. Examinar proporcionalmente mais contratos caros não autoriza dar o mesmo peso aos dois estratos.</p>
+<p><strong>Dirigida ou por julgamento:</strong> escolher, por exemplo, os 60 maiores pagamentos. Adequada para exame de situações críticas, mas sem inferência estatística automática para todos os pagamentos.</p>
+<p><strong>Por que examinar os maiores valores?</strong> O objetivo pode ser <strong>priorizar a exposição financeira</strong>: um erro de percentual semelhante em um contrato de grande valor tende a produzir maior impacto monetário do que em um contrato pequeno. A seleção permite concentrar recursos e tempo em operações materialmente relevantes, conferir documentos de contratos mais vultosos e aprofundar indícios de sobrepreço, pagamentos indevidos ou falhas de controle. <strong>Valor alto não prova irregularidade nem significa, sozinho, maior probabilidade de fraude</strong>: o critério de maior valor prioriza o <em>impacto potencial</em>, que pode ser combinado com indícios, histórico e vulnerabilidades.</p>
+<p><strong>Limite dessa escolha:</strong> examinar os 50 contratos mais caros pode permitir afirmar quantos desses <strong>50 contratos</strong> apresentaram problemas e estimar o valor financeiro diretamente constatado nesses casos. Não permite, sem desenho amostral apropriado, estimar a <strong>proporção de contratos irregulares entre todos os contratos</strong>. O subconjunto dos maiores valores é intencionalmente diferente do restante.</p>
+<p><strong>Censo:</strong> examinar todos os elementos de uma população corretamente definida. Reduz a necessidade de estimar características por amostragem <strong>daquela população</strong>, mas não elimina falhas de cadastro, de evidência ou de aplicação dos testes. Censo não é asseguração absoluta.</p>
+<h2 id="risco-de-amostragem-duas-direcoes-possiveis">Risco de amostragem: duas direções possíveis</h2>
+<p>A pergunta central é: <strong>a conclusão obtida pela amostra poderia ser diferente daquela produzida se o mesmo procedimento fosse aplicado a toda a população corretamente definida?</strong> Esse é o risco de amostragem apresentado na seção 4.3.4.7 do MOT.</p>
+<p>Primeiro, é preciso conhecer <strong>o critério de adequação</strong>. Uma população é adequada ou inadequada <em>em relação ao critério adotado</em>, e isso não significa ausência absoluta de falhas. Nos exemplos hipotéticos a seguir, considere uma tolerância de <strong>até 10% de operações com falha</strong>. Esse percentual serve apenas para ensinar o raciocínio; <strong>não é um limite geral fixado pelo MOT</strong>.</p>
+<h3 id="conclusao-indevidamente-favoravel-problema-real-nao-identificado">Conclusão indevidamente favorável: problema real não identificado</h3>
+<p>Suponha que a população tenha <strong>20% de operações com falha</strong>, mas a amostra revele <strong>5%</strong>. Se o auditor concluir que a situação está adequada ao critério hipotético de 10%, terá deixado passar um problema existente.</p>
+<p>Em um <strong>teste de controles</strong>, esse erro corresponde a considerar um controle <strong>mais eficaz do que realmente é</strong>. Em um <strong>teste de detalhes</strong>, pode corresponder à ausência de identificação de distorção relevante que de fato existe. O principal efeito é comprometer a <strong>eficácia da auditoria</strong> e permitir uma conclusão imprópria.</p>
+<h3 id="conclusao-indevidamente-desfavoravel-problema-apontado-sem-confirmacao-na-populacao">Conclusão indevidamente desfavorável: problema apontado sem confirmação na população</h3>
+<p>Agora suponha que a população tenha <strong>3% de operações com falha</strong>, mas a amostra apresente <strong>15%</strong>. O auditor pode concluir que a situação é inadequada, embora a aplicação do mesmo procedimento a toda a população demonstrasse conformidade com o critério hipotético de 10%.</p>
+<p>Em um <strong>teste de controles</strong>, essa direção equivale a considerar o controle <strong>menos eficaz do que realmente é</strong>. Em um <strong>teste de detalhes</strong>, pode levar à identificação de uma distorção relevante que não seria confirmada pelo exame integral. O principal efeito é prejudicar a <strong>eficiência da auditoria</strong>: a conclusão equivocada pode exigir exames adicionais.</p>
+<p><strong>As duas direções pertencem ao risco amostral.</strong> A amostra tanto pode deixar passar um problema quanto apontar um problema que a população, pelo mesmo critério, não apresenta. O MOT fornece essa classificação geral; o contraste entre eficácia e eficiência nos dois tipos de teste está expresso na <strong>Norma Brasileira de Contabilidade Técnica de Auditoria (NBC TA) 530, item 5</strong>, usada aqui como complemento.</p>
+<h3 id="o-censo-na-definicao-parametro-hipotetico-nao-obrigacao">O censo na definição: parâmetro hipotético, não obrigação</h3>
+<p>Dizer <strong>&quot;se o procedimento fosse aplicado a toda a população&quot;</strong> significa imaginar qual seria a conclusão usando o mesmo teste em todos os elementos. <strong>Não equivale a exigir censo em cada auditoria.</strong> O MOT indica precisamente que a amostragem é útil quando o censo é inviável ou antieconômico e os objetivos podem ser atendidos com a amostra.</p>
+<h3 id="risco-amostral-versus-erro-nao-amostral">Risco amostral versus erro não amostral</h3>
+<p>O <strong>risco amostral</strong> decorre da incerteza própria de examinar uma parte da população. O tamanho e o plano amostral o influenciam; em geral, uma amostra maior, mantido o plano adequado, reduz esse risco.</p>
+<p>O <strong>erro não amostral</strong> provém de outras causas: aplicar incorretamente uma regra de elegibilidade, interpretar documentos de modo errado, usar informações incorretas ou uma base que omite categoria inteira de operações. <strong>Aumentar a amostra não corrige automaticamente esses problemas.</strong> A NBC TA 530 chama essa categoria de <em>risco não resultante da amostragem</em>; aqui, &quot;erro não amostral&quot; é a expressão didática para as falhas que a produzem.</p>
+<p><strong>Mantenha o mesmo objeto e mude só a causa:</strong></p>
+<ul>
+<li><strong>Seleção:</strong> o teste está correto, mas os itens sorteados casualmente apresentam muito mais falhas que a população. O risco decorre da <strong>amostragem</strong>.</li>
+<li><strong>Execução:</strong> a amostra foi bem selecionada, mas o auditor aplica incorretamente o critério a todos os registros. Há <strong>erro não amostral de procedimento</strong>.</li>
+<li><strong>Cobertura:</strong> a equipe sorteia corretamente, mas sua base exclui pagamentos manuais existentes na população-alvo. Há <strong>erro de cobertura</strong>, também fora da simples variabilidade amostral.</li>
+</ul>
+<p>A solução deve enfrentar a causa: melhorar plano e extensão para administrar risco amostral; corrigir a aplicação do procedimento, as fontes de dados e a cobertura para enfrentar erros não amostrais.</p>
+<p><strong>Precisão e incerteza:</strong> nos desenhos probabilísticos, o resultado deve explicitar risco e precisão, com intervalos de confiança quando pertinentes. Um intervalo não certifica cada registro individual nem compensa automaticamente omissões sistemáticas na base. Não existe tamanho único de amostra suficiente para toda auditoria.</p>
+<h2 id="exemplo-aplicado-dois-exames-com-o-mesmo-resultado-numerico">Exemplo aplicado: dois exames com o mesmo resultado numérico</h2>
+<p><strong>Cenário A, seleção dirigida:</strong> uma equipe seleciona 60 pagamentos marcados como suspeitos e encontra 12 falhas documentadas. O resultado observado é <strong>12/60 entre os selecionados</strong>. Não se pode concluir que a proporção de falhas em todos os 1.200 pagamentos seja 20%.</p>
+<p><strong>Cenário B, desenho probabilístico válido:</strong> uma equipe sorteia 60 pagamentos de uma população íntegra de 1.200, conforme plano documentado, e encontra 12 falhas. Agora é possível <strong>avaliar</strong> uma estimativa populacional, mas a conclusão exige considerar probabilidades de inclusão, possíveis estratos, não resposta e incerteza. O número 20% só pode ser apresentado como estimativa adequada se o método o sustentar.</p>
+<p>O dado 12/60 é idêntico nos dois cenários. <strong>A inferência autorizada é diferente porque o processo de seleção mudou.</strong></p>
+<h2 id="extensao-dos-testes-e-mudanca-do-escopo">Extensão dos testes e mudança do escopo</h2>
+<p><strong>Aumentar extensão:</strong> examinar 100 em vez de 60 pagamentos <strong>do mesmo universo, período e objeto</strong>. <strong>Mudar escopo:</strong> acrescentar outro exercício, unidade auditada ou tipo de pagamento que estava excluído. A revisão do programa depende da supervisão apropriada, conforme <span class="wikilink-texto">planejamento individual</span>.</p>
+<p><strong>Risco amostral versus cobertura:</strong> se o arquivo não contém uma classe inteira de pagamentos, sortear mais registros nele não atinge os omitidos. O problema não é apenas o número de sorteios; é a diferença entre população pretendida e população realmente abrangida.</p>
+<h2 id="documentar-para-sustentar-a-conclusao">Documentar para sustentar a conclusão</h2>
+<p>O MOT exige descrição suficiente da <strong>população, unidade de seleção, plano amostral, critérios e processo de seleção, amostra efetiva, tratamento de não respostas e metodologia de cálculo</strong>. Para desenho probabilístico, também importam probabilidades de inclusão, critérios de estratificação, estimadores e respectivos erros.</p>
+<p>Na comunicação, separar <strong>o que foi observado nos itens</strong>, <strong>a conclusão sobre a população quando válida</strong>, <strong>o risco/incerteza da inferência</strong> e <strong>o encaminhamento recomendado</strong>. Os papéis de trabalho devem permitir reconstruir os exames. A amostra escolhida para obter indícios relevantes pode justificar procedimentos adicionais sem permitir projeção estatística.</p>
+<h2 id="como-o-cebraspe-pode-cobrar">Como o Cebraspe pode cobrar</h2>
+<p>Possíveis inversões: aumentar amostra corrige automaticamente cadastro incompleto; seleção por maior valor permite generalização; toda amostra aleatória gera conclusão infalível; amostra grande é necessariamente representativa; risco amostral corresponde a qualquer erro do auditor; o risco amostral ocorre apenas quando um problema real passa despercebido; a menção ao exame de toda a população obriga a realizar censo; sorteio do início neutraliza periodicidade; estratos de tamanhos diferentes devem ser combinados por média simples.</p>
+<h2 id="tensoes-conexoes-e-heuristicas">Tensões, conexões e heurísticas</h2>
+<ul>
+<li><strong>População-alvo × referenciada × amostrada:</strong> podem divergir.</li>
+<li><strong>Probabilística × dirigida:</strong> a segunda não produz inferência probabilística populacional.</li>
+<li><strong>Amostra grande × representativa:</strong> quantidade não substitui desenho.</li>
+<li><strong>Conclusão amostral favorável × desfavorável:</strong> os dois sentidos podem levar a erro, afetando principalmente eficácia ou eficiência.</li>
+<li><strong>Risco amostral × erro não amostral:</strong> diferença de seleção versus problema de execução, cobertura ou qualidade dos dados.</li>
+<li><strong>Risco amostral × cadastro incompleto:</strong> problemas distintos.</li>
+<li><strong>Aumento da extensão × mudança de escopo:</strong> acrescentar itens dentro do mesmo recorte difere de incluir outro recorte.</li>
+<li><strong>Estimativa de população × constatação dos casos selecionados:</strong> alcance diferente.</li>
+</ul>
+<p><span class="wikilink-texto">Procedimentos e testes</span> estabelece o <strong>que e como</strong> examinar. <span class="wikilink-texto">Evidências e documentação</span> ajuda a julgar qualidade e suficiência. <span class="wikilink-texto">Planejamento individual</span> define limites do trabalho.</p>
+<p><strong>Heurística:</strong> antes de generalizar, conferir <strong>população → base → unidade → método → risco → conclusão</strong>.</p>
+<h2 id="fontes">Fontes</h2>
+<ul>
+<li><a href="https://wiki.cgu.gov.br/index.php/Manual_de_Orienta%C3%A7%C3%B5es_T%C3%A9cnicas_da_Atividade_de_Auditoria_Interna_Governamental_do_Poder_Executivo_Federal" rel="noopener noreferrer" target="_blank">CGU: MOT, seção 4.3.4.7, amostragem e generalização</a>.</li>
+<li><a href="https://www.gov.br/cgu/pt-br/assuntos/auditoria-e-fiscalizacao/normas-de-auditoria-interna" rel="noopener noreferrer" target="_blank">CGU: Normas de Auditoria Interna, IN SFC nº 3/2017 e IN SFC nº 8/2017</a>.</li>
+<li><a href="https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/" rel="noopener noreferrer" target="_blank">Conselho Federal de Contabilidade: NBC TA 530, Amostragem em Auditoria, item 5</a>. Referência complementar para os efeitos do risco amostral em testes de controles e detalhes e para o risco não resultante da amostragem.</li>
+<li><span class="wikilink-texto">Programa CGU 2026, P3.1.3</span>. As retificações do edital prevalecem.</li>
+</ul>
+<div class="navpe"><a href="metodologia-pesquisa--17-pesquisa-em-comunicacao.html">← Pesquisa em comunicação</a><a href="metodologia-pesquisa--25-transformacao-de-dados-limpeza-agregacao-e-qualidade.html">Transformação de dados: limpeza, tratamento de nulos, agregação e dimensões de qualidade</a></div></main>
+</body></html>

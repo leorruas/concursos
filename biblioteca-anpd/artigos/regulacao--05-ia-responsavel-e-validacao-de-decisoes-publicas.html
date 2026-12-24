@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>IA responsável e validação de decisões públicas · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#regulacao">Noções de regulação e agências reguladoras</a></nav><h1>IA responsável e validação de decisões públicas</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#nucleo-do-conceito">Núcleo do conceito</a></li><li><a href="#ciclo-de-vida-e-governanca-de-ia">Ciclo de vida e governança de IA</a></li><li style="margin-left:1rem"><a href="#matriz-de-riscos-e-controles">Matriz de riscos e controles</a></li><li style="margin-left:1rem"><a href="#supervisao-humana-e-contestabilidade">Supervisão humana e contestabilidade</a></li><li><a href="#caso-comentado-priorizacao-de-auditorias">Caso comentado: priorização de auditorias</a></li><li><a href="#como-a-cebraspe-cobra">Como a Cebraspe cobra</a></li><li><a href="#relacoes-com-outros-temas">Relações com outros temas</a></li><li><a href="#tensoes-e-pegadinhas">Tensões e pegadinhas</a></li><li><a href="#heuristicas">Heurísticas</a></li><li><a href="#fontes">Fontes</a></li></ul></nav><h2 id="nucleo-do-conceito">Núcleo do conceito</h2>
+<p>A inteligência artificial (IA) pode apoiar classificação, busca de documentos, triagem de riscos, extração de dados e síntese de informações públicas. Sua utilidade depende da <strong>pergunta, qualidade dos dados, validação independente e dos impactos sobre pessoas</strong>. Uma ferramenta que identifica contratos suspeitos não decidiu que houve fraude. Uma resposta de modelo de linguagem com citação aparente precisa ter a fonte efetivamente conferida.</p>
+<p><strong>Escolha tecnológica:</strong> IA não deve ser pressuposto de solução. Uma regra simples, consulta de banco de dados, amostragem ou análise manual pode resolver a tarefa com menor custo, risco e opacidade. A decisão sobre solução depende da necessidade, do nível de erro aceitável, da explicabilidade exigida e da capacidade institucional.</p>
+<h2 id="ciclo-de-vida-e-governanca-de-ia">Ciclo de vida e governança de IA</h2>
+<p>O Ministério da Gestão e da Inovação publicou em julho de 2026 o <strong>Guia Unificado de Inteligência Artificial (GuIA)</strong> como referência técnica para órgãos públicos. Ele organiza a gestão em <strong>sete etapas</strong>:</p>
+<table>
+<thead>
+<tr>
+<th align="left">Etapa do GuIA</th>
+<th align="left">Pergunta de controle</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">1. Prospecção</td>
+<td align="left">O problema exige IA? Existem alternativas proporcionais?</td>
+</tr>
+<tr>
+<td align="left">2. Estruturação</td>
+<td align="left">Quem responde, como tratar riscos, dados e recursos?</td>
+</tr>
+<tr>
+<td align="left">3. Experimentação</td>
+<td align="left">O protótipo funciona nos casos relevantes, inclusive extremos?</td>
+</tr>
+<tr>
+<td align="left">4. Implementação</td>
+<td align="left">Como desenvolver, integrar e testar requisitos?</td>
+</tr>
+<tr>
+<td align="left">5. Implantação</td>
+<td align="left">O sistema foi disponibilizado com controles e acompanhamento?</td>
+</tr>
+<tr>
+<td align="left">6. Sustentação</td>
+<td align="left">Há monitoramento de desempenho, mudança de dados, incidentes e correções?</td>
+</tr>
+<tr>
+<td align="left">7. Desativação</td>
+<td align="left">Quando encerrar com segurança e preservar registros pertinentes?</td>
+</tr>
+</tbody></table>
+<p>O GuIA é <strong>referência de governança e implementação</strong>; citar suas etapas não transforma cada recomendação em obrigação legal universal para todo uso individual de IA. Normas específicas, proteção de dados e responsabilidade administrativa continuam a ser examinadas separadamente.</p>
+<h3 id="matriz-de-riscos-e-controles">Matriz de riscos e controles</h3>
+<table>
+<thead>
+<tr>
+<th align="left">Risco</th>
+<th align="left">Exemplo</th>
+<th align="left">Controle possível</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Informação não sustentada</td>
+<td align="left">Modelo inventa trecho de contrato</td>
+<td align="left">Verificação com o documento original e referência localizável</td>
+</tr>
+<tr>
+<td align="left">Falso positivo</td>
+<td align="left">Sistema sinaliza fornecedor legítimo</td>
+<td align="left">Revisão por evidência independente, critérios e taxas de erro</td>
+</tr>
+<tr>
+<td align="left">Falso negativo</td>
+<td align="left">Conduta atípica não é detectada</td>
+<td align="left">Amostragem de não sinalizados e teste de cobertura</td>
+</tr>
+<tr>
+<td align="left">Viés e discriminação</td>
+<td align="left">Dados históricos desfavorecem grupo</td>
+<td align="left">Testes segmentados, critérios justificados e remediação</td>
+</tr>
+<tr>
+<td align="left">Desatualização</td>
+<td align="left">Modelo usa regra revogada</td>
+<td align="left">Versões normativas e atualização de fontes</td>
+</tr>
+<tr>
+<td align="left">Vazamento</td>
+<td align="left">Documento sigiloso enviado a ferramenta externa</td>
+<td align="left">Autorização, classificação, minimização, ambiente adequado</td>
+</tr>
+<tr>
+<td align="left">Opacidade decisória</td>
+<td align="left">Beneficiário não sabe por que foi afetado</td>
+<td align="left">Registro da lógica, responsável, canais de revisão e contestação</td>
+</tr>
+</tbody></table>
+<h3 id="supervisao-humana-e-contestabilidade">Supervisão humana e contestabilidade</h3>
+<p><strong>Supervisão humana efetiva</strong> significa ter competência, tempo, informação e autoridade para revisar, alterar e, quando cabível, interromper a recomendação automatizada. Um clique formal de aprovação não prova exame crítico. <strong>Contestabilidade</strong> exige que resultados que afetem direitos possam ser questionados pelas vias pertinentes, com responsáveis e razões verificáveis.</p>
+<p>O GuIA e a <a href="https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial-1/publicacoes/matriz-raci" rel="noopener noreferrer" target="_blank">Matriz RACI de IA para o setor público</a> enfatizam papéis e responsabilidades. A obrigação jurídica concreta de revisão, explicação ou recurso depende do ato, do regime de tratamento de dados e do processo administrativo aplicável.</p>
+<p><strong>RAG (geração aumentada por recuperação):</strong> recuperar documentos pode melhorar a ancoragem das respostas, mas <strong>não garante</strong> fidelidade, atualidade, licitude nem ausência de alucinação. Uma referência errada pode acompanhar uma resposta fluente.</p>
+<h2 id="caso-comentado-priorizacao-de-auditorias">Caso comentado: priorização de auditorias</h2>
+<p>Sistema de IA classifica 1.000 pagamentos como suspeitos. A auditoria identifica que dois órgãos usam campos de data com convenções diferentes. Parte dos alertas decorre do problema de integração. A equipe deve padronizar as datas e validar as transformações antes de recalcular os alertas. Examinar casos sinalizados ajuda a identificar falsos positivos; examinar casos não sinalizados ajuda a detectar problemas que o sistema deixou passar. A pontuação de risco serve à triagem, não à conclusão de infração. Se o modelo orienta decisões que impactam usuários, deve avaliar efeitos sobre grupos, mecanismos de revisão e critérios legais.</p>
+<h2 id="como-a-cebraspe-cobra">Como a Cebraspe cobra</h2>
+<p>Distratores podem transferir a decisão jurídica ao algoritmo, considerar citação gerada como prova, equiparar supervisão a clique automático ou supor que um modelo substitui validação de dados. As etapas do GuIA devem ser lembradas <strong>como ciclo de governança</strong>, evitando tratá-las como norma sancionatória.</p>
+<h2 id="relacoes-com-outros-temas">Relações com outros temas</h2>
+<ul>
+<li><span class="wikilink-texto">Análise de dados e IA na auditoria</span>: técnicas aplicadas e ferramenta Alice.</li>
+<li><a class="wikilink" href="metodologia-pesquisa--03-inferencias-falacias-e-falsos-positivos.html">Falsos positivos e limites da inferência</a>.</li>
+<li><span class="wikilink-texto">IA: fundamentos</span>.</li>
+<li><a class="wikilink" href="direito-administrativo--03-transparencia-acesso-a-informacao-e-protecao-de-dados.html">Transparência e proteção de dados</a>.</li>
+</ul>
+<h2 id="tensoes-e-pegadinhas">Tensões e pegadinhas</h2>
+<p><strong>Alerta ≠ decisão.</strong> <strong>Supervisão ≠ homologação automática.</strong> <strong>RAG ≠ prova de fidelidade.</strong> <strong>Boa média de acertos ≠ justiça para cada grupo.</strong> <strong>Guia orientador ≠ lei universal.</strong></p>
+<h2 id="heuristicas">Heurísticas</h2>
+<p>Pergunte <strong>se IA é necessária</strong>, <strong>qual é a fonte da resposta</strong>, <strong>qual é a taxa de erro</strong>, <strong>quem decide e quem pode contestar</strong>. Para cada etapa, identifique responsabilidade e prova de validação.</p>
+<h2 id="fontes">Fontes</h2>
+<ul>
+<li><a href="https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-unificado-de-inteligencia-artificial-para-o-setor-publico/guia-unificado-de-ia_def.pdf#page=7" rel="noopener noreferrer" target="_blank">MGI, Guia Unificado de Inteligência Artificial para o Setor Público, 2026, p. 7: ciclo de vida</a>.</li>
+<li><a href="https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/Julho/guia-unificado-de-inteligencia-artificial-guia-orienta-o-desenvolvimento-de-solucoes-de-ia-no-servico-publico" rel="noopener noreferrer" target="_blank">MGI, notícia de lançamento e finalidade do GuIA, 03/07/2026</a>.</li>
+<li><a href="https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial-1/publicacoes/guia-de-rag" rel="noopener noreferrer" target="_blank">MGI, Guia de introdução ao RAG no setor público</a>.</li>
+<li><a href="https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/90B861E07F72AFB1ECB1B3AE8974443779FFF17388907D1F7F5FDB621761295F.html" rel="noopener noreferrer" target="_blank">Edital CGU 2026, Evidências, item 5</a>.</li>
+</ul>
+<p><strong>Limites:</strong> a referência do GuIA é técnica; a interpretação normativa exige identificar atos concretos e versão de legislação pertinente. Os casos são hipotéticos.</p>
+<div class="navpe"><a href="regulacao--21-ia-generativa-modelos-llms-difusao-usos-e-limites.html">← Inteligência artificial generativa: arquiteturas, modelos de fundação, difusão, aplicações e alucinações</a><a href="regulacao--14-dados-e-ia-na-atuacao-regulatoria-e-fiscalizatoria.html">Dados, tecnologias digitais e IA na atuação regulatória e fiscalizatória: usos, limites e riscos</a></div></main>
+</body></html>

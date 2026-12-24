@@ -1,0 +1,2572 @@
+{
+ "geradoDe": {
+  "recorte": "anpd-2026",
+  "materias": 11,
+  "artigos": 209,
+  "fontes": 43,
+  "secoesDePraticaRetiradas": 182,
+  "blocosDeItemRetirados": 66,
+  "linhasDeVereditoRetiradas": 518
+ },
+ "artigos": [
+  {
+   "articleId": "art-51006b8634a10f53",
+   "origem": "3 - Materias/Portugues/Resumo ANPD 2026 - portugues.md",
+   "pagina": "artigos/portugues--resumo-anpd-2026-portugues.html",
+   "sha256Origem": "cc859ba0c17c32c8e099db6eb9c9bda0e7029203cb6ecb1e96b4358fde322b6c",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 50,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-78645a9b4c365a83",
+   "origem": "3 - Materias/Portugues/12 - texto contexto e producao de sentido.md",
+   "pagina": "artigos/portugues--12-texto-contexto-e-producao-de-sentido.html",
+   "sha256Origem": "b2382d01811509411d5a0e64d94b7ea73462e7f1a8072f42518ddd19f0a3ec8e",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 2,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-554511538d877686",
+   "origem": "3 - Materias/Portugues/13 - tema tese e progressao tematica.md",
+   "pagina": "artigos/portugues--13-tema-tese-e-progressao-tematica.html",
+   "sha256Origem": "c5b7d982ae07b3175f9079777f754a9a9edffa597471c822312172a929938cff",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 1,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-90192f46b01d2516",
+   "origem": "3 - Materias/Portugues/14 - informacao explicita pressuposto e inferencia.md",
+   "pagina": "artigos/portugues--14-informacao-explicita-pressuposto-e-inferencia.html",
+   "sha256Origem": "2ed972b6f5862c2a43c235e613be5fdf8ce9ebb868b9b557577bb11bbbd6983e",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 3,
+   "linhasDeVereditoRetiradas": 4,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-7a7433d13f34cbad",
+   "origem": "3 - Materias/Portugues/15 - tipologia textual criterios de distincao e sequencias prototipicas.md",
+   "pagina": "artigos/portugues--15-tipologia-textual-criterios-de-distincao-e-sequencias-prototipicas.html",
+   "sha256Origem": "268cd503f066a843a3ed00811cbf61820fea183df3262502a11e259b6c74a60e",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 1,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-61af04b165d9d678",
+   "origem": "3 - Materias/Portugues/16 - genero textual situacao de uso suporte e finalidade.md",
+   "pagina": "artigos/portugues--16-genero-textual-situacao-de-uso-suporte-e-finalidade.html",
+   "sha256Origem": "17cd138e1e962740fd0a1df2ecd0de58829e7622b959dee97ad7ed22dabaa9b1",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 1,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-f0bd45f90ed9276a",
+   "origem": "3 - Materias/Portugues/17 - ortografia convencoes da escrita acentuacao e hifenizacao.md",
+   "pagina": "artigos/portugues--17-ortografia-convencoes-da-escrita-acentuacao-e-hifenizacao.html",
+   "sha256Origem": "08b1ff73907830078669e8c5157b44ab3e95d00225189b6dea7ab4e5b2766ad0",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 1,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-642578f70775bddb",
+   "origem": "3 - Materias/Portugues/18 - referencia textual anafora catafora e deixis.md",
+   "pagina": "artigos/portugues--18-referencia-textual-anafora-catafora-e-deixis.html",
+   "sha256Origem": "044d627b9e28145b5f7d1b547b8551b991bc635fd6e076363637de1d721cf4e6",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 1,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-952aa54cbc30eb00",
+   "origem": "3 - Materias/Portugues/19 - substituicao elipse repeticao e coesao lexical.md",
+   "pagina": "artigos/portugues--19-substituicao-elipse-repeticao-e-coesao-lexical.html",
+   "sha256Origem": "b7963910c1f4257d849dc822d96e336568f4fd81b8a5d87a77734b9996c9b3f8",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 1,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-10e06314b6caf790",
+   "origem": "3 - Materias/Portugues/20 - conectores relacoes logicas e sequenciacao.md",
+   "pagina": "artigos/portugues--20-conectores-relacoes-logicas-e-sequenciacao.html",
+   "sha256Origem": "2f7ea8a62085866a154b799ebecc4c85d56353d26f154d485276e5bc32f6a42e",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 1,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-3c2532290c3996fa",
+   "origem": "3 - Materias/Portugues/21 - tempo modo e aspecto verbal na construcao do texto.md",
+   "pagina": "artigos/portugues--21-tempo-modo-e-aspecto-verbal-na-construcao-do-texto.html",
+   "sha256Origem": "7a3dba6037d714a645510e3c78471e81c173a550262030f05fd3d59b2af25a1e",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 1,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-a64c0b4be746abff",
+   "origem": "3 - Materias/Portugues/22 - classes de palavras e suas funcoes no periodo.md",
+   "pagina": "artigos/portugues--22-classes-de-palavras-e-suas-funcoes-no-periodo.html",
+   "sha256Origem": "4a6a11dbf270a3d4cfc216fcc6ceab92099f398c4822ffc476860c9f2737ecf9",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 1,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-26917d1e99d3ceed",
+   "origem": "3 - Materias/Portugues/23 - termos essenciais integrantes e acessorios da oracao.md",
+   "pagina": "artigos/portugues--23-termos-essenciais-integrantes-e-acessorios-da-oracao.html",
+   "sha256Origem": "356030803ecc2736c1b601282db5b169e244a6da20079c420eaf743d6ad7c52c",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 1,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-cd7059fe8508b9d0",
+   "origem": "3 - Materias/Portugues/24 - coordenacao relacoes sintaticas e semanticas.md",
+   "pagina": "artigos/portugues--24-coordenacao-relacoes-sintaticas-e-semanticas.html",
+   "sha256Origem": "fef7fd03844496b8c4ad123b020176fe5ada643c34b525acf5d6ed29af786daf",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-33566ad5fe490701",
+   "origem": "3 - Materias/Portugues/25 - subordinacao substantiva adjetiva e adverbial.md",
+   "pagina": "artigos/portugues--25-subordinacao-substantiva-adjetiva-e-adverbial.html",
+   "sha256Origem": "19021067a3f6bf85a538289b6007d42dadf17a3b426c03cc98a1e7eb06818fe1",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-1008794d803c4eff",
+   "origem": "3 - Materias/Portugues/26 - pontuacao e efeitos na estrutura e no sentido.md",
+   "pagina": "artigos/portugues--26-pontuacao-e-efeitos-na-estrutura-e-no-sentido.html",
+   "sha256Origem": "ca5e8acc28a01ce9adcc9f445b7a6e4d26e59f7c9eb97ab60cea5cb25c575ee0",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 4,
+   "wikilinksLigados": 1,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-0655bb314882606f",
+   "origem": "3 - Materias/Portugues/27 - concordancia verbal e nominal regras e casos de fronteira.md",
+   "pagina": "artigos/portugues--27-concordancia-verbal-e-nominal-regras-e-casos-de-fronteira.html",
+   "sha256Origem": "07922a2085fc6c8df95326b7afc272b25ca588ccce191cad8d6b803e940adb3a",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 3
+  },
+  {
+   "articleId": "art-0cb14544830d0b6d",
+   "origem": "3 - Materias/Portugues/28 - regencia verbal e nominal transitividade e sentidos.md",
+   "pagina": "artigos/portugues--28-regencia-verbal-e-nominal-transitividade-e-sentidos.html",
+   "sha256Origem": "03324b2d7fe831300fbc2633196391d516f6c9c99b92b860154b1ffe88a2d632",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-3f8cfa8b8d43c2bd",
+   "origem": "3 - Materias/Portugues/29 - crase condicoes de ocorrencia casos facultativos e impedimentos.md",
+   "pagina": "artigos/portugues--29-crase-condicoes-de-ocorrencia-casos-facultativos-e-impedimentos.html",
+   "sha256Origem": "9ad1e4bd3f348f8adf573c0dd5ecefed933275ee7ef2dc78d8ecc84041eb2f29",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-3e69afeada1328e6",
+   "origem": "3 - Materias/Portugues/30 - colocacao dos pronomes atonos proclise mesoclise e enclise.md",
+   "pagina": "artigos/portugues--30-colocacao-dos-pronomes-atonos-proclise-mesoclise-e-enclise.html",
+   "sha256Origem": "f708e09519f4827ac74fcc8f2d347b1b4d0bc87191ea9cd2ae747e9afffbc4fe",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 3,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-569c69df60f66dfd",
+   "origem": "3 - Materias/Portugues/31 - significacao lexical polissemia homonimia paronimia e ambiguidade.md",
+   "pagina": "artigos/portugues--31-significacao-lexical-polissemia-homonimia-paronimia-e-ambiguidade.html",
+   "sha256Origem": "7c509316360d6481c5373845a9937974ea7930d8d395563145e89932fc85f3eb",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 3,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-d43257f539c036b9",
+   "origem": "3 - Materias/Portugues/32 - reescrita substituicao lexical e preservacao de sentido.md",
+   "pagina": "artigos/portugues--32-reescrita-substituicao-lexical-e-preservacao-de-sentido.html",
+   "sha256Origem": "562d6d149a35ac53aaa1cbbc822782c28c891f8e9a9bfec788141b7305835893",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 5,
+   "wikilinksLigados": 3,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-ec4233e53951fb59",
+   "origem": "3 - Materias/Portugues/33 - reorganizacao sintatica e equivalencia semantica.md",
+   "pagina": "artigos/portugues--33-reorganizacao-sintatica-e-equivalencia-semantica.html",
+   "sha256Origem": "6cd732588972c5f542c03b479aef8e247cb51be4c1fb8c73f24fdbd1faac097c",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-fe3c1497fc8133b8",
+   "origem": "3 - Materias/Portugues/34 - reescrita entre registros formalidade e generos textuais.md",
+   "pagina": "artigos/portugues--34-reescrita-entre-registros-formalidade-e-generos-textuais.html",
+   "sha256Origem": "a10721bfbba5b1fd6570a4df0503c7888e10ac9cf62a4cbb52ba7a311e573a9e",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-4a210075da645b88",
+   "origem": "3 - Materias/Portugues/35 - redacao oficial aspectos gerais e linguagem.md",
+   "pagina": "artigos/portugues--35-redacao-oficial-aspectos-gerais-e-linguagem.html",
+   "sha256Origem": "8dd60c324ea5178f0c72a31793d99af73633c4dd3806b5983dba27549be137a5",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 8,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-a6ff92a44a77c636",
+   "origem": "3 - Materias/Portugues/36 - expedientes oficiais finalidade e formato.md",
+   "pagina": "artigos/portugues--36-expedientes-oficiais-finalidade-e-formato.html",
+   "sha256Origem": "76eaf0f72043fb981eda79d69997ccee388efb55d589711de43cf72ec15a2c8b",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-bb9ca803a7d944de",
+   "origem": "3 - Materias/Portugues/37 - vozes modalizacao e argumentacao na interpretacao.md",
+   "pagina": "artigos/portugues--37-vozes-modalizacao-e-argumentacao-na-interpretacao.html",
+   "sha256Origem": "8462ed7b1e78c8d5bfd6b3a13837bbda9fa286c0c3392ca9f4ab1fbbd6082c5e",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 14,
+   "wikilinksLigados": 12,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-8398d6b799bffd22",
+   "origem": "3 - Materias/Portugues/38 - aspas periodos enquanto silepse e infinitivo.md",
+   "pagina": "artigos/portugues--38-aspas-periodos-enquanto-silepse-e-infinitivo.html",
+   "sha256Origem": "0579dd2987ddb9c6691f092a3d8f76f82b5f5c5cef02dbabf0a74513a5e94fd8",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 8,
+   "wikilinksLigados": 10,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-effa822c027b16b9",
+   "origem": "3 - Materias/Etica Publica/Resumo ANPD 2026 - etica-publica.md",
+   "pagina": "artigos/etica-publica--resumo-anpd-2026-etica-publica.html",
+   "sha256Origem": "9cd84741f4baec49be4434144a6ff5f80d66baf71e0589ecbf1d3a8f52d4fdd8",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 15,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-8a12cba7e42f4d61",
+   "origem": "3 - Materias/Etica Publica/01 - etica moralidade e interesse publico.md",
+   "pagina": "artigos/etica-publica--01-etica-moralidade-e-interesse-publico.html",
+   "sha256Origem": "6196358ee0176d5a5d4ea6ad7132cdc724f3755e2a1bde0d1ba757cc30747a4d",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 3,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-15b17c2b8b2564ec",
+   "origem": "3 - Materias/Etica Publica/07 - codigo de etica do servidor decreto 1171 1994.md",
+   "pagina": "artigos/etica-publica--07-codigo-de-etica-do-servidor-decreto-1171-1994.html",
+   "sha256Origem": "aac92d3deac10bcb83d8ca2acbdbc37863ee25ca2b91344df05b8ce3c27a6287",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 4,
+   "wikilinksLigados": 12,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-19dc4c87d1f74e3b",
+   "origem": "3 - Materias/Etica Publica/06 - integridade institucional e comissoes de etica.md",
+   "pagina": "artigos/etica-publica--06-integridade-institucional-e-comissoes-de-etica.html",
+   "sha256Origem": "e3f2e7905bb06cc784e7b0b520926212a35f721bf93162b45f1a782fc9f3b572",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 1,
+   "wikilinksSemPaginaNaBiblioteca": 5
+  },
+  {
+   "articleId": "art-fd2b1a968f294afe",
+   "origem": "3 - Materias/Etica Publica/02 - deveres e conduta profissional.md",
+   "pagina": "artigos/etica-publica--02-deveres-e-conduta-profissional.html",
+   "sha256Origem": "6e5f546140a96f9739e8e22cc2f6e39971ab291d37afd3716c8e8fc99c32b127",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 3,
+   "wikilinksSemPaginaNaBiblioteca": 3
+  },
+  {
+   "articleId": "art-2c1333aa75b06e9c",
+   "origem": "3 - Materias/Direito Administrativo/21 - lei 8112 direitos vantagens deveres e proibicoes.md",
+   "pagina": "artigos/etica-publica--21-lei-8112-direitos-vantagens-deveres-e-proibicoes.html",
+   "sha256Origem": "35dc450bb4ca1b27861a41954890683195c1f1ce8e477c12c184f9162b2ce8f3",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-2d79b55e1c2b4a9f",
+   "origem": "3 - Materias/Etica Publica/03 - conflito de interesses lei 12813.md",
+   "pagina": "artigos/etica-publica--03-conflito-de-interesses-lei-12813.html",
+   "sha256Origem": "61e6b735464ffbcd176efd741aee87a3c36b24c4bbf214c2a6d2a563b90d9e6c",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-6cb31a2f7b814e63",
+   "origem": "3 - Materias/Etica Publica/04 - impedimento e suspeicao processo administrativo.md",
+   "pagina": "artigos/etica-publica--04-impedimento-e-suspeicao-processo-administrativo.html",
+   "sha256Origem": "36d04bd62a195f0f44ec869ed4bedae95d9269bd987daa8b1972ba1398a54296",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-bc65879a85f5b5d8",
+   "origem": "3 - Materias/Direito Administrativo/26 - lei 9784 impedimento suspeicao motivacao e recursos.md",
+   "pagina": "artigos/etica-publica--26-lei-9784-impedimento-suspeicao-motivacao-e-recursos.html",
+   "sha256Origem": "8033efabd6477f736d0c11efb3f5344597bccc6576634404553215fa92d9e934",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-82a234d3684ba503",
+   "origem": "3 - Materias/Regulacao/Resumo ANPD 2026 - regulacao.md",
+   "pagina": "artigos/regulacao--resumo-anpd-2026-regulacao.html",
+   "sha256Origem": "0709ed19a409e51b114591578c1065c1cb175febcf23e42d48890b9a2df648f2",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 37,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-a17c0a4f9de14b3e",
+   "origem": "3 - Materias/Financas Publicas/01 - funcoes economicas do estado bens publicos e falhas de mercado.md",
+   "pagina": "artigos/regulacao--01-funcoes-economicas-do-estado-bens-publicos-e-falhas-de-mercado.html",
+   "sha256Origem": "9927048f08a48dd3f7d9ab65bb04408c0d5820d6025546471df2e0d61eb1264d",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 3,
+   "wikilinksSemPaginaNaBiblioteca": 12
+  },
+  {
+   "articleId": "art-3fe90c1472b84e6a",
+   "origem": "3 - Materias/Financas Publicas/03 - bens publicos clube e recursos comuns.md",
+   "pagina": "artigos/regulacao--03-bens-publicos-clube-e-recursos-comuns.html",
+   "sha256Origem": "f2142e11c91a0b8034d995a212de53b5c3eb551d07c3eae38b2e86ce22d816d4",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-76de9b15ca304e82",
+   "origem": "3 - Materias/Financas Publicas/04 - externalidades e monopolios naturais.md",
+   "pagina": "artigos/regulacao--04-externalidades-e-monopolios-naturais.html",
+   "sha256Origem": "0f791cd921343e0fe5c907177908ab71098a538eb8d3dad8c429d5caca7adec7",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-02da5fb44c0a423a",
+   "origem": "3 - Materias/Regulacao/01 - estado regulador pressupostos objetivos e instrumentos.md",
+   "pagina": "artigos/regulacao--01-estado-regulador-pressupostos-objetivos-e-instrumentos.html",
+   "sha256Origem": "a99e543ab3fa5da88305876b8e6b80482981dfb0c684c3f3e1d347a6d8aabfd8",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 13,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-1c7b6374f4e2a932",
+   "origem": "3 - Materias/Regulacao/02 - teorias da regulacao falhas de governo desregulacao e re-regulacao.md",
+   "pagina": "artigos/regulacao--02-teorias-da-regulacao-falhas-de-governo-desregulacao-e-re-regulacao.html",
+   "sha256Origem": "7c702d3759d7566e137f6904c461e8c31726fc53f0ff23dd8b082aab6eab2201",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 8,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-2e8a8f600b964d40",
+   "origem": "3 - Materias/Administracao Publica/01 - evolucao da administracao publica.md",
+   "pagina": "artigos/regulacao--01-evolucao-da-administracao-publica.html",
+   "sha256Origem": "48b89b39d834b726532bf0a087ce86cd88a8c89eb7c8b7b85d2b5e6236ebcdd0",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 4,
+   "linhasDeVereditoRetiradas": 4,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-46a9b3b51c87541d",
+   "origem": "3 - Materias/Regulacao/03 - agencias reguladoras historico conceito caracteristicas e controle.md",
+   "pagina": "artigos/regulacao--03-agencias-reguladoras-historico-conceito-caracteristicas-e-controle.html",
+   "sha256Origem": "5b96d0d46be1f1546a37ec67e22711418519bac98a9f38f404cd2afd1e34a1fe",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 10,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-dd09ace25b6caccb",
+   "origem": "3 - Materias/Regulacao/04 - autonomia e poder normativo das agencias reguladoras.md",
+   "pagina": "artigos/regulacao--04-autonomia-e-poder-normativo-das-agencias-reguladoras.html",
+   "sha256Origem": "0bcd30a26622496ad43136721c4119d0a9853e0fa859e55b979c90d7c82114b3",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-02e61c163e3940b8",
+   "origem": "3 - Materias/Regulacao/05 - lei 13848 processo decisorio prestacao de contas e articulacao.md",
+   "pagina": "artigos/regulacao--05-lei-13848-processo-decisorio-prestacao-de-contas-e-articulacao.html",
+   "sha256Origem": "3f42aa89e5ae49ad987e171efd2326841050e84c5dd2a5daa83d87b9c86b6811",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-6b79d1429c45582a",
+   "origem": "3 - Materias/Regulacao/06 - governanca regulatoria e qualidade regulatoria.md",
+   "pagina": "artigos/regulacao--06-governanca-regulatoria-e-qualidade-regulatoria.html",
+   "sha256Origem": "e4fdb2d0bebda0fa1da4fbb233f05a44417b0e0e126f7cd2703735de137f55c1",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 10,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-f2f3ea6e003c98ce",
+   "origem": "3 - Materias/Regulacao/07 - estrategias e instrumentos de intervencao regulatoria.md",
+   "pagina": "artigos/regulacao--07-estrategias-e-instrumentos-de-intervencao-regulatoria.html",
+   "sha256Origem": "9eb0010b3ad04ff778247904517f545ddf4dfae15b18203e97ef9e69985a69f5",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 8,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-00bedd23789a58e4",
+   "origem": "3 - Materias/Regulacao/08 - regulacao responsiva piramide e fiscalizacao responsiva.md",
+   "pagina": "artigos/regulacao--08-regulacao-responsiva-piramide-e-fiscalizacao-responsiva.html",
+   "sha256Origem": "72d997584b490d07e13f84cc3dd8e0ab4ea0c7df45c8011f38e40e8678b8a955",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-50878ee79345479b",
+   "origem": "3 - Materias/Avaliacao de Politicas Publicas/01 - teoria da mudanca.md",
+   "pagina": "artigos/regulacao--01-teoria-da-mudanca.html",
+   "sha256Origem": "1e8ca35b3fea7fd0f31392383fde1fbb32ace440b6a1868292b9af6bfd679d57",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 4
+  },
+  {
+   "articleId": "art-d4eb46e628944cd7",
+   "origem": "3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas.md",
+   "pagina": "artigos/regulacao--03-monitoramento-e-avaliacao-de-politicas-publicas.html",
+   "sha256Origem": "8c3230368ba5cac781509021551473e53cc2d3055429f47f04f6272248bae5f3",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 1,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 7
+  },
+  {
+   "articleId": "art-eeafe733b3e1bf5a",
+   "origem": "3 - Materias/Regulacao/09 - agenda regulatoria participacao controle social e revisoes.md",
+   "pagina": "artigos/regulacao--09-agenda-regulatoria-participacao-controle-social-e-revisoes.html",
+   "sha256Origem": "cff2b20c644e4bba35e9cee0140735070abf1b9fe27241a6f48920a6e3f81702",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 8,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-2c0675584c050b5a",
+   "origem": "3 - Materias/Regulacao/10 - air e ferramentas de planejamento regulatorio.md",
+   "pagina": "artigos/regulacao--10-air-e-ferramentas-de-planejamento-regulatorio.html",
+   "sha256Origem": "9155ad1f137dfcbd161aec58c55bff9f600539f04371f460ae088c6db71f279f",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-4e96240ab24dab3a",
+   "origem": "3 - Materias/Regulacao/11 - arr avaliacao de resultado regulatorio.md",
+   "pagina": "artigos/regulacao--11-arr-avaliacao-de-resultado-regulatorio.html",
+   "sha256Origem": "2c8e81d2de120f40ec45fe495ad7df1383d93ec9698ca625417825ffdbe52019",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 8,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-0bf3465cd357e76e",
+   "origem": "3 - Materias/Direito Administrativo/18 - parecer administrativo natureza tipos e responsabilidade do parecerista.md",
+   "pagina": "artigos/regulacao--18-parecer-administrativo-natureza-tipos-e-responsabilidade-do-parecerista.html",
+   "sha256Origem": "686ec303fc5ff0db0b284b89b2092c12d3d85d43aa0d431446151ec645b7f2a9",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-2480ae04d32b9f1e",
+   "origem": "3 - Materias/Regulacao/12 - lindb arts 20 a 30 decisao publica e seguranca juridica.md",
+   "pagina": "artigos/regulacao--12-lindb-arts-20-a-30-decisao-publica-e-seguranca-juridica.html",
+   "sha256Origem": "d345031d0e4b8f9d5532b572be39c77924d2d994f4a1e35bbc4804a786282417",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-8b38ac20f4c025f7",
+   "origem": "3 - Materias/Regulacao/13 - lei 13874 declaracao de direitos de liberdade economica.md",
+   "pagina": "artigos/regulacao--13-lei-13874-declaracao-de-direitos-de-liberdade-economica.html",
+   "sha256Origem": "822932b2353123544986534b1135999b627da9f2a093878e58cdff2470cf3ae5",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-392b1e185fd2729e",
+   "origem": "3 - Materias/Informatica/23 - etica em ia vieses discriminacao transparencia e revisao humana.md",
+   "pagina": "artigos/regulacao--23-etica-em-ia-vieses-discriminacao-transparencia-e-revisao-humana.html",
+   "sha256Origem": "0d3ecec0c69cda8aad89c11f7acf6dd837a6d2d49bdf72af4f89d20b8ec6fc12",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-fdf8a15d31c83138",
+   "origem": "3 - Materias/Informatica/21 - ia generativa modelos llms difusao usos e limites.md",
+   "pagina": "artigos/regulacao--21-ia-generativa-modelos-llms-difusao-usos-e-limites.html",
+   "sha256Origem": "e93a6e45ba1c3197050d6559997b9fba8c56bcf235913b8653ef96a729c5e3ac",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-5d6b81c3e0a942f7",
+   "origem": "3 - Materias/Evidencias Dados e IA/05 - ia responsavel e validacao de decisoes publicas.md",
+   "pagina": "artigos/regulacao--05-ia-responsavel-e-validacao-de-decisoes-publicas.html",
+   "sha256Origem": "2ad8ecc76d5f0e7685e15568c974f3e5c8fffff14540392d13ab6d012d509c15",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-edb4d5d652bb4b7a",
+   "origem": "3 - Materias/Regulacao/14 - dados e ia na atuacao regulatoria e fiscalizatoria.md",
+   "pagina": "artigos/regulacao--14-dados-e-ia-na-atuacao-regulatoria-e-fiscalizatoria.html",
+   "sha256Origem": "f638b9eac9e62fc4879be2a068881a71c85eea6386b62b1b881289a8fa37d4e3",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-a03295add3dc2372",
+   "origem": "3 - Materias/Direito Administrativo/Resumo ANPD 2026 - direito-administrativo.md",
+   "pagina": "artigos/direito-administrativo--resumo-anpd-2026-direito-administrativo.html",
+   "sha256Origem": "da276f6fd220d54a28beef777b1283c354d67555c04a8ece60cde86fa6760de7",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 54,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-ef0bba55d1aca878",
+   "origem": "3 - Materias/Direito Administrativo/28 - conceito fontes e regime juridico administrativo.md",
+   "pagina": "artigos/direito-administrativo--28-conceito-fontes-e-regime-juridico-administrativo.html",
+   "sha256Origem": "825ebfcff5bb100d2ac012984781739b01745d49b979b4a21d7e82e717bfcd6d",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 5,
+   "wikilinksLigados": 8,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-0242ff68d8ca9529",
+   "origem": "3 - Materias/Direito Administrativo/12 - estado governo administracao e funcao administrativa.md",
+   "pagina": "artigos/direito-administrativo--12-estado-governo-administracao-e-funcao-administrativa.html",
+   "sha256Origem": "6b805381c425fda382017a3c7db7a562985a66d1ce94ff995927c92f9784a85e",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 3,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-8946971690804376",
+   "origem": "3 - Materias/Direito Administrativo/01 - principios e lei de acesso a informacao.md",
+   "pagina": "artigos/direito-administrativo--01-principios-e-lei-de-acesso-a-informacao.html",
+   "sha256Origem": "26d32a40a7b14539a2bb5f4553b7b898f7a104afb08b11ff75f2fde13fac1f73",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-e9d0b4352f3e1455",
+   "origem": "3 - Materias/Direito Administrativo/14 - ato administrativo conceito e distincao de fato administrativo.md",
+   "pagina": "artigos/direito-administrativo--14-ato-administrativo-conceito-e-distincao-de-fato-administrativo.html",
+   "sha256Origem": "c3fda2c95a62c418691c940441a1661c4bf8ffe59ad12f4ce6f3fb719e43e97e",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-a7703dd0e3fc4618",
+   "origem": "3 - Materias/Direito Administrativo/03 - atos administrativos.md",
+   "pagina": "artigos/direito-administrativo--03-atos-administrativos.html",
+   "sha256Origem": "dd83fcbbe49f7e11fe90e584d70863cf1d8612e7c36aa9a719e144fd839c10cd",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-733c0e474219cd22",
+   "origem": "3 - Materias/Direito Administrativo/15 - atributos do ato administrativo presuncao imperatividade autoexecutoriedade e tipicidade.md",
+   "pagina": "artigos/direito-administrativo--15-atributos-do-ato-administrativo-presuncao-imperatividade-autoexecutoriedade-e-tipicidade.html",
+   "sha256Origem": "e012f707bc11689ded5ba4aedaa9a8e8a2dec5139ba23bbc3770a78ad68f35ea",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-10a91f6bf9b53f1a",
+   "origem": "3 - Materias/Direito Administrativo/16 - classificacoes e especies de atos administrativos.md",
+   "pagina": "artigos/direito-administrativo--16-classificacoes-e-especies-de-atos-administrativos.html",
+   "sha256Origem": "9d1a183a580d15c490fd8915f834af36db150fd0459f12c2dbf78cb0dd032666",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-61c7724cba33648a",
+   "origem": "3 - Materias/Direito Administrativo/17 - anulacao revogacao convalidacao e extincao de atos administrativos.md",
+   "pagina": "artigos/direito-administrativo--17-anulacao-revogacao-convalidacao-e-extincao-de-atos-administrativos.html",
+   "sha256Origem": "15819a930b5079381f05fde1be9172d67538ab6e43459afa6489335d7a8a2f2b",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-b740cbbd05e54a26",
+   "origem": "3 - Materias/Direito Administrativo/04 - poderes administrativos.md",
+   "pagina": "artigos/direito-administrativo--04-poderes-administrativos.html",
+   "sha256Origem": "ecb30dafed9e7b786696b0dc06ab3bed15079559a9b91efa80850641e23caf0f",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-20294d2578a610bd",
+   "origem": "3 - Materias/Direito Administrativo/27 - poder hierarquico e poder disciplinar limites e distincoes.md",
+   "pagina": "artigos/direito-administrativo--27-poder-hierarquico-e-poder-disciplinar-limites-e-distincoes.html",
+   "sha256Origem": "bcbbbb0045be2eff2e4debb16ef4ac2ccf538ae7f19ce872da539eac49dff89b",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-c61cca38ed36e424",
+   "origem": "3 - Materias/Direito Administrativo/25 - lei 9784 processo administrativo federal competencia delegacao e avocacao.md",
+   "pagina": "artigos/direito-administrativo--25-lei-9784-processo-administrativo-federal-competencia-delegacao-e-avocacao.html",
+   "sha256Origem": "d3f127dec5e7c13f65dfd6df6c9bd48cd66fcc7fe72c81170fd23774d7ece6e2",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-880b577a5c2ba82d",
+   "origem": "3 - Materias/Direito Administrativo/13 - centralizacao descentralizacao concentracao e desconcentracao.md",
+   "pagina": "artigos/direito-administrativo--13-centralizacao-descentralizacao-concentracao-e-desconcentracao.html",
+   "sha256Origem": "3f26d441f72337e5066e020dfc8c5d208cd536c5a1e34ada5abc0c0dd8c329a7",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-86dee064aef44ba4",
+   "origem": "3 - Materias/Direito Administrativo/02 - organizacao administrativa.md",
+   "pagina": "artigos/direito-administrativo--02-organizacao-administrativa.html",
+   "sha256Origem": "5b7e6596bd419ea45d27cba47740490bcc44b64c6d8f53f8cf70aeccbfa0ea81",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-6b9002df47604ea5",
+   "origem": "3 - Materias/Direito Administrativo/05 - agentes publicos.md",
+   "pagina": "artigos/direito-administrativo--05-agentes-publicos.html",
+   "sha256Origem": "c9a811c42c1b3ecf057f523eb519773a773e5660d2ccba493ceebf438e1ec56d",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 12,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-d982b608fc646e5a",
+   "origem": "3 - Materias/Direito Administrativo/20 - lei 8112 provimento posse exercicio e vacancia.md",
+   "pagina": "artigos/direito-administrativo--20-lei-8112-provimento-posse-exercicio-e-vacancia.html",
+   "sha256Origem": "374d6564fb96324ac0b672a139036b1bf3789b72012d248d49bac5eef108c3cf",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-18fed28e7af50bca",
+   "origem": "3 - Materias/Direito Administrativo/22 - lei 8112 responsabilidades e penalidades disciplinares.md",
+   "pagina": "artigos/direito-administrativo--22-lei-8112-responsabilidades-e-penalidades-disciplinares.html",
+   "sha256Origem": "4b6aa4202425003e80305e9f0e7b284395e42e2b6c9fcdb8a17ff5b4bad31603",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-cc7c145f65061c3a",
+   "origem": "3 - Materias/Direito Administrativo/24 - sindicancia processo administrativo disciplinar e seus ritos.md",
+   "pagina": "artigos/direito-administrativo--24-sindicancia-processo-administrativo-disciplinar-e-seus-ritos.html",
+   "sha256Origem": "9480653d6ea03d12d1204973dd98021d209725a43a706e08c17dd775f72eb3a2",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-14169255b02a838b",
+   "origem": "3 - Materias/Direito Administrativo/29 - lei 9986 dirigentes mandatos vedacoes e quarentena.md",
+   "pagina": "artigos/direito-administrativo--29-lei-9986-dirigentes-mandatos-vedacoes-e-quarentena.html",
+   "sha256Origem": "00dd955aaad9f188187df927a0ea1fe9e246fc16b2cb82d3f1e03739ca6b0366",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 7,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-4c8a4b35894d4fa9",
+   "origem": "3 - Materias/Direito Administrativo/09 - processo administrativo federal.md",
+   "pagina": "artigos/direito-administrativo--09-processo-administrativo-federal.html",
+   "sha256Origem": "7cc5d564de50c1464e0b19c212bd6208c60a227d5d94ef52c70d86c7a268a189",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 8,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-cbd0b4285d514319",
+   "origem": "3 - Materias/Direito Administrativo/11 - controle da administracao publica.md",
+   "pagina": "artigos/direito-administrativo--11-controle-da-administracao-publica.html",
+   "sha256Origem": "d853f7c3ae9865750afcd32772ea5b4bfff8803568b1626d81681dcb072bc4ed",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 1,
+   "linhasDeVereditoRetiradas": 5,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 4
+  },
+  {
+   "articleId": "art-5df4de59dcebb840",
+   "origem": "3 - Materias/Direito Constitucional/37 - controle parlamentar fiscalizacao requerimentos e prestacao de contas.md",
+   "pagina": "artigos/direito-administrativo--37-controle-parlamentar-fiscalizacao-requerimentos-e-prestacao-de-contas.html",
+   "sha256Origem": "63995e0148ca9470b3841bcb01f07bd384437cc56dc5719a04814d35e62ed403",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 1,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-31b38ab675589399",
+   "origem": "3 - Materias/Direito Administrativo/31 - controle judicial da administracao e de atos regulatorios.md",
+   "pagina": "artigos/direito-administrativo--31-controle-judicial-da-administracao-e-de-atos-regulatorios.html",
+   "sha256Origem": "683e559f07354f0f50b2faa243a79f36d65a2b27c9876c3772a66e48dae238a4",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 4,
+   "wikilinksLigados": 8,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-ea06e80ef83f4af7",
+   "origem": "3 - Materias/Direito Administrativo/07 - improbidade administrativa.md",
+   "pagina": "artigos/direito-administrativo--07-improbidade-administrativa.html",
+   "sha256Origem": "fc7cf35623de687907b57ca8eed337a311046da02d6b564cbaf57967aa6facd0",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-2ca37017208841b8",
+   "origem": "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados.md",
+   "pagina": "artigos/direito-administrativo--03-transparencia-acesso-a-informacao-e-protecao-de-dados.html",
+   "sha256Origem": "0e43eb921a9870da0a182ce446c0c66fb0efbfd41ce53052adebda15381ce5fa",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 5,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 4
+  },
+  {
+   "articleId": "art-95bf2d7dbfc8453a",
+   "origem": "3 - Materias/Direito Administrativo/30 - lai regulamentada decretos 7724 e 7845.md",
+   "pagina": "artigos/direito-administrativo--30-lai-regulamentada-decretos-7724-e-7845.html",
+   "sha256Origem": "4a911adbd64a0b497bd925da281f5391656a434fff329202c2d32e98797363fd",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 6,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-e6edf52da8b28bb0",
+   "origem": "3 - Materias/Direito Administrativo/34 - improbidade e lei anticorrupcao pontos complementares para a anpd.md",
+   "pagina": "artigos/direito-administrativo--34-improbidade-e-lei-anticorrupcao-pontos-complementares-para-a-anpd.html",
+   "sha256Origem": "8784a6e0ade2d850649e25c393f92f7d46dffff3ad664711560bb448c562fcac",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 5,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-319d231856e4114e",
+   "origem": "3 - Materias/Direito Administrativo/35 - agentes publicos e lei 8112 pontos complementares para a anpd.md",
+   "pagina": "artigos/direito-administrativo--35-agentes-publicos-e-lei-8112-pontos-complementares-para-a-anpd.html",
+   "sha256Origem": "d6e52dc1839e7abe0aa06e602cb6ad6dea4c3629321054e12b693f18ed721048",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-4270e75399100333",
+   "origem": "3 - Materias/Direito Administrativo/36 - consorcios publicos fundacoes de apoio e bens das autarquias.md",
+   "pagina": "artigos/direito-administrativo--36-consorcios-publicos-fundacoes-de-apoio-e-bens-das-autarquias.html",
+   "sha256Origem": "ccca64dec6eb2f9012b960b6614c12b25e58d043e1d14aa9e14546098ca32e40",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-69650abf72ecb9d1",
+   "origem": "3 - Materias/Direito Administrativo/37 - lei 9784 formularios padronizados e prioridade de tramitacao.md",
+   "pagina": "artigos/direito-administrativo--37-lei-9784-formularios-padronizados-e-prioridade-de-tramitacao.html",
+   "sha256Origem": "e3ce3d55939cd85a5979a597af69e6828f23eb6f19cdf6ae735ca0ade1e94959",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-6d0f3ee69a7e3ada",
+   "origem": "3 - Materias/Protecao de Dados/Resumo ANPD 2026 - protecao-de-dados.md",
+   "pagina": "artigos/protecao-de-dados--resumo-anpd-2026-protecao-de-dados.html",
+   "sha256Origem": "6a63354fbb07acfe77b5e945c826d58fe9c6ea1c607d632fe30aa165bf0267ab",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 37,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-ec49c177b1ae43c7",
+   "origem": "3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais.md",
+   "pagina": "artigos/protecao-de-dados--02-direitos-e-garantias-fundamentais.html",
+   "sha256Origem": "d664b1e69a9b596aca4da1fee64cd663a56f8d02e06d9f7031864636dd57d815",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 1,
+   "wikilinksSemPaginaNaBiblioteca": 8
+  },
+  {
+   "articleId": "art-3b7143f8696b73f3",
+   "origem": "3 - Materias/Protecao de Dados/01 - privacidade e protecao de dados como direito fundamental.md",
+   "pagina": "artigos/protecao-de-dados--01-privacidade-e-protecao-de-dados-como-direito-fundamental.html",
+   "sha256Origem": "b13bd8390b9c24a5ba062ca37fc0edf951c079aa617c23f6e4fbd4b91a81b732",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 8,
+   "wikilinksLigados": 9,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-5b61518a4079219e",
+   "origem": "3 - Materias/Protecao de Dados/02 - lgpd ambito de aplicacao conceitos e exclusoes.md",
+   "pagina": "artigos/protecao-de-dados--02-lgpd-ambito-de-aplicacao-conceitos-e-exclusoes.html",
+   "sha256Origem": "682c11130082b1c199b5bccd73413984853619eb641692840ccc7a99f0330c5a",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 11,
+   "wikilinksLigados": 11,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-2079d91c41c446b6",
+   "origem": "3 - Materias/Protecao de Dados/03 - lgpd dados sensiveis anonimizacao e pseudonimizacao.md",
+   "pagina": "artigos/protecao-de-dados--03-lgpd-dados-sensiveis-anonimizacao-e-pseudonimizacao.html",
+   "sha256Origem": "82c090825ef5c5361e9c8525ee1b87b47dbc1046efad5b6984a8773eb4c7b14b",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 7,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-aec960bae50534e4",
+   "origem": "3 - Materias/Protecao de Dados/04 - lgpd hipoteses legais consentimento e legitimo interesse.md",
+   "pagina": "artigos/protecao-de-dados--04-lgpd-hipoteses-legais-consentimento-e-legitimo-interesse.html",
+   "sha256Origem": "0fc2452be0b4624ea40518bd682c085d0fb4f046d4a6e06c293b3edef5c819aa",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 8,
+   "wikilinksLigados": 8,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-7b17df1abcd66998",
+   "origem": "3 - Materias/Protecao de Dados/05 - lgpd direitos dos titulares e procedimento.md",
+   "pagina": "artigos/protecao-de-dados--05-lgpd-direitos-dos-titulares-e-procedimento.html",
+   "sha256Origem": "1f675bf81e06db7e359dd0d68e086cb6ddf2470a074ac747ff7cd9d7571181a1",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 8,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-0a6f199710192d15",
+   "origem": "3 - Materias/Protecao de Dados/06 - lgpd agentes de tratamento responsabilidade e pequeno porte.md",
+   "pagina": "artigos/protecao-de-dados--06-lgpd-agentes-de-tratamento-responsabilidade-e-pequeno-porte.html",
+   "sha256Origem": "b1db9667c7df45be6c7e7fc518af73a0dbf6520b00b00cb723199a31b43c63ef",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 9,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-5ef335c29c6b7e1e",
+   "origem": "3 - Materias/Protecao de Dados/07 - encarregado e resolucao cd anpd 18 2024.md",
+   "pagina": "artigos/protecao-de-dados--07-encarregado-e-resolucao-cd-anpd-18-2024.html",
+   "sha256Origem": "7c3699db450bb9b5aa179eccef7c313a54e7a6909c02fb365cbdb4a9ccc3e3b0",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 6,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-cb59e45789b0b471",
+   "origem": "3 - Materias/Protecao de Dados/13 - seguranca boas praticas e comunicacao de incidentes.md",
+   "pagina": "artigos/protecao-de-dados--13-seguranca-boas-praticas-e-comunicacao-de-incidentes.html",
+   "sha256Origem": "64b05a7104f557ccf90d8323f8da99ad1a04e1e3776b60f3db8f2c027efe5e74",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 8,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-49fbb5f4dd3a3934",
+   "origem": "3 - Materias/Protecao de Dados/08 - transferencia internacional e resolucao cd anpd 19 2024.md",
+   "pagina": "artigos/protecao-de-dados--08-transferencia-internacional-e-resolucao-cd-anpd-19-2024.html",
+   "sha256Origem": "1883fa99d42170f040ef4b25a7faa18a251039cc353924706d0a0d2c2b3fd772",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 5,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-fb2d15379962baf1",
+   "origem": "3 - Materias/Protecao de Dados/09 - fiscalizacao e processo sancionador da anpd.md",
+   "pagina": "artigos/protecao-de-dados--09-fiscalizacao-e-processo-sancionador-da-anpd.html",
+   "sha256Origem": "085b6f0951650f6efe23fffedf87d0a4d54442a393ee140b0f8e3764885f923c",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 7,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-82f956c5d90c54ce",
+   "origem": "3 - Materias/Protecao de Dados/14 - sancoes e dosimetria resolucao cd anpd 4 2023.md",
+   "pagina": "artigos/protecao-de-dados--14-sancoes-e-dosimetria-resolucao-cd-anpd-4-2023.html",
+   "sha256Origem": "00bf1b00320dcd1ccb3235dda4c6e625a71ae9dcad275bb2306bbb826f939676",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 6,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-6fbab9cc51bc504a",
+   "origem": "3 - Materias/Protecao de Dados/10 - lgpd no setor publico tratamento e compartilhamento.md",
+   "pagina": "artigos/protecao-de-dados--10-lgpd-no-setor-publico-tratamento-e-compartilhamento.html",
+   "sha256Origem": "c78a6f13120dbb0490aa29be00f9ac4e153dd116bd138f45b91ed3a0fce16bf8",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 12,
+   "wikilinksLigados": 10,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-086e8cbecd03905c",
+   "origem": "3 - Materias/Protecao de Dados/15 - protecao integral e melhor interesse no ambiente digital.md",
+   "pagina": "artigos/protecao-de-dados--15-protecao-integral-e-melhor-interesse-no-ambiente-digital.html",
+   "sha256Origem": "9d177ff1f59d5d545dda222cd1d7558f7342b3ecba71f0cf22b24571d97e8b79",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-8873b8d37f63b16e",
+   "origem": "3 - Materias/Protecao de Dados/16 - dados de criancas e adolescentes lgpd e eca digital.md",
+   "pagina": "artigos/protecao-de-dados--16-dados-de-criancas-e-adolescentes-lgpd-e-eca-digital.html",
+   "sha256Origem": "fed7ca996db85747b2cb7d6af0aeefe057c09fb6ddcb7f6d7a2a270f52e72563",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 5,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-9ef674565ab2f383",
+   "origem": "3 - Materias/Protecao de Dados/17 - eca digital ambito conceitos e deveres de prevencao.md",
+   "pagina": "artigos/protecao-de-dados--17-eca-digital-ambito-conceitos-e-deveres-de-prevencao.html",
+   "sha256Origem": "13fd1dfcc12b6a91531cc820053534f40685c3ae1e0b2fd62cfeafeafa586146",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-4dd681f097d8445a",
+   "origem": "3 - Materias/Protecao de Dados/18 - afericao de idade e supervisao parental.md",
+   "pagina": "artigos/protecao-de-dados--18-afericao-de-idade-e-supervisao-parental.html",
+   "sha256Origem": "5bd79905a627cd98817d10c175c1b977a22609910945c5083f8419815515045e",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-b3dc09b74c98c894",
+   "origem": "3 - Materias/Protecao de Dados/19 - jogos eletronicos publicidade e redes sociais no eca digital.md",
+   "pagina": "artigos/protecao-de-dados--19-jogos-eletronicos-publicidade-e-redes-sociais-no-eca-digital.html",
+   "sha256Origem": "b71eb05c7a41623fe28cfedcc77daa991a80f600f77d71365a7e6b1c70cfeb92",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-ee098eaefd457666",
+   "origem": "3 - Materias/Protecao de Dados/20 - violacoes graves notificacao remocao e transparencia.md",
+   "pagina": "artigos/protecao-de-dados--20-violacoes-graves-notificacao-remocao-e-transparencia.html",
+   "sha256Origem": "73a29e501375385bee4b4d524587ab475804b261de0225a87d208904f29da900",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-5cbcada07c7ade2c",
+   "origem": "3 - Materias/Protecao de Dados/21 - eca digital governanca e sancoes.md",
+   "pagina": "artigos/protecao-de-dados--21-eca-digital-governanca-e-sancoes.html",
+   "sha256Origem": "41a439cda0a99700b5b088c31107e329c37cdeaad73cf11927ce96eb8b7846af",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-bae07e2af7594b72",
+   "origem": "3 - Materias/Informatica/01 - marco civil da internet.md",
+   "pagina": "artigos/protecao-de-dados--01-marco-civil-da-internet.html",
+   "sha256Origem": "7d49ec39b931224b6c0c5747a8105290360712abaa55a8ee38bdd92427ca4f60",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 8,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 3
+  },
+  {
+   "articleId": "art-7e21633fbf350e23",
+   "origem": "3 - Materias/Protecao de Dados/22 - responsabilidade dos provedores art 19 stf e falha sistemica.md",
+   "pagina": "artigos/protecao-de-dados--22-responsabilidade-dos-provedores-art-19-stf-e-falha-sistemica.html",
+   "sha256Origem": "496a9a7c8ce6a5030bdeede78af8da51f26785feca6811efdc12bd8eeebf87a1",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 5,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-eb447f46654b9a39",
+   "origem": "3 - Materias/Protecao de Dados/23 - deveres dos provedores transparencia denuncia e riscos sistemicos.md",
+   "pagina": "artigos/protecao-de-dados--23-deveres-dos-provedores-transparencia-denuncia-e-riscos-sistemicos.html",
+   "sha256Origem": "735179a0cf8b400cdcbd541dac330df657f53043fadabda2fa79d9b6df3c75f9",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-1b7b9b2689d604b1",
+   "origem": "3 - Materias/Protecao de Dados/24 - anpd no marco civil e protecao de mulheres no ambiente digital.md",
+   "pagina": "artigos/protecao-de-dados--24-anpd-no-marco-civil-e-protecao-de-mulheres-no-ambiente-digital.html",
+   "sha256Origem": "bf50ca7e330d2a9b3d805d91c559415acfa1dc01593377f3b7f665ffdc062da2",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-5cdeaff23daa481d",
+   "origem": "3 - Materias/Protecao de Dados/11 - anpd natureza competencias e estrutura.md",
+   "pagina": "artigos/protecao-de-dados--11-anpd-natureza-competencias-e-estrutura.html",
+   "sha256Origem": "7358288b1c9266210ade3dd72155b08bb9ca622b8f0e73f1b85fe874fdbaac12",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 6,
+   "wikilinksLigados": 8,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-389e9f89734187be",
+   "origem": "3 - Materias/Protecao de Dados/12 - atuacao regulatoria e fiscalizatoria da anpd.md",
+   "pagina": "artigos/protecao-de-dados--12-atuacao-regulatoria-e-fiscalizatoria-da-anpd.html",
+   "sha256Origem": "f87135d0eeba9f9e5310787424d31aa5f5f470b416d63dc6837689847dc7b9db",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-42f9c42aa8b5749a",
+   "origem": "3 - Materias/Protecao de Dados/25 - regimento interno da anpd resolucao 36 2026.md",
+   "pagina": "artigos/protecao-de-dados--25-regimento-interno-da-anpd-resolucao-36-2026.html",
+   "sha256Origem": "4f38f057bd1af945c2909e94fccfe9e793a2d57960e5ec3ffc876729457b3adf",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-d7c32d3f204178a2",
+   "origem": "3 - Materias/Governanca Riscos e Integridade/Resumo ANPD 2026 - gestao-de-riscos.md",
+   "pagina": "artigos/gestao-de-riscos--resumo-anpd-2026-gestao-de-riscos.html",
+   "sha256Origem": "ae93bb88b95d4f1a787e041a34722ad24ed0b664652079d9582fa3e231d2385e",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 22,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-e090ae9b07314c94",
+   "origem": "3 - Materias/Auditoria Governamental/05 - governanca riscos controles e tres linhas.md",
+   "pagina": "artigos/gestao-de-riscos--05-governanca-riscos-controles-e-tres-linhas.html",
+   "sha256Origem": "0deffb2bebf732483e24d51347b916cbc2818a66421376877b9629132e58aa27",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 4
+  },
+  {
+   "articleId": "art-cfd5e3d3b99f645a",
+   "origem": "3 - Materias/Governanca Riscos e Integridade/04 - processo de gestao de riscos iso 31000.md",
+   "pagina": "artigos/gestao-de-riscos--04-processo-de-gestao-de-riscos-iso-31000.html",
+   "sha256Origem": "e724f26b77031d1446c21293e2b2248e5e0c011dc702b7883f125598fffc56e0",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 4,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-ee15fb032e7b0355",
+   "origem": "3 - Materias/Governanca Riscos e Integridade/05 - probabilidade impacto niveis e tipos de risco.md",
+   "pagina": "artigos/gestao-de-riscos--05-probabilidade-impacto-niveis-e-tipos-de-risco.html",
+   "sha256Origem": "e997a7c53720afb7595a9a5e01b4815071c72ba30f7d2103c76aea4df01e507a",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 4,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-3fc7e9d1a04b4658",
+   "origem": "3 - Materias/Sociedade Brasileira/04 - diversidade interseccionalidade e acesso efetivo.md",
+   "pagina": "artigos/gestao-de-riscos--04-diversidade-interseccionalidade-e-acesso-efetivo.html",
+   "sha256Origem": "28d0f0f4c899164e0ffeb1d1de08a69874ab2df5dfcfc5bb71b92283c0f5e8a3",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 3,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-45e9d049f80203ea",
+   "origem": "3 - Materias/Governanca Riscos e Integridade/06 - riscos a direitos fundamentais ripd e grupos vulneraveis.md",
+   "pagina": "artigos/gestao-de-riscos--06-riscos-a-direitos-fundamentais-ripd-e-grupos-vulneraveis.html",
+   "sha256Origem": "1d2028eb8364a5f9dbef33a4aa4c6f20e829da813ab9f67695d8260610fc9faa",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 12,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-64048232fee1ce57",
+   "origem": "3 - Materias/Governanca Riscos e Integridade/07 - apetite tolerancia e limites juridicos ao risco.md",
+   "pagina": "artigos/gestao-de-riscos--07-apetite-tolerancia-e-limites-juridicos-ao-risco.html",
+   "sha256Origem": "22effce12c3c016af70838659baab9dcaadb44310eb5311c57f1483a97c5ff4e",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 4,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-7c26df491e034ab8",
+   "origem": "3 - Materias/Governanca Riscos e Integridade/03 - maturidade controles e incentivos.md",
+   "pagina": "artigos/gestao-de-riscos--03-maturidade-controles-e-incentivos.html",
+   "sha256Origem": "b49f4a12148afef33aa788052a8e3b1654845418f8edf7bf265daeaa941f016c",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 3,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-497828bde2144eed",
+   "origem": "3 - Materias/Auditoria Governamental/modelo-das-tres-linhas-e-controle.md",
+   "pagina": "artigos/gestao-de-riscos--modelo-das-tres-linhas-e-controle.html",
+   "sha256Origem": "14af8cd5dcde830a9468ebf7e9757ed787b4e4e24756a68d6038f4d8942246d5",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 2,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-d6fb73b11c07cfb1",
+   "origem": "3 - Materias/Governanca Riscos e Integridade/08 - controles preventivos detectivos corretivos e monitoramento.md",
+   "pagina": "artigos/gestao-de-riscos--08-controles-preventivos-detectivos-corretivos-e-monitoramento.html",
+   "sha256Origem": "e7e9b1b96192fe0c7e33f4764082a357e11344312a65f2672d65693c78146077",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 6,
+   "wikilinksLigados": 8,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-6a3535c759926ae1",
+   "origem": "3 - Materias/Governanca Riscos e Integridade/09 - indicadores de risco conformidade e efetividade.md",
+   "pagina": "artigos/gestao-de-riscos--09-indicadores-de-risco-conformidade-e-efetividade.html",
+   "sha256Origem": "5739c8974006398259935a546fc943f220d059678bcb14fb95b3ee9c8976899b",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 4,
+   "wikilinksLigados": 9,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-77be37cc96764e98",
+   "origem": "3 - Materias/Auditoria Governamental/monitoramento-de-recomendacoes-e-beneficios.md",
+   "pagina": "artigos/gestao-de-riscos--monitoramento-de-recomendacoes-e-beneficios.html",
+   "sha256Origem": "7d608e92f386ec6f4121a2c383f4037c394c607f4f69b2797706d0da47fdd00e",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 5
+  },
+  {
+   "articleId": "art-5f0d569da9dc83e6",
+   "origem": "3 - Materias/Governanca Riscos e Integridade/10 - respostas ao risco e planos de tratamento.md",
+   "pagina": "artigos/gestao-de-riscos--10-respostas-ao-risco-e-planos-de-tratamento.html",
+   "sha256Origem": "da23bf322711d968e205338fd922552b0dcbf43f1cd31f55d4117e0494bf4987",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 9,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-5f9e4d748ecf0a21",
+   "origem": "3 - Materias/Governanca Riscos e Integridade/11 - remediacao de irregularidades e avaliacao das medidas.md",
+   "pagina": "artigos/gestao-de-riscos--11-remediacao-de-irregularidades-e-avaliacao-das-medidas.html",
+   "sha256Origem": "56509125d22a254b71700f025d3392fa578d0ea45bcc262338db4da393cf58a0",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 4,
+   "wikilinksLigados": 9,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-b9cbdb1c9309bf09",
+   "origem": "3 - Materias/Metodologia de Pesquisa/Resumo ANPD 2026 - metodologia-pesquisa.md",
+   "pagina": "artigos/metodologia-pesquisa--resumo-anpd-2026-metodologia-pesquisa.html",
+   "sha256Origem": "82d2d6c75b942ccb63f40c92031864bafc6539c4ee0b660d91f02b937c4e15f3",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 45,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-2c8e41d7a593fb06",
+   "origem": "3 - Materias/Estado e Democracia/10 - ciencia politica objeto metodos e limites.md",
+   "pagina": "artigos/metodologia-pesquisa--10-ciencia-politica-objeto-metodos-e-limites.html",
+   "sha256Origem": "6b941037a3c34987f66a83014b80146411e3bb57510eaa5d7d0008aa003d7622",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 8
+  },
+  {
+   "articleId": "art-8b1e6d903f42c7a5",
+   "origem": "3 - Materias/Comunicacao/102 - perguntas de pesquisa abordagens e metodos mistos.md",
+   "pagina": "artigos/metodologia-pesquisa--102-perguntas-de-pesquisa-abordagens-e-metodos-mistos.html",
+   "sha256Origem": "d07253f0cab78f680d4839ebe94ddac974f891c910b502e554342b3b3a43787b",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 3,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-d35b4632b43ff0aa",
+   "origem": "3 - Materias/Metodologia de Pesquisa/01 - problema de pesquisa hipoteses e validacao.md",
+   "pagina": "artigos/metodologia-pesquisa--01-problema-de-pesquisa-hipoteses-e-validacao.html",
+   "sha256Origem": "fec2d847433a68b96beb3250d1c3639ade50ff76d65727dfbef8a83afe524053",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 5,
+   "wikilinksLigados": 10,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-39555d1fa12f4026",
+   "origem": "3 - Materias/Metodologia de Pesquisa/02 - pesquisa normativa e jurisprudencial.md",
+   "pagina": "artigos/metodologia-pesquisa--02-pesquisa-normativa-e-jurisprudencial.html",
+   "sha256Origem": "21112c3f3cbb43eebd212f8b0abc793a24acb751a3ecd869d8b32ba2be23f109",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-f1bdc73dc9b67766",
+   "origem": "3 - Materias/Metodologia de Pesquisa/03 - pesquisa doutrinaria e direito comparado.md",
+   "pagina": "artigos/metodologia-pesquisa--03-pesquisa-doutrinaria-e-direito-comparado.html",
+   "sha256Origem": "61a819e73791c8edf7aa1788a0b5ab56de102774da864db88e41bcf94617ec5f",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 8,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-b63d1e90a4fc4872",
+   "origem": "3 - Materias/Avaliacao de Politicas Publicas/04 - metodos qualitativos e mistos na avaliacao.md",
+   "pagina": "artigos/metodologia-pesquisa--04-metodos-qualitativos-e-mistos-na-avaliacao.html",
+   "sha256Origem": "875aa3ead479f96cc3b7d09def5628b14074ada25d662316a97f200f4e45e754",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-553db0a4633f46c6",
+   "origem": "3 - Materias/Comunicacao/17 - pesquisa em comunicacao.md",
+   "pagina": "artigos/metodologia-pesquisa--17-pesquisa-em-comunicacao.html",
+   "sha256Origem": "1bad45752b2d6e1a703e6c33ccec5c33338b9fb2a4a987a4b2688b6b2ee9e3e2",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 7
+  },
+  {
+   "articleId": "art-f248acc45b9541df",
+   "origem": "3 - Materias/Auditoria Governamental/amostragem-e-generalizacao.md",
+   "pagina": "artigos/metodologia-pesquisa--amostragem-e-generalizacao.html",
+   "sha256Origem": "2fbd47ff41c2ef052ed6b4272dc75f075527affa5f1ddf911127ed66eac8afd1",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 5,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 5
+  },
+  {
+   "articleId": "art-03945be9cb42c4bd",
+   "origem": "3 - Materias/Informatica/25 - transformacao de dados limpeza agregacao e qualidade.md",
+   "pagina": "artigos/metodologia-pesquisa--25-transformacao-de-dados-limpeza-agregacao-e-qualidade.html",
+   "sha256Origem": "0cffdbe26e47dee2602f3abdd9202e50e2cb89b90ef1d58d8f6344b739bf5e56",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-7e9c4a1d68b24f30",
+   "origem": "3 - Materias/Avaliacao de Politicas Publicas/05 - identificacao causal e avaliacao economica.md",
+   "pagina": "artigos/metodologia-pesquisa--05-identificacao-causal-e-avaliacao-economica.html",
+   "sha256Origem": "46e8072524a61eac0d7535ba4922d5ba118c52d8314e8daa36660afc63f887e9",
+   "secoesDePraticaRetiradas": 3,
+   "blocosDeItemRetirados": 1,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 3,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-21b7c6e3d90a4f58",
+   "origem": "3 - Materias/Avaliacao de Politicas Publicas/06 - conclusoes e recomendacoes de avaliacoes.md",
+   "pagina": "artigos/metodologia-pesquisa--06-conclusoes-e-recomendacoes-de-avaliacoes.html",
+   "sha256Origem": "d7141a85d5a9348c0e318642e03b98108d9837c32fcfa464676221cc516716cd",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 3,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-4cbf9823a7d145e0",
+   "origem": "3 - Materias/Evidencias Dados e IA/03 - inferencias falacias e falsos positivos.md",
+   "pagina": "artigos/metodologia-pesquisa--03-inferencias-falacias-e-falsos-positivos.html",
+   "sha256Origem": "b25f2784f2b86211561166fd996a52914478679004f5bd7112855436f86c08a1",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-97cbfed01f98ae22",
+   "origem": "3 - Materias/Metodologia de Pesquisa/04 - estatistica descritiva e inferencia.md",
+   "pagina": "artigos/metodologia-pesquisa--04-estatistica-descritiva-e-inferencia.html",
+   "sha256Origem": "4b399033e96a577943c68e8c1deb3cf7a0713aacb89ba0c472658202e7c1ea01",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 6,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-14663d1819f8a9c4",
+   "origem": "3 - Materias/Metodologia de Pesquisa/05 - regressao linear interpretacao e limites.md",
+   "pagina": "artigos/metodologia-pesquisa--05-regressao-linear-interpretacao-e-limites.html",
+   "sha256Origem": "60eb8b79569b056f7122ed8c86ec88e4b530d8dc4110626eb756252ee092f704",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-62ad8d9600937bac",
+   "origem": "3 - Materias/Metodologia de Pesquisa/06 - padroes tendencias e series temporais.md",
+   "pagina": "artigos/metodologia-pesquisa--06-padroes-tendencias-e-series-temporais.html",
+   "sha256Origem": "d6419ea0b547d28e05943dd089d704b379db26ba912ffd50ab2def20a0a93722",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 9,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-aa994c593ec8460b",
+   "origem": "3 - Materias/Avaliacao de Politicas Publicas/02 - implementacao de politicas publicas.md",
+   "pagina": "artigos/metodologia-pesquisa--02-implementacao-de-politicas-publicas.html",
+   "sha256Origem": "077d8297c463b9f0bb6e7e2b9b09fda1532d086c9fef225febefbfa3ccb82309",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 6,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-76af310de8594bc2",
+   "origem": "3 - Materias/Evidencias Dados e IA/02 - indicadores denominadores e subnotificacao.md",
+   "pagina": "artigos/metodologia-pesquisa--02-indicadores-denominadores-e-subnotificacao.html",
+   "sha256Origem": "90f5d35aaf595e9ec19235b6ac2dce5e4c5fda80133074b3071d2e871e7cb20c",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-ac52f3f6ea798c9f",
+   "origem": "3 - Materias/Metodologia de Pesquisa/07 - cenarios prospeccao e estudos de futuro.md",
+   "pagina": "artigos/metodologia-pesquisa--07-cenarios-prospeccao-e-estudos-de-futuro.html",
+   "sha256Origem": "7e3b4de57884a6e7524fb173e5ef7706ba354a3c0c7673b6ef62d0ba7199b3cf",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-a2e4949761ab5a6f",
+   "origem": "3 - Materias/Informatica/26 - visualizacao de dados selecao de grafico pela pergunta analitica.md",
+   "pagina": "artigos/metodologia-pesquisa--26-visualizacao-de-dados-selecao-de-grafico-pela-pergunta-analitica.html",
+   "sha256Origem": "8629f1ecd6a5fb19f4379637162ff974904520bc37d3dea123e993beb5a7b4f0",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 1,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-719dd4ca3e84b65a",
+   "origem": "3 - Materias/Informatica/27 - histograma barras e linhas distincao dos eixos e aplicacoes.md",
+   "pagina": "artigos/metodologia-pesquisa--27-histograma-barras-e-linhas-distincao-dos-eixos-e-aplicacoes.html",
+   "sha256Origem": "b64d6f36ba18aab9473afd7dada2be24f103b02d41fcccdd2d18517372dbbd84",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-e3831c8dec419d79",
+   "origem": "3 - Materias/Informatica/28 - dispersao e box plot relacoes distribuicao e resumo estatistico.md",
+   "pagina": "artigos/metodologia-pesquisa--28-dispersao-e-box-plot-relacoes-distribuicao-e-resumo-estatistico.html",
+   "sha256Origem": "6d40a598060480cb460a3935ed23c699a640bc0bb5ed8f124c9217796ca5a2b1",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-f137aeacb1988047",
+   "origem": "3 - Materias/Informatica/29 - power bi tableau e data studio comparativo e funcoes.md",
+   "pagina": "artigos/metodologia-pesquisa--29-power-bi-tableau-e-data-studio-comparativo-e-funcoes.html",
+   "sha256Origem": "c975fe474ba85735b79a233b1a3012110d5a2e22dc36eb1a60cd8b92c05d13ec",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-2fde27c0e00dc520",
+   "origem": "3 - Materias/Informatica/30 - storytelling com dados estrutura narrativa contexto e persuasao.md",
+   "pagina": "artigos/metodologia-pesquisa--30-storytelling-com-dados-estrutura-narrativa-contexto-e-persuasao.html",
+   "sha256Origem": "bdecbb7effac3786e5da8816ca83d4bb5cabb6056d09f4ee3e1766018fbd9a0e",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-c073a763ee5bbc37",
+   "origem": "3 - Materias/Metodologia de Pesquisa/08 - comunicacao de riscos.md",
+   "pagina": "artigos/metodologia-pesquisa--08-comunicacao-de-riscos.html",
+   "sha256Origem": "3b80697cd2fc9498b37daa13bb8030230758f57c5255bfe7aceeefd9c524d1ca",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-433f3bd275dc8c38",
+   "origem": "3 - Materias/Informatica/31 - paineis graficos de indicador e divulgacao cientifica.md",
+   "pagina": "artigos/metodologia-pesquisa--31-paineis-graficos-de-indicador-e-divulgacao-cientifica.html",
+   "sha256Origem": "3a30612db96a237468bdcea96cf2c478ddbd5a1069a91358584e89bacac2e1a2",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 4,
+   "wikilinksLigados": 8,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-24ad41cc24a71080",
+   "origem": "3 - Materias/Politicas Publicas Digitais/Resumo ANPD 2026 - politicas-digitais.md",
+   "pagina": "artigos/politicas-digitais--resumo-anpd-2026-politicas-digitais.html",
+   "sha256Origem": "5ad711ca6ef5ea5c41e7c3ed4d24d8b018c3f7632880f3bca0a42726957d8138",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 20,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-e531607a45a8896e",
+   "origem": "3 - Materias/Politicas Publicas Digitais/01 - politicas publicas conceito ciclo e atores.md",
+   "pagina": "artigos/politicas-digitais--01-politicas-publicas-conceito-ciclo-e-atores.html",
+   "sha256Origem": "1661540a50c92bec2f68f14d17461da5f49a7c650e028c7629c8a9f23d747795",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-097b8d93c03ef7fc",
+   "origem": "3 - Materias/Politicas Publicas Digitais/02 - instrumentos de politicas publicas.md",
+   "pagina": "artigos/politicas-digitais--02-instrumentos-de-politicas-publicas.html",
+   "sha256Origem": "fda07d46038e3a4185d181f95cba7bd90ed9d1cfa0ecc8a9d5071aa78bb347ba",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-28fc0e46477ff067",
+   "origem": "3 - Materias/Informatica/17 - governanca digital e responsabilidade no servico publico.md",
+   "pagina": "artigos/politicas-digitais--17-governanca-digital-e-responsabilidade-no-servico-publico.html",
+   "sha256Origem": "b81dc238dfa0336b918a94d035ac82e16e216b7dda2621bb0f2db04c54e708b9",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 1,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-1a812ba65ea22cb8",
+   "origem": "3 - Materias/Politicas Publicas Digitais/03 - lei 14129 2021 governo digital.md",
+   "pagina": "artigos/politicas-digitais--03-lei-14129-2021-governo-digital.html",
+   "sha256Origem": "ce68c6d4a2f12721ecb241400dee071062ae64904ea3d59f6fdf8d1d04b1e812",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-e4223485cc8cbb66",
+   "origem": "3 - Materias/Politicas Publicas Digitais/04 - governanca da internet e modelo multissetorial.md",
+   "pagina": "artigos/politicas-digitais--04-governanca-da-internet-e-modelo-multissetorial.html",
+   "sha256Origem": "45fcc831256fa43add34051e2ff0df9fdf1ceec0765643f14f8bf3fd897fff98",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 4,
+   "wikilinksLigados": 3,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-20c0bf704cf19b36",
+   "origem": "3 - Materias/Politicas Publicas Digitais/05 - politicas de protecao de dados criancas e ia.md",
+   "pagina": "artigos/politicas-digitais--05-politicas-de-protecao-de-dados-criancas-e-ia.html",
+   "sha256Origem": "6cbfb4d461a9bcebebfc7fb9dcd8d84f46dc13b7fb935b34d38125759844e218",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-cf7b242c97f9146e",
+   "origem": "3 - Materias/Politicas Publicas Digitais/06 - cidadania e inclusao digital e grupos vulneraveis.md",
+   "pagina": "artigos/politicas-digitais--06-cidadania-e-inclusao-digital-e-grupos-vulneraveis.html",
+   "sha256Origem": "f8fdcf8316638898e7395356d4268fc3eb4262d853273ebab367ce8f781c5cef",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-76a6d49bcd9c4a3e",
+   "origem": "3 - Materias/Comunicacao/10 - linguagem simples.md",
+   "pagina": "artigos/politicas-digitais--10-linguagem-simples.html",
+   "sha256Origem": "82c156da09708fee20fcac0b12d891ed4636638971548f7dfd8dcc5259584171",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 4
+  },
+  {
+   "articleId": "art-ece474ef8abca4a6",
+   "origem": "3 - Materias/Politicas Publicas Digitais/07 - regulacao de plataformas uniao europeia gdpr dsa ai act.md",
+   "pagina": "artigos/politicas-digitais--07-regulacao-de-plataformas-uniao-europeia-gdpr-dsa-ai-act.html",
+   "sha256Origem": "2bf58b956f20c3f4a96ec71b768bb3af44114dc6041c7b550218ad856a4b2b17",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-893fa9570b80fc20",
+   "origem": "3 - Materias/Politicas Publicas Digitais/08 - regulacao de plataformas reino unido e australia.md",
+   "pagina": "artigos/politicas-digitais--08-regulacao-de-plataformas-reino-unido-e-australia.html",
+   "sha256Origem": "470e62b71ffbc3db4cdad8428a39ac7f89e1dd416799090f8f6548dc1fefe0ed",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-459d4081bd113ad1",
+   "origem": "3 - Materias/Politicas Publicas Digitais/09 - monitoramento e avaliacao de politicas digitais.md",
+   "pagina": "artigos/politicas-digitais--09-monitoramento-e-avaliacao-de-politicas-digitais.html",
+   "sha256Origem": "aec095b4825fc1e7ca3e2a3f3e6ff2fb988435b429335891419b08c79714d946",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-34dcd6489b7443a4",
+   "origem": "3 - Materias/Administracao Geral/Resumo ANPD 2026 - gestao-publica.md",
+   "pagina": "artigos/gestao-publica--resumo-anpd-2026-gestao-publica.html",
+   "sha256Origem": "c93e70af5cdfaa59f69f9e5e60a8253314579bdbf9d19564827ecd87b76dc493",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 50,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-29baf79e652444a7",
+   "origem": "3 - Materias/Administracao Geral/02 - planejamento estrategico.md",
+   "pagina": "artigos/gestao-publica--02-planejamento-estrategico.html",
+   "sha256Origem": "1ae1c1bbece2b71766b94a4106f35562ddaf84d615e9cea6a2175c1f64cff4cd",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 5,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-23fe2441eab94f8d",
+   "origem": "3 - Materias/Administracao Publica/02 - governanca publica.md",
+   "pagina": "artigos/gestao-publica--02-governanca-publica.html",
+   "sha256Origem": "af1a16ebe25458fae410e581f0e18e28f93dfcaff8590eee64965a1e6c411731",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 3,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-c301f2c741504403",
+   "origem": "3 - Materias/Orcamento Publico/02 - ppa ldo e loa.md",
+   "pagina": "artigos/gestao-publica--02-ppa-ldo-e-loa.html",
+   "sha256Origem": "2e3808776bbc5189287d43cefd599a3d0e52ec5a63302a202f58b6e138990497",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 2,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 16
+  },
+  {
+   "articleId": "art-1c9e5b7a32d0648f",
+   "origem": "3 - Materias/Comunicacao/96 - planejamento de marketing diagnostico objetivos e decisoes.md",
+   "pagina": "artigos/gestao-publica--96-planejamento-de-marketing-diagnostico-objetivos-e-decisoes.html",
+   "sha256Origem": "3bb7fd194711acace5dcf87784e17a0ac7ceacf0b0fa4d3559b48790163cea75",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 9
+  },
+  {
+   "articleId": "art-217dafb9048089a8",
+   "origem": "3 - Materias/Informatica/24 - dado informacao variavel atributo indicador e metrica.md",
+   "pagina": "artigos/gestao-publica--24-dado-informacao-variavel-atributo-indicador-e-metrica.html",
+   "sha256Origem": "dd51a8fbef9fb3360667a89fc62f2d4e51857d893ff97e8bc132aa9a2d7f3cfa",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 1,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-e2d917110ba15bc9",
+   "origem": "3 - Materias/Administracao Geral/06 - planejamento integrado riscos integridade ppa e resultados.md",
+   "pagina": "artigos/gestao-publica--06-planejamento-integrado-riscos-integridade-ppa-e-resultados.html",
+   "sha256Origem": "1ff4cf1d5599c60c47651da2016de99043e9ecb5bcd112b8fb8b2fd1a63c7a35",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 6,
+   "wikilinksLigados": 11,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-e0feecf7f067492d",
+   "origem": "3 - Materias/Administracao Geral/01 - gestao de projetos.md",
+   "pagina": "artigos/gestao-publica--01-gestao-de-projetos.html",
+   "sha256Origem": "d6a8a2074351e28f6d8a39e631f1fd270f6384e01c4cb3c62e6a09a25316bb9e",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 14,
+   "wikilinksLigados": 3,
+   "wikilinksSemPaginaNaBiblioteca": 4
+  },
+  {
+   "articleId": "art-5e5676b0f9464d17",
+   "origem": "3 - Materias/Administracao Geral/05 - gestao da qualidade.md",
+   "pagina": "artigos/gestao-publica--05-gestao-da-qualidade.html",
+   "sha256Origem": "1c1cc6373339c71a82e114b2b0eb8dd40e9ba93e5d8e1620a2d230c3a9696c74",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 4,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-67c55e30982c4c0a",
+   "origem": "3 - Materias/Administracao Geral/03 - gestao de processos.md",
+   "pagina": "artigos/gestao-publica--03-gestao-de-processos.html",
+   "sha256Origem": "eb9e4193c033e6725985a11c2eb005787e096fcdf1ae722ffaf4bba05044e5f5",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 5,
+   "wikilinksLigados": 8,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-e3be4825ac4c455a",
+   "origem": "3 - Materias/Direito Administrativo/08 - licitacoes e contratos.md",
+   "pagina": "artigos/gestao-publica--08-licitacoes-e-contratos.html",
+   "sha256Origem": "954d7d7bf8f7dde724ac79796f8225f884d2394e756073dd140c5060c09183b2",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 18,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-3e61c89470ab4ed2",
+   "origem": "3 - Materias/Contratacoes e Transferencias/09 - planejamento da contratacao e riscos.md",
+   "pagina": "artigos/gestao-publica--09-planejamento-da-contratacao-e-riscos.html",
+   "sha256Origem": "035c86249fad792d583c79494ef323174e45d7f545eea5e02ab5f4e0f2bd6f1f",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-a4cf7269d1384b50",
+   "origem": "3 - Materias/Contratacoes e Transferencias/10 - fiscalizacao medicao e recebimento contratual.md",
+   "pagina": "artigos/gestao-publica--10-fiscalizacao-medicao-e-recebimento-contratual.html",
+   "sha256Origem": "6d90f8de3f435678222a726b881bd64529562ae52b277e0f676ec908bced3908",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-b197d50c62af43e8",
+   "origem": "3 - Materias/Contratacoes e Transferencias/07 - prestacao de contas e tomada de contas especial.md",
+   "pagina": "artigos/gestao-publica--07-prestacao-de-contas-e-tomada-de-contas-especial.html",
+   "sha256Origem": "def058e59367efea42d8f74c0f67343fd80675fe4f6975300bcff008c342cc7f",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 0,
+   "wikilinksSemPaginaNaBiblioteca": 3
+  },
+  {
+   "articleId": "art-50d3d438958ffea4",
+   "origem": "3 - Materias/Administracao Geral/07 - inovacao na gestao publica.md",
+   "pagina": "artigos/gestao-publica--07-inovacao-na-gestao-publica.html",
+   "sha256Origem": "b8dd82e381b9c749276da3a2fb190c493bd6f27a05596fffef9a3a29f1c18b13",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 5,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-86591b36363f330a",
+   "origem": "3 - Materias/Administracao Geral/08 - servicos publicos digitais centrados no usuario.md",
+   "pagina": "artigos/gestao-publica--08-servicos-publicos-digitais-centrados-no-usuario.html",
+   "sha256Origem": "04e18a9012dfdf5f3e5cd4a496bc89feab50fcc0dd6f4629bc4332f099f57331",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 4,
+   "wikilinksLigados": 11,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-d64c8e1b705a392f",
+   "origem": "3 - Materias/Comunicacao/114 - producao digital responsividade acessibilidade e formatos.md",
+   "pagina": "artigos/gestao-publica--114-producao-digital-responsividade-acessibilidade-e-formatos.html",
+   "sha256Origem": "8f3745101a09c43a55440dcb5a5ba1a4141405d07803355724b21c0e6c72c3fa",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 1,
+   "wikilinksSemPaginaNaBiblioteca": 10
+  },
+  {
+   "articleId": "art-2736c7e39b116679",
+   "origem": "3 - Materias/Administracao Geral/09 - governanca de dados e interoperabilidade.md",
+   "pagina": "artigos/gestao-publica--09-governanca-de-dados-e-interoperabilidade.html",
+   "sha256Origem": "928c7629765c6b8a8a2b41679422184ffed55bc0684e9f5db21a1e4b442e6615",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 5,
+   "wikilinksLigados": 8,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-6ff3d1f31bfc40e0",
+   "origem": "3 - Materias/Administracao Geral/10 - ia generativa no trabalho publico e protecao de dados.md",
+   "pagina": "artigos/gestao-publica--10-ia-generativa-no-trabalho-publico-e-protecao-de-dados.html",
+   "sha256Origem": "053ae102fa10c1de2e4711fb456f0440beb5aa259a66fb7df8df08f2e4c59560",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-f4409107ca3d2d89",
+   "origem": "3 - Materias/Direito Administrativo/32 - lei 14133 pontos complementares para a anpd.md",
+   "pagina": "artigos/gestao-publica--32-lei-14133-pontos-complementares-para-a-anpd.html",
+   "sha256Origem": "5ff58f0ccbc4518c5fc28d5f599598211f8b0ef0b5b4ef46011abf35b5b06e87",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 6,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-c14e72b10a37be09",
+   "origem": "3 - Materias/Direito Administrativo/33 - controle externo instrumentos do tcu normas de auditoria e controle orcamentario.md",
+   "pagina": "artigos/gestao-publica--33-controle-externo-instrumentos-do-tcu-normas-de-auditoria-e-controle-orcamentario.html",
+   "sha256Origem": "a33e32a1d6e0f379bbcfbe8178da572e989b2803051cba6ac681b0e9df592e7e",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 4,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-8a311c4306d7f191",
+   "origem": "3 - Materias/Administracao Geral/11 - governanca publica teorias mecanismos e indicadores.md",
+   "pagina": "artigos/gestao-publica--11-governanca-publica-teorias-mecanismos-e-indicadores.html",
+   "sha256Origem": "ff718f04015b9fcb087807ea9545909bf7818118e92e43790b776b6a335bf475",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-0058c80fd8e6fff7",
+   "origem": "3 - Materias/Direito Constitucional/Resumo ANPD 2026 - direito-constitucional-administrativo.md",
+   "pagina": "artigos/direito-constitucional-administrativo--resumo-anpd-2026-direito-constitucional-administrativo.html",
+   "sha256Origem": "26a6f9e4c214ac31a62f2f0200f091eaea3a48a7fd10aaea1319255d2902033f",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 32,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-efb14d491dd34d54",
+   "origem": "3 - Materias/Direito Constitucional/11 - organizacao do estado.md",
+   "pagina": "artigos/direito-constitucional-administrativo--11-organizacao-do-estado.html",
+   "sha256Origem": "2246714210d6f82ff63a0b2e0a8781bc649f588986bbf9ae07c89812d50d26e2",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 9,
+   "wikilinksLigados": 1,
+   "wikilinksSemPaginaNaBiblioteca": 3
+  },
+  {
+   "articleId": "art-e7a140c692bd438f",
+   "origem": "3 - Materias/Estado e Democracia/03 - federalismo e capacidades estatais.md",
+   "pagina": "artigos/direito-constitucional-administrativo--03-federalismo-e-capacidades-estatais.html",
+   "sha256Origem": "77078036884495dbdf15c33c2068316620acdf729602c2da59ab79f4fbf1a9e7",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 1,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-958c485fd4f793f2",
+   "origem": "3 - Materias/Direito Constitucional/41 - uniao bens e competencias.md",
+   "pagina": "artigos/direito-constitucional-administrativo--41-uniao-bens-e-competencias.html",
+   "sha256Origem": "37f37051a4a0add02b5734c69ddc2085a417b431986f4c6338bc6e00ecb61e0c",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 7,
+   "wikilinksLigados": 5,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-9f98650edd9e4278",
+   "origem": "3 - Materias/Direito Administrativo/06 - responsabilidade civil do estado.md",
+   "pagina": "artigos/direito-constitucional-administrativo--06-responsabilidade-civil-do-estado.html",
+   "sha256Origem": "a67913e961baacea29fda289428b97ee69400a90d3f461dad2d3bddbd5f4a0d2",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 16,
+   "linhasDeVereditoRetiradas": 1,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-457863e1352a1b68",
+   "origem": "3 - Materias/Redacao/Resumo ANPD 2026 - redacao.md",
+   "pagina": "artigos/redacao--resumo-anpd-2026-redacao.html",
+   "sha256Origem": "a37a8afedc6fec2fc30e2b95a60787c5a32f4fd558becaa38bc40c3802cd1c2a",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 2,
+   "wikilinksLigados": 16,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-eee736362f70467f",
+   "origem": "3 - Materias/Redacao/01 - leitura do tema e projeto de texto.md",
+   "pagina": "artigos/redacao--01-leitura-do-tema-e-projeto-de-texto.html",
+   "sha256Origem": "5ae1d9afed380171f151706b4944a224393de088f00fb554905064617a17a4e0",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 3
+  },
+  {
+   "articleId": "art-7bcedf840e464bd8",
+   "origem": "3 - Materias/Redacao/02 - tese e linha argumentativa.md",
+   "pagina": "artigos/redacao--02-tese-e-linha-argumentativa.html",
+   "sha256Origem": "dfddbdd42baf784573f0e156b63f0fc44186663669998de92ec6139ae3758703",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 4,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-1d85f42895fe4b85",
+   "origem": "3 - Materias/Redacao/03 - estrategias de argumentacao.md",
+   "pagina": "artigos/redacao--03-estrategias-de-argumentacao.html",
+   "sha256Origem": "714bdfdc6daea1251f009c522aa95fa425140230de01dd3174ff97a0b767efc0",
+   "secoesDePraticaRetiradas": 0,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 0,
+   "wikilinksLigados": 1,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-64ec8b8cd4054dcb",
+   "origem": "3 - Materias/Redacao/07 - revisao e autocorrecao de discursivas e pecas.md",
+   "pagina": "artigos/redacao--07-revisao-e-autocorrecao-de-discursivas-e-pecas.html",
+   "sha256Origem": "336d9d0e8d75128a2f764e7110fe6d0848233da55688d07ac7b61d951fb38a2e",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 3,
+   "wikilinksLigados": 2,
+   "wikilinksSemPaginaNaBiblioteca": 2
+  },
+  {
+   "articleId": "art-997ffb05c27bdf6d",
+   "origem": "3 - Materias/Redacao/10 - redacao dissertativa de 20 linhas na cebraspe.md",
+   "pagina": "artigos/redacao--10-redacao-dissertativa-de-20-linhas-na-cebraspe.html",
+   "sha256Origem": "6bed796ddaff7839ef1e35682d56e10063d519fd12a3d39e8aa3cbf7fc9be093",
+   "secoesDePraticaRetiradas": 3,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 6,
+   "wikilinksLigados": 11,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-8c4e3f190be648b2",
+   "origem": "3 - Materias/Redacao/04 - decomposicao de comandos e quesitos cebraspe.md",
+   "pagina": "artigos/redacao--04-decomposicao-de-comandos-e-quesitos-cebraspe.html",
+   "sha256Origem": "66dddda4f25c8444c3d258819b6d6955b8d2206611a40d058169f712432fd3b7",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 2,
+   "linhasDeVereditoRetiradas": 8,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  },
+  {
+   "articleId": "art-b3925d69a8174e0c",
+   "origem": "3 - Materias/Redacao/05 - resposta conceitual curta de 20 linhas.md",
+   "pagina": "artigos/redacao--05-resposta-conceitual-curta-de-20-linhas.html",
+   "sha256Origem": "9cb0865a21b349dd2af4291363b9f575937c8cff92f84abc2b2a4ee6ca255465",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 6,
+   "wikilinksLigados": 7,
+   "wikilinksSemPaginaNaBiblioteca": 1
+  },
+  {
+   "articleId": "art-a64d0f28e3794c1b",
+   "origem": "3 - Materias/Redacao/09 - resposta normativa aplicada em 20 linhas.md",
+   "pagina": "artigos/redacao--09-resposta-normativa-aplicada-em-20-linhas.html",
+   "sha256Origem": "0b21f98ff96ceb19300d0506b95a1a3220b3016d077ecfa0619fb2d3323a961e",
+   "secoesDePraticaRetiradas": 1,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 4,
+   "wikilinksLigados": 3,
+   "wikilinksSemPaginaNaBiblioteca": 5
+  },
+  {
+   "articleId": "art-ad83824e5f37ed7f",
+   "origem": "3 - Materias/Redacao/11 - situacao problema de 20 linhas em regulacao e protecao de dados.md",
+   "pagina": "artigos/redacao--11-situacao-problema-de-20-linhas-em-regulacao-e-protecao-de-dados.html",
+   "sha256Origem": "cb4e23233397ce9668cef62a08fbe4066589318bb03c973f7f6420d8d80a1812",
+   "secoesDePraticaRetiradas": 2,
+   "blocosDeItemRetirados": 0,
+   "linhasDeVereditoRetiradas": 8,
+   "wikilinksLigados": 9,
+   "wikilinksSemPaginaNaBiblioteca": 0
+  }
+ ],
+ "fontes": [
+  {
+   "arquivo": "README.md",
+   "bytes": 3590,
+   "sha256": "2ed856f26003a0f4972437d3c5a299ab035c1bd19cd56bc6bb24a26b12980e4f",
+   "usadaNosArtigos": true
+  },
+  {
+   "arquivo": "br/README.md",
+   "bytes": 10146,
+   "sha256": "3208f57e5e561e358d95f4a210fe465ff0a63191d4290cfe2cfbc54de7b6daae",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/constituicao-federal-de-1988-texto-compilado.txt",
+   "bytes": 780676,
+   "sha256": "1d518b8442f1bd7e4f92658f03470f7b6539fa6b5e9c8486ba340b9911be01ef",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/decreto-1-171-1994-codigo-de-etica.txt",
+   "bytes": 17093,
+   "sha256": "970143c52e8ce76d1c41787c8bbbfc00b9e21803b15efeaf60c0229e6239eac1",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/decreto-10-411-2020-air.txt",
+   "bytes": 28736,
+   "sha256": "443856eaa1b7cef2aa9303851ab28aae7c9063c122a35a9cfd74190c3b180e2f",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/decreto-12-880-2026.txt",
+   "bytes": 61583,
+   "sha256": "692cd0edfb625754a82aae28538b09296eea4128f96ad5229bedf2f367956e2c",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/decreto-12-975-2026.txt",
+   "bytes": 19908,
+   "sha256": "065591a1baeb05faaf89d3f9ed23857ed4150842ce6e67a202580db0ba627ee1",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/decreto-12-976-2026.txt",
+   "bytes": 17060,
+   "sha256": "ce22406b17282bb8b03942c775fdeb4860716ebcdb52f9c7c0773f189e930713",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/decreto-7-724-2012.txt",
+   "bytes": 80293,
+   "sha256": "5fb395275e5a3fa94d0f19795d4f8a58685e3cdee7d3340b7001ed6890bf1de4",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/decreto-7-845-2012.txt",
+   "bytes": 37224,
+   "sha256": "1b6cf5b24b485eb37989b450827bad0034b0a04a32b22d782c81c0f8a202e2a9",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/decreto-8-771-2016.txt",
+   "bytes": 37892,
+   "sha256": "f54d78d225cf8c689f9370a300f83f44f03bb7a4365184215864ea0e1a82bb4f",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/decreto-9-203-2017-governanca-publica.txt",
+   "bytes": 26008,
+   "sha256": "ef805efbe651d65210737071ee876388acef7f69aab07737bd8dc71b5a9f914e",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/decreto-9-830-2019.txt",
+   "bytes": 20289,
+   "sha256": "c7e69f59b94c081448d8bc5031b4dcdbb2c82aedff6835bd2a7de04620d79c31",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/decreto-lei-4-657-1942-lindb.txt",
+   "bytes": 18883,
+   "sha256": "c922e6fe81c2643c2df6f4c9e88bca29b9613c109d8798db53a6d79ad7d5cefe",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/lei-12-527-2011-lai.txt",
+   "bytes": 44998,
+   "sha256": "e2624a1358195a991f1548969788493195e1734e00764db17eb9a177b3120dc7",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/lei-12-813-2013-conflito-de-interesses.txt",
+   "bytes": 12107,
+   "sha256": "6991c40431e54548fafc177c52d73b101f2c5ca13e79de0bd281164e0cc108a5",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/lei-12-965-2014-marco-civil-da-internet.txt",
+   "bytes": 47992,
+   "sha256": "c04d8c69069fc96e4e6dd2eef2909d5b868fd43bc925e2a0d9fe94b805bc9941",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/lei-13-709-2018-lgpd.txt",
+   "bytes": 85029,
+   "sha256": "1678661d0e29e17c979a9256a0a55be5181d2a263dc0cd7a7cde85ec2cc71b22",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/lei-13-848-2019-agencias-reguladoras.txt",
+   "bytes": 60591,
+   "sha256": "35324bc347b4c51714e797592a00514d5dc2700524730275c26eab3a133ab61e",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/lei-13-874-2019-liberdade-economica.txt",
+   "bytes": 58171,
+   "sha256": "f9628bf0ea02ee5631b9b8a561045ff73ed9a669120f9f11bca169a6ae7ea9f7",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/lei-14-129-2021-governo-digital.txt",
+   "bytes": 50442,
+   "sha256": "b14f2408acfe3304252f6934bfcc9ae999bbbb69b81e0eff8f93c4678754b90d",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/lei-14-133-2021-licitacoes.txt",
+   "bytes": 306140,
+   "sha256": "c04e541afec83bbdd550ccff4001e30000e8b5f4d4e27a70dfdc242f7eb160da",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/lei-15-211-2025-eca-digital.txt",
+   "bytes": 51907,
+   "sha256": "d8886120b323ecef7d9f02fa087067a6ded4f0c908a928b5d8e2c1c56cb81388",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/lei-15-352-2026.txt",
+   "bytes": 20915,
+   "sha256": "b0e85339ba9bc3a08198718011d373a550d239905d87e0c434a24908b8b046e2",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/lei-15-504-2026.txt",
+   "bytes": 21157,
+   "sha256": "db46eb567cb1d3802a4694abc126251fd0ed5df2c235ecc549b91650592e7b3d",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/lei-8-069-1990-eca.txt",
+   "bytes": 273829,
+   "sha256": "ca6264a28ca8c475a54859e0d4553d4458b925dd0ebe94d65440a9fdcdcd7f86",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/lei-8-112-1990.txt",
+   "bytes": 156239,
+   "sha256": "67d2b0fde5bebc22888bc5fa38daa50e284d009f348fb49b91b4eec4e2ff29e2",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/lei-8-429-1992-improbidade.txt",
+   "bytes": 62420,
+   "sha256": "fe5b0f430b947dd257e1e5ec48196e3b7bab5a8858c8348632c4876ff5bb19f9",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/lei-9-784-1999-processo-administrativo-federal.txt",
+   "bytes": 35123,
+   "sha256": "e11fe3b23089dca535336bc2aae02464390863f273b1e5707877570d4bd24448",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/lei-9-986-2000.txt",
+   "bytes": 48036,
+   "sha256": "0a97abf48235c0fc882852e285f006e9c3da2ae5452cef7b6442502a8a4b8d12",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/medida-provisoria-1-317-2025-convertida-na-lei-15-352-2026.txt",
+   "bytes": 17732,
+   "sha256": "a83b8e4225bef38f2d67b888a3e77e22e882c485b7d547a6d338aea31f8d823c",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/resolucao-cd-anpd-no-1-2021-fiscalizacao-e-processo-sanciona.txt",
+   "bytes": 46397,
+   "sha256": "ca302e2ee887ef5ff470055645d979195254d8448a0f5e9f2f29719ce9b6aace",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/resolucao-cd-anpd-no-18-2024-encarregado.txt",
+   "bytes": 16311,
+   "sha256": "95b43be79ce07ffbd38e5fa8f739a3ad96f7c45e9bd46c2aac0cc1ade740ae88",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/resolucao-cd-anpd-no-19-2024-transferencia-internacional-e-c.txt",
+   "bytes": 68833,
+   "sha256": "2f9b1e9f43abecff03e39196b77b77b881c747e98f704ede483609ac8b8d8974",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/resolucao-cd-anpd-no-2-2022-agentes-de-tratamento-de-pequeno.txt",
+   "bytes": 14738,
+   "sha256": "ee3319ab5f2cc7644730ffe23143816e23ee08a6f5255665e680da340479d9f9",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "br/resolucao-cd-anpd-no-36-2026-regimento-interno-da-anpd.txt",
+   "bytes": 13982,
+   "sha256": "1486be9d0aa9e4fdf6772ffabcbba0d4eab312e39b3eb284247516879867238d",
+   "usadaNosArtigos": false
+  },
+  {
+   "arquivo": "stf-tema-987-tese-revisada-2026-06-17.pdf",
+   "bytes": 64516,
+   "sha256": "dec1173939f66c9577b9216fd8ee43f8e2eb79bf842283a71d634239a5f4dcd8",
+   "usadaNosArtigos": true
+  },
+  {
+   "arquivo": "ue-2022-2065-dsa-original-2022-10-27-pt.pdf",
+   "bytes": 1751800,
+   "sha256": "e9cb8f5dc8212f10c7e8ba9e9b60aadabfd08e17f23a17956e687398a10d8403",
+   "usadaNosArtigos": true
+  },
+  {
+   "arquivo": "ue-2022-2065-dsa-recorte-arts-3-4-5-14-pt.pdf",
+   "bytes": 711544,
+   "sha256": "2889e39237b844d1e2705206b995accc1ba04ac8be44b035700939e19762bf73",
+   "usadaNosArtigos": true
+  },
+  {
+   "arquivo": "ue-2024-1689-ai-act-consolidado-2026-07-27-pt.xhtml.txt",
+   "bytes": 945742,
+   "sha256": "fdd8f697da164883b1e99b89800171899a5de1476ae6016995b6a54a6ed95e24",
+   "usadaNosArtigos": true
+  },
+  {
+   "arquivo": "ue-2024-1689-ai-act-original-2024-07-12-pt.pdf",
+   "bytes": 2691451,
+   "sha256": "66f1408413065e35ceb9949c5045070e223ffc85977a26b659ec2866c855b0fe",
+   "usadaNosArtigos": true
+  },
+  {
+   "arquivo": "ue-2026-1744-omnibus-ia-pt.xhtml.txt",
+   "bytes": 390579,
+   "sha256": "e2ec259ae89ed419d8efd04b0e528909689991e6fa7ba80de58d303d33572942",
+   "usadaNosArtigos": true
+  },
+  {
+   "arquivo": "ue-ai-act-consolidado-2026-07-27-recortes-pt.txt",
+   "bytes": 70034,
+   "sha256": "1b0963dbfaba5e26435a7d639446a370317ebe0d1411a167e3307a00dbbd1731",
+   "usadaNosArtigos": true
+  }
+ ]
+}

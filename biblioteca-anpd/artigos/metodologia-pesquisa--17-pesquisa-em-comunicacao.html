@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Pesquisa em comunicação · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#metodologia-pesquisa">Metodologia de pesquisa e produção de conhecimento</a></nav><h1>Pesquisa em comunicação</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#1-qualitativa-quantitativa">1. Qualitativa × quantitativa</a></li><li style="margin-left:1rem"><a href="#pesquisa-quantitativa">Pesquisa quantitativa</a></li><li style="margin-left:1rem"><a href="#pesquisa-qualitativa">Pesquisa qualitativa</a></li><li><a href="#3-amostragem">3. Amostragem</a></li><li style="margin-left:1rem"><a href="#probabilistica">Probabilística</a></li><li style="margin-left:1rem"><a href="#nao-probabilistica">Não probabilística</a></li><li style="margin-left:1rem"><a href="#erro-amostral-nao-amostral">Erro amostral × não amostral</a></li><li><a href="#4-pesquisa-de-opiniao-painel-e-auditoria-de-opiniao">4. Pesquisa de opinião, painel e auditoria de opinião</a></li><li style="margin-left:1rem"><a href="#pesquisa-de-opiniao">Pesquisa de opinião</a></li><li style="margin-left:1rem"><a href="#painel">Painel</a></li><li style="margin-left:1rem"><a href="#auditoria-de-opiniao">Auditoria de opinião</a></li><li><a href="#5-complementaridade-e-metodos-mistos">5. Complementaridade e métodos mistos</a></li><li><a href="#6-questionario-entrevista-e-grupo-focal">6. Questionário, entrevista e grupo focal</a></li><li style="margin-left:1rem"><a href="#formulacao-de-perguntas">Formulação de perguntas</a></li><li style="margin-left:1rem"><a href="#grupo-focal">Grupo focal</a></li><li style="margin-left:1rem"><a href="#entrevista">Entrevista</a></li><li><a href="#7-lgpd-em-pesquisa-de-comunicacao-e-ux">7. LGPD em pesquisa de comunicação e UX</a></li><li style="margin-left:1rem"><a href="#pseudonimizacao">Pseudonimização</a></li><li style="margin-left:1rem"><a href="#relatorios-e-reidentificacao">Relatórios e reidentificação</a></li><li style="margin-left:1rem"><a href="#retencao">Retenção</a></li><li><a href="#relacoes-com-outros-temas">Relações com outros temas</a></li><li><a href="#tensoes-e-pegadinhas">Tensões e pegadinhas</a></li><li><a href="#exemplos-comentados">Exemplos comentados</a></li><li><a href="#heuristicas">Heurísticas</a></li></ul></nav><p><strong>Pergunta central:</strong> quando os dados descrevem quem respondeu e quando permitem falar sobre o público que se queria estudar?</p>
+<p>A pesquisa em comunicação produz evidências para diagnóstico, planejamento, monitoramento e avaliação. Seu papel não é confirmar intuitivamente uma decisão já tomada, mas reduzir incerteza por meio de um desenho coerente entre <strong>problema, objetivo, método, amostra, coleta, análise e limite de inferência</strong>.</p>
+<h2 id="1-qualitativa-quantitativa">1. Qualitativa × quantitativa</h2>
+<h3 id="pesquisa-quantitativa">Pesquisa quantitativa</h3>
+<p>Trabalha predominantemente com variáveis passíveis de mensuração e tratamento quantitativo. É adequada para questões de magnitude, frequência, distribuição, associação e comparação numérica.</p>
+<p>Exemplos: survey estruturado, audiência, analytics, contagem de chamados, taxas de conversão e experimentos quantitativos.</p>
+<div class="callout callout-warning"><div class="callout-titulo">aviso</div><p><strong>Quantitativa ≠ necessariamente amostra representativa.</strong> Um censo, uma análise completa de logs, um experimento com amostra de conveniência ou um estudo descritivo de uma base disponível podem ser quantitativos. Para <strong>estimar algo sobre uma população</strong>, declare quem está coberto, como houve seleção e sob quais pressupostos a inferência é defensável. O tamanho da base não responde a essas perguntas.</p>
+</div>
+<h3 id="pesquisa-qualitativa">Pesquisa qualitativa</h3>
+<p>Busca compreender significados, experiências, práticas, motivações e interpretações em profundidade. Trabalha frequentemente com discursos, narrativas, imagens, observações e outros materiais não reduzidos prioritariamente a medidas numéricas.</p>
+<p>Exemplos: entrevistas em profundidade, grupos focais, observação, etnografia e análise qualitativa de conteúdo.</p>
+<div class="callout callout-tip"><div class="callout-titulo">dica</div><p>Quantitativa pergunta principalmente <strong>quanto/com que frequência/como se distribui</strong>. Qualitativa pergunta principalmente <strong>como/por quê/o que significa</strong>. A fronteira é metodológica, não simplesmente “números versus palavras”.</p>
+</div>
+<h2 id="3-amostragem">3. Amostragem</h2>
+<h3 id="probabilistica">Probabilística</h3>
+<p>Na amostragem probabilística, as unidades da população têm probabilidade de seleção conhecida conforme o plano amostral. Entre os desenhos clássicos estão:</p>
+<ul>
+<li><strong>aleatória simples</strong>;</li>
+<li><strong>sistemática</strong>;</li>
+<li><strong>estratificada</strong>;</li>
+<li><strong>por conglomerados</strong>.</li>
+</ul>
+<h4>Fronteiras entre os principais desenhos probabilísticos</h4>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Lógica do desenho</th>
+<th>Pegadinha provável</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Aleatória simples</strong></td>
+<td>unidades são sorteadas diretamente a partir da população, conforme o plano amostral</td>
+<td>não cria grupos prévios para garantir representação</td>
+</tr>
+<tr>
+<td><strong>Sistemática</strong></td>
+<td>sorteia-se o ponto inicial conforme o plano e selecionam-se as unidades em intervalo regular</td>
+<td>uma lista com padrão periódico pode comprometer a seleção; o intervalo regular não substitui o sorteio inicial</td>
+</tr>
+<tr>
+<td><strong>Estratificada</strong></td>
+<td>divide-se a população em estratos relevantes e realiza-se seleção dentro de cada estrato</td>
+<td>usada quando é importante garantir representação de subgrupos, como regiões ou categorias</td>
+</tr>
+<tr>
+<td><strong>Conglomerados</strong></td>
+<td>a população é dividida em grupos naturais e selecionam-se conglomerados para observação total ou amostragem posterior</td>
+<td>seleciona grupos como unidades do desenho; não é a mesma lógica de garantir amostra em todos os estratos</td>
+</tr>
+</tbody></table>
+<p><strong>Estratificada × conglomerados</strong> é uma fronteira especialmente útil para prova. Na estratificada, o desenho busca representar <strong>cada estrato relevante</strong>. Em conglomerados, sorteiam-se <strong>grupos</strong> da população, frequentemente por razões operacionais ou de custo.</p>
+<p>Exemplo: se uma organização possui regiões muito diferentes e quer assegurar participantes de <strong>todas as regiões</strong>, a solução típica é estratificar por região e selecionar dentro de cada estrato.</p>
+<div class="callout callout-warning"><div class="callout-titulo">aviso</div><p><strong>Cotas ≠ estratificada.</strong> Ambas podem organizar participantes por categorias, mas a amostragem por cotas é não probabilística quando a seleção dentro das cotas não segue um mecanismo probabilístico conhecido.</p>
+</div>
+<h3 id="nao-probabilistica">Não probabilística</h3>
+<p>Não depende de seleção probabilística conhecida. Tipos frequentes incluem:</p>
+<ul>
+<li><strong>conveniência</strong>;</li>
+<li><strong>julgamento/intencional</strong>;</li>
+<li><strong>cotas</strong>;</li>
+<li><strong>bola de neve</strong>, conforme o desenho adotado.</li>
+</ul>
+<div class="callout callout-warning"><div class="callout-titulo">aviso</div><p><strong>Amostra grande ≠ amostra probabilística.</strong> Aumentar o número de respostas não corrige automaticamente viés de seleção.</p>
+</div>
+<p><a id="cotejo-metodologico-desenho-amostral-e-inferencia-11-11-2026"></a></p>
+<p><strong>Coleta online não define a amostragem.</strong> Uma equipe pode sortear pessoas de uma lista e entrevistá-las online; o sorteio faz parte do desenho. Um formulário aberto, respondido por adesão, não vira probabilístico só por receber muitas respostas. Informe como as pessoas foram selecionadas, quem ficou de fora e quais conclusões os dados sustentam, como orienta a <a href="https://aapor.org/standards-and-ethics/disclosure-standards/" rel="noopener noreferrer" target="_blank">Associação Americana de Pesquisa de Opinião Pública (AAPOR)</a>.</p>
+<h3 id="erro-amostral-nao-amostral">Erro amostral × não amostral</h3>
+<ul>
+<li><strong>Erro amostral</strong> decorre do fato de observar uma amostra em vez de toda a população e pode ser estimado sob desenhos probabilísticos adequados.</li>
+<li><strong>Erro não amostral</strong> pode surgir de questionário mal formulado, não resposta, cobertura inadequada, erro de registro, coleta ou processamento.</li>
+</ul>
+<p><strong>Margem de erro depende do desenho.</strong> Não apresente a margem amostral clássica de um desenho probabilístico para uma enquete aberta como se ela dependesse apenas do número de respostas. Há inferências possíveis para amostras não probabilísticas que dependem de modelos e de pressupostos explícitos. A <a href="https://aapor.org/statements/understanding-a-credibility-interval-and-how-it-differs-from-the-margin-of-sampling-error-in-a-public-opinion-poll/" rel="noopener noreferrer" target="_blank">AAPOR distingue os intervalos de credibilidade calculados por modelos das margens de erro clássicas</a>.</p>
+<h2 id="4-pesquisa-de-opiniao-painel-e-auditoria-de-opiniao">4. Pesquisa de opinião, painel e auditoria de opinião</h2>
+<h3 id="pesquisa-de-opiniao">Pesquisa de opinião</h3>
+<p>Busca mensurar opiniões, atitudes ou percepções de um público. Quando o objetivo é estimar características da população, costuma recorrer a amostra estruturada e, quando possível e adequado, a desenho probabilístico que sustente inferência estatística.</p>
+<h3 id="painel">Painel</h3>
+<p>Um <strong>painel</strong> acompanha as mesmas unidades ou um conjunto definido de participantes ao longo do tempo. Portanto, é apropriado para observar mudança e evolução; não é um simples corte estático de um único momento.</p>
+<div class="callout callout-warning"><div class="callout-titulo">aviso</div><p><strong>Painel ≠ pesquisa transversal.</strong> Em levantamentos transversais repetidos em datas diferentes, com amostras comparáveis, você pode observar se o percentual do público que entendeu uma notícia subiu, mas não dizer <strong>quais pessoas</strong> mudaram de entendimento. Num painel, você pode comparar a primeira e a segunda resposta de cada participante. Se os que tiveram mais dificuldade abandonarem o estudo, porém, a conclusão sobre o grupo pode ficar otimista demais. Ver o <a href="https://aapor.org/wp-content/uploads/2023/02/Task-Force-Report-FINAL.pdf#page=16" rel="noopener noreferrer" target="_blank">relatório metodológico da AAPOR sobre painéis</a>.</p>
+</div>
+<h3 id="auditoria-de-opiniao">Auditoria de opinião</h3>
+<p>Em Relações Públicas, a auditoria de opinião é um levantamento qualitativo com públicos estratégicos, líderes ou formadores de opinião, em que a profundidade e a qualificação dos participantes importam mais que a quantidade de respostas.</p>
+<div class="callout callout-tip"><div class="callout-titulo">dica</div><p>Pesquisa de opinião tende à <strong>mensuração</strong>; auditoria de opinião tende à <strong>compreensão qualificada de públicos estratégicos</strong>.</p>
+</div>
+<h2 id="5-complementaridade-e-metodos-mistos">5. Complementaridade e métodos mistos</h2>
+<p>Qualitativo e quantitativo podem ser combinados porque respondem a perguntas diferentes.</p>
+<p>Exemplo:</p>
+<pre><code class="language-text">Analytics: 60% abandonam a etapa 3
+                    ↓
+Entrevistas/testes: usuários não compreendem a instrução
+                    ↓
+Nova hipótese e intervenção
+                    ↓
+Medição posterior: a taxa de conclusão mudou?
+</code></pre>
+<p>O quantitativo localiza magnitude e distribuição; o qualitativo pode explicar mecanismos, interpretações e barreiras. A ordem também pode ser inversa: uma fase qualitativa exploratória pode ajudar a construir hipóteses ou categorias que depois serão mensuradas.</p>
+<div class="callout callout-warning"><div class="callout-titulo">aviso</div><p>Métodos mistos não significam que um método “valida automaticamente” o outro. É preciso coerência de desenho e interpretação.</p>
+</div>
+<h2 id="6-questionario-entrevista-e-grupo-focal">6. Questionário, entrevista e grupo focal</h2>
+<h3 id="formulacao-de-perguntas">Formulação de perguntas</h3>
+<p>Perguntas indutoras incorporam uma resposta desejável ou pressuposto não demonstrado. Exemplo ruim: <code>Você concorda que o novo sistema melhorou muito o atendimento?</code></p>
+<p>Uma formulação mais neutra seria: <code>Como você avalia o atendimento após a implantação do novo sistema?</code></p>
+<h3 id="grupo-focal">Grupo focal</h3>
+<p>Grupo focal é técnica qualitativa baseada em interação orientada entre participantes. Não produz generalização estatística apenas porque reúne várias pessoas. Seu valor está nos argumentos, percepções, consensos, divergências e interações que emergem do grupo.</p>
+<h3 id="entrevista">Entrevista</h3>
+<p>Entrevistas qualitativas permitem explorar experiência, interpretação e contexto individual. A qualidade da inferência depende da seleção dos participantes, roteiro, condução e análise; “entrevistou algumas pessoas” não autoriza generalização automática para toda a população.</p>
+<h2 id="7-lgpd-em-pesquisa-de-comunicacao-e-ux">7. LGPD em pesquisa de comunicação e UX</h2>
+<p>Pesquisa com usuários não cria exceção geral à LGPD. Havendo tratamento de dados pessoais, aplicam-se finalidade, base legal, necessidade, segurança, transparência e demais requisitos pertinentes. Os detalhes jurídicos estão consolidados em <span class="wikilink-texto">LAI, LGPD e transparência</span>.</p>
+<h3 id="pseudonimizacao">Pseudonimização</h3>
+<p>Separar identificadores da base analítica e usar códigos como <code>P01</code> reduz exposição direta, mas continua permitindo reidentificação por meio de informação adicional. Portanto, <strong>pseudonimização não equivale a anonimização</strong>.</p>
+<h3 id="relatorios-e-reidentificacao">Relatórios e reidentificação</h3>
+<p>Dados agregados podem continuar permitindo identificação indireta quando o grupo é muito pequeno ou uma combinação de atributos torna alguém único. Citações qualitativas também podem identificar participantes por contexto, cargo, unidade ou eventos descritos.</p>
+<h3 id="retencao">Retenção</h3>
+<p>A conservação deve ser compatível com a finalidade e com as hipóteses legais de retenção. Encerrar a pesquisa <strong>não implica necessariamente eliminação imediata de todo dado</strong>: a LGPD prevê hipóteses de conservação. O erro é manter dados indefinidamente por mera conveniência, sem finalidade ou fundamento.</p>
+<h2 id="relacoes-com-outros-temas">Relações com outros temas</h2>
+<ul>
+<li><span class="wikilink-texto">Planejamento de comunicação</span>: pesquisa como diagnóstico, monitoramento e avaliação.</li>
+<li><span class="wikilink-texto">Públicos e stakeholders</span>: definição do universo e seleção de públicos.</li>
+<li><span class="wikilink-texto">Comunicação digital</span>: analytics, comportamento digital e métricas.</li>
+<li><span class="wikilink-texto">LAI, LGPD e transparência</span>: tratamento, pseudonimização, anonimização e retenção.</li>
+<li><span class="wikilink-texto">Entrevista jornalística</span>: diferenças entre entrevista de pesquisa e entrevista como técnica/gênero jornalístico.</li>
+</ul>
+<h2 id="tensoes-e-pegadinhas">Tensões e pegadinhas</h2>
+<ul>
+<li><strong>Quantitativo ≠ necessariamente representativo</strong>.</li>
+<li><strong>Grande amostra ≠ amostra probabilística</strong>.</li>
+<li><strong>Qualitativo ≠ ausência de método</strong>.</li>
+<li><strong>Grupo focal ≠ survey coletivo</strong>.</li>
+<li><strong>Painel ≠ corte transversal</strong>.</li>
+<li><strong>Pesquisa de opinião ≠ auditoria de opinião</strong>.</li>
+<li><strong>Erro amostral ≠ todo erro de pesquisa</strong>.</li>
+<li><strong>Pseudonimização ≠ anonimização</strong>.</li>
+<li><strong>Dados agregados ≠ anonimato garantido</strong>.</li>
+</ul>
+<h2 id="exemplos-comentados">Exemplos comentados</h2>
+<p><strong>Caso 1:</strong> 30 mil usuários respondem voluntariamente a enquete aberta no portal. A base é quantitativa e grande, mas isso não torna a amostra automaticamente probabilística ou representativa de todos os usuários.</p>
+<p><strong>Caso 2:</strong> 12 formadores de opinião são entrevistados em profundidade para compreender percepções sobre a reputação institucional. O valor do estudo está na seleção estratégica e profundidade, aproximando-se de uma auditoria de opinião, não de estimativa percentual da população.</p>
+<p><strong>Caso 3:</strong> os mesmos participantes respondem a um instrumento a cada seis meses. Trata-se de lógica longitudinal/painel, adequada para observar mudanças ao longo do tempo.</p>
+<h2 id="heuristicas">Heurísticas</h2>
+<ul>
+<li><p>Quanti mede; quali compreende significados e mecanismos.</p>
+</li>
+<li><p>Para generalizar, pergunte <strong>como a amostra foi selecionada</strong>, não apenas quantas respostas existem.</p>
+</li>
+<li><p>Probabilística: aleatória simples, sistemática, estratificada, conglomerados.</p>
+</li>
+<li><p>Não probabilística: conveniência, julgamento, cotas, bola de neve.</p>
+</li>
+<li><p>Painel = acompanhar ao longo do tempo.</p>
+</li>
+<li><p>Grupo focal produz profundidade e interação, não generalização estatística automática.</p>
+</li>
+</ul>
+<hr>
+<p><strong>Fontes Brutas:</strong></p>
+<ul>
+<li><span class="wikilink-texto">00 ingestão</span></li>
+</ul>
+<div class="navpe"><a href="metodologia-pesquisa--04-metodos-qualitativos-e-mistos-na-avaliacao.html">← Métodos qualitativos e mistos na avaliação de políticas públicas</a><a href="metodologia-pesquisa--amostragem-e-generalizacao.html">Amostragem de auditoria e limites da generalização</a></div></main>
+</body></html>

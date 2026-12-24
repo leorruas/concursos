@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Probabilidade, impacto e níveis de risco; riscos inerentes, residuais, individuais, coletivos e sistêmicos · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#gestao-de-riscos">Gestão de riscos, governança e conformidade</a></nav><h1>Probabilidade, impacto e níveis de risco; riscos inerentes, residuais, individuais, coletivos e sistêmicos</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#problema-de-partida">Problema de partida</a></li><li><a href="#1-probabilidade-e-impacto">1. Probabilidade e impacto</a></li><li><a href="#2-nivel-de-risco-combinar-as-dimensoes">2. Nível de risco: combinar as dimensões</a></li><li style="margin-left:1rem"><a href="#nao-confundir-com-outras-ferramentas-de-priorizacao">Não confundir com outras ferramentas de priorização</a></li><li><a href="#3-risco-inerente-e-risco-residual">3. Risco inerente e risco residual</a></li><li><a href="#4-tipos-de-risco">4. Tipos de risco</a></li><li style="margin-left:1rem"><a href="#4-1-individual-coletivo-e-sistemico-quem-sofre-e-como-se-propaga">4.1 Individual, coletivo e sistêmico: quem sofre e como se propaga</a></li><li style="margin-left:1rem"><a href="#4-2-classificacao-por-natureza">4.2 Classificação por natureza</a></li><li><a href="#caso-integrado-incidente-em-plataforma-de-servicos-publicos">Caso integrado: incidente em plataforma de serviços públicos</a></li><li><a href="#como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</a></li><li><a href="#tensoes-e-pegadinhas">Tensões e pegadinhas</a></li><li><a href="#relacoes-com-outros-temas">Relações com outros temas</a></li><li><a href="#heuristicas">Heurísticas</a></li><li><a href="#fontes">Fontes</a></li></ul></nav><h2 id="problema-de-partida">Problema de partida</h2>
+<p>A agência reguladora do artigo anterior identificou dois riscos no seu processo de fiscalização. <strong>Risco A:</strong> um servidor erra o prazo de um ofício a uma empresa. Acontece várias vezes por ano, mas o efeito é pequeno: basta reenviar. <strong>Risco B:</strong> uma decisão sancionadora é anulada na Justiça por falha no processo, liberando um grande controlador de dados de uma multa relevante e abalando a credibilidade da agência. É raro, mas grave. <strong>Qual dos dois é &quot;maior&quot;? E se a agência já tem controles para o Risco B, quanto risco ainda sobra?</strong></p>
+<p>Este artigo dá as ferramentas para medir e classificar riscos, em quatro blocos:</p>
+<ol>
+<li><strong>Probabilidade e impacto</strong>: as duas dimensões de medida.</li>
+<li><strong>Nível de risco</strong>: como combiná-las (matriz, escalas, critérios).</li>
+<li><strong>Risco inerente e residual</strong>: o efeito dos controles.</li>
+<li><strong>Tipos de risco</strong>: individual, coletivo e sistêmico (quem sofre o efeito e como ele se propaga) e as classificações por natureza.</li>
+</ol>
+<p>O processo em que essas medidas são usadas (contexto, identificação, análise, avaliação, tratamento, monitoramento) está em <a class="wikilink" href="gestao-de-riscos--04-processo-de-gestao-de-riscos-iso-31000.html">Processo de gestão de riscos</a>. A medida acontece na <strong>análise</strong>; a comparação com os critérios, na <strong>avaliação</strong>. As escalas abaixo seguem a lógica dos referenciais técnicos usados no setor público, como a norma brasileira (NBR) ISO 31000, da Associação Brasileira de Normas Técnicas (ABNT), versão da norma da International Organization for Standardization (ISO), e os modelos do <em>Committee of Sponsoring Organizations of the Treadway Commission</em> (COSO), descritos pelo Tribunal de Contas da União (TCU) e pela doutrina.</p>
+<p><strong>O que o edital da Agência Nacional de Proteção de Dados (ANPD) cobra:</strong> em Gestão de riscos, governança e conformidade, subitens 1.2 (probabilidade, impacto e níveis de risco), 1.3 (riscos inerentes e residuais) e 1.4 (riscos individuais, coletivos e sistêmicos).</p>
+<h2 id="1-probabilidade-e-impacto">1. Probabilidade e impacto</h2>
+<p><strong>Probabilidade</strong> (ou verossimilhança) é <strong>a chance de o evento ocorrer</strong> num período definido. Pode ser estimada por <strong>frequência histórica</strong> (quantas vezes ocorreu nos últimos anos), por <strong>julgamento de especialistas</strong> ou por modelos. Quanto menos dados, maior a incerteza da própria estimativa.</p>
+<p><strong>Impacto</strong> (ou consequência) é <strong>o efeito do evento sobre os objetivos</strong>, se ele ocorrer. Um mesmo evento pode ter impactos em várias dimensões: financeira, operacional, legal e de conformidade, <strong>reputacional</strong> e, no caso de dados pessoais, sobre <strong>direitos dos titulares</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Nota</th>
+<th>Probabilidade (exemplo de descritor)</th>
+<th>Impacto (exemplo de descritor)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><strong>Rara</strong>: pode ocorrer só em circunstâncias excepcionais</td>
+<td><strong>Muito baixo</strong>: efeito desprezível sobre o objetivo</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Improvável</strong></td>
+<td><strong>Baixo</strong></td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Possível</strong></td>
+<td><strong>Médio</strong></td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Provável</strong></td>
+<td><strong>Alto</strong></td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Quase certa</strong>: esperada na maioria das circunstâncias</td>
+<td><strong>Muito alto</strong>: compromete o objetivo</td>
+</tr>
+</tbody></table>
+<p><strong>As duas dimensões são independentes.</strong> Um evento pode ser muito provável e pouco grave (Risco A) ou raro e muito grave (Risco B). Decidir a resposta olhando só uma das dimensões é erro técnico e de prova: não se define significância de risco sem probabilidade <strong>e</strong> impacto.</p>
+<p><strong>A Lei Geral de Proteção de Dados Pessoais (LGPD) usa as mesmas duas dimensões.</strong> Ao formular regras de boas práticas, controladores e operadores consideram <strong>&quot;a probabilidade e a gravidade dos riscos e dos benefícios&quot;</strong> do tratamento (art. 50, § 1º); o programa de governança em privacidade leva em conta <strong>&quot;a probabilidade e a gravidade dos danos para os titulares&quot;</strong> (art. 50, § 2º).</p>
+<p><strong>Impacto reputacional existe sem efeito financeiro.</strong> A perda de confiança de titulares, regulados e do Judiciário na agência é impacto relevante mesmo que não haja prejuízo em dinheiro.</p>
+<h2 id="2-nivel-de-risco-combinar-as-dimensoes">2. Nível de risco: combinar as dimensões</h2>
+<p><strong>Nível de risco</strong> (ou magnitude) é a medida que resulta da <strong>combinação</strong> de probabilidade e impacto. A forma mais usada em escalas de 1 a 5 é o produto <strong>P × I</strong>, que vai de 1 a 25, apresentado numa <strong>matriz de riscos</strong> (ou mapa de calor):</p>
+<table>
+<thead>
+<tr>
+<th>Probabilidade ↓ / Impacto →</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>5</strong></td>
+<td>5</td>
+<td>10</td>
+<td>15</td>
+<td>20</td>
+<td>25</td>
+</tr>
+<tr>
+<td><strong>4</strong></td>
+<td>4</td>
+<td>8</td>
+<td>12</td>
+<td>16</td>
+<td>20</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td>3</td>
+<td>6</td>
+<td>9</td>
+<td>12</td>
+<td>15</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td>2</td>
+<td>4</td>
+<td>6</td>
+<td>8</td>
+<td>10</td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+</tr>
+</tbody></table>
+<p><strong>Faixas de nível (exemplo de critério aprovado pela alta administração):</strong> 1 a 4 <strong>baixo</strong> (aceitar e monitorar); 5 a 9 <strong>médio</strong> (tratar conforme oportunidade); 10 a 15 <strong>alto</strong> (tratar com prioridade); 16 a 25 <strong>extremo</strong> (tratamento imediato e comunicação à direção).</p>
+<p><strong>Aplicação ao problema de partida:</strong></p>
+<ul>
+<li><strong>Risco A:</strong> P = 5 (quase certo) × I = 1 (muito baixo) = <strong>5 → médio</strong>.</li>
+<li><strong>Risco B:</strong> P = 2 (improvável) × I = 5 (muito alto) = <strong>10 → alto</strong>.</li>
+</ul>
+<p>O Risco B é prioritário, embora ocorra menos. A frequência isolada enganaria a decisão.</p>
+<p><strong>Limites da matriz (cobrados em itens de interpretação):</strong></p>
+<ul>
+<li>Escalas de 1 a 5 são <strong>ordinais</strong>: dizem a ordem, não a distância. Multiplicar notas é convenção útil, não medida exata. Um risco 20 não é &quot;o dobro&quot; de um risco 10.</li>
+<li><strong>Mesma nota, perfis diferentes:</strong> 5 × 1 e 1 × 5 dão 5, mas pedem respostas distintas (o primeiro pede eficiência e rotina; o segundo, plano de contingência). Por isso muitas organizações dão <strong>peso maior ao impacto</strong> ou tratam separadamente riscos de impacto catastrófico.</li>
+<li>O nível só tem significado <strong>diante dos critérios</strong> definidos na etapa de contexto. &quot;Alto&quot; sem critério é opinião.</li>
+</ul>
+<p><strong>Apetite e tolerância (só a ideia, para situar o nível).</strong> <strong>Apetite a risco</strong> é o quanto de risco a organização aceita buscar para cumprir seus objetivos; <strong>tolerância</strong> é a variação aceitável em torno de um objetivo específico. São eles que fixam as faixas da matriz. O tema, com seus limites jurídicos, é desenvolvido na unidade de riscos a direitos fundamentais desta matéria.</p>
+<h3 id="nao-confundir-com-outras-ferramentas-de-priorizacao">Não confundir com outras ferramentas de priorização</h3>
+<table>
+<thead>
+<tr>
+<th>Ferramenta</th>
+<th>O que mede</th>
+<th>Fronteira</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Matriz de riscos (P × I)</strong></td>
+<td>Eventos <strong>futuros e incertos</strong></td>
+<td>Mede risco</td>
+</tr>
+<tr>
+<td><strong>Matriz GUT</strong> (Gravidade, Urgência, Tendência)</td>
+<td><strong>Problemas</strong> existentes, por gravidade, urgência e <strong>tendência</strong> (se piora com o tempo)</td>
+<td>A <strong>tendência</strong>, e não a urgência, mede o agravamento com o tempo; maior pontuação indica prioridade, mas empates existem</td>
+</tr>
+<tr>
+<td><strong>5W2H</strong></td>
+<td>Plano de ação (o quê, por quê, onde, quando, quem, como, quanto)</td>
+<td>Não prioriza nem mede risco</td>
+</tr>
+<tr>
+<td><strong>Matriz RACI</strong></td>
+<td>Papéis (responsável, aprovador, consultado, informado)</td>
+<td>Não avalia risco</td>
+</tr>
+<tr>
+<td><strong>Materialidade, relevância e risco</strong> em auditoria</td>
+<td>Critérios para escolher <strong>o que fiscalizar</strong></td>
+<td>A Lei nº 14.133/2021 manda os órgãos de controle adotarem critérios de <strong>oportunidade, materialidade, relevância e risco</strong> na fiscalização (art. 170)</td>
+</tr>
+</tbody></table>
+<h2 id="3-risco-inerente-e-risco-residual">3. Risco inerente e risco residual</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Risco inerente</th>
+<th>Risco residual</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Pergunta</td>
+<td>Qual é o risco <strong>antes</strong> de considerar as respostas e os controles da gestão?</td>
+<td>Qual é o risco que <strong>permanece depois</strong> da resposta e dos controles?</td>
+</tr>
+<tr>
+<td>Uso</td>
+<td>Mostra a exposição &quot;natural&quot; da atividade e o tamanho do esforço de controle</td>
+<td>Mostra se a exposição atual está dentro do apetite; é o que se aceita ou se trata de novo</td>
+</tr>
+</tbody></table>
+<p><strong>Cálculo com o Risco B:</strong></p>
+<ol>
+<li><strong>Inerente:</strong> sem controles específicos, a anulação judicial por falha processual teria P = 4 e I = 5 → <strong>20 (extremo)</strong>.</li>
+<li><strong>Controles existentes:</strong> revisão jurídica obrigatória de toda decisão sancionadora e lista de verificação do devido processo. Eles <strong>reduzem a probabilidade</strong> de 4 para 2; o impacto, se ocorrer, continua 5.</li>
+<li><strong>Residual:</strong> 2 × 5 = <strong>10 (alto)</strong>. Ainda acima do critério de aceitação; a agência decide tratar mais (por exemplo, capacitação e modelo padronizado de decisão).</li>
+</ol>
+<p><strong>Regras que decidem itens:</strong></p>
+<ul>
+<li><strong>Controles podem agir sobre a probabilidade, sobre o impacto ou sobre ambos.</strong> Um plano de contingência não evita o evento, mas reduz a consequência.</li>
+<li><strong>O risco residual nunca é zero.</strong> Nem controle automatizado, nem boa governança eliminam todo o risco; eles o gerenciam. Afirmar que um controle &quot;elimina totalmente&quot; o risco é erro típico.</li>
+<li><strong>Residual não é &quot;o risco que não foi identificado&quot;.</strong> É o que sobra <strong>depois da resposta</strong> a riscos identificados. Riscos não identificados são outro problema (falha na identificação).</li>
+<li><strong>Residual não precisa ser baixo para ser residual.</strong> Se os controles forem fracos, o residual pode ficar próximo do inerente; continua sendo residual.</li>
+<li><strong>A avaliação do residual depende da eficácia real dos controles.</strong> Controle desenhado mas não executado não reduz nada. Por isso o monitoramento testa o funcionamento, não só a existência.</li>
+</ul>
+<p><strong>Relação com a análise.</strong> Ao analisar, a organização considera <strong>os controles existentes</strong>: identificar e analisar riscos sem olhar os controles já em funcionamento distorce o nível. A comparação inerente × residual é justamente o modo de explicitar o efeito desses controles. O exemplo do art. 16 da Instrução Normativa Conjunta do antigo Ministério do Planejamento e da Controladoria-Geral da União (IN Conjunta MP/CGU) nº 1/2016 e o distrator sobre &quot;eficácia comprovada&quot; estão em <a class="wikilink" href="gestao-de-riscos--05-governanca-riscos-controles-e-tres-linhas.html#um-mesmo-controle-risco-desenho-e-funcionamento">Um mesmo controle: risco, desenho e funcionamento</a>.</p>
+<h2 id="4-tipos-de-risco">4. Tipos de risco</h2>
+<h3 id="4-1-individual-coletivo-e-sistemico-quem-sofre-e-como-se-propaga">4.1 Individual, coletivo e sistêmico: quem sofre e como se propaga</h3>
+<p>Este é o subitem 1.4 do edital. A classificação responde a uma pergunta diferente da matriz: <strong>quem é atingido e de que maneira o dano se espalha?</strong> Não há, nas fontes legais consultadas, uma definição legal única dos três termos; o quadro abaixo é a construção doutrinária usada na gestão de riscos e na regulação de dados e plataformas, ancorada nos dispositivos indicados.</p>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Critério</th>
+<th>Exemplo em proteção de dados e ambiente digital</th>
+<th>Âncora normativa</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Individual</strong></td>
+<td>O dano recai sobre <strong>uma pessoa determinada</strong>, e sua avaliação depende da situação dela</td>
+<td>Um titular tem seus dados de saúde expostos por erro de envio de um e-mail</td>
+<td>A LGPD fala em incidente que possa acarretar <strong>risco ou dano relevante aos titulares</strong> (art. 48) e protege o titular individualmente</td>
+</tr>
+<tr>
+<td><strong>Coletivo</strong></td>
+<td>O dano recai sobre <strong>um grupo ou uma coletividade</strong> de pessoas, ao mesmo tempo, pela mesma causa; o conjunto importa mais do que cada caso</td>
+<td>Vazamento de base com dados de milhões de clientes; tratamento discriminatório de um grupo inteiro por um algoritmo de crédito</td>
+<td>A defesa dos direitos dos titulares pode ser exercida em juízo <strong>individual ou coletivamente</strong> (LGPD, art. 22)</td>
+</tr>
+<tr>
+<td><strong>Sistêmico</strong></td>
+<td>O dano <strong>se propaga por interdependências</strong> e compromete o <strong>funcionamento de um sistema</strong> inteiro (um mercado, um ecossistema digital, o debate público), além da soma de danos individuais</td>
+<td>Circulação massiva de conteúdo ilícito numa grande plataforma; algoritmos de recomendação que reforçam repetidamente o mesmo conteúdo e fragmentam o debate (filtro-bolha); falha de um provedor de nuvem que derruba muitos serviços ao mesmo tempo</td>
+<td>Provedores de aplicações devem <strong>monitorar, identificar, avaliar e gerir, de forma diligente, os riscos sistêmicos criados ou potencializados</strong> por suas atividades (Decreto nº 8.771/2016, art. 16-C, incluído pelo Decreto nº 12.975/2026)</td>
+</tr>
+</tbody></table>
+<p><strong>Comparação com a União Europeia.</strong> O Regulamento dos Serviços Digitais (DSA, Regulamento (UE) 2022/2065) também trata o risco sistêmico pela <strong>conceção e funcionamento do serviço</strong>, e não por casos isolados: plataformas e motores de pesquisa de muito grande dimensão avaliam, pelo menos uma vez por ano, os riscos sistémicos decorrentes do seu serviço e dos seus <strong>sistemas algorítmicos</strong>, como a difusão de conteúdos ilegais e os efeitos negativos sobre direitos fundamentais, sobre o <strong>discurso cívico e os processos eleitorais</strong> e em relação à violência de género, à saúde pública e aos <strong>menores</strong> (art. 34, n.º 1). O DSA não traz definição geral de &quot;risco sistémico&quot;: seu art. 3º, de definições, não inclui o termo, que o regulamento trata pelas categorias do art. 34. Detalhes em <a class="wikilink" href="politicas-digitais--07-regulacao-de-plataformas-uniao-europeia-gdpr-dsa-ai-act.html">Regulação digital na União Europeia</a>.</p>
+<p><strong>Como decidir num item:</strong></p>
+<ul>
+<li>Pergunte <strong>quantos</strong> são atingidos e <strong>se o efeito depende da estrutura</strong>. Um dano grave a uma pessoa continua <strong>individual</strong>, por maior que seja. Muitos danos pequenos com a mesma causa formam risco <strong>coletivo</strong>. Quando a falha de uma parte compromete o funcionamento do <strong>todo</strong>, o risco é <strong>sistêmico</strong>.</li>
+<li><strong>Escala não basta para ser sistêmico.</strong> Um vazamento de um milhão de registros é coletivo; vira sistêmico se, por exemplo, abalar a confiança num sistema de identificação usado por todo o setor público.</li>
+<li><strong>Ocorrência isolada não é falha sistêmica.</strong> Na regra de responsabilidade dos provedores que intermedeiam conteúdo de terceiros, válida para os conteúdos criminosos listados no art. 16-B (terrorismo, induzimento ao suicídio, crimes sexuais contra crianças e adolescentes, tráfico de pessoas, entre outros), <strong>a existência desses conteúdos de forma isolada não caracteriza, por si só, falha sistêmica</strong> (Decreto nº 8.771/2016, art. 16-B, § 3º, incluído pelo Decreto nº 12.975/2026). Incorre em falha sistêmica o provedor que <strong>não comprova</strong> medidas adequadas de <strong>prevenção ou remoção</strong> desses conteúdos que forneçam, conforme o estado da técnica, os níveis mais elevados de segurança para o tipo de serviço e que <strong>inibam a circulação massiva</strong> deles (§ 1º); a avaliação é da autoridade competente, por <strong>supervisão e análise periódica</strong> (§ 2º).</li>
+<li><strong>&quot;Sistêmico&quot; não é &quot;sistemático&quot;.</strong> Sistemático é o que se repete de modo regular (a &quot;intimidação sistemática virtual&quot;, por exemplo); sistêmico é o que afeta o sistema. Um item pode trocar uma palavra pela outra.</li>
+<li><strong>Os três se acumulam.</strong> O mesmo evento pode gerar dano individual (a vítima identificada), coletivo (o grupo exposto) e sistêmico (a perda de confiança no serviço). A gestão escolhe controles adequados a cada nível: canal de atendimento para o indivíduo, comunicação ao grupo, mudança de desenho do serviço para o sistema.</li>
+</ul>
+<p><strong>Gerenciamento de riscos como dever legal no ambiente digital.</strong> O Estatuto Digital da Criança e do Adolescente (ECA Digital, Lei nº 15.211/2025) obriga fornecedores de produtos e serviços de tecnologia direcionados a crianças e adolescentes ou de acesso provável por eles a <strong>realizar gerenciamento de riscos de seus recursos, funcionalidades e sistemas e de seus impactos direcionados à segurança e à saúde</strong> desse público (art. 8º, I), e a adotar medidas desde a concepção para <strong>prevenir e mitigar riscos</strong> de acesso, exposição, recomendação ou contato com conteúdos e práticas nocivos (art. 6º). O detalhamento fica nos artigos do ECA Digital.</p>
+<h3 id="4-2-classificacao-por-natureza">4.2 Classificação por natureza</h3>
+<p>Outra pergunta classificadora: <strong>que tipo de objetivo o risco ameaça?</strong> Os manuais de gestão de riscos do setor público costumam usar categorias como:</p>
+<table>
+<thead>
+<tr>
+<th>Categoria</th>
+<th>Ameaça a</th>
+<th>Exemplo na agência</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Estratégico</strong></td>
+<td>Objetivos de longo prazo e missão</td>
+<td>Perda de relevância regulatória por não acompanhar a inteligência artificial</td>
+</tr>
+<tr>
+<td><strong>Operacional</strong></td>
+<td>Processos, <strong>pessoas</strong>, sistemas e eventos externos</td>
+<td>Sistema de denúncias fora do ar; perda de servidores-chave</td>
+</tr>
+<tr>
+<td><strong>De conformidade</strong> (legal)</td>
+<td>Cumprimento de leis e normas</td>
+<td>Decisão sem motivação exigida em lei</td>
+</tr>
+<tr>
+<td><strong>Financeiro ou orçamentário</strong></td>
+<td>Recursos</td>
+<td>Contingenciamento que paralisa fiscalizações</td>
+</tr>
+<tr>
+<td><strong>Reputacional</strong> (de imagem)</td>
+<td>Credibilidade</td>
+<td>Decisão polêmica mal comunicada</td>
+</tr>
+<tr>
+<td><strong>À integridade</strong></td>
+<td>Probidade e ética</td>
+<td>Fraude, corrupção, <strong>conflito de interesses</strong>, vazamento de informação privilegiada</td>
+</tr>
+</tbody></table>
+<p><strong>Duas armadilhas:</strong> risco <strong>operacional</strong> inclui <strong>pessoas</strong>, não só processos e sistemas; riscos <strong>socioambientais</strong> e de outra natureza também podem gerar impacto <strong>reputacional</strong>. As categorias se sobrepõem: a classificação serve para atribuir responsáveis e controles, não para criar compartimentos estanques.</p>
+<h2 id="caso-integrado-incidente-em-plataforma-de-servicos-publicos">Caso integrado: incidente em plataforma de serviços públicos</h2>
+<p>Uma plataforma governamental de serviços digitais concentra o acesso de milhões de cidadãos.</p>
+<ol>
+<li><strong>Medida.</strong> O risco de acesso indevido a contas por senhas fracas recebe P = 4 e I = 4 → 16 (extremo, no critério do exemplo).</li>
+<li><strong>Inerente × residual.</strong> Com autenticação em dois fatores obrigatória, P cai para 2: residual 2 × 4 = 8 (médio). O risco não desaparece: golpes de engenharia social continuam possíveis.</li>
+<li><strong>Tipo.</strong> Uma conta invadida é dano <strong>individual</strong>. Uma técnica de ataque que atinge milhares de contas ao mesmo tempo gera risco <strong>coletivo</strong>. Se a confiança na plataforma cair a ponto de cidadãos abandonarem os canais digitais de todo o governo, o efeito é <strong>sistêmico</strong>.</li>
+<li><strong>Natureza.</strong> É risco <strong>operacional</strong> (sistemas e pessoas), com dimensões de <strong>conformidade</strong> (dever de segurança dos dados) e <strong>reputacional</strong>.</li>
+</ol>
+<h2 id="como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</h2>
+<ul>
+<li><strong>Sem probabilidade não há decisão de resposta.</strong> Fundação de Previdência Complementar do Servidor Público Federal do Poder Executivo (FUNPRESP-EXE) 2025, 040_FUNPRESPEXE_002_01, item 100: o item admitia definir a resposta sem estimar a probabilidade.</li>
+<li><strong>Impacto reputacional.</strong> FUNPRESP-EXE 2025, 040_FUNPRESPEXE_002_01, item 104 (o item negava relevância ao risco reputacional sem efeito financeiro); Transportadora Brasileira Gasoduto Bolívia-Brasil (TBG) 2023, 888_TBG_001_01, item 38 (riscos socioambientais também afetam a imagem).</li>
+<li><strong>Risco operacional inclui pessoas.</strong> FUNPRESP-EXE 2025, 040_FUNPRESPEXE_002_01, item 105.</li>
+<li><strong>Residual nunca é zero.</strong> FUNPRESP-EXE 2025, 040_FUNPRESPEXE_002_01, item 109 (controle automatizado não elimina totalmente o risco); Agência Nacional de Mineração (ANM) 2024, 038_ANM_023_01, item 89 (boa governança não elimina riscos estratégicos e operacionais).</li>
+<li><strong>Conceito de residual.</strong> Conselho Nacional do Ministério Público (CNMP) 2023, 814_CNMP_007_01, item 89: o item reduzia o residual aos riscos não identificados. Item 95 do mesmo caderno: controles internos reduzem o risco de não alcançar objetivos.</li>
+<li><strong>Controles existentes na identificação.</strong> Secretaria de Estado do Planejamento, Gestão e Patrimônio de Alagoas (SEPLAG-AL) 2026, 188_SEPLAGAL_002_01, item 114 (validado; referência à ISO/IEC 27005): identificação de riscos considera os controles existentes.</li>
+<li><strong>Critérios de risco.</strong> Tribunal de Contas do Estado do Acre (TCE-AC) 2024, 993_TCE_AC_008_01, item 81: critérios incluem aceitação e avaliação, não &quot;eliminação&quot;.</li>
+<li><strong>Incerteza da estimativa.</strong> ANM 2024, 038_ANM_025_01, item 69: o item atribuía a incerteza da estimativa de probabilidade a uma origem que não procede.</li>
+<li><strong>Matriz GUT e ferramentas vizinhas.</strong> FUNPRESP-EXE 2025, 040_FUNPRESPEXE_002_01, item 91 (tendência, não urgência, mede o agravamento); Tribunal de Contas do Distrito Federal (TCDF) 2023, 896_TCDF_CE1_01, item 44 (validado; não há regra absoluta de inexistência de empates); Tribunal de Contas do Estado do Rio Grande do Norte (TCE-RN) 2026, 165_TCERN_006_01, item 64 (validado; GUT não equivale a 5W2H); TCE-AC 2024, 993_TCE_AC_008_01, item 107 (RACI não avalia risco).</li>
+<li><strong>Risco ao longo do ciclo de projetos.</strong> TCE-AC 2024, 993_TCE_AC_009_01, item 90: risco e incerteza são maiores no início e diminuem ao longo do projeto.</li>
+<li><strong>Materialidade, relevância e risco na fiscalização.</strong> TCU 2026, 142_TCUAUFC_CB1_01, item 97; Tribunal Regional do Trabalho da 10ª Região (TRT10) 2024, 050_TRT10_014_01, item 81 (Lei nº 14.133/2021, art. 170); FUNPRESP-EXE 2025, 040_FUNPRESPEXE_002_01, item 86 (maior risco exige evidências mais robustas).</li>
+<li><strong>Risco de efeito ampliado por algoritmos.</strong> Instituto Nacional do Semiárido, do Ministério da Ciência, Tecnologia e Inovação (MCTI/INSA) 2025, 036_MCTIINSA_014_01, item 88: uso de dados e algoritmos por plataformas gerando filtro-bolha. É o único item real do corpus ligado ao subitem 1.4; o restante do subitem não tem cobrança real encontrada e precisa de treino autoral rotulado como tal.</li>
+</ul>
+<p><strong>Mecanismos de erro recorrentes:</strong> decidir prioridade por uma só dimensão; dizer que o controle elimina o risco; confundir residual com risco não identificado; confundir GUT com matriz de risco ou com plano de ação; tomar escala grande por risco sistêmico; trocar sistêmico por sistemático.</p>
+<h2 id="tensoes-e-pegadinhas">Tensões e pegadinhas</h2>
+<ul>
+<li>&quot;Risco muito frequente é sempre prioritário&quot;: <strong>errado</strong>; depende também do impacto e do critério.</li>
+<li>&quot;Após a implementação de controles eficazes, o risco residual é nulo&quot;: <strong>errado</strong>.</li>
+<li>&quot;Risco residual é o que não foi identificado na análise&quot;: <strong>errado</strong>; é o que sobra após a resposta.</li>
+<li>&quot;Um vazamento que afeta milhões de pessoas é, por definição, risco sistêmico&quot;: <strong>incompleto</strong>; é coletivo; será sistêmico se comprometer o funcionamento de um sistema.</li>
+<li>&quot;A existência de conteúdo ilícito numa plataforma caracteriza falha sistêmica do provedor&quot;: <strong>errado</strong> pela regra do art. 16-B, § 3º, do Decreto nº 8.771/2016.</li>
+<li>&quot;Na matriz GUT, a urgência indica se o problema tende a piorar&quot;: <strong>errado</strong>; é a tendência.</li>
+</ul>
+<h2 id="relacoes-com-outros-temas">Relações com outros temas</h2>
+<ul>
+<li><a class="wikilink" href="gestao-de-riscos--04-processo-de-gestao-de-riscos-iso-31000.html">Processo de gestão de riscos</a>: onde a medida é usada.</li>
+<li><a class="wikilink" href="gestao-de-riscos--05-governanca-riscos-controles-e-tres-linhas.html">Governança, gestão de riscos e controles internos</a>: inerente × residual na IN Conjunta MP/CGU nº 1/2016.</li>
+<li><span class="wikilink-texto">Planejamento baseado em riscos</span>: materialidade, relevância e criticidade.</li>
+<li><a class="wikilink" href="gestao-de-riscos--03-maturidade-controles-e-incentivos.html">Maturidade de controles</a>: desenho × funcionamento do controle.</li>
+<li><a class="wikilink" href="regulacao--23-etica-em-ia-vieses-discriminacao-transparencia-e-revisao-humana.html">Ética em IA</a>: riscos coletivos de discriminação algorítmica.</li>
+</ul>
+<h2 id="heuristicas">Heurísticas</h2>
+<ul>
+<li><strong>Duas dimensões, sempre:</strong> P e I. Uma só não decide.</li>
+<li><strong>Inerente → controles → residual.</strong> Residual &gt; 0, sempre.</li>
+<li><strong>Individual (uma pessoa) → coletivo (um grupo, mesma causa) → sistêmico (o funcionamento do todo).</strong></li>
+<li><strong>GUT prioriza problemas; matriz de riscos prioriza incertezas; 5W2H planeja ações.</strong></li>
+</ul>
+<h2 id="fontes">Fontes</h2>
+<ul>
+<li><a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm" rel="noopener noreferrer" target="_blank">Lei nº 13.709/2018 (LGPD)</a>: arts. 22, 48 e 50, §§ 1º e 2º.</li>
+<li><a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm" rel="noopener noreferrer" target="_blank">Decreto nº 12.975/2026</a>, que alterou o <a href="https://planalto.gov.br/ccivil_03/_Ato2015-2018/2016/Decreto/D8771.htm" rel="noopener noreferrer" target="_blank">Decreto nº 8.771/2016</a>: arts. 16-B, §§ 1º a 3º, e 16-C, conferidos no texto oficial baixado.</li>
+<li><a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm" rel="noopener noreferrer" target="_blank">Lei nº 15.211/2025 (Estatuto Digital da Criança e do Adolescente)</a>: arts. 6º e 8º, I.</li>
+<li><a href="https://planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14133.htm" rel="noopener noreferrer" target="_blank">Lei nº 14.133/2021</a>: art. 170.</li>
+<li><a href="https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A32022R2065" rel="noopener noreferrer" target="_blank">Regulamento (UE) 2022/2065 (Regulamento dos Serviços Digitais), texto oficial em português no EUR-Lex</a>: art. 34, n.º 1, lido em 23/12/2026.</li>
+<li>Referenciais técnicos (ABNT NBR ISO 31000:2018, COSO) e classificações por natureza do risco: descritos conforme a doutrina e os manuais de gestão de riscos do setor público; texto das normas técnicas não reproduzido.</li>
+</ul>
+<div class="navpe"><a href="gestao-de-riscos--04-processo-de-gestao-de-riscos-iso-31000.html">← Processo de gestão de riscos: identificação, análise, avaliação, tratamento e monitoramento</a><a href="gestao-de-riscos--04-diversidade-interseccionalidade-e-acesso-efetivo.html">Diversidade, interseccionalidade e acesso efetivo</a></div></main>
+</body></html>

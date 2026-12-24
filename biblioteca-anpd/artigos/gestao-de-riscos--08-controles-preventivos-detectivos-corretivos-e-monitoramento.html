@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Controles preventivos, detectivos e corretivos e monitoramento contínuo · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#gestao-de-riscos">Gestão de riscos, governança e conformidade</a></nav><h1>Controles preventivos, detectivos e corretivos e monitoramento contínuo</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#problema-de-partida">Problema de partida</a></li><li><a href="#1-o-que-e-controle">1. O que é controle</a></li><li><a href="#2-preventivo-detectivo-e-corretivo-o-criterio-e-o-momento-em-relacao-ao-evento">2. Preventivo, detectivo e corretivo: o critério é o momento em relação ao evento</a></li><li style="margin-left:1rem"><a href="#a-outra-classificacao-previo-concomitante-e-posterior">A outra classificação: prévio, concomitante e posterior</a></li><li style="margin-left:1rem"><a href="#outras-distincoes-uteis">Outras distinções úteis</a></li><li style="margin-left:1rem"><a href="#coso-de-controle-interno-coso-de-gestao-de-riscos-corporativos">COSO de controle interno × COSO de gestão de riscos corporativos</a></li><li style="margin-left:1rem"><a href="#coso-2013-componentes-de-controle-interno-e-principios-da-avaliacao-de-riscos">COSO 2013: componentes de controle interno e princípios da avaliação de riscos</a></li><li style="margin-left:1rem"><a href="#grupos-de-implementacao-dos-cis-controls">Grupos de implementação dos CIS Controls</a></li><li><a href="#3-por-que-se-combinam-os-tres-tipos">3. Por que se combinam os três tipos</a></li><li><a href="#4-monitoramento-continuo-de-controles">4. Monitoramento contínuo de controles</a></li><li style="margin-left:1rem"><a href="#revisao-periodica-da-politica-de-seguranca-da-informacao">Revisão periódica da política de segurança da informação</a></li><li style="margin-left:1rem"><a href="#o-que-fazer-com-o-que-o-monitoramento-encontra">O que fazer com o que o monitoramento encontra</a></li><li><a href="#5-aplicacao-a-agencia-de-protecao-de-dados">5. Aplicação à agência de proteção de dados</a></li><li><a href="#caso-progressivo-o-acesso-indevido">Caso progressivo: o acesso indevido</a></li><li><a href="#como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</a></li><li><a href="#tensoes-e-pegadinhas">Tensões e pegadinhas</a></li><li><a href="#relacoes-com-outros-temas">Relações com outros temas</a></li><li><a href="#heuristicas">Heurísticas</a></li><li><a href="#fontes">Fontes</a></li></ul></nav><h2 id="problema-de-partida">Problema de partida</h2>
+<p>Uma agência reguladora mantém um sistema com milhares de denúncias de titulares de dados, muitas com nome, endereço e relatos de saúde. O risco principal já foi identificado e avaliado: <strong>acesso indevido aos dados dos denunciantes</strong>. Agora a pergunta é prática: <strong>que mecanismos colocar no caminho desse risco, em que momento eles atuam, e como saber, ao longo do tempo, se continuam funcionando?</strong></p>
+<p>Três respostas diferentes surgem na reunião. A analista de segurança quer impedir que qualquer pessoa sem perfil adequado entre no sistema. O coordenador quer um relatório semanal de quem acessou o quê. A diretora quer saber o que será feito quando, apesar de tudo, um acesso indevido acontecer. As três estão certas e falam de coisas diferentes: <strong>controle preventivo, controle detectivo e controle corretivo</strong>. E nenhuma delas resolve sozinha a quarta pergunta: <strong>quem verifica, continuamente, se os controles funcionam?</strong> Isso é <strong>monitoramento</strong>.</p>
+<p><strong>O que o edital da Agência Nacional de Proteção de Dados (ANPD) cobra:</strong> em Gestão de riscos, governança e conformidade, o subitem 3 (controles e monitoramento), o 3.1 (controles preventivos, detectivos e corretivos) e o 3.2 (monitoramento contínuo de controles). O 3.3 (indicadores) está em <a class="wikilink" href="gestao-de-riscos--09-indicadores-de-risco-conformidade-e-efetividade.html">Indicadores de risco, de conformidade e de efetividade</a>.</p>
+<p>Pré-requisitos: <a class="wikilink" href="gestao-de-riscos--04-processo-de-gestao-de-riscos-iso-31000.html">Processo de gestão de riscos</a>. Os cinco componentes do controle interno na Instrução Normativa Conjunta do antigo Ministério do Planejamento e da Controladoria-Geral da União (IN Conjunta MP/CGU nº 1/2016) e a diferença entre desenho e funcionamento de um controle estão em <a class="wikilink" href="gestao-de-riscos--05-governanca-riscos-controles-e-tres-linhas.html">Governança, gestão de riscos e controles internos</a>; aqui se usam esses conceitos sem repeti-los.</p>
+<h2 id="1-o-que-e-controle">1. O que é controle</h2>
+<p><strong>Controle</strong>, no vocabulário da governança pública federal, é o mecanismo que &quot;compreende processos estruturados para mitigar os possíveis riscos com vistas ao alcance dos objetivos institucionais e para garantir a execução ordenada, ética, econômica, eficiente e eficaz das atividades da organização, com preservação da legalidade e da economicidade no dispêndio de recursos públicos&quot; (Decreto nº 9.203/2017, art. 5º, III). Três elementos dessa definição decidem itens de prova:</p>
+<ol>
+<li><strong>Controle existe por causa de um risco.</strong> Um procedimento que não enfrenta nenhum risco identificado é burocracia, não controle.</li>
+<li><strong>Controle serve aos objetivos.</strong> Ele é meio, não fim.</li>
+<li><strong>Controle é processo estruturado.</strong> Uma conversa informal ou uma boa intenção não é controle; é preciso regra, responsável e evidência.</li>
+</ol>
+<p><strong>Controle interno</strong> é o conjunto desses mecanismos <strong>dentro</strong> da organização, desenhado e operado <strong>pela gestão</strong>. Nos referenciais técnicos, em especial o COSO (<em>Committee of Sponsoring Organizations of the Treadway Commission</em>) de 2013, controle interno é um <strong>processo</strong> conduzido pela administração e pelo pessoal da organização para dar <strong>segurança razoável</strong> quanto a três categorias de objetivos: <strong>operações</strong>, <strong>informação (relatórios)</strong> e <strong>conformidade</strong>.</p>
+<p><strong>Controle interno não é auditoria interna.</strong> Os procedimentos que os gestores estabelecem para assegurar os objetivos são controle interno. A auditoria interna <strong>avalia</strong> esses controles de forma independente e <strong>não os implementa</strong>: implantar controles preventivos, detectivos ou corretivos é responsabilidade da gestão (Decreto nº 9.203/2017, art. 18, que dá à auditoria a função de &quot;avaliar e melhorar a eficácia&quot; dos processos de riscos, controles e governança). Se o auditor desenha e opera o controle, perde a independência para avaliá-lo.</p>
+<p><strong>Quem é responsável.</strong> A alta administração deve &quot;estabelecer, manter, monitorar e aprimorar&quot; o sistema de gestão de riscos e controles internos (Decreto nº 9.203/2017, art. 17). Nas contratações públicas, a Lei nº 14.133/2021 organiza o controle em <strong>linhas de defesa</strong>: a primeira é formada por servidores, agentes de licitação e autoridades da estrutura de governança; a segunda, pelas unidades de <strong>assessoramento jurídico e de controle interno do próprio órgão</strong>; a terceira, pelo <strong>órgão central de controle interno</strong> e pelo <strong>tribunal de contas</strong> (art. 169, I a III).</p>
+<h2 id="2-preventivo-detectivo-e-corretivo-o-criterio-e-o-momento-em-relacao-ao-evento">2. Preventivo, detectivo e corretivo: o critério é o momento em relação ao evento</h2>
+<p>A classificação responde a uma pergunta só: <strong>em que momento o controle atua em relação ao evento de risco, e o que ele faz?</strong></p>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Quando atua</th>
+<th>O que faz</th>
+<th>Exemplos no sistema de denúncias</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Preventivo</strong></td>
+<td><strong>Antes</strong> do evento</td>
+<td>Reduz a <strong>probabilidade</strong> de o evento ocorrer</td>
+<td>Perfis de acesso por função; autenticação forte; <strong>segregação de funções</strong> (quem cadastra usuários não aprova seus próprios acessos); validação de entrada; manuais de procedimento; treinamento; criptografia</td>
+</tr>
+<tr>
+<td><strong>Detectivo</strong></td>
+<td><strong>Durante ou depois</strong> do evento</td>
+<td><strong>Identifica</strong> que o evento ocorreu ou está ocorrendo, para permitir reação</td>
+<td>Registro de acessos (<em>logs</em>) e revisão periódica; alerta automático de consulta em massa; conciliações; comparação entre o realizado e o planejado; inventários; canal de denúncias</td>
+</tr>
+<tr>
+<td><strong>Corretivo</strong></td>
+<td><strong>Depois</strong> de detectado o evento</td>
+<td><strong>Limita o dano</strong>, restaura a situação e <strong>remove a causa</strong> para evitar repetição</td>
+<td>Bloqueio imediato da conta usada; restauração de cópia de segurança; comunicação do incidente; revisão do perfil que permitiu o acesso; mudança do procedimento</td>
+</tr>
+</tbody></table>
+<p><strong>Leia o controle pela função, não pela aparência.</strong> A mesma ferramenta pode ter funções diferentes: o registro de acessos é <strong>detectivo</strong> quando alguém o revisa; o simples fato de os usuários saberem que tudo é registrado tem efeito <strong>dissuasório</strong> (preventivo). Em prova, classifique pela função descrita no item.</p>
+<p><strong>Comparar o realizado com o orçado</strong> (ou com o planejado) é controle <strong>detectivo</strong>: a comparação só é possível depois que a despesa ou a atividade aconteceu; ela revela o desvio. Já <strong>manuais de procedimentos</strong> e <strong>treinamento</strong> atuam antes: são preventivos.</p>
+<p><strong>Segregação de funções</strong> é o controle preventivo clássico: separar, entre pessoas diferentes, as etapas de <strong>autorizar</strong>, <strong>executar</strong>, <strong>registrar</strong> e <strong>custodiar</strong> (ou conferir) uma mesma operação. Quem autoriza uma venda a crédito não deve controlar os recebimentos; quem altera tabelas de comissão por iniciativa própria viola a segregação. A lógica é que um erro ou fraude passe a exigir a participação de mais de uma pessoa.</p>
+<h3 id="a-outra-classificacao-previo-concomitante-e-posterior">A outra classificação: prévio, concomitante e posterior</h3>
+<p>A Administração Geral usa uma classificação vizinha, pelo <strong>momento em relação à operação</strong> (e não ao evento de risco):</p>
+<table>
+<thead>
+<tr>
+<th>Classificação clássica</th>
+<th>Momento</th>
+<th>Função</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Prévio (preventivo)</strong></td>
+<td>Antes da operação, sobre os <strong>insumos</strong></td>
+<td>Evitar que a operação comece com falhas</td>
+</tr>
+<tr>
+<td><strong>Concomitante</strong></td>
+<td><strong>Durante</strong> a operação</td>
+<td>Acompanhar a atividade em curso e <strong>corrigir o rumo</strong> antes que o dano se complete</td>
+</tr>
+<tr>
+<td><strong>Posterior (a posteriori)</strong></td>
+<td>Depois da operação, sobre os <strong>resultados</strong></td>
+<td>Avaliar o que foi feito e corrigir para o futuro</td>
+</tr>
+</tbody></table>
+<p>O <strong>controle concomitante</strong> limita danos porque intervém durante a execução: o fiscal que acompanha a obra percebe o desvio antes da entrega. A banca cobra a diferença entre o preventivo (sobre os insumos, antes) e o concomitante (sobre a atividade em curso).</p>
+<h3 id="outras-distincoes-uteis">Outras distinções úteis</h3>
+<ul>
+<li><strong>Manual × automatizado.</strong> O controle automatizado é aplicado de forma consistente, mas <strong>não elimina o risco</strong>: depende de parametrização correta, de controles gerais de tecnologia (acesso aos sistemas, gestão de mudanças) e continua deixando risco residual. Muitas vezes se combina um controle de sistema com uma revisão manual de exceções.</li>
+<li><strong>Controles gerais de tecnologia × controles de aplicação.</strong> Os gerais cobrem o ambiente (quem acessa os sistemas, como se alteram programas, cópias de segurança); os de aplicação cobrem cada processamento (validação de campos, totais de controle).</li>
+<li><strong>Proporcionalidade e custo-benefício.</strong> Os controles devem ser &quot;proporcionais aos riscos&quot;, &quot;observada a relação custo-benefício&quot; (Decreto nº 9.203/2017, art. 17, III). Um controle que custa mais do que o dano esperado que ele evita não se justifica.</li>
+<li><strong>Adaptação ao contexto.</strong> Catálogos de controles, como os de segurança cibernética, são pontos de partida; a seleção depende do porte, do risco e dos recursos da organização.</li>
+</ul>
+<h3 id="coso-de-controle-interno-coso-de-gestao-de-riscos-corporativos">COSO de controle interno × COSO de gestão de riscos corporativos</h3>
+<p>O COSO publica <strong>dois referenciais distintos</strong> que a banca tenta fundir ou opor:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><em>Internal Control — Integrated Framework</em> (controle interno, 1992, atualizado em 2013)</th>
+<th><em>Enterprise Risk Management</em> (gestão de riscos corporativos, ERM; 2004, atualizado em 2017 como <em>Integrating with Strategy and Performance</em>)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Foco</strong></td>
+<td>Segurança razoável quanto a operações, informação e conformidade</td>
+<td>Riscos ligados à <strong>estratégia</strong> e ao <strong>desempenho</strong>: definir apetite a risco, escolher estratégia, gerir riscos para criar, preservar e realizar valor</td>
+</tr>
+<tr>
+<td><strong>Estrutura</strong></td>
+<td>Cinco componentes de controle interno</td>
+<td>Na versão de 2017, <strong>cinco componentes</strong> (governança e cultura; estratégia e definição de objetivos; desempenho; análise e revisão; informação, comunicação e divulgação) e <strong>vinte princípios</strong>; na de 2004, oito componentes no cubo</td>
+</tr>
+</tbody></table>
+<p><strong>A relação entre eles:</strong> o COSO afirma, no sumário executivo do ERM de 2017, que as duas publicações &quot;são distintas e têm focos diferentes; nenhuma substitui a outra&quot;, embora se conectem; e o ERM &quot;trata de mais do que o controle interno&quot;. O ERM de 2004 já dizia que o controle interno é <strong>parte integrante</strong> da gestão de riscos corporativos e incorporava por referência o referencial de controle interno. Consequência: <strong>adotar o COSO ERM não dispensa o controle interno</strong>; a gestão de riscos pressupõe controles internos funcionando. Contraexemplo: &quot;a entidade que adota o ERM pode abandonar os controles internos tradicionais&quot; trata como alternativos referenciais complementares.</p>
+<h3 id="coso-2013-componentes-de-controle-interno-e-principios-da-avaliacao-de-riscos">COSO 2013: componentes de controle interno e princípios da avaliação de riscos</h3>
+<p>O <em>Internal Control — Integrated Framework</em> de 2013 organiza o controle interno em <strong>cinco componentes</strong> sustentados por <strong>dezessete princípios</strong>. Os componentes: (1) <strong>ambiente de controle</strong>; (2) <strong>avaliação de riscos</strong>; (3) <strong>atividades de controle</strong>; (4) <strong>informação e comunicação</strong>; (5) <strong>atividades de monitoramento</strong>. Não confundir com os cinco componentes do COSO ERM de 2017, tratados acima, que têm outros nomes.</p>
+<p>O componente <strong>avaliação de riscos</strong> tem <strong>quatro princípios</strong> (6 a 9 do referencial):</p>
+<table>
+<thead>
+<tr>
+<th>Princípio</th>
+<th>O que a organização faz</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>6</td>
+<td><strong>Especifica objetivos</strong> com clareza suficiente para permitir identificar e avaliar os riscos a eles relacionados</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Identifica</strong> os riscos ao alcance dos objetivos em toda a entidade e os <strong>analisa</strong> como base para decidir como geri-los</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Considera o potencial de fraude</strong> ao avaliar os riscos ao alcance dos objetivos</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Identifica e avalia mudanças</strong> que possam afetar significativamente o sistema de controle interno</td>
+</tr>
+</tbody></table>
+<p><strong>Ponto decisivo:</strong> fraude e mudança são parte da <strong>avaliação de riscos feita pela gestão</strong>, não assunto exclusivo da auditoria nem etapa posterior. Uma reestruturação da área de fiscalização, a troca do sistema de petições ou uma nova competência legal são mudanças que a Agência Nacional de Proteção de Dados (ANPD) precisa avaliar quanto ao efeito sobre seus controles (princípio 9); a possibilidade de servidor ou terceiro manipular a distribuição de processos é risco de fraude a considerar já na avaliação (princípio 8). <strong>Contraexemplo:</strong> dizer que a avaliação de riscos se limita a riscos externos ou que o risco de fraude só é examinado quando há denúncia contraria os princípios 8 e 9.</p>
+<h3 id="grupos-de-implementacao-dos-cis-controls">Grupos de implementação dos CIS Controls</h3>
+<p>Os <strong>CIS Controls</strong> (controles críticos de segurança do Center for Internet Security, CIS), versão 8, organizam as salvaguardas em <strong>três grupos de implementação</strong> (em inglês, <em>Implementation Groups</em>, IG), escolhidos conforme o <strong>perfil de risco</strong> e os <strong>recursos</strong> da organização:</p>
+<ul>
+<li><strong>IG1:</strong> a &quot;higiene cibernética essencial&quot;, conjunto básico que <strong>toda</strong> organização deve aplicar contra os ataques mais comuns; é o ponto de partida;</li>
+<li><strong>IG2:</strong> acrescenta salvaguardas ao IG1, para organizações com mais recursos, dados mais sensíveis ou exposição maior;</li>
+<li><strong>IG3:</strong> inclui <strong>todos</strong> os controles e salvaguardas.</li>
+</ul>
+<p>Os grupos são <strong>cumulativos</strong> (o IG2 contém o IG1; o IG3 contém tudo). É a aplicação concreta da regra geral de <strong>proporcionalidade</strong>: um referencial escalonado não é lista única que toda organização aplica de modo uniforme. Item que exige aplicar todas as salvaguardas igualmente, sem adaptação ao contexto, erra.</p>
+<h2 id="3-por-que-se-combinam-os-tres-tipos">3. Por que se combinam os três tipos</h2>
+<p>Nenhum controle é &quot;definitivo&quot;. As respostas a riscos combinam controles <strong>preventivos e detectivos</strong>, e preparam controles <strong>corretivos</strong>, porque cada tipo tem limites:</p>
+<ul>
+<li>o preventivo falha quando o evento contorna a barreira (uma senha roubada passa pela autenticação);</li>
+<li>o detectivo só funciona se alguém olha o resultado e age a tempo;</li>
+<li>o corretivo não desfaz tudo (dados já copiados não voltam).</li>
+</ul>
+<p><strong>Limitações inerentes a qualquer sistema de controle interno</strong> (por isso a segurança é <strong>razoável</strong>, e não absoluta):</p>
+<ul>
+<li><strong>Conluio:</strong> duas ou mais pessoas combinadas contornam a segregação de funções.</li>
+<li><strong>Sobreposição pela administração</strong> (em inglês, <em>management override</em>): quem tem autoridade pode ignorar o controle.</li>
+<li><strong>Erro de julgamento e falhas humanas.</strong></li>
+<li><strong>Custo-benefício:</strong> alguns riscos residuais são aceitos porque o controle adicional não compensa.</li>
+</ul>
+<p><strong>A LGPD em linguagem de controles.</strong> A Lei Geral de Proteção de Dados Pessoais (LGPD, Lei nº 13.709/2018) exige dos agentes de tratamento &quot;medidas de segurança, técnicas e administrativas&quot; aptas a proteger os dados (art. 46), observadas &quot;desde a fase de concepção do produto ou do serviço até a sua execução&quot; (art. 46, § 2º): é a exigência de controles <strong>preventivos</strong> desde o desenho. O dever de comunicar incidentes relevantes (art. 48) e de indicar &quot;as medidas que foram ou que serão adotadas para reverter ou mitigar os efeitos do prejuízo&quot; (art. 48, § 1º, VI) é a face <strong>corretiva</strong>. Quando o controlador adota programa de governança em privacidade (a lei diz que ele &quot;poderá&quot; implementá-lo, conforme estrutura, escala, volume e sensibilidade dos dados), o programa deve, no mínimo, contar com &quot;planos de resposta a incidentes e remediação&quot; (art. 50, § 2º, I, <em>g</em>).</p>
+<h2 id="4-monitoramento-continuo-de-controles">4. Monitoramento contínuo de controles</h2>
+<p><strong>Monitoramento</strong> é a atividade de verificar, ao longo do tempo, se os controles <strong>continuam presentes e funcionando</strong> e se ainda são adequados aos riscos, que mudam. Nos referenciais técnicos, é o componente que fecha o sistema de controle interno: avalia a qualidade do controle diante dos objetivos, do ambiente, dos recursos e dos riscos.</p>
+<p><strong>Duas formas, complementares:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Forma</th>
+<th>Quem faz</th>
+<th>Como</th>
+<th>Exemplo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Avaliações contínuas</strong> (monitoramento contínuo, embutido nas operações)</td>
+<td>A <strong>gestão</strong> (primeira linha) e as funções de apoio (segunda linha)</td>
+<td>Rotinas incorporadas ao processo, com frequência alta, muitas vezes automatizadas</td>
+<td>Painel diário com acessos fora do horário; revisão mensal de perfis pelo gestor da área</td>
+</tr>
+<tr>
+<td><strong>Avaliações independentes</strong> (separadas)</td>
+<td>A <strong>auditoria interna</strong> (terceira linha) e, de fora, os órgãos de controle</td>
+<td>Trabalhos periódicos, com escopo e frequência definidos por risco</td>
+<td>Auditoria anual sobre a gestão de acessos</td>
+</tr>
+</tbody></table>
+<p>Elas não se excluem: as avaliações independentes <strong>complementam</strong> o monitoramento contínuo, e a administração define a frequência de ambas conforme o risco. Não basta à administração apenas fixar a frequência; ela também responde pelo monitoramento contínuo.</p>
+<p><strong>Monitorar não é rever o mapa de riscos a cada dois ou três anos.</strong> Riscos são dinâmicos; o monitoramento é <strong>contínuo</strong>. Revisões formais periódicas (de políticas de segurança, por exemplo) existem, mas não substituem o acompanhamento permanente.</p>
+<p><strong>O que a norma pede.</strong> O Decreto nº 9.203/2017 manda &quot;monitorar&quot; o sistema de gestão de riscos e controles (art. 17) e usar seus resultados &quot;para apoio à melhoria contínua&quot; (art. 17, IV). A Lei nº 14.133/2021 exige nas contratações &quot;práticas contínuas e permanentes de gestão de riscos e de controle preventivo, inclusive mediante adoção de recursos de tecnologia da informação&quot; (art. 169, caput). A LGPD prevê que o programa de governança em privacidade seja &quot;atualizado constantemente com base em informações obtidas a partir de monitoramento contínuo e avaliações periódicas&quot; (art. 50, § 2º, I, <em>h</em>). Nos programas de integridade, um dos eixos é o &quot;monitoramento contínuo dos atributos do programa&quot; (Decreto nº 9.203/2017, art. 19, IV).</p>
+<h3 id="revisao-periodica-da-politica-de-seguranca-da-informacao">Revisão periódica da política de segurança da informação</h3>
+<p>A <strong>política de segurança da informação</strong> não é documento definitivo. A norma ABNT NBR ISO/IEC 27002 (código de prática de controles de segurança da informação) orienta que as políticas sejam <strong>analisadas criticamente a intervalos planejados</strong> e <strong>quando ocorrerem mudanças significativas</strong> (no negócio, na tecnologia, nos riscos, na legislação), para continuarem <strong>pertinentes, adequadas e eficazes</strong>. Os dois gatilhos são cumulativos: há revisão periódica programada <strong>e</strong> revisão extraordinária quando algo relevante muda. A aprovação cabe à direção, e a política revisada é comunicada às pessoas e partes interessadas pertinentes.</p>
+<p><strong>Relação com o monitoramento:</strong> a revisão periódica da política é um ponto formal do ciclo; o monitoramento dos controles é contínuo. Um não substitui o outro. Item que dispensa a revisão periódica porque a política &quot;já foi aprovada&quot; trata a aprovação como fim do ciclo.</p>
+<h3 id="o-que-fazer-com-o-que-o-monitoramento-encontra">O que fazer com o que o monitoramento encontra</h3>
+<ol>
+<li><strong>Documentar.</strong> A avaliação deve ser registrada inclusive quando conclui que o controle é <strong>ineficaz</strong>; a falha documentada é a base da correção.</li>
+<li><strong>Comunicar.</strong> Deficiências <strong>significativas</strong> de controle são comunicadas <strong>por escrito</strong> e tempestivamente aos responsáveis pela governança e pela gestão; a comunicação verbal isolada não basta.</li>
+<li><strong>Corrigir.</strong> A gestão adota a medida corretiva e o monitoramento verifica se ela funcionou (ver <a class="wikilink" href="gestao-de-riscos--11-remediacao-de-irregularidades-e-avaliacao-das-medidas.html">Remediação de irregularidades e acompanhamento da efetividade</a>).</li>
+<li><strong>Ajustar o trabalho de verificação.</strong> Para o auditor, controles ineficazes não são motivo para encerrar o exame: ele <strong>amplia os testes substantivos</strong> (testes sobre os próprios dados e transações), porque já não pode confiar no controle.</li>
+</ol>
+<p><strong>Testes de controle × testes substantivos</strong> (perspectiva de quem avalia):</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Teste de controle</th>
+<th>Teste substantivo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Pergunta</td>
+<td>O controle <strong>existe e opera</strong> como desenhado?</td>
+<td>O <strong>dado ou a transação</strong> está correto?</td>
+</tr>
+<tr>
+<td>Técnicas</td>
+<td>Indagação, observação, inspeção de evidências, reexecução</td>
+<td>Exame de documentos, recálculo, confirmação, análise de dados</td>
+</tr>
+<tr>
+<td>Quando pesa mais</td>
+<td>Quando se pretende confiar no controle</td>
+<td>Quando o controle é ineficaz ou não testado</td>
+</tr>
+</tbody></table>
+<p>Um teste de controle não se faz &quot;somente&quot; por observação e confirmação; costuma combinar técnicas, inclusive a reexecução do controle.</p>
+<h2 id="5-aplicacao-a-agencia-de-protecao-de-dados">5. Aplicação à agência de proteção de dados</h2>
+<p>Os mesmos conceitos aparecem em dois planos.</p>
+<ul>
+<li><strong>Controles da própria agência:</strong> sobre os dados de denunciantes, sobre o processo sancionador, sobre as contratações.</li>
+<li><strong>Controles exigidos dos regulados:</strong> ao fiscalizar, a agência verifica se o controlador adotou medidas de segurança (LGPD, art. 46), se tem programa de governança com monitoramento contínuo (art. 50, § 2º, I, <em>h</em>) e planos de resposta a incidentes (art. 50, § 2º, I, <em>g</em>). A fiscalização da ANPD também se apoia em uma atividade chamada <strong>monitoramento</strong>, mas com outro sentido: o levantamento de informações sobre o ambiente regulado para subsidiar decisões (Resolução do Conselho Diretor da ANPD, Res. CD/ANPD nº 1/2021, Anexo, art. 15, § 1º). Não confunda o monitoramento regulatório (do mercado) com o monitoramento de controles (de uma organização sobre si mesma).</li>
+</ul>
+<h2 id="caso-progressivo-o-acesso-indevido">Caso progressivo: o acesso indevido</h2>
+<ol>
+<li><strong>Base.</strong> A agência cria perfis de acesso por função e exige dupla autenticação. <em>Leitura:</em> controles <strong>preventivos</strong>.</li>
+<li><strong>Muda o momento.</strong> Um alerta dispara quando um usuário consulta mais de 200 denúncias em uma hora. <em>Leitura:</em> <strong>detectivo</strong>, que só age porque o evento está ocorrendo.</li>
+<li><strong>Muda a fase.</strong> Confirmado o acesso indevido, a conta é bloqueada, os titulares afetados são avaliados para comunicação e o perfil é revisto. <em>Leitura:</em> <strong>corretivo</strong>, que limita o dano e remove a causa.</li>
+<li><strong>Muda o ator.</strong> O servidor que cadastra usuários passa também a aprovar os próprios acessos &quot;para agilizar&quot;. <em>Leitura:</em> quebra de <strong>segregação de funções</strong>; o controle preventivo perde força.</li>
+<li><strong>Muda o tempo.</strong> A gestão revisa os perfis todo mês e acompanha um painel de alertas. <em>Leitura:</em> <strong>monitoramento contínuo</strong> (primeira e segunda linhas).</li>
+<li><strong>Muda o avaliador.</strong> A auditoria interna testa, por amostra, se os perfis revistos estão corretos e reexecuta o alerta. <em>Leitura:</em> <strong>avaliação independente</strong> (terceira linha), com testes de controle; se o controle falhar, ela amplia os testes substantivos e comunica a deficiência por escrito.</li>
+</ol>
+<h2 id="como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</h2>
+<p><strong>Tipos de controle</strong></p>
+<ul>
+<li><strong>Segregação de funções.</strong> TBG 2023, 888_TBG_001_01, itens 67 (segregação melhora a efetividade dos controles) e 68 (quem autoriza vendas a crédito não deve controlar recebimentos); Conselho Nacional do Ministério Público (CNMP) 2023, 814_CNMP_007_01, item 87 (alterar comissões e tabelas por iniciativa própria viola a segregação).</li>
+<li><strong>Concomitante.</strong> Tribunal de Contas da União (TCU) 2025, 108_TCUTEFC_001_01, item 106 (controle concomitante corrige o rumo durante a execução e limita danos); Tribunal de Contas do Estado do Rio Grande do Norte (TCE-RN) 2026, 165_TCERN_006_01, item 87 (preventivo sobre insumos antes da operação × concomitante sobre atividades em curso).</li>
+<li><strong>Nenhum controle é definitivo.</strong> CNMP 2023, 814_CNMP_007_01, item 96: as respostas combinam controles preventivos e detectivos. Fundação de Previdência Complementar do Servidor Público Federal do Poder Executivo (FUNPRESP-EXE) 2025, 040_FUNPRESPEXE_002_01, item 109: controle automatizado não elimina o risco por inteiro.</li>
+<li><strong>Custo-benefício.</strong> FUNPRESP-EXE 2025, 040_FUNPRESPEXE_002_01, item 95: caso numérico em que o custo do controle superava o benefício esperado.</li>
+<li><strong>Atividades de controle permeiam a organização.</strong> CNMP 2023, 814_CNMP_007_01, item 86 (não ficam restritas a uma unidade); TBG 2023, 888_TBG_001_01, item 62 (asseguram a execução das respostas aos riscos).</li>
+<li><strong>Quem implementa.</strong> Secretaria de Estado de Controle e Transparência do Espírito Santo (SECONT-ES) 2022, 690_SECONT_ES_CG1_01, item 30: o auditor interno não implementa controles preventivos, detectivos ou corretivos; SECONT-ES 2022, 690_SECONT_ES_001_01, item 82: procedimentos estabelecidos pelos gestores para assegurar objetivos definem controle interno, não auditoria interna.</li>
+<li><strong>Segurança da informação.</strong> TCE-RN 2026, 165_TCERN_012_01, item 84 (identidade, autenticação e controle de acesso como salvaguardas de proteção); FUNPRESP-EXE 2025, 040_FUNPRESPEXE_009_01, item 77 (catálogos de controles se adaptam ao contexto).</li>
+</ul>
+<p><strong>Componentes e limitações do controle interno</strong></p>
+<ul>
+<li>FUNPRESP-EXE 2025, 040_FUNPRESPEXE_002_01, itens 93 (ambiente de controle não se limita a ética, competência e estilo de gestão), 94 (segurança razoável sobre operações, relatórios e conformidade) e 97 (monitoramento avalia a qualidade do controle diante de objetivos, ambiente, recursos e riscos).</li>
+<li>CNMP 2023, 814_CNMP_007_01, itens 94 (conluio limita a efetividade), 95 (controles reduzem o risco de não alcançar objetivos), 97 (ambiente de controle como cultura de controle) e 92 (o item distorcia a descrição dos componentes e da comunicação de deficiências).</li>
+<li>Tribunal de Contas do Estado do Acre (TCE-AC) 2024, 993_TCE_AC_014_01, itens 118 (componentes incluem avaliação de riscos e atividades de controle) e 120 (responsabilidade primária por prevenir e detectar fraude é da administração, não do auditor).</li>
+<li>Superintendência de Seguros Privados (SUSEP) 2025, 065_SUSEP_003_01, item 121: adotar o COSO de gestão de riscos corporativos não dispensa os controles internos tradicionais.</li>
+</ul>
+<p><strong>Monitoramento</strong></p>
+<ul>
+<li><strong>Contínuo, não por ciclos longos.</strong> Agência Nacional de Mineração (ANM) 2024, 038_ANM_025_01, item 72.</li>
+<li><strong>Contínuo + independente.</strong> CNMP 2023, 814_CNMP_007_01, item 93 (avaliações independentes complementam as contínuas).</li>
+<li><strong>Terceira linha.</strong> Superior Tribunal Militar (STM) 2025, 072_STM_001_01, item 71 (avaliação independente da auditoria interna é a terceira linha); ANM 2024, 038_ANM_023_01, item 84 (auditoria interna não executa a atividade-fim); Ministério do Planejamento e Orçamento (MPO) 2024, 958_MPO_ANALISTA_007_01, item 58 (na Lei nº 14.133/2021, assessoria jurídica e controle interno do órgão são segunda linha).</li>
+<li><strong>Consultoria sem assumir a gestão.</strong> SECONT-ES 2022, 690_SECONT_ES_CG1_01, item 28.</li>
+<li><strong>Comunicar e documentar deficiências.</strong> FUNPRESP-EXE 2025, 040_FUNPRESPEXE_002_01, item 98 (comunicação por escrito); SUSEP 2025, 065_SUSEP_003_01, item 83 (avaliação de controles ineficazes também é documentada).</li>
+<li><strong>Testes.</strong> TCE-RN 2026, 165_TCERN_006_01, item 114 (controles ineficazes levam a ampliar testes substantivos); TBG 2023, 888_TBG_001_01, itens 54 (teste de controle não se faz só por observação e confirmação) e 57 (verificar a adequação dos controles é objetivo do teste de controle).</li>
+<li><strong>Revisão periódica e capacitação.</strong> FUNPRESP-EXE 2025, 040_FUNPRESPEXE_009_01, item 80 (política de segurança exige revisão periódica); TCE-AC 2024, 993_TCE_AC_008_01, item 99 (treinamento sobre riscos e mitigação); TBG 2023, 888_TBG_001_01, item 74 (canal de denúncias com proteção contra retaliação).</li>
+<li><strong>Múltipla escolha (formato de alternativas, separado do Certo/Errado):</strong> Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (SEBRAE) 2025, 053_SEBRAE_PSE_001_02, itens 16 (objetivo principal dos controles internos), 20 (técnica que verifica se o controle opera como desenhado), 21 (conduta diante de deficiência significativa), 26 (exemplo de controle interno), 31 (cinco componentes) e 38 (avaliações independentes no monitoramento).</li>
+</ul>
+<p><strong>Mecanismos de erro recorrentes:</strong> classificar pelo nome da ferramenta e não pela função; chamar de preventivo o que só compara depois; atribuir ao auditor a implantação de controles; dizer que um controle elimina o risco; tratar o monitoramento como revisão a cada poucos anos; supor que avaliações independentes substituem as contínuas; aceitar comunicação apenas verbal de deficiência significativa.</p>
+<h2 id="tensoes-e-pegadinhas">Tensões e pegadinhas</h2>
+<ul>
+<li>&quot;Controle detectivo é inútil, porque o evento já ocorreu&quot;: <strong>errado</strong>; sem detecção não há correção, e a detecção rápida limita o dano.</li>
+<li>&quot;Controle corretivo é o mesmo que punição do responsável&quot;: <strong>errado</strong>; corretivo restaura a situação e remove a causa; responsabilização é outra resposta.</li>
+<li>&quot;O controle interno é atribuição exclusiva da unidade de controle interno&quot;: <strong>errado</strong>; é da gestão em todos os níveis, com apoio da segunda linha e avaliação da terceira.</li>
+<li>&quot;Monitoramento e auditoria são a mesma coisa&quot;: <strong>errado</strong>; monitoramento contínuo é da gestão; auditoria é avaliação independente.</li>
+<li>&quot;Se o controle está bem documentado, ele funciona&quot;: <strong>errado</strong>; desenho não prova operação.</li>
+</ul>
+<h2 id="relacoes-com-outros-temas">Relações com outros temas</h2>
+<ul>
+<li><a class="wikilink" href="gestao-de-riscos--03-maturidade-controles-e-incentivos.html">Maturidade, controles e incentivos</a>: controles e comportamento.</li>
+<li><a class="wikilink" href="gestao-de-riscos--modelo-das-tres-linhas-e-controle.html">Modelo das três linhas e sistema de controle</a>: papéis das linhas.</li>
+<li><a class="wikilink" href="gestao-de-riscos--09-indicadores-de-risco-conformidade-e-efetividade.html">Indicadores de risco, de conformidade e de efetividade</a>: como o monitoramento mede.</li>
+<li><a class="wikilink" href="gestao-de-riscos--10-respostas-ao-risco-e-planos-de-tratamento.html">Respostas ao risco e planos de tratamento</a>: controles como forma de tratar o risco.</li>
+</ul>
+<h2 id="heuristicas">Heurísticas</h2>
+<ul>
+<li><strong>Antes = preventivo; durante ou depois, para descobrir = detectivo; depois, para consertar = corretivo.</strong></li>
+<li><strong>Prévio sobre insumos; concomitante sobre a atividade em curso; posterior sobre resultados.</strong></li>
+<li><strong>Gestão faz e monitora; auditoria avalia.</strong></li>
+<li><strong>Contínuo + independente, nunca um no lugar do outro.</strong></li>
+<li><strong>Controle ineficaz: documenta, comunica por escrito, corrige; o auditor amplia os testes substantivos.</strong></li>
+</ul>
+<h2 id="fontes">Fontes</h2>
+<ul>
+<li><a href="https://planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Decreto/D9203.htm" rel="noopener noreferrer" target="_blank">Decreto nº 9.203/2017</a>: arts. 5º, III; 17, III e IV; 18; 19, IV.</li>
+<li><a href="https://planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14133.htm" rel="noopener noreferrer" target="_blank">Lei nº 14.133/2021</a>: art. 169, caput, I a III.</li>
+<li><a href="https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm" rel="noopener noreferrer" target="_blank">Lei nº 13.709/2018 (LGPD)</a>: arts. 46, caput e § 2º; 48, § 1º, VI; 50, § 2º, I, <em>g</em> e <em>h</em>.</li>
+<li><a href="https://www.gov.br/anpd/pt-br/documentos-e-publicacoes/resolucao-cd-anpd-no1-2021" rel="noopener noreferrer" target="_blank">Resolução CD/ANPD nº 1/2021</a>: Anexo, art. 15, § 1º.</li>
+<li>COSO 2013, IN Conjunta MP/CGU nº 1/2016 e normas do Instituto dos Auditores Internos (The Institute of Internal Auditors, IIA): referenciais descritos conforme a doutrina, sem citação literal; textos não conferidos nesta rodada.</li>
+<li><a href="https://www.coso.org/_files/ugd/3059fc_1df7d5dd38074006bce8fdf621a942cf.pdf" rel="noopener noreferrer" target="_blank">COSO, <em>Internal Control — Integrated Framework</em>, Executive Summary (2013)</a>: cinco componentes e dezessete princípios, conferidos em 24/12/2026.</li>
+<li><a href="https://www.coso.org/_files/ugd/3059fc_61ea5985b03c4293960642fdce408eaa.pdf" rel="noopener noreferrer" target="_blank">COSO, <em>Enterprise Risk Management — Integrating with Strategy and Performance</em>, sumário executivo (2017)</a> e <a href="https://www.coso.org/_files/ugd/3059fc_ae81f45d98474c9188045cbacbd510bf.pdf" rel="noopener noreferrer" target="_blank"><em>Enterprise Risk Management — Integrated Framework</em>, sumário executivo (2004)</a>: relação com o controle interno, componentes e princípios.</li>
+<li><a href="https://www.cisecurity.org/controls/implementation-groups" rel="noopener noreferrer" target="_blank">CIS, grupos de implementação</a>: IG1 a IG3.</li>
+<li>ABNT NBR ISO/IEC 27002: revisão das políticas de segurança, descrita conforme a doutrina, sem citação literal.</li>
+</ul>
+<div class="navpe"><a href="gestao-de-riscos--modelo-das-tres-linhas-e-controle.html">← Modelo das três linhas e sistema de controle</a><a href="gestao-de-riscos--09-indicadores-de-risco-conformidade-e-efetividade.html">Indicadores de risco, de conformidade e de efetividade das medidas</a></div></main>
+</body></html>

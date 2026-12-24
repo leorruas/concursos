@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Dados como ativo: qualidade, governança de dados, interoperabilidade e uso de evidências · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#gestao-publica">Gestão pública</a></nav><h1>Dados como ativo: qualidade, governança de dados, interoperabilidade e uso de evidências</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#problema-de-partida">Problema de partida</a></li><li><a href="#1-dados-como-ativo-institucional">1. Dados como ativo institucional</a></li><li><a href="#2-qualidade-dos-dados">2. Qualidade dos dados</a></li><li><a href="#3-governanca-de-dados">3. Governança de dados</a></li><li style="margin-left:1rem"><a href="#processo-de-gestao-de-dados-nos-cis-controls-controle-3">Processo de gestão de dados nos CIS Controls (controle 3)</a></li><li><a href="#4-interoperabilidade">4. Interoperabilidade</a></li><li><a href="#5-dados-abertos-e-governo-como-plataforma">5. Dados abertos e governo como plataforma</a></li><li style="margin-left:1rem"><a href="#politica-de-dados-abertos-do-executivo-federal-decreto-n-8-777-2016">Política de Dados Abertos do Executivo federal (Decreto nº 8.777/2016)</a></li><li style="margin-left:1rem"><a href="#politica-nacional-de-governo-aberto-decreto-n-10-160-2019">Política Nacional de Governo Aberto (Decreto nº 10.160/2019)</a></li><li><a href="#6-uso-de-evidencias-na-tomada-de-decisao">6. Uso de evidências na tomada de decisão</a></li><li><a href="#caso-progressivo-o-cruzamento-de-reclamacoes">Caso progressivo: o cruzamento de reclamações</a></li><li><a href="#como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</a></li><li><a href="#tensoes-e-pegadinhas">Tensões e pegadinhas</a></li><li><a href="#relacoes-com-outros-temas">Relações com outros temas</a></li><li><a href="#heuristicas">Heurísticas</a></li><li><a href="#fontes">Fontes</a></li></ul></nav><h2 id="problema-de-partida">Problema de partida</h2>
+<p>A coordenação de fiscalização de uma agência reguladora quer descobrir quais empresas concentram reclamações de titulares de dados para priorizar a fiscalização. Ela tem três fontes: o sistema de reclamações, os comunicados de incidentes e a lista de processos sancionadores. Ao cruzar, descobre que a mesma empresa aparece com cinco grafias diferentes, que metade dos comunicados não traz o número de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ), que ninguém sabe quem é o responsável por corrigir o cadastro e que outra agência tem dados úteis, mas em formato que não conversa com os sistemas da primeira.</p>
+<p>Os dados existem; o que falta é tratá-los <strong>como ativo</strong>: com <strong>qualidade</strong> conhecida, com <strong>regras e responsáveis</strong> (governança), capazes de <strong>circular</strong> entre sistemas e órgãos (interoperabilidade) e de <strong>sustentar decisões</strong> (evidências), sem violar a proteção de dados pessoais.</p>
+<p><strong>O que o edital da Agência Nacional de Proteção de Dados (ANPD) cobra:</strong> em Gestão pública, o subitem 6.3 (gestão orientada por dados: dados como ativo institucional, qualidade e governança de dados, interoperabilidade e uso de evidências na tomada de decisão). A diferença entre dado, informação, indicador e métrica está em <a class="wikilink" href="gestao-publica--24-dado-informacao-variavel-atributo-indicador-e-metrica.html">Dado, informação, variável, atributo, indicador e métrica</a>; limpeza e dimensões técnicas de qualidade em <a class="wikilink" href="metodologia-pesquisa--25-transformacao-de-dados-limpeza-agregacao-e-qualidade.html">Transformação de dados: limpeza, tratamento de nulos, agregação e dimensões de qualidade</a>.</p>
+<h2 id="1-dados-como-ativo-institucional">1. Dados como ativo institucional</h2>
+<p>Tratar dados como <strong>ativo institucional</strong> significa reconhecer que eles têm <strong>valor</strong> (sustentam serviços, políticas e decisões), <strong>custo</strong> (coleta, armazenamento, manutenção), <strong>risco</strong> (vazamento, erro, uso indevido) e <strong>ciclo de vida</strong> (coleta, armazenamento, uso, compartilhamento, retenção, descarte), e que, como qualquer ativo, precisam de <strong>inventário, responsáveis e regras</strong>.</p>
+<p>O critério que distingue uma organização que trata dados como ativo: ela <strong>sabe que dados tem</strong>, <strong>quem responde por eles</strong>, <strong>qual a sua qualidade</strong> e <strong>para que podem ser usados</strong>. A Lei do Governo Digital (Lei nº 14.129/2021) obriga os órgãos a divulgar na internet &quot;o inventário de bases de dados produzidos ou geridos no âmbito do órgão ou instituição, bem como catálogo de dados abertos disponíveis&quot; (art. 29, § 2º, XI).</p>
+<p><strong>Ativo, e também passivo.</strong> Dados pessoais geram obrigações e riscos. Guardar dado que não se usa não é patrimônio: aumenta o risco e contraria o princípio da <strong>necessidade</strong>, que limita o tratamento &quot;ao mínimo necessário para a realização de suas finalidades&quot; (Lei Geral de Proteção de Dados Pessoais, LGPD, Lei nº 13.709/2018, art. 6º, III).</p>
+<h2 id="2-qualidade-dos-dados">2. Qualidade dos dados</h2>
+<p><strong>Qualidade dos dados</strong> é a adequação dos dados ao uso pretendido. A doutrina de gestão de dados a mede por dimensões:</p>
+<table>
+<thead>
+<tr>
+<th>Dimensão</th>
+<th>Pergunta</th>
+<th>Falha no caso</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Exatidão</strong> (acurácia)</td>
+<td>O dado corresponde à realidade?</td>
+<td>Empresa cadastrada com endereço antigo</td>
+</tr>
+<tr>
+<td><strong>Completude</strong></td>
+<td>Os campos necessários estão preenchidos?</td>
+<td>Comunicados de incidente sem CNPJ</td>
+</tr>
+<tr>
+<td><strong>Consistência</strong></td>
+<td>O mesmo fato aparece igual em todas as bases?</td>
+<td>Cinco grafias para a mesma empresa</td>
+</tr>
+<tr>
+<td><strong>Atualidade</strong> (tempestividade)</td>
+<td>O dado está atualizado para o uso?</td>
+<td>Lista de processos atualizada só uma vez por ano</td>
+</tr>
+<tr>
+<td><strong>Validade</strong> (conformidade)</td>
+<td>O dado segue o formato e as regras definidas?</td>
+<td>CNPJ com número de dígitos errado</td>
+</tr>
+<tr>
+<td><strong>Unicidade</strong></td>
+<td>Cada entidade aparece uma vez só?</td>
+<td>Mesmo titular cadastrado três vezes</td>
+</tr>
+</tbody></table>
+<p><strong>A lei usa esse vocabulário.</strong></p>
+<ul>
+<li>Para o titular de dados pessoais, o princípio da <strong>qualidade dos dados</strong> garante &quot;exatidão, clareza, relevância e atualização dos dados, de acordo com a necessidade e para o cumprimento da finalidade de seu tratamento&quot; (LGPD, art. 6º, V).</li>
+<li>Na transparência ativa de dados, o poder público deve descrever as bases &quot;com informação suficiente sobre estrutura e semântica dos dados, inclusive quanto à sua <strong>qualidade</strong> e à sua <strong>integridade</strong>&quot; (Lei nº 14.129/2021, art. 29, § 1º, III), disponibilizá-las com <strong>completude</strong> e no maior grau de <strong>granularidade</strong> possível (V) e com <strong>atualização periódica</strong>, mantido o histórico (VI).</li>
+<li>O mecanismo de interoperabilidade deve &quot;aumentar a confiabilidade dos cadastros de cidadãos [...] tornando-as devidamente qualificadas e consistentes&quot; (art. 39, II), e as pessoas podem <strong>verificar a exatidão, a correção e a completude</strong> de seus dados nos registros de referência e <strong>monitorar o acesso</strong> a eles (art. 40, § 1º).</li>
+</ul>
+<p><strong>Qualidade não é perfeição.</strong> O nível exigido depende do uso: um dado bom para estatística agregada pode ser insuficiente para notificar uma pessoa. E inconsistências na base <strong>não impedem</strong> a abertura de dados pedida pela sociedade (Lei nº 14.129/2021, art. 32, na parte promulgada após veto).</p>
+<h2 id="3-governanca-de-dados">3. Governança de dados</h2>
+<p><strong>Governança de dados</strong> é o exercício de <strong>autoridade, controle e tomada de decisão</strong> sobre os dados: quem decide o quê, com que regras, e quem responde. <strong>Gestão de dados</strong> é a execução: coletar, armazenar, tratar, proteger, disponibilizar. A relação é a mesma de governança e gestão em geral: a governança <strong>define e supervisiona</strong>; a gestão <strong>executa</strong>.</p>
+<p><strong>O que a governança de dados define:</strong></p>
+<ul>
+<li><strong>políticas e padrões</strong> (nomenclatura, formatos, classificação, retenção, descarte);</li>
+<li><strong>papéis e responsabilidades</strong>;</li>
+<li><strong>metadados e catálogo</strong> (o que cada dado significa, de onde vem, quem responde);</li>
+<li><strong>requisitos de qualidade</strong> e como medi-los;</li>
+<li><strong>regras de acesso, segurança e compartilhamento</strong>, inclusive de dados pessoais;</li>
+<li><strong>processos de decisão</strong> para conflitos (duas áreas que definem &quot;empresa ativa&quot; de formas diferentes).</li>
+</ul>
+<p><strong>Papéis típicos</strong> (nomes variam entre referenciais):</p>
+<table>
+<thead>
+<tr>
+<th>Papel</th>
+<th>Responsabilidade</th>
+<th>No caso</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Alta administração</strong></td>
+<td>Patrocina, aprova a política, arbitra conflitos e cobra resultados</td>
+<td>Conselho Diretor aprova a política de dados da agência</td>
+</tr>
+<tr>
+<td><strong>Comitê ou escritório de governança de dados</strong></td>
+<td>Coordena, propõe padrões, monitora a qualidade</td>
+<td>Comitê com representantes das áreas</td>
+</tr>
+<tr>
+<td><strong>Proprietário ou gestor do dado</strong> (área de negócio)</td>
+<td>Decide sobre o uso e responde pelo conteúdo</td>
+<td>Coordenação de fiscalização responde pelo cadastro de regulados</td>
+</tr>
+<tr>
+<td><strong>Curador</strong> (em inglês, <em>data steward</em>)</td>
+<td>Mantém definições, regras de qualidade e corrige problemas no dia a dia</td>
+<td>Servidor que padroniza as grafias e o CNPJ</td>
+</tr>
+<tr>
+<td><strong>Custodiante</strong> (área de tecnologia)</td>
+<td>Guarda e opera a infraestrutura, aplica controles técnicos</td>
+<td>Equipe de tecnologia mantém o banco e as cópias de segurança</td>
+</tr>
+</tbody></table>
+<p><strong>Três regras que a banca cobra:</strong></p>
+<ol>
+<li><strong>Governança de dados não é tarefa só da tecnologia da informação.</strong> Envolve as áreas de negócio, que conhecem o significado e o uso dos dados; a tecnologia custodia.</li>
+<li><strong>Papéis não se dispensam por automação.</strong> Ferramentas ajudam a medir qualidade e a catalogar, mas alguém precisa decidir e responder.</li>
+<li><strong>Governança de dados é também gestão de riscos.</strong> Regras de classificação, proteção, retenção e descarte previnem incidentes e sua repetição; um processo de gestão de dados inclui classificar, proteger, reter e descartar.</li>
+</ol>
+<h3 id="processo-de-gestao-de-dados-nos-cis-controls-controle-3">Processo de gestão de dados nos CIS Controls (controle 3)</h3>
+<p>Os <strong>CIS Controls</strong> (controles críticos de segurança do Center for Internet Security, CIS) dedicam o <strong>controle 3, proteção de dados</strong>, a &quot;desenvolver processos e controles técnicos para identificar, classificar, tratar com segurança, reter e descartar dados&quot; (tradução da página oficial do CIS). A primeira providência é <strong>estabelecer e manter um processo de gestão de dados</strong> que defina, para cada tipo de dado, <strong>sensibilidade</strong>, <strong>responsável</strong>, <strong>forma de manuseio</strong>, <strong>prazos de retenção</strong> e <strong>descarte</strong> (salvaguarda 3.1), com revisão da documentação <strong>anual</strong> ou quando houver mudança significativa na organização. Três consequências:</p>
+<ol>
+<li><strong>Classificar vem antes de proteger:</strong> a proteção é proporcional à classe (dado público, interno, pessoal, pessoal sensível, sigiloso).</li>
+<li><strong>Descartar também é gestão.</strong> Reter tudo indefinidamente <strong>não</strong> é a prática mais segura: aumenta a superfície de ataque e, quando o dado é pessoal, contraria a LGPD, que manda eliminar os dados após o término do tratamento, salvo as hipóteses de conservação (art. 16).</li>
+<li><strong>É a mesma pauta da governança de dados:</strong> as políticas de classificação, retenção e descarte definidas pela governança (acima) são executadas por esse processo.</li>
+</ol>
+<h2 id="4-interoperabilidade">4. Interoperabilidade</h2>
+<p><strong>Interoperabilidade</strong> é a capacidade de sistemas e organizações <strong>trocarem dados e usá-los com o mesmo significado</strong>, sem retrabalho manual. A doutrina distingue níveis:</p>
+<table>
+<thead>
+<tr>
+<th>Nível</th>
+<th>O que precisa combinar</th>
+<th>Exemplo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Técnico</strong></td>
+<td>Conexão e protocolos de troca</td>
+<td>Interface de programação que permite um sistema consultar outro</td>
+</tr>
+<tr>
+<td><strong>Sintático</strong></td>
+<td>Formato e estrutura</td>
+<td>Ambos usam o mesmo formato de arquivo e os mesmos campos</td>
+</tr>
+<tr>
+<td><strong>Semântico</strong></td>
+<td>Significado</td>
+<td>&quot;Empresa ativa&quot; significa a mesma coisa nos dois órgãos; vocabulários e ontologias ajudam, mas <strong>não garantem</strong> interpretação idêntica em qualquer contexto</td>
+</tr>
+<tr>
+<td><strong>Organizacional</strong> e <strong>legal</strong></td>
+<td>Processos, responsabilidades e base jurídica para trocar</td>
+<td>Acordo entre os órgãos, com finalidade definida e respeito à LGPD</td>
+</tr>
+</tbody></table>
+<p>No governo federal, padrões de interoperabilidade de governo eletrônico regulam o uso de tecnologias da informação e comunicação no Poder Executivo federal para viabilizar essa troca.</p>
+<p><strong>O que a lei manda:</strong></p>
+<ul>
+<li><strong>Interoperabilidade de sistemas e promoção de dados abertos</strong> é princípio do governo digital (Lei nº 14.129/2021, art. 3º, XIV).</li>
+<li>Os órgãos que detêm ou gerem bases de dados, inclusive como controladores de dados pessoais, devem gerir suas ferramentas considerando a <strong>interoperabilidade</strong>, &quot;respeitados as restrições legais, os requisitos de segurança da informação e das comunicações, as limitações tecnológicas e a relação custo-benefício&quot;, a <strong>otimização de custos</strong> e a <strong>proteção de dados pessoais</strong> (art. 38).</li>
+<li>O mecanismo de interoperabilidade tem por finalidade aprimorar a gestão de políticas, aumentar a confiabilidade dos cadastros, viabilizar meios unificados de identificação do cidadão, facilitar a troca entre órgãos e tratar as bases a partir do número do Cadastro de Pessoas Físicas (CPF) (art. 39); aos dados pessoais tratados por esse mecanismo <strong>aplica-se a LGPD</strong> (art. 39, parágrafo único).</li>
+<li><strong>Registros de referência</strong> são a &quot;informação íntegra e precisa oriunda de uma ou mais fontes de dados [...] sobre elementos fundamentais para a prestação de serviços e para a gestão de políticas públicas&quot; (art. 4º, X). <strong>Nova base de dados só pode ser criada quando esgotadas as possibilidades de usar os registros de referência existentes</strong> (art. 40, § 2º).</li>
+<li>Os órgãos arcam com os <strong>custos de adaptação</strong> de seus sistemas para a interoperabilidade (art. 41).</li>
+<li>Os prestadores de serviço devem <strong>eliminar, inclusive por interoperabilidade, exigências desnecessárias</strong> ao usuário e <strong>eliminar a replicação de registros</strong>, salvo por desempenho ou segurança (art. 24, IV e V).</li>
+<li>Na LGPD, os dados do Poder Público &quot;deverão ser mantidos em formato interoperável e estruturado para o uso compartilhado&quot;, com vistas à execução de políticas públicas, à prestação de serviços, à descentralização e ao acesso pelo público (art. 25).</li>
+</ul>
+<p><strong>Interoperar não é compartilhar sem limites.</strong> O <strong>uso compartilhado</strong> de dados pessoais pelo Poder Público deve atender a <strong>finalidades específicas</strong> de execução de políticas públicas e <strong>atribuição legal</strong>, respeitados os princípios da LGPD (art. 26). A transferência a <strong>entidades privadas</strong> é <strong>vedada</strong>, salvo exceções (art. 26, § 1º), e o compartilhamento entre órgãos ocorre <strong>em ambiente seguro</strong> e <strong>quando indispensável</strong> para o serviço (Lei nº 14.129/2021, art. 3º, IX). O regime do tratamento pelo Poder Público está em <a class="wikilink" href="protecao-de-dados--10-lgpd-no-setor-publico-tratamento-e-compartilhamento.html">Proteção de dados no setor público: tratamento, compartilhamento e LAI</a>.</p>
+<h2 id="5-dados-abertos-e-governo-como-plataforma">5. Dados abertos e governo como plataforma</h2>
+<p><strong>Dados abertos</strong> são &quot;dados acessíveis ao público, representados em meio digital, estruturados em formato aberto, processáveis por máquina, referenciados na internet e disponibilizados sob licença aberta que permita sua livre utilização, consumo ou tratamento por qualquer pessoa, física ou jurídica&quot; (Lei nº 14.129/2021, art. 4º, IV). <strong>Dado acessível ao público</strong> é o que não está sob sigilo ou restrição de acesso nos termos da Lei de Acesso à Informação (art. 4º, V). Por isso, <strong>dados sigilosos ou com restrição de acesso não são dados abertos</strong>.</p>
+<p><strong>Regras da abertura</strong> (art. 29, § 1º, e arts. 30 a 36):</p>
+<ul>
+<li><strong>publicidade</strong> das bases de dados <strong>não pessoais</strong> como regra e <strong>sigilo como exceção</strong>; dados legíveis por máquina, em formato aberto, com <strong>permissão irrestrita de uso</strong>;</li>
+<li><strong>respeito à privacidade</strong> dos dados pessoais e sensíveis;</li>
+<li><strong>qualquer interessado</strong> pode pedir a abertura de uma base, <strong>sem precisar dizer por quê</strong> (art. 30, caput e § 4º), com os prazos e procedimentos da Lei de Acesso à Informação (§ 2º); bases que não contenham informações protegidas por lei são <strong>automaticamente passíveis de abertura</strong> (§ 6º);</li>
+<li>a negativa por custo desproporcional exige <strong>análise técnica</strong> de inviabilidade orçamentária (art. 34, parágrafo único);</li>
+<li>para <strong>pesquisa acadêmica</strong> e <strong>monitoramento e avaliação de políticas</strong>, os gestores podem disponibilizar dados de pessoas físicas e jurídicas desde que <strong>anonimizados</strong> antes os protegidos por sigilo ou restrição (art. 36).</li>
+</ul>
+<p><strong>Governo como plataforma</strong> (art. 4º, VII) é a etapa seguinte: o Estado oferece infraestrutura e dados para que a própria sociedade crie serviços e análises, com uso &quot;preferencialmente anonimizado&quot; e resguardadas as hipóteses legais de tratamento (art. 3º, XXIII).</p>
+<p><strong>Transparência útil exige granularidade.</strong> Publicar só totais agregados, sem detalhar unidade, natureza da despesa, credor e objeto, limita o controle social; e publicar em formato pouco acessível ou sem padrão aberto não garante transparência.</p>
+<h3 id="politica-de-dados-abertos-do-executivo-federal-decreto-n-8-777-2016">Política de Dados Abertos do Executivo federal (Decreto nº 8.777/2016)</h3>
+<p>O Decreto nº 8.777/2016 institui a <strong>Política de Dados Abertos</strong> do Poder Executivo federal, com objetivos como publicar em formato aberto os dados de órgãos e entidades, fortalecer a transparência e o controle social, fomentar a pesquisa e a inovação e promover serviços digitais (art. 1º).</p>
+<table>
+<thead>
+<tr>
+<th>Elemento</th>
+<th>Regra</th>
+<th>Dispositivo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Gestão da política</strong></td>
+<td>Coordenada pela <strong>Controladoria-Geral da União (CGU)</strong>, por meio da <strong>Infraestrutura Nacional de Dados Abertos (INDA)</strong> (redação dada pelo Decreto nº 9.903/2019; antes, era o Ministério do Planejamento)</td>
+<td>Art. 5º, caput</td>
+</tr>
+<tr>
+<td><strong>INDA</strong></td>
+<td>Governança <strong>multiparticipativa</strong>, de caráter gerencial e normativo</td>
+<td>Art. 5º, § 1º</td>
+</tr>
+<tr>
+<td><strong>Plano de Dados Abertos (PDA)</strong></td>
+<td>Documento de cada órgão que orienta a abertura: no mínimo, <strong>inventários e catálogos</strong> de dados, critérios de priorização, cronograma, responsabilidades e mecanismos de engajamento do cidadão</td>
+<td>Art. 5º, § 2º</td>
+</tr>
+<tr>
+<td><strong>Normas complementares</strong></td>
+<td>A INDA pode editar normas sobre a <strong>elaboração do PDA</strong> e sobre a <strong>proteção de informações pessoais</strong> na publicação de bases</td>
+<td>Art. 5º, § 3º</td>
+</tr>
+<tr>
+<td><strong>Quem assegura o PDA no órgão</strong></td>
+<td>A autoridade de monitoramento da Lei de Acesso à Informação (Lei nº 12.527/2011, art. 40): assegura publicação e atualização, orienta as unidades, monitora e apresenta relatórios periódicos</td>
+<td>Art. 5º, § 4º</td>
+</tr>
+<tr>
+<td><strong>Pedido de abertura de base</strong></td>
+<td>Prazos e procedimentos dos pedidos de acesso à informação (Lei de Acesso à Informação e Decreto nº 7.724/2012); negativa por custo desproporcional exige análise que quantifique o custo</td>
+<td>Art. 6º</td>
+</tr>
+<tr>
+<td><strong>Bases presumidamente passíveis de abertura</strong></td>
+<td>Presumem-se abertas as que não contêm informação protegida pela Lei de Acesso à Informação, e as partes não protegidas das que contêm</td>
+<td>Art. 8º</td>
+</tr>
+</tbody></table>
+<p><strong>Vigência do PDA: dois anos.</strong> O decreto não fixa a vigência do plano; ela vem da norma complementar da INDA (Resolução do Comitê Gestor da INDA, CGINDA, nº 3/2017, art. 3º, segundo o manual de PDA da CGU): <strong>dois anos</strong> a contar da publicação, com aprovação pelo <strong>dirigente máximo</strong> do órgão (art. 6º da mesma resolução). Associar o PDA ao ciclo <strong>anual</strong> do orçamento é a armadilha.</p>
+<p><strong>Dados abertos e dados pessoais se tocam.</strong> A política não autoriza abrir dado pessoal sem proteção: a própria INDA pode normatizar a proteção de informações pessoais nas bases abertas, e a LGPD continua valendo. Ver a seção anterior e <a class="wikilink" href="protecao-de-dados--10-lgpd-no-setor-publico-tratamento-e-compartilhamento.html">Proteção de dados no setor público: tratamento, compartilhamento e LAI</a>.</p>
+<h3 id="politica-nacional-de-governo-aberto-decreto-n-10-160-2019">Política Nacional de Governo Aberto (Decreto nº 10.160/2019)</h3>
+<p><strong>Governo aberto</strong> reúne transparência, participação social, prestação de contas e inovação tecnológica. O Decreto nº 10.160/2019 institui a <strong>Política Nacional de Governo Aberto</strong> no Poder Executivo federal, operacionalizada por <strong>planos de ação nacionais</strong> (arts. 1º a 3º), no âmbito da Parceria para Governo Aberto (em inglês, <em>Open Government Partnership</em>, OGP).</p>
+<table>
+<thead>
+<tr>
+<th>Elemento</th>
+<th>Regra</th>
+<th>Dispositivo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Planos de ação</strong></td>
+<td>Priorizam <strong>iniciativas inovadoras</strong> e têm <strong>duração de até dois anos</strong></td>
+<td>Art. 3º, parágrafo único</td>
+</tr>
+<tr>
+<td><strong>Comitê Interministerial de Governo Aberto (CIGA)</strong></td>
+<td>Instituído <strong>no âmbito da CGU</strong>; aprova as propostas de plano, orienta sua elaboração e monitoramento, avalia resultados e propõe revisões</td>
+<td>Arts. 4º e 5º</td>
+</tr>
+<tr>
+<td><strong>Coordenação</strong></td>
+<td>Pela CGU, que elabora as propostas de plano e coordena consultas, implementação e avaliação</td>
+<td>Art. 7º</td>
+</tr>
+<tr>
+<td><strong>Grupos de trabalho</strong></td>
+<td>O coordenador pode instituir <strong>até dois grupos de trabalho temporários</strong>, com <strong>no máximo sete membros</strong> cada e duração <strong>não superior a um ano</strong></td>
+<td>Art. 7º, parágrafo único</td>
+</tr>
+<tr>
+<td><strong>Participação social</strong></td>
+<td>A elaboração dos planos prevê <strong>consultas públicas</strong> para definir os temas</td>
+<td>Art. 8º</td>
+</tr>
+</tbody></table>
+<p><strong>Por que os limites dos grupos de trabalho importam:</strong> o decreto admite grupos <strong>temporários e limitados</strong> em número, composição e duração, e não grupos permanentes ou ilimitados; o item que fala em grupos temporários dentro desses limites está de acordo com o decreto. <strong>Por que dois anos:</strong> o ciclo curto permite revisar compromissos com frequência; quem associa o plano ao horizonte do Plano Plurianual (quatro anos) ou fala em cinco anos erra.</p>
+<h2 id="6-uso-de-evidencias-na-tomada-de-decisao">6. Uso de evidências na tomada de decisão</h2>
+<p>A governança pública deve &quot;manter processo decisório orientado pelas evidências, pela conformidade legal, pela qualidade regulatória, pela desburocratização e pelo apoio à participação da sociedade&quot; (Decreto nº 9.203/2017, art. 4º, VIII) e contar com &quot;instrumentos de promoção do processo decisório fundamentado em evidências&quot; (art. 6º, parágrafo único, III). Os prestadores de serviço digital devem &quot;realizar a gestão das suas políticas públicas com base em dados e em evidências por meio da aplicação de inteligência de dados em plataforma digital&quot; (Lei nº 14.129/2021, art. 24, VII).</p>
+<p><strong>O que significa, na prática:</strong></p>
+<ol>
+<li><strong>Começar pela pergunta</strong>, não pelos dados disponíveis: que decisão precisa ser tomada?</li>
+<li><strong>Usar dados de qualidade conhecida</strong> e declarar suas limitações.</li>
+<li><strong>Combinar fontes</strong>: dados administrativos, pesquisas, dados qualitativos.</li>
+<li><strong>Analisar com método</strong> e de forma <strong>iterativa</strong>: modelos de processo de mineração de dados, como o CRISP-DM (<em>Cross-Industry Standard Process for Data Mining</em>: entendimento do negócio, entendimento dos dados, preparação, modelagem, avaliação, implantação), admitem voltar às etapas anteriores.</li>
+<li><strong>Estruturar o não estruturado</strong> quando necessário: textos de reclamações podem virar registros estruturados por extração, classificação e normalização.</li>
+<li><strong>Decidir com julgamento</strong>: dados apoiam a decisão, não a substituem; em contextos complexos, decisões puramente intuitivas tendem a ser piores que decisões informadas por dados, mas correlação não é causalidade e números exigem interpretação (ver <a class="wikilink" href="metodologia-pesquisa--03-inferencias-falacias-e-falsos-positivos.html">Inferências, falácias e falsos positivos</a>).</li>
+</ol>
+<p>Na própria ANPD, a fiscalização prioriza a &quot;atuação baseada em evidências e riscos regulatórios&quot; (Resolução do Conselho Diretor da ANPD, Res. CD/ANPD nº 1/2021, Anexo, art. 17, II).</p>
+<h2 id="caso-progressivo-o-cruzamento-de-reclamacoes">Caso progressivo: o cruzamento de reclamações</h2>
+<ol>
+<li><strong>Base.</strong> Três bases sem padrão comum. <em>Leitura:</em> dados existem, mas sem qualidade conhecida nem governança.</li>
+<li><strong>Muda a governança.</strong> O Conselho Diretor aprova política de dados; a fiscalização é declarada proprietária do cadastro de regulados e designa um curador. <em>Leitura:</em> papéis definidos; não é só tarefa da tecnologia.</li>
+<li><strong>Muda a qualidade.</strong> O CNPJ vira campo obrigatório e validado; as grafias são unificadas pelo CNPJ. <em>Leitura:</em> completude, validade e unicidade.</li>
+<li><strong>Muda a troca.</strong> A agência combina com outra agência um formato e um vocabulário comum e uma base legal para o compartilhamento. <em>Leitura:</em> interoperabilidade técnica, sintática, semântica e organizacional; uso compartilhado com finalidade específica (LGPD, art. 26).</li>
+<li><strong>Muda a proposta.</strong> Um técnico sugere criar uma base nova de empresas, em vez de usar o cadastro oficial de pessoas jurídicas. <em>Leitura:</em> só se esgotadas as possibilidades dos registros de referência (Lei nº 14.129/2021, art. 40, § 2º).</li>
+<li><strong>Muda o destino.</strong> A agência publica, em formato aberto, estatísticas agregadas de reclamações por setor, sem dados pessoais. <em>Leitura:</em> dados abertos; dados pessoais dos reclamantes ficam fora.</li>
+<li><strong>Muda a decisão.</strong> A fiscalização prioriza os setores com mais reclamações graves por milhão de titulares. <em>Leitura:</em> decisão baseada em evidências, com denominador adequado.</li>
+</ol>
+<h2 id="como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</h2>
+<ul>
+<li><strong>Governança de dados e riscos.</strong> Tribunal de Contas da União (TCU) 2026, 142_TCUAUFC_001_01, item 121 (ligada à prevenção de eventos de risco e da recorrência de incidentes) e item 123 (a divisão de papéis entre a equipe de governança de dados e a alta administração estava descrita de forma incorreta).</li>
+<li><strong>Gestão de dados.</strong> Agência Nacional de Mineração (ANM) 2024, 038_ANM_025_01, item 73 (processo com classificação, proteção, retenção e descarte).</li>
+<li><strong>Interoperabilidade semântica.</strong> Tribunal de Contas do Estado do Acre (TCE-AC) 2024, 993_TCE_AC_009_01, item 64: ontologias não garantem interpretação idêntica independentemente do contexto.</li>
+<li><strong>Dados abertos e sigilo.</strong> Ministério do Planejamento e Orçamento (MPO) 2024, 958_MPO_ANALISTA_003_01, item 98: dados sigilosos ou com restrição de acesso não são dados abertos (coerente com a Lei nº 14.129/2021, art. 4º, IV e V).</li>
+<li><strong>Transparência e formato.</strong> Secretaria de Estado do Planejamento, Gestão e Patrimônio de Alagoas (SEPLAG-AL) 2026, 188_SEPLAGAL_001_01, itens 77 (governo eletrônico não garante transparência com informação em formato pouco acessível e sem padrão aberto) e 78 (só dados agregados limitam o controle social).</li>
+<li><strong>Decisão com dados.</strong> Superior Tribunal Militar (STM) 2025, 072_STM_002_01, itens 80 (decisões puramente intuitivas não superam as baseadas em dados em contextos complexos) e 81 (etapas do processo racional de solução de problemas); STM 2025, 072_STM_001_01, item 67 (padrões de coleta evitam informações divergentes); ANM 2024, 038_ANM_001_01, item 58 (decisão organizacional busca reduzir incerteza); FUNPRESP-EXE 2025, 040_FUNPRESPEXE_009_01, item 74 (decisões não prescindem de análise de dados).</li>
+<li><strong>Método e técnica.</strong> ANM 2024, 038_ANM_023_01, item 105 (CRISP-DM é iterativo); TCE-AC 2024, 993_TCE_AC_014_01, item 62 (tratamento estatístico permite avaliar programas quantitativamente); Ministério da Ciência, Tecnologia e Inovação, Instituto Nacional do Semiárido (MCTI/INSA) 2025, 036_MCTIINSA_014_01, item 87 (uso de grandes volumes de dados para mapear comportamento); Tribunal de Contas do Estado do Rio Grande do Norte (TCE-RN) 2026, 165_TCERN_012_01, item 79 (o COBIT 2019, <em>Control Objectives for Information and Related Technologies</em>, inclui dados gerenciados entre os objetivos da cascata de metas). Na mesma linha, Tribunal de Contas do Distrito Federal (TCDF) 2026, Analista Administrativo de Controle Externo, área de Gestão, prova de conhecimentos específicos (P2), item 72: dados não estruturados podem ser convertidos em registros estruturados por extração, classificação e normalização.</li>
+<li><strong>Decisão baseada em evidência na gestão da qualidade.</strong> Justiça Eleitoral (concurso unificado) 2024, 988_CPNUJE_001_01, item 70: no sistema de gestão da qualidade, as decisões se baseiam em fatos e indicadores; o item misturava crenças e opiniões entre as bases da decisão.</li>
+</ul>
+<p><strong>Mecanismos de erro recorrentes:</strong> atribuir a governança de dados só à tecnologia; supor que ferramentas dispensam responsáveis; tratar interoperabilidade como compartilhamento irrestrito; dizer que vocabulários garantem significado idêntico em qualquer contexto; incluir dados sigilosos entre os abertos; achar que publicar totais agregados basta para o controle social; tratar dados como substitutos do julgamento.</p>
+<h2 id="tensoes-e-pegadinhas">Tensões e pegadinhas</h2>
+<ul>
+<li>&quot;Quanto mais dados guardados, maior o ativo&quot;: <strong>errado</strong>; dados desnecessários aumentam risco e contrariam a necessidade.</li>
+<li>&quot;Interoperabilidade dispensa base legal para compartilhar dados pessoais&quot;: <strong>errado</strong>; aplica-se a LGPD (Lei nº 14.129/2021, art. 39, parágrafo único).</li>
+<li>&quot;Inconsistências na base justificam negar a abertura&quot;: <strong>errado</strong> (art. 32, parte promulgada).</li>
+<li>&quot;Gestão orientada por dados é decidir pelo que os dados mostram, sem juízo&quot;: <strong>errado</strong>; evidências informam o julgamento.</li>
+</ul>
+<h2 id="relacoes-com-outros-temas">Relações com outros temas</h2>
+<ul>
+<li><a class="wikilink" href="gestao-publica--08-servicos-publicos-digitais-centrados-no-usuario.html">Serviços públicos digitais centrados no usuário</a>: interoperabilidade para eliminar exigências.</li>
+<li><a class="wikilink" href="protecao-de-dados--10-lgpd-no-setor-publico-tratamento-e-compartilhamento.html">Proteção de dados no setor público</a>: limites do compartilhamento.</li>
+<li><span class="wikilink-texto">Perguntas, fontes e qualidade da evidência</span>: qualidade da evidência.</li>
+<li><a class="wikilink" href="regulacao--14-dados-e-ia-na-atuacao-regulatoria-e-fiscalizatoria.html">Dados, tecnologias digitais e IA na atuação regulatória e fiscalizatória</a>: dados no trabalho do regulador.</li>
+</ul>
+<h2 id="heuristicas">Heurísticas</h2>
+<ul>
+<li><strong>Ativo = inventário + responsável + qualidade + regra de uso.</strong></li>
+<li><strong>Governança decide e supervisiona; gestão executa; tecnologia custodia.</strong></li>
+<li><strong>Interoperar = trocar com o mesmo significado, com base legal.</strong></li>
+<li><strong>Aberto: não pessoal, não sigiloso, legível por máquina, uso livre; pedir não exige motivo.</strong></li>
+<li><strong>Evidência informa, não substitui, o julgamento.</strong></li>
+</ul>
+<h2 id="fontes">Fontes</h2>
+<ul>
+<li><a href="https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14129.htm" rel="noopener noreferrer" target="_blank">Lei nº 14.129/2021 (Governo Digital)</a>: arts. 3º, IX, XIV e XXIII; 4º, IV, V, VII e X; 24, IV, V e VII; 29, § 1º, I a VI e VIII, e § 2º, XI; 30; 32 (parte promulgada); 34; 36; 38 a 41.</li>
+<li><a href="https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm" rel="noopener noreferrer" target="_blank">Lei nº 13.709/2018 (LGPD)</a>: arts. 6º, III e V; 25; 26.</li>
+<li><a href="https://planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Decreto/D9203.htm" rel="noopener noreferrer" target="_blank">Decreto nº 9.203/2017</a>: arts. 4º, VIII; 6º, parágrafo único, III.</li>
+<li><a href="https://www.gov.br/anpd/pt-br/documentos-e-publicacoes/resolucao-cd-anpd-no1-2021" rel="noopener noreferrer" target="_blank">Resolução CD/ANPD nº 1/2021</a>: Anexo, art. 17, II.</li>
+<li>Dimensões de qualidade, papéis de governança de dados (DAMA-DMBOK, guia de conhecimento em gestão de dados da Data Management Association), níveis de interoperabilidade e CRISP-DM: doutrina, sem citação literal.</li>
+<li><a href="https://planalto.gov.br/ccivil_03/_Ato2015-2018/2016/Decreto/D8777.htm" rel="noopener noreferrer" target="_blank">Decreto nº 8.777/2016</a>: arts. 1º, 5º, 6º, 8º e 9º (conferidos na página do Planalto em 24/12/2026).</li>
+<li><a href="https://planalto.gov.br/ccivil_03/_Ato2019-2022/2019/Decreto/D10160.htm" rel="noopener noreferrer" target="_blank">Decreto nº 10.160/2019</a>: arts. 1º a 8º (conferidos na página do Planalto em 24/12/2026).</li>
+<li><a href="https://www.gov.br/cgu/pt-br/centrais-de-conteudo/publicacoes/transparencia-publica/arquivos/manual-pda.pdf" rel="noopener noreferrer" target="_blank">CGU, Manual de Elaboração de Planos de Dados Abertos (2020)</a>: vigência de dois anos e aprovação pelo dirigente máximo (Resolução CGINDA nº 3/2017, arts. 3º e 6º, citada pelo manual).</li>
+<li><a href="https://www.cisecurity.org/controls/data-protection" rel="noopener noreferrer" target="_blank">CIS, controle 3 (proteção de dados)</a>: propósito do controle.</li>
+<li><a href="https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm" rel="noopener noreferrer" target="_blank">Lei nº 13.709/2018 (LGPD)</a>: art. 16.</li>
+</ul>
+<div class="navpe"><a href="gestao-publica--114-producao-digital-responsividade-acessibilidade-e-formatos.html">← Produção digital: responsividade, acessibilidade e formatos</a><a href="gestao-publica--10-ia-generativa-no-trabalho-publico-e-protecao-de-dados.html">IA generativa no trabalho do setor público: supervisão, verificação e proteção de dados e de sigilo</a></div></main>
+</body></html>

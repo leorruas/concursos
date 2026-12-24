@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Regulação digital na União Europeia: RGPD, Regulamento dos Serviços Digitais e Regulamento da Inteligência Artificial (noções) · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#politicas-digitais">Políticas públicas digitais</a></nav><h1>Regulação digital na União Europeia: RGPD, Regulamento dos Serviços Digitais e Regulamento da Inteligência Artificial (noções)</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#problema-de-partida">Problema de partida</a></li><li><a href="#1-por-que-quot-regulamento-quot-e-nao-quot-diretiva-quot">1. Por que &amp;quot;regulamento&amp;quot; e não &amp;quot;diretiva&amp;quot;</a></li><li><a href="#2-regulamento-geral-sobre-a-protecao-de-dados-rgpd-regulamento-ue-2016-679">2. Regulamento Geral sobre a Proteção de Dados (RGPD), Regulamento (UE) 2016/679</a></li><li><a href="#3-regulamento-dos-servicos-digitais-dsa-digital-services-act-regulamento-ue-2022-2065">3. Regulamento dos Serviços Digitais (DSA, Digital Services Act), Regulamento (UE) 2022/2065</a></li><li style="margin-left:1rem"><a href="#logica-em-camadas">Lógica em camadas</a></li><li style="margin-left:1rem"><a href="#regras-centrais-nocoes">Regras centrais (noções)</a></li><li><a href="#4-regulamento-da-inteligencia-artificial-ai-act-regulamento-ue-2024-1689">4. Regulamento da Inteligência Artificial (AI Act), Regulamento (UE) 2024/1689</a></li><li style="margin-left:1rem"><a href="#quatro-niveis-de-risco">Quatro níveis de risco</a></li><li style="margin-left:1rem"><a href="#calendario-com-a-alteracao-de-2026">Calendário (com a alteração de 2026)</a></li><li><a href="#5-como-os-tres-se-encaixam">5. Como os três se encaixam</a></li><li><a href="#6-paralelos-no-brasil">6. Paralelos no Brasil</a></li><li><a href="#como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</a></li><li><a href="#tensoes-e-pegadinhas">Tensões e pegadinhas</a></li><li><a href="#relacoes-com-outros-temas">Relações com outros temas</a></li><li><a href="#heuristicas">Heurísticas</a></li><li><a href="#fontes">Fontes</a></li></ul></nav><h2 id="problema-de-partida">Problema de partida</h2>
+<p>Uma rede social com dezenas de milhões de usuários na Europa e no Brasil precisa cumprir, ao mesmo tempo, regras sobre <strong>dados pessoais</strong> (quem pode tratar que dados e com que base), sobre <strong>conteúdo e funcionamento da plataforma</strong> (o que fazer quando recebe denúncia de conteúdo ilegal, como avaliar os riscos que seu algoritmo de recomendação cria) e sobre <strong>sistemas de inteligência artificial (IA)</strong> (o chatbot que conversa com usuários, o sistema que modera conteúdo). A União Europeia (UE) separou esses três problemas em três regulamentos que se complementam. Conhecer a lógica de cada um ajuda a entender as escolhas brasileiras, que dialogam com eles.</p>
+<p><strong>O que o edital da Agência Nacional de Proteção de Dados (ANPD) cobra:</strong> em Políticas públicas digitais, o subitem 6, que pede <strong>noções</strong> das experiências da UE (Regulamento Geral sobre a Proteção de Dados, RGPD, em inglês <em>General Data Protection Regulation</em>, GDPR; Regulamento dos Serviços Digitais, em inglês <em>Digital Services Act</em>, DSA; e Regulamento da Inteligência Artificial, em inglês <em>AI Act</em>), do Reino Unido e da Austrália. Este artigo trata da UE; o Reino Unido e a Austrália estão em <a class="wikilink" href="politicas-digitais--08-regulacao-de-plataformas-reino-unido-e-australia.html">Reino Unido e Austrália</a>. O método de comparação entre marcos regulatórios está em <a class="wikilink" href="metodologia-pesquisa--03-pesquisa-doutrinaria-e-direito-comparado.html">Pesquisa doutrinária e direito comparado</a>.</p>
+<p><strong>Nível de detalhe e fontes.</strong> O edital pede noções. Os números de artigo abaixo foram conferidos em 23/12/2026 no texto oficial em português publicado no EUR-Lex (RGPD na versão consolidada com as retificações; DSA no texto do Jornal Oficial; AI Act na versão consolidada de 27/7/2026) e completados em 24/12/2026 com o texto oficial do Serviço das Publicações da UE (DSA, arts. 3º a 8º e 14; AI Act, arts. 2º, 4º-A, 9º a 15, capítulo VII, anexos I e III e art. 113). Onde um ponto vem só de página da Comissão Europeia, o texto diz isso. Os termos entre aspas são os da versão portuguesa dos regulamentos, que usa o português europeu (&quot;coima&quot; é multa; &quot;em linha&quot; é on-line). O Comitê Europeu para a Proteção de Dados (CEPD; na versão portuguesa, &quot;Comité&quot;) é o órgão que reúne as autoridades nacionais de proteção de dados (seção 2).</p>
+<h2 id="1-por-que-quot-regulamento-quot-e-nao-quot-diretiva-quot">1. Por que &quot;regulamento&quot; e não &quot;diretiva&quot;</h2>
+<p>No direito da UE, o <strong>regulamento</strong> é <strong>diretamente aplicável</strong> em todos os Estados-membros, sem necessidade de lei nacional que o transponha; a <strong>diretiva</strong> fixa resultados que cada Estado deve alcançar por lei própria. Os três diplomas são regulamentos: a UE quis <strong>regras uniformes</strong> no mercado único digital. O RGPD, por exemplo, <strong>revogou</strong> (e não apenas complementou) a antiga Diretiva 95/46/CE de proteção de dados.</p>
+<h2 id="2-regulamento-geral-sobre-a-protecao-de-dados-rgpd-regulamento-ue-2016-679">2. Regulamento Geral sobre a Proteção de Dados (RGPD), Regulamento (UE) 2016/679</h2>
+<p><strong>Problema que resolve:</strong> tratamento de dados pessoais de pessoas na UE, com regras comuns em todo o mercado único.</p>
+<table>
+<thead>
+<tr>
+<th>Tema</th>
+<th>Noção</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Quem é quem</strong> (art. 4º, pontos 7 e 8)</td>
+<td><strong>&quot;Responsável pelo tratamento&quot;</strong>: quem, sozinho ou com outros, <strong>determina as finalidades e os meios</strong> do tratamento (na LGPD, o <strong>controlador</strong>, art. 5º, VI). <strong>&quot;Subcontratante&quot;</strong>: quem trata os dados <strong>por conta</strong> do responsável (na LGPD, o <strong>operador</strong>, art. 5º, VII). A pessoa a quem os dados se referem é o <strong>&quot;titular dos dados&quot;</strong> (art. 4º, ponto 1)</td>
+</tr>
+<tr>
+<td><strong>Âmbito material</strong> (art. 2º)</td>
+<td>Tratamento por meios <strong>total ou parcialmente automatizados</strong> e também tratamento <strong>por meios não automatizados</strong> de dados contidos em <strong>ficheiros</strong> ou a eles destinados (n.º 1). &quot;Ficheiro&quot; é qualquer conjunto <strong>estruturado</strong> de dados pessoais acessível segundo critérios específicos (art. 4º, ponto 6). Não se aplica, entre outros casos, ao tratamento por pessoa singular em atividades <strong>exclusivamente pessoais ou domésticas</strong> nem ao das autoridades competentes para fins penais (n.º 2, alíneas c e d)</td>
+</tr>
+<tr>
+<td><strong>Âmbito territorial</strong> (art. 3º)</td>
+<td><strong>Critério do estabelecimento</strong> (n.º 1): tratamento no contexto das atividades de um estabelecimento do responsável ou do subcontratante <strong>situado na União</strong>, <strong>independentemente de o tratamento ocorrer dentro ou fora</strong> dela. <strong>Critério do direcionamento</strong> (n.º 2): responsável ou subcontratante <strong>não estabelecido na União</strong> que trate dados de titulares que nela se encontrem, quando o tratamento se relacione com a <strong>oferta de bens ou serviços</strong> a esses titulares, <strong>pagos ou não</strong> (alínea a), ou com o <strong>controlo do seu comportamento</strong> na União (alínea b)</td>
+</tr>
+<tr>
+<td><strong>Princípios</strong> (art. 5º)</td>
+<td>Licitude, lealdade e transparência; <strong>limitação das finalidades</strong>; minimização dos dados; exatidão; limitação da conservação; integridade e confidencialidade (n.º 1); <strong>responsabilidade</strong>: o responsável pelo tratamento responde pelo cumprimento e <strong>&quot;tem de poder comprová-lo&quot;</strong> (n.º 2)</td>
+</tr>
+<tr>
+<td><strong>Bases legais</strong> (art. 6º, n.º 1)</td>
+<td><strong>Seis:</strong> consentimento; execução de contrato (ou diligências pré-contratuais); obrigação jurídica; interesses vitais; funções de interesse público ou exercício da autoridade pública; interesses legítimos. Os interesses legítimos (alínea f) <strong>não valem para autoridades públicas</strong> no exercício das suas atribuições</td>
+</tr>
+<tr>
+<td><strong>Categorias especiais</strong> (art. 9º)</td>
+<td>Regra: <strong>é proibido</strong> tratar dados que revelem origem racial ou étnica, opiniões políticas, convicções religiosas ou filosóficas, filiação sindical, e tratar dados genéticos, biométricos para identificar uma pessoa de forma inequívoca, de saúde, de vida sexual ou orientação sexual (n.º 1). Exceções taxativas (n.º 2, alíneas a a j): consentimento <strong>explícito</strong>, obrigações de direito do trabalho e da segurança social, interesses vitais de quem não pode consentir, dados manifestamente tornados públicos pelo titular, defesa em processo judicial, interesse público importante, saúde, entre outras</td>
+</tr>
+<tr>
+<td><strong>Crianças</strong> (art. 8º, n.º 1)</td>
+<td>Na <strong>oferta direta de serviços da sociedade da informação</strong> a crianças, quando a base é o consentimento, o tratamento é lícito se a criança tiver <strong>pelo menos 16 anos</strong>; abaixo disso, o consentimento tem de ser dado ou autorizado pelos titulares das responsabilidades parentais. Os Estados-membros podem fixar idade <strong>inferior, desde que não inferior a 13 anos</strong></td>
+</tr>
+<tr>
+<td><strong>Coimas</strong> (multas) (art. 83)</td>
+<td>Dois patamares, ambos sobre o <strong>volume de negócios anual a nível mundial</strong> do exercício financeiro anterior, quando o infrator é uma empresa, valendo <strong>&quot;o montante que for mais elevado&quot;</strong> entre o fixo e o percentual: até <strong>10 milhões de euros ou 2%</strong> (n.º 4: obrigações do responsável e do subcontratante nos arts. 8º, 11, 25 a 39, 42 e 43) e até <strong>20 milhões de euros ou 4%</strong> (n.º 5: princípios e condições de consentimento dos arts. 5º, 6º, 7º e 9º; <strong>direitos dos titulares</strong>, arts. 12 a 22; transferências internacionais, arts. 44 a 49). O descumprimento de ordem da autoridade de controlo também está no patamar superior (n.º 6). Fatores de dosimetria (n.º 2): natureza, gravidade e duração; número de titulares e danos; caráter intencional ou negligente; medidas para atenuar danos; infrações anteriores; cooperação; categorias de dados afetadas, entre outros. Cada Estado-membro decide <strong>se e em que medida</strong> aplica coimas a autoridades e organismos públicos (n.º 7)</td>
+</tr>
+<tr>
+<td><strong>Supervisão</strong></td>
+<td>&quot;Autoridades de controlo&quot; nacionais. O <strong>CEPD</strong> é composto pelo diretor de uma autoridade de controlo de cada Estado-membro e da Autoridade Europeia para a Proteção de Dados; a Comissão participa <strong>sem direito de voto</strong> (art. 68, n.ºs 3 e 5). Em certas divergências entre autoridades, o CEPD adota <strong>decisão vinculativa</strong> (art. 65, &quot;Resolução de litígios pelo Comité&quot;). <strong>Balcão único:</strong> no tratamento transfronteiriço, a autoridade do estabelecimento principal atua como <strong>autoridade de controlo principal</strong> (art. 56, n.º 1) e é o <strong>único interlocutor</strong> do responsável ou do subcontratante (n.º 6)</td>
+</tr>
+<tr>
+<td><strong>Vigência</strong></td>
+<td>Aplicável desde <strong>25 de maio de 2018</strong> (art. 99, n.º 2), mesma data em que <strong>revogou</strong> a Diretiva 95/46/CE (art. 94, n.º 1)</td>
+</tr>
+</tbody></table>
+<p><strong>Comparação rápida com a Lei Geral de Proteção de Dados Pessoais (LGPD):</strong> princípios equivalentes; a LGPD tem <strong>dez</strong> hipóteses legais (art. 7º) e teto de multa de <strong>2% do faturamento no Brasil, limitado a R$ 50 milhões por infração</strong> (art. 52, II), enquanto o RGPD trabalha com valores fixos (até 20 milhões de euros) <strong>ou</strong> percentuais do volume de negócios anual <strong>mundial</strong> (até 4%), <strong>o que for mais elevado</strong> (art. 83, n.ºs 4 e 5); para crianças, a LGPD exige consentimento específico de pelo menos um dos pais ou responsável (até 12 anos incompletos) (art. 14, § 1º), e o RGPD fixa a idade-padrão de <strong>16 anos</strong>, que cada Estado-membro pode baixar até <strong>13</strong> (art. 8º, n.º 1). Vocabulário: o &quot;controlador&quot; e o &quot;operador&quot; da LGPD correspondem ao &quot;responsável pelo tratamento&quot; e ao &quot;subcontratante&quot; da versão portuguesa do RGPD.</p>
+<h2 id="3-regulamento-dos-servicos-digitais-dsa-digital-services-act-regulamento-ue-2022-2065">3. Regulamento dos Serviços Digitais (DSA, <em>Digital Services Act</em>), Regulamento (UE) 2022/2065</h2>
+<p><strong>Problema que resolve:</strong> conteúdo ilegal e riscos sociais criados por serviços intermediários on-line, com proteção de direitos fundamentais (liberdade de expressão, inclusive).</p>
+<h3 id="logica-em-camadas">Lógica em camadas</h3>
+<p>Os deveres crescem conforme o <strong>tipo</strong> e o <strong>tamanho</strong> do serviço:</p>
+<pre><code class="language-text">Todos os serviços intermediários (simples transporte, armazenagem temporária, alojamento virtual)
+ └─ Serviços de alojamento virtual (hospedagem de conteúdo de terceiros)
+     └─ Plataformas em linha (redes sociais, mercados em linha, lojas de aplicativos)
+         └─ Plataformas e motores de pesquisa em linha de muito grande dimensão (≥ 45 milhões de destinatários ativos na UE)
+</code></pre>
+<p>As <strong>micro e pequenas empresas</strong> ficam fora da secção de deveres específicos das plataformas em linha (art. 19, n.º 1), salvo o dever de informar o número de destinatários ativos a pedido (art. 24, n.º 3), e a exclusão não vale para as de muito grande dimensão.</p>
+<h3 id="regras-centrais-nocoes">Regras centrais (noções)</h3>
+<table>
+<thead>
+<tr>
+<th>Tema</th>
+<th>Noção</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Definições</strong> (art. 3º)</td>
+<td><strong>&quot;Serviço intermediário&quot;</strong> é um de três serviços da sociedade da informação: <strong>&quot;simples transporte&quot;</strong> (transmitir informações do destinatário numa rede ou dar acesso a ela), <strong>&quot;armazenagem temporária&quot;</strong> (armazenagem automática, intermédia e temporária só para tornar mais eficaz a transmissão posterior) e <strong>&quot;alojamento virtual&quot;</strong> (armazenar informações prestadas pelo destinatário, a pedido dele) (alínea g). <strong>&quot;Plataforma em linha&quot;</strong> é o alojamento virtual que, a pedido do destinatário, <strong>armazena e difunde informações ao público</strong>, salvo se isso for elemento menor e meramente acessório de outro serviço (alínea i); <strong>&quot;difusão ao público&quot;</strong> é disponibilizar a informação a <strong>número potencialmente ilimitado de terceiros</strong> (alínea k). <strong>&quot;Moderação de conteúdos&quot;</strong> abrange detetar, identificar e combater conteúdos ilegais ou contrários aos termos e condições, inclusive despromoção, desmonetização, desativação do acesso, supressão e suspensão de conta (alínea t). O art. 3º não define &quot;risco sistémico&quot;</td>
+</tr>
+<tr>
+<td><strong>Responsabilidade dos intermediários</strong> (arts. 4º a 7º)</td>
+<td>O DSA <strong>suprimiu os arts. 12 a 15 da Diretiva sobre o comércio eletrónico</strong> (Diretiva 2000/31/CE) e trouxe as isenções para os arts. 4º, 5º, 6º e 8º (art. 89). <strong>Simples transporte</strong> (art. 4º): não responde se <strong>não estiver na origem</strong> da transmissão, <strong>não selecionar o destinatário</strong> e <strong>não selecionar nem modificar</strong> as informações (n.º 1). <strong>Armazenagem temporária</strong> (<em>caching</em>, art. 5º): não responde se, entre outras condições, não modificar as informações e <strong>atuar com diligência</strong> para suprimi-las ou bloqueá-las logo que saiba que foram suprimidas na fonte ou que uma autoridade ordenou a supressão (n.º 1, alíneas a e e). <strong>Alojamento virtual</strong> (art. 6º): não responde pela informação armazenada a pedido do destinatário desde que <strong>não tenha conhecimento efetivo</strong> da ilegalidade (e, para ação de indemnização, de factos ou circunstâncias que a evidenciem) ou, <strong>a partir do momento em que tenha conhecimento</strong>, atue com diligência para suprimir ou desativar o acesso (n.º 1); a isenção não vale se o destinatário atua sob autoridade ou controlo do prestador (n.º 2) nem, perante o direito do consumidor, para o mercado em linha que leve o consumidor médio a crer que é ele próprio quem vende (n.º 3). Nos três casos, autoridade judiciária ou administrativa pode <strong>exigir que o prestador previna ou ponha termo a uma infração</strong> (arts. 4º, n.º 3, 5º, n.º 2, e 6º, n.º 4). Investigações voluntárias de boa-fé para detetar e remover conteúdo ilegal <strong>não fazem perder</strong> as isenções (art. 7º). Notificação que permita a um prestador diligente identificar a ilegalidade sem exame jurídico pormenorizado gera esse conhecimento (art. 16, n.º 3)</td>
+</tr>
+<tr>
+<td><strong>Sem vigilância geral</strong> (art. 8º)</td>
+<td><strong>Não será imposta</strong> aos prestadores <strong>obrigação geral de controlar</strong> as informações que transmitem ou armazenam, nem de <strong>procurar ativamente</strong> factos que indiquem ilicitudes</td>
+</tr>
+<tr>
+<td><strong>Termos e condições</strong> (art. 14)</td>
+<td>Informam as <strong>restrições</strong> ao uso do serviço, inclusive as políticas, procedimentos, medidas e instrumentos de <strong>moderação de conteúdos</strong>, com <strong>tomada de decisões algorítmicas e análise humana</strong>, e as regras do sistema interno de reclamações, em linguagem clara e em <strong>formato legível por máquina</strong> (n.º 1); alterações significativas são comunicadas aos destinatários (n.º 2); a aplicação das restrições é <strong>diligente, objetiva e proporcionada</strong>, com respeito aos direitos fundamentais, como a liberdade de expressão (n.º 4). As de muito grande dimensão fornecem <strong>síntese concisa</strong> dos termos (n.º 5) e publicam-nos nas línguas oficiais de todos os Estados-membros em que atuam (n.º 6)</td>
+</tr>
+<tr>
+<td><strong>Notificação e ação</strong> (arts. 16 e 17)</td>
+<td>Mecanismos de fácil acesso e utilização, por meios eletrónicos, para qualquer pessoa ou entidade denunciar conteúdo ilegal; <strong>aviso de receção</strong>; decisão <strong>atempada, diligente, não arbitrária e objetiva</strong>, comunicada a quem notificou com as <strong>possibilidades de reparação</strong> e com informação sobre uso de meios automatizados (art. 16). Quem teve o conteúdo restringido recebe <strong>&quot;exposição de motivos&quot; clara e específica</strong> (art. 17)</td>
+</tr>
+<tr>
+<td><strong>Sinalizadores de confiança</strong> (art. 22)</td>
+<td>Suas notificações <strong>têm prioridade</strong> e são decididas sem demora indevida (n.º 1). O estatuto é concedido pelo <strong>coordenador dos serviços digitais do Estado-membro onde a entidade está estabelecida</strong>, se ela tiver conhecimentos especializados, for <strong>independente de qualquer fornecedor de plataformas</strong> e atuar de forma diligente, precisa e objetiva (n.º 2); publicam relatórios anuais (n.º 3)</td>
+</tr>
+<tr>
+<td><strong>Publicidade</strong> (arts. 26 e 28)</td>
+<td><strong>Proibido</strong> exibir anúncios com base na definição de perfis que use as <strong>categorias especiais de dados</strong> do art. 9º, n.º 1, do RGPD (art. 26, n.º 3). <strong>Proibido</strong> exibir anúncios com base na definição de perfis quando a plataforma souber, <strong>com certeza razoável</strong>, que o destinatário é <strong>menor</strong> (art. 28, n.º 2)</td>
+</tr>
+<tr>
+<td><strong>Menores</strong> (art. 28)</td>
+<td>Plataformas <strong>acessíveis a menores</strong> adotam medidas adequadas e proporcionadas para assegurar <strong>nível elevado de privacidade, proteção e segurança</strong> dos menores (n.º 1); isso <strong>não obriga</strong> a tratar dados pessoais adicionais para verificar se o usuário é menor (n.º 3). Serviço intermediário <strong>principalmente direcionado a menores</strong> ou <strong>predominantemente utilizado</strong> por eles explica as condições e restrições de uso <strong>de forma que os menores as possam compreender</strong> (art. 14, n.º 3; ver também o considerando 46). As de muito grande dimensão incluem na avaliação de riscos os <strong>direitos das crianças</strong> e os efeitos sobre os <strong>menores</strong> (art. 34, n.º 1, alíneas b e d)</td>
+</tr>
+<tr>
+<td><strong>Muito grande dimensão</strong> (art. 33)</td>
+<td>Plataformas e motores com número médio mensal de destinatários ativos na UE <strong>igual ou superior a 45 milhões</strong> (n.º 1), número que a Comissão ajusta para corresponder a <strong>10% da população da UE</strong> (n.º 2); <strong>designados por decisão da Comissão</strong> (n.º 4); as obrigações passam a valer <strong>quatro meses</strong> após a notificação ao fornecedor (n.º 6)</td>
+</tr>
+<tr>
+<td><strong>Riscos sistémicos</strong> (art. 34)</td>
+<td>Avaliar, <strong>pelo menos uma vez por ano</strong> e antes de lançar funcionalidades de impacto crítico, os riscos sistémicos decorrentes da <strong>conceção ou funcionamento</strong> do serviço, inclusive dos <strong>sistemas algorítmicos</strong>, ou da sua utilização: (a) difusão de <strong>conteúdos ilegais</strong>; (b) efeitos negativos nos <strong>direitos fundamentais</strong> (dignidade, vida privada, dados pessoais, liberdade de expressão, não discriminação, direitos das crianças, defesa dos consumidores); (c) efeitos negativos no <strong>discurso cívico, nos processos eleitorais</strong> e na segurança pública; (d) efeitos negativos em relação à <strong>violência de género</strong>, à saúde pública, aos <strong>menores</strong> e ao bem-estar físico e mental (n.º 1). A <strong>atenuação</strong> dos riscos vem a seguir no regulamento</td>
+</tr>
+<tr>
+<td><strong>Auditoria independente</strong> (art. 37)</td>
+<td>As de muito grande dimensão submetem-se, <strong>a expensas próprias e pelo menos uma vez por ano</strong>, a auditorias independentes de cumprimento (n.º 1)</td>
+</tr>
+<tr>
+<td><strong>Sanções</strong> (arts. 52, 74 e 76)</td>
+<td>Estados-membros: coima máxima de <strong>6% do volume de negócios anual a nível mundial</strong> do exercício anterior; <strong>1%</strong> para informações incorretas, incompletas ou enganosas ou recusa de inspeção (art. 52, n.º 3); <strong>sanção pecuniária compulsória</strong> de até <strong>5% do volume de negócios médio diário</strong> mundial por dia (art. 52, n.º 4). Comissão, contra as de muito grande dimensão: coimas de até <strong>6%</strong> (art. 74, n.º 1) e sanções pecuniárias compulsórias de até <strong>5%</strong> do volume de negócios médio diário (art. 76, n.º 1)</td>
+</tr>
+<tr>
+<td><strong>Supervisão</strong> (arts. 49 e 56)</td>
+<td>O Estado-membro do <strong>estabelecimento principal</strong> do prestador tem competência exclusiva, salvo a da Comissão (art. 56, n.º 1). A <strong>Comissão</strong> tem competência <strong>exclusiva</strong> sobre as obrigações adicionais de gestão de riscos sistémicos das de muito grande dimensão (art. 56, n.º 2) e competência também para o restante do regulamento quanto a elas (n.º 3). Cada Estado-membro designou um <strong>coordenador dos serviços digitais</strong> até 17/2/2024 (art. 49, n.º 3)</td>
+</tr>
+<tr>
+<td><strong>Aplicação</strong> (arts. 24, 92 e 93)</td>
+<td>Plataformas e motores publicaram o número médio mensal de destinatários ativos <strong>até 17/2/2023</strong> e depois pelo menos a cada seis meses (art. 24, n.º 2); as de muito grande dimensão cumprem <strong>quatro meses após a comunicação da designação</strong>, se isso ocorrer antes de 17/2/2024 (art. 92); o regulamento é <strong>aplicável a partir de 17/2/2024</strong> (art. 93, n.º 2)</td>
+</tr>
+</tbody></table>
+<h2 id="4-regulamento-da-inteligencia-artificial-ai-act-regulamento-ue-2024-1689">4. Regulamento da Inteligência Artificial (AI Act), Regulamento (UE) 2024/1689</h2>
+<p><strong>Problema que resolve:</strong> riscos de sistemas de IA à saúde, à segurança e aos direitos fundamentais, sem impedir a inovação. A técnica é a <strong>regulação baseada em risco</strong>: quanto maior o risco do <strong>uso</strong>, mais pesadas as obrigações.</p>
+<h3 id="quatro-niveis-de-risco">Quatro níveis de risco</h3>
+<table>
+<thead>
+<tr>
+<th>Nível</th>
+<th>Tratamento</th>
+<th>Exemplos</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Risco inaceitável</strong></td>
+<td><strong>Proibido</strong> (art. 5º, n.º 1)</td>
+<td>(a) técnicas <strong>subliminares</strong> que contornem a consciência ou técnicas <strong>manifestamente manipuladoras ou enganadoras</strong> que distorçam substancialmente o comportamento e causem, ou possam razoavelmente causar, <strong>danos significativos</strong>; (b) exploração de vulnerabilidades ligadas a <strong>idade, incapacidade ou situação socioeconómica</strong> específica, com o mesmo efeito; (c) <strong>classificação social</strong> que conduza a tratamento prejudicial ou desfavorável em contextos não relacionados com aqueles em que os dados foram gerados, ou injustificado ou desproporcionado; (d) avaliação do risco de uma pessoa cometer infração penal <strong>com base exclusivamente</strong> na definição de perfis ou em traços de personalidade (não abrange o apoio à avaliação humana já baseada em factos objetivos e verificáveis); (e) bases de reconhecimento facial por <strong>recolha aleatória</strong> de imagens faciais da internet ou de televisão em circuito fechado (TVCF); (f) inferência de <strong>emoções no local de trabalho e em instituições de ensino</strong>, salvo razões médicas ou de segurança; (g) <strong>categorização biométrica</strong> individual para deduzir raça, opiniões políticas, filiação sindical, convicções religiosas ou filosóficas, vida sexual ou orientação sexual; (h) identificação biométrica à distância <strong>&quot;em tempo real&quot;</strong> em espaços acessíveis ao público para aplicação da lei, salvo se estritamente necessária para: busca seletiva de vítimas de rapto, tráfico ou exploração sexual e de pessoas desaparecidas; prevenção de ameaça específica, substancial e iminente à vida ou de ataque terrorista; localização ou identificação de suspeito de infração do anexo II punível com pena máxima não inferior a quatro anos (com autorização prévia judicial ou de autoridade administrativa independente, n.º 3). Desde a alteração de 2026: (b-A) gerar ou manipular imagens, vídeos ou áudios realistas de <strong>partes íntimas</strong> de pessoa identificável ou dela em <strong>comportamento sexualmente explícito</strong>, sem o seu consentimento livre, específico, informado, inequívoco e explícito (o que alcança os aplicativos de &quot;nudificação&quot;); (b-B) gerar, manipular ou reproduzir materiais ou espetáculos definidos no art. 2º, alíneas c) e e), da <strong>Diretiva 2011/93/UE</strong> (abuso sexual de crianças), salvo causa de exclusão da ilicitude no direito nacional. Para b-A e b-B, a colocação no mercado só é proibida se essa geração for a finalidade prevista ou um resultado razoavelmente previsível e reprodutível sem salvaguardas adequadas, e a utilização, se o responsável pela implantação usar o sistema para isso (n.º 1-A); manipulação que não aumente a visibilidade das partes íntimas nem altere a natureza do comportamento não conta (n.º 1-B)</td>
+</tr>
+<tr>
+<td><strong>Risco elevado (alto risco)</strong></td>
+<td>Permitido, com requisitos antes de entrar no mercado (classificação no art. 6º)</td>
+<td>Anexo III (oito domínios): <strong>biometria</strong> (identificação biométrica à distância, categorização biométrica por atributos sensíveis, reconhecimento de emoções) (ponto 1); componentes de segurança de <strong>infraestruturas digitais críticas</strong>, do trânsito rodoviário e das redes de água, gás, aquecimento ou eletricidade (ponto 2); <strong>educação</strong> (acesso, avaliação, deteção de fraude em testes) (ponto 3); <strong>emprego</strong> (recrutamento e filtragem de candidaturas, decisões sobre promoção ou cessação) (ponto 4); <strong>serviços essenciais</strong> (elegibilidade para prestações públicas, <strong>classificação de crédito</strong>, salvo deteção de fraude financeira, seguros de vida e saúde, triagem de chamadas de emergência) (ponto 5); <strong>aplicação da lei</strong> (ponto 6); <strong>migração, asilo e fronteiras</strong> (ponto 7); <strong>justiça e processos democráticos</strong> (ponto 8)</td>
+</tr>
+<tr>
+<td><strong>Risco de transparência (limitado)</strong></td>
+<td>Deveres de informação (art. 50)</td>
+<td>Sistemas que <strong>interagem diretamente com pessoas</strong> devem informar que se trata de IA, salvo se for óbvio para pessoa razoavelmente informada (n.º 1); conteúdos sintéticos de áudio, imagem, vídeo ou texto <strong>marcados em formato legível por máquina</strong> e detetáveis como artificiais (n.º 2); quem implanta reconhecimento de emoções ou categorização biométrica informa as pessoas expostas (n.º 3); <strong>&quot;falsificações profundas&quot;</strong> (<em>deepfakes</em>) devem ser reveladas como geradas ou manipuladas artificialmente, e também o texto gerado por IA publicado para informar o público sobre questões de interesse público, salvo revisão humana com responsabilidade editorial (n.º 4); a informação é dada, no máximo, na primeira interação ou exposição (n.º 5)</td>
+</tr>
+<tr>
+<td><strong>Risco mínimo</strong></td>
+<td>Sem regras específicas</td>
+<td>Filtros de spam, jogos com IA (exemplos da página oficial da Comissão)</td>
+</tr>
+</tbody></table>
+<p><strong>Classificação como alto risco (art. 6º):</strong> produto ou componente de segurança de produto abrangido pela legislação de harmonização do anexo I e sujeito a avaliação da conformidade <strong>por terceiros</strong> (n.º 1), ou uso listado no anexo III (n.º 2). Desde 2026, sistemas usados <strong>exclusivamente</strong> para aspetos não relacionados com a segurança (assistência ao utilizador, otimização do desempenho, eficiência, automatização, conveniência, controlo da qualidade) <strong>não</strong> são componentes de segurança (n.º 1-A), salvo se a sua falha puder pôr em perigo a saúde e a segurança (n.º 1-B), e a avaliação por terceiros motivada só por riscos alheios à saúde e à segurança (por exemplo, radiofrequências) não preenche a condição do n.º 1, alínea b (n.º 1-C). Um sistema do anexo III <strong>não é considerado</strong> de alto risco se não representar risco significativo para a saúde, a segurança ou os direitos fundamentais, nomeadamente por não influenciar de forma significativa a decisão, quando se destine a (a) <strong>tarefa processual restrita</strong>, (b) melhorar o resultado de atividade humana já concluída, (c) detetar padrões ou desvios decisórios sem substituir nem influenciar avaliação humana já concluída sem verificação humana adequada, ou (d) <strong>tarefa preparatória</strong> de avaliação (n.º 3); mas é <strong>sempre</strong> de alto risco quando faz <strong>definição de perfis</strong> de pessoas singulares (n.º 3, último parágrafo). O prestador que considere não ser de alto risco um sistema do anexo III <strong>documenta a avaliação</strong> antes da colocação no mercado e fica sujeito ao <strong>registo</strong> do art. 49, n.º 2 (n.º 4). Depois de colocados no mercado, há vigilância das autoridades, monitoramento pós-comercialização e comunicação de incidentes graves.</p>
+<p><strong>Requisitos dos sistemas de alto risco</strong> (arts. 9º a 15, que só passam a ser aplicáveis em 2/12/2027 ou 2/8/2028, conforme o calendário abaixo):</p>
+<table>
+<thead>
+<tr>
+<th>Artigo</th>
+<th>Exigência (termos da versão portuguesa)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>9º, <strong>sistema de gestão de riscos</strong></td>
+<td><strong>Processo iterativo contínuo</strong>, ao longo de <strong>todo o ciclo de vida</strong>: identificar e analisar os riscos conhecidos e razoavelmente previsíveis para a <strong>saúde, a segurança ou os direitos fundamentais</strong>, estimá-los também em <strong>utilização indevida razoavelmente previsível</strong>, avaliá-los com dados do acompanhamento pós-comercialização e adotar medidas (n.º 2); o <strong>risco residual</strong> tem de ser <strong>aceitável</strong> (n.º 5); testes antes da colocação no mercado, com parâmetros definidos previamente (n.º 8); ponderar repercussões sobre <strong>menores de 18 anos</strong> e outros grupos vulneráveis (n.º 9)</td>
+</tr>
+<tr>
+<td>10, <strong>dados e governação de dados</strong></td>
+<td>Práticas de governação dos dados de treino, validação e teste, inclusive <strong>exame de enviesamentos</strong> que afetem a saúde, a segurança ou os direitos fundamentais ou gerem discriminação, e medidas para os detetar, prevenir e atenuar (n.º 2, alíneas f e g); conjuntos <strong>pertinentes, suficientemente representativos e, tanto quanto possível, isentos de erros e completos</strong> (n.º 3)</td>
+</tr>
+<tr>
+<td>11, <strong>documentação técnica</strong></td>
+<td>Elaborada <strong>antes</strong> da colocação no mercado e mantida atualizada, com o conteúdo mínimo do anexo IV; desde 2026, <strong>PME</strong>, empresas em fase de arranque e <strong>pequenas empresas de média capitalização</strong> podem usar formulário simplificado da Comissão (n.º 1)</td>
+</tr>
+<tr>
+<td>12, <strong>manutenção de registos</strong></td>
+<td><strong>Registo automático de eventos</strong> durante a vida útil, para rastreabilidade (n.ºs 1 e 2)</td>
+</tr>
+<tr>
+<td>13, <strong>transparência</strong></td>
+<td>Funcionamento suficientemente transparente para o responsável pela implantação <strong>interpretar os resultados</strong>; <strong>instruções de utilização</strong> com finalidade prevista, nível de exatidão, limitações e medidas de supervisão humana (n.ºs 1 a 3)</td>
+</tr>
+<tr>
+<td>14, <strong>supervisão humana</strong></td>
+<td>Supervisão eficaz <strong>por pessoas singulares</strong> durante a utilização (n.º 1); quem supervisiona deve estar consciente do <strong>&quot;enviesamento da automatização&quot;</strong> (confiança automática ou excessiva nos resultados), poder <strong>não usar, ignorar, anular ou reverter</strong> o resultado e <strong>interromper</strong> o sistema com um botão de «paragem» (n.º 4, alíneas b, d e e); na <strong>identificação biométrica à distância</strong> (anexo III, ponto 1, alínea a), nenhuma decisão com base na identificação sem <strong>verificação separada por pelo menos duas pessoas</strong>, salvo exceções de aplicação da lei, migração, fronteiras e asilo (n.º 5)</td>
+</tr>
+<tr>
+<td>15, <strong>exatidão, solidez e cibersegurança</strong></td>
+<td>Desempenho coerente durante o ciclo de vida (n.º 1); resistência a erros e a <strong>circuitos de realimentação</strong> enviesados (n.º 4) e a ataques como <strong>contaminação de dados</strong> e <strong>exemplos antagónicos</strong> (n.º 5)</td>
+</tr>
+</tbody></table>
+<p><strong>Dados sensíveis para corrigir enviesamentos (art. 4º-A, incluído em 2026).</strong> Na medida do <strong>estritamente necessário</strong> para detetar e corrigir enviesamentos (art. 10, n.º 2, alíneas f e g), os prestadores de sistemas de alto risco podem, <strong>excecionalmente</strong>, tratar <strong>categorias especiais de dados pessoais</strong>, desde que, além do RGPD, se cumpram <strong>todas</strong> as condições: o objetivo não pode ser atingido com outros dados, <strong>nomeadamente sintéticos ou anonimizados</strong>; limitações técnicas à reutilização e medidas de segurança, <strong>incluindo a pseudonimização</strong>; controlo rigoroso e documentação do acesso; <strong>proibição de transmitir</strong> a terceiros; <strong>eliminação</strong> assim que o enviesamento for corrigido ou ao fim do período de conservação; e registo dos motivos nas atividades de tratamento (n.º 1). Outros prestadores e responsáveis pela implantação podem fazê-lo nas mesmas condições, sem obrigação de proceder a essa deteção (n.º 2). O art. 2º, n.º 7, ressalva que o regulamento <strong>não afeta o RGPD</strong>, sem prejuízo dos arts. 4º-A e 59. Para a ANPD, é o ponto em que o AI Act toca diretamente a proteção de dados.</p>
+<p><strong>Âmbito (art. 2º).</strong> Alcança prestadores que coloquem sistemas de IA no mercado da União, <strong>estejam ou não estabelecidos nela</strong>, responsáveis pela implantação localizados na União e prestadores e responsáveis de país terceiro <strong>quando o resultado do sistema for utilizado na União</strong> (n.º 1, alíneas a a c). Não se aplica a usos <strong>exclusivamente militares, de defesa ou de segurança nacional</strong> (n.º 3), a sistemas desenvolvidos <strong>exclusivamente para investigação científica</strong> (n.º 6), a pessoa singular em <strong>atividade puramente pessoal</strong> e não profissional (n.º 10) nem, em regra, a sistemas de <strong>licença gratuita e de código aberto</strong>, salvo se forem de alto risco ou caírem nos arts. 5º ou 50 (n.º 12). <strong>Não afeta</strong> a responsabilidade dos prestadores intermediários do capítulo II do <strong>DSA</strong> (n.º 5).</p>
+<p><strong>Anexo I (produtos).</strong> A <strong>secção A</strong> lista a legislação de harmonização do &quot;novo regime jurídico&quot; (brinquedos, embarcações de recreio, ascensores, atmosferas explosivas, equipamentos de rádio e sob pressão, instalações por cabo, equipamentos de proteção individual, aparelhos a gás, dispositivos médicos e de diagnóstico <em>in vitro</em>); a <strong>secção B</strong>, outra legislação de harmonização (aviação civil, veículos, tratores, equipamentos marítimos, ferrovia, aeronaves não tripuladas). Na versão de 2026, o ponto 1 da secção A foi suprimido e o Regulamento (UE) 2023/1230, relativo às <strong>máquinas</strong>, passou a figurar como ponto 21 da <strong>secção B</strong>. Para os produtos da secção B, só se aplicam o art. 6º, n.º 1, o art. 60-A e os arts. 102 a 112 (art. 2º, n.º 2).</p>
+<p><strong>Literacia em IA</strong> (art. 4º, na redação de 2026): prestadores e responsáveis pela implantação <strong>adotam medidas para promover</strong> a literacia em IA do seu pessoal, sem obrigação de garantir um nível específico; a Comissão e os Estados-membros apoiam esse esforço, em especial das pequenas e médias empresas (PME).</p>
+<p><strong>Modelos de IA de finalidade geral</strong> (arts. 51 a 55): todos os prestadores mantêm <strong>documentação técnica</strong>, informam os prestadores que integram o modelo nos seus sistemas, aplicam <strong>política de cumprimento dos direitos de autor</strong> e publicam <strong>resumo suficientemente pormenorizado dos conteúdos usados no treino</strong> (art. 53, n.º 1); modelos de licença livre e aberta ficam dispensados de parte disso, <strong>salvo se tiverem risco sistémico</strong> (art. 53, n.º 2). Há <strong>risco sistémico</strong> quando o modelo tem capacidades de elevado impacto, <strong>presumidas</strong> se a computação acumulada do treino superar <strong>10²⁵ operações de vírgula flutuante</strong> (art. 51, n.ºs 1 e 2); esses modelos devem ainda ser avaliados, inclusive com <strong>testagens antagónicas</strong>, para identificar e atenuar riscos (art. 55, n.º 1). O <strong>Serviço para a IA</strong> (<em>AI Office</em>), da Comissão, acompanha esses modelos, e a <strong>Comissão</strong> pode aplicar coimas aos seus prestadores (art. 101).</p>
+<p><strong>Governação (capítulo VII).</strong></p>
+<table>
+<thead>
+<tr>
+<th>Órgão</th>
+<th>Composição e função</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Serviço para a IA</strong> (art. 64)</td>
+<td>Meio pelo qual a <strong>Comissão</strong> desenvolve os conhecimentos e as capacidades da União em IA</td>
+</tr>
+<tr>
+<td><strong>Comité Europeu para a Inteligência Artificial</strong> (arts. 65 e 66)</td>
+<td><strong>Um representante de cada Estado-membro</strong>, designado por <strong>três anos, renovável uma vez</strong>; a Autoridade Europeia para a Proteção de Dados participa como <strong>observadora</strong>, e o Serviço para a IA participa das reuniões <strong>sem votar</strong> e faz o secretariado; é presidido por um dos representantes dos Estados-membros. <strong>Aconselha e assiste</strong> a Comissão e os Estados-membros para a aplicação coerente do regulamento</td>
+</tr>
+<tr>
+<td><strong>Fórum consultivo</strong> (art. 67)</td>
+<td>Partes interessadas (indústria, empresas em fase de arranque, PME, sociedade civil, meio académico) nomeadas pela <strong>Comissão</strong>, com mandato de <strong>dois anos</strong>, prorrogável por até quatro; membros permanentes: Agência dos Direitos Fundamentais, ENISA, CEN, CENELEC e ETSI. Faculta conhecimentos técnicos e aconselha o Comité e a Comissão</td>
+</tr>
+<tr>
+<td><strong>Painel científico de peritos independentes</strong> (arts. 68 e 69)</td>
+<td>Peritos selecionados pela Comissão, <strong>independentes</strong> de prestadores; aconselha o Serviço para a IA, em especial sobre <strong>modelos de finalidade geral</strong> e riscos sistémicos (pode emitir alertas); os Estados-membros podem recorrer a eles</td>
+</tr>
+<tr>
+<td><strong>Autoridades nacionais competentes</strong> (art. 70)</td>
+<td>Cada Estado-membro cria ou designa <strong>pelo menos uma autoridade notificadora e uma de fiscalização do mercado</strong>, que atuam de forma <strong>independente e imparcial</strong>; uma autoridade de fiscalização do mercado é o <strong>ponto de contacto único</strong> (n.ºs 1 e 2). Para as instituições e órgãos da própria União, a autoridade competente é a <strong>Autoridade Europeia para a Proteção de Dados</strong> (n.º 9)</td>
+</tr>
+</tbody></table>
+<p><strong>Sanções</strong> (arts. 99 e 101), sempre <strong>o que for mais elevado</strong> entre o fixo e o percentual do volume de negócios anual mundial: práticas proibidas do art. 5º, até <strong>35 milhões de euros ou 7%</strong> (art. 99, n.º 3); descumprimento de outras obrigações de operadores (prestadores, importadores, distribuidores, responsáveis pela implantação, transparência do art. 50), até <strong>15 milhões de euros ou 3%</strong> (n.º 4); informações incorretas, incompletas ou enganosas às autoridades, até <strong>7,5 milhões de euros ou 1%</strong> (n.º 5). Para <strong>PME</strong>, inclusive empresas em fase de arranque, vale <strong>o que for mais baixo</strong> (n.º 6). Prestadores de modelos de finalidade geral: até <strong>3% ou 15 milhões de euros</strong>, aplicadas pela Comissão (art. 101, n.º 1).</p>
+<h3 id="calendario-com-a-alteracao-de-2026">Calendário (com a alteração de 2026)</h3>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>O que passa a valer (art. 113)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1º/8/2024</td>
+<td>Entrada em vigor (vigésimo dia após a publicação no Jornal Oficial de 12/7/2024)</td>
+</tr>
+<tr>
+<td>2/2/2025</td>
+<td>Capítulos I e II: disposições gerais, <strong>literacia em IA</strong> e as oito <strong>práticas proibidas</strong> originais (alínea a)</td>
+</tr>
+<tr>
+<td>2/8/2025</td>
+<td>Autoridades notificadoras (capítulo III, secção 4), <strong>modelos de finalidade geral</strong> (capítulo V), <strong>governação</strong> (capítulo VII), <strong>sanções</strong> (capítulo XII) e art. 78, salvo o art. 101 (alínea b)</td>
+</tr>
+<tr>
+<td>27/7/2026</td>
+<td>Entrada em vigor da alteração de 2026 (Regulamento (UE) 2026/1744, art. 4º: terceiro dia após a publicação de 24/7/2026) e aplicação dos arts. 102 a 110 (alínea d)</td>
+</tr>
+<tr>
+<td>2/8/2026</td>
+<td><strong>Aplicação geral</strong>, inclusive as regras de transparência do art. 50</td>
+</tr>
+<tr>
+<td>2/12/2026</td>
+<td>Novas proibições do art. 5º, n.º 1, alíneas b-A e b-B, e n.ºs 1-A e 1-B, incluídas pela alteração de 2026 (alínea a)</td>
+</tr>
+<tr>
+<td>2/12/2027</td>
+<td>Capítulo III, secções 1 a 3 (classificação, requisitos dos arts. 9º a 15 e obrigações), <strong>salvo o art. 6º, n.º 5</strong>, para os sistemas de alto risco do <strong>art. 6º, n.º 2, e do anexo III</strong>, adiado pela alteração de 2026 (alínea c, i)</td>
+</tr>
+<tr>
+<td>2/8/2028</td>
+<td>As mesmas secções para os sistemas de alto risco do <strong>art. 6º, n.º 1, e do anexo I</strong> (produtos regulados) (alínea c, ii)</td>
+</tr>
+</tbody></table>
+<p>A alteração é o <strong>Regulamento (UE) 2026/1744</strong>, de 8/7/2026, publicado no Jornal Oficial da UE (série L, n.º 1744) em 24/7/2026 e <strong>em vigor desde 27/7/2026</strong> (seu art. 4º fixa a entrada em vigor no terceiro dia seguinte ao da publicação); a versão consolidada que o incorpora é de 27/7/2026. Ela acrescentou ao art. 5º, n.º 1, as alíneas <strong>b-A</strong> e <strong>b-B</strong> (assim grafadas na versão portuguesa) e os n.ºs 1-A e 1-B, que delimitam quando gerar esse material é proibido; incluiu o art. 4º-A; e <strong>adiou</strong> a aplicação das regras de alto risco: em vez de 2/8/2026, passam a valer em <strong>2/12/2027</strong> (anexo III) e <strong>2/8/2028</strong> (anexo I).</p>
+<h2 id="5-como-os-tres-se-encaixam">5. Como os três se encaixam</h2>
+<table>
+<thead>
+<tr>
+<th>Pergunta</th>
+<th>Regulamento</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Posso tratar estes dados pessoais? Com que base? Que direitos tem o titular?</td>
+<td><strong>RGPD</strong></td>
+</tr>
+<tr>
+<td>O que a plataforma deve fazer com conteúdo ilegal e com os riscos que seu serviço cria para a sociedade?</td>
+<td><strong>DSA</strong></td>
+</tr>
+<tr>
+<td>Este sistema de IA pode ser usado? Com que requisitos?</td>
+<td><strong>AI Act</strong></td>
+</tr>
+</tbody></table>
+<p>Um mesmo caso pode acionar os três: um sistema de recomendação de uma grande plataforma que perfila usuários (RGPD), amplifica desinformação (riscos sistémicos do DSA) e usa IA para inferir emoções (proibição ou transparência do AI Act, conforme o contexto).</p>
+<h2 id="6-paralelos-no-brasil">6. Paralelos no Brasil</h2>
+<table>
+<thead>
+<tr>
+<th>Tema europeu</th>
+<th>Paralelo brasileiro (conferido)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>RGPD</td>
+<td>LGPD (Lei nº 13.709/2018), com a ANPD como autoridade</td>
+</tr>
+<tr>
+<td>DSA: avaliação e mitigação de riscos sistémicos</td>
+<td>Provedores devem <strong>monitorar, identificar, avaliar e gerir riscos sistêmicos</strong> (Decreto nº 8.771/2016, art. 16-C, com redação do Decreto nº 12.975/2026)</td>
+</tr>
+<tr>
+<td>DSA: notificação e ação, fundamentação, contestação</td>
+<td>Canal de denúncia (art. 16-A, II); notificação com elementos mínimos (16-D); comunicação da decisão a notificante e autor, com fundamento e meios de contestação (16-E); medidas contra uso abusivo das notificações (16-F)</td>
+</tr>
+<tr>
+<td>DSA: transparência da publicidade</td>
+<td>Manutenção por um ano das informações sobre anúncios e impulsionamentos (art. 16-M); relatórios anuais de transparência (art. 20-A)</td>
+</tr>
+<tr>
+<td>DSA: deveres modulados pelo porte</td>
+<td>Critérios diferenciados conforme porte, interferência no conteúdo, estado da técnica e risco (art. 16-P)</td>
+</tr>
+<tr>
+<td>DSA: menores</td>
+<td>Estatuto Digital da Criança e do Adolescente (ECA Digital, Lei nº 15.211/2025) e Decreto nº 12.880/2026</td>
+</tr>
+<tr>
+<td>Supervisão</td>
+<td>ANPD atua na regulação e fiscalização dos deveres dos provedores de aplicações (Decreto nº 8.771/2016, art. 19-A)</td>
+</tr>
+<tr>
+<td>AI Act</td>
+<td>Marco legal de IA em discussão; a LGPD já prevê revisão de decisões automatizadas e auditoria de aspectos discriminatórios (art. 20)</td>
+</tr>
+</tbody></table>
+<p><strong>Diferença importante:</strong> no Brasil, os deveres de cuidado dos provedores foram introduzidos por <strong>decreto</strong> regulamentador do Marco Civil, ao passo que na UE vieram por <strong>regulamento</strong> do legislador europeu. E a regra brasileira de responsabilização exige ordem judicial específica nos crimes e atos ilícitos contra a honra (Decreto nº 8.771/2016, art. 16-J, I, em linha com o item 3.2 da tese ajustada do Tema 987 do STF), ao passo que prevê responsabilização por <strong>falha sistêmica</strong> quanto a crimes graves listados (art. 16-B).</p>
+<h2 id="como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</h2>
+<ul>
+<li><strong>Riscos das redes sociais.</strong> Agência Nacional de Telecomunicações (ANATEL) 2024, 961_ANATEL_006_01, item 81: privacidade, comportamento abusivo e monetização da desinformação como problemas éticos das redes.</li>
+</ul>
+<p><strong>Lacuna:</strong> não há item real no corpus sobre DSA nem sobre o AI Act. Os itens abaixo são <strong>autorais</strong>, para treino de aprendizagem, e se limitam às noções conferidas.</p>
+<h2 id="tensoes-e-pegadinhas">Tensões e pegadinhas</h2>
+<ul>
+<li>&quot;Regulamento europeu depende de lei nacional para valer&quot;: <strong>errado</strong>; é diretamente aplicável.</li>
+<li>&quot;O DSA trata de proteção de dados pessoais&quot;: em essência, <strong>não</strong>; trata de serviços intermediários e conteúdo; o RGPD trata de dados (o DSA remete às categorias especiais do RGPD na regra de publicidade).</li>
+<li>&quot;O AI Act proíbe toda identificação biométrica&quot;: <strong>errado</strong>; proíbe certas práticas, com exceções, e classifica outras como de alto risco.</li>
+<li>&quot;Todas as regras do AI Act valem desde 2024&quot;: <strong>errado</strong>; aplicação escalonada.</li>
+<li>&quot;Os requisitos de alto risco do AI Act aplicam-se desde 2/8/2026&quot;: <strong>errado</strong> na versão de 2026; o art. 113, alínea c, adiou o capítulo III, secções 1 a 3, para <strong>2/12/2027</strong> (anexo III) e <strong>2/8/2028</strong> (anexo I).</li>
+<li>&quot;O AI Act substitui as regras de responsabilidade dos intermediários do DSA&quot;: <strong>errado</strong>; o art. 2º, n.º 5, diz que não as afeta.</li>
+<li>&quot;O AI Act proíbe qualquer tratamento de dados sensíveis para treinar sistemas&quot;: <strong>errado</strong>; o art. 4º-A admite, excecionalmente e sob condições cumulativas, tratar categorias especiais para detetar e corrigir enviesamentos.</li>
+<li>&quot;No RGPD, o patamar de multa é sempre o valor fixo&quot;: <strong>errado</strong>; vale o montante <strong>mais elevado</strong> entre o fixo e o percentual (art. 83, n.ºs 4 e 5). No AI Act, para PME, vale o <strong>mais baixo</strong> (art. 99, n.º 6).</li>
+<li>&quot;O DSA obriga as plataformas a coletar dados extras para descobrir quem é menor&quot;: <strong>errado</strong>; o art. 28, n.º 3, diz o contrário.</li>
+</ul>
+<h2 id="relacoes-com-outros-temas">Relações com outros temas</h2>
+<ul>
+<li><a class="wikilink" href="politicas-digitais--08-regulacao-de-plataformas-reino-unido-e-australia.html">Reino Unido e Austrália</a>.</li>
+<li><a class="wikilink" href="politicas-digitais--05-politicas-de-protecao-de-dados-criancas-e-ia.html">Políticas de proteção de dados, de crianças e de IA</a>.</li>
+<li><a class="wikilink" href="protecao-de-dados--08-transferencia-internacional-e-resolucao-cd-anpd-19-2024.html">Transferência internacional de dados</a>.</li>
+<li><span class="wikilink-texto">Governança e regulação de IA</span>.</li>
+</ul>
+<h2 id="heuristicas">Heurísticas</h2>
+<ul>
+<li><strong>RGPD = dados; DSA = conteúdo e riscos das plataformas; AI Act = sistemas de IA por nível de risco.</strong></li>
+<li>DSA: <strong>45 milhões, Comissão designa, riscos sistémicos (art. 34), 6%</strong>. RGPD: <strong>seis bases (art. 6º); dois patamares, o superior de 20 milhões de euros ou 4% do volume mundial, o que for mais elevado (art. 83)</strong>. AI Act: <strong>práticas proibidas, até 35 milhões de euros ou 7% (art. 99, n.º 3); alto risco só em 2/12/2027 (anexo III) e 2/8/2028 (anexo I)</strong>.</li>
+</ul>
+<h2 id="fontes">Fontes</h2>
+<ul>
+<li><p>Cópias de consulta arquivadas por versão: <a href="../fontes/ue-2024-1689-ai-act-original-2024-07-12-pt.pdf">AI Act original (PDF, 2024)</a>; <a href="../fontes/ue-2024-1689-ai-act-consolidado-2026-07-27-pt.xhtml.txt">AI Act consolidado em 27/07/2026 (XHTML oficial)</a>; <a href="../fontes/ue-2026-1744-omnibus-ia-pt.xhtml.txt">Regulamento modificativo 2026/1744 (XHTML oficial)</a>; <a href="../fontes/ue-ai-act-consolidado-2026-07-27-recortes-pt.txt">recortes do AI Act consolidado</a>; <a href="../fontes/ue-2022-2065-dsa-original-2022-10-27-pt.pdf">DSA completo (PDF oficial)</a>; <a href="../fontes/ue-2022-2065-dsa-recorte-arts-3-4-5-14-pt.pdf">DSA, recorte arts. 3–5 e 14 (PDF)</a>. <a href="../fontes/README.md">Inventário e hashes</a>.</p>
+</li>
+<li><p>Comissão Europeia: <a href="https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en" rel="noopener noreferrer" target="_blank">Principles of the GDPR</a>; <a href="https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/legal-grounds-processing-data_en" rel="noopener noreferrer" target="_blank">Legal grounds for processing personal data</a>; <a href="https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/application-gdpr_en" rel="noopener noreferrer" target="_blank">Application of the GDPR</a>; <a href="https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/legal-grounds-processing-data/are-there-any-specific-safeguards-data-about-children_en" rel="noopener noreferrer" target="_blank">Are there any specific safeguards for data about children?</a>; <a href="https://ec.europa.eu/commission/presscorner/api/files/document/print/en/memo_17_1441/MEMO_17_1441_EN.pdf" rel="noopener noreferrer" target="_blank">Questions and Answers - Data protection reform package (MEMO/17/1441)</a>; <a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5" rel="noopener noreferrer" target="_blank">AI Act Service Desk, art. 5º</a> e <a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6" rel="noopener noreferrer" target="_blank">art. 6º</a>; <a href="https://digital-strategy.ec.europa.eu/en/faqs/digital-services-act-questions-and-answers" rel="noopener noreferrer" target="_blank">Digital Services Act: Questions and Answers</a>; <a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" rel="noopener noreferrer" target="_blank">AI Act</a>.</p>
+</li>
+<li><p>Comitê Europeu para a Proteção de Dados (leitura complementar; não usada como fonte de número de artigo nem de regra): <a href="https://www.edpb.europa.eu/sme-data-protection-guide/process-personal-data-lawfully_en" rel="noopener noreferrer" target="_blank">Process personal data lawfully</a>; <a href="https://www.edpb.europa.eu/system/files/documents/2023-06/edpb_guidelines_042022_calculationofadministrativefines_en.pdf" rel="noopener noreferrer" target="_blank">Diretrizes 04/2022 sobre o cálculo de coimas</a>; <a href="https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_3_2018_territorial_scope_pt.pdf" rel="noopener noreferrer" target="_blank">Diretrizes 3/2018 sobre o âmbito territorial (PT)</a>.</p>
+</li>
+<li><p>Textos oficiais em português no EUR-Lex, lidos em 23/12/2026 (fonte dos números de artigo): <a href="https://eur-lex.europa.eu/eli/reg/2016/679/pt" rel="noopener noreferrer" target="_blank">RGPD, versão consolidada</a>; <a href="https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A32022R2065" rel="noopener noreferrer" target="_blank">DSA</a>; <a href="https://eur-lex.europa.eu/legal-content/PT/TXT/PDF/?uri=CELEX%3A02024R1689-20260727" rel="noopener noreferrer" target="_blank">AI Act, versão consolidada de 27/7/2026</a>.</p>
+</li>
+<li><p>Serviço das Publicações da UE, textos oficiais em português lidos em 24/12/2026: <a href="https://publications.europa.eu/resource/celex/02024R1689-20260727" rel="noopener noreferrer" target="_blank">AI Act consolidado de 27/7/2026 (HTML)</a>, arts. 2º, 4º-A, 9º a 15, 64 a 70 e 113 e anexos I e III; <a href="https://publications.europa.eu/resource/celex/32026R1744" rel="noopener noreferrer" target="_blank">Regulamento (UE) 2026/1744</a>, art. 4º; <a href="https://publications.europa.eu/resource/celex/32022R2065" rel="noopener noreferrer" target="_blank">DSA (PDF do JO L 277)</a>, pp. 42 a 45 e 49 (arts. 3º a 8º e 14).</p>
+</li>
+<li><p>Lei nº 13.709/2018 (LGPD), arts. 5º, VI e VII, 7º, 14, 20 e 52: <a href="https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm" rel="noopener noreferrer" target="_blank">texto oficial</a>.</p>
+</li>
+<li><p>Decreto nº 8.771/2016, arts. 16-A a 16-P, 19-A e 20-A, com redação do Decreto nº 12.975/2026: <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm" rel="noopener noreferrer" target="_blank">texto oficial</a>.</p>
+</li>
+<li><p>Regulamento × diretiva: noção consolidada de direito da UE, sem citação literal.</p>
+</li>
+</ul>
+<div class="navpe"><a href="politicas-digitais--10-linguagem-simples.html">← Linguagem simples e acessibilidade digital</a><a href="politicas-digitais--08-regulacao-de-plataformas-reino-unido-e-australia.html">Regulação de plataformas no Reino Unido (Online Safety Act 2023) e na Austrália (Online Safety Act 2021): noções</a></div></main>
+</body></html>

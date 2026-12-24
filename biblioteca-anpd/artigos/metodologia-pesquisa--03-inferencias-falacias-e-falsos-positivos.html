@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Inferências, falácias e falsos positivos · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#metodologia-pesquisa">Metodologia de pesquisa e produção de conhecimento</a></nav><h1>Inferências, falácias e falsos positivos</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#nucleo-do-conceito">Núcleo do conceito</a></li><li><a href="#erros-de-inferencia-proximos">Erros de inferência próximos</a></li><li style="margin-left:1rem"><a href="#sensibilidade-especificidade-e-valor-preditivo-positivo">Sensibilidade, especificidade e valor preditivo positivo</a></li><li style="margin-left:1rem"><a href="#curva-roc-sensibilidade-contra-taxa-de-falsos-positivos-em-cada-limiar">Curva ROC: sensibilidade contra taxa de falsos positivos em cada limiar</a></li><li><a href="#caso-comentado">Caso comentado</a></li><li><a href="#como-a-cebraspe-cobra">Como a Cebraspe cobra</a></li><li><a href="#relacoes-com-outros-temas">Relações com outros temas</a></li><li><a href="#tensoes-e-pegadinhas">Tensões e pegadinhas</a></li><li><a href="#heuristicas">Heurísticas</a></li><li><a href="#fontes">Fontes</a></li></ul></nav><h2 id="nucleo-do-conceito">Núcleo do conceito</h2>
+<p><strong>Associação</strong> significa que duas variáveis variam juntas em determinado conjunto; <strong>causalidade</strong> afirma que uma intervenção ou fator provoca mudança no resultado, sob hipóteses defendidas. Um dado administrativo pode indicar correlação sem fornecer contrafactual. A validade da conclusão depende de desenho, seleção e explicações alternativas.</p>
+<p><strong>Inferência individual a partir de agregados</strong> é a armadilha da <strong>falácia ecológica</strong>. Se municípios com mais fiscalizações apresentam mais corrupção detectada, não se pode afirmar que cada servidor fiscalizado seja mais corrupto ou que a fiscalização cause corrupção. Pode haver maior detecção.</p>
+<h2 id="erros-de-inferencia-proximos">Erros de inferência próximos</h2>
+<table>
+<thead>
+<tr>
+<th align="left">Problema</th>
+<th align="left">Definição</th>
+<th align="left">Exemplo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Confundimento</td>
+<td align="left">Fator influencia tratamento e resultado</td>
+<td align="left">Órgãos com maior risco recebem mais auditorias e têm mais achados</td>
+</tr>
+<tr>
+<td align="left">Viés de seleção</td>
+<td align="left">Amostra difere sistematicamente do universo</td>
+<td align="left">Selecionar apenas contratos denunciados</td>
+</tr>
+<tr>
+<td align="left">Causalidade reversa</td>
+<td align="left">O resultado influencia a suposta causa</td>
+<td align="left">Aumento de irregularidades leva a mais inspeções</td>
+</tr>
+<tr>
+<td align="left">Falácia ecológica</td>
+<td align="left">Propriedade de grupos atribuída a indivíduos</td>
+<td align="left">Município com alto índice implica culpa de cada servidor</td>
+</tr>
+<tr>
+<td align="left">Generalização apressada</td>
+<td align="left">Inferir universo a partir de casos inadequados</td>
+<td align="left">Dois contratos com fraude provam que todos são fraudulentos</td>
+</tr>
+<tr>
+<td align="left">Viés de confirmação</td>
+<td align="left">Buscar ou pesar apenas fatos que confirmam hipótese</td>
+<td align="left">Ignorar documentos que explicam divergência</td>
+</tr>
+<tr>
+<td align="left">Falso positivo</td>
+<td align="left">Alerta identifica caso sem problema real</td>
+<td align="left">Match por nome confunde homônimos</td>
+</tr>
+<tr>
+<td align="left">Falso negativo</td>
+<td align="left">Caso com problema não é sinalizado</td>
+<td align="left">Sistema não capta fraude com dados ausentes</td>
+</tr>
+</tbody></table>
+<h3 id="sensibilidade-especificidade-e-valor-preditivo-positivo">Sensibilidade, especificidade e valor preditivo positivo</h3>
+<p><strong>Sensibilidade</strong> é a proporção de casos verdadeiramente positivos que o teste detecta. <strong>Especificidade</strong> é a proporção de negativos reais corretamente descartados. <strong>Valor preditivo positivo</strong> é a proporção de alertas positivos que de fato correspondem a casos positivos. O último depende também da prevalência na população examinada.</p>
+<p><strong>Exemplo de triagem hipotética:</strong> entre 10.000 contratos, 100 têm problema real (1%). Um detector encontra 90 desses (sensibilidade 90%) e classifica como suspeitos 495 contratos regulares (especificidade 95%). Há <strong>585 alertas</strong>, mas apenas <strong>90 confirmados</strong>: valor preditivo positivo = 90/585 ≈ <strong>15,4%</strong>. Os 5% de falsos positivos são calculados sobre os <strong>9.900 contratos regulares</strong> (495/9.900). Já a proporção de alertas que são falsos usa <strong>585 alertas</strong> como denominador (495/585 ≈ 84,6%). Um algoritmo com boa sensibilidade pode gerar muitos falsos positivos quando a ocorrência é rara. As proporções pressupõem universo conhecido e são usadas aqui apenas como ilustração.</p>
+<p><strong>Revisão humana</strong> pode examinar documentos, mas não corrige automaticamente viés se os revisores só veem registros selecionados por modelo. <strong>Precisão de classificação ≠ prova jurídica.</strong></p>
+<h3 id="curva-roc-sensibilidade-contra-taxa-de-falsos-positivos-em-cada-limiar">Curva ROC: sensibilidade contra taxa de falsos positivos em cada limiar</h3>
+<p>Um classificador (um modelo que dá a cada caso uma <strong>pontuação</strong> de risco) só vira &quot;positivo&quot; ou &quot;negativo&quot; depois que alguém escolhe um <strong>limiar de decisão</strong>: acima dele, o caso é sinalizado. Mudar o limiar troca um erro pelo outro. Baixar o limiar sinaliza mais casos: a sensibilidade sobe, mas os falsos positivos também. Subir o limiar faz o inverso.</p>
+<p>A <strong>curva ROC</strong> (do inglês <em>receiver operating characteristic</em>, característica de operação do receptor) mostra essa troca para <strong>todos os limiares possíveis</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Eixo</th>
+<th>O que mede</th>
+<th>Fórmula</th>
+<th>Outro nome</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Vertical (y)</strong></td>
+<td>proporção de positivos reais que o modelo sinaliza</td>
+<td>VP / (VP + FN)</td>
+<td><strong>sensibilidade</strong>, taxa de verdadeiros positivos, <em>recall</em></td>
+</tr>
+<tr>
+<td><strong>Horizontal (x)</strong></td>
+<td>proporção de negativos reais sinalizados por engano</td>
+<td>FP / (FP + VN)</td>
+<td><strong>1 − especificidade</strong>, taxa de falsos positivos</td>
+</tr>
+</tbody></table>
+<p>VP = verdadeiros positivos; FN = falsos negativos; FP = falsos positivos; VN = verdadeiros negativos.</p>
+<p><strong>Como ler a curva:</strong></p>
+<ul>
+<li>Cada ponto é <strong>um limiar</strong>. O canto inferior esquerdo (0, 0) é o limiar que não sinaliza ninguém; o canto superior direito (1, 1) é o que sinaliza todos.</li>
+<li>O ponto ideal é o canto <strong>superior esquerdo</strong> (0, 1): todos os positivos detectados, nenhum falso positivo.</li>
+<li>A <strong>diagonal</strong> liga (0, 0) a (1, 1) e representa um classificador <strong>sem poder de discriminação</strong> (equivalente a sortear).</li>
+<li>A <strong>área sob a curva</strong> (AUC, do inglês <em>area under the curve</em>) resume o desempenho em um número: <strong>1</strong> é discriminação perfeita; <strong>0,5</strong> é a diagonal, igual ao acaso. A AUC pode ser lida como a probabilidade de o modelo dar pontuação maior a um positivo sorteado do que a um negativo sorteado.</li>
+</ul>
+<p><strong>Aplicação com o exemplo dos contratos acima:</strong> o ponto do detector (sensibilidade 90%, especificidade 95%) fica em x = 0,05 e y = 0,90. Se a equipe baixar o limiar e passar a detectar 98 dos 100 contratos problemáticos (sensibilidade 98%), mas sinalizar 1.980 contratos regulares (20% de 9.900), o novo ponto é x = 0,20 e y = 0,98: subiu na curva e andou para a direita.</p>
+<p><strong>Limites que a banca explora:</strong></p>
+<ul>
+<li>Os eixos usam denominadores <strong>dentro de cada classe real</strong> (positivos reais no eixo y; negativos reais no eixo x). Por isso a curva ROC e a AUC <strong>não dependem da prevalência</strong>, ao contrário do <strong>valor preditivo positivo</strong>, que despenca quando o problema é raro. Uma AUC alta não garante que a maioria dos alertas seja verdadeira.</li>
+<li>O eixo horizontal é <strong>1 − especificidade</strong>, não a especificidade. Trocar os eixos, ou pôr a especificidade no lugar de seu complemento, descreve outra figura.</li>
+<li>A curva compara <strong>modelos</strong> e ajuda a <strong>escolher o limiar</strong>; a escolha final depende do custo de cada erro (deixar escapar uma irregularidade grave × sobrecarregar a fiscalização com alertas falsos).</li>
+</ul>
+<p><strong>Situação aplicada à Agência Nacional de Proteção de Dados (ANPD):</strong> um modelo pontua comunicações de incidente de segurança para priorizar a análise. Dois modelos têm AUC de 0,85 e 0,70: o primeiro discrimina melhor em geral. Ainda assim, se só 2% das comunicações exigirem medida urgente, a equipe precisa calcular o valor preditivo positivo no limiar escolhido antes de dizer que &quot;a maioria dos alertas é procedente&quot;.</p>
+<h2 id="caso-comentado">Caso comentado</h2>
+<p>A região X possui maior número de denúncias e o órgão lança ali mais auditorias. O aumento de achados depois das auditorias pode refletir maior capacidade de detecção, mudança de critérios, nova propensão a denunciar ou aumento de ilícitos. A conclusão causal exige estratégia adequada para separar explicações.</p>
+<h2 id="como-a-cebraspe-cobra">Como a Cebraspe cobra</h2>
+<p>Pode apresentar taxa agregada e atribuí-la a indivíduo, trocar falso positivo por falso negativo, ou afirmar que classificador de 95% de especificidade gera 95% de alertas verdadeiros. Essas proporções descrevem coisas diferentes.</p>
+<h2 id="relacoes-com-outros-temas">Relações com outros temas</h2>
+<ul>
+<li><a class="wikilink" href="metodologia-pesquisa--05-identificacao-causal-e-avaliacao-economica.html">Identificação causal: desenhos e hipóteses</a>.</li>
+<li><a class="wikilink" href="metodologia-pesquisa--02-indicadores-denominadores-e-subnotificacao.html">Indicadores e denominadores</a>.</li>
+<li><span class="wikilink-texto">Análise de dados na auditoria</span>.</li>
+</ul>
+<h2 id="tensoes-e-pegadinhas">Tensões e pegadinhas</h2>
+<p><strong>Associação ≠ efeito causal.</strong> <strong>Taxa do grupo ≠ propriedade individual.</strong> <strong>Especificidade ≠ valor preditivo positivo.</strong> <strong>Alerta ≠ irregularidade comprovada.</strong></p>
+<h2 id="heuristicas">Heurísticas</h2>
+<p>Ao ler uma afirmação sobre causa, procure <strong>quem foi selecionado, o que teria ocorrido sem a intervenção e que fatores concorrentes mudaram</strong>. Para um teste, identifique o denominador de cada taxa.</p>
+<h2 id="fontes">Fontes</h2>
+<ul>
+<li><a href="https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/90B861E07F72AFB1ECB1B3AE8974443779FFF17388907D1F7F5FDB621761295F.html" rel="noopener noreferrer" target="_blank">Edital CGU 2026, Evidências 3.1 e 3.2</a>.</li>
+<li><a href="https://wiki.cgu.gov.br/index.php/Manual_de_Orienta%C3%A7%C3%B5es_T%C3%A9cnicas_da_Atividade_de_Auditoria_Interna_Governamental_do_Poder_Executivo_Federal" rel="noopener noreferrer" target="_blank">CGU, MOT: limites de evidência e testes</a>.</li>
+</ul>
+<p><strong>Limites:</strong> teoria causal aprofundada na nota canônica de Avaliação de Políticas Públicas. Evitar inferir prevalência real a partir do exemplo numérico.</p>
+<div class="navpe"><a href="metodologia-pesquisa--06-conclusoes-e-recomendacoes-de-avaliacoes.html">← Conclusões e recomendações de avaliações de políticas públicas</a><a href="metodologia-pesquisa--04-estatistica-descritiva-e-inferencia.html">Estatística descritiva e inferência: amostra, estimativa, intervalo de confiança e testes</a></div></main>
+</body></html>

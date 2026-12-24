@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Visualização de dados: seleção de gráficos pela pergunta analítica, variáveis e carga cognitiva · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"><link rel="stylesheet" href="../katex/katex.min.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#metodologia-pesquisa">Metodologia de pesquisa e produção de conhecimento</a></nav><h1>Visualização de dados: seleção de gráficos pela pergunta analítica, variáveis e carga cognitiva</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#1-situacao-concreta-e-o-papel-da-visualizacao-na-comunicacao-publica">1. Situação concreta e o papel da visualização na comunicação pública</a></li><li><a href="#2-a-taxonomia-analitica-de-andrew-abela">2. A taxonomia analítica de Andrew Abela</a></li><li style="margin-left:1rem"><a href="#2-1-comparacao-entre-itens-comparison">2.1. Comparação entre Itens (Comparison)</a></li><li style="margin-left:1rem"><a href="#2-2-evolucao-temporal-trend-over-time">2.2. Evolução Temporal (Trend over Time)</a></li><li style="margin-left:1rem"><a href="#2-3-composicao-de-um-todo-composition">2.3. Composição de um Todo (Composition)</a></li><li style="margin-left:1rem"><a href="#2-4-distribuicao-e-relacao-distribution-amp-correlation">2.4. Distribuição e Relação (Distribution &amp;amp; Correlation)</a></li><li><a href="#3-diretrizes-de-edward-tufte-integridade-e-carga-cognitiva">3. Diretrizes de Edward Tufte: integridade e carga cognitiva</a></li><li style="margin-left:1rem"><a href="#3-1-razao-dado-tinta-data-ink-ratio">3.1. Razão Dado-Tinta (Data-Ink Ratio)</a></li><li style="margin-left:1rem"><a href="#3-2-eliminacao-do-lixo-grafico-chartjunk">3.2. Eliminação do Lixo Gráfico (Chartjunk)</a></li><li style="margin-left:1rem"><a href="#3-3-o-fator-de-distorcao-lie-factor">3.3. O Fator de Distorção (Lie Factor)</a></li><li><a href="#4-patologias-visuais-frequentes-e-o-problema-do-grafico-de-pizza">4. Patologias visuais frequentes e o problema do gráfico de pizza</a></li><li style="margin-left:1rem"><a href="#por-que-a-percepcao-humana-falha-no-grafico-de-pizza">Por que a percepção humana falha no gráfico de pizza?</a></li><li><a href="#5-matriz-de-decisao-rapida-pergunta-versus-grafico">5. Matriz de decisão rápida: pergunta versus gráfico</a></li><li><a href="#6-casos-concretos-e-aplicacoes-progressivas">6. Casos concretos e aplicações progressivas</a></li><li style="margin-left:1rem"><a href="#caso-1-divulgacao-da-bancada-feminina-na-camara">Caso 1: Divulgação da bancada feminina na Câmara</a></li><li style="margin-left:1rem"><a href="#caso-2-transparencia-de-emendas-parlamentares-por-estado">Caso 2: Transparência de emendas parlamentares por estado</a></li><li style="margin-left:1rem"><a href="#caso-3-avaliacao-de-tempo-de-tramitacao-de-medidas-provisorias">Caso 3: Avaliação de tempo de tramitação de medidas provisórias</a></li><li><a href="#8-referencias-conceituais">8. Referências conceituais</a></li><li><a href="#da-evidencia-ao-grafico-selecao-com-limites">Da evidência ao gráfico: seleção com limites</a></li></ul></nav><h2 id="1-situacao-concreta-e-o-papel-da-visualizacao-na-comunicacao-publica">1. Situação concreta e o papel da visualização na comunicação pública</h2>
+<p>Na atuação de um Analista da Câmara dos Deputados — especialmente na área de Divulgação Institucional e transparência legislativa —, o objetivo central da visualização de dados (<em>Data Visualization</em>) não é o mero embelezamento estético de relatórios, mas sim a <strong>comunicação precisa, rápida e intuitiva de evidências analíticas para o cidadão e para os tomadores de decisão</strong>.</p>
+<p>Um gráfico mal selecionado distorce fatos, oculta padrões críticos ou impõe uma carga cognitiva desnecessária ao leitor. Em concursos públicos formulados pelo <strong>Cebraspe</strong>, as questões não exigem apenas o domínio de ferramentas (Power BI, Tableau), mas principalmente a <strong>lógica de escolha do tipo de representação visual</strong> em função:</p>
+<ol>
+<li>Do tipo das variáveis envolvidas (quantitativas discretas/contínuas <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>×</mo></mrow><annotation encoding="application/x-tex">\times</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">×</span></span></span></span></span> qualitativas nominais/ordinais).</li>
+<li>Da <strong>pergunta analítica</strong> que se deseja responder (comparação, evolução temporal, distribuição, composição ou correlação).</li>
+<li>Da minimização da distorção visual (<em>Lie Factor</em>) e eliminação do ruído visual (<em>Chartjunk</em>).</li>
+</ol>
+<hr>
+<h2 id="2-a-taxonomia-analitica-de-andrew-abela">2. A taxonomia analítica de Andrew Abela</h2>
+<p>Uma referência útil para selecionar gráficos é o esquema de Andrew Abela, que organiza perguntas de comparação, distribuição, composição e relação. Trata-se de uma heurística de design, e não de uma taxonomia universal ou de frequência comprovada em provas:</p>
+<pre><code>                            QUAL É A SUA PERGUNTA?
+                                      │
+         ┌──────────────────┬─────────┴─────────┬──────────────────┐
+         ▼                  ▼                   ▼                  ▼
+    COMPARAÇÃO          EVOLUÇÃO           COMPOSIÇÃO          RELAÇÃO /
+    ENTRE ITENS         TEMPORAL            DE PARTES         DISTRIBUIÇÃO
+   (Quem é maior?)   (Como mudou?)       (Fatia do todo?)    (Qual o padrão?)
+         │                  │                   │                  │
+   - Barras /         - Linhas            - Barras            - Dispersão (Scatter)
+     Colunas          - Áreas               Empilhadas        - Histograma
+                                          - Treemap           - Box Plot
+                                          - Pizza (restrito)
+</code></pre>
+<h3 id="2-1-comparacao-entre-itens-comparison">2.1. Comparação entre Itens (<em>Comparison</em>)</h3>
+<ul>
+<li><strong>Objetivo:</strong> Confrontar grandezas entre diferentes categorias discretas em um ponto fixo no tempo (ex.: número de proposições apresentadas por partido político em 2026).</li>
+<li><strong>Gráficos recomendados:</strong><ul>
+<li><strong>Gráfico de Barras Horizontais:</strong> Frequentemente adequado a rótulos longos ou muitos grupos, pela legibilidade e possibilidade de ordenação. Não há número fixo de categorias que imponha a orientação.</li>
+<li><strong>Gráfico de Colunas Verticais:</strong> Útil para comparações entre grupos com rótulos curtos, desde que haja espaço e escala legíveis; o limite depende do tamanho do gráfico e da audiência.</li>
+</ul>
+</li>
+</ul>
+<h3 id="2-2-evolucao-temporal-trend-over-time">2.2. Evolução Temporal (<em>Trend over Time</em>)</h3>
+<ul>
+<li><strong>Objetivo:</strong> Mostrar a trajetória, tendência, aceleração ou sazonalidade de uma métrica contínua ao longo de um eixo cronológico ordenado (ex.: execução orçamentária mensal da Câmara ao longo do ano).</li>
+<li><strong>Gráficos recomendados:</strong><ul>
+<li><strong>Gráfico de Linhas:</strong> É frequentemente adequado para séries temporais com muitos períodos. O olho humano conecta intuitivamente os pontos por linhas contínuas para inferir aceleração e declínio.</li>
+<li><strong>Gráfico de Áreas:</strong> Útil para enfatizar o volume total acumulado além da tendência individual.</li>
+</ul>
+</li>
+</ul>
+<h3 id="2-3-composicao-de-um-todo-composition">2.3. Composição de um Todo (<em>Composition</em>)</h3>
+<ul>
+<li><strong>Objetivo:</strong> Ilustrar como as partes individuais somam para formar um todo de 100% (ex.: distribuição das cadeiras da Câmara por bancada partidária).</li>
+<li><strong>Gráficos recomendados:</strong><ul>
+<li><strong>Barras/Colunas Empilhadas a 100%:</strong> Excelente para comparar composições percentuais entre diferentes grupos.</li>
+<li><strong>Treemap (Mapa em Árvore):</strong> Excepcional para composições hierárquicas com múltiplos níveis (ex.: Gastos da União <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span></span> Órgão <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span></span> Programa <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span></span> Ação).</li>
+<li><strong>Gráfico de Pizza / Rosca (<em>Pie / Donut Chart</em>):</strong> Pode representar composição de um todo quando as fatias são poucas e bem distinguíveis. Para muitas categorias ou diferenças sutis, barras ordenadas geralmente permitem comparação mais precisa; não há proibição matemática acima de 3 ou 5 fatias.</li>
+</ul>
+</li>
+</ul>
+<h3 id="2-4-distribuicao-e-relacao-distribution-amp-correlation">2.4. Distribuição e Relação (<em>Distribution &amp; Correlation</em>)</h3>
+<ul>
+<li><strong>Objetivo:</strong> Analisar a dispersão de uma variável ou a correlação entre duas variáveis quantitativas (ex.: correlação entre tempo de tramitação e número de emendas recebidas).</li>
+<li><strong>Gráficos recomendados:</strong><ul>
+<li><strong>Histograma:</strong> Mostra a distribuição de frequência de uma variável contínua dividida em intervalos (<em>bins</em>).</li>
+<li><strong>Box Plot (Diagrama de Caixas):</strong> Exibe mediana, quartis, dispersão e <em>outliers</em>.</li>
+<li><strong>Gráfico de Dispersão (<em>Scatter Plot</em>):</strong> Cruza duas variáveis quantitativas nos eixos <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07847em;">X</span></span></span></span></span> e <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi></mrow><annotation encoding="application/x-tex">Y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">Y</span></span></span></span></span>, sejam contínuas ou discretas, quando faz sentido representar pares de observações.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2 id="3-diretrizes-de-edward-tufte-integridade-e-carga-cognitiva">3. Diretrizes de Edward Tufte: integridade e carga cognitiva</h2>
+<p>O estatístico e pioneiro da visualização Edward Tufte formulou princípios que norteiam as boas práticas de design analítico cobradas pelo Cebraspe:</p>
+<h3 id="3-1-razao-dado-tinta-data-ink-ratio">3.1. Razão Dado-Tinta (<em>Data-Ink Ratio</em>)</h3>
+<p><span class="math-formula math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>Data-Ink Ratio</mtext><mo>=</mo><mfrac><mrow><mtext>Tinta dedicada </mtext><mover accent="true"><mtext>a</mtext><mo>ˋ</mo></mover><mtext> representa</mtext><mover accent="true"><mtext>c</mtext><mo>¸</mo></mover><mover accent="true"><mtext>a</mtext><mo>˜</mo></mover><mtext>o dos dados</mtext></mrow><mrow><mtext>Tinta total utilizada para imprimir o gr</mtext><mover accent="true"><mtext>a</mtext><mo>ˊ</mo></mover><mtext>fico</mtext></mrow></mfrac></mrow><annotation encoding="application/x-tex">\text{Data-Ink Ratio} = \frac{\text{Tinta dedicada à representação dos dados}}{\text{Tinta total utilizada para imprimir o gráfico}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord text"><span class="mord">Data-Ink Ratio</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.2519em;vertical-align:-0.8804em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3714em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">Tinta total utilizada para imprimir o gr</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">a</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">fico</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">Tinta dedicada </span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">a</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˋ</span></span></span></span></span></span></span><span class="mord"> representa</span><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.4306em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">c</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.2222em;"><span class="mord">¸</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1701em;"><span></span></span></span></span></span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">a</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">˜</span></span></span></span></span></span></span><span class="mord">o dos dados</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></span></p>
+<ul>
+<li>Reduza elementos que não ajudam a interpretar os dados, como bordas decorativas e fundos pesados.</li>
+<li>Preserve unidades, rótulos, escalas e linhas de referência quando ajudarem o cidadão a ler ou comparar os valores. A razão dado-tinta é um critério de design, não uma meta numérica obrigatória.</li>
+</ul>
+<h3 id="3-2-eliminacao-do-lixo-grafico-chartjunk">3.2. Eliminação do Lixo Gráfico (<em>Chartjunk</em>)</h3>
+<ul>
+<li><strong>Chartjunk</strong> é qualquer elemento visual que distrai, decora superficialmente ou dificulta a leitura dos dados sem acrescentar informação substantiva:<ul>
+<li>Efeitos tridimensionais (3D falso) em gráficos de barras ou pizzas.</li>
+<li>Texturas pontilhadas ou zebradas que criam efeito de cintilação óptica (<em>moiré vibration</em>).</li>
+<li>Ícones ilustrativos e desenhos ornamentais sobrepostos aos dados.</li>
+</ul>
+</li>
+</ul>
+<h3 id="3-3-o-fator-de-distorcao-lie-factor">3.3. O Fator de Distorção (<em>Lie Factor</em>)</h3>
+<p><span class="math-formula math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>Lie Factor</mtext><mo>=</mo><mfrac><mrow><mtext>Tamanho do efeito visual exibido no gr</mtext><mover accent="true"><mtext>a</mtext><mo>ˊ</mo></mover><mtext>fico</mtext></mrow><mtext>Tamanho do efeito real nos dados</mtext></mfrac></mrow><annotation encoding="application/x-tex">\text{Lie Factor} = \frac{\text{Tamanho do efeito visual exibido no gráfico}}{\text{Tamanho do efeito real nos dados}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord">Lie Factor</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0574em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3714em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">Tamanho do efeito real nos dados</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">Tamanho do efeito visual exibido no gr</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">a</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">fico</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></span></p>
+<ul>
+<li>Se <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>Lie Factor</mtext><mo>=</mo><mn>1</mn><mo separator="true" lspace="0em" rspace="0em">,</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\text{Lie Factor} = 1{,}0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord">Lie Factor</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">0</span></span></span></span></span>, há proporcionalidade entre o efeito visual medido e o efeito numérico segundo a construção da métrica. <strong>Isso, por si só, não comprova honestidade da fonte, representatividade da amostra, precisão dos dados ou adequação de contexto.</strong></li>
+<li>Valores acima de <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn></mrow><annotation encoding="application/x-tex">1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span></span> indicam exagero visual e valores abaixo de <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn></mrow><annotation encoding="application/x-tex">1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span></span> indicam redução visual, para a comparação definida. Limiares como <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo separator="true" lspace="0em" rspace="0em">,</mo><mn>95</mn></mrow><annotation encoding="application/x-tex">0{,}95</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">95</span></span></span></span></span> e <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo separator="true" lspace="0em" rspace="0em">,</mo><mn>05</mn></mrow><annotation encoding="application/x-tex">1{,}05</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">05</span></span></span></span></span> podem funcionar como <strong>convenções analíticas de tolerância</strong>, não como limite universal de verdade ou regra obrigatória do Cebraspe.</li>
+<li><strong>Exemplo clássico de fraude visual em barras:</strong> Iniciar o eixo vertical <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi></mrow><annotation encoding="application/x-tex">Y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">Y</span></span></span></span></span> fora do zero (<em>truncated axis</em>) para fazer uma variação de 2% parecer uma explosão de 200%.</li>
+</ul>
+<pre><code>   EIXO TRUNCADO (DISTORÇÃO)               EIXO COM ZERO (HONESTO)
+ 105 ▲                                   120 ▲
+     │         █                             │
+ 100 │   █     █                         100 │
+     │   █     █                          80 │
+  95 │   █     █                          60 │   █     █
+  90 ┼───┴─────┴────►                     40 │   █     █
+        2025  2026                        20 │   █     █
+     (Variação de 3% parece o dobro!)      0 ┼───┴─────┴────►
+                                                2025  2026
+</code></pre>
+<hr>
+<h2 id="4-patologias-visuais-frequentes-e-o-problema-do-grafico-de-pizza">4. Patologias visuais frequentes e o problema do gráfico de pizza</h2>
+<p>O <strong>gráfico de pizza (<em>pie chart</em>)</strong> pode comunicar composição de um total em situações simples, mas exige cautela quando há muitas fatias ou quando o objetivo é comparar diferenças pequenas. A escolha entre pizza e barras depende da tarefa, da legibilidade e do público.</p>
+<h3 id="por-que-a-percepcao-humana-falha-no-grafico-de-pizza">Por que a percepção humana falha no gráfico de pizza?</h3>
+<ol>
+<li><strong>Comparação perceptiva:</strong> posições em escala alinhada e comprimentos costumam permitir comparação mais precisa que ângulos e áreas. A dificuldade depende da diferença entre valores, do desenho, dos rótulos e da tarefa.</li>
+<li><strong>Efeito 3D decorativo:</strong> inclinações e perspectiva podem alterar a aparência relativa das fatias, introduzindo erro perceptivo sem informação adicional.</li>
+<li><strong>Muitas categorias pequenas:</strong> o gráfico tende a ficar difícil de ler quando há numerosas fatias ou valores próximos. <strong>Não existe limite universal de cinco ou seis categorias</strong>: o problema deve ser avaliado pela legibilidade e comparação pretendida.</li>
+</ol>
+<div class="callout callout-tip"><div class="callout-titulo">dica</div><p><strong>Substituição Recomendada:</strong> Quando houver muitas categorias, rótulos difíceis ou proporções próximas, <strong>considere barras horizontais ordenadas</strong>. A decisão depende da pergunta, da área disponível e das comparações que o público precisa fazer.</p>
+</div>
+<hr>
+<h2 id="5-matriz-de-decisao-rapida-pergunta-versus-grafico">5. Matriz de decisão rápida: pergunta versus gráfico</h2>
+<table>
+<thead>
+<tr>
+<th align="left">Pergunta Analítica</th>
+<th align="left">Variáveis Envolvidas</th>
+<th align="left">Gráfico Recomendado</th>
+<th align="left">Gráfico a Evitar</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Como uma grandeza contínua variou mês a mês?</td>
+<td align="left">1 Temporal + 1 Numérica Contínua</td>
+<td align="left"><strong>Linhas</strong></td>
+<td align="left">Pizza ou Colunas Agrupadas densas</td>
+</tr>
+<tr>
+<td align="left">Qual secretaria executou o maior volume financeiro?</td>
+<td align="left">1 Categórica Nominal + 1 Numérica</td>
+<td align="left"><strong>Barras Horizontais</strong> (ordenadas)</td>
+<td align="left">Pizza de 15 fatias ou Radar</td>
+</tr>
+<tr>
+<td align="left">Como se divide o orçamento da União entre ministérios e programas?</td>
+<td align="left">Hierarquia (Pai-Filho) + Numérica</td>
+<td align="left"><strong>Treemap</strong></td>
+<td align="left">Pizza multinível concêntrica</td>
+</tr>
+<tr>
+<td align="left">Existe associação entre anos de estudo e taxa de comparecimento por município?</td>
+<td align="left">2 Numéricas Agregadas</td>
+<td align="left"><strong>Dispersão (<em>Scatter Plot</em>)</strong></td>
+<td align="left">Gráfico de linhas ligando municípios sem ordem temporal</td>
+</tr>
+<tr>
+<td align="left">Como se distribuem os salários dos servidores e há <em>outliers</em>?</td>
+<td align="left">1 Numérica Contínua</td>
+<td align="left"><strong>Histograma ou Box Plot</strong></td>
+<td align="left">Linhas temporais</td>
+</tr>
+<tr>
+<td align="left">Qual a proporção de votos Sim, Não e Abstenção em uma votação?</td>
+<td align="left">1 Categórica (3 classes) + 1 Contagem</td>
+<td align="left"><strong>Barras Empilhadas a 100% ou Pizza simples</strong></td>
+<td align="left">Gráfico 3D inclinado</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="6-casos-concretos-e-aplicacoes-progressivas">6. Casos concretos e aplicações progressivas</h2>
+<h3 id="caso-1-divulgacao-da-bancada-feminina-na-camara">Caso 1: Divulgação da bancada feminina na Câmara</h3>
+<ul>
+<li><em>Cenário:</em> A Secretaria de Comunicação deseja mostrar a evolução percentual da bancada feminina de 1988 a 2026 (10 legislaturas).</li>
+<li><em>Escolha Errada:</em> Criar 10 gráficos de pizza separados (um para cada ano), obrigando o cidadão a alternar o olhar entre 10 círculos para tentar perceber o crescimento do ângulo.</li>
+<li><em>Escolha Correta:</em> Um único <strong>gráfico de linhas</strong> temporal ou um gráfico de barras empilhadas a 100% ao longo dos anos, permitindo percepção visual instantânea da inclinação da curva de crescimento.</li>
+</ul>
+<h3 id="caso-2-transparencia-de-emendas-parlamentares-por-estado">Caso 2: Transparência de emendas parlamentares por estado</h3>
+<ul>
+<li><em>Cenário:</em> Exibição do valor total pago em emendas para as 27 unidades da federação.</li>
+<li><em>Escolha Técnica:</em> <strong>Gráfico de barras horizontais ordenadas</strong> da maior para a menor UF, com o valor impresso no topo da barra. Como os nomes/siglas das UFs são 27 categorias, barras horizontais permitem rolagem natural vertical e evitam poluição visual.</li>
+</ul>
+<h3 id="caso-3-avaliacao-de-tempo-de-tramitacao-de-medidas-provisorias">Caso 3: Avaliação de tempo de tramitação de medidas provisórias</h3>
+<ul>
+<li><em>Cenário:</em> Uma comissão mista deseja comparar a dispersão do tempo de tramitação de MPs sob diferentes mandatos presidenciais, identificando casos atípicos que trancaram a pauta.</li>
+<li><em>Escolha Técnica:</em> <strong>Box Plot comparativo</strong> por período de governo. O gráfico revela imediatamente a mediana de tramitação, o intervalo interquartil (50% centrais dos casos) e destaca individualmente como pontos isolados as MPs <em>outliers</em>.</li>
+</ul>
+<hr>
+<h2 id="8-referencias-conceituais">8. Referências conceituais</h2>
+<ol>
+<li><strong>TUFTE, Edward R.</strong> <em>The Visual Display of Quantitative Information.</em> 2nd ed. Cheshire: Graphics Press, 2001.</li>
+<li><strong>FEW, Stephen.</strong> <em>Show Me the Numbers: Designing Tables and Graphs to Enlighten.</em> 2nd ed. Burlingame: Analytics Press, 2012.</li>
+<li><strong>ABELA, Andrew.</strong> <em>Advanced Presentations by Design: Creating Communication That Drives Action.</em> Pfeiffer, 2008.</li>
+<li><strong>CAIRO, Alberto.</strong> <em>The Functional Art: An introduction to information graphics and visualization.</em> New Riders, 2012.</li>
+<li><strong>KNAFLIC, Cole Nussbaumer.</strong> <em>Storytelling com Dados: um guia sobre visualização de dados para profissionais de negócios.</em> Rio de Janeiro: Alta Books, 2018.</li>
+</ol>
+<blockquote>
+<p><strong>Revisão editorial (11/11/2026):</strong> correções dirigidas às ressalvas da auditoria da Câmara, preservando as distinções técnicas e evitando universalizar heurísticas. Questões inéditas ainda não homologadas como questões oficiais da banca.</p>
+</blockquote>
+<hr>
+<h2 id="da-evidencia-ao-grafico-selecao-com-limites">Da evidência ao gráfico: seleção com limites</h2>
+<p>A sequência de uma análise pública confiável começa pela pergunta e pela população, <strong>antes</strong> da ferramenta visual. Uma ordem de trabalho é: <strong>pergunta → unidade de análise → variável/denominador → qualidade e transformação → codificação gráfica → inferência e ressalvas</strong>.</p>
+<table>
+<thead>
+<tr>
+<th align="left">Pergunta concreta</th>
+<th align="left">Variável e escala</th>
+<th align="left">Escolha inicial</th>
+<th align="left">Limite que deve aparecer</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Quantos pedidos por tipo?</td>
+<td align="left">Categoria e contagem</td>
+<td align="left">Barras</td>
+<td align="left">Distinguir categorias de códigos numéricos</td>
+</tr>
+<tr>
+<td align="left">Como mudou a fila por semana?</td>
+<td align="left">Tempo ordenado e quantidade</td>
+<td align="left">Linha</td>
+<td align="left">Informar semanas sem medição; não interpolar silenciosamente</td>
+</tr>
+<tr>
+<td align="left">Em quais faixas se concentram tempos de espera?</td>
+<td align="left">Tempo contínuo</td>
+<td align="left">Histograma</td>
+<td align="left">Justificar intervalos e largura das classes</td>
+</tr>
+<tr>
+<td align="left">Quanto cada canal contribui para o total?</td>
+<td align="left">Categoria e parcela de total conhecido</td>
+<td align="left">Barras empilhadas ou barras</td>
+<td align="left">Explicitar denominador e períodos</td>
+</tr>
+<tr>
+<td align="left">Mais servidores estão associados a mais atendimentos?</td>
+<td align="left">Duas quantidades emparelhadas por unidade</td>
+<td align="left">Dispersão</td>
+<td align="left">Associação não demonstra efeito causal</td>
+</tr>
+</tbody></table>
+<p><strong>Exemplo progressivo:</strong> um serviço recebeu 120 solicitações, com 90 casos completos. Um gráfico da média de tempo calculada sobre 90 registros precisa informar a <strong>cobertura da medição</strong>, sob risco de o público interpretar o resultado como descrição integral das 120 solicitações.</p>
+<p><strong>Contraexemplo:</strong> construir um gráfico de linha com códigos nominais 10, 20 e 30, ligados como se fossem valores contínuos, pode sugerir distâncias que não existem na variável categórica.</p>
+<blockquote>
+<p><strong>Questão inédita C/E:</strong> A escolha de um gráfico de linhas para comunicar a evolução de uma variável temporal elimina a necessidade de informar o período, unidades, dados ausentes e critérios de agregação.</p>
+</blockquote>
+<p><strong>Relações:</strong> <a class="wikilink" href="gestao-publica--24-dado-informacao-variavel-atributo-indicador-e-metrica.html">Indicadores</a>; <a class="wikilink" href="metodologia-pesquisa--27-histograma-barras-e-linhas-distincao-dos-eixos-e-aplicacoes.html">Histogramas, barras e linhas</a>.</p>
+<blockquote>
+<p><strong>Implementação TI-129 (11/11/2026):</strong> substituída a regra numérica fixa para gráficos de pizza por critérios de tarefa, distinção visual e legibilidade; mantidas as recomendações condicionais de barras e colunas.</p>
+</blockquote>
+<div class="navpe"><a href="metodologia-pesquisa--07-cenarios-prospeccao-e-estudos-de-futuro.html">← Cenários, riscos emergentes, prospecção tecnológica e estudos de futuro</a><a href="metodologia-pesquisa--27-histograma-barras-e-linhas-distincao-dos-eixos-e-aplicacoes.html">Histograma, gráficos de barras e gráficos de linhas: distinção dos eixos, escalas e aplicações</a></div></main>
+</body></html>

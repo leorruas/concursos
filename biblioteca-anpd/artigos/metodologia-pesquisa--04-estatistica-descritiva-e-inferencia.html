@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Estatística descritiva e inferência: amostra, estimativa, intervalo de confiança e testes · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#metodologia-pesquisa">Metodologia de pesquisa e produção de conhecimento</a></nav><h1>Estatística descritiva e inferência: amostra, estimativa, intervalo de confiança e testes</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#problema-de-partida">Problema de partida</a></li><li><a href="#1-vocabulario-que-decide-os-itens">1. Vocabulário que decide os itens</a></li><li><a href="#2-estatistica-descritiva">2. Estatística descritiva</a></li><li style="margin-left:1rem"><a href="#medidas-de-tendencia-central">Medidas de tendência central</a></li><li style="margin-left:1rem"><a href="#medidas-de-dispersao">Medidas de dispersão</a></li><li style="margin-left:1rem"><a href="#valores-atipicos-outliers-e-qualidade-dos-dados">Valores atípicos (outliers) e qualidade dos dados</a></li><li><a href="#3-amostragem-quando-a-amostra-permite-falar-da-populacao">3. Amostragem: quando a amostra permite falar da população</a></li><li><a href="#probabilidade-condicional-independencia-e-distribuicoes">Probabilidade: condicional, independência e distribuições</a></li><li style="margin-left:1rem"><a href="#probabilidade-condicional-e-independencia">Probabilidade condicional e independência</a></li><li style="margin-left:1rem"><a href="#distribuicoes-discretas-e-continuas">Distribuições discretas e contínuas</a></li><li><a href="#4-inferencia-da-amostra-para-a-populacao">4. Inferência: da amostra para a população</a></li><li style="margin-left:1rem"><a href="#4-1-distribuicao-amostral-e-teorema-central-do-limite">4.1 Distribuição amostral e Teorema Central do Limite</a></li><li style="margin-left:1rem"><a href="#4-2-estimacao">4.2 Estimação</a></li><li style="margin-left:1rem"><a href="#4-3-intervalo-de-confianca-ic">4.3 Intervalo de confiança (IC)</a></li><li style="margin-left:1rem"><a href="#4-4-teste-de-hipoteses">4.4 Teste de hipóteses</a></li><li style="margin-left:1rem"><a href="#4-5-testes-mais-cobrados">4.5 Testes mais cobrados</a></li><li><a href="#5-caso-progressivo">5. Caso progressivo</a></li><li><a href="#como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</a></li><li><a href="#tensoes-e-pegadinhas">Tensões e pegadinhas</a></li><li><a href="#relacoes-com-outros-temas">Relações com outros temas</a></li><li><a href="#heuristicas">Heurísticas</a></li><li><a href="#fontes">Fontes</a></li></ul></nav><h2 id="problema-de-partida">Problema de partida</h2>
+<p>A Agência Nacional de Proteção de Dados (ANPD) recebeu 8.000 comunicações de incidente de segurança em um ano. Não há equipe para revisar todas. A coordenação sorteia <strong>400</strong>, verifica que <strong>300</strong> trazem todas as informações exigidas e quer saber: <strong>&quot;podemos dizer que mais de 70% das comunicações do ano estão completas?&quot;</strong>. Responder exige três operações diferentes:</p>
+<ol>
+<li><strong>Descrever</strong> o que se observou na amostra (estatística descritiva).</li>
+<li><strong>Garantir</strong> que a amostra permite falar da população (amostragem).</li>
+<li><strong>Generalizar</strong> com margem de erro conhecida (inferência: estimação e teste).</li>
+</ol>
+<p><strong>O que o edital da ANPD cobra:</strong> em Metodologia de pesquisa, o subitem 4.2 (regressão e inferência), na parte de inferência, e partes de 3.1 (métodos quantitativos), 3.4 (técnicas de coleta, tratamento e análise de dados) e 4.4 (limitações e validade). É o subitem com mais itens reais no corpus da preparação: a Cebraspe cobra conceitos de inferência com frequência em cargos de especialista em regulação. A regressão está em <a class="wikilink" href="metodologia-pesquisa--05-regressao-linear-interpretacao-e-limites.html">Regressão linear: interpretação e limites</a>; a amostragem em auditoria, com riscos de conclusão indevida, em <a class="wikilink" href="metodologia-pesquisa--amostragem-e-generalizacao.html">Amostragem de auditoria e limites da generalização</a>.</p>
+<h2 id="1-vocabulario-que-decide-os-itens">1. Vocabulário que decide os itens</h2>
+<table>
+<thead>
+<tr>
+<th>Termo</th>
+<th>Significado</th>
+<th>No caso</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>População</strong></td>
+<td>Conjunto de todas as unidades de interesse</td>
+<td>As 8.000 comunicações</td>
+</tr>
+<tr>
+<td><strong>Amostra</strong></td>
+<td>Parte da população efetivamente observada</td>
+<td>As 400 sorteadas</td>
+</tr>
+<tr>
+<td><strong>Unidade amostral</strong></td>
+<td>O que se sorteia</td>
+<td>Cada comunicação</td>
+</tr>
+<tr>
+<td><strong>Parâmetro</strong></td>
+<td>Valor (geralmente desconhecido) que descreve a população</td>
+<td>Proporção real de comunicações completas, <em>p</em></td>
+</tr>
+<tr>
+<td><strong>Estatística (estimador)</strong></td>
+<td>Função dos dados da amostra usada para estimar o parâmetro</td>
+<td>Proporção amostral, <em>p̂</em> = 300/400 = 0,75</td>
+</tr>
+<tr>
+<td><strong>Estimativa</strong></td>
+<td>Valor numérico que o estimador assume numa amostra concreta</td>
+<td>0,75</td>
+</tr>
+</tbody></table>
+<p><strong>Tipos de variável.</strong> <strong>Qualitativas (categóricas):</strong> <strong>nominais</strong> (setor do controlador) ou <strong>ordinais</strong> (gravidade baixa, média, alta). <strong>Quantitativas:</strong> <strong>discretas</strong> (número de titulares afetados) ou <strong>contínuas</strong> (horas até a comunicação). A banca troca as subdivisões: qualitativas não se dividem em &quot;discretas e contínuas&quot;.</p>
+<h2 id="2-estatistica-descritiva">2. Estatística descritiva</h2>
+<h3 id="medidas-de-tendencia-central">Medidas de tendência central</h3>
+<ul>
+<li><strong>Média:</strong> soma dividida pelo número de observações. Sensível a valores extremos.</li>
+<li><strong>Mediana:</strong> valor do meio, com os dados ordenados. Resistente a extremos.</li>
+<li><strong>Moda:</strong> valor mais frequente.</li>
+</ul>
+<p><strong>Assimetria.</strong> Numa distribuição <strong>assimétrica à direita</strong> (cauda longa à direita), a maioria dos valores se concentra à esquerda e alguns valores raros e altos puxam a média para cima: em regra, média &gt; mediana. É o padrão típico de &quot;número de titulares afetados por incidente&quot;: muitos incidentes pequenos, poucos enormes.</p>
+<p><strong>Cuidados cobrados:</strong></p>
+<ul>
+<li>Mesma média e mesma mediana <strong>não</strong> garantem distribuições idênticas (a dispersão e a forma podem diferir).</li>
+<li>Em distribuição unimodal, média igual à mediana não obriga a moda a ser igual à média.</li>
+</ul>
+<h3 id="medidas-de-dispersao">Medidas de dispersão</h3>
+<ul>
+<li><strong>Amplitude:</strong> máximo menos mínimo.</li>
+<li><strong>Variância e desvio-padrão:</strong> quanto os dados se afastam da média; o desvio-padrão está na mesma unidade dos dados.</li>
+<li><strong>Coeficiente de variação (CV):</strong> desvio-padrão dividido pela média. Mede dispersão relativa, útil para comparar variáveis em escalas diferentes. Como a média pode ser negativa (por exemplo, variação de saldo), o CV <strong>pode</strong> ser negativo.</li>
+<li><strong>Intervalo interquartil (IQR):</strong> Q3 − Q1, a amplitude dos 50% centrais.</li>
+</ul>
+<h3 id="valores-atipicos-outliers-e-qualidade-dos-dados">Valores atípicos (outliers) e qualidade dos dados</h3>
+<ul>
+<li>Regra usual: é atípico o valor abaixo de <strong>Q1 − 1,5·IQR</strong> ou acima de <strong>Q3 + 1,5·IQR</strong>. O <strong>diagrama de caixa (box plot)</strong> mostra esses pontos separadamente.</li>
+<li><strong>Causas possíveis:</strong> erro de medição, de digitação ou de processamento; amostra não representativa; ou um caso real e importante. Por isso outlier não se apaga automaticamente: investiga-se.</li>
+<li><strong>Dados ausentes</strong> exigem tratamento explícito (exclusão justificada, imputação, análise de sensibilidade); simplesmente descartá-los pode enviesar o resultado.</li>
+<li><strong>Discretização por frequência igual</strong> cria faixas com número semelhante de observações (diferente de faixas de mesma largura).</li>
+</ul>
+<p>A visualização desses resumos está em <a class="wikilink" href="metodologia-pesquisa--28-dispersao-e-box-plot-relacoes-distribuicao-e-resumo-estatistico.html">Dispersão e box plot</a>.</p>
+<h2 id="3-amostragem-quando-a-amostra-permite-falar-da-populacao">3. Amostragem: quando a amostra permite falar da população</h2>
+<p><strong>Amostragem probabilística:</strong> cada unidade tem probabilidade conhecida e não nula de ser selecionada. Só ela permite calcular margem de erro e generalizar com fundamento estatístico.</p>
+<table>
+<thead>
+<tr>
+<th>Plano</th>
+<th>Como funciona</th>
+<th>Quando é útil</th>
+<th>Ponto cobrado</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Aleatória simples (AAS)</strong></td>
+<td>Sorteio direto entre todas as unidades</td>
+<td>População homogênea, cadastro disponível</td>
+<td>Ter cadastro <strong>não</strong> obriga a usar AAS. Sem reposição, a probabilidade condicional de cada unidade restante aumenta a cada sorteio (1/<em>N</em>, depois 1/(<em>N</em> − 1)...), e duas observações ficam levemente dependentes, com covariância <strong>negativa</strong></td>
+</tr>
+<tr>
+<td><strong>Sistemática</strong></td>
+<td><strong>Início aleatório</strong> e depois <strong>intervalo fixo</strong> (a cada <em>k</em> unidades)</td>
+<td>Cadastro ordenado</td>
+<td>É probabilística. Se a ordem do cadastro é aleatória, equivale à AAS; se a ordem é correlacionada com a variável, tende a ser <strong>mais</strong> eficiente</td>
+</tr>
+<tr>
+<td><strong>Estratificada</strong></td>
+<td>Divide a população em <strong>estratos homogêneos internamente</strong> (por porte, setor) e sorteia <strong>dentro de cada um</strong></td>
+<td>Grupos com comportamentos diferentes</td>
+<td>Formar grupos homogêneos é estratificação, não sistemática; o estrato não é sorteado como unidade</td>
+</tr>
+<tr>
+<td><strong>Por conglomerados</strong></td>
+<td>Divide em grupos (conglomerados), sorteia <strong>grupos inteiros</strong></td>
+<td>Sem cadastro de unidades, mas com cadastro de grupos (domicílios, municípios)</td>
+<td>Cada conglomerado deve <strong>espelhar a heterogeneidade</strong> da população: o oposto do estrato</td>
+</tr>
+<tr>
+<td><strong>Em múltiplos estágios</strong></td>
+<td>Sorteia conglomerados e depois unidades dentro deles</td>
+<td>Grandes pesquisas domiciliares</td>
+<td>Sortear domicílios e depois pessoas dentro deles = <strong>dois</strong> estágios</td>
+</tr>
+</tbody></table>
+<p><strong>Amostragem não probabilística:</strong> conveniência, julgamento, cotas, <strong>voluntários (autosseleção)</strong>. Útil em estudos exploratórios, mas <strong>não garante representatividade</strong> nem permite calcular margem de erro. Quem se voluntaria tende a ser diferente de quem não se voluntaria. Uma amostra escolhida <strong>por risco</strong> (as comunicações mais graves) serve para fiscalizar, mas não para concluir sobre todas as comunicações.</p>
+<p><strong>Erro amostral × erro não amostral.</strong> O <strong>erro amostral</strong> decorre de observar só parte da população e diminui com o tamanho da amostra. O <strong>erro não amostral</strong> vem de outras fontes (questionário mal formulado, não resposta, erro de registro, cadastro incompleto) e pode ser <strong>sistemático</strong> (viés): aumentar a amostra não o corrige.</p>
+<p><strong>Tamanho da amostra.</strong> Depende da margem de erro desejada, do nível de confiança e da variabilidade. Para proporções, a variância de uma observação é <em>p</em>(1 − <em>p</em>), <strong>máxima em 0,25</strong> quando <em>p</em> = 0,5; quando não se conhece <em>p</em>, usa-se esse pior caso ou uma estimativa prévia. Não é preciso conhecer a variância populacional exata.</p>
+<h2 id="probabilidade-condicional-independencia-e-distribuicoes">Probabilidade: condicional, independência e distribuições</h2>
+<p>A inferência usa a linguagem da probabilidade. Dois blocos decidem itens: a <strong>probabilidade condicional</strong> (com a ideia de independência) e a diferença entre <strong>distribuições discretas e contínuas</strong>.</p>
+<h3 id="probabilidade-condicional-e-independencia">Probabilidade condicional e independência</h3>
+<p><strong>Probabilidade condicional</strong> de A dado B é a probabilidade de A <strong>sabendo que B ocorreu</strong>: P(A|B) = P(A ∩ B) ÷ P(B), com P(B) &gt; 0. Daí a <strong>regra do produto</strong>: P(A ∩ B) = P(A|B) · P(B) = P(B|A) · P(A).</p>
+<p><strong>Independência.</strong> A e B são <strong>independentes</strong> quando saber que um ocorreu não muda a probabilidade do outro: <strong>P(A|B) = P(A)</strong>, o que equivale a <strong>P(A ∩ B) = P(A) · P(B)</strong>.</p>
+<p>Três armadilhas:</p>
+<table>
+<thead>
+<tr>
+<th>Afirmação</th>
+<th>Julgamento</th>
+<th>Por quê</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>&quot;Se P(A|B) = P(B|A), então A e B são independentes&quot;</td>
+<td><strong>Não decorre</strong></td>
+<td>Pela regra do produto, P(A|B) · P(B) = P(B|A) · P(A); se as condicionais são iguais (e positivas), conclui-se só que <strong>P(A) = P(B)</strong>. Contraexemplo: A = B, com P(A) = 0,5; P(A|B) = P(B|A) = 1, mas P(A ∩ B) = 0,5 ≠ 0,25 = P(A) · P(B)</td>
+</tr>
+</tbody></table>
+<p><strong>No caso das comunicações:</strong> se 30% das comunicações vêm do setor financeiro e 40% são incompletas, os eventos &quot;financeiro&quot; e &quot;incompleta&quot; são independentes só se 12% (0,3 × 0,4) forem financeiras <strong>e</strong> incompletas. Se forem 20%, P(incompleta | financeiro) = 0,20 ÷ 0,30 ≈ 0,67, maior que 0,40: o setor financeiro tem mais comunicações incompletas.</p>
+<h3 id="distribuicoes-discretas-e-continuas">Distribuições discretas e contínuas</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Variável <strong>discreta</strong></th>
+<th>Variável <strong>contínua</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Valores</strong></td>
+<td>Contáveis (0, 1, 2, …)</td>
+<td>Qualquer valor num intervalo</td>
+</tr>
+<tr>
+<td><strong>Descrita por</strong></td>
+<td><strong>Função de probabilidade</strong>: P(X = x) ≥ 0 e a soma de todas é 1</td>
+<td><strong>Função densidade</strong> f(x) ≥ 0, com área total sob a curva igual a 1</td>
+</tr>
+<tr>
+<td><strong>Probabilidade de um valor exato</strong></td>
+<td>Pode ser positiva: P(X = 2)</td>
+<td><strong>Zero</strong>: P(X = x) = 0 para qualquer x</td>
+</tr>
+<tr>
+<td><strong>Probabilidade de um intervalo</strong></td>
+<td>Soma das probabilidades dos valores</td>
+<td><strong>Área</strong> sob a densidade entre a e b</td>
+</tr>
+<tr>
+<td><strong>Exemplos</strong></td>
+<td>Binomial (número de sucessos em <em>n</em> tentativas), Poisson (número de eventos num período)</td>
+<td>Normal, uniforme, exponencial</td>
+</tr>
+</tbody></table>
+<p><strong>Consequências:</strong> numa variável contínua, P(a ≤ X ≤ b) = P(a &lt; X &lt; b), porque os extremos têm probabilidade zero; e o <strong>valor da densidade num ponto não é probabilidade</strong> (pode até ser maior que 1, se o intervalo for curto). Exemplo: se o tempo até a comunicação de um incidente é uniforme entre 0 e 72 horas, P(X = 24) = 0, mas P(20 ≤ X ≤ 30) = 10/72 ≈ 0,14.</p>
+<h2 id="4-inferencia-da-amostra-para-a-populacao">4. Inferência: da amostra para a população</h2>
+<h3 id="4-1-distribuicao-amostral-e-teorema-central-do-limite">4.1 Distribuição amostral e Teorema Central do Limite</h3>
+<p>Se repetíssemos o sorteio muitas vezes, cada amostra daria uma estimativa diferente. A distribuição dessas estimativas é a <strong>distribuição amostral</strong>. O <strong>Teorema Central do Limite (TCL)</strong> diz que, para amostras grandes, a média amostral tem distribuição aproximadamente <strong>normal</strong>, com média igual à média populacional <strong>μ</strong> e variância <strong>σ²/n</strong> (desvio-padrão σ/√n, chamado <strong>erro-padrão</strong>). Quanto maior <em>n</em>, menor o erro-padrão.</p>
+<p>Lembretes: a normal é distribuição <strong>contínua</strong> (dados discretos podem ser aproximados por ela, mas ela não é discreta); em variável contínua, a probabilidade de um valor <strong>exato</strong> é zero.</p>
+<h3 id="4-2-estimacao">4.2 Estimação</h3>
+<ul>
+<li><strong>Estimativa pontual:</strong> um número (p̂ = 0,75).</li>
+<li><strong>Estimativa intervalar:</strong> um intervalo com nível de confiança (p̂ ± margem de erro). Estimativa &quot;com margem de erro&quot; é intervalar, não pontual.</li>
+<li><strong>Estimador não viesado:</strong> acerta o parâmetro <strong>em média</strong>, ao longo de repetições. A média amostral é não viesada para a média populacional. O <strong>desvio-padrão amostral</strong> é estimador <strong>viesado</strong> do desvio-padrão populacional (a variância amostral com divisor <em>n</em> − 1 é que é não viesada). Somar um termo aleatório <em>U</em> a um estimador não viesado muda sua esperança para θ + E(<em>U</em>): ele só continua não viesado se E(<em>U</em>) = 0, e, sendo <em>U</em> independente, a variância aumenta.</li>
+<li><strong>Variável indicadora</strong> (vale 1 se o evento ocorre e 0 se não ocorre): sua esperança é a própria probabilidade do evento, E(<em>X</em>) = 1·<em>p</em> + 0·(1 − <em>p</em>) = <em>p</em>. Por isso a proporção amostral é uma média de indicadoras e herda as propriedades da média.</li>
+<li>Se a população é <strong>normal</strong>, a média amostral e o desvio-padrão amostral são <strong>independentes</strong> entre si (propriedade da normal, que não vale para qualquer distribuição).</li>
+</ul>
+<h3 id="4-3-intervalo-de-confianca-ic">4.3 Intervalo de confiança (IC)</h3>
+<p>No caso de partida: p̂ = 0,75, <em>n</em> = 400.</p>
+<ul>
+<li>Erro-padrão = √(0,75 × 0,25 / 400) ≈ 0,0217.</li>
+<li>IC de 95% = 0,75 ± 1,96 × 0,0217 ≈ 0,75 ± 0,042 → <strong>[0,708; 0,792]</strong>.</li>
+</ul>
+<p><strong>Interpretação correta (frequentista):</strong> se o procedimento fosse repetido muitas vezes, cerca de <strong>95% dos intervalos construídos</strong> conteriam a proporção verdadeira. <strong>Depois de calculado</strong>, um intervalo específico contém ou não contém o parâmetro; não se diz que há &quot;95% de probabilidade de o parâmetro estar neste intervalo&quot;. Essa leitura probabilística sobre o parâmetro é própria do <strong>intervalo de credibilidade</strong> da abordagem <strong>bayesiana</strong>.</p>
+<p><strong>Outras regras:</strong></p>
+<ul>
+<li>O <strong>nível de confiança é escolhido pelo pesquisador</strong> (90%, 95%, 99%), não é fixo em 95%. Mais confiança → intervalo mais largo.</li>
+<li>Num IC simétrico, a estimativa pontual é o <strong>centro</strong> do intervalo.</li>
+<li>Mais observações → intervalo mais estreito.</li>
+</ul>
+<h3 id="4-4-teste-de-hipoteses">4.4 Teste de hipóteses</h3>
+<p><strong>Pergunta do caso:</strong> a proporção real supera 70%?</p>
+<ul>
+<li><strong>Hipótese nula (H0):</strong> <em>p</em> = 0,70 (a afirmação que se tenta refutar; em geral contém a igualdade).</li>
+<li><strong>Hipótese alternativa (H1):</strong> <em>p</em> &gt; 0,70. A alternativa não se escreve com &quot;≤&quot; ou &quot;=&quot;.</li>
+<li><strong>Estatística de teste:</strong> z = (0,75 − 0,70) / √(0,70 × 0,30 / 400) ≈ 0,05 / 0,0229 ≈ <strong>2,18</strong>.</li>
+<li><strong>Valor-p (p-valor):</strong> probabilidade, <strong>supondo H0 verdadeira</strong>, de obter resultado tão ou mais extremo que o observado. Aqui, ≈ 0,015 (teste unilateral).</li>
+<li><strong>Decisão:</strong> com nível de significância α = 5%, rejeita-se H0 (0,015 &lt; 0,05); com α = 1%, não se rejeita.</li>
+</ul>
+<p><strong>Erros e poder:</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>H0 verdadeira</th>
+<th>H0 falsa</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Rejeitar H0</td>
+<td><strong>Erro tipo I</strong> (probabilidade α)</td>
+<td>Decisão correta (<strong>poder</strong> = 1 − β)</td>
+</tr>
+<tr>
+<td>Não rejeitar H0</td>
+<td>Decisão correta</td>
+<td><strong>Erro tipo II</strong> (probabilidade β)</td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Poder</strong> é a probabilidade de rejeitar H0 <strong>quando ela é falsa</strong>. Cresce com o tamanho da amostra e quanto <strong>mais distante</strong> o valor verdadeiro estiver do valor hipotético.</li>
+<li><strong>p-valor pequeno</strong> indica evidência <strong>contra</strong> H0. Se p-valor &lt; 1%, rejeita-se também a 5%. p-valor de 0,15 não traz evidência para rejeitar H0 a 5%.</li>
+<li><strong>&quot;Não rejeitar H0&quot; não prova H0.</strong> Significa que os dados não trouxeram evidência suficiente contra ela.</li>
+<li><strong>Significância estatística não é relevância prática.</strong> Com amostras enormes, diferenças minúsculas ficam &quot;significativas&quot;.</li>
+</ul>
+<h3 id="4-5-testes-mais-cobrados">4.5 Testes mais cobrados</h3>
+<ul>
+<li><strong>Qui-quadrado:</strong> mede discrepância entre frequências <strong>observadas e esperadas</strong>. No teste de independência, <strong>H0 é a independência</strong> entre as variáveis.</li>
+<li><strong>Análise de variância (ANOVA):</strong> compara médias de três ou mais grupos pela razão <strong>F</strong> (variação entre grupos ÷ variação dentro dos grupos). Pressupõe amostras aleatórias, normalidade nos grupos e <strong>homogeneidade de variâncias</strong>. F &lt; 1 não traz evidência para rejeitar H0. Se F é significativo, <strong>comparações múltiplas</strong> (por exemplo, Tukey) indicam quais médias diferem.</li>
+<li><strong>Testes não paramétricos:</strong> alternativas quando os pressupostos falham. O teste de Wilcoxon de postos sinalizados é para <strong>amostras pareadas</strong>; para vários grupos independentes, a alternativa à ANOVA é Kruskal-Wallis.</li>
+</ul>
+<h2 id="5-caso-progressivo">5. Caso progressivo</h2>
+<ol>
+<li>A amostra de 400 foi <strong>sorteada</strong>: o IC [0,708; 0,792] e o teste valem para as 8.000 comunicações.</li>
+<li>Se a coordenação tivesse revisado as <strong>400 primeiras do ano</strong>, haveria risco de viés: no início do ano, o formulário pode ter sido diferente. O cálculo do IC seria o mesmo, mas <strong>não teria fundamento</strong> para generalizar.</li>
+<li>Se a amostra fosse <strong>estratificada por porte</strong> (pequeno, médio, grande), a estimativa geral combinaria os estratos com seus pesos, e a agência saberia também a proporção em cada porte.</li>
+<li>Se, das 400, <strong>60 não puderam ser avaliadas</strong> (arquivo corrompido), tratá-las como &quot;completas&quot; ou simplesmente descartá-las mudaria a conclusão: é erro não amostral, a ser tratado e relatado.</li>
+</ol>
+<h2 id="como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</h2>
+<ul>
+<li><strong>Mais planos amostrais.</strong> Agência Nacional de Telecomunicações (ANATEL) 2014, 106ANATEL14_011_26, itens 66 (sistemática com início aleatório é probabilística) e 67 (AAS sem reposição); Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba (CODEVASF) 2024, 989_CODEVASF_007_01, itens 106 e 107 (cadastro não obriga AAS; com cadastro em ordem aleatória, AAS e sistemática equivalem), 112 (sistemática com ordenação correlacionada tende a ser mais eficiente), 113 e 115 (domicílios como conglomerados; dois estágios); Agência Nacional de Transportes Terrestres (ANTT) 2023, 951_ANTT_003_01, item 112 (estrato não é unidade amostral única); Fundação Universidade de Brasília (FUB) 2022, 678_FUB_007_01, itens 112 e 113 (com texto-base: identificar o plano e a unidade amostral) e 116 (covariância negativa na AAS sem reposição); Agência Nacional de Mineração (ANM) 2024, 038_ANM_012_01, item 106 (parte representativa da população).</li>
+<li><strong>Amostra por risco não generaliza.</strong> Tribunal de Contas do Estado do Acre (TCE-AC) 2024, 993_TCE_AC_014_01, item 110.</li>
+<li><strong>Erros não amostrais e tamanho da amostra.</strong> ANATEL 2014, 106ANATEL14_011_26, itens 51 (erros não amostrais podem ser sistemáticos) e 64 (não é preciso conhecer a variância populacional); CODEVASF 2024, 989_CODEVASF_007_01, item 108 (variância máxima de proporção é 0,25); Tribunal de Contas do Estado do Pará (TCE-PA) 2016, 251TCEPA_012_01, item 97 (o erro-padrão √(<em>p</em>(1 − <em>p</em>)/<em>n</em>) diminui quando <em>p</em> se afasta de 0,5 rumo a 0 ou a 1).</li>
+<li><strong>Descritiva e qualidade dos dados.</strong> Ministério do Planejamento e Orçamento (MPO) 2024, Gestão de Dados, 958_MPO_ANALISTA_006_01, itens 74 (qualitativas: nominais e ordinais), 75 e 79 (outlier e regra do IQR), 80 (causas de outliers), 84 (dados ausentes exigem tratamento) e 85 (discretização por frequência igual); Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA) 2024, 042_EMBRAPA_ANALISTA_034_01, itens 98 (mesma média e mediana) e 99 (assimetria à direita); ANATEL 2014, itens 71 (moda) e 73 (CV negativo).</li>
+<li><strong>Distribuições e TCL.</strong> ANATEL 2014, item 80 (variância σ²/n); FUB 2022, itens 54 (normal é contínua) e 59 (probabilidade de valor exato em variável contínua); ANATEL 2014, item 74 (esperança de variável indicadora).</li>
+<li><strong>Estimadores.</strong> FUB 2022, itens 74 e 117 (não viesado; média amostral), 75 (estimativa com margem de erro é intervalar); Agência Nacional de Aviação Civil (ANAC) 2023, 945_ANAC_23_003_01, itens 59 (desvio-padrão amostral é viesado) e 61 (independência de média e desvio sob normalidade); ANTT 2023, 951_ANTT_003_01, item 73 (afirmar que somar um termo aleatório preserva a não tendenciosidade foi julgado errado: depende de o termo ter esperança zero).</li>
+<li><strong>Intervalo de confiança (indicado pelo candidato: MPO).</strong> MPO 2024, 958_MPO_ANALISTA_001_01, item 57: o nível de confiança é escolhido pelo pesquisador, não fixo em 95%. EMBRAPA 2024, item 96, e ANATEL 2014, item 68: interpretação frequentista; CODEVASF 2024, itens 91 (confiança × credibilidade), 93 (estimativa pontual no centro) e 95 (o intervalo calculado não tem &quot;90% de probabilidade&quot; de conter o parâmetro).</li>
+<li><strong>Testes.</strong> FUB 2022, itens 79 (formulação de H0), 80 (definição de poder), 81 (erro tipo I no contexto); ANTT 2023, item 74 (rejeitar H0 verdadeira é erro tipo I); CODEVASF 2024, itens 83 (no qui-quadrado de independência, H0 é independência), 84 (p-valor &lt; 1% implica rejeição a 5%), 87 (poder cresce com a distância) e 89 (formulação de H1); FUB 2022, item 88 (qui-quadrado).</li>
+<li><strong>ANOVA.</strong> ANATEL 2014, item 93 (F &lt; 1); FUB 2022, itens 91 (Tukey) e 93 (amostras aleatórias); Ministério da Ciência, Tecnologia e Inovação e Instituto Nacional do Semiárido (MCTI/INSA) 2024, 036_MCTIINSA_CB1_01, item 47 (pressupostos).</li>
+</ul>
+<p><strong>Mecanismos de erro recorrentes:</strong> trocar estratificação por conglomerado ou sistemática; tratar amostra voluntária como representativa; ler o IC calculado como probabilidade sobre o parâmetro; fixar o nível de confiança; confundir erro tipo I e II; tratar &quot;não rejeitar H0&quot; como prova de H0; inverter H0 e H1 no qui-quadrado.</p>
+<h2 id="tensoes-e-pegadinhas">Tensões e pegadinhas</h2>
+<ul>
+<li>&quot;Aumentar a amostra elimina o viés&quot;: <strong>errado</strong>; reduz o erro amostral, não o sistemático.</li>
+<li>&quot;Estrato deve ser heterogêneo internamente&quot;: <strong>errado</strong>; conglomerado é que deve ser.</li>
+<li>&quot;Há 95% de probabilidade de o parâmetro estar no intervalo [0,708; 0,792]&quot;: <strong>errado</strong> na leitura frequentista.</li>
+<li>&quot;p-valor é a probabilidade de H0 ser verdadeira&quot;: <strong>errado</strong>; é calculado supondo H0 verdadeira.</li>
+</ul>
+<h2 id="relacoes-com-outros-temas">Relações com outros temas</h2>
+<ul>
+<li><a class="wikilink" href="metodologia-pesquisa--amostragem-e-generalizacao.html">Amostragem de auditoria e limites da generalização</a>.</li>
+<li><a class="wikilink" href="metodologia-pesquisa--05-regressao-linear-interpretacao-e-limites.html">Regressão linear</a>: testes t e F de coeficientes.</li>
+<li><a class="wikilink" href="metodologia-pesquisa--03-inferencias-falacias-e-falsos-positivos.html">Inferências, falácias e falsos positivos</a>.</li>
+<li><a class="wikilink" href="metodologia-pesquisa--01-problema-de-pesquisa-hipoteses-e-validacao.html">Problema de pesquisa e validação</a>: validade externa e representatividade.</li>
+</ul>
+<h2 id="heuristicas">Heurísticas</h2>
+<ul>
+<li>Estrato: <strong>homogêneo dentro, diferente entre</strong>. Conglomerado: <strong>heterogêneo dentro, parecido entre</strong>.</li>
+<li>IC: o &quot;95%&quot; é do <strong>procedimento</strong>, não do intervalo calculado.</li>
+<li>Rejeitar o que é verdadeiro = tipo <strong>I</strong>; aceitar o que é falso = tipo <strong>II</strong>.</li>
+</ul>
+<h2 id="fontes">Fontes</h2>
+<ul>
+<li>Conteúdo estatístico (descritiva, amostragem, TCL, estimação, IC, testes, ANOVA, qui-quadrado): doutrina consolidada de estatística, apresentada sem citação literal; os números do caso foram calculados neste artigo.</li>
+<li>Probabilidade condicional, independência e distribuições discretas e contínuas: doutrina consolidada de estatística, sem citação literal; exemplos autorais.</li>
+</ul>
+<div class="navpe"><a href="metodologia-pesquisa--03-inferencias-falacias-e-falsos-positivos.html">← Inferências, falácias e falsos positivos</a><a href="metodologia-pesquisa--05-regressao-linear-interpretacao-e-limites.html">Correlação e regressão: coeficientes, ajuste, controle de variáveis e limites causais</a></div></main>
+</body></html>

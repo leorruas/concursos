@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Transformação de dados: limpeza, tratamento de nulos, agregação e dimensões de qualidade · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"><link rel="stylesheet" href="../katex/katex.min.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#metodologia-pesquisa">Metodologia de pesquisa e produção de conhecimento</a></nav><h1>Transformação de dados: limpeza, tratamento de nulos, agregação e dimensões de qualidade</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#1-situacao-concreta-e-o-principio-quot-garbage-in-garbage-out-quot">1. Situação concreta e o princípio &amp;quot;Garbage In, Garbage Out&amp;quot;</a></li><li><a href="#2-o-pipeline-etl-extracao-transformacao-e-carga">2. O pipeline ETL: extração, transformação e carga</a></li><li><a href="#3-limpeza-de-dados-data-cleansing-operacoes-fundamentais">3. Limpeza de dados (Data Cleansing): operações fundamentais</a></li><li style="margin-left:1rem"><a href="#3-1-tratamento-de-valores-faltantes-ou-nulos-missing-values">3.1. Tratamento de Valores Faltantes ou Nulos (Missing Values)</a></li><li style="margin-left:1rem"><a href="#3-2-deteccao-e-tratamento-de-valores-discrepantes-outliers">3.2. Detecção e Tratamento de Valores Discrepantes (Outliers)</a></li><li style="margin-left:1rem"><a href="#3-3-deduplicacao-e-padronizacao-cadastral">3.3. Deduplicação e Padronização Cadastral</a></li><li><a href="#4-agregacao-e-granularidade-de-dados">4. Agregação e granularidade de dados</a></li><li style="margin-left:1rem"><a href="#4-1-funcoes-de-agregacao-e-agrupamento">4.1. Funções de Agregação e Agrupamento</a></li><li style="margin-left:1rem"><a href="#4-2-o-trade-off-da-granularidade">4.2. O Trade-off da Granularidade</a></li><li><a href="#5-as-dimensoes-da-qualidade-de-dados-data-quality">5. As dimensões da qualidade de dados (Data Quality)</a></li><li><a href="#6-casos-concretos-e-aplicacoes-progressivas">6. Casos concretos e aplicações progressivas</a></li><li style="margin-left:1rem"><a href="#caso-1-tratamento-da-cota-parlamentar-ceap-na-camara">Caso 1: Tratamento da Cota Parlamentar (CEAP) na Câmara</a></li><li style="margin-left:1rem"><a href="#caso-2-auditoria-de-presenca-em-votacoes-nominais">Caso 2: Auditoria de presença em votações nominais</a></li><li style="margin-left:1rem"><a href="#caso-3-imputacao-de-remuneracao-em-levantamento-estatistico">Caso 3: Imputação de remuneração em levantamento estatístico</a></li><li><a href="#8-referencias-conceituais-e-normativas">8. Referências conceituais e normativas</a></li></ul></nav><h2 id="1-situacao-concreta-e-o-principio-quot-garbage-in-garbage-out-quot">1. Situação concreta e o princípio &quot;Garbage In, Garbage Out&quot;</h2>
+<p>No setor público, órgãos como a Câmara dos Deputados, o Tribunal de Contas da União (TCU) e a Controladoria-Geral da União (CGU) consomem diariamente bases de dados massivas e heterogêneas: execução orçamentária (Siafi), folha de pagamentos, cadastros de fornecedores (Compras.gov.br), votações em plenário e registros de presença de parlamentares.</p>
+<p>Raramente os dados brutos chegam prontos para consumo analítico direto. Eles contêm inconsistências cadastrais, valores omissos (<em>missing values</em>), duplicidades, erros de digitação e formatações divergentes.</p>
+<p>Se a equipe de divulgação alimentar um painel legislativo com registros duplicados de votação, o painel pode inflar a participação exibida. O tratamento depende da unidade de análise: dois registros iguais podem ser duplicatas ou eventos distintos, conforme a chave da base. Esse fenômeno é sintetizado pelo princípio clássico da ciência da computação:<br><span class="math-formula math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext mathvariant="bold">GIGO</mtext><mspace width="1em"/><mo stretchy="false">(</mo><mrow><mtext mathvariant="italic">Garbage</mtext><mtext> </mtext><mtext mathvariant="italic">In,</mtext><mtext> </mtext><mtext mathvariant="italic">Garbage</mtext><mtext> </mtext><mtext mathvariant="italic">Out</mtext></mrow><mo>−</mo><mtext>Se entra lixo, sai lixo</mtext><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\textbf{GIGO} \quad (\textit{Garbage In, Garbage Out} - \text{Se entra lixo, sai lixo})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">GIGO</span></span><span class="mspace" style="margin-right:1em;"></span><span class="mopen">(</span><span class="mord text"><span class="mord textit">Garbage In, Garbage Out</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">Se entra lixo, sai lixo</span></span><span class="mclose">)</span></span></span></span></span></span></p>
+<p>A <strong>preparação de dados</strong> (<em>data preparation/wrangling</em>) costuma demandar esforço significativo, mas a proporção varia entre projetos e não há base para afirmar que corresponda a 70% a 80% de <strong>qualquer</strong> projeto. A transformação e a qualidade dos dados são relevantes para questões de análise de dados.</p>
+<hr>
+<h2 id="2-o-pipeline-etl-extracao-transformacao-e-carga">2. O pipeline ETL: extração, transformação e carga</h2>
+<p>A movimentação de dados operacionais transacionais (OLTP) para ambientes analíticos e <em>Data Warehouses</em> (OLAP) segue o fluxo <strong>ETL</strong>:</p>
+<pre><code> ┌──────────────┐       ┌────────────────────────┐       ┌────────────────────┐
+ │  EXTRAÇÃO    │       │     TRANSFORMAÇÃO      │       │       CARGA        │
+ │   (Extract)  │ ───►  │      (Transform)       │ ───►  │       (Load)       │
+ └──────────────┘       └────────────────────────┘       └────────────────────┘
+  - Bancos OLTP          - Limpeza e Padronização         - Data Warehouse
+  - APIs REST            - Tratamento de Nulos            - Data Lake
+  - Arquivos CSV/JSON    - Deduplicação / Validação       - Cubos Analíticos
+  - Web Scraping         - Agregação e Junção             - Data Marts Temáticos
+</code></pre>
+<p>No paradigma mais recente orientado a <em>Big Data</em> e <em>Data Lakes</em>, inverte-se frequentemente a ordem para <strong>ELT</strong> (os dados são carregados em sua forma bruta no Data Lake e a transformação ocorre internamente com o poder de processamento distribuído da nuvem).</p>
+<hr>
+<h2 id="3-limpeza-de-dados-data-cleansing-operacoes-fundamentais">3. Limpeza de dados (<em>Data Cleansing</em>): operações fundamentais</h2>
+<h3 id="3-1-tratamento-de-valores-faltantes-ou-nulos-missing-values">3.1. Tratamento de Valores Faltantes ou Nulos (<em>Missing Values</em>)</h3>
+<p>A ocorrência de valores ausentes em um conjunto de dados pode ter naturezas estatísticas distintas (MCAR - <em>Missing Completely at Random</em>, MAR - <em>Missing at Random</em>, MNAR - <em>Missing Not at Random</em>). O analista dispõe de três estratégias principais:</p>
+<pre><code>                  ESTRATÉGIAS PARA VALORES NULOS
+                                │
+        ┌───────────────────────┴───────────────────────┐
+        ▼                                               ▼
+EXCLUSÃO / DELEÇÃO                              IMPUTAÇÃO DE VALORES
+- Remoção da linha (registro)                   - Medidas de tendência central (Média/Mediana)
+- Remoção da coluna (variável)                  - Moda (para categóricos)
+                                                - Interpolação / Forward-fill (séries temporais)
+                                                - Algoritmos preditivos (KNN / Regressão)
+</code></pre>
+<ol>
+<li><strong>Exclusão de Registros (<em>Listwise / Pairwise Deletion</em>):</strong><ul>
+<li><em>Quando usar:</em> A análise do mecanismo de ausência e do impacto da exclusão mostra que a perda de linhas não compromete as estimativas nem introduz viés relevante. Um percentual pequeno, isoladamente, não garante exclusão segura.</li>
+<li><em>Risco:</em> Pode introduzir viés de seleção grave se os dados não faltarem de forma puramente aleatória.</li>
+</ul>
+</li>
+<li><strong>Imputação por Tendência Central (Média versus Mediana):</strong><ul>
+<li><strong>Média:</strong> Pode servir como imputação simples em dados quantitativos em certos cenários, mas é sensível a valores extremos e reduz artificialmente a variabilidade; avaliar distribuição, mecanismo de ausência, objetivo e validação dos resultados. Simetria perfeita não é requisito necessário nem garantia de adequação.</li>
+<li><strong>Mediana:</strong> É uma medida <strong>robusta</strong> a valores extremos e pode ser preferível à média como imputação simples em dados quantitativos assimétricos. <strong>Não há preferência universal</strong>: o mecanismo de ausência, diferenças entre subgrupos e a finalidade da análise podem exigir modelos de imputação ou procedimentos distintos.</li>
+<li><strong>Moda (valor mais frequente):</strong> Alternativa simples para variáveis categóricas, quando a categoria dominante faz sentido e o mecanismo de ausência não introduz viés inaceitável; também pode ser usada para valores discretos. Não é procedimento obrigatório nem exclusivo para dados categóricos.</li>
+</ul>
+</li>
+<li><strong>Imputação Temporal (<em>Forward Fill / Backward Fill</em>):</strong><ul>
+<li><em>Forward fill</em> propaga o <strong>último</strong> valor observado para períodos posteriores; <em>backward fill</em> utiliza o <strong>próximo</strong> valor observado para preencher períodos anteriores. São escolhas distintas, que podem distorcer séries com mudanças rápidas ou lacunas longas e exigem justificativa do mecanismo de ausência.</li>
+</ul>
+</li>
+</ol>
+<h3 id="3-2-deteccao-e-tratamento-de-valores-discrepantes-outliers">3.2. Detecção e Tratamento de Valores Discrepantes (<em>Outliers</em>)</h3>
+<p>Um <em>outlier</em> é uma observação que se desvia substancialmente do padrão geral dos dados.</p>
+<ul>
+<li><strong>Origens:</strong> Erro de medição/digitação (ex.: idade de um deputado digitada como <code>550</code> anos) versus valor atípico real e legítimo (ex.: uma compra emergencial vultosa na pandemia).</li>
+<li><strong>Regra do Intervalo Interquartil (IQR - <em>Interquartile Range</em>):</strong><br><span class="math-formula math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>IQR</mtext><mo>=</mo><msub><mi>Q</mi><mn>3</mn></msub><mo>−</mo><msub><mi>Q</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">\text{IQR} = Q_3 - Q_1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">IQR</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">Q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">Q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></span><br><span class="math-formula math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>Limite Inferior</mtext><mo>=</mo><msub><mi>Q</mi><mn>1</mn></msub><mo>−</mo><mn>1</mn><mo separator="true" lspace="0em" rspace="0em">,</mo><mn>5</mn><mo>×</mo><mtext>IQR</mtext><mspace width="2em"/><mtext>Limite Superior</mtext><mo>=</mo><msub><mi>Q</mi><mn>3</mn></msub><mo>+</mo><mn>1</mn><mo separator="true" lspace="0em" rspace="0em">,</mo><mn>5</mn><mo>×</mo><mtext>IQR</mtext></mrow><annotation encoding="application/x-tex">\text{Limite Inferior} = Q_1 - 1{,}5 \times \text{IQR} \qquad \text{Limite Superior} = Q_3 + 1{,}5 \times \text{IQR}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord text"><span class="mord">Limite Inferior</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">Q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">IQR</span></span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">Limite Superior</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">Q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">IQR</span></span></span></span></span></span></span><br>Qualquer valor abaixo do limite inferior ou acima do superior é candidato a <em>outlier</em> em um gráfico <em>Box Plot</em>.</li>
+<li><strong>Atenção de Prova:</strong> Um <em>outlier</em> nem sempre deve ser apagado. Se ele representar um evento real (como uma fraude financeira pontual), excluí-lo mascarará o fenômeno investigado pelo auditor.</li>
+</ul>
+<h3 id="3-3-deduplicacao-e-padronizacao-cadastral">3.3. Deduplicação e Padronização Cadastral</h3>
+<ul>
+<li><strong>Deduplicação Exata:</strong> Registros idênticos em todos os campos decorrentes de falhas de replicação de banco.</li>
+<li><strong>Correspondência Difusa (<em>Fuzzy Matching</em>):</strong> Identificação de registros que se referem à mesma entidade com grafias ligeiramente diferentes (ex.: <code>&quot;Câmara dos Deputados&quot;</code> <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>×</mo></mrow><annotation encoding="application/x-tex">\times</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">×</span></span></span></span></span> <code>&quot;Camara dos Deputados&quot;</code> <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>×</mo></mrow><annotation encoding="application/x-tex">\times</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">×</span></span></span></span></span> <code>&quot;CAMARA DOS DEPUTADOS - DF&quot;</code>). Utiliza métricas de distância de edição (como Distância de Levenshtein).</li>
+</ul>
+<hr>
+<h2 id="4-agregacao-e-granularidade-de-dados">4. Agregação e granularidade de dados</h2>
+<p>A <strong>granularidade</strong> (ou grão do dado) refere-se ao <strong>nível de detalhe</strong> representado em cada registro. Na modelagem analítica, convém definir o grão antes de somar ou calcular médias: uma linha por nota fiscal e uma linha por partido/ano respondem a perguntas diferentes.</p>
+<pre><code>GRANULARIDADE FINA / MAIOR DETALHE
+    [Tabela atômica]         --&gt; Uma linha por nota fiscal de reembolso (CEAP)
+                    | agregação por deputado e mês (reduz detalhe)
+                    v
+    [Tabela intermediária]   --&gt; Uma linha por deputado e mês
+                    | agregação por partido e ano (reduz detalhe)
+                    v
+    [Tabela sintética]       --&gt; Uma linha por partido e ano
+GRANULARIDADE GROSSA / MENOR DETALHE
+</code></pre>
+<h3 id="4-1-funcoes-de-agregacao-e-agrupamento">4.1. Funções de Agregação e Agrupamento</h3>
+<p>Na linguagem SQL e nas ferramentas de BI, a operação de transformar dados atômicos em dados resumidos é realizada por cláusulas <code>GROUP BY</code> associadas a funções matemáticas:</p>
+<ul>
+<li><code>SUM()</code>: Soma cumulativa de valores contínuos.</li>
+<li><code>AVG()</code>: Média aritmética.</li>
+<li><code>COUNT(*)</code>: Conta linhas, inclusive as que contêm valores <code>NULL</code> em colunas; <code>COUNT(coluna)</code> conta apenas os valores não nulos dessa coluna; <code>COUNT(DISTINCT coluna)</code> conta valores distintos não nulos.</li>
+<li><code>MIN()</code> e <code>MAX()</code>: Valores extremos no grupo.</li>
+</ul>
+<h3 id="4-2-o-trade-off-da-granularidade">4.2. O Trade-off da Granularidade</h3>
+<ul>
+<li><strong>Granularidade fina (maior detalhamento):</strong> Permite investigações pontuais, cruzamento de notas fiscais e auditoria detalhada. Pode aumentar o volume e o custo das consultas, conforme o sistema e os índices disponíveis.</li>
+<li><strong>Granularidade grossa (menor detalhamento):</strong> Facilita resumos e comparações gerais, mas uma tabela que <strong>só preserva totais agregados</strong> não permite reconstruir, a partir desses totais, cada nota fiscal original. Se os registros atômicos forem mantidos em outra fonte, o detalhe continua recuperável nela.</li>
+</ul>
+<hr>
+<h2 id="5-as-dimensoes-da-qualidade-de-dados-data-quality">5. As dimensões da qualidade de dados (<em>Data Quality</em>)</h2>
+<p>A governança corporativa de dados (conforme o framework <em>DAMA-DMBOK - Data Management Body of Knowledge</em>) estabelece as dimensões fundamentais para atestar a qualidade de uma base pública:</p>
+<pre><code>                    DIMENSÕES DE QUALIDADE (DAMA-DMBOK)
+  
+  [Exatidão]      --&gt; O dado retrata fielmente a realidade objetiva?
+  [Completude]    --&gt; Há campos nulos essenciais ou registros faltantes?
+  [Consistência]  --&gt; Os dados não se contradizem entre diferentes tabelas?
+  [Atualidade]    --&gt; O dado reflete o momento temporal correto e recente?
+  [Validade]      --&gt; O dado atende aos formatos, tipos e regras de negócio?
+  [Unicidade]     --&gt; Cada entidade do mundo real está representada apenas uma vez?
+</code></pre>
+<ol>
+<li><strong>Exatidão (<em>Accuracy</em>):</strong> O valor registrado corresponde à verdade fática (ex.: o saldo da conta no Siafi bate exatamente com o extrato do Banco do Brasil).</li>
+<li><strong>Completude (<em>Completeness</em>):</strong> Ausência de omissões (ex.: 100% dos deputados em exercício possuem CPF cadastrado).</li>
+<li><strong>Consistência (<em>Consistency</em>):</strong> Harmonia entre bases (ex.: um servidor não pode constar como &quot;ativo&quot; na folha de pagamento e &quot;aposentado&quot; no cadastro previdenciário no mesmo mês).</li>
+<li><strong>Atualidade / Tempestividade (<em>Timeliness</em>):</strong> O dado está disponível no tempo hábil necessário para a decisão (um relatório financeiro com seis meses de atraso perde utilidade operacional).</li>
+<li><strong>Validade (<em>Validity</em>):</strong> O dado obedece à sintaxe e ao domínio permitido (ex.: o campo UF contém apenas siglas válidas de 2 letras e o campo data segue o formato ISO AAAA-MM-DD).</li>
+<li><strong>Unicidade (<em>Uniqueness</em>):</strong> Ausência de duplicidade cadastral para a mesma entidade.</li>
+</ol>
+<hr>
+<h2 id="6-casos-concretos-e-aplicacoes-progressivas">6. Casos concretos e aplicações progressivas</h2>
+<h3 id="caso-1-tratamento-da-cota-parlamentar-ceap-na-camara">Caso 1: Tratamento da Cota Parlamentar (CEAP) na Câmara</h3>
+<ul>
+<li><em>Cenário:</em> Uma planilha de prestação de contas de despesas parlamentares apresenta o campo &quot;Valor Reembolsado&quot; preenchido ora como string <code>&quot;R$ 1.500,00&quot;</code>, ora como float numérico <code>1500.00</code>, além de registros com valor negativo e datas futuras.</li>
+<li><em>Etapas de Limpeza:</em><ol>
+<li>Padronização sintática: remoção do prefixo <code>&quot;R$ &quot;</code> e conversão de vírgula em ponto para tipagem numérica float (<em>Validade</em>).</li>
+<li>Filtragem de inconsistências de negócio: rejeição de valores negativos e validação temporal para impedir datas futuras (<em>Validade e Exatidão</em>).</li>
+<li>Agregação: sumarização do valor total por deputado e por tipo de despesa (combustível, passagens, hospedagem).</li>
+</ol>
+</li>
+</ul>
+<h3 id="caso-2-auditoria-de-presenca-em-votacoes-nominais">Caso 2: Auditoria de presença em votações nominais</h3>
+<ul>
+<li><em>Cenário:</em> O sistema registra votações em painel eletrônico. Em determinada sessão, 10 deputados constam simultaneamente como &quot;Presente em Plenário&quot; e &quot;Em Missão Oficial no Exterior com Afastamento Deferido&quot;.</li>
+<li><em>Diagnóstico:</em> Violação da dimensão de <strong>Consistência</strong>. As regras de negócio do Regimento Interno impedem a duplicidade concomitante dessas duas situações funcionais.</li>
+</ul>
+<h3 id="caso-3-imputacao-de-remuneracao-em-levantamento-estatistico">Caso 3: Imputação de remuneração em levantamento estatístico</h3>
+<ul>
+<li><em>Cenário:</em> Em uma base sobre cargos comissionados, 5% dos registros possuem a remuneração em branco. A distribuição salarial dos cargos é altamente assimétrica, com poucos diretores recebendo subsídios muito elevados que puxam a média para cima.</li>
+<li><em>Decisão Técnica ilustrativa:</em> Considerar imputação pela <strong>mediana</strong> de um grupo comparável pode reduzir a influência de valores extremos; antes de adotar o procedimento, é necessário verificar por que os dados faltam e testar o efeito da imputação nos resultados.</li>
+</ul>
+<hr>
+<h2 id="8-referencias-conceituais-e-normativas">8. Referências conceituais e normativas</h2>
+<ol>
+<li><strong>DAMA INTERNATIONAL.</strong> <em>DAMA-DMBOK: Data Management Body of Knowledge.</em> 2nd ed. Technics Publications, 2017.</li>
+<li><strong>KIMBALL, Ralph; CASERTA, Joe.</strong> <em>The Data Warehouse ETL Toolkit: Practical Techniques for Extracting, Cleaning, Conforming, and Delivering Data.</em> Wiley, 2004.</li>
+<li><strong>WICKHAM, Hadley.</strong> <em>Tidy Data.</em> Journal of Statistical Software, 59(10), 2014.</li>
+<li><strong>TRIBUNAL DE CONTAS DA UNIÃO.</strong> <a href="https://sites.tcu.gov.br/listadealtorisco/governanca_e_gestao_de_dados_governamentais.html" rel="noopener noreferrer" target="_blank"><em>Governança e gestão de dados governamentais</em>, Lista de Alto Risco da Administração Pública</a>. Fonte institucional sobre problemas de qualidade, integração, disponibilidade e compartilhamento de dados.</li>
+<li><strong>CÂMARA DOS DEPUTADOS.</strong> <a href="https://dadosabertos.camara.leg.br/swagger/api.html" rel="noopener noreferrer" target="_blank"><em>Dados Abertos: documentação da API REST e conjuntos disponíveis</em></a>. Fonte institucional verificável para exemplos de deputados, proposições, votações e despesas. <strong>Não foi localizada fonte institucional que confirme o título do suposto “Manual de Abertura e Qualidade de Dados Legislativos” de 2023; não citá-lo como publicação existente sem comprovação.</strong></li>
+</ol>
+<blockquote>
+<p><strong>Revisão editorial (11/11/2026):</strong> correções dirigidas às ressalvas da auditoria da Câmara, preservando as distinções técnicas e evitando universalizar heurísticas. Questões inéditas ainda não homologadas como questões oficiais da banca.</p>
+</blockquote>
+<blockquote>
+<p><strong>Auditoria C/E, segunda passagem (11/11/2026):</strong> Q1–Q6 preservam respostas de leitura dirigida (C, E, E, E, C, E). Item 6 sob ressalva por sobreposição terminológica de dimensões de qualidade; a nomenclatura deve ser ancorada no framework utilizado pelo enunciado.</p>
+</blockquote>
+<blockquote>
+<p><strong>Implementação TI-127/128 (11/11/2026):</strong> o diagrama agora apresenta a agregação na direção correta, da granularidade fina à grossa. Separadas imputação temporal para frente e para trás e escolha condicional de mediana. Questões inéditas anteriores preservadas.</p>
+</blockquote>
+<div class="navpe"><a href="metodologia-pesquisa--amostragem-e-generalizacao.html">← Amostragem de auditoria e limites da generalização</a><a href="metodologia-pesquisa--05-identificacao-causal-e-avaliacao-economica.html">Identificação causal e avaliação econômica</a></div></main>
+</body></html>

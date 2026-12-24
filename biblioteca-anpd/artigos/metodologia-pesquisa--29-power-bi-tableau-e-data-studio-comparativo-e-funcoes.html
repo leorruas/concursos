@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Power BI, Tableau e Looker Studio: arquitetura, modelagem, funções DAX e casos de uso no setor público · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"><link rel="stylesheet" href="../katex/katex.min.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#metodologia-pesquisa">Metodologia de pesquisa e produção de conhecimento</a></nav><h1>Power BI, Tableau e Looker Studio: arquitetura, modelagem, funções DAX e casos de uso no setor público</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#1-situacao-concreta-e-o-ecossistema-de-business-intelligence-bi-no-setor-publico">1. Situação concreta e o ecossistema de Business Intelligence (BI) no setor público</a></li><li><a href="#2-modelagem-dimensional-a-base-do-self-service-bi">2. Modelagem dimensional: a base do Self-Service BI</a></li><li style="margin-left:1rem"><a href="#2-1-tabelas-fato-versus-tabelas-dimensao">2.1. Tabelas Fato versus Tabelas Dimensão</a></li><li style="margin-left:1rem"><a href="#2-2-esquema-estrela-star-schema-versus-esquema-floco-de-neve-snowflake-schema">2.2. Esquema Estrela (Star Schema) versus Esquema Floco de Neve (Snowflake Schema)</a></li><li><a href="#3-microsoft-power-bi-componentes-e-motor-dax">3. Microsoft Power BI: componentes e motor DAX</a></li><li style="margin-left:1rem"><a href="#3-1-power-query-e-linguagem-m">3.1. Power Query e Linguagem M</a></li><li style="margin-left:1rem"><a href="#3-2-dax-data-analysis-expressions-o-divisor-de-aguas">3.2. DAX (Data Analysis Expressions): o divisor de águas</a></li><li style="margin-left:1rem"><a href="#3-3-a-funcao-rainha-calculate">3.3. A Função Rainha: CALCULATE</a></li><li><a href="#4-tableau-filosofia-visual-e-arquitetura-de-calculos">4. Tableau: filosofia visual e arquitetura de cálculos</a></li><li style="margin-left:1rem"><a href="#4-1-pilares-arquiteturais-do-tableau">4.1. Pilares Arquiteturais do Tableau</a></li><li><a href="#5-google-looker-studio-caracteristicas-e-self-service-em-nuvem">5. Google Looker Studio: características e self-service em nuvem</a></li><li style="margin-left:1rem"><a href="#5-1-peculiaridades-tecnicas">5.1. Peculiaridades Técnicas</a></li><li><a href="#6-quadro-comparativo-das-plataformas-de-bi">6. Quadro comparativo das plataformas de BI</a></li><li><a href="#7-casos-concretos-e-aplicacoes-progressivas">7. Casos concretos e aplicações progressivas</a></li><li style="margin-left:1rem"><a href="#caso-1-painel-hipotetico-de-tramitacao-orcamentaria">Caso 1: Painel hipotético de tramitação orçamentária</a></li><li style="margin-left:1rem"><a href="#caso-2-exploracao-hipotetica-de-padroes-de-votacao-partidaria">Caso 2: Exploração hipotética de padrões de votação partidária</a></li><li style="margin-left:1rem"><a href="#caso-3-relatorio-hipotetico-de-engajamento-de-portal-institucional">Caso 3: Relatório hipotético de engajamento de portal institucional</a></li><li><a href="#9-referencias-conceituais">9. Referências conceituais</a></li></ul></nav><h2 id="1-situacao-concreta-e-o-ecossistema-de-business-intelligence-bi-no-setor-publico">1. Situação concreta e o ecossistema de Business Intelligence (BI) no setor público</h2>
+<p>Na administração pública contemporânea — e com expressivo protagonismo no Poder Legislativo —, a prestação de contas, a transparência ativa da Lei de Acesso à Informação (LAI) e a governança estratégica exigem ferramentas modernas de <strong>Business Intelligence (BI) e Self-Service Analytics</strong>. </p>
+<p>Para ilustrar o uso de ferramentas de BI no setor público, este artigo emprega <strong>cenários hipotéticos</strong> de acompanhamento de emendas parlamentares, execução orçamentária, tramitação e votações com <strong>Microsoft Power BI</strong>, <strong>Tableau</strong> e <strong>Google Looker Studio</strong> (antigo Google Data Studio). <strong>Os exemplos não comprovam adoção institucional das três plataformas pela Câmara</strong>.</p>
+<p>Nas avaliações do <strong>Cebraspe</strong>, as questões não se limitam a testar comandos de interface, mas exigem compreensão profunda sobre:</p>
+<ol>
+<li><strong>Arquitetura conceitual</strong> e ciclo de vida dos relatórios (Desktop <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>×</mo></mrow><annotation encoding="application/x-tex">\times</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">×</span></span></span></span></span> Serviço em Nuvem/Server <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>×</mo></mrow><annotation encoding="application/x-tex">\times</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">×</span></span></span></span></span> Mobile).</li>
+<li><strong>Modelagem dimensional</strong> (esquema estrela <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>×</mo></mrow><annotation encoding="application/x-tex">\times</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">×</span></span></span></span></span> esquema floco de neve, tabelas fato <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>×</mo></mrow><annotation encoding="application/x-tex">\times</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">×</span></span></span></span></span> dimensões, relações e cardinalidade).</li>
+<li><strong>Linguagem de modelagem DAX</strong> (diferença entre colunas calculadas e medidas, contexto de linha <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>×</mo></mrow><annotation encoding="application/x-tex">\times</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">×</span></span></span></span></span> contexto de filtro).</li>
+<li><strong>Adequação e casos de uso comparativos</strong> entre as três soluções líderes de mercado.</li>
+</ol>
+<hr>
+<h2 id="2-modelagem-dimensional-a-base-do-self-service-bi">2. Modelagem dimensional: a base do Self-Service BI</h2>
+<p>Para análises com múltiplas tabelas e dimensões, o esquema estrela inspirado na modelagem dimensional de Kimball costuma facilitar a leitura e a manutenção. Contudo, soluções de BI também podem usar fontes planas, conexões diretas ou outros modelos; o esquema estrela não é requisito universal:</p>
+<pre><code>                          ESQUEMA ESTRELA (STAR SCHEMA)
+  
+       ┌────────────────┐                  ┌────────────────┐
+       │   dCalendario  │                  │    dPartido    │
+       │  (Dimensão)    │                  │   (Dimensão)   │
+       └───────┬────────┘                  └────────┬───────┘
+               │                                    │
+               │ 1                                  │ 1
+               │                                    │
+               │ *                                * │
+       ┌───────┴────────────────────────────────────┴───────┐
+       │                 fDespesasParlamentares             │
+       │                   (Tabela Fato)                    │
+       │ - ID_Despesa (Identificador da transação; pode funcionar como dimensão degenerada)          │
+       │ - DataKey (FK)                                     │
+       │ - PartidoKey (FK)                                  │
+       │ - DeputadoKey (FK)                                 │
+       │ - ValorReembolsado (Métrica / Fato Numérico)       │
+       └────────────────────────┬───────────────────────────┘
+                                │ *
+                                │
+                                │ 1
+                       ┌────────┴────────┐
+                       │    dDeputado    │
+                       │   (Dimensão)    │
+                       └─────────────────┘
+</code></pre>
+<h3 id="2-1-tabelas-fato-versus-tabelas-dimensao">2.1. Tabelas Fato versus Tabelas Dimensão</h3>
+<ul>
+<li><strong>Tabela Fato (<em>Fact Table</em>):</strong><ul>
+<li>Armazena as <strong>ocorrências quantitativas dos eventos de negócio</strong> (os fatos ou métricas mensuráveis). Ex.: notas fiscais da Cota Parlamentar (CEAP), votos nominais proferidos, empenhos orçamentários.</li>
+<li>Caracteriza-se por conter chaves estrangeiras (<em>Foreign Keys</em> - FK) que apontam para as dimensões e colunas numéricas que serão somadas, mediadas ou contadas. Possui alta volumetria de linhas e crescimento contínuo.</li>
+</ul>
+</li>
+<li><strong>Tabela Dimensão (<em>Dimension Table</em>):</strong><ul>
+<li>Armazena o <strong>contexto descritivo dos fatos</strong> (o <em>quem</em>, <em>quando</em>, <em>onde</em>, <em>o quê</em>). Ex.: dados cadastrais dos deputados, partidos políticos, tabela de datas (calendário), órgãos da Câmara.</li>
+<li>Possui chaves primárias (<em>Primary Keys</em> - PK) únicas, menor número de linhas e colunas textuais categóricas usadas para filtrar, fatiar (<em>slice &amp; dice</em>) e agrupar as métricas da fato.</li>
+</ul>
+</li>
+</ul>
+<h3 id="2-2-esquema-estrela-star-schema-versus-esquema-floco-de-neve-snowflake-schema">2.2. Esquema Estrela (<em>Star Schema</em>) versus Esquema Floco de Neve (<em>Snowflake Schema</em>)</h3>
+<ul>
+<li><strong>Esquema Estrela:</strong> A tabela fato central conecta-se a dimensões geralmente desnormalizadas. Pode facilitar a navegação e reduzir algumas junções, mas desempenho depende de cardinalidade, mecanismo de consulta, volume e implementação; não há garantia universal de consultas mais rápidas.</li>
+<li><strong>Esquema Floco de Neve:</strong> As dimensões são normalizadas em subtabelas hierárquicas (ex.: <code>dDeputado</code> aponta para <code>dMunicipio</code>, que aponta para <code>dEstado</code>). Isso reduz redundância em certos cenários, mas pode aumentar a complexidade das junções; o impacto de desempenho deve ser medido.</li>
+</ul>
+<hr>
+<h2 id="3-microsoft-power-bi-componentes-e-motor-dax">3. Microsoft Power BI: componentes e motor DAX</h2>
+<p>O Power BI baseia-se em um poderoso ecossistema de três componentes integrados:</p>
+<pre><code>  ┌────────────────────────────────────────────────────────────────────────┐
+  │                           MICROSOFT POWER BI                           │
+  │                                                                        │
+  │  [Power Query]           --&gt; ETL / M-Language                          │
+  │  (Extração e Limpeza)        (Trata nulos, pivota, mescla tabelas)     │
+  │        │                                                               │
+  │        ▼                                                               │
+  │  [Motor VertiPaq]        --&gt; Modelagem e Compressão Colunar            │
+  │  (Armazenamento)             (Armazena dados na memória RAM)           │
+  │        │                                                               │
+  │        ▼                                                               │
+  │  [Linguagem DAX]         --&gt; Métricas Analíticas Avançadas             │
+  │  (Data Analysis Expressions) (Medidas dinâmicas e contextos de filtro) │
+  │        │                                                               │
+  │        ▼                                                               │
+  │  [Camada Visual]         --&gt; Painéis Interativos e Storytelling        │
+  │  (Relatórios)                (Gráficos, cartões e filtros cruzados)    │
+  └────────────────────────────────────────────────────────────────────────┘
+</code></pre>
+<h3 id="3-1-power-query-e-linguagem-m">3.1. Power Query e Linguagem M</h3>
+<ul>
+<li>Responsável pela fase de <strong>Extração e Transformação</strong>. Opera de forma declarativa gravando cada etapa de transformação em código na <strong>Linguagem M</strong>. Executado antes do carregamento dos dados para o modelo em memória.</li>
+</ul>
+<h3 id="3-2-dax-data-analysis-expressions-o-divisor-de-aguas">3.2. DAX (<em>Data Analysis Expressions</em>): o divisor de águas</h3>
+<p>DAX é a linguagem funcional de fórmulas do Power BI (e do Analysis Services). A distinção mais cobrada pelo Cebraspe reside entre <strong>Coluna Calculada</strong> e <strong>Medida</strong>:</p>
+<table>
+<thead>
+<tr>
+<th align="left">Dimensão</th>
+<th align="left">Coluna Calculada (<em>Calculated Column</em>)</th>
+<th align="left">Medida (<em>Measure</em>)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Momento do Cálculo</strong></td>
+<td align="left">No <strong>modo Import</strong>, calculada e materializada durante processamento/atualização do modelo; em DirectQuery e outros modos, a execução e as restrições dependem do tipo de conexão.</td>
+<td align="left">Avaliada conforme a consulta e o contexto de filtro, sem produzir uma coluna de resultados materializados linha a linha.</td>
+</tr>
+<tr>
+<td align="left"><strong>Armazenamento</strong></td>
+<td align="left">No <strong>Import</strong>, os resultados das colunas calculadas são armazenados no modelo e consomem espaço; não generalizar essa propriedade a todos os modos de armazenamento.</td>
+<td align="left">A definição da medida é armazenada como metadado, mas seus resultados não constituem uma coluna materializada no modelo Import.</td>
+</tr>
+<tr>
+<td align="left"><strong>Contexto Nativo</strong></td>
+<td align="left">Opera no <strong>Contexto de Linha (<em>Row Context</em>)</strong>: avalia linha a linha iterativamente.</td>
+<td align="left">Opera no <strong>Contexto de Filtro (<em>Filter Context</em>)</strong>: avalia o conjunto de dados filtrado pelos visuais.</td>
+</tr>
+<tr>
+<td align="left"><strong>Função Recomendada</strong></td>
+<td align="left">Criar novas categorias ou segmentações estáticas para eixos de gráficos.</td>
+<td align="left"><strong>Cálculo de métricas quantitativas, totais, médias, razões e KPIs</strong>.</td>
+</tr>
+<tr>
+<td align="left"><strong>Exemplo Prático</strong></td>
+<td align="left"><code>FaixaEtaria = IF(dDeputado[Idade] &gt;= 60, &quot;Idoso&quot;, &quot;Não Idoso&quot;)</code></td>
+<td align="left"><code>TotalReembolsado = SUM(fDespesas[Valor])</code></td>
+</tr>
+</tbody></table>
+<h3 id="3-3-a-funcao-rainha-calculate">3.3. A Função Rainha: <code>CALCULATE</code></h3>
+<ul>
+<li><code>CALCULATE(&lt;expressão&gt;, &lt;filtro1&gt;, &lt;filtro2&gt;, ...)</code> avalia uma <strong>expressão escalar</strong> sob contexto de filtro modificado. <code>CALCULATETABLE(&lt;expressão_tabela&gt;, ...)</code> faz o mesmo para uma <strong>expressão tabular</strong>. Logo, <code>CALCULATE</code> <strong>não é a única função capaz de modificar contexto de filtro</strong>.</li>
+<li>Quando existe <strong>contexto de linha</strong>, <code>CALCULATE</code> sem argumentos de filtro pode fazer a <strong>transição de contexto</strong> (<em>Context Transition</em>): a linha atual passa a filtrar a avaliação da expressão. Sem contexto de linha, não há linha a converter. Veja a <a href="https://learn.microsoft.com/pt-br/dax/calculate-function-dax" rel="noopener noreferrer" target="_blank">documentação do Microsoft Learn</a>.</li>
+</ul>
+<hr>
+<h2 id="4-tableau-filosofia-visual-e-arquitetura-de-calculos">4. Tableau: filosofia visual e arquitetura de cálculos</h2>
+<p>O <strong>Tableau</strong> fundamenta-se na tecnologia patenteada <strong>VizQL</strong> (<em>Visual Query Language</em>), que traduz diretamente as ações de arrastar e soltar do usuário em consultas de banco de dados e renderização gráfica geométrica.</p>
+<h3 id="4-1-pilares-arquiteturais-do-tableau">4.1. Pilares Arquiteturais do Tableau</h3>
+<ul>
+<li><strong>Dimensões versus Medidas:</strong><ul>
+<li><em>Papel do campo:</em> <strong>dimensões</strong> agrupam ou segmentam os dados; <strong>medidas</strong> costumam ser valores numéricos agregados.</li>
+<li><em>Forma de exibição:</em> quando colocado em Linhas ou Colunas, um campo <strong>discreto</strong> (azul) cria cabeçalhos; um <strong>contínuo</strong> (verde) cria um eixo. A cor não identifica o papel: uma dimensão de data pode ser contínua e uma medida agregada pode ser discreta. Veja a <a href="https://help.tableau.com/current/pro/desktop/pt-br/datafields_typesandroles.htm" rel="noopener noreferrer" target="_blank">documentação do Tableau</a>.</li>
+</ul>
+</li>
+<li><strong>Cálculos de Nível de Detalhe (LOD - <em>Level of Detail Expressions</em>):</strong><ul>
+<li>Permitem computar valores em níveis de granularidade diferentes do nível exibido na visualização:<ol>
+<li><code>FIXED</code>: Calcula com as dimensões especificadas, independentemente da granularidade da visualização. Em regra, ignora filtros comuns de dimensão, <strong>mas é afetado por filtros de contexto, extração e fonte de dados</strong> (segundo a ordem de operações do Tableau).</li>
+<li><code>INCLUDE</code>: Calcula em um nível de detalhe mais fino do que o presente na tela.</li>
+<li><code>EXCLUDE</code>: Omite dimensões da tela para calcular em um nível mais agregado.</li>
+</ol>
+</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2 id="5-google-looker-studio-caracteristicas-e-self-service-em-nuvem">5. Google Looker Studio: características e self-service em nuvem</h2>
+<p>Antigo <em>Google Data Studio</em>, o <strong>Looker Studio</strong> é a ferramenta nativa de nuvem (<em>SaaS</em>) voltada para criação rápida de relatórios executivos e conectividade simplificada com o ecossistema Google e bancos em nuvem.</p>
+<h3 id="5-1-peculiaridades-tecnicas">5.1. Peculiaridades Técnicas</h3>
+<ul>
+<li><strong>100% Baseado em Navegador:</strong> Não possui cliente Desktop instalado localmente; todo o desenvolvimento e consumo ocorrem via web.</li>
+<li><strong>Conectividade Nativa:</strong> Integração direta e sem atritos com Google BigQuery, Google Sheets, Google Analytics e Google Drive.</li>
+<li><strong>Modelagem Leve:</strong> Não possui um motor de modelagem dimensional e cálculos analíticos tão profundo quanto o DAX do Power BI ou as expressões LOD do Tableau; seu foco é o consumo rápido de dados já previamente tratados e agregados no banco de dados.</li>
+</ul>
+<hr>
+<h2 id="6-quadro-comparativo-das-plataformas-de-bi">6. Quadro comparativo das plataformas de BI</h2>
+<table>
+<thead>
+<tr>
+<th align="left">Critério</th>
+<th align="left">Microsoft Power BI</th>
+<th align="left">Tableau</th>
+<th align="left">Google Looker Studio</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Ferramenta de Criação</strong></td>
+<td align="left">Power BI Desktop (Windows) + Serviço em Nuvem</td>
+<td align="left">Tableau Desktop + Prep Builder</td>
+<td align="left">100% Web (Navegador)</td>
+</tr>
+<tr>
+<td align="left"><strong>Linguagem de Modelagem</strong></td>
+<td align="left">DAX (Cálculos) + M (ETL)</td>
+<td align="left">Cálculos Tableau + Expressões LOD</td>
+<td align="left">Funções de campo calculado básicas</td>
+</tr>
+<tr>
+<td align="left"><strong>Motor de Armazenamento</strong></td>
+<td align="left">VertiPaq em modelos <strong>Import</strong>; alternativas incluem DirectQuery e outros modos</td>
+<td align="left">Hyper em <strong>extrações</strong>; conexões diretas usam a fonte de dados</td>
+<td align="left">Consulta à fonte/conector e possível cache conforme configuração</td>
+</tr>
+<tr>
+<td align="left"><strong>Melhor Caso de Uso</strong></td>
+<td align="left">Ecossistemas corporativos integrados, governança e modelagem pesada</td>
+<td align="left">Exploração visual profunda, gráficos científicos e design flexível</td>
+<td align="left">Relatórios executivos rápidos conectados ao BigQuery e nuvem</td>
+</tr>
+<tr>
+<td align="left"><strong>Custo Inicial / Licenciamento</strong></td>
+<td align="left">Desktop gratuito; licença Pro/Premium para compartilhamento</td>
+<td align="left">Licenciamento por criador (<em>Creator/Viewer</em>) mais elevado</td>
+<td align="left">Gratuito na versão básica; versão Pro corporativa</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="7-casos-concretos-e-aplicacoes-progressivas">7. Casos concretos e aplicações progressivas</h2>
+<h3 id="caso-1-painel-hipotetico-de-tramitacao-orcamentaria">Caso 1: Painel hipotético de tramitação orçamentária</h3>
+<ul>
+<li><em>Cenário:</em> A Diretoria-Geral necessita de um painel interativo que cruze empenhos orçamentários com emendas de bancada e individuais.</li>
+<li><em>Implementação:</em> <strong>Power BI</strong>. Cria-se um modelo em esquema estrela no Power BI Desktop com tabelas dimensão (<code>dDeputado</code>, <code>dPartido</code>, <code>dCalendario</code>) e a tabela fato <code>fEmpenhos</code>.</li>
+<li><em>Uso de DAX:</em> Cria-se a medida <code>[Total Liquidado] = SUM(fEmpenhos[ValorLiquidado])</code> e a medida temporal de inteligência de tempo <code>[Liquidado Ano Anterior] = CALCULATE([Total Liquidado], SAMEPERIODLASTYEAR(dCalendario[Data]))</code>.</li>
+</ul>
+<h3 id="caso-2-exploracao-hipotetica-de-padroes-de-votacao-partidaria">Caso 2: Exploração hipotética de padrões de votação partidária</h3>
+<ul>
+<li><em>Cenário:</em> Uma equipe de cientistas políticos da Consultoria Legislativa deseja cruzar padrões de votação de 513 deputados em 2.000 votações nominais para identificar agrupamentos ideológicos (<em>clustering</em>).</li>
+<li><em>Implementação:</em> <strong>Tableau</strong>. A flexibilidade do motor VizQL e expressões <code>{ FIXED [Deputado] : AVG([AlineamentoGoverno]) }</code> permite gerar matrizes de calor (<em>heatmaps</em>) e gráficos de dispersão multivariados sem necessidade de codificar pipelines relacionais rígidos.</li>
+</ul>
+<h3 id="caso-3-relatorio-hipotetico-de-engajamento-de-portal-institucional">Caso 3: Relatório hipotético de engajamento de portal institucional</h3>
+<ul>
+<li><em>Cenário:</em> A Secretaria de Comunicação precisa disponibilizar para a imprensa e diretores um relatório público com acessos diários, matérias mais lidas e retenção de vídeo na TV Câmara.</li>
+<li><em>Implementação hipotética:</em> <strong>Looker Studio</strong>. Se a equipe tiver fontes autorizadas no Google Analytics 4 e BigQuery, poderá configurar conectores, credenciais e atualização conforme as políticas aplicáveis. O uso de BigQuery, conectores e edições corporativas <strong>pode gerar custos</strong>, e a atualização/visibilidade dos relatórios depende das permissões e da configuração efetiva.</li>
+</ul>
+<hr>
+<h2 id="9-referencias-conceituais">9. Referências conceituais</h2>
+<ol>
+<li><strong>FERRARI, Alberto; RUSSO, Marco.</strong> <em>The Definitive Guide to DAX: Business intelligence with Microsoft Power BI, SQL Server Analysis Services, and Excel.</em> 2nd ed. Microsoft Press, 2019.</li>
+<li><strong>KIMBALL, Ralph; ROSS, Margy.</strong> <em>The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling.</em> 3rd ed. Wiley, 2013.</li>
+<li><strong>SLEEPER, Ryan.</strong> <em>Practical Tableau: 100 Tips, Tutorials, and Strategies from a Tableau Zen Master.</em> O&#39;Reilly Media, 2018.</li>
+<li><strong>MICROSOFT LEARN.</strong> <em>Visão Geral da Arquitetura do Microsoft Power BI e Otimização de Modelos.</em> Microsoft, 2024.</li>
+<li><strong>CÂMARA DOS DEPUTADOS.</strong> <em>Diretrizes de Arquitetura de Dados e Painéis BI Corporativos.</em> Brasília: Centro de Informática (Cenin), 2024.</li>
+</ol>
+<blockquote>
+<p><strong>Auditoria C/E, segunda passagem (11/11/2026):</strong> seis itens examinados. <strong>Item 1 não homologado</strong> por omitir modo de armazenamento e generalizar materialização de colunas; versão condicionada ao modo Import fornecida. Itens 2–6 mantêm <strong>E, E, E, E, C</strong>, incluindo a correção anterior da questão DAX <code>CALCULATE</code>/<code>CALCULATETABLE</code>. A documentação Microsoft diferencia <a href="https://learn.microsoft.com/pt-br/power-bi/transform-model/desktop-calculated-columns" rel="noopener noreferrer" target="_blank">colunas calculadas e medidas</a> e <a href="https://learn.microsoft.com/pt-br/power-bi/transform-model/desktop-storage-mode" rel="noopener noreferrer" target="_blank">modos de armazenamento</a>.</p>
+</blockquote>
+<hr>
+<div class="navpe"><a href="metodologia-pesquisa--28-dispersao-e-box-plot-relacoes-distribuicao-e-resumo-estatistico.html">← Gráfico de dispersão e box plot: relações bivariadas, distribuição, quartis e detecção de outliers</a><a href="metodologia-pesquisa--30-storytelling-com-dados-estrutura-narrativa-contexto-e-persuasao.html">Storytelling com dados: estrutura narrativa, contexto, decluttering e eficácia comunicativa</a></div></main>
+</body></html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Produção digital: responsividade, acessibilidade e formatos · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#gestao-publica">Gestão pública</a></nav><h1>Produção digital: responsividade, acessibilidade e formatos</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#nucleo-do-conceito">Núcleo do conceito</a></li><li><a href="#responsivo-adaptativo-e-mobile-first-principios-diferentes">Responsivo, adaptativo e mobile-first: princípios diferentes</a></li><li><a href="#responsividade-reflow-e-ordem-de-leitura">Responsividade, reflow e ordem de leitura</a></li><li><a href="#acessibilidade-os-quatro-principios-da-wcag">Acessibilidade: os quatro princípios da WCAG</a></li><li><a href="#operacao-por-teclado-foco-alvo-e-interacoes">Operação por teclado, foco, alvo e interações</a></li><li><a href="#semantica-de-html-e-componentes-visuais">Semântica de HTML e componentes visuais</a></li><li><a href="#formatos-tecnicos-escolher-conforme-informacao-nao-habito">Formatos técnicos: escolher conforme informação, não hábito</a></li><li><a href="#desempenho-de-carregamento-e-experiencia">Desempenho de carregamento e experiência</a></li><li><a href="#fluxo-de-publicacao-e-controle-de-qualidade">Fluxo de publicação e controle de qualidade</a></li><li><a href="#caso-progressivo-pagina-de-audiencia-publica">Caso progressivo: página de audiência pública</a></li><li><a href="#relacoes-com-outros-temas">Relações com outros temas</a></li><li><a href="#tensoes-e-pegadinhas">Tensões e pegadinhas</a></li><li><a href="#heuristicas">Heurísticas</a></li><li><a href="#referencias">Referências</a></li></ul></nav><h2 id="nucleo-do-conceito">Núcleo do conceito</h2>
+<p><strong>Situação concreta:</strong> a Câmara produz uma página para orientar pessoas a participar de audiência pública. No computador, o conteúdo está organizado em três colunas; no celular, a imagem principal fica cortada, o formulário exige rolagem horizontal e o botão de inscrição só pode ser acionado com mouse. Uma equipe propõe diminuir tudo até caber na tela. A solução exige distinguir <strong>responsividade, adaptação de conteúdo, usabilidade, acessibilidade e formato de publicação</strong>.</p>
+<p><strong>Produção digital</strong> é o conjunto de decisões e procedimentos para preparar, implementar, publicar e manter conteúdos e interfaces em ambientes digitais. <strong>Design responsivo</strong> organiza layouts e recursos para se ajustarem a condições de visualização, especialmente tamanho e características do espaço disponível. <strong>Acessibilidade digital</strong> procura remover barreiras de percepção, operação, compreensão e compatibilidade com tecnologias assistivas. <strong>Formato digital</strong> pode designar tipo técnico de arquivo (SVG, JPEG, HTML, PDF) ou configuração editorial (card, vídeo, página); o contexto deve revelar qual acepção está em jogo.</p>
+<p>A <span class="wikilink-texto">Produção editorial e design</span> apresenta raster/vetor, RGB/CMYK e bases do design. A <span class="wikilink-texto">Design gráfico: hierarquia, composição e legibilidade</span> aprofunda hierarquia, tipografia e contraste. A <span class="wikilink-texto">Formatos editoriais: cards, carrosséis, vídeos, stories e lives</span> trata de <strong>card, carrossel, story, vídeo e live como formas editoriais</strong>, e a <span class="wikilink-texto">Usabilidade: métodos, técnicas e avaliação</span> trata de avaliação com pessoas. Esta unidade examina <strong>como especificar e validar uma publicação digital responsiva e acessível</strong>, como aplicação do item 5.3 de Divulgação Institucional no <a href="https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/arquivos-2025/edital-1-analista-legislativo-especialidades" rel="noopener noreferrer" target="_blank">edital da Câmara</a>.</p>
+<h2 id="responsivo-adaptativo-e-mobile-first-principios-diferentes">Responsivo, adaptativo e mobile-first: princípios diferentes</h2>
+<p><strong>Layout responsivo (responsive design)</strong> utiliza regras flexíveis de distribuição, dimensões relativas, mídia adaptável e condições de estilo para reorganizar conteúdos conforme a área disponível e outros recursos do ambiente. <strong>Layout adaptativo</strong> costuma designar conjuntos de composições definidas para faixas ou condições de dispositivo, selecionadas conforme critérios implementados; na prática, responsivo e adaptativo podem ser combinados. <strong>Mobile-first</strong> é uma abordagem de projeto que parte das condições e prioridades de telas menores para ampliar progressivamente a apresentação; <strong>não equivale</strong> a entregar apenas uma versão para celular.</p>
+<p><strong>Exemplo:</strong> três cartões de serviços podem aparecer lado a lado em tela ampla e empilhados em tela estreita, preservando a mesma relação lógica. Em contraste, reduzir o conjunto a 30% da escala sem reorganizar textos e ações pode tornar tudo ilegível. <strong>Responsividade envolve reestruturação</strong>, não apenas miniaturização.</p>
+<table>
+<thead>
+<tr>
+<th align="left">Recurso</th>
+<th align="left">Papel</th>
+<th align="left">Fronteira de prova</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Grid fluido</strong></td>
+<td align="left">Usa proporções e limites para distribuir áreas</td>
+<td align="left">Não exige que todas as medidas sejam percentuais</td>
+</tr>
+<tr>
+<td align="left"><strong>Flexbox</strong></td>
+<td align="left">Organiza itens em um eixo principal, com recursos de alinhamento e distribuição</td>
+<td align="left">Não é um sistema exclusivamente de múltiplas colunas</td>
+</tr>
+<tr>
+<td align="left"><strong>CSS Grid</strong></td>
+<td align="left">Organiza relações em linhas e colunas, com layout bidimensional</td>
+<td align="left">Não é sinônimo de design responsivo completo</td>
+</tr>
+<tr>
+<td align="left"><strong>Media query</strong></td>
+<td align="left">Aplica estilos conforme características ou capacidades do ambiente</td>
+<td align="left">Breakpoint não precisa corresponder a modelo específico de aparelho</td>
+</tr>
+<tr>
+<td align="left"><strong>Container query</strong></td>
+<td align="left">Considera condições do contêiner para adaptar um componente</td>
+<td align="left">Distingue-se de consulta ao viewport</td>
+</tr>
+<tr>
+<td align="left"><strong>Breakpoint</strong></td>
+<td align="left">Condição na qual muda determinada regra de apresentação</td>
+<td align="left">Não equivale à largura fixa obrigatória de uma plataforma</td>
+</tr>
+<tr>
+<td align="left"><strong>Mobile-first</strong></td>
+<td align="left">Começa pelo cenário de menor espaço e acrescenta capacidades</td>
+<td align="left">Não é “mobile-only”</td>
+</tr>
+<tr>
+<td align="left"><strong>Progressive enhancement</strong></td>
+<td align="left">Mantém núcleo utilizável e amplia recursos quando disponíveis</td>
+<td align="left">Não exige aparência idêntica em todos os navegadores</td>
+</tr>
+</tbody></table>
+<p><strong>Viewport</strong> é a área de visualização usada para organizar a apresentação. <strong>Contêiner</strong> é a região que envolve um componente. A distinção interessa: um cartão pode ter pouco espaço dentro de uma página ampla; adaptar-se à largura total da janela não resolve necessariamente seu problema local.</p>
+<p><strong>Breakpoint de conteúdo:</strong> a mudança de layout deve ocorrer quando o conteúdo deixa de funcionar bem, em vez de seguir exclusivamente nomes de dispositivos. Telas de mesma largura podem ter diferenças de densidade, orientação, zoom, modo de entrada e preferências do usuário.</p>
+<h2 id="responsividade-reflow-e-ordem-de-leitura">Responsividade, reflow e ordem de leitura</h2>
+<p><strong>Reflow</strong> é a reorganização do conteúdo para permitir leitura e operação em condições de ampliação ou espaço restrito. Na <strong>WCAG 2.2, <a href="https://www.w3.org/TR/WCAG22/#reflow" rel="noopener noreferrer" target="_blank">critério 1.4.10 Reflow</a>, nível AA</strong>, a apresentação deve permitir conteúdo sem perda de informação ou função e sem rolagem em duas direções para a maior parte dos conteúdos, sob condições especificadas equivalentes a largura de <strong>320 pixels CSS</strong> para rolagem vertical ou altura de <strong>256 pixels CSS</strong> para rolagem horizontal, com exceções para componentes que exigem apresentação bidimensional (como determinadas tabelas e mapas). Na pauta de uma audiência, os cartões podem passar a uma coluna. Se o mapa do local exigir duas dimensões para ser entendido, restrinja a rolagem horizontal ao mapa.</p>
+<p><strong>Distinção:</strong> uma tabela larga pode legitimamente exigir rolagem em duas direções quando a representação bidimensional é essencial. Isso <strong>não autoriza</strong> fazer todo o texto corrido exigir rolagem horizontal num celular.</p>
+<p><strong>Ordem visual × ordem semântica:</strong> propriedades de layout podem alterar onde um elemento aparece sem alterar a ordem de leitura no código. Um leitor de tela ou o teclado pode seguir uma sequência distinta da visual. <strong>CSS não reorganiza automaticamente a ordem lógica do documento</strong>. O critério de WCAG 2.4.3 (ordem de foco) exige que o foco preserve significado e operabilidade quando sua sequência afeta a navegação; 1.3.2 trata de sequência significativa de leitura.</p>
+<p><strong>Exemplo:</strong> no desktop, instruções aparecem à esquerda e inscrição à direita. No celular, o botão é visualmente movido para cima, mas a navegação por teclado ainda percorre links secundários antes das instruções. A página pode ser responsiva em geometria e problemática em navegação. O teste precisa examinar <strong>leitura e foco</strong>, não apenas captura de tela.</p>
+<h2 id="acessibilidade-os-quatro-principios-da-wcag">Acessibilidade: os quatro princípios da WCAG</h2>
+<p>A diferença entre obrigação legal, norma brasileira e referências técnicas está em <a class="wikilink" href="politicas-digitais--10-linguagem-simples.html">Linguagem simples e acessibilidade digital</a>. Aqui, o foco é aplicar os critérios aos elementos da página.</p>
+<p>A estrutura <strong>POUR</strong>, do World Wide Web Consortium (W3C), reúne quatro princípios: <strong>perceptível, operável, compreensível e robusto</strong>. A <strong>Web Content Accessibility Guidelines (WCAG) 2.2</strong> detalha diretrizes, critérios de sucesso testáveis e níveis de conformidade <strong>A, AA e AAA</strong>. O número do nível não indica uma etapa temporal de desenvolvimento.</p>
+<table>
+<thead>
+<tr>
+<th align="left">Princípio</th>
+<th align="left">Pergunta principal</th>
+<th align="left">Exemplo</th>
+<th align="left">Erro de transposição</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Perceptível</strong></td>
+<td align="left">Pessoas conseguem perceber informação e componentes pelos sentidos e recursos disponíveis?</td>
+<td align="left">Texto alternativo, contraste, legendas</td>
+<td align="left">Tratar visual bonito como acessível</td>
+</tr>
+<tr>
+<td align="left"><strong>Operável</strong></td>
+<td align="left">É possível navegar e acionar funções por modos diferentes de interação?</td>
+<td align="left">Teclado, foco visível, tempo suficiente</td>
+<td align="left">Equivaler “clicável com mouse” a operável</td>
+</tr>
+<tr>
+<td align="left"><strong>Compreensível</strong></td>
+<td align="left">Conteúdo e comportamento são entendíveis e previsíveis?</td>
+<td align="left">Instruções claras, erros identificados</td>
+<td align="left">Confundir alta legibilidade visual com clareza total</td>
+</tr>
+<tr>
+<td align="left"><strong>Robusto</strong></td>
+<td align="left">Conteúdo é interpretável por diferentes agentes de usuário, inclusive tecnologias assistivas?</td>
+<td align="left">Semântica e nomes/valores corretos</td>
+<td align="left">Supor que aparência correta prova compatibilidade técnica</td>
+</tr>
+</tbody></table>
+<p><strong>Nível A, AA e AAA:</strong> os critérios têm diferentes níveis; alcançar AA significa atender aos critérios A e AA pertinentes, não apenas aos rotulados AA. A WCAG não promete que uma página conforme seja automaticamente fácil de usar por toda pessoa em qualquer condição. O objetivo é reduzir barreiras técnicas especificadas.</p>
+<p><strong>Texto alternativo:</strong> descreve a função ou informação relevante de imagem quando ela precisa de equivalente textual. Imagem estritamente decorativa pode ter alternativa vazia quando implementada adequadamente; imagem usada como link precisa de nome acessível que comunique sua função. <strong>Repetir “imagem de” ou copiar todo texto adjacente indiscriminadamente não é regra de qualidade</strong>.</p>
+<p><strong>Contraste:</strong> o critério 1.4.3 (mínimo, AA) exige, em regra, <strong>4,5:1</strong> para texto comum e <strong>3:1</strong> para texto grande, segundo definições e exceções do padrão. O 1.4.11 trata do <strong>contraste não textual</strong> pertinente, como informação gráfica e limites visuais de componentes, tipicamente <strong>3:1</strong> nas condições aplicáveis. Os detalhes foram estudados no artigo <span class="wikilink-texto">Design gráfico: hierarquia, composição e legibilidade</span>.</p>
+<p><strong>Uso da cor:</strong> o critério 1.4.1 não permite que a cor seja o <strong>único meio visual</strong> de transmitir informação, indicar ação, provocar resposta ou distinguir um elemento. Uma mensagem de erro apenas em vermelho, sem rótulo ou outro indício, pode falhar mesmo com contraste elevado.</p>
+<h2 id="operacao-por-teclado-foco-alvo-e-interacoes">Operação por teclado, foco, alvo e interações</h2>
+<p><strong>Operação por teclado:</strong> o critério WCAG <a href="https://www.w3.org/TR/WCAG22/#keyboard" rel="noopener noreferrer" target="_blank">2.1.1, operação por teclado (nível A)</a> estabelece que as funcionalidades sejam operáveis por interface de teclado, observadas exceções previstas para movimentos que dependam do percurso da ação. <strong>Armadilha de teclado (2.1.2):</strong> ao receber foco, um componente não deve aprisionar o usuário sem forma apropriada de sair. <strong>Foco visível (2.4.7):</strong> a pessoa precisa identificar qual componente está selecionado durante navegação.</p>
+<p><strong>Tamanho do alvo.</strong> O <a href="https://www.w3.org/TR/WCAG22/#target-size-minimum" rel="noopener noreferrer" target="_blank">critério 2.5.8 (nível AA)</a> considera a área acionável. Um ícone de 16 × 16 pixels CSS dentro de um botão clicável de 24 × 24 atende ao mínimo. Para a exceção por espaçamento, imagine um círculo de 24 pixels CSS de diâmetro no centro da caixa de cada alvo pequeno. Ele não pode interceptar outro alvo nem o círculo de outro alvo pequeno. Há exceções para controle equivalente na mesma página, alvos em linha, tamanho determinado pelo navegador sem alteração do autor e apresentação essencial. O mínimo de 44 × 44 pertence ao critério 2.5.5 (AAA).</p>
+<p><strong>Alternativa ao arraste.</strong> Em um carrossel da agenda, ofereça botões “Anterior” e “Próximo” que permitam chegar ao mesmo cartão com um clique ou toque. O <a href="https://www.w3.org/TR/WCAG22/#dragging-movements" rel="noopener noreferrer" target="_blank">critério 2.5.7 (nível AA)</a> exige que a função possa ser realizada com um único ponteiro, sem arrastar, salvo quando o arraste é essencial ou a função é determinada pelo navegador e o autor não a modificou. Teste toque e teclado separadamente. Se as setas funcionarem com um toque, oferecem a alternativa sem arrastar; se não receberem foco ou não forem acionáveis por teclado, a barreira de teclado permanece. O contrário também vale: ter atalhos de teclado não substitui a alternativa de ponteiro.</p>
+<p><strong>Foco não obscurecido (2.4.11, Focus Not Obscured Minimum, nível AA):</strong> o componente focado não deve ficar inteiramente oculto por conteúdo criado pelo autor. Cabeçalhos fixos e janelas sobrepostas precisam de atenção. <strong>Sticky header</strong> não é problema por definição; o problema ocorre quando impede perceber o item focado.</p>
+<p><strong>Motion e preferências:</strong> transições, movimentos automáticos e efeitos de parallax podem causar desconforto ou dificultar uso. A consulta CSS <code>prefers-reduced-motion</code> permite adaptar animações segundo preferência declarada no sistema, sendo recurso relevante, mas não substituindo os demais critérios aplicáveis da WCAG.</p>
+<h2 id="semantica-de-html-e-componentes-visuais">Semântica de HTML e componentes visuais</h2>
+<p><strong>HTML semântico</strong> expressa função e estrutura: <code>&lt;main&gt;</code> indica região principal, <code>&lt;nav&gt;</code> região de navegação, <code>&lt;button&gt;</code> ação, <code>&lt;a&gt;</code> link, <code>&lt;label&gt;</code> identifica campo de formulário e níveis de heading organizam seções. O HTML (HyperText Markup Language, linguagem de marcação de hipertexto) expressa a estrutura; o CSS (Cascading Style Sheets, folhas de estilo em cascata) organiza a apresentação; o JavaScript pode implementar comportamentos interativos. Uma <code>&lt;div&gt;</code> estilizada como botão não adquire automaticamente todas as características de operação e semântica de um botão nativo.</p>
+<p><strong>Exemplo:</strong> uma peça digital apresenta “Inscreva-se” como imagem clicável sem nome acessível. Pode parecer botão para quem vê a tela, mas não comunicar função corretamente a leitor de tela. Um botão com texto claro e foco operável oferece estrutura mais adequada.</p>
+<p><strong>ARIA (Accessible Rich Internet Applications)</strong> acrescenta semântica e relações quando a implementação precisa delas, mas <strong>não implementa sozinho navegação, teclado, foco ou estado funcional</strong>. Usar <code>role=&quot;button&quot;</code> em elemento sem comportamento de teclado não equivale a um botão HTML nativo bem implementado. Preferir semântica nativa quando suficiente.</p>
+<p><strong>Formulários:</strong> rótulos persistentes, instruções, identificação de campos obrigatórios e mensagens de erro associadas ao campo ajudam a evitar ambiguidade. <strong>Placeholder</strong> é dica temporária e não substitui rótulo programaticamente associado. O usuário precisa compreender o que deu errado e, quando aplicável, como corrigir.</p>
+<p><strong>Legendas, transcrições e audiodescrição:</strong> conteúdos audiovisuais exigem alternativas conforme o tipo de mídia e o critério. <strong>Legenda</strong> representa fala e sons relevantes de áudio, <strong>transcrição</strong> disponibiliza conteúdo textual e pode incluir informações visuais necessárias, e <strong>audiodescrição</strong> verbaliza informação visual que não se obtém pelo áudio comum. Esses recursos <strong>não são sempre substitutos entre si</strong>; o conjunto necessário depende do conteúdo e da exigência aplicável.</p>
+<p><strong>Vídeo gravado com imagem e som sincronizados.</strong> No nível A, o <a href="https://www.w3.org/WAI/WCAG22/Understanding/audio-description-or-media-alternative-prerecorded.html" rel="noopener noreferrer" target="_blank">critério 1.2.3</a> admite audiodescrição ou uma alternativa completa para a mídia. Se a meta é o nível AA, o <a href="https://www.w3.org/WAI/WCAG22/Understanding/audio-description-prerecorded.html" rel="noopener noreferrer" target="_blank">critério 1.2.5</a> exige que a informação visual relevante chegue também pelo áudio: a locução original pode descrever a ação ou o vídeo pode incluir audiodescrição. Uma transcrição separada, sozinha, não cumpre esse requisito AA. Consulte os exemplos de mídia ao vivo e gravada em <span class="wikilink-texto">Produção para rádio, televisão e redes sociais</span>.</p>
+<h2 id="formatos-tecnicos-escolher-conforme-informacao-nao-habito">Formatos técnicos: escolher conforme informação, não hábito</h2>
+<table>
+<thead>
+<tr>
+<th align="left">Formato</th>
+<th align="left">Características de uso</th>
+<th align="left">Vantagem</th>
+<th align="left">Limite</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>JPEG/JPG</strong></td>
+<td align="left">Imagem raster com compressão tipicamente com perdas</td>
+<td align="left">Fotografias e imagens de tons contínuos</td>
+<td align="left">Artefatos em textos pequenos, sem canal alfa padrão</td>
+</tr>
+<tr>
+<td align="left"><strong>PNG</strong></td>
+<td align="left">Raster com compressão sem perdas</td>
+<td align="left">Capturas, imagens com transparência e linhas definidas</td>
+<td align="left">Pode gerar arquivos maiores para fotografias</td>
+</tr>
+<tr>
+<td align="left"><strong>SVG</strong></td>
+<td align="left">Formato vetorial baseado em XML</td>
+<td align="left">Símbolos, diagramas e formas escaláveis</td>
+<td align="left">Pode conter código e recursos externos; requer tratamento seguro em publicação</td>
+</tr>
+<tr>
+<td align="left"><strong>WebP</strong></td>
+<td align="left">Formato de imagem com modos com e sem perdas</td>
+<td align="left">Eficiência de distribuição em diversos tipos de imagem</td>
+<td align="left">Qualidade, transparência e implementação precisam ser avaliadas</td>
+</tr>
+<tr>
+<td align="left"><strong>AVIF</strong></td>
+<td align="left">Formato moderno baseado em codificação AV1 para imagem</td>
+<td align="left">Potencial de tamanho reduzido com boa qualidade</td>
+<td align="left">Compatibilidade e fluxo de produção variam por ambiente</td>
+</tr>
+<tr>
+<td align="left"><strong>GIF</strong></td>
+<td align="left">Raster animado com paleta limitada</td>
+<td align="left">Animações simples em sistemas compatíveis</td>
+<td align="left">Cores limitadas e eficiência menor que alternativas em muitos contextos</td>
+</tr>
+<tr>
+<td align="left"><strong>PDF</strong></td>
+<td align="left">Contêiner de documento com estrutura variável</td>
+<td align="left">Arquivo de consulta, impressão, assinaturas e paginação estável</td>
+<td align="left">Não é automaticamente responsivo, acessível nem pesquisável</td>
+</tr>
+<tr>
+<td align="left"><strong>HTML</strong></td>
+<td align="left">Documento semântico para web</td>
+<td align="left">Conteúdo refluível, navegável e atualizável</td>
+<td align="left">A qualidade depende da implementação</td>
+</tr>
+<tr>
+<td align="left"><strong>MP4</strong></td>
+<td align="left">Contêiner audiovisual</td>
+<td align="left">Distribuição de vídeo com combinações de codecs</td>
+<td align="left">MP4 não determina sozinho codec, acessibilidade ou bitrate</td>
+</tr>
+</tbody></table>
+<p><strong>Formato × codec × contêiner:</strong> MP4 é contêiner, enquanto H.264/AVC, H.265/HEVC ou AV1 são exemplos de tecnologias de compressão/codificação de vídeo. Uma extensão MP4 <strong>não garante</strong> reprodução universal, pois a compatibilidade depende da combinação real de codecs e perfis. Da mesma forma, <strong>SVG não é simplesmente uma fotografia em alta resolução</strong>: é descrição vetorial, podendo incorporar ou referenciar elementos raster.</p>
+<p><strong>Compressão com perdas × sem perdas:</strong> compressão com perdas descarta informação segundo método; compressão sem perdas permite reconstruir o conteúdo codificado sem perda de informação daquela representação. “Sem perdas” não garante que a imagem original já possuía qualidade alta. <strong>Dimensão em pixels, compressão e qualidade perceptiva</strong> são variáveis relacionadas, porém distintas.</p>
+<p><strong>Imagens responsivas:</strong> recursos como <code>srcset</code> e <code>sizes</code> permitem fornecer versões raster adequadas a condições de exibição; <code>picture</code> pode ajudar na escolha de formato ou enquadramento (<em>art direction</em>). <strong>Servir imagem maior não garante nitidez útil em todos os contextos</strong> e pode aumentar o tempo de transferência desnecessariamente.</p>
+<p><strong>PDF × HTML:</strong> PDF pode preservar paginação e ser necessário para certos documentos, mas uma página HTML bem implementada geralmente permite melhor reorganização para diferentes telas e tecnologias assistivas. Isso é uma <strong>tendência de uso e implementação</strong>, não uma regra de que todo PDF seja inacessível. PDF etiquetado (<em>tagged PDF</em>) e testes com ferramentas assistivas são relevantes quando documentos PDF precisam ser publicados de forma acessível.</p>
+<h2 id="desempenho-de-carregamento-e-experiencia">Desempenho de carregamento e experiência</h2>
+<p>A produção digital precisa equilibrar <strong>qualidade visual, tempo de carregamento, acesso e manutenção</strong>. Imagens enormes, scripts bloqueantes e vídeos iniciados automaticamente podem comprometer o serviço mesmo em layout bonito. <strong>Lazy loading</strong> posterga carregamento de certos recursos até momento apropriado, mas aplicá-lo à imagem principal que deveria aparecer rapidamente pode prejudicar desempenho.</p>
+<p><strong>Dimensões reservadas</strong> para imagens e componentes reduzem mudanças inesperadas de layout durante carregamento. <strong>Compressão</strong>, formatos adequados e recursos adaptativos podem reduzir volume transferido. O desempenho precisa ser avaliado em dispositivos, conexões e contextos representativos, não apenas no computador de desenvolvimento.</p>
+<p><strong>Core Web Vitals</strong>, conforme o ecossistema Google, incluem métricas como <strong>Largest Contentful Paint (LCP)</strong> para carregamento visual principal, <strong>Interaction to Next Paint (INP)</strong> para responsividade às interações e <strong>Cumulative Layout Shift (CLS)</strong> para estabilidade visual. <strong>LCP não é medida de acessibilidade</strong>; <strong>INP não mede compreensão</strong>; <strong>CLS não informa se o conteúdo está correto</strong>. São indicadores técnicos que precisam ser articulados às tarefas do público.</p>
+<h2 id="fluxo-de-publicacao-e-controle-de-qualidade">Fluxo de publicação e controle de qualidade</h2>
+<ol>
+<li><strong>Objetivo e público:</strong> definir a tarefa, prioridades e necessidades de acesso.</li>
+<li><strong>Estrutura e conteúdo:</strong> hierarquia, texto, ordem semântica, formatos e recursos de mídia.</li>
+<li><strong>Projeto responsivo:</strong> organizar breakpoints por necessidade de conteúdo, diferentes entradas e ampliação.</li>
+<li><strong>Implementação semântica:</strong> títulos, landmarks, formulários, teclado, estado de componentes e alternativas.</li>
+<li><strong>Otimização técnica:</strong> formato, compressão, imagens responsivas, performance e compatibilidade.</li>
+<li><strong>Revisão editorial:</strong> precisão, fontes, datas, links, terminologia e autoria institucional.</li>
+<li><strong>Verificação de acessibilidade:</strong> inspeção e testes manuais com teclado e tecnologias assistivas, além de recursos automatizados.</li>
+<li><strong>Teste de uso:</strong> encontrar, compreender e concluir tarefas com pessoas em contextos relevantes.</li>
+<li><strong>Publicação e manutenção:</strong> conferir comportamento no ambiente real, monitorar erros e atualizar informação.</li>
+</ol>
+<p><strong>Teste automatizado de acessibilidade</strong> detecta parte dos problemas, como ausência de certos atributos e contrastes mensuráveis; <strong>não substitui</strong> revisão de texto alternativo, sentido de rótulos, ordem de leitura, uso por teclado e avaliação humana. O fato de um validador retornar poucos erros não prova conformidade integral com WCAG.</p>
+<p><strong>Ambientes de publicação:</strong> pré-visualização e homologação permitem examinar comportamentos antes do público; não substituem testes no ambiente final quando integrações e autenticação mudam. O <strong>controle de versão</strong> preserva histórico de mudanças e permite rastrear origem de erros. A governança de conteúdo define responsáveis por revisão e atualização.</p>
+<h2 id="caso-progressivo-pagina-de-audiencia-publica">Caso progressivo: página de audiência pública</h2>
+<p><strong>Etapa A:</strong> a equipe transforma cartaz em página web e mantém três colunas fixas. No celular surge rolagem horizontal. A decisão deve incorporar <strong>reflow e organização por tarefa</strong>, não mera redução de escala.</p>
+<p><strong>Etapa B:</strong> a página reorganiza data, assunto e inscrição em coluna única, com hierarquia clara. O layout melhora, mas a ordem de foco ainda percorre controles secundários antes do formulário. A correção envolve <strong>semântica e navegação</strong>.</p>
+<p><strong>Etapa C:</strong> um botão visual de inscrição não possui operação por teclado. Substitui-se por controle nativo apropriado e estado de foco visível. O problema era de <strong>operabilidade</strong>, não da escolha de cor.</p>
+<p><strong>Etapa D:</strong> a imagem explicativa é publicada em JPEG com texto pequeno embutido. A equipe separa texto em HTML e utiliza imagem adequada ao conteúdo. A leitura passa a depender menos da qualidade do raster e permite maior adaptação.</p>
+<p><strong>Etapa E:</strong> o vídeo gravado tem legendas, mas mostra onde concluir a inscrição sem dizer isso no áudio. A equipe passa a narrar o caminho na própria locução: a instrução visual essencial não depende mais da imagem.</p>
+<p><strong>Etapa F:</strong> testes com cidadãos verificam se encontram o procedimento e concluem a inscrição. O projeto melhora quando há evidência da tarefa, não apenas aprovação visual em reunião.</p>
+<p><strong>Caso de fronteira:</strong> uma página obtém boa nota de desempenho e passa em verificações automáticas, mas o botão de inscrição só aparece ao passar o mouse. Os indicadores técnicos <strong>não eliminam a barreira de operação</strong>.</p>
+<h2 id="relacoes-com-outros-temas">Relações com outros temas</h2>
+<p><strong>Responsivo × adaptativo × mobile-first:</strong> comportamentos de layout e estratégia inicial de projeto. <strong>Viewport × contêiner:</strong> área de apresentação geral versus área local de componente. <strong>Reflow × zoom:</strong> reorganizar conteúdo e ampliá-lo são operações relacionadas, não equivalentes. <strong>Perceptível × operável:</strong> disponibilizar conteúdo aos sentidos versus permitir executar ações. <strong>HTML semântico × ARIA:</strong> estruturas nativas e complementos de semântica. <strong>JPEG × PNG × SVG:</strong> raster com perdas, raster sem perdas e vetor. <strong>MP4 × codec:</strong> contêiner versus codificação. <strong>Acessibilidade × usabilidade:</strong> remover barreiras técnicas e permitir atingir objetivos com eficácia, eficiência e satisfação em contextos definidos.</p>
+<h2 id="tensoes-e-pegadinhas">Tensões e pegadinhas</h2>
+<p>A banca pode afirmar que <strong>layout responsivo é automaticamente acessível</strong>, que <strong>ARIA substitui JavaScript e teclado</strong>, que <strong>PDF é sempre inacessível</strong>, que <strong>breakpoints correspondem obrigatoriamente a modelos de smartphone</strong>, ou que <strong>um formato moderno é sempre melhor</strong>. O critério decisivo é a relação entre <strong>funcionalidade, conteúdo, tecnologia, contexto e requisito aplicável</strong>.</p>
+<h2 id="heuristicas">Heurísticas</h2>
+<p>Quando a questão mencionar <strong>mudança de colunas</strong>, pense em responsividade; quando mencionar <strong>ordem de navegação</strong>, examine foco e sequência semântica. Para WCAG, memorize <strong>perceptível, operável, compreensível, robusto</strong>, e confira nível e exceções. Para formatos, identifique <strong>raster, vetor, documento, contêiner ou codec</strong>. Para publicação, separe <strong>validação automática, inspeção manual e teste com pessoas</strong>. Para comunicação institucional, avalie a tarefa: <strong>encontrar, entender e usar a informação</strong>.</p>
+<h2 id="referencias">Referências</h2>
+<ul>
+<li><span class="wikilink-texto">Produção editorial e design</span>: raster/vetor e fluxo de produção.</li>
+<li><span class="wikilink-texto">Design gráfico</span>: contraste e hierarquia.</li>
+<li><span class="wikilink-texto">Formatos editoriais</span>: escolhas de narrativa e formatos.</li>
+<li><span class="wikilink-texto">Usabilidade</span>: eficácia, eficiência, satisfação e testes.</li>
+<li>W3C. <a href="https://www.w3.org/TR/WCAG22/" rel="noopener noreferrer" target="_blank">Web Content Accessibility Guidelines (WCAG) 2.2</a>: princípios, critérios e níveis de conformidade.</li>
+<li>W3C. <a href="https://www.w3.org/WAI/WCAG22/Understanding/reflow.html" rel="noopener noreferrer" target="_blank">Understanding SC 1.4.10 Reflow</a>: conteúdo sem perda de informação e necessidade de rolagem bidimensional.</li>
+<li>W3C. <a href="https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html" rel="noopener noreferrer" target="_blank">Understanding SC 2.5.8 Target Size (Minimum)</a>: tamanho de alvo e exceções.</li>
+<li>MDN Web Docs. <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design" rel="noopener noreferrer" target="_blank">Responsive design</a>: grid flexível, media queries e adaptação.</li>
+<li>MDN Web Docs. <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images" rel="noopener noreferrer" target="_blank">Responsive images</a>: <code>srcset</code>, <code>sizes</code> e <code>picture</code>.</li>
+<li>Google. <a href="https://web.dev/articles/vitals" rel="noopener noreferrer" target="_blank">Web Vitals</a>: LCP, INP e CLS e interpretação dos indicadores.</li>
+</ul>
+<p><strong>Nota editorial:</strong> tecnologia, formatos e implementações mudam. Critérios exatos de acessibilidade devem ser conferidos na versão vigente da WCAG e com os limites de cada condição; recomendações de desempenho não substituem inspeção de acessibilidade nem teste de tarefa.</p>
+<div class="navpe"><a href="gestao-publica--08-servicos-publicos-digitais-centrados-no-usuario.html">← Mentalidade digital e serviços públicos digitais centrados no usuário: design de serviços e jornada</a><a href="gestao-publica--09-governanca-de-dados-e-interoperabilidade.html">Dados como ativo: qualidade, governança de dados, interoperabilidade e uso de evidências</a></div></main>
+</body></html>

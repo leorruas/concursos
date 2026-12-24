@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Processo de gestão de riscos: identificação, análise, avaliação, tratamento e monitoramento · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#gestao-de-riscos">Gestão de riscos, governança e conformidade</a></nav><h1>Processo de gestão de riscos: identificação, análise, avaliação, tratamento e monitoramento</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#problema-de-partida">Problema de partida</a></li><li><a href="#1-nucleo-do-conceito">1. Núcleo do conceito</a></li><li><a href="#2-norma-federal-e-referenciais-tecnicos">2. Norma federal e referenciais técnicos</a></li><li style="margin-left:1rem"><a href="#o-cubo-do-coso-erm-2004-e-o-que-mudou-em-2017">O cubo do COSO ERM (2004) e o que mudou em 2017</a></li><li style="margin-left:1rem"><a href="#os-tres-pilares-da-iso-31000">Os três pilares da ISO 31000</a></li><li><a href="#3-o-processo-etapa-por-etapa">3. O processo, etapa por etapa</a></li><li style="margin-left:1rem"><a href="#etapa-1-escopo-contexto-e-criterios">Etapa 1. Escopo, contexto e critérios</a></li><li style="margin-left:1rem"><a href="#etapa-2-processo-de-avaliacao-de-riscos">Etapa 2. Processo de avaliação de riscos</a></li><li style="margin-left:1rem"><a href="#etapa-3-tratamento">Etapa 3. Tratamento</a></li><li style="margin-left:1rem"><a href="#atividades-transversais">Atividades transversais</a></li><li><a href="#4-quem-faz-o-que">4. Quem faz o quê</a></li><li><a href="#5-aplicacao-a-agencia-de-protecao-de-dados">5. Aplicação à agência de proteção de dados</a></li><li><a href="#caso-progressivo-o-novo-sistema-de-denuncias">Caso progressivo: o novo sistema de denúncias</a></li><li><a href="#como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</a></li><li><a href="#tensoes-e-pegadinhas">Tensões e pegadinhas</a></li><li><a href="#relacoes-com-outros-temas">Relações com outros temas</a></li><li><a href="#heuristicas">Heurísticas</a></li><li><a href="#fontes">Fontes</a></li></ul></nav><h2 id="problema-de-partida">Problema de partida</h2>
+<p>A coordenação de fiscalização de uma agência reguladora tem 12 servidores e recebe, por ano, centenas de denúncias sobre tratamento irregular de dados pessoais. Não há como fiscalizar tudo. A coordenadora pergunta: <strong>o que pode dar errado para que a agência não cumpra sua missão, quão provável e grave é cada coisa, e o que fazer primeiro?</strong> Responder a essa pergunta de forma organizada, documentada e repetível é <strong>gestão de riscos</strong>.</p>
+<p>Este artigo responde a quatro perguntas, na ordem em que um gestor as enfrenta:</p>
+<ol>
+<li><strong>O que é risco</strong> e o que é gerenciá-lo?</li>
+<li><strong>Qual norma</strong> orienta a administração pública federal e quais referenciais técnicos a banca usa?</li>
+<li><strong>Quais são as etapas</strong> do processo e o que acontece em cada uma?</li>
+<li><strong>Quem faz o quê</strong> e como isso se aplica à atuação de uma agência reguladora?</li>
+</ol>
+<p>A medição do risco (probabilidade, impacto, matriz, níveis), a distinção entre risco inerente e residual e os tipos de risco (individual, coletivo, sistêmico e outros) estão em <a class="wikilink" href="gestao-de-riscos--05-probabilidade-impacto-niveis-e-tipos-de-risco.html">Probabilidade, impacto, níveis e tipos de risco</a>. Os componentes da gestão de riscos na Instrução Normativa Conjunta do antigo Ministério do Planejamento e da Controladoria-Geral da União nº 1/2016 (IN Conjunta MP/CGU nº 1/2016) e o modelo das três linhas estão em <a class="wikilink" href="gestao-de-riscos--05-governanca-riscos-controles-e-tres-linhas.html">Governança, gestão de riscos e controles internos</a>.</p>
+<p><strong>O que o edital da Agência Nacional de Proteção de Dados (ANPD) cobra:</strong> em Gestão de riscos, governança e conformidade, subitem 1 (fundamentos da gestão de riscos) e 1.1 (identificação, análise, avaliação, tratamento e monitoramento de riscos).</p>
+<h2 id="1-nucleo-do-conceito">1. Núcleo do conceito</h2>
+<p><strong>Risco</strong> é a possibilidade de que um evento incerto afete os <strong>objetivos</strong> de uma organização. A formulação corrente nos referenciais técnicos (a norma brasileira (NBR) ISO 31000, editada pela Associação Brasileira de Normas Técnicas (ABNT) como versão da norma da International Organization for Standardization (ISO), descrita pela doutrina e pelos manuais do Tribunal de Contas da União (TCU)) trata o risco como <strong>o efeito da incerteza sobre os objetivos</strong>. Três consequências práticas dessa definição:</p>
+<ul>
+<li><strong>Não existe risco sem objetivo.</strong> Antes de perguntar &quot;o que pode dar errado?&quot;, é preciso saber &quot;errado em relação a quê?&quot;. Um mesmo fato (um sistema fora do ar por duas horas) é risco grave para um serviço de atendimento em tempo real e irrelevante para um arquivo histórico.</li>
+<li><strong>O efeito pode ser negativo ou positivo.</strong> Nos referenciais modernos, a incerteza pode trazer <strong>ameaças</strong> e <strong>oportunidades</strong>. Uma nova tecnologia de análise de dados pode tanto expor a agência a erros quanto permitir fiscalizar mais com menos.</li>
+<li><strong>Risco não é problema.</strong> <strong>Problema</strong> é algo que já aconteceu; <strong>risco</strong> é algo que pode acontecer. Uma denúncia de vazamento já ocorrido é um problema (um incidente); a chance de um novo vazamento é um risco.</li>
+</ul>
+<p><strong>Gestão de riscos</strong>, na definição normativa federal, é o <strong>&quot;processo de natureza permanente, estabelecido, direcionado e monitorado pela alta administração, que contempla as atividades de identificar, avaliar e gerenciar potenciais eventos que possam afetar a organização, destinado a fornecer segurança razoável quanto à realização de seus objetivos&quot;</strong> (Decreto nº 9.203/2017, art. 2º, IV). Cada expressão tem função:</p>
+<table>
+<thead>
+<tr>
+<th>Expressão</th>
+<th>O que exclui</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>&quot;natureza permanente&quot;</td>
+<td>Exercício único, feito uma vez para cumprir exigência</td>
+</tr>
+<tr>
+<td>&quot;estabelecido, direcionado e monitorado pela alta administração&quot;</td>
+<td>Atividade delegada só à auditoria ou a um setor técnico isolado</td>
+</tr>
+<tr>
+<td>&quot;identificar, avaliar e gerenciar&quot;</td>
+<td>Mera lista de riscos sem decisão</td>
+</tr>
+<tr>
+<td>&quot;segurança razoável&quot;</td>
+<td>Garantia absoluta: nenhum processo elimina todo o risco</td>
+</tr>
+</tbody></table>
+<p><strong>Alta administração</strong>, para o decreto, inclui <strong>presidentes e diretores de autarquias, inclusive as especiais</strong> (art. 2º, III). O Conselho Diretor da ANPD está nesse grupo.</p>
+<h2 id="2-norma-federal-e-referenciais-tecnicos">2. Norma federal e referenciais técnicos</h2>
+<table>
+<thead>
+<tr>
+<th>Fonte</th>
+<th>Natureza</th>
+<th>O que diz sobre o processo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Decreto nº 9.203/2017</strong> (política de governança da administração federal direta, autárquica e fundacional)</td>
+<td>Norma federal</td>
+<td>A alta administração deve <strong>estabelecer, manter, monitorar e aprimorar</strong> sistema de gestão de riscos e controles internos voltado à <strong>identificação, avaliação, tratamento, monitoramento e análise crítica</strong> dos riscos que possam impactar a estratégia e os objetivos (art. 17)</td>
+</tr>
+<tr>
+<td><strong>IN Conjunta MP/CGU nº 1/2016</strong></td>
+<td>Norma federal infralegal</td>
+<td>Oito componentes da gestão de riscos, inspirados no modelo de 2004 do <em>Committee of Sponsoring Organizations of the Treadway Commission</em> (COSO) (ver artigo de Auditoria Governamental)</td>
+</tr>
+<tr>
+<td><strong>ABNT NBR ISO 31000:2018</strong></td>
+<td>Norma técnica voluntária</td>
+<td>Princípios, estrutura e processo de gestão de riscos, aplicáveis a qualquer organização</td>
+</tr>
+<tr>
+<td><strong>COSO ERM (2004 e 2017)</strong></td>
+<td>Referencial do COSO para gestão de riscos corporativos (ERM, do inglês <em>enterprise risk management</em>)</td>
+<td>Gestão de riscos corporativos integrada à estratégia e ao desempenho</td>
+</tr>
+</tbody></table>
+<p><strong>Princípios do art. 17 do Decreto nº 9.203/2017</strong> (para julgar itens sobre &quot;como&quot; gerir riscos no setor público federal):</p>
+<ol>
+<li>implementação <strong>sistemática, estruturada, oportuna e documentada</strong>, <strong>subordinada ao interesse público</strong>;</li>
+<li><strong>integração</strong> da gestão de riscos ao <strong>planejamento estratégico</strong> e a seus desdobramentos, às atividades, aos processos e aos projetos <strong>em todos os níveis</strong>;</li>
+<li><strong>controles internos proporcionais aos riscos</strong>, considerando causas, fontes, consequências e impactos, <strong>observada a relação custo-benefício</strong>;</li>
+<li>uso dos resultados para <strong>melhoria contínua</strong> do desempenho e dos processos de gerenciamento de risco, controle e governança.</li>
+</ol>
+<p>A mesma ideia aparece como diretriz de governança: <strong>implementar controles internos fundamentados na gestão de risco, que privilegiará ações estratégicas de prevenção antes de processos sancionadores</strong> (art. 4º, VI). Para uma agência reguladora, essa diretriz é o elo entre gestão de riscos e regulação responsiva: prevenir e orientar antes de punir.</p>
+<p><strong>Contraexemplo frequente em prova:</strong> afirmar que a gestão de riscos no Poder Executivo federal &quot;ainda carece de regulamentação&quot; ou depende só de boas práticas voluntárias. O Decreto nº 9.203/2017 e a IN Conjunta MP/CGU nº 1/2016 regulam o tema.</p>
+<h3 id="o-cubo-do-coso-erm-2004-e-o-que-mudou-em-2017">O cubo do COSO ERM (2004) e o que mudou em 2017</h3>
+<p>O COSO ERM de 2004 representa a gestão de riscos corporativos como um <strong>cubo</strong> de três dimensões, para mostrar que cada componente se aplica a cada categoria de objetivo em cada nível da organização:</p>
+<table>
+<thead>
+<tr>
+<th>Dimensão do cubo</th>
+<th>Conteúdo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Categorias de objetivos</strong> (colunas)</td>
+<td><strong>Estratégicos</strong> (metas de alto nível, alinhadas à missão), <strong>operacionais</strong> (uso eficaz e eficiente dos recursos), de <strong>comunicação</strong> (confiabilidade dos relatórios) e de <strong>conformidade</strong> (leis e regulamentos aplicáveis)</td>
+</tr>
+<tr>
+<td><strong>Componentes</strong> (linhas)</td>
+<td>Oito: <strong>ambiente interno</strong>, <strong>fixação de objetivos</strong>, <strong>identificação de eventos</strong>, <strong>avaliação de riscos</strong>, <strong>resposta a riscos</strong>, <strong>atividades de controle</strong>, <strong>informação e comunicação</strong> e <strong>monitoramento</strong></td>
+</tr>
+<tr>
+<td><strong>Unidades da organização</strong> (profundidade)</td>
+<td>Nível da entidade, divisões, unidades de negócio, subsidiárias</td>
+</tr>
+</tbody></table>
+<p>A leitura do cubo permite olhar a gestão de riscos como um todo ou focar uma categoria, um componente ou uma unidade. A IN Conjunta MP/CGU nº 1/2016 se inspira nesses oito componentes.</p>
+<p><strong>Versão de 2017.</strong> O <em>Enterprise Risk Management — Integrating with Strategy and Performance</em> <strong>abandona o cubo</strong> e passa a usar <strong>cinco componentes inter-relacionados</strong> (governança e cultura; estratégia e definição de objetivos; desempenho; análise e revisão; informação, comunicação e divulgação) sustentados por <strong>vinte princípios</strong>, com ênfase na ligação entre risco, estratégia e desempenho. <strong>Armadilha:</strong> misturar as representações, como atribuir à versão de 2017 o cubo ou os oito componentes, ou à de 2004 os vinte princípios. Quando o item descreve &quot;matriz tridimensional que relaciona objetivos, componentes e unidades da organização&quot;, está falando do modelo de 2004.</p>
+<h3 id="os-tres-pilares-da-iso-31000">Os três pilares da ISO 31000</h3>
+<p>A ISO 31000 organiza a matéria em três blocos que se relacionam, e a banca cobra a distinção entre eles:</p>
+<table>
+<thead>
+<tr>
+<th>Pilar</th>
+<th>Pergunta</th>
+<th>Conteúdo, segundo a doutrina</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Princípios</strong></td>
+<td>Por que e com que qualidades gerir riscos?</td>
+<td>O propósito é <strong>criar e proteger valor</strong>. A gestão deve ser <strong>integrada</strong> às atividades, <strong>estruturada e abrangente</strong>, <strong>personalizada</strong> ao contexto, <strong>inclusiva</strong> (participação das partes interessadas), <strong>dinâmica</strong>, baseada na <strong>melhor informação disponível</strong>, atenta a <strong>fatores humanos e culturais</strong> e voltada à <strong>melhoria contínua</strong></td>
+</tr>
+<tr>
+<td><strong>Estrutura</strong> (<em>framework</em>)</td>
+<td>Como a organização se prepara para gerir riscos?</td>
+<td>Centro: <strong>liderança e comprometimento</strong> da alta direção. Ciclo: <strong>integração, concepção, implementação, avaliação e melhoria</strong> da própria estrutura. Inclui arranjos como políticas, papéis, responsabilidades, recursos e processos</td>
+</tr>
+<tr>
+<td><strong>Processo</strong></td>
+<td>O que se faz, risco a risco?</td>
+<td>Comunicação e consulta; escopo, contexto e critérios; <strong>processo de avaliação de riscos</strong> (identificação, análise, avaliação); tratamento; monitoramento e análise crítica; registro e relato</td>
+</tr>
+</tbody></table>
+<p><strong>Erro típico:</strong> dizer que a ISO 31000 trata &quot;apenas de princípios&quot; ou &quot;apenas do processo&quot;. Ela abrange os três.</p>
+<h2 id="3-o-processo-etapa-por-etapa">3. O processo, etapa por etapa</h2>
+<p>O processo é um ciclo, não uma linha reta. Duas atividades o envolvem do começo ao fim (<strong>comunicação e consulta</strong>; <strong>monitoramento e análise crítica</strong>) e uma o documenta (<strong>registro e relato</strong>). No meio estão as etapas centrais.</p>
+<pre><code class="language-text">Comunicação e consulta (durante todo o processo)
+  │
+  ├─ 1. Escopo, contexto e critérios
+  ├─ 2. Processo de avaliação de riscos
+  │     ├─ 2a. Identificação
+  │     ├─ 2b. Análise
+  │     └─ 2c. Avaliação
+  ├─ 3. Tratamento
+  │
+Monitoramento e análise crítica (durante todo o processo)
+Registro e relato (durante todo o processo)
+</code></pre>
+<p>Para cada etapa, o mesmo caso: a coordenação de fiscalização da agência do problema de partida.</p>
+<h3 id="etapa-1-escopo-contexto-e-criterios">Etapa 1. Escopo, contexto e critérios</h3>
+<p><strong>Finalidade:</strong> delimitar <strong>o que</strong> será analisado, <strong>em que ambiente</strong> e <strong>com que régua</strong> os riscos serão medidos.</p>
+<ul>
+<li><strong>Escopo:</strong> o processo de fiscalização de tratamento de dados pelo setor privado, no ciclo anual.</li>
+<li><strong>Contexto externo:</strong> regulados, titulares, imprensa, Poder Judiciário, órgãos de controle, normas novas, tecnologia.</li>
+<li><strong>Contexto interno:</strong> número de servidores, sistemas, orçamento, cultura organizacional, objetivos do planejamento estratégico.</li>
+<li><strong>Critérios de risco:</strong> escalas de probabilidade e impacto, forma de combinar as duas e <strong>limites</strong> a partir dos quais o risco exige tratamento. Os critérios refletem o <strong>apetite a risco</strong> definido pela alta administração.</li>
+</ul>
+<p><strong>Sem esta etapa, as seguintes não têm sentido:</strong> um risco só é &quot;alto&quot; em relação a um critério previamente definido.</p>
+<h3 id="etapa-2-processo-de-avaliacao-de-riscos">Etapa 2. Processo de avaliação de riscos</h3>
+<p>A expressão &quot;processo de avaliação de riscos&quot; (em inglês, <em>risk assessment</em>) é o <strong>conjunto</strong> de três subetapas: identificação, análise e avaliação. &quot;Avaliação de riscos&quot;, isoladamente (<em>risk evaluation</em>), é <strong>só a terceira</strong>. A banca explora essa ambiguidade.</p>
+<p><strong>2a. Identificação.</strong> Encontrar, reconhecer e descrever os riscos que podem ajudar ou impedir os objetivos. Boa prática: descrever cada risco com <strong>causa → evento → consequência</strong>.</p>
+<ul>
+<li><em>Exemplo:</em> &quot;Por <strong>falta de critério de priorização das denúncias</strong> (causa), a agência <strong>concentra a fiscalização em casos de baixo impacto</strong> (evento), <strong>deixando sem resposta tratamentos que afetam milhões de titulares</strong> (consequência).&quot;</li>
+<li><em>Técnicas comuns:</em> entrevistas, oficinas, listas de verificação, análise de incidentes passados, análise de cenários. A matriz <strong>SWOT</strong> (do inglês <em>strengths, weaknesses, opportunities, threats</em>: forças, fraquezas, oportunidades e ameaças) ajuda: suas <strong>ameaças</strong> são fatores externos que podem representar riscos.</li>
+<li><em>Fronteira:</em> identificar <strong>não</strong> é medir nem decidir. Uma lista de riscos sem medida ainda está na etapa 2a.</li>
+</ul>
+<p><strong>2b. Análise.</strong> Compreender a <strong>natureza</strong> do risco e <strong>determinar seu nível</strong>, considerando causas, fontes, <strong>probabilidade</strong>, <strong>consequências</strong> (impacto) e a <strong>eficácia dos controles existentes</strong>. Pode ser qualitativa (escalas como &quot;baixo, médio, alto&quot;), semiquantitativa (notas de 1 a 5) ou quantitativa (valores e frequências).</p>
+<ul>
+<li><em>Exemplo:</em> o risco do caso recebe probabilidade 4 (provável) e impacto 5 (muito alto) numa escala de 1 a 5. O cálculo e a matriz estão no artigo de probabilidade e impacto.</li>
+</ul>
+<p><strong>2c. Avaliação.</strong> <strong>Comparar</strong> o resultado da análise com os <strong>critérios de risco</strong> para decidir <strong>se o risco precisa de tratamento</strong> e <strong>qual a prioridade</strong>. As decisões possíveis incluem: não fazer nada além de manter os controles; considerar opções de tratamento; aprofundar a análise; ou reconsiderar objetivos.</p>
+<ul>
+<li><em>Exemplo:</em> o critério da agência diz que nível igual ou superior a 15 exige tratamento imediato. O risco do caso (4 × 5 = 20) entra na prioridade máxima.</li>
+</ul>
+<p><strong>Tabela de distinção (alvo frequente de itens):</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Análise</th>
+<th>Avaliação</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Pergunta</td>
+<td>Qual é o tamanho e a natureza deste risco?</td>
+<td>Este risco é aceitável ou precisa de tratamento? Em que ordem?</td>
+</tr>
+<tr>
+<td>Insumo</td>
+<td>Causas, probabilidade, impacto, controles existentes</td>
+<td>Nível do risco + critérios de risco</td>
+</tr>
+<tr>
+<td>Produto</td>
+<td>Nível do risco</td>
+<td>Decisão e prioridade</td>
+</tr>
+</tbody></table>
+<h3 id="etapa-3-tratamento">Etapa 3. Tratamento</h3>
+<p><strong>Finalidade:</strong> selecionar e implementar opções para lidar com o risco. A doutrina que descreve a ISO 31000 lista, entre outras: <strong>evitar</strong> o risco (não iniciar ou descontinuar a atividade); <strong>assumir ou aumentar</strong> o risco para perseguir uma oportunidade; <strong>remover a fonte</strong>; <strong>alterar a probabilidade</strong>; <strong>alterar as consequências</strong>; <strong>compartilhar</strong> o risco (contratos, seguros); <strong>reter</strong> o risco por decisão fundamentada. A IN Conjunta MP/CGU nº 1/2016 usa a tétrade <strong>evitar, transferir, aceitar ou tratar</strong> (ver artigo de Auditoria Governamental).</p>
+<ul>
+<li><strong>Plano de tratamento:</strong> quem faz, o quê, até quando, com que recursos, e como medir o resultado.</li>
+<li><strong>Tratamento não elimina o risco:</strong> o que sobra é o <strong>risco residual</strong>, que também precisa ser avaliado e monitorado. Tratar também pode <strong>criar novos riscos</strong> (um controle muito rígido pode atrasar o atendimento).</li>
+<li><em>Exemplo:</em> a agência adota uma matriz de priorização de denúncias por número de titulares afetados e sensibilidade dos dados (altera a probabilidade do evento) e cria um canal de orientação para casos de baixo impacto (altera a consequência de não fiscalizar).</li>
+</ul>
+<p>O aprofundamento das estratégias de resposta e dos planos de tratamento é feito na unidade de tratamento e remediação desta matéria.</p>
+<h3 id="atividades-transversais">Atividades transversais</h3>
+<ul>
+<li><strong>Comunicação e consulta:</strong> envolver as partes interessadas internas e externas <strong>em todas as etapas</strong>, para reunir conhecimento, construir consenso e garantir que os responsáveis entendam as razões das decisões. Não é uma etapa final de &quot;divulgar o resultado&quot;.</li>
+<li><strong>Monitoramento e análise crítica:</strong> acompanhar continuamente se os riscos, os controles e o próprio processo continuam adequados; contexto muda, riscos surgem e desaparecem. Monitoramento <strong>não é auditoria</strong>: a primeira e a segunda linhas monitoram; a auditoria interna avalia de forma independente.</li>
+<li><strong>Registro e relato:</strong> documentar o processo e seus resultados (por exemplo, em um <strong>registro ou mapa de riscos</strong>) e informar a alta administração e as partes interessadas, para apoiar decisões e responsabilização.</li>
+</ul>
+<h2 id="4-quem-faz-o-que">4. Quem faz o quê</h2>
+<table>
+<thead>
+<tr>
+<th>Instância</th>
+<th>Papel no processo</th>
+<th>Fundamento</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Alta administração</strong></td>
+<td>Estabelece, mantém, monitora e aprimora o sistema; define apetite e critérios; responde pela estrutura</td>
+<td>Decreto nº 9.203/2017, arts. 2º, IV, e 17</td>
+</tr>
+<tr>
+<td><strong>Gestores das unidades</strong> (primeira linha)</td>
+<td>Identificam, analisam, tratam e monitoram os riscos dos seus processos; operam controles</td>
+<td>Referenciais de três linhas</td>
+</tr>
+<tr>
+<td><strong>Funções de apoio</strong> (segunda linha)</td>
+<td>Metodologia, apoio técnico, monitoramento e consolidação</td>
+<td>Referenciais de três linhas</td>
+</tr>
+<tr>
+<td><strong>Auditoria interna</strong> (terceira linha)</td>
+<td><strong>Avalia e melhora a eficácia</strong> dos processos de gerenciamento de riscos, controles e governança, com <strong>abordagem baseada em risco</strong> no próprio planejamento</td>
+<td>Decreto nº 9.203/2017, art. 18, I e II</td>
+</tr>
+</tbody></table>
+<p><strong>Fronteira importante:</strong> a governança (alta administração e conselhos) <strong>aprova</strong> a estrutura, <strong>delega</strong> a implementação e <strong>supervisiona</strong>; a gestão <strong>identifica, avalia e trata</strong> riscos. Itens que invertem os papéis, atribuindo à instância de governança a execução cotidiana ou à gestão a supervisão de si mesma, estão errados.</p>
+<p><strong>Integração, não isolamento.</strong> A gestão de riscos deve estar <strong>integrada ao planejamento estratégico</strong> e aos processos (Decreto nº 9.203/2017, art. 17, II). Uma &quot;área de riscos&quot; que produz relatórios que ninguém usa nas decisões contraria esse princípio.</p>
+<h2 id="5-aplicacao-a-agencia-de-protecao-de-dados">5. Aplicação à agência de proteção de dados</h2>
+<p>A gestão de riscos aparece em três planos diferentes no trabalho da ANPD, e é útil não confundi-los:</p>
+<table>
+<thead>
+<tr>
+<th>Plano</th>
+<th>De quem é o risco</th>
+<th>Exemplo</th>
+<th>Fundamento</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Risco institucional</strong></td>
+<td>Da própria agência (não cumprir objetivos)</td>
+<td>Atraso na edição de regulamentos previstos na agenda regulatória</td>
+<td>Decreto nº 9.203/2017</td>
+</tr>
+<tr>
+<td><strong>Risco regulatório</strong></td>
+<td>Do mercado regulado para os titulares, usado para priorizar a fiscalização</td>
+<td>Setor que trata dados sensíveis em grande escala recebe mais atenção</td>
+<td>Diretriz de prevenção antes de sanção (Decreto nº 9.203/2017, art. 4º, VI)</td>
+</tr>
+<tr>
+<td><strong>Risco no tratamento de dados</strong></td>
+<td>Do tratamento para os titulares, gerido pelo controlador</td>
+<td>Boas práticas devem considerar <strong>a probabilidade e a gravidade dos riscos e dos benefícios</strong> do tratamento (LGPD, art. 50, § 1º); comunicação de incidente que <strong>possa acarretar risco ou dano relevante aos titulares</strong> (LGPD, art. 48)</td>
+<td>Lei Geral de Proteção de Dados Pessoais (LGPD)</td>
+</tr>
+</tbody></table>
+<p>No terceiro plano, o mesmo processo (contexto, identificação, análise, avaliação, tratamento, monitoramento) fundamenta o <strong>relatório de impacto à proteção de dados pessoais</strong>, definido como a documentação que descreve os processos de tratamento que <strong>podem gerar riscos às liberdades civis e aos direitos fundamentais</strong>, com medidas, salvaguardas e mecanismos de mitigação (LGPD, art. 5º, XVII). Esse tema é desenvolvido na unidade de riscos a direitos fundamentais.</p>
+<h2 id="caso-progressivo-o-novo-sistema-de-denuncias">Caso progressivo: o novo sistema de denúncias</h2>
+<ol>
+<li><strong>Base.</strong> A agência vai implantar sistema eletrônico de denúncias. A equipe lista dez riscos. <em>Leitura:</em> identificação (2a). Ainda não há análise nem decisão.</li>
+<li><strong>Muda o passo.</strong> A equipe atribui probabilidade e impacto a cada risco, considerando os controles já existentes. <em>Leitura:</em> análise (2b).</li>
+<li><strong>Muda o passo.</strong> Compara os níveis com o limite aprovado pela diretoria e decide tratar os três maiores. <em>Leitura:</em> avaliação (2c). Se a equipe tivesse decidido sem limite aprovado, faltaria a etapa 1 (critérios).</li>
+<li><strong>Muda o passo.</strong> Para o risco de vazamento de dados de denunciantes, decide criptografar a base e restringir acessos. <em>Leitura:</em> tratamento (3), alterando a probabilidade e a consequência. Permanece risco residual.</li>
+<li><strong>Muda o tempo.</strong> Seis meses depois, um ataque novo a sistemas semelhantes é noticiado e a equipe reabre a análise. <em>Leitura:</em> monitoramento e análise crítica, que realimentam o ciclo.</li>
+<li><strong>Muda o ator.</strong> A auditoria interna examina se o processo inteiro funciona e se os controles são eficazes. <em>Leitura:</em> avaliação independente (Decreto nº 9.203/2017, art. 18), não gestão do risco.</li>
+</ol>
+<h2 id="como-a-cebraspe-pode-cobrar">Como a Cebraspe pode cobrar</h2>
+<ul>
+<li><strong>Oportunidades, não só ameaças.</strong> FUNPRESP-EXE 2025, 040_FUNPRESPEXE_002_01, item 102: o item limitava a gestão de riscos a ameaças. Na mesma linha, 040_FUNPRESPEXE_009_01, item 66 (riscos e oportunidades devem ser planejados e tratados).</li>
+<li><strong>Pilares da ISO 31000.</strong> Tribunal de Contas do Estado do Rio Grande do Norte (TCE-RN) 2026, 165_TCERN_012_01, item 81 (validado): o item restringia a norma a princípios.</li>
+<li><strong>Integração ao planejamento estratégico.</strong> Agência Nacional de Mineração (ANM) 2024, 038_ANM_025_01, item 108 (o item isolava a gestão de riscos do planejamento); Secretaria de Estado de Controle e Transparência do Espírito Santo (SECONT-ES) 2022, 690_SECONT_ES_CG1_01, itens 23 e 24 (arranjos da estrutura e integração às políticas e práticas); FUNPRESP-EXE 2025, 040_FUNPRESPEXE_002_01, item 101 (objetivos, metas e indicadores ligados à estratégia como pressuposto).</li>
+<li><strong>Escopo, contexto e critérios.</strong> ANM 2024, 038_ANM_025_01, item 107 (ambientes interno e externo e critérios de risco); TCE-AC 2024, 993_TCE_AC_008_01, item 106 (definir o contexto é etapa).</li>
+<li><strong>Processo de avaliação de riscos = identificação + análise + avaliação.</strong> TCE-AC 2024, 993_TCE_AC_008_01, item 60: o item incluía tratamento e eliminação no processo de avaliação.</li>
+<li><strong>Análise × avaliação.</strong> SECONT-ES 2022, 690_SECONT_ES_CG1_01, item 54: decidir quais riscos tratar e em que ordem é da avaliação, não da análise.</li>
+<li><strong>Probabilidade antes da resposta.</strong> FUNPRESP-EXE 2025, 040_FUNPRESPEXE_002_01, item 100: não se decide a resposta sem avaliar probabilidade e impacto.</li>
+<li><strong>Comunicação, consulta e monitoramento fazem parte do processo.</strong> Superior Tribunal Militar (STM) 2025, 072_STM_002_01, item 77: o item excluía essas atividades; Superintendência de Seguros Privados (SUSEP) 2025, 065_SUSEP_003_01, item 120 (informação, comunicação e reporte no COSO ERM); TRT 10ª Região 2024, 050_TRT10_014_01, item 56 (comunicação transparente de riscos aumenta a confiança).</li>
+<li><strong>Identificar e informar os responsáveis.</strong> ANM 2024, 038_ANM_023_01, item 86; FUNPRESP-EXE 2025, 040_FUNPRESPEXE_002_01, item 83 (identificar e classificar riscos como etapas).</li>
+<li><strong>Governança × gestão.</strong> Conselho Nacional de Justiça (CNJ) 2024, 979_CNJ_007_01, item 65 (papéis invertidos); ANM 2024, 038_ANM_023_01, item 87 (governança aprova, delega e supervisiona); STM 2025, 072_STM_001_01, itens 68 (relação invertida entre conselho e comitê de auditoria) e 70 (gerenciar riscos e controles é atribuição da diretoria).</li>
+<li><strong>Regulamentação no Executivo federal.</strong> ANM 2024, 038_ANM_023_01, item 85: o item negava a existência de regulamentação expressa; existem o Decreto nº 9.203/2017 e a IN Conjunta MP/CGU nº 1/2016.</li>
+<li><strong>COSO.</strong> Conselho Nacional do Ministério Público (CNMP) 2023, 814_CNMP_007_01, item 90 (cubo do COSO ERM de 2004) e item 88 (eventos previstos e imprevistos); FUNPRESP-EXE 2025, 040_FUNPRESPEXE_002_01, item 99 (avaliação de risco inclui potencial de fraude e mudanças relevantes).</li>
+<li><strong>Riscos de integridade.</strong> CNMP 2023, 814_CNMP_007_01, item 98 (fraude, conflito de interesses e vazamento de informação como riscos à integridade); Transportadora Brasileira Gasoduto Bolívia-Brasil (TBG) 2023, 888_TBG_001_01, item 72.</li>
+<li><strong>Auditoria baseada em risco.</strong> TCU 2026, 142_TCUAUFC_CB1_01, itens 94 e 95 (matriz de planejamento e revisão analítica na avaliação preliminar de riscos); TBG 2023, 888_TBG_001_01, item 55 (a análise de riscos ocorre no planejamento, não depois dele).</li>
+</ul>
+<p><strong>Mecanismos de erro recorrentes:</strong> trocar análise por avaliação; incluir tratamento no &quot;processo de avaliação de riscos&quot;; restringir o risco a ameaças; desligar risco de objetivos; tratar comunicação e monitoramento como etapas finais ou opcionais; inverter papéis de governança e gestão; supor que tratamento elimina o risco.</p>
+<h2 id="tensoes-e-pegadinhas">Tensões e pegadinhas</h2>
+<ul>
+<li>&quot;A gestão de riscos visa eliminar os riscos da organização&quot;: <strong>errado</strong>; fornece <strong>segurança razoável</strong> e convive com risco residual aceito.</li>
+<li>&quot;O processo de avaliação de riscos compreende identificação, análise, avaliação e tratamento&quot;: <strong>errado</strong>; tratamento é etapa seguinte.</li>
+<li>&quot;A análise de riscos define quais serão tratados prioritariamente&quot;: <strong>errado</strong>; isso é avaliação.</li>
+<li>&quot;Comunicação e consulta ocorrem ao final, para divulgar o mapa de riscos&quot;: <strong>errado</strong>; ocorrem em todas as etapas.</li>
+<li>&quot;Monitorar riscos é função da auditoria interna&quot;: <strong>errado</strong>; a auditoria <strong>avalia</strong> de forma independente; quem monitora continuamente é a gestão (com apoio da segunda linha).</li>
+<li>&quot;Uma vez elaborado, o mapa de riscos vale até a próxima revisão do planejamento estratégico&quot;: <strong>errado</strong>; o processo é dinâmico e permanente.</li>
+</ul>
+<h2 id="relacoes-com-outros-temas">Relações com outros temas</h2>
+<ul>
+<li><a class="wikilink" href="gestao-de-riscos--05-probabilidade-impacto-niveis-e-tipos-de-risco.html">Probabilidade, impacto, níveis e tipos de risco</a>: como medir e classificar.</li>
+<li><a class="wikilink" href="gestao-de-riscos--05-governanca-riscos-controles-e-tres-linhas.html">Governança, gestão de riscos e controles internos</a>: IN Conjunta MP/CGU nº 1/2016, componentes e respostas.</li>
+<li><span class="wikilink-texto">Planejamento baseado em riscos</span>: uso do risco para priorizar auditorias.</li>
+<li><span class="wikilink-texto">Integridade pública</span>: riscos à integridade.</li>
+<li><a class="wikilink" href="gestao-publica--02-governanca-publica.html">Governança pública</a>: Decreto nº 9.203/2017 como política de governança.</li>
+</ul>
+<h2 id="heuristicas">Heurísticas</h2>
+<ul>
+<li><strong>Objetivo antes do risco.</strong> Sem objetivo, não há risco.</li>
+<li><strong>Causa → evento → consequência</strong> para descrever; <strong>probabilidade × impacto</strong> para analisar; <strong>critério</strong> para avaliar.</li>
+<li><strong>&quot;Análise mede, avaliação decide.&quot;</strong></li>
+<li><strong>Dois fios que atravessam tudo:</strong> comunicação e consulta; monitoramento e análise crítica.</li>
+</ul>
+<h2 id="fontes">Fontes</h2>
+<ul>
+<li><a href="https://planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Decreto/D9203.htm" rel="noopener noreferrer" target="_blank">Decreto nº 9.203/2017</a>: art. 2º, III e IV; art. 4º, VI; art. 17; art. 18.</li>
+<li><a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm" rel="noopener noreferrer" target="_blank">Lei nº 13.709/2018 (LGPD)</a>: art. 5º, XVII; art. 48; art. 50, § 1º.</li>
+<li>ABNT NBR ISO 31000:2018 e documentos COSO (2004 e 2017): referenciais técnicos descritos conforme a doutrina e os materiais do TCU; o texto das normas não foi reproduzido nem conferido literalmente nesta rodada.</li>
+<li><a href="https://www.coso.org/_files/ugd/3059fc_ae81f45d98474c9188045cbacbd510bf.pdf" rel="noopener noreferrer" target="_blank">COSO ERM, sumários executivos de 2004</a> <a href="https://www.coso.org/_files/ugd/3059fc_61ea5985b03c4293960642fdce408eaa.pdf" rel="noopener noreferrer" target="_blank">e de 2017</a>: cubo, oito componentes e categorias de objetivos (2004); cinco componentes e vinte princípios (2017); conferidos em 24/12/2026.</li>
+</ul>
+<div class="navpe"><a href="gestao-de-riscos--05-governanca-riscos-controles-e-tres-linhas.html">← Governança, gestão de riscos e controles internos</a><a href="gestao-de-riscos--05-probabilidade-impacto-niveis-e-tipos-de-risco.html">Probabilidade, impacto e níveis de risco; riscos inerentes, residuais, individuais, coletivos e sistêmicos</a></div></main>
+</body></html>

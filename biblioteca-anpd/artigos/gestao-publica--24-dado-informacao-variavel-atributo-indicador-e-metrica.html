@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Dado, informação, variável, atributo, indicador e métrica: hierarquia e distinções operacionais · Biblioteca ANPD</title><link rel="stylesheet" href="../estilo.css"><link rel="stylesheet" href="../katex/katex.min.css"></head>
+<body><main><nav class="migalhas"><a href="../index.html">Biblioteca ANPD</a> / <a href="../index.html#gestao-publica">Gestão pública</a></nav><h1>Dado, informação, variável, atributo, indicador e métrica: hierarquia e distinções operacionais</h1><p class="aviso-topo">Biblioteca de teoria da ANPD 2026/27 (Cargo 3), em prévia. Sem questões, gabaritos, simulados, histórico nem login: só os artigos e as fontes oficiais.</p><nav class="toc"><strong>Nesta página</strong><ul><li><a href="#1-situacao-concreta-e-problema-analitico-no-setor-publico">1. Situação concreta e problema analítico no setor público</a></li><li><a href="#2-a-piramide-dikw-dado-informacao-conhecimento-e-sabedoria">2. A Pirâmide DIKW: dado, informação, conhecimento e sabedoria</a></li><li style="margin-left:1rem"><a href="#2-1-dado-data">2.1. Dado (Data)</a></li><li style="margin-left:1rem"><a href="#2-2-informacao-information">2.2. Informação (Information)</a></li><li style="margin-left:1rem"><a href="#2-3-conhecimento-knowledge">2.3. Conhecimento (Knowledge)</a></li><li style="margin-left:1rem"><a href="#2-4-sabedoria-wisdom">2.4. Sabedoria (Wisdom)</a></li><li><a href="#3-variaveis-e-atributos-fundamentos-de-modelagem-e-estatistica">3. Variáveis e atributos: fundamentos de modelagem e estatística</a></li><li style="margin-left:1rem"><a href="#3-1-variavel">3.1. Variável</a></li><li style="margin-left:1rem"><a href="#3-2-atributo">3.2. Atributo</a></li><li><a href="#4-metrica-versus-indicador-o-divisor-de-aguas-da-gestao">4. Métrica versus indicador: o divisor de águas da gestão</a></li><li><a href="#5-anatomia-de-um-indicador-de-desempenho-publico">5. Anatomia de um indicador de desempenho público</a></li><li><a href="#6-casos-concretos-e-aplicacoes-progressivas">6. Casos concretos e aplicações progressivas</a></li><li style="margin-left:1rem"><a href="#caso-1-divulgacao-institucional-da-tv-camara-e-portal-web">Caso 1: Divulgação institucional da TV Câmara e portal web</a></li><li style="margin-left:1rem"><a href="#caso-2-tramitacao-de-proposicoes-legislativas">Caso 2: Tramitação de proposições legislativas</a></li><li style="margin-left:1rem"><a href="#caso-3-ouvidoria-parlamentar-da-camara">Caso 3: Ouvidoria Parlamentar da Câmara</a></li><li><a href="#8-referencias-conceituais">8. Referências conceituais</a></li><li><a href="#caso-transversal-da-pergunta-ao-denominador">Caso transversal: da pergunta ao denominador</a></li></ul></nav><h2 id="1-situacao-concreta-e-problema-analitico-no-setor-publico">1. Situação concreta e problema analítico no setor público</h2>
+<p>No contexto da administração pública contemporânea orientada por dados (<em>Data-Driven Government</em>), a formulação, o monitoramento e a comunicação de políticas públicas dependem da manipulação rigorosa de conceitos analíticos. No âmbito da Câmara dos Deputados — seja na divulgação institucional, no portal da transparência ou no trabalho das consultorias e comissões —, termos como &quot;dado&quot;, &quot;informação&quot;, &quot;indicador&quot; e &quot;métrica&quot; são frequentemente utilizados de forma indiscriminada na linguagem cotidiana.</p>
+<p>Em provas de concurso público elaboradas pela banca <strong>Cebraspe</strong>, essa confusão de vocabulário é intencionalmente explorada como distrator:</p>
+<ul>
+<li>Tomar um dado bruto desconectado de contexto como se fosse informação acabada.</li>
+<li>Confundir uma métrica operacional com um indicador usado para monitorar objetivos; metas e polaridade podem ser úteis na gestão, mas não definem todo indicador.</li>
+<li>Tratar variáveis e atributos como sinônimos perfeitos em modelagem de dados e análise estatística.</li>
+</ul>
+<p>A precisão conceitual é indispensável para evitar conclusões precipitadas em relatórios de desempenho e para gabaritar itens de Informática e Análise de Dados.</p>
+<hr>
+<h2 id="2-a-piramide-dikw-dado-informacao-conhecimento-e-sabedoria">2. A Pirâmide DIKW: dado, informação, conhecimento e sabedoria</h2>
+<p>A estrutura clássica de transformação cognitiva da Ciência da Informação e da Computação é sintetizada pela <strong>Pirâmide DIKW</strong> (<em>Data, Information, Knowledge, Wisdom</em>):</p>
+<pre><code>                       ▲
+                      / \
+                     /Sab\            SABEDORIA: &quot;Por que fazer / O que é ético e prudente&quot;
+                    /edoria\                     (Juízo de valor e tomada de decisão estratégica)
+                   /────────\
+                  / Conheci- \        CONHECIMENTO: &quot;Como fazer / Entendimento&quot;
+                 /   mento    \                     (Padrões, modelos, regras e experiência humana)
+                /──────────────\
+               /   Informação   \     INFORMAÇÃO: &quot;Quem, O que, Onde, Quando&quot;
+              /                  \                (Dados contextualizados, dotados de sentido e propósito)
+             /────────────────────\
+            /         Dado         \  DADO: &quot;Fatos brutos, sinais e registros objetivos&quot;
+           /                        \       (Sem contexto, sem interpretação isolada)
+          ────────────────────────────
+</code></pre>
+<h3 id="2-1-dado-data">2.1. Dado (<em>Data</em>)</h3>
+<ul>
+<li><strong>Definição:</strong> Registro bruto, primário, objetivo e quantitativo ou qualitativo de um evento, fato ou medição física, desprovido de contexto, significado intrínseco ou relação estruturada.</li>
+<li><strong>Natureza:</strong> É o bloco elementar de construção. Isoladamente, um dado não orienta a ação humana nem possui intencionalidade.</li>
+<li><strong>Exemplo concreto:</strong> O número <code>513</code>, a cadeia de caracteres <code>&quot;PL 1234/2026&quot;</code> ou o valor <code>84,2</code> gravado em uma célula de banco de dados. Sem metadados ou contexto semântico, é impossível saber se <code>84,2</code> refere-se a porcentagem de votos, temperatura de um servidor ou índice de umidade do Distrito Federal.</li>
+</ul>
+<h3 id="2-2-informacao-information">2.2. Informação (<em>Information</em>)</h3>
+<ul>
+<li><strong>Definição:</strong> Conjunto de dados que foram coletados, organizados, estruturados, formatados e contextualizados para transmitir um significado compreensível a um receptor humano ou sistema computacional.</li>
+<li><strong>Equação conceitual:</strong> <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mtext>Informa</mtext><mover accent="true"><mtext>c</mtext><mo>¸</mo></mover><mover accent="true"><mtext>a</mtext><mo>˜</mo></mover><mtext>o</mtext></mrow><mo>=</mo><mtext>Dado</mtext><mo>+</mo><mrow><mtext>Contexto/Prop</mtext><mover accent="true"><mtext>o</mtext><mo>ˊ</mo></mover><mtext>sito</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{Informação} = \text{Dado} + \text{Contexto/Propósito}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8646em;vertical-align:-0.1701em;"></span><span class="mord text"><span class="mord">Informa</span><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.4306em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">c</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.2222em;"><span class="mord">¸</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1701em;"><span></span></span></span></span></span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">a</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">˜</span></span></span></span></span></span></span><span class="mord">o</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord">Dado</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">Contexto/Prop</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">o</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">sito</span></span></span></span></span></span>.</li>
+<li><strong>Exemplo concreto:</strong> <code>&quot;A Câmara dos Deputados é composta por 513 parlamentares eleitos pelo sistema proporcional&quot;</code> ou <code>&quot;A temperatura atual do datacenter da Câmara atingiu 84,2 graus Fahrenheit&quot;</code>. Agora o dado bruto possui sentido e responde a perguntas fundamentais (<em>o quê</em>, <em>quem</em>, <em>quando</em>, <em>onde</em>).</li>
+</ul>
+<h3 id="2-3-conhecimento-knowledge">2.3. Conhecimento (<em>Knowledge</em>)</h3>
+<ul>
+<li><strong>Definição:</strong> Aplicação, integração e apropriação da informação pela mente humana por meio de experiência, aprendizado, reflexão e associação com regras, normas e modelos conceituais prévios.</li>
+<li><strong>Natureza:</strong> O conhecimento responde ao <em>&quot;como&quot;</em> (<em>know-how</em>) e compreende as relações de causa e efeito.</li>
+<li><strong>Exemplo concreto:</strong> Compreender a dinâmica regimental de que, para aprovar uma Proposta de Emenda à Constituição (PEC), é exigido quórum qualificado de <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi mathvariant="normal">/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">3/5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">3/5</span></span></span></span></span> dos 513 deputados (308 votos favoráveis) em dois turnos de votação.</li>
+</ul>
+<h3 id="2-4-sabedoria-wisdom">2.4. Sabedoria (<em>Wisdom</em>)</h3>
+<ul>
+<li><strong>Definição:</strong> Estágio superior de julgamento, intuição ética e discernimento estratégico para avaliar as implicações morais, políticas e sociais das decisões tomadas com base no conhecimento acumulado. Responde ao <em>&quot;por que fazer&quot;</em> e <em>&quot;o que é justo ou sustentável&quot;</em>.</li>
+</ul>
+<hr>
+<h2 id="3-variaveis-e-atributos-fundamentos-de-modelagem-e-estatistica">3. Variáveis e atributos: fundamentos de modelagem e estatística</h2>
+<p>Na transição da teoria da informação para a Ciência de Dados e Estatística Descritiva, surgem os conceitos de <strong>Variável</strong> e <strong>Atributo</strong>.</p>
+<pre><code>                   VARIÁVEL (Dimensão de Variação)
+     ex.: &quot;Regime de Tramitação da Proposição&quot;
+                          │
+       ┌──────────────────┴──────────────────┐
+       ▼                                     ▼
+Atributo / Categoria A               Atributo / Categoria B
+&quot;Urgência urgentíssima&quot;              &quot;Tramitação ordinária&quot;
+</code></pre>
+<h3 id="3-1-variavel">3.1. Variável</h3>
+<ul>
+<li><strong>Definição:</strong> Característica, fenômeno, propriedade ou quantidade passível de medição ou observação, que assume <strong>diferentes valores ou categorias</strong> entre os elementos de uma população ou amostra analisada.</li>
+<li><strong>Classificação Estatística das Variáveis:</strong><ol>
+<li><strong>Quantitativa (Numérica):</strong><ul>
+<li><em>Discreta:</em> Valores contáveis inteiros finitos (ex.: número de emendas apresentadas: <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo separator="true">,</mo><mn>1</mn><mo separator="true">,</mo><mn>2</mn><mo separator="true">,</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">0, 1, 2, 3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">3</span></span></span></span></span>).</li>
+<li><em>Contínua:</em> Valores mensuráveis em uma escala contínua real, admitindo casas decimais (ex.: tempo de discurso em minutos, valor empenhado em reais).</li>
+</ul>
+</li>
+<li><strong>Qualitativa (Categórica):</strong><ul>
+<li><em>Nominal:</em> Categorias sem ordem hierárquica intrínseca (ex.: partido político, unidade federativa de representação, gênero).</li>
+<li><em>Ordinal:</em> Categorias que possuem ordenamento ou gradação hierárquica natural, embora não quantificável matematicamente por soma (ex.: escolaridade, nível de urgência regimental: baixa, média, alta).</li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+<h3 id="3-2-atributo">3.2. Atributo</h3>
+<ul>
+<li><strong>Definição:</strong> No contexto de banco de dados relacional e modelagem de entidades, o atributo é a coluna, campo ou propriedade nomeada de uma entidade (ex.: entidade <code>Deputado</code> possui atributos <code>NomeParlamentar</code>, <code>UF</code>, <code>DataPosse</code>). Na estatística descritiva, o termo é frequentemente utilizado para designar a qualidade ou categoria específica que a variável assume em uma instância.</li>
+</ul>
+<hr>
+<h2 id="4-metrica-versus-indicador-o-divisor-de-aguas-da-gestao">4. Métrica versus indicador: o divisor de águas da gestão</h2>
+<p>Esta é uma das distinções com maior taxa de erro em provas de controle, comunicação e planejamento governamental:</p>
+<table>
+<thead>
+<tr>
+<th align="left">Dimensão</th>
+<th align="left">Métrica (<em>Metric</em>)</th>
+<th align="left">Indicador (<em>Key Performance Indicator - KPI</em>)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Definição</strong></td>
+<td align="left">Medida quantitativa de um fenômeno, direta ou calculada.</td>
+<td align="left">Medida selecionada para representar e acompanhar uma condição, objetivo ou resultado; pode ser simples ou composta. Um <strong>KPI</strong> é um indicador-chave escolhido para acompanhar prioridades de desempenho.</td>
+</tr>
+<tr>
+<td align="left"><strong>Vinculação a Metas</strong></td>
+<td align="left">Pode ter meta, dependendo do uso.</td>
+<td align="left">Indicadores podem ser descritivos e existir sem meta; indicadores de desempenho podem receber metas e referências para avaliação.</td>
+</tr>
+<tr>
+<td align="left"><strong>Significado Decisório</strong></td>
+<td align="left">Isoladamente, não expressa sucesso ou fracasso.</td>
+<td align="left">Mostra a condição acompanhada. Para julgar o resultado, compare o valor com uma referência pertinente, como a meta ou a linha de base.</td>
+</tr>
+<tr>
+<td align="left"><strong>Polaridade</strong></td>
+<td align="left">A direção desejável depende do contexto.</td>
+<td align="left">Em indicadores de desempenho, convém explicitar a direção desejável quando houver, inclusive situações em que o melhor resultado esteja em uma faixa ou próximo de um valor-alvo.</td>
+</tr>
+<tr>
+<td align="left"><strong>Fórmula de Construção</strong></td>
+<td align="left">Geralmente é uma contagem, soma ou cálculo matemático simples.</td>
+<td align="left">Frequentemente é uma taxa, razão, índice composto ou proporção que pondera esforço por resultado.</td>
+</tr>
+<tr>
+<td align="left"><strong>Exemplo na Câmara</strong></td>
+<td align="left"><em>&quot;A Agência Câmara publicou 1.250 matérias jornalísticas no mês de outubro&quot;</em>.</td>
+<td align="left"><em>&quot;Taxa de alcance e engajamento cidadão nas matérias institucionais da Câmara, com meta de 80% de aprovação&quot;</em>.</td>
+</tr>
+</tbody></table>
+<div class="callout callout-important"><div class="callout-titulo">importante</div><p><strong>Regra de Ouro (Cebraspe):</strong> Toda métrica é uma medida quantitativa, mas <strong>nem toda métrica é um indicador</strong>. Uma métrica pode servir de indicador quando é selecionada para acompanhar um fenômeno ou objetivo. <strong>Indicador</strong>, <strong>indicador de desempenho</strong> e <strong>KPI</strong> não são termos perfeitamente equivalentes; a existência de meta não é condição universal para todo indicador.</p>
+</div>
+<hr>
+<h2 id="5-anatomia-de-um-indicador-de-desempenho-publico">5. Anatomia de um indicador de desempenho público</h2>
+<p>Para um <strong>indicador de desempenho</strong> usado em decisão pública, convém documentar os elementos seguintes <strong>quando pertinentes à finalidade</strong>. Indicadores meramente descritivos podem não ter meta ou polaridade, e os exemplos abaixo são ilustrativos, não definições de metas oficiais da Câmara:</p>
+<ol>
+<li><strong>Nome / Descritor:</strong> Denominação clara do que está sendo medido.</li>
+<li><strong>Fórmula de Cálculo:</strong> Expressão matemática reproduzível e auditável (ex.: <span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>Taxa</mtext><mo>=</mo><mfrac><mtext>Emendas Executadas</mtext><mtext>Emendas Aprovadas</mtext></mfrac><mo>×</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">\text{Taxa} = \frac{\text{Emendas Executadas}}{\text{Emendas Aprovadas}} \times 100</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord">Taxa</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.3612em;vertical-align:-0.4811em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8801em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">Emendas Aprovadas</span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">Emendas Executadas</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.4811em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">100</span></span></span></span></span>).</li>
+<li><strong>Unidade de Medida:</strong> Porcentagem (%), dias, reais (R$), índice adimensional.</li>
+<li><strong>Linha de Base (<em>Baseline</em>):</strong> Valor histórico de partida antes da intervenção.</li>
+<li><strong>Meta (<em>Target</em>) quando aplicável:</strong> Valor ou faixa de referência desejada, com horizonte temporal e critério de avaliação. Indicadores descritivos podem ser acompanhados sem meta.</li>
+<li><strong>Sentido de avaliação quando aplicável:</strong> Pode ser <em>quanto maior, melhor</em>, <em>quanto menor, melhor</em> ou <em>mais próximo de um valor/faixa, melhor</em>. Uma polaridade binária não é requisito de todo indicador.</li>
+<li><strong>Periodicidade:</strong> Mensal, trimestral, anual.</li>
+<li><strong>Fonte e Responsável:</strong> Órgão ou sistema de extração dos dados (garantindo rastreabilidade).</li>
+</ol>
+<hr>
+<h2 id="6-casos-concretos-e-aplicacoes-progressivas">6. Casos concretos e aplicações progressivas</h2>
+<h3 id="caso-1-divulgacao-institucional-da-tv-camara-e-portal-web">Caso 1: Divulgação institucional da TV Câmara e portal web</h3>
+<ul>
+<li><em>Cenário hipotético e unidade de medida:</em> considere <strong>4.500.000 usuários únicos no mês de outubro</strong>, segundo uma ferramenta de análise definida; esses valores são ilustrativos, não estatísticas oficiais da Câmara.</li>
+<li><em>Informação:</em> &quot;No cenário, o portal registrou 4,5 milhões de usuários únicos em outubro, contra aproximadamente 3,21 milhões em setembro: crescimento de cerca de 40% em relação ao mês anterior.&quot; A comparação só é válida se método de contagem e períodos forem equivalentes.</li>
+<li><em>Métrica:</em> Volume mensal total de acessos únicos.</li>
+<li><em>Indicador de Desempenho:</em> Índice de Efetividade da Comunicação Pública (proporção de cidadãos que avaliaram a explicação da reforma como clara, com meta de alcançar pelo menos 75% de satisfação).</li>
+</ul>
+<h3 id="caso-2-tramitacao-de-proposicoes-legislativas">Caso 2: Tramitação de proposições legislativas</h3>
+<ul>
+<li><em>Variável:</em> Tempo total de tramitação de um Projeto de Lei (Variável Quantitativa Contínua).</li>
+<li><em>Atributo do Projeto de Lei:</em> Código <code>PL 2338/2023</code>, com atributos <code>Status=&quot;Em Tramitação&quot;</code> e <code>Regime=&quot;Urgência&quot;</code>.</li>
+<li><em>Métrica:</em> 42 dias decorridos entre a apresentação e o parecer na comissão temática.</li>
+<li><em>Indicador:</em> Tempo Médio de Resposta Regimental das Comissões frente a uma meta administrativa <strong>hipotética</strong> de 30 dias (não apresentada aqui como prazo regimental legal).</li>
+</ul>
+<h3 id="caso-3-ouvidoria-parlamentar-da-camara">Caso 3: Ouvidoria Parlamentar da Câmara</h3>
+<ul>
+<li><em>Dado Bruto:</em> Registros <code>Protocolo #89432</code>, <code>Protocolo #89433</code>, <code>Protocolo #89434</code>.</li>
+<li><em>Variável Categórica Nominal:</em> Tipo de manifestação (Elogio, Reclamação, Pedido de Acesso à Informação, Sugestão).</li>
+<li><em>Métrica:</em> 3.200 pedidos de acesso à informação (LAI) recebidos no trimestre.</li>
+<li><em>Indicador de Gestão:</em> Taxa de Atendimento dos Pedidos LAI no Prazo Legal de 20 Dias (<span class="math-formula math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>meta</mtext><mo>≥</mo><mn>98</mn><mi mathvariant="normal">%</mi></mrow><annotation encoding="application/x-tex">\text{meta} \ge 98\%</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7719em;vertical-align:-0.136em;"></span><span class="mord text"><span class="mord">meta</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">98%</span></span></span></span></span>, polaridade: quanto maior, melhor).</li>
+</ul>
+<hr>
+<h2 id="8-referencias-conceituais">8. Referências conceituais</h2>
+<ol>
+<li><strong>ROWLEY, Jennifer.</strong> <em>The wisdom hierarchy: representations of the DIKW hierarchy.</em> Journal of Information Science, 33(2), 2007.</li>
+<li><strong>ACKOFF, Russell L.</strong> <em>From Data to Wisdom.</em> Journal of Applied Systems Analysis, v. 16, 1989.</li>
+<li><strong>BUSSAB, Wilton de O.; MORETTIN, Pedro A.</strong> <em>Estatística Básica.</em> 9ª ed. São Paulo: Saraiva, 2017.</li>
+<li><strong>BRASIL. Tribunal de Contas da União (TCU).</strong> <em>Manual de Indicadores de Desempenho e Metas.</em> Brasília: TCU, 2021.</li>
+<li><strong>CÂMARA DOS DEPUTADOS.</strong> <em>Planejamento Estratégico da Câmara dos Deputados: Cadeia de Valor e Painéis de Indicadores.</em> Brasília: Diretoria-Geral, 2024.</li>
+</ol>
+<blockquote>
+<p><strong>Revisão editorial (11/11/2026):</strong> ajustes localizados a partir da auditoria Câmara 2026, para explicitar o alcance das regras e separar exemplos hipotéticos de fatos. Os itens inéditos continuam sujeitos à validação integral de enunciados, comentários e referências.</p>
+</blockquote>
+<hr>
+<h2 id="caso-transversal-da-pergunta-ao-denominador">Caso transversal: da pergunta ao denominador</h2>
+<p>Uma instituição quer comunicar a evolução do tempo de resposta às solicitações. Antes de construir qualquer gráfico, defina: <strong>(1)</strong> qual serviço está sendo avaliado; <strong>(2)</strong> qual é a unidade de análise (solicitação, cidadão ou atendimento); <strong>(3)</strong> qual período e população entram; <strong>(4)</strong> como se mede tempo; <strong>(5)</strong> quais registros incompletos foram excluídos; <strong>(6)</strong> qual critério define melhora.</p>
+<p><strong>Exemplo hipotético:</strong> em outubro ocorreram 120 solicitações, mas somente 90 têm horário de abertura e de resposta válido. A média de tempo calculada sobre as 90 solicitações representa o conjunto <strong>observado com dados completos</strong>, não automaticamente todas as 120. Para divulgar “média de outubro”, é preciso informar cobertura e avaliar se os 30 casos sem medição podem produzir viés.</p>
+<p><strong>Mudança de denominador:</strong> uma taxa de solução de <strong>72/90=80%</strong> entre os casos completos não é a mesma coisa que <strong>72/120=60%</strong> sobre todas as solicitações recebidas. O indicador tem que dizer claramente <strong>qual denominador responde à pergunta</strong>. Caso contrário, as duas porcentagens parecem contraditórias sem que as contas estejam erradas.</p>
+<blockquote>
+<p><strong>Questão inédita C/E:</strong> Dois relatórios podem apresentar taxas diferentes para o mesmo serviço e período, mesmo com numerador idêntico, se utilizarem populações de referência diferentes; a interpretação depende de explicitar os denominadores.</p>
+</blockquote>
+<p><strong>Relação:</strong> <a class="wikilink" href="metodologia-pesquisa--25-transformacao-de-dados-limpeza-agregacao-e-qualidade.html">Completude e ausência de dados</a>; <a class="wikilink" href="metodologia-pesquisa--26-visualizacao-de-dados-selecao-de-grafico-pela-pergunta-analitica.html">Escolha do gráfico</a>.</p>
+<div class="navpe"><a href="gestao-publica--96-planejamento-de-marketing-diagnostico-objetivos-e-decisoes.html">← Planejamento de marketing: diagnóstico, objetivos e decisões</a><a href="gestao-publica--06-planejamento-integrado-riscos-integridade-ppa-e-resultados.html">Planejamento organizacional integrado: estratégia, riscos, integridade, PPA e gestão para resultados</a></div></main>
+</body></html>

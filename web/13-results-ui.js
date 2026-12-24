@@ -558,6 +558,25 @@ function showEditalCoverage(){
    coverage.unmapped+' tentativa(s) sem correspondência exata com uma referência detalhada do catálogo.'));
   return;
  }
+ // ANPD: estatística por subitem do edital, com ligações principais e secundárias (cada tentativa uma vez por subitem).
+ const anpdCoverage=current?.editalCoverage;
+ if(anpdCoverage?.version===1&&Array.isArray(anpdCoverage.items)){
+  const items=anpdCoverage.items.filter(item=>!selectedSubject||item.subjectId===selectedSubject);
+  target.append(el('p','results-coverage-overview',items.length+' '+(items.length===1?'subitem':'subitens')+' do edital com respostas vinculadas'),
+   el('p','results-caption',anpdCoverage.method||''));
+  const list=el('div','results-edital-list');
+  for(const item of items){
+   const row=el('div','results-edital-row');
+   const count=Number(item.attempts)||0,secondary=Number(item.viaSecondary)||0;
+   const detail=count+' '+(count===1?'resposta':'respostas')+(secondary?' ('+secondary+' por ligação secundária)':'')+
+    ' · '+(Number(item.correct)||0)+' certas, '+(Number(item.incorrect)||0)+' erradas, '+(Number(item.blank)||0)+' em branco';
+   const state=el('span','results-edital-state',detail);if(count>0)state.classList.add('has-results');
+   row.append(el('span','results-edital-ref',item.editalRef),state);list.append(row);
+  }
+  if(items.length)target.append(list);
+  else target.append(el('p','results-caption','Sem respostas vinculadas a subitens nesta seleção.'));
+  return;
+ }
  if(!subjectCatalog||!current){target.append(el('p','results-caption','Catálogo de matérias indisponível.'));return;}
  const rows=window.ResultsStudyPlan.catalogCoverage(subjectCatalog,current.concursoId,current.bySubject||[])
   .filter(s=>!selectedSubject||s.subjectId===selectedSubject);

@@ -169,6 +169,17 @@ function retestQuestionIds(contestId){
  for(const bySubject of retestsByContest.get(contestId)?.values()||[])for(const id of bySubject)ids.add(id);
  return ids;
 }
+// Ligações secundárias (ANPD, secondaryLinks): o item entra também no filtro da matéria e do capítulo de cada
+// subitem secundário, uma vez só por seleção. Sem secondaryLinks (Câmara), vale só a matéria principal.
+function inSubject(q,subjectId){
+ return q.subjectId===subjectId||(Array.isArray(q.secondaryLinks)&&q.secondaryLinks.some(l=>l?.subjectId===subjectId));
+}
+function inSubjectRange(q,subjectId,range){
+ if(!range)return false;
+ if(q.subjectId===subjectId&&range.ids.has(q[range.field]))return true;
+ return range.field==='articleId'&&Array.isArray(q.secondaryLinks)&&
+  q.secondaryLinks.some(l=>l?.subjectId===subjectId&&range.ids.has(l.articleId));
+}
 function customSubjects(){
  return new Set([...$("qs-custom").querySelectorAll("input:checked")].map(input=>input.value));
 }
@@ -183,11 +194,11 @@ function eligible(){
  const scope=selected('qs-scope'),subjectScope=scope==='single'||scope==='custom';
  if(scope==='custom'){
   const subjects=customSubjects();
-  a=a.filter(q=>subjects.has(q.subjectId));
+  a=a.filter(q=>[...subjects].some(subject=>inSubject(q,subject)));
  }
  if(scope==='single'){
-  const range=singleSubjectRanges.get($('qs-unidade').value);
-  a=a.filter(q=>q.subjectId===$('qs-materia').value&&range?.ids.has(q[range.field]));
+  const range=singleSubjectRanges.get($('qs-unidade').value),subject=$('qs-materia').value;
+  a=a.filter(q=>inSubjectRange(q,subject,range));
  }
  if(subjectScope){
   const filter=selected('qs-content-filter')||'algorithm';
@@ -204,7 +215,10 @@ function eligible(){
  return level?a.filter(q=>q.estimatedDifficulty===level):a;
 }
 function updateSubjects(){
- const select=$('qs-materia'),count=new Map();available().forEach(q=>{const val=count.get(q.subjectId)||{label:q.subjectName||q.subjectId,n:0};val.n++;count.set(q.subjectId,val);});
+ const select=$('qs-materia'),count=new Map(),items=available();items.forEach(q=>{const val=count.get(q.subjectId)||{label:q.subjectName||q.subjectId,n:0};val.n++;count.set(q.subjectId,val);});
+ // Item com ligação secundária a outra matéria conta também nela (uma vez por matéria).
+ items.forEach(q=>{for(const sid of new Set((Array.isArray(q.secondaryLinks)?q.secondaryLinks:[]).map(l=>l?.subjectId).filter(sid=>sid&&sid!==q.subjectId))){
+  const val=count.get(sid)||{label:sid,n:0};val.n++;count.set(sid,val);}});
  select.replaceChildren(...[...count.entries()].sort((a,b)=>a[1].label.localeCompare(b[1].label,'pt-BR')).map(([key,v])=>{const o=elem('option',v.label+' ('+v.n+')');o.value=key;return o;}));
  const choices=[...select.options].map(option=>{
   const label=elem('label'), checkbox=elem('input');
@@ -237,7 +251,7 @@ function updateChapterDisplay(){
  $('qs-capitulo-prev').disabled=value<=Number(chapter.min);
  $('qs-capitulo-next').disabled=value>=Number(chapter.max);
  const range=singleSubjectRanges.get(control.value);
- const questionCount=available().filter(q=>q.subjectId===$('qs-materia').value&&range?.ids.has(q.articleId)).length;
+ const questionCount=available().filter(q=>inSubjectRange(q,$('qs-materia').value,range)).length;
  const articleId=chapterIds[value-1],article=articleId?manifest.get(articleId):null;
  const chapterName=article?.tituloExibicao||article?.titulo||'';
  const title=chapterName?' '+chapterName+'.':'';
@@ -360,7 +374,9 @@ function availability(){
 function choose(n, pool=eligible()){
  const examId=contest().id;
  const seenIds=new Set([...answeredQuestionIds(examId),...(seenByContest.get(examId)||[])]);
- return QuestionVariety.pickVaried(pool,n,{seenIds,catalog:available()});
+ // Irmãos (siblingGroup): um por bateria e, depois da resposta a um deles, o outro só volta 7 dias depois.
+ const blocked=QuestionVariety.siblingBlockedIds(pool,storeRead().filter(s=>s.concursoId===examId).flatMap(s=>s.answers||[]),data.map);
+ return QuestionVariety.pickVaried(blocked.size?pool.filter(q=>!blocked.has(q.id)):pool,n,{seenIds,catalog:available()});
 }
 function caseKey(question){return question?.caseId||question?.calibration?.caseId||null;}
 function sharedCasePracticeIds(pool,seen){

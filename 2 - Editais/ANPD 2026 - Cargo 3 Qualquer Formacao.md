@@ -23,7 +23,7 @@ Fonte de referência: **Edital nº 1 – ANPD, de 18 de dezembro de 2026**, exec
 | :--- | :--- | :--- | :--- |
 | P1 | Conhecimentos básicos (17.2.2) | 50 itens Certo/Errado | acerto +1, erro −1; mínimo de 10 pontos |
 | P2 | Conhecimentos específicos do Cargo 3 (17.2.3) | 70 itens Certo/Errado | acerto +1, erro −1; mínimo de 21 pontos |
-| Objetivas | NFPO = NP1 + NP2 (8.11.5) | 120 itens | mínimo de 36 pontos no conjunto |
+| Objetivas | NFPO = NP1 + NP2 (8.11.5) | 120 itens | eliminação abaixo de NP1 10, NP2 21 ou 36 pontos no conjunto (8.11.4) |
 | P3 | Redação de até 20 linhas (20 pontos, conhecimentos básicos) e questão discursiva envolvendo situação-problema de até 20 linhas (20 pontos, conhecimentos específicos) (9.1) | 40 pontos | NFPD = NR + NQD (9.7.6); aprovação com NFPD ≥ 20 (9.7.7) |
 
 A discursiva entra com **peso 3**: a aprovação nas objetivas e na discursiva segue a ordem de NFPO + 3 × NFPD (10.1), e a nota final da primeira etapa é NFPE = NFPO + 3 × NFPD + NFAT, em que NFAT é a nota da avaliação de títulos (13.1). Na discursiva, NR = NC − 4 × NE ÷ TL (9.7.4): NC é a nota de conteúdo, NE o número de erros de escrita e TL o número de linhas efetivamente escritas. A segunda etapa é o curso de formação, em Brasília.

@@ -38,6 +38,7 @@ Edital nº 1 – ANPD, de 18/12/2026, item 9, lido no endereço oficial do Cebra
 | 9.7.8 e 9.7.8.1 | Quem não devolver o documento de texto definitivo tem a P3 anulada e é eliminado |
 | 9.8 | Padrão preliminar de resposta divulgado a partir das 19h da data prevista; alteração por recurso vale para todos |
 | 8.11.5 | Nota final nas provas objetivas (NFPO): **NFPO = NP1 + NP2**, com P1 de 50 itens e P2 de 70 itens do tipo certo ou errado (C/E) |
+| 8.11.4 | Eliminação nas objetivas de quem tiver NP1 < 10, NP2 < 21 ou NFPO < 36 |
 | 10.1 | Aprovação conjunta nas objetivas e na discursiva pela ordem de **NFPO + 3 × NFPD**, até o limite de aprovados do quadro 4.1 |
 | 13.1 | Nota final na primeira etapa (NFPE): **NFPE = NFPO + 3 × NFPD + NFAT**, em que NFAT é a nota final na avaliação de títulos |
 

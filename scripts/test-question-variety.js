@@ -30,7 +30,51 @@ assert.deepStrictEqual(pickVaried(p2.slice(1), 1, { seenIds: new Set(['a1']), ca
 // 3. Esgotados os conceitos, completa a quantidade pedida
 assert.strictEqual(pickVaried(p2, 3, { random: seeded(3) }).length, 3);
 
-// 4. Banco real (opcional)
+// 4. Irmãos (siblingGroup): nunca dois na mesma bateria, mesmo com conceitos diferentes e repetição liberada
+{
+  const { siblingBlockedIds, SIBLING_RETEST_MS } = require('../web/15a-question-variety.js');
+  const sib = [
+    { id: 's1', subjectId: 'pd', section: 'A', conceptId: 'x', siblingGroup: 'irmaos-1' },
+    { id: 's2', subjectId: 'pd', section: 'B', conceptId: 'y', siblingGroup: 'irmaos-1' },
+    { id: 'o1', subjectId: 'pd', section: 'C', conceptId: 'z' },
+    { id: 'o2', subjectId: 'pd', section: 'C', conceptId: 'z' },
+  ];
+  for (let r = 0; r < 200; r++) {
+    const got = pickVaried(sib, 4, { random: seeded(r + 500) });
+    assert.ok(!(got.includes('s1') && got.includes('s2')), 'dois irmãos na mesma bateria');
+    assert.strictEqual(got.length, 3, 'completa com os demais itens, sem o segundo irmão');
+  }
+  const now = Date.parse('2027-01-10T12:00:00Z'), day = 86400000;
+  const catalog = new Map(sib.map(q => [q.id, q]));
+  assert.deepStrictEqual([...siblingBlockedIds(sib, [{ questionId: 's1', answeredAt: now - 3 * day }], catalog, now)], ['s2'],
+    'irmão de item respondido há 3 dias fica fora; o próprio item não');
+  assert.strictEqual(siblingBlockedIds(sib, [{ questionId: 's1', answeredAt: now - SIBLING_RETEST_MS }], catalog, now).size, 0,
+    'com 7 dias o irmão volta como reteste espaçado');
+  assert.strictEqual(siblingBlockedIds(sib, [{ questionId: 'o1', answeredAt: now - day }], sib, now).size, 0, 'item sem grupo não bloqueia');
+  assert.strictEqual(siblingBlockedIds([{ id: 'c1', subjectId: 'dc', conceptId: 'c' }], [{ questionId: 'c1', answeredAt: now }], [], now).size, 0,
+    'catálogo sem siblingGroup (Câmara) não muda');
+}
+
+// 5. Ligações secundárias (ANPD): filtro por matéria e capítulo inclui o subitem secundário, sem duplicar
+{
+  const src = fs.readFileSync(path.join(__dirname, '../web/15-questoes-ui.js'), 'utf8');
+  const grab = name => { const m = new RegExp('function ' + name + '\\([^)]*\\)\\{[\\s\\S]*?\\n\\}').exec(src); assert.ok(m, name); return m[0]; };
+  const { inSubject, inSubjectRange } = new Function(grab('inSubject') + grab('inSubjectRange') + 'return {inSubject,inSubjectRange};')();
+  const item = { id: 'r1', subjectId: 'direito-administrativo', articleId: 'art-adm', secondaryLinks: [
+    { editalRef: 'anpd3-etica-3.2', subjectId: 'etica-publica', unitId: 'et-u3', articleId: 'art-etica' }] };
+  const camara = { id: 'c1', subjectId: 'direito-constitucional', articleId: 'art-dc' };
+  assert.ok(inSubject(item, 'etica-publica') && inSubject(item, 'direito-administrativo'));
+  assert.ok(!inSubject(camara, 'etica-publica') && inSubject(camara, 'direito-constitucional'));
+  const range = ids => ({ field: 'articleId', ids: new Set(ids), unitId: null });
+  assert.ok(inSubjectRange(item, 'etica-publica', range(['art-etica'])), 'capítulo do subitem secundário');
+  assert.ok(!inSubjectRange(item, 'etica-publica', range(['art-adm'])), 'artigo principal não conta na matéria secundária');
+  assert.ok(inSubjectRange(item, 'direito-administrativo', range(['art-adm'])));
+  assert.ok(!inSubjectRange(item, 'direito-administrativo', range(['art-etica'])), 'artigo secundário não conta na matéria principal');
+  const pool = [item, camara].filter(q => ['etica-publica', 'direito-administrativo'].some(s => inSubject(q, s)));
+  assert.deepStrictEqual(pool.map(q => q.id), ['r1'], 'item aparece uma vez só na seleção de várias matérias');
+}
+
+// 6. Banco real (opcional)
 const bankPath = process.argv[2] || path.join(__dirname, '../data/questoes-camara.json');
 if (fs.existsSync(bankPath)) {
   const bank = JSON.parse(fs.readFileSync(bankPath, 'utf8'));

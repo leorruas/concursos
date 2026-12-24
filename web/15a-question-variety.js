@@ -13,6 +13,9 @@
  *  3. Nunca repetir conceito na mesma bateria enquanto houver conceito novo.
  *  4. Prioridade: conceito nunca visto > conceito visto há mais tempo;
  *     questão inédita > questão já respondida.
+ *  5. Irmãos (mesmo `siblingGroup`, itens autorais de mudança mínima): no máximo
+ *     um por bateria; `siblingBlockedIds` tira do sorteio o irmão de um item
+ *     respondido há menos de 7 dias, para que ele só volte como reteste espaçado.
  *
  * Funciona como script de navegador (window.QuestionVariety) e módulo Node.
  */
@@ -85,6 +88,7 @@
     };
 
     const usedConcepts = new Set();
+    const usedSiblings = new Set();
     const sectionUse = new Map();
     const result = [];
 
@@ -98,6 +102,8 @@
       const concepts = subjects.get(subject).get(sec);
       let best = null, bestScore = Infinity;
       for (const [c, list] of concepts) {
+        // Irmão de item já sorteado nesta bateria nunca entra nela.
+        while (list.length && list[0].siblingGroup && usedSiblings.has(list[0].siblingGroup)) list.shift();
         if (!list.length) continue;
         if (!allowConceptRepeat && usedConcepts.has(c)) continue;
         const score = conceptScore(c);
@@ -105,7 +111,9 @@
       }
       if (best === null) return null;
       usedConcepts.add(best);
-      return concepts.get(best).shift();
+      const q = concepts.get(best).shift();
+      if (q.siblingGroup) usedSiblings.add(q.siblingGroup);
+      return q;
     }
 
     function takeFromSubject(subject, allowConceptRepeat) {
@@ -145,7 +153,35 @@
     return result;
   }
 
-  const api = { pickVaried, sectionKey, conceptKey };
+  const SIBLING_RETEST_MS = 7 * 86400000;
+  /**
+   * IDs do pool bloqueados porque outro item do mesmo `siblingGroup` foi respondido há menos de 7 dias.
+   * @param {object[]} pool
+   * @param {{questionId:string, answeredAt:number}[]} answers  respostas registradas (qualquer sessão)
+   * @param {Map<string,object>|object[]} catalog  catálogo para achar o grupo do item respondido
+   * @param {number} [now]
+   * @returns {Set<string>}
+   */
+  function siblingBlockedIds(pool, answers, catalog, now) {
+    now = now === undefined ? Date.now() : now;
+    const groupOf = catalog instanceof Map ? id => catalog.get(id)?.siblingGroup
+      : (m => id => m.get(id))(new Map((catalog || []).filter(q => q.siblingGroup).map(q => [q.id, q.siblingGroup])));
+    const recent = new Map();
+    for (const a of answers || []) {
+      const g = a && groupOf(a.questionId), t = Number(a && a.answeredAt);
+      if (!g || !Number.isFinite(t) || now - t >= SIBLING_RETEST_MS || t > now + 60000) continue;
+      if (!recent.has(g)) recent.set(g, new Set());
+      recent.get(g).add(a.questionId);
+    }
+    const blocked = new Set();
+    for (const q of pool) {
+      const ids = q.siblingGroup && recent.get(q.siblingGroup);
+      if (ids && [...ids].some(id => id !== q.id)) blocked.add(q.id);
+    }
+    return blocked;
+  }
+
+  const api = { pickVaried, sectionKey, conceptKey, siblingBlockedIds, SIBLING_RETEST_MS };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.QuestionVariety = api;
 })(typeof window !== 'undefined' ? window : globalThis);

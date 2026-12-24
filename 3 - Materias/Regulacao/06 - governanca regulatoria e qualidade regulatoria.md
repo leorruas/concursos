@@ -89,7 +89,7 @@ O Brasil instituiu, em 2007, o **Programa de Fortalecimento da Capacidade Instit
 **Descentralizar** a regulação (atribuí-la a entes estaduais e municipais, ou a várias agências setoriais) permite que **preferências e condições locais** orientem objetivos e abordagens: o saneamento de uma metrópole e o de uma cidade pequena têm problemas diferentes. **Centralizar** (uma agência nacional, normas uniformes) aproveita escala técnica, evita regras conflitantes e trata melhor efeitos que atravessam fronteiras. As duas opções **não se equivalem em geral**: a escolha depende de heterogeneidade local, externalidades entre jurisdições e capacidade técnica dos entes.
 
 O direito brasileiro combina as duas lógicas: a Lei 13.848 permite delegar atividades fiscalizatórias, sancionatórias e arbitrais a agências subnacionais com autonomia compatível, mas **veda delegar a função normativa** (art. 34); no saneamento, a agência federal de águas edita normas de referência para reguladores infranacionais. Para a Agência Nacional de Proteção de Dados (ANPD), a regulação de proteção de dados é **nacional** (a Lei Geral de Proteção de Dados Pessoais (LGPD) vale em todo o território), o que reforça a necessidade de coordenação com reguladores setoriais (saúde, finanças, telecomunicações) que também tratam de dados pessoais.
-<!-- pendente-fonte: Lei 9.984/2000, art. 4º-A (normas de referência), fora da pasta de fontes; afirmação apoiada só em itens reais da ANA 2024. -->
+<!-- fonte-conferida: Lei 9.984/2000, art. 4º-A, caput e § 1º (a ANA institui normas de referência para a regulação dos serviços públicos de saneamento básico), incluídos pela Lei 14.026/2020; lidos por WebFetch no Planalto em 24/12/2026. -->
 
 ## Regras, condições e contraexemplos
 

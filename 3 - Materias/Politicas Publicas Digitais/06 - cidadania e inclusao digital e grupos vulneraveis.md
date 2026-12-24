@@ -31,7 +31,10 @@ Um serviço público passa a ser oferecido **só** por aplicativo. Para a maiori
 
 **Educação digital e midiática** é o componente formativo da cidadania digital: saber usar ferramentas, avaliar a confiabilidade de informações, proteger os próprios dados e reconhecer manipulação. A Política Nacional do ambiente digital infantil prevê ações de **educação digital e midiática**, articulação com a **Política Nacional de Educação Digital** (Lei nº 14.533/2023) e a **Estratégia Brasileira de Educação Midiática** (Decreto nº 12.880/2026, arts. 4º, VI; 5º, VI; 6º, III e IV).
 
-<!-- pendente-fonte: a Lei nº 14.533/2023 (Política Nacional de Educação Digital) e a Estratégia Brasileira de Educação Midiática não estão na pasta de fontes; o artigo só registra sua menção no Decreto nº 12.880/2026. -->
+A **Lei nº 14.533/2023** institui a Política Nacional de Educação Digital (PNED) (art. 1º) e a organiza em **quatro eixos estruturantes** (art. 1º, § 2º): **inclusão digital**, **educação digital escolar**, **capacitação e especialização digital** e **pesquisa e desenvolvimento em tecnologias da informação e comunicação**. Atenção à localização: os eixos estão no § 2º do art. 1º; o art. 2º detalha as estratégias do eixo de inclusão digital.
+
+<!-- fonte-conferida: Lei nº 14.533/2023, art. 1º, caput e § 2º, e art. 2º (objeto), lidos por WebFetch na página do Planalto (planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14533.htm) em 24/12/2026; arts. 9º e 10 vetados, sem revogações na página. -->
+<!-- pendente-fonte: a Estratégia Brasileira de Educação Midiática não foi lida; o artigo só registra sua menção no Decreto nº 12.880/2026. -->
 
 ## 2. Inclusão digital
 
@@ -61,9 +64,9 @@ Um serviço público passa a ser oferecido **só** por aplicativo. Para a maiori
 
 **Inclusão como prioridade distributiva:** políticas de governo digital devem **priorizar populações tradicionalmente excluídas**, não as já favorecidas. Políticas de inclusão e de infraestrutura de tecnologia da informação e comunicação são essenciais para que os benefícios digitais alcancem toda a população e para o cumprimento dos Objetivos de Desenvolvimento Sustentável.
 
-**Financiamento:** o Fundo de Universalização dos Serviços de Telecomunicações (FUST) foi criado por **lei** (Lei nº 9.998/2000); o **Decreto nº 4.901/2003** instituiu o Sistema Brasileiro de Televisão Digital. A banca já trocou as duas normas.
+**Financiamento:** o Fundo de Universalização dos Serviços de Telecomunicações (Fust) foi instituído por **lei** (Lei nº 9.998, de 17/08/2000, art. 1º, hoje com redação da Lei nº 14.109/2020, que voltou o fundo também à ampliação e à qualidade das redes e à redução de desigualdades regionais); o **Decreto nº 4.901/2003** instituiu o Sistema Brasileiro de Televisão Digital (SBTVD) (art. 1º). A banca já trocou as duas normas.
 
-<!-- pendente-fonte: Lei nº 9.998/2000 e Decreto nº 4.901/2003 não estão na pasta de fontes; a distinção acima se apoia no item real com gabarito definitivo citado ao final. -->
+<!-- fonte-conferida: Lei nº 9.998/2000, art. 1º ("É instituído o Fundo de Universalização dos Serviços de Telecomunicações (Fust)", caput com redação da Lei nº 14.109/2020), e Decreto nº 4.901/2003, art. 1º ("Fica instituído o Sistema Brasileiro de Televisão Digital - SBTVD"), lidos por WebFetch no Planalto em 24/12/2026 (cópias armazenadas da ferramenta de 21/12 e 12/10/2026). -->
 
 ## 3. Grupos vulneráveis no ambiente digital
 

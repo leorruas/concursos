@@ -47,7 +47,46 @@ A Lei nº 4.320/1964, que estatui normas gerais de direito financeiro, dedica um
 
 **Contraexemplo:** "o controle orçamentário é posterior, formal e externo" erra três vezes: o momento (é também prévio e concomitante), o objeto (inclui o programa de trabalho em termos físicos) e o sujeito (o Executivo exerce controle interno).
 
-<!-- pendente-fonte: conformidade de registro de gestão e conformidade documental no Sistema Integrado de Administração Financeira do Governo Federal (SIAFI), responsáveis, periodicidade, delegação, efeitos sobre o pagamento e responsabilidade solidária com o ordenador de despesa: a macrofunção SIAFI e a norma da Secretaria do Tesouro Nacional não puderam ser lidas em página oficial nesta rodada; não descrever sem fonte. Rol de responsáveis: a Instrução Normativa-TCU nº 84/2020 (art. 7º) define quem compõe o rol e manda manter as informações no sítio da unidade, mas não usa a expressão "permanentemente atualizado". -->
+## Conformidade de registro de gestão no SIAFI (Macrofunção 020314)
+
+**Problema:** na ANPD, o mesmo servidor que emite as notas de empenho e os documentos hábeis do mês pergunta se pode, ele mesmo, "dar a conformidade" dos lançamentos no Sistema Integrado de Administração Financeira do Governo Federal (SIAFI). E se o mês fechar sem que ninguém a registre?
+
+**O que é (item 2.2.1 da Macrofunção 020314, do Manual SIAFI da Secretaria do Tesouro Nacional, atualizada em 01/12/2026):** é a **certificação** dos registros dos atos e fatos de execução orçamentária, financeira e patrimonial incluídos no SIAFI **e da existência de documentos que dão suporte** às operações. Verifica duas coisas (item 2.4): se existe **documento suporte** autorizado por autoridade competente e se o registro feito pela unidade gestora executora está **de acordo com esse documento**. É controle **interno** da própria unidade, posterior ao registro e feito dentro do mês; não é auditoria do TCU nem a conformidade contábil, que é do contador.
+
+**Quem registra (item 2.5):** o **conformista**, agente público **formalmente designado pelo titular da unidade gestora executora**, que consta do cadastro da unidade com seu substituto e **não pode ter função de emitir documentos**. Isso é **segregação de funções**: quem lança não certifica o próprio lançamento. **Exceção (2.5.1):** se for impossível designar conformista distinto de quem emite documentos, quem registra é o **próprio ordenador de despesa**. A designação, portanto, é a regra, e não existe proibição de designar; a vedação é designar quem emite.
+
+**Responsabilidade (2.5.2):** a análise da **consistência** dos registros de cada unidade é responsabilidade do **ordenador de despesa ou do gestor financeiro**, **independentemente** da responsabilidade atribuída ao conformista. O texto vigente não fixa prazo ou termo inicial para responsabilidade solidária entre os dois.
+
+**Situação de cada documentação (item 2.2.8):** a macrofunção usa cinco situações, e a prova pode trocar umas pelas outras:
+
+| Situação | Quando se aplica |
+| --- | --- |
+| **Pendente de análise** | situação inicial: ainda não houve registro e o mês patrimonial está **aberto** |
+| **Sem registro de conformidade** | atribuída **automaticamente** no **fechamento** do mês à documentação que não teve registro |
+| **Não se aplica** | documentação que não exige análise do conformista |
+| **Sem ocorrência** | o documento suporte e as autorizações comprovam fielmente os atos e fatos |
+| **Com ocorrência** | há falhas, inconsistências, falta de documento suporte ou registros não autorizados |
+
+**Prazo (3.2.1):** a data limite é o **fechamento patrimonial do mês** em que ocorreu a transação que originou a emissão ou a alteração do documento de origem. De janeiro a novembro, a data do fechamento é consultada na transação CONFECMES; em **dezembro**, o prazo é o da norma de encerramento do exercício (Macrofunção 020318). **Não há** no texto vigente prazo de "três dias úteis". No fechamento, a setorial contábil recebe a relação das unidades que deixaram de registrar ou que registraram com ocorrência, e a unidade recebe o quantitativo de documentação sem registro (3.2.2).
+
+**Como se registra (itens 3.3 a 5):** no SIAFI-Web, módulo Conformidade, transação **GERCONFGES** (Gerenciar Conformidade de Registros de Gestão), documentação **por documentação** ou **em lote**, quando os registros forem idênticos (com ou sem ocorrência). O lote é só um atalho de comando: preserva o **registro histórico individual** e o **certificado de cada documentação** (4.2.3.1 e 5.6). Cada registro gera um **certificado do conformista** em PDF (5.1). **Alteração:** enquanto o mês estiver aberto, o conformista pode incluir ou retirar ocorrências, com novo certificado (3.4.1 e 5.3); depois do fechamento, **não se altera** o registro daquele mês (5.4), mas a unidade pode sanar a falha no mês seguinte, e os novos lançamentos serão conferidos no mês da sua transação (5.5).
+
+**Disposições gerais (item 7):**
+
+- é processo de trabalho e exige força de trabalho dimensionada (7.1); orienta-se manter em pessoas distintas quem **emite**, quem faz a **conformidade de registro de gestão** e o **contador** da conformidade contábil (7.2);
+- admite-se exceção para órgãos e entidades que **não pertencem aos orçamentos fiscal e da seguridade social** (7.3);
+- documentos emitidos pela **setorial contábil** nas unidades vinculadas recebem automaticamente "não se aplica", e a conformidade contábil da setorial os substitui (7.4); registros **automáticos** são validados pela setorial na conformidade contábil (7.5); documentos **de terceiros** (de outra unidade que não a do documento nem a polo, ou gerados por processos automáticos com usuário especial ou pela Coordenação-Geral de Contabilidade da União) também ficam como "não se aplica" (7.6);
+- órgão com **uma única unidade gestora** continua obrigado a registrar, com segregação de funções (7.7);
+- a documentação aparece na GERCONFGES em até **dois dias úteis** da emissão (7.8);
+- **vigência (8.1):** as regras valem só para documentação emitida **a partir de janeiro de 2026**; documentos até dezembro de 2025 são consultados no SIAFI Operacional (8.2).
+
+**Rol de responsáveis:** as setoriais contábeis podem incluir, alterar e excluir titulares e substitutos da conformidade no **Rol de Responsáveis** das unidades, à vista do **ato formal de designação** do titular, e as unidades devem encaminhar **tempestivamente** os atos e comunicar **quaisquer alterações** (2.5.3 a 2.5.5). A Instrução Normativa-TCU nº 84/2020 (art. 7º) define quem compõe o rol e manda manter as informações no sítio da unidade, mas não usa a expressão "permanentemente atualizado".
+
+**Aplicando ao problema:** o servidor que emite os documentos não pode ser o conformista (2.5); o titular da unidade designa outra pessoa, e só se for impossível separar as funções o ordenador de despesa registra (2.5.1). Se o mês patrimonial fechar sem registro, o próprio SIAFI marca a documentação como "sem registro de conformidade" (2.2.8.2), e o registro daquele mês não pode mais ser alterado (5.4). **Contraexemplo:** um documento emitido pela setorial contábil na unidade não espera o conformista: entra como "não se aplica" (7.4).
+
+**Atenção com itens antigos:** questões de provas anteriores a 2026 foram corrigidas pela versão anterior da macrofunção (por exemplo, com prazo contado em dias úteis após o registro). Antes de usar um gabarito antigo, confira se a regra cobrada continua no texto vigente.
+
+<!-- fonte conferida: Macrofunção SIAFI 020314, Conformidade de Registro de Gestão, texto publicado e editado em 01/12/2026, lido integralmente em sisweb.tesouro.gov.br/apex/cosis/manuais/siafi/020314 em 24/12/2026 (itens 2.2.1, 2.2.8, 2.4, 2.5 a 2.5.5, 3.2.1, 3.2.2, 3.3, 3.4, 4.2.3.1, 5.1 a 5.6, 7.1 a 7.8 e 8.1 a 8.3). Texto guardado em fontes/macrofuncao-siafi-020314-conformidade-registro-gestao-F1.txt. Rol de responsáveis: IN-TCU 84/2020, art. 7º, conferida em rodada anterior. -->
 
 ## Instrumentos de fiscalização do TCU
 
@@ -62,7 +101,7 @@ O Regimento Interno do TCU disciplina os **instrumentos de fiscalização** com 
 - **Monitoramento (art. 243):** instrumento para **verificar o cumprimento das deliberações** do tribunal e os **resultados** delas advindos, isto é, seus benefícios efetivos.
 - **Auditoria:** examina a legalidade, a legitimidade e o desempenho do objeto e chega a conclusões; é o instrumento de exame aprofundado.
 
-<!-- pendente-fonte: o art. 239 do Regimento Interno do TCU (auditoria) não foi conferido em texto oficial nesta rodada; os arts. 238, 240, 241, 242 e 243 foram conferidos pelas páginas oficiais de apoio à auditoria do TCU (apoioauditoria.tcu.gov.br), que reproduzem as definições e citam os artigos. -->
+<!-- pendente-fonte: o art. 239 do Regimento Interno do TCU (auditoria) continua sem conferência: em 24/12/2026 o PDF oficial do Regimento (portal.tcu.gov.br, p. 130) devolveu a página de bloqueio do sistema de proteção do TCU ao navegador remoto, e não se buscou cópia em outro endereço. A linha da auditoria acima não está conferida no texto do Regimento. Os arts. 238, 240, 241, 242 e 243 foram conferidos pelas páginas oficiais de apoio à auditoria do TCU (apoioauditoria.tcu.gov.br), que reproduzem as definições e citam os artigos. -->
 
 **Inspeção × acompanhamento, a troca que a banca faz:** a inspeção é **pontual** e reativa (lacuna, dúvida, denúncia); o acompanhamento é **contínuo durante um período** e preventivo. Item que descreve como inspeção o exame periódico e concomitante da gestão ao longo de um período descreve, na verdade, o acompanhamento.
 
@@ -128,6 +167,7 @@ Itens reais com gabarito definitivo conferido, do corpus de referência da prepa
 - **Prestação de contas.** Tribunal de Contas da União (TCU) 2025, Técnico Federal de Controle Externo, caderno 108_TCUTEFC_001_01, item 64: alcance do controle sobre entidades privadas que gerem recursos públicos.
 - **Controle orçamentário.** Superior Tribunal Militar (STM) 2025, 072_STM_001_01, item 83: o item restringia o controle orçamentário ao momento posterior e ao aspecto formal ou externo.
 - **Instrumentos do TCU.** TCU 2026, Auditor Federal de Controle Externo, 142_TCUAUFC_CB1_01, item 88 (finalidade do levantamento); item 87 do mesmo caderno troca inspeção por acompanhamento.
+- **Conformidade de registro de gestão.** TCU 2025, Técnico Federal de Controle Externo, 108_TCUTEFC_001_01, itens 102 a 105 (responsabilidade do ordenador e do conformista, conformidade antes do pagamento, rol de responsáveis, prazo e designação). A prova é anterior à versão de 01/12/2026 da Macrofunção 020314; confira cada item contra o texto vigente antes de usá-lo como treino.
 - **NBASP.** TCU 2026, 142_TCUAUFC_CB1_01, itens 91 (referencial da auditoria financeira) e 92 (princípios das entidades fiscalizadoras); Tribunal de Contas do Estado do Acre (TCE-AC) 2024, 993_TCE_AC_014_01, itens 107 (forma da conclusão na asseguração limitada) e 109 (quem mensura o objeto no trabalho de certificação).
 - **CPI.** Tribunal de Contas do Distrito Federal (TCDF) 2024, Auditor, 012_TCDF_AUDITOR_CG1_01, item 72: investigação policial ou ministerial tratada como impedimento à CPI.
 - **Iniciativa do Legislativo.** TCDF 2024, 012_TCDF_AUDITOR_CG1_01, item 48: pedido do Legislativo ao tribunal de contas para avaliar uma política pública.
@@ -136,6 +176,8 @@ Itens reais com gabarito definitivo conferido, do corpus de referência da prepa
 
 - "Só entidades públicas prestam contas": não; o critério é o recurso público (art. 70, parágrafo único).
 - "Controle orçamentário é sempre posterior": não; prévio, concomitante e subsequente (Lei nº 4.320/1964, art. 77).
+- "O conformista pode ser quem emite os documentos": não; a regra é designar outra pessoa, e, se for impossível, quem registra é o ordenador de despesa (Macrofunção 020314, itens 2.5 e 2.5.1).
+- "A conformidade de registro de gestão deve ser registrada em três dias úteis": não no texto vigente; o limite é o fechamento patrimonial do mês da transação, e em dezembro vale a norma de encerramento (item 3.2.1).
 - "Levantamento conclui sobre irregularidades": não; prepara fiscalizações.
 - "No trabalho de certificação, o auditor mensura o objeto": não; quem mensura é a parte responsável.
 - "Conclusão negativa é ausência de asseguração": não; é a forma da asseguração limitada.
@@ -161,5 +203,6 @@ Itens reais com gabarito definitivo conferido, do corpus de referência da prepa
 - [Lei nº 4.320/1964, texto compilado](https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm): arts. 75 a 82.
 - TCU, páginas de apoio à auditoria: [levantamento](https://apoioauditoria.tcu.gov.br/levantamento/sobre-levantamento/) (art. 238 do Regimento Interno), [inspeção](https://apoioauditoria.tcu.gov.br/inspecao/inspecoe/) (art. 240), [acompanhamento](https://apoioauditoria.tcu.gov.br/acompanhamento/sobre-acompanhamento/) (arts. 241 e 242) e [monitoramento](https://apoioauditoria.tcu.gov.br/monitoramento/sobre-monitoramento/) (art. 243). Art. 239 (auditoria) pendente de conferência.
 - [IRB, NBASP 100: princípios fundamentais de auditoria do setor público](https://nbasp.irbcontas.org.br/nbasp/principios-fundamentais-de-auditoria-do-setor-publico/) e [NBASP, versão simplificada (IRB, 2023)](https://s3-site.irbcontas.org.br/irbcontas/2023/11/nbasp-vs.pdf): NBASP 10, 20, 100 e 130.
+- [Manual SIAFI, Macrofunção 020314: Conformidade de Registro de Gestão](https://sisweb.tesouro.gov.br/apex/cosis/manuais/siafi/020314), versão de 01/12/2026: itens 2 a 8.
 - [Instrução Normativa-TCU nº 84/2020](https://www.gov.br/gestao/pt-br/acesso-a-informacao/estrategia-e-governanca/estrutura-de-governanca/INTCU84.pdf): art. 7º (rol de responsáveis).
 - Questões reais: corpus de referência da preparação ANPD 2026, gabarito definitivo conferido.

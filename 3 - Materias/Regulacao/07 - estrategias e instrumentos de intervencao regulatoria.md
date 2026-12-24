@@ -105,7 +105,10 @@ Em monopólios naturais (energia, saneamento, transporte concedido), a pergunta 
 **O que é.** Um ***sandbox* regulatório** permite que empresas testem produtos, serviços ou modelos de negócio inovadores em **ambiente real controlado**, com **afastamento temporário** de determinadas normas, **por prazo determinado**, **sob supervisão do regulador** e mediante condições (número de usuários, salvaguardas, relatórios). O objetivo é conhecer riscos e benefícios antes de decidir se e como regular.
 
 **O que não é.** Não é abandono do controle (o regulador continua supervisionando e pode encerrar o teste) nem "regulação por resultados" (que fixa metas para todos de forma permanente). Agências brasileiras como a Agência Nacional de Telecomunicações (Anatel) e a Agência Nacional de Transportes Terrestres (ANTT) instituíram procedimentos de *sandbox*.
-<!-- pendente-fonte: a definição legal de ambiente regulatório experimental (Lei Complementar 182/2021, art. 2º, II) e as normas de sandbox da Anatel e da ANTT não estão na pasta de fontes da preparação; descrição em nível de doutrina e dos itens reais. -->
+**Base legal.** A Lei Complementar nº 182/2021 (marco legal das startups) define o ambiente regulatório experimental (*sandbox* regulatório) como um "conjunto de condições especiais simplificadas" para que pessoas jurídicas participantes recebam autorização temporária para desenvolver modelos de negócios inovadores e testar técnicas e tecnologias experimentais (art. 2º, II), e autoriza os órgãos e entidades com competência de regulamentação setorial a **afastar a incidência de normas sob sua competência** em relação à entidade regulada, em programas de ambiente regulatório experimental (art. 11).
+
+<!-- fonte-conferida: Lei Complementar 182/2021, art. 2º, II, e art. 11, caput, lidos por WebFetch no Planalto (planalto.gov.br/ccivil_03/leis/lcp/lcp182.htm) em 24/12/2026, trechos curtos, sem marcas de alteração. O restante do inciso II (autorização temporária, modelos de negócios inovadores, técnicas e tecnologias experimentais, critérios e limites prévios, procedimento facilitado) foi conferido em trechos literais consecutivos. -->
+<!-- pendente-fonte: as normas de sandbox da Anatel e da ANTT não foram lidas; a menção a elas fica no nível dos itens reais. -->
 
 ## Regras, condições e contraexemplos
 

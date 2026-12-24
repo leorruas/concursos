@@ -5,7 +5,7 @@ title: "ANPD: natureza, competências, Conselho Diretor, CNPD e estrutura"
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # ANPD: natureza, competências, Conselho Diretor, CNPD e estrutura
@@ -43,7 +43,10 @@ A mesma lei incluiu a ANPD na lista do **art. 2º da Lei nº 13.848/2019** (inci
 
 Na transição, a Lei nº 15.352/2026 transferiu para a ANPD os **acervos técnico, documental e patrimonial** da Autoridade Nacional de Proteção de Dados e a fez **sucessora de suas obrigações, direitos, receitas e lides**, inclusive as ajuizadas depois, **afastada a legitimidade passiva da União** (art. 15). Os agentes públicos em atividade puderam permanecer em exercício (art. 13), e os mandatos do Conselho Diretor em curso foram **mantidos até o término original** (art. 12). Até a nova estrutura regimental, ficou mantida a do Decreto nº 10.474/2020 (art. 14, parágrafo único), e a agência deve divulgar, em até 30 dias da publicação desse ato, o **planejamento de adequação de sua regulamentação** à lei (art. 16).
 
-<!-- pendente-fonte: o texto da Lei nº 14.460/2022 (conversão da MP nº 1.124/2022) e a redação original de 2019 do art. 55-A não estão na pasta de fontes; a linha do tempo acima usa as notas de revogação do texto compilado da LGPD (arts. 55-A, §§ 1º a 3º, 55-B, 55-G, § 1º, e 55-M) e o conceito de itens oficiais de 2021 e 2024 do corpus. Conferir antes de citar números de dispositivos revogados. O decreto da nova estrutura regimental é citado pela Resolução CD/ANPD nº 36/2026 como Decreto nº 12.881, de 18/03/2026, mas não foi baixado. -->
+**O ato que fechou a transição: Decreto nº 12.881, de 18 de março de 2026.** Ele aprovou a **Estrutura Regimental** e o quadro de cargos da **Agência** Nacional de Proteção de Dados (art. 1º e Anexos I e II), **revogou o Decreto nº 10.474/2020** (art. 7º, II) e entrou em vigor **21 dias após a publicação** (art. 8º; publicação no DOU de 18/03/2026, edição extra). A partir dessa vigência, a Agência **passou a exercer suas atribuições de forma plena** e **ficou extinta a Autoridade** Nacional de Proteção de Dados (art. 6º). O decreto também manda que o **regimento interno** seja aprovado pelo **Conselho Diretor** e publicado no DOU (art. 4º), o que veio com a Resolução CD/ANPD nº 36/2026, e incluiu um representante da ANPD no conselho gestor do Fundo de Defesa de Direitos Difusos, para onde vão as multas (art. 5º, que altera o Decreto nº 1.306/1994). **Armadilha:** dizer que a estrutura regimental da ANPD é aprovada pelo Conselho Diretor. A **estrutura regimental** é ato do Presidente da República (decreto); o **regimento interno** é do Conselho Diretor (LGPD, art. 55-G e § 2º; Decreto nº 12.881/2026, arts. 1º e 4º).
+
+<!-- pendente-fonte: o texto da Lei nº 14.460/2022 (conversão da MP nº 1.124/2022) e a redação original de 2019 do art. 55-A não estão na pasta de fontes; a linha do tempo acima usa as notas de revogação do texto compilado da LGPD (arts. 55-A, §§ 1º a 3º, 55-B, 55-G, § 1º, e 55-M) e o conceito de itens oficiais de 2021 e 2024 do corpus. Conferir antes de citar números de dispositivos revogados. -->
+<!-- fonte conferida: Decreto nº 12.881/2026, corpo (arts. 1º a 8º) lido nas páginas oficiais da Câmara (legin) e do Senado (legis.senado.gov.br) em 24/12/2026; Anexo I lido no PDF de anexo da Câmara (arts. 1º a 11, 15 a 20 e 26 a 31). Texto guardado em fontes/decreto-12-881-2026-estrutura-regimental-anpd-F1.txt. A data de vigência (21 dias após 18/03/2026) é cálculo, não está escrita no decreto. -->
 
 ## Composição: art. 55-C
 
@@ -58,6 +61,26 @@ A ANPD é composta de (art. 55-C, com a redação da Lei nº 15.352/2026):
 7. **unidades administrativas e unidades especializadas** (inciso VI).
 
 Procuradoria e Auditoria foram acrescentadas em 2026, o que coincide com a exigência da Lei nº 9.986/2000 de que cada agência tenha **procuradoria, ouvidoria e auditoria** (art. 4º, § 3º).
+
+### Como o Decreto nº 12.881/2026 organiza a estrutura
+
+A Estrutura Regimental (Anexo I) repete a natureza da entidade (autarquia de natureza especial vinculada ao MJSP, com autonomia funcional, técnica, decisória, administrativa e financeira, nos termos da Lei nº 13.848/2019) e acrescenta à finalidade a **proteção dos direitos de crianças e adolescentes em ambientes digitais**, com base na Lei nº 15.211/2025 (art. 1º). A estrutura organizacional (art. 3º) é:
+
+- **Conselho Diretor**, **órgão máximo de decisão** (parágrafo único);
+- **CNPD**, como **órgão consultivo**;
+- **órgãos seccionais:** Corregedoria, Ouvidoria, **Procuradoria Federal Especializada** e Auditoria;
+- **Superintendências**, que planejam, organizam, executam, controlam e avaliam os processos da agência no âmbito de suas competências (art. 19).
+
+O decreto **não dá nomes** às superintendências nem cria gabinetes e assessorias; esse detalhamento é do Regimento Interno (Resolução CD/ANPD nº 36/2026, a seguir). Quem nomeia os titulares dos órgãos seccionais também está no decreto:
+
+| Órgão seccional | Investidura | Fonte |
+| --- | --- | --- |
+| Corregedoria | Corregedor nomeado pelo **Diretor-Presidente**, para **mandato de 2 anos**, após indicação do Conselho Diretor e apreciação do órgão central do Sistema de Correição | Anexo I, art. 15, parágrafo único |
+| Ouvidoria | Ouvidor escolhido e nomeado pelo **Presidente da República**, após **aprovação do Senado**, com **mandato de 3 anos, vedada a recondução**; só perde o cargo por renúncia, condenação judicial transitada em julgado ou condenação em processo disciplinar | art. 16, §§ 1º e 2º |
+| Procuradoria Federal Especializada | Procurador-Chefe **indicado pelo Advogado-Geral da União** (Lei nº 10.480/2002, art. 12, § 3º) | art. 17, parágrafo único |
+| Auditoria | Auditor-Chefe nomeado pelo **Diretor-Presidente**, após indicação do Conselho Diretor e apreciação da **Controladoria-Geral da União** | art. 18, parágrafo único |
+
+**Contraexemplo:** "o Ouvidor da ANPD é nomeado pelo Diretor-Presidente" erra a autoridade: é o Presidente da República, com aprovação do Senado.
 
 ### Como o Regimento Interno de 2026 organiza a estrutura
 
@@ -101,7 +124,18 @@ A **Lei nº 15.352/2026** determinou que as nomeações posteriores à extinçã
 
 **O que a Lei nº 15.352/2026 resolveu e o que deixou em aberto.** Ela alterou, na LGPD, apenas os arts. 5º (VIII e XIX), 55-A e 55-C; **não tocou no art. 55-D**, cujo § 3º (mandato de 4 anos) continua no texto compilado. Ao mesmo tempo, ela própria manda que as nomeações posteriores aos mandatos em curso observem a Lei nº 9.986/2000 (art. 12) e que os nomeados a partir de sua vigência sigam a transição do art. 50 da Lei nº 13.848/2019 (art. 17), cujas durações escalonadas e a recondução "para exercer mandato de 5 anos" pressupõem o mandato-padrão de **5 anos, vedada a recondução**, do art. 6º da Lei nº 9.986/2000. A leitura mais coerente com a lei de 2026, posterior e que expressamente remete à Lei nº 9.986/2000, é: para os diretores nomeados depois dela, aplica-se a transição do art. 50 e, terminada a transição, o regime de 5 anos das agências; o § 3º do art. 55-D descreve o regime anterior. **Ressalva de prova:** como não houve revogação expressa e as fontes não trazem decisão sobre o ponto, um item que pergunte "segundo a LGPD" pode cobrar os 4 anos do texto literal; leia qual lei o enunciado invoca. Na perda do cargo, as duas listas convergem (renúncia, condenação judicial transitada, processo disciplinar), e a Lei nº 9.986/2000 acrescenta a infringência das vedações do art. 8º-B.
 
-<!-- pendente-fonte: não há, nas fontes da pasta, decisão ou nova compilação que declare revogado o art. 55-D, § 3º, da LGPD; a conclusão acima é interpretação dos arts. 12 e 17 da Lei nº 15.352/2026, do art. 50 da Lei nº 13.848/2019 e do art. 6º da Lei nº 9.986/2000. -->
+**O que o Decreto nº 12.881/2026 acrescenta (Anexo I):**
+
+- **Mandato:** o Conselho Diretor tem cinco membros **indicados em ato do Ministro da Justiça e Segurança Pública** e **nomeados pelo Presidente da República**, para **mandatos não coincidentes de 5 anos, vedada a recondução**, salvo no caso de vacância (art. 6º); a nomeação depende de aprovação prévia do Senado (§ 1º); o prazo do mandato corre logo após o término do anterior, qualquer que seja a data de indicação, aprovação ou posse (§ 2º); na vacância, o sucessor completa o prazo remanescente, admitida a recondução se esse prazo for de até 2 anos (§ 3º); dedicação exclusiva (§ 4º).
+- **Mandatos em curso:** os mandatos em vigor na data da Medida Provisória nº 1.317/2025 (convertida na Lei nº 15.352/2026) são **mantidos até o término**, "conforme previsto no art. 55-D, § 3º", da LGPD, e as nomeações seguintes observam as Leis nº 9.986/2000 e nº 13.848/2019 (art. 26). O Diretor-Presidente e os Diretores da Autoridade foram automaticamente nomeados para os cargos correspondentes da Agência (arts. 30 e 31).
+- **Vacância e lista de substituição (art. 7º):** até a nomeação do novo titular, exerce o cargo vago um integrante da **lista de substituição**, formada por **três servidores** ocupantes de cargo de Superintendente, Gerente-Geral ou equivalente, **designados pelo Presidente da República** entre os indicados pelo Conselho Diretor (três nomes por vaga), na ordem de precedência do ato (§§ 1º e 2º). Sem designação **até 31 de janeiro do ano seguinte à indicação**, exerce interinamente o Superintendente ou titular de cargo equivalente com **maior tempo de exercício na função** (§ 3º). Cada servidor fica até 2 anos consecutivos na lista (§ 4º); o mesmo substituto não passa de **180 dias consecutivos** no cargo (§ 7º).
+- **Perda do mandato (art. 8º):** só por renúncia, condenação judicial transitada em julgado ou pena de demissão em processo administrativo disciplinar; o processo é instaurado pelo **Ministro da Justiça e Segurança Pública** e conduzido por comissão de servidores estáveis, e cabe ao Presidente da República o afastamento preventivo e o julgamento. O texto compilado da LGPD (art. 55-E) ainda fala no Ministro Chefe da Casa Civil; para a agência vinculada ao MJSP, o decreto vigente atribui a instauração ao Ministro da Justiça.
+- **Deliberação (art. 10):** decisão colegiada na atividade regulatória, por **maioria absoluta** dos membros, com **voto de qualidade** do Diretor-Presidente; atos normativos publicados no DOU e no sítio da ANPD; delegação interna admitida, com direito de reexame pelo Conselho Diretor.
+
+**Como isso pesa na leitura do mandato:** o decreto fixa **5 anos, vedada a recondução**, para os membros do Conselho Diretor e reserva o § 3º do art. 55-D aos mandatos que já estavam em curso (art. 26). Isso confirma a leitura acima: 4 anos é o regime dos mandatos anteriores; 5 anos é o regime das nomeações novas. Um item "segundo a LGPD" ainda pode cobrar o texto literal do art. 55-D, § 3º.
+
+<!-- fonte conferida: Decreto nº 12.881/2026, Anexo I, arts. 6º a 10, 26, 30 e 31, lidos no PDF de anexo publicado pela Câmara (legin) em 24/12/2026 (fontes/decreto-12-881-2026-estrutura-regimental-anpd-F1.txt). -->
+<!-- pendente-fonte: continua sem fonte uma revogação expressa ou nova compilação do art. 55-D, § 3º, da LGPD; o decreto (arts. 6º e 26) apoia a leitura, mas é ato infralegal. -->
 
 O artigo [[3 - Materias/Direito Administrativo/29 - lei 9986 dirigentes mandatos vedacoes e quarentena|Lei nº 9.986/2000: investidura dos dirigentes, mandatos não coincidentes, vedações, perda do mandato e quarentena]] detalha o regime geral dos dirigentes de agências.
 

@@ -85,7 +85,7 @@ O ECA Digital entrou em vigor em **17 de março de 2026** (art. 41-A, incluído 
 
 No Marco Civil, o art. 19-A do Decreto nº 8.771/2016 dá à ANPD a regulação, a fiscalização e a apuração de infrações quanto aos direitos dos usuários e aos deveres dos provedores de aplicações, **nos termos** do Marco Civil (especialmente arts. 10 a 12, sobre guarda de registros, aplicação da lei brasileira e sanções), da LGPD e do ECA Digital. O art. 12 do Marco Civil prevê, para infrações aos arts. 10 e 11, advertência com prazo, multa de até 10% do faturamento do grupo econômico no Brasil, suspensão temporária e proibição das atividades, aplicadas de forma isolada ou cumulativa. A apuração de infrações ao Marco Civil e ao decreto segue os procedimentos internos de cada órgão fiscalizador e pode começar **de ofício ou por requerimento** de qualquer interessado (Decreto nº 8.771/2016, art. 21).
 
-<!-- pendente-fonte: o conteúdo dos deveres dos arts. 16-A a 16-P e 20-A do Decreto nº 8.771/2016 (Decreto nº 12.975/2026) e o alcance da interpretação do Supremo Tribunal Federal (STF) sobre o art. 19 do Marco Civil ficam para os artigos de plataformas; não descrever aqui. -->
+<!-- escopo: o conteúdo dos deveres dos arts. 16-A a 16-P e 20-A do Decreto nº 8.771/2016 (incluídos pelo Decreto nº 12.975/2026, texto na pasta de fontes: decreto-12-975-2026.txt) é tratado nos artigos 23 (deveres dos provedores) e 24 desta pasta; o alcance da interpretação do STF sobre o art. 19 do Marco Civil, no artigo 22. Não é falta de fonte; não descrever aqui. -->
 
 ## Tabela integradora
 

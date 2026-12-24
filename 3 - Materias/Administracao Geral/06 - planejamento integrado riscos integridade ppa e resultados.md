@@ -113,7 +113,9 @@ A exigência de indicar **fatores externos** que podem afetar o plano é, na pr�
 
 A Lei de Licitações e Contratos (Lei nº 14.133/2021) torna a **alta administração responsável pela governança das contratações**, com processos e estruturas, "inclusive de gestão de riscos e controles internos", para, entre outros fins, "assegurar o alinhamento das contratações ao planejamento estratégico e às leis orçamentárias" (art. 11, parágrafo único). O **plano de contratações anual**, que os órgãos de planejamento de cada ente **poderão** elaborar, na forma de regulamento, a partir dos documentos de formalização de demandas, existe para "garantir o alinhamento com o seu planejamento estratégico e subsidiar a elaboração das respectivas leis orçamentárias" (art. 12, VII); uma vez elaborado, é divulgado e observado nas licitações e na execução dos contratos (art. 12, § 1º). A possibilidade de alterá-lo durante a execução vem do regulamento federal, não da lei.
 
-<!-- pendente-fonte: o regulamento federal do plano de contratações anual (Decreto nº 10.947/2022), que trata de sua revisão e alteração durante a execução, não está na pasta de fontes. -->
+No âmbito federal, o **Decreto nº 10.947/2022** separa dois momentos. **No ano de elaboração**, o plano pode ser revisado e alterado (inclusão, exclusão ou redimensionamento de itens) de **15 de setembro a 15 de novembro**, para ajustá-lo à proposta orçamentária, e **na quinzena posterior à publicação da Lei Orçamentária Anual**, para ajustá-lo ao orçamento aprovado, com aprovação da autoridade competente (art. 15). **No ano de execução**, o plano pode ser alterado mediante **justificativa**, e a versão atualizada e aprovada fica disponível no Portal Nacional de Contratações Públicas (art. 16).
+
+<!-- fonte-conferida: Decreto nº 10.947/2022, arts. 15 (caput, I, II e parágrafo único) e 16 (caput e parágrafo único), lidos por WebFetch na página do Planalto (planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/D10947.htm) em 24/12/2026, sem marcas de alteração nesses dispositivos. -->
 
 ### Plano de contratações anual: o regulamento federal
 

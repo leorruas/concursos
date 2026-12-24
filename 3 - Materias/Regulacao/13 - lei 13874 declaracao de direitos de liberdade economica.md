@@ -57,7 +57,7 @@ O art. 3º lista direitos "de toda pessoa, natural ou jurídica", observado o pa
 | XII | **Não ser exigida certidão sem previsão expressa em lei** | É ilegal limitar a validade de certidão sobre **fato imutável**, inclusive óbito (§ 11) |
 
 O inciso VII foi vetado.
-<!-- pendente-fonte: o § 12 do art. 3º (aprovação tácita inaplicável a atividades com impacto ambiental significativo) aparece no texto compilado como incluído pela MP 915/2019; a situação dessa inclusão após o fim da MP não foi conferida. Não descrito no corpo. -->
+<!-- dúvida-interpretativa: o texto compilado da Lei 13.874/2019 (pasta de fontes) traz um § 12 no art. 3º (o inciso IX, aprovação tácita, não se aplica a atividades com impacto significativo no meio ambiente) com a marca "Incluído pela Medida Provisória nº 915, de 2019". A Lei nº 14.011/2020, conversão da MP 915/2019, lida por WebFetch no Planalto em 24/12/2026, só menciona a Lei 13.874 para revogar o § 4º do art. 3º (art. 9º, VI) e não reproduz o § 12 no texto lido. Dispositivo de MP que a lei de conversão não mantém perde a eficácia (CF, art. 62, § 3º, aplicado à rejeição parcial), mas o compilado do Planalto não registra isso. Por isso o § 12 não é descrito no corpo como vigente; não usar como base de gabarito. -->
 
 **Exemplo e contraexemplo do inciso IX.** Uma empresa pede licença de funcionamento federal com toda a documentação; o órgão informa o prazo de 60 dias e não decide: a licença considera-se aprovada tacitamente. Se o pedido fosse de **registro de marca** ou envolvesse questão **tributária**, o silêncio **não** geraria aprovação.
 

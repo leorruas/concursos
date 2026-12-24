@@ -52,7 +52,9 @@ O **uso compartilhado** (art. 5º, XVI) inclui comunicação, difusão, transfer
 
 Isso significa que o compartilhamento entre órgãos **não é livre** só porque ambos são públicos. Ele precisa de **finalidade específica** ligada à competência de quem recebe e deve respeitar **necessidade** (mínimo necessário), **adequação**, **transparência** e **segurança**. O cruzamento de bases da secretaria de educação com o programa de transferência de renda pode ser legítimo para busca ativa escolar, mas deve usar só os campos necessários, ter finalidade declarada e ser publicizado.
 
-<!-- pendente-fonte: o julgamento do STF na ADI 6.649 e na ADPF 695 (compartilhamento de dados no âmbito da administração federal, Decreto nº 10.046/2019), usado em itens da banca sobre limite do compartilhamento ao mínimo necessário, não está na pasta de fontes; a regra acima se apoia nos arts. 6º, III, e 26 da LGPD. -->
+**O que o STF decidiu.** Em 15/09/2022, no julgamento conjunto da ADI 6.649 e da ADPF 695 sobre o Decreto nº 10.046/2019, o Plenário admitiu por maioria que órgãos e entidades da administração federal compartilhem dados pessoais entre si, desde que com **propósitos legítimos, específicos e explícitos**, **limitado ao mínimo necessário** para a finalidade informada e com cumprimento integral dos requisitos, garantias e procedimentos da LGPD compatíveis com o setor público (entre eles controle rigoroso de acesso ao Cadastro Base do Cidadão, publicidade do compartilhamento e registro eletrônico de acessos). A inclusão de novos dados na base integradora exige justificativa formal, prévia e detalhada.
+
+<!-- fonte-conferida: notícia oficial do STF "STF valida compartilhamento de dados mediante requisitos" (portal.stf.jus.br/noticias, idConteudo 494227, 15/09/2022), lida pelo navegador remoto em 24/12/2026 (sessão F2). É a síntese oficial do voto condutor (relator Ministro Gilmar Mendes), não o texto do acórdão nem a ementa; números de itens da tese e efeitos sobre o Decreto nº 10.046/2019 além do que a notícia diz não foram conferidos. -->
 
 ## Transferência do Poder Público a entidades privadas: art. 26, § 1º
 

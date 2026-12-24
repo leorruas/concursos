@@ -83,7 +83,7 @@ O rol de crimes do decreto remete à Lei nº 10.446/2002, que trata de **quando 
 - **A Polícia Federal pode investigar sem que o crime seja de competência da Justiça Federal.** A lei trata de **atribuição investigativa**, não de competência para julgar: a ação penal pode correr na Justiça estadual.
 - **Ligação com o decreto:** o Decreto nº 12.976/2026 inclui os crimes que difundam ódio ou aversão às mulheres no conceito de violência contra mulheres em ambiente digital (art. 3º, II) e lista a Lei nº 10.446/2002, art. 1º, VII, no rol do dever de cuidado (art. 4º). A investigação criminal (Polícia Federal ou estadual) e a fiscalização administrativa dos provedores são trilhas diferentes.
 
-<!-- pendente-fonte: a Lei nº 10.446/2002 não está na pasta de fontes; o caput, o inciso VII e o parágrafo único do art. 1º foram conferidos na página do Planalto em 24/12/2026. -->
+<!-- fonte-conferida: Lei nº 10.446/2002, art. 1º, caput, VII (incluído pela Lei nº 13.642/2018) e parágrafo único, reconferidos por WebFetch na página do Planalto em 24/12/2026 (sessão F2); trechos em /home/claude/work/anpd/fontes/webfetch-planalto-f2-24-12-2026.txt. -->
 
 ### Prazos de transição (art. 12)
 
@@ -109,7 +109,7 @@ Recebida a **contestação**, o provedor tem **até 24 horas** para restaurar ou
 3. **Mensagens de ódio:** se manifestamente ilegais, **6 horas**; nos demais casos de violência, **24 horas** para remover ou justificar a manutenção (art. 12).
 4. **A ferramenta de IA:** não podia gerar conteúdo íntimo de terceiro e deve ter salvaguardas para bloquear esses pedidos (arts. 9º e 10).
 5. **Fiscalização:** a ANPD avalia se houve **falha sistêmica**, por análise periódica, e não pune pela permanência isolada de um post.
-6. **Investigação criminal:** crimes pela internet que difundam ódio ou aversão às mulheres, com repercussão interestadual ou internacional, podem ser investigados pela **Polícia Federal** (Lei nº 10.446/2002, art. 1º, VII, citada pelo próprio decreto). <!-- pendente-fonte: a Lei nº 10.446/2002 não está na pasta de fontes; a regra de atribuição da Polícia Federal foi conferida apenas pelo item real citado abaixo (gabarito definitivo) e pela remissão do Decreto nº 12.976/2026, art. 3º, II, i. -->
+6. **Investigação criminal:** crimes pela internet que difundam ódio ou aversão às mulheres, com repercussão interestadual ou internacional, podem ser investigados pela **Polícia Federal** (Lei nº 10.446/2002, art. 1º, VII, citada pelo próprio decreto). <!-- fonte-conferida: Lei nº 10.446/2002, art. 1º, caput (repercussão interestadual ou internacional) e VII (crimes pela rede mundial de computadores que difundam conteúdo misógino), conferidos por WebFetch no Planalto em 24/12/2026. -->
 
 ## Como a Cebraspe pode cobrar
 

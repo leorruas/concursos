@@ -143,7 +143,7 @@ Itens reais Cebraspe, por órgão, ano, caderno e número (sem reproduzir o enun
 - **Legitimidade e tecnicidade.** ANCINE 2018 (curso de formação), 367_ANCINECF_001_01, itens 52, 53 e 54: déficit de legitimidade associado à captura; complexidade técnica mitigando a legalidade estrita; corrente que nega legitimidade a colegiados não eleitos.
 - **Regulação × contrato.** ANTT 2024, 951_ANTT_004_01, itens 30 e 31: alteração regulatória que desequilibra a concessão gera reequilíbrio; a norma regulatória não prevalece sempre sobre o contrato.
 - **Normas de referência e participação.** ANA 2024, 957_ANA_CB1_01, itens 46 e 47: a agência federal de águas pode editar normas de referência para a regulação de saneamento, ouvindo regulados e entes e podendo constituir grupos de trabalho conjuntos.
-<!-- pendente-fonte: Lei 9.984/2000, art. 4º-A (normas de referência da ANA), não está na pasta de fontes da preparação; referência apenas aos itens reais. -->
+<!-- fonte-conferida: Lei 9.984/2000, art. 4º-A, caput ("A ANA instituirá normas de referência para a regulação dos serviços públicos de saneamento básico") e § 1º, incluídos pela Lei 14.026/2020; lidos por WebFetch na página do Planalto (planalto.gov.br/ccivil_03/leis/l9984.htm) em 24/12/2026. -->
 - **Princípios da OCDE.** ANA 2024 (curso de formação), 024_ANA_CF_001_01, item 60: independência decisória e estrutural como princípio de governança de reguladores.
 
 ## Questões inéditas Cebraspe: Certo ou Errado

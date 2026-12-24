@@ -5,7 +5,7 @@ title: "Sanções administrativas e dosimetria (Resolução CD/ANPD nº 4/2023)"
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Sanções administrativas e dosimetria (Resolução CD/ANPD nº 4/2023)
@@ -81,9 +81,25 @@ O Apêndice I organiza o cálculo em quatro etapas.
 3. **Valor da multa.** Sobre o valor-base somam-se os agravantes e descontam-se os atenuantes (arts. 12 a 14, a seguir).
 4. **Limites.** O resultado respeita um piso e um teto (art. 15, adiante).
 
-Note a diferença entre dois percentuais que a prova pode trocar: **1,50%** é a maior **alíquota-base** (infração grave); **2%** é o **teto da multa** depois de agravantes e atenuantes.
+### As fórmulas do Apêndice I
 
-<!-- pendente-fonte: Apêndice I da Res. CD/ANPD nº 4/2023 lido no PDF do DOU de 27/02/2023 (pp. 62–64) em 23/12/2026; obtidos títulos, variáveis e as três tabelas, mas não as 4 expressões matemáticas (alíquota-base, valor-base com e sem faturamento, valor da multa), que não estão na camada de texto do PDF. Não afirmar como o grau do dano é convertido em alíquota (por exemplo, se o grau 3 leva à alíquota máxima) até ler a fórmula. -->
+O Apêndice I escreve cada etapa como uma fórmula. A sigla **GD** é o grau do dano (0 a 3); **A1** e **A2** são a alíquota mínima e a máxima da classe da infração (Tabela 1); **V1** e **V2** são o valor mínimo e o máximo da faixa em reais para quem não tem faturamento (Tabela 3).
+
+| Etapa | Fórmula do Apêndice I | O que ela faz |
+| --- | --- | --- |
+| 1. Alíquota-base | A<sub>base</sub> = (A2 − A1) ÷ 3 × GD + A1 | divide o intervalo da classe em três degraus iguais e sobe um degrau por ponto de grau do dano |
+| 2. Valor-base (com faturamento) | V<sub>base</sub> = A<sub>base</sub> × (Faturamento − Tributos) | aplica a alíquota ao faturamento bruto sem tributos |
+| 2. Valor-base (pessoa natural ou PJ sem faturamento) | V<sub>base</sub> = (V2 − V1) ÷ 3 × GD + V1 | mesma escada, agora sobre a faixa em reais |
+| 3. Valor da multa | V<sub>multa</sub> = V<sub>base</sub> × (1 + Agravantes − Atenuantes) | agravantes e atenuantes entram como soma de percentuais em forma decimal |
+| 4. Valor final | V<sub>final</sub> = V<sub>multa</sub>, se V<sub>mín</sub> ≤ V<sub>multa</sub> ≤ V<sub>máx</sub>; V<sub>mín</sub>, se V<sub>multa</sub> < V<sub>mín</sub>; V<sub>máx</sub>, se V<sub>multa</sub> > V<sub>máx</sub> | encaixa o resultado entre piso e teto |
+
+Na etapa 4, **V<sub>mín</sub>** é o maior valor entre o mínimo do Apêndice II e o dobro da vantagem auferida; **V<sub>máx</sub>** é o menor valor entre 2% do faturamento bruto da pessoa jurídica e R$ 50 milhões.
+
+**Consequência da fórmula da alíquota-base:** com grau do dano **0**, a alíquota-base é a **mínima** da classe (A1); com grau **3**, é a **máxima** (A2); os graus 1 e 2 ficam a um terço e a dois terços do caminho. **Exemplo:** infração média (A1 = 0,13%; A2 = 0,50%) com grau do dano 2: (0,50% − 0,13%) ÷ 3 × 2 + 0,13% ≈ **0,377%**. Sobre faturamento líquido de tributos de R$ 10 milhões, o valor-base fica em torno de R$ 37,7 mil. Com uma reincidência genérica (+5%) e cooperação (−5%), o fator é 1 + 0,05 − 0,05 = 1, e a multa continua em R$ 37,7 mil; está acima do piso de R$ 6.000 (Apêndice II, demais infratores, média) e abaixo do teto de 2% (R$ 200 mil), então esse é o valor final. **Contraexemplo:** a mesma infração e o mesmo grau de dano cometidos por pessoa natural geram valor-base de (R$ 7.000 − R$ 3.000) ÷ 3 × 2 + R$ 3.000 ≈ R$ 5.667, sem nenhum percentual sobre faturamento.
+
+**Atenção a uma remissão do Apêndice I:** a etapa 4 manda conferir o dobro da vantagem "nos termos do art. 13, parágrafo único, I" do regulamento. O art. 13 trata de **atenuantes** e não tem parágrafo único (tem §§ 1º a 3º); a regra do dobro da vantagem está no **art. 15, I**. Em prova, cite o art. 15, I.
+
+<!-- fonte conferida: Res. CD/ANPD nº 4/2023, Apêndice I, itens 3 e 4.1 a 4.4, e Apêndice II, lidos no PDF oficial da ANPD (gov.br/anpd, notícia de 27/02/2023, pp. 11–14 de 14) em 24/12/2026; corpo do Anexo conferido na versão SEI do MJ (bibliotecadigital.mj.gov.br, RES_ANPD_2023_4) em 24/12/2026. Texto guardado em fontes/resolucao-cd-anpd-4-2023-dosimetria-F1.txt. -->
 
 ### Agravantes (art. 12)
 
@@ -96,7 +112,7 @@ Os agravantes incidem em percentual **sobre o valor-base** (art. 14) e **somam-s
 | descumprimento de **medida de orientação ou preventiva** | 20% por medida | até 80% |
 | descumprimento de **medida corretiva** | 30% por medida | até 90% |
 
-**Reincidência específica** é a repetição de infração ao **mesmo dispositivo** legal ou regulamentar; **genérica** é nova infração a **qualquer dispositivo**, excluída a específica. Nas duas, a nova infração ocorre em até **5 anos** contados do **trânsito em julgado** administrativo do processo anterior (art. 2º, VIII a X). Reincidências específicas que passarem do teto de 40% passam a contar como genéricas (art. 12, § 2º).
+**Reincidência específica** é a repetição de infração, **pelo mesmo infrator**, ao **mesmo dispositivo** legal ou regulamentar; **genérica** é nova infração do **mesmo infrator** a **qualquer dispositivo**, excluída a específica. Nas duas, o prazo é de **5 anos**, contado do **trânsito em julgado** do processo administrativo sancionador anterior **até a data em que a nova infração foi cometida** (não até a nova decisão) (art. 2º, VIII e IX). Trânsito em julgado, aqui, é o da decisão definitiva **no âmbito da ANPD**, que a torna imutável dentro daquele processo (art. 2º, X). **Contraexemplo:** infração de outra empresa do mesmo grupo não é reincidência do infrator, porque a definição exige o mesmo infrator. Reincidências específicas que passarem do teto de 40% passam a contar como genéricas (art. 12, § 2º).
 
 O agravante de medida preventiva descumprida conversa com o Regulamento de Fiscalização: a Resolução CD/ANPD nº 4/2023 incluiu nele a regra de que **não atender medida preventiva** é circunstância agravante no processo sancionador (Resolução CD/ANPD nº 1/2021, art. 32, § 2º).
 

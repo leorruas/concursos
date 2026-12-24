@@ -199,6 +199,8 @@ Itens reais com gabarito definitivo conferido, do corpus de referência da prepa
 
 ## Fontes
 
+- [Regimento Interno do TCU (PDF oficial)](https://portal.tcu.gov.br/data/files/5A/54/AE/28/EE157810ED256058E18818A8/RITCU.pdf), art. 239 — [nota de proveniência do acervo](https://github.com/leorruas/concursos/blob/c1fc0bac08e848868947f07e8fa4326067d4cf7f/assets/fontes-normativas/anpd/README.md); o download integral ainda não foi possível.
+
 - [Constituição Federal, texto compilado](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm): arts. 58, § 3º, 70, 71, IV e VII, e 74.
 - [Lei nº 4.320/1964, texto compilado](https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm): arts. 75 a 82.
 - TCU, páginas de apoio à auditoria: [levantamento](https://apoioauditoria.tcu.gov.br/levantamento/sobre-levantamento/) (art. 238 do Regimento Interno), [inspeção](https://apoioauditoria.tcu.gov.br/inspecao/inspecoe/) (art. 240), [acompanhamento](https://apoioauditoria.tcu.gov.br/acompanhamento/sobre-acompanhamento/) (arts. 241 e 242) e [monitoramento](https://apoioauditoria.tcu.gov.br/monitoramento/sobre-monitoramento/) (art. 243). Art. 239 (auditoria) pendente de conferência.

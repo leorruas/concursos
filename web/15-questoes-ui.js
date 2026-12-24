@@ -25,8 +25,9 @@ const needsServerGrade=q=>Boolean(q)&&q.format==='CE'&&!['C','E'].includes(q.cor
 // Cada acervo logado tem a própria rota de correção; a da Câmara continua a padrão.
 const OFFICIAL_GRADE_ROUTES={'anpd-2026':'/v1/study/anpd-official'};
 const AUTORAL_LABEL='Item autoral, não oficial';
-// Concursos ainda sem Meus Resultados no servidor: as respostas são registradas, mas não há revisão de simulado.
-const WITHOUT_PRIVATE_RESULTS=new Set(['anpd-2026']);
+// Concursos sem Meus Resultados no servidor: as respostas são registradas, mas não há revisão de simulado.
+// A ANPD saiu desta lista quando o Worker passou a aceitar anpd-2026 nos resultados (lote 5).
+const WITHOUT_PRIVATE_RESULTS=new Set([]);
 const isAutoral=q=>q?.origin==='autoral';
 const officialGradeRoute=q=>OFFICIAL_GRADE_ROUTES[q?.concursoId]||'/v1/study/camara-official';
 async function gradeOnServer(q,answer){
@@ -614,7 +615,7 @@ async function updateSuggestions(){
  const request=++suggestionRequest, exam=contest()?.id;
  renderSuggestions();
  void refreshAfterStudyCard();
- // Meus Resultados ainda não cobre a ANPD: sem recomendações adaptativas para ela.
+ // A ANPD tem Meus Resultados, mas ainda sem a análise adaptativa: sem recomendações para ela.
  if(!loggedIn||!exam||exam==='dataprev-2026'||exam==='anpd-2026')return;
  try{
   // view=adaptive pede só as recomendações; o histórico completo fica para Meus resultados.

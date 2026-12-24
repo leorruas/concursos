@@ -335,12 +335,16 @@ function renderSiteSimulations(target,sessions,contestId){
   const card=el('article','results-simulation-card');
   const diagnostic=sample.kind==='cgu-diagnostic'||(!sample.kind&&contestId==='cgu-2026');
   const camara=sample.kind==='camara-divulgacao';
+  // ANPD (Cargo 3): prova objetiva inteira, 50 itens na P1 e 70 na P2.
+  const anpd=sample.kind==='anpd-objetiva';
   const header=el('header','results-simulation-card-head');
   header.append(el('span','results-simulation-kicker','Simulado de '+fmtDate(sample.date)),
-   el('h4','',diagnostic?sample.total+'/260 pontos líquidos':camara?sample.total+'/180 pontos líquidos':sample.items+' itens concluídos'));
+   el('h4','',diagnostic?sample.total+'/260 pontos líquidos':camara?sample.total+'/180 pontos líquidos':
+    anpd?sample.total+'/120 pontos líquidos':sample.items+' itens concluídos'));
   card.append(header);
-  if(diagnostic||camara)card.append(el('p','results-meta',(diagnostic?
-   'P1 '+sample.P1+'/40 · P2 '+sample.P2+'/40 · P3 '+sample.P3+'/180':
+  if(diagnostic||camara||anpd)card.append(el('p','results-meta',(diagnostic?
+   'P1 '+sample.P1+'/40 · P2 '+sample.P2+'/40 · P3 '+sample.P3+'/180':anpd?
+   'P1 '+sample.P1+'/50 · P2 '+sample.P2+'/70':
    'P1 '+sample.P1+'/90 · P2 '+sample.P2+'/90')+' · '+
    (sample.objectiveMinimumMet?'Atingiu os mínimos do simulado':'Abaixo de pelo menos um mínimo')));
   card.append(el('p','results-meta',sample.correct+' acertos · '+sample.incorrect+' erros · '+sample.blank+' em branco'));
@@ -382,6 +386,8 @@ function renderSiteSimulations(target,sessions,contestId){
  }
  if(sessions.some(s=>s.kind==='cgu-diagnostic'||(!s.kind&&contestId==='cgu-2026')))
   target.append(el('p','results-caption','Nota diagnóstica da CGU: acerto soma, erro subtrai e branco vale zero; P3 tem peso 2. Não é previsão de classificação.'));
+ if(sessions.some(s=>s.kind==='anpd-objetiva'))
+  target.append(el('p','results-caption','ANPD (Cargo 3): acerto soma, erro subtrai e branco vale zero. Mínimos da prova objetiva: P1 ≥ 10, P2 ≥ 21 e soma ≥ 36. Não é previsão de classificação.'));
 }
 function makeArticle(article){
  const meta=manifest.get(article.articleId),name=meta?.tituloExibicao||meta?.titulo||article.articleId;
@@ -1511,7 +1517,7 @@ function render(){
  root.hidden=false;
  showEditalCoverage();showReviewQueue();showNextStudies();
  showRetests();showCoverage();showConceptTransfer();
- status.textContent='Histórico privado atualizado.';
+ status.textContent=valid?'Histórico privado atualizado.':'Histórico privado atualizado. Ainda não há respostas registradas neste concurso.';
 }
 
 /* Recomendações de leitura das baterias do site, calculadas somente após autenticação. */

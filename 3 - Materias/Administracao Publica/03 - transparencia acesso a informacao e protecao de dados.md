@@ -459,7 +459,7 @@ Incidente de segurança com dados pessoais é evento adverso confirmado que comp
 
 ### Quando comunicar
 
-O **art. 48 da LGPD** e a **Resolução CD/ANPD nº 15/2024, arts. 4º e 5º**, exigem comunicação de incidente confirmado envolvendo dados pessoais **quando ele puder acarretar risco ou dano relevante**. O regulamento considera cumulativamente: **(a)** possibilidade de afetar significativamente interesses e direitos fundamentais do titular e **(b)** envolvimento de pelo menos uma categoria: dados sensíveis; de crianças, adolescentes ou idosos; financeiros; de autenticação; protegidos por sigilo legal, judicial ou profissional; **ou** tratados em larga escala.
+O **art. 48 da LGPD** e a **Resolução CD/ANPD nº 15/2024, arts. 4º e 5º**, exigem comunicação de incidente confirmado envolvendo dados pessoais **quando ele puder acarretar risco ou dano relevante**. O regulamento considera cumulativamente: **(a)** possibilidade de afetar significativamente interesses ou direitos fundamentais do titular e **(b)** envolvimento de pelo menos uma categoria: dados sensíveis; de crianças, adolescentes ou idosos; financeiros; de autenticação; protegidos por sigilo legal, judicial ou profissional; **ou** tratados em larga escala.
 
 **Exemplo:** exposição confirmada de credenciais associadas a titulares pode exigir comunicação pelo risco de fraude. Uma vulnerabilidade encontrada e corrigida antes de produzir um incidente não é, por si, ocorrência a comunicar. Incidentes que não alcancem os critérios de comunicação ainda podem exigir medidas internas de correção e registro.
 

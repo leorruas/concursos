@@ -18,6 +18,14 @@ O núcleo da Lei nº 8.429/1992 (Lei de Improbidade Administrativa, LIA), com a 
 
 **O que o edital da ANPD cobra:** em Direito administrativo, subitem 7.4 (improbidade administrativa: Lei nº 8.429/1992 e alterações); em Gestão pública, subitem 4.4 (responsabilização e prestação de contas).
 
+## Princípios do direito administrativo sancionador (art. 1º, § 4º)
+
+O **art. 1º, § 4º, da Lei nº 8.429/1992**, incluído pela Lei nº 14.230/2021, manda aplicar ao sistema da improbidade **os princípios constitucionais do direito administrativo sancionador**. A ação continua sendo judicial e de natureza cível, mas não é uma ação de simples ressarcimento: como impõe sanções, sujeita-se a exigências como **tipicidade** (a conduta tem de se enquadrar em um dos tipos dos arts. 9º, 10 ou 11), **culpabilidade** (exige dolo, art. 1º, §§ 1º a 3º) e **proporcionalidade** na escolha e na dosimetria das sanções.
+
+**Contraste:** a reparação integral do dano ao erário pode ser buscada por outras vias, como a ação civil pública comum ou a tomada de contas especial, sem os requisitos próprios da improbidade. Dizer que a ação de improbidade "é apenas cível reparatória" ou que "dispensa tipicidade por ser cível" está errado.
+
+**Na ANPD:** um servidor que deixa de seguir um procedimento interno de tratamento de dados, sem dolo e sem se enquadrar em tipo da LIA, pode responder disciplinarmente, mas não por improbidade só por ter descumprido a regra.
+
 ## Declaração de bens: condição de posse e sanção pela recusa (art. 13)
 
 **Regra:** a **posse e o exercício** de agente público ficam **condicionados** à apresentação da declaração de imposto de renda e proventos de qualquer natureza apresentada à Receita Federal, para arquivamento no serviço de pessoal (art. 13, caput). A declaração é **atualizada anualmente** e na data em que o agente **deixa** o mandato, cargo, emprego ou função (§ 2º).

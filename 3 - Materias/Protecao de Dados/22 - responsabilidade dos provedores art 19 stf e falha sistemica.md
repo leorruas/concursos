@@ -49,28 +49,43 @@ A diferença entre os dois provedores vale também para a **guarda de registros*
 
 ## A interpretação do STF (Temas 987 e 533)
 
-O STF julgou a constitucionalidade do art. 19 em dois recursos extraordinários com repercussão geral: o **Tema 987** (recurso extraordinário (RE) 1.037.396, relator Min. Dias Toffoli) e o Tema 533. A tese do Tema 987 declara o art. 19 **parcialmente inconstitucional** e organiza o regime em blocos. Resumo por item da tese, na redação exibida na página oficial do tema:
+O STF julgou a constitucionalidade do art. 19 em dois recursos extraordinários com repercussão geral: o **Tema 987** (recurso extraordinário (RE) 1.037.396, relator Min. Dias Toffoli) e o Tema 533. A tese do Tema 987 declara o art. 19 **parcialmente inconstitucional** e organiza o regime em blocos. Há **duas redações** a não confundir: a **tese de 2025**, fixada no julgamento de mérito, e a **tese ajustada de 2026**, fixada depois dos embargos de declaração (seção seguinte). A tabela resume, por item, a **tese de 2025**, na redação que a página oficial do tema exibia em 24/12/2026 (a numeração dos itens é a de 2025):
 
 | Item da tese | Regra | Consequência prática |
 | --- | --- | --- |
 | 1 | o art. 19 é **parcialmente inconstitucional**: a regra geral da ordem judicial não protege o suficiente direitos fundamentais e a democracia (omissão parcial) | a ordem judicial deixa de ser exigência universal |
 | 2 | **até nova lei**, o art. 19 se interpreta de modo que os provedores de aplicações ficam sujeitos à responsabilização civil, ressalvadas a legislação eleitoral e os atos do Tribunal Superior Eleitoral (TSE) | o regime é provisório e convida o legislador |
 | 3 | em casos de **crime ou ato ilícito**, o provedor responde **nos termos do art. 21** (notificação, sem ordem judicial), sem prejuízo do dever de remoção; o mesmo vale para **contas denunciadas como inautênticas** | a notificação extrajudicial passa a bastar |
-| 3.1 | nos **crimes contra a honra**, aplica-se o **art. 19** (ordem judicial), sem prejuízo de remoção por notificação extrajudicial | é a principal exceção que mantém a ordem judicial |
-| 3.2 | **replicações** de fato ofensivo já reconhecido por decisão judicial devem ser removidas por todos os provedores de redes sociais a partir de notificação judicial ou extrajudicial, **sem nova decisão** | |
+| 3.1 | nos **crimes contra a honra**, aplica-se o **art. 19** (ordem judicial), sem prejuízo de remoção por notificação extrajudicial | é a principal exceção que mantém a ordem judicial; em 2026, passou a ser o item 3.2 e a abranger também os **ilícitos civis** contra a honra |
+| 3.2 | **replicações** de fato ofensivo já reconhecido por decisão judicial devem ser removidas por todos os provedores de redes sociais a partir de notificação judicial ou extrajudicial, **sem nova decisão** | em 2026, item 3.3 |
 | 4 | **presunção de responsabilidade** por conteúdo ilícito em **anúncios e impulsionamentos pagos** e em **rede artificial de distribuição** (robôs), **independentemente de notificação**; o provedor se exime provando que agiu com diligência e em tempo razoável | inverte o ônus para conteúdo pago ou automatizado |
 | 5 a 5.5 | **dever de cuidado**: o provedor responde se não indisponibilizar **imediatamente** conteúdos de um **rol taxativo** de crimes graves (atos antidemocráticos, terrorismo, induzimento a suicídio ou automutilação, discriminação, crimes contra a mulher, crimes sexuais contra vulneráveis e graves contra crianças e adolescentes, tráfico de pessoas); a responsabilidade é por **falha sistêmica**, isto é, deixar de adotar medidas adequadas de prevenção ou remoção conforme o estado da técnica; conteúdo **isolado** não basta e segue o art. 21; o autor do conteúdo removido pode pedir judicialmente o restabelecimento, sem indenização a cargo do provedor | é a base que o Decreto nº 12.975/2026 detalha |
-| 6 | o **art. 19** continua a valer para **e-mail**, **reuniões fechadas por vídeo ou voz** e **mensageria instantânea**, exclusivamente quanto às **comunicações interpessoais** | comunicação privada segue protegida pela ordem judicial |
+| 6 | o **art. 19** continua a valer para **e-mail**, **reuniões fechadas por vídeo ou voz** e **mensageria instantânea**, exclusivamente quanto às **comunicações interpessoais** | comunicação privada segue protegida pela ordem judicial; em 2026, a regra aparece no item 3.4, que acrescenta as aplicações sem interferência no fluxo informacional |
 | 7 | **marketplaces** respondem pelo **Código de Defesa do Consumidor** | |
 | 8 a 11 | deveres adicionais: **autorregulação** com sistema de notificações, devido processo e **relatórios anuais de transparência**; canais de atendimento para usuários e não usuários; regras publicadas e revisadas; **sede e representante** no Brasil, pessoa jurídica com poderes para responder, informar, cumprir ordens e pagar multas | |
 | 12 | **não há responsabilidade objetiva** | responde quem falha no dever, não quem apenas hospeda |
 | 13 | apelo ao **Congresso Nacional** por nova legislação | |
 | 14 | **modulação**: a decisão só se aplica **prospectivamente**, ressalvadas as decisões transitadas em julgado | não retroage para fatos já decididos |
 
-**Andamento:** em 17/06/2026 o Plenário julgou os embargos de declaração (oito não conhecidos e um recebido em parte), e o processo transitou em julgado na mesma data. **Exemplo:** perfil falso denunciado como inautêntico que segue publicando golpes: responde o provedor que, notificado, não remove (item 3). **Contraexemplo:** ofensa à honra de uma pessoa determinada: continua valendo a ordem judicial do art. 19 (item 3.1), embora o provedor possa remover por notificação.
+### O ajuste da tese em 2026 (embargos de declaração)
 
-<!-- fonte conferida: tese do Tema 987 copiada da página oficial do tema no portal do STF (verAndamentoProcesso, incidente 5160549) em 24/12/2026, com a lista de andamentos (embargos de 17/06/2026 e trânsito em julgado em 17/06/2026). Texto guardado em fontes/stf-temas-483-e-987-F1.txt. -->
-<!-- pendente-fonte: o teor da decisão dos embargos "recebidos em parte" de 17/06/2026 (arquivo RTF do portal do STF) não foi lido, e a página não diz se a tese exibida já incorpora essa decisão; o Tema 533 não foi consultado. Não afirmar alteração da tese pelos embargos nem detalhar o Tema 533 até conferir. -->
+**Andamento oficial do RE 1.037.396:** em **11/06/2026**, os embargos de declaração do **Facebook** foram **conhecidos e parcialmente providos**, e os esclarecimentos passaram a **integrar o acórdão**; em **17/06/2026**, foi fixada a **tese ajustada**; as atas foram publicadas no Diário da Justiça eletrônico (DJE) de **18 e 19/06/2026**. A lista de andamentos registra ainda, com data de 17/06/2026, os demais embargos (oito não conhecidos) e o trânsito em julgado.
+
+Pontos da **tese ajustada de 2026** conferidos na indexação da decisão:
+
+| Item (2026) | Regra | O que mudou em relação a 2025 |
+| --- | --- | --- |
+| (tese) | o art. 19 do Marco Civil **permanece parcialmente inconstitucional** | nada: o núcleo do julgamento de 2025 se mantém |
+| 3.2 | aplica-se o **art. 19** (ordem judicial) aos **crimes e ilícitos civis contra a honra**, **sem impedir** a remoção por **notificação extrajudicial** | em 2025 (item 3.1), o texto falava só em **crime** contra a honra |
+| 3.3 | **replicações idênticas** de fato ofensivo **já reconhecido judicialmente** dispensam **novas decisões** judiciais, bastando a **notificação** | em 2025, a mesma ideia estava no item 3.2 |
+| 3.4 | o **art. 19** vale para **e-mail interpessoal**, **reuniões fechadas de voz ou vídeo**, **mensageria interpessoal privada** e **aplicações sem interferência no fluxo informacional** | em 2025 (item 6), a lista tinha só os três primeiros serviços |
+
+**Exemplo:** perfil falso denunciado como inautêntico que segue publicando golpes: responde o provedor que, notificado, não remove (item 3 da tese de 2025). **Contraexemplo:** ofensa à honra de uma pessoa determinada, seja crime, seja ilícito civil: continua valendo a ordem judicial do art. 19 (item 3.2 da tese ajustada de 2026), embora o provedor possa remover por notificação. **Convergência com o decreto:** a redação de 2026 coincide com a do Decreto nº 8.771/2016, art. 16-J, I ("crimes e atos ilícitos contra a honra"), estudado adiante.
+
+**Para não confundir:** item que cite "item 3.1" sobre a honra usa a numeração de **2025**; o ajuste de **2026** renumerou a regra (3.2) e a ampliou aos ilícitos civis. Sem o enunciado indicar a versão, decida pelo conteúdo, que hoje é o da tese ajustada.
+
+<!-- fonte conferida: tese de 2025 do Tema 987 copiada da página oficial do tema no portal do STF (verAndamentoProcesso, incidente 5160549) em 24/12/2026, com a lista de andamentos; texto guardado em fontes/stf-temas-483-e-987-F1.txt. Ajuste de 2026 conferido em 24/12/2026 pelo Léo no andamento oficial do RE 1037396 (ED-nonos, 17/06/2026) e na indexação da decisão: embargos do Facebook conhecidos e parcialmente providos em 11/06/2026, tese ajustada em 17/06/2026, atas de 18 e 19/06/2026, art. 19 parcialmente inconstitucional e itens 3.2, 3.3 e 3.4. -->
+<!-- pendente-fonte: a íntegra da tese ajustada de 2026 (arquivo RTF ou ata) não foi lida. Ficam pendentes a redação literal e a numeração dos demais itens de 2026 (o que corresponde hoje aos itens 3, 3.1, 4, 5 a 5.5, 6 e 7 a 14 de 2025), inclusive se o item das contas inautênticas, o rol do dever de cuidado e a modulação mudaram; e o Tema 533 não foi consultado. Não afirmar alteração desses itens nem detalhar o Tema 533 até conferir. -->
 
 **Para a prova:** distinga sempre (1) a **literalidade** do art. 19 (ordem judicial como regra, com a exceção do art. 21) e (2) o **regime vigente** após o STF e o decreto. Um item que pergunte "segundo o Marco Civil" pode querer o texto; um que pergunte "segundo o entendimento do STF" ou "segundo a regulamentação vigente" quer o regime atual.
 

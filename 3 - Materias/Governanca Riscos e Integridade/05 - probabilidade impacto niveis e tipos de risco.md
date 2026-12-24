@@ -5,7 +5,7 @@ title: "Probabilidade, impacto e níveis de risco; riscos inerentes, residuais, 
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 aliases:
   - "Matriz de riscos: probabilidade e impacto"
   - "Risco inerente e risco residual"
@@ -119,7 +119,7 @@ O Risco B é prioritário, embora ocorra menos. A frequência isolada enganaria 
 
 Este é o subitem 1.4 do edital. A classificação responde a uma pergunta diferente da matriz: **quem é atingido e de que maneira o dano se espalha?** Não há, nas fontes legais consultadas, uma definição legal única dos três termos; o quadro abaixo é a construção doutrinária usada na gestão de riscos e na regulação de dados e plataformas, ancorada nos dispositivos indicados.
 
-<!-- pendente-fonte: definição oficial de "risco individual, coletivo e sistêmico" não localizada em norma brasileira na pasta de fontes. O Regulamento dos Serviços Digitais da União Europeia (DSA) foi lido no EUR-Lex em 23/12/2026: o art. 34, n.º 1, enumera as categorias de riscos sistémicos que as plataformas de muito grande dimensão avaliam, mas não foi localizada no texto lido uma definição geral de "risco sistémico" (o art. 3º, de definições, não foi conferido). -->
+<!-- pendente-fonte: definição oficial de "risco individual, coletivo e sistêmico" não localizada em norma brasileira na pasta de fontes. Quanto à UE, conferido: o art. 34, n.º 1, do Regulamento dos Serviços Digitais (DSA), lido no EUR-Lex em 23/12/2026, enumera as categorias de riscos sistémicos que as plataformas de muito grande dimensão avaliam, e o art. 3º (definições, alíneas a a x), lido em 24/12/2026 nas páginas originais 42 a 44 do PDF oficial em português enviadas pelo Léo, não define "risco sistémico". Fica pendente só a definição brasileira. -->
 
 | Tipo | Critério | Exemplo em proteção de dados e ambiente digital | Âncora normativa |
 | --- | --- | --- | --- |
@@ -127,7 +127,7 @@ Este é o subitem 1.4 do edital. A classificação responde a uma pergunta difer
 | **Coletivo** | O dano recai sobre **um grupo ou uma coletividade** de pessoas, ao mesmo tempo, pela mesma causa; o conjunto importa mais do que cada caso | Vazamento de base com dados de milhões de clientes; tratamento discriminatório de um grupo inteiro por um algoritmo de crédito | A defesa dos direitos dos titulares pode ser exercida em juízo **individual ou coletivamente** (LGPD, art. 22) |
 | **Sistêmico** | O dano **se propaga por interdependências** e compromete o **funcionamento de um sistema** inteiro (um mercado, um ecossistema digital, o debate público), além da soma de danos individuais | Circulação massiva de conteúdo ilícito numa grande plataforma; algoritmos de recomendação que reforçam repetidamente o mesmo conteúdo e fragmentam o debate (filtro-bolha); falha de um provedor de nuvem que derruba muitos serviços ao mesmo tempo | Provedores de aplicações devem **monitorar, identificar, avaliar e gerir, de forma diligente, os riscos sistêmicos criados ou potencializados** por suas atividades (Decreto nº 8.771/2016, art. 16-C, incluído pelo Decreto nº 12.975/2026) |
 
-**Comparação com a União Europeia.** O Regulamento dos Serviços Digitais (DSA, Regulamento (UE) 2022/2065) também trata o risco sistêmico pela **conceção e funcionamento do serviço**, e não por casos isolados: plataformas e motores de pesquisa de muito grande dimensão avaliam, pelo menos uma vez por ano, os riscos sistémicos decorrentes do seu serviço e dos seus **sistemas algorítmicos**, como a difusão de conteúdos ilegais e os efeitos negativos sobre direitos fundamentais, sobre o **discurso cívico e os processos eleitorais** e em relação à violência de género, à saúde pública e aos **menores** (art. 34, n.º 1). Detalhes em [[3 - Materias/Politicas Publicas Digitais/07 - regulacao de plataformas uniao europeia gdpr dsa ai act|Regulação digital na União Europeia]].
+**Comparação com a União Europeia.** O Regulamento dos Serviços Digitais (DSA, Regulamento (UE) 2022/2065) também trata o risco sistêmico pela **conceção e funcionamento do serviço**, e não por casos isolados: plataformas e motores de pesquisa de muito grande dimensão avaliam, pelo menos uma vez por ano, os riscos sistémicos decorrentes do seu serviço e dos seus **sistemas algorítmicos**, como a difusão de conteúdos ilegais e os efeitos negativos sobre direitos fundamentais, sobre o **discurso cívico e os processos eleitorais** e em relação à violência de género, à saúde pública e aos **menores** (art. 34, n.º 1). O DSA não traz definição geral de "risco sistémico": seu art. 3º, de definições, não inclui o termo, que o regulamento trata pelas categorias do art. 34. Detalhes em [[3 - Materias/Politicas Publicas Digitais/07 - regulacao de plataformas uniao europeia gdpr dsa ai act|Regulação digital na União Europeia]].
 
 **Como decidir num item:**
 

@@ -5,7 +5,7 @@ title: "IA generativa no trabalho do setor público: supervisão, verificação 
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 aliases:
   - "Uso de inteligência artificial generativa no setor público"
   - "Supervisão humana e verificação de resultados de IA"
@@ -56,7 +56,9 @@ Daí decorrem três limites que todo usuário público precisa conhecer:
 | **Humano sobre o circuito** (*human-on-the-loop*) | O sistema age; uma pessoa monitora e pode intervir | Triagem de grande volume com amostragem e alertas |
 | **Humano fora do circuito** | O sistema age sozinho | Só tarefas de baixo risco, sem efeito sobre pessoas |
 
-<!-- pendente-fonte: a tipologia de supervisão humana e os referenciais de governança de IA seguem a doutrina; o Regulamento europeu de IA não está disponível em texto na pasta de fontes, e nenhuma norma brasileira específica sobre uso de IA generativa pela administração foi conferida nesta rodada. -->
+**Referência normativa estrangeira (UE).** O Regulamento da IA da UE exige, para sistemas de **alto risco**, supervisão eficaz por **pessoas singulares** durante a utilização; quem supervisiona deve compreender capacidades e limitações do sistema, estar consciente do **"enviesamento da automatização"** (tendência a confiar automática ou excessivamente nos resultados), poder **não usar, ignorar, anular ou reverter** o resultado e **interromper** o sistema por um botão de «paragem» (Regulamento (UE) 2024/1689, art. 14, n.ºs 1 e 4, alíneas a, b, d e e). Para a identificação biométrica à distância, exige-se ainda verificação separada por **pelo menos duas pessoas** antes de qualquer decisão (n.º 5). Esses requisitos só se aplicam na UE a partir de 2/12/2027 ou 2/8/2028, conforme o tipo de sistema (art. 113, alínea c), e não obrigam a administração brasileira; servem como parâmetro de comparação.
+
+<!-- pendente-fonte: a tipologia de supervisão humana (humano no, sobre e fora do circuito) e os referenciais de governança de IA seguem a doutrina, sem citação literal; nenhuma norma brasileira específica sobre uso de IA generativa pela administração foi conferida nesta rodada. O art. 14 do Regulamento (UE) 2024/1689 foi conferido em 24/12/2026 na transcrição do HTML oficial consolidado em português (Serviço das Publicações da UE) enviada pelo Léo. -->
 
 **Supervisão real exige condições:** tempo para revisar, competência para entender o tema, informação sobre como o sistema funciona e **autoridade para discordar**. Um revisor que aprova 500 resultados por hora não supervisiona: carimba. Esse risco tem nome: **viés de automação**, a tendência de aceitar o que a máquina diz.
 

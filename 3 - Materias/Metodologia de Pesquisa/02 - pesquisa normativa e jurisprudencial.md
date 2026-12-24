@@ -5,7 +5,7 @@ title: "Pesquisa normativa e jurisprudencial: fontes, vigência e métodos"
 type: "conceito"
 status: "ativo"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 aliases:
   - "Pesquisa jurídica"
   - "Pesquisa de legislação e de jurisprudência"
@@ -112,9 +112,11 @@ A interpretação combina métodos: **gramatical** (sentido das palavras), **sis
 
 **Viés de seleção na pesquisa jurisprudencial.** Citar as três decisões que confirmam a tese e omitir as dez contrárias produz um retrato falso. Quando a pesquisa conta decisões (análise quantitativa de julgados, às vezes chamada jurimetria), valem as cautelas de amostragem de [[3 - Materias/Metodologia de Pesquisa/04 - estatistica descritiva e inferencia|Estatística descritiva e inferência]]: definir população, critério de inclusão e limitações.
 
-**Jurisprudência que muda a leitura da lei.** O texto compilado de um artigo pode não refletir a interpretação que o STF lhe deu em controle de constitucionalidade. No caso de partida, o regime do art. 19 do Marco Civil (responsabilidade do provedor de aplicações só após ordem judicial específica) precisa ser lido junto com eventual decisão do Supremo sobre ele e com os novos deveres do Decreto nº 8.771/2016 (o art. 16-J mantém a exigência de ordem judicial para crimes contra a honra e para os serviços excluídos pelo art. 16-O).
+**Jurisprudência que muda a leitura da lei.** O texto compilado de um artigo pode não refletir a interpretação que o STF lhe deu em controle de constitucionalidade. No caso de partida, o regime do art. 19 do Marco Civil (responsabilidade do provedor de aplicações só após ordem judicial específica) precisa ser lido junto com a decisão do Supremo sobre ele (Tema 987: o art. 19 é **parcialmente inconstitucional**, e a tese de 2025 foi **ajustada em 17/06/2026**, depois de embargos de declaração; ver [[3 - Materias/Protecao de Dados/22 - responsabilidade dos provedores art 19 stf e falha sistemica|Responsabilidade dos provedores]]) e com os novos deveres do Decreto nº 8.771/2016 (o art. 16-J mantém a exigência de ordem judicial para crimes contra a honra e para os serviços excluídos pelo art. 16-O).
 
-<!-- pendente-fonte: o julgamento do STF sobre a constitucionalidade do art. 19 do Marco Civil (temas de repercussão geral) não está na pasta de fontes; o artigo apenas indica a necessidade de verificá-lo, sem descrever seu conteúdo. -->
+<!-- fonte-conferida: Tema 987 (RE 1037396) conferido na página oficial do tema no portal do STF (tese de 2025, fontes/stf-temas-483-e-987-F1.txt) e, pelo Léo, no andamento oficial de 17/06/2026 (tese ajustada após os embargos do Facebook, providos em parte em 11/06/2026), em 24/12/2026. O conteúdo dos itens fica no artigo 22 de Proteção de Dados; o Tema 533 e a íntegra da tese ajustada seguem pendentes lá. -->
+
+**Exemplo de atualidade (passo 5).** Quem pesquisou o Tema 987 em 2025 encontrou uma tese em que o item 3.1 mandava aplicar o art. 19 aos **crimes** contra a honra. Depois dos embargos, a tese ajustada de 17/06/2026 renumerou a regra (item 3.2) e a estendeu aos **ilícitos civis** contra a honra. Uma nota técnica que cite o texto de 2025 sem conferir o andamento erra a regra e a numeração.
 
 ### 2.3 Jurisprudência administrativa
 

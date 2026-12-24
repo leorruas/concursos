@@ -5,12 +5,12 @@ title: "Marco Civil da Internet"
 type: "conceito"
 status: "ativo"
 created: 2026-08-31
-updated: 2026-11-11
+updated: 2026-12-24
 ---
 
 # Marco Civil da Internet
 
-O **Marco Civil da Internet** (Lei nº 12.965/2014) estabelece princípios, garantias, direitos e deveres para o uso da internet no Brasil. Para prova, é indispensável separar **literalidade da lei** do regime constitucional definido pelo STF em 2025 e aperfeiçoado no julgamento dos embargos de declaração de 17/06/2026 sobre responsabilidade por conteúdo de terceiros.
+O **Marco Civil da Internet** (Lei nº 12.965/2014) estabelece princípios, garantias, direitos e deveres para o uso da internet no Brasil. Para prova, é indispensável separar **literalidade da lei** do regime constitucional definido pelo STF em 2025 e ajustado depois dos embargos de declaração (embargos do Facebook providos em parte em 11/06/2026; tese ajustada fixada em 17/06/2026) sobre responsabilidade por conteúdo de terceiros.
 
 ## Núcleo do conceito
 
@@ -173,18 +173,18 @@ Se a questão perguntar expressamente **“segundo a literalidade da Lei nº 12.
 
 ### 2. STF: Temas 987 e 533
 
-Em 2025, o STF reconheceu a **inconstitucionalidade parcial e progressiva do art. 19**. Após os embargos julgados em 17 de junho de 2026, o STF consolidou a tese do Tema 987 e registrou o trânsito em julgado. A aplicação do entendimento exige atenção às situações previstas na tese, ao marco temporal de seus efeitos e à ressalva de legislação superveniente.
+Em 2025, o STF reconheceu a **inconstitucionalidade parcial e progressiva do art. 19** (tese de 2025). Em 11/06/2026, os embargos de declaração do Facebook foram conhecidos e parcialmente providos, e os esclarecimentos passaram a integrar o acórdão; em 17/06/2026, o STF fixou a **tese ajustada** do Tema 987 (atas publicadas em 18 e 19/06/2026), e o andamento registra o trânsito em julgado. O art. 19 **permanece parcialmente inconstitucional** na tese ajustada. A aplicação do entendimento exige atenção às situações previstas na tese, ao marco temporal de seus efeitos e à ressalva de legislação superveniente.
 
 A consequência para prova é simples: **não memorize mais “ordem judicial é sempre necessária” como regra jurisprudencial geral.**
 
 O precedente diferencia situações. Entre os pontos relevantes:
 
 - provedores podem ser responsabilizados em hipóteses definidas pelo STF quando não atuarem diligentemente diante de conteúdo ilícito;
-- **crimes e ilícitos contra a honra** mantêm regime específico em que o art. 19 conserva papel relevante, sem impedir remoção por notificação extrajudicial;
-- replicações de conteúdo ofensivo já reconhecido por decisão judicial podem exigir remoção de publicações idênticas sem necessidade de nova decisão para cada réplica, após ciência nos termos fixados pela tese;
+- **crimes e ilícitos civis contra a honra** mantêm o art. 19 (ordem judicial), sem impedir remoção por notificação extrajudicial (item 3.2 da tese ajustada de 2026; na tese de 2025, o item 3.1 falava só em crime contra a honra);
+- replicações idênticas de fato ofensivo já reconhecido por decisão judicial dispensam novas decisões judiciais, bastando a notificação (item 3.3 da tese ajustada);
 - determinadas hipóteses de **conteúdos criminosos graves**, enumeradas taxativamente na tese, geram dever de cuidado reforçado e podem responsabilizar plataformas por falha sistêmica na prevenção ou remoção;
 - anúncios, impulsionamentos pagos e mecanismos artificiais de disseminação possuem tratamento próprio na tese;
-- aplicações de comunicação privada, e-mail e outros serviços com menor interferência sobre o fluxo informacional recebem tratamento diferenciado;
+- o art. 19 continua a valer para e-mail interpessoal, reuniões fechadas de voz ou vídeo, mensageria interpessoal privada e aplicações sem interferência no fluxo informacional (item 3.4 da tese ajustada; na tese de 2025, item 6, sem esta última categoria);
 - legislação eleitoral e atos do TSE permanecem ressalvados.
 
 > [!IMPORTANT]
@@ -262,7 +262,7 @@ Itens com gabarito definitivo conferido; enunciados não reproduzidos.
 ## Fontes
 
 - Lei nº 12.965, de 23 de abril de 2014, especialmente arts. 2º, 3º, 7º, 9º, 13, 15, 19 e 21.
-- Supremo Tribunal Federal, Tema 987 da repercussão geral, RE 1.037.396, tese final após embargos concluídos em 17/06/2026.
+- Supremo Tribunal Federal, Tema 987 da repercussão geral, RE 1.037.396: tese de 2025 e tese ajustada fixada em 17/06/2026, após os embargos do Facebook (conhecidos e parcialmente providos em 11/06/2026); andamento oficial conferido em 24/12/2026 (a íntegra da tese ajustada ainda não foi lida: os demais itens seguem descritos em termos gerais).
 - Supremo Tribunal Federal, Tema 533 da repercussão geral, RE 1.057.258.
 <!-- concurso:anpd-2026 -->
 - Lei nº 12.965/2014, arts. 5º, 8º, 9º, 10, 13 a 16 e 18, conferidos no [texto compilado oficial do Planalto](https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm) em 24/12/2026, inclusive as anotações sobre a Medida Provisória nº 1.068/2021.

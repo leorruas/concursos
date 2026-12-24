@@ -10,7 +10,7 @@ if(publicOriginNotice&&!privateOrigin){
  const account=$('qs-open-account');
  const target=new URL('/questoes.html',WORKER);
  const selectedContest=new URLSearchParams(location.search).get('concurso');
- if(selectedContest)target.searchParams.set('concurso',selectedContest);
+ if(selectedContest && selectedContest!=='dataprev-2026')target.searchParams.set('concurso',selectedContest);
  target.hash=location.hash;
  if(account)account.href=target.href;
  publicOriginNotice.hidden=false;

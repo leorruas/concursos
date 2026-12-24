@@ -41,18 +41,14 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
 - [[1 - Planejamento/Auditoria editorial do vault|Auditoria editorial do vault]]
 - [[1 - Planejamento/concursos abertos|Concursos abertos]]
 - [[1 - Planejamento/horarios|Cronograma e horários]]
-- [[1 - Planejamento/Roadmap Dataprev e proximos alvos|Roadmap Dataprev e próximos alvos]]
 
 ## 2 - Editais
 - [[2 - Editais/Fundacao Florestal SP 2026|Fundação Florestal SP 2026]]
-- [[2 - Editais/Dataprev 2026 (Original)|Dataprev 2026 (Original)]]
 - [[2 - Editais/Camara dos Deputados 2026 - Divulgacao Institucional|Câmara dos Deputados 2026: Divulgação Institucional]]
 - [[2 - Editais/CGU 2026 - Auditoria|CGU 2026: Auditoria — edital e checklist]]
 - [[2 - Editais/ANPD 2026 - Cargo 3 Qualquer Formacao|ANPD 2026: Cargo 3, Qualquer Formação — edital e programa]]
 
 ## 4 - Projetos
-- Dataprev 2026: os registros individuais, checklists e diagnósticos históricos estão no cofre privado `leorruas/concurso-dados`.
-  - [[4 - Projetos/dataprev-2026/Estrategia|Estratégia editorial da prova]]
 - [[4 - Projetos/camara-2026/O que estudar|Câmara 2026: O que estudar]]
   - [[4 - Projetos/camara-2026/Corpus de provas e padrao Cebraspe|Corpus de provas e padrão Cebraspe]]
   - [[4 - Projetos/camara-2026/Indice de questoes reais Cebraspe|Índice de questões reais Cebraspe]]
@@ -60,19 +56,25 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
 
 ## 5 - Desempenho
 - [[3 - Materias/Relatorio de Estudos/relatorio-de-estudos|Relatório público de estudos da Câmara (sem resultados individuais)]]
-- [[00 Avancos globais|Avanços e desempenho global]]
-- [[01 Log de saturacao diaria|Log de saturação diária]]
-- [[02 Metricas e metas|Métricas e metas]]
 - [[00 - Desempenho/Provas/00 - Desempenho por edital e prova|Desempenho por edital e prova]]
   - [[00 - Desempenho/Provas/CGU 2026 - Corpus de provas-espelho|CGU 2026: corpus de provas-espelho]]
   - [[00 - Desempenho/Provas/CGU 2026 - Discursivas e correcoes|Discursivas CGU: correções e evolução]]
-  - [[00 - Desempenho/Provas/Dataprev 2024 - Comunicacao Social|Dataprev 2024: Comunicação Social]]
   - [[00 - Desempenho/Provas/MPU 2025 - Comunicacao Social|MPU 2025: Comunicação Social]]
 - [[00 - Desempenho/Simulados/00 - Catalogo de simulados|Catálogo de simulados]]
   - [[00 - Desempenho/Simulados/Prompt - gerar simulados por prova-espelho|Prompt para gerar simulados por prova-espelho]]
   - [[00 - Desempenho/Simulados/Simulado-01|Simulado 01 — Diagnóstico e erros]]
   - [[00 - Desempenho/Simulados/Simulado-02|Simulado 02 — Diagnóstico e erros]]
-  - [[00 - Desempenho/Simulados/Bateria-Mista-2026-09-14|Bateria mista Dataprev/FGV — 14/09/2026]]
+
+## Arquivo — Dataprev e registros históricos
+
+A preparação Dataprev está encerrada. As matérias reutilizáveis, o edital, os identificadores e as referências editoriais são preservados. O histórico pessoal continua exclusivamente no cofre privado; a Dataprev não é opção nos seletores de estudo ativo.
+
+- [[1 - Planejamento/Roadmap Dataprev e proximos alvos|Roadmap histórico]]
+- [[1 - Planejamento/Instruções para estudo – Dataprev|Protocolo FGV histórico]]
+- [[2 - Editais/Dataprev 2026 (Original)|Edital original]]
+- [[4 - Projetos/dataprev-2026/Estrategia|Estratégia editorial histórica]]
+
+Os Avanços e o log de saturação são registros históricos, descontinuados. Consulte os resultados no painel autenticado; as sessões, o ledger e os contextos privados preservam a evidência original.
 
 ## 3 - Matérias
 
@@ -203,7 +205,6 @@ Trilha independente da Câmara e da CGU. Cada hub traz a ordem de leitura comple
    - [[3 - Materias/Auditoria Governamental/sigilo-e-transparencia-em-auditoria|Sigilo profissional e transparência]]
    - [[3 - Materias/Auditoria Governamental/04 - proficiencia zelo e ceticismo profissional|04 • Proficiência, zelo e ceticismo]]
    - [[3 - Materias/Auditoria Governamental/05 - governanca riscos controles e tres linhas|05 • Governança, riscos e controles]]
-   - [[3 - Materias/Auditoria Governamental/Avancos|Avanços e desempenho]]
 2. [[3 - Materias/Estado e Democracia/estado-e-democracia|Biblioteca geral — Estado e Democracia]]
   - [[3 - Materias/Estado e Democracia/Resumo CGU 2026 - estado-democracia|CGU 2026: Estado e democracia — resumo]]
   - [[3 - Materias/Estado e Democracia/Resumo Camara 2026 - estado-democracia|Câmara 2026: Ciência Política — resumo]]
@@ -254,7 +255,6 @@ Trilha independente da Câmara e da CGU. Cada hub traz a ordem de leitura comple
 5. [[3 - Materias/Administracao Publica/administracao-publica|Biblioteca geral — Administracao Publica]]
   - [[3 - Materias/Administracao Publica/Resumo CGU 2026 - administracao-publica|CGU 2026: Administração Pública — resumo]]
   - [[3 - Materias/Administracao Publica/Resumo Camara 2026 - administracao-publica|Câmara 2026: Administração Pública — resumo]]
-   - [[3 - Materias/Administracao Publica/Avancos|Avanços e desempenho]]
    - [[3 - Materias/Administracao Publica/01 - evolucao da administracao publica|01 • Evolução da Administração Pública]]
    - [[3 - Materias/Administracao Publica/02 - governanca publica|02 • Governança pública]]
    - [[3 - Materias/Administracao Publica/04 - nova governanca publica|04 • Nova Governança Pública]]
@@ -272,7 +272,6 @@ Trilha independente da Câmara e da CGU. Cada hub traz a ordem de leitura comple
 8. [[3 - Materias/Direito Administrativo/direito-administrativo|Biblioteca geral — Direito Administrativo]]
   - [[3 - Materias/Direito Administrativo/Resumo CGU 2026 - direito-administrativo|CGU 2026: Direito Administrativo — resumo]]
   - [[3 - Materias/Direito Administrativo/Resumo Camara 2026 - direito-administrativo|Câmara 2026: Direito Administrativo — resumo]]
-   - [[3 - Materias/Direito Administrativo/Avancos|Avanços e desempenho]]
    - [[3 - Materias/Direito Administrativo/12 - estado governo administracao e funcao administrativa|12 • Estado, governo, administração e função administrativa]]
    - [[3 - Materias/Direito Administrativo/01 - principios e lei de acesso a informacao|01 • Princípios expressos e implícitos da administração pública]]
    - [[3 - Materias/Direito Administrativo/02 - organizacao administrativa|02 • Administração direta e indireta: entidades e vínculos]]
@@ -400,7 +399,6 @@ Trilha independente da Câmara e da CGU. Cada hub traz a ordem de leitura comple
 - [[3 - Materias/Portugues/portugues|Biblioteca geral — Portugues]]
   - [[3 - Materias/Portugues/Resumo Dataprev 2026 - portugues|Dataprev 2026: Língua Portuguesa — resumo]]
   - [[3 - Materias/Portugues/Resumo Camara 2026 - portugues|Câmara 2026: Língua Portuguesa — resumo]]
-  - [[3 - Materias/Portugues/Avancos|Avanços e desempenho]]
   - [[3 - Materias/Portugues/12 - texto contexto e producao de sentido|12 • Texto, contexto e produção de sentido: fatores de textualidade e pragmática]]
   - [[3 - Materias/Portugues/13 - tema tese e progressao tematica|13 • Tema, tese e progressão temática: tópicos discursivos e macroestrutura]]
   - [[3 - Materias/Portugues/14 - informacao explicita pressuposto e inferencia|14 • Informação explícita, pressuposto e inferência: marcas linguísticas e limites da dedução]]
@@ -456,9 +454,7 @@ Trilha independente da Câmara e da CGU. Cada hub traz a ordem de leitura comple
   - [[3 - Materias/Ingles/16 - comparativos quantificadores e delimitadores de escopo em ingles|16 • Comparativos, quantificadores e delimitadores de escopo em inglês]]
   - [[3 - Materias/Ingles/17 - parafrase equivalencia semantica e mudanca de sentido em ingles|17 • Paráfrase, equivalência semântica e mudança de sentido em inglês]]
   - [[3 - Materias/Ingles/18 - relacoes intratextuais intertextuais e generos contemporaneos em ingles|18 • Relações intratextuais, intertextualidade e gêneros contemporâneos em inglês]]
-  - [[3 - Materias/Ingles/Avancos|Avanços e desempenho]]
 - [[3 - Materias/Logica/00 - logica|Raciocínio lógico]]
-  - [[3 - Materias/Logica/Avancos|Avanços e desempenho]]
   - [[3 - Materias/Logica/01 - proposicao|01 • Proposição]]
   - [[3 - Materias/Logica/02 - conectivos|02 • Conectivos lógicos]]
   - [[3 - Materias/Logica/03 - quantificadores|03 • Quantificadores]]
@@ -478,7 +474,6 @@ Trilha independente da Câmara e da CGU. Cada hub traz a ordem de leitura comple
 - [[3 - Materias/Informatica/informatica|Biblioteca geral — Informatica]]
   - [[3 - Materias/Informatica/Resumo Dataprev 2026 - informatica|Dataprev 2026: Legislação de Segurança da Informação e Proteção de Dados — resumo]]
   - [[3 - Materias/Informatica/Resumo Camara 2026 - informatica|Câmara 2026: Tecnologia da Informação e Dados — resumo]]
-  - [[3 - Materias/Informatica/Avancos|Avanços e desempenho]]
   - [[3 - Materias/Informatica/03 - arquivo pasta nuvem e sincronizacao conceitos e operacoes|03 • Arquivo, pasta, nuvem e sincronização: conceitos, estruturas e operações]]
   - [[3 - Materias/Informatica/07 - onedrive sincronizacao compartilhamento e permissoes|07 • OneDrive: sincronização corporativa, compartilhamento de links e permissões de acesso]]
   - [[3 - Materias/Informatica/04 - word 365 estrutura edicao formatacao e controle de alteracoes|04 • Word 365: estrutura, edição, formatação, seções e controle de alterações]]
@@ -510,7 +505,6 @@ Trilha independente da Câmara e da CGU. Cada hub traz a ordem de leitura comple
   - [[3 - Materias/Informatica/15 - antivirus firewall e antispyware atuacao e limites|15 • Antivírus, firewall e antispyware: atuação, técnicas de detecção e limites de proteção]]
   - [[3 - Materias/Informatica/16 - phishing pharming e engenharia social tecnicas e contramedidas|16 • Phishing, pharming e engenharia social: técnicas de manipulação, vetores e contramedidas]]
 - [[3 - Materias/Direito Constitucional/direito-constitucional|Direito constitucional]]
-  - [[3 - Materias/Direito Constitucional/Avancos|Avanços e desempenho]]
   - [[3 - Materias/Direito Constitucional/01 - principios fundamentais|01 • Princípios fundamentais]]
   - [[3 - Materias/Direito Constitucional/02 - direitos e garantias fundamentais|02 • Direitos e garantias fundamentais]]
   - [[3 - Materias/Direito Constitucional/03 - direitos sociais|03 • Direitos sociais]]
@@ -552,7 +546,6 @@ Trilha independente da Câmara e da CGU. Cada hub traz a ordem de leitura comple
   - [[3 - Materias/Direito Constitucional/38 - blueprints do processo legislativo por especie normativa|38. Blueprints do processo legislativo por espécie normativa]]
   - [[3 - Materias/Direito Constitucional/39 - blueprint das proposicoes da camara|39. Blueprint das proposições da Câmara]]
 - [[3 - Materias/Administracao Geral/administracao-geral|Administração geral]]
-  - [[3 - Materias/Administracao Geral/Avancos|Avanços e desempenho]]
   - [[3 - Materias/Administracao Geral/01 - gestao de projetos|01 • Gestão de projetos]]
   - [[3 - Materias/Administracao Geral/02 - planejamento estrategico|02 • Planejamento estratégico]]
   - [[3 - Materias/Administracao Geral/03 - gestao de processos|03 • Gestão de processos]]
@@ -661,7 +654,6 @@ Trilha independente da Câmara e da CGU. Cada hub traz a ordem de leitura comple
   - [[3 - Materias/Comunicacao/120 - etica da comunicacao e da publicidade fronteiras|Ética da comunicação e da publicidade: princípios, regimes e fronteiras]]
   - [[3 - Materias/Comunicacao/121 - gestao de equipes publicitarias papeis trabalho e avaliacao|Gestão de equipes publicitárias: papéis, trabalho e avaliação]]
   - [[3 - Materias/Comunicacao/122 - codigo brasileiro de autorregulamentacao publicitaria principios e aplicacao|Código Brasileiro de Autorregulamentação Publicitária: princípios e aplicação]]
-  - [[3 - Materias/Comunicacao/Avancos|Avanços e desempenho]]
   - [[3 - Materias/Comunicacao/123 - lei 12232 2010 objeto agencias e contratacao de publicidade|Lei nº 12.232/2010: objeto, agências e contratação de publicidade]]
   - [[3 - Materias/Comunicacao/124 - lei 12232 2010 procedimento julgamento execucao e fiscalizacao|Lei nº 12.232/2010: procedimento, julgamento, execução e fiscalização]]
   - [[3 - Materias/Comunicacao/22 - autores e taxonomias de comunicacao organizacional e relacoes publicas|22 • Autores e taxonomias de comunicação organizacional e relações públicas]]
@@ -691,7 +683,6 @@ Trilha independente da Câmara e da CGU. Cada hub traz a ordem de leitura comple
   - [[3 - Materias/Comunicacao/19 - marketing institucional e branding|19 • Marketing institucional e branding]]
 - [[3 - Materias/Comunicacao/referencias/Assessoria de imprensa - Jorge Duarte|Assessoria de imprensa — Jorge Duarte]]
 - [[3 - Materias/Atualidades/atualidades|Atualidades]]
-  - [[3 - Materias/Atualidades/Avancos|Avanços e desempenho]]
   - [[3 - Materias/Atualidades/01 - inteligencia artificial|01 • Inteligência artificial]]
   - [[3 - Materias/Atualidades/02 - quarto chines|02 • Quarto chinês]]
   - [[3 - Materias/Atualidades/02.5 - inflacao causas medicao e efeitos|Fundamento • Inflação: conceito, causas, medição e efeitos]]

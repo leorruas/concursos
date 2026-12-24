@@ -205,26 +205,11 @@ function isSimuladoParcialRascunho(change) {
 }
 
 function validarPropagacaoIngestao(changes, changedSet) {
-  const avancosLocais = changes.filter(c => /^3 - Materias\/[^/]+\/Avancos\.md$/.test(c.path || ''));
-  const projetos = [...new Set(changes.map(c => (c.path || '').match(/^4 - Projetos\/([^/]+)\/(?:Questoes e Simulados|Log de erros|00 Dashboard)\.md$/)?.[1]).filter(Boolean))];
-  if (avancosLocais.length) {
-    if (!projetos.length) {
-      // CGU não usa pasta de projeto: consolidação obrigatória nos hubs públicos.
-      exigirMudancas([
-        '00 - Desempenho/00 Avancos globais.md',
-        '00 - Desempenho/01 Log de saturacao diaria.md',
-        '00 - Desempenho/Provas/00 - Desempenho por edital e prova.md',
-        'data/questoes-ledger.json'
-      ], changedSet, 'Avanços locais sem pasta de projeto (CGU)');
-    }
-    for (const concurso of projetos) {
-      exigirMudancas([
-        '00 - Desempenho/00 Avancos globais.md',
-        '00 - Desempenho/01 Log de saturacao diaria.md',
-        `4 - Projetos/${concurso}/Questoes e Simulados.md`
-      ], changedSet, `Avanços locais de ${concurso}`);
-      if (changedSet.has('data/erros-recorrentes.json')) exigirMudancas([`4 - Projetos/${concurso}/Log de erros.md`], changedSet, `Erros de ${concurso}`);
-    }
+  const projetos = [...new Set(changes.filter(c => ['A', 'R', 'M'].includes(c.status))
+    .map(c => (c.path || '').match(/^4 - Projetos\/([^/]+)\/Questoes e Simulados\.md$/)?.[1]).filter(Boolean))];
+  for (const concurso of projetos.filter(() => exists('data/questoes-ledger.json'))) {
+    exigirMudancas(['data/questoes-ledger.json'], changedSet, `Registro de questões de ${concurso}`);
+    if (changedSet.has('data/erros-recorrentes.json')) exigirMudancas([`4 - Projetos/${concurso}/Log de erros.md`], changedSet, `Erros de ${concurso}`);
   }
 
   const simulados = changes.filter(c => ['A', 'R', 'M'].includes(c.status) && /^00 - Desempenho\/Simulados\/Simulado-[^/]+\.md$/.test(c.path || ''));

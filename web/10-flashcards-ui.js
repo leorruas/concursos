@@ -63,7 +63,7 @@
             const box=document.createElement('div'), n=document.createElement('strong'), t=document.createElement('span');n.textContent=stats[key];t.textContent=label;box.append(n,t);return box;
         }));
         $('stats').setAttribute('aria-label',`${stats.unknown} conceitos com resposta Não sei; revisões pendentes podem incluir conceitos conhecidos ou em aprendizagem.`);
-        show('resume',!!state.session);
+        show('resume',!!state.session && state.session.exam!=='dataprev-2026');
     }
     // Sem backend: nenhuma requisição privada. Falhas mantêm o histórico local.
     async function syncPriorities() {
@@ -184,10 +184,14 @@
             storageOK=false;corrupt=true;
         }
         if(priorityEndpoint)$('priority-login').href=P.loginUrl(priorityEndpoint);
-        options($('exam'),catalog.exams.map(e=>[e.id,e.title+' · '+e.board]));
+        // Preservar cartões, avaliações e sessão antiga no armazenamento. Só retirar a escolha ativa.
+        const activeExams=catalog.exams.filter(e=>e.id!=='dataprev-2026');
+        options($('exam'),activeExams.map(e=>[e.id,e.title+' · '+e.board]));
         const examFromURL=new URLSearchParams(location.search).get('concurso');
-        const sessionExam=catalog.exams.some(e=>e.id===state.session?.exam)?state.session.exam:null;
-        if(sessionExam)$('exam').value=sessionExam;else if(catalog.exams.some(e=>e.id===examFromURL))$('exam').value=examFromURL;
+        const sessionExam=activeExams.some(e=>e.id===state.session?.exam)?state.session.exam:null;
+        if(sessionExam)$('exam').value=sessionExam;
+        else if(activeExams.some(e=>e.id===examFromURL))$('exam').value=examFromURL;
+        else if(activeExams.some(e=>e.id==='camara-2026'))$('exam').value='camara-2026';
         subjects();home();
         void syncPriorities(true);
         void syncProgress();

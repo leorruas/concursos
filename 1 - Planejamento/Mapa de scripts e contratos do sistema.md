@@ -85,7 +85,7 @@ Uso de análise: `node scripts/ingest-safe.js --input "00 inbox/00 ingestão.md"
 
 **Faz:** mapeia disciplina para pasta e exige caminhos no manifesto. **API:** `mapearPastaMateria`, `extrairDisciplinaDaEntrada`, `destinosObrigatoriosIngestao`, `validarManifestoPropagacao`. **Entrada:** classificação, disciplina e `hasErrors`; manifesto com operações. **Saída:** lista de destinos ou exceção enumerando faltantes. Não escreve.
 
-**Mínimos implementados:** sempre `log.md`; bateria exige avanço local, globais, saturação e questões do projeto Dataprev; erros acrescentam log de erros e JSON de recorrência. Simulado exige catálogo, hub de provas, globais, saturação, questões e dashboard Dataprev; erros acrescentam os mesmos destinos. Teoria exige `index.md` e uma nota de matéria que não seja `Avancos.md`.
+**Mínimos implementados:** sempre `log.md`; bateria exige ledger e questões do projeto aplicável (CGU usa hub comum); erros acrescentam log de erros e JSON de recorrência. Simulado exige catálogo, hub de provas, ledger, questões e dashboard do projeto aplicável; erros acrescentam os mesmos destinos. Teoria exige `index.md` e uma nota de matéria que não seja `Avancos.md`.
 
 **Limites:** recebe `concurso` (padrão Dataprev) e `sourcePath`; exige caderno e `data/provas.json` para simulado e bloqueia operações em outro projeto. Não infere todos os avanços locais de simulado; agente ainda precisa incluí-los quando as métricas mudarem. Câmara sem superfícies existentes exige prepará-las ou declarar pendência, sem reutilizar Dataprev. Valida presença de caminho, não suficiência pedagógica, conteúdo novo ou operação apropriada. Outros tipos recebem apenas o mínimo geral. Teste: `test-ingestion-propagation-policy.js`.
 

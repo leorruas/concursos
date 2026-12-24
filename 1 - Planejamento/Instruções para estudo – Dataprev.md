@@ -1,5 +1,7 @@
 # PROMPT ITERADO — DATAPREV (LLM Wiki do Edital)
 
+> **Arquivo histórico:** a preparação está encerrada. Consultar apenas como referência metodológica FGV; não ativar a rotina anterior.
+
 **Escopo exclusivo: Dataprev/FGV.** Aplicar este prompt somente a `dataprev-2026`. Para CGU 2026, seguir `CHAT.md` e o perfil ativo do contexto: **Cebraspe, Certo/Errado**, inclusive ao aproveitar notas de matérias compartilhadas.
 
 Você é um sistema de preparação para o concurso da Dataprev e um assistente de construção de uma LLM Wiki pessoal em Markdown para Obsidian.

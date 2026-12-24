@@ -148,9 +148,14 @@ function selecionarBibliotecaCompleta() {
     persistirEscopoNaRota();
 }
 
+// Concursos encerrados ficam no catálogo histórico, mas não podem ser selecionados para estudo.
+function concursoElegivelNavegacao(item) {
+    return !!item && item.id !== "dataprev-2026" && item.status !== "arquivado";
+}
+
 // Ponto único de mudança de concurso, reutilizável no seletor da lista interna.
 function selecionarConcurso(novoConcursoId) {
-    if (!dadosConcursosEstrategicos.some(item => item.id === novoConcursoId)) return;
+    if (!dadosConcursosEstrategicos.some(item => item.id === novoConcursoId && concursoElegivelNavegacao(item))) return;
     if (concursoSelecionadoId === novoConcursoId && !modoBibliotecaCompleta) return;
     modoBibliotecaCompleta = false;
     if (typeof buscaGlobalAtiva !== "undefined") buscaGlobalAtiva = false;
@@ -168,7 +173,7 @@ function obterProgramaSelecionado() {
 }
 
 function montarSeletorConcursos(concursoIdAtivo) {
-    return dadosConcursosEstrategicos.filter(c => c.dataProva).map((concurso, indice) => {
+    return dadosConcursosEstrategicos.filter(c => c.dataProva && concursoElegivelNavegacao(c)).map((concurso, indice) => {
         const selecionado = concurso.id === concursoIdAtivo;
         const separador = indice > 0
             ? '<span class="concurso-barra-separadora" aria-hidden="true">/</span>'
@@ -224,14 +229,15 @@ function renderizarPainelConcursoHome() {
     const conteudo = document.getElementById("concurso-home-conteudo");
     if (!container || !conteudo) return;
 
-    const concursosComData = dadosConcursosEstrategicos.filter(c => c.dataProva);
+    const concursosComData = dadosConcursosEstrategicos.filter(c => c.dataProva && concursoElegivelNavegacao(c));
     const agora = new Date();
     const selecionado = concursosComData.find(c => c.id === concursoSelecionadoId);
     const proximo = [...concursosComData]
         .filter(c => new Date(c.dataProva) >= agora)
         .sort((a, b) => new Date(a.dataProva) - new Date(b.dataProva))[0];
     // A escolha explícita continua válida mesmo quando a data da prova já passou.
-    const concursoAtivo = selecionado || proximo || concursosComData[0];
+    const selecaoArquivada = dadosConcursosEstrategicos.some(c => c.id === concursoSelecionadoId && !concursoElegivelNavegacao(c));
+    const concursoAtivo = selecionado || (selecaoArquivada && concursosComData.find(c => c.id === "camara-2026")) || proximo || concursosComData[0];
 
     if (!concursoAtivo) {
         container.classList.add("escondido");
@@ -240,6 +246,7 @@ function renderizarPainelConcursoHome() {
 
     container.classList.remove("escondido");
     concursoSelecionadoId = concursoAtivo.id;
+    if (selecaoArquivada) localStorage.setItem("concurso_ativo_id", concursoSelecionadoId);
     // Glossário público por concurso: Câmara como padrão, CGU quando selecionada.
     const concursoGlossario = concursoAtivo.id === "cgu-2026" ? "cgu-2026" : "camara-2026";
     const destinoGlossario = construirRotaGlossario("", concursoGlossario);

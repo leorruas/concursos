@@ -45,8 +45,9 @@ function conferir(id,total){
 ctx.renderizarPainelConcursoHome();ctx.renderizarPastas();
 conferir('cgu-2026',15);
 assert.ok(!cards().some(x=>x.innerHTML.includes('língua portuguesa')));
-ctx.selecionarConcurso('dataprev-2026');conferir('dataprev-2026',6);
-assert.ok(!cards().some(x=>x.innerHTML.includes('auditoria governamental')));
+assert.ok(!nodes['concurso-home-conteudo'].innerHTML.includes('data-concurso-id="dataprev-2026"'));
+ctx.selecionarConcurso('dataprev-2026');conferir('cgu-2026',15);
+assert.equal(ctx.concursoSelecionadoId,'cgu-2026','Escolha arquivada não troca o concurso ativo');
 ctx.selecionarConcurso('camara-2026');conferir('camara-2026',11);
 const botao=nodes['concurso-home-conteudo'].buttons.find(x=>x.dataset.concursoId==='cgu-2026');
 assert.ok(botao);botao.click();conferir('cgu-2026',15);
@@ -56,4 +57,4 @@ ctx.renderizarPastas();
 assert.ok(cards().some(card=>card.href.includes('Calculo Mental')));
 assert.ok(!cards().some(card=>card.href.includes('Relatorio de Estudos')||card.href.includes('art-e1d0a2026ca8f010')));
 assert.ok(fs.existsSync(new URL('../3 - Materias/Relatorio de Estudos/relatorio-de-estudos.md',import.meta.url)));
-console.log('SUCESSO: grade de CGU, Dataprev, Câmara e biblioteca sem cartões de relatório; arquivo histórico preservado.');
+console.log('SUCESSO: grade de CGU e Câmara, Dataprev fora da seleção ativa e biblioteca com legado preservado.');

@@ -163,7 +163,7 @@ Para `bateria_dirigida`, `simulado` ou correção de questão:
 5. atualizar teoria somente quando houver ganho conceitual real;
 6. selecionar candidatas a questão comentada pelo valor cognitivo;
 7. atualizar erros recorrentes quando houver repetição;
-8. atualizar `Avancos.md`, simulados, dashboards e demais métricas aplicáveis;
+8. atualizar o ledger, simulados e contextos aplicáveis; não recriar Avanços;
 9. se houver nota nova ou alteração pública relevante em `3 - Materias/`, cumprir o [[1 - Planejamento/Contrato de publicacao GitHub Pages|Contrato de publicação — GitHub Pages]].
 
 ## Links diretos obrigatórios nos ajustes e acertos inseguros

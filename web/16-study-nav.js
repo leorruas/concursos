@@ -4,7 +4,7 @@
 (() => {
  'use strict';
  const WORKER='https://concurso-estudo.leoruas.workers.dev';
- const allowed=new Set(['camara-2026','cgu-2026','dataprev-2026','anpd-2026']);
+ const allowed=new Set(['camara-2026','cgu-2026','anpd-2026']);
  const onWorker=location.origin===new URL(WORKER).origin;
  const nav=document.querySelector('.study-topbar');
  const sticky=document.getElementById('sticky-nav');

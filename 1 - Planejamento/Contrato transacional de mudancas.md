@@ -18,7 +18,7 @@ Se o preflight ou o workflow atual estiverem em falha, o main está vermelho. At
 
 ## Quando usar
 
-Usar uma transação multi-arquivo quando a correção só estiver completa se vários arquivos permanecerem sincronizados. Casos prioritários: criação de nota canônica; ingestão de questões e simulados; propagação entre `Avancos.md`, painéis globais e arquivos de projeto; atualizações de catálogo; operações que incluem `log.md`; e qualquer alteração em que um agente ou workflow paralelo possa modificar um dos mesmos arquivos durante a execução.
+Usar uma transação multi-arquivo quando a correção só estiver completa se vários arquivos permanecerem sincronizados. Casos prioritários: criação de nota canônica; ingestão de questões e simulados; propagação entre ledger, contextos, painéis e arquivos de projeto; atualizações de catálogo; operações que incluem `log.md`; e qualquer alteração em que um agente ou workflow paralelo possa modificar um dos mesmos arquivos durante a execução.
 
 Mudanças locais e independentes em um único artigo existente não precisam ser artificialmente convertidas em change set.
 
@@ -65,7 +65,7 @@ Exemplo:
   "operations": [
     {
       "op": "replace",
-      "path": "3 - Materias/Logica/Avancos.md",
+      "path": "data/contexto-estudo/camara-2026.json",
       "expectedSha256": "...",
       "content": "conteúdo completo novo"
     }

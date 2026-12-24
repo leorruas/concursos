@@ -157,6 +157,29 @@ FGV e Cebraspe exploram principalmente deslocamentos entre critérios de classif
 
 A FGV já cobrou expressamente que o controle interno existe nos diversos Poderes e que deve apoiar o controle externo, além de explorar autotutela, convalidação e revogação em casos concretos.
 
+**Critério de julgamento para classificar um controle concreto.** Faça três perguntas separadas, porque cada uma corresponde a um critério diferente e o mesmo ato recebe três rótulos ao mesmo tempo:
+
+1. **Quem controla está dentro ou fora da estrutura controlada?** Se pertence ao mesmo Poder (inclusive órgão superior sobre órgão inferior, ou a unidade de controle interno do próprio órgão), o controle é **interno**. Se é outro Poder, ou o Tribunal de Contas no exercício das competências próprias que a Constituição lhe dá (CF, art. 71), é **externo**. O TCU auxilia o Congresso sem lhe ser subordinado e fiscaliza inclusive unidades administrativas do próprio Legislativo (art. 71, IV). A hierarquia não torna o controle externo: ela é a forma típica de controle interno.
+2. **Que tipo de órgão controla?** Administração (controle **administrativo**), Legislativo (controle **legislativo** ou **parlamentar**, que pode ser político, como a sustação de ato normativo, ou financeiro, exercido pelo Congresso com o auxílio do TCU; parte da doutrina descreve à parte o controle do Tribunal de Contas, de natureza técnica, com competências próprias) ou Judiciário (controle **judicial**). Controle social é feito pela **sociedade**; TCU e Controladoria-Geral da União (CGU) fazem controle institucional e não substituem o controle social.
+3. **O que se examina?** **Legalidade** (conformidade com o direito, inclusive razoabilidade e proporcionalidade) pode ser examinada pela própria Administração, pelo Legislativo nas hipóteses constitucionais e pelo Judiciário. **Mérito** (conveniência e oportunidade) é examinado pela própria Administração, que pode revogar; o Judiciário não substitui o juízo de conveniência do administrador.
+
+**Casos aplicados.**
+- O Congresso susta portaria normativa de ministro que exorbitou do poder regulamentar (CF, art. 49, V): controle **externo**, **legislativo** e de **legalidade**, exercido por decisão política do Parlamento.
+- A CGU audita contratos de um ministério: controle **interno**, porque ambos estão no Poder Executivo, embora a CGU não seja chefe hierárquica do ministério.
+- A unidade de controle interno da Câmara dos Deputados examina despesas da própria Câmara: controle **interno** do Poder Legislativo. O mesmo gasto examinado pelo TCU passa a ser objeto de controle **externo**.
+- Um conselho de saúde acompanha a entrega de medicamentos enquanto ela acontece: controle **social** e **concomitante**.
+
+**Contraexemplo.** “Como o TCU auxilia o Congresso, todo controle sobre despesas da Câmara é externo” está errado: a Câmara mantém controle interno próprio (CF, art. 74), e os dois coexistem. Do mesmo modo, a palavra “interno” não exige que o controle seja feito pelo Executivo.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no catálogo de questões; enunciados não reproduzidos):
+
+- **Hierarquia é controle interno.** Tribunal de Contas da União (TCU) 2026, Auditor Federal, caderno 142_TCUAUFC_CB1_01, item 41.
+- **Legalidade × mérito.** TCU 2026, 142_TCUAUFC_CB1_01, itens 39 e 49; item 78 (revisão judicial do processo disciplinar) e item 46 (jurisdição una).
+- **Autotutela não se limita a recurso e avocação.** TCU 2026, 142_TCUAUFC_CB1_01, item 47.
+- **Sustação de ato normativo como controle legislativo externo.** Câmara dos Deputados 2026, Conhecimentos Gerais, caderno 167_CDNS_CG1_01, item 68.
+- **Controle social.** Secretaria do Planejamento de Alagoas (SEPLAG/AL) 2026, caderno 188_SEPLAGAL_006_01, item 82 (quem exerce) e caderno 188_SEPLAGAL_001_01, item 56 (momento concomitante).
+- **Titularidade do controle interno e do externo.** Ver também [[3 - Materias/Direito Constitucional/06 - poder legislativo|Poder Legislativo]], seção “Como a banca cobra”.
+
 ## Relações com outros temas
 
 - [[3 - Materias/Direito Administrativo/03 - atos administrativos|Atos administrativos]]: anulação, revogação, convalidação e decadência.

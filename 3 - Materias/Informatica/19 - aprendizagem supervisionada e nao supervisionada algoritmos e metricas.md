@@ -35,7 +35,7 @@ flowchart TD
     ML --> NS["Aprendizagem Não Supervisionada<br>(Dados NÃO ROTULADOS / Sem Resposta Prévia)"]:::nsup
 
     S --> Cla["Classificação<br>Alvo categórico/discreto<br>(Ex.: Spam / Não Spam; Aprovado / Reprovado)"]:::tarefa
-    S --> Reg["Regressão<br>Alvo numérico/contínuo<br>(Ex.: Orçamento, receita, tempo de tramitação)"]:::tarefa
+    S --> Reg["Regressão<br>Alvo quantitativo<br>(Ex.: Orçamento, receita, tempo de tramitação)"]:::tarefa
 
     NS --> Clu["Agrupamento (Clustering)<br>Descobrir clusters naturais por similaridade<br>(Ex.: Perfis de eleitores, grupos de proposições)"]:::tarefa
     NS --> Dim["Redução de Dimensionalidade / Associação<br>Simplificar variáveis e regras de mercado<br>(Ex.: PCA, Apriori)"]:::tarefa
@@ -57,7 +57,7 @@ Onde $x_i$ representa o vetor de características (*features*, atributos predito
    - *Multiclasse*: três ou mais categorias mutuamente exclusivas (ex.: proposição legislativa classificada em Saúde, Educação, Tributário ou Meio Ambiente);
    - *Algoritmos clássicos*: Regressão Logística, Árvores de Decisão (*Decision Trees*), Florestas Aleatórias (*Random Forests*), Máquinas de Vetores de Suporte (*Support Vector Machines* - SVM), Naive Bayes e K-Vizinhos Mais Próximos ($k$-NN supervisionado).
 2. **Regressão**:
-   - A variável-alvo $y$ é **contínua, quantitativa ou numérica real**;
+   - A variável-alvo $y$ é **quantitativa**, contínua ou discreta (valores em reais, dias, contagens);
    - Prediz valores escalares (ex.: previsão do valor monetário arrecadado por uma taxa pública; estimativa do número de dias até a votação de um projeto de lei);
    - *Algoritmos clássicos*: Regressão Linear Simples e Múltipla, Ridge e Lasso Regression, Árvores de Regressão e Redes Neurais para regressão.
 
@@ -85,6 +85,42 @@ Para problemas de **Regressão**, avalia-se o resíduo (diferença entre o valor
 - **RMSE (*Root Mean Squared Error*)**: Raiz do MSE (mantém a mesma unidade de medida da variável dependente);
 - **$R^2$ (Coeficiente de Determinação)**: Compara o erro quadrático do modelo com o de uma referência que prevê a média observada. Seu valor pode ser **negativo**, especialmente na avaliação fora da amostra; não está universalmente restrito ao intervalo de 0 a 1.
 
+#### Critério de julgamento 1: qual é o denominador?
+
+Precisão, revocação e especificidade usam **os mesmos acertos** com **denominadores diferentes**. Antes de calcular, diga em palavras sobre qual grupo se pergunta:
+
+| Métrica | Pergunta | Denominador | Na matriz acima |
+| :--- | :--- | :--- | :--- |
+| **Precisão** | Dos casos que o modelo **apontou** como positivos, quantos eram positivos? | Positivos **previstos**: VP + FP | Coluna “Predito Positivo” |
+| **Revocação (sensibilidade)** | Dos casos **realmente** positivos, quantos o modelo encontrou? | Positivos **reais**: VP + FN | Linha “Real Positivo” |
+| **Especificidade** | Dos casos **realmente** negativos, quantos o modelo descartou corretamente? | Negativos **reais**: VN + FP | Linha “Real Negativo” |
+
+**Mesmos números, três respostas.** Um filtro analisa 1.000 manifestações enviadas a uma ouvidoria; 50 são denúncias graves. O filtro marca 80 como graves, das quais 40 realmente são (VP = 40, FP = 40, FN = 10, VN = 910). Precisão = 40/80 = **50%**; revocação = 40/50 = **80%**; especificidade = 910/950 ≈ **95,8%**; acurácia = 950/1.000 = **95%**. A acurácia alta convive com metade dos alertas errados.
+
+**Qual métrica priorizar depende do custo do erro, não do nome do modelo.** Se deixar passar um positivo é grave (denúncia de risco à vida, fraude de alto valor), prioriza-se **revocação**, aceitando mais falsos positivos. Se cada alerta aciona um procedimento caro ou constrangedor para a pessoa apontada, prioriza-se **precisão**. Baixar o limiar de decisão tende a aumentar a revocação e reduzir a precisão; subir o limiar tende a fazer o contrário. Um item que afirma que uma alteração do limiar melhora **ao mesmo tempo e sempre** as duas métricas descreve um efeito que não se pode garantir.
+
+#### Critério de julgamento 2: classificação ou regressão?
+
+O que decide é o **tipo da variável-alvo**, e não o nome do algoritmo. Alvo categórico → classificação; alvo **quantitativo** → regressão (em mineração de dados, também chamada **estimação**). O alvo quantitativo **não precisa ser contínuo**: contagens, como o número de pedidos recebidos por dia, também são previstas por regressão.
+
+- A **regressão logística** é um método de **classificação**: estima a probabilidade de uma classe e prevê desfecho categórico (aprovado/rejeitado, fraude/não fraude). O nome “regressão” vem da forma matemática do modelo, não da tarefa.
+- Prever o **valor** de uma despesa é regressão. Prever se a despesa ficará na faixa “baixa”, “média” ou “alta” é classificação, embora as faixas tenham sido criadas a partir de números. A transformação do alvo muda a tarefa.
+- Árvores de decisão servem às duas tarefas (árvore de classificação ou de regressão). Saber que o modelo é uma árvore não decide o item; saber o que ela prevê, sim.
+
+#### Critério de julgamento 3: o que cada métrica de regressão informa
+
+Com os erros de previsão $e_i = y_i - \hat{y}_i$:
+
+$$\text{MAE} = \frac{1}{n}\sum |e_i| \qquad \text{RMSE} = \sqrt{\frac{1}{n}\sum e_i^2} \qquad R^2 = 1 - \frac{\sum e_i^2}{\sum (y_i - \bar{y})^2}$$
+
+- **Unidade.** MAE e RMSE ficam na **unidade da variável-alvo** (reais, dias); o MSE fica na unidade ao quadrado; o $R^2$ não tem unidade.
+- **Sensibilidade a erros grandes.** Para os mesmos erros, o **RMSE é sempre maior ou igual ao MAE**; os dois só coincidem quando todos os erros têm o mesmo tamanho absoluto. Exemplo: erros de 1, −1, 2 e −6 dias geram MAE = 10/4 = **2,5 dias** e RMSE = √(42/4) ≈ **3,24 dias**. O erro de 6 dias pesa muito mais no RMSE. Por isso, quando grandes erros são especialmente indesejáveis, o RMSE os destaca; quando se quer o erro típico menos influenciado por valores extremos, o MAE é mais robusto.
+- **O que o $R^2$ é.** É a **redução relativa do erro quadrático** do modelo em comparação com uma referência que prevê sempre a média $\bar{y}$. $R^2 = 1$ indica previsões perfeitas; $R^2 = 0$ indica desempenho igual ao da média; $R^2$ **negativo** indica modelo pior que a média, o que pode ocorrer, por exemplo, em dados não usados no ajuste. Se $y$ é **constante**, o denominador $\sum (y_i - \bar{y})^2$ é **zero** e o $R^2$ não é definido; bibliotecas como o scikit-learn, por padrão, substituem esse caso por 1 (previsão perfeita) ou 0 (previsão imperfeita).
+- **Regressão linear simples.** Os valores ajustados $\hat{y} = a + bx$ são função linear de $x$; por isso, se a inclinação $b$ **não é nula** e $x$ **varia**, a correlação entre $\hat{y}$ e $x$ tem **módulo 1** (sinal igual ao de $b$). Com $b = 0$, os ajustados são constantes e essa correlação não é definida.
+- **O que o $R^2$ não diz.** Ele **não prova causalidade**, **não informa o sinal** da relação (reta crescente e reta decrescente podem ter o mesmo $R^2$) e, na regressão por mínimos quadrados avaliada nos próprios dados de ajuste, **não diminui** quando se acrescenta uma variável explicativa, mesmo inútil. Por isso um $R^2$ maior, obtido apenas com mais variáveis, não demonstra modelo melhor.
+
+**Contraexemplo.** “Um modelo com $R^2$ = 0,90 mostra que a variável explicativa causa 90% da variação da variável dependente” está errado duas vezes: o $R^2$ não prova causa e não atribui a cada variável uma parcela causal.
+
 ---
 
 ## 2. Aprendizagem Não Supervisionada (*Unsupervised Learning*)
@@ -107,6 +143,23 @@ O algoritmo não recebe respostas prévias e não sabe *"o que procurar"*. Sua t
 3. **Regras de Associação**:
    - Identifica relações de dependência frequente entre itens (análise de cesta de compras);
    - Algoritmo **Apriori**: mede suporte, confiança e *lift* entre itens associados.
+
+### 2.3 Fronteira: discretização × agrupamento × classificação
+
+As três operações produzem “grupos”, e a banca troca uma pela outra. O critério é perguntar **o que está sendo dividido** e **com base em quê**.
+
+| Operação | O que divide | Com base em quê | Exemplo |
+| :--- | :--- | :--- | :--- |
+| **Discretização** | Os valores de **uma variável** numérica, em intervalos | Regra de corte escolhida pelo analista (larguras iguais, frequências iguais ou limites definidos) | Idade em faixas de 18–29, 30–44, 45–59 e 60 ou mais |
+| **Agrupamento (*clustering*)** | Os **registros**, em grupos | Semelhança entre os registros em vários atributos, **sem rótulo prévio** | Cidadãos reunidos por padrão de uso do portal, sem categorias definidas antes |
+| **Classificação** | Os **registros**, em classes **já definidas** | Modelo treinado com exemplos **rotulados** | Manifestações enquadradas em “reclamação”, “elogio” ou “denúncia” |
+
+**Discretização é pré-processamento.** Ela prepara uma variável para análise ou para algoritmos que trabalham com categorias. Há duas formas clássicas de corte não supervisionado: **larguras iguais** (cada faixa cobre a mesma amplitude de valores, e algumas faixas podem ficar quase vazias) e **frequências iguais** (cada faixa recebe número semelhante de registros, e as amplitudes variam). Exemplo: rendas de 0 a 10.000 divididas em quatro faixas de **larguras iguais** dão intervalos de 2.500; se 80% das pessoas ganham menos de 2.500, a primeira faixa concentra quase todos. Com **frequências iguais**, cada faixa teria cerca de 25% das pessoas, e a primeira faixa seria bem mais estreita.
+
+**Contraexemplos.**
+- Dividir os registros em grupos pelo k-means, com base em várias variáveis, **não** é discretização: é agrupamento, porque o que se divide são registros, e não os valores de uma variável.
+- Atribuir a cada registro uma categoria **conhecida de antemão** não é agrupamento: é classificação, que é supervisionada. O agrupamento descobre os grupos; não os recebe prontos.
+- No k-means, o número de grupos *k* é definido **antes** do ajuste; no agrupamento hierárquico, constrói-se a hierarquia e escolhe-se depois o nível de corte.
 
 ---
 
@@ -162,7 +215,7 @@ Para evitar simplificações exageradas em prova, cabe destacar duas abordagens 
 > A aprendizagem supervisionada difere da não supervisionada essencialmente pela presença de dados de treino rotulados, sendo a classificação e a regressão exemplos típicos de tarefas supervisionadas, ao passo que o agrupamento (*clustering*) constitui tarefa característica da aprendizagem não supervisionada.
 
 - **Gabarito**: **CERTO**
-- **Fundamentação**: O item sintetiza perfeitamente a divisão fundamental do Machine Learning. Havendo variável-alvo rotulada, a tarefa é supervisionada (classificação para alvos categóricos e regressão para alvos contínuos). Não havendo rótulo, a tarefa é não supervisionada, sendo o agrupamento a sua manifestação mais célebre.
+- **Fundamentação**: O item sintetiza perfeitamente a divisão fundamental do Machine Learning. Havendo variável-alvo rotulada, a tarefa é supervisionada (classificação para alvos categóricos e regressão para alvos quantitativos). Não havendo rótulo, a tarefa é não supervisionada, sendo o agrupamento a sua manifestação mais célebre.
 
 ---
 
@@ -208,6 +261,18 @@ Para evitar simplificações exageradas em prova, cabe destacar duas abordagens 
 
 ---
 
+## Itens reais que exigem os critérios deste artigo
+
+Cebraspe, gabarito definitivo conferido na grade oficial; enunciados não reproduzidos.
+
+- **Regressão logística como classificação e regressão linear como método preditivo.** Agência Nacional de Transportes Terrestres (ANTT) 2023, Especialista em Regulação, caderno 951_ANTT_001_01, itens 2 e 15.
+- **Discretização por frequências iguais.** Ministério do Planejamento e Orçamento (MPO) 2024, Analista de Planejamento e Orçamento, Gestão de Dados Orçamentários, caderno 958_MPO_ANALISTA_006_01, item 85 (seção 2.3).
+- **Quando priorizar a revocação.** Agência Nacional de Telecomunicações (ANATEL) 2024, Especialista em Regulação, Ciências de Dados, caderno 961_ANATEL_002_01, item 98 (critério 1: prioridade da revocação diante do custo dos falsos positivos; não envolve cálculo).
+- **Agrupamento × classificação.** Polícia Federal 2025, Perito Criminal, caderno 106_PF_CB1_01, item 15 (seção 2.3).
+- **Treino rotulado, k-means com *k* prévio e PCA sem rótulo.** Superintendência de Seguros Privados (SUSEP) 2025, Analista Técnico de Tecnologia da Informação e Ciência de Dados, caderno 065_SUSEP_004_01, itens 52, 53 e 55.
+
+**Pendência de fonte.** Não há, entre os itens reais verificados e não reservados do banco, item sobre o **cálculo** de MAE ou RMSE, sobre os **limites do $R^2$** ou sobre os **denominadores** de precisão e revocação. O critério 3 e a parte de denominadores do critério 1 se apoiam nas definições técnicas citadas em “Fontes consultadas e vigência” (documentação do scikit-learn e manuais de aprendizagem estatística), e não em item de prova.
+
 ## 7. Heurísticas para a prova da Câmara dos Deputados
 
 1. **Rótulo $\rightarrow$ O grande divisor de águas**:
@@ -215,7 +280,7 @@ Para evitar simplificações exageradas em prova, cabe destacar duas abordagens 
    - Não tem rótulo / busca padrões ocultos / grupos naturais $\rightarrow$ **Não Supervisionada**.
 2. **Tarefa Supervisionada**:
    - O que o modelo prevê é categoria / classe / texto discreto (ex.: *"Aprovado"* ou *"Reprovado"*) $\rightarrow$ **Classificação**.
-   - O que o modelo prevê é número contínuo / valor financeiro / tempo (ex.: R$ 54,20; 12,5 dias) $\rightarrow$ **Regressão**.
+   - O que o modelo prevê é número / valor financeiro / tempo / contagem (ex.: R$ 54,20; 12,5 dias; 37 pedidos) $\rightarrow$ **Regressão**.
 3. **Métricas de Classificação**:
    - Base desbalanceada $\rightarrow$ Fuja da *Acurácia*; use **Precisão, Revocação e F1-Score**.
    - Se falsos positivos têm custo elevado, considere priorizar **precisão**, sem ignorar revocação e taxa-base.
@@ -228,7 +293,7 @@ Para evitar simplificações exageradas em prova, cabe destacar duas abordagens 
 - **RUSSELL, Stuart; NORVIG, Peter**: *Inteligência Artificial: Uma Abordagem Moderna*. 4ª ed., Elsevier / GEN LTC.
 - **BISHOP, Christopher M.**: *Pattern Recognition and Machine Learning*. Springer.
 - **HASTIE, Trevor; TIBSHIRANI, Robert; FRIEDMAN, Jerome**: *The Elements of Statistical Learning*. 2ª ed., Springer.
-- **Documentação Scikit-Learn**: *Supervised and Unsupervised Learning User Guide*.
+- **Documentação Scikit-Learn**: *Supervised and Unsupervised Learning User Guide*; página da função `r2_score` (https://scikit-learn.org/stable/modules/generated/sklearn.metrics.r2_score.html), para o $R^2$ negativo e o caso de $y$ constante.
 
 > **Revisão técnica (11/11/2026):** corrigidos limites do $R^2$, distinção entre objetivos autossupervisionados e linguagem absoluta sobre métricas. O exemplo de 99% de acurácia em dados desbalanceados continua ilustrativo. Questões inéditas não equivalem a itens oficiais da banca.
 

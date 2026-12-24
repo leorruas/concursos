@@ -131,6 +131,26 @@ Se o **Congresso rejeita** o veto, o projeto ou os dispositivos alcançados são
 
 **PEC é outra regra:** a emenda à Constituição é **promulgada pelas Mesas da Câmara e do Senado** (art. 60, § 3º), sem sanção, veto ou promulgação presidencial. Não transportar o § 7º do art. 66 para o procedimento de emenda constitucional.
 
+### Quem promulga: critério para julgar o sujeito
+
+O item sobre promulgação costuma errar **o sujeito**, e não o conceito. Antes de julgar, responda: (1) qual é a espécie normativa; (2) houve sanção expressa, sanção tácita ou rejeição de veto; (3) a autoridade do item é um **órgão colegiado** (Mesa) ou uma **pessoa** (presidente de Casa ou da República)?
+
+| Situação | Quem promulga | Fonte |
+| :--- | :--- | :--- |
+| Lei sancionada expressamente | Presidente da República, no próprio ato de sanção | art. 66, caput |
+| Lei após sanção tácita ou rejeição de veto | Presidente da República em 48 horas; na omissão, presidente do Senado; na omissão deste, vice-presidente do Senado | art. 66, § 7º |
+| Emenda à Constituição | **Mesas** da Câmara e do Senado, em conjunto, com número de ordem | art. 60, § 3º |
+| Medida provisória aprovada **sem alteração de mérito** | Presidente da Mesa do Congresso Nacional, como lei | Resolução nº 1/2002-CN, art. 12 |
+
+**Três fronteiras que mudam o gabarito.**
+- **Mesa não é presidente.** A emenda é promulgada pelas **Mesas** das duas Casas, órgãos colegiados. Atribuir a promulgação aos **presidentes** da Câmara e do Senado, ou à **Mesa do Congresso Nacional** (órgão diferente, presidido pelo presidente do Senado, art. 57, § 5º), troca o sujeito.
+- **“Exclusivamente” falha diante da substituição.** O presidente da República é o promulgador principal das leis, mas não o único: o § 7º do art. 66 transfere o dever ao presidente e ao vice-presidente do Senado. A substituição só existe nas hipóteses do § 7º (sanção tácita e veto rejeitado) e segue a ordem fixa; não passa ao presidente da Câmara, nem mesmo quando o projeto começou na Câmara.
+- **Lei de conversão sem alteração não volta ao presidente da República.** Se o Congresso aprova a medida provisória sem alterar o mérito, não há sanção: o texto é promulgado como lei pelo presidente da Mesa do Congresso. Se houver alteração, o projeto de lei de conversão vai à sanção ou ao veto e segue o art. 66.
+
+**Contraexemplo.** Um item afirma que, rejeitado o veto, “o presidente do Senado promulga a lei”. Isso está incompleto, mas não necessariamente errado: o presidente do Senado promulga **se** o presidente da República não o fizer em 48 horas. Julgue pela palavra que fecha a regra. “Cabe ao presidente do Senado promulgar a lei quando o presidente da República não a promulgar em 48 horas” está correto; “cabe ao presidente do Senado promulgar, em qualquer caso, a lei cujo veto foi rejeitado” está errado.
+
+**Sanção e veto são atos do processo legislativo.** Sanção e veto não são atos administrativos de controle: são manifestações políticas do presidente dentro da formação da lei. O veto por inconstitucionalidade funciona como **controle preventivo** exercido pelo Executivo antes de a lei existir, e convive com o controle jurisdicional posterior.
+
 ## Publicação, vigência e vacatio legis
 
 **Publicação** torna o texto normativo **oficialmente cognoscível** e fixa, em muitos casos, um marco relevante para a contagem da vigência. **Vigência** responde quando a lei entra em vigor: os dois fatos podem **coincidir** ou ocorrer em datas **diferentes**.
@@ -170,6 +190,13 @@ A **Lei Complementar nº 95/1998**, art. 8º, exige indicação expressa da vig�
 A banca costuma produzir alternativas plausíveis deslocando **um marco temporal** ou **um sujeito decisório**: quinze **dias úteis** viram quinze dias corridos; o prazo de comunicação de **48 horas** vira prazo de análise do veto pelo Congresso; o prazo congressual de **30 dias** vira trinta dias úteis; votação em **sessão conjunta** é convertida em quórum **somado sem separação por Casa**; ou o veto rejeitado é descrito como “sanção pelo Congresso”.
 
 Outro mecanismo é a **unidade mínima do veto parcial**. A descrição pode estar correta quanto ao **fundamento jurídico**, mas incorreta ao afirmar que o presidente pode vetar **uma expressão dentro de um inciso**. Também podem aparecer textos desatualizados que mencionam **escrutínio secreto** para rejeição de veto, sem considerar a **EC nº 76/2013**.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no catálogo de questões; enunciados não reproduzidos):
+
+- **Exclusividade da promulgação.** Câmara dos Deputados 2014, Consultor Legislativo, caderno CB2-03, item 80: o item afirma exclusividade do presidente da República; a resposta depende de lembrar a substituição do art. 66, § 7º (seção “Quem promulga”).
+- **Unidade mínima do veto parcial.** Secretaria do Planejamento e Gestão do Ceará (SEPLAG/CE) 2024, caderno 982_SEPLAG_CE_CG1_01, item 62: veto parcial e texto integral de dispositivo (seção “Veto total versus parcial”).
+- **Natureza do veto jurídico.** Câmara 2014, Consultor Legislativo Área IV, caderno CAMARA14_005_09, item 220: veto por inconstitucionalidade como controle preventivo, exercido pelo Executivo.
+- **Sanção e veto não são atos administrativos.** Conselho Nacional de Justiça (CNJ) 2024, caderno 979_CNJ_CB1_01, item 33.
 
 ## Questões inéditas Cebraspe: Certo ou Errado
 

@@ -47,6 +47,12 @@ A Câmara dos Deputados possui **513 membros** na composição federal de refer�
 
 **Cuidado terminológico:** “maioria simples” descreve a regra de aprovação pela maioria dos votos na deliberação validamente instalada, não é sinônimo de “metade mais um de todos os integrantes” nem de “qualquer pluralidade sem presença mínima”.
 
+**Critério de julgamento: qual é o denominador?** Todo quórum responde a três perguntas, e o item costuma trocar uma delas: (1) **conta-se o quê?** presença ou votos favoráveis; (2) **sobre qual total?** membros da Casa, presentes ou votantes; (3) **em qual órgão?** Plenário, comissão ou cada Casa separadamente. O art. 47 da Constituição vale **para cada Casa e para suas comissões**: presente a maioria absoluta dos membros do órgão, decide a maioria dos votos, salvo disposição constitucional em contrário. Em uma comissão de 40 membros, portanto, a deliberação exige 21 presentes, e não 257.
+
+**Contraexemplo.** “A lei complementar exige maioria absoluta dos presentes” está errado, embora use a expressão correta “maioria absoluta”: o denominador da lei complementar são os **membros** da Casa (art. 69). E “a rejeição do veto exige maioria absoluta do Congresso” está errado se sugerir soma de deputados e senadores: o art. 66, § 4º, exige a maioria absoluta dos deputados e dos senadores, e, na sessão conjunta, os votos de cada Casa são computados **separadamente** (Regimento Comum, art. 43; ver [[3 - Materias/Direito Constitucional/31 - regimento comum organizacao comissoes mistas e votacao artigos 4 a 52|Regimento Comum: organização, comissões mistas e votação]]). São necessários 257 deputados **e** 41 senadores, e não 298 congressistas somados.
+
+**Item real que exige este critério** (Cebraspe, gabarito definitivo conferido no catálogo de questões; enunciado não reproduzido): Câmara dos Deputados 2012, Técnica Legislativa, caderno CAMARA12_007_24, item 141 (regra geral do art. 47 nas Casas e nas comissões).
+
 ## Discussão: debater a matéria, não votar ainda
 
 O **art. 165 do RICD** define discussão como fase dos trabalhos destinada ao **debate em Plenário**. O § 1º estabelece discussão do **conjunto da proposição e das emendas**, se houver. A fase de discussão **não aprova** o texto: a aprovação depende da **votação**, que, conforme art. 180, completa o turno regimental da discussão.

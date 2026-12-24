@@ -195,6 +195,29 @@ A Constituição estabelece limites diferentes para a apresentação de novas pr
 > *"É vedada a reedição, na mesma sessão legislativa, de medida provisória que tenha sido rejeitada ou que tenha perdido sua eficácia por decurso de prazo."*
 - **Regime:** o Presidente da República não pode **reeditar, na mesma sessão legislativa**, medida provisória rejeitada ou cuja eficácia tenha terminado pelo decurso do prazo. Essa regra do art. 62, § 10, é distinta da reapresentação de projeto de lei do art. 67.
 
+#### C.1. O que o STF acrescentou ao texto do § 10 (jurisprudência, não literalidade)
+
+O § 10 fala apenas em MP **rejeitada** ou que **perdeu a eficácia por decurso de prazo**. O STF estendeu a vedação a outras situações, que devem ser julgadas como **entendimento do tribunal**, e não como texto constitucional:
+
+- **MP revogada.** O Presidente pode revogar uma MP por outra MP, mas a revogação apenas **suspende** a eficácia da MP revogada, que continua submetida ao Congresso, e a matéria **não pode ser reeditada por nova MP**; só pode voltar por **projeto de lei**, sob pena de fraude à Constituição (ADI 2.984 MC, Pleno, Rel. Min. Ellen Gracie, julg. 04/09/2003). A ADI 5.709 (Pleno, Rel. Min. Rosa Weber, julg. 27/03/2019) tratou **rejeição e revogação** como equivalentes para a vedação de reedição **na mesma sessão legislativa**.
+- **Reedição parcial ou disfarçada.** O que importa é o **conteúdo normativo**, não o número nem a forma da MP: é inconstitucional a MP, ou a lei de conversão, cujo conteúdo **caracterize** a reedição de MP anterior na mesma sessão legislativa (tese da ADI 5.709). Repetir só parte da matéria com outro número não afasta a vedação.
+- **MP anterior ainda pendente de apreciação.** A mesma tese alcança a reedição de MP que **ainda não tenha sido apreciada** pelo Congresso dentro do prazo constitucional, além da rejeitada e da caduca.
+
+Fontes: [ADI 2.984 MC, ementa](https://jurisprudencia.stf.jus.br/pages/search/sjur96419/false); [ADI 5.709, inteiro teor](https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=750209316).
+
+**Como julgar o item.** Se o enunciado cobra a **literalidade** do art. 62, § 10, as hipóteses são duas: rejeição e decurso de prazo. Se cobra o **entendimento do STF**, a vedação alcança também a MP revogada, a reedição parcial do conteúdo e a MP anterior ainda pendente. Item que diz que “a Constituição proíbe expressamente reeditar MP revogada” atribui ao texto o que veio da jurisprudência.
+
+### D. Critério de julgamento: quatro perguntas na ordem
+
+1. **Qual espécie foi rejeitada?** PEC (art. 60, § 5º), projeto de lei ordinária ou complementar (art. 67) ou medida provisória (art. 62, § 10). Um item que fala genericamente em “proposição legislativa rejeitada” e afirma vedação **sem exceção** está generalizando a regra da PEC para todas as espécies; para projeto de lei, a exceção existe.
+2. **O que aconteceu com ela?** Para PEC, rejeição **ou** prejudicialidade bloqueiam. Para medida provisória, o texto do § 10 bloqueia a reedição após rejeição **ou** perda de eficácia por decurso de prazo; pela jurisprudência do STF (C.1), também após revogação, inclusive quando só parte do conteúdo é repetida, e enquanto a MP anterior ainda pende de apreciação. Para projeto de lei, o art. 67 fala de projeto **rejeitado**.
+3. **A nova tentativa ocorre na mesma sessão legislativa?** Se a nova sessão legislativa já começou (2 de fevereiro), nenhuma das três vedações se aplica, ainda que seja a mesma legislatura.
+4. **Quem propõe a nova tentativa?** Só no projeto de lei a maioria absoluta dos membros de **qualquer** das Casas destrava a reapresentação. É requisito de **apresentação** (assinaturas), não de aprovação: o novo projeto ainda percorre todo o processo e é aprovado pelo quórum da sua espécie.
+
+**Caso que não é intuitivo.** A Câmara rejeita, em maio, projeto de lei sobre determinada matéria. Em agosto, 41 senadores subscrevem novo projeto com a mesma matéria. A apresentação é válida, porque o art. 67 aceita a maioria absoluta de **qualquer** das Casas, e não apenas da Casa que rejeitou. Se o texto rejeitado em maio fosse uma PEC, nem a assinatura de todos os senadores permitiria nova proposta antes de fevereiro.
+
+**Contraexemplo.** Medida provisória que perdeu eficácia por não ter sido votada no prazo **não** pode ser reeditada na mesma sessão legislativa, embora não tenha sido “rejeitada” em votação. Quem aplica apenas a palavra “rejeição” erra o caso.
+
 ## 7. Casos progressivos e situações de fronteira em prova
 
 ### Caso 1: Projeto de lei complementar aprovado por 240 votos em sessão com 450 deputados
@@ -223,6 +246,13 @@ O Cebraspe costuma testar a atenção do candidato com as seguintes armadilhas c
 3. **Sanção presidencial em Decretos Legislativos e Resoluções:** afirmar que tratados internacionais aprovados por decreto legislativo submetem-se a veto do Presidente da República.
 4. **Convalidação de vício de iniciativa:** formular item afirmando que a posterior sanção expressa do Presidente da República a projeto de lei de iniciativa parlamentar sana o vício formal de usurpação de competência privativa do Executivo.
 5. **Regime de irrepetibilidade:** confundir o **novo projeto** autorizado, na mesma sessão legislativa, por proposta da maioria absoluta de uma das Casas (art. 67) com **desarquivamento** do projeto rejeitado, ou aplicar à PEC essa exceção que a Constituição não prevê (art. 60, § 5º).
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no catálogo de questões; enunciados não reproduzidos):
+
+- **Vedação apresentada como absoluta para qualquer proposição.** Câmara dos Deputados 2014, Consultor Legislativo, caderno CB2-03, item 92 (pergunta 1 do critério da seção 6).
+- **Exceção do art. 67 transportada para a PEC.** Câmara 2014, Consultor de Orçamento, caderno CAMARA14_CB1_01, item 84 (pergunta 4).
+- **Matérias vedadas à lei delegada.** Câmara 2014, CAMARA14_CB1_01, item 83 (planos plurianuais, diretrizes orçamentárias e orçamentos, art. 68, § 1º, III).
+- **Sanção não convalida vício de iniciativa.** Câmara 2014, Consultor Legislativo Área XVIII, caderno CAMARA14_019_37, item 212.
 
 ## 9. Questões inéditas comentadas no padrão Cebraspe (Certo ou Errado)
 

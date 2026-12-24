@@ -77,6 +77,20 @@ O **decreto de execução** do art. 84, IV, serve à fiel execução da lei. O *
 
 O parágrafo único do art. 84 admite delegar a **Ministros de Estado, Procurador-Geral da República ou Advogado-Geral da União**, nos limites definidos no ato: as competências do **inciso VI** (organização administrativa e extinção de funções ou cargos vagos nas hipóteses autorizadas), do **inciso XII** (indulto e comutação de penas) e da **primeira parte do inciso XXV** (prover cargos públicos federais). Não leia essa última autorização como delegação de todo o inciso XXV; eventual extinção de função ou cargo vago enquadra-se no inciso VI, b.
 
+### Medida provisória × decreto autônomo × decreto de execução
+
+Os três são atos do presidente da República, e a banca troca um pelo outro. O critério é perguntar **de onde vem o poder de inovar** e **quem controla depois**.
+
+| Ato | Fundamento | O que pode fazer | Controle e limites |
+| :--- | :--- | :--- | :--- |
+| **Medida provisória** | art. 62 | Tem **força de lei**: pode criar obrigações e alterar leis, se houver **relevância e urgência** | Submetida de imediato ao Congresso; não pode tratar das matérias vedadas no § 1º; perde eficácia se não convertida no prazo; não pode ser reeditada na mesma sessão legislativa se rejeitada ou caduca (§ 10); o STF estende a vedação à MP revogada e à reedição parcial do conteúdo (ADI 2.984 MC; ADI 5.709) |
+| **Decreto autônomo** | art. 84, VI | Só duas coisas: (a) organizar e fazer funcionar a administração federal **sem aumento de despesa nem criação ou extinção de órgãos**; (b) extinguir funções ou cargos **vagos** | Não vai ao Congresso para aprovação; se exorbitar, o Congresso pode sustá-lo (art. 49, V); é delegável a ministros, ao Procurador-Geral da República e ao Advogado-Geral da União (parágrafo único) |
+| **Decreto de execução** | art. 84, IV | Detalha como cumprir uma lei existente | Não cria obrigação nova; se exorbitar da lei, o Congresso pode sustá-lo (art. 49, V) e o Judiciário pode afastá-lo |
+
+**Critério de julgamento.** (1) O ato **cria ou extingue órgão**? Então exige lei (arts. 61, § 1º, II, e, e 88). Decreto autônomo não serve; a medida provisória, por ter força de lei, pode fazê-lo se atender aos pressupostos e não incidir em vedação, como ocorre em reorganizações ministeriais (por exemplo, a Medida Provisória nº 1.154/2023, convertida na Lei nº 14.600/2023). (2) O ato **extingue cargo**? Se vago, basta decreto; se ocupado, não. (3) O ato **cria cargo**? Decreto não cria cargo em nenhuma hipótese do art. 84, VI. (4) Quem praticou o ato? A organização por decreto e a extinção de cargo vago podem ser delegadas a ministro; editar medida provisória não pode, porque o parágrafo único do art. 84 só menciona os incisos VI, XII e XXV, primeira parte.
+
+**Exemplo e contraexemplo.** Um decreto transfere uma coordenação de uma secretaria para outra, dentro do mesmo ministério, sem aumento de despesa: cabe no art. 84, VI, a. O mesmo decreto, se criasse uma nova secretaria com estrutura própria, criaria órgão público, e o art. 84, VI, a, não o autoriza. Um decreto extingue cem cargos vagos: válido (VI, b). Se, entre eles, houvesse dez cargos ocupados, a extinção desses dez exigiria lei.
+
 Entre as competências que conectam Executivo e Congresso estão enviar **PPA, LDO e propostas orçamentárias** (art. 84, XXIII) e prestar anualmente as contas do exercício anterior **em sessenta dias após a abertura da sessão legislativa** (XXIV).
 
 **Defesa do Estado:** o Presidente decreta o estado de defesa, o estado de sítio e a intervenção federal (art. 84, IX e X), mas os controles são diferentes. No **estado de defesa**, ouve os conselhos, decreta a medida e a submete ao Congresso em **24 horas** (art. 136, caput e § 4º). No **estado de sítio**, ouve os conselhos e pede **autorização prévia ao Congresso**, que decide por maioria absoluta (art. 137). Na **intervenção federal**, o art. 36 prevê hipóteses e controles próprios, inclusive casos em que se dispensa a apreciação do decreto pelo Congresso.
@@ -115,6 +129,14 @@ O art. 2º estabelece Poderes **independentes e harmônicos entre si**. Independ
 - inverter as etapas de indicação presidencial e aprovação senatorial;
 - tratar freios e contrapesos como violação automática da separação dos Poderes;
 - transformar decreto regulamentar em competência legislativa geral.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no catálogo de questões; enunciados não reproduzidos):
+
+- **Extinção de cargo vago por decreto.** Câmara dos Deputados 2014, Consultor Legislativo, caderno CB2-03, item 78 (art. 84, VI, b).
+- **Limites do decreto autônomo.** Câmara 2014, Agente de Polícia Legislativa, caderno CAMARA14_024_24, item 45 (criar cargo e extinguir órgão exigem lei).
+- **Ato do presidente autorizado por decreto legislativo, e não por lei.** Câmara 2014, CB2-03, item 73 (declaração de guerra: art. 84, XIX, com autorização do art. 49, II).
+- **Prestação anual de contas.** Câmara 2012, Técnica Legislativa, caderno CAMARA12_007_24, item 156 (art. 84, XXIV).
+- **Decreto executivo e controle pelo Congresso.** Câmara 2012, CAMARA12_007_24, item 155 (arts. 84, IV, e 49, V); Câmara 2026, Conhecimentos Gerais, caderno 167_CDNS_CG1_01, item 68 (sustação como controle legislativo externo); Câmara Municipal de Maceió 2024, caderno 972_CAMARA_MACEIO_CB1_01, item 11 (regulamento subordinado à lei).
 
 ## Exercícios inéditos C/E: eleição, sucessão e funções presidenciais
 

@@ -166,6 +166,34 @@ Em **março de 2025**, no julgamento do **HC 232.627**, o STF decidiu que, **par
 
 **Item C/E autoral.** “A imunidade formal dos congressistas impede toda prisão depois da posse, mesmo em flagrante de crime inafiançável.” **Errado.** A Constituição admite a hipótese excepcional desde a diplomação, acompanhada do controle da Casa legislativa (art. 53, § 2º).
 
+### Diplomação × posse: qual marco temporal decide o item
+
+**Dois atos, dois autores.** A **diplomação** é ato da **Justiça Eleitoral**: entrega ao eleito o diploma que comprova o resultado. A **posse** é ato da **Casa legislativa**: o diplomado presta compromisso e passa a exercer o mandato. Entre os dois atos podem passar semanas. Por isso a Constituição escolhe, para cada proteção ou vedação, um dos dois marcos, e a banca troca um pelo outro.
+
+| Regra | Marco | Dispositivo |
+| :--- | :--- | :--- |
+| Julgamento perante o STF (foro), nos limites fixados pelo STF | **Expedição do diploma** | art. 53, § 1º |
+| Prisão só em flagrante de crime inafiançável; os autos são **remetidos em 24 horas** à Casa, que **resolve sobre a prisão pelo voto da maioria de seus membros** (sem prazo constitucional para essa decisão) | **Expedição do diploma** | art. 53, § 2º |
+| Sustação da ação penal pela Casa, por iniciativa de partido nela representado e voto da maioria de seus membros; o pedido é apreciado em **45 dias improrrogáveis** do recebimento pela Mesa Diretora | Crime **ocorrido após a diplomação** | art. 53, §§ 3º e 4º |
+| Não firmar ou manter contrato com pessoa jurídica de direito público, autarquia, empresa pública, sociedade de economia mista ou concessionária de serviço público, **salvo contrato de cláusulas uniformes** | **Expedição do diploma** | art. 54, I, a |
+| Não aceitar nem exercer cargo, função ou emprego **remunerado** nessas entidades, inclusive os demissíveis *ad nutum* | **Expedição do diploma** | art. 54, I, b |
+| Não ser proprietário, controlador ou diretor de empresa que goze de favor decorrente de contrato com pessoa jurídica de direito público, nem nela exercer função remunerada | **Posse** | art. 54, II, a |
+| Não ocupar cargo ou função **demissível *ad nutum*** nessas entidades | **Posse** | art. 54, II, b |
+| Não patrocinar causa em que essas entidades sejam interessadas | **Posse** | art. 54, II, c |
+| Não ser titular de mais de um cargo ou mandato público eletivo | **Posse** | art. 54, II, d |
+
+**Dois prazos que não se trocam.** As **24 horas** do § 2º são o prazo para **remeter os autos** da prisão em flagrante à Casa; não são prazo para a Casa decidir. Os **45 dias** do § 4º são o prazo para a Casa **apreciar o pedido de sustação** da ação penal. Item que dá à Casa 24 horas para deliberar sobre a prisão, ou que aplica os 45 dias à prisão, mistura os dois institutos.
+
+**Critério de julgamento.** Primeiro identifique a regra que o item aplica; depois confira se o marco temporal do item é o dela. Um item pode descrever corretamente a proteção e errar apenas o momento em que ela começa. Duas perguntas resolvem quase todos os casos: (1) a regra protege o eleito contra perseguição antes de assumir? Então a Constituição usa o **diploma**, porque o risco já existe; (2) a regra impede um conflito que só se concretiza com o exercício? Então usa, em regra, a **posse**.
+
+**Fronteira que não é previsível pela intuição.** As alíneas I, b, e II, b, falam de cargos semelhantes nas mesmas entidades, mas o critério muda. Desde o **diploma**, a vedação alcança cargo, função ou emprego **remunerado**, mesmo que seja demissível *ad nutum*. Desde a **posse**, a vedação alcança cargo ou função **demissível *ad nutum***, **remunerado ou não**. Assim, um eleito que, depois de diplomado e antes da posse, aceita uma função **gratuita** de livre nomeação em uma autarquia não está alcançado pelo inciso I; ao tomar posse, passa a estar alcançado pelo inciso II, b. Se a mesma função fosse **remunerada**, a vedação já incidiria desde a diplomação.
+
+**Exemplo e contraexemplo.**
+- O eleito diplomado mantém, como cliente comum, contrato de fornecimento de energia elétrica com concessionária. É contrato de **cláusulas uniformes**: a exceção da alínea I, a, afasta a vedação. Se o contrato tivesse sido negociado com cláusulas próprias, a vedação valeria desde a diplomação.
+- Advogada diplomada pode, até a posse, continuar patrocinando ação em que é parte uma empresa pública, porque a vedação de patrocínio (II, c) começa na posse. Depois de empossada, a mesma atuação viola o art. 54, e a perda do mandato depende de decisão da Casa por maioria absoluta (art. 55, I e § 2º).
+
+**Posse do parlamentar × posse do servidor.** A posse do deputado é ato **pessoal**: o compromissando não pode ser empossado por procurador (RICD, art. 4º, § 4º). A videoconferência admitida nas hipóteses excepcionais dos §§ 6º-A e 6º-B não é exceção a essa regra, porque o próprio deputado presta o compromisso (ver [[3 - Materias/Direito Constitucional/23 - regimento da camara organizacao e orgaos artigos 1 a 24|Regimento da Câmara: organização e órgãos]]). Para o servidor público federal, a Lei nº 8.112/1990 admite posse **mediante procuração específica** (art. 13, § 3º; ver [[3 - Materias/Direito Administrativo/20 - lei 8112 provimento posse exercicio e vacancia|Lei 8.112: provimento, posse, exercício e vacância]]). A palavra “posse” é a mesma, mas os regimes são diferentes; antes de julgar, verifique de quem se trata.
+
 ### Perda do mandato, afastamento e convocação de suplente: arts. 55 e 56
 
 **Situação hipotética:** um deputado aceita o cargo de ministro de Estado. A Constituição permite essa **investidura**, ou seja, o exercício do novo cargo, **sem perda do mandato parlamentar** (art. 56, I). A Casa convoca o suplente enquanto durar a substituição (art. 56, § 1º). Não se trata de cassação nem de vacância definitiva: o titular conserva seu vínculo com o mandato, observadas as regras para retorno.
@@ -417,6 +445,21 @@ Para Comunicação Social/Divulgação Institucional, uma notícia institucional
 - **TCU × Judiciário**: confunde a palavra tribunal com integração ao Poder Judiciário.
 - **Composição**: usa nove Ministros para o TCU ou sete Conselheiros para os Tribunais de Contas estaduais.
 - **Idade**: utiliza o antigo limite de 65 anos.
+
+**Critério de julgamento para “exclusivo”, “somente” e “apenas”.** Quando o item atribui uma tarefa a um único sujeito, a pergunta não é se esse sujeito participa, e sim se a Constituição prevê **outro titular, um substituto ou uma segunda via**. Procure três coisas: (1) **outro sujeito no mesmo dispositivo** (o art. 74 dá controle interno aos três Poderes; o art. 70 soma controle externo e interno); (2) **uma regra de substituição** (a promulgação passa ao presidente do Senado e ao vice-presidente do Senado, art. 66, § 7º); (3) **uma etapa que o item inventou** (sustar ato normativo que exorbita do poder regulamentar é competência exclusiva do Congresso, art. 49, V, e não depende de parecer prévio do TCU). Se nenhuma das três aparece, a exclusividade pode ser verdadeira, como na competência privativa do Senado para estabelecer limites globais e condições para a dívida mobiliária dos Estados, do Distrito Federal e dos Municípios (art. 52, IX). Cuidado com o inciso VI do mesmo artigo: o Senado fixa os limites da dívida consolidada, mas **por proposta do Presidente da República**; o item que omite a proposta presidencial descreve um rito incompleto. O erro oposto também cai: afirmar que o TCU, por ser “tribunal”, integra o Judiciário, ou que os Tribunais de Contas estaduais são subordinados ao TCU, quando o art. 75 apenas manda aplicar o modelo federal “no que couber”.
+
+**Contraexemplo que exige atenção.** “O Congresso Nacional exerce o controle externo” está certo, mesmo sem mencionar o TCU, porque o controle externo está **a cargo** do Congresso (arts. 70 e 71). Isso **não** torna errado, por si só, o item que diz que o TCU fiscaliza ou exerce controle externo: o art. 71 diz que esse controle “será exercido com o auxílio” do Tribunal e dá ao TCU **competências próprias**, como julgar as contas dos administradores (inciso II), apreciar admissões e aposentadorias para registro (III), fazer inspeções e auditorias por iniciativa própria, inclusive em unidades do Legislativo (IV), aplicar sanções (VIII) e sustar a execução de ato impugnado (X). “Auxílio” não significa subordinação nem simples assessoria. O item erra quando faz do TCU o **titular** do controle externo, quando o torna **exclusivo** e afasta o Congresso, quando lhe dá o que a Constituição reserva ao Congresso (julgar as contas do Presidente da República, que o TCU apenas aprecia em parecer prévio, art. 71, I, e art. 49, IX; sustar diretamente contrato, ato que cabe ao Congresso, ressalvada a decisão do Tribunal se Congresso ou Executivo não agirem em 90 dias, art. 71, §§ 1º e 2º) ou quando o coloca no Judiciário. Leia o verbo e o papel atribuído, não apenas os nomes.
+
+**Itens reais que exigem esses critérios** (Cebraspe, gabarito definitivo conferido no catálogo de questões; enunciados não reproduzidos):
+
+- **Titularidade do controle externo.** Câmara dos Deputados 2014, Consultor Legislativo, caderno CAMARA14_019_37, item 217.
+- **Quem participa do controle externo.** Tribunal de Contas da União (TCU) 2026, Auditor Federal, caderno 142_TCUAUFC_CB1_01, item 43.
+- **Controle interno nos três Poderes e fiscalização não exclusivamente externa.** TCU 2025, Técnico Federal de Controle Externo, caderno 108_TCUTEFC_001_01, item 108; Câmara 2014, Consultor Legislativo Área IV, CAMARA14_005_09, item 174; Câmara 2014, Consultor de Orçamento, CAMARA14_001_01, item 196 (finalidades do art. 74, III).
+- **Etapa inventada e ausência de hierarquia.** TCU 2026, 142_TCUAUFC_CB1_01, item 85 (sustação de ato normativo pelo Congresso) e item 51 (Tribunais de Contas estaduais).
+- **Critérios e alcance da fiscalização.** Câmara 2014, CAMARA14_001_01, item 214 (legitimidade) e item 198 (recursos federais repassados a municípios); Polícia Federal 2025, 094_PF_CB1_01, item 46 (eficácia de título executivo); Superior Tribunal Militar (STM) 2025, 072_STM_CG1_01, item 37 (denúncia ao TCU).
+- **Competência de qual Casa.** Câmara 2014, CAMARA14_001_01, item 200, e CAMARA14_005_09, item 145 (dívida e crédito: Senado); Câmara 2012, Técnica Legislativa, CAMARA12_007_24, itens 144, 145 e 146; Câmara 2012, CAMARA12_008_29, item 37 (autorizar × julgar); Câmara 2014, CAMARA14_024_24, item 43 (pedido escrito de informação pelas Mesas); Câmara 2014, CAMARA14_019_37, item 213 (voto secreto após arguição pública).
+- **Proteções parlamentares e marco temporal.** Câmara 2014, Consultor Legislativo, caderno CB2-03, itens 83 (natureza institucional da imunidade), 84 (discurso no exercício do mandato) e 85 (processo penal sem licença prévia desde a EC 35/2001); Câmara 2014, CAMARA14_005_09, item 215 (nexo com o mandato); Câmara 2012, CAMARA12_008_29, item 38.
+- **Posse pessoal.** Câmara 2014, CB2-03, item 97, e Câmara 2012, CAMARA12_007_24, item 101 (RICD, art. 4º, § 4º); comparar com Câmara 2014, CAMARA14_024_24, item 47, sobre a posse do servidor (Lei nº 8.112/1990, art. 13, § 3º).
 
 ## Exemplos comentados
 

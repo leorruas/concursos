@@ -79,7 +79,7 @@ A **rejeição** pela Câmara ou pelo Senado encerra a tramitação e a vigênci
 
 O **Congresso Nacional deve disciplinar por decreto legislativo** as relações jurídicas produzidas pela MP que perdeu eficácia. Se o decreto **não for editado em até 60 dias após a rejeição ou perda de eficácia**, as relações jurídicas **constituídas e decorrentes de atos praticados durante sua vigência permanecem regidas pela MP** (**art. 62, § 11**).
 
-**Reedição:** o **art. 62, § 10** proíbe reedição **na mesma sessão legislativa** da MP rejeitada ou que tenha perdido eficácia por decurso de prazo. **Sessão legislativa** é categoria temporal própria da atividade parlamentar, não sinônimo de **legislatura** (quatro anos) nem de **sessão de votação**. A regra não deve ser reduzida a “proibida para sempre”, tampouco contornada mudando o número da MP.
+**Reedição:** o **art. 62, § 10** proíbe reedição **na mesma sessão legislativa** da MP rejeitada ou que tenha perdido eficácia por decurso de prazo. **Sessão legislativa** é categoria temporal própria da atividade parlamentar, não sinônimo de **legislatura** (quatro anos) nem de **sessão de votação**. A regra não deve ser reduzida a “proibida para sempre”, tampouco contornada mudando o número da MP. A extensão jurisprudencial da vedação à MP **revogada**, à reedição parcial do conteúdo e à MP anterior ainda pendente de apreciação (ADI 2.984 MC; ADI 5.709) está separada do texto literal em [[36 - especies legislativas comparacao por iniciativa quorum e efeito#C.1. O que o STF acrescentou ao texto do § 10 (jurisprudência, não literalidade)|espécies legislativas, C.1]].
 
 ### O efeito retroativo e a proteção de atos praticados: caso com datas hipotéticas
 
@@ -124,6 +124,14 @@ Suponha que uma medida provisória seja publicada em **1º de março** e autoriz
 **9.** Se o projeto de lei de conversão de medida provisória for aprovado pelas Casas do Congresso, a medida provisória original permanecerá integralmente em vigor até que o projeto seja sancionado ou vetado. **Certo.** Art. 62, § 12; distinguir **aprovação parlamentar** e **etapa presidencial**.
 
 **10.** Não editado decreto legislativo em até sessenta dias após a rejeição ou perda de eficácia da medida provisória, as relações jurídicas constituídas e decorrentes de atos praticados durante sua vigência continuarão regidas por ela. **Certo.** Art. 62, § 11, exceção central ao efeito retroativo geral do § 3º.
+
+**Critério de julgamento para o retorno à Câmara.** A Resolução nº 1/2002-CN, art. 7º, § 3º, fixa três elementos que o item pode trocar: (1) **qualquer modificação** no Senado provoca o retorno, inclusive o restabelecimento de matéria ou emenda que a Câmara rejeitou e o destaque supressivo; (2) a modificação volta **sob a forma de emenda**; (3) a Câmara a aprecia em **turno único, vedadas novas alterações**. A Câmara escolhe entre o texto que aprovou e a modificação do Senado; não reescreve a matéria. O § 4º do mesmo artigo dá à Câmara três dias para essa apreciação.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no catálogo de questões; enunciados não reproduzidos):
+
+- **Retorno à Casa iniciadora em turno único.** Câmara dos Deputados 2014, Consultor de Orçamento, caderno CAMARA14_CB1_01, item 81.
+- **Comissão mista e sessões separadas.** Câmara 2012, Técnica Legislativa, caderno CAMARA12_007_24, item 153 (art. 62, §§ 8º e 9º).
+- **Medida provisória × decreto autônomo.** Ver a tabela comparativa em [[3 - Materias/Direito Constitucional/07 - poder executivo|Poder Executivo]], seção “Medida provisória × decreto autônomo × decreto de execução”.
 
 ## Relações com outros temas e tensões
 

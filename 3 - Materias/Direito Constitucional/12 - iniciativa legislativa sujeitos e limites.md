@@ -248,6 +248,17 @@ A banca pode trocar **titular da iniciativa** por **Casa iniciadora**; tratar to
 
 **Critério de decisão:** isole o **objeto material da proposta** antes de perguntar quem pode iniciá-la. Palavras genéricas como “servidor”, “custo”, “administração”, “imposto” e “serviço público” não bastam isoladamente para identificar uma reserva.
 
+**Segundo passo: procure a reserva fora do art. 61.** O § 1º do art. 61 não é a lista completa das iniciativas reservadas. As leis orçamentárias são de iniciativa do Executivo pelo art. 165 (e o art. 84, XXIII, manda o presidente enviá-las); o Ministério Público propõe a criação e a extinção de seus cargos e serviços auxiliares pelo art. 127, § 2º; os tribunais têm as iniciativas do art. 96, II. Um item que nega a reserva porque “a matéria não consta do art. 61, § 1º” ignora esses dispositivos. O raciocínio inverso também erra: encontrar a matéria no art. 165 não torna inemendável o projeto, porque as emendas seguem as condições do art. 166.
+
+**Terceiro passo: separe o vício da sua correção.** Se um parlamentar inicia projeto em matéria reservada, o defeito é formal e está na origem. A sanção posterior do presidente não o corrige, segundo o Supremo Tribunal Federal (STF), porque a sanção é um ato da fase final e não substitui a iniciativa, que pertence à fase inicial.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no catálogo de questões; enunciados não reproduzidos):
+
+- **Iniciativa das leis orçamentárias fora do art. 61.** Câmara dos Deputados 2014, Consultor Legislativo, caderno CB2-03, item 79.
+- **Iniciativa institucional do Ministério Público.** Câmara 2014, Consultor Legislativo Área XVIII, caderno CAMARA14_019_37, item 211.
+- **Sanção não convalida vício de iniciativa.** Câmara 2014, CAMARA14_019_37, item 212.
+- **Iniciativa popular: três requisitos cumulativos.** Câmara 2026, Policial Legislativo Federal, caderno 175_CDPLF_CG1_01, item 57.
+
 ## Questões inéditas Cebraspe: Certo ou Errado
 
 **1.** A circunstância de projeto de lei de autoria parlamentar gerar despesa para a administração pública não demonstra, por si só, vício de iniciativa reservado ao Executivo, se a proposição não tratar de estrutura ou atribuições de órgãos nem de regime jurídico de servidores.

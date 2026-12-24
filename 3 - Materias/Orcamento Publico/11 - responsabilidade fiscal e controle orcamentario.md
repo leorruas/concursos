@@ -334,6 +334,26 @@ Em questões de Certo ou Errado, contrastes importantes são **RREO × RGF**, **
 
 Esses são mecanismos de cobrança **teoricamente plausíveis**. A frequência concreta precisa de comparação com provas reais e com o edital consolidado.
 
+**O que as provas reais da Câmara e de concursos próximos efetivamente exigiram.** Os itens catalogados concentram-se em quatro critérios. Nenhum deles depende de decorar percentuais; todos dependem de ler a regra até o fim.
+
+1. **Exclusão do cálculo não é ausência de despesa.** A indenização por demissão de servidores ou empregados continua sendo despesa; apenas não entra no cálculo do limite de pessoal (LRF, art. 19, § 1º, I). O item que diz “a indenização não é despesa com pessoal” erra a natureza; o item que diz “não é computada para verificar o limite” acerta o efeito. Pergunte sempre: a lei está **definindo** a despesa ou **ajustando o cálculo** do limite?
+2. **Base de cálculo com janela e deduções.** A Receita Corrente Líquida (RCL) soma as receitas **arrecadadas** no mês de referência e nos onze anteriores, excluídas as duplicidades (art. 2º, § 3º). Por isso a banca já aceitou a descrição da apuração da RCL como feita pelo critério de arrecadação, isto é, de caixa. Quanto às deduções, a regra muda conforme o ente: na União, deduzem-se os valores transferidos a Estados, Distrito Federal e Municípios por determinação constitucional ou legal; nos Estados, as parcelas entregues aos Municípios por determinação constitucional (art. 2º, IV, a e b). Item que nega essas deduções, ou que as aplica a todos os entes de modo idêntico, erra a regra.
+3. **“Ou” não é “e”, e “e” não é “ou”.** A despesa obrigatória de caráter continuado deve ter seus efeitos compensados por **aumento permanente de receita ou redução permanente de despesa** (art. 17, § 2º): qualquer das duas vias atende. Já na renúncia de receita (art. 14), as condições dos incisos I e II são alternativas, mas a estimativa de impacto e o atendimento da LDO são exigidos em todos os casos alcançados pelo artigo (o § 3º exclui, por exemplo, o cancelamento de débito inferior ao custo de cobrança). A compensação da renúncia, quando escolhida, é por **aumento de receita** (elevação de alíquotas, ampliação de base, majoração ou criação de tributo), e não por corte de despesa.
+4. **Alcance federativo.** A LRF obriga União, Estados, Distrito Federal e Municípios (art. 1º, § 2º), e o art. 42 alcança os titulares de Poder ou órgão de todos esses entes nos dois últimos quadrimestres do mandato. Lei local não cria exceção a uma regra nacional da lei complementar.
+
+**Caso aplicado.** Um município aprova lei que cria gratificação permanente para seus servidores a partir de março, com efeitos financeiros por tempo indeterminado. É despesa obrigatória de caráter continuado (corrente, derivada de lei, por mais de dois exercícios). A lei pode vir acompanhada de redução permanente de outra despesa, sem nenhum aumento de receita, e ainda assim atender ao art. 17, § 2º. Se, em vez da gratificação, o município concedesse isenção de imposto a um setor específico, seria renúncia de receita (isenção em caráter não geral, art. 14, § 1º), e a compensação, se fosse a via escolhida, teria de vir por aumento de receita.
+
+**Contraexemplo.** “Para criar despesa obrigatória de caráter continuado, o ente deve demonstrar aumento permanente de receita” está errado, porque omite a alternativa de redução permanente de despesa. “Para conceder isenção não geral com compensação, basta reduzir permanentemente outra despesa” também está errado, porque a compensação da renúncia é por aumento de receita (art. 14, II).
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no catálogo de questões; enunciados não reproduzidos):
+
+- **Exclusão do limite de pessoal.** Câmara dos Deputados 2014, Consultor de Orçamento, caderno CAMARA14_001_01, item 139.
+- **Apuração e deduções da RCL.** Câmara 2014, CAMARA14_001_01, itens 189 e 192.
+- **Formas de renúncia.** Câmara 2014, CAMARA14_001_01, item 138.
+- **Alcance federativo.** Câmara 2014, CAMARA14_001_01, item 136; Câmara 2014, Consultor Legislativo Área IV, caderno CAMARA14_005_09, item 144 (art. 42).
+- **Compensação da despesa obrigatória continuada.** Ministério do Planejamento e Orçamento (MPO) 2024, caderno 958_MPO_ANALISTA_004_01, item 38.
+- **Despesas não autorizadas e a comissão mista.** MPO 2024, 958_MPO_ANALISTA_004_01, item 40 (CF, art. 72).
+
 ## Exemplos comentados
 
 **Caso 1:** a despesa com pessoal de um município equivale a **57% da RCL**. O limite global do art. 19 é **60%**, então o ente não ultrapassou o máximo global. Contudo, a conclusão de que **nenhum Poder** ultrapassou seu limite é inválida sem a decomposição por órgão do art. 20. Também é preciso examinar se algum Poder excedeu o prudencial próprio.

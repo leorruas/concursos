@@ -5,7 +5,7 @@ title: "Pesquisa em comunicação"
 type: "conceito"
 status: "ativo"
 created: 2026-07-22
-updated: 2026-11-11
+updated: 2026-12-26
 ---
 # Pesquisa em comunicação
 
@@ -101,10 +101,18 @@ A FGV já apresentou **amostragem por julgamento** como distrator quando pergunt
 
 Não depende de seleção probabilística conhecida. Tipos frequentes incluem:
 
-- **conveniência**;
-- **julgamento/intencional**;
-- **cotas**;
-- **bola de neve**, conforme o desenho adotado.
+| Tipo | Como são escolhidas as pessoas | Exemplo de pesquisa sobre transporte coletivo | Limite ou pegadinha |
+|---|---|---|---|
+| **Conveniência** | Seleciona quem está facilmente acessível ou disponível. | Entrevistar passageiros disponíveis em um terminal em determinado horário. | Facilidade de acesso não garante representação dos demais usuários. |
+| **Julgamento (intencional)** | O pesquisador seleciona deliberadamente casos ou perfis relevantes ao objetivo. | Entrevistar usuários frequentes para compreender a experiência de quem depende diariamente do transporte. | A seleção é fundamentada pelo objetivo, mas não é probabilística. |
+| **Cotas** | Define quantidades ou proporções por perfil e as preenche sem sorteio probabilístico dentro dos grupos. | Recrutar 50 usuários frequentes e 50 ocasionais, escolhendo pessoas disponíveis de cada perfil. | Ter todos os perfis ou proporções demográficas corretas não significa que houve sorteio. |
+| **Bola de neve** | Participantes iniciais indicam outras pessoas com características relevantes. | Alcançar usuários de um serviço pouco conhecido a partir de indicações sucessivas. | A rede inicial condiciona quem pode ser alcançado; não equivale a sorteio de conglomerados. |
+
+**Cotas × estratificada:** ambas podem definir grupos previamente. Na estratificada, sorteiam-se unidades dentro de cada estrato, com probabilidades de inclusão conhecidas e positivas; nas cotas, cumprem-se metas de recrutamento sem esse mecanismo. Definir a quantidade por grupo não é suficiente para distinguir as duas: confira como as pessoas foram escolhidas.
+
+**Não probabilística × qualitativa:** a primeira descreve a seleção; a segunda, a abordagem. Um questionário com percentuais aplicado a uma amostra de conveniência é quantitativo, mas não permite atribuir automaticamente uma margem de erro amostral clássica ou generalizar os percentuais para a população-alvo. Pode servir a estudos exploratórios, pilotos e descrições dos respondentes.
+
+Fonte metodológica: [Statistics Canada — Non-probability sampling](https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/nonprob/5214898-eng.htm). Veja também [[3 - Materias/Comunicacao/103 - pesquisa de mercado desenho amostragem e interpretacao|Pesquisa de mercado: desenho, amostragem e interpretação]].
 
 <!-- concurso:dataprev-2026 -->
 Na prova do MPU 2025, a FGV cobrou **amostragem por cotas** como integrante do grupo não probabilístico.
@@ -148,6 +156,17 @@ Em Relações Públicas, a auditoria de opinião é um levantamento qualitativo 
 > [!TIP]
 > Pesquisa de opinião tende à **mensuração**; auditoria de opinião tende à **compreensão qualificada de públicos estratégicos**.
 
+### Quadro de decisão: o que se deseja investigar?
+
+| Desenho ou técnica | O que investiga | Como se realiza | Exemplo de pergunta de pesquisa |
+|---|---|---|---|
+| **Pesquisa de opinião** | Distribuição de opiniões, atitudes e percepções. | Questionário ou entrevista estruturada, com população e seleção claramente definidas. | Qual proporção dos usuários considera o atendimento satisfatório? |
+| **Painel longitudinal** | Mudanças e trajetórias das mesmas unidades ao longo do tempo. | Acompanhar os mesmos participantes em ondas sucessivas, observando perdas. | Como mudou a avaliação dos mesmos usuários após a implantação do serviço? |
+| **Grupo focal** | Argumentos, interações, consensos e divergências de um grupo. | Discussão moderada com participantes selecionados. | Que barreiras e motivações aparecem quando usuários discutem o atendimento entre si? |
+| **Auditoria de opinião** | Percepções de públicos estratégicos, lideranças ou interlocutores-chave sobre uma organização. | Levantamento em profundidade, frequentemente por entrevistas qualitativas. | Como os públicos estratégicos percebem a credibilidade e os riscos de imagem da instituição? |
+
+O painel não é definido por uma discussão coletiva, mas pelo acompanhamento longitudinal. O grupo focal é definido pela interação, não pela repetição de ondas. A auditoria de opinião, no contexto de relações públicas, privilegia a compreensão qualificada de públicos relevantes; não equivale a uma aferição contábil nem a uma pesquisa de porcentagem necessariamente representativa. Uma pesquisa de opinião pode adotar painel ou outro desenho: as categorias não são mutuamente excludentes.
+
 ## 5. Complementaridade e métodos mistos
 
 Qualitativo e quantitativo podem ser combinados porque respondem a perguntas diferentes.
@@ -168,6 +187,16 @@ O quantitativo localiza magnitude e distribuição; o qualitativo pode explicar 
 
 > [!WARNING]
 > Métodos mistos não significam que um método “valida automaticamente” o outro. É preciso coerência de desenho e interpretação.
+
+### Da pergunta à abordagem: qualitativa, quantitativa ou mista?
+
+| Interesse de pesquisa | Pergunta | Abordagem e evidência |
+|---|---|---|
+| Magnitude ou distribuição | Qual percentual de usuários encontra a informação? Quanto tempo leva? | Quantitativa: medidas, indicadores e distribuição; para inferir à população, justificar seleção e precisão. |
+| Compreensão de experiência | Por que usuários não localizam a informação? Como interpretam as instruções? | Qualitativa: entrevistas, observação ou grupos focais; análise de sentidos, obstáculos e contexto. |
+| Magnitude e mecanismos | Em que etapa ocorre o abandono e quais barreiras ajudam a explicá-lo? | Mista: medir o abandono e investigar motivos, integrando as duas fontes sem presumir causalidade. |
+
+Formule primeiro a pergunta de pesquisa, depois decida quais dados, unidades, instrumentos e desenho de seleção permitem respondê-la. Um questionário pode ter perguntas abertas e fechadas. Entrevistas podem ser estruturadas e quantitativas ou em profundidade e qualitativas. A técnica de coleta sozinha não determina a abordagem nem a representatividade. Aprofundamento: [[3 - Materias/Comunicacao/102 - perguntas de pesquisa abordagens e metodos mistos|Perguntas de pesquisa: abordagens qualitativas, quantitativas e métodos mistos]].
 
 ## 6. Questionário, entrevista e grupo focal
 

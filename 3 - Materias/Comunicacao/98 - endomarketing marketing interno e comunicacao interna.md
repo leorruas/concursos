@@ -80,6 +80,22 @@ Essas disposições reconhecem a relevância de comunicação interna, mas não 
 
 **Item 5, inédito.** “As três fases do marketing interno descritas por Rafiq e Ahmed, em 2000, são três etapas de execução obrigatórias para qualquer órgão público, devendo ocorrer sucessivamente sem adaptações.” **Errado.** São uma revisão da evolução da literatura, não fases compulsórias do trabalho de uma organização.
 
+
+## Critérios de julgamento a partir de itens reais
+
+**Processo contínuo, não ação de uma fase.** Endomarketing é processo continuado, que se repete em etapas: diagnóstico do público interno, planejamento, execução e avaliação, retomando o diagnóstico. Item que o resume a uma única fase, ou a uma campanha pontual, descreve outra coisa: uma ação isolada de comunicação interna.
+
+**Colaborador como cliente interno.** A ideia central é tratar o colaborador com a atenção dada ao cliente externo e levar a noção de cliente aos processos internos, de modo que a qualidade percebida por quem está fora dependa também de quem está dentro. Por isso marketing e gestão de pessoas atuam juntos no relacionamento com os colaboradores, e o endomarketing serve para alinhar as pessoas à missão, à visão e aos objetivos.
+
+**Transparência alcança o contexto.** Ao comunicar mudanças, explica-se o motivo e a situação externa que as provoca. Esconder o contexto do público interno, ainda que para "proteger" o clima, contraria a lógica de confiança e engajamento.
+
+**Contraexemplo.** Uma semana de cartazes e brindes sem diagnóstico prévio nem avaliação posterior, chamada de "programa de endomarketing", é ação de comunicação interna, não o processo.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **Cliente interno, processo contínuo e transparência sobre o contexto.** Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba (CODEVASF) 2024, Publicidade e Propaganda, caderno 989_CODEVASF_010_01, itens 98, 99, 100 e 101.
+- **Alinhamento a missão, visão e objetivos; marketing e gestão de pessoas integrados.** Fundação de Previdência Complementar do Servidor Público Federal do Poder Judiciário (Funpresp-Jud) 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, itens 106 e 107.
+
 ## Relações e heurísticas
 
 [[3 - Materias/Comunicacao/01 - comunicacao organizacional|Comunicação organizacional]]: cultura, modalidades e Schein. [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing institucional]]: serviços e pessoas. [[3 - Materias/Comunicacao/97 - marketing institucional no setor publico valor legitimidade e limites|Marketing público]]: limites institucionais.

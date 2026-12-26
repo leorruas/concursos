@@ -156,6 +156,22 @@ O **Media Rating Council (MRC)** possui padrões para medição de audiência, i
 
 **Certo.** Os denominadores explicam a diferença. **Mecanismo avaliado:** comparação entre medidas próximas e dependentes do universo.
 
+
+## Critérios de julgamento a partir de itens reais
+
+**Share of voice é relativo.** *Share of voice* (SOV) é a participação da marca no total da categoria, em investimento, inserções ou presença, comparada à dos concorrentes. Contar inserções de uma marca sem relacioná-las ao total do setor não é SOV.
+
+**Alcance × frequência com orçamento fixo.** Para um mesmo investimento e, portanto, um mesmo volume de audiência comprada (GRP, que é o produto de alcance por frequência média), aumentar o alcance reduz a frequência média, e o inverso. A escolha depende do objetivo: lançar e informar pede alcance; fixar a mensagem pede frequência.
+
+**Fonte de audiência não é única.** Institutos de medição de audiência são referência de mercado, mas não são fonte única nem a única aceita: plataformas digitais têm métricas próprias, e há outras metodologias e fornecedores. Item que atribui exclusividade a um instituto deve ser desconfiado.
+
+**Papel da pesquisa de mídia.** Na organização de mídia, a pesquisa presta serviço de apoio: produz e trata dados de audiência e perfil para as áreas de planejamento e compra.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **Fonte de audiência, SOV e alcance × frequência.** Fundação de Previdência Complementar do Servidor Público Federal do Poder Judiciário (Funpresp-Jud) 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, itens 58, 72 e 78.
+- **Pesquisa de mídia como área de apoio.** Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba (CODEVASF) 2024, Publicidade e Propaganda, caderno 989_CODEVASF_010_01, item 83.
+
 ## Relações com outros temas
 
 **Pesquisa de mídia × plano de mídia:** a pesquisa produz evidências sobre audiência e consumo; o plano decide distribuição, frequência, meios e investimento. **Audiência × público-alvo:** pessoas efetivamente alcançadas ou estimadas podem divergir das pessoas priorizadas na estratégia. **Alcance × frequência:** pessoas distintas e repetição são medidas distintas, conforme fórmulas do artigo [[3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e investimento|Plano de mídia: alcance, frequência, cobertura e investimento]]. **Audiência × recepção:** oportunidade de contato ou exposição não prova interpretação. **Painel × registros digitais:** um pode apoiar atribuição a pessoas, outro registra grandes volumes técnicos; nenhum é automaticamente livre de viés. **Monitoramento × avaliação:** registrar entrega não demonstra resultados sociais.

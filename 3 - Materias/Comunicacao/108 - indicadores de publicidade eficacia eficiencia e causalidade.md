@@ -168,6 +168,13 @@ O segundo resultado é **contrafactual**: não se observa simultaneamente a mesm
 
 **Prática guiada:** “Em um desenho de diferenças em diferenças, uma distância constante de cinco pontos percentuais entre os grupos antes da campanha torna o método inválido, mesmo que seja plausível que ambos evoluiriam com tendências paralelas sem tratamento.” **Errado.** A diferença prévia de nível não constitui, isoladamente, violação da hipótese de identificação.
 
+
+**ROI em campanha de marca.** Em campanhas de construção de marca, o retorno é de difícil mensuração, porque os efeitos aparecem no longo prazo e não se convertem diretamente em transações imediatas. Por isso esses objetivos costumam ser acompanhados por indicadores intermediários, como lembrança, consideração e imagem, com a cautela causal desta unidade.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **ROI e construção de marca.** Fundação de Previdência Complementar do Servidor Público Federal do Poder Judiciário (Funpresp-Jud) 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, item 57.
+
 ## Relações com outros temas
 
 **Eficácia × eficiência:** atingir objetivo e relacionar resultado a recursos respondem a perguntas distintas. **Efetividade × impacto:** ambos podem envolver mudanças reais, mas devem ser interpretados conforme a fonte e o nível da cadeia; não impor equivalência universal. **ROAS × ROI:** receita/gasto publicitário versus retorno líquido/investimento. **Atribuição × causalidade:** crédito de plataforma não estima automaticamente efeito. **Before/after × DiD:** observar mudança no grupo não é igual a comparar mudanças entre grupos sob pressupostos. **Significância × importância prática:** evidência de diferença estatística não informa, isoladamente, valor social. **Resultado médio × equidade:** efeito favorável no agregado pode ocultar dificuldades de grupos.

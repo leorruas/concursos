@@ -219,6 +219,17 @@ Um vídeo da Câmara pode informar corretamente um serviço, atender aos parâme
 | 9 | Certo | Art. 37 | Distinção entre apelo direto de consumo à criança e presença de criança na publicidade. A incidência de outras regras segue exigindo leitura do contexto. |
 | 10 | Certo | Art. 30 | informe publicitário pago exige identificação adequada. |
 
+
+## Critérios de julgamento a partir de itens reais
+
+**Natureza do CONAR.** É organização não governamental de autorregulamentação voluntária do mercado publicitário. Suas decisões recomendam medidas, como alteração, correção ou sustação, e a divulgação de sua posição; não têm força coercitiva estatal nem são sanção administrativa com força de lei. Item que dá ao CONAR poder de polícia, multa estatal ou ordem judicial troca a autorregulamentação pelo controle estatal.
+
+**Identificação também vale para o conteúdo integrado.** *Merchandising* editorial em novelas e programas não é equivalente ao intervalo comercial para fins de identificação: justamente por estar dentro do conteúdo, exige atenção à ostensividade e à identificação (arts. 9º, 10 e 28). Item que diz não haver diferença relevante entre as duas formas quanto a essa exigência ignora o ponto sensível.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **Natureza e alcance das decisões do CONAR; merchandising editorial e identificação.** Fundação de Previdência Complementar do Servidor Público Federal do Poder Judiciário (Funpresp-Jud) 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, itens 74 e 73.
+
 ## Relações com outros temas
 
 **Ostensividade × identificação:** reconhecer natureza publicitária e identificar anúncio, com disciplina específica de teaser. **Verdade × comprovação:** afirmações e dados verificáveis, inclusive efeitos de omissões. **Comparação × depreciação:** publicidade comparativa condicionada versus concorrência desleal/confusão. **Art. 11 × art. 12:** propaganda político-partidária fora do Código versus publicidade governamental nele incluída. **Responsabilidade de anunciante × agência × veículo:** papéis distintos com previsão expressa nos arts. 45 a 49. **CONAR × CDC:** regime autorregulatório e legislação consumerista. **Art. 37 do Código × art. 37 da Constituição:** proteção de crianças versus publicidade administrativa e vedação de promoção pessoal.

@@ -144,6 +144,29 @@ No [caderno oficial DPDF 548_DPDF_005_01](https://cdn.cebraspe.org.br/concursos/
 
 **Pontos de prova:** *owned media* descreve infraestrutura/canais de controle da entidade, enquanto mídia **paga** envolve investimento para veiculação em canais de terceiros. Hashtag pode ajudar descoberta e articulação temática, sem constituir condição universal de viralidade. Em análise de redes, **atores/nós** representam entidades e **laços/arestas** suas relações, que podem ter diferentes intensidades. O modelo de prova se baseia em inversão de categorias e generalização. **C/E inédito:** “Uma organização que publica no próprio portal mantém presença classificada necessariamente como mídia paga, pois arca com custos de hospedagem.” **Errado.** Custo operacional de canal próprio não o converte automaticamente em compra de veiculação de terceiro.
 
+
+## Critérios de julgamento a partir de itens reais
+
+As provas de Publicidade e Propaganda da Cebraspe usam pares de conceitos vizinhos. O erro típico é trocar um pelo outro.
+
+| Par | O que distingue |
+| :--- | :--- |
+| **Influência paga × conquistada** | Marketing de influência pode ser contratado (mídia paga) ou espontâneo e não remunerado (mídia conquistada). Item que exige sempre contratação remunerada generaliza um dos casos. |
+| **Conteúdo de marca × interrupção** | *Branded content* é conteúdo relevante produzido ou patrocinado pela marca, consumido por interesse; a publicidade tradicional interrompe o conteúdo para inserir a mensagem. |
+| **Inbound × growth hacking** | *Inbound marketing* atrai e relaciona por conteúdo útil ao longo do tempo, para construir relação de longo prazo. Experimentação rápida e barata em busca de resultado imediato é *growth hacking*. |
+| **Omnichannel × canais independentes** | Omnichannel integra os canais para que a experiência e a percepção da marca sejam consistentes; adaptar formato a cada canal é legítimo, mas variações relevantes de percepção contrariam a estratégia. |
+| **UX × UI** | *User experience* (UX) é a experiência total do usuário, inclusive aspectos funcionais e emocionais; *user interface* (UI) é a camada visual e interativa (botões, tipografia, cores, leiaute). |
+| **Dados × automação** | *Big Data* designa grandes volumes de dados e sua análise; atrair, converter e nutrir contatos com fluxos programados é função de plataformas de automação de marketing, que podem usar esses dados. |
+| **Mídias sociais × tradicionais** | Plataformas como Instagram e YouTube são mídias digitais e sociais, não mídias tradicionais (TV aberta, rádio, impresso, exterior). |
+
+**Outras regras que os itens cobram.** Personas ajudam a definir o público com precisão e a personalizar mensagens. *Storytelling* não é exclusivo do consumidor final: também é usado em comunicação entre empresas (B2B). Tecnologia interativa é aliada das estratégias experienciais, e experiências de marca ao vivo são interações de mão dupla. A internet acelerou e ampliou a relação entre empresas e consumidores.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **Tecnologia, plataformas e experiência.** Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba (CODEVASF) 2024, Publicidade e Propaganda, caderno 989_CODEVASF_010_01, itens 76, 77, 79, 80 e 81.
+- **Omnichannel, storytelling, personas e inbound.** Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba (CODEVASF) 2024, Publicidade e Propaganda, caderno 989_CODEVASF_010_01, itens 91, 92, 93 e 95.
+- **Influência, conteúdo de marca e efeito da tecnologia.** Fundação de Previdência Complementar do Servidor Público Federal do Poder Judiciário (Funpresp-Jud) 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, itens 61, 77 e 101.
+
 ## Relações com outros temas
 
 **Planejamento de marketing × marketing digital:** o primeiro define diagnóstico, valor, decisões estratégicas e controle; o segundo estuda a execução e a experiência por meios digitais. **Plano de mídia × jornada:** um aloca distribuição e recursos; a outra organiza necessidade e percurso do público. **Segmentação × personalização:** segmentação organiza grupos; personalização adapta experiências com base em informações pertinentes, podendo ocorrer sem perfil individual. **SEO × SEA:** melhorar descoberta orgânica não equivale à compra de anúncio de busca. **Jornada × funil:** jornada descreve experiência e contexto; funil agrega etapas e taxas para análise.

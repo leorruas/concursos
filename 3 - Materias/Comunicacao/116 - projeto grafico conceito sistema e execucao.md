@@ -207,6 +207,28 @@ Em uma página com duas colunas de texto contínuo, a leitura começa no alto da
 
 No [caderno da Defensoria Pública do Distrito Federal (DPDF), de 2022](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/548_DPDF_005_01.PDF), com [gabarito definitivo](https://cdn.cebraspe.org.br/concursos/dpdf_20_analista/arquivos/GAB_DEFINITIVO_548_DPDF_005_01.PDF), o item **117 E** reduz projeto gráfico e diagramação a uma mesma atividade diária de posicionamento de conteúdos; **118 C** relaciona planejamento visual online à arquitetura da informação, design de interfaces e interação e sistema de gestão de conteúdo (CMS); **119 C** reconhece formatos digitais, como podcasts, *newsgames* e reportagens multimídia; **120 C** caracteriza possibilidades de multimídia e interação em infográficos na web. **Nota:** o gabarito **120 C** descreve capacidade de infografia interativa, não obrigação de todo infográfico incorporar arraste. **C/E inédito:** “Projeto gráfico e diagramação são termos idênticos, pois ambos se restringem à organização diária de peças em uma página.” **Errado**.
 
+
+## Critérios de julgamento a partir de itens reais
+
+**Hierarquia visual.** O layout ordena os elementos para que o olhar percorra a peça na sequência que prioriza as informações mais relevantes para o objetivo. Tamanho, contraste, posição e espaço em branco são as ferramentas dessa ordem.
+
+**Gestalt vale para qualquer peça.** Proximidade, semelhança, continuidade, fechamento e figura-fundo orientam a composição de anúncios, páginas e telas, não só de logotipos e identidades.
+
+**Briefing não se dispensa.** Mesmo com campanhas anteriores do mesmo cliente, cada trabalho pede briefing próprio, porque objetivo, público, prazo e restrições mudam.
+
+**Geração de ideias × julgamento.** No *brainstorming*, a regra é suspender a crítica durante a geração, para não inibir propostas; a avaliação e a seleção vêm depois. Item que pede avaliação imediata de cada ideia na própria sessão descreve o oposto da técnica.
+
+**Vetor × bitmap.** Ilustradores vetoriais (como o Illustrator) servem a logotipos e formas que precisam ser ampliadas sem perda; editores de imagem (como o Photoshop) tratam fotografias e imagens em pixels. A escolha depende da peça e do suporte de saída.
+
+**Resolução por suporte.** Para impressão com qualidade usa-se, em regra, cerca de 300 dpi; 72 dpi é referência de tela. Uma única resolução de 72 dpi não serve para os dois usos.
+
+**Dupla de criação.** Diretor de arte responde pela dimensão visual e trabalha com o redator para dar unidade de linguagem à campanha. Linguagem publicitária é predominantemente persuasiva e usa conotação, intertextualidade e humor; o título deve capturar a atenção e levar à leitura.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **Layout, briefing, dupla de criação e Gestalt.** Funpresp-Jud 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, itens 52, 53, 54 e 59.
+- **Linguagem, brainstorming, título, resolução e softwares gráficos.** Funpresp-Jud 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, itens 62, 64, 66, 68 e 75.
+
 ## Relações com outros temas
 
 **Planejamento editorial × projeto gráfico:** definição de conteúdo e produção versus sistema de apresentação. **Projeto gráfico × diagramação:** regras visuais versus aplicação a páginas concretas. **Grid × template:** referências espaciais versus modelo de aplicação. **Estilo × edição manual:** regra reutilizável versus alteração local. **Sumário × índice remissivo:** estrutura editorial versus recuperação temática. **Preflight × revisão editorial:** controle de saída versus verificação de conteúdo. **Identidade visual × projeto gráfico:** sinais institucionais versus sistema visual de um produto. **PDF impresso × PDF acessível:** requisitos técnicos distintos que podem coexistir, mas exigem validações próprias.

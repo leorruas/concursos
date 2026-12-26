@@ -113,6 +113,23 @@ Uma das maiores pegadinhas conceituais do Cebraspe em provas de tribunais, minis
 
 ---
 
+
+## Arquivo, bloco e objeto: três arquiteturas de armazenamento em nuvem
+
+| Arquitetura | Como organiza | Uso típico |
+| --- | --- | --- |
+| **Armazenamento de arquivos** | Hierarquia de pastas e caminhos, como num disco compartilhado | Pastas de equipe, documentos de escritório |
+| **Armazenamento em blocos** | Volumes divididos em blocos endereçáveis, ligados a uma máquina | Bancos de dados e discos de máquinas virtuais |
+| **Armazenamento de objetos** | Cada objeto guarda dados, metadados e identificador próprio, num espaço plano | Grandes volumes de dados **não estruturados** (imagens, vídeos, cópias de segurança), com escala praticamente ilimitada |
+
+**Critério de prova.** Quando o enunciado fala em escala quase ilimitada para grandes volumes de dados não estruturados, a arquitetura indicada é a de **objetos**, não a de arquivos. A hierarquia de pastas é justamente o que limita a escala do armazenamento de arquivos.
+
+**Coautoria e salvamento automático no Microsoft 365.** Os recursos de salvamento automático e de edição simultânea do Word, do Excel e do PowerPoint dependem de o arquivo estar armazenado na nuvem (OneDrive ou SharePoint). Ter os aplicativos instalados no computador não dispensa essa condição: um arquivo salvo só no disco local é editado normalmente, mas sem coautoria em tempo real.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **Coautoria depende do arquivo na nuvem; armazenamento de objetos para dados não estruturados.** Funpresp-Jud 2026, conhecimentos gerais dos empregos 2 a 8 e 12, caderno 205_FUNPRESP_26_JUD_CG1_01, itens 31 e 39.
+
 ## 6. Casos progressivos de aplicação
 
 ### Caso 1: Nomenclatura com caracteres especiais

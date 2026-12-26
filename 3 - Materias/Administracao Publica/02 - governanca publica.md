@@ -240,6 +240,22 @@ Se o resultado depende de decisões conjuntas de organizações autônomas, comp
 Itens autorais didáticos, não recuperados de prova oficial Cebraspe. Referências: [Decreto 9.203/2017, arts. 1º–5º](https://www2.camara.leg.br/legin/fed/decret/2017/decreto-9203-22-novembro-2017-785782-normaatualizada-pe.pdf) e [TCU, Referencial Básico de Governança](https://portal.tcu.gov.br/imprensa/noticias/tcu-publica-a-3%C2%AA-edicao-do-referencial-basico-de-governanca-organizacional).
 <!-- /concurso -->
 
+
+## Comitê Interministerial de Governança (CIG): arts. 7º-A a 9º-A e 15-A
+
+O Decreto nº 9.901/2019 reescreveu a parte institucional do Decreto nº 9.203/2017. Os arts. 7º, 8º e 9º originais estão **revogados**; vale a redação dos arts. 7º-A, 8º-A, 8º-B e 9º-A ([texto compilado no Planalto](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9203.htm)).
+
+| Ponto | Regra vigente |
+| --- | --- |
+| **Finalidade (art. 7º-A)** | Assessorar o Presidente da República na condução da política de governança da administração pública federal. |
+| **Membros titulares (art. 8º-A)** | Chefe da Casa Civil, que **coordena**; o Ministro da Economia, na redação do decreto; e o Ministro da Controladoria-Geral da União. Ausências são supridas pelos Secretários-Executivos. |
+| **Convidados (art. 8º-A, § 3º)** | Representantes de outros órgãos e entidades federais podem participar das reuniões, **sem direito a voto**. |
+| **Reuniões e votação (art. 8º-B)** | Ordinárias trimestrais e extraordinárias quando necessário; quórum de reunião por **maioria simples** dos membros e de aprovação por **maioria absoluta**; o coordenador tem, além do voto ordinário, **voto de qualidade** no empate. |
+| **Competências (art. 9º-A)** | Propor medidas e práticas organizacionais, aprovar manuais e guias, aprovar recomendações aos colegiados temáticos, incentivar e monitorar boas práticas e editar resoluções. |
+| **Comitês internos (art. 15-A)** | Cada órgão ou entidade mantém comitê interno que auxilia a alta administração, incentiva o acompanhamento de resultados e a melhoria do processo decisório, promove as medidas definidas pelo CIG e emite manifestação técnica. |
+
+**Pegadinhas típicas.** Dar voto aos convidados; atribuir a coordenação à CGU; citar a composição revogada do art. 8º original (que incluía outras pastas); tratar os manuais do CIG como de observância facultativa pelos comitês internos, quando o art. 9º-A, § 1º, manda observá-los. **Delimitação:** o decreto rege o Executivo federal; para a Câmara, serve como referência de modelo, não como comando interno.
+
 ## Gestão de riscos e controles internos
 
 A **gestão de riscos** é definida no **art. 2º, IV**, do Decreto nº 9.203/2017 como processo permanente voltado a identificar, avaliar e gerenciar eventos que possam afetar os objetivos institucionais, oferecendo **segurança razoável**, não garantia absoluta. O **art. 17** determina que a alta administração estabeleça, mantenha, monitore e aprimore a gestão de riscos e os controles internos, integrando-os ao planejamento e às atividades relevantes.

@@ -98841,6 +98841,108 @@
         "caseId": "cam-cpl-exp26-verificacao-conjunta-intersticio"
       },
       "reviewEvidence": "Conferido o dispositivo indicado na correção no texto compilado do Regimento Comum do Congresso Nacional. https://www.congressonacional.leg.br/documents/12427/45875/RCCN.pdf/747c5b18-8997-4d16-b4df-a30a68837028 O item de referência calibra a operação de julgamento."
+    },
+    {
+      "id": "cam-dez28-12232-objeto-imprensa",
+      "concursoId": "camara-2026",
+      "subjectId": "comunicacao",
+      "subjectName": "Comunicação Social",
+      "unitId": "divulgacao-institucional",
+      "examPart": "P2",
+      "editalRef": "14.2.4 / Divulgação Institucional / 8 / Lei nº 12.232/2010",
+      "format": "CE",
+      "origin": "inedita",
+      "articleId": "art-b08f53d19c4a726e",
+      "section": "Art. 2º, § 2º: o limite negativo do objeto",
+      "theoryRefs": [
+        "article:art-b08f53d19c4a726e#Art. 2º, § 2º: o limite negativo do objeto"
+      ],
+      "source": {
+        "path": "3 - Materias/Comunicacao/123 - lei 12232 2010 objeto agencias e contratacao de publicidade.md",
+        "section": "Art. 2º, § 2º: o limite negativo do objeto"
+      },
+      "conceptId": "l12232-objeto-limite-negativo",
+      "mechanism": "objeto-publicidade-x-imprensa",
+      "estimatedDifficulty": "media",
+      "questionType": "aprendizagem",
+      "cognitiveOperation": "reconhecimento",
+      "statement": "Um órgão público pode incluir, no mesmo contrato de serviços de publicidade prestados por agência de propaganda, a prestação de serviços de assessoria de imprensa.",
+      "correctAnswer": "E",
+      "explanation": "O art. 2º, § 2º, da Lei 12.232/2010 delimita o objeto do contrato publicitário. Assessoria de imprensa é outra atividade e exige contratação com objeto próprio quando terceirizada, conforme arts. 20-A e 20-B. Uma peça publicitária que divulga um evento é diferente de prestação de assessoria de imprensa para toda a instituição.",
+      "calibration": {
+        "type": "autoral-padrao-cebraspe",
+        "modelo": "Exercício de aprendizagem; não questão oficial nem candidato a prontidão independente."
+      },
+      "reviewStatus": "validada",
+      "reviewEvidence": "Conferida com fonte normativa e artigo do repositório; exercício didático de recuperação/aplicação, sem revisão humana especializada."
+    },
+    {
+      "id": "cam-dez28-12232-selecao-interna",
+      "concursoId": "camara-2026",
+      "subjectId": "comunicacao",
+      "subjectName": "Comunicação Social",
+      "unitId": "divulgacao-institucional",
+      "examPart": "P2",
+      "editalRef": "14.2.4 / Divulgação Institucional / 8 / Lei nº 12.232/2010",
+      "format": "CE",
+      "origin": "inedita",
+      "articleId": "art-b08f53d19c4a726e",
+      "section": "Arts. 2º, §§ 3º e 4º: uma ou mais agências",
+      "theoryRefs": [
+        "article:art-b08f53d19c4a726e#Arts. 2º, §§ 3º e 4º: uma ou mais agências"
+      ],
+      "source": {
+        "path": "3 - Materias/Comunicacao/123 - lei 12232 2010 objeto agencias e contratacao de publicidade.md",
+        "section": "Arts. 2º, §§ 3º e 4º: uma ou mais agências"
+      },
+      "conceptId": "l12232-mais-de-uma-agencia",
+      "mechanism": "faculdade-adjudicacao-obrigacao-selecao",
+      "estimatedDifficulty": "media",
+      "questionType": "aprendizagem",
+      "cognitiveOperation": "integração",
+      "statement": "A administração poderá adjudicar o mesmo objeto publicitário a mais de uma agência, sem segregação em contas, desde que justifique a decisão no processo licitatório. Nessa hipótese, poderá distribuir as campanhas entre as contratadas por decisão discricionária, independentemente de procedimento interno de seleção.",
+      "correctAnswer": "E",
+      "explanation": "A primeira proposição corresponde ao art. 2º, § 3º: a adjudicação múltipla é faculdade justificada. A segunda falha: § 4º exige procedimento interno de seleção entre as contratadas, segundo metodologia aprovada e publicada na imprensa oficial. A justificativa da adjudicação não substitui o procedimento de seleção das ações.",
+      "calibration": {
+        "type": "autoral-padrao-cebraspe",
+        "modelo": "Exercício de aprendizagem; não questão oficial nem candidato a prontidão independente."
+      },
+      "reviewStatus": "validada",
+      "reviewEvidence": "Conferida com fonte normativa e artigo do repositório; exercício didático de recuperação/aplicação, sem revisão humana especializada."
+    },
+    {
+      "id": "cam-dez28-12232-anonimato-quesitos",
+      "concursoId": "camara-2026",
+      "subjectId": "comunicacao",
+      "subjectName": "Comunicação Social",
+      "unitId": "divulgacao-institucional",
+      "examPart": "P2",
+      "editalRef": "14.2.4 / Divulgação Institucional / 8 / Lei nº 12.232/2010",
+      "format": "CE",
+      "origin": "inedita",
+      "articleId": "art-64e9b713c8a250df",
+      "section": "Art. 6º: briefing, anonimato e critérios escritos no edital",
+      "theoryRefs": [
+        "article:art-64e9b713c8a250df#Art. 6º: briefing, anonimato e critérios escritos no edital"
+      ],
+      "source": {
+        "path": "3 - Materias/Comunicacao/124 - lei 12232 2010 procedimento julgamento execucao e fiscalizacao.md",
+        "section": "Art. 6º: briefing, anonimato e critérios escritos no edital"
+      },
+      "conceptId": "l12232-anonimato-proposta-tecnica",
+      "mechanism": "alcance-anonimato-plano-quesitos",
+      "estimatedDifficulty": "media",
+      "questionType": "aprendizagem",
+      "cognitiveOperation": "análise",
+      "statement": "Para assegurar a imparcialidade do julgamento, a subcomissão técnica deverá avaliar de forma anônima tanto o plano de comunicação publicitária quanto as informações sobre capacidade de atendimento e experiência da agência.",
+      "correctAnswer": "E",
+      "explanation": "O anonimato protege especificamente a avaliação do plano de comunicação; a proposta técnica inclui informações identificadas sobre o proponente. A mesma subcomissão técnica avalia separadamente os dois conjuntos antes da identificação da autoria do plano na sessão pública da comissão de licitação (arts. 6º, 8º, 9º e 11 da Lei 12.232). Não é uma atividade da fiscalização contratual.",
+      "calibration": {
+        "type": "autoral-padrao-cebraspe",
+        "modelo": "Exercício de aprendizagem; não questão oficial nem candidato a prontidão independente."
+      },
+      "reviewStatus": "validada",
+      "reviewEvidence": "Conferida com fonte normativa e artigo do repositório; exercício didático de recuperação/aplicação, sem revisão humana especializada."
     }
   ]
 }

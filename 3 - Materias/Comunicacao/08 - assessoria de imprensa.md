@@ -170,6 +170,24 @@ A [versão atualizada da Lei nº 12.232/2010 publicada pela Câmara](https://www
 
 **3.** “Uma sala de imprensa digital pode exigir usabilidade, acessibilidade e arquitetura da informação, ainda que a organização atue em comunicação institucional e não em publicidade paga.” **Certo.** Convergência técnica reconhecida no CNMP 2023, item 78.
 
+## Critérios de julgamento a partir de itens reais
+
+**A mediação com a imprensa continua.** Com redes e canais próprios, a assessoria passou a produzir também conteúdo para os canais da instituição, mas não abandonou o relacionamento com os veículos nem o papel de intermediar a informação junto à imprensa. Item que diz que ela "abdicou" desse papel troca acréscimo por substituição.
+
+**Release depende de notícia.** Release é texto jornalístico enviado às redações para sugerir pauta; não é peça publicitária e não tem espaço garantido. Por isso precisa de **gancho noticioso**: o veículo decide se publica, e o prestígio do emissor não dispensa interesse jornalístico.
+
+**Nota oficial é clara e posicionada.** Por ter peso jurídico e político, a nota oficial pede texto preciso, curto e com a posição da instituição. Tom ambíguo e prolixo enfraquece a credibilidade justamente quando a manifestação mais importa.
+
+**Press kit e coletiva.** Na entrevista coletiva, o material de apoio entregue aos jornalistas reúne o release principal, dados dos porta-vozes, relatórios condensados e imagens ou vídeos em boa resolução.
+
+**Clipping vai além do recorte impresso.** O monitoramento atual cobre portais, redes e mídia eletrônica, com ferramentas automáticas, e permite análises qualitativas, como valoração e sentimento das menções.
+
+**Relacionamento com a comunidade.** No modelo simétrico de duas mãos, a organização abre canais de diálogo nos dois sentidos para entender expectativas, reduzir conflitos e ajustar a própria conduta, não só para persuadir. O *media training* atual inclui preparar o porta-voz para ambientes conectados e para tentativas de desinformação.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **Assessoria, relações públicas e instrumentos de relacionamento com a mídia.** Funpresp-Jud 2026, Comunicação Social – Jornalismo, caderno 205_FUNPRESP_26_JUD_004_01, itens 86 a 92.
+
 ## Relações com outros temas
 
 - [[3 - Materias/Comunicacao/04 - criterios de noticiabilidade|Critérios de noticiabilidade]]: o que torna uma pauta relevante para a imprensa.

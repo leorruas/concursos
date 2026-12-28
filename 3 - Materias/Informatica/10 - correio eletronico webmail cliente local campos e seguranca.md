@@ -200,6 +200,17 @@ Um servidor recebe um e-mail com uma planilha anexada contendo o orçamento da c
 
 ---
 
+
+## Regras de caixa de entrada: organizar e também agir
+
+No Outlook, uma **regra** combina **condições** (remetente, assunto, palavras, destinatários) com **ações**. Entre as ações estão mover para pasta, marcar categoria, encaminhar e **responder usando um modelo**. Ou seja, regra não serve só para organizar: pode responder automaticamente às mensagens que atendem às condições. As regras atuam sobre mensagens que chegam (ou, se o usuário mandar executar, sobre as já existentes); isso não as impede de disparar uma resposta.
+
+**Regra × resposta automática de ausência.** A resposta automática (ausência temporária) é configuração geral da conta para um período; a regra responde só às mensagens que atendem às condições definidas. Item que afirma que regras "não podem" responder porque agem depois do recebimento confunde o momento da ação com o tipo de ação.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **Regras com resposta automática.** Funpresp-Jud 2026, conhecimentos gerais dos empregos 2 a 8 e 12, caderno 205_FUNPRESP_26_JUD_CG1_01, item 33.
+
 ## 8. Tabela de síntese dos campos e comportamentos de e-mail
 
 | Campo / Ação | Visibilidade / Comportamento | Efeito nos Anexos | Recomendação de Uso |

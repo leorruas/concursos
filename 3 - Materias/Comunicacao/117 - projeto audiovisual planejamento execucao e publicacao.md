@@ -215,6 +215,19 @@ Uma taxa alta de conclusão de vídeo não confirma que a pessoa entendeu os req
 
 **Treino C/E inédito:** “Uma cópia de segurança verificada constitui parte útil da preservação audiovisual, mas não substitui registro de contexto, identificação de versões e controles periódicos de integridade.” **Certo.**
 
+
+## Critérios de julgamento a partir de itens reais
+
+**Storyboard é pré-produção audiovisual.** É sequência de desenhos ou imagens que representam planos e cenas e orienta a equipe na filmagem. Não é ferramenta exclusiva de peça impressa; para impresso, o equivalente é o esboço ou o layout.
+
+**Decupagem envolve direção antes da filmagem.** Decupar o roteiro é dividi-lo em planos e definir enquadramentos e movimentos. Essas escolhas são feitas na pré-produção com a direção, não ficam a cargo do produtor executivo com validação posterior da direção de arte.
+
+**Edição × composição.** Programas de edição não linear, como o Adobe Premiere, organizam a montagem: cortes, sequência, trilhas. Programas de composição e animação, como o Adobe After Effects, trabalham camadas, efeitos visuais e *motion graphics*. Os dois se integram no fluxo, mas não são intercambiáveis nem equivalentes.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **Decupagem, storyboard e softwares de pós-produção.** Funpresp-Jud 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, itens 56, 63, 67 e 70.
+
 ## Relações com outros temas
 
 **Briefing × roteiro × plano de gravação:** problema e critérios, organização da narrativa e logística de captação. **Pré-produção × produção × pós-produção:** planejamento, registro e montagem/finalização. **Roteiro × storyboard × lista de planos:** sequência textual/sonora, previsão visual e requisitos de captação. **Rough cut × fine cut × picture lock:** montagem preliminar, refinamento e estabilização de imagens. **Proxy × original × master:** mídia de trabalho, origem e saída de referência. **Master × publicação:** arquivo validado e objeto distribuído sob condições concretas. **Backup × preservação:** recuperação operacional e gestão de acesso no longo prazo. **Visualização × compreensão:** circulação e resultado cognitivo exigem evidências distintas.

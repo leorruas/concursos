@@ -169,7 +169,7 @@ O segundo resultado é **contrafactual**: não se observa simultaneamente a mesm
 **Prática guiada:** “Em um desenho de diferenças em diferenças, uma distância constante de cinco pontos percentuais entre os grupos antes da campanha torna o método inválido, mesmo que seja plausível que ambos evoluiriam com tendências paralelas sem tratamento.” **Errado.** A diferença prévia de nível não constitui, isoladamente, violação da hipótese de identificação.
 
 
-**ROI em campanha de marca.** Em campanhas de construção de marca, o retorno é de difícil mensuração, porque os efeitos aparecem no longo prazo e não se convertem diretamente em transações imediatas. Por isso esses objetivos costumam ser acompanhados por indicadores intermediários, como lembrança, consideração e imagem, com a cautela causal desta unidade.
+**ROI em campanha de marca.** Em campanhas de construção de marca, o retorno é de difícil mensuração, porque os efeitos podem aparecer no longo prazo e não se converter diretamente em transações imediatas. Por isso esses objetivos costumam ser acompanhados por indicadores intermediários, como lembrança, consideração e imagem, com a cautela causal desta unidade.
 
 **Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
 

@@ -248,7 +248,7 @@ O Decreto nº 9.901/2019 reescreveu a parte institucional do Decreto nº 9.203/2
 | Ponto | Regra vigente |
 | --- | --- |
 | **Finalidade (art. 7º-A)** | Assessorar o Presidente da República na condução da política de governança da administração pública federal. |
-| **Membros titulares (art. 8º-A)** | Chefe da Casa Civil, que **coordena**; o Ministro da Economia, na redação do decreto; e o Ministro da Controladoria-Geral da União. Ausências são supridas pelos Secretários-Executivos. |
+| **Membros titulares (art. 8º-A)** | Chefe da Casa Civil, que **coordena**; o Ministro da Economia, na redação do decreto; e o Ministro da Controladoria-Geral da União. Nas ausências e impedimentos, os titulares podem ser substituídos pelos respectivos Secretários-Executivos. |
 | **Convidados (art. 8º-A, § 3º)** | Representantes de outros órgãos e entidades federais podem participar das reuniões, **sem direito a voto**. |
 | **Reuniões e votação (art. 8º-B)** | Ordinárias trimestrais e extraordinárias quando necessário; quórum de reunião por **maioria simples** dos membros e de aprovação por **maioria absoluta**; o coordenador tem, além do voto ordinário, **voto de qualidade** no empate. |
 | **Competências (art. 9º-A)** | Propor medidas e práticas organizacionais, aprovar manuais e guias, aprovar recomendações aos colegiados temáticos, incentivar e monitorar boas práticas e editar resoluções. |

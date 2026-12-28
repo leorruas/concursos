@@ -222,7 +222,7 @@ Uma taxa alta de conclusão de vídeo não confirma que a pessoa entendeu os req
 
 **Decupagem envolve direção antes da filmagem.** Decupar o roteiro é dividi-lo em planos e definir enquadramentos e movimentos. Essas escolhas são feitas na pré-produção com a direção, não ficam a cargo do produtor executivo com validação posterior da direção de arte.
 
-**Edição × composição.** Programas de edição não linear, como o Adobe Premiere, organizam a montagem: cortes, sequência, trilhas. Programas de composição e animação, como o Adobe After Effects, trabalham camadas, efeitos visuais e *motion graphics*. Os dois se integram no fluxo, mas não são intercambiáveis nem equivalentes.
+**Edição × composição.** Programas de edição não linear, como o Adobe Premiere, organizam a montagem: cortes, sequência, trilhas. Programas de composição e animação, como o Adobe After Effects, trabalham camadas, efeitos visuais e *motion graphics*. Há funções sobrepostas e integração no fluxo, mas suas especializações são distintas; não são equivalentes nem indiferentemente substituíveis.
 
 **Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
 

@@ -161,7 +161,7 @@ O **Media Rating Council (MRC)** possui padrões para medição de audiência, i
 
 **Share of voice é relativo.** *Share of voice* (SOV) é a participação da marca no total da categoria, em investimento, inserções ou presença, comparada à dos concorrentes. Contar inserções de uma marca sem relacioná-las ao total do setor não é SOV.
 
-**Alcance × frequência com orçamento fixo.** Para um mesmo investimento e, portanto, um mesmo volume de audiência comprada (GRP, que é o produto de alcance por frequência média), aumentar o alcance reduz a frequência média, e o inverso. A escolha depende do objetivo: lançar e informar pede alcance; fixar a mensagem pede frequência.
+**Alcance × frequência com orçamento fixo.** Mantido o volume de audiência comprada (GRP = alcance percentual × frequência média), aumentar o alcance reduz a frequência média, e vice-versa. O item citado assume GRP constante sob orçamento fixo; na prática isso requer manter também o custo por ponto (CPP), que pode variar entre meios e horários. A escolha depende do objetivo: lançar e informar pede alcance; fixar a mensagem pede frequência.
 
 **Fonte de audiência não é única.** Institutos de medição de audiência são referência de mercado, mas não são fonte única nem a única aceita: plataformas digitais têm métricas próprias, e há outras metodologias e fornecedores. Item que atribui exclusividade a um instituto deve ser desconfiado.
 

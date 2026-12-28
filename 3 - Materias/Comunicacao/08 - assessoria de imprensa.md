@@ -178,11 +178,11 @@ A [versão atualizada da Lei nº 12.232/2010 publicada pela Câmara](https://www
 
 **Nota oficial é clara e posicionada.** Por ter peso jurídico e político, a nota oficial pede texto preciso, curto e com a posição da instituição. Tom ambíguo e prolixo enfraquece a credibilidade justamente quando a manifestação mais importa.
 
-**Press kit e coletiva.** Na entrevista coletiva, o material de apoio entregue aos jornalistas reúne o release principal, dados dos porta-vozes, relatórios condensados e imagens ou vídeos em boa resolução.
+**Press kit e coletiva.** Na entrevista coletiva, a assessoria prepara um conjunto de materiais para subsidiar a cobertura, com o release principal e, conforme o tema, preferencialmente dados dos porta-vozes, relatórios condensados e imagens ou vídeos em alta resolução.
 
-**Clipping vai além do recorte impresso.** O monitoramento atual cobre portais, redes e mídia eletrônica, com ferramentas automáticas, e permite análises qualitativas, como valoração e sentimento das menções.
+**Clipping vai além do recorte impresso.** O monitoramento atual cobre portais, redes e mídia eletrônica, com ferramentas automáticas; a coleta pode subsidiar análises qualitativas de valoração e sentimento das menções, sem confundir clipping com a própria análise ou auditoria de imagem.
 
-**Relacionamento com a comunidade.** No modelo simétrico de duas mãos, a organização abre canais de diálogo nos dois sentidos para entender expectativas, reduzir conflitos e ajustar a própria conduta, não só para persuadir. O *media training* atual inclui preparar o porta-voz para ambientes conectados e para tentativas de desinformação.
+**Relacionamento com a comunidade.** No modelo simétrico de duas mãos, a organização abre canais de diálogo nos dois sentidos para entender expectativas, reduzir conflitos e ajustar a própria conduta, não só para persuadir. O *media training* atual inclui preparar o porta-voz para ambientes conectados, comunicação baseada em dados e respostas a tentativas de desinformação.
 
 **Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
 

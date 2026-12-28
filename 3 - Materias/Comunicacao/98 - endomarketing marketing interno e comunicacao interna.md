@@ -87,7 +87,7 @@ Essas disposições reconhecem a relevância de comunicação interna, mas não 
 
 **Colaborador como cliente interno.** A ideia central é tratar o colaborador com a atenção dada ao cliente externo e levar a noção de cliente aos processos internos, de modo que a qualidade percebida por quem está fora dependa também de quem está dentro. Por isso marketing e gestão de pessoas atuam juntos no relacionamento com os colaboradores, e o endomarketing serve para alinhar as pessoas à missão, à visão e aos objetivos.
 
-**Transparência alcança o contexto.** Ao comunicar mudanças, explica-se o motivo e a situação externa que as provoca. Esconder o contexto do público interno, ainda que para "proteger" o clima, contraria a lógica de confiança e engajamento.
+**Transparência alcança o contexto.** Ao comunicar mudanças, explica-se o motivo e o contexto externo pertinente que as provoca, preservado eventual sigilo legítimo. Esconder o contexto do público interno, ainda que para "proteger" o clima, contraria a lógica de confiança e engajamento.
 
 **Contraexemplo.** Uma semana de cartazes e brindes sem diagnóstico prévio nem avaliação posterior, chamada de "programa de endomarketing", é ação de comunicação interna, não o processo.
 

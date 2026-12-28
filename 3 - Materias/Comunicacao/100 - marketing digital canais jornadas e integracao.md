@@ -153,7 +153,7 @@ As provas de Publicidade e Propaganda da Cebraspe usam pares de conceitos vizinh
 | :--- | :--- |
 | **Influência paga × conquistada** | Marketing de influência pode ser contratado (mídia paga) ou espontâneo e não remunerado (mídia conquistada). Item que exige sempre contratação remunerada generaliza um dos casos. |
 | **Conteúdo de marca × interrupção** | *Branded content* é conteúdo relevante produzido ou patrocinado pela marca, consumido por interesse; a publicidade tradicional interrompe o conteúdo para inserir a mensagem. |
-| **Inbound × growth hacking** | *Inbound marketing* atrai e relaciona por conteúdo útil ao longo do tempo, para construir relação de longo prazo. Experimentação rápida e barata em busca de resultado imediato é *growth hacking*. |
+| **Inbound × growth hacking** | *Inbound marketing* atrai e relaciona por conteúdo útil ao longo do tempo, para construir relação de longo prazo. Experimentação acelerada, orientada a dados e hipóteses de crescimento, caracteriza *growth hacking*, não necessariamente barato ou com resultado imediato. |
 | **Omnichannel × canais independentes** | Omnichannel integra os canais para que a experiência e a percepção da marca sejam consistentes; adaptar formato a cada canal é legítimo, mas variações relevantes de percepção contrariam a estratégia. |
 | **UX × UI** | *User experience* (UX) é a experiência total do usuário, inclusive aspectos funcionais e emocionais; *user interface* (UI) é a camada visual e interativa (botões, tipografia, cores, leiaute). |
 | **Dados × automação** | *Big Data* designa grandes volumes de dados e sua análise; atrair, converter e nutrir contatos com fluxos programados é função de plataformas de automação de marketing, que podem usar esses dados. |
@@ -165,7 +165,7 @@ As provas de Publicidade e Propaganda da Cebraspe usam pares de conceitos vizinh
 
 - **Tecnologia, plataformas e experiência.** Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba (CODEVASF) 2024, Publicidade e Propaganda, caderno 989_CODEVASF_010_01, itens 76, 77, 79, 80 e 81.
 - **Omnichannel, storytelling, personas e inbound.** Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba (CODEVASF) 2024, Publicidade e Propaganda, caderno 989_CODEVASF_010_01, itens 91, 92, 93 e 95.
-- **Influência, conteúdo de marca e efeito da tecnologia.** Fundação de Previdência Complementar do Servidor Público Federal do Poder Judiciário (Funpresp-Jud) 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, itens 61, 77 e 101.
+- **Influência, conteúdo de marca e efeito da tecnologia.** Fundação de Previdência Complementar do Servidor Público Federal do Poder Judiciário (Funpresp-Jud) 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, itens 61, 71, 77 e 101 (incluindo UX × UI).
 
 ## Relações com outros temas
 

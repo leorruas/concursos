@@ -220,7 +220,7 @@ No [caderno da Defensoria Pública do Distrito Federal (DPDF), de 2022](https://
 
 **Vetor × bitmap.** Ilustradores vetoriais (como o Illustrator) servem a logotipos e formas que precisam ser ampliadas sem perda; editores de imagem (como o Photoshop) tratam fotografias e imagens em pixels. A escolha depende da peça e do suporte de saída.
 
-**Resolução por suporte.** Para impressão com qualidade usa-se, em regra, cerca de 300 dpi; 72 dpi é referência de tela. Uma única resolução de 72 dpi não serve para os dois usos.
+**Resolução por suporte.** Para impressão de alta qualidade vista de perto, usa-se tipicamente imagem raster com cerca de 300 PPI no tamanho final (DPI mede os pontos da impressora). O valor de 72 PPI é referência histórica para tela, não uma exigência universal: no digital importam dimensões em pixels, densidade do dispositivo e tamanho de exibição. A resolução necessária depende do suporte e da distância de observação. [Adobe: resolução de imagens](https://helpx.adobe.com/photoshop/desktop/crop-resize-transform/resize-adjust-resolution/image-size-resolution-and-resampling.html).
 
 **Dupla de criação.** Diretor de arte responde pela dimensão visual e trabalha com o redator para dar unidade de linguagem à campanha. Linguagem publicitária é predominantemente persuasiva e usa conotação, intertextualidade e humor; o título deve capturar a atenção e levar à leitura.
 

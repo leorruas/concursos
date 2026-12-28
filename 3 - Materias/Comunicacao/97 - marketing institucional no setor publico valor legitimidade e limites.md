@@ -199,7 +199,7 @@ A [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing i
 
 **Finalidade: imagem e relacionamento, não venda direta.** Marketing institucional trabalha a imagem, a reputação e a relação da organização com seus públicos. Quando há efeito sobre a comercialização, ele é indireto, porque decorre da confiança construída. Item que atribui ao marketing institucional a origem ou a finalidade de impulsionar vendas e participação de mercado por meio da divulgação de produtos o confunde com o marketing promocional de produto.
 
-**Responsabilidade social como estratégia de valor.** Em organizações orientadas para o marketing, ações de responsabilidade social integram a geração de valor e o fortalecimento de relacionamentos. No setor público, o equivalente é a finalidade pública da comunicação e o limite da promoção pessoal, tratados na seção "Constituição: finalidade pública e promoção pessoal".
+**Responsabilidade social como estratégia de valor.** Em organizações orientadas para o marketing, ações de responsabilidade social integram a geração de valor e o fortalecimento de relacionamentos. No setor público, essa noção pode ser comparada, sem equivalência automática, à finalidade pública da comunicação e ao limite da promoção pessoal, tratados na seção "Constituição: finalidade pública e promoção pessoal".
 
 **Contraexemplo.** Uma campanha que anuncia preço e condições de um serviço para aumentar a adesão imediata é promocional, ainda que traga a marca da instituição; o rótulo "institucional" não muda a finalidade.
 

@@ -222,7 +222,7 @@ Um vídeo da Câmara pode informar corretamente um serviço, atender aos parâme
 
 ## Critérios de julgamento a partir de itens reais
 
-**Natureza do CONAR.** É organização não governamental de autorregulamentação voluntária do mercado publicitário. Suas decisões recomendam medidas, como alteração, correção ou sustação, e a divulgação de sua posição; não têm força coercitiva estatal nem são sanção administrativa com força de lei. Item que dá ao CONAR poder de polícia, multa estatal ou ordem judicial troca a autorregulamentação pelo controle estatal.
+**Natureza do CONAR.** É organização não governamental de autorregulamentação voluntária do mercado publicitário. O art. 50 prevê advertência, recomendação de alteração ou correção, recomendação de sustação ao veículo e divulgação de sua posição em caso de não acatamento; não têm força coercitiva estatal nem são sanção administrativa com força de lei. Item que dá ao CONAR poder de polícia, multa estatal ou ordem judicial troca a autorregulamentação pelo controle estatal.
 
 **Identificação também vale para o conteúdo integrado.** *Merchandising* editorial em novelas e programas não é equivalente ao intervalo comercial para fins de identificação: justamente por estar dentro do conteúdo, exige atenção à ostensividade e à identificação (arts. 9º, 10 e 28). Item que diz não haver diferença relevante entre as duas formas quanto a essa exigência ignora o ponto sensível.
 

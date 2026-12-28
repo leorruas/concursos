@@ -53,16 +53,10 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
   - [[4 - Projetos/camara-2026/Indice de questoes reais Cebraspe|Índice de questões reais Cebraspe]]
   - [[4 - Projetos/camara-2026/Questoes e Simulados|Questões e simulados]]
 
-## 5 - Desempenho
+## 5 - Estudos e desempenho
 - [[3 - Materias/Relatorio de Estudos/relatorio-de-estudos|Relatório público de estudos da Câmara (sem resultados individuais)]]
-- [[00 - Desempenho/Provas/00 - Desempenho por edital e prova|Desempenho por edital e prova]]
-  - [[00 - Desempenho/Provas/CGU 2026 - Corpus de provas-espelho|CGU 2026: corpus de provas-espelho]]
-  - [[00 - Desempenho/Provas/CGU 2026 - Discursivas e correcoes|Discursivas CGU: correções e evolução]]
-  - [[00 - Desempenho/Provas/MPU 2025 - Comunicacao Social|MPU 2025: Comunicação Social]]
-- [[00 - Desempenho/Simulados/00 - Catalogo de simulados|Catálogo de simulados]]
-  - [[00 - Desempenho/Simulados/Prompt - gerar simulados por prova-espelho|Prompt para gerar simulados por prova-espelho]]
-  - [[00 - Desempenho/Simulados/Simulado-01|Simulado 01 — Diagnóstico e erros]]
-  - [[00 - Desempenho/Simulados/Simulado-02|Simulado 02 — Diagnóstico e erros]]
+
+Resultados, diagnósticos, simulados e acervos privados são consultados no cofre autorizado e no [painel autenticado](https://concurso-estudo.leoruas.workers.dev/), não neste índice público.
 
 ## Arquivo — Dataprev e registros históricos
 

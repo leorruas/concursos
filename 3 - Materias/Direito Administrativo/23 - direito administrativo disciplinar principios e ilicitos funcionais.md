@@ -29,6 +29,13 @@ Nas questões da Cebraspe, observe a sequência: **fato comprovado → dever ou 
 
 ---
 
+
+## Poder disciplinar × poder hierárquico
+
+Os dois poderes andam juntos, mas respondem a perguntas diferentes. O **poder hierárquico** organiza a estrutura: distribui e escalona funções, permite **ordenar, fiscalizar, rever, delegar e avocar** atos dentro da cadeia de subordinação. O **poder disciplinar** permite **apurar infrações e aplicar penalidades** a servidores e a outros sujeitos ligados à Administração por vínculo especial, como contratados.
+
+**Critério de prova.** Se o enunciado fala em **punir infração funcional**, a resposta é poder disciplinar, ainda que a punição seja aplicada pelo superior. A hierarquia explica **quem** tem competência; a disciplina explica **o que** se faz. O poder disciplinar alcança também quem não está na cadeia hierárquica, como o particular contratado, e por isso não é mera espécie da hierarquia. **Contraexemplo:** um chefe que redistribui tarefas ou revê um parecer do subordinado exerce poder hierárquico, sem punir ninguém.
+
 ## 1. Princípios reitores do Direito Administrativo Disciplinar
 
 Aqui, **princípios reitores** são as regras gerais que orientam a investigação e a aplicação de sanções. Para compreender o procedimento, acompanhe três perguntas: como se apuram os fatos, como o servidor se defende e como se justifica uma eventual penalidade.

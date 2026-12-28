@@ -161,6 +161,17 @@ No [caderno oficial CESPE/UnB dos Correios 2011, Cargo 28, Publicidade e Propaga
 
 São itens da prova citada, não exercícios inéditos do vault.
 
+
+## Pesquisa para identificar o problema × para resolvê-lo
+
+Na classificação de pesquisa de marketing usada em manuais como o de Malhotra, a **pesquisa para identificação de problemas** levanta problemas e oportunidades que podem não estar aparentes: potencial de mercado, participação de mercado, imagem, características do mercado, previsões e tendências. A **pesquisa para solução de problemas** apoia decisões sobre segmentação, produto, preço, promoção e distribuição.
+
+**Critério de julgamento.** Pergunte o que a pesquisa pretende produzir: conhecimento sobre o mercado e suas tendências (identificação) ou base para escolher entre ações (solução). Item que restringe a pesquisa de identificação a criar campanhas para problemas já conhecidos, e nega seu uso para potencial, participação ou tendências, inverte a classificação.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **Pesquisa de identificação do problema.** Fundação de Previdência Complementar do Servidor Público Federal do Poder Judiciário (Funpresp-Jud) 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, item 104.
+
 ## Relações com outros temas
 
 **Amostragem × pesquisa qualitativa:** probabilidade de inclusão e margem de erro dizem respeito a certas inferências estatísticas, não à suficiência analítica de um estudo qualitativo. **Estatística × parâmetro:** valores da amostra não são automaticamente os da população. **Confiabilidade × validade:** precisão e repetibilidade não garantem que o instrumento mede o constructo pretendido. **Painel × cortes repetidos:** ambos usam o tempo, mas só o painel observa trajetórias dos mesmos participantes. **Pesquisa de mercado × pesquisa de opinião:** compartilham técnicas; diferem pelo problema e objeto, desenvolvidos na próxima nota.

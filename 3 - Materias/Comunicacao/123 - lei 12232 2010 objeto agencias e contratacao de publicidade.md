@@ -211,6 +211,11 @@ O texto consultado da Câmara exibe ainda as remissões históricas; a [orienta�
 
 **Item C/E inédito:** “Por autorizar contratação de gestão de redes sociais, o art. 20-A da Lei nº 12.232/2010 também permite que se incluam indistintamente nesse contrato serviços de compra de mídia paga, sem observância do art. 2º.” **Errado.** O art. 20-A, § 2º, excepciona a compra de espaços publicitários. Esse item é didático e não integra o corpus histórico de questões reais.
 
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **Certificado de qualificação técnica de funcionamento obtido no CENP (art. 4º, § 1º).** Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba (CODEVASF) 2024, Publicidade e Propaganda, caderno 989_CODEVASF_010_01, item 119.
+
 ## Relações com outros temas
 
 **Publicidade integrada × comunicação institucional:** art. 2º versus arts. 20-A e 20-B. **Atividade principal × complementar:** conjunto publicitário do caput e atividades facultativamente incluíveis no § 1º. **Atividade permitida × excluída:** pesquisa, produção de peça e inovação publicitária versus assessoria de imprensa, RP e eventos festivos no objeto do § 2º. **Adjudicação múltipla × seleção interna:** faculdade justificada e procedimento obrigatório posterior. **CENP × CONAR:** certificação técnica de agência e autorregulamentação ética de anúncios. **Compra de mídia × gestão de rede social:** intermediação de espaço e veiculação versus manutenção e operação de canais. **Contratação externa × trabalho de servidor:** possibilidade de contratar não elimina produção interna expressamente preservada pelo art. 20-A, § 3º.

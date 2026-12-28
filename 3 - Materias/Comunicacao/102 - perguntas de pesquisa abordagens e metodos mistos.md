@@ -125,6 +125,11 @@ Em serviços públicos, públicos pouco presentes na coleta podem ser justamente
 
 **Item C/E inédito:** “A sequência de entrevistas qualitativas exploratórias seguida de questionário quantitativo caracteriza desenho sequencial explicativo, pois a etapa qualitativa tem necessariamente a função de explicar dados quantitativos coletados antes.” **Errado.** A sequência descrita é exploratória, não explicativa.
 
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **Qualitativa (motivações e significados, por grupos focais e entrevistas em profundidade) × quantitativa (mensuração e generalização com amostra representativa e tratamento estatístico).** Fundação de Previdência Complementar do Servidor Público Federal do Poder Judiciário (Funpresp-Jud) 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, item 65.
+
 ## Relações com outros temas
 
 **Problema de comunicação × pergunta de pesquisa:** o primeiro identifica uma incerteza prática; a segunda organiza como produzir conhecimento sobre ela. **Exploratório × qualitativo:** exploratório é finalidade, qualitativo é abordagem, e podem coexistir sem equivalência. **Confiabilidade × validade:** consistência não assegura correspondência com constructo. **Triangulação × métodos mistos:** confronto de fontes pode existir dentro de uma única abordagem. **Saturação × representatividade:** suficiência analítica de coleta em tradições qualitativas não autoriza margem de erro populacional. **Método × técnica × instrumento × indicador:** são níveis diferentes de organização e observação.

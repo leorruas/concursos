@@ -194,6 +194,20 @@ A [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing i
 
 **Gabarito: Errado.** A ressalva é específica quanto ao âmbito do ato, não imunidade jurídica geral.
 
+
+## Critérios de julgamento a partir de itens reais
+
+**Finalidade: imagem e relacionamento, não venda direta.** Marketing institucional trabalha a imagem, a reputação e a relação da organização com seus públicos. Quando há efeito sobre a comercialização, ele é indireto, porque decorre da confiança construída. Item que atribui ao marketing institucional a origem ou a finalidade de impulsionar vendas e participação de mercado por meio da divulgação de produtos o confunde com o marketing promocional de produto.
+
+**Responsabilidade social como estratégia de valor.** Em organizações orientadas para o marketing, ações de responsabilidade social integram a geração de valor e o fortalecimento de relacionamentos. No setor público, o equivalente é a finalidade pública da comunicação e o limite da promoção pessoal, tratados na seção "Constituição: finalidade pública e promoção pessoal".
+
+**Contraexemplo.** Uma campanha que anuncia preço e condições de um serviço para aumentar a adesão imediata é promocional, ainda que traga a marca da instituição; o rótulo "institucional" não muda a finalidade.
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **Imagem como fim e efeito indireto sobre a comercialização.** Fundação de Previdência Complementar do Servidor Público Federal do Poder Judiciário (Funpresp-Jud) 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, itens 109 e 110.
+- **Responsabilidade social como geração de valor.** Fundação de Previdência Complementar do Servidor Público Federal do Poder Judiciário (Funpresp-Jud) 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, item 103.
+
 ## Relações e heurísticas
 
 [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing e branding]]: identidade, imagem e reputação. [[3 - Materias/Comunicacao/81 - publicidade institucional mercadologica utilidade publica e legal|Modalidades de publicidade]]: institucional, utilidade pública, mercadológica e legal. [[3 - Materias/Comunicacao/78 - publicidade institucional promocao pessoal e artigo 37 paragrafo 1|Promoção pessoal]]: limites constitucionais. [[3 - Materias/Comunicacao/72 - ato da mesa 218 2025 politica de comunicacao da camara|Política da Câmara]]: análise normativa. [[3 - Materias/Comunicacao/95 - marketing troca valor necessidades e publicos|Marketing e valor]]: fundamentos de troca e oferta.

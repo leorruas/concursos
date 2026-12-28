@@ -178,6 +178,11 @@ Na Câmara, planejamento de marketing pode ser usado como **referência de anál
 
 **Gabarito: Certo.** A posição comercial resulta dos dois eixos da matriz. Para a Câmara, adequação depende da finalidade pública e das necessidades de informação.
 
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **SWOT exige o ambiente externo junto dos fatores internos.** Fundação de Previdência Complementar do Servidor Público Federal do Poder Judiciário (Funpresp-Jud) 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, item 55.
+
 ## Relações e heurísticas
 
 [[3 - Materias/Comunicacao/95 - marketing troca valor necessidades e publicos|Marketing: troca, valor, necessidades e públicos]] estabelece valor e necessidades; [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing e branding]] apresenta composto e marca; [[3 - Materias/Comunicacao/85 - publico alvo e segmentacao publicitaria|Segmentação]] aprofunda STP; [[3 - Materias/Comunicacao/83 - diagnostico publicitario evidencias e problema de comunicacao|Diagnóstico]] separa hipóteses e causas; [[3 - Materias/Comunicacao/94 - monitoramento dados e avaliacao de campanhas|Avaliação]] distingue exposição e efeitos.

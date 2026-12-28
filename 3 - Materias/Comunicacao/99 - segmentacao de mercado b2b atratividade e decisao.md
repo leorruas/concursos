@@ -194,6 +194,12 @@ A **Lei Geral de Proteção de Dados Pessoais (LGPD)** exige finalidade, adequa�
 
 **Gabarito: Errado.** As classificações foram trocadas.
 
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **Segmentação e posicionamento como decisões do marketing estratégico.** Fundação de Previdência Complementar do Servidor Público Federal do Poder Judiciário (Funpresp-Jud) 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, item 108.
+- **Personas para definir público e personalizar mensagens.** Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba (CODEVASF) 2024, Publicidade e Propaganda, caderno 989_CODEVASF_010_01, item 93.
+
 ## Relações e heurísticas
 
 [[3 - Materias/Comunicacao/85 - publico alvo e segmentacao publicitaria|Público-alvo e segmentação publicitária: bases, seleção e limites]]: bases clássicas, ADAMS, STP e cobertura. [[3 - Materias/Comunicacao/95 - marketing troca valor necessidades e publicos|Marketing: troca, valor, necessidades e públicos]]: valor, oferta e necessidades. [[3 - Materias/Comunicacao/96 - planejamento de marketing diagnostico objetivos e decisoes|Planejamento de marketing: diagnóstico, objetivos e decisões]]: diagnóstico e decisão. [[3 - Materias/Comunicacao/90 - plano de midia alcance frequencia cobertura e investimento|Plano de mídia: alcance, frequência, cobertura e investimento]]: frequência publicitária e métricas.

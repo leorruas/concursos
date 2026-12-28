@@ -165,6 +165,11 @@ A comunicação da Câmara pode informar serviços, tornar procedimentos acessí
 
 **Gabarito: Errado.** Marketing inclui criar, comunicar, entregar e trocar ofertas de valor para clientes, parceiros e sociedade.
 
+
+**Itens reais que exigem estes critérios** (Cebraspe, gabarito definitivo conferido no PDF oficial; enunciados não reproduzidos):
+
+- **Marketing como criação, comunicação e entrega de valor em trocas.** Fundação de Previdência Complementar do Servidor Público Federal do Poder Judiciário (Funpresp-Jud) 2026, Comunicação Social – Publicidade e Propaganda, caderno 205_FUNPRESP_26_JUD_005_01, item 102.
+
 ## Relações e heurísticas
 
 [[3 - Materias/Comunicacao/19 - marketing institucional e branding|Marketing e branding]] conserva o mix de 4/7 Ps e marca; [[3 - Materias/Comunicacao/15 - publicos e stakeholders|Públicos e stakeholders]] distingue Freeman e Grunig; [[3 - Materias/Comunicacao/85 - publico alvo e segmentacao publicitaria|Segmentação]] aprofunda STP; [[3 - Materias/Comunicacao/84 - objetivos de comunicacao objetivos de campanha e indicadores|Objetivos]] relaciona metas e indicadores.

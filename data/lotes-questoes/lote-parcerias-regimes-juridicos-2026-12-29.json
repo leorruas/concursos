@@ -1,0 +1,98 @@
+[
+  {
+    "id": "cam-parcerias-os-juizo-de-qualificacao",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / parcerias com setor privado e terceiro setor",
+    "articleId": "art-d8257e60c3494b91",
+    "section": "OS e OSCIP: qualificações e controles distintos",
+    "theoryRefs": [
+      "article:art-d8257e60c3494b91#OS e OSCIP: qualificações e controles distintos"
+    ],
+    "conceptId": "os-qualificacao-discricionaria",
+    "mechanism": "requisito-adicional-e-modalizacao",
+    "questionType": "aprendizagem",
+    "cognitiveOperation": "aplicacao",
+    "estimatedDifficulty": "media",
+    "reviewStatus": "revisada-ia",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma associação privada sem fins lucrativos atua na gestão de espaços culturais e atende às exigências estatutárias e de composição de conselho de administração da Lei nº 9.637/1998. A sua qualificação como organização social depende também de juízo de conveniência e oportunidade do Poder Executivo.",
+    "correctAnswer": "C",
+    "explanation": "Certo. A Lei nº 9.637/1998, art. 2º, II, prevê expressamente a aprovação da qualificação como OS quanto à conveniência e oportunidade, além dos requisitos estatutários e de governança. Essa margem de decisão não é arbitrária: a qualificação e a seleção devem respeitar critérios públicos, objetivos e impessoais, conforme ADI 1.923."
+  },
+  {
+    "id": "cam-parcerias-oscip-dois-anos",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / parcerias com setor privado e terceiro setor",
+    "articleId": "art-d8257e60c3494b91",
+    "section": "OS e OSCIP: qualificações e controles distintos",
+    "theoryRefs": [
+      "article:art-d8257e60c3494b91#OS e OSCIP: qualificações e controles distintos"
+    ],
+    "conceptId": "oscip-qualificacao-vinculada-prazo",
+    "mechanism": "ato-vinculado-e-requisito-temporal",
+    "questionType": "aprendizagem",
+    "cognitiveOperation": "aplicacao",
+    "estimatedDifficulty": "media",
+    "reviewStatus": "revisada-ia",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma entidade privada sem fins lucrativos regularmente constituída e em funcionamento há dois anos, com estatuto e finalidade de interesse público adequados à Lei nº 9.790/1999, tem direito à qualificação imediata como OSCIP por se tratar de ato vinculado.",
+    "correctAnswer": "E",
+    "explanation": "Errado. A Lei nº 9.790/1999, art. 1º, caput, exige constituição e funcionamento regular há pelo menos três anos. O § 2º estabelece que a outorga é ato vinculado ao cumprimento dos requisitos legais. Assim, a entidade com dois anos não tem direito à qualificação imediata; a natureza vinculada não elimina a exigência temporal."
+  },
+  {
+    "id": "cam-parcerias-cooperacao-cessao-patrimonio",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / parcerias com setor privado e terceiro setor",
+    "articleId": "art-d8257e60c3494b91",
+    "section": "MROSC: qual instrumento, quem propõe e quando há chamamento",
+    "theoryRefs": [
+      "article:art-d8257e60c3494b91#MROSC: qual instrumento, quem propõe e quando há chamamento"
+    ],
+    "conceptId": "mrosc-chamamento-compartilhamento-patrimonial",
+    "mechanism": "avaliar-proposicoes-e-excecao",
+    "questionType": "aprendizagem",
+    "cognitiveOperation": "aplicacao",
+    "estimatedDifficulty": "media",
+    "reviewStatus": "revisada-ia",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma prefeitura deseja ceder o uso de uma sala pública a uma OSC para um projeto educacional, sem transferência financeira, mediante acordo de cooperação. Por não haver transferência de dinheiro, o compartilhamento patrimonial não pode exigir chamamento público.",
+    "correctAnswer": "E",
+    "explanation": "Errado. O acordo de cooperação não envolve transferência financeira, mas a cessão de uso da sala configura compartilhamento patrimonial. O art. 29 da Lei nº 13.019/2014 prevê chamamento quando o objeto envolve comodato, doação ou outro compartilhamento de recursos patrimoniais, observadas as exceções legais. A ausência de repasse de dinheiro não afasta essa possibilidade."
+  },
+  {
+    "id": "cam-parcerias-fomento-dotacao-nao-nominal",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / parcerias com setor privado e terceiro setor",
+    "articleId": "art-d8257e60c3494b91",
+    "section": "MROSC: qual instrumento, quem propõe e quando há chamamento",
+    "theoryRefs": [
+      "article:art-d8257e60c3494b91#MROSC: qual instrumento, quem propõe e quando há chamamento"
+    ],
+    "conceptId": "mrosc-fomento-iniciativa-e-dotacao",
+    "mechanism": "classificar-instrumento-no-caso",
+    "questionType": "aprendizagem",
+    "cognitiveOperation": "aplicacao",
+    "estimatedDifficulty": "media",
+    "reviewStatus": "revisada-ia",
+    "format": "CE",
+    "origin": "inedita",
+    "statement": "Uma organização da sociedade civil apresenta ao Estado um projeto cultural de sua própria concepção, cuja execução depende de repasse financeiro. Observados os requisitos da Lei nº 13.019/2014 e ausentes hipóteses de exclusão do seu regime, o ajuste será formalizado por termo de fomento, ainda que o orçamento não identifique nominalmente a organização.",
+    "correctAnswer": "C",
+    "explanation": "Certo. Pela Lei nº 13.019/2014, art. 2º, VIII, a proposta da organização da sociedade civil com transferência financeira enquadra-se no termo de fomento. O art. 35, II, requer prévia dotação orçamentária para executar a parceria, não uma identificação nominal prévia da entidade na LOA. A seleção e os demais requisitos legais continuam aplicáveis."
+  }
+]

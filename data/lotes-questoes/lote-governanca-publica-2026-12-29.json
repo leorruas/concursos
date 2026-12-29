@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cam-governanca-dirigente-e-execucao-operacional",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / governança e valor público",
+    "articleId": "art-23fe2441eab94f8d",
+    "questionType": "aprendizagem",
+    "cognitiveOperation": "aplicacao",
+    "estimatedDifficulty": "media",
+    "reviewStatus": "revisada-ia",
+    "format": "CE",
+    "origin": "inedita",
+    "section": "Governança × gestão",
+    "theoryRefs": [
+      "article:art-23fe2441eab94f8d#Governança × gestão"
+    ],
+    "conceptId": "governanca-gestao-distincao-funcional",
+    "mechanism": "classificar-funcao-no-caso",
+    "statement": "Um dirigente de autarquia estabelece mecanismos de avaliação, direcionamento e monitoramento para garantir que a gestão alcance resultados, e a equipe operacional organiza recursos e executa as atividades. À luz do Decreto 9.203/2017, as funções descritas do dirigente são de governança, enquanto a execução operacional é função de gestão.",
+    "correctAnswer": "C",
+    "explanation": "Certo. O art. 2º, I, do Decreto 9.203/2017 define governança por mecanismos de liderança, estratégia e controle voltados a avaliar, direcionar e monitorar a gestão. Organizar recursos e executar atividades, no caso, integra a gestão. A distinção é funcional, não uma separação absoluta por cargo."
+  },
+  {
+    "id": "cam-governanca-encerrar-gestao-de-riscos",
+    "concursoId": "camara-2026",
+    "subjectId": "administracao-publica",
+    "unitId": "administracao-publica",
+    "examPart": "P1",
+    "editalRef": "14.2.3 / Direito Administrativo e Administração Pública / governança e valor público",
+    "articleId": "art-23fe2441eab94f8d",
+    "questionType": "aprendizagem",
+    "cognitiveOperation": "aplicacao",
+    "estimatedDifficulty": "media",
+    "reviewStatus": "revisada-ia",
+    "format": "CE",
+    "origin": "inedita",
+    "section": "Gestão de riscos e controles internos",
+    "theoryRefs": [
+      "article:art-23fe2441eab94f8d#Gestão de riscos e controles internos"
+    ],
+    "conceptId": "gestao-riscos-processo-permanente",
+    "mechanism": "absolutizacao-e-condicao-temporal",
+    "statement": "A alta administração de um órgão federal acredita que os controles atuais eliminaram todos os riscos, e formaliza decisão de encerrar permanentemente a gestão de riscos. Esse procedimento é compatível com a definição de gestão de riscos do Decreto 9.203/2017.",
+    "correctAnswer": "E",
+    "explanation": "Errado. O art. 2º, IV, define gestão de riscos como processo de natureza permanente para identificar, avaliar e gerenciar eventos potenciais, fornecendo segurança razoável quanto aos objetivos; o art. 17 atribui à alta administração estabelecer, manter, monitorar e aprimorar o sistema. Controles não garantem risco zero nem justificam encerramento definitivo."
+  }
+]

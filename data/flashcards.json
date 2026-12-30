@@ -10220,9 +10220,9 @@
     {
       "id": "camara-maioria-qualificada-dois-tercos",
       "term": "Maioria qualificada de 2/3",
-      "definition": "Significa pelo menos dois terços da base indicada na regra. Quando a base é o total de membros, equivale a 342 deputados ou 54 senadores. Deve-se conferir qual órgão e qual procedimento a norma menciona.",
-      "example": "Para autorização da Câmara prevista no art. 51, I, da Constituição, são necessários dois terços de seus membros: 342 votos.",
-      "confusion": "Não aplicar 2/3 a todas as PECs: PEC exige 3/5 em cada Casa, em dois turnos.",
+      "definition": "No mínimo 2/3 dos membros do órgão indicado (342 de 513 deputados; 54 de 81 senadores). CF: Câmara autoriza processo contra Presidente, Vice e ministros (arts. 51, I, e 86); Senado condena por crimes de responsabilidade nas hipóteses do art. 52, I e II (parágrafo único); cada Casa pode suspender imunidades de seus parlamentares no estado de sítio por atos fora do Congresso incompatíveis com a medida (art. 53, § 8º).",
+      "example": "Outros casos: lei orgânica municipal e distrital (arts. 29 e 32); Câmara Municipal afasta parecer prévio sobre contas do prefeito (art. 31, § 2º); STF aprova, revisa ou cancela súmula vinculante (art. 103-A: 8 de 11 ministros).",
+      "confusion": "PEC: 3/5 em cada Casa, dois turnos. Perda de mandato por quebra de decoro: maioria absoluta. RICD, art. 154: 2/3 da Mesa (matéria de sua competência) ou da comissão de mérito podem apresentar pedido de urgência; não é quórum de aprovação pelo Plenário.",
       "topic": "Processo legislativo e quóruns",
       "subjectIds": [
         "direito-constitucional"
@@ -10240,11 +10240,11 @@
       "source": {
         "title": "Constituição Federal de 1988",
         "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988",
-        "locator": "Art. 51, I; art. 60, § 2º"
+        "locator": "CF, arts. 29, 31 § 2º, 32, 51 I, 52 parágrafo único, 53 § 8º, 55 § 2º, 60 § 2º, 86 e 103-A; RICD, art. 154"
       },
       "status": "validated",
-      "reviewedAt": "2026-11-13",
-      "revision": 1,
+      "reviewedAt": "2026-12-30",
+      "revision": 2,
       "conceptIds": [],
       "contrast": {
         "prompt": "O quórum de dois terços dos 81 senadores é 49?",
@@ -30185,9 +30185,9 @@
     {
       "id": "camara-recuperacao-credito-presumido",
       "term": "Crédito presumido: efeito tributário",
-      "definition": "A lei concede crédito calculado por critério legal próprio, que pode reduzir o tributo a recolher.",
-      "example": "Uma atividade recebe crédito fiscal presumido previsto em lei e o utiliza para reduzir o imposto devido, nos limites legais.",
-      "confusion": "Não confundir crédito fiscal presumido com crédito orçamentário para autorizar despesa.",
+      "definition": "Benefício tributário em que a lei define quem pode receber um crédito fiscal e como calculá-lo, sem necessariamente corresponder ao imposto efetivamente pago na etapa anterior. O crédito abate o tributo devido; se reduz a arrecadação frente à regra normal, há renúncia de receita (LRF, art. 14, § 1º).",
+      "example": "Exemplo hipotético de ICMS: imposto nas vendas de R$ 1.000; crédito efetivo das compras de R$ 200; a empresa pagaria R$ 800. Se a lei permitir crédito presumido de R$ 300 em substituição ao efetivo, pagará R$ 700; redução de R$ 100.",
+      "confusion": "Crédito fiscal reduz o imposto devido; não é empréstimo nem crédito orçamentário, que autoriza despesa. A lei define condições e se o crédito presumido substitui ou se soma a outros créditos.",
       "topic": "Recuperação de regras",
       "subjectIds": [
         "orcamento-publico"
@@ -30209,7 +30209,7 @@
       },
       "status": "validated",
       "reviewedAt": "2026-12-30",
-      "revision": 1,
+      "revision": 2,
       "conceptIds": [
         "renuncia-credito-presumido"
       ]

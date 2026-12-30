@@ -39,7 +39,7 @@ A Câmara dos Deputados possui **513 membros** na composição federal de refer�
 | **Maioria simples/relativa de aprovação** | Mais votos favoráveis que contrários entre os votos válidos computáveis, com presença mínima | **Variável conforme a votação** | Não equivale automaticamente a 257 votos favoráveis |
 | **Maioria absoluta para lei complementar** | Mais da metade dos **membros** | **257 votos favoráveis** | CF, art. 69; RICD, art. 183, § 1º |
 | **Três quintos para PEC** | 3/5 dos **membros** de cada Casa | **308 votos na Câmara**, em **dois turnos** | CF, art. 60, § 2º; no Senado, 49 em cada turno |
-| **Dois terços quando a CF exigir** | 2/3 dos membros | **342 votos na Câmara** | Exemplo: autorização prevista no art. 51, I, quando aplicável |
+| **Dois terços quando a CF exigir** | 2/3 dos membros | **342 votos na Câmara**; **54 no Senado** | Autorização de processo (Câmara, art. 51, I); condenação por crime de responsabilidade (Senado, art. 52, parágrafo único); suspensão de imunidades no estado de sítio nas condições do art. 53, § 8º |
 
 **Cuidado com os denominadores:** **257 presentes** habilitam a deliberação ordinária; não significam **257 votos favoráveis**. Em votação de **lei complementar**, a Constituição exige 257 **favoráveis**, mesmo que mais de 400 deputados estejam presentes. Na **PEC**, a exigência é de 308 **favoráveis** em cada um dos dois turnos na Câmara e 49 em cada turno no Senado.
 

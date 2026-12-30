@@ -14,6 +14,10 @@ Lote didático de 04/11/2026: 14 novos cartões de classificações, natureza da
 - `web/10-flashcards-ui.js` e `flashcards.html`: interface independente com links para a wiki; reutiliza CSS, temas e tipografia. A home e a navegação superior dão acesso direto.
 - Build e auditoria usam allowlist pública explícita. Não copiar diretórios de progresso nem arquivos pessoais.
 
+## Iteração editorial baseada em dúvidas
+
+A regra canônica está no [guia editorial](../1%20-%20Planejamento/Guia%20editorial%20-%20Glossario%2C%20flashcards%20e%20linguagem%20simples.md), seção “Regra de iteração: a dúvida revela a lacuna do cartão”. Para cada cartão novo ou revisado, distinguir explicação insuficiente de esquecimento. Traduzir o termo opaco, nomear objeto/sujeito/condição/efeito e testar um caso concreto ou fronteira, conforme necessário. Se o conteúdo já é suficiente, usar recuperação espaçada em vez de ampliar a definição. Uma dúvida sobre um cartão existente orienta o reparo mínimo e reutilizável no mesmo ID, com incremento da revisão material e preservação do histórico; não gera automaticamente novo cartão, erro ou domínio. Para cartão derivado, alterar verbete-fonte e usar campos complementares sem exceder o limite da definição. Não publicar dados individuais.
+
 ## Política de revisão
 
 Cada conceito tem históricos separados por direção (`forward`, `reverse`, `contrast`). Primeiro “Sei” agenda 1 dia; lembranças espaçadas seguintes agendam 3, 7, 14 e 30 dias. A sequência só aumenta com intervalo mínimo de 20 horas desde a tentativa anterior naquela direção. “Quase lembrei” reinicia a sequência e agenda 1 dia; “Não sei” reinicia e agenda 10 minutos.

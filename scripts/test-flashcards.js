@@ -333,3 +333,38 @@ assert(cards.find(c=>c.id==='aud-beneficio-liquido')?.source.url.includes('Instr
  'Benefício financeiro precisa da IN SFC 10/2020 como fonte');
 console.log('SUCESSO: expansão de 37 conceitos nas matérias específicas e limites de reutilização.');
 console.log('SUCESSO: seis matérias da CGU iniciadas, 25 cartões novos e três vínculos compartilhados.');
+
+// Seleções privadas: limite fixo, transversal, agenda direta e retomada sem mudar histórico.
+{
+ const inExam=cards.filter(c=>c.examIds.includes('camara-2026')&&!c.caseOnly);
+ const chosen=inExam.filter((c,i)=>i%8===0).slice(0,30).map(c=>c.id);
+ assert.equal(chosen.length,30);
+ const deck={exam:'camara-2026',cardIds:chosen};
+ assert.equal(JSON.stringify(F.validateRecallDeck(deck,cards)),JSON.stringify(deck));
+ assert.equal(F.validateRecallDeck({...deck,cardIds:[...chosen,inExam.find(c=>!chosen.includes(c.id)).id]},cards),null);
+ assert.equal(F.validateRecallDeck({...deck,cardIds:[chosen[0],chosen[0]]},cards),null);
+ assert.equal(F.validateRecallDeck({...deck,cardIds:['not-in-catalog']},cards),null);
+ const o={...deck,subject:'',mode:'recall',direction:'forward'};
+ let st=F.start(cards,F.empty(),o,now,()=>.5);
+ const first=st.session.queue[0].id;
+ st=F.refill(cards,F.rate(st,'again',now),now,()=>.5);
+ assert.equal(st.session.retries.length,0);
+ st=F.validateState(JSON.parse(JSON.stringify(st)),cards);
+ assert.equal(JSON.stringify(st.session.cardIds),JSON.stringify(chosen));
+ const seen=[first];
+ while(st.session.queue[st.session.position]){
+  const q=st.session.queue[st.session.position];
+  assert.equal(q.direction,'forward');assert(chosen.includes(q.id));
+  seen.push(q.id);
+  st=F.refill(cards,F.rate(st,'good',now),now,()=>.5);
+ }
+ assert.equal(seen.length,30);assert.equal(new Set(seen).size,30);
+ assert.equal(st.session.graded,30);
+ st=F.finish(st,now);
+ assert.equal(F.select(cards,st,o,now+1,()=>.5).length,0);
+ assert.equal(JSON.stringify(F.select(cards,st,o,now+600000,()=>.5).map(q=>q.id)),JSON.stringify([first]));
+ assert.equal(F.select(cards,st,o,now+F.DAY,()=>.5).length,10);
+ assert.throws(()=>F.start(cards,st,{...o,cardIds:[...chosen,'x']},now));
+ assert.equal(Object.keys(st.reviews).length,30);
+}
+console.log('SUCESSO: conjunto de revisão transversal de até 30, agenda, recarga e preservação.');

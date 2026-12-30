@@ -11,6 +11,15 @@
             ['due', 'last'].every(k => Number.isFinite(r[k]) && r[k] >= 0) &&
             ['streak', 'attempts'].every(k => Number.isSafeInteger(r[k]) && r[k] >= 0) && r.streak <= 5;
     }
+    // A seleção curada é recebida em privado pelo navegador e nunca publicada no catálogo.
+    function validateRecallDeck(value,cards) {
+        if(!value || typeof value.exam!=='string' || !Array.isArray(value.cardIds) ||
+            !value.cardIds.length || value.cardIds.length>30 ||
+            new Set(value.cardIds).size!==value.cardIds.length ||
+            !value.cardIds.every(id=>typeof id==='string' && id.length<=160 &&
+                cards.some(c=>c.id===id && c.examIds.includes(value.exam)))) return null;
+        return {exam:value.exam,cardIds:[...value.cardIds]};
+    }
     function validateState(value, cards) {
         if (!value || ![1,2].includes(value.version) || !value.reviews || Array.isArray(value.reviews) || typeof value.reviews !== 'object') throw Error('Formato de progresso inválido.');
         const ids = new Set(cards.map(c => c.id));
@@ -27,11 +36,13 @@
         const inArticleScope = (a,id) => !a.articleIds || a.articleIds.includes(cards.find(c=>c.id===id)?.note?.articleId);
         const validScopedPair = (q,a) => {
             const card=cards.find(c=>c.id===q.id);
-            return validPair(q) && inArticleScope(a,q.id) && card.examIds.includes(a.exam) &&
+            return validPair(q) && inArticleScope(a,q.id) && (!a.cardIds || a.cardIds.includes(q.id)) && card.examIds.includes(a.exam) &&
                 (!a.subject || card.subjectIds.includes(a.subject));
         };
         const validSessionScope = a => a && typeof a.exam === 'string' && typeof a.subject === 'string' &&
-            ['mixed','new','difficult','due','errors'].includes(a.mode) && ['forward','reverse','alternate','contrast'].includes(a.direction) && validArticleScope(a);
+            ['mixed','new','difficult','due','errors','recall'].includes(a.mode) && ['forward','reverse','alternate','contrast'].includes(a.direction) && validArticleScope(a) &&
+            (a.mode==='recall' ? a.subject==='' && a.direction==='forward' && !a.articleIds &&
+                !!validateRecallDeck({exam:a.exam,cardIds:a.cardIds},cards) : a.cardIds===undefined);
         for (const [key, r] of Object.entries(value.reviews)) {
             const i = key.lastIndexOf(':');
             if (!ids.has(key.slice(0, i)) || !directions.includes(key.slice(i + 1))) continue;
@@ -77,7 +88,7 @@
                     graded:s.graded, grades:{...s.grades}, legacyGraded:s.legacyGraded,
                     seen:[...s.seen], recent:[...s.recent],
                     retries:s.retries.filter(q=>validScopedPair(q,s)).map(futurePair).map(q=>({id:q.id,direction:q.direction,after:q.after})), retried:[...s.retried],
-                    ...(s.articleIds ? {articleIds:[...s.articleIds],chapterThrough:s.chapterThrough} : {})
+                    ...(s.articleIds ? {articleIds:[...s.articleIds],chapterThrough:s.chapterThrough} : {}), ...(s.cardIds ? {cardIds:[...s.cardIds]} : {})
                 };
             }
         }
@@ -140,11 +151,11 @@
         let candidates=[];
         for (const card of cards) {
             if (!card.examIds.includes(options.exam) || (options.subject && !card.subjectIds.includes(options.subject)) ||
-                (options.articleIds && !options.articleIds.includes(card.note?.articleId))) continue;
+                (options.articleIds && !options.articleIds.includes(card.note?.articleId)) || (options.cardIds && !options.cardIds.includes(card.id))) continue;
             const priority=studyPriority(card.id,state,options,now);
             const ds=studyDirections(card,options.direction);
             const variants=ds.map(direction => ({id:card.id,direction,r:state.reviews[reviewKey(card.id,direction)]}));
-            const eligible=variants.filter(q => options.mode === 'new' ? !q.r : options.mode === 'due' ? q.r && q.r.due <= now : options.mode === 'errors' ? !!priority : options.mode === 'difficult' ? (q.r && q.r.grade !== 'good') || !!priority : !q.r || q.r.due <= now || (priority?.priority>=200));
+            const eligible=variants.filter(q => options.mode === 'recall' ? !q.r || q.r.due <= now : options.mode === 'new' ? !q.r : options.mode === 'due' ? q.r && q.r.due <= now : options.mode === 'errors' ? !!priority : options.mode === 'difficult' ? (q.r && q.r.grade !== 'good') || !!priority : !q.r || q.r.due <= now || (priority?.priority>=200));
             if (!eligible.length) continue;
             // Sortear a direção em vez de favorecer sempre a primeira na ordem do catálogo.
             const chosen=eligible[Math.min(eligible.length-1,Math.floor(random()*eligible.length))];
@@ -174,7 +185,10 @@
     }
     function start(cards,state,options,now=Date.now(),random=Math.random) {
         if (state.session) throw Error('Encerre a sessão anterior antes de começar outra.');
+        if(options.mode==='recall' && (!validateRecallDeck(options,cards)||options.subject!==''||options.direction!=='forward'||options.articleIds))
+            throw Error('Seleção de revisão inválida.');
         const s={exam:options.exam,subject:options.subject,mode:options.mode,direction:options.direction,
+            ...(options.mode==='recall' ? {cardIds:[...options.cardIds]} : {}),
             ...(Array.isArray(options.articleIds) ? {articleIds:[...options.articleIds],chapterThrough:options.chapterThrough} : {}),
             queue:[],position:0,graded:0,grades:{again:0,hard:0,good:0},legacyGraded:0,
             seen:[],recent:[],retries:[],retried:[]};
@@ -199,7 +213,7 @@
         s.recent.push(q.id);
         s.recent=s.recent.slice(-3);
         // Retorno único por direção na sessão: três OUTROS conceitos distintos antes do erro.
-        if (grade==='again' && !s.retried.includes(key) &&
+        if (s.mode!=='recall' && grade==='again' && !s.retried.includes(key) &&
             !s.retries.some(x=>reviewKey(x.id,x.direction)===key) &&
             !s.queue.slice(s.position).some(x=>reviewKey(x.id,x.direction)===key)) {
             s.retries.push({id:q.id,direction:q.direction,after:s.graded+3});
@@ -227,7 +241,7 @@
         let next=null;
         for(const c of cards) {
             if(!c.examIds.includes(options.exam) || (options.subject&&!c.subjectIds.includes(options.subject)) ||
-                (options.articleIds && !options.articleIds.includes(c.note?.articleId)))continue;
+                (options.articleIds && !options.articleIds.includes(c.note?.articleId)) || (options.cardIds && !options.cardIds.includes(c.id)))continue;
             for(const d of studyDirections(c,options.direction)) {
                 const due=state.reviews[reviewKey(c.id,d)]?.due;
                 if(due>now && (next===null || due<next))next=due;
@@ -243,6 +257,7 @@
         const some=(list,extract)=>Array.isArray(list)&&list.some(item=>derived(extract(item)));
         const session=value.session;
         return Object.keys(value.reviews||{}).some(derived)||
+            some(session?.cardIds,id=>id)||
             some(session?.queue,item=>item?.id)||
             some(session?.seen,id=>id)||
             some(session?.recent,id=>id)||
@@ -250,5 +265,5 @@
             some(session?.retried,id=>id)||
             some(value.priorities?.entries,item=>item?.cardId);
     }
-    root.Flashcards={DAY,KEY,empty,reviewKey,validateState,schedule,select,stats,start,refill,rate,finish,nextReview,validatePriorities,applyPrioritySnapshot,studyPriority,hasGlossaryReferences};
+    root.Flashcards={DAY,KEY,validateRecallDeck,empty,reviewKey,validateState,schedule,select,stats,start,refill,rate,finish,nextReview,validatePriorities,applyPrioritySnapshot,studyPriority,hasGlossaryReferences};
 })(typeof window !== 'undefined' ? window : globalThis);

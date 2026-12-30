@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-12-30",
   "exams": [
     {
       "id": "cgu-2026",
@@ -29987,6 +29987,295 @@
       "revision": 1,
       "conceptIds": [
         "subfuncoes-811-847"
+      ]
+    },
+    {
+      "id": "camara-recuperacao-os-oscip-qualificacao",
+      "term": "OS e OSCIP: qualificação vinculada ou discricionária?",
+      "definition": "OS: discricionária, com juízo de conveniência e oportunidade além dos requisitos legais. OSCIP: vinculada se cumpridos os requisitos legais, inclusive três anos de constituição e funcionamento regular.",
+      "example": "Uma associação com todos os requisitos para OSCIP não depende de avaliação de conveniência para obter essa qualificação.",
+      "confusion": "A qualificação é diferente da celebração do contrato de gestão ou termo de parceria. Discricionariedade não autoriza arbitrariedade.",
+      "topic": "Recuperação de regras",
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "examIds": [
+        "camara-2026"
+      ],
+      "editalRefs": [
+        "P1. 14.2.3 / Administração Pública / Parcerias com setor privado e terceiro setor"
+      ],
+      "note": {
+        "articleId": "art-d8257e60c3494b91",
+        "section": "OS e OSCIP: qualificações e controles distintos"
+      },
+      "source": {
+        "title": "Leis nº 9.637/1998 e nº 9.790/1999",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9637.htm",
+        "locator": "Lei 9.637/1998, art. 2º, II; Lei 9.790/1999, art. 1º, caput e § 2º"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-12-30",
+      "revision": 1,
+      "conceptIds": [
+        "os-qualificacao-discricionaria",
+        "oscip-qualificacao-vinculada"
+      ]
+    },
+    {
+      "id": "camara-recuperacao-cig-convidados",
+      "term": "CIG: convidados de outros órgãos votam?",
+      "definition": "Não. Representantes de outros órgãos e entidades da administração pública federal podem ser convidados a participar das reuniões, sem direito a voto.",
+      "example": "O representante convidado de uma autarquia pode contribuir com a discussão, mas não com a votação.",
+      "confusion": "Convidado não é membro titular nem substituto legal do titular.",
+      "topic": "Recuperação de regras",
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "examIds": [
+        "camara-2026"
+      ],
+      "editalRefs": [
+        "P1. 14.2.3 / Administração Pública / Governança"
+      ],
+      "note": {
+        "articleId": "art-23fe2441eab94f8d",
+        "section": "Comitê Interministerial de Governança (CIG): arts. 7º-A a 9º-A e 15-A"
+      },
+      "source": {
+        "title": "Decreto nº 9.203/2017",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9203.htm",
+        "locator": "Art. 8º-A, § 3º"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-12-30",
+      "revision": 1,
+      "conceptIds": [
+        "cig-convidados-sem-voto"
+      ]
+    },
+    {
+      "id": "camara-recuperacao-cig-quoruns",
+      "term": "CIG: quórum de reunião e de aprovação",
+      "definition": "Reunião: maioria simples dos membros. Aprovação: maioria absoluta. No empate, o coordenador tem voto de qualidade além do ordinário.",
+      "example": "Para deliberar, não confunda o número necessário para reunir o Comitê com o exigido para aprovar uma decisão.",
+      "confusion": "A maioria simples é o quórum de reunião, não o de aprovação.",
+      "topic": "Recuperação de regras",
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "examIds": [
+        "camara-2026"
+      ],
+      "editalRefs": [
+        "P1. 14.2.3 / Administração Pública / Governança"
+      ],
+      "note": {
+        "articleId": "art-23fe2441eab94f8d",
+        "section": "Comitê Interministerial de Governança (CIG): arts. 7º-A a 9º-A e 15-A"
+      },
+      "source": {
+        "title": "Decreto nº 9.203/2017",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9203.htm",
+        "locator": "Art. 8º-B, §§ 1º e 2º"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-12-30",
+      "revision": 1,
+      "conceptIds": [
+        "cig-quorum-reuniao-aprovacao"
+      ]
+    },
+    {
+      "id": "camara-recuperacao-promulgacao-supletiva",
+      "term": "Sanção tácita ou veto rejeitado: quem promulga se o Presidente da República não o fizer?",
+      "definition": "Após 48 horas sem promulgação pelo Presidente da República, cabe ao Presidente do Senado; se este também não promulgar em 48 horas, cabe ao Vice-Presidente do Senado.",
+      "example": "O Presidente do Senado deixa transcorrer seu prazo após a omissão presidencial; a competência passa ao Vice-Presidente do Senado.",
+      "confusion": "Não se trata do Presidente da Câmara nem do Vice-Presidente da República; não generalize essa sucessão para todas as espécies legislativas.",
+      "topic": "Recuperação de regras",
+      "subjectIds": [
+        "direito-constitucional"
+      ],
+      "examIds": [
+        "camara-2026"
+      ],
+      "editalRefs": [
+        "P1. 14.2.3 / Direito Constitucional e Regimento / Processo legislativo"
+      ],
+      "note": {
+        "articleId": "art-51c7e2f904a68db3",
+        "section": "Promulgação: competência principal e substituições específicas"
+      },
+      "source": {
+        "title": "Constituição Federal",
+        "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+        "locator": "Art. 66, §§ 3º, 5º e 7º"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-12-30",
+      "revision": 1,
+      "conceptIds": [
+        "promulgacao-supletiva"
+      ]
+    },
+    {
+      "id": "camara-recuperacao-subcomissao-lista",
+      "term": "Lei 12.232/2010: tamanho mínimo da lista de sorteio da subcomissão técnica",
+      "definition": "Regra geral: triplo do número de membros. Na hipótese específica do art. 10, § 3º, relativa ao limite de valor estimado referenciado na lei, o mínimo é o dobro.",
+      "example": "Para cinco integrantes, são pelo menos quinze nomes na regra geral; a hipótese especial admite dez.",
+      "confusion": "O dobro não é regra geral. Em ambos os casos, pelo menos um terço dos nomes deve ser de profissionais sem o vínculo indicado na lei.",
+      "topic": "Recuperação de regras",
+      "subjectIds": [
+        "comunicacao"
+      ],
+      "examIds": [
+        "camara-2026"
+      ],
+      "editalRefs": [
+        "P3.2"
+      ],
+      "note": {
+        "articleId": "art-64e9b713c8a250df",
+        "section": "Art. 10: composição, sorteio, independência e impugnação"
+      },
+      "source": {
+        "title": "Lei nº 12.232/2010",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12232.htm",
+        "locator": "Art. 10, §§ 2º e 3º"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-12-30",
+      "revision": 1,
+      "conceptIds": [
+        "l12232-art10-lista-do-sorteio"
+      ]
+    },
+    {
+      "id": "camara-recuperacao-anistia-remissao",
+      "term": "Anistia × remissão tributária",
+      "definition": "Anistia: perdão de penalidade por infração tributária anterior. Remissão: extinção total ou parcial de crédito tributário já existente, nos termos da lei.",
+      "example": "Perdoar multa de infração é anistia; perdoar o próprio imposto já devido é remissão.",
+      "confusion": "Anistia não equivale automaticamente ao perdão do tributo principal.",
+      "topic": "Recuperação de regras",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "examIds": [
+        "camara-2026"
+      ],
+      "editalRefs": [
+        "P3.2"
+      ],
+      "note": {
+        "articleId": "art-91ab320cdfb64b8a",
+        "section": "O que conta como renúncia de receita"
+      },
+      "source": {
+        "title": "CTN e Lei de Responsabilidade Fiscal",
+        "url": "https://planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+        "locator": "CTN arts. 156, IV, 172, 175, II e 180; LRF art. 14, § 1º"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-12-30",
+      "revision": 1,
+      "conceptIds": [
+        "renuncia-anistia-remissao"
+      ]
+    },
+    {
+      "id": "camara-recuperacao-credito-presumido",
+      "term": "Crédito presumido: efeito tributário",
+      "definition": "A lei concede crédito calculado por critério legal próprio, que pode reduzir o tributo a recolher.",
+      "example": "Uma atividade recebe crédito fiscal presumido previsto em lei e o utiliza para reduzir o imposto devido, nos limites legais.",
+      "confusion": "Não confundir crédito fiscal presumido com crédito orçamentário para autorizar despesa.",
+      "topic": "Recuperação de regras",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "examIds": [
+        "camara-2026"
+      ],
+      "editalRefs": [
+        "P3.2"
+      ],
+      "note": {
+        "articleId": "art-91ab320cdfb64b8a",
+        "section": "O que conta como renúncia de receita"
+      },
+      "source": {
+        "title": "Lei de Responsabilidade Fiscal",
+        "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+        "locator": "Art. 14, § 1º"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-12-30",
+      "revision": 1,
+      "conceptIds": [
+        "renuncia-credito-presumido"
+      ]
+    },
+    {
+      "id": "camara-recuperacao-isencao-nao-geral",
+      "term": "Isenção tributária em caráter não geral",
+      "definition": "Dispensa legal do tributo destinada a beneficiários que satisfazem condições específicas. É forma de renúncia prevista na LRF.",
+      "example": "Lei isenta determinado grupo de contribuintes que preencha requisitos expressos.",
+      "confusion": "Não é perdão de multa por infração anterior nem necessariamente isenção para todos.",
+      "topic": "Recuperação de regras",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "examIds": [
+        "camara-2026"
+      ],
+      "editalRefs": [
+        "P3.2"
+      ],
+      "note": {
+        "articleId": "art-91ab320cdfb64b8a",
+        "section": "O que conta como renúncia de receita"
+      },
+      "source": {
+        "title": "Lei de Responsabilidade Fiscal",
+        "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+        "locator": "Art. 14, § 1º; CTN art. 176"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-12-30",
+      "revision": 1,
+      "conceptIds": [
+        "renuncia-isencao-nao-geral"
+      ]
+    },
+    {
+      "id": "camara-recuperacao-subsidio-tributario",
+      "term": "Subsídio como forma de renúncia de receita",
+      "definition": "Benefício econômico concedido pelo Estado que, na modalidade tributária, pode diminuir a carga fiscal de beneficiários. A LRF inclui subsídio entre as formas de renúncia.",
+      "example": "Benefício fiscal destinado a reduzir o custo tributário de determinada atividade, nas condições previstas em lei.",
+      "confusion": "Nem todo subsídio é renúncia tributária: uma subvenção paga com despesa orçamentária não se confunde automaticamente com redução de receita.",
+      "topic": "Recuperação de regras",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "examIds": [
+        "camara-2026"
+      ],
+      "editalRefs": [
+        "P3.2"
+      ],
+      "note": {
+        "articleId": "art-91ab320cdfb64b8a",
+        "section": "O que conta como renúncia de receita"
+      },
+      "source": {
+        "title": "Lei de Responsabilidade Fiscal",
+        "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+        "locator": "Art. 14, § 1º"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-12-30",
+      "revision": 1,
+      "conceptIds": [
+        "renuncia-subsidio"
       ]
     }
   ]

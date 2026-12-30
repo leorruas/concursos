@@ -2661,3 +2661,6 @@ body:has(.glossario-pagina:not(.escondido)) .page-masthead{display:none}
 .study-topbar__links :focus-visible{outline:2px solid var(--accent-blue);outline-offset:3px}
 @media(max-width:850px){.study-topbar{align-items:flex-start;flex-direction:column;gap:14px}.study-topbar__links{justify-content:flex-start;gap:7px}}
 @media(max-width:420px){.study-topbar__links a,.study-topbar__links button{font-size:.73rem;padding:7px 10px}}
+
+/* Mostrar a informação de tamanho e disponibilidade da revisão também no celular. */
+.flashcards-page #fc-recall-detail {display:block;}

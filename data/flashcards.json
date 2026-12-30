@@ -30217,9 +30217,9 @@
     {
       "id": "camara-recuperacao-isencao-nao-geral",
       "term": "Isenção tributária em caráter não geral",
-      "definition": "Dispensa legal do tributo destinada a beneficiários que satisfazem condições específicas. É forma de renúncia prevista na LRF.",
-      "example": "Lei isenta determinado grupo de contribuintes que preencha requisitos expressos.",
-      "confusion": "Não é perdão de multa por infração anterior nem necessariamente isenção para todos.",
+      "definition": "A isenção em caráter não geral é a dispensa legal do pagamento de tributo para beneficiários que cumpram requisitos específicos. A Lei de Responsabilidade Fiscal (LRF, art. 14, § 1º) inclui na renúncia: anistia (perdão de penalidades por infrações anteriores); remissão (perdão total ou parcial do crédito tributário); subsídio (benefício econômico de natureza tributária); crédito presumido (crédito fiscal autorizado por lei que reduz o tributo a pagar); isenção não geral (dispensa do tributo para um grupo elegível); alteração de alíquota (redução seletiva da taxa aplicada) ou de base de cálculo (redução seletiva do valor sobre o qual se calcula o tributo); e outros benefícios tributários (tratamento diferenciado que reduz receita).",
+      "example": "Lei municipal dispensa o IPTU de idosos que satisfaçam requisitos de renda e imóvel. Trata-se de isenção em caráter não geral; não é perdão de multa nem de dívida tributária já constituída.",
+      "confusion": "Anistia = penalidade anterior; remissão = crédito já existente; isenção = dispensa legal do tributo. A isenção não geral pode abranger uma categoria inteira de beneficiários, sem ser universal. Nem todo subsídio pago como despesa constitui renúncia de receita.",
       "topic": "Recuperação de regras",
       "subjectIds": [
         "orcamento-publico"
@@ -30241,7 +30241,7 @@
       },
       "status": "validated",
       "reviewedAt": "2026-12-30",
-      "revision": 1,
+      "revision": 2,
       "conceptIds": [
         "renuncia-isencao-nao-geral"
       ]

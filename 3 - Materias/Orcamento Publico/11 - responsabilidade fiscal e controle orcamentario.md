@@ -48,7 +48,13 @@ Ver [[3 - Materias/Orcamento Publico/02 - ppa ldo e loa|PPA, LDO e LOA]] para o 
 
 ## Receita Corrente Líquida: denominador fiscal
 
+**Receita orçamentária total** é a soma das receitas correntes e de capital no período e recorte do demonstrativo (previstas ou arrecadadas, conforme a coluna). Inclui tributos, receitas de serviços, operações de crédito e alienação de bens, por exemplo; não inclui ingressos extraorçamentários, como depósitos em caução. Na consolidação, eliminam-se duplicidades de receitas intraorçamentárias. Fonte: [Lei nº 4.320/1964, arts. 3º e 11](https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm).
+
 A **Receita Corrente Líquida (RCL)** é uma medida da receita utilizada como base de cálculo para limites fiscais, inclusive de pessoal. O art. 2º, IV, da LRF manda considerar determinadas **receitas correntes**, como tributos e outras receitas regulares, e subtrair as **deduções indicadas na lei**. A apuração reúne o mês de referência e os **11 meses anteriores**, totalizando 12 meses. Por exemplo, se a RCL apurada for R$ 100 milhões e o limite aplicável for 50%, o teto correspondente será de R$ 50 milhões: é a RCL calculada, não o saldo existente em conta bancária, que funciona como base.
+
+Além dos limites de **despesa com pessoal** (LRF, arts. 19 e 20), a RCL serve de referência para os limites de **dívida consolidada líquida de estados, DF e municípios** ([Resolução do Senado nº 40/2001](https://legis.senado.leg.br/norma/562458/publicacao?tipoDocumento=RSF&tipoTexto=PUB)), **operações de crédito** e **garantias concedidas** ([Resolução nº 43/2001](https://legis.senado.leg.br/norma/582604) para estados, DF e municípios e [Resolução nº 48/2007](https://legis.senado.leg.br/norma/576233/publicacao?tipoDocumento=RSF&tipoTexto=PUB) para a União). O percentual e a eventual RCL ajustada dependem da regra de cada indicador. O RGF reúne esses limites; consulte as [instruções do Tesouro](https://siconfi.tesouro.gov.br/siconfi/pages/public/arquivo/conteudo/2026_Regras_Gerais_e_Instrucoes_de_preenchimento_RGF_04032026.pdf).
+
+Exemplo, em doze meses: R$ 100 milhões de receitas correntes mais R$ 30 milhões de capital totalizam R$ 130 milhões de receita orçamentária. Se as deduções legais somarem R$ 10 milhões, a RCL é R$ 90 milhões. Sem ajustes adicionais, o teto global de pessoal de um estado (60%) é R$ 54 milhões.
 
 **RCL não é sinônimo de receita tributária, receita primária, arrecadação bruta ou saldo de caixa**. A dedução legal de parcelas e a janela móvel de **mês de referência mais 11 anteriores** (art. 2º, § 3º) impedem tratar a RCL como arrecadação isolada de um mês.
 

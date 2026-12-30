@@ -21428,9 +21428,9 @@
     {
       "id": "camara-orc19-rcl-pessoal-relatorios",
       "term": "RCL × receita orçamentária total",
-      "definition": "Receita Corrente Líquida (RCL), definida na Lei de Responsabilidade Fiscal (LRF), art. 2º, IV, é base de cálculo de vários limites fiscais após deduções legais; não é simplesmente o total bruto de receitas orçamentárias. Relatórios fiscais permitem acompanhar limites e providências.",
-      "example": "Para avaliar despesa com pessoal, compara-se o montante apurado segundo a LRF com o limite correspondente calculado sobre a RCL do ente.",
-      "confusion": "Não use receita de capital como parte do denominador da RCL nem confunda limite fiscal com dotação autorizada na LOA.",
+      "definition": "Receita orçamentária total: soma das receitas correntes e de capital do período, excluídos ingressos extraorçamentários. Receita Corrente Líquida (RCL, Lei de Responsabilidade Fiscal, art. 2º, IV e § 3º): receitas correntes arrecadadas em 12 meses (mês de referência e 11 anteriores), menos deduções legais e duplicidades. É base dos limites de despesa com pessoal, dívida consolidada líquida (estados, DF e municípios), operações de crédito e garantias, conforme as regras de cada ente; alguns limites usam a RCL ajustada.",
+      "example": "Em 12 meses, R$ 100 milhões de receitas correntes + R$ 30 milhões de capital = R$ 130 milhões de receita orçamentária total. Se as deduções legais forem R$ 10 milhões, a RCL será R$ 90 milhões. Sem ajustes adicionais, o limite global de pessoal de um estado (60%) será R$ 54 milhões.",
+      "confusion": "Receita de capital integra a receita orçamentária total, mas não a RCL. Limite fiscal calculado sobre a RCL não é dotação da LOA; o percentual de pessoal depende do ente e do Poder/órgão.",
       "topic": "Orçamento Público",
       "subjectIds": [
         "orcamento-publico"
@@ -21451,14 +21451,14 @@
         "locator": "Capítulo 19: Responsabilidade fiscal, relatórios e controle da execução · seção: Receita Corrente Líquida: denominador fiscal"
       },
       "status": "validated",
-      "reviewedAt": "2026-11-27",
-      "revision": 1,
+      "reviewedAt": "2026-12-30",
+      "revision": 2,
       "conceptIds": [
         "camara-orc19-rcl-pessoal-relatorios"
       ],
       "contrast": {
         "prompt": "A RCL é igual à soma de todas as receitas orçamentárias, inclusive receitas de capital?",
-        "answer": "Não. A LRF define a RCL a partir de receitas correntes e deduções legais específicas; não corresponde a toda arrecadação bruta."
+        "answer": "Não. A receita orçamentária total inclui correntes e capital; a RCL considera apenas receitas correntes dos últimos 12 meses, descontadas as parcelas legais e duplicidades."
       }
     },
     {

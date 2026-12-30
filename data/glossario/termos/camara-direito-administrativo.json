@@ -1118,8 +1118,8 @@
       "id": "glo-camara-da22-competencia-sancoes",
       "term": "Competência para aplicar penalidades do art. 141 da Lei 8.112",
       "aliases": [],
-      "definition": "Lei 8.112/1990, art. 141: demissão/cassação de aposentadoria ou disponibilidade: Presidente da República, presidentes das Casas legislativas e Tribunais Federais ou Procurador-Geral da República, no âmbito respectivo. Suspensão >30 dias: autoridades imediatamente inferiores às anteriores. Advertência/suspensão até 30 dias: chefia da repartição e outras autoridades conforme regimento ou regulamento. Destituição de cargo em comissão: autoridade que nomeou.",
-      "contrast": "Instaurar e instruir processo administrativo disciplinar (PAD) não equivale a julgar/aplicar penalidade. Competência legal de origem não impede delegação válida quando admitida.",
+      "definition": "Lei 8.112, art. 141: demissão/cassação: Presidente da República, presidentes das Casas legislativas e Tribunais Federais ou Procurador-Geral da República; suspensão >30 dias: autoridade imediatamente inferior; advertência/suspensão até 30 dias: chefia ou autoridade regimental; destituição em comissão: quem nomeou.",
+      "contrast": "Cassação de aposentadoria ou disponibilidade segue a mesma competência da demissão no âmbito respectivo. A autoridade que instaura ou instrui o processo administrativo disciplinar (PAD) pode não julgar ou punir; delegação válida quando admitida.",
       "cebraspeTrap": "Não atribuir demissão à chefia imediata só porque ela instaurou o PAD. O limiar é 30 dias: até 30 e acima de 30 seguem autoridades distintas.",
       "example": "No PAD de servidor da Câmara, comissão instrui e recomenda; a demissão cabe ao presidente da Casa pela regra do art. 141, I. Uma suspensão de 20 dias cabe à chefia ou autoridade prevista no regimento; 40 dias, autoridade imediatamente inferior à máxima.",
       "articleIds": [
@@ -2352,8 +2352,8 @@
       "id": "glo-camara-da11-autotutela-anular-revogar",
       "term": "Autotutela: anulação e revogação",
       "aliases": [],
-      "definition": "Autotutela é a revisão de atos pela própria Administração. Anulação retira ato ilegal (dever, em regra efeitos retroativos); revogação retira ato válido por conveniência ou oportunidade (faculdade, efeitos futuros e direitos adquiridos preservados). Lei 9.784/1999, arts. 53 e 54: ato favorável tem prazo de 5 anos para anular, salvo má-fé comprovada; em pagamentos contínuos conta o primeiro; impugnação da validade pela autoridade no prazo exerce o direito de anular.",
-      "contrast": "O Judiciário anula atos ilegais; não revoga por discordância de conveniência. Revogação não é atalho para retirar ato ilegal depois da decadência.",
+      "definition": "Autotutela: revisão de atos pela própria Administração. Anulação retira ato ilegal (dever, em regra efeitos retroativos); revogação retira ato válido por conveniência ou oportunidade (faculdade, efeitos futuros, direitos adquiridos preservados). Ato favorável: prazo de 5 anos para anular, salvo má-fé comprovada.",
+      "contrast": "Lei 9.784, arts. 53-54: com efeitos patrimoniais contínuos, prazo começa no primeiro pagamento; impugnação da validade pela autoridade no prazo exerce o direito de anular. Judiciário anula ilegalidade, mas não revoga por conveniência; revogação não substitui anulação.",
       "cebraspeTrap": "Boa-fé não torna impossível anular: em regra limita o prazo. Má-fé comprovada afasta o prazo quinquenal. A ilegalidade exige anulação, não revogação.",
       "example": "Vantagem mensal ilegal: primeiro pagamento em julho de 2020; autoridade impugna formalmente em maio de 2025, ainda no quinquênio. A decisão posterior pode anular após processo devido. Permissão válida que deixa de ser conveniente pode ser revogada, respeitados direitos.",
       "articleIds": [
@@ -2431,8 +2431,8 @@
       "id": "glo-camara-da11-tcu-sustacao-contratos",
       "term": "Sustação de atos e contratos no controle externo",
       "aliases": [],
-      "definition": "Sustar é interromper a execução. Ato ilegal: Tribunal de Contas da União (TCU) fixa prazo para correção; se descumprido, susta o ato e comunica Câmara e Senado (CF, art. 71, IX-X). Contrato: Congresso Nacional susta diretamente e solicita medidas ao Executivo. Se Congresso ou Executivo não efetivar as medidas em 90 dias, o TCU decide a respeito (§§ 1º-2º; Lei 8.443/1992, art. 45, § 3º).",
-      "contrast": "A diferença é o objeto (ato ou contrato) e a etapa. O TCU não deve sustar diretamente qualquer contrato na primeira constatação; pode adotar medidas cautelares e determinar correções no âmbito de sua competência.",
+      "definition": "Sustar é interromper execução. Ato ilegal: Tribunal de Contas da União (TCU) dá prazo de correção; se não atendido, susta e comunica Câmara e Senado. Contrato: Congresso susta e pede medidas ao Executivo. Se Congresso ou Executivo não efetivar medidas em 90 dias, TCU decide (CF, art. 71, IX-X e §§ 1º-2º).",
+      "contrast": "A diferença é o objeto (ato ou contrato) e a etapa. TCU não susta diretamente qualquer contrato na primeira constatação; após inércia de 90 dias, decide sobre a sustação (Lei 8.443/1992, art. 45, § 3º). Pode adotar cautelares e determinar correções em sua competência.",
       "cebraspeTrap": "Não inverter: Congresso susta contrato inicialmente, TCU susta ato não corrigido. Decurso de 90 dias na hipótese contratual transfere a decisão ao Tribunal.",
       "example": "TCU detecta ato irregular, assina prazo e, sem correção, susta-o. Se for contrato ilegal, o Congresso tem a competência inicial de sustar; após 90 dias de inércia, o TCU decide sobre a sustação.",
       "articleIds": [

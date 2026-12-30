@@ -281,8 +281,8 @@
       "id": "glo-camara-mecanismos-governanca-9203",
       "term": "Mecanismos de governança: liderança, estratégia e controle",
       "aliases": [],
-      "definition": "Governança pública orienta, avalia e monitora a gestão. Decreto 9.203/2017, art. 5º: liderança (práticas humanas e comportamentais: integridade, competência, responsabilidade e motivação); estratégia (diretrizes, objetivos, planos e priorização de serviços para alcançar resultados); controle (processos para reduzir riscos, alcançar objetivos e garantir execução ordenada, ética, econômica, eficiente e eficaz).",
-      "contrast": "São mecanismos simultâneos, não etapas obrigatoriamente sequenciais. Governança dá direção e acompanha resultados; gestão planeja e executa atividades para alcançar a direção.",
+      "definition": "Governança pública orienta, avalia e monitora a gestão. Seus mecanismos (Decreto 9.203, art. 5º): liderança (integridade, competência, responsabilidade, motivação); estratégia (diretrizes, objetivos, planos e prioridade de serviços); controle (redução de riscos, alcance de objetivos e execução legal e eficiente).",
+      "contrast": "São mecanismos simultâneos, não etapas sequenciais. Liderança cria condições humanas; estratégia dá direção; controle assegura execução ordenada, ética, econômica, eficiente e eficaz. Governança direciona e monitora; gestão planeja e executa.",
       "cebraspeTrap": "Não trocar liderança, estratégia ou controle por execução. Controle não é só fiscalização posterior; atua também na prevenção e monitoramento de riscos.",
       "example": "Em projeto de portal: dirigentes responsáveis e capacitados = liderança; priorizar acesso a serviços e fixar metas = estratégia; acompanhar riscos, prazos, conformidade e resultados = controle.",
       "articleIds": [
@@ -1302,8 +1302,8 @@
       "id": "glo-camara-mrosc-chamamento-art29",
       "term": "Chamamento público e art. 29 do MROSC",
       "aliases": [],
-      "definition": "Chamamento público é a seleção de OSC para parceria pública (MROSC, Lei 13.019/2014). Em regra aplica-se a termos de fomento e colaboração. Art. 29: não há chamamento nos termos com recursos de emendas parlamentares à LOA nem nos acordos de cooperação, exceto nos acordos que envolvam comodato (empréstimo gratuito), doação de bens ou outro compartilhamento patrimonial.",
-      "contrast": "O art. 29 trata de hipóteses próprias; a dispensa do art. 30 e a inexigibilidade do art. 31 têm outros requisitos. Nenhuma elimina formalização, fiscalização e prestação de contas na forma aplicável.",
+      "definition": "Chamamento é a seleção pública de OSC (organização da sociedade civil). Regra: fomento e colaboração exigem seleção. Art. 29 do MROSC: não há chamamento nos termos com recursos de emendas parlamentares à LOA nem nos acordos de cooperação, salvo acordo com comodato, doação de bens ou outro compartilhamento patrimonial.",
+      "contrast": "Comodato é empréstimo gratuito de bem. O art. 29 tem hipóteses próprias; dispensa (art. 30) e inexigibilidade (art. 31) têm outros requisitos. Nenhuma afasta formalização, fiscalização e prestação de contas conforme a lei.",
       "cebraspeTrap": "Não afirmar que acordo de cooperação nunca exige chamamento: o compartilhamento patrimonial muda a regra. Não confundir repasse financeiro com doação de bem.",
       "example": "Acordo sem dinheiro nem bens compartilhados: sem chamamento. Acordo com doação de computadores: chamamento. Termo de fomento financiado por emenda parlamentar à LOA: sem chamamento pelo art. 29.",
       "articleIds": [

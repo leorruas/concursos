@@ -30169,9 +30169,9 @@
     {
       "id": "camara-recuperacao-anistia-remissao",
       "term": "Anistia × remissão tributária",
-      "definition": "Anistia: perdão legal de penalidades por infrações tributárias anteriores à lei (CTN, arts. 175, II, e 180). Remissão: extinção total ou parcial de crédito tributário já existente (CTN, arts. 156, IV, e 172). Ambas podem integrar renúncia de receita (LRF, art. 14, § 1º).",
-      "example": "Contribuinte deve R$ 1.000 de imposto e R$ 200 de multa. Lei anistia a multa: continua devendo R$ 1.000. Lei concede remissão do crédito de imposto: extingue-o no limite concedido.",
-      "confusion": "Anistia não perdoa automaticamente o tributo principal; remissão extingue crédito já constituído, não é mera dispensa futura do tributo.",
+      "definition": "Anistia: perdão legal de penalidades por infrações tributárias anteriores à lei, como multas (CTN, arts. 175, II, e 180). Remissão: perdão integral ou parcial de uma dívida tributária já existente. Para o contribuinte é dívida; para o fisco, é crédito tributário (o direito de cobrar). A remissão extingue esse crédito no limite concedido (CTN, arts. 156, IV, e 172). Ambas podem integrar renúncia de receita (LRF, art. 14, § 1º).",
+      "example": "Você deve R$ 1.000 de IPTU e R$ 200 de multa. Anistia da multa: continua devendo R$ 1.000 de IPTU. Remissão de R$ 600 do IPTU: o imposto devido cai de R$ 1.000 para R$ 400 (a multa só deixa de ser devida se abrangida pelo benefício).",
+      "confusion": "Anistia mira a penalidade por infração anterior; remissão perdoa a dívida tributária já existente, total ou parcialmente. Isenção dispensa o tributo nas condições legais, não equivale automaticamente a perdão de dívida.",
       "topic": "Recuperação de regras",
       "subjectIds": [
         "orcamento-publico"
@@ -30193,7 +30193,7 @@
       },
       "status": "validated",
       "reviewedAt": "2026-12-30",
-      "revision": 2,
+      "revision": 3,
       "conceptIds": [
         "renuncia-anistia-remissao"
       ],
@@ -30241,9 +30241,9 @@
     {
       "id": "camara-recuperacao-isencao-nao-geral",
       "term": "Isenção tributária em caráter não geral",
-      "definition": "Renúncia fiscal (LRF, art. 14, § 1º): anistia (perdão de penalidades por infrações anteriores); remissão (perdão total ou parcial do crédito tributário); subsídio (benefício econômico de natureza tributária); crédito presumido (crédito fiscal legal que reduz o tributo a pagar); isenção não geral (dispensa legal do tributo para beneficiários que atendem a requisitos); redução seletiva de alíquota (taxa aplicada) ou base de cálculo (valor sobre o qual se calcula o tributo); outros benefícios tributários (tratamento diferenciado que reduz receita).",
+      "definition": "Renúncia fiscal (LRF, art. 14, § 1º): anistia (perdão de penalidades por infrações anteriores); remissão (perdão total ou parcial de dívida tributária existente); subsídio (benefício econômico de natureza tributária); crédito presumido (crédito fiscal legal que reduz o tributo a pagar); isenção não geral (dispensa legal do tributo para beneficiários que atendem a requisitos); redução seletiva de alíquota (taxa aplicada) ou base de cálculo (valor sobre o qual se calcula o tributo); outros benefícios tributários (tratamento diferenciado que reduz receita).",
       "example": "Lei municipal dispensa o IPTU de idosos que satisfaçam requisitos de renda e imóvel. Trata-se de isenção em caráter não geral; não é perdão de multa nem de dívida tributária já constituída.",
-      "confusion": "Anistia = penalidade anterior; remissão = crédito já existente; isenção = dispensa legal do tributo. A isenção não geral pode abranger uma categoria inteira de beneficiários, sem ser universal. Nem todo subsídio pago como despesa constitui renúncia de receita.",
+      "confusion": "Anistia = penalidade anterior; remissão = dívida tributária já existente; isenção = dispensa legal do tributo. A isenção não geral pode abranger uma categoria inteira de beneficiários, sem ser universal. Nem todo subsídio pago como despesa constitui renúncia de receita.",
       "topic": "Recuperação de regras",
       "subjectIds": [
         "orcamento-publico"
@@ -30265,7 +30265,7 @@
       },
       "status": "validated",
       "reviewedAt": "2026-12-30",
-      "revision": 3,
+      "revision": 4,
       "conceptIds": [
         "renuncia-isencao-nao-geral"
       ],

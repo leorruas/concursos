@@ -30277,6 +30277,70 @@
       "conceptIds": [
         "renuncia-subsidio"
       ]
+    },
+    {
+      "id": "camara-recuperacao-hifen-inter",
+      "term": "Prefixo inter-: quando usar hífen?",
+      "definition": "Usa-se hífen antes de R ou H. Diante de outra letra, normalmente se escreve junto.",
+      "example": "Inter-regional e inter-hemisférico têm hífen; intermunicipal e interinstitucional não.",
+      "confusion": "O prefixo terminar em R não implica hífen diante de toda consoante.",
+      "topic": "Recuperação de regras",
+      "subjectIds": [
+        "portugues"
+      ],
+      "examIds": [
+        "camara-2026"
+      ],
+      "editalRefs": [
+        "P3.2"
+      ],
+      "note": {
+        "articleId": "art-f0bd45f90ed9276a",
+        "section": "3.3. Prefixos com Consoantes R e S"
+      },
+      "source": {
+        "title": "Acordo Ortográfico, promulgado pelo Decreto nº 6.583/2008",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+        "locator": "Base XVI, 1º, alíneas a e d"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-12-30",
+      "revision": 1,
+      "conceptIds": [
+        "prefixo-inter-antes-r"
+      ]
+    },
+    {
+      "id": "camara-recuperacao-fundamentos-art1",
+      "term": "Quais são os cinco fundamentos da República (CF, art. 1º)?",
+      "definition": "Soberania; cidadania; dignidade da pessoa humana; valores sociais do trabalho e da livre iniciativa; pluralismo político.",
+      "example": "Pluralismo político inclui a diversidade de ideias e não se reduz à pluralidade de partidos.",
+      "confusion": "Erradicar a pobreza e reduzir desigualdades são objetivos do art. 3º, não fundamentos do art. 1º.",
+      "topic": "Recuperação de regras",
+      "subjectIds": [
+        "direito-constitucional"
+      ],
+      "examIds": [
+        "camara-2026"
+      ],
+      "editalRefs": [
+        "P1. 14.2.3 / Direito Constitucional e Regimento / fundamentos e objetivos"
+      ],
+      "note": {
+        "articleId": "art-a6edc965cb9e4eb6",
+        "section": "Art. 1º — Estado Democrático de Direito e fundamentos"
+      },
+      "source": {
+        "title": "Constituição Federal",
+        "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+        "locator": "Art. 1º, incisos I a V"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-12-30",
+      "revision": 1,
+      "conceptIds": [
+        "fundamentos-da-republica"
+      ]
     }
   ]
 }

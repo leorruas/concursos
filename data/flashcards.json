@@ -12612,26 +12612,26 @@
     {
       "id": "camara-orc10-provisao-destaque-cota",
       "term": "Provisão, destaque, cota, repasse e sub-repasse",
-      "definition": "Provisão e destaque descentralizam crédito orçamentário, interna e externamente. Cota, repasse e sub-repasse movimentam recursos financeiros, segundo o fluxo do SIAFI.",
-      "example": "Um órgão destaca R$ 80 mil de crédito a outro, mas libera R$ 30 mil por repasse financeiro. As operações não precisam ter o mesmo valor no mesmo momento.",
-      "confusion": "Destaque ≠ repasse; provisão ≠ sub-repasse. O primeiro grupo trata de autorização, o segundo de recursos.",
+      "definition": "Crédito orçamentário = autorização para gastar; recurso financeiro = disponibilidade de dinheiro para pagar. Dentro do mesmo órgão/entidade: PROVISÃO (crédito) e SUB-REPASSE (recurso). Entre órgãos/entidades distintos: DESTAQUE (crédito) e REPASSE (recurso). Dotação é a autorização orçamentária inicial; cota é a liberação financeira do órgão central aos setoriais. São operações distintas no fluxo federal.",
+      "example": "Ministério A autoriza sua unidade interna a gastar R$ 20 mil: provisão; disponibiliza R$ 10 mil para pagamento: sub-repasse. De A para Ministério B, R$ 80 mil de crédito: destaque; R$ 30 mil de disponibilidade financeira: repasse.",
+      "confusion": "Descentralizar crédito não cria nova dotação nem transfere dinheiro automaticamente. Repasse não exige transferência entre entes federativos; pode ocorrer entre órgãos da União. As operações não precisam ter o mesmo valor ou momento.",
       "topic": "Descentralizações",
       "note": {
         "articleId": "art-743d234d819842d1",
         "section": "Provisão, destaque, cota, repasse e sub-repasse"
       },
       "source": {
-        "title": "Manual SIAFI",
-        "url": "https://conteudo.tesouro.gov.br/manuais/modules/mod_pdf_manual/pdf/manual-siafi.pdf",
-        "locator": "Programação financeira e descentralização"
+        "title": "ENAP, Execução orçamentária e financeira; Manual SIAFI",
+        "url": "https://repositorio.enap.gov.br/server/api/core/bitstreams/035b8605-75b3-4fca-9a14-0ae35cb51feb/content#page=20",
+        "locator": "Movimentação de créditos e recursos, p. 20 do PDF; Manual SIAFI, programação financeira e descentralização"
       },
       "conceptIds": [
         "glo-camara-orc10-provisao-destaque",
         "glo-camara-orc10-cota-repasse-subrepassse"
       ],
       "contrast": {
-        "prompt": "Um destaque de R$ 100 mil aumenta a LOA e transfere R$ 100 mil de caixa?",
-        "answer": "Não. É a descentralização de autorização preexistente, sem pagamento nem liberação financeira automática."
+        "prompt": "Quais os nomes da descentralização de crédito e de recursos financeiros (a) dentro do mesmo órgão e (b) entre órgãos distintos?",
+        "answer": "Dentro: provisão (crédito) e sub-repasse (recurso financeiro). Entre órgãos: destaque (crédito) e repasse (recurso financeiro). Cota é liberação do órgão central financeiro aos setoriais."
       },
       "subjectIds": [
         "orcamento-publico"
@@ -12643,8 +12643,8 @@
         "P3.2"
       ],
       "status": "validated",
-      "reviewedAt": "2026-11-16",
-      "revision": 1
+      "reviewedAt": "2026-12-30",
+      "revision": 2
     },
     {
       "id": "orc-deducao-vs-restituicao",
@@ -30416,6 +30416,42 @@
       "contrast": {
         "prompt": "Liderança, estratégia e controle são os três princípios de governança?",
         "answer": "Não. São mecanismos do art. 5º. O art. 3º enumera os princípios: capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, e transparência."
+      }
+    },
+    {
+      "id": "camara-recuperacao-wcag-contraste",
+      "term": "WCAG: contraste mínimo do texto nos níveis AA e AAA",
+      "definition": "Nas Diretrizes de Acessibilidade para Conteúdo Web (WCAG 2.2), contraste de texto AA (1.4.3): normal ≥ 4,5:1; grande ≥ 3:1. AAA (1.4.6): normal ≥ 7:1; grande ≥ 4,5:1. Texto grande: pelo menos 18 pt ou 14 pt em negrito (ou tamanho equivalente em determinadas fontes). A regra tem exceções para texto incidental/decoração e logotipos.",
+      "example": "Texto normal com contraste 4:1 falha no critério AA; texto grande com 4:1 passa nesse critério AA, mas não no AAA. Texto normal com 7:1 atende ao contraste AAA.",
+      "confusion": "Não trocar 3:1 por 3,5:1. Contraste AA para elementos gráficos/componentes é outro critério (1.4.11, em regra 3:1); atender ao contraste isoladamente não certifica acessibilidade de toda a página.",
+      "topic": "Recuperação de regras",
+      "subjectIds": [
+        "comunicacao"
+      ],
+      "examIds": [
+        "camara-2026"
+      ],
+      "editalRefs": [
+        "P3.2 / Divulgação Institucional / Produção digital e acessibilidade"
+      ],
+      "note": {
+        "articleId": "art-d64c8e1b705a392f",
+        "section": "Acessibilidade: os quatro princípios da WCAG"
+      },
+      "source": {
+        "title": "W3C, Web Content Accessibility Guidelines (WCAG) 2.2",
+        "url": "https://www.w3.org/TR/WCAG22/#contrast-minimum",
+        "locator": "Critérios 1.4.3 e 1.4.6; definição de texto grande (large-scale)"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-12-30",
+      "revision": 1,
+      "conceptIds": [
+        "wcag-contraste-aa-aaa"
+      ],
+      "contrast": {
+        "prompt": "Texto normal apresenta contraste 3:1; texto grande, 3:1. Ambos atendem ao contraste AA?",
+        "answer": "Não. O texto normal precisa de pelo menos 4,5:1; o grande, 3:1. Para AAA, exigem-se 7:1 e 4,5:1, respectivamente."
       }
     }
   ]

@@ -14,7 +14,7 @@
     // A seleção curada é recebida em privado pelo navegador e nunca publicada no catálogo.
     function validateRecallDeck(value,cards) {
         if(!value || typeof value.exam!=='string' || !Array.isArray(value.cardIds) ||
-            !value.cardIds.length || value.cardIds.length>30 ||
+            !value.cardIds.length || value.cardIds.length>40 ||
             new Set(value.cardIds).size!==value.cardIds.length ||
             !value.cardIds.every(id=>typeof id==='string' && id.length<=160 &&
                 cards.some(c=>c.id===id && c.examIds.includes(value.exam)))) return null;

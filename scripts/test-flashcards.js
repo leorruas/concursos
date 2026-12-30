@@ -337,8 +337,10 @@ console.log('SUCESSO: seis matérias da CGU iniciadas, 25 cartões novos e três
 // Seleções privadas: limite fixo, transversal, agenda direta e retomada sem mudar histórico.
 {
  const inExam=cards.filter(c=>c.examIds.includes('camara-2026')&&!c.caseOnly);
- const chosen=inExam.filter((c,i)=>i%8===0).slice(0,30).map(c=>c.id);
- assert.equal(chosen.length,30);
+ const chosen=inExam.filter((c,i)=>i%8===0).slice(0,40).map(c=>c.id);
+ assert.equal(chosen.length,40);
+ assert(F.validateRecallDeck({exam:'camara-2026',cardIds:chosen.slice(0,30)},cards));
+ assert(F.validateRecallDeck({exam:'camara-2026',cardIds:chosen.slice(0,31)},cards));
  const deck={exam:'camara-2026',cardIds:chosen};
  assert.equal(JSON.stringify(F.validateRecallDeck(deck,cards)),JSON.stringify(deck));
  assert.equal(F.validateRecallDeck({...deck,cardIds:[...chosen,inExam.find(c=>!chosen.includes(c.id)).id]},cards),null);
@@ -358,13 +360,13 @@ console.log('SUCESSO: seis matérias da CGU iniciadas, 25 cartões novos e três
   seen.push(q.id);
   st=F.refill(cards,F.rate(st,'good',now),now,()=>.5);
  }
- assert.equal(seen.length,30);assert.equal(new Set(seen).size,30);
- assert.equal(st.session.graded,30);
+ assert.equal(seen.length,40);assert.equal(new Set(seen).size,40);
+ assert.equal(st.session.graded,40);
  st=F.finish(st,now);
  assert.equal(F.select(cards,st,o,now+1,()=>.5).length,0);
  assert.equal(JSON.stringify(F.select(cards,st,o,now+600000,()=>.5).map(q=>q.id)),JSON.stringify([first]));
  assert.equal(F.select(cards,st,o,now+F.DAY,()=>.5).length,10);
  assert.throws(()=>F.start(cards,st,{...o,cardIds:[...chosen,'x']},now));
- assert.equal(Object.keys(st.reviews).length,30);
+ assert.equal(Object.keys(st.reviews).length,40);
 }
-console.log('SUCESSO: conjunto de revisão transversal de até 30, agenda, recarga e preservação.');
+console.log('SUCESSO: conjunto de revisão transversal de até 40, agenda, recarga e preservação.');

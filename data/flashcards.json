@@ -30381,6 +30381,42 @@
         "prompt": "Pluralismo político e erradicação da pobreza pertencem à mesma lista?",
         "answer": "Não. Pluralismo político é fundamento (art. 1º); erradicar a pobreza é objetivo fundamental (art. 3º)."
       }
+    },
+    {
+      "id": "camara-recuperacao-principios-governanca",
+      "term": "Quais são os seis princípios de governança do Decreto 9.203/2017 (art. 3º)?",
+      "definition": "I. Capacidade de resposta (responder a demandas); II. Integridade (conduta ética); III. Confiabilidade (consistência e previsibilidade); IV. Melhoria regulatória (qualidade das normas); V. Prestação de contas e responsabilidade (explicar e responder pelas decisões); VI. Transparência (dar acesso a informações). São princípios da governança pública, não os três mecanismos.",
+      "example": "Em três pares para recuperar a lista: capacidade de resposta + integridade; confiabilidade + melhoria regulatória; prestação de contas e responsabilidade + transparência.",
+      "confusion": "Não confundir os seis princípios (art. 3º) com os três mecanismos (liderança, estratégia e controle, art. 5º), as onze diretrizes (art. 4º) ou o LIMPE da Constituição. Prestação de contas e responsabilidade é um único princípio no inciso V.",
+      "topic": "Recuperação de regras",
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "examIds": [
+        "camara-2026"
+      ],
+      "editalRefs": [
+        "P1. 14.2.3 / Administração Pública / Governança"
+      ],
+      "note": {
+        "articleId": "art-23fe2441eab94f8d",
+        "section": "Princípios do Decreto nº 9.203/2017"
+      },
+      "source": {
+        "title": "Decreto nº 9.203/2017",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9203.htm",
+        "locator": "Art. 3º, incisos I a VI; arts. 4º e 5º"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-12-30",
+      "revision": 1,
+      "conceptIds": [
+        "principios-governanca-decreto-9203"
+      ],
+      "contrast": {
+        "prompt": "Liderança, estratégia e controle são os três princípios de governança?",
+        "answer": "Não. São mecanismos do art. 5º. O art. 3º enumera os princípios: capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, e transparência."
+      }
     }
   ]
 }

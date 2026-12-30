@@ -1,7 +1,7 @@
 (async function () {
     'use strict';
     const F=window.Flashcards, $=id=>document.getElementById('fc-'+id);
-    let cards=[], catalog, state=F.empty(), revealed=false, storageOK=true, corrupt=false, activeChapterTrackKey='', recallDeck=null;
+    let cards=[], catalog, state=F.empty(), revealed=false, storageOK=true, corrupt=false, activeChapterTrackKey='', recallDeck=null, localRecallDeck=null, recallSource='local', recallRequest=null;
     const RECALL_KEY='concursos-flashcards-recall-v1';
     // Sincronização somente quando existir serviço autenticado de mesma origem.
     const P=window.FlashcardsPrioritySync;
@@ -9,6 +9,7 @@
     let prioritySync=priorityEndpoint?'checking':'local',priorityRequest=null;
     const progressEndpoint=window.FlashcardsProgressSync?.endpoint?.(priorityEndpoint)||null;
     let progressSync=progressEndpoint?'checking':'local',progressRequest=null,progressDirty=false;
+    const recallEndpoint=priorityEndpoint?new URL('/v1/study/recall-deck?concurso=camara-2026',priorityEndpoint).href:null;
     const status=text=>{$('status').textContent=text;};
     const show=(id,visible)=>{$(id).hidden=!visible;};
     function save(next) {
@@ -48,22 +49,44 @@
         updateChapterFilter(!!sessionMatches);dashboard();
     }
     function loadRecallDeck(examFromURL) {
-        try {recallDeck=F.validateRecallDeck(JSON.parse(localStorage.getItem(RECALL_KEY)||'null'),cards);} catch {}
+        try {localRecallDeck=F.validateRecallDeck(JSON.parse(localStorage.getItem(RECALL_KEY)||'null'),cards);recallDeck=localRecallDeck;} catch {}
         const params=new URLSearchParams(location.hash.slice(1));
         if(!params.has('revisao'))return;
         const requested=F.validateRecallDeck({exam:examFromURL||'camara-2026',cardIds:params.get('revisao').split(',')},cards);
         if(!requested){status('A seleção de revisão não está disponível. O conjunto anterior foi preservado.');return;}
-        recallDeck=requested;
-        try {localStorage.setItem(RECALL_KEY,JSON.stringify(recallDeck));} catch {}
+        localRecallDeck=requested;recallDeck=requested;
+        try {localStorage.setItem(RECALL_KEY,JSON.stringify(localRecallDeck));} catch {}
         // Não manter IDs personalizados no endereço depois da importação.
         try {history.replaceState(null,'',location.pathname+location.search);} catch {}
+    }
+    async function syncRecallDeck(){
+        if(!recallEndpoint||!catalog||corrupt)return;
+        if(recallRequest)return recallRequest;
+        recallRequest=(async()=>{
+            try{
+                const response=await fetch(recallEndpoint,{method:'GET',mode:'same-origin',credentials:'same-origin',redirect:'error',cache:'no-store',referrerPolicy:'no-referrer',headers:{Accept:'application/json'}});
+                if(response.status===401||response.status===403){recallDeck=localRecallDeck;recallSource='local';}
+                else if(response.ok){
+                    const data=await response.json();
+                    if(data?.version!==1||data.exam!=='camara-2026'||!Array.isArray(data.cardIds))return;
+                    if(!data.cardIds.length){recallDeck=localRecallDeck;recallSource='local';}
+                    else{
+                        const validated=F.validateRecallDeck(data,cards);
+                        if(!validated)return; // catálogo ainda não atualizado: preserve a seleção anterior.
+                        recallDeck=validated;recallSource='account';
+                    }
+                }
+            }catch{} // não apagar seleção ou histórico se o serviço falhar.
+            dashboard();
+        })();
+        try{await recallRequest;}finally{recallRequest=null;}
     }
     function dashboard() {
         const stats=F.stats(filtered(),state);
         show('recall-panel',!!recallDeck);
         if(recallDeck) {
             const due=recallDeck.cardIds.filter(id=>{const c=cards.find(x=>x.id===id);const r=state.reviews[F.reviewKey(id,c.caseOnly?'contrast':'forward')];return !r||r.due<=Date.now();}).length;
-            $('recall-detail').textContent=recallDeck.cardIds.length+' cartões selecionados · '+due+' disponíveis agora. Uma pergunta de cada vez, no seu ritmo.';
+            $('recall-detail').textContent=recallDeck.cardIds.length+' cartões selecionados · '+due+' disponíveis agora. '+(recallSource==='account'?'Seleção sincronizada com sua conta.':'Uma pergunta de cada vez, no seu ritmo.');
             $('recall-start').textContent=state.session?.mode==='recall'?'Retomar revisão':'Revisar agora';
         }
         const profile=state.priorities;
@@ -214,14 +237,22 @@
         subjects();home();
         void syncPriorities(true);
         void syncProgress();
+        void syncRecallDeck();
         if(storageOK)status(`${cards.length} conceitos · ${catalog.glossary?.generatedCount || 0} do glossário · ${progressEndpoint?'sincronização privada disponível após login':'progresso neste dispositivo'}`);
         $('export').disabled=false;
-        $('recall-start').addEventListener('click',()=>{
+        $('recall-start').addEventListener('click',async()=>{
+            if($('recall-start').disabled)return;
+            if(recallSource==='account'&&progressRequest){
+                $('recall-start').disabled=true;
+                try{await progressRequest;}finally{$('recall-start').disabled=false;}
+            }
             if(corrupt){status('O progresso salvo não pôde ser lido. Exporte a cópia antes de iniciar uma nova sessão.');return;}
             if(!recallDeck)return;
             if(state.session?.mode==='recall'){
-                if(state.session.position>=state.session.queue.length)save(F.refill(cards,state));
-                render();return;
+                const finished=state.session.position>=state.session.queue.length;
+                const changed=JSON.stringify(state.session.cardIds)!==JSON.stringify(recallDeck.cardIds);
+                if(!finished||!changed){if(finished)save(F.refill(cards,state));render();return;}
+                save(F.finish(state)); // mantém avaliações e encerra apenas a rodada concluída.
             }
             if(state.session&&!confirm('Encerrar a sessão anterior e iniciar a revisão? As avaliações e agendamentos serão preservados.'))return;
             const base=state.session?F.finish(state):state;
@@ -240,7 +271,7 @@
             save(F.start(cards,base,o));render();
         });
         document.addEventListener('visibilitychange',()=>{
-            if(document.visibilityState==='visible'){void syncPriorities();void syncProgress();}
+            if(document.visibilityState==='visible'){void syncPriorities();void syncProgress();void syncRecallDeck();}
         });
         $('exam').addEventListener('change',subjects);
         $('subject').addEventListener('change',()=>{updateChapterFilter();dashboard();});

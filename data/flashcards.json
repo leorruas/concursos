@@ -10084,9 +10084,9 @@
     {
       "id": "camara-quorum-presenca-casas",
       "term": "Quórum de presença: Câmara e Senado",
-      "definition": "É o mínimo de integrantes presentes para uma votação acontecer. A regra geral exige mais da metade de todos os membros: 257 dos 513 deputados ou 41 dos 81 senadores.",
-      "example": "Se 260 deputados estão presentes, a Câmara pode deliberar pela regra geral, mas a matéria ainda precisa obter votos suficientes para ser aprovada.",
-      "confusion": "257 presentes não significam 257 votos a favor.",
+      "definition": "Quórum de presença é o mínimo de membros presentes para que o órgão possa deliberar. Pela regra geral do art. 47 da Constituição, exige-se maioria absoluta dos membros: 257 de 513 deputados ou 41 de 81 senadores. Em comissões, conta-se o total de membros da própria comissão. Quórum de aprovação é o número de votos favoráveis exigidos para decidir.",
+      "example": "Com 260 deputados presentes, pode-se deliberar em regra, mas uma lei complementar precisa de 257 votos favoráveis. Uma comissão de 40 membros precisa de 21 presentes para deliberar pela regra geral.",
+      "confusion": "Presença não equivale à aprovação: 257 presentes não garantem 257 votos favoráveis.",
       "topic": "Processo legislativo e quóruns",
       "subjectIds": [
         "direito-constitucional"
@@ -10107,8 +10107,8 @@
         "locator": "Art. 47"
       },
       "status": "validated",
-      "reviewedAt": "2026-11-13",
-      "revision": 1,
+      "reviewedAt": "2026-12-30",
+      "revision": 2,
       "conceptIds": [],
       "contrast": {
         "prompt": "Com 260 deputados presentes, uma lei complementar passa com 140 votos favoráveis?",
@@ -10152,9 +10152,9 @@
     {
       "id": "camara-maioria-absoluta-duas-casas",
       "term": "Maioria absoluta: número fixo",
-      "definition": "É o primeiro número inteiro superior à metade do total de membros, mesmo que parte deles falte: Câmara 257 de 513; Senado 41 de 81. É exigida, por exemplo, na aprovação de lei complementar.",
-      "example": "Um PLP recebe 250 votos favoráveis na Câmara e 50 no Senado. Passa no Senado pelo quórum, mas não na Câmara.",
-      "confusion": "Maioria absoluta dos membros não é maioria dos presentes.",
+      "definition": "Maioria absoluta é o primeiro inteiro acima da metade de TODOS os membros: 257 deputados e 41 senadores. Exemplos na CF: presença para deliberação (art. 47), aprovação de lei complementar (art. 69), rejeição de veto (art. 66, § 4º, em cada Casa separadamente) e perda de mandato por quebra de decoro (art. 55, § 2º, na Casa respectiva).",
+      "example": "Se 250 deputados e 50 senadores aprovam uma lei complementar, o quórum está satisfeito no Senado, mas não na Câmara: faltam 7 votos. Os votos de uma Casa não compensam os da outra.",
+      "confusion": "Maioria absoluta não é maioria dos presentes nem a soma das Casas; distinguir presença de votos favoráveis.",
       "topic": "Processo legislativo e quóruns",
       "subjectIds": [
         "direito-constitucional"
@@ -10172,11 +10172,11 @@
       "source": {
         "title": "Constituição Federal de 1988",
         "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988",
-        "locator": "Art. 69"
+        "locator": "CF, arts. 47, 55 § 2º, 66 § 4º e 69"
       },
       "status": "validated",
-      "reviewedAt": "2026-11-13",
-      "revision": 1,
+      "reviewedAt": "2026-12-30",
+      "revision": 2,
       "conceptIds": [],
       "contrast": {
         "prompt": "Se só 300 deputados comparecem e 250 votam sim em um PLP, ele foi aprovado?",
@@ -10186,9 +10186,9 @@
     {
       "id": "camara-maioria-qualificada-tres-quintos",
       "term": "Maioria qualificada de 3/5: PEC",
-      "definition": "É uma exigência superior à maioria absoluta. Para aprovar proposta de emenda à Constituição (PEC), cada Casa precisa de três quintos de seus membros em dois turnos: 308 deputados e 49 senadores em cada turno.",
-      "example": "Uma PEC obtém 308 votos na Câmara no primeiro turno e 307 no segundo. Ela não foi aprovada na Câmara.",
-      "confusion": "3/5 é de todos os membros, não apenas dos presentes; o cálculo arredonda para cima quando não dá inteiro.",
+      "definition": "Três quintos (60%) dos membros de cada Casa: 308 de 513 deputados e 49 de 81 senadores, arredondando para cima. Exigida em dois turnos por Casa tanto para aprovar proposta de emenda à Constituição (CF, art. 60, § 2º) quanto para aprovar tratado internacional de direitos humanos com equivalência de emenda constitucional (art. 5º, § 3º).",
+      "example": "Uma PEC obtém 308 votos na Câmara no primeiro turno e 307 no segundo. Não foi aprovada, ainda que obtenha 49 votos no Senado.",
+      "confusion": "3/5 incide sobre todos os membros de cada Casa, em cada turno; não confundir com 2/3 (342 e 54).",
       "topic": "Processo legislativo e quóruns",
       "subjectIds": [
         "direito-constitucional"
@@ -10206,11 +10206,11 @@
       "source": {
         "title": "Constituição Federal de 1988",
         "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988",
-        "locator": "Art. 60, § 2º"
+        "locator": "CF, arts. 5º § 3º e 60 § 2º"
       },
       "status": "validated",
-      "reviewedAt": "2026-11-13",
-      "revision": 1,
+      "reviewedAt": "2026-12-30",
+      "revision": 2,
       "conceptIds": [],
       "contrast": {
         "prompt": "Uma PEC com 308 votos na Câmara e 48 no Senado, em cada turno, está aprovada?",
@@ -10466,9 +10466,9 @@
     {
       "id": "camara-sancao-tacita-veto-atrasado",
       "term": "Dois silêncios: sanção tácita e veto sem votação",
-      "definition": "O silêncio presidencial por 15 dias úteis, após o recebimento do projeto, importa sanção tácita. O silêncio do Congresso por 30 dias quanto ao veto não produz sanção nem derrubada automática; inclui o veto na pauta da sessão conjunta imediata, com sobrestamento constitucional.",
-      "example": "O Presidente não veta o projeto em 15 dias úteis; há sanção tácita. O Congresso não aprecia o veto em 30 dias; terá de apreciá-lo, com efeito de pauta.",
-      "confusion": "Silêncio do Executivo tem efeito material no art. 66, § 3º; atraso do Congresso tem consequência procedimental no § 6º.",
+      "definition": "Sanção é a concordância presidencial com o projeto de lei; se não o vetar em 15 dias úteis do recebimento, há sanção tácita. Veto é a recusa total ou parcial por inconstitucionalidade ou interesse público. Se o Congresso não votar o veto em 30 dias do recebimento, ele entra na pauta da sessão conjunta imediata, sobrestando as demais proposições até votação; não há rejeição automática (CF, art. 66).",
+      "example": "Presidente não se manifesta em 15 dias úteis: projeto sancionado. Congresso deixa passar 30 dias sem apreciar veto: tem de votá-lo prioritariamente; para rejeitar o veto, 257 deputados e 41 senadores votam a favor da rejeição.",
+      "confusion": "São prazos e efeitos diferentes: 15 dias úteis para sanção tácita; 30 dias (não úteis) para apreciação do veto; atraso do Congresso não derruba o veto.",
       "topic": "Processo legislativo e Regimento",
       "subjectIds": [
         "direito-constitucional"
@@ -10489,8 +10489,8 @@
         "locator": "Art. 66, §§ 3º, 4º e 6º"
       },
       "status": "validated",
-      "reviewedAt": "2026-11-15",
-      "revision": 1,
+      "reviewedAt": "2026-12-30",
+      "revision": 2,
       "conceptIds": [
         "glo-camara-veto-presidencial"
       ],
@@ -10646,9 +10646,9 @@
     {
       "id": "camara-decreto-legislativo-resolucao-competencia",
       "term": "Decreto legislativo × resolução: escolha pela competência",
-      "definition": "Decreto legislativo é usado, em especial, nas competências exclusivas do Congresso do art. 49. Resoluções da Câmara, Senado ou Congresso atendem competências constitucionais próprias, sem sanção presidencial.",
-      "example": "Sustar excesso de decreto regulamentar: decreto legislativo (art. 49, V). Alterar Regimento da Câmara: resolução da Câmara (art. 51, III).",
-      "confusion": "A ausência de sanção presidencial é comum a ambos e, sozinha, não define a espécie.",
+      "definition": "Decreto legislativo é espécie normativa usada principalmente para competências exclusivas do Congresso (CF, art. 49), como sustar ato normativo exorbitante do Executivo e aprovar tratados que gerem encargos gravosos. Resolução disciplina competências próprias da Câmara, Senado ou Congresso, como regimentos ou fixação de alíquotas interestaduais do ICMS pelo Senado. Ambos dispensam sanção presidencial.",
+      "example": "Congresso susta decreto do Executivo que extrapola a lei: decreto legislativo (art. 49, V). Câmara altera seu regimento: resolução (art. 51, III). Senado fixa alíquota interestadual do ICMS: resolução (art. 155, § 2º, IV).",
+      "confusion": "A resolução pode ter efeito externo (ex.: ICMS). Não diferenciar só por efeitos internos/externos; ver competência e objeto.",
       "topic": "Processo legislativo e Regimento",
       "subjectIds": [
         "direito-constitucional"
@@ -10666,11 +10666,11 @@
       "source": {
         "title": "Constituição Federal e normas regimentais do Congresso",
         "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988",
-        "locator": "Arts. 49, V; 51, III; 59, VI e VII"
+        "locator": "CF, arts. 49 I e V, 51 III, 59 VI e VII, 155 § 2º IV"
       },
       "status": "validated",
-      "reviewedAt": "2026-11-15",
-      "revision": 1,
+      "reviewedAt": "2026-12-30",
+      "revision": 2,
       "conceptIds": [
         "glo-camara-decreto-legislativo"
       ],
@@ -12296,9 +12296,9 @@
     {
       "id": "camara-da25-delegacao-autor-ato",
       "term": "Quem pratica juridicamente a decisão no exercício de competência delegada?",
-      "definition": "Art. 14, § 3º: o ato deve mencionar a delegação e considera-se editado pelo delegado; o art. 12 permite delegação mesmo sem hierarquia, salvo vedações do art. 13.",
-      "example": "Diretor delega a outra autoridade uma decisão individual permitida em lei, com delimitação publicada: o ato final deve indicar a delegação e é considerado editado pelo delegado.",
-      "confusion": "Delegação muda o exercício da competência em limites definidos; não transfere definitivamente sua titularidade e não depende necessariamente de hierarquia.",
+      "definition": "Delegação é atribuir temporariamente o exercício de parte da competência a outro órgão ou autoridade, inclusive sem hierarquia. O ato deve indicar a delegação e é juridicamente editado pelo delegado (Lei 9.784, arts. 12 e 14, § 3º). É vedado delegar: atos normativos, decisão de recursos administrativos e matérias de competência exclusiva (art. 13).",
+      "example": "Diretor delega por ato publicado a decisão individual permitida a autoridade de outro setor. Ela decide em nome de sua competência delegada, mencionando a delegação; não decide como se o ato fosse do diretor.",
+      "confusion": "A titularidade permanece com o delegante, que pode revogar a delegação a qualquer tempo; avocação, ao contrário, pressupõe subordinação hierárquica e motivo relevante, excepcional e temporário.",
       "topic": "Lei nº 9.784/1999: competência e decisão coordenada",
       "subjectIds": [
         "direito-administrativo"
@@ -12310,8 +12310,8 @@
         "P1. 14.2.3 / Direito Administrativo / Processo administrativo federal"
       ],
       "status": "validated",
-      "reviewedAt": "2026-11-16",
-      "revision": 1,
+      "reviewedAt": "2026-12-30",
+      "revision": 2,
       "note": {
         "articleId": "art-c61cca38ed36e424",
         "section": "4. Delegação de competência: conceito, pressupostos e limites"
@@ -12319,14 +12319,14 @@
       "source": {
         "title": "Lei nº 9.784/1999 atualizada",
         "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html",
-        "locator": "Artigos 11 a 15 e 49-A"
+        "locator": "Lei 9.784/1999, arts. 11 a 15"
       },
       "conceptIds": [
         "glo-camara-da25-delegacao-limites"
       ],
       "contrast": {
-        "prompt": "Qual distinção jurídica muda a resposta?",
-        "answer": "Delegação muda o exercício da competência em limites definidos; não transfere definitivamente sua titularidade e não depende necessariamente de hierarquia."
+        "prompt": "Autoridade delegada decide um pedido individual. Pode a decisão ser considerada editada pelo delegante?",
+        "answer": "Não. Deve mencionar a delegação e é considerada editada pelo delegado (art. 14, § 3º)."
       }
     },
     {
@@ -13326,9 +13326,9 @@
     {
       "id": "camara-pl33-cpi-versus-cpmi",
       "term": "CPI versus CPMI",
-      "definition": "CPI da Câmara: 171 assinaturas mínimas; CPI do Senado: 27. CPMI: 171 assinaturas de deputados E 27 de senadores (198, mas não basta a soma sem a distribuição por Casa). Isso é requisito de criação. A composição de CPI segue regras da respectiva Casa; a de CPMI é fixada no ato de criação com igual número de deputados e senadores. Quórum para deliberar segue regras próprias da comissão.",
-      "example": "Exemplo: uma CPMI com 15 deputados e 15 senadores tem 30 integrantes, embora exija 171 assinaturas de deputados e 27 de senadores para ser criada. São 198 apoiadores mínimos da criação, 30 integrantes para investigar e um quórum regimental próprio para deliberar.",
-      "confusion": "O requisito de 1/3 corresponde às assinaturas para criar, não ao número de integrantes ou quórum para deliberar.",
+      "definition": "CPI (Comissão Parlamentar de Inquérito) é da Câmara ou do Senado; CPMI (Comissão Parlamentar Mista de Inquérito) reúne as duas Casas. Investigam fato determinado por prazo certo. Criação: requerimento de 1/3 dos membros (171 deputados ou 27 senadores); CPMI requer 171 deputados E 27 senadores. A composição da CPMI é paritária, fixada no ato de criação; não equivale ao número de assinaturas.",
+      "example": "CPMI de 15 deputados + 15 senadores tem 30 membros; para criá-la, exigem-se ao menos 171 assinaturas de deputados e 27 de senadores. 198 assinaturas só de deputados não bastam.",
+      "confusion": "1/3 é requisito de criação, não de composição nem quórum de votação. Investigar não é condenar criminalmente; conclusões podem ser encaminhadas ao Ministério Público.",
       "contrast": {
         "prompt": "Uma CPMI com 15 deputados e 15 senadores precisa de quantas assinaturas para ser criada?",
         "answer": "Pelo menos 171 assinaturas de deputados e 27 de senadores. São 198 apoiadores mínimos da criação, enquanto os 30 integrantes compõem o colegiado. O quórum de deliberação é um terceiro requisito."
@@ -13356,8 +13356,8 @@
         "locator": "CF, art. 58, § 3º; RCCN, art. 21"
       },
       "status": "validated",
-      "reviewedAt": "2026-11-19",
-      "revision": 2
+      "reviewedAt": "2026-12-30",
+      "revision": 3
     },
     {
       "id": "camara-pl33-preliminar",
@@ -16170,9 +16170,9 @@
     {
       "id": "camara-orc07-cmo-composicao-base",
       "term": "Composição-base da CMO",
-      "definition": "A Resolução nº 1/2006-CN prevê 40 titulares na CMO: 30 deputados e 10 senadores, além de igual número de suplentes. A regra descreve a composição-base e sua distribuição observa proporcionalidade partidária e entre as Casas.",
-      "example": "Uma lista mostra 30 deputados e 10 senadores titulares; há ainda 40 suplentes, sem contar possíveis vagas adicionais previstas em regra própria.",
-      "confusion": "Quarenta titulares não significa quarenta integrantes contando titulares e suplentes; a composição-base também não resolve automaticamente vagas adicionais de minorias.",
+      "definition": "A Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO) examina projetos de orçamento e fiscaliza a execução. Composição-base: 40 titulares (30 deputados e 10 senadores) e igual número de suplentes, distribuídos por proporcionalidade partidária. O art. 10-A do Regimento Comum acrescenta uma vaga por Casa em rodízio para bancadas minoritárias não contempladas pela proporcionalidade.",
+      "example": "São 40 titulares e 40 suplentes na base: 30 deputados titulares + 10 senadores titulares. As vagas de rodízio são adicionais (uma por Casa), não uma mudança para 20+20.",
+      "confusion": "A base é 3 deputados para 1 senador; não confundir titular e suplente nem a composição-base com a vaga adicional de minoria.",
       "topic": "Composição",
       "subjectIds": [
         "orcamento-publico"
@@ -16193,8 +16193,8 @@
         "locator": "Resolução nº 1/2006-CN, arts. 5º a 7º; Regimento Comum, art. 10-A"
       },
       "status": "validated",
-      "reviewedAt": "2026-11-27",
-      "revision": 1,
+      "reviewedAt": "2026-12-30",
+      "revision": 2,
       "conceptIds": [
         "cmo-composicao-base-proporcional"
       ],
@@ -20960,9 +20960,9 @@
     {
       "id": "camara-ti-supervisionado-classificacao",
       "term": "Classificação supervisionada × não supervisionada",
-      "definition": "Aprendizagem supervisionada usa exemplos rotulados para aprender relação entre entradas e respostas; classificação prevê categoria, enquanto regressão prevê valor contínuo. Aprendizagem não supervisionada procura estrutura em dados sem rótulos de resposta previamente fornecidos.",
-      "example": "Treinar um modelo com e-mails marcados como “spam” ou “legítimo” é supervisionado; agrupar documentos por similaridade sem categorias prévias é não supervisionado.",
-      "confusion": "Não chame agrupamento sem rótulos de classificação supervisionada, nem confunda a tarefa com a métrica usada para avaliá-la.",
+      "definition": "Aprendizagem supervisionada usa exemplos com respostas-alvo conhecidas (rótulos). Classificação prevê categoria (spam/não spam); regressão prevê valor numérico (preço). Aprendizagem não supervisionada encontra estruturas sem respostas-alvo rotuladas; agrupamento (clustering) forma grupos por similaridade sem classes previamente dadas.",
+      "example": "E-mails já marcados spam/não spam treinam classificação; preços conhecidos de imóveis treinam regressão; documentos sem categorias conhecidas agrupados por tema ilustram clustering.",
+      "confusion": "Classificação supervisionada não é clustering: a primeira usa categorias-alvo conhecidas no treino; o segundo descobre grupos. Métricas de avaliação não definem o tipo de aprendizado.",
       "topic": "Tecnologia da Informação e Dados",
       "subjectIds": [
         "informatica"
@@ -20983,8 +20983,8 @@
         "locator": "Capítulo 11: Aprendizagem supervisionada e não supervisionada: algoritmos, tarefas, dados rotulados e métricas · seção: 1. Aprendizagem Supervisionada (*Supervised Learning*)"
       },
       "status": "validated",
-      "reviewedAt": "2026-11-27",
-      "revision": 1,
+      "reviewedAt": "2026-12-30",
+      "revision": 2,
       "conceptIds": [
         "camara-ti-supervisionado-classificacao"
       ],
@@ -29992,9 +29992,9 @@
     {
       "id": "camara-recuperacao-os-oscip-qualificacao",
       "term": "OS e OSCIP: qualificação vinculada ou discricionária?",
-      "definition": "OS: discricionária, com juízo de conveniência e oportunidade além dos requisitos legais. OSCIP: vinculada se cumpridos os requisitos legais, inclusive três anos de constituição e funcionamento regular.",
-      "example": "Uma associação com todos os requisitos para OSCIP não depende de avaliação de conveniência para obter essa qualificação.",
-      "confusion": "A qualificação é diferente da celebração do contrato de gestão ou termo de parceria. Discricionariedade não autoriza arbitrariedade.",
+      "definition": "OS (Organização Social) e OSCIP (Organização da Sociedade Civil de Interesse Público) são qualificações de entidades privadas sem fins lucrativos. OS: discricionária, além dos requisitos exige aprovação de conveniência e oportunidade; áreas: ensino, pesquisa científica, desenvolvimento tecnológico, meio ambiente, cultura e saúde (Lei 9.637). OSCIP: vinculada ao cumprimento dos requisitos dos arts. 1º a 4º da Lei 9.790, incluindo ao menos 3 anos de constituição e funcionamento regular.",
+      "example": "Associação cultural que preenche os requisitos de OSCIP tem direito à qualificação; para ser OS, cumprir requisitos não basta, pois existe análise motivada de conveniência e oportunidade.",
+      "confusion": "Qualificação não é parceria automática. OS usa contrato de gestão; OSCIP, termo de parceria. Decisão discricionária não é autorização para arbitrariedade.",
       "topic": "Recuperação de regras",
       "subjectIds": [
         "administracao-publica"
@@ -30016,18 +30016,22 @@
       },
       "status": "validated",
       "reviewedAt": "2026-12-30",
-      "revision": 1,
+      "revision": 2,
       "conceptIds": [
         "os-qualificacao-discricionaria",
         "oscip-qualificacao-vinculada"
-      ]
+      ],
+      "contrast": {
+        "prompt": "Entidade cumpre integralmente os requisitos legais: qual qualificação é vinculada, OS ou OSCIP?",
+        "answer": "OSCIP. OS depende também de juízo de conveniência e oportunidade, conforme Lei 9.637, art. 2º, II."
+      }
     },
     {
       "id": "camara-recuperacao-cig-convidados",
       "term": "CIG: convidados de outros órgãos votam?",
-      "definition": "Não. Representantes de outros órgãos e entidades da administração pública federal podem ser convidados a participar das reuniões, sem direito a voto.",
-      "example": "O representante convidado de uma autarquia pode contribuir com a discussão, mas não com a votação.",
-      "confusion": "Convidado não é membro titular nem substituto legal do titular.",
+      "definition": "O Comitê Interministerial de Governança (CIG) assessora o Presidente da República na política de governança do Executivo federal. Pelo art. 8º-A do Decreto 9.203/2017, convidados de outros órgãos e entidades federais participam sem voto. Membros na redação do decreto: ministro-chefe da Casa Civil (coordena), ministro da Economia e ministro da Controladoria-Geral da União; substituição pelos respectivos secretários-executivos.",
+      "example": "Representante de autarquia convidado pode opinar, mas não votar. Já secretário-executivo que substitui regularmente o titular atua como membro.",
+      "confusion": "Não confundir convidado sem voto com substituto legal de membro nem com comitê interno de governança de um órgão.",
       "topic": "Recuperação de regras",
       "subjectIds": [
         "administracao-publica"
@@ -30045,14 +30049,18 @@
       "source": {
         "title": "Decreto nº 9.203/2017",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9203.htm",
-        "locator": "Art. 8º-A, § 3º"
+        "locator": "Decreto 9.203/2017, arts. 7º-A e 8º-A, §§ 1º e 3º"
       },
       "status": "validated",
       "reviewedAt": "2026-12-30",
-      "revision": 1,
+      "revision": 2,
       "conceptIds": [
         "cig-convidados-sem-voto"
-      ]
+      ],
+      "contrast": {
+        "prompt": "O secretário-executivo substitui o ministro ausente; um representante de autarquia é convidado. Qual deles vota?",
+        "answer": "O substituto regular do membro; o convidado participa sem voto (art. 8º-A, §§ 1º e 3º)."
+      }
     },
     {
       "id": "camara-recuperacao-cig-quoruns",
@@ -30089,9 +30097,9 @@
     {
       "id": "camara-recuperacao-promulgacao-supletiva",
       "term": "Sanção tácita ou veto rejeitado: quem promulga se o Presidente da República não o fizer?",
-      "definition": "Após 48 horas sem promulgação pelo Presidente da República, cabe ao Presidente do Senado; se este também não promulgar em 48 horas, cabe ao Vice-Presidente do Senado.",
-      "example": "O Presidente do Senado deixa transcorrer seu prazo após a omissão presidencial; a competência passa ao Vice-Presidente do Senado.",
-      "confusion": "Não se trata do Presidente da Câmara nem do Vice-Presidente da República; não generalize essa sucessão para todas as espécies legislativas.",
+      "definition": "Promulgação declara a existência da lei. Se houver sanção tácita ou rejeição do veto, o Presidente da República tem 48 horas para promulgá-la. Se não o fizer, passa ao Presidente do Senado, que tem outras 48 horas; persistindo a omissão, cabe ao Vice-Presidente do Senado (CF, art. 66, § 7º).",
+      "example": "Veto rejeitado às 10h de segunda, sem promulgação presidencial: após 48h, quarta às 10h, cabe ao Presidente do Senado; se transcorrerem outras 48h, sexta às 10h, ao Vice-Presidente do Senado.",
+      "confusion": "Não confundir promulgação com sanção nem com publicação. Não é o Presidente da Câmara nem o Vice-Presidente da República. PEC é promulgada pelas Mesas das duas Casas.",
       "topic": "Recuperação de regras",
       "subjectIds": [
         "direito-constitucional"
@@ -30113,17 +30121,21 @@
       },
       "status": "validated",
       "reviewedAt": "2026-12-30",
-      "revision": 1,
+      "revision": 2,
       "conceptIds": [
         "promulgacao-supletiva"
-      ]
+      ],
+      "contrast": {
+        "prompt": "O Presidente da República e o Presidente do Senado deixam transcorrer os respectivos prazos de 48h após veto rejeitado. Quem promulga?",
+        "answer": "O Vice-Presidente do Senado, por força do art. 66, § 7º."
+      }
     },
     {
       "id": "camara-recuperacao-subcomissao-lista",
       "term": "Lei 12.232/2010: tamanho mínimo da lista de sorteio da subcomissão técnica",
-      "definition": "Regra geral: triplo do número de membros. Na hipótese específica do art. 10, § 3º, relativa ao limite de valor estimado referenciado na lei, o mínimo é o dobro.",
-      "example": "Para cinco integrantes, são pelo menos quinze nomes na regra geral; a hipótese especial admite dez.",
-      "confusion": "O dobro não é regra geral. Em ambos os casos, pelo menos um terço dos nomes deve ser de profissionais sem o vínculo indicado na lei.",
+      "definition": "Na licitação de publicidade, a subcomissão técnica julga propostas técnicas; tem no mínimo 3 membros. Lista para sorteio: regra geral de pelo menos 3 vezes o número de membros (art. 10, § 2º). Exceção literal do § 3º: valor estimado até 10 vezes o limite do art. 23, II, a, da Lei 8.666/1993, referência histórica; lista de pelo menos o dobro. Em ambas, ao menos 1/3 dos nomes sem vínculo funcional ou contratual, direto ou indireto, com o órgão licitante.",
+      "example": "Para 5 membros: regra geral, mínimo 15 nomes, dos quais ao menos 5 sem vínculo. Exceção: mínimo 10 nomes, dos quais ao menos 4 sem vínculo. 12 nomes só poderiam bastar na exceção.",
+      "confusion": "Não confundir 1/3 da lista com 1/3 dos integrantes da subcomissão (art. 10, § 1º, também exige integrantes sem vínculo). Não converter a remissão a lei revogada em valor atual sem base normativa.",
       "topic": "Recuperação de regras",
       "subjectIds": [
         "comunicacao"
@@ -30141,21 +30153,25 @@
       "source": {
         "title": "Lei nº 12.232/2010",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12232.htm",
-        "locator": "Art. 10, §§ 2º e 3º"
+        "locator": "Lei 12.232/2010, art. 10, §§ 1º a 3º"
       },
       "status": "validated",
       "reviewedAt": "2026-12-30",
-      "revision": 1,
+      "revision": 2,
       "conceptIds": [
         "l12232-art10-lista-do-sorteio"
-      ]
+      ],
+      "contrast": {
+        "prompt": "Cinco integrantes sorteados de doze nomes, com quatro sem vínculo. Satisfaz a regra geral?",
+        "answer": "Não: seriam pelo menos quinze nomes. Doze podem bastar na hipótese excepcional do § 3º, observadas as demais condições."
+      }
     },
     {
       "id": "camara-recuperacao-anistia-remissao",
       "term": "Anistia × remissão tributária",
-      "definition": "Anistia: perdão de penalidade por infração tributária anterior. Remissão: extinção total ou parcial de crédito tributário já existente, nos termos da lei.",
-      "example": "Perdoar multa de infração é anistia; perdoar o próprio imposto já devido é remissão.",
-      "confusion": "Anistia não equivale automaticamente ao perdão do tributo principal.",
+      "definition": "Anistia: perdão legal de penalidades por infrações tributárias anteriores à lei (CTN, arts. 175, II, e 180). Remissão: extinção total ou parcial de crédito tributário já existente (CTN, arts. 156, IV, e 172). Ambas podem integrar renúncia de receita (LRF, art. 14, § 1º).",
+      "example": "Contribuinte deve R$ 1.000 de imposto e R$ 200 de multa. Lei anistia a multa: continua devendo R$ 1.000. Lei concede remissão do crédito de imposto: extingue-o no limite concedido.",
+      "confusion": "Anistia não perdoa automaticamente o tributo principal; remissão extingue crédito já constituído, não é mera dispensa futura do tributo.",
       "topic": "Recuperação de regras",
       "subjectIds": [
         "orcamento-publico"
@@ -30177,10 +30193,14 @@
       },
       "status": "validated",
       "reviewedAt": "2026-12-30",
-      "revision": 1,
+      "revision": 2,
       "conceptIds": [
         "renuncia-anistia-remissao"
-      ]
+      ],
+      "contrast": {
+        "prompt": "Uma lei perdoa uma multa por infração passada, mas conserva o imposto devido. É anistia ou remissão?",
+        "answer": "Anistia: a dispensa recai sobre a penalidade pela infração anterior; o imposto principal continua devido."
+      }
     },
     {
       "id": "camara-recuperacao-credito-presumido",
@@ -30209,10 +30229,14 @@
       },
       "status": "validated",
       "reviewedAt": "2026-12-30",
-      "revision": 2,
+      "revision": 3,
       "conceptIds": [
         "renuncia-credito-presumido"
-      ]
+      ],
+      "contrast": {
+        "prompt": "Imposto de R$ 1.000, crédito efetivo de R$ 200. Se a lei concede R$ 300 presumidos em substituição, quanto recolhe e quanto reduz a arrecadação?",
+        "answer": "Recolhe R$ 700 em vez de R$ 800. Nesse exemplo, a renúncia é de R$ 100, e não o crédito total de R$ 300."
+      }
     },
     {
       "id": "camara-recuperacao-isencao-nao-geral",
@@ -30241,17 +30265,21 @@
       },
       "status": "validated",
       "reviewedAt": "2026-12-30",
-      "revision": 2,
+      "revision": 3,
       "conceptIds": [
         "renuncia-isencao-nao-geral"
-      ]
+      ],
+      "contrast": {
+        "prompt": "Uma lei isenta de IPTU idosos de renda baixa que cumpram requisitos; outra perdoa multa por infração passada. Quais as duas modalidades?",
+        "answer": "Isenção não geral (dispensa do tributo por requisitos específicos) e anistia (perdão de penalidade anterior)."
+      }
     },
     {
       "id": "camara-recuperacao-subsidio-tributario",
       "term": "Subsídio como forma de renúncia de receita",
-      "definition": "Benefício econômico concedido pelo Estado que, na modalidade tributária, pode diminuir a carga fiscal de beneficiários. A LRF inclui subsídio entre as formas de renúncia.",
-      "example": "Benefício fiscal destinado a reduzir o custo tributário de determinada atividade, nas condições previstas em lei.",
-      "confusion": "Nem todo subsídio é renúncia tributária: uma subvenção paga com despesa orçamentária não se confunde automaticamente com redução de receita.",
+      "definition": "Subsídio é um benefício econômico estatal que reduz custos de uma atividade ou grupo. Quando concedido como benefício tributário, reduz a carga fiscal que seria devida e pode constituir renúncia de receita (LRF, art. 14, § 1º). Pode também ser concedido como pagamento pelo orçamento, caso em que não é necessariamente renúncia tributária.",
+      "example": "Uma empresa pagaria R$ 1.000 de tributo, mas incentivo tributário legal reduz o valor para R$ 700: redução de receita de R$ 300. Se o governo recolhe R$ 1.000 e paga auxílio de R$ 300, há despesa orçamentária, não essa redução de arrecadação.",
+      "confusion": "A finalidade econômica pode ser a mesma; o mecanismo distingue benefício tributário (menor arrecadação) de subsídio por despesa (pagamento com recursos públicos).",
       "topic": "Recuperação de regras",
       "subjectIds": [
         "orcamento-publico"
@@ -30273,17 +30301,21 @@
       },
       "status": "validated",
       "reviewedAt": "2026-12-30",
-      "revision": 1,
+      "revision": 2,
       "conceptIds": [
         "renuncia-subsidio"
-      ]
+      ],
+      "contrast": {
+        "prompt": "O governo arrecada o imposto integral e paga auxílio à empresa depois. Isso é necessariamente renúncia tributária?",
+        "answer": "Não. É benefício pago por despesa orçamentária; renúncia de receita pressupõe redução de arrecadação pelo tratamento tributário diferenciado."
+      }
     },
     {
       "id": "camara-recuperacao-hifen-inter",
       "term": "Prefixo inter-: quando usar hífen?",
-      "definition": "Usa-se hífen antes de R ou H. Diante de outra letra, normalmente se escreve junto.",
-      "example": "Inter-regional e inter-hemisférico têm hífen; intermunicipal e interinstitucional não.",
-      "confusion": "O prefixo terminar em R não implica hífen diante de toda consoante.",
+      "definition": "Com os prefixos inter-, super- e hiper-, usa-se hífen antes de H ou R (Base XVI do Acordo Ortográfico). Antes de outras letras, em regra, junta-se o prefixo ao segundo elemento.",
+      "example": "inter-regional, inter-hemisférico e super-resistente têm hífen; intermunicipal, interinstitucional e hipermercado não.",
+      "confusion": "O R final do prefixo não determina hífen diante de qualquer consoante; a letra inicial do segundo elemento precisa ser H ou R.",
       "topic": "Recuperação de regras",
       "subjectIds": [
         "portugues"
@@ -30305,17 +30337,21 @@
       },
       "status": "validated",
       "reviewedAt": "2026-12-30",
-      "revision": 1,
+      "revision": 2,
       "conceptIds": [
         "prefixo-inter-antes-r"
-      ]
+      ],
+      "contrast": {
+        "prompt": "Como se escrevem inter + regional e inter + municipal?",
+        "answer": "Inter-regional, com hífen antes de R; intermunicipal, junto antes de M."
+      }
     },
     {
       "id": "camara-recuperacao-fundamentos-art1",
       "term": "Quais são os cinco fundamentos da República (CF, art. 1º)?",
       "definition": "Soberania; cidadania; dignidade da pessoa humana; valores sociais do trabalho e da livre iniciativa; pluralismo político.",
-      "example": "Pluralismo político inclui a diversidade de ideias e não se reduz à pluralidade de partidos.",
-      "confusion": "Erradicar a pobreza e reduzir desigualdades são objetivos do art. 3º, não fundamentos do art. 1º.",
+      "example": "Soberania (autonomia do Estado); cidadania (participação e direitos); dignidade da pessoa humana (valor da pessoa); valores sociais do trabalho e da livre iniciativa (valorização do trabalho e da atividade econômica); pluralismo político (diversidade de ideias, não só de partidos).",
+      "confusion": "Fundamentos são as bases do Estado brasileiro (art. 1º); objetivos fundamentais são metas a alcançar (art. 3º, como erradicar pobreza e reduzir desigualdades).",
       "topic": "Recuperação de regras",
       "subjectIds": [
         "direito-constitucional"
@@ -30337,10 +30373,14 @@
       },
       "status": "validated",
       "reviewedAt": "2026-12-30",
-      "revision": 1,
+      "revision": 2,
       "conceptIds": [
         "fundamentos-da-republica"
-      ]
+      ],
+      "contrast": {
+        "prompt": "Pluralismo político e erradicação da pobreza pertencem à mesma lista?",
+        "answer": "Não. Pluralismo político é fundamento (art. 1º); erradicar a pobreza é objetivo fundamental (art. 3º)."
+      }
     }
   ]
 }

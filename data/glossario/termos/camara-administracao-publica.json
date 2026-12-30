@@ -281,10 +281,10 @@
       "id": "glo-camara-mecanismos-governanca-9203",
       "term": "Mecanismos de governança: liderança, estratégia e controle",
       "aliases": [],
-      "definition": "O art. 5º do Decreto nº 9.203/2017 define liderança como condições humanas de integridade e competência, estratégia como direção e prioridades, e controle como processos para reduzir riscos e preservar legalidade e economicidade.",
-      "contrast": "Esses mecanismos podem operar simultaneamente e não são etapas cronológicas obrigatórias. Fiscalizar conformidade é parte possível do controle, mas não equivale ao sistema inteiro de governança.",
-      "cebraspeTrap": "Trocar um dos três mecanismos por execução ou afirmar que controle vem apenas depois de terminada toda atividade estratégica.",
-      "example": "Dirigentes designam responsabilidades, escolhem prioridades de acesso à informação e monitoram riscos e resultados do serviço.",
+      "definition": "Governança pública orienta, avalia e monitora a gestão. Decreto 9.203/2017, art. 5º: liderança (práticas humanas e comportamentais: integridade, competência, responsabilidade e motivação); estratégia (diretrizes, objetivos, planos e priorização de serviços para alcançar resultados); controle (processos para reduzir riscos, alcançar objetivos e garantir execução ordenada, ética, econômica, eficiente e eficaz).",
+      "contrast": "São mecanismos simultâneos, não etapas obrigatoriamente sequenciais. Governança dá direção e acompanha resultados; gestão planeja e executa atividades para alcançar a direção.",
+      "cebraspeTrap": "Não trocar liderança, estratégia ou controle por execução. Controle não é só fiscalização posterior; atua também na prevenção e monitoramento de riscos.",
+      "example": "Em projeto de portal: dirigentes responsáveis e capacitados = liderança; priorizar acesso a serviços e fixar metas = estratégia; acompanhar riscos, prazos, conformidade e resultados = controle.",
       "articleIds": [
         "art-23fe2441eab94f8d"
       ],
@@ -300,7 +300,11 @@
           "url": "https://www2.camara.leg.br/legin/fed/decret/2017/decreto-9203-22-novembro-2017-785782-normaatualizada-pe.html"
         }
       ],
-      "status": "reviewed"
+      "status": "reviewed",
+      "flashcardPrompt": "Designar responsáveis, definir prioridades e monitorar riscos correspondem a quais mecanismos, respectivamente?",
+      "flashcardRevision": 2,
+      "flashcardReviewedAt": "2026-12-30",
+      "flashcardAnswer": "Liderança, estratégia e controle, respectivamente. Eles podem ocorrer simultaneamente e não são etapas cronológicas obrigatórias."
     },
     {
       "id": "glo-camara-riscos-controles-9203",
@@ -830,10 +834,10 @@
     {
       "id": "glo-camara-acordo-cooperacao-osc-mrosc",
       "term": "Acordo de cooperação com OSC na Lei nº 13.019/2014",
-      "definition": "Instrumento de parceria entre Administração e organização da sociedade civil no Marco Regulatório das Organizações da Sociedade Civil para finalidades de interesse público e recíproco sem transferência de recursos financeiros, observados os requisitos da Lei nº 13.019/2014.",
-      "contrast": "Não se confunde com o ACT previsto no Decreto nº 11.531/2023, cujo art. 1º, parágrafo único, expressamente afasta os acordos de cooperação sujeitos ao regime da Lei nº 13.019/2014.",
-      "cebraspeTrap": "Aplicar automaticamente às OSCs o procedimento do ACT de órgãos federais ou afirmar que o acordo de cooperação do MROSC exige sempre transferência financeira.",
-      "example": "A administração e uma organização da sociedade civil pactuam ação pública de cooperação sem repasse financeiro, examinando os requisitos próprios do MROSC.",
+      "definition": "Acordo de cooperação é parceria entre a Administração e organização da sociedade civil (OSC) para interesse público e recíproco SEM transferência de recursos financeiros (MROSC, Lei 13.019/2014, art. 2º, VIII-A). Pode envolver bens e outros recursos patrimoniais, sem repasse de dinheiro.",
+      "contrast": "Com repasse financeiro e proposta da OSC: fomento; com repasse e proposta da Administração: colaboração. O acordo do MROSC não se confunde com ACT (acordo de cooperação técnica) sujeito ao Decreto 11.531/2023.",
+      "cebraspeTrap": "Sem repasse de dinheiro não significa sem compartilhamento de bens. Comodato, doação ou outro compartilhamento patrimonial são exceções ao afastamento do chamamento.",
+      "example": "Órgão e associação combinam oficinas, cada qual com seus próprios recursos financeiros; o órgão empresta uma sala. É acordo de cooperação, mas o comodato (empréstimo gratuito de bem) exige chamamento conforme art. 29.",
       "sources": [
         {
           "label": "Lei nº 13.019/2014, arts. 2º e 16 e seguintes, regime de parceria",
@@ -851,7 +855,11 @@
       "contestIds": [
         "camara-2026"
       ],
-      "status": "reviewed"
+      "status": "reviewed",
+      "flashcardPrompt": "Órgão cede uma sala por comodato à OSC, sem repassar dinheiro. Qual instrumento e precisa de chamamento?",
+      "flashcardRevision": 2,
+      "flashcardReviewedAt": "2026-12-30",
+      "flashcardAnswer": "Acordo de cooperação, porque não há repasse financeiro. O comodato é compartilhamento patrimonial e exige chamamento pelo art. 29. Não confundir com ACT do Decreto 11.531/2023."
     },
     {
       "id": "glo-camara-consorcio-publico-11107",
@@ -1236,10 +1244,10 @@
       "id": "glo-camara-mrosc-termo-colaboracao",
       "term": "Termo de colaboração do MROSC",
       "aliases": [],
-      "definition": "Parceria entre Administração e organização da sociedade civil elegível proposta pela Administração e com transferência de recursos financeiros, segundo a Lei nº 13.019/2014.",
-      "contrast": "O termo de fomento nasce de proposta da OSC, e o acordo de cooperação não envolve repasse financeiro.",
-      "cebraspeTrap": "Termo de colaboração e fomento se distinguem apenas pelo montante de recursos.",
-      "example": "O órgão propõe atividade de formação cidadã financiada por repasse público a OSC apta.",
+      "definition": "Termo de colaboração é parceria do Marco Regulatório das Organizações da Sociedade Civil (MROSC; Lei 13.019/2014), proposta pela Administração para interesse público e recíproco, com transferência de recursos financeiros à organização da sociedade civil (OSC).",
+      "contrast": "Termo de fomento: iniciativa da OSC e repasse; termo de colaboração: iniciativa da Administração e repasse. Acordo de cooperação: sem transferência financeira.",
+      "cebraspeTrap": "Não é o montante que distingue colaboração e fomento; é quem apresenta a proposta. Ambos envolvem repasse financeiro.",
+      "example": "Órgão propõe oficinas de educação cidadã e repassa R$ 20 mil a uma associação apta para executá-las: termo de colaboração. Se a proposta tivesse partido da associação, seria fomento.",
       "articleIds": [
         "art-d8257e60c3494b91"
       ],
@@ -1255,16 +1263,20 @@
           "url": "https://www2.camara.leg.br/legin/fed/lei/2014/lei-13019-31-julho-2014-779123-normaatualizada-pl.html"
         }
       ],
-      "status": "reviewed"
+      "status": "reviewed",
+      "flashcardPrompt": "Órgão propõe uma ação e repassa verba à OSC para executá-la. Colaboração ou fomento?",
+      "flashcardRevision": 2,
+      "flashcardReviewedAt": "2026-12-30",
+      "flashcardAnswer": "Colaboração: iniciativa da Administração e repasse financeiro. Fomento é proposta da OSC com repasse; acordo de cooperação não transfere dinheiro."
     },
     {
       "id": "glo-camara-mrosc-termo-fomento",
       "term": "Termo de fomento do MROSC",
       "aliases": [],
-      "definition": "Parceria proposta por organização da sociedade civil elegível e com transferência de recursos financeiros da Administração, nos termos do art. 2º, VIII, da Lei nº 13.019/2014.",
-      "contrast": "A proposta de termo de colaboração parte da Administração; termo de parceria é próprio do regime de OSCIP.",
-      "cebraspeTrap": "Uma OSC pode receber recursos sem cumprir os requisitos de seleção e prestação de contas.",
-      "example": "Associação propõe programa de formação com repasse e plano de trabalho submetido ao procedimento legal.",
+      "definition": "Termo de fomento é parceria do Marco Regulatório das Organizações da Sociedade Civil (MROSC; Lei 13.019/2014), proposta pela organização da sociedade civil (OSC) para fim de interesse público e recíproco e com transferência de recursos financeiros da Administração.",
+      "contrast": "Termo de colaboração: iniciativa da Administração e repasse; termo de fomento: iniciativa da OSC e repasse; acordo de cooperação: sem repasse financeiro. Termo de parceria é próprio do regime de OSCIP.",
+      "cebraspeTrap": "Proposta de iniciativa da OSC com repasse é fomento, não colaboração. O repasse não elimina seleção, formalização e prestação de contas conforme a lei.",
+      "example": "Associação propõe oficinas de educação cidadã e recebe R$ 20 mil do órgão para executá-las conforme o plano de trabalho: termo de fomento. Se o órgão propusesse as oficinas com repasse, seria colaboração.",
       "articleIds": [
         "art-d8257e60c3494b91"
       ],
@@ -1280,16 +1292,20 @@
           "url": "https://www2.camara.leg.br/legin/fed/lei/2014/lei-13019-31-julho-2014-779123-normaatualizada-pl.html"
         }
       ],
-      "status": "reviewed"
+      "status": "reviewed",
+      "flashcardPrompt": "Uma associação propõe oficinas e recebe recursos da Administração para executá-las. Fomento ou colaboração?",
+      "flashcardRevision": 2,
+      "flashcardReviewedAt": "2026-12-30",
+      "flashcardAnswer": "Fomento: proposta da OSC com repasse. Colaboração: proposta da Administração com repasse. Sem repasse financeiro, acordo de cooperação."
     },
     {
       "id": "glo-camara-mrosc-chamamento-art29",
       "term": "Chamamento público e art. 29 do MROSC",
       "aliases": [],
-      "definition": "Termos de colaboração e fomento em regra exigem chamamento, salvo exceções. O art. 29 prevê acordo de cooperação sem chamamento, exceto quando envolve comodato, doação ou compartilhamento patrimonial.",
-      "contrast": "Dispensa de chamamento não elimina as exigências de formalização, fiscalização e controle da parceria.",
-      "cebraspeTrap": "Acordo de cooperação nunca exige chamamento público, mesmo com doação de bens.",
-      "example": "Cooperação sem dinheiro pode ter chamamento caso envolva compartilhamento de recurso patrimonial.",
+      "definition": "Chamamento público é a seleção de OSC para parceria pública (MROSC, Lei 13.019/2014). Em regra aplica-se a termos de fomento e colaboração. Art. 29: não há chamamento nos termos com recursos de emendas parlamentares à LOA nem nos acordos de cooperação, exceto nos acordos que envolvam comodato (empréstimo gratuito), doação de bens ou outro compartilhamento patrimonial.",
+      "contrast": "O art. 29 trata de hipóteses próprias; a dispensa do art. 30 e a inexigibilidade do art. 31 têm outros requisitos. Nenhuma elimina formalização, fiscalização e prestação de contas na forma aplicável.",
+      "cebraspeTrap": "Não afirmar que acordo de cooperação nunca exige chamamento: o compartilhamento patrimonial muda a regra. Não confundir repasse financeiro com doação de bem.",
+      "example": "Acordo sem dinheiro nem bens compartilhados: sem chamamento. Acordo com doação de computadores: chamamento. Termo de fomento financiado por emenda parlamentar à LOA: sem chamamento pelo art. 29.",
       "articleIds": [
         "art-d8257e60c3494b91"
       ],
@@ -1305,7 +1321,11 @@
           "url": "https://www2.camara.leg.br/legin/fed/lei/2014/lei-13019-31-julho-2014-779123-normaatualizada-pl.html"
         }
       ],
-      "status": "reviewed"
+      "status": "reviewed",
+      "flashcardPrompt": "Uma parceria sem dinheiro doa computadores à OSC; outra transfere recursos de emenda à LOA para fomento. Qual exige chamamento pelo art. 29?",
+      "flashcardRevision": 2,
+      "flashcardReviewedAt": "2026-12-30",
+      "flashcardAnswer": "O acordo com doação de bens exige chamamento; o fomento com recursos de emenda parlamentar à LOA não, pela regra do art. 29. Dispensa de seleção não elimina formalização e controle."
     },
     {
       "id": "glo-camara-os-contrato-gestao-9637",

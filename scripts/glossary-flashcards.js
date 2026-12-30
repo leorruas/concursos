@@ -74,9 +74,10 @@ export function buildGlossaryFlashcards(glossary, collection, equivalences) {
       note: { articleId: term.articleIds[0], section: '' },
       source: { title: source.label, url: source.url, locator: 'Glossário revisado: ' + term.term },
       glossaryId: term.id,
-      contrast: { prompt: 'Qual a distinção conceitual importante sobre ' + term.term + '?', answer: term.contrast },
+      contrast: { prompt: term.flashcardPrompt || 'Qual a distinção conceitual importante sobre ' + term.term + '?', answer: term.flashcardAnswer || term.contrast },
       status: 'validated',
-      revision: 1,
+      revision: term.flashcardRevision || 1,
+      ...(term.flashcardReviewedAt ? { reviewedAt: term.flashcardReviewedAt } : {}),
       conceptIds: [term.id]
     };
     for (const key of ['term', 'definition', 'example', 'confusion', 'topic']) {

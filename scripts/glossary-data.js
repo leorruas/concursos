@@ -38,6 +38,10 @@ export function buildGlossary(rootDir, manifest, catalog, contests) {
       for (const key of ['definition', 'contrast', 'cebraspeTrap', 'example']) {
         verificar(typeof entry[key] === 'string' && entry[key].trim().length >= 30, 'campo ' + key + ' insuficiente: ' + entry.id);
       }
+      if (entry.flashcardPrompt !== undefined || entry.flashcardAnswer !== undefined) {
+        for (const key of ['flashcardPrompt', 'flashcardAnswer']) verificar(typeof entry[key] === 'string' && entry[key].trim().length > 10 && entry[key].length < 600, 'contraste aplicado inválido: ' + entry.id);
+      }
+      if (entry.flashcardRevision !== undefined) verificar(Number.isInteger(entry.flashcardRevision) && entry.flashcardRevision > 0 && /^\d{4}-\d{2}-\d{2}$/.test(entry.flashcardReviewedAt || ''), 'revisão de cartão inválida: ' + entry.id);
       verificar(Array.isArray(entry.aliases) && entry.aliases.every(x => typeof x === 'string'), 'aliases inválidos');
       verificar(listaValida(entry.subjectIds) && listaValida(entry.contestIds) && listaValida(entry.articleIds), 'vínculos ausentes: ' + entry.id);
       verificar(entry.subjectIds.includes(source.subjectId), 'matéria de arquivo divergente: ' + entry.id);

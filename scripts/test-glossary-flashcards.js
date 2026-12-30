@@ -44,6 +44,18 @@ assert(combined.cards.some(c=>c.id==='glossary-glo-balanco-orcamentario'),
     'Cartão derivado deve aparecer no catálogo usado pela interface');
 
 assert.deepEqual(published,expected,'O build não corresponde às definições revisadas e equivalências canônicas');
+
+for (const term of glossary.terms.filter(t=>t.flashcardPrompt)) {
+ const card=published.cards.find(c=>c.glossaryId===term.id);
+ if (!card) continue; // termos vinculados mantêm o cartão editorial de origem
+ assert.equal(card.contrast.prompt,term.flashcardPrompt);
+ assert.equal(card.contrast.answer,term.flashcardAnswer);
+ assert.equal(card.revision,term.flashcardRevision);
+ assert.equal(card.reviewedAt,term.flashcardReviewedAt);
+}
+const originalGlossaryCard=published.cards.find(c=>c.glossaryId==='glo-balanco-orcamentario');
+assert.equal(originalGlossaryCard.revision,1,'Projeções não revisadas não devem mudar de revisão');
+
 assert.equal(published.reviewedCount,glossary.publishedCount);
 assert.equal(published.generatedCount+published.linkedCount,published.reviewedCount);
 assert(published.generatedCount>=30,'O glossário revisado deve ampliar a coleção com termos distintos');

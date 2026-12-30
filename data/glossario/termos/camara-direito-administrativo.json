@@ -2431,10 +2431,10 @@
       "id": "glo-camara-da11-tcu-sustacao-contratos",
       "term": "Sustação de atos e contratos no controle externo",
       "aliases": [],
-      "definition": "Sustar é interromper execução. Ato ilegal: Tribunal de Contas da União (TCU) dá prazo de correção; se não atendido, susta e comunica Câmara e Senado. Contrato: Congresso susta e pede medidas ao Executivo. Se Congresso ou Executivo não efetivar medidas em 90 dias, TCU decide (CF, art. 71, IX-X e §§ 1º-2º).",
-      "contrast": "A diferença é o objeto (ato ou contrato) e a etapa. TCU não susta diretamente qualquer contrato na primeira constatação; após inércia de 90 dias, decide sobre a sustação (Lei 8.443/1992, art. 45, § 3º). Pode adotar cautelares e determinar correções em sua competência.",
+      "definition": "Sustar é interromper a execução. Ato administrativo ilegal: TCU fixa prazo de correção; se não atendido, susta e comunica Câmara e Senado. Contrato: Congresso susta inicialmente e solicita medidas ao Executivo. Sem efetivação em 90 dias, TCU decide (CF, art. 71, IX-X e §§ 1º-2º).",
+      "contrast": "Não é qualquer ato: trata-se de ato sujeito à fiscalização do TCU, com ilegalidade identificada; não é revogação por conveniência nem poder indiscriminado sobre leis ou decisões judiciais. Contrato tem regra própria: após inércia de 90 dias, TCU decide sobre a sustação (Lei 8.443/1992, art. 45, § 3º). Medidas cautelares de suspensão são distintas da sustação definitiva.",
       "cebraspeTrap": "Não inverter: Congresso susta contrato inicialmente, TCU susta ato não corrigido. Decurso de 90 dias na hipótese contratual transfere a decisão ao Tribunal.",
-      "example": "TCU detecta ato irregular, assina prazo e, sem correção, susta-o. Se for contrato ilegal, o Congresso tem a competência inicial de sustar; após 90 dias de inércia, o TCU decide sobre a sustação.",
+      "example": "IFMG publica edital com exigência ilegal que restringe a concorrência: o TCU fixa prazo para corrigir; sem correção, pode sustar a execução do ato e comunicar Câmara e Senado. Se a irregularidade estiver em contrato já celebrado, aplica-se a competência inicial do Congresso e a regra dos 90 dias.",
       "articleIds": [
         "art-cbd0b4285d514319"
       ],
@@ -2451,10 +2451,10 @@
         }
       ],
       "status": "reviewed",
-      "flashcardPrompt": "Depois de detectar irregularidade em contrato, o TCU pode sustá-lo diretamente como se fosse um ato administrativo?",
-      "flashcardRevision": 2,
+      "flashcardPrompt": "Quando o TCU pode sustar um ato administrativo ilegal? Dê um exemplo e diferencie da sustação de contrato.",
+      "flashcardRevision": 3,
       "flashcardReviewedAt": "2026-12-30",
-      "flashcardAnswer": "Não. A sustação inicial de contrato cabe ao Congresso, que solicita medidas ao Executivo; após 90 dias sem efetivação, TCU decide. Para ato, TCU fixa prazo de correção e, se não atendido, susta e comunica ambas as Casas."
+      "flashcardAnswer": "Ato (ex.: edital de licitação ilegal): TCU fixa prazo para correção; se não atendido, susta sua execução e comunica Câmara e Senado. Contrato: Congresso susta inicialmente e solicita medidas ao Executivo; após 90 dias sem efetivação, TCU decide. Sustar é impedir a continuidade da execução, não revogar por conveniência."
     },
     {
       "id": "glo-camara-da11-tema-445-contas",

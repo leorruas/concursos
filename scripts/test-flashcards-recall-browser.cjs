@@ -21,6 +21,7 @@ const engine=process.env.BROWSER_ENGINE==='webkit'?webkit:chromium;
    });
    await p.goto(origin+'/flashcards.html?concurso=camara-2026#revisao='+ids.join(','));
    await p.locator('#fc-recall-start').waitFor({state:'visible'});
+   assert.equal(await p.locator('#fc-recall-panel').evaluate(el=>getComputedStyle(el).borderBottomWidth),'1px');
    assert.match(await p.locator('#fc-recall-detail').innerText(),/2 cartões selecionados · 2 disponíveis/);
    assert.equal(new URL(p.url()).hash,'');
    await p.locator('#fc-recall-start').click();

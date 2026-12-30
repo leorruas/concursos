@@ -2664,3 +2664,6 @@ body:has(.glossario-pagina:not(.escondido)) .page-masthead{display:none}
 
 /* Mostrar a informação de tamanho e disponibilidade da revisão também no celular. */
 .flashcards-page #fc-recall-detail {display:block;}
+/* Separar a revisão rápida do painel de progresso. */
+.flashcards-page #fc-recall-panel {border-bottom:1px solid var(--fc-line);padding-bottom:28px;margin-bottom:28px;}
+@media(max-width:700px){.flashcards-page #fc-recall-panel{padding-bottom:24px;margin-bottom:24px;}}

@@ -819,20 +819,43 @@ function questionStatement(el,q){
   box.className='qs-case';context.className='qs-case-text';lead.className='qs-case-lead';statement.className='qs-case-statement';
   box.append(context,lead,statement);el.replaceChildren(box);
  }else el.textContent=q.statement;
- const link=officialQuestionPdfLink(q);
- if(link)el.replaceChildren(link,document.createTextNode(' e julgar o enunciado. O PDF abre em outra aba.'));
+ const link=officialQuestionPdfLink(q),base=officialTextBasePdfLink(q);
+ const pdfOnly=q.format==='reference'||q.officialSource?.presentation==='source-pdf';
+ // Fonte sem autorização de reprodução: nunca expor uma transcrição como fallback.
+ if(pdfOnly&&q.officialSource){
+  if(link)el.replaceChildren(link,document.createTextNode(' e julgar o enunciado. O PDF abre em outra aba.'));
+  else el.textContent='Caderno original indisponível neste contexto.';
+ }else if(link){
+  el.append(document.createTextNode(' '),link);
+ }
+ if(base)el.append(document.createTextNode(' · '),base);
 }
-function officialQuestionPdfLink(q){
- const source=q?.officialSource;
- if(!source||(q.format!=='reference'&&!(q.format==='CE'&&source.presentation==='source-pdf'&&loggedIn)))return null;
- if(!Number.isSafeInteger(source.numero)||source.numero<1)return null;
+function allowedOfficialPdf(url){
  let pdf;
- try{pdf=new URL(source.url);}catch{return null;}
+ try{pdf=new URL(url);}catch{return null;}
  const banca=['cdn.cebraspe.org.br','www.cebraspe.org.br','www.cespe.unb.br','cdn.cespe.unb.br'].includes(pdf.hostname)&&/\.pdf$/i.test(pdf.pathname);
  const camara=pdf.hostname==='www2.camara.leg.br'&&pdf.pathname.startsWith('/transparencia/recursos-humanos/concursos/');
  if(pdf.protocol!=='https:'||pdf.username||pdf.password||pdf.port||(!banca&&!camara))return null;
+ return pdf;
+}
+function officialQuestionPdfLink(q){
+ const source=q?.officialSource;
+ const privateOfficial=q?.format==='CE'&&loggedIn&&source&&['source-pdf','inline-licensed'].includes(source.presentation);
+ if(!source||(q.format!=='reference'&&!privateOfficial))return null;
+ if(!Number.isSafeInteger(source.numero)||source.numero<1)return null;
+ const pdf=allowedOfficialPdf(source.url);if(!pdf)return null;
  const link=elem('a','Abrir caderno no item '+source.numero+' (PDF)');
  link.href=pdf.href;link.target='_blank';link.rel='noopener noreferrer';
+ return link;
+}
+function officialTextBasePdfLink(q){
+ const source=q?.officialSource;
+ if(!loggedIn||!source||q.format!=='CE'||!['source-pdf','inline-licensed'].includes(source.presentation))return null;
+ const pdf=allowedOfficialPdf(source.url),base=allowedOfficialPdf(source.textoBaseUrl);
+ if(!pdf||!base||!Number.isSafeInteger(source.textoBasePagina)||source.textoBasePagina<1)return null;
+ if(pdf.origin!==base.origin||pdf.pathname!==base.pathname||pdf.search!==base.search||base.hash!=='#page='+source.textoBasePagina)return null;
+ const link=elem('a','Abrir texto-base ou contexto (PDF, p. '+source.textoBasePagina+')');
+ link.href=base.href;link.target='_blank';link.rel='noopener noreferrer';
  return link;
 }
 function render(){
@@ -981,8 +1004,9 @@ function quizReviewNoteField(a,q){
  const reload=elem('button','Carregar de novo');reload.type='button';reload.className='qs-button secondary';
  const notice=elem('p');notice.setAttribute('role','status');
  const previous=elem('p');previous.hidden=true;
- const source=officialQuestionPdfLink(q);
+ const source=officialQuestionPdfLink(q),base=officialTextBasePdfLink(q);
  if(source)form.append(source);
+ if(base)form.append(base);
  label.append(field);form.append(label,previous,save,reload,notice);
  box.append(elem('summary','Justificar resposta (opcional)'),form);
  let revision=null,original='',busy=false,loaded=false;

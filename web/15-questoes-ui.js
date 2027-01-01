@@ -1144,7 +1144,7 @@ function renderCompletedQuiz(){
  $('qs-score').textContent=session.mode==='avaliacao'
   ?'Pontuação líquida: '+(session.assessmentTotals?.net??(correct-wrong))+' / '+session.answers.length+
    '. A meta de 95% corresponde a 171/180 na prova completa; esta bateria mede apenas o pool reservado.'
-  :correct+' de '+session.answers.length+' questões. '+(session.concursoId==='camara-2026'?'Saldo C/E: '+(correct-wrong)+'. ':'')+'Desempenho de aprendizagem, não equivale à nota oficial.';
+  :correct+' de '+session.answers.length+' questões. '+(session.concursoId==='camara-2026'?'Saldo C/E: '+(correct-wrong)+'. ':'')+(session.independentPractice?'Treino independente, não equivale à nota oficial.':'Desempenho de aprendizagem, não equivale à nota oficial.');
  if(session.cguGeneralDiagnostic){
   const result=cguDiagnosticScore(session.ids,session.cguPartById,session.answers);
   $('qs-result-percent').textContent=Math.round(100*result.net/260)+'% líquidos';
@@ -1585,6 +1585,7 @@ function offerIndependentPractice(params){
  const exposed=()=>new Set([...(seenByContest.get(exam)||[]),...answeredQuestionIds(exam),...storeRead().filter(s=>s.concursoId===exam).flatMap(s=>s.ids||[])]);
  if(!seenByContest.has(exam)){fail('Verificando exposição anterior para a bateria independente…');return;}
  if(ids.some(id=>exposed().has(id))){fail('A bateria independente contém questões já vistas. Solicite outra seleção.');return;}
+ if(session?.finishedAt){session=null;playing(false);toggle('qs-summary',false);toggle('qs-config',true);}
  const button=$('qs-recommended-start');
  $('qs-recommended-title').textContent='Bateria independente';
  $('qs-recommended-details').textContent=data.contests.find(c=>c.id===exam).nome+' · '+ids.length+' questões · correção somente ao final';

@@ -658,14 +658,16 @@ async function updateSuggestions(){
   const repeat=(adaptive?.recommendations||[]).find(item=>item.state==='review-pending'&&valid(item.repeatQuestionId));
   renderSuggestions(review,repeat,weekly);
   availability();
+  const link=new URLSearchParams(location.hash.slice(1));
+  if(link.has('correcao'))offerIndependentPractice(link);
  }catch{
-  if(request===suggestionRequest){renderSuggestions();availability();}
+  if(request===suggestionRequest){renderSuggestions();availability();if(new URLSearchParams(location.hash.slice(1)).has('correcao'))status('Não foi possível verificar o histórico da bateria independente. Tente novamente.');}
  }
 }
 const MORNING_MAX=50, AFTER_STUDY_MAX=50;
 let coachReviewLink=false;
 function morningSession(day){return {morningReview:'mixed',morningReviewDay:day,reviewLimitMs:60*60*1000};}
-function deferredQuizCorrection(s){return Boolean(s?.morningReview||s?.afterStudyDay)||s?.mode==='simulado'||s?.mode==='avaliacao';}
+function deferredQuizCorrection(s){return Boolean(s?.morningReview||s?.afterStudyDay||s?.independentPractice)||s?.mode==='simulado'||s?.mode==='avaliacao';}
 function questionsAnsweredOn(exam,day){
  return new Set(storeRead().filter(s=>s.concursoId===exam)
   .flatMap(s=>(s.answers||[]).filter(a=>studyDay(a.answeredAt)===day).map(a=>a.questionId)));
@@ -768,7 +770,7 @@ function start(recommended, directedMode='aprendizagem',sessionMeta={}){
  const c=contest(),sessionId=sessionMeta.weeklyCumulative
   ?'simulado-cumulativo-'+sessionMeta.weekStart+'-'+recommended.length+'-'+id():id();
  session={version:1,id:sessionId,concursoId:c.id,concursoName:c.nome,directed,mode:directed?directedMode:selected('qs-mode'),scope:directed||custom?'mixed':scope,subjectId:!directed&&selected('qs-scope')==='single'?$('qs-materia').value:null,unitId,questionSelection:!directed&&scope==='single'?(selected('qs-content-filter')||'algorithm'):'algorithm',...sessionMeta,startedAt:new Date().toISOString(),finishedAt:null,ids:keepCasesTogether(groupSimuladoBySubject(ids,(directed?directedMode:selected('qs-mode'))==='simulado',sessionMeta.cguPartById||sessionMeta.partById)),answers:[]};
- storeWrite();toggle('qs-config',false);toggle('qs-play',true);toggle('qs-summary',false);playing(true);render();readingStart();scheduleMorningReview();status(session.afterStudyDay?'Depois de estudar: correção ao final.':session.morningReview?'Revisão iniciada. Correção ao final.':session.cguGeneralDiagnostic||session.camaraDivulgacaoSimulado?'Simulado iniciado. Correção ao final; tempo de referência: 5 horas.':'Bateria iniciada. Respostas registradas após cada envio.');
+ storeWrite();toggle('qs-config',false);toggle('qs-play',true);toggle('qs-summary',false);playing(true);render();readingStart();scheduleMorningReview();status(session.independentPractice?'Bateria independente: correção ao final.':session.afterStudyDay?'Depois de estudar: correção ao final.':session.morningReview?'Revisão iniciada. Correção ao final.':session.cguGeneralDiagnostic||session.camaraDivulgacaoSimulado?'Simulado iniciado. Correção ao final; tempo de referência: 5 horas.':'Bateria iniciada. Respostas registradas após cada envio.');
 }
 // Simulado: agrupa os itens por matéria (e por parte, no simulado geral da CGU), na ordem em que cada grupo aparece,
 // para evitar trocar de registro a cada item. Fora do simulado, mantém a ordem recebida.
@@ -1129,7 +1131,7 @@ async function finish(){
 function renderCompletedQuiz(){
  toggle('qs-play',false);toggle('qs-config',false);toggle('qs-summary',true);playing(false);
  window.scrollTo({top:0,behavior:'instant'});
- $('qs-result-context').textContent=session.concursoName+' / '+(session.cguGeneralDiagnostic?'simulado geral CGU (diagnóstico)':session.camaraDivulgacaoSimulado?'simulado Câmara, Divulgação Institucional':session.weeklyCumulative?'simulado cumulativo semanal':session.afterStudyDay?'Depois de estudar':session.morningReview==='mixed'?'revisão mista antes de estudar':session.morningReview==='repeat'?'repetição literal':session.morningReview==='variant'?'reteste com questão diferente':({aprendizagem:'aprendizagem',reteste:'reteste espaçado',avaliacao:'avaliação independente',simulado:'bateria histórica'}[session.mode]||session.mode));
+ $('qs-result-context').textContent=session.concursoName+' / '+(session.cguGeneralDiagnostic?'simulado geral CGU (diagnóstico)':session.camaraDivulgacaoSimulado?'simulado Câmara, Divulgação Institucional':session.weeklyCumulative?'simulado cumulativo semanal':session.independentPractice?'bateria independente (correção ao final)':session.afterStudyDay?'Depois de estudar':session.morningReview==='mixed'?'revisão mista antes de estudar':session.morningReview==='repeat'?'repetição literal':session.morningReview==='variant'?'reteste com questão diferente':({aprendizagem:'aprendizagem',reteste:'reteste espaçado',avaliacao:'avaliação independente',simulado:'bateria histórica'}[session.mode]||session.mode));
  const correct=session.answers.filter(a=>a.result==='correct').length;
  const wrong=session.answers.filter(a=>a.result==='incorrect').length;
  const blank=session.answers.filter(a=>a.result==='blank').length;
@@ -1571,10 +1573,39 @@ function offerAfterStudyBatch(params,resumeActive,openImmediately=false){
  if(openImmediately)button.onclick();
  else toggle('qs-recommended',true);
 }
+// Extra directed practice: strictly authenticated, no silent learning-mode fallback.
+function offerIndependentPractice(params){
+ const exam=params.get('concurso'),raw=(params.get('questoes')||'').split(',').filter(Boolean),ids=[...new Set(raw)];
+ const fail=msg=>{toggle('qs-recommended',false);status(msg);};
+ if(!privateOrigin||!loggedIn){fail('Entre com GitHub para abrir a bateria independente.');return;}
+ if(params.get('correcao')!=='final'||exam!=='camara-2026'||params.has('antes')||params.has('depois')||params.has('capitulo')||params.has('repetir')||!ids.length||ids.length!==raw.length||ids.length>50||
+    !data.contests.some(c=>c.id===exam)||!ids.every(id=>validAfterStudyQuestion(exam,id))){
+  fail('Bateria independente inválida ou indisponível.');return;
+ }
+ const exposed=()=>new Set([...(seenByContest.get(exam)||[]),...answeredQuestionIds(exam),...storeRead().filter(s=>s.concursoId===exam).flatMap(s=>s.ids||[])]);
+ if(!seenByContest.has(exam)){fail('Verificando exposição anterior para a bateria independente…');return;}
+ if(ids.some(id=>exposed().has(id))){fail('A bateria independente contém questões já vistas. Solicite outra seleção.');return;}
+ const button=$('qs-recommended-start');
+ $('qs-recommended-title').textContent='Bateria independente';
+ $('qs-recommended-details').textContent=data.contests.find(c=>c.id===exam).nome+' · '+ids.length+' questões · correção somente ao final';
+ button.textContent='Iniciar bateria independente';
+ button.setAttribute('aria-label','Iniciar bateria independente ('+ids.length+')');
+ button.onclick=()=>{
+  if(session&&!session.finishedAt&&!window.confirm('Começar a bateria independente e sair da bateria anterior?'))return;
+  if(!loggedIn||!seenByContest.has(exam)||ids.some(id=>exposed().has(id)||!validAfterStudyQuestion(exam,id))){fail('A bateria independente não está mais disponível. Solicite outra seleção.');return;}
+  $('qs-concurso').value=exam;updateSubjects();toggle('qs-recommended',false);
+  history.replaceState(null,'',location.pathname+location.search);
+  // Reteste is the existing non-assessment API storage category for practice.
+  // The independentPractice flag explicitly distinguishes this session from literal retests.
+  start(ids,'reteste',{independentPractice:true});
+ };
+ toggle('qs-recommended',true);
+}
 function offerRecommendedBatch(resumeActive=false) {
  const params = new URLSearchParams(location.hash.slice(1));
  coachReviewLink=false;
  toggle('qs-recommended',false);
+ if(params.has('correcao')){offerIndependentPractice(params);return;}
  if(params.has('depois')){offerAfterStudyBatch(params,resumeActive);return;}
  if (!params.has('questoes')) return;
  const exam = params.get('concurso');
@@ -1625,7 +1656,7 @@ function offerRecommendedBatch(resumeActive=false) {
 function offerChapterBatch() {
  const params = new URLSearchParams(location.hash.slice(1));
  const articleId = params.get('capitulo');
- if (params.has('depois')||!articleId) return;
+ if (params.has('depois')||params.has('correcao')||!articleId) return;
  const exam = params.get('concurso');
  if (!data.contests.some(c => c.id === exam) || exam === 'dataprev-2026') { status('Concurso do capítulo indisponível.'); return; }
  const canonicalId=manifest.get(articleId)?.articleRedirectTo||articleId;
@@ -1729,7 +1760,7 @@ async function init(){
   offerRecommendedBatch(true);offerChapterBatch();
   window.addEventListener('hashchange',()=>{
    const params=new URLSearchParams(location.hash.slice(1));
-   if((params.has('antes')||params.has('depois'))&&params.has('questoes')){
+   if((params.has('antes')||params.has('depois')||params.has('correcao'))&&params.has('questoes')){
     offerRecommendedBatch();
     updateSuggestions();
    }

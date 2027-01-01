@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "exams": [
     {
       "id": "cgu-2026",
@@ -30452,6 +30452,78 @@
       "contrast": {
         "prompt": "Texto normal apresenta contraste 3:1; texto grande, 3:1. Ambos atendem ao contraste AA?",
         "answer": "Não. O texto normal precisa de pelo menos 4,5:1; o grande, 3:1. Para AAA, exigem-se 7:1 e 4,5:1, respectivamente."
+      }
+    },
+    {
+      "topic": "Orçamento Público",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "examIds": [
+        "camara-2026"
+      ],
+      "editalRefs": [
+        "P3.2"
+      ],
+      "note": {
+        "articleId": "art-91ab320cdfb64b8a",
+        "section": "Receita Corrente Líquida: denominador fiscal"
+      },
+      "status": "validated",
+      "reviewedAt": "2027-01-01",
+      "revision": 1,
+      "id": "camara-recuperacao-concessao-garantia",
+      "term": "Concessão de garantia × operação de crédito própria",
+      "definition": "Conceder garantia é assumir compromisso de cumprir obrigação financeira ou contratual de outro ente ou entidade se o devedor não a honrar. Não é emprestar recursos ao devedor nem necessariamente desembolsar dinheiro ao conceder a garantia.",
+      "example": "Um estado contrata empréstimo com um banco e a União dá garantia. Se o estado inadimplir, a União poderá ser chamada a honrar a obrigação.",
+      "confusion": "O empréstimo é dívida do tomador; a garantia cria risco fiscal para quem garante. O limite de garantias é distinto do limite de operações de crédito próprias.",
+      "source": {
+        "title": "Lei de Responsabilidade Fiscal",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+        "locator": "Arts. 29, IV, e 40"
+      },
+      "conceptIds": [
+        "concessao-garantia"
+      ],
+      "contrast": {
+        "prompt": "A União garante uma dívida estadual com um banco. Isso significa que a União emprestou dinheiro ao estado?",
+        "answer": "Não. O banco concedeu o crédito; a União assumiu o compromisso de honrar a obrigação garantida se houver inadimplemento."
+      }
+    },
+    {
+      "topic": "Orçamento Público",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "examIds": [
+        "camara-2026"
+      ],
+      "editalRefs": [
+        "P3.2"
+      ],
+      "note": {
+        "articleId": "art-91ab320cdfb64b8a",
+        "section": "Receita Corrente Líquida: denominador fiscal"
+      },
+      "status": "validated",
+      "reviewedAt": "2027-01-01",
+      "revision": 1,
+      "id": "camara-recuperacao-rcl-limites-globais",
+      "term": "Limites fiscais globais sobre a RCL: pessoal, crédito e garantias",
+      "definition": "Limites gerais: União — pessoal 50%, operações de crédito anuais 60%, garantias 60% da receita corrente líquida (RCL); estados, DF e municípios — pessoal 60%, crédito anual 16%, garantias 22% (pode subir a 32% nas condições legais). Há demais condições e exceções.",
+      "example": "Com RCL de R$ 100 milhões, um estado tem limites gerais de R$ 60 milhões de pessoal, R$ 16 milhões de operações de crédito no ano e R$ 22 milhões de garantias, sem considerar ajustes ou exceções.",
+      "confusion": "A regra de ouro compara operações de crédito com despesas de capital, não com RCL. Os limites globais não substituem limites por Poder, serviço da dívida, ARO ou ajustes específicos da RCL.",
+      "source": {
+        "title": "LRF e Resoluções do Senado Federal",
+        "url": "https://legis.senado.leg.br/norma/582604/publicacao/16433616",
+        "locator": "LC 101/2000 art. 19; RSF 43/2001 arts. 7º e 9º; RSF 48/2007 arts. 7º e 9º"
+      },
+      "conceptIds": [
+        "limites-lrf-rcl-rgf"
+      ],
+      "contrast": {
+        "prompt": "Qual o teto geral de crédito anual e de garantias da União e de um município, em % da RCL?",
+        "answer": "União: 60% para cada. Município: crédito 16%, garantias 22% (até 32% se cumpridas condições da RSF 43/2001). Não confundir com regra de ouro."
       }
     }
   ]

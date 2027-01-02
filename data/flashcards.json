@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "exams": [
     {
       "id": "cgu-2026",
@@ -30524,6 +30524,42 @@
       "contrast": {
         "prompt": "Qual o teto geral de crédito anual e de garantias da União e de um município, em % da RCL?",
         "answer": "União: 60% para cada. Município: crédito 16%, garantias 22% (até 32% se cumpridas condições da RSF 43/2001). Não confundir com regra de ouro."
+      }
+    },
+    {
+      "id": "camara-orc19-pessoal-alerta-prudencial-reconducao",
+      "term": "Despesa com pessoal: alerta, prudencial e recondução",
+      "definition": "Sobre o limite legal próprio do Poder ou órgão: acima de 90%, alerta do Tribunal de Contas (art. 59, § 1º, II); acima de 95%, restrições prudenciais (art. 22, parágrafo único); ultrapassado o máximo, eliminar o excedente nos dois quadrimestres seguintes, pelo menos um terço no primeiro (art. 23), observadas as ressalvas legais.",
+      "example": "Se o teto é R$ 12 milhões, despesas acima de R$ 10,8 milhões geram alerta; acima de R$ 11,4 milhões há vedações prudenciais. Se a despesa chega a R$ 12,6 milhões, o excedente é R$ 600 mil e ao menos R$ 200 mil devem ser eliminados no primeiro quadrimestre; o restante até o fim do segundo.",
+      "confusion": "Os percentuais são do limite próprio, não diretamente da RCL. Quadrimestre tem quatro meses; um terço é do excedente, não da despesa total. A LRF exige que os patamares sejam ultrapassados.",
+      "topic": "Orçamento Público",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "examIds": [
+        "camara-2026"
+      ],
+      "editalRefs": [
+        "P3.2"
+      ],
+      "status": "validated",
+      "reviewedAt": "2027-01-02",
+      "revision": 1,
+      "note": {
+        "articleId": "art-91ab320cdfb64b8a",
+        "section": "Limite de alerta × prudencial × máximo"
+      },
+      "source": {
+        "title": "Lei de Responsabilidade Fiscal",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+        "locator": "LC nº 101/2000, arts. 59, § 1º, II; 22, parágrafo único; 23, caput."
+      },
+      "conceptIds": [
+        "camara-orc19-pessoal-alerta-prudencial-reconducao"
+      ],
+      "contrast": {
+        "prompt": "Despesa com pessoal supera 90%, 95% e o limite máximo. O que ocorre em cada patamar e qual o prazo de recondução?",
+        "answer": "Acima de 90%, alerta do Tribunal de Contas; acima de 95%, vedações prudenciais; acima do máximo, eliminar o excedente nos dois quadrimestres seguintes, no mínimo 1/3 no primeiro."
       }
     }
   ]

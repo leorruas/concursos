@@ -25,7 +25,7 @@ const needsServerGrade=q=>Boolean(q)&&q.format==='CE'&&!['C','E'].includes(q.cor
 async function gradeOnServer(q,answer){
  const r=await fetch('/v1/study/camara-official',{method:'POST',credentials:'same-origin',cache:'no-store',
   headers:{'Content-Type':'application/json','X-Quiz-Sync':'1'},body:JSON.stringify({id:q.id,answer})});
- if(r.status===401){loggedIn=false;throw Error('Sessão GitHub expirada. Entre de novo para corrigir esta questão.');}
+ if(r.status===401){loggedIn=false;window.quizContextReader?.forget();throw Error('Sessão GitHub expirada. Entre de novo para corrigir esta questão.');}
  if(!r.ok)throw Error('Não foi possível corrigir agora. A resposta não foi registrada; tente de novo.');
  const g=await r.json();
  if(g?.id!==q.id||!['C','E'].includes(g.correctAnswer))throw Error('Correção inválida do servidor.');
@@ -41,7 +41,7 @@ const assessmentAvailabilityCache=new Map(),assessmentAvailabilityRequests=new M
 const singleSubjectRanges=new Map();
 const contentOrder=new Intl.Collator('pt-BR',{numeric:true});
 const elem=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=String(text);return e;};
-const toggle=(id,show)=>{$(id).hidden=!show;};
+const toggle=(id,show)=>{$(id).hidden=!show;if(id==='qs-play'&&!show)window.quizContextReader?.clear();};
 function appendInlineMarkdown(parent,text){
  const source=String(text||''),pattern=/(\*\*|__)(.+?)\1|`([^`]+)`/g;
  let cursor=0,match;
@@ -861,6 +861,7 @@ function officialTextBasePdfLink(q){
  return link;
 }
 function render(){
+ window.quizContextReader?.clear();
  if(!session)return;if(session.answers.length>=session.ids.length){void finish();return;}
  const q=question();if(!q){status('Questão indisponível. Encerre esta bateria.');return;}
  $('qs-number').textContent='Questão '+(session.answers.length+1)+' / '+session.ids.length;
@@ -868,6 +869,7 @@ function render(){
  const levels={'muito-facil':'muito fácil',facil:'fácil',media:'média',dificil:'difícil','muito-dificil':'muito difícil'};
  $('qs-question-difficulty').textContent=q.estimatedDifficulty?'Dificuldade estimada: '+(levels[q.estimatedDifficulty]||q.estimatedDifficulty):'Dificuldade não classificada';
  $('qs-progress-bar').style.width=(100*session.answers.length/session.ids.length)+'%';questionStatement($('qs-statement'),q);
+ window.quizContextReader?.show($('qs-context-reader'),q,privateOrigin&&loggedIn,allowedOfficialPdf);
  document.querySelectorAll('input[name="qs-answer"]').forEach(e=>{e.checked=false;e.disabled=false;});
  shownAt=performance.now();
  $('qs-consulted').checked=false;
@@ -1307,7 +1309,7 @@ async function postQuizAttempts(attempts){
   if(attempt>=QUIZ_SYNC_RETRY_MS.length)throw failure;
   await new Promise(resolve=>setTimeout(resolve,QUIZ_SYNC_RETRY_MS[attempt]));
  }
- if(r.status===401){loggedIn=false;throw Error('Sessão GitHub expirada.');}
+ if(r.status===401){loggedIn=false;window.quizContextReader?.forget();throw Error('Sessão GitHub expirada.');}
  if(!r.ok)throw Error('HTTP '+r.status);
  let payload=null;try{payload=await r.json();}catch{}
  const confirmed=confirmedQuizAttemptIds(payload,sentIds);
@@ -1386,7 +1388,7 @@ async function syncSimulationCompletion(s){
  const response=await fetch('/v1/study/simulation-complete',{method:'POST',credentials:'same-origin',
   headers:{'Content-Type':'application/json','X-Quiz-Sync':'1'},
   body:JSON.stringify({sessionId:s.id,concursoId:s.concursoId,questionIds:s.ids})});
- if(response.status===401){loggedIn=false;throw Error('Sessão GitHub expirada.');}
+ if(response.status===401){loggedIn=false;window.quizContextReader?.forget();throw Error('Sessão GitHub expirada.');}
  if(!response.ok||!(await response.json()).ok)throw Error('Não foi possível confirmar a conclusão.');
  const all=storeRead(),saved=all.find(x=>x.id===s.id);
  if(saved){saved.completionSynced=true;localStorage.setItem(STORE,JSON.stringify(all));}

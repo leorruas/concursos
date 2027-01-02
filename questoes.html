@@ -205,6 +205,17 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 .questoes-page .qs-statement{white-space:pre-line}
 .questoes-page .qs-case{margin:0}.questoes-page .qs-case-text{margin:0 0 14px;padding-left:14px;border-left:3px solid color-mix(in srgb,currentColor 35%,transparent);font-size:.82em;font-weight:450;line-height:1.5}.questoes-page .qs-case-lead{margin:0 0 8px;font-size:.62em;opacity:.7;letter-spacing:0}.questoes-page .qs-case-statement{margin:0}
 .questoes-page .qs-statement:focus{outline:none}
+.qs-context-reader{margin:0 0 24px;max-width:100%;border:1px solid currentColor;border-radius:12px;padding:12px}
+.qs-context-reader h3{font-size:1rem;margin:0 0 8px}
+.qs-context-reader p{font-size:.9rem;margin:8px 0;line-height:1.45}
+.qs-context-reader .qs-reader-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0}
+.qs-context-reader input[type=file]{max-width:100%;font-size:.85rem}
+.qs-context-reader button{font:inherit;font-size:.86rem;padding:6px 10px;border-radius:6px;cursor:pointer}
+.qs-context-reader button:disabled{cursor:default;opacity:.5}
+.qs-context-reader iframe{display:block;width:100%;height:clamp(360px,65vh,880px);border:1px solid currentColor;border-radius:6px}
+.qs-context-reader iframe[hidden]{display:none}
+.qs-context-reader .qs-reader-text{white-space:pre-wrap;overflow-wrap:anywhere;font-size:1rem;line-height:1.6}
+
 .questoes-page .qs-answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .questoes-page .qs-answers label{margin:0;min-height:72px;padding:18px 20px;gap:12px;font-size:1.03rem;font-weight:600;line-height:1.35;border-radius:8px;transition:border-color .14s ease,background-color .14s ease}
 .questoes-page .qs-answers label:hover{border-color:color-mix(in srgb,var(--text) 55%,transparent)}
@@ -447,7 +458,7 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 <div class="qs-top" id="qs-reading-start" tabindex="-1"><span class="qs-meta" id="qs-number"></span><button class="qs-stop" id="qs-finish" type="button">Encerrar bateria</button></div>
 <div class="qs-question-attributes"><p class="qs-meta qs-context" id="qs-context"></p><span class="qs-meta qs-difficulty" id="qs-question-difficulty"></span></div>
 <div class="qs-progress" aria-hidden="true"><div id="qs-progress-bar"></div></div>
-<h2 class="sr-only">Questão</h2><p class="qs-statement" id="qs-statement" tabindex="-1"></p>
+<h2 class="sr-only">Questão</h2><section id="qs-context-reader" class="qs-context-reader" aria-label="Leitor do texto-base" hidden></section><p class="qs-statement" id="qs-statement" tabindex="-1"></p>
 <form id="qs-answer-form"><fieldset class="qs-answers" style="border:0;padding:0;margin:0"><legend class="sr-only">Julgue o item</legend>
 <label><input type="radio" name="qs-answer" value="C"> Certo</label><label><input type="radio" name="qs-answer" value="E"> Errado</label><label id="qs-blank-wrap" hidden><input type="radio" name="qs-answer" value="blank"> Em branco</label>
 </fieldset>
@@ -495,5 +506,6 @@ body.questoes-page{font-size:16px;color:var(--text)}.qs-shell{max-width:1010px;m
 </div>
 <script src="web/16-study-nav.js" defer></script>
 <script src="web/15a-question-variety.js" defer></script>
+<script src="web/15d-context-reader.js" defer></script>
 <script src="web/15-questoes-ui.js" defer></script>
 </body></html>
